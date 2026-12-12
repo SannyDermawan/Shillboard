@@ -82,3 +82,12 @@ export interface Audit {
   rows: AuditRow[];
 }
 export const getAudit = () => read<Audit>("audit.json");
+
+export interface Signer {
+  cluster: string;
+  address: string;
+  balanceSol: number;
+  checkedAt: string;
+  note?: string;
+}
+export const getSigner = () => read<Signer>("signer.json");

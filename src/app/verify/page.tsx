@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { AddressPill } from "@/components/AddressPill";
 import { VerifyPanel } from "@/components/VerifyPanel";
-import { getSnapshot, getSnapshotHistory } from "@/lib/data";
+import { getSigner, getSnapshot, getSnapshotHistory } from "@/lib/data";
 import { utcDate } from "@/lib/format";
 
 export const metadata: Metadata = {
@@ -13,6 +13,7 @@ export default function Verify() {
   const snap = getSnapshot();
   const history = getSnapshotHistory();
   const memo = snap?.memo ?? null;
+  const signer = memo?.signer ?? getSigner()?.address ?? null;
   const tx = memo ? `https://explorer.solana.com/tx/${memo.signature}?cluster=devnet` : null;
   return (
     <div className="mx-auto max-w-[1200px] px-4 pt-12 sm:px-6">
@@ -49,7 +50,7 @@ export default function Verify() {
         </div>
         <div className="rounded-xl border border-border bg-surface-1 p-5">
           <div className="label text-fg-3">Signer</div>
-          {memo ? <div className="mt-2"><AddressPill address={memo.signer} href={`https://explorer.solana.com/address/${memo.signer}?cluster=devnet`} /></div> : <div className="mt-2 text-[15px] text-fg-2">–</div>}
+          {signer ? <div className="mt-2"><AddressPill address={signer} href={`https://explorer.solana.com/address/${signer}?cluster=devnet`} /></div> : <div className="mt-2 text-[15px] text-fg-2">–</div>}
           <div className="mt-1 text-[12px] text-fg-3">Program: Memo v2</div>
         </div>
       </div>
