@@ -1,0 +1,30 @@
+{
+  "address": "CxAktBtTwGmF4LihwhE1UUEk7NUdvFnTTEyciZarpump",
+  "kind": "token",
+  "mint": "CxAktBtTwGmF4LihwhE1UUEk7NUdvFnTTEyciZarpump",
+  "meta": {
+    "address": "CxAktBtTwGmF4LihwhE1UUEk7NUdvFnTTEyciZarpump",
+    "name": "Stnkr",
+    "symbol": "STNKR",
+    "imageUrl": "https://assets.geckoterminal.com/gwllveksori3rfj6bk0k39276hlo"
+  },
+  "pools": [
+    {
+      "address": "A2LPp7zDTdwey2oDaHEmdDuTq6pKEQQ8LepSJjpBCxY1",
+      "dex": "pumpswap",
+      "name": "STNKR / SOL",
+      "reserveUsd": 1556.105,
+      "baseTokenAddress": "CxAktBtTwGmF4LihwhE1UUEk7NUdvFnTTEyciZarpump",
+      "createdAt": "2026-12-10T19:37:26Z"
+    },
+    {
+      "address": "94kMdJwaQ81qJXSE1x7vMd3SaGNPqzXpsQPKQChHty1N",
+      "dex": "pump-fun",
+      "name": "STNKR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CxAktBtTwGmF4LihwhE1UUEk7NUdvFnTTEyciZarpump",
+      "createdAt": "2026-12-10T17:48:15Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

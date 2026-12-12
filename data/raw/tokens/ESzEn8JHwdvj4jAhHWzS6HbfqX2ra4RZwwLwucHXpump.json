@@ -1,0 +1,30 @@
+{
+  "address": "ESzEn8JHwdvj4jAhHWzS6HbfqX2ra4RZwwLwucHXpump",
+  "kind": "token",
+  "mint": "ESzEn8JHwdvj4jAhHWzS6HbfqX2ra4RZwwLwucHXpump",
+  "meta": {
+    "address": "ESzEn8JHwdvj4jAhHWzS6HbfqX2ra4RZwwLwucHXpump",
+    "name": "MiaoMiaoCoin",
+    "symbol": "MIAOMIAO",
+    "imageUrl": "https://assets.geckoterminal.com/bny5jvzzzowkw2gp7bz2alblo7jx"
+  },
+  "pools": [
+    {
+      "address": "F7czbghZ7bcPLqNC1WRFD7EvEB6JNk66VA9SPHRK15oZ",
+      "dex": "pumpswap",
+      "name": "MIAOMIAO / SOL",
+      "reserveUsd": 1383.5997,
+      "baseTokenAddress": "ESzEn8JHwdvj4jAhHWzS6HbfqX2ra4RZwwLwucHXpump",
+      "createdAt": "2026-12-07T19:18:42Z"
+    },
+    {
+      "address": "9hu9i5PYuhNmu9jkHKiHYUpGsZxjRRX4P9TNDMvkuRCe",
+      "dex": "pump-fun",
+      "name": "MIAOMIAO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ESzEn8JHwdvj4jAhHWzS6HbfqX2ra4RZwwLwucHXpump",
+      "createdAt": "2026-12-07T19:07:21Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

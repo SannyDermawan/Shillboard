@@ -1,0 +1,30 @@
+{
+  "address": "5feGcGvfE8PdeboigSwGTMCZuPcwf2HGtEKEMKdxpump",
+  "kind": "token",
+  "mint": "5feGcGvfE8PdeboigSwGTMCZuPcwf2HGtEKEMKdxpump",
+  "meta": {
+    "address": "5feGcGvfE8PdeboigSwGTMCZuPcwf2HGtEKEMKdxpump",
+    "name": "Floxen",
+    "symbol": "FLOXEN",
+    "imageUrl": "https://assets.geckoterminal.com/fepbg690z4ufdq8apif8u8p55zbj"
+  },
+  "pools": [
+    {
+      "address": "GaXSPP2qQApyZjxRHTcAGv1S9k6WtqmcT2S9yTmaFRcN",
+      "dex": "pumpswap",
+      "name": "FLOXEN / SOL",
+      "reserveUsd": 1562.5344,
+      "baseTokenAddress": "5feGcGvfE8PdeboigSwGTMCZuPcwf2HGtEKEMKdxpump",
+      "createdAt": "2026-12-03T05:08:31Z"
+    },
+    {
+      "address": "75E41r7wRcw22eBvgCcCTpmhF5suJX2atDpJbp4tnza7",
+      "dex": "pump-fun",
+      "name": "FLOXEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5feGcGvfE8PdeboigSwGTMCZuPcwf2HGtEKEMKdxpump",
+      "createdAt": "2026-12-03T03:31:36Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

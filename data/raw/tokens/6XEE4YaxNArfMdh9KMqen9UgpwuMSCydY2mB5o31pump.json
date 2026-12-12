@@ -1,0 +1,46 @@
+{
+  "address": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
+  "kind": "token",
+  "mint": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
+  "meta": {
+    "address": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
+    "name": "QUANTUM SAFE BITCOIN",
+    "symbol": "QBTC",
+    "imageUrl": "https://assets.geckoterminal.com/uw5t6pvwr1xi0l9xmvq88aoyu0ty"
+  },
+  "pools": [
+    {
+      "address": "8XCYgR5xjribxgmvmLeGD6xtKXwLHfVE9A9bYcJSQUHa",
+      "dex": "pumpswap",
+      "name": "QBTC / SOL",
+      "reserveUsd": 7124.2512,
+      "baseTokenAddress": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
+      "createdAt": "2026-12-06T16:47:42Z"
+    },
+    {
+      "address": "FJiaPnvLF8VdCPRAMjHDKo8jeqJtPJ5QqzJpeuprzSeA",
+      "dex": "pump-fun",
+      "name": "Quantum / QBTC",
+      "reserveUsd": 1040.3626,
+      "baseTokenAddress": "EbfJPQ9ufJxAsQdaWK7JrQqN2V9gxqnrY8BCdYVcpump",
+      "createdAt": "2026-12-07T14:03:06Z"
+    },
+    {
+      "address": "3a7efuJweyjRcDZ8JobtYP9fPPMaFXh5t4XS2GK9chbS",
+      "dex": "pump-fun",
+      "name": "ENDMAS / QBTC",
+      "reserveUsd": 1000.2666,
+      "baseTokenAddress": "JxMPHxZ4RWbToLoYS2oj1LPgBhiY5q8GMybYeybpump",
+      "createdAt": "2026-12-07T10:53:32Z"
+    },
+    {
+      "address": "H4M7rj4L7cJZNPb34dWG7356zwS6BWzfKatsDRaPt1EY",
+      "dex": "pump-fun",
+      "name": "QBTC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
+      "createdAt": "2026-12-06T16:45:38Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

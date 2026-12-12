@@ -1,0 +1,46 @@
+{
+  "address": "5GA1XoMpXP4Nh4cXgrnxiotA8WZgNZAxbU3ykUBbpump",
+  "kind": "token",
+  "mint": "5GA1XoMpXP4Nh4cXgrnxiotA8WZgNZAxbU3ykUBbpump",
+  "meta": {
+    "address": "5GA1XoMpXP4Nh4cXgrnxiotA8WZgNZAxbU3ykUBbpump",
+    "name": "Falcon-512",
+    "symbol": "FALCON",
+    "imageUrl": "https://assets.geckoterminal.com/vnmzr3zwdtjhsfpdc6xgpt0o67pn"
+  },
+  "pools": [
+    {
+      "address": "2vNvSzJHLtkCz4WkyBN9NA2L8XrnPgBqBMVT3q5e6xNo",
+      "dex": "pumpswap",
+      "name": "FALCON / SOL",
+      "reserveUsd": 1288.6966,
+      "baseTokenAddress": "5GA1XoMpXP4Nh4cXgrnxiotA8WZgNZAxbU3ykUBbpump",
+      "createdAt": "2026-12-04T17:36:23Z"
+    },
+    {
+      "address": "5RTZiPdBKEZN93Z8mu1gW98f8Y3HYxUyyid53UBXn4e6",
+      "dex": "pump-fun",
+      "name": "QF / FALCON",
+      "reserveUsd": 742.9264,
+      "baseTokenAddress": "QZT6y2KKbrkG8PPwpvCt3ZrkxagiRmfYDBBUuYkpump",
+      "createdAt": "2026-12-04T17:51:14Z"
+    },
+    {
+      "address": "EjTfD5P21ZFeXCRAo8VuC7K53HeLHLW6cJ4EKDvFv1g1",
+      "dex": "pump-fun",
+      "name": "Quantum / FALCON",
+      "reserveUsd": 737.6245,
+      "baseTokenAddress": "9UyQ4vA5KeUgVUnfd46Qd7bnSEJGAugukq9FRdtupump",
+      "createdAt": "2026-12-04T17:49:57Z"
+    },
+    {
+      "address": "FjJ2UiZWZcEKsWdYCvpsYi8nviZeKtdD3yZPM7g7v4EE",
+      "dex": "pump-fun",
+      "name": "FALCON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5GA1XoMpXP4Nh4cXgrnxiotA8WZgNZAxbU3ykUBbpump",
+      "createdAt": "2026-12-04T17:35:55Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

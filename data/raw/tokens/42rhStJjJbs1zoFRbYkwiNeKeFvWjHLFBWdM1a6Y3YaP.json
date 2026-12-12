@@ -1,0 +1,46 @@
+{
+  "address": "42rhStJjJbs1zoFRbYkwiNeKeFvWjHLFBWdM1a6Y3YaP",
+  "kind": "token",
+  "mint": "42rhStJjJbs1zoFRbYkwiNeKeFvWjHLFBWdM1a6Y3YaP",
+  "meta": {
+    "address": "42rhStJjJbs1zoFRbYkwiNeKeFvWjHLFBWdM1a6Y3YaP",
+    "name": "The Quant",
+    "symbol": "Levent",
+    "imageUrl": "https://assets.geckoterminal.com/jzpflfd8tjb3m6swinvrytaysn09"
+  },
+  "pools": [
+    {
+      "address": "A5N987Xp1PfZzCMMYUM3t2FS6k58Pat78dMwHgBgoXZa",
+      "dex": "pumpswap",
+      "name": "Levent / SOL",
+      "reserveUsd": 1442.043,
+      "baseTokenAddress": "42rhStJjJbs1zoFRbYkwiNeKeFvWjHLFBWdM1a6Y3YaP",
+      "createdAt": "2026-12-08T03:55:49Z"
+    },
+    {
+      "address": "2zCTjm4eThJQ3egDgfKbiSwqCb4np1wsKMXjk4XukmSK",
+      "dex": "pump-fun",
+      "name": "Einstein / Levent",
+      "reserveUsd": 773.994,
+      "baseTokenAddress": "6yNpeqKsZoLZqV7Nj7s7UU1HxzFbrqZpdyuN94s9pump",
+      "createdAt": "2026-12-08T04:09:23Z"
+    },
+    {
+      "address": "67Xxh1gDcKknFwGuRLGtCxKTZEaoCUs8gPy8j7YXMdiz",
+      "dex": "pump-fun",
+      "name": "LEVENTCAT / Levent",
+      "reserveUsd": 736.0952,
+      "baseTokenAddress": "H647YKUfNC7jj8wYNEEyn9L2sZyjpancBReWiaobpump",
+      "createdAt": "2026-12-08T03:51:20Z"
+    },
+    {
+      "address": "8rxCXJw7Nr445FQSFaGEpJgUfhRicRANsbEAB9JXKRwC",
+      "dex": "pump-fun",
+      "name": "Levent / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "42rhStJjJbs1zoFRbYkwiNeKeFvWjHLFBWdM1a6Y3YaP",
+      "createdAt": "2026-12-08T03:24:24Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

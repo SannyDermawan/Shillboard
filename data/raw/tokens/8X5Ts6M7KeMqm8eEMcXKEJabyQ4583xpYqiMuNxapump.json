@@ -1,0 +1,38 @@
+{
+  "address": "8X5Ts6M7KeMqm8eEMcXKEJabyQ4583xpYqiMuNxapump",
+  "kind": "token",
+  "mint": "8X5Ts6M7KeMqm8eEMcXKEJabyQ4583xpYqiMuNxapump",
+  "meta": {
+    "address": "8X5Ts6M7KeMqm8eEMcXKEJabyQ4583xpYqiMuNxapump",
+    "name": "Nietzschean Punch",
+    "symbol": "PUNCH",
+    "imageUrl": "https://assets.geckoterminal.com/shlqhst6nvfcbyft4xjwto7z1dgs"
+  },
+  "pools": [
+    {
+      "address": "4jUV5oBeSzqUg4UsLMX2oQjS3FjCnrdEEzftMFSJkhCX",
+      "dex": "pumpswap",
+      "name": "PUNCH / SOL",
+      "reserveUsd": 1240.7049,
+      "baseTokenAddress": "8X5Ts6M7KeMqm8eEMcXKEJabyQ4583xpYqiMuNxapump",
+      "createdAt": "2026-12-11T17:06:00Z"
+    },
+    {
+      "address": "bHrt2yNF2nimMwJrn8Z4BqF4y4TEt3jRmuYXw2jifwT",
+      "dex": "meteora-damm-v2",
+      "name": "PUNCH / SOL",
+      "reserveUsd": 6.18774366960311e-7,
+      "baseTokenAddress": "8X5Ts6M7KeMqm8eEMcXKEJabyQ4583xpYqiMuNxapump",
+      "createdAt": "2026-12-11T17:06:37Z"
+    },
+    {
+      "address": "9B27XEimKBQcxaZcWzVAcU8iLNrNUxSXP72998xidHn2",
+      "dex": "pump-fun",
+      "name": "PUNCH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8X5Ts6M7KeMqm8eEMcXKEJabyQ4583xpYqiMuNxapump",
+      "createdAt": "2026-12-11T17:06:00Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

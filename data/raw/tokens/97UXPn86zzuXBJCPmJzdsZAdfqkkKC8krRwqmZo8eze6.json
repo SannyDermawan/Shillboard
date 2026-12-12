@@ -1,0 +1,38 @@
+{
+  "address": "97UXPn86zzuXBJCPmJzdsZAdfqkkKC8krRwqmZo8eze6",
+  "kind": "token",
+  "mint": "97UXPn86zzuXBJCPmJzdsZAdfqkkKC8krRwqmZo8eze6",
+  "meta": {
+    "address": "97UXPn86zzuXBJCPmJzdsZAdfqkkKC8krRwqmZo8eze6",
+    "name": "Claudeligula",
+    "symbol": "CALYPSO",
+    "imageUrl": "https://assets.geckoterminal.com/eq647cehiwy4qd9z6xnglqc6ra5v"
+  },
+  "pools": [
+    {
+      "address": "6N5d4sZDp6yKq1x2Mwzv7SAu457hFa5KMG6qX66LMQx7",
+      "dex": "meteora-damm-v2",
+      "name": "CALYPSO / SOL",
+      "reserveUsd": 2.8381,
+      "baseTokenAddress": "97UXPn86zzuXBJCPmJzdsZAdfqkkKC8krRwqmZo8eze6",
+      "createdAt": "2026-12-11T22:05:41Z"
+    },
+    {
+      "address": "4gzHLXEfw4xeHiy2SmDF4H11S4aHsST7cLdfCqKmu7Tq",
+      "dex": "pumpswap",
+      "name": "CALYPSO / SOL",
+      "reserveUsd": 0.0058,
+      "baseTokenAddress": "97UXPn86zzuXBJCPmJzdsZAdfqkkKC8krRwqmZo8eze6",
+      "createdAt": "2026-12-11T22:05:51Z"
+    },
+    {
+      "address": "3uDXTPjZgXHTfoBeZdwNynARd9HciTC8bsP4qg3HQdKs",
+      "dex": "meteora-dbc",
+      "name": "CALYPSO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "97UXPn86zzuXBJCPmJzdsZAdfqkkKC8krRwqmZo8eze6",
+      "createdAt": "2026-12-11T22:05:41Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

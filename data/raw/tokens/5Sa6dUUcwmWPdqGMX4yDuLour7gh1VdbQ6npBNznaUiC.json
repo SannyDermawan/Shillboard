@@ -1,0 +1,38 @@
+{
+  "address": "5Sa6dUUcwmWPdqGMX4yDuLour7gh1VdbQ6npBNznaUiC",
+  "kind": "token",
+  "mint": "5Sa6dUUcwmWPdqGMX4yDuLour7gh1VdbQ6npBNznaUiC",
+  "meta": {
+    "address": "5Sa6dUUcwmWPdqGMX4yDuLour7gh1VdbQ6npBNznaUiC",
+    "name": "catsinbox",
+    "symbol": "inbox",
+    "imageUrl": "https://assets.geckoterminal.com/uun8n5ew6s2ffrhy6wdicwabu5dj"
+  },
+  "pools": [
+    {
+      "address": "9NQbwa5b92ZG5m1HRtnQtmbN8bk8yUvFDkr6CkYBSHWN",
+      "dex": "pumpswap",
+      "name": "inbox / SOL",
+      "reserveUsd": 1374.3458,
+      "baseTokenAddress": "5Sa6dUUcwmWPdqGMX4yDuLour7gh1VdbQ6npBNznaUiC",
+      "createdAt": "2026-12-06T03:46:34Z"
+    },
+    {
+      "address": "FdacHmg9XLZ3BggScD1gEWzpFYpXSp3mBNjf6Zkq6URw",
+      "dex": "meteora-damm-v2",
+      "name": "inbox / SOL",
+      "reserveUsd": 5.89204170868924e-7,
+      "baseTokenAddress": "5Sa6dUUcwmWPdqGMX4yDuLour7gh1VdbQ6npBNznaUiC",
+      "createdAt": "2026-12-06T03:45:03Z"
+    },
+    {
+      "address": "BcU2CvyKrcUxcv9K8f85J1HHvKBDZf9QX2Srj33cSD4w",
+      "dex": "pump-fun",
+      "name": "inbox / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5Sa6dUUcwmWPdqGMX4yDuLour7gh1VdbQ6npBNznaUiC",
+      "createdAt": "2026-12-06T03:23:15Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

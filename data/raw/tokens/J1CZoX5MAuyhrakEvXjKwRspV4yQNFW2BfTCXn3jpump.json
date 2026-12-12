@@ -1,0 +1,38 @@
+{
+  "address": "J1CZoX5MAuyhrakEvXjKwRspV4yQNFW2BfTCXn3jpump",
+  "kind": "token",
+  "mint": "J1CZoX5MAuyhrakEvXjKwRspV4yQNFW2BfTCXn3jpump",
+  "meta": {
+    "address": "J1CZoX5MAuyhrakEvXjKwRspV4yQNFW2BfTCXn3jpump",
+    "name": "Santa Inu",
+    "symbol": "SI",
+    "imageUrl": "https://assets.geckoterminal.com/c3lnjyx2m96m7pk1k1j4ji5g09pb"
+  },
+  "pools": [
+    {
+      "address": "FEq9XFfa5FHq3oEJbaT7mYjtRu6fe9pJ8T3q6B33dzG5",
+      "dex": "pumpswap",
+      "name": "SI / SOL",
+      "reserveUsd": 1296.5272,
+      "baseTokenAddress": "J1CZoX5MAuyhrakEvXjKwRspV4yQNFW2BfTCXn3jpump",
+      "createdAt": "2026-12-08T21:41:43Z"
+    },
+    {
+      "address": "CHjVqMsWJAKAzXpd24SzZk4guDqwGPB2uZChSeVe8nhV",
+      "dex": "pump-fun",
+      "name": "SI / SI",
+      "reserveUsd": 0,
+      "baseTokenAddress": "jTUMCDuhmh7AxgdvSFNYTheqqSYzPbyUTwXqDeyUpky",
+      "createdAt": "2026-12-08T22:21:14Z"
+    },
+    {
+      "address": "7YeFqJ81mhQRi2vXrpfM3Q7FXkdcaWwH24FiUsurs8pM",
+      "dex": "pump-fun",
+      "name": "SI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J1CZoX5MAuyhrakEvXjKwRspV4yQNFW2BfTCXn3jpump",
+      "createdAt": "2026-12-08T21:41:43Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

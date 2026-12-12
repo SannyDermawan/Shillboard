@@ -1,0 +1,38 @@
+{
+  "address": "3C9RvapTgjFb9euqTDyUeWwQF4ZFKJB3bbke8qRqpump",
+  "kind": "token",
+  "mint": "3C9RvapTgjFb9euqTDyUeWwQF4ZFKJB3bbke8qRqpump",
+  "meta": {
+    "address": "3C9RvapTgjFb9euqTDyUeWwQF4ZFKJB3bbke8qRqpump",
+    "name": "Yellow Boi",
+    "symbol": "JOE",
+    "imageUrl": "https://assets.geckoterminal.com/f4kbmb3iji9k7u50ouy69sx7p7o4"
+  },
+  "pools": [
+    {
+      "address": "8TicdgUqzpF2MUBrUCpAqS35pU8PAeEu2DPQ8tPJjK4B",
+      "dex": "pumpswap",
+      "name": "JOE / PUMP",
+      "reserveUsd": 2536.6192,
+      "baseTokenAddress": "3C9RvapTgjFb9euqTDyUeWwQF4ZFKJB3bbke8qRqpump",
+      "createdAt": "2026-11-25T13:12:46Z"
+    },
+    {
+      "address": "5CUn6i8fyyTDRJrdLckmZgWDCpbojNmY5fC6McSo6HdG",
+      "dex": "meteora-damm-v2",
+      "name": "JOE / SOL",
+      "reserveUsd": 0.00000146534907621607,
+      "baseTokenAddress": "3C9RvapTgjFb9euqTDyUeWwQF4ZFKJB3bbke8qRqpump",
+      "createdAt": "2026-11-25T13:34:50Z"
+    },
+    {
+      "address": "AF8xwv6CMY5J2jXTwqvrRgTK9hFkmwSGkhUZHgVbiJxT",
+      "dex": "pump-fun",
+      "name": "JOE / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3C9RvapTgjFb9euqTDyUeWwQF4ZFKJB3bbke8qRqpump",
+      "createdAt": "2026-11-25T12:58:49Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

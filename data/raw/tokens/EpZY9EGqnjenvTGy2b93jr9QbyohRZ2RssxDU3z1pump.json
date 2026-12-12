@@ -1,0 +1,30 @@
+{
+  "address": "EpZY9EGqnjenvTGy2b93jr9QbyohRZ2RssxDU3z1pump",
+  "kind": "token",
+  "mint": "EpZY9EGqnjenvTGy2b93jr9QbyohRZ2RssxDU3z1pump",
+  "meta": {
+    "address": "EpZY9EGqnjenvTGy2b93jr9QbyohRZ2RssxDU3z1pump",
+    "name": "RIP Punch",
+    "symbol": "パンチ",
+    "imageUrl": "https://assets.geckoterminal.com/bwno7255ziipxqyuci3b0bfxren3"
+  },
+  "pools": [
+    {
+      "address": "4KpNTjsGdotGPgpwwQrKgrBTvgUJM27CoiXjLomFCWcn",
+      "dex": "pumpswap",
+      "name": "パンチ / SOL",
+      "reserveUsd": 1241.7814,
+      "baseTokenAddress": "EpZY9EGqnjenvTGy2b93jr9QbyohRZ2RssxDU3z1pump",
+      "createdAt": "2026-12-11T08:26:21Z"
+    },
+    {
+      "address": "4kc6Ec8envCJysFnFMHxWXt5m83VAGyX1gLEYodQty58",
+      "dex": "pump-fun",
+      "name": "パンチ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EpZY9EGqnjenvTGy2b93jr9QbyohRZ2RssxDU3z1pump",
+      "createdAt": "2026-12-11T08:25:32Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

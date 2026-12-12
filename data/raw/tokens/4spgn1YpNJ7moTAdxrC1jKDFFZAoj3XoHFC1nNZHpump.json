@@ -1,0 +1,30 @@
+{
+  "address": "4spgn1YpNJ7moTAdxrC1jKDFFZAoj3XoHFC1nNZHpump",
+  "kind": "token",
+  "mint": "4spgn1YpNJ7moTAdxrC1jKDFFZAoj3XoHFC1nNZHpump",
+  "meta": {
+    "address": "4spgn1YpNJ7moTAdxrC1jKDFFZAoj3XoHFC1nNZHpump",
+    "name": "Okay Bob",
+    "symbol": "OKAYBOB",
+    "imageUrl": "https://assets.geckoterminal.com/ciee9j59jtknl31x0b421fdvsis0"
+  },
+  "pools": [
+    {
+      "address": "EqtLrdf2xUjAzKF1osFnNLqVd3ggipdHuGvsLCT1opWd",
+      "dex": "pumpswap",
+      "name": "OKAYBOB / SOL",
+      "reserveUsd": 1266.7228,
+      "baseTokenAddress": "4spgn1YpNJ7moTAdxrC1jKDFFZAoj3XoHFC1nNZHpump",
+      "createdAt": "2026-12-04T16:47:28Z"
+    },
+    {
+      "address": "GRM6pRLfRJQLQxfnjXVSkWxdSjBeSNXX2bAofe76TvsB",
+      "dex": "pump-fun",
+      "name": "OKAYBOB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4spgn1YpNJ7moTAdxrC1jKDFFZAoj3XoHFC1nNZHpump",
+      "createdAt": "2026-12-04T16:45:43Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

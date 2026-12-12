@@ -1,0 +1,30 @@
+{
+  "address": "5wb95kyXvnd4x9LKxGpPEjL2fuC2qbWcJaKM5BWHpump",
+  "kind": "token",
+  "mint": "5wb95kyXvnd4x9LKxGpPEjL2fuC2qbWcJaKM5BWHpump",
+  "meta": {
+    "address": "5wb95kyXvnd4x9LKxGpPEjL2fuC2qbWcJaKM5BWHpump",
+    "name": "Forbes",
+    "symbol": "Forbes",
+    "imageUrl": "https://assets.geckoterminal.com/nraofpeevcexaekcxvxmhppryft4"
+  },
+  "pools": [
+    {
+      "address": "DGfsUNrR19yXhqfDEwh8M4fpSj7o5Q3gMWrnY1RpTotJ",
+      "dex": "pumpswap",
+      "name": "Forbes / SOL",
+      "reserveUsd": 1141.9254,
+      "baseTokenAddress": "5wb95kyXvnd4x9LKxGpPEjL2fuC2qbWcJaKM5BWHpump",
+      "createdAt": "2026-12-08T21:30:52Z"
+    },
+    {
+      "address": "5aktLD4SiUXKJYaZtXKHbBT6CgRHwpDpmTDm3JKFCpf4",
+      "dex": "pump-fun",
+      "name": "Forbes / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5wb95kyXvnd4x9LKxGpPEjL2fuC2qbWcJaKM5BWHpump",
+      "createdAt": "2026-12-08T20:33:06Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

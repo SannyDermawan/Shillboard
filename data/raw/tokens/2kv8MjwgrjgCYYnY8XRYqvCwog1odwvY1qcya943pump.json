@@ -1,0 +1,30 @@
+{
+  "address": "2kv8MjwgrjgCYYnY8XRYqvCwog1odwvY1qcya943pump",
+  "kind": "token",
+  "mint": "2kv8MjwgrjgCYYnY8XRYqvCwog1odwvY1qcya943pump",
+  "meta": {
+    "address": "2kv8MjwgrjgCYYnY8XRYqvCwog1odwvY1qcya943pump",
+    "name": "Maple",
+    "symbol": "MAPLE",
+    "imageUrl": "https://assets.geckoterminal.com/okdgt95i8x80jkofj6hdeqaw6n3n"
+  },
+  "pools": [
+    {
+      "address": "DiiX9i5DVdKsBs6w88TPYx4cNSEUWnvnUizBCdS6qQzp",
+      "dex": "pumpswap",
+      "name": "MAPLE / SOL",
+      "reserveUsd": 1271.4502,
+      "baseTokenAddress": "2kv8MjwgrjgCYYnY8XRYqvCwog1odwvY1qcya943pump",
+      "createdAt": "2026-12-02T17:40:08Z"
+    },
+    {
+      "address": "2jgyCD6FTEcdweJpJ7QyWxcT9SK6xFKdUCxnG4NHYP7M",
+      "dex": "pump-fun",
+      "name": "MAPLE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2kv8MjwgrjgCYYnY8XRYqvCwog1odwvY1qcya943pump",
+      "createdAt": "2026-12-02T17:37:33Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

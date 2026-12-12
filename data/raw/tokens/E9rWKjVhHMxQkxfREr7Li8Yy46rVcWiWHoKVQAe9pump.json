@@ -1,0 +1,46 @@
+{
+  "address": "E9rWKjVhHMxQkxfREr7Li8Yy46rVcWiWHoKVQAe9pump",
+  "kind": "token",
+  "mint": "E9rWKjVhHMxQkxfREr7Li8Yy46rVcWiWHoKVQAe9pump",
+  "meta": {
+    "address": "E9rWKjVhHMxQkxfREr7Li8Yy46rVcWiWHoKVQAe9pump",
+    "name": "Minelius",
+    "symbol": "MINELIUS",
+    "imageUrl": "https://assets.geckoterminal.com/i92mruzt1zr7afhxl5jplsjxc0te"
+  },
+  "pools": [
+    {
+      "address": "7yJDP2VmgazVEa6usbXM61uSk5AT3J4dZFaJQvq2LnfZ",
+      "dex": "pumpswap",
+      "name": "MINELIUS / SOL",
+      "reserveUsd": 1705.0087,
+      "baseTokenAddress": "E9rWKjVhHMxQkxfREr7Li8Yy46rVcWiWHoKVQAe9pump",
+      "createdAt": "2026-11-22T21:30:22Z"
+    },
+    {
+      "address": "8yGnR8jeUsCjmxny5dFnVaD8wFBnzX5ADCdXcuZnXrwV",
+      "dex": "meteora",
+      "name": "MINELIUS / SOL",
+      "reserveUsd": 201.3266,
+      "baseTokenAddress": "E9rWKjVhHMxQkxfREr7Li8Yy46rVcWiWHoKVQAe9pump",
+      "createdAt": "2026-11-23T10:18:07Z"
+    },
+    {
+      "address": "C26veZ54GLoi8Vyn3ZTWJA9GJDUWq2HRSJmBjNxgvrJj",
+      "dex": "meteora-damm-v2",
+      "name": "MINELIUS / SOL",
+      "reserveUsd": 2.24118584106726e-7,
+      "baseTokenAddress": "E9rWKjVhHMxQkxfREr7Li8Yy46rVcWiWHoKVQAe9pump",
+      "createdAt": "2026-11-23T05:09:16Z"
+    },
+    {
+      "address": "56UT6BByGJy92doTmuR3AAoSLpeE4LcJH8xYJZM3v1UT",
+      "dex": "pump-fun",
+      "name": "MINELIUS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E9rWKjVhHMxQkxfREr7Li8Yy46rVcWiWHoKVQAe9pump",
+      "createdAt": "2026-11-22T21:30:22Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

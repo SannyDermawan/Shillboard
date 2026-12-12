@@ -1,0 +1,30 @@
+{
+  "address": "8RMbtppnnun2Wqm4nqeYdTB8zHTPBprAQyFAobphpump",
+  "kind": "token",
+  "mint": "8RMbtppnnun2Wqm4nqeYdTB8zHTPBprAQyFAobphpump",
+  "meta": {
+    "address": "8RMbtppnnun2Wqm4nqeYdTB8zHTPBprAQyFAobphpump",
+    "name": "Claude's Coop",
+    "symbol": "COOP",
+    "imageUrl": "https://assets.geckoterminal.com/2qrpms0vuesj32z0l1c6ont1iepk"
+  },
+  "pools": [
+    {
+      "address": "B2tiAJCe3j83fYatYS8JrLEzvgPJUDia2b6rjFgVKR99",
+      "dex": "pumpswap",
+      "name": "COOP / SOL",
+      "reserveUsd": 3487.3026,
+      "baseTokenAddress": "8RMbtppnnun2Wqm4nqeYdTB8zHTPBprAQyFAobphpump",
+      "createdAt": "2026-12-12T04:40:02Z"
+    },
+    {
+      "address": "DBYX2k7BczJwtMeyHRr6ZoyX6zqZwyUYcks2wz91Wc5c",
+      "dex": "pump-fun",
+      "name": "COOP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8RMbtppnnun2Wqm4nqeYdTB8zHTPBprAQyFAobphpump",
+      "createdAt": "2026-12-12T04:38:25Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

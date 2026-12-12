@@ -1,0 +1,30 @@
+{
+  "address": "9CGVLMqTmvnu86FMXX9hEy3cb75eQHER1Rg1qecwpump",
+  "kind": "token",
+  "mint": "9CGVLMqTmvnu86FMXX9hEy3cb75eQHER1Rg1qecwpump",
+  "meta": {
+    "address": "9CGVLMqTmvnu86FMXX9hEy3cb75eQHER1Rg1qecwpump",
+    "name": "HYBURR",
+    "symbol": "HYBURR",
+    "imageUrl": "https://assets.geckoterminal.com/sxirn45tzs6t37ggjrom55xufa86"
+  },
+  "pools": [
+    {
+      "address": "4N7jLXhEmWUcPVUZ8B4anMxB7VNCkoiPuxnYLhmsnKGH",
+      "dex": "pump-fun",
+      "name": "HYBURR / SOL",
+      "reserveUsd": 8022.6932,
+      "baseTokenAddress": "9CGVLMqTmvnu86FMXX9hEy3cb75eQHER1Rg1qecwpump",
+      "createdAt": "2026-10-28T15:33:25Z"
+    },
+    {
+      "address": "3d7RxVXkFTuX3eqh3BDTpU1o46Mp8LFSp4VmygdtL7PF",
+      "dex": "pumpswap",
+      "name": "HYBURR / SOL",
+      "reserveUsd": 1746.2851,
+      "baseTokenAddress": "9CGVLMqTmvnu86FMXX9hEy3cb75eQHER1Rg1qecwpump",
+      "createdAt": "2026-10-28T15:35:38Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,38 @@
+{
+  "address": "EoXMNnSceWNNJW84XdtajnD1R7vTRZAgCEu4Sjx7pump",
+  "kind": "token",
+  "mint": "EoXMNnSceWNNJW84XdtajnD1R7vTRZAgCEu4Sjx7pump",
+  "meta": {
+    "address": "EoXMNnSceWNNJW84XdtajnD1R7vTRZAgCEu4Sjx7pump",
+    "name": "Zolana",
+    "symbol": "ZOL",
+    "imageUrl": "https://assets.geckoterminal.com/zwbb09nzmyp19pui189ex09gm9r2"
+  },
+  "pools": [
+    {
+      "address": "BLcmQfhNCuFyArwZU9kmgcrtMK2ZHPewTS49T7X8FfBi",
+      "dex": "meteora-damm-v2",
+      "name": "ZOL / SOL",
+      "reserveUsd": 0.00000101981135469729,
+      "baseTokenAddress": "EoXMNnSceWNNJW84XdtajnD1R7vTRZAgCEu4Sjx7pump",
+      "createdAt": "2026-11-10T15:45:22Z"
+    },
+    {
+      "address": "FGArpCmQwf2ZFfFifmkpo6HfKEHwi89rrCeRU2TgFLiK",
+      "dex": "meteora-damm-v2",
+      "name": "ZOL / SOL",
+      "reserveUsd": 9.87973192434759e-7,
+      "baseTokenAddress": "EoXMNnSceWNNJW84XdtajnD1R7vTRZAgCEu4Sjx7pump",
+      "createdAt": "2026-11-10T15:44:04Z"
+    },
+    {
+      "address": "7W74q1R6jsAAqcE5gaQcmFLEuVe12q6MFARTMuXktBpj",
+      "dex": "pump-fun",
+      "name": "ZOL / hSOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EoXMNnSceWNNJW84XdtajnD1R7vTRZAgCEu4Sjx7pump",
+      "createdAt": "2026-11-10T15:36:16Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "g1nE5TaA3uJyMVQgvSkVg9jm8zPJvGDD5sMACE9pump",
+  "kind": "token",
+  "mint": "g1nE5TaA3uJyMVQgvSkVg9jm8zPJvGDD5sMACE9pump",
+  "meta": {
+    "address": "g1nE5TaA3uJyMVQgvSkVg9jm8zPJvGDD5sMACE9pump",
+    "name": "Akita Inu",
+    "symbol": "Akita",
+    "imageUrl": "https://assets.geckoterminal.com/6hvm6u3p9m45sla5noclq5jm74ha"
+  },
+  "pools": [
+    {
+      "address": "6w9SdD52kz5ifGN8VMo5QbVPLtEt27ffgGzKfhf8gmP5",
+      "dex": "pump-fun",
+      "name": "Akita / SOL",
+      "reserveUsd": 1445.8949,
+      "baseTokenAddress": "g1nE5TaA3uJyMVQgvSkVg9jm8zPJvGDD5sMACE9pump",
+      "createdAt": "2026-11-21T21:48:58Z"
+    },
+    {
+      "address": "BWvVLnpTuaqRhxWZBv4P1peqpGC1kmuTWVNCPJo5Uo2K",
+      "dex": "meteora-damm-v2",
+      "name": "Akita / SOL",
+      "reserveUsd": 5.63210372049251e-7,
+      "baseTokenAddress": "g1nE5TaA3uJyMVQgvSkVg9jm8zPJvGDD5sMACE9pump",
+      "createdAt": "2026-11-21T21:51:22Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

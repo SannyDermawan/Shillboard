@@ -1,0 +1,30 @@
+{
+  "address": "AL9gLu3zdwynEoLYY8L4LGB7ymYYhviytUvCcKbzpump",
+  "kind": "token",
+  "mint": "AL9gLu3zdwynEoLYY8L4LGB7ymYYhviytUvCcKbzpump",
+  "meta": {
+    "address": "AL9gLu3zdwynEoLYY8L4LGB7ymYYhviytUvCcKbzpump",
+    "name": "Testicular",
+    "symbol": "TEST",
+    "imageUrl": "https://assets.geckoterminal.com/fonp52p1tgxl3zgpm51mgte95awh"
+  },
+  "pools": [
+    {
+      "address": "CrywpB4nwWBsyXTTaf7eU9Tbxqi4nP8PBPY6xKUb9Knh",
+      "dex": "pumpswap",
+      "name": "TEST / SOL",
+      "reserveUsd": 1285.0767,
+      "baseTokenAddress": "AL9gLu3zdwynEoLYY8L4LGB7ymYYhviytUvCcKbzpump",
+      "createdAt": "2026-12-06T15:57:52Z"
+    },
+    {
+      "address": "CQZ9paRtEHHLAsFQpdJdx5K5AShjbAMG7B2mwVpQGE1B",
+      "dex": "pump-fun",
+      "name": "TEST / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AL9gLu3zdwynEoLYY8L4LGB7ymYYhviytUvCcKbzpump",
+      "createdAt": "2026-12-06T15:56:00Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

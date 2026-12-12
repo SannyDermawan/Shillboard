@@ -1,0 +1,30 @@
+{
+  "address": "BjLhZKxcV1caxAnXVDB6VRyPzeuExEwtkkQRrA46pump",
+  "kind": "token",
+  "mint": "BjLhZKxcV1caxAnXVDB6VRyPzeuExEwtkkQRrA46pump",
+  "meta": {
+    "address": "BjLhZKxcV1caxAnXVDB6VRyPzeuExEwtkkQRrA46pump",
+    "name": "Paxos",
+    "symbol": "PAXG",
+    "imageUrl": "https://assets.geckoterminal.com/3bg59j0p8f3kqp2jyzbzj8yynbji"
+  },
+  "pools": [
+    {
+      "address": "97ZeQ1v46xckMp2C1Div3zUD2q5LwWhoypx3nhsYzXG2",
+      "dex": "pumpswap",
+      "name": "PAXG / SOL",
+      "reserveUsd": 1190.2439,
+      "baseTokenAddress": "BjLhZKxcV1caxAnXVDB6VRyPzeuExEwtkkQRrA46pump",
+      "createdAt": "2026-12-12T04:15:08Z"
+    },
+    {
+      "address": "8Uq4KDhzJJp16B4ZLJL1TTzbFNyJ42drLjVTS7ZUQWzy",
+      "dex": "pump-fun",
+      "name": "PAXG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BjLhZKxcV1caxAnXVDB6VRyPzeuExEwtkkQRrA46pump",
+      "createdAt": "2026-12-12T04:14:25Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

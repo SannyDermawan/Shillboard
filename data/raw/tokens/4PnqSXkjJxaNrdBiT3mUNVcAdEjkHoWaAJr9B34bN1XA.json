@@ -1,0 +1,38 @@
+{
+  "address": "4PnqSXkjJxaNrdBiT3mUNVcAdEjkHoWaAJr9B34bN1XA",
+  "kind": "token",
+  "mint": "4PnqSXkjJxaNrdBiT3mUNVcAdEjkHoWaAJr9B34bN1XA",
+  "meta": {
+    "address": "4PnqSXkjJxaNrdBiT3mUNVcAdEjkHoWaAJr9B34bN1XA",
+    "name": "まめっち",
+    "symbol": "MAMETCHI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "3wf6vDw5i94U3ao76bCWn58PJnwHDJfPGQDBbvytxVjv",
+      "dex": "pumpswap",
+      "name": "MAMETCHI / SOL",
+      "reserveUsd": 0.0122,
+      "baseTokenAddress": "4PnqSXkjJxaNrdBiT3mUNVcAdEjkHoWaAJr9B34bN1XA",
+      "createdAt": "2026-12-04T14:45:54Z"
+    },
+    {
+      "address": "5gYnLL1ZWiEQUwyerMDy2binjj3qnH6CeS7dkJwmyWzC",
+      "dex": "meteora-damm-v2",
+      "name": "MAMETCHI / SOL",
+      "reserveUsd": 0.0061,
+      "baseTokenAddress": "4PnqSXkjJxaNrdBiT3mUNVcAdEjkHoWaAJr9B34bN1XA",
+      "createdAt": "2026-12-04T14:45:54Z"
+    },
+    {
+      "address": "GfGbggYZGC3MJpskuEzfLYRjzf8SvEwUFvkphwNgbzjw",
+      "dex": "meteora-dbc",
+      "name": "MAMETCHI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4PnqSXkjJxaNrdBiT3mUNVcAdEjkHoWaAJr9B34bN1XA",
+      "createdAt": "2026-12-04T14:45:54Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

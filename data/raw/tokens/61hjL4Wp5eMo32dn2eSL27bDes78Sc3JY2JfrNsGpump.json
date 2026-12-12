@@ -1,0 +1,38 @@
+{
+  "address": "61hjL4Wp5eMo32dn2eSL27bDes78Sc3JY2JfrNsGpump",
+  "kind": "token",
+  "mint": "61hjL4Wp5eMo32dn2eSL27bDes78Sc3JY2JfrNsGpump",
+  "meta": {
+    "address": "61hjL4Wp5eMo32dn2eSL27bDes78Sc3JY2JfrNsGpump",
+    "name": "Cash Inu",
+    "symbol": "CI",
+    "imageUrl": "https://assets.geckoterminal.com/bbx6uv03cv8uufb8qq8akrkeljqj"
+  },
+  "pools": [
+    {
+      "address": "6LX2UaHcz4EyXWqAnNqDFv6uSnA93MznVLPhUNt4Wa5g",
+      "dex": "pump-fun",
+      "name": "CI / SOL",
+      "reserveUsd": 3769.79231326944,
+      "baseTokenAddress": "61hjL4Wp5eMo32dn2eSL27bDes78Sc3JY2JfrNsGpump",
+      "createdAt": "2026-11-20T14:06:54Z"
+    },
+    {
+      "address": "HQGmrymdDbXywS5DYaNBzQJfdHEbAdXNHrneoq3MGrup",
+      "dex": "pumpswap",
+      "name": "CI / SOL",
+      "reserveUsd": 1395.6538,
+      "baseTokenAddress": "61hjL4Wp5eMo32dn2eSL27bDes78Sc3JY2JfrNsGpump",
+      "createdAt": "2026-11-20T14:46:53Z"
+    },
+    {
+      "address": "GAgZKnktvB9h41WcCvraUbaJpsCWJXASagg6y9qaePhU",
+      "dex": "meteora-damm-v2",
+      "name": "CI / SOL",
+      "reserveUsd": 2.71332926590198,
+      "baseTokenAddress": "61hjL4Wp5eMo32dn2eSL27bDes78Sc3JY2JfrNsGpump",
+      "createdAt": "2026-11-20T14:47:02Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

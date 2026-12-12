@@ -1,0 +1,30 @@
+{
+  "address": "4qwzX8E634aaevRUiCcsGwLZsAFVQ4Ps67nZufeepump",
+  "kind": "token",
+  "mint": "4qwzX8E634aaevRUiCcsGwLZsAFVQ4Ps67nZufeepump",
+  "meta": {
+    "address": "4qwzX8E634aaevRUiCcsGwLZsAFVQ4Ps67nZufeepump",
+    "name": "Buy and Retire",
+    "symbol": "401k",
+    "imageUrl": "https://assets.geckoterminal.com/mb6qy29udi0y8smyuol9mnee2vzo"
+  },
+  "pools": [
+    {
+      "address": "6hy7fjmNKkWA2YMA5e6vrpjUeegV4jAiSf5WJSCRFeen",
+      "dex": "pumpswap",
+      "name": "401k / SOL",
+      "reserveUsd": 1112.8446,
+      "baseTokenAddress": "4qwzX8E634aaevRUiCcsGwLZsAFVQ4Ps67nZufeepump",
+      "createdAt": "2026-12-08T21:03:59Z"
+    },
+    {
+      "address": "5ZGr5GhE1zR9feEWox3QQDN5NAQ34zdC8158i1QFNNFG",
+      "dex": "pump-fun",
+      "name": "401k / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4qwzX8E634aaevRUiCcsGwLZsAFVQ4Ps67nZufeepump",
+      "createdAt": "2026-12-08T21:03:59Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

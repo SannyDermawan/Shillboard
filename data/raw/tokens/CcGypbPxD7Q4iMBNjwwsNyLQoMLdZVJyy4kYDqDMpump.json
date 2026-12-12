@@ -1,0 +1,38 @@
+{
+  "address": "CcGypbPxD7Q4iMBNjwwsNyLQoMLdZVJyy4kYDqDMpump",
+  "kind": "token",
+  "mint": "CcGypbPxD7Q4iMBNjwwsNyLQoMLdZVJyy4kYDqDMpump",
+  "meta": {
+    "address": "CcGypbPxD7Q4iMBNjwwsNyLQoMLdZVJyy4kYDqDMpump",
+    "name": "BitJesus",
+    "symbol": "BitJesus",
+    "imageUrl": "https://assets.geckoterminal.com/1ti0xpiq48yvpnlq3hbkgu6k5mr9"
+  },
+  "pools": [
+    {
+      "address": "Di7aTseBoaTtjvGudNDgypH9AvWq4Qzd9CF3XoRPma3Y",
+      "dex": "pumpswap",
+      "name": "BitJesus / SOL",
+      "reserveUsd": 1280.5486,
+      "baseTokenAddress": "CcGypbPxD7Q4iMBNjwwsNyLQoMLdZVJyy4kYDqDMpump",
+      "createdAt": "2026-12-08T01:01:01Z"
+    },
+    {
+      "address": "J5268paZWsEY4MeK98Hgi1FepkouSrzxCCG5z5CEFsaF",
+      "dex": "pump-fun",
+      "name": "FIGHT / BitJesus",
+      "reserveUsd": 13.9698,
+      "baseTokenAddress": "3pf8gK34G6zfmKQcY39BWuTRbaWPakTKZ7RJmqt12oTZ",
+      "createdAt": "2026-12-08T01:36:19Z"
+    },
+    {
+      "address": "26M8BGW5114Adv9u6XuKeBta3FZZN8nQ67Cppjr7yDnq",
+      "dex": "pump-fun",
+      "name": "BitJesus / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CcGypbPxD7Q4iMBNjwwsNyLQoMLdZVJyy4kYDqDMpump",
+      "createdAt": "2026-12-08T01:01:01Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

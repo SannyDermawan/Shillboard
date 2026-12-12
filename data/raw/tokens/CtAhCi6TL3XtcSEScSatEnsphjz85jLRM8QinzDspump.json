@@ -1,0 +1,30 @@
+{
+  "address": "CtAhCi6TL3XtcSEScSatEnsphjz85jLRM8QinzDspump",
+  "kind": "token",
+  "mint": "CtAhCi6TL3XtcSEScSatEnsphjz85jLRM8QinzDspump",
+  "meta": {
+    "address": "CtAhCi6TL3XtcSEScSatEnsphjz85jLRM8QinzDspump",
+    "name": "Artificial Super Inu",
+    "symbol": "ASI",
+    "imageUrl": "https://assets.geckoterminal.com/lsk0jt2ubr0jhcdsetxiyy52dmwa"
+  },
+  "pools": [
+    {
+      "address": "54AiBr6qy5oduBNTzVY3Ziws7eLiFvbqQczt48qFHpLG",
+      "dex": "pumpswap",
+      "name": "ASI / SOL",
+      "reserveUsd": 1280.5759,
+      "baseTokenAddress": "CtAhCi6TL3XtcSEScSatEnsphjz85jLRM8QinzDspump",
+      "createdAt": "2026-12-11T21:14:55Z"
+    },
+    {
+      "address": "CMc3k8h2njukogpbgxEdqooxhsxz3FUJ9YiJVXeb7T44",
+      "dex": "pump-fun",
+      "name": "ASI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CtAhCi6TL3XtcSEScSatEnsphjz85jLRM8QinzDspump",
+      "createdAt": "2026-12-11T21:14:41Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,38 @@
+{
+  "address": "8JUHsgq6J6BsEmGg7tQxiaP2PvBTN9FLBGnKBxk2pump",
+  "kind": "token",
+  "mint": "8JUHsgq6J6BsEmGg7tQxiaP2PvBTN9FLBGnKBxk2pump",
+  "meta": {
+    "address": "8JUHsgq6J6BsEmGg7tQxiaP2PvBTN9FLBGnKBxk2pump",
+    "name": "Charity Coin",
+    "symbol": "Charity",
+    "imageUrl": "https://assets.geckoterminal.com/3zvvnlh06lk0qflsdnnu2orfrzw8"
+  },
+  "pools": [
+    {
+      "address": "HhL9Ey1Q6Fsmz5soJUDfiZZ9yCyU8DcrttoBSpiRADEX",
+      "dex": "pumpswap",
+      "name": "Charity / SOL",
+      "reserveUsd": 1413.628,
+      "baseTokenAddress": "8JUHsgq6J6BsEmGg7tQxiaP2PvBTN9FLBGnKBxk2pump",
+      "createdAt": "2026-12-10T21:54:37Z"
+    },
+    {
+      "address": "5omCpM37PBPcsNSZF37DGfdkTHvy7WS5xY4GH8ih3eQC",
+      "dex": "pump-fun",
+      "name": "LOVE / Charity",
+      "reserveUsd": 575.6666,
+      "baseTokenAddress": "FzT42ca2gJtJDFo7NX7Ap8xf8vT8pzTneamp3GLZpump",
+      "createdAt": "2026-12-10T21:56:49Z"
+    },
+    {
+      "address": "2XTTPZ1c9pM1u6WY1VF7CopBHd79DBp7YiV15dq4uDXP",
+      "dex": "pump-fun",
+      "name": "Charity / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8JUHsgq6J6BsEmGg7tQxiaP2PvBTN9FLBGnKBxk2pump",
+      "createdAt": "2026-12-10T21:44:58Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

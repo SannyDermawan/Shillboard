@@ -1,0 +1,30 @@
+{
+  "address": "DgZfbGxG8mmpxgxZ5X2nuzdMMxo9pFMMfvkM39nApump",
+  "kind": "token",
+  "mint": "DgZfbGxG8mmpxgxZ5X2nuzdMMxo9pFMMfvkM39nApump",
+  "meta": {
+    "address": "DgZfbGxG8mmpxgxZ5X2nuzdMMxo9pFMMfvkM39nApump",
+    "name": "Dumocrat",
+    "symbol": "Dumocrat",
+    "imageUrl": "https://assets.geckoterminal.com/6nbl0xcri40s0ms4jy3d7ovlahn1"
+  },
+  "pools": [
+    {
+      "address": "JCBtEoptPjnajh4P399VwcDERv1yDztvwmWkadCqVgSL",
+      "dex": "pumpswap",
+      "name": "Dumocrat / SOL",
+      "reserveUsd": 1883.1333,
+      "baseTokenAddress": "DgZfbGxG8mmpxgxZ5X2nuzdMMxo9pFMMfvkM39nApump",
+      "createdAt": "2026-11-05T16:00:24Z"
+    },
+    {
+      "address": "AQj4gu8LSjz3pAPgEVox5FjpY5P6t5HidpjjwkAcaa7H",
+      "dex": "pump-fun",
+      "name": "Dumocrat / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DgZfbGxG8mmpxgxZ5X2nuzdMMxo9pFMMfvkM39nApump",
+      "createdAt": "2026-11-05T15:56:50Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

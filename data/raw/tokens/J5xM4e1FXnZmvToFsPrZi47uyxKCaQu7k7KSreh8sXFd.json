@@ -1,0 +1,54 @@
+{
+  "address": "J5xM4e1FXnZmvToFsPrZi47uyxKCaQu7k7KSreh8sXFd",
+  "kind": "token",
+  "mint": "J5xM4e1FXnZmvToFsPrZi47uyxKCaQu7k7KSreh8sXFd",
+  "meta": {
+    "address": "J5xM4e1FXnZmvToFsPrZi47uyxKCaQu7k7KSreh8sXFd",
+    "name": "CAPYBARA",
+    "symbol": "CAPY",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "4HGLDa34ykURn1tfZZj79jFQteE7Xu9bGc8Bf5GqXT8o",
+      "dex": "pumpswap",
+      "name": "CAPY / SOL",
+      "reserveUsd": 2244.8238,
+      "baseTokenAddress": "J5xM4e1FXnZmvToFsPrZi47uyxKCaQu7k7KSreh8sXFd",
+      "createdAt": "2026-11-12T18:43:12Z"
+    },
+    {
+      "address": "FYWyp2fxgvTwtZfn1dW2zH3zy9CbQW5TJHuBrUEGDvR",
+      "dex": "pump-fun",
+      "name": "Capy / CAPY",
+      "reserveUsd": 1040.0167,
+      "baseTokenAddress": "2FPXKEEfobiFeSekFyS35mE5Y11RScx6R9k4pxHCpump",
+      "createdAt": "2026-11-12T18:44:53Z"
+    },
+    {
+      "address": "55HBdQMrvAM9upRR3LjFGpp7DkZ1PbJxFrAqeNCZXrvb",
+      "dex": "meteora-damm-v2",
+      "name": "CAPY / SOL",
+      "reserveUsd": 8.14628283736228e-8,
+      "baseTokenAddress": "J5xM4e1FXnZmvToFsPrZi47uyxKCaQu7k7KSreh8sXFd",
+      "createdAt": "2026-11-12T18:52:31Z"
+    },
+    {
+      "address": "2KQnXnnxwqyhHUpFGVUvoUdy5H11SxKiZVo6CAx5ic3o",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / CAPY",
+      "reserveUsd": 7.138855564e-10,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-11-12T18:57:15Z"
+    },
+    {
+      "address": "H7h781zEHi2tTvZfs5uxakHc9xauiVepWY1hqMcducqP",
+      "dex": "pump-fun",
+      "name": "CAPY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J5xM4e1FXnZmvToFsPrZi47uyxKCaQu7k7KSreh8sXFd",
+      "createdAt": "2025-08-16T10:03:59Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "GQe9QiBBV4G6bRUCxx2JgKrzT7G7RD17FJquBWgVpump",
+  "kind": "token",
+  "mint": "GQe9QiBBV4G6bRUCxx2JgKrzT7G7RD17FJquBWgVpump",
+  "meta": {
+    "address": "GQe9QiBBV4G6bRUCxx2JgKrzT7G7RD17FJquBWgVpump",
+    "name": "PokeJAM",
+    "symbol": "PJAM",
+    "imageUrl": "https://assets.geckoterminal.com/6zkw96c8o2h29vt263sp9jjvzg4e"
+  },
+  "pools": [
+    {
+      "address": "CkBD9wbX5kwFRQfKVp29gUxhnV7PnP54dUFkQwByuAja",
+      "dex": "meteora-damm-v2",
+      "name": "PJAM / SOL",
+      "reserveUsd": 1.3776,
+      "baseTokenAddress": "GQe9QiBBV4G6bRUCxx2JgKrzT7G7RD17FJquBWgVpump",
+      "createdAt": "2026-10-28T16:36:26Z"
+    },
+    {
+      "address": "9WahBHLhi4rt9HEg9VkJ44NMZa4JPKoFpywFHR5JzCWE",
+      "dex": "pump-fun",
+      "name": "PJAM / CARDS",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GQe9QiBBV4G6bRUCxx2JgKrzT7G7RD17FJquBWgVpump",
+      "createdAt": "2026-10-27T02:06:24Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

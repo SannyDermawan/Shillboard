@@ -1,0 +1,38 @@
+{
+  "address": "7pkdB6GHX8yxdxiZFeDiNwRY8aD56eAB11QpRd54PLMT",
+  "kind": "token",
+  "mint": "7pkdB6GHX8yxdxiZFeDiNwRY8aD56eAB11QpRd54PLMT",
+  "meta": {
+    "address": "7pkdB6GHX8yxdxiZFeDiNwRY8aD56eAB11QpRd54PLMT",
+    "name": "betcuin",
+    "symbol": "btc",
+    "imageUrl": "https://assets.geckoterminal.com/7zw6v9emq35wjgrfuu72actznsd6"
+  },
+  "pools": [
+    {
+      "address": "2vVXHPBVdmQHxnqDCkheC2hTCs14va86miGBUKEy6igs",
+      "dex": "pumpswap",
+      "name": "btc / SOL",
+      "reserveUsd": 9710.749,
+      "baseTokenAddress": "7pkdB6GHX8yxdxiZFeDiNwRY8aD56eAB11QpRd54PLMT",
+      "createdAt": "2026-04-04T13:59:18Z"
+    },
+    {
+      "address": "69UUzPzc1UPQv9w9YR2w3tv8qxtRgRpV4Vb6DGDup9MQ",
+      "dex": "meteora",
+      "name": "btc / SOL",
+      "reserveUsd": 85.4999,
+      "baseTokenAddress": "7pkdB6GHX8yxdxiZFeDiNwRY8aD56eAB11QpRd54PLMT",
+      "createdAt": "2026-04-10T01:07:27Z"
+    },
+    {
+      "address": "3b15879h4kq3Kwqpp6HtsPUFWYHnuSiJpPPDUn5noXM8",
+      "dex": "meteora-damm-v2",
+      "name": "HTP / btc",
+      "reserveUsd": 7.0035,
+      "baseTokenAddress": "2JnYVAeY4gYjRSmGRPQi9EudJm88AT6LgVKeKvxeb9Qp",
+      "createdAt": "2026-04-04T15:27:00Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

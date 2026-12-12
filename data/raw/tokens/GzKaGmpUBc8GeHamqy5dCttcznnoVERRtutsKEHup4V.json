@@ -1,0 +1,38 @@
+{
+  "address": "GzKaGmpUBc8GeHamqy5dCttcznnoVERRtutsKEHup4V",
+  "kind": "token",
+  "mint": "GzKaGmpUBc8GeHamqy5dCttcznnoVERRtutsKEHup4V",
+  "meta": {
+    "address": "GzKaGmpUBc8GeHamqy5dCttcznnoVERRtutsKEHup4V",
+    "name": "Justice for Liang Jie Cai",
+    "symbol": "LIANG",
+    "imageUrl": "https://assets.geckoterminal.com/rs1lrwc2yh4rk697zn7s50nn4q9y"
+  },
+  "pools": [
+    {
+      "address": "J3MYwE3NxHQvs5epbXwi8qZmAQtTyLnsxd4AvjA3VKzj",
+      "dex": "meteora-damm-v2",
+      "name": "LIANG / SOL",
+      "reserveUsd": 0.0248,
+      "baseTokenAddress": "GzKaGmpUBc8GeHamqy5dCttcznnoVERRtutsKEHup4V",
+      "createdAt": "2026-12-08T15:23:36Z"
+    },
+    {
+      "address": "xzkDxNyAWbtsHpDov5ybxb4tE3otTrkH5gsYqL9BcWL",
+      "dex": "pumpswap",
+      "name": "LIANG / SOL",
+      "reserveUsd": 0.002181080346,
+      "baseTokenAddress": "GzKaGmpUBc8GeHamqy5dCttcznnoVERRtutsKEHup4V",
+      "createdAt": "2026-12-08T15:23:48Z"
+    },
+    {
+      "address": "FsSKozE24gLsWVVYcNayehqD9cMc7zKcd67JbwSLgnXW",
+      "dex": "meteora-dbc",
+      "name": "LIANG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GzKaGmpUBc8GeHamqy5dCttcznnoVERRtutsKEHup4V",
+      "createdAt": "2026-12-08T15:23:36Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "9Qg5w898pmZwrjqdU9jk3sGpz7TfKhyakoNbtFVWpump",
+  "kind": "token",
+  "mint": "9Qg5w898pmZwrjqdU9jk3sGpz7TfKhyakoNbtFVWpump",
+  "meta": {
+    "address": "9Qg5w898pmZwrjqdU9jk3sGpz7TfKhyakoNbtFVWpump",
+    "name": "Kodacoin",
+    "symbol": "KODA",
+    "imageUrl": "https://assets.geckoterminal.com/pc1t8alcqrqjyrnnbrc0uvv8997x"
+  },
+  "pools": [
+    {
+      "address": "AhLoRv3X1tNVDnU8G3UXZWqgq2o1biK3gFCUhnDgJq2X",
+      "dex": "pumpswap",
+      "name": "KODA / SOL",
+      "reserveUsd": 1184.3993,
+      "baseTokenAddress": "9Qg5w898pmZwrjqdU9jk3sGpz7TfKhyakoNbtFVWpump",
+      "createdAt": "2026-12-08T20:13:10Z"
+    },
+    {
+      "address": "68fRuFsJwc5PMh7N3t4nH9TG8dxkf4q612RJcVeMHnKk",
+      "dex": "pump-fun",
+      "name": "KODA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9Qg5w898pmZwrjqdU9jk3sGpz7TfKhyakoNbtFVWpump",
+      "createdAt": "2026-12-08T20:10:11Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,38 @@
+{
+  "address": "EamKUccsfTiDM9448CxPxVdBgSDyBKNoK6R4jBWfpump",
+  "kind": "token",
+  "mint": "EamKUccsfTiDM9448CxPxVdBgSDyBKNoK6R4jBWfpump",
+  "meta": {
+    "address": "EamKUccsfTiDM9448CxPxVdBgSDyBKNoK6R4jBWfpump",
+    "name": "Jiggle Physics",
+    "symbol": "JIGGLE",
+    "imageUrl": "https://assets.geckoterminal.com/joun1ksd5201ya8c6bo5348i1060"
+  },
+  "pools": [
+    {
+      "address": "BVc767rGg7RR8yRYBb4ALHLjPKqxG3cCcu69Coo8NXJB",
+      "dex": "meteora-damm-v2",
+      "name": "JIGGLE / SOL",
+      "reserveUsd": 3.264,
+      "baseTokenAddress": "EamKUccsfTiDM9448CxPxVdBgSDyBKNoK6R4jBWfpump",
+      "createdAt": "2026-11-18T19:10:58Z"
+    },
+    {
+      "address": "8yrkxYX15cLpDNJZhEBrHFwce1w7bP5NrZYatQod2ivF",
+      "dex": "meteora-damm-v2",
+      "name": "JIGGLE / SOL",
+      "reserveUsd": 7.3292893386234e-8,
+      "baseTokenAddress": "EamKUccsfTiDM9448CxPxVdBgSDyBKNoK6R4jBWfpump",
+      "createdAt": "2026-11-18T19:12:10Z"
+    },
+    {
+      "address": "7bMyBqDLHeGF2sNftcrMW97hTUupE8PuYmXHkNCmutZg",
+      "dex": "pump-fun",
+      "name": "JIGGLE / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EamKUccsfTiDM9448CxPxVdBgSDyBKNoK6R4jBWfpump",
+      "createdAt": "2026-11-18T18:58:13Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

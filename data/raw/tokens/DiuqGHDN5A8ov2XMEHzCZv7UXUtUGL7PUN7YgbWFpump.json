@@ -1,0 +1,38 @@
+{
+  "address": "DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump",
+  "kind": "token",
+  "mint": "DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump",
+  "meta": {
+    "address": "DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump",
+    "name": "Practical Quantum Safe Bitcoin",
+    "symbol": "PQSB",
+    "imageUrl": "https://assets.geckoterminal.com/e43y6wej4f5f6wwawpxoeexho70t"
+  },
+  "pools": [
+    {
+      "address": "9CsLpy29bUEwHYszPNXZavi4ni1Ro5J7dX2DLy2v5rx5",
+      "dex": "pumpswap",
+      "name": "PQSB / SOL",
+      "reserveUsd": 1681.9012,
+      "baseTokenAddress": "DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump",
+      "createdAt": "2026-12-05T03:29:16Z"
+    },
+    {
+      "address": "GsqkwGzevzAdR6w1FWRQCb2i45X6h6ZNrJngRhU8cgsg",
+      "dex": "meteora-damm-v2",
+      "name": "PQSB / SOL",
+      "reserveUsd": 8.07642066847262e-7,
+      "baseTokenAddress": "DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump",
+      "createdAt": "2026-12-05T03:38:33Z"
+    },
+    {
+      "address": "DH6Ez3oZwGk6NHmGBPu8LrTKJRciXMqiswAL1VMzA4QJ",
+      "dex": "pump-fun",
+      "name": "PQSB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump",
+      "createdAt": "2026-12-05T03:29:07Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "4HZjHFqfPzPTLFUasJ231gZCyYy5cwrR3RMcmuUFpump",
+  "kind": "token",
+  "mint": "4HZjHFqfPzPTLFUasJ231gZCyYy5cwrR3RMcmuUFpump",
+  "meta": {
+    "address": "4HZjHFqfPzPTLFUasJ231gZCyYy5cwrR3RMcmuUFpump",
+    "name": "Pumpchan",
+    "symbol": "PUMPCHAN",
+    "imageUrl": "https://assets.geckoterminal.com/bwaonbfm7fafho4ut4a4q4ialc66"
+  },
+  "pools": [
+    {
+      "address": "A6o9BsTr97sR3A4etjoNPd66qRKLck1j3j1skTm1Ymrs",
+      "dex": "pumpswap",
+      "name": "PUMPCHAN / SOL",
+      "reserveUsd": 1325.2575,
+      "baseTokenAddress": "4HZjHFqfPzPTLFUasJ231gZCyYy5cwrR3RMcmuUFpump",
+      "createdAt": "2026-12-10T17:43:22Z"
+    },
+    {
+      "address": "Eiwep31f8d4UPPZxSN324qb5UHNFtTkjdVR7BcLKbSEm",
+      "dex": "pump-fun",
+      "name": "PUMPCHAN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4HZjHFqfPzPTLFUasJ231gZCyYy5cwrR3RMcmuUFpump",
+      "createdAt": "2026-12-10T17:42:13Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

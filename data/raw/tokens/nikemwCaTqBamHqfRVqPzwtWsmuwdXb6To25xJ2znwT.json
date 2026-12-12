@@ -1,0 +1,30 @@
+{
+  "address": "nikemwCaTqBamHqfRVqPzwtWsmuwdXb6To25xJ2znwT",
+  "kind": "token",
+  "mint": "nikemwCaTqBamHqfRVqPzwtWsmuwdXb6To25xJ2znwT",
+  "meta": {
+    "address": "nikemwCaTqBamHqfRVqPzwtWsmuwdXb6To25xJ2znwT",
+    "name": "Nike Tyson",
+    "symbol": "niketyson",
+    "imageUrl": "https://assets.geckoterminal.com/x8up26sp02amqlwyd5bjdipq8ujw"
+  },
+  "pools": [
+    {
+      "address": "gSiKvMiG83UY38kkqM6bKhfohQdXnaGBEa3ZPCd3jCY",
+      "dex": "meteora-damm-v2",
+      "name": "niketyson / SOL",
+      "reserveUsd": 0.0000028517556449662,
+      "baseTokenAddress": "nikemwCaTqBamHqfRVqPzwtWsmuwdXb6To25xJ2znwT",
+      "createdAt": "2026-11-01T06:42:46Z"
+    },
+    {
+      "address": "EdQWQ9y2sB86B24gfsYxA4yX6HF72rSwJivSwXbeFjX",
+      "dex": "pump-fun",
+      "name": "niketyson / NKE",
+      "reserveUsd": 0,
+      "baseTokenAddress": "nikemwCaTqBamHqfRVqPzwtWsmuwdXb6To25xJ2znwT",
+      "createdAt": "2026-11-01T06:32:35Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

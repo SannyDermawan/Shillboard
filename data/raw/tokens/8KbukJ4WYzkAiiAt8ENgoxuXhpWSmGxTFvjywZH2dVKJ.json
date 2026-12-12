@@ -1,0 +1,38 @@
+{
+  "address": "8KbukJ4WYzkAiiAt8ENgoxuXhpWSmGxTFvjywZH2dVKJ",
+  "kind": "token",
+  "mint": "8KbukJ4WYzkAiiAt8ENgoxuXhpWSmGxTFvjywZH2dVKJ",
+  "meta": {
+    "address": "8KbukJ4WYzkAiiAt8ENgoxuXhpWSmGxTFvjywZH2dVKJ",
+    "name": "Singularity Inu",
+    "symbol": "SI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "2uMc5itXhcuu32JC1z7juQ5rbLTKCPsStknc6KJ72eiJ",
+      "dex": "meteora-damm-v2",
+      "name": "SI / SOL",
+      "reserveUsd": 0.0294,
+      "baseTokenAddress": "8KbukJ4WYzkAiiAt8ENgoxuXhpWSmGxTFvjywZH2dVKJ",
+      "createdAt": "2026-12-04T04:36:54Z"
+    },
+    {
+      "address": "BigZCaBGWVVQTiWkTTidUafzU4yiwGcwhnWEUcZVPy1E",
+      "dex": "pumpswap",
+      "name": "SI / SOL",
+      "reserveUsd": 0.000937659009546796,
+      "baseTokenAddress": "8KbukJ4WYzkAiiAt8ENgoxuXhpWSmGxTFvjywZH2dVKJ",
+      "createdAt": "2026-12-04T04:36:54Z"
+    },
+    {
+      "address": "4nmijfy6VN6sNNXMQWXW9CUcDty6HdkCRxYMw3berPXd",
+      "dex": "meteora-dbc",
+      "name": "SI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8KbukJ4WYzkAiiAt8ENgoxuXhpWSmGxTFvjywZH2dVKJ",
+      "createdAt": "2026-12-04T04:36:54Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "2X2NitajanV7fZ2CVTBApfpqe1LM72P3ZCUu62tspump",
+  "kind": "token",
+  "mint": "2X2NitajanV7fZ2CVTBApfpqe1LM72P3ZCUu62tspump",
+  "meta": {
+    "address": "2X2NitajanV7fZ2CVTBApfpqe1LM72P3ZCUu62tspump",
+    "name": "The Runner",
+    "symbol": "Hare",
+    "imageUrl": "https://assets.geckoterminal.com/gw6b9oc804cvc8yn8jq3059jngki"
+  },
+  "pools": [
+    {
+      "address": "CZ8KWywfVKYbLWJdesB5NHuQs9yipL8GV1Qb7itJjBL8",
+      "dex": "pumpswap",
+      "name": "Hare / SOL",
+      "reserveUsd": 1295.1913,
+      "baseTokenAddress": "2X2NitajanV7fZ2CVTBApfpqe1LM72P3ZCUu62tspump",
+      "createdAt": "2026-12-06T17:52:26Z"
+    },
+    {
+      "address": "4btEJVzt27kWNwdHbuVrsjLgEYj2QxhVPiwRJtwsGuh7",
+      "dex": "pump-fun",
+      "name": "Hare / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2X2NitajanV7fZ2CVTBApfpqe1LM72P3ZCUu62tspump",
+      "createdAt": "2026-12-06T17:51:01Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

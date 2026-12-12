@@ -1,0 +1,30 @@
+{
+  "address": "52RQPFW2PeSibPAqEogXx55sDXbyyPMZG8pRAjwFdCAa",
+  "kind": "token",
+  "mint": "52RQPFW2PeSibPAqEogXx55sDXbyyPMZG8pRAjwFdCAa",
+  "meta": {
+    "address": "52RQPFW2PeSibPAqEogXx55sDXbyyPMZG8pRAjwFdCAa",
+    "name": "Solana Cat",
+    "symbol": "SCAT",
+    "imageUrl": "https://assets.geckoterminal.com/vvx81maxi29m1ig38f90zom52jjr"
+  },
+  "pools": [
+    {
+      "address": "8QcQQeQku4nrYgukJB4ftEr6jJsVbhCTfr6agUgDEm5k",
+      "dex": "pumpswap",
+      "name": "SCAT / SOL",
+      "reserveUsd": 1518.8032,
+      "baseTokenAddress": "52RQPFW2PeSibPAqEogXx55sDXbyyPMZG8pRAjwFdCAa",
+      "createdAt": "2026-12-10T01:51:56Z"
+    },
+    {
+      "address": "E9htURJWfELikjT6eAqLqfJnRJgY41GaGG5qS3q7J1cA",
+      "dex": "pump-fun",
+      "name": "SCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "52RQPFW2PeSibPAqEogXx55sDXbyyPMZG8pRAjwFdCAa",
+      "createdAt": "2026-12-10T01:44:44Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

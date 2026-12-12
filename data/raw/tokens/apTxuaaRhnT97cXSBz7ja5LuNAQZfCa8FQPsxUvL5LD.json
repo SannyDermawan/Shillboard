@@ -1,0 +1,30 @@
+{
+  "address": "apTxuaaRhnT97cXSBz7ja5LuNAQZfCa8FQPsxUvL5LD",
+  "kind": "token",
+  "mint": "apTxuaaRhnT97cXSBz7ja5LuNAQZfCa8FQPsxUvL5LD",
+  "meta": {
+    "address": "apTxuaaRhnT97cXSBz7ja5LuNAQZfCa8FQPsxUvL5LD",
+    "name": "Dog Invest",
+    "symbol": "401K9",
+    "imageUrl": "https://assets.geckoterminal.com/7bbwefmwo128j1ksnsnc08r4kxcn"
+  },
+  "pools": [
+    {
+      "address": "D8ioZqXGsGyi6cDAc72a4TWeFw4sq1eYrW69GQZ7g3rH",
+      "dex": "pumpswap",
+      "name": "401K9 / SOL",
+      "reserveUsd": 1080.285,
+      "baseTokenAddress": "apTxuaaRhnT97cXSBz7ja5LuNAQZfCa8FQPsxUvL5LD",
+      "createdAt": "2026-12-09T20:40:51Z"
+    },
+    {
+      "address": "65vffK4G2dzmAgVyNG6GsEAsXh2wGzv5BtYVDU5WU1aG",
+      "dex": "pump-fun",
+      "name": "401K9 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "apTxuaaRhnT97cXSBz7ja5LuNAQZfCa8FQPsxUvL5LD",
+      "createdAt": "2026-12-09T19:48:35Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

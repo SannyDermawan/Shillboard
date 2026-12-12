@@ -1,0 +1,30 @@
+{
+  "address": "Ab7qr3b7pTrwYGpfYFQTp149Y5wTButKCmJxNxjtpump",
+  "kind": "token",
+  "mint": "Ab7qr3b7pTrwYGpfYFQTp149Y5wTButKCmJxNxjtpump",
+  "meta": {
+    "address": "Ab7qr3b7pTrwYGpfYFQTp149Y5wTButKCmJxNxjtpump",
+    "name": "FSD Magic Cat",
+    "symbol": "FSD",
+    "imageUrl": "https://assets.geckoterminal.com/1mlvvvysbvo2zknr9l2i4l9bs7si"
+  },
+  "pools": [
+    {
+      "address": "6ULhXcGMA1azMPX3iTC7Vw6UsC4nsXRDd3dPQeAVxTQe",
+      "dex": "pumpswap",
+      "name": "FSD / TSLAx",
+      "reserveUsd": 2768.2634,
+      "baseTokenAddress": "Ab7qr3b7pTrwYGpfYFQTp149Y5wTButKCmJxNxjtpump",
+      "createdAt": "2026-12-04T05:23:42Z"
+    },
+    {
+      "address": "6XsLz3R1jU8qQvvJ5FatiVrgYphebH6gFcHNjyM68N3j",
+      "dex": "pump-fun",
+      "name": "FSD / TSLAx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Ab7qr3b7pTrwYGpfYFQTp149Y5wTButKCmJxNxjtpump",
+      "createdAt": "2026-12-04T03:38:47Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

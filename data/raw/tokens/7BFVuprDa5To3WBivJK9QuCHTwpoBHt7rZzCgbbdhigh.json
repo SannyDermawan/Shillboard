@@ -1,0 +1,30 @@
+{
+  "address": "7BFVuprDa5To3WBivJK9QuCHTwpoBHt7rZzCgbbdhigh",
+  "kind": "token",
+  "mint": "7BFVuprDa5To3WBivJK9QuCHTwpoBHt7rZzCgbbdhigh",
+  "meta": {
+    "address": "7BFVuprDa5To3WBivJK9QuCHTwpoBHt7rZzCgbbdhigh",
+    "name": "Crypto Kitty",
+    "symbol": "Sasha",
+    "imageUrl": "https://assets.geckoterminal.com/w8mv5wz648pu3i69miqd5nu1f8qz"
+  },
+  "pools": [
+    {
+      "address": "G67dAK3LEyoXJriw57XHX7TczQ4SLvte5q8wE3aWYK4v",
+      "dex": "raydium",
+      "name": "Sasha / SOL",
+      "reserveUsd": 20346.6464,
+      "baseTokenAddress": "7BFVuprDa5To3WBivJK9QuCHTwpoBHt7rZzCgbbdhigh",
+      "createdAt": "2026-12-11T03:16:28Z"
+    },
+    {
+      "address": "2TWHSeyAjxwn8yrGxGE76qC3kcYoTmDurty4GfimypMn",
+      "dex": "raydium-launchlab",
+      "name": "Sasha / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7BFVuprDa5To3WBivJK9QuCHTwpoBHt7rZzCgbbdhigh",
+      "createdAt": "2026-12-11T03:05:47Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

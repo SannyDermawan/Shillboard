@@ -1,0 +1,38 @@
+{
+  "address": "ACQaUNABukRNGqJJS2geF1XhDignZuvG21hcE9gZpump",
+  "kind": "token",
+  "mint": "ACQaUNABukRNGqJJS2geF1XhDignZuvG21hcE9gZpump",
+  "meta": {
+    "address": "ACQaUNABukRNGqJJS2geF1XhDignZuvG21hcE9gZpump",
+    "name": "GTA IN REAL LIFE",
+    "symbol": "GTABOY",
+    "imageUrl": "https://assets.geckoterminal.com/9kisuqoi7vqjrcurhts8urahm87q"
+  },
+  "pools": [
+    {
+      "address": "ApY5XjtRfCGyMcenh7nQUjDjkWJtaU4P7vfXRHbG9ZNp",
+      "dex": "pumpswap",
+      "name": "GTABOY / SOL",
+      "reserveUsd": 1288.3551,
+      "baseTokenAddress": "ACQaUNABukRNGqJJS2geF1XhDignZuvG21hcE9gZpump",
+      "createdAt": "2026-11-11T04:28:28Z"
+    },
+    {
+      "address": "DZYBudrsGmazmCxaJ8BtvrSSXQSidT57sJZpmBDWeBQ8",
+      "dex": "pump-fun",
+      "name": "GTA GIRL / GTABOY",
+      "reserveUsd": 859.4447,
+      "baseTokenAddress": "8jHvgiopAZLC9SaHAEy89VV5vpM4XfThh6J3ymSbpump",
+      "createdAt": "2026-11-11T14:30:21Z"
+    },
+    {
+      "address": "EqQLFFTKDqLzhMaYVttvgaciAotQ7CHdLB1SPqsMyUuU",
+      "dex": "pump-fun",
+      "name": "GTABOY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ACQaUNABukRNGqJJS2geF1XhDignZuvG21hcE9gZpump",
+      "createdAt": "2026-11-08T12:39:10Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

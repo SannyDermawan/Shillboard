@@ -1,0 +1,30 @@
+{
+  "address": "5W16WUbeGCpCWFN5gp2JHduqnyLeZHNp5GTf2faapump",
+  "kind": "token",
+  "mint": "5W16WUbeGCpCWFN5gp2JHduqnyLeZHNp5GTf2faapump",
+  "meta": {
+    "address": "5W16WUbeGCpCWFN5gp2JHduqnyLeZHNp5GTf2faapump",
+    "name": "croccat",
+    "symbol": "croccat",
+    "imageUrl": "https://assets.geckoterminal.com/w2oym8kthb55z3s7n25vt7ovv2ug"
+  },
+  "pools": [
+    {
+      "address": "Cmn9nWjsg4wfeq7T9eFSrF4yYZH99gMTzEVs4rFSDSyA",
+      "dex": "pumpswap",
+      "name": "croccat / SOL",
+      "reserveUsd": 1245.5052,
+      "baseTokenAddress": "5W16WUbeGCpCWFN5gp2JHduqnyLeZHNp5GTf2faapump",
+      "createdAt": "2026-12-02T17:25:33Z"
+    },
+    {
+      "address": "EXgKtzT5V8MqHebggzoGZkK99raH9pkg8QfKFCWsnJn8",
+      "dex": "pump-fun",
+      "name": "croccat / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5W16WUbeGCpCWFN5gp2JHduqnyLeZHNp5GTf2faapump",
+      "createdAt": "2026-12-02T17:22:20Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

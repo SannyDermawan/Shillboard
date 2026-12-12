@@ -1,0 +1,30 @@
+{
+  "address": "4EyrLhTeWswtHZ1hjMgtexmNpffWTbkiwsjpun6ppump",
+  "kind": "token",
+  "mint": "4EyrLhTeWswtHZ1hjMgtexmNpffWTbkiwsjpun6ppump",
+  "meta": {
+    "address": "4EyrLhTeWswtHZ1hjMgtexmNpffWTbkiwsjpun6ppump",
+    "name": "Crawly",
+    "symbol": "CRAWLY",
+    "imageUrl": "https://assets.geckoterminal.com/eca5apdse2eu2qcuw7e317d6zk1r"
+  },
+  "pools": [
+    {
+      "address": "GHgW8C6sBeEWTwr5zvVkNqNqatjcvzzN4idtfijrjvBj",
+      "dex": "pump-fun",
+      "name": "CRAWLY / SOL",
+      "reserveUsd": 1392.633,
+      "baseTokenAddress": "4EyrLhTeWswtHZ1hjMgtexmNpffWTbkiwsjpun6ppump",
+      "createdAt": "2026-11-13T11:15:46Z"
+    },
+    {
+      "address": "DnUkNEFRhDr2ZnkYnu4Eejs5Y1kEmZbfnLKJofH2TXSA",
+      "dex": "meteora-damm-v2",
+      "name": "CRAWLY / SOL",
+      "reserveUsd": 8.07721390145168e-8,
+      "baseTokenAddress": "4EyrLhTeWswtHZ1hjMgtexmNpffWTbkiwsjpun6ppump",
+      "createdAt": "2026-11-13T11:23:32Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "2BHrrxDEeqEf3PPmh4wyrgQba789nENzZDmrFQztpump",
+  "kind": "token",
+  "mint": "2BHrrxDEeqEf3PPmh4wyrgQba789nENzZDmrFQztpump",
+  "meta": {
+    "address": "2BHrrxDEeqEf3PPmh4wyrgQba789nENzZDmrFQztpump",
+    "name": "Two Inu",
+    "symbol": "TINU",
+    "imageUrl": "https://assets.geckoterminal.com/cl0hwylljehetkls7k9ryoixdc3m"
+  },
+  "pools": [
+    {
+      "address": "GkST4crXgawBvVYdp9ZCnAJEAkLGuFAEiiLsvu5X1hFU",
+      "dex": "pumpswap",
+      "name": "TINU / SOL",
+      "reserveUsd": 1135.0462,
+      "baseTokenAddress": "2BHrrxDEeqEf3PPmh4wyrgQba789nENzZDmrFQztpump",
+      "createdAt": "2026-12-12T00:41:33Z"
+    },
+    {
+      "address": "FhwYHNva9ZxezhUfE4rrcFH56pGJR6BTYs6u7snvsX8a",
+      "dex": "pump-fun",
+      "name": "TINU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2BHrrxDEeqEf3PPmh4wyrgQba789nENzZDmrFQztpump",
+      "createdAt": "2026-12-12T00:41:33Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

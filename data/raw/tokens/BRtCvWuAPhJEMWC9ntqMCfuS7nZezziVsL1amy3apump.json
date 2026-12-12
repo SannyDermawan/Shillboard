@@ -1,0 +1,38 @@
+{
+  "address": "BRtCvWuAPhJEMWC9ntqMCfuS7nZezziVsL1amy3apump",
+  "kind": "token",
+  "mint": "BRtCvWuAPhJEMWC9ntqMCfuS7nZezziVsL1amy3apump",
+  "meta": {
+    "address": "BRtCvWuAPhJEMWC9ntqMCfuS7nZezziVsL1amy3apump",
+    "name": "NVIDIUSSY",
+    "symbol": "NVIDIUSSY",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "3vjeCcmPk8ebMdm1ZBEvpG3GutMqKqB5bo5tVizPMN4r",
+      "dex": "pumpswap",
+      "name": "NVIDIUSSY / SOL",
+      "reserveUsd": 1194.3442,
+      "baseTokenAddress": "BRtCvWuAPhJEMWC9ntqMCfuS7nZezziVsL1amy3apump",
+      "createdAt": "2026-11-12T20:30:11Z"
+    },
+    {
+      "address": "BarrML4G3aAuKygBB9ovi4qpnWMsgcgMexoJr5pVjgDL",
+      "dex": "meteora-damm-v2",
+      "name": "NVIDIUSSY / SOL",
+      "reserveUsd": 1.63072515593579e-7,
+      "baseTokenAddress": "BRtCvWuAPhJEMWC9ntqMCfuS7nZezziVsL1amy3apump",
+      "createdAt": "2026-11-12T20:33:18Z"
+    },
+    {
+      "address": "Fpar9TUwFKBxyHekfdsVJ2wREbyntYa7SPdLLNbTL4QG",
+      "dex": "pump-fun",
+      "name": "NVIDIUSSY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BRtCvWuAPhJEMWC9ntqMCfuS7nZezziVsL1amy3apump",
+      "createdAt": "2026-11-12T20:28:48Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

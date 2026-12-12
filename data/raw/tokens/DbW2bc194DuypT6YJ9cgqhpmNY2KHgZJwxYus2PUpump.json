@@ -1,0 +1,30 @@
+{
+  "address": "DbW2bc194DuypT6YJ9cgqhpmNY2KHgZJwxYus2PUpump",
+  "kind": "token",
+  "mint": "DbW2bc194DuypT6YJ9cgqhpmNY2KHgZJwxYus2PUpump",
+  "meta": {
+    "address": "DbW2bc194DuypT6YJ9cgqhpmNY2KHgZJwxYus2PUpump",
+    "name": "Justice For Theo",
+    "symbol": "Theo",
+    "imageUrl": "https://assets.geckoterminal.com/rhnzib7r23b4ozdpkkfkvi22r685"
+  },
+  "pools": [
+    {
+      "address": "5T84tS2P3ZXUqjAT92PDYakL4M2arqyXR4PKMZmqS9CJ",
+      "dex": "pumpswap",
+      "name": "Theo / SOL",
+      "reserveUsd": 1099.3362,
+      "baseTokenAddress": "DbW2bc194DuypT6YJ9cgqhpmNY2KHgZJwxYus2PUpump",
+      "createdAt": "2026-12-02T16:38:00Z"
+    },
+    {
+      "address": "5pUweon3G3in4bXyNdpfGpUxnVXem7imSARrnRrd9n67",
+      "dex": "pump-fun",
+      "name": "Theo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DbW2bc194DuypT6YJ9cgqhpmNY2KHgZJwxYus2PUpump",
+      "createdAt": "2026-12-02T16:35:46Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

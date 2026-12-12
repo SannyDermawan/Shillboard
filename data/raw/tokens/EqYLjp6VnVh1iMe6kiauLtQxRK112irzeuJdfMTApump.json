@@ -1,0 +1,30 @@
+{
+  "address": "EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump",
+  "kind": "token",
+  "mint": "EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump",
+  "meta": {
+    "address": "EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump",
+    "name": "Tailed",
+    "symbol": "Tailed",
+    "imageUrl": "https://assets.geckoterminal.com/r5xgdv1dwavegplufnl39nmd86ti"
+  },
+  "pools": [
+    {
+      "address": "2RMqqKBz4vzH4ccFeXgxrCmW7eUPiPtiJHYe8vYxP7Mv",
+      "dex": "pumpswap",
+      "name": "Tailed / SOL",
+      "reserveUsd": 1214.0052,
+      "baseTokenAddress": "EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump",
+      "createdAt": "2026-12-08T22:29:29Z"
+    },
+    {
+      "address": "Dw95RwxzQRka7d9RM6dEXrQo6WKZDbVgUAtuozVqewqp",
+      "dex": "pump-fun",
+      "name": "Tailed / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump",
+      "createdAt": "2026-12-08T22:21:43Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

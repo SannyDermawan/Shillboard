@@ -1,0 +1,70 @@
+{
+  "address": "4nt9EEzERkxcyErXp46rWNq6832yHgQ74ZqgR1Pupump",
+  "kind": "token",
+  "mint": "4nt9EEzERkxcyErXp46rWNq6832yHgQ74ZqgR1Pupump",
+  "meta": {
+    "address": "4nt9EEzERkxcyErXp46rWNq6832yHgQ74ZqgR1Pupump",
+    "name": "Post Quantum Bitcoin",
+    "symbol": "PQBTC",
+    "imageUrl": "https://assets.geckoterminal.com/2e6z8yn2ekw64eovpzpvwwbzot9q"
+  },
+  "pools": [
+    {
+      "address": "2hyY5gcBMJjuppe9xGjcsk583qHxEPFs6r2zkwoHWQYe",
+      "dex": "pumpswap",
+      "name": "PQBTC / SOL",
+      "reserveUsd": 1298.3575,
+      "baseTokenAddress": "4nt9EEzERkxcyErXp46rWNq6832yHgQ74ZqgR1Pupump",
+      "createdAt": "2026-12-04T06:39:14Z"
+    },
+    {
+      "address": "HRStU6yNnDj1PtQ95n9Z4hfvxDDAd3tsawrwxM1tyPe6",
+      "dex": "pump-fun",
+      "name": "Q / PQBTC",
+      "reserveUsd": 844.6411,
+      "baseTokenAddress": "9bUpa9TjcekGNxDkrjzupKdsWSbpEE5xb7i4U8szpump",
+      "createdAt": "2026-12-04T07:01:13Z"
+    },
+    {
+      "address": "GJw7B8yyEukLC42yenqiCG2Fr5b7oi1ZprKwD2yP6oSL",
+      "dex": "pump-fun",
+      "name": "PQC / PQBTC",
+      "reserveUsd": 683.3789,
+      "baseTokenAddress": "BvCsFGe68XQNVTMGEMd1RaRTgfNhysoHdr2Gxxbpump",
+      "createdAt": "2026-12-04T06:45:16Z"
+    },
+    {
+      "address": "BBWQUt7dJiRTST7UPTLAydbjL6JAdK7cY2ZY1PxiGuWg",
+      "dex": "pump-fun",
+      "name": "PQSOL / PQBTC",
+      "reserveUsd": 652.5225,
+      "baseTokenAddress": "Dt9HtBDbyMx9S3iCKgAXGwyXLXhbRhwS8LBeujg1pump",
+      "createdAt": "2026-12-04T06:45:07Z"
+    },
+    {
+      "address": "Eqkcte5hkeBXecxFF4Mf1fzGj3EfpvjedrFBUpSpkQ8D",
+      "dex": "pump-fun",
+      "name": "zec / PQBTC",
+      "reserveUsd": 429.7869,
+      "baseTokenAddress": "21Sgi422Hajp895nCkVChxvNKbCqARkEkBHUg3jcpump",
+      "createdAt": "2026-12-04T10:54:13Z"
+    },
+    {
+      "address": "8pu7iY6estoxHJ7xoxH5NoRcJ8j5eykaHPLGx7526R3i",
+      "dex": "meteora-damm-v2",
+      "name": "PQBTC / SOL",
+      "reserveUsd": 6.02057280231798e-7,
+      "baseTokenAddress": "4nt9EEzERkxcyErXp46rWNq6832yHgQ74ZqgR1Pupump",
+      "createdAt": "2026-12-04T06:41:12Z"
+    },
+    {
+      "address": "2YDnBmGHwK5Tmafj5d2YkX2YBx1GLZmocFmv2rK3U5q8",
+      "dex": "pump-fun",
+      "name": "PQBTC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4nt9EEzERkxcyErXp46rWNq6832yHgQ74ZqgR1Pupump",
+      "createdAt": "2026-12-04T06:38:19Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

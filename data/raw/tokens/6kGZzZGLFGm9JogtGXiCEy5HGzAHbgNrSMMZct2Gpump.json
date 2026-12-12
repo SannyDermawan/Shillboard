@@ -1,0 +1,38 @@
+{
+  "address": "6kGZzZGLFGm9JogtGXiCEy5HGzAHbgNrSMMZct2Gpump",
+  "kind": "token",
+  "mint": "6kGZzZGLFGm9JogtGXiCEy5HGzAHbgNrSMMZct2Gpump",
+  "meta": {
+    "address": "6kGZzZGLFGm9JogtGXiCEy5HGzAHbgNrSMMZct2Gpump",
+    "name": "NIB",
+    "symbol": "NIB",
+    "imageUrl": "https://assets.geckoterminal.com/gngrzuyemgbp7zibdmrmskinbmbo"
+  },
+  "pools": [
+    {
+      "address": "8m1WnupJYCoQcUeFaqVsjz3ThBcYsd9HbgSh5SSR2LDg",
+      "dex": "pumpswap",
+      "name": "NIB / SOL",
+      "reserveUsd": 1394.8485,
+      "baseTokenAddress": "6kGZzZGLFGm9JogtGXiCEy5HGzAHbgNrSMMZct2Gpump",
+      "createdAt": "2026-12-04T09:56:47Z"
+    },
+    {
+      "address": "2ozdvRygMFNuAQEmi6XUMVj4PXeKz7iEtrTYammhNEar",
+      "dex": "meteora-damm-v2",
+      "name": "NIB / SOL",
+      "reserveUsd": 3.35022374998183e-7,
+      "baseTokenAddress": "6kGZzZGLFGm9JogtGXiCEy5HGzAHbgNrSMMZct2Gpump",
+      "createdAt": "2026-12-04T03:14:15Z"
+    },
+    {
+      "address": "5bmLY6kh2izkdYEBxZgB2grRoyfrHyAbmoX4hJPASB9G",
+      "dex": "pump-fun",
+      "name": "NIB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6kGZzZGLFGm9JogtGXiCEy5HGzAHbgNrSMMZct2Gpump",
+      "createdAt": "2026-12-04T03:06:26Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

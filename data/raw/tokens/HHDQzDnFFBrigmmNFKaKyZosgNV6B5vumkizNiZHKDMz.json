@@ -1,0 +1,30 @@
+{
+  "address": "HHDQzDnFFBrigmmNFKaKyZosgNV6B5vumkizNiZHKDMz",
+  "kind": "token",
+  "mint": "HHDQzDnFFBrigmmNFKaKyZosgNV6B5vumkizNiZHKDMz",
+  "meta": {
+    "address": "HHDQzDnFFBrigmmNFKaKyZosgNV6B5vumkizNiZHKDMz",
+    "name": "Trump Account Coin",
+    "symbol": "TAC",
+    "imageUrl": "https://assets.geckoterminal.com/i3xwjpfw5qxboksvo9yr6z76erq7"
+  },
+  "pools": [
+    {
+      "address": "FkH4dNrdAiQZ2bZpZysAEaZawSWj5aER2ShLYbUPwKpT",
+      "dex": "pumpswap",
+      "name": "TAC / SOL",
+      "reserveUsd": 1842.2234,
+      "baseTokenAddress": "HHDQzDnFFBrigmmNFKaKyZosgNV6B5vumkizNiZHKDMz",
+      "createdAt": "2026-12-11T21:27:11Z"
+    },
+    {
+      "address": "3m1SFYXT2xfVMJ8UX2qYMLGQPbZXXaoC9ixrijxXcQsn",
+      "dex": "pump-fun",
+      "name": "TAC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HHDQzDnFFBrigmmNFKaKyZosgNV6B5vumkizNiZHKDMz",
+      "createdAt": "2026-12-11T21:24:45Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

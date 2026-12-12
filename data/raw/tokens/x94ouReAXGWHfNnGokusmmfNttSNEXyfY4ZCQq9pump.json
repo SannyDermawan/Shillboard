@@ -1,0 +1,38 @@
+{
+  "address": "x94ouReAXGWHfNnGokusmmfNttSNEXyfY4ZCQq9pump",
+  "kind": "token",
+  "mint": "x94ouReAXGWHfNnGokusmmfNttSNEXyfY4ZCQq9pump",
+  "meta": {
+    "address": "x94ouReAXGWHfNnGokusmmfNttSNEXyfY4ZCQq9pump",
+    "name": "iTech",
+    "symbol": "iTech",
+    "imageUrl": "https://assets.geckoterminal.com/gcmijzhx9pp2oyck349ckmtu3e1l"
+  },
+  "pools": [
+    {
+      "address": "DR6ufMYXncJzmpQHXYyR75Pqyi4EtE6osBd8RBr8g9zW",
+      "dex": "pumpswap",
+      "name": "iTech / SOL",
+      "reserveUsd": 1748.7418,
+      "baseTokenAddress": "x94ouReAXGWHfNnGokusmmfNttSNEXyfY4ZCQq9pump",
+      "createdAt": "2026-11-01T02:37:51Z"
+    },
+    {
+      "address": "Eg1EkEYvHNpYAgVrj1QW3RkC5xpvPwofECLR3R5F2FSU",
+      "dex": "orca",
+      "name": "iTech / SOL",
+      "reserveUsd": 45.6111,
+      "baseTokenAddress": "x94ouReAXGWHfNnGokusmmfNttSNEXyfY4ZCQq9pump",
+      "createdAt": "2026-11-01T05:43:20Z"
+    },
+    {
+      "address": "7TGMXbycXykwz291ZGG3b4Uhynm9akyPpwNPNkrvULyK",
+      "dex": "pump-fun",
+      "name": "iTech / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "x94ouReAXGWHfNnGokusmmfNttSNEXyfY4ZCQq9pump",
+      "createdAt": "2026-11-01T02:37:51Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

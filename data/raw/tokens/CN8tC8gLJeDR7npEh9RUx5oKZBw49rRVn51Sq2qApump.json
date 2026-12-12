@@ -1,0 +1,38 @@
+{
+  "address": "CN8tC8gLJeDR7npEh9RUx5oKZBw49rRVn51Sq2qApump",
+  "kind": "token",
+  "mint": "CN8tC8gLJeDR7npEh9RUx5oKZBw49rRVn51Sq2qApump",
+  "meta": {
+    "address": "CN8tC8gLJeDR7npEh9RUx5oKZBw49rRVn51Sq2qApump",
+    "name": "GoonerTube",
+    "symbol": "GOONER",
+    "imageUrl": "https://assets.geckoterminal.com/m2jioptcm7mu1r7pwzt05alixoee"
+  },
+  "pools": [
+    {
+      "address": "AVpMdYaVzLYxtNgwZg46YgPhXmXa4CGMGHobdxXCMorY",
+      "dex": "pumpswap",
+      "name": "GOONER / SOL",
+      "reserveUsd": 11671.345,
+      "baseTokenAddress": "CN8tC8gLJeDR7npEh9RUx5oKZBw49rRVn51Sq2qApump",
+      "createdAt": "2026-12-04T16:09:38Z"
+    },
+    {
+      "address": "5YNvcMRGN4FHKzz8kTeL2wbmw9yrP4XN7eZ5HG8QBj5H",
+      "dex": "pump-fun",
+      "name": "RILEY / GOONER",
+      "reserveUsd": 1241.7586,
+      "baseTokenAddress": "C43AhZyLcqBWyBHwSdKRmJEw5cvM6SKnRP29kj3Mpump",
+      "createdAt": "2026-12-04T17:05:14Z"
+    },
+    {
+      "address": "wrKW6LskjF5CW9QmzgnS11SktrMgWdWdVHjHXyrZg26",
+      "dex": "pump-fun",
+      "name": "GOONER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CN8tC8gLJeDR7npEh9RUx5oKZBw49rRVn51Sq2qApump",
+      "createdAt": "2026-12-04T15:58:55Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

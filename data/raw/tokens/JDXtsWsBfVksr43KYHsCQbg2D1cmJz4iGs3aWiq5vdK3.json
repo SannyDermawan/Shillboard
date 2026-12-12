@@ -1,0 +1,38 @@
+{
+  "address": "JDXtsWsBfVksr43KYHsCQbg2D1cmJz4iGs3aWiq5vdK3",
+  "kind": "token",
+  "mint": "JDXtsWsBfVksr43KYHsCQbg2D1cmJz4iGs3aWiq5vdK3",
+  "meta": {
+    "address": "JDXtsWsBfVksr43KYHsCQbg2D1cmJz4iGs3aWiq5vdK3",
+    "name": "Olive",
+    "symbol": "Olive",
+    "imageUrl": "https://assets.geckoterminal.com/ajkx78qx4hty9bk920e9h99c4am7"
+  },
+  "pools": [
+    {
+      "address": "DhS7VscopGQyd9tgC4LhZFe2pukhnG3kkTHe33v3mZB2",
+      "dex": "meteora-damm-v2",
+      "name": "Olive / SOL",
+      "reserveUsd": 0.2236,
+      "baseTokenAddress": "JDXtsWsBfVksr43KYHsCQbg2D1cmJz4iGs3aWiq5vdK3",
+      "createdAt": "2026-12-08T16:55:49Z"
+    },
+    {
+      "address": "AZ7wEFJUEewBCY8otYMJAXTBUK149c2GtF1z1VGPmfu3",
+      "dex": "pumpswap",
+      "name": "Olive / SOL",
+      "reserveUsd": 0.0000331896218835683,
+      "baseTokenAddress": "JDXtsWsBfVksr43KYHsCQbg2D1cmJz4iGs3aWiq5vdK3",
+      "createdAt": "2026-12-08T16:56:09Z"
+    },
+    {
+      "address": "8YfW6GCn1Bki6nxUmbokR5be8Q3gQnGxbT3L3MmxHCPb",
+      "dex": "meteora-dbc",
+      "name": "Olive / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "JDXtsWsBfVksr43KYHsCQbg2D1cmJz4iGs3aWiq5vdK3",
+      "createdAt": "2026-12-08T16:55:49Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,38 @@
+{
+  "address": "EDVA6VnTTbkSBCS98FotEGNQCLsDaSwucmQX3dStgyCw",
+  "kind": "token",
+  "mint": "EDVA6VnTTbkSBCS98FotEGNQCLsDaSwucmQX3dStgyCw",
+  "meta": {
+    "address": "EDVA6VnTTbkSBCS98FotEGNQCLsDaSwucmQX3dStgyCw",
+    "name": "могнул",
+    "symbol": "MOGGED",
+    "imageUrl": "https://assets.geckoterminal.com/ea3wzd078p4a9axrc3exbg55wptd"
+  },
+  "pools": [
+    {
+      "address": "2PdQaRjLrH85fHppwBuJxPX83PzYzJwr6sdcHe3QVVCQ",
+      "dex": "pumpswap",
+      "name": "MOGGED / SOL",
+      "reserveUsd": 1168.9829,
+      "baseTokenAddress": "EDVA6VnTTbkSBCS98FotEGNQCLsDaSwucmQX3dStgyCw",
+      "createdAt": "2026-12-10T09:45:29Z"
+    },
+    {
+      "address": "Gp68siQ2u8ZmyyzTtuN5vktLUTQxyS4BBxhLcyW9idNQ",
+      "dex": "meteora-damm-v2",
+      "name": "MOGGED / SOL",
+      "reserveUsd": 1.20398323877496e-7,
+      "baseTokenAddress": "EDVA6VnTTbkSBCS98FotEGNQCLsDaSwucmQX3dStgyCw",
+      "createdAt": "2026-12-10T10:14:41Z"
+    },
+    {
+      "address": "7Ps26RbhLQoyzPyekJcAhrWMvdajAwFrkGgdbGpctntW",
+      "dex": "pump-fun",
+      "name": "MOGGED / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EDVA6VnTTbkSBCS98FotEGNQCLsDaSwucmQX3dStgyCw",
+      "createdAt": "2026-12-10T09:43:53Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

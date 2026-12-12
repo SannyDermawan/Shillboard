@@ -1,0 +1,30 @@
+{
+  "address": "3KfYWBRYG8rNUMUodzf2FdiQJrkxg6hPGQPv7pXzBAGS",
+  "kind": "token",
+  "mint": "3KfYWBRYG8rNUMUodzf2FdiQJrkxg6hPGQPv7pXzBAGS",
+  "meta": {
+    "address": "3KfYWBRYG8rNUMUodzf2FdiQJrkxg6hPGQPv7pXzBAGS",
+    "name": "BagsPay",
+    "symbol": "BAGSPAY",
+    "imageUrl": "https://assets.geckoterminal.com/byyg6bhlgl19adyqvpi7ll8v98wf"
+  },
+  "pools": [
+    {
+      "address": "8N6MUQ9bviBjfiAJNQnaWyZGtngmKwKA9gK6hLK3k1g9",
+      "dex": "meteora-damm-v2",
+      "name": "BAGSPAY / SOL",
+      "reserveUsd": 2992.5391,
+      "baseTokenAddress": "3KfYWBRYG8rNUMUodzf2FdiQJrkxg6hPGQPv7pXzBAGS",
+      "createdAt": "2026-11-05T16:30:57Z"
+    },
+    {
+      "address": "G6THYtq6zrWk9TJ3G5JhMQAmsPuVJaD4XEWn6moyVXog",
+      "dex": "bags-fm",
+      "name": "BAGSPAY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3KfYWBRYG8rNUMUodzf2FdiQJrkxg6hPGQPv7pXzBAGS",
+      "createdAt": "2026-11-05T04:05:45Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

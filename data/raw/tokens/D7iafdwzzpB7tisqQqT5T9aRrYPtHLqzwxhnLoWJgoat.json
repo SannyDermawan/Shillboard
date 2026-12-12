@@ -1,0 +1,46 @@
+{
+  "address": "D7iafdwzzpB7tisqQqT5T9aRrYPtHLqzwxhnLoWJgoat",
+  "kind": "token",
+  "mint": "D7iafdwzzpB7tisqQqT5T9aRrYPtHLqzwxhnLoWJgoat",
+  "meta": {
+    "address": "D7iafdwzzpB7tisqQqT5T9aRrYPtHLqzwxhnLoWJgoat",
+    "name": "Year of the Goat",
+    "symbol": "GOAT",
+    "imageUrl": "https://assets.geckoterminal.com/e9u32v73bm5w2xpi0gwx7lpivelf"
+  },
+  "pools": [
+    {
+      "address": "4sqXGRmi1U7aTtR8jqdM8fTtZiY6uTHon6zjwwJPHyT6",
+      "dex": "pumpswap",
+      "name": "GOAT / SOL",
+      "reserveUsd": 6894.4949,
+      "baseTokenAddress": "D7iafdwzzpB7tisqQqT5T9aRrYPtHLqzwxhnLoWJgoat",
+      "createdAt": "2026-11-15T23:13:57Z"
+    },
+    {
+      "address": "61h6khqE31E59apxp9nrHiiYv6fd9XkGWs6Tq4Nt1Uaa",
+      "dex": "pump-fun",
+      "name": "FIREGOAT / GOAT",
+      "reserveUsd": 425.4594,
+      "baseTokenAddress": "CsUD8Jz6ZBz9VCHDWtxVVfB2yMopew8NN9z7mJ3ipump",
+      "createdAt": "2026-11-16T02:33:05Z"
+    },
+    {
+      "address": "B6soPKzVzwUnnp3cwb5uV3Tq5AtwLxXSRTGSXRduCmQ4",
+      "dex": "meteora-damm-v2",
+      "name": "GOAT / SOL",
+      "reserveUsd": 1.45840781989333e-7,
+      "baseTokenAddress": "D7iafdwzzpB7tisqQqT5T9aRrYPtHLqzwxhnLoWJgoat",
+      "createdAt": "2026-11-15T22:27:14Z"
+    },
+    {
+      "address": "AAkwfbpnsgArVB8DQP4EH8H7XGM8DzMyd6dRi3nFVD5u",
+      "dex": "pump-fun",
+      "name": "GOAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "D7iafdwzzpB7tisqQqT5T9aRrYPtHLqzwxhnLoWJgoat",
+      "createdAt": "2026-11-15T22:08:27Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

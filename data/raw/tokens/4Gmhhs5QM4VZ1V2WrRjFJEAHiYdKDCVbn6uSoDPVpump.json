@@ -1,0 +1,30 @@
+{
+  "address": "4Gmhhs5QM4VZ1V2WrRjFJEAHiYdKDCVbn6uSoDPVpump",
+  "kind": "token",
+  "mint": "4Gmhhs5QM4VZ1V2WrRjFJEAHiYdKDCVbn6uSoDPVpump",
+  "meta": {
+    "address": "4Gmhhs5QM4VZ1V2WrRjFJEAHiYdKDCVbn6uSoDPVpump",
+    "name": "The 9 Lazarean Bisons",
+    "symbol": "BISONS",
+    "imageUrl": "https://assets.geckoterminal.com/mjbsu5zf6qzvymi6lqg7sebumun4"
+  },
+  "pools": [
+    {
+      "address": "74XSZR7jhnFppKeHzUgVWfVkMV193wY4dMVKcCsPCZmt",
+      "dex": "pumpswap",
+      "name": "BISONS / SOL",
+      "reserveUsd": 1309.0307,
+      "baseTokenAddress": "4Gmhhs5QM4VZ1V2WrRjFJEAHiYdKDCVbn6uSoDPVpump",
+      "createdAt": "2026-12-08T14:21:05Z"
+    },
+    {
+      "address": "8tu5XKPV2Ng5BpE3sHXwXXhNpz7tjjvbBdJVN5t2C5NT",
+      "dex": "pump-fun",
+      "name": "BISONS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4Gmhhs5QM4VZ1V2WrRjFJEAHiYdKDCVbn6uSoDPVpump",
+      "createdAt": "2026-12-08T14:20:36Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

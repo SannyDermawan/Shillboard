@@ -1,0 +1,38 @@
+{
+  "address": "HKMd1W7uUqaxmPPde9RWi9gGtvR4vJAYWKt3V3iCpump",
+  "kind": "token",
+  "mint": "HKMd1W7uUqaxmPPde9RWi9gGtvR4vJAYWKt3V3iCpump",
+  "meta": {
+    "address": "HKMd1W7uUqaxmPPde9RWi9gGtvR4vJAYWKt3V3iCpump",
+    "name": "FOVEA",
+    "symbol": "FOVEA",
+    "imageUrl": "https://assets.geckoterminal.com/vhiy4z6kc4qx3m807axbhss1b64t"
+  },
+  "pools": [
+    {
+      "address": "DYqxYQMnBXsWeXGHLi31NuBbmUerrpiy8uByQR3ghbHu",
+      "dex": "pumpswap",
+      "name": "FOVEA / SOL",
+      "reserveUsd": 1180.5587,
+      "baseTokenAddress": "HKMd1W7uUqaxmPPde9RWi9gGtvR4vJAYWKt3V3iCpump",
+      "createdAt": "2026-12-03T23:05:33Z"
+    },
+    {
+      "address": "7LwyuEx5goM1TpWyAgYd6YBd8Z8KU6HFji8VQRjwh8oq",
+      "dex": "meteora-damm-v2",
+      "name": "FOVEA / SOL",
+      "reserveUsd": 1.095,
+      "baseTokenAddress": "HKMd1W7uUqaxmPPde9RWi9gGtvR4vJAYWKt3V3iCpump",
+      "createdAt": "2026-12-04T00:15:05Z"
+    },
+    {
+      "address": "H9nFMkjJQYWeaJidUxdfsfz2kDtQBgYo2anmY5Y2XzeN",
+      "dex": "pump-fun",
+      "name": "FOVEA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HKMd1W7uUqaxmPPde9RWi9gGtvR4vJAYWKt3V3iCpump",
+      "createdAt": "2026-12-03T20:16:48Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

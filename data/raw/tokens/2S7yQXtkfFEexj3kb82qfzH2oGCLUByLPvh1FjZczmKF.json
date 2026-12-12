@@ -1,0 +1,30 @@
+{
+  "address": "2S7yQXtkfFEexj3kb82qfzH2oGCLUByLPvh1FjZczmKF",
+  "kind": "token",
+  "mint": "2S7yQXtkfFEexj3kb82qfzH2oGCLUByLPvh1FjZczmKF",
+  "meta": {
+    "address": "2S7yQXtkfFEexj3kb82qfzH2oGCLUByLPvh1FjZczmKF",
+    "name": "Pen",
+    "symbol": "PEN",
+    "imageUrl": "https://assets.geckoterminal.com/upat94aaw14gp3fkpoehwali3eoa"
+  },
+  "pools": [
+    {
+      "address": "2oEmRTobNagSc3PVkgxWUaRgDqvKPBNYEbGZTMv5kXn2",
+      "dex": "raydium",
+      "name": "PEN / STONK",
+      "reserveUsd": 1156.2076,
+      "baseTokenAddress": "2S7yQXtkfFEexj3kb82qfzH2oGCLUByLPvh1FjZczmKF",
+      "createdAt": "2026-10-29T01:14:27Z"
+    },
+    {
+      "address": "Ax5fwHPNsauJ7FmkyHiNMNuXy1Zg8jJVzu9k4fTrrw1E",
+      "dex": "stonkfun",
+      "name": "PEN / STONK",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2S7yQXtkfFEexj3kb82qfzH2oGCLUByLPvh1FjZczmKF",
+      "createdAt": "2026-10-28T11:06:40Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

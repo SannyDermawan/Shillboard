@@ -1,0 +1,38 @@
+{
+  "address": "AjKnq2z8Sv8YPYLLCwPw91amQa3fbtZBQwFgpE6Mpump",
+  "kind": "token",
+  "mint": "AjKnq2z8Sv8YPYLLCwPw91amQa3fbtZBQwFgpE6Mpump",
+  "meta": {
+    "address": "AjKnq2z8Sv8YPYLLCwPw91amQa3fbtZBQwFgpE6Mpump",
+    "name": "In Coupe Quick Run",
+    "symbol": "Coupe",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "67EhYQVZSWuaiTbmf6PzVwzaq9DVu9eZsEF3rWQXDcQE",
+      "dex": "pumpswap",
+      "name": "Coupe / SOL",
+      "reserveUsd": 1351.7427,
+      "baseTokenAddress": "AjKnq2z8Sv8YPYLLCwPw91amQa3fbtZBQwFgpE6Mpump",
+      "createdAt": "2026-12-03T19:31:58Z"
+    },
+    {
+      "address": "ENFzGdENCRqLcAccA2WAjb2SaWjJzeWUJmYcn1CnaARs",
+      "dex": "meteora-damm-v2",
+      "name": "Coupe / SOL",
+      "reserveUsd": 2.09552545700452e-7,
+      "baseTokenAddress": "AjKnq2z8Sv8YPYLLCwPw91amQa3fbtZBQwFgpE6Mpump",
+      "createdAt": "2026-12-03T19:48:23Z"
+    },
+    {
+      "address": "HwKKvNwy82yjhMgKmRGoqnSMjbzFPC13qQJ5mZYJCpFG",
+      "dex": "pump-fun",
+      "name": "Coupe / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AjKnq2z8Sv8YPYLLCwPw91amQa3fbtZBQwFgpE6Mpump",
+      "createdAt": "2026-12-03T19:27:15Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

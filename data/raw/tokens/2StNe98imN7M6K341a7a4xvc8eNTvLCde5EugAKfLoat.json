@@ -1,0 +1,70 @@
+{
+  "address": "2StNe98imN7M6K341a7a4xvc8eNTvLCde5EugAKfLoat",
+  "kind": "token",
+  "mint": "2StNe98imN7M6K341a7a4xvc8eNTvLCde5EugAKfLoat",
+  "meta": {
+    "address": "2StNe98imN7M6K341a7a4xvc8eNTvLCde5EugAKfLoat",
+    "name": "Pirate Shop Token",
+    "symbol": "PIRATE",
+    "imageUrl": "https://assets.geckoterminal.com/ma5tpd8ffvuubao5eesnj14ewo0e"
+  },
+  "pools": [
+    {
+      "address": "2ouNPACQVBoDqWJ7Ft6EGhmCGScKpmRzaQn6a9vhKp6D",
+      "dex": "raydium",
+      "name": "PIRATE / SOL",
+      "reserveUsd": 14772.7538,
+      "baseTokenAddress": "2StNe98imN7M6K341a7a4xvc8eNTvLCde5EugAKfLoat",
+      "createdAt": "2026-11-05T01:16:55Z"
+    },
+    {
+      "address": "FFMyuqisDWib39rm1u34Mjmy2g11y4N7XrwuR75yfQ59",
+      "dex": "raydium-clmm",
+      "name": "PIRATE / USDC",
+      "reserveUsd": 584.207,
+      "baseTokenAddress": "2StNe98imN7M6K341a7a4xvc8eNTvLCde5EugAKfLoat",
+      "createdAt": "2026-11-10T20:48:01Z"
+    },
+    {
+      "address": "4PtV8FaEH861EEw3oTCBrTijyeSbwrJSZhHqW5jNh6oq",
+      "dex": "meteora",
+      "name": "PIRATE / SOL",
+      "reserveUsd": 174.7405,
+      "baseTokenAddress": "2StNe98imN7M6K341a7a4xvc8eNTvLCde5EugAKfLoat",
+      "createdAt": "2026-11-05T01:27:04Z"
+    },
+    {
+      "address": "EJeNqEzuWFKHJxramnPtRkZMygceWATe7Rrb9tppr59f",
+      "dex": "orca",
+      "name": "PIRATE / SOL",
+      "reserveUsd": 42.0041,
+      "baseTokenAddress": "2StNe98imN7M6K341a7a4xvc8eNTvLCde5EugAKfLoat",
+      "createdAt": "2026-11-05T21:51:13Z"
+    },
+    {
+      "address": "4rKSSxfi1BtpCo5sdZbUDASDiSBWhsZupEXwasUpFfGS",
+      "dex": "meteora-damm-v2",
+      "name": "PIRATE / SOL",
+      "reserveUsd": 0.0000103641480279043,
+      "baseTokenAddress": "2StNe98imN7M6K341a7a4xvc8eNTvLCde5EugAKfLoat",
+      "createdAt": "2026-11-05T21:09:53Z"
+    },
+    {
+      "address": "AYqXMfFyKFE7cW37TGPE68D6n8LqxuinwmPPq3hEW3fU",
+      "dex": "manifest",
+      "name": "PIRATE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2StNe98imN7M6K341a7a4xvc8eNTvLCde5EugAKfLoat",
+      "createdAt": "2026-11-08T17:39:54Z"
+    },
+    {
+      "address": "9b1jMyRA5VxkZFZe4JjzGSVoRwpFCoRnmDxB3hhBnGK4",
+      "dex": "raydium-launchlab",
+      "name": "PIRATE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2StNe98imN7M6K341a7a4xvc8eNTvLCde5EugAKfLoat",
+      "createdAt": "2026-11-03T15:10:06Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

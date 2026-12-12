@@ -1,0 +1,38 @@
+{
+  "address": "7LJaDVSg6BdHB7SBgH2JzLUs4rE5tP9zZHUQaNydpump",
+  "kind": "token",
+  "mint": "7LJaDVSg6BdHB7SBgH2JzLUs4rE5tP9zZHUQaNydpump",
+  "meta": {
+    "address": "7LJaDVSg6BdHB7SBgH2JzLUs4rE5tP9zZHUQaNydpump",
+    "name": "Hek",
+    "symbol": "HEK",
+    "imageUrl": "https://assets.geckoterminal.com/uxt7v34nidbmzmp8sqg5qs6ck5g1"
+  },
+  "pools": [
+    {
+      "address": "HTwf1zvjuKexcqqCWQEMNnqFMA54h1tvmmtQGh2W24uq",
+      "dex": "pumpswap",
+      "name": "HEK / SOL",
+      "reserveUsd": 1405.3515,
+      "baseTokenAddress": "7LJaDVSg6BdHB7SBgH2JzLUs4rE5tP9zZHUQaNydpump",
+      "createdAt": "2026-11-17T18:49:07Z"
+    },
+    {
+      "address": "EXw2oMoW71JnN5nFkPK1Lx5xYJTQzQqzgv2KHjvngfgk",
+      "dex": "pump-fun",
+      "name": "AN / HEK",
+      "reserveUsd": 42.888,
+      "baseTokenAddress": "74sPQGjaJ7Ts4mQh55Hu7c5yzjG3SZq3Co29mKCxpump",
+      "createdAt": "2026-11-17T23:41:02Z"
+    },
+    {
+      "address": "Fcr6f2DbVw9iS1SVcdMnb51THzbJMyaVpTiT7g2eHANt",
+      "dex": "pump-fun",
+      "name": "HEK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7LJaDVSg6BdHB7SBgH2JzLUs4rE5tP9zZHUQaNydpump",
+      "createdAt": "2026-11-17T18:26:30Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

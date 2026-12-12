@@ -1,0 +1,38 @@
+{
+  "address": "8f6LsE7MBQ5yiKc2Udeevx7ySxKqAq7ZqhwmLWKmfeAU",
+  "kind": "token",
+  "mint": "8f6LsE7MBQ5yiKc2Udeevx7ySxKqAq7ZqhwmLWKmfeAU",
+  "meta": {
+    "address": "8f6LsE7MBQ5yiKc2Udeevx7ySxKqAq7ZqhwmLWKmfeAU",
+    "name": "BitcoinTalk",
+    "symbol": "BTK",
+    "imageUrl": "https://assets.geckoterminal.com/6gxcry4ydy2y2citd0sigy0b8llc"
+  },
+  "pools": [
+    {
+      "address": "4AH7Gbf2GtcRV5X9J37A4fgTT1cDXFhm51aRKrii1TSH",
+      "dex": "meteora-damm-v2",
+      "name": "BTK / SOL",
+      "reserveUsd": 0.0174,
+      "baseTokenAddress": "8f6LsE7MBQ5yiKc2Udeevx7ySxKqAq7ZqhwmLWKmfeAU",
+      "createdAt": "2026-12-12T09:30:42Z"
+    },
+    {
+      "address": "RjQJpANxg8nG3C29sgquRRVz8xkEvP1ivR5FyUwvww1",
+      "dex": "pumpswap",
+      "name": "BTK / SOL",
+      "reserveUsd": 0.0058,
+      "baseTokenAddress": "8f6LsE7MBQ5yiKc2Udeevx7ySxKqAq7ZqhwmLWKmfeAU",
+      "createdAt": "2026-12-12T09:30:42Z"
+    },
+    {
+      "address": "AbTAuRcEu3FQhm6kdsAEJhGQtzTjJj1E2qQ5nunpTpaG",
+      "dex": "meteora-dbc",
+      "name": "BTK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8f6LsE7MBQ5yiKc2Udeevx7ySxKqAq7ZqhwmLWKmfeAU",
+      "createdAt": "2026-12-12T09:30:42Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

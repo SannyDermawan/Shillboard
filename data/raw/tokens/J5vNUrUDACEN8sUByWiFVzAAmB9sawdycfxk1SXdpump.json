@@ -1,0 +1,38 @@
+{
+  "address": "J5vNUrUDACEN8sUByWiFVzAAmB9sawdycfxk1SXdpump",
+  "kind": "token",
+  "mint": "J5vNUrUDACEN8sUByWiFVzAAmB9sawdycfxk1SXdpump",
+  "meta": {
+    "address": "J5vNUrUDACEN8sUByWiFVzAAmB9sawdycfxk1SXdpump",
+    "name": "Just a cute spongebob",
+    "symbol": "Cutebob",
+    "imageUrl": "https://assets.geckoterminal.com/9zd3pntpur2u4xbeqae2vd968a3w"
+  },
+  "pools": [
+    {
+      "address": "4rCiBBc1ZmeKWxMmfXYsPYBNFKpJMPTRMiQF966WYEAe",
+      "dex": "pumpswap",
+      "name": "Cutebob / SOL",
+      "reserveUsd": 1290.188,
+      "baseTokenAddress": "J5vNUrUDACEN8sUByWiFVzAAmB9sawdycfxk1SXdpump",
+      "createdAt": "2026-12-04T13:53:55Z"
+    },
+    {
+      "address": "6v6AV6YwtMCfZgNASSm3avMsP4oyA5EeU33qYiDxSeXF",
+      "dex": "meteora-damm-v2",
+      "name": "Cutebob / SOL",
+      "reserveUsd": 3.86488238918711e-7,
+      "baseTokenAddress": "J5vNUrUDACEN8sUByWiFVzAAmB9sawdycfxk1SXdpump",
+      "createdAt": "2026-12-04T13:56:31Z"
+    },
+    {
+      "address": "5st8ySC6xHPV3xWqLWyuuzDhTEaizxqZT4ACtTNZYUz",
+      "dex": "pump-fun",
+      "name": "Cutebob / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J5vNUrUDACEN8sUByWiFVzAAmB9sawdycfxk1SXdpump",
+      "createdAt": "2026-12-04T13:53:55Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

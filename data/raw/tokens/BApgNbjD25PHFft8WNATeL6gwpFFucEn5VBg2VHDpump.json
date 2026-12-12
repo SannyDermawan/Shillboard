@@ -1,0 +1,54 @@
+{
+  "address": "BApgNbjD25PHFft8WNATeL6gwpFFucEn5VBg2VHDpump",
+  "kind": "token",
+  "mint": "BApgNbjD25PHFft8WNATeL6gwpFFucEn5VBg2VHDpump",
+  "meta": {
+    "address": "BApgNbjD25PHFft8WNATeL6gwpFFucEn5VBg2VHDpump",
+    "name": "KOSMIK",
+    "symbol": "KOSMIK",
+    "imageUrl": "https://assets.geckoterminal.com/7ijdt9rjxwtqvrts13y0rezlfca1"
+  },
+  "pools": [
+    {
+      "address": "EdXZG9M5rWuXoN5EbuLzjTkHfJhvzdArc1G4TtJJgn5n",
+      "dex": "pumpswap",
+      "name": "KOSMIK / SOL",
+      "reserveUsd": 1737.2721,
+      "baseTokenAddress": "BApgNbjD25PHFft8WNATeL6gwpFFucEn5VBg2VHDpump",
+      "createdAt": "2026-11-13T21:05:09Z"
+    },
+    {
+      "address": "Ek2d4wPJXUfjD5pQo8weCvk4UNC5oT7Gr6sV9ygpkyfY",
+      "dex": "pump-fun",
+      "name": "Koamikcat / KOSMIK",
+      "reserveUsd": 438.5645,
+      "baseTokenAddress": "5E3eaxX7AQct3uXt7kp2vBerKkNmDGVdUcdLHLdopump",
+      "createdAt": "2026-11-13T21:08:44Z"
+    },
+    {
+      "address": "2JEDoi5Px3cnhM249qnHLkFkx7LsnSs3Nmtuguh2pxTh",
+      "dex": "meteora-damm-v2",
+      "name": "KOSMIK / SOL",
+      "reserveUsd": 7.85180712469192e-8,
+      "baseTokenAddress": "BApgNbjD25PHFft8WNATeL6gwpFFucEn5VBg2VHDpump",
+      "createdAt": "2026-11-13T21:05:09Z"
+    },
+    {
+      "address": "9Fj94WYFwsLwSUnVWzaUbxnahUs9aTsL5cKVM8SX25Vq",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / KOSMIK",
+      "reserveUsd": 2.68302663056844e-9,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-11-13T21:17:11Z"
+    },
+    {
+      "address": "5Tz2Huyf9DS7rn6HZi2G6on2HU4JvXXcEypXrjywgA7B",
+      "dex": "pump-fun",
+      "name": "KOSMIK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BApgNbjD25PHFft8WNATeL6gwpFFucEn5VBg2VHDpump",
+      "createdAt": "2026-11-13T21:00:56Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

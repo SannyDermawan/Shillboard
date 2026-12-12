@@ -1,0 +1,30 @@
+{
+  "address": "H3tpNauqgCykJBwZ7ERwh1mCFhSw3uKGS2AkAYJkpump",
+  "kind": "token",
+  "mint": "H3tpNauqgCykJBwZ7ERwh1mCFhSw3uKGS2AkAYJkpump",
+  "meta": {
+    "address": "H3tpNauqgCykJBwZ7ERwh1mCFhSw3uKGS2AkAYJkpump",
+    "name": "Buy The Cat",
+    "symbol": "BTC",
+    "imageUrl": "https://assets.geckoterminal.com/lp1obd6351i8qjzqnbturvfhqgpz"
+  },
+  "pools": [
+    {
+      "address": "EY26mcE1QEs6TDB4apEr3HFoRvqctXuFBZFu6oVASx7M",
+      "dex": "pumpswap",
+      "name": "BTC / SOL",
+      "reserveUsd": 1277.6573,
+      "baseTokenAddress": "H3tpNauqgCykJBwZ7ERwh1mCFhSw3uKGS2AkAYJkpump",
+      "createdAt": "2026-12-10T02:45:04Z"
+    },
+    {
+      "address": "GXtu6odSxrD16U72jk4tcwo7vopGfXaNqa4EshLPXGHu",
+      "dex": "pump-fun",
+      "name": "BTC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "H3tpNauqgCykJBwZ7ERwh1mCFhSw3uKGS2AkAYJkpump",
+      "createdAt": "2026-12-10T02:43:45Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

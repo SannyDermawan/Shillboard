@@ -1,0 +1,54 @@
+{
+  "address": "GPNscy43JpcKGG4S9GkCFw2PtQcDF78VDG4krEqTceMA",
+  "kind": "token",
+  "mint": "GPNscy43JpcKGG4S9GkCFw2PtQcDF78VDG4krEqTceMA",
+  "meta": {
+    "address": "GPNscy43JpcKGG4S9GkCFw2PtQcDF78VDG4krEqTceMA",
+    "name": "Kvantochain",
+    "symbol": "KVT",
+    "imageUrl": "https://assets.geckoterminal.com/or5y761efaip2bb3uqfas70iphr6"
+  },
+  "pools": [
+    {
+      "address": "HJCGFsX9RnhkDyLWs2sjxnsUJgAVX8ZgPBhDJbP5cQk5",
+      "dex": "pumpswap",
+      "name": "KVT / SOL",
+      "reserveUsd": 1204.6472,
+      "baseTokenAddress": "GPNscy43JpcKGG4S9GkCFw2PtQcDF78VDG4krEqTceMA",
+      "createdAt": "2026-12-02T13:25:14Z"
+    },
+    {
+      "address": "3tcSrBemkdXJ1ZrxS5XrxCEtJVXXqb1Rih6EfKLNEGWs",
+      "dex": "pump-fun",
+      "name": "Soqu / KVT",
+      "reserveUsd": 653.9884,
+      "baseTokenAddress": "9UEARrBheEaeDJxb7GjMBMUmYcErw7BLfuaxhr3foCMw",
+      "createdAt": "2026-12-02T13:31:04Z"
+    },
+    {
+      "address": "HqRRAJ39ZMSapaNCR6rknkw9bCzMAy9kEjyPZGwy7dMz",
+      "dex": "pump-fun",
+      "name": "KCAT / KVT",
+      "reserveUsd": 513.4707,
+      "baseTokenAddress": "2eToDZcxEVDU3PjzphiW3Q2kTw4Fr5p2fRGQMYigpump",
+      "createdAt": "2026-12-02T13:28:59Z"
+    },
+    {
+      "address": "CowpWHcN9yEWT9fjj9haDboYR2r5tyaJnXuxtcxKKMzE",
+      "dex": "meteora-dlmm-pro",
+      "name": "KVT / SOL",
+      "reserveUsd": 0.059,
+      "baseTokenAddress": "GPNscy43JpcKGG4S9GkCFw2PtQcDF78VDG4krEqTceMA",
+      "createdAt": "2026-12-02T13:26:21Z"
+    },
+    {
+      "address": "FnPwWqsReuYWCGe6J9B9T3JHjAVbuLRYZaK29rhwc3ab",
+      "dex": "pump-fun",
+      "name": "KVT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GPNscy43JpcKGG4S9GkCFw2PtQcDF78VDG4krEqTceMA",
+      "createdAt": "2026-12-02T13:23:07Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "mhtvtMfxbZGpBurbGZVfLURjfYuLFKjaXQunauapump",
+  "kind": "token",
+  "mint": "mhtvtMfxbZGpBurbGZVfLURjfYuLFKjaXQunauapump",
+  "meta": {
+    "address": "mhtvtMfxbZGpBurbGZVfLURjfYuLFKjaXQunauapump",
+    "name": "Elysion",
+    "symbol": "ELYSION",
+    "imageUrl": "https://assets.geckoterminal.com/b793h966l48tznfz2y8twjbsfsox"
+  },
+  "pools": [
+    {
+      "address": "FRNeHMo16XhKKU6qsDRP7k7fDvLqZFAak9sJ3eZNcbvz",
+      "dex": "pumpswap",
+      "name": "ELYSION / SOL",
+      "reserveUsd": 1299.0934,
+      "baseTokenAddress": "mhtvtMfxbZGpBurbGZVfLURjfYuLFKjaXQunauapump",
+      "createdAt": "2026-11-08T14:27:42Z"
+    },
+    {
+      "address": "AhgURajQ5SHnph6Mofef9FKsfmyCHBWqkNcRpEJH5zp1",
+      "dex": "meteora-damm-v2",
+      "name": "ELYSION / SOL",
+      "reserveUsd": 3.55989715044738e-7,
+      "baseTokenAddress": "mhtvtMfxbZGpBurbGZVfLURjfYuLFKjaXQunauapump",
+      "createdAt": "2026-11-08T14:34:18Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

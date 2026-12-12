@@ -1,0 +1,38 @@
+{
+  "address": "Bi8BzzfBhKatFhaJkPd9FaSuWaK6x7ugG4jf9EVrTfJW",
+  "kind": "token",
+  "mint": "Bi8BzzfBhKatFhaJkPd9FaSuWaK6x7ugG4jf9EVrTfJW",
+  "meta": {
+    "address": "Bi8BzzfBhKatFhaJkPd9FaSuWaK6x7ugG4jf9EVrTfJW",
+    "name": "Offcut",
+    "symbol": "OFFCUT",
+    "imageUrl": "https://assets.geckoterminal.com/zjkzee10thx9vr4sgibwvoeq03zb"
+  },
+  "pools": [
+    {
+      "address": "HaLPWTQqcASbfYoZYJ2gZZUxX5SwVad6RMPobvJtEg7z",
+      "dex": "meteora-damm-v2",
+      "name": "OFFCUT / SOL",
+      "reserveUsd": 0.0958,
+      "baseTokenAddress": "Bi8BzzfBhKatFhaJkPd9FaSuWaK6x7ugG4jf9EVrTfJW",
+      "createdAt": "2026-12-01T22:11:32Z"
+    },
+    {
+      "address": "Hv5za8Bdjn1y69q8josp8sADE5YsU82AhQXLs589fvbh",
+      "dex": "pumpswap",
+      "name": "OFFCUT / SOL",
+      "reserveUsd": 0.0209,
+      "baseTokenAddress": "Bi8BzzfBhKatFhaJkPd9FaSuWaK6x7ugG4jf9EVrTfJW",
+      "createdAt": "2026-12-01T22:11:49Z"
+    },
+    {
+      "address": "5stjY1S2oTubmEPTATMPxPQxaxfAXLaxn7MVjKkrBJAp",
+      "dex": "meteora-dbc",
+      "name": "OFFCUT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Bi8BzzfBhKatFhaJkPd9FaSuWaK6x7ugG4jf9EVrTfJW",
+      "createdAt": "2026-12-01T22:11:32Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump",
+  "kind": "token",
+  "mint": "GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump",
+  "meta": {
+    "address": "GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump",
+    "name": "The American Party",
+    "symbol": "AMEP",
+    "imageUrl": "https://assets.geckoterminal.com/f2tnl3rbrccn4az5dc4d7nfj0t5z"
+  },
+  "pools": [
+    {
+      "address": "EKAwacdxwkvsR3pHBgui6GDskaB9BxjRrYYNy5W3UT47",
+      "dex": "pumpswap",
+      "name": "AMEP / SOL",
+      "reserveUsd": 1365.5595,
+      "baseTokenAddress": "GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump",
+      "createdAt": "2026-12-09T00:22:42Z"
+    },
+    {
+      "address": "5efzgKxSAN9Qor65cPtTCCtGG7FUqaA29H2PnnrEndMJ",
+      "dex": "pump-fun",
+      "name": "AMEP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump",
+      "createdAt": "2026-12-09T00:22:42Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

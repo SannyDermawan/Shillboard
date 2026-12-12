@@ -1,0 +1,46 @@
+{
+  "address": "E95f6TRF7Rw2GAXuzCahrz2LEhsMzrYHcHiV3N1Ppump",
+  "kind": "token",
+  "mint": "E95f6TRF7Rw2GAXuzCahrz2LEhsMzrYHcHiV3N1Ppump",
+  "meta": {
+    "address": "E95f6TRF7Rw2GAXuzCahrz2LEhsMzrYHcHiV3N1Ppump",
+    "name": "Dibs Bot",
+    "symbol": "DIBS",
+    "imageUrl": "https://assets.geckoterminal.com/tv9n4h9xrmia18z74nzerkeybmwb"
+  },
+  "pools": [
+    {
+      "address": "9VU2H4vtx7MGTb7SmDLPe2TfncLQAPNtcRNx77PVQfrm",
+      "dex": "pump-fun",
+      "name": "DIBS / SOL",
+      "reserveUsd": 5253.644023187,
+      "baseTokenAddress": "E95f6TRF7Rw2GAXuzCahrz2LEhsMzrYHcHiV3N1Ppump",
+      "createdAt": "2026-11-23T22:35:28Z"
+    },
+    {
+      "address": "55XpZXJNwedN5nke4dhu59h6zeGQ2ohN75BHeHop25WH",
+      "dex": "pumpswap",
+      "name": "DIBS / SOL",
+      "reserveUsd": 2165.8283,
+      "baseTokenAddress": "E95f6TRF7Rw2GAXuzCahrz2LEhsMzrYHcHiV3N1Ppump",
+      "createdAt": "2026-11-23T23:15:30Z"
+    },
+    {
+      "address": "EzGn4Yv3XXksCbeko5j5Nqbf6RRzEyaZPGudzrD34i1E",
+      "dex": "pump-fun",
+      "name": "ROBOT / DIBS",
+      "reserveUsd": 898.7545,
+      "baseTokenAddress": "HNaYjEyyCGHAuT3eAwhCmJcnqSvtpMcymm7fNat2pump",
+      "createdAt": "2026-12-02T11:33:17Z"
+    },
+    {
+      "address": "8tzXU1Q51KEqR9FoYcyZhBr8xLLYiRN9vu1aMssK8892",
+      "dex": "pump-fun",
+      "name": "NoSignal / DIBS",
+      "reserveUsd": 708.6253,
+      "baseTokenAddress": "GWc28NYmDAsQFTYbRvy76eCcV5c74RTVnh5D3xG5pump",
+      "createdAt": "2026-12-01T13:21:02Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

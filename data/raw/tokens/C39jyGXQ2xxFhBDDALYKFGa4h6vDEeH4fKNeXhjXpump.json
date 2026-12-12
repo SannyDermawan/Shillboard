@@ -1,0 +1,46 @@
+{
+  "address": "C39jyGXQ2xxFhBDDALYKFGa4h6vDEeH4fKNeXhjXpump",
+  "kind": "token",
+  "mint": "C39jyGXQ2xxFhBDDALYKFGa4h6vDEeH4fKNeXhjXpump",
+  "meta": {
+    "address": "C39jyGXQ2xxFhBDDALYKFGa4h6vDEeH4fKNeXhjXpump",
+    "name": "Popdog",
+    "symbol": "Popdog",
+    "imageUrl": "https://assets.geckoterminal.com/930qisbo52bql24bxevm401fv54c"
+  },
+  "pools": [
+    {
+      "address": "7iySvM6PuBE4fkxHXBgjA7CG3XArmGXWZsE75vmzv1X1",
+      "dex": "pump-fun",
+      "name": "Popdog / SOL",
+      "reserveUsd": 5147.7012,
+      "baseTokenAddress": "C39jyGXQ2xxFhBDDALYKFGa4h6vDEeH4fKNeXhjXpump",
+      "createdAt": "2026-12-07T08:18:35Z"
+    },
+    {
+      "address": "5ou1wsHpCSVME8nd6ekjgYAWowFYTY94NyZ8a7f9PRXz",
+      "dex": "pumpswap",
+      "name": "Popdog / SOL",
+      "reserveUsd": 2165.4632,
+      "baseTokenAddress": "C39jyGXQ2xxFhBDDALYKFGa4h6vDEeH4fKNeXhjXpump",
+      "createdAt": "2026-12-07T08:25:37Z"
+    },
+    {
+      "address": "4hetoeNVr6wCeefMW3PstLL1oZJ8482gB7QAiYQ63FgH",
+      "dex": "pump-fun",
+      "name": "Smoke / Popdog",
+      "reserveUsd": 515.6729,
+      "baseTokenAddress": "74Revy2Ns6PUu3yLsXScixyvvywa5bs6WTzKRsq8pump",
+      "createdAt": "2026-12-07T08:30:29Z"
+    },
+    {
+      "address": "4Q6Aa8dazjivaJoPXKKAeGxPvLCw5RVPNv8pA2w5AddC",
+      "dex": "pump-fun",
+      "name": "Popcat / Popdog",
+      "reserveUsd": 168.9596,
+      "baseTokenAddress": "oVhUTyxT4vG8xC6F3cDzGJyifa2mumRuKsvF9rapump",
+      "createdAt": "2026-12-07T08:39:04Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

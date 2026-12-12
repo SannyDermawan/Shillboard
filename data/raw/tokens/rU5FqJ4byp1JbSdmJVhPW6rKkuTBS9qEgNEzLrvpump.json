@@ -1,0 +1,30 @@
+{
+  "address": "rU5FqJ4byp1JbSdmJVhPW6rKkuTBS9qEgNEzLrvpump",
+  "kind": "token",
+  "mint": "rU5FqJ4byp1JbSdmJVhPW6rKkuTBS9qEgNEzLrvpump",
+  "meta": {
+    "address": "rU5FqJ4byp1JbSdmJVhPW6rKkuTBS9qEgNEzLrvpump",
+    "name": "Jackpot Cat",
+    "symbol": "JACKPOTCAT",
+    "imageUrl": "https://assets.geckoterminal.com/vu487ahkwq3632124kke2yud0av2"
+  },
+  "pools": [
+    {
+      "address": "EEEpPNgwoJL2cSJfVDmmrUp1bvbzmPEn8haNM15wdrQy",
+      "dex": "pumpswap",
+      "name": "JACKPOTCAT / SOL",
+      "reserveUsd": 1114.1463,
+      "baseTokenAddress": "rU5FqJ4byp1JbSdmJVhPW6rKkuTBS9qEgNEzLrvpump",
+      "createdAt": "2026-12-08T15:52:47Z"
+    },
+    {
+      "address": "9vbtiC1xU4E879BPAMeCmei3enbcw6TEpgyzMTt5HZDV",
+      "dex": "pump-fun",
+      "name": "JACKPOTCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "rU5FqJ4byp1JbSdmJVhPW6rKkuTBS9qEgNEzLrvpump",
+      "createdAt": "2026-12-08T15:48:54Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

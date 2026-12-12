@@ -1,0 +1,46 @@
+{
+  "address": "9NMpXjw3jGpqxp4DsbxQy1WdzScWjSYssSoeqTWzpump",
+  "kind": "token",
+  "mint": "9NMpXjw3jGpqxp4DsbxQy1WdzScWjSYssSoeqTWzpump",
+  "meta": {
+    "address": "9NMpXjw3jGpqxp4DsbxQy1WdzScWjSYssSoeqTWzpump",
+    "name": "さくらちゃん",
+    "symbol": "Sakura",
+    "imageUrl": "https://assets.geckoterminal.com/j3s05hv6qhtvrm2e0k88p4jih9o2"
+  },
+  "pools": [
+    {
+      "address": "Ffwgxp3q8rWzxGAMqjBBdFt5xduiWeGvXpy2bdBnzEqJ",
+      "dex": "pump-fun",
+      "name": "Sakura / SOL",
+      "reserveUsd": 7598.1888,
+      "baseTokenAddress": "9NMpXjw3jGpqxp4DsbxQy1WdzScWjSYssSoeqTWzpump",
+      "createdAt": "2026-05-05T12:50:51Z"
+    },
+    {
+      "address": "H1mX1QHQLMNVLng6uhyjmfkBV3Q3MGZyw2fYgETc8agb",
+      "dex": "pumpswap",
+      "name": "Sakura / SOL",
+      "reserveUsd": 2948.3789,
+      "baseTokenAddress": "9NMpXjw3jGpqxp4DsbxQy1WdzScWjSYssSoeqTWzpump",
+      "createdAt": "2026-05-05T12:53:54Z"
+    },
+    {
+      "address": "4fy92hFTfeDpDEFGkkRnY2PrqPH7cwZZ3Ko5zYbHugvo",
+      "dex": "pump-fun",
+      "name": "Ape / Sakura",
+      "reserveUsd": 122.9891,
+      "baseTokenAddress": "FR1U1vxMe2ZseU7mAVzonnRJ9uYAQdF2FtumCcHApump",
+      "createdAt": "2026-11-09T18:02:45Z"
+    },
+    {
+      "address": "4emhMqh2m6Mzaw2qhRzqnmjroJZiYfsUe43rK95pQ5Vp",
+      "dex": "meteora-damm-v2",
+      "name": "Sakura / SOL",
+      "reserveUsd": 1.6321,
+      "baseTokenAddress": "9NMpXjw3jGpqxp4DsbxQy1WdzScWjSYssSoeqTWzpump",
+      "createdAt": "2026-05-05T12:56:12Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

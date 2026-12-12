@@ -1,0 +1,30 @@
+{
+  "address": "63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump",
+  "kind": "token",
+  "mint": "63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump",
+  "meta": {
+    "address": "63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump",
+    "name": "Shitcoin",
+    "symbol": "STC",
+    "imageUrl": "https://assets.geckoterminal.com/tz8613oa9ruxrrhjve0y40z2l17v"
+  },
+  "pools": [
+    {
+      "address": "EM8QBqAAi92h8PyPz1fMeyZEPnD8Rwy9uRKerMfVcnvj",
+      "dex": "pumpswap",
+      "name": "STC / SOL",
+      "reserveUsd": 1331.936,
+      "baseTokenAddress": "63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump",
+      "createdAt": "2026-12-04T20:54:34Z"
+    },
+    {
+      "address": "8Vbphfg1ueXvLQMtRA4TmqMiBQQnfxzxqmwzUJ9tNCXV",
+      "dex": "pump-fun",
+      "name": "STC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump",
+      "createdAt": "2026-12-04T20:54:34Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

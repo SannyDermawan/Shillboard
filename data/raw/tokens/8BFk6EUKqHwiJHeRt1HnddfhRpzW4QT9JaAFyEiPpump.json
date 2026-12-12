@@ -1,0 +1,30 @@
+{
+  "address": "8BFk6EUKqHwiJHeRt1HnddfhRpzW4QT9JaAFyEiPpump",
+  "kind": "token",
+  "mint": "8BFk6EUKqHwiJHeRt1HnddfhRpzW4QT9JaAFyEiPpump",
+  "meta": {
+    "address": "8BFk6EUKqHwiJHeRt1HnddfhRpzW4QT9JaAFyEiPpump",
+    "name": "Justice for Pablo",
+    "symbol": "Pablo",
+    "imageUrl": "https://assets.geckoterminal.com/a2cirlpdvu5rytw78gcedce91r41"
+  },
+  "pools": [
+    {
+      "address": "6u4oF9dZ8WRYi7yvApQozunKLGjY9Z5nx5Zuxe7NhPyL",
+      "dex": "pumpswap",
+      "name": "Pablo / SOL",
+      "reserveUsd": 2195.2647,
+      "baseTokenAddress": "8BFk6EUKqHwiJHeRt1HnddfhRpzW4QT9JaAFyEiPpump",
+      "createdAt": "2026-12-10T08:19:05Z"
+    },
+    {
+      "address": "CaKR5SjSojBgE5ssRwidW8FiLCNXi65xHGogg9G2rL8b",
+      "dex": "pump-fun",
+      "name": "Pablo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8BFk6EUKqHwiJHeRt1HnddfhRpzW4QT9JaAFyEiPpump",
+      "createdAt": "2026-12-09T22:12:29Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

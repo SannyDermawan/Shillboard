@@ -1,0 +1,30 @@
+{
+  "address": "8vc6b1HKKgTfZCwbStfnCruDiiG4U6HZTUB8b3Rhpump",
+  "kind": "token",
+  "mint": "8vc6b1HKKgTfZCwbStfnCruDiiG4U6HZTUB8b3Rhpump",
+  "meta": {
+    "address": "8vc6b1HKKgTfZCwbStfnCruDiiG4U6HZTUB8b3Rhpump",
+    "name": "The Cupsey Files",
+    "symbol": "Cupsey",
+    "imageUrl": "https://assets.geckoterminal.com/uorbrll6gxlyco4mjzmciutnbpfa"
+  },
+  "pools": [
+    {
+      "address": "EwSTZ1KnXEAUCmXZQKMXhF3kcfNcopyY7bGSTF5Et5rq",
+      "dex": "pumpswap",
+      "name": "Cupsey / SOL",
+      "reserveUsd": 1133.9592,
+      "baseTokenAddress": "8vc6b1HKKgTfZCwbStfnCruDiiG4U6HZTUB8b3Rhpump",
+      "createdAt": "2026-12-09T15:16:25Z"
+    },
+    {
+      "address": "CF4npb7y3GUKpxkAGh6ceqpaThgvvTiwGCsUgCTPjU8g",
+      "dex": "pump-fun",
+      "name": "Cupsey / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8vc6b1HKKgTfZCwbStfnCruDiiG4U6HZTUB8b3Rhpump",
+      "createdAt": "2026-12-09T15:16:25Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

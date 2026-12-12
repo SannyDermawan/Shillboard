@@ -1,0 +1,30 @@
+{
+  "address": "F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump",
+  "kind": "token",
+  "mint": "F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump",
+  "meta": {
+    "address": "F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump",
+    "name": "Bitcoin Reversal",
+    "symbol": "REVBTC",
+    "imageUrl": "https://assets.geckoterminal.com/xfugcp23ffmawth3nppunm9ey6rh"
+  },
+  "pools": [
+    {
+      "address": "6Vu44AUTKggQQWPd7iRigip827qvTXkwo7Lx7Jz6byDP",
+      "dex": "pumpswap",
+      "name": "REVBTC / SOL",
+      "reserveUsd": 1424.666,
+      "baseTokenAddress": "F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump",
+      "createdAt": "2026-12-09T20:29:20Z"
+    },
+    {
+      "address": "GLSzJSw1eezpBEA7Nzhfy9udJKkj56NvCBEZMfNg3whh",
+      "dex": "pump-fun",
+      "name": "REVBTC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump",
+      "createdAt": "2026-12-09T20:29:20Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

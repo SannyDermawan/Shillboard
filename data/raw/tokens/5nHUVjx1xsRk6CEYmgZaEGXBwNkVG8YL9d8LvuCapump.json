@@ -1,0 +1,30 @@
+{
+  "address": "5nHUVjx1xsRk6CEYmgZaEGXBwNkVG8YL9d8LvuCapump",
+  "kind": "token",
+  "mint": "5nHUVjx1xsRk6CEYmgZaEGXBwNkVG8YL9d8LvuCapump",
+  "meta": {
+    "address": "5nHUVjx1xsRk6CEYmgZaEGXBwNkVG8YL9d8LvuCapump",
+    "name": "The white bull",
+    "symbol": "Bulltardio",
+    "imageUrl": "https://assets.geckoterminal.com/dwipxh4vbhik3b5bg6uw1m1msf71"
+  },
+  "pools": [
+    {
+      "address": "EQWJhUGv1WEoqtAZF73hw17qrQuFz9cRKFpnMcjhFns6",
+      "dex": "pumpswap",
+      "name": "Bulltardio / SOL",
+      "reserveUsd": 1330.884,
+      "baseTokenAddress": "5nHUVjx1xsRk6CEYmgZaEGXBwNkVG8YL9d8LvuCapump",
+      "createdAt": "2026-12-11T23:38:52Z"
+    },
+    {
+      "address": "FfFSEJGascQutZDgQKs9WUtUtfDjJkGJwS2quDz6cstg",
+      "dex": "pump-fun",
+      "name": "Bulltardio / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5nHUVjx1xsRk6CEYmgZaEGXBwNkVG8YL9d8LvuCapump",
+      "createdAt": "2026-12-11T23:35:21Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

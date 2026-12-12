@@ -1,0 +1,30 @@
+{
+  "address": "DvYoq2gQxY2ABDzrKgYhCnRh7TgtkKLDVxgF5dTCpump",
+  "kind": "token",
+  "mint": "DvYoq2gQxY2ABDzrKgYhCnRh7TgtkKLDVxgF5dTCpump",
+  "meta": {
+    "address": "DvYoq2gQxY2ABDzrKgYhCnRh7TgtkKLDVxgF5dTCpump",
+    "name": "The 4chan Cup",
+    "symbol": "CUP",
+    "imageUrl": "https://assets.geckoterminal.com/81xsppw4wkbr8lx7tsl4f6kzqk2s"
+  },
+  "pools": [
+    {
+      "address": "3SFMAwVLThQ6S7L8GzY5o3RKFD5UbrmSM4nci8NoyxND",
+      "dex": "pumpswap",
+      "name": "CUP / SOL",
+      "reserveUsd": 1930.7223,
+      "baseTokenAddress": "DvYoq2gQxY2ABDzrKgYhCnRh7TgtkKLDVxgF5dTCpump",
+      "createdAt": "2026-12-10T23:47:16Z"
+    },
+    {
+      "address": "62pXSQFTM9tgPhKry4QZNU2fhtSDSFNkBEqP3AZAFc55",
+      "dex": "pump-fun",
+      "name": "CUP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DvYoq2gQxY2ABDzrKgYhCnRh7TgtkKLDVxgF5dTCpump",
+      "createdAt": "2026-12-10T23:45:51Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

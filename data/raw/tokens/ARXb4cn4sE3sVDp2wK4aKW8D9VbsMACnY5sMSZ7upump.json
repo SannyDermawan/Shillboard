@@ -1,0 +1,30 @@
+{
+  "address": "ARXb4cn4sE3sVDp2wK4aKW8D9VbsMACnY5sMSZ7upump",
+  "kind": "token",
+  "mint": "ARXb4cn4sE3sVDp2wK4aKW8D9VbsMACnY5sMSZ7upump",
+  "meta": {
+    "address": "ARXb4cn4sE3sVDp2wK4aKW8D9VbsMACnY5sMSZ7upump",
+    "name": "tryhush.fun",
+    "symbol": "hush█",
+    "imageUrl": "https://assets.geckoterminal.com/bqnj82qix3azzzu8fmsboelnz6mj"
+  },
+  "pools": [
+    {
+      "address": "4Yiznr5LkHPLGX1ZKbFExpFrbQtpCgW5ZLuNEpCncgFU",
+      "dex": "meteora-damm-v2",
+      "name": "hush█ / SOL",
+      "reserveUsd": 0.0000013287239195305,
+      "baseTokenAddress": "ARXb4cn4sE3sVDp2wK4aKW8D9VbsMACnY5sMSZ7upump",
+      "createdAt": "2026-11-03T11:47:44Z"
+    },
+    {
+      "address": "GUAG4yHFrm8QByFtMbLGDNnmpXhM2QfY2eLTJvJzWyoR",
+      "dex": "pump-fun",
+      "name": "hush█ / ZEC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ARXb4cn4sE3sVDp2wK4aKW8D9VbsMACnY5sMSZ7upump",
+      "createdAt": "2026-11-03T11:36:36Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

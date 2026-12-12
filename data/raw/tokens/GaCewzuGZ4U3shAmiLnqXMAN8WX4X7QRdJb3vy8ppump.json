@@ -1,0 +1,30 @@
+{
+  "address": "GaCewzuGZ4U3shAmiLnqXMAN8WX4X7QRdJb3vy8ppump",
+  "kind": "token",
+  "mint": "GaCewzuGZ4U3shAmiLnqXMAN8WX4X7QRdJb3vy8ppump",
+  "meta": {
+    "address": "GaCewzuGZ4U3shAmiLnqXMAN8WX4X7QRdJb3vy8ppump",
+    "name": "Money Laundering Coin",
+    "symbol": "MLC",
+    "imageUrl": "https://assets.geckoterminal.com/jt5wfyq8u0yz7agc9erpy14sgfaz"
+  },
+  "pools": [
+    {
+      "address": "3XDZqMZsRjKM9Wo4cLGM3h4Gug7iGjTpGEHjiVsaNrCb",
+      "dex": "meteora-damm-v2",
+      "name": "MLC / SOL",
+      "reserveUsd": 0.00000370428481863184,
+      "baseTokenAddress": "GaCewzuGZ4U3shAmiLnqXMAN8WX4X7QRdJb3vy8ppump",
+      "createdAt": "2026-10-31T16:48:14Z"
+    },
+    {
+      "address": "99cf6AotCa2WZYPN9wFZTN7gf7y33UNfpDwH8XtY4L3t",
+      "dex": "pump-fun",
+      "name": "MLC / CRIME",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GaCewzuGZ4U3shAmiLnqXMAN8WX4X7QRdJb3vy8ppump",
+      "createdAt": "2026-10-31T06:44:40Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

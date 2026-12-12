@@ -1,0 +1,30 @@
+{
+  "address": "EzNy6heqTvQbs4P9LghKwSv8bx9hoREG5e7z2dexpump",
+  "kind": "token",
+  "mint": "EzNy6heqTvQbs4P9LghKwSv8bx9hoREG5e7z2dexpump",
+  "meta": {
+    "address": "EzNy6heqTvQbs4P9LghKwSv8bx9hoREG5e7z2dexpump",
+    "name": "Up",
+    "symbol": "Up",
+    "imageUrl": "https://assets.geckoterminal.com/7o1t66e93k2qjn9vezv4lw91c9yh"
+  },
+  "pools": [
+    {
+      "address": "BzrWKyMqP7unnmW3ZdxSunxerDmch5LnUF6FjvwRDjyR",
+      "dex": "pumpswap",
+      "name": "Up / SOL",
+      "reserveUsd": 1414.9214,
+      "baseTokenAddress": "EzNy6heqTvQbs4P9LghKwSv8bx9hoREG5e7z2dexpump",
+      "createdAt": "2026-12-11T19:31:06Z"
+    },
+    {
+      "address": "9P6h2FWca6A1ZQke2rH4mP5Adzp6L8K3uT7nEUmD5aGD",
+      "dex": "pump-fun",
+      "name": "Up / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EzNy6heqTvQbs4P9LghKwSv8bx9hoREG5e7z2dexpump",
+      "createdAt": "2026-12-11T19:29:43Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

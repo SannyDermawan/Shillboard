@@ -1,0 +1,46 @@
+{
+  "address": "8ptiHdJWCYp7jFYWVKAsi9xqf3qAttJqv3hyhNdmpump",
+  "kind": "token",
+  "mint": "8ptiHdJWCYp7jFYWVKAsi9xqf3qAttJqv3hyhNdmpump",
+  "meta": {
+    "address": "8ptiHdJWCYp7jFYWVKAsi9xqf3qAttJqv3hyhNdmpump",
+    "name": "Donny",
+    "symbol": "DONNY",
+    "imageUrl": "https://assets.geckoterminal.com/sreei9w91uwn6lxn31mpyyvoy3vp"
+  },
+  "pools": [
+    {
+      "address": "53TRponeZuBU4eB7D6ase4Xn18yEKydfpDmiABqL6oY8",
+      "dex": "pump-fun",
+      "name": "DONNY / SOL",
+      "reserveUsd": 5050.2225,
+      "baseTokenAddress": "8ptiHdJWCYp7jFYWVKAsi9xqf3qAttJqv3hyhNdmpump",
+      "createdAt": "2026-12-06T05:09:51Z"
+    },
+    {
+      "address": "Fva3ZRNnMZEH5hUyyGsAQSKcdFbmpUtADJpQx6cW4AYN",
+      "dex": "pump-fun",
+      "name": "PENNY / DONNY",
+      "reserveUsd": 2222.7294,
+      "baseTokenAddress": "CZuund5kSprZAEYREyDBXf56wqVCPUZBmpkYWquNpump",
+      "createdAt": "2026-12-06T05:38:10Z"
+    },
+    {
+      "address": "81fQSC2rURk9o9c8YYooEWo7hWKCABiDUPpSt4tWipXk",
+      "dex": "pumpswap",
+      "name": "DONNY / SOL",
+      "reserveUsd": 1653.3851,
+      "baseTokenAddress": "8ptiHdJWCYp7jFYWVKAsi9xqf3qAttJqv3hyhNdmpump",
+      "createdAt": "2026-12-06T08:25:58Z"
+    },
+    {
+      "address": "AgF6EYSGkaoikpQWDrNkz8wP51PS4XEFfrJgMCoPSRw4",
+      "dex": "meteora-damm-v2",
+      "name": "DONNY / SOL",
+      "reserveUsd": 0.000001068469554,
+      "baseTokenAddress": "8ptiHdJWCYp7jFYWVKAsi9xqf3qAttJqv3hyhNdmpump",
+      "createdAt": "2026-12-06T05:15:37Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

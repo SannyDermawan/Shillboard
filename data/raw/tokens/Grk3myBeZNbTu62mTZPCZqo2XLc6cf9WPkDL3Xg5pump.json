@@ -1,0 +1,38 @@
+{
+  "address": "Grk3myBeZNbTu62mTZPCZqo2XLc6cf9WPkDL3Xg5pump",
+  "kind": "token",
+  "mint": "Grk3myBeZNbTu62mTZPCZqo2XLc6cf9WPkDL3Xg5pump",
+  "meta": {
+    "address": "Grk3myBeZNbTu62mTZPCZqo2XLc6cf9WPkDL3Xg5pump",
+    "name": "Bullish Coin",
+    "symbol": "BULLISH",
+    "imageUrl": "https://assets.geckoterminal.com/6q3hs1tevi1xoown2weotaxehsge"
+  },
+  "pools": [
+    {
+      "address": "BeLS5rL1MifimSi6UTJUpr4FKVdXNL6nXbxMrazimNQZ",
+      "dex": "pumpswap",
+      "name": "BULLISH / SOL",
+      "reserveUsd": 2257.3449,
+      "baseTokenAddress": "Grk3myBeZNbTu62mTZPCZqo2XLc6cf9WPkDL3Xg5pump",
+      "createdAt": "2026-12-11T15:34:37Z"
+    },
+    {
+      "address": "7bjmESu4nAwVvXkBpaEBYmc4N55KwGsKKDu39P8mUzYY",
+      "dex": "meteora-damm-v2",
+      "name": "BULLISH / SOL",
+      "reserveUsd": 6.83790099160403e-7,
+      "baseTokenAddress": "Grk3myBeZNbTu62mTZPCZqo2XLc6cf9WPkDL3Xg5pump",
+      "createdAt": "2026-12-11T15:35:59Z"
+    },
+    {
+      "address": "2sbpTvR57AijLYLNbrN4kjcxWkv6cSxtX1zayyu3jVBg",
+      "dex": "pump-fun",
+      "name": "BULLISH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Grk3myBeZNbTu62mTZPCZqo2XLc6cf9WPkDL3Xg5pump",
+      "createdAt": "2026-12-11T15:34:37Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

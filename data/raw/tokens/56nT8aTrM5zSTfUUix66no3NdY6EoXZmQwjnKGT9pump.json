@@ -1,0 +1,30 @@
+{
+  "address": "56nT8aTrM5zSTfUUix66no3NdY6EoXZmQwjnKGT9pump",
+  "kind": "token",
+  "mint": "56nT8aTrM5zSTfUUix66no3NdY6EoXZmQwjnKGT9pump",
+  "meta": {
+    "address": "56nT8aTrM5zSTfUUix66no3NdY6EoXZmQwjnKGT9pump",
+    "name": "casinu",
+    "symbol": "CASINU",
+    "imageUrl": "https://assets.geckoterminal.com/03l09sm1p0i0i07tzmj6rlyn6g4k"
+  },
+  "pools": [
+    {
+      "address": "2JYKVrKnQeSR9tiMjDta5WfdkUeKyTBZw3nHte61m5Mc",
+      "dex": "pumpswap",
+      "name": "CASINU / SOL",
+      "reserveUsd": 1263.3351,
+      "baseTokenAddress": "56nT8aTrM5zSTfUUix66no3NdY6EoXZmQwjnKGT9pump",
+      "createdAt": "2026-12-02T19:07:50Z"
+    },
+    {
+      "address": "ARifgwpRLj3CSR5NW6dxL7Ty8eq6xrN4myBvzXR5MT4i",
+      "dex": "pump-fun",
+      "name": "CASINU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "56nT8aTrM5zSTfUUix66no3NdY6EoXZmQwjnKGT9pump",
+      "createdAt": "2026-12-02T19:07:50Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

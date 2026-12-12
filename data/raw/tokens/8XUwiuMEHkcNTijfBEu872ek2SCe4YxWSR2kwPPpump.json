@@ -1,0 +1,30 @@
+{
+  "address": "8XUwiuMEHkcNTijfBEu872ek2SCe4YxWSR2kwPPpump",
+  "kind": "token",
+  "mint": "8XUwiuMEHkcNTijfBEu872ek2SCe4YxWSR2kwPPpump",
+  "meta": {
+    "address": "8XUwiuMEHkcNTijfBEu872ek2SCe4YxWSR2kwPPpump",
+    "name": "PAW AND ORDER",
+    "symbol": "PAWORDER",
+    "imageUrl": "https://assets.geckoterminal.com/te11x8f5xqzusdt7g9tl4odj34rk"
+  },
+  "pools": [
+    {
+      "address": "FNZUbLBo9guyji1u21RU9PivBtK1pZg2iDFkfsykAgVA",
+      "dex": "pumpswap",
+      "name": "PAWORDER / SOL",
+      "reserveUsd": 1258.0655,
+      "baseTokenAddress": "8XUwiuMEHkcNTijfBEu872ek2SCe4YxWSR2kwPPpump",
+      "createdAt": "2026-12-07T14:01:31Z"
+    },
+    {
+      "address": "73tJEdFw7fyhswMkTcjZdiLavzXwcNWQ7UfwLBFspjaz",
+      "dex": "pump-fun",
+      "name": "PAWORDER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8XUwiuMEHkcNTijfBEu872ek2SCe4YxWSR2kwPPpump",
+      "createdAt": "2026-12-07T13:55:10Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

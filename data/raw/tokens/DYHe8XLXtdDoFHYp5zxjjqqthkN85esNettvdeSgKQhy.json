@@ -1,0 +1,54 @@
+{
+  "address": "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy",
+  "kind": "token",
+  "mint": "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy",
+  "meta": {
+    "address": "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy",
+    "name": "Mint Desk",
+    "symbol": "MINT",
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/102180564/large/mint-logo-200.png?1796638570"
+  },
+  "pools": [
+    {
+      "address": "A3BXHzvtY6KguMWPDSAtSMckEietRnGPBGYKYdbqt98f",
+      "dex": "raydium",
+      "name": "MINT / SOL",
+      "reserveUsd": 19743.3553,
+      "baseTokenAddress": "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy",
+      "createdAt": "2026-12-06T10:56:45Z"
+    },
+    {
+      "address": "ApW8pogYhddTHrZ6s14nDZkTnkvpckdDSdXf9JH8b1jL",
+      "dex": "orca",
+      "name": "MINT / SOL",
+      "reserveUsd": 119.888,
+      "baseTokenAddress": "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy",
+      "createdAt": "2026-12-06T17:52:32Z"
+    },
+    {
+      "address": "Bxn8ZCLtMQ276sE2ySmy9C8PTgBRdw7Pcq1tHMQgcoMn",
+      "dex": "meteora",
+      "name": "MINT / SOL",
+      "reserveUsd": 58.9773,
+      "baseTokenAddress": "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy",
+      "createdAt": "2026-12-06T16:27:37Z"
+    },
+    {
+      "address": "FGPF6xU7BpERZR3bgMvHXGC38hAkK9gGUxk4xqj4Q5KQ",
+      "dex": "meteora-damm-v2",
+      "name": "MINT / SOL",
+      "reserveUsd": 6.13634583562999e-8,
+      "baseTokenAddress": "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy",
+      "createdAt": "2026-12-06T12:03:52Z"
+    },
+    {
+      "address": "2NDFoSBAHzPwzsRe1gYyDpWhL2nCi2LHBxgbJ7k7V8tB",
+      "dex": "raydium-launchlab",
+      "name": "MINT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy",
+      "createdAt": "2026-12-06T09:08:58Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

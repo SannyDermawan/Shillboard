@@ -1,0 +1,30 @@
+{
+  "address": "8bbAcnTtgUTCCXGZbJ7DBKSvW8Z2k9bFj9NfGgEapump",
+  "kind": "token",
+  "mint": "8bbAcnTtgUTCCXGZbJ7DBKSvW8Z2k9bFj9NfGgEapump",
+  "meta": {
+    "address": "8bbAcnTtgUTCCXGZbJ7DBKSvW8Z2k9bFj9NfGgEapump",
+    "name": "FSD Coin",
+    "symbol": "FSD",
+    "imageUrl": "https://assets.geckoterminal.com/tz03fygjls5wk4ho1j0ivwllakmv"
+  },
+  "pools": [
+    {
+      "address": "HZyDvdEwDFhAiLwBPiVNVNnVcAaiyi3TacZMxpmyeK3s",
+      "dex": "pumpswap",
+      "name": "FSD / SOL",
+      "reserveUsd": 1606.2175,
+      "baseTokenAddress": "8bbAcnTtgUTCCXGZbJ7DBKSvW8Z2k9bFj9NfGgEapump",
+      "createdAt": "2026-10-30T17:38:58Z"
+    },
+    {
+      "address": "4fLLGgKwvBeEr3FUkpnc6eWyE3977kVCMo5N1Yw16yDs",
+      "dex": "pump-fun",
+      "name": "FSD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8bbAcnTtgUTCCXGZbJ7DBKSvW8Z2k9bFj9NfGgEapump",
+      "createdAt": "2026-10-30T15:57:31Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

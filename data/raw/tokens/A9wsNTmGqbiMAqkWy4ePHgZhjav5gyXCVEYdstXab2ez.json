@@ -1,0 +1,30 @@
+{
+  "address": "A9wsNTmGqbiMAqkWy4ePHgZhjav5gyXCVEYdstXab2ez",
+  "kind": "token",
+  "mint": "A9wsNTmGqbiMAqkWy4ePHgZhjav5gyXCVEYdstXab2ez",
+  "meta": {
+    "address": "A9wsNTmGqbiMAqkWy4ePHgZhjav5gyXCVEYdstXab2ez",
+    "name": "Quantum Intelligence",
+    "symbol": "QI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "9yUAfPsPvPzTukGuGRaoth9bj81kBoowSJrhUSCMYud6",
+      "dex": "meteora-damm-v2",
+      "name": "QI / SOL",
+      "reserveUsd": 3.4781,
+      "baseTokenAddress": "A9wsNTmGqbiMAqkWy4ePHgZhjav5gyXCVEYdstXab2ez",
+      "createdAt": "2026-12-04T19:40:34Z"
+    },
+    {
+      "address": "4R1Ci3eVumRifJmN4cvJhzU4rNn1L91drt9of5rS8iGR",
+      "dex": "meteora-dbc",
+      "name": "QI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "A9wsNTmGqbiMAqkWy4ePHgZhjav5gyXCVEYdstXab2ez",
+      "createdAt": "2026-12-04T19:37:34Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

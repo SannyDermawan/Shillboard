@@ -1,0 +1,38 @@
+{
+  "address": "7W1deGGVW6H6sPYXdCDwUYHsFs5c1qnLMs49Z1B3kEbS",
+  "kind": "token",
+  "mint": "7W1deGGVW6H6sPYXdCDwUYHsFs5c1qnLMs49Z1B3kEbS",
+  "meta": {
+    "address": "7W1deGGVW6H6sPYXdCDwUYHsFs5c1qnLMs49Z1B3kEbS",
+    "name": "Madden GIFs",
+    "symbol": "MADDENGIFS",
+    "imageUrl": "https://assets.geckoterminal.com/00bh4giog7k4jyqp860rqq9pa5pa"
+  },
+  "pools": [
+    {
+      "address": "DBEgfhF9PNXSpgLQMoWCd59XnpevLFtFr8TtMH4gaVR3",
+      "dex": "pumpswap",
+      "name": "MADDENGIFS / SOL",
+      "reserveUsd": 7669.6491,
+      "baseTokenAddress": "7W1deGGVW6H6sPYXdCDwUYHsFs5c1qnLMs49Z1B3kEbS",
+      "createdAt": "2026-12-09T17:44:07Z"
+    },
+    {
+      "address": "2GySoK6Er5aPwrZaAaEAjqRXGvt4rETMaawy3EL7Sy2n",
+      "dex": "meteora-damm-v2",
+      "name": "MADDENGIFS / NIO",
+      "reserveUsd": 573.6886,
+      "baseTokenAddress": "7W1deGGVW6H6sPYXdCDwUYHsFs5c1qnLMs49Z1B3kEbS",
+      "createdAt": "2026-12-11T22:02:29Z"
+    },
+    {
+      "address": "HrZVKxWtvG9RzReubbYKDc86dgSM9tQdGzsmUzC6tvka",
+      "dex": "pump-fun",
+      "name": "MADDENGIFS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7W1deGGVW6H6sPYXdCDwUYHsFs5c1qnLMs49Z1B3kEbS",
+      "createdAt": "2026-12-09T05:41:15Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

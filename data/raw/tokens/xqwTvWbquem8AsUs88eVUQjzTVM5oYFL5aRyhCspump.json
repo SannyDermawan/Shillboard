@@ -1,0 +1,38 @@
+{
+  "address": "xqwTvWbquem8AsUs88eVUQjzTVM5oYFL5aRyhCspump",
+  "kind": "token",
+  "mint": "xqwTvWbquem8AsUs88eVUQjzTVM5oYFL5aRyhCspump",
+  "meta": {
+    "address": "xqwTvWbquem8AsUs88eVUQjzTVM5oYFL5aRyhCspump",
+    "name": "Still Legal",
+    "symbol": "STILLLEGAL",
+    "imageUrl": "https://assets.geckoterminal.com/i19jxvxstdlz3r44g19fhpn9p4ap"
+  },
+  "pools": [
+    {
+      "address": "68UdZvybFWAZMkK3gza2K6n54jpRT1eSvoaagt8HGWQo",
+      "dex": "pumpswap",
+      "name": "STILLLEGAL / SOL",
+      "reserveUsd": 1460.6496,
+      "baseTokenAddress": "xqwTvWbquem8AsUs88eVUQjzTVM5oYFL5aRyhCspump",
+      "createdAt": "2026-12-10T13:46:02Z"
+    },
+    {
+      "address": "Ad2WfyssyXwazTnUXS7sr9FYqS3aQ1SYehwM1vDAynNi",
+      "dex": "meteora-damm-v2",
+      "name": "STILLLEGAL / SOL",
+      "reserveUsd": 5.33817347925129e-7,
+      "baseTokenAddress": "xqwTvWbquem8AsUs88eVUQjzTVM5oYFL5aRyhCspump",
+      "createdAt": "2026-12-10T13:46:55Z"
+    },
+    {
+      "address": "BihSHQTEtUGoKhDYr2qdByoFdMARyFCc2na1dhov2AhD",
+      "dex": "pump-fun",
+      "name": "STILLLEGAL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "xqwTvWbquem8AsUs88eVUQjzTVM5oYFL5aRyhCspump",
+      "createdAt": "2026-12-10T13:35:58Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

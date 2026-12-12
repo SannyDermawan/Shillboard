@@ -1,0 +1,38 @@
+{
+  "address": "7iNVB1gmZ1pfYTjYPJ2oCiLLyEfak5WK9rXwvSGjyM2X",
+  "kind": "token",
+  "mint": "7iNVB1gmZ1pfYTjYPJ2oCiLLyEfak5WK9rXwvSGjyM2X",
+  "meta": {
+    "address": "7iNVB1gmZ1pfYTjYPJ2oCiLLyEfak5WK9rXwvSGjyM2X",
+    "name": "Emma Stockman",
+    "symbol": "EMMA",
+    "imageUrl": "https://assets.geckoterminal.com/b4h3fznuq3bwfekqx4ulup3avfiy"
+  },
+  "pools": [
+    {
+      "address": "FnLTW2Pzge3qnnE7GBAKGu2TWTJYWqz3txe1bLVy5jUU",
+      "dex": "meteora-damm-v2",
+      "name": "EMMA / SOL",
+      "reserveUsd": 1.4574,
+      "baseTokenAddress": "7iNVB1gmZ1pfYTjYPJ2oCiLLyEfak5WK9rXwvSGjyM2X",
+      "createdAt": "2026-12-02T21:31:12Z"
+    },
+    {
+      "address": "485NenkYiL7eCQw5JVMhEHnNW9xEcPaeL9ur1ccn6Jo8",
+      "dex": "pumpswap",
+      "name": "EMMA / SOL",
+      "reserveUsd": 0.0061,
+      "baseTokenAddress": "7iNVB1gmZ1pfYTjYPJ2oCiLLyEfak5WK9rXwvSGjyM2X",
+      "createdAt": "2026-12-02T21:31:34Z"
+    },
+    {
+      "address": "FMaJTfoNRVvmEasMrgJctfZK576XUNsLdhqEtVTkr3ch",
+      "dex": "meteora-dbc",
+      "name": "EMMA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7iNVB1gmZ1pfYTjYPJ2oCiLLyEfak5WK9rXwvSGjyM2X",
+      "createdAt": "2026-12-02T21:31:12Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

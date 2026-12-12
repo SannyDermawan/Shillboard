@@ -1,0 +1,38 @@
+{
+  "address": "7BV9DhXgEuCQeEyiDqBXD2wFTemzAYDmaikvsdH1pump",
+  "kind": "token",
+  "mint": "7BV9DhXgEuCQeEyiDqBXD2wFTemzAYDmaikvsdH1pump",
+  "meta": {
+    "address": "7BV9DhXgEuCQeEyiDqBXD2wFTemzAYDmaikvsdH1pump",
+    "name": "PandaCoin",
+    "symbol": "PANDA",
+    "imageUrl": "https://assets.geckoterminal.com/46rdc9n3drck6ib3cif4t9vwjyjz"
+  },
+  "pools": [
+    {
+      "address": "C8CFn5YPWtBQS7hqbtAShaKSbaqM4j1JE4ieHX4XAtbP",
+      "dex": "pumpswap",
+      "name": "PANDA / SOL",
+      "reserveUsd": 1234.3193,
+      "baseTokenAddress": "7BV9DhXgEuCQeEyiDqBXD2wFTemzAYDmaikvsdH1pump",
+      "createdAt": "2026-12-04T12:29:55Z"
+    },
+    {
+      "address": "BbB1F5iCeyJPqBEW1EpUxfzrK7PUc87NgRZexDXcyEHW",
+      "dex": "pump-fun",
+      "name": "DC / PANDA",
+      "reserveUsd": 63.3303,
+      "baseTokenAddress": "4NcuC8ATNPvPsxPKSFbCM9zPhs9B2wo4YV7vFQwqHXCz",
+      "createdAt": "2026-12-04T12:30:15Z"
+    },
+    {
+      "address": "7YBFufNcLWFvsEeDEiETwJ3hehU6zaeiDVeDfWVYDh4b",
+      "dex": "pump-fun",
+      "name": "PANDA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7BV9DhXgEuCQeEyiDqBXD2wFTemzAYDmaikvsdH1pump",
+      "createdAt": "2026-12-04T12:22:51Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

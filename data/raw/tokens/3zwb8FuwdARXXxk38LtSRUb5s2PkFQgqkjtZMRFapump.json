@@ -1,0 +1,30 @@
+{
+  "address": "3zwb8FuwdARXXxk38LtSRUb5s2PkFQgqkjtZMRFapump",
+  "kind": "token",
+  "mint": "3zwb8FuwdARXXxk38LtSRUb5s2PkFQgqkjtZMRFapump",
+  "meta": {
+    "address": "3zwb8FuwdARXXxk38LtSRUb5s2PkFQgqkjtZMRFapump",
+    "name": "MiamiCoin",
+    "symbol": "MIA",
+    "imageUrl": "https://assets.geckoterminal.com/aab08kt4lxdzasum246fj9sfbpud"
+  },
+  "pools": [
+    {
+      "address": "DtXuvtkEgRHNgtk6htHDEzTVnUrWHtTTYeGCHX7BJSk",
+      "dex": "meteora-damm-v2",
+      "name": "MIA / SOL",
+      "reserveUsd": 0.00000320468263765914,
+      "baseTokenAddress": "3zwb8FuwdARXXxk38LtSRUb5s2PkFQgqkjtZMRFapump",
+      "createdAt": "2026-11-19T03:10:27Z"
+    },
+    {
+      "address": "6QNdX13pvwgnHiYiDSFrEhd3vKgFP4U72ndKapMuForC",
+      "dex": "pump-fun",
+      "name": "MIA / DCTY",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3zwb8FuwdARXXxk38LtSRUb5s2PkFQgqkjtZMRFapump",
+      "createdAt": "2026-11-19T03:07:28Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

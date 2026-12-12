@@ -1,0 +1,38 @@
+{
+  "address": "GrQ5LcpD7b9sMf4v3LZJLbfwnQHdYnfwRAxq2qTRpump",
+  "kind": "token",
+  "mint": "GrQ5LcpD7b9sMf4v3LZJLbfwnQHdYnfwRAxq2qTRpump",
+  "meta": {
+    "address": "GrQ5LcpD7b9sMf4v3LZJLbfwnQHdYnfwRAxq2qTRpump",
+    "name": "Manlets",
+    "symbol": "MANLETS",
+    "imageUrl": "https://assets.geckoterminal.com/31gnv0cirmz4yw1tkv5wfjfcwpfs"
+  },
+  "pools": [
+    {
+      "address": "FAWe4A3veR3LCjF5zVWzZv4HG5K7iqYfY2csNqKe18uk",
+      "dex": "meteora-damm-v2",
+      "name": "MANLETS / SOL",
+      "reserveUsd": 0.000002454863466,
+      "baseTokenAddress": "GrQ5LcpD7b9sMf4v3LZJLbfwnQHdYnfwRAxq2qTRpump",
+      "createdAt": "2026-11-15T22:26:51Z"
+    },
+    {
+      "address": "HpZRUTDmrG1daPvqYzeVoGkrzyzQSj3VSEGsohGphkGY",
+      "dex": "meteora-damm-v2",
+      "name": "MANLETS / SOL",
+      "reserveUsd": 5.00475008008224e-7,
+      "baseTokenAddress": "GrQ5LcpD7b9sMf4v3LZJLbfwnQHdYnfwRAxq2qTRpump",
+      "createdAt": "2026-11-15T21:42:29Z"
+    },
+    {
+      "address": "7nevFii4w9HR9n9uEUHHWZpcX11eFJTYDq3gqbnokoJ4",
+      "dex": "pump-fun",
+      "name": "MANLETS / hSOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GrQ5LcpD7b9sMf4v3LZJLbfwnQHdYnfwRAxq2qTRpump",
+      "createdAt": "2026-11-15T21:40:03Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

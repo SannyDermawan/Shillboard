@@ -1,0 +1,30 @@
+{
+  "address": "7i1MNcuzxWdrvd8YgYB9tSfPxaPbiPSrg1VRUr7apump",
+  "kind": "token",
+  "mint": "7i1MNcuzxWdrvd8YgYB9tSfPxaPbiPSrg1VRUr7apump",
+  "meta": {
+    "address": "7i1MNcuzxWdrvd8YgYB9tSfPxaPbiPSrg1VRUr7apump",
+    "name": "baby mike",
+    "symbol": "mike",
+    "imageUrl": "https://assets.geckoterminal.com/biphcbx3jky6qqblo47qctqpphu1"
+  },
+  "pools": [
+    {
+      "address": "7FvJY6ePfxQxDpAKr12ZHkChPCPJUxjeD7k8YTRCN5UE",
+      "dex": "pumpswap",
+      "name": "mike / SOL",
+      "reserveUsd": 1876.2058,
+      "baseTokenAddress": "7i1MNcuzxWdrvd8YgYB9tSfPxaPbiPSrg1VRUr7apump",
+      "createdAt": "2026-12-10T23:43:59Z"
+    },
+    {
+      "address": "Ej7q4ZWYDxqccMAMt7x6QoBjp98JmU3L9GUu8yw8ktq2",
+      "dex": "pump-fun",
+      "name": "mike / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7i1MNcuzxWdrvd8YgYB9tSfPxaPbiPSrg1VRUr7apump",
+      "createdAt": "2026-12-10T20:34:29Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

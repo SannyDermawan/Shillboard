@@ -1,0 +1,54 @@
+{
+  "address": "7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
+  "kind": "token",
+  "mint": "7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
+  "meta": {
+    "address": "7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
+    "name": "Trench Wrapped",
+    "symbol": "WRAPPED",
+    "imageUrl": "https://assets.geckoterminal.com/wn8v1qaao82dubjxetry5n5nb8mw"
+  },
+  "pools": [
+    {
+      "address": "FUEGqFfzPddLmyZL3gtpBv5Yaj2bjNiSzpSCtypANS8F",
+      "dex": "pumpswap",
+      "name": "WRAPPED / SOL",
+      "reserveUsd": 1504.8287,
+      "baseTokenAddress": "7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
+      "createdAt": "2026-12-02T13:35:15Z"
+    },
+    {
+      "address": "22YqyhqYHZfSXYXsh9XJW6Sc4brQ8fyq3HVQFo3FyqRZ",
+      "dex": "meteora",
+      "name": "WRAPPED / SOL",
+      "reserveUsd": 142.8177,
+      "baseTokenAddress": "7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
+      "createdAt": "2026-12-02T13:38:49Z"
+    },
+    {
+      "address": "87tG9oNdENJWkvGptatnPppBjTxk2SmgDDqjUhAMcRCM",
+      "dex": "meteora",
+      "name": "WRAPPED / SOL",
+      "reserveUsd": 136.3739,
+      "baseTokenAddress": "7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
+      "createdAt": "2026-12-02T13:51:40Z"
+    },
+    {
+      "address": "F681CQJP6Yu695VsBWoofRFhopVdeaC4QohbbWFZkBbN",
+      "dex": "meteora-dlmm-pro",
+      "name": "WRAPPED / SOL",
+      "reserveUsd": 1.027,
+      "baseTokenAddress": "7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
+      "createdAt": "2026-12-02T13:45:17Z"
+    },
+    {
+      "address": "E7QK2GbfMp9vR7xfLMowrvtnCLR1HN24t5NseRByiWXx",
+      "dex": "pump-fun",
+      "name": "WRAPPED / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
+      "createdAt": "2026-12-02T12:19:19Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

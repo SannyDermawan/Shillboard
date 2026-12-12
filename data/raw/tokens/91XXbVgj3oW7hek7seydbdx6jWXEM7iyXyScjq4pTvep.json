@@ -1,0 +1,38 @@
+{
+  "address": "91XXbVgj3oW7hek7seydbdx6jWXEM7iyXyScjq4pTvep",
+  "kind": "token",
+  "mint": "91XXbVgj3oW7hek7seydbdx6jWXEM7iyXyScjq4pTvep",
+  "meta": {
+    "address": "91XXbVgj3oW7hek7seydbdx6jWXEM7iyXyScjq4pTvep",
+    "name": "DOOMSDAY",
+    "symbol": "DOOMSDAY",
+    "imageUrl": "https://assets.geckoterminal.com/xiy5wui21ph0xzc9jd5ozj6ifv7t"
+  },
+  "pools": [
+    {
+      "address": "43J4sPBEXN4yRtcPzcUkUPzNtXKhNGL85UgBnrcULm4x",
+      "dex": "meteora-damm-v2",
+      "name": "DOOMSDAY / SOL",
+      "reserveUsd": 0.0116,
+      "baseTokenAddress": "91XXbVgj3oW7hek7seydbdx6jWXEM7iyXyScjq4pTvep",
+      "createdAt": "2026-12-12T12:21:25Z"
+    },
+    {
+      "address": "2bZC4QgwhXovaHr1LfQooPuCjZqsza7Hwkje68dkvyNg",
+      "dex": "pumpswap",
+      "name": "DOOMSDAY / SOL",
+      "reserveUsd": 0.0058,
+      "baseTokenAddress": "91XXbVgj3oW7hek7seydbdx6jWXEM7iyXyScjq4pTvep",
+      "createdAt": "2026-12-12T12:21:25Z"
+    },
+    {
+      "address": "ACZLiEVgmTr9UgsUqeLCH2oUGwpzAP6a4v8f7yRmkyYH",
+      "dex": "meteora-dbc",
+      "name": "DOOMSDAY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "91XXbVgj3oW7hek7seydbdx6jWXEM7iyXyScjq4pTvep",
+      "createdAt": "2026-12-12T12:21:25Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,38 @@
+{
+  "address": "A5mKei36jd51PpqmsVSbVsYiEwVhrzuKMuwiWTfpump",
+  "kind": "token",
+  "mint": "A5mKei36jd51PpqmsVSbVsYiEwVhrzuKMuwiWTfpump",
+  "meta": {
+    "address": "A5mKei36jd51PpqmsVSbVsYiEwVhrzuKMuwiWTfpump",
+    "name": "Unfazed",
+    "symbol": "Unfazed",
+    "imageUrl": "https://assets.geckoterminal.com/g12lxif7uhsedyc9hvamqwlnzg5j"
+  },
+  "pools": [
+    {
+      "address": "HC3urdupG7x4rYUeqsYZDYY5r4kc2Sh5XVvYXtnhesfH",
+      "dex": "pumpswap",
+      "name": "Unfazed / SOL",
+      "reserveUsd": 1519.6791,
+      "baseTokenAddress": "A5mKei36jd51PpqmsVSbVsYiEwVhrzuKMuwiWTfpump",
+      "createdAt": "2026-12-04T01:53:39Z"
+    },
+    {
+      "address": "9PY7V7MTA2RCFmaLFyAz37D1nwRL8tu9jBc4dprqxDat",
+      "dex": "meteora-damm-v2",
+      "name": "Unfazed / SOL",
+      "reserveUsd": 4.69064570729046e-7,
+      "baseTokenAddress": "A5mKei36jd51PpqmsVSbVsYiEwVhrzuKMuwiWTfpump",
+      "createdAt": "2026-12-04T01:54:17Z"
+    },
+    {
+      "address": "89mX2u9zUrsSaTPmRmv9SMmq2MGxd5tYp1oNPnTWyqKM",
+      "dex": "pump-fun",
+      "name": "Unfazed / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "A5mKei36jd51PpqmsVSbVsYiEwVhrzuKMuwiWTfpump",
+      "createdAt": "2026-12-04T01:52:28Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

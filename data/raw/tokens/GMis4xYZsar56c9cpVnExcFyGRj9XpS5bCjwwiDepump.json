@@ -1,0 +1,30 @@
+{
+  "address": "GMis4xYZsar56c9cpVnExcFyGRj9XpS5bCjwwiDepump",
+  "kind": "token",
+  "mint": "GMis4xYZsar56c9cpVnExcFyGRj9XpS5bCjwwiDepump",
+  "meta": {
+    "address": "GMis4xYZsar56c9cpVnExcFyGRj9XpS5bCjwwiDepump",
+    "name": "Poochcoin",
+    "symbol": "POOCH",
+    "imageUrl": "https://assets.geckoterminal.com/l17q2c1gzkmt4zgn8gogcwjad529"
+  },
+  "pools": [
+    {
+      "address": "DgboN9qMT2kobn1ZyJZ4z3ED7ys3NRgPaYJZpzGp7YLb",
+      "dex": "pumpswap",
+      "name": "POOCH / SOL",
+      "reserveUsd": 1533.8129,
+      "baseTokenAddress": "GMis4xYZsar56c9cpVnExcFyGRj9XpS5bCjwwiDepump",
+      "createdAt": "2026-12-03T00:26:40Z"
+    },
+    {
+      "address": "EAGcSaV8vmQFYJfa8Ah9tDwuT993vtTmq2xJhna12KKh",
+      "dex": "pump-fun",
+      "name": "POOCH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GMis4xYZsar56c9cpVnExcFyGRj9XpS5bCjwwiDepump",
+      "createdAt": "2026-12-03T00:26:20Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

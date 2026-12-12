@@ -1,0 +1,38 @@
+{
+  "address": "4WHKbStzBeR1xxrorr9gBD2wcWV3BCHFnNq6noS6pWqX",
+  "kind": "token",
+  "mint": "4WHKbStzBeR1xxrorr9gBD2wcWV3BCHFnNq6noS6pWqX",
+  "meta": {
+    "address": "4WHKbStzBeR1xxrorr9gBD2wcWV3BCHFnNq6noS6pWqX",
+    "name": "Quantum Cat",
+    "symbol": "QC",
+    "imageUrl": "https://assets.geckoterminal.com/vweno0dpu29ap4w67jk4bquj6k7p"
+  },
+  "pools": [
+    {
+      "address": "BJSw8VbiBtZGopqNz3GiWy2qcfytcZDpzPLozYAMFmJj",
+      "dex": "pumpswap",
+      "name": "QC / SOL",
+      "reserveUsd": 2139.6553,
+      "baseTokenAddress": "4WHKbStzBeR1xxrorr9gBD2wcWV3BCHFnNq6noS6pWqX",
+      "createdAt": "2026-10-09T23:52:19Z"
+    },
+    {
+      "address": "64GGkqgdgF9kuPHeEBh9yDe86hhW1KqjBLtx6pyxuXmg",
+      "dex": "pump-fun",
+      "name": "QC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4WHKbStzBeR1xxrorr9gBD2wcWV3BCHFnNq6noS6pWqX",
+      "createdAt": "2026-10-09T22:08:58Z"
+    },
+    {
+      "address": "28hXJoyWgs6mdTERJbXt13KeciqzHbgU4REBbnbN4QQF",
+      "dex": "pump-fun",
+      "name": "BabyQC / QC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DwWurR8LrgZrapmhJn631eEk4X7jKzZhBHV1pFzJpump",
+      "createdAt": "2026-10-10T02:01:00Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

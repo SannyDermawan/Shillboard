@@ -1,0 +1,38 @@
+{
+  "address": "F6ZhpH5NhAwQ7AAkGXZXe1CteRkqXLPoFnqKkdu3pump",
+  "kind": "token",
+  "mint": "F6ZhpH5NhAwQ7AAkGXZXe1CteRkqXLPoFnqKkdu3pump",
+  "meta": {
+    "address": "F6ZhpH5NhAwQ7AAkGXZXe1CteRkqXLPoFnqKkdu3pump",
+    "name": "Penisqueefcoin",
+    "symbol": "PQC",
+    "imageUrl": "https://assets.geckoterminal.com/3f661stjxpylqi4wa9fdwp814ppr"
+  },
+  "pools": [
+    {
+      "address": "nPrHqm3joqm22erAw6a7kGzKthAuid11gPdUv4MgS7h",
+      "dex": "pumpswap",
+      "name": "PQC / SOL",
+      "reserveUsd": 1242.1056,
+      "baseTokenAddress": "F6ZhpH5NhAwQ7AAkGXZXe1CteRkqXLPoFnqKkdu3pump",
+      "createdAt": "2026-12-09T14:46:21Z"
+    },
+    {
+      "address": "EYGYiy6E4wsD6VpsZpdgxuwF23VWeuCnFPuhtCbhinTZ",
+      "dex": "pump-fun",
+      "name": "PQC / PQC",
+      "reserveUsd": 46.6596,
+      "baseTokenAddress": "61WtqjAb38EaoYNpFddNhKPND79SxAPfJC67KJG7pump",
+      "createdAt": "2026-12-09T14:53:50Z"
+    },
+    {
+      "address": "53VktiAPkVZoec9LvwoZinuS7ibB9KRrXZwnKWnC5Vzs",
+      "dex": "pump-fun",
+      "name": "PQC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F6ZhpH5NhAwQ7AAkGXZXe1CteRkqXLPoFnqKkdu3pump",
+      "createdAt": "2026-12-09T14:44:26Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

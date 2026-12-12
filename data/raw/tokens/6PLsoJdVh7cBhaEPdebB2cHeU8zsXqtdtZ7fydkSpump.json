@@ -1,0 +1,38 @@
+{
+  "address": "6PLsoJdVh7cBhaEPdebB2cHeU8zsXqtdtZ7fydkSpump",
+  "kind": "token",
+  "mint": "6PLsoJdVh7cBhaEPdebB2cHeU8zsXqtdtZ7fydkSpump",
+  "meta": {
+    "address": "6PLsoJdVh7cBhaEPdebB2cHeU8zsXqtdtZ7fydkSpump",
+    "name": "Billy",
+    "symbol": "Billy",
+    "imageUrl": "https://assets.geckoterminal.com/d3y07srguze82k7ty7ztup27b8z0"
+  },
+  "pools": [
+    {
+      "address": "D77zbU6hvKQznDKjCS3h8NcoetJrzksETS1KSjDWypQF",
+      "dex": "pumpswap",
+      "name": "Billy / SOL",
+      "reserveUsd": 1460.0879,
+      "baseTokenAddress": "6PLsoJdVh7cBhaEPdebB2cHeU8zsXqtdtZ7fydkSpump",
+      "createdAt": "2026-12-09T03:53:05Z"
+    },
+    {
+      "address": "FazQbmhZHNAEkBKHrhZJo8bvDZSRprKPcEQm2J3op4Bd",
+      "dex": "pump-fun",
+      "name": "Goat / Billy",
+      "reserveUsd": 174.4161,
+      "baseTokenAddress": "E7jbZeMbrzyph349RNvNmizXb1aUYhNfruVPTZQ5pump",
+      "createdAt": "2026-12-09T03:56:37Z"
+    },
+    {
+      "address": "6s9vCYRffYEWMQcQgexdG2udLnsECF9aXnNWLWC7jKeW",
+      "dex": "pump-fun",
+      "name": "Billy / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6PLsoJdVh7cBhaEPdebB2cHeU8zsXqtdtZ7fydkSpump",
+      "createdAt": "2026-12-09T03:39:45Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

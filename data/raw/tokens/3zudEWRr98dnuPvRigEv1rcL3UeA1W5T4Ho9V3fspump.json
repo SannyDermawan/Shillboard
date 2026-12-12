@@ -1,0 +1,30 @@
+{
+  "address": "3zudEWRr98dnuPvRigEv1rcL3UeA1W5T4Ho9V3fspump",
+  "kind": "token",
+  "mint": "3zudEWRr98dnuPvRigEv1rcL3UeA1W5T4Ho9V3fspump",
+  "meta": {
+    "address": "3zudEWRr98dnuPvRigEv1rcL3UeA1W5T4Ho9V3fspump",
+    "name": "Bob",
+    "symbol": "BOB",
+    "imageUrl": "https://assets.geckoterminal.com/tt3dkua7t1zl4ztj5pjlkcu0ujre"
+  },
+  "pools": [
+    {
+      "address": "7Xcnw4murXiYF4AE9uZEu2aiXJkWtgRH4L6g1kKLruW7",
+      "dex": "meteora-dlmm-pro",
+      "name": "BOB / SOL",
+      "reserveUsd": 0.1481,
+      "baseTokenAddress": "3zudEWRr98dnuPvRigEv1rcL3UeA1W5T4Ho9V3fspump",
+      "createdAt": "2026-12-04T03:55:03Z"
+    },
+    {
+      "address": "ConmwaSwmbmp36B67HKcC5RAAJ9Mw4v1y7gt2TKLRd82",
+      "dex": "pump-fun",
+      "name": "BOB / IBM",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3zudEWRr98dnuPvRigEv1rcL3UeA1W5T4Ho9V3fspump",
+      "createdAt": "2026-12-04T02:47:41Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

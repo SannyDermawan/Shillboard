@@ -1,0 +1,38 @@
+{
+  "address": "6wXyBKNPNCEFygKEFkL1yS726s8DaGTipfHmXG85m1BJ",
+  "kind": "token",
+  "mint": "6wXyBKNPNCEFygKEFkL1yS726s8DaGTipfHmXG85m1BJ",
+  "meta": {
+    "address": "6wXyBKNPNCEFygKEFkL1yS726s8DaGTipfHmXG85m1BJ",
+    "name": "twodrawers",
+    "symbol": "TWODRAWERS",
+    "imageUrl": "https://assets.geckoterminal.com/yawiafp6it9pekq97i1ti66vt8gg"
+  },
+  "pools": [
+    {
+      "address": "FxmZUB5gKTzVUc7D6uxu4D2EaToN7Cjz9s4PooPNy2pY",
+      "dex": "pump-fun",
+      "name": "TWODRAWERS / SOL",
+      "reserveUsd": 4932.6975,
+      "baseTokenAddress": "6wXyBKNPNCEFygKEFkL1yS726s8DaGTipfHmXG85m1BJ",
+      "createdAt": "2026-12-10T12:17:59Z"
+    },
+    {
+      "address": "C4ySCRWhF7yCMNcJFNAua6jpCbUXzKV4KRJkGyoCACD8",
+      "dex": "pumpswap",
+      "name": "TWODRAWERS / SOL",
+      "reserveUsd": 1451.4754,
+      "baseTokenAddress": "6wXyBKNPNCEFygKEFkL1yS726s8DaGTipfHmXG85m1BJ",
+      "createdAt": "2026-12-10T12:19:15Z"
+    },
+    {
+      "address": "DjyQTAXmHNK6PKHcA9pye8ohpLgWVFec8AhHtCcntkY8",
+      "dex": "meteora-damm-v2",
+      "name": "TWODRAWERS / SOL",
+      "reserveUsd": 0.00000126621112220752,
+      "baseTokenAddress": "6wXyBKNPNCEFygKEFkL1yS726s8DaGTipfHmXG85m1BJ",
+      "createdAt": "2026-12-10T12:19:02Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

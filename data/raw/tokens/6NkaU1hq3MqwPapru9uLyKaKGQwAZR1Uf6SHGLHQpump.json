@@ -1,0 +1,46 @@
+{
+  "address": "6NkaU1hq3MqwPapru9uLyKaKGQwAZR1Uf6SHGLHQpump",
+  "kind": "token",
+  "mint": "6NkaU1hq3MqwPapru9uLyKaKGQwAZR1Uf6SHGLHQpump",
+  "meta": {
+    "address": "6NkaU1hq3MqwPapru9uLyKaKGQwAZR1Uf6SHGLHQpump",
+    "name": "OpenAmika",
+    "symbol": "Amika",
+    "imageUrl": "https://assets.geckoterminal.com/vqhdmdg66k624ecchraxf4kcorzu"
+  },
+  "pools": [
+    {
+      "address": "4DeZm4Gk7StwEdvXsWkfuPdfkUNDXo7gRQ7HPJ41tGYw",
+      "dex": "pumpswap",
+      "name": "Amika / SOL",
+      "reserveUsd": 6801.4997,
+      "baseTokenAddress": "6NkaU1hq3MqwPapru9uLyKaKGQwAZR1Uf6SHGLHQpump",
+      "createdAt": "2026-11-05T18:43:27Z"
+    },
+    {
+      "address": "A5EFragvqjWH6iwrLgkWZqmHzA6KfTTLUf2FmSfb5gMi",
+      "dex": "pump-fun",
+      "name": "AMIKACAT / Amika",
+      "reserveUsd": 2163.5985,
+      "baseTokenAddress": "F3tFXfYQrw26Tm8umJA9okGRJxQ7tovDdfzouvfZpump",
+      "createdAt": "2026-11-05T18:41:18Z"
+    },
+    {
+      "address": "Hme5reY6WQboDfYUni9QeRsCU1KGv8gtugix17QqrL3P",
+      "dex": "pump-fun",
+      "name": "Leo / Amika",
+      "reserveUsd": 831.453,
+      "baseTokenAddress": "CEo3XzMsUCyLosUzTG5vsjjUHTM6UeyPriADjkstpump",
+      "createdAt": "2026-12-02T10:28:58Z"
+    },
+    {
+      "address": "7iiidTAA2qefpqHHRJrDWisFc4vi6LKG861ULmozA3vb",
+      "dex": "pump-fun",
+      "name": "Amika / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6NkaU1hq3MqwPapru9uLyKaKGQwAZR1Uf6SHGLHQpump",
+      "createdAt": "2026-11-05T18:15:50Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

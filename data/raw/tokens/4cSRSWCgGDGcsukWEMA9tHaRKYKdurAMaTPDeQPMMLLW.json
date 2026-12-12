@@ -1,0 +1,30 @@
+{
+  "address": "4cSRSWCgGDGcsukWEMA9tHaRKYKdurAMaTPDeQPMMLLW",
+  "kind": "token",
+  "mint": "4cSRSWCgGDGcsukWEMA9tHaRKYKdurAMaTPDeQPMMLLW",
+  "meta": {
+    "address": "4cSRSWCgGDGcsukWEMA9tHaRKYKdurAMaTPDeQPMMLLW",
+    "name": "Puck",
+    "symbol": "Puck",
+    "imageUrl": "https://assets.geckoterminal.com/2nfodaar6gygm1kj65lhf4h5jskh"
+  },
+  "pools": [
+    {
+      "address": "LKoe4NvCRXedvxmecZfvNhzVhNABqrxHCcBBwEoig7b",
+      "dex": "pump-fun",
+      "name": "Puck / ANT",
+      "reserveUsd": 3559.3339,
+      "baseTokenAddress": "4cSRSWCgGDGcsukWEMA9tHaRKYKdurAMaTPDeQPMMLLW",
+      "createdAt": "2026-11-23T08:18:32Z"
+    },
+    {
+      "address": "2F34huFqBV434Yfsya5tSkmrY3tjK9MSccNVJDfesrB2",
+      "dex": "meteora-damm-v2",
+      "name": "Puck / SOL",
+      "reserveUsd": 2.8930493085807e-7,
+      "baseTokenAddress": "4cSRSWCgGDGcsukWEMA9tHaRKYKdurAMaTPDeQPMMLLW",
+      "createdAt": "2026-11-23T08:30:31Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

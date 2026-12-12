@@ -1,0 +1,30 @@
+{
+  "address": "yvFuZg14s8RND9rKXjfvhfSkHNd9fSfqZsTewXYpump",
+  "kind": "token",
+  "mint": "yvFuZg14s8RND9rKXjfvhfSkHNd9fSfqZsTewXYpump",
+  "meta": {
+    "address": "yvFuZg14s8RND9rKXjfvhfSkHNd9fSfqZsTewXYpump",
+    "name": "LIL BOO",
+    "symbol": "LILBOO",
+    "imageUrl": "https://assets.geckoterminal.com/a3opcm8ynujsysk7xsn9wbbv7o8o"
+  },
+  "pools": [
+    {
+      "address": "2JiY4HDxVDZd844bd7nqyDMRZoua1hzKBfuboEHHVGZ6",
+      "dex": "pumpswap",
+      "name": "LILBOO / SOL",
+      "reserveUsd": 49137.9179,
+      "baseTokenAddress": "yvFuZg14s8RND9rKXjfvhfSkHNd9fSfqZsTewXYpump",
+      "createdAt": "2026-12-08T12:44:12Z"
+    },
+    {
+      "address": "D8mDLXdsCpxfPq1KGNDg8vgAy21JxmiWvdMDH7uJ9in5",
+      "dex": "pump-fun",
+      "name": "LILBOO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "yvFuZg14s8RND9rKXjfvhfSkHNd9fSfqZsTewXYpump",
+      "createdAt": "2026-12-08T12:44:12Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

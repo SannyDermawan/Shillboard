@@ -1,0 +1,54 @@
+{
+  "address": "CzwzQw6eGr9RjF3ZLmEPxcxspSk6csRg9Gpvsnycz5eD",
+  "kind": "token",
+  "mint": "CzwzQw6eGr9RjF3ZLmEPxcxspSk6csRg9Gpvsnycz5eD",
+  "meta": {
+    "address": "CzwzQw6eGr9RjF3ZLmEPxcxspSk6csRg9Gpvsnycz5eD",
+    "name": "FloatFuse",
+    "symbol": "FUSE",
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/102180170/large/float.jpg?1794123116"
+  },
+  "pools": [
+    {
+      "address": "B5oZhRDmdazrJoDSJSL9EQw6Fe9M46aG98bvXH3h1QNi",
+      "dex": "raydium",
+      "name": "FUSE / SOL",
+      "reserveUsd": 14275.53,
+      "baseTokenAddress": "CzwzQw6eGr9RjF3ZLmEPxcxspSk6csRg9Gpvsnycz5eD",
+      "createdAt": "2026-11-06T20:23:59Z"
+    },
+    {
+      "address": "AzxwFKLc5MmFDN8q9rv7ynbNF7SvJJVcG1vjn5fFD3KM",
+      "dex": "meteora",
+      "name": "FUSE / SOL",
+      "reserveUsd": 552.6252,
+      "baseTokenAddress": "CzwzQw6eGr9RjF3ZLmEPxcxspSk6csRg9Gpvsnycz5eD",
+      "createdAt": "2026-11-06T21:15:28Z"
+    },
+    {
+      "address": "Ag6YnZAhfXesCFY8hs9YX7kZXaPXipwZ2kXkV8dG373A",
+      "dex": "meteora-damm-v2",
+      "name": "FUSE / SOL",
+      "reserveUsd": 2.2097,
+      "baseTokenAddress": "CzwzQw6eGr9RjF3ZLmEPxcxspSk6csRg9Gpvsnycz5eD",
+      "createdAt": "2026-11-06T20:24:05Z"
+    },
+    {
+      "address": "FsyQT7f4Hv1Uqoeopa4pGxCt5SPqfTmg1JpJL9urXxKh",
+      "dex": "meteora-damm-v2",
+      "name": "ARK / FUSE",
+      "reserveUsd": 3.49824027704282e-8,
+      "baseTokenAddress": "FyhMHc7gese1Qwn8tXsk1tVjEVdgqEqQJbPXrH69aw6i",
+      "createdAt": "2026-11-07T00:37:58Z"
+    },
+    {
+      "address": "BMjUeGGz1ow2WaB5qdhaW74tSm8aTMiXmHwjTUKWa4m5",
+      "dex": "raydium-launchlab",
+      "name": "FUSE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CzwzQw6eGr9RjF3ZLmEPxcxspSk6csRg9Gpvsnycz5eD",
+      "createdAt": "2026-11-06T20:22:16Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

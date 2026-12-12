@@ -1,0 +1,30 @@
+{
+  "address": "v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump",
+  "kind": "token",
+  "mint": "v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump",
+  "meta": {
+    "address": "v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump",
+    "name": "bullieve",
+    "symbol": "bullieve",
+    "imageUrl": "https://assets.geckoterminal.com/4qgtiv9gvtd6dzukr2hzlcpmcuvu"
+  },
+  "pools": [
+    {
+      "address": "4AGiUvD6Wn2kbZNwFJvAaZHj4k5G1jstSfycrU1PocJX",
+      "dex": "pumpswap",
+      "name": "bullieve / SOL",
+      "reserveUsd": 1257.01,
+      "baseTokenAddress": "v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump",
+      "createdAt": "2026-12-08T23:01:22Z"
+    },
+    {
+      "address": "E7Pep6qT6X7YBzE5PQxfkqne5Y2Hz39nokZwNx65Gwmu",
+      "dex": "pump-fun",
+      "name": "bullieve / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump",
+      "createdAt": "2026-12-08T23:01:22Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

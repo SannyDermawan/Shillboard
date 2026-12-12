@@ -1,0 +1,30 @@
+{
+  "address": "64tbhe6oprWwoaSMzNAHtZanzWGyaZhV8JLvuVQ6pump",
+  "kind": "token",
+  "mint": "64tbhe6oprWwoaSMzNAHtZanzWGyaZhV8JLvuVQ6pump",
+  "meta": {
+    "address": "64tbhe6oprWwoaSMzNAHtZanzWGyaZhV8JLvuVQ6pump",
+    "name": "Praxion CRM",
+    "symbol": "PACS",
+    "imageUrl": "https://assets.geckoterminal.com/mv3hv85d313kcikxof67l8vkl13z"
+  },
+  "pools": [
+    {
+      "address": "J57gsLpcaUwHhqtS8L5zkZPhjaVn42nk5TR8jay9LGdY",
+      "dex": "pumpswap",
+      "name": "PACS / SOL",
+      "reserveUsd": 9200.2982,
+      "baseTokenAddress": "64tbhe6oprWwoaSMzNAHtZanzWGyaZhV8JLvuVQ6pump",
+      "createdAt": "2026-11-16T02:20:16Z"
+    },
+    {
+      "address": "ABu8fDgt2LV4iZBeqyA7jVgRoBEXqGfgGFkFbpcSm3yN",
+      "dex": "pump-fun",
+      "name": "PACS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "64tbhe6oprWwoaSMzNAHtZanzWGyaZhV8JLvuVQ6pump",
+      "createdAt": "2026-10-18T22:11:08Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,46 @@
+{
+  "address": "6StcoPU2CCEvxefhRYgYT9Zw1FaiZ8y7rVputWJBpump",
+  "kind": "token",
+  "mint": "6StcoPU2CCEvxefhRYgYT9Zw1FaiZ8y7rVputWJBpump",
+  "meta": {
+    "address": "6StcoPU2CCEvxefhRYgYT9Zw1FaiZ8y7rVputWJBpump",
+    "name": "Pepetide GTA",
+    "symbol": "PETA",
+    "imageUrl": "https://assets.geckoterminal.com/25ijr0fs9l2zvsooczjd5ap2aunu"
+  },
+  "pools": [
+    {
+      "address": "9JwibVsonp2Ab2zaf76ryYCgiqucW2Xf8jcB9dPcJkHH",
+      "dex": "pumpswap",
+      "name": "PETA / SOL",
+      "reserveUsd": 1562.9897,
+      "baseTokenAddress": "6StcoPU2CCEvxefhRYgYT9Zw1FaiZ8y7rVputWJBpump",
+      "createdAt": "2026-11-09T08:38:10Z"
+    },
+    {
+      "address": "BCySDFAH1jEY9j8xw2B5emuGySz9GmjKQgESGAUyStTA",
+      "dex": "meteora",
+      "name": "PETA / SOL",
+      "reserveUsd": 11.5945,
+      "baseTokenAddress": "6StcoPU2CCEvxefhRYgYT9Zw1FaiZ8y7rVputWJBpump",
+      "createdAt": "2026-11-09T08:47:02Z"
+    },
+    {
+      "address": "4sHhuLzXG3wDRsF56gydHXFbezdqznQ1sGLoDCMqjG3Q",
+      "dex": "meteora-damm-v2",
+      "name": "PETA / SOL",
+      "reserveUsd": 3.43098719433392e-7,
+      "baseTokenAddress": "6StcoPU2CCEvxefhRYgYT9Zw1FaiZ8y7rVputWJBpump",
+      "createdAt": "2026-11-09T08:38:10Z"
+    },
+    {
+      "address": "HmEH6oF3qmkZ8KRxsVBv9o2c8uuRUE3fcbdzJ81vEgoz",
+      "dex": "pump-fun",
+      "name": "PETA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6StcoPU2CCEvxefhRYgYT9Zw1FaiZ8y7rVputWJBpump",
+      "createdAt": "2026-11-09T08:36:26Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

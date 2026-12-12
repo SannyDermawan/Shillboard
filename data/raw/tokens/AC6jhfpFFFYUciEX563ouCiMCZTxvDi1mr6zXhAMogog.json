@@ -1,0 +1,30 @@
+{
+  "address": "AC6jhfpFFFYUciEX563ouCiMCZTxvDi1mr6zXhAMogog",
+  "kind": "token",
+  "mint": "AC6jhfpFFFYUciEX563ouCiMCZTxvDi1mr6zXhAMogog",
+  "meta": {
+    "address": "AC6jhfpFFFYUciEX563ouCiMCZTxvDi1mr6zXhAMogog",
+    "name": "og search",
+    "symbol": "OG",
+    "imageUrl": "https://assets.geckoterminal.com/obv5smxwodaunspi20f86gltz6o6"
+  },
+  "pools": [
+    {
+      "address": "E1PA29XUmV1McTV3PedYHLgiyztoE6y3U9AYbvtv1UHh",
+      "dex": "pumpswap",
+      "name": "OG / SOL",
+      "reserveUsd": 1222.2509,
+      "baseTokenAddress": "AC6jhfpFFFYUciEX563ouCiMCZTxvDi1mr6zXhAMogog",
+      "createdAt": "2026-11-26T07:16:49Z"
+    },
+    {
+      "address": "5c29WD74GchnZ1imzAa25nE41RDY1xnP6NxtSVv83rjD",
+      "dex": "pump-fun",
+      "name": "OG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AC6jhfpFFFYUciEX563ouCiMCZTxvDi1mr6zXhAMogog",
+      "createdAt": "2026-11-26T07:03:30Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

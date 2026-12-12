@@ -1,0 +1,30 @@
+{
+  "address": "F2mrcqUA6K3VMBiAuqqDDaHmzY8Yw9SaPiTr2A9Npump",
+  "kind": "token",
+  "mint": "F2mrcqUA6K3VMBiAuqqDDaHmzY8Yw9SaPiTr2A9Npump",
+  "meta": {
+    "address": "F2mrcqUA6K3VMBiAuqqDDaHmzY8Yw9SaPiTr2A9Npump",
+    "name": "ElePHPant",
+    "symbol": "ElePHPant",
+    "imageUrl": "https://assets.geckoterminal.com/8hjqd4xnbnaz6nppt9wj1rai4oba"
+  },
+  "pools": [
+    {
+      "address": "G4ZB2QzmzqWHNzuUpAvtN5wsV5mkt93MtzmCFQx6qayF",
+      "dex": "pumpswap",
+      "name": "ElePHPant / SOL",
+      "reserveUsd": 1401.3145,
+      "baseTokenAddress": "F2mrcqUA6K3VMBiAuqqDDaHmzY8Yw9SaPiTr2A9Npump",
+      "createdAt": "2026-10-22T02:20:54Z"
+    },
+    {
+      "address": "5gf2TQ1SyoWbM6h7sHMpLagayfaVvzZbbV7rCrd8Lebo",
+      "dex": "pump-fun",
+      "name": "ElePHPant / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F2mrcqUA6K3VMBiAuqqDDaHmzY8Yw9SaPiTr2A9Npump",
+      "createdAt": "2026-10-22T02:08:53Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

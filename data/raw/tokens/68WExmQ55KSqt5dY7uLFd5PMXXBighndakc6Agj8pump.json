@@ -1,0 +1,38 @@
+{
+  "address": "68WExmQ55KSqt5dY7uLFd5PMXXBighndakc6Agj8pump",
+  "kind": "token",
+  "mint": "68WExmQ55KSqt5dY7uLFd5PMXXBighndakc6Agj8pump",
+  "meta": {
+    "address": "68WExmQ55KSqt5dY7uLFd5PMXXBighndakc6Agj8pump",
+    "name": "forkcoin",
+    "symbol": "fork",
+    "imageUrl": "https://assets.geckoterminal.com/zwpzufao78zk5ohtvssq2xqxgr8j"
+  },
+  "pools": [
+    {
+      "address": "5nmYhx3KbdjMQ6yHe6yJwyYh385fsWNhYYyTspvetGzA",
+      "dex": "pumpswap",
+      "name": "fork / WBTC",
+      "reserveUsd": 3153.852,
+      "baseTokenAddress": "68WExmQ55KSqt5dY7uLFd5PMXXBighndakc6Agj8pump",
+      "createdAt": "2026-12-05T06:57:44Z"
+    },
+    {
+      "address": "6v4auUVj2Xk5Mr9Znid6NJaU3Cu4oMVqXEjX32epKuDJ",
+      "dex": "meteora-damm-v2",
+      "name": "fork / SOL",
+      "reserveUsd": 7.71287100303387e-7,
+      "baseTokenAddress": "68WExmQ55KSqt5dY7uLFd5PMXXBighndakc6Agj8pump",
+      "createdAt": "2026-12-05T04:53:17Z"
+    },
+    {
+      "address": "73UxHufEBgSYGZ4DhzgREZG647c8FpLcCtfNfiXcptK6",
+      "dex": "pump-fun",
+      "name": "fork / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "68WExmQ55KSqt5dY7uLFd5PMXXBighndakc6Agj8pump",
+      "createdAt": "2026-12-05T04:25:47Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

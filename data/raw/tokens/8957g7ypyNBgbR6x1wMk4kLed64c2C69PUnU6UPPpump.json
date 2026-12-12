@@ -1,0 +1,30 @@
+{
+  "address": "8957g7ypyNBgbR6x1wMk4kLed64c2C69PUnU6UPPpump",
+  "kind": "token",
+  "mint": "8957g7ypyNBgbR6x1wMk4kLed64c2C69PUnU6UPPpump",
+  "meta": {
+    "address": "8957g7ypyNBgbR6x1wMk4kLed64c2C69PUnU6UPPpump",
+    "name": "blind belief coin",
+    "symbol": "BBC",
+    "imageUrl": "https://assets.geckoterminal.com/zpr2kqg90wwmilft1sk2cln7xjf2"
+  },
+  "pools": [
+    {
+      "address": "88A7P3S7btpQ12vrwhE7SSWfAv2aojZJvSVWtLt3UUzs",
+      "dex": "pump-fun",
+      "name": "BBC / SOL",
+      "reserveUsd": 1560.5409,
+      "baseTokenAddress": "8957g7ypyNBgbR6x1wMk4kLed64c2C69PUnU6UPPpump",
+      "createdAt": "2026-11-03T20:37:33Z"
+    },
+    {
+      "address": "CKDcLw3r4Wa2JWcijr1DdjvtmtGfdkka9CDjdu5oj5Sk",
+      "dex": "meteora-damm-v2",
+      "name": "BBC / SOL",
+      "reserveUsd": 0.00000149741786337382,
+      "baseTokenAddress": "8957g7ypyNBgbR6x1wMk4kLed64c2C69PUnU6UPPpump",
+      "createdAt": "2026-11-03T20:40:02Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,70 @@
+{
+  "address": "D4dpAsrR4BDtMoHFxZV7SMJ49HPLhupsDa4cww1Jpump",
+  "kind": "token",
+  "mint": "D4dpAsrR4BDtMoHFxZV7SMJ49HPLhupsDa4cww1Jpump",
+  "meta": {
+    "address": "D4dpAsrR4BDtMoHFxZV7SMJ49HPLhupsDa4cww1Jpump",
+    "name": "Privacy Cat",
+    "symbol": "BANDANA",
+    "imageUrl": "https://assets.geckoterminal.com/qvutj180ontic2663pijqft6a5ux"
+  },
+  "pools": [
+    {
+      "address": "DnLm2FKr6rVsrmKji6tZvMgAHEQL5af5dSGZE8k94bwo",
+      "dex": "pumpswap",
+      "name": "BANDANA / PRIVACY",
+      "reserveUsd": 2953.9899,
+      "baseTokenAddress": "D4dpAsrR4BDtMoHFxZV7SMJ49HPLhupsDa4cww1Jpump",
+      "createdAt": "2026-11-10T21:57:43Z"
+    },
+    {
+      "address": "2GQPw23JdTZWBerVZFDVhxbceSr2YhE3sKd1gNnMd43v",
+      "dex": "pump-fun",
+      "name": "RKC / BANDANA",
+      "reserveUsd": 1498.3552,
+      "baseTokenAddress": "FfPMqtaEiL2W5UajpLGhST8HsAiWjqJr335gEUSHpump",
+      "createdAt": "2026-11-11T04:04:37Z"
+    },
+    {
+      "address": "DGT3tHWU5xUKYcCpVDDLq9QE1R5N1c6sfU4aj4nqYoWH",
+      "dex": "meteora",
+      "name": "BANDANA / SOL",
+      "reserveUsd": 97.0476,
+      "baseTokenAddress": "D4dpAsrR4BDtMoHFxZV7SMJ49HPLhupsDa4cww1Jpump",
+      "createdAt": "2026-11-10T22:16:01Z"
+    },
+    {
+      "address": "A69EBzkTCxWsvkPE6kaG3ejzqNB4gLRBeDvuR8YS37Gj",
+      "dex": "meteora",
+      "name": "BANDANA / USDC",
+      "reserveUsd": 73.8425,
+      "baseTokenAddress": "D4dpAsrR4BDtMoHFxZV7SMJ49HPLhupsDa4cww1Jpump",
+      "createdAt": "2026-11-10T22:04:51Z"
+    },
+    {
+      "address": "J6TXxtpeGZvHHQqMvvHVcNywZrowD9npmwMWomAn3RE2",
+      "dex": "meteora-damm-v2",
+      "name": "BANDANA / SOL",
+      "reserveUsd": 15.9453,
+      "baseTokenAddress": "D4dpAsrR4BDtMoHFxZV7SMJ49HPLhupsDa4cww1Jpump",
+      "createdAt": "2026-11-10T21:59:06Z"
+    },
+    {
+      "address": "9iFc7FsPm2LEFQExzcMiD2yueGRGPsKJWmtxxHZRMFXX",
+      "dex": "meteora-damm-v2",
+      "name": "BANDANA / SOL",
+      "reserveUsd": 1.9137,
+      "baseTokenAddress": "D4dpAsrR4BDtMoHFxZV7SMJ49HPLhupsDa4cww1Jpump",
+      "createdAt": "2026-11-10T21:57:06Z"
+    },
+    {
+      "address": "2at4Nvjc9MjRUYRpLty7p9Pt83uchjKxV8G2zD41Kx1k",
+      "dex": "pump-fun",
+      "name": "BANDANA / PRIVACY",
+      "reserveUsd": 0,
+      "baseTokenAddress": "D4dpAsrR4BDtMoHFxZV7SMJ49HPLhupsDa4cww1Jpump",
+      "createdAt": "2026-11-10T21:55:51Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

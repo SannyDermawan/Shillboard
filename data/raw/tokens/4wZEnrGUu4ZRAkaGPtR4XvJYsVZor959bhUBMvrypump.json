@@ -1,0 +1,30 @@
+{
+  "address": "4wZEnrGUu4ZRAkaGPtR4XvJYsVZor959bhUBMvrypump",
+  "kind": "token",
+  "mint": "4wZEnrGUu4ZRAkaGPtR4XvJYsVZor959bhUBMvrypump",
+  "meta": {
+    "address": "4wZEnrGUu4ZRAkaGPtR4XvJYsVZor959bhUBMvrypump",
+    "name": "zazu",
+    "symbol": "zazu",
+    "imageUrl": "https://assets.geckoterminal.com/3bcujk44sbr63v966xmn2qfunbgf"
+  },
+  "pools": [
+    {
+      "address": "2gVCBQHYF2h2k2iBzQ3eBK7iKWp7WaaDJopNDAP4kdYN",
+      "dex": "pumpswap",
+      "name": "zazu / SOL",
+      "reserveUsd": 1140.6873,
+      "baseTokenAddress": "4wZEnrGUu4ZRAkaGPtR4XvJYsVZor959bhUBMvrypump",
+      "createdAt": "2026-12-08T09:05:39Z"
+    },
+    {
+      "address": "EsWJqVqtsjGRzUbABD2nTMimpcpDCSqENiFT3xazFu3T",
+      "dex": "pump-fun",
+      "name": "zazu / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4wZEnrGUu4ZRAkaGPtR4XvJYsVZor959bhUBMvrypump",
+      "createdAt": "2026-12-08T02:54:37Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,54 @@
+{
+  "address": "5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump",
+  "kind": "token",
+  "mint": "5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump",
+  "meta": {
+    "address": "5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump",
+    "name": "SpaceX Squirrel",
+    "symbol": "Squirrel",
+    "imageUrl": "https://assets.geckoterminal.com/2tzvvvjgsi9ylxugv4fqbevq2zif"
+  },
+  "pools": [
+    {
+      "address": "5tSTeHpMyz9fH4wttZ74YvNggwicVCBrgC5WdfGFUzAV",
+      "dex": "pumpswap",
+      "name": "Squirrel / SOL",
+      "reserveUsd": 1359.3015,
+      "baseTokenAddress": "5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump",
+      "createdAt": "2026-12-08T00:55:12Z"
+    },
+    {
+      "address": "D2Rdfp8tLLWV2pGQxSTo5DVqQLQFRhmySx6vhVHb48Ew",
+      "dex": "pump-fun",
+      "name": "Squirrel / Squirrel",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CaiyXLYdQHfdwEsknvfsnu6YBuwxTKV8BvH5EENCcvgV",
+      "createdAt": "2026-12-08T01:36:50Z"
+    },
+    {
+      "address": "8SGzrv2iUpU6ZA9GAbhG6BeWJYgcL1qq2MYRas7LXsf7",
+      "dex": "pump-fun",
+      "name": "Squirrel / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump",
+      "createdAt": "2026-12-08T00:55:12Z"
+    },
+    {
+      "address": "6zX9CmcrKJWXw3oHbHUKutBxi8j1fc7PtcTK5kxyv3vn",
+      "dex": "pump-fun",
+      "name": "XStrategy / Squirrel",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4bPze9yEELdP4ftuZpmHC4nXF94W9zLzZsdypDJ8mCPV",
+      "createdAt": "2026-12-08T01:38:36Z"
+    },
+    {
+      "address": "AXkLERMxU2PXpuCQMFcrNgeaFHubfW2uLA1R4b9qS5on",
+      "dex": "pump-fun",
+      "name": "SHODL / Squirrel",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4D2CfymZc86nW9MgiXydsjhfJ3NFTj5J1oAV2bFnU7ZH",
+      "createdAt": "2026-12-08T01:35:37Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

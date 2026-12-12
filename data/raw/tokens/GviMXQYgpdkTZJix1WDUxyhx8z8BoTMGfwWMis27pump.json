@@ -1,0 +1,38 @@
+{
+  "address": "GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump",
+  "kind": "token",
+  "mint": "GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump",
+  "meta": {
+    "address": "GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump",
+    "name": "PumpCoin",
+    "symbol": "PMC",
+    "imageUrl": "https://assets.geckoterminal.com/nf7vx2h90czvva6tannshp2o8nep"
+  },
+  "pools": [
+    {
+      "address": "8S87FDn8EPKaPsZUMgV4PTbFLzEtnSZk4VCgYgvR3mcV",
+      "dex": "pumpswap",
+      "name": "PMC / SOL",
+      "reserveUsd": 1448.7721,
+      "baseTokenAddress": "GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump",
+      "createdAt": "2026-12-06T04:03:42Z"
+    },
+    {
+      "address": "9Uft6YwEXH2Q88TUDVjxKb3jTwg52Q4UoR8ApR35H35d",
+      "dex": "meteora-damm-v2",
+      "name": "PMC / SOL",
+      "reserveUsd": 1.93831635252248e-7,
+      "baseTokenAddress": "GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump",
+      "createdAt": "2026-12-06T04:04:41Z"
+    },
+    {
+      "address": "Fo6xLUfGUQUptGwrLHJVZMH7yANhYVgNLYTnZfodUCGb",
+      "dex": "pump-fun",
+      "name": "PMC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump",
+      "createdAt": "2026-12-06T04:03:42Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

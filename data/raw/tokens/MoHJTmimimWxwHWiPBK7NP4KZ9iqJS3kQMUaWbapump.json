@@ -1,0 +1,30 @@
+{
+  "address": "MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump",
+  "kind": "token",
+  "mint": "MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump",
+  "meta": {
+    "address": "MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump",
+    "name": "Spate",
+    "symbol": "SPATE",
+    "imageUrl": "https://assets.geckoterminal.com/1zojbn1m7hnfx73jf0akvv4a6ys1"
+  },
+  "pools": [
+    {
+      "address": "5cvFM7JC81RrQx47kAjCKRwYyHPn1ak9iEJ7TXPgmjnf",
+      "dex": "pumpswap",
+      "name": "SPATE / SOL",
+      "reserveUsd": 1760.3731,
+      "baseTokenAddress": "MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump",
+      "createdAt": "2026-12-09T22:59:14Z"
+    },
+    {
+      "address": "DAiMdWJGBtopCGyw8L7ZGNHo5e6VgFBdRyQXKN3eHAaX",
+      "dex": "pump-fun",
+      "name": "SPATE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump",
+      "createdAt": "2026-12-09T22:06:38Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

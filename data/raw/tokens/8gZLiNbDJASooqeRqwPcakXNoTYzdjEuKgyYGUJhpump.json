@@ -1,0 +1,54 @@
+{
+  "address": "8gZLiNbDJASooqeRqwPcakXNoTYzdjEuKgyYGUJhpump",
+  "kind": "token",
+  "mint": "8gZLiNbDJASooqeRqwPcakXNoTYzdjEuKgyYGUJhpump",
+  "meta": {
+    "address": "8gZLiNbDJASooqeRqwPcakXNoTYzdjEuKgyYGUJhpump",
+    "name": "Official Rump Coin",
+    "symbol": "RUMP",
+    "imageUrl": "https://assets.geckoterminal.com/9cwb87wyrtkt88dchbmik7e6lfkm"
+  },
+  "pools": [
+    {
+      "address": "8KNs3CrsFzSpazqeCQXugafAez2Tu2J4FHz8gQ8L2Pfi",
+      "dex": "pump-fun",
+      "name": "RUMP / SOL",
+      "reserveUsd": 5601.1606487528,
+      "baseTokenAddress": "8gZLiNbDJASooqeRqwPcakXNoTYzdjEuKgyYGUJhpump",
+      "createdAt": "2026-11-23T02:09:24Z"
+    },
+    {
+      "address": "7M4BQvSou8tds9KuERsze7iG8kzEYCQc4iNCwLgt3yLJ",
+      "dex": "pumpswap",
+      "name": "RUMP / SOL",
+      "reserveUsd": 1217.6707,
+      "baseTokenAddress": "8gZLiNbDJASooqeRqwPcakXNoTYzdjEuKgyYGUJhpump",
+      "createdAt": "2026-11-23T02:13:36Z"
+    },
+    {
+      "address": "3Ron7BTSa9G3ZQGeebTbySncWKioVFEGz1Qi5UKCbYoq",
+      "dex": "pump-fun",
+      "name": "CONARTIST / RUMP",
+      "reserveUsd": 659.9632,
+      "baseTokenAddress": "EZjPuny9PvQTpmvzUWFwpFfprEgq9RdVeeySyWoDpump",
+      "createdAt": "2026-11-23T03:59:12Z"
+    },
+    {
+      "address": "CfEDjsUmEuc8XhW3CuE9RzBLzGgyNq8GZMhk3eLQsvmv",
+      "dex": "pump-fun",
+      "name": "RUSK / RUMP",
+      "reserveUsd": 472.6816,
+      "baseTokenAddress": "8UppRCWVzWsBfAXJ7CTxR75LwPwUaRAUprL2gJJzpump",
+      "createdAt": "2026-11-23T02:22:32Z"
+    },
+    {
+      "address": "qREuXqpdktyUQrPuGpDxdpe8AQYufu97k58WEsmaoaL",
+      "dex": "pump-fun",
+      "name": "DD / RUMP",
+      "reserveUsd": 264.8073,
+      "baseTokenAddress": "8T5AfCjSYt3Wdqxz3PFpqavgMD2xP7bnfWfKU3Fvpump",
+      "createdAt": "2026-11-23T02:14:46Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

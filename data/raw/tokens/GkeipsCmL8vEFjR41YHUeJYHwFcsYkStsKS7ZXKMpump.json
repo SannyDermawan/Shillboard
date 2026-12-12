@@ -1,0 +1,38 @@
+{
+  "address": "GkeipsCmL8vEFjR41YHUeJYHwFcsYkStsKS7ZXKMpump",
+  "kind": "token",
+  "mint": "GkeipsCmL8vEFjR41YHUeJYHwFcsYkStsKS7ZXKMpump",
+  "meta": {
+    "address": "GkeipsCmL8vEFjR41YHUeJYHwFcsYkStsKS7ZXKMpump",
+    "name": "JtgFlix",
+    "symbol": "JtgFlix",
+    "imageUrl": "https://assets.geckoterminal.com/gkooqaucom8crgbo4p3190kmjx25"
+  },
+  "pools": [
+    {
+      "address": "6TiCAtHsaigPxPbF4Mehwmexz2x72vh99zt8sotxV1dP",
+      "dex": "pumpswap",
+      "name": "JtgFlix / SOL",
+      "reserveUsd": 1962.1306,
+      "baseTokenAddress": "GkeipsCmL8vEFjR41YHUeJYHwFcsYkStsKS7ZXKMpump",
+      "createdAt": "2026-12-10T16:53:57Z"
+    },
+    {
+      "address": "9iryRZH1a7PYeU4YjPS7SYFZfPrSYztHf8xAJKrMtBpQ",
+      "dex": "meteora-damm-v2",
+      "name": "JtgFlix / SOL",
+      "reserveUsd": 1.0583,
+      "baseTokenAddress": "GkeipsCmL8vEFjR41YHUeJYHwFcsYkStsKS7ZXKMpump",
+      "createdAt": "2026-12-10T12:55:02Z"
+    },
+    {
+      "address": "Cme52jjgDH19m1xeX7ka2SfsrWvTaADAC1N2nQkEJge1",
+      "dex": "pump-fun",
+      "name": "JtgFlix / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GkeipsCmL8vEFjR41YHUeJYHwFcsYkStsKS7ZXKMpump",
+      "createdAt": "2026-12-10T12:52:39Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,38 @@
+{
+  "address": "9oD34J1ALLaxpYLAiEBhmDzsPbj7PPiFyD16RcMCpump",
+  "kind": "token",
+  "mint": "9oD34J1ALLaxpYLAiEBhmDzsPbj7PPiFyD16RcMCpump",
+  "meta": {
+    "address": "9oD34J1ALLaxpYLAiEBhmDzsPbj7PPiFyD16RcMCpump",
+    "name": "Quantum Coin",
+    "symbol": "QTC",
+    "imageUrl": "https://assets.geckoterminal.com/943to25ly8f0kllxcdh6ih3m2tdc"
+  },
+  "pools": [
+    {
+      "address": "FrRC7kCvjRDAGnLwPgyGSC1umcX7LhsuA4uXysHEGXVX",
+      "dex": "pumpswap",
+      "name": "QTC / SOL",
+      "reserveUsd": 1591.3575,
+      "baseTokenAddress": "9oD34J1ALLaxpYLAiEBhmDzsPbj7PPiFyD16RcMCpump",
+      "createdAt": "2026-12-10T09:24:10Z"
+    },
+    {
+      "address": "H3ybxhMKhTXKcUmxpabiRmxPZV3GXhhGzjVRNKELFfQe",
+      "dex": "pump-fun",
+      "name": "QCAT / QTC",
+      "reserveUsd": 123.7581,
+      "baseTokenAddress": "8ka7LhSq7vdtJfaFxo3kbZPPb2n7NmaDzo59URPzpump",
+      "createdAt": "2026-12-10T09:51:28Z"
+    },
+    {
+      "address": "9BRip9PR3CJKTTvXRhMRqhCsb5tyuyoGRMkrVQpFe2Sx",
+      "dex": "pump-fun",
+      "name": "QTC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9oD34J1ALLaxpYLAiEBhmDzsPbj7PPiFyD16RcMCpump",
+      "createdAt": "2026-12-10T08:47:22Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

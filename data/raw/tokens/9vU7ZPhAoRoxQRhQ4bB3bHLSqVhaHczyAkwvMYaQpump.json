@@ -1,0 +1,54 @@
+{
+  "address": "9vU7ZPhAoRoxQRhQ4bB3bHLSqVhaHczyAkwvMYaQpump",
+  "kind": "token",
+  "mint": "9vU7ZPhAoRoxQRhQ4bB3bHLSqVhaHczyAkwvMYaQpump",
+  "meta": {
+    "address": "9vU7ZPhAoRoxQRhQ4bB3bHLSqVhaHczyAkwvMYaQpump",
+    "name": "Shibecoin",
+    "symbol": "Shibe",
+    "imageUrl": "https://assets.geckoterminal.com/c000itn8zvwo6etto1bbrfyk15ij"
+  },
+  "pools": [
+    {
+      "address": "CJ2t8kBuEoYZZPXzeexP3fvv3q7BpVo6jXDSJP5snbcn",
+      "dex": "pump-fun",
+      "name": "Shibe / SOL",
+      "reserveUsd": 5237.7942,
+      "baseTokenAddress": "9vU7ZPhAoRoxQRhQ4bB3bHLSqVhaHczyAkwvMYaQpump",
+      "createdAt": "2026-12-08T04:32:39Z"
+    },
+    {
+      "address": "C6qXKjWWb2Qwhs3nk7sNLdmZNWyoameqoreBm25fYdMX",
+      "dex": "pumpswap",
+      "name": "Shibe / SOL",
+      "reserveUsd": 1152.9176,
+      "baseTokenAddress": "9vU7ZPhAoRoxQRhQ4bB3bHLSqVhaHczyAkwvMYaQpump",
+      "createdAt": "2026-12-08T04:51:08Z"
+    },
+    {
+      "address": "CX5GQ28rjx22tSDxByBMc8NyutpWTcUFJ1QHQsj494CV",
+      "dex": "pump-fun",
+      "name": "QD / Shibe",
+      "reserveUsd": 740.4792,
+      "baseTokenAddress": "Aq11JEnkyyUzV8GGMRetn6XGr1U54UHLZsxccpsKpump",
+      "createdAt": "2026-12-08T05:00:30Z"
+    },
+    {
+      "address": "2f3sFM4q7Guvew44ztFWvQ2dhJ4NK6WtfEhrxWd9uBU1",
+      "dex": "pump-fun",
+      "name": "Cashew / Shibe",
+      "reserveUsd": 640.5241,
+      "baseTokenAddress": "4Fyh36Hv1t6vcFEoixmN8JdidTHQ2HDnJuyKKy1rpump",
+      "createdAt": "2026-12-08T04:59:34Z"
+    },
+    {
+      "address": "4XfbxKhX4xWZt5cEoiTHRRKVwBKxwqJVz9yoyUkFFgh6",
+      "dex": "pump-fun",
+      "name": "CATA / Shibe",
+      "reserveUsd": 221.7983,
+      "baseTokenAddress": "A5sKL1JPna7wxkV4wy3DxDFD1HMuH3HwuYLnka4npump",
+      "createdAt": "2026-12-08T04:36:22Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

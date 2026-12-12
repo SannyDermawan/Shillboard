@@ -1,0 +1,30 @@
+{
+  "address": "J5jHz3UYqGvf3SdTBs48QPBbwcAmHpsSbnULyS4Apump",
+  "kind": "token",
+  "mint": "J5jHz3UYqGvf3SdTBs48QPBbwcAmHpsSbnULyS4Apump",
+  "meta": {
+    "address": "J5jHz3UYqGvf3SdTBs48QPBbwcAmHpsSbnULyS4Apump",
+    "name": "McRekt",
+    "symbol": "McRekt",
+    "imageUrl": "https://assets.geckoterminal.com/l5dze72hvui9w0hebf3204lampjo"
+  },
+  "pools": [
+    {
+      "address": "EP9EMU7ssVsuLprZk6emh6kxLEVLivVZTXR8r4Cncg6z",
+      "dex": "pumpswap",
+      "name": "McRekt / SOL",
+      "reserveUsd": 1245.5803,
+      "baseTokenAddress": "J5jHz3UYqGvf3SdTBs48QPBbwcAmHpsSbnULyS4Apump",
+      "createdAt": "2026-12-04T06:39:48Z"
+    },
+    {
+      "address": "VtSedJ3kXQSouiXbCsvFpu8tPkzM9RojC3M71cyYUTB",
+      "dex": "pump-fun",
+      "name": "McRekt / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J5jHz3UYqGvf3SdTBs48QPBbwcAmHpsSbnULyS4Apump",
+      "createdAt": "2026-12-03T23:11:18Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

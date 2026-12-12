@@ -1,0 +1,30 @@
+{
+  "address": "mj84V4jxj6dtJMBNUhcxcZDJRZTixwBtsTnKFm3pump",
+  "kind": "token",
+  "mint": "mj84V4jxj6dtJMBNUhcxcZDJRZTixwBtsTnKFm3pump",
+  "meta": {
+    "address": "mj84V4jxj6dtJMBNUhcxcZDJRZTixwBtsTnKFm3pump",
+    "name": "SHALOM INU",
+    "symbol": "SI",
+    "imageUrl": "https://assets.geckoterminal.com/8y5lqoyrb7o2idgc7wwufla1lik8"
+  },
+  "pools": [
+    {
+      "address": "FjDawnHkFvpz53s2hf2arAsXpuTsSZYVACrM3mCkSW2o",
+      "dex": "pumpswap",
+      "name": "SI / PUMP",
+      "reserveUsd": 1802.2387,
+      "baseTokenAddress": "mj84V4jxj6dtJMBNUhcxcZDJRZTixwBtsTnKFm3pump",
+      "createdAt": "2026-10-05T14:09:05Z"
+    },
+    {
+      "address": "31DVkkPct87JcfCjhgZwTXfrnsubYvvyKGjRoJ7xc6EV",
+      "dex": "meteora-damm-v2",
+      "name": "SI / SOL",
+      "reserveUsd": 0.00000121213485234677,
+      "baseTokenAddress": "mj84V4jxj6dtJMBNUhcxcZDJRZTixwBtsTnKFm3pump",
+      "createdAt": "2026-10-05T14:20:45Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,46 @@
+{
+  "address": "9bGVLG2wB1zPE1kynkMe5McMLgqTK17ZESr4otZRpump",
+  "kind": "token",
+  "mint": "9bGVLG2wB1zPE1kynkMe5McMLgqTK17ZESr4otZRpump",
+  "meta": {
+    "address": "9bGVLG2wB1zPE1kynkMe5McMLgqTK17ZESr4otZRpump",
+    "name": "NAEST",
+    "symbol": "NAEST",
+    "imageUrl": "https://assets.geckoterminal.com/jcgbbw19m8j0cpl5oc5opwknuwck"
+  },
+  "pools": [
+    {
+      "address": "HepASMqkFrmhEibWPJFkRetCuvXpaABoqEQcM5FcbUNN",
+      "dex": "pumpswap",
+      "name": "NAEST / SOL",
+      "reserveUsd": 2045.7657,
+      "baseTokenAddress": "9bGVLG2wB1zPE1kynkMe5McMLgqTK17ZESr4otZRpump",
+      "createdAt": "2026-12-04T07:34:18Z"
+    },
+    {
+      "address": "D2nc3cQFMjsBskhRVzkqgsqsL3EqtVP7X7GvVequbHs",
+      "dex": "meteora-damm-v2",
+      "name": "NAEST / SOL",
+      "reserveUsd": 0.00000156510054162384,
+      "baseTokenAddress": "9bGVLG2wB1zPE1kynkMe5McMLgqTK17ZESr4otZRpump",
+      "createdAt": "2026-12-04T08:12:33Z"
+    },
+    {
+      "address": "8u1YhqQVqCKek5ZM25Mwe9L4WXDGwWY9BWtgURH8X9G5",
+      "dex": "meteora-damm-v2",
+      "name": "NAEST / SOL",
+      "reserveUsd": 1.33961116663524e-7,
+      "baseTokenAddress": "9bGVLG2wB1zPE1kynkMe5McMLgqTK17ZESr4otZRpump",
+      "createdAt": "2026-12-04T08:09:09Z"
+    },
+    {
+      "address": "CTWcLNwcfTvQejr44Wx6tz9bfoGEecBSsgcJtjrqHDrn",
+      "dex": "pump-fun",
+      "name": "NAEST / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9bGVLG2wB1zPE1kynkMe5McMLgqTK17ZESr4otZRpump",
+      "createdAt": "2026-12-02T12:36:16Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "EAgxskLMC44SNXZFFbY4bsGhz8mN8tX3ABqQNBoxpump",
+  "kind": "token",
+  "mint": "EAgxskLMC44SNXZFFbY4bsGhz8mN8tX3ABqQNBoxpump",
+  "meta": {
+    "address": "EAgxskLMC44SNXZFFbY4bsGhz8mN8tX3ABqQNBoxpump",
+    "name": "Quantum Blep",
+    "symbol": "QLEP",
+    "imageUrl": "https://assets.geckoterminal.com/6jjxyfgq0b8xc1zg24d12i0q9u5i"
+  },
+  "pools": [
+    {
+      "address": "BX7eF99j192S1vj8RtuDXdpQEshJRebGNtja3m48FL8U",
+      "dex": "pumpswap",
+      "name": "QLEP / SOL",
+      "reserveUsd": 1275.951,
+      "baseTokenAddress": "EAgxskLMC44SNXZFFbY4bsGhz8mN8tX3ABqQNBoxpump",
+      "createdAt": "2026-12-05T19:26:05Z"
+    },
+    {
+      "address": "Brg9TY2ndN5WL7iD5ScD4TbTy3pNu9gU3R7Vbju5Df9Q",
+      "dex": "pump-fun",
+      "name": "QLEP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EAgxskLMC44SNXZFFbY4bsGhz8mN8tX3ABqQNBoxpump",
+      "createdAt": "2026-12-05T19:26:05Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

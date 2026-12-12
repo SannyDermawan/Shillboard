@@ -1,0 +1,54 @@
+{
+  "address": "6pYPgyJ46EHjDxbnjQg2stpZDjfNnrkiTPD4PShdpump",
+  "kind": "token",
+  "mint": "6pYPgyJ46EHjDxbnjQg2stpZDjfNnrkiTPD4PShdpump",
+  "meta": {
+    "address": "6pYPgyJ46EHjDxbnjQg2stpZDjfNnrkiTPD4PShdpump",
+    "name": "steve",
+    "symbol": "STEVE",
+    "imageUrl": "https://assets.geckoterminal.com/2ks6fbp95rzvnidr06ag8zors5v7"
+  },
+  "pools": [
+    {
+      "address": "6iPxokbbWqVyBnN1kRLNc8gnz9mxwtMuizj4PfAP9msf",
+      "dex": "pumpswap",
+      "name": "STEVE / SOL",
+      "reserveUsd": 1358.6327,
+      "baseTokenAddress": "6pYPgyJ46EHjDxbnjQg2stpZDjfNnrkiTPD4PShdpump",
+      "createdAt": "2026-12-07T21:15:41Z"
+    },
+    {
+      "address": "2mtT1TdDdtgPBgjHXoEQiUEJ4sZ69taRm4LtxDKV3PSV",
+      "dex": "pump-fun",
+      "name": "CAPYTULATION / STEVE",
+      "reserveUsd": 472.329,
+      "baseTokenAddress": "9dxjKjmwovP8gbYhBtskfDbR4mhvBpifvWadCPJFVFqc",
+      "createdAt": "2026-12-07T21:21:21Z"
+    },
+    {
+      "address": "9vxWnVZpbfqyMVSgEcrMdeiCopW5iksApe1HbWw8szue",
+      "dex": "meteora-dlmm-pro",
+      "name": "STEVE / SOL",
+      "reserveUsd": 1.6677,
+      "baseTokenAddress": "6pYPgyJ46EHjDxbnjQg2stpZDjfNnrkiTPD4PShdpump",
+      "createdAt": "2026-12-07T21:23:17Z"
+    },
+    {
+      "address": "9iZ1rsHK38Z7rHG6wFmEP4BuJ1RZBkFfMvxJBN612xtJ",
+      "dex": "meteora-damm-v2",
+      "name": "STEVE / SOL",
+      "reserveUsd": 9.60546649978143e-7,
+      "baseTokenAddress": "6pYPgyJ46EHjDxbnjQg2stpZDjfNnrkiTPD4PShdpump",
+      "createdAt": "2026-12-07T21:23:29Z"
+    },
+    {
+      "address": "7ja1qS2zJ3Us55dZUfWTaRyXKer6KcDcfEpWaym2bNRG",
+      "dex": "pump-fun",
+      "name": "STEVE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6pYPgyJ46EHjDxbnjQg2stpZDjfNnrkiTPD4PShdpump",
+      "createdAt": "2026-12-07T21:01:28Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

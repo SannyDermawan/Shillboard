@@ -1,0 +1,30 @@
+{
+  "address": "FGGwUpqPHTxwLDdtoY37KBJ6tQxfY5N1JLTXEs2ppump",
+  "kind": "token",
+  "mint": "FGGwUpqPHTxwLDdtoY37KBJ6tQxfY5N1JLTXEs2ppump",
+  "meta": {
+    "address": "FGGwUpqPHTxwLDdtoY37KBJ6tQxfY5N1JLTXEs2ppump",
+    "name": "Just a Dead Guy",
+    "symbol": "DEADGUY",
+    "imageUrl": "https://assets.geckoterminal.com/rn8552jocabqc2y3yh6nysk2xq7s"
+  },
+  "pools": [
+    {
+      "address": "DaLMyXnH2mPqen6vDP1ph5ER59BdLVCakxFhH1PWwouF",
+      "dex": "pumpswap",
+      "name": "DEADGUY / SOL",
+      "reserveUsd": 1662.3525,
+      "baseTokenAddress": "FGGwUpqPHTxwLDdtoY37KBJ6tQxfY5N1JLTXEs2ppump",
+      "createdAt": "2026-10-30T01:53:15Z"
+    },
+    {
+      "address": "FcCywcJA5LqAseQd7mZo3BhNeJ5dPC4LaG8JCgPPWC5H",
+      "dex": "pump-fun",
+      "name": "DEADGUY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FGGwUpqPHTxwLDdtoY37KBJ6tQxfY5N1JLTXEs2ppump",
+      "createdAt": "2026-10-29T14:37:09Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

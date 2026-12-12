@@ -1,0 +1,30 @@
+{
+  "address": "Boe5PrGuWEQ9kn4dmwFD22M6yoxLNN1eAac4g5MHpump",
+  "kind": "token",
+  "mint": "Boe5PrGuWEQ9kn4dmwFD22M6yoxLNN1eAac4g5MHpump",
+  "meta": {
+    "address": "Boe5PrGuWEQ9kn4dmwFD22M6yoxLNN1eAac4g5MHpump",
+    "name": "Buttcoin",
+    "symbol": "BTC",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "3PwJf7Sv7sMAs7e7fc49jA23Note4WNQBngonZvD2pmq",
+      "dex": "pumpswap",
+      "name": "BTC / SOL",
+      "reserveUsd": 1269.5446,
+      "baseTokenAddress": "Boe5PrGuWEQ9kn4dmwFD22M6yoxLNN1eAac4g5MHpump",
+      "createdAt": "2026-12-03T16:28:27Z"
+    },
+    {
+      "address": "9UBcNo4SdsW3QmmVWeprBSrnbwsbbceR5HGdyAftHeWk",
+      "dex": "pump-fun",
+      "name": "BTC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Boe5PrGuWEQ9kn4dmwFD22M6yoxLNN1eAac4g5MHpump",
+      "createdAt": "2026-12-03T16:25:57Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

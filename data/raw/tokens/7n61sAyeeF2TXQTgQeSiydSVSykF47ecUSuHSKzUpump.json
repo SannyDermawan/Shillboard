@@ -1,0 +1,30 @@
+{
+  "address": "7n61sAyeeF2TXQTgQeSiydSVSykF47ecUSuHSKzUpump",
+  "kind": "token",
+  "mint": "7n61sAyeeF2TXQTgQeSiydSVSykF47ecUSuHSKzUpump",
+  "meta": {
+    "address": "7n61sAyeeF2TXQTgQeSiydSVSykF47ecUSuHSKzUpump",
+    "name": "America’s Warrior",
+    "symbol": "WARRIOR",
+    "imageUrl": "https://assets.geckoterminal.com/ftpk1axkhwndtxl82twb9gy6yz0k"
+  },
+  "pools": [
+    {
+      "address": "C1X9e2vSsi7nEqDoMz9aBsH8q5PsbMBqgto7GQWEmp8X",
+      "dex": "pump-fun",
+      "name": "WARRIOR / SOL",
+      "reserveUsd": 4931.0528,
+      "baseTokenAddress": "7n61sAyeeF2TXQTgQeSiydSVSykF47ecUSuHSKzUpump",
+      "createdAt": "2026-12-12T02:11:13Z"
+    },
+    {
+      "address": "4tkYsorgiokNFtqNAtEq1sjf2ZiDUgmMHfbFSi8BGYnJ",
+      "dex": "pumpswap",
+      "name": "WARRIOR / SOL",
+      "reserveUsd": 1466.371,
+      "baseTokenAddress": "7n61sAyeeF2TXQTgQeSiydSVSykF47ecUSuHSKzUpump",
+      "createdAt": "2026-12-12T02:11:26Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

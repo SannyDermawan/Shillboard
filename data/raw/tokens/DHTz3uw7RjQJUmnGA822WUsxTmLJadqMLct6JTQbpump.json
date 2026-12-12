@@ -1,0 +1,46 @@
+{
+  "address": "DHTz3uw7RjQJUmnGA822WUsxTmLJadqMLct6JTQbpump",
+  "kind": "token",
+  "mint": "DHTz3uw7RjQJUmnGA822WUsxTmLJadqMLct6JTQbpump",
+  "meta": {
+    "address": "DHTz3uw7RjQJUmnGA822WUsxTmLJadqMLct6JTQbpump",
+    "name": "Zhdun",
+    "symbol": "Zhdun",
+    "imageUrl": "https://assets.geckoterminal.com/1jvujwxbewb97slbf0ooade8d14p"
+  },
+  "pools": [
+    {
+      "address": "AEfVYQDqnf4Qc7XEQTnEaKxgYVpR5v3GGMmC8cLDb2jc",
+      "dex": "pump-fun",
+      "name": "ZEPE / Zhdun",
+      "reserveUsd": 2868.6153,
+      "baseTokenAddress": "Dmc9HPiqZ67ZiGCVoGwKj5g7NGcAK5DqeJDFDmbdpump",
+      "createdAt": "2026-12-07T05:44:31Z"
+    },
+    {
+      "address": "GU85hcPd7q6kpGHGeczamvNh43ByZ9upZxqeJyJ6FC73",
+      "dex": "pumpswap",
+      "name": "Zhdun / SOL",
+      "reserveUsd": 1902.0966,
+      "baseTokenAddress": "DHTz3uw7RjQJUmnGA822WUsxTmLJadqMLct6JTQbpump",
+      "createdAt": "2026-12-07T05:56:08Z"
+    },
+    {
+      "address": "Apm89pLKAEXLeS8yLVckz3dq6HYkimvGFdbHqVfbF9nX",
+      "dex": "pump-fun",
+      "name": "Zhdunmas / Zhdun",
+      "reserveUsd": 921.8085,
+      "baseTokenAddress": "9EnGkU31d4cXj2QnqWWWmU7wxke9tDqiyoxnCwGtbxWh",
+      "createdAt": "2026-12-07T22:05:40Z"
+    },
+    {
+      "address": "3opUkAc4DqvgK1oQt96wxVpAfKnvf2wNzeUtzYksHgjm",
+      "dex": "pump-fun",
+      "name": "Zhdun / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DHTz3uw7RjQJUmnGA822WUsxTmLJadqMLct6JTQbpump",
+      "createdAt": "2026-12-07T05:38:57Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

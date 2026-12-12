@@ -1,0 +1,30 @@
+{
+  "address": "DV6SrgR8CXCJws2dNZBFKFTptn8jUrCwaBVzDq4Dpump",
+  "kind": "token",
+  "mint": "DV6SrgR8CXCJws2dNZBFKFTptn8jUrCwaBVzDq4Dpump",
+  "meta": {
+    "address": "DV6SrgR8CXCJws2dNZBFKFTptn8jUrCwaBVzDq4Dpump",
+    "name": "Terminal Of Truths",
+    "symbol": "TRUTH",
+    "imageUrl": "https://assets.geckoterminal.com/0fioxu5c02tek0byuibi3j50mxjl"
+  },
+  "pools": [
+    {
+      "address": "BoWWUvqYdYxmxTokZXJPs1LVMeL52KDaiabE58EDiS9h",
+      "dex": "pumpswap",
+      "name": "TRUTH / SOL",
+      "reserveUsd": 1412.8496,
+      "baseTokenAddress": "DV6SrgR8CXCJws2dNZBFKFTptn8jUrCwaBVzDq4Dpump",
+      "createdAt": "2026-11-03T17:22:13Z"
+    },
+    {
+      "address": "Hgdpd4BYgTSiznWG9SkdUV9b8LDchfiYbE72n8rWFokf",
+      "dex": "pump-fun",
+      "name": "TRUTH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DV6SrgR8CXCJws2dNZBFKFTptn8jUrCwaBVzDq4Dpump",
+      "createdAt": "2026-11-03T10:10:35Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

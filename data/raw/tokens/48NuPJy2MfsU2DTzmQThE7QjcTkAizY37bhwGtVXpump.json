@@ -1,0 +1,38 @@
+{
+  "address": "48NuPJy2MfsU2DTzmQThE7QjcTkAizY37bhwGtVXpump",
+  "kind": "token",
+  "mint": "48NuPJy2MfsU2DTzmQThE7QjcTkAizY37bhwGtVXpump",
+  "meta": {
+    "address": "48NuPJy2MfsU2DTzmQThE7QjcTkAizY37bhwGtVXpump",
+    "name": "Heartcoin",
+    "symbol": "HEART",
+    "imageUrl": "https://assets.geckoterminal.com/tdotierox4qqyhpokkxlctsnfpm7"
+  },
+  "pools": [
+    {
+      "address": "E2D8jhnTkN2hJ4JdnJFU3WrnKhjgcd9eLnPM8nwnUcdx",
+      "dex": "pumpswap",
+      "name": "HEART / SOL",
+      "reserveUsd": 1240.4016,
+      "baseTokenAddress": "48NuPJy2MfsU2DTzmQThE7QjcTkAizY37bhwGtVXpump",
+      "createdAt": "2026-12-11T13:10:39Z"
+    },
+    {
+      "address": "8ojg7twg3qs7rqex5eZhR4pgXvYidPyLhoHkVaoZBMuR",
+      "dex": "meteora-damm-v2",
+      "name": "HEART / SOL",
+      "reserveUsd": 3.37450468431384e-7,
+      "baseTokenAddress": "48NuPJy2MfsU2DTzmQThE7QjcTkAizY37bhwGtVXpump",
+      "createdAt": "2026-12-11T13:15:02Z"
+    },
+    {
+      "address": "2CnbrvsgCPhneYjgULJhqCyrgi7vp7VjA2kQUQR6mkdY",
+      "dex": "pump-fun",
+      "name": "HEART / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "48NuPJy2MfsU2DTzmQThE7QjcTkAizY37bhwGtVXpump",
+      "createdAt": "2026-12-11T13:09:56Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

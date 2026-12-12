@@ -1,0 +1,78 @@
+{
+  "address": "FGrGAFiBjSb3hZ5YHquFqnSsoBHnWqJttsQq6srDmeUA",
+  "kind": "token",
+  "mint": "FGrGAFiBjSb3hZ5YHquFqnSsoBHnWqJttsQq6srDmeUA",
+  "meta": {
+    "address": "FGrGAFiBjSb3hZ5YHquFqnSsoBHnWqJttsQq6srDmeUA",
+    "name": "Inverse Cramer",
+    "symbol": "REMARC",
+    "imageUrl": "https://assets.geckoterminal.com/1vlpqxydw5q5xl66415j1oxru33w"
+  },
+  "pools": [
+    {
+      "address": "J9mixFZD4HTxvLBWww5PUBNq2p4pJ7in545f8Rzb6pKD",
+      "dex": "raydium",
+      "name": "REMARC / CRAMER",
+      "reserveUsd": 4135.3853,
+      "baseTokenAddress": "FGrGAFiBjSb3hZ5YHquFqnSsoBHnWqJttsQq6srDmeUA",
+      "createdAt": "2026-10-30T21:05:34Z"
+    },
+    {
+      "address": "5g5nMfUscUc7iX4wjf2xfzcxQWLQ4qxNmrvuPviNrXeB",
+      "dex": "meteora",
+      "name": "REMARC / SOL",
+      "reserveUsd": 433.9462,
+      "baseTokenAddress": "FGrGAFiBjSb3hZ5YHquFqnSsoBHnWqJttsQq6srDmeUA",
+      "createdAt": "2026-10-30T21:06:53Z"
+    },
+    {
+      "address": "6eQd69t526JSKgaiT5X7fVhiHyeddjHwy9MTpWLH6kNv",
+      "dex": "meteora-damm-v2",
+      "name": "REMARC / SOL",
+      "reserveUsd": 0.0000183206048489747,
+      "baseTokenAddress": "FGrGAFiBjSb3hZ5YHquFqnSsoBHnWqJttsQq6srDmeUA",
+      "createdAt": "2026-10-30T21:08:54Z"
+    },
+    {
+      "address": "9BXrahDRVBU5c4XkYrFCWMcXWvK3EFZgt8b6UEcyCGzv",
+      "dex": "meteora-damm-v2",
+      "name": "REMARC / SOL",
+      "reserveUsd": 0.0000178848373924847,
+      "baseTokenAddress": "FGrGAFiBjSb3hZ5YHquFqnSsoBHnWqJttsQq6srDmeUA",
+      "createdAt": "2026-10-30T21:38:54Z"
+    },
+    {
+      "address": "FEJ39FPVNydzQV7Pwcr5Z5bipchB4guH9PGj4saeDVV",
+      "dex": "meteora-damm-v2",
+      "name": "REMARC / USDC",
+      "reserveUsd": 0.00000199980847071492,
+      "baseTokenAddress": "FGrGAFiBjSb3hZ5YHquFqnSsoBHnWqJttsQq6srDmeUA",
+      "createdAt": "2026-10-30T21:16:13Z"
+    },
+    {
+      "address": "4qiRgo8o3ToD7XRiDvdpVLWdVhxHUXb5JyWzzpdpgaPq",
+      "dex": "meteora-damm-v2",
+      "name": "REMARC / SOL",
+      "reserveUsd": 0.00000134034682911705,
+      "baseTokenAddress": "FGrGAFiBjSb3hZ5YHquFqnSsoBHnWqJttsQq6srDmeUA",
+      "createdAt": "2026-10-30T21:08:17Z"
+    },
+    {
+      "address": "HaMk9ZfpYGjX6jb3pRRj4QfuQ5i8oYff1cqUYk8n2z3g",
+      "dex": "meteora-damm-v2",
+      "name": "REMARC / SOL",
+      "reserveUsd": 8.59437553238577e-7,
+      "baseTokenAddress": "FGrGAFiBjSb3hZ5YHquFqnSsoBHnWqJttsQq6srDmeUA",
+      "createdAt": "2026-10-30T21:08:04Z"
+    },
+    {
+      "address": "4PQzNK7vXpzJpT5V6Gnsy5yHTvJUY46RTDoXKpt3YzhJ",
+      "dex": "stonkfun",
+      "name": "REMARC / CRAMER",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FGrGAFiBjSb3hZ5YHquFqnSsoBHnWqJttsQq6srDmeUA",
+      "createdAt": "2026-10-30T21:05:43Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

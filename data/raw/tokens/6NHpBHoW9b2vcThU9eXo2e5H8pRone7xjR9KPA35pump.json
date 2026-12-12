@@ -1,0 +1,38 @@
+{
+  "address": "6NHpBHoW9b2vcThU9eXo2e5H8pRone7xjR9KPA35pump",
+  "kind": "token",
+  "mint": "6NHpBHoW9b2vcThU9eXo2e5H8pRone7xjR9KPA35pump",
+  "meta": {
+    "address": "6NHpBHoW9b2vcThU9eXo2e5H8pRone7xjR9KPA35pump",
+    "name": "The Anti Gooning Dolphin",
+    "symbol": "Fappy",
+    "imageUrl": "https://assets.geckoterminal.com/wvt33zyarmwb6dyn6ffqxjc4ukf2"
+  },
+  "pools": [
+    {
+      "address": "Hrq5RXUfVn8g1o2ipTW4ivjN1cWthiY5ewqcrsCVFnhW",
+      "dex": "pumpswap",
+      "name": "Fappy / SOL",
+      "reserveUsd": 1455.7135,
+      "baseTokenAddress": "6NHpBHoW9b2vcThU9eXo2e5H8pRone7xjR9KPA35pump",
+      "createdAt": "2026-10-31T06:14:14Z"
+    },
+    {
+      "address": "BASTQfEaN2hAqL2hQjq2FtJF9vUXxwwRwJNZUNBkBivZ",
+      "dex": "pump-fun",
+      "name": "Fappy / Fappy",
+      "reserveUsd": 273.827,
+      "baseTokenAddress": "Ayjfk6x65aHN91U3Frx5dDdXaLJ9h3YF9jgZ3v28pump",
+      "createdAt": "2026-10-31T06:14:26Z"
+    },
+    {
+      "address": "BZ9uTtLjHrWvdW6AkuVAnjePnaCCSCppqmLvZKjrhA7d",
+      "dex": "pump-fun",
+      "name": "Fappy / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6NHpBHoW9b2vcThU9eXo2e5H8pRone7xjR9KPA35pump",
+      "createdAt": "2026-10-31T05:55:48Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

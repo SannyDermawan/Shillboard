@@ -1,0 +1,38 @@
+{
+  "address": "8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump",
+  "kind": "token",
+  "mint": "8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump",
+  "meta": {
+    "address": "8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump",
+    "name": "Mr Mochi",
+    "symbol": "Mochi",
+    "imageUrl": "https://assets.geckoterminal.com/qj7zw4mkalcrr1rd5q91g8ns9yky"
+  },
+  "pools": [
+    {
+      "address": "HEGnnKBCHPjjiewzRuZC8z8ypNBt12bz48qaJKb3qxxw",
+      "dex": "pump-fun",
+      "name": "Mochi / SOL",
+      "reserveUsd": 1364.2377,
+      "baseTokenAddress": "8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump",
+      "createdAt": "2026-12-01T09:51:59Z"
+    },
+    {
+      "address": "CWRQWyFFDsb3G4aHWC6ZaR61vqsijQg5UUX7T56bRYbN",
+      "dex": "orca",
+      "name": "Mochi / SOL",
+      "reserveUsd": 17.2532,
+      "baseTokenAddress": "8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump",
+      "createdAt": "2026-12-01T13:53:14Z"
+    },
+    {
+      "address": "FBC419tAJttuHHDA8P1KQ7nDBfiVyQcrsN7JzeCdEAko",
+      "dex": "meteora-damm-v2",
+      "name": "Mochi / SOL",
+      "reserveUsd": 8.7995152680446e-7,
+      "baseTokenAddress": "8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump",
+      "createdAt": "2026-12-01T09:54:06Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "EwrpaGCN45sCzoG8FuYkYstykPt2AB73YSb4qzkspump",
+  "kind": "token",
+  "mint": "EwrpaGCN45sCzoG8FuYkYstykPt2AB73YSb4qzkspump",
+  "meta": {
+    "address": "EwrpaGCN45sCzoG8FuYkYstykPt2AB73YSb4qzkspump",
+    "name": "Obi-Wan Kenobi",
+    "symbol": "ObiWan",
+    "imageUrl": "https://assets.geckoterminal.com/7po6nb2h7xhksfnqbznjevvxe30e"
+  },
+  "pools": [
+    {
+      "address": "4ANzRvno5nH1mfMJbW37DeNhbB4APxKiYy2KwtVkKikc",
+      "dex": "pump-fun",
+      "name": "ObiWan / Anakin",
+      "reserveUsd": 173.3519,
+      "baseTokenAddress": "EwrpaGCN45sCzoG8FuYkYstykPt2AB73YSb4qzkspump",
+      "createdAt": "2026-10-31T19:09:19Z"
+    },
+    {
+      "address": "F66h6vmsBQt6asNZwdgHe6kWY3qkvLKq81peKFft8uaz",
+      "dex": "meteora-damm-v2",
+      "name": "ObiWan / SOL",
+      "reserveUsd": 1.88035102335715e-7,
+      "baseTokenAddress": "EwrpaGCN45sCzoG8FuYkYstykPt2AB73YSb4qzkspump",
+      "createdAt": "2026-10-31T20:13:11Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

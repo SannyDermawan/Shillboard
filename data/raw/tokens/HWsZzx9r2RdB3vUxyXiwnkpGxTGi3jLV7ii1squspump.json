@@ -1,0 +1,62 @@
+{
+  "address": "HWsZzx9r2RdB3vUxyXiwnkpGxTGi3jLV7ii1squspump",
+  "kind": "token",
+  "mint": "HWsZzx9r2RdB3vUxyXiwnkpGxTGi3jLV7ii1squspump",
+  "meta": {
+    "address": "HWsZzx9r2RdB3vUxyXiwnkpGxTGi3jLV7ii1squspump",
+    "name": "Chicken cheems",
+    "symbol": "cheems",
+    "imageUrl": "https://assets.geckoterminal.com/lnsrkvtyhcov66js2iivt4xehyrh"
+  },
+  "pools": [
+    {
+      "address": "9yqjpKVcB5Kbf9KzXZXygNeqXKVtYqeYkgefNDq4zjxz",
+      "dex": "pumpswap",
+      "name": "cheems / SOL",
+      "reserveUsd": 1419.0188,
+      "baseTokenAddress": "HWsZzx9r2RdB3vUxyXiwnkpGxTGi3jLV7ii1squspump",
+      "createdAt": "2026-10-27T20:51:04Z"
+    },
+    {
+      "address": "8P9yqCHWvPfs6YADjykmFMwtaHvMQCsfP5PptVdCM9ft",
+      "dex": "pump-fun",
+      "name": "LOGE / cheems",
+      "reserveUsd": 940.1615,
+      "baseTokenAddress": "FAVLZQoEjJLVkPmX43ghYqpFAn3dtvUafcceiVaRpump",
+      "createdAt": "2026-10-27T21:01:20Z"
+    },
+    {
+      "address": "4bpVUEwKfVCqpwyLCujCRy7Eq2LU4hL3AveKLjmcB5iV",
+      "dex": "pump-fun",
+      "name": "CHICKEN / cheems",
+      "reserveUsd": 361.1473,
+      "baseTokenAddress": "DAyUREZdYVT6QCnSGjoTBxJcxXJCva8nRsQoZszUpump",
+      "createdAt": "2026-10-27T20:56:24Z"
+    },
+    {
+      "address": "6h2sinWmhSrko7u45ystEGqa2wmjMg9FATF2ETmqEXWL",
+      "dex": "pump-fun",
+      "name": "BCC / cheems",
+      "reserveUsd": 116.3479,
+      "baseTokenAddress": "tDs9KLs1PDV5K4QXFH4qJ3Wx7mKaLdAw3TUvQ8Hpump",
+      "createdAt": "2026-10-27T20:59:10Z"
+    },
+    {
+      "address": "DomCdBPpkd58uvbZFgkWDZwTtRd3DLe78Ftfcxx4qhtR",
+      "dex": "meteora-damm-v2",
+      "name": "cheems / SOL",
+      "reserveUsd": 0.00000508880503195392,
+      "baseTokenAddress": "HWsZzx9r2RdB3vUxyXiwnkpGxTGi3jLV7ii1squspump",
+      "createdAt": "2026-10-27T20:39:46Z"
+    },
+    {
+      "address": "GrCEAMBZwqs1CheSHtFF3pzVLS4PRSKW5cy9Yv8284J",
+      "dex": "pump-fun",
+      "name": "cheems / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HWsZzx9r2RdB3vUxyXiwnkpGxTGi3jLV7ii1squspump",
+      "createdAt": "2026-10-27T20:38:48Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

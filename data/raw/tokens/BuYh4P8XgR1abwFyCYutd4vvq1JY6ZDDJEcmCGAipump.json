@@ -1,0 +1,46 @@
+{
+  "address": "BuYh4P8XgR1abwFyCYutd4vvq1JY6ZDDJEcmCGAipump",
+  "kind": "token",
+  "mint": "BuYh4P8XgR1abwFyCYutd4vvq1JY6ZDDJEcmCGAipump",
+  "meta": {
+    "address": "BuYh4P8XgR1abwFyCYutd4vvq1JY6ZDDJEcmCGAipump",
+    "name": "Kim Jong Inu",
+    "symbol": "KJI",
+    "imageUrl": "https://assets.geckoterminal.com/knxbatzeh9kvsn4sx8a3qre6xctf"
+  },
+  "pools": [
+    {
+      "address": "GQfVaMUtaXk7mrXnLNrvzaTQDNMCMjdsCbYDiKeu9mZp",
+      "dex": "pumpswap",
+      "name": "KJI / SOL",
+      "reserveUsd": 1677.0329,
+      "baseTokenAddress": "BuYh4P8XgR1abwFyCYutd4vvq1JY6ZDDJEcmCGAipump",
+      "createdAt": "2026-10-30T09:18:50Z"
+    },
+    {
+      "address": "AB3Hmw6BdFEsWsmgoRXxkmANdSNAXeJiM1KfRK32PMGU",
+      "dex": "meteora",
+      "name": "KJI / SOL",
+      "reserveUsd": 675.1032,
+      "baseTokenAddress": "BuYh4P8XgR1abwFyCYutd4vvq1JY6ZDDJEcmCGAipump",
+      "createdAt": "2026-10-30T09:27:52Z"
+    },
+    {
+      "address": "8BxK9X5ERwsc1JnEb63LHcdxutZU886F4a3Nhm1CMA7t",
+      "dex": "pump-fun",
+      "name": "KJI / KJI",
+      "reserveUsd": 594.0322,
+      "baseTokenAddress": "AuJzqGhwSjuZNtfJXrxiPYxFZFnDnEgDxzFobM8Fpump",
+      "createdAt": "2026-11-01T19:43:13Z"
+    },
+    {
+      "address": "6CATfY1xNV4ncfxhFPNWYHvqjFJBzg1BXpt6RmXLBqsf",
+      "dex": "pump-fun",
+      "name": "KJI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BuYh4P8XgR1abwFyCYutd4vvq1JY6ZDDJEcmCGAipump",
+      "createdAt": "2026-10-30T09:18:16Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

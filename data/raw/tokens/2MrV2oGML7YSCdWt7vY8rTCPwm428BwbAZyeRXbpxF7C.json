@@ -1,0 +1,38 @@
+{
+  "address": "2MrV2oGML7YSCdWt7vY8rTCPwm428BwbAZyeRXbpxF7C",
+  "kind": "token",
+  "mint": "2MrV2oGML7YSCdWt7vY8rTCPwm428BwbAZyeRXbpxF7C",
+  "meta": {
+    "address": "2MrV2oGML7YSCdWt7vY8rTCPwm428BwbAZyeRXbpxF7C",
+    "name": "usedepth.xyz",
+    "symbol": "DEPTH",
+    "imageUrl": "https://assets.geckoterminal.com/mfp9aki9rb2bm0584pawr77vtih9"
+  },
+  "pools": [
+    {
+      "address": "GoEPUo8FtwiUa3hAdNTsLHLtLZRjDEYeSRSTfaQ9XcfM",
+      "dex": "meteora-damm-v2",
+      "name": "DEPTH / SOL",
+      "reserveUsd": 1.66,
+      "baseTokenAddress": "2MrV2oGML7YSCdWt7vY8rTCPwm428BwbAZyeRXbpxF7C",
+      "createdAt": "2026-12-12T13:06:35Z"
+    },
+    {
+      "address": "647iMVb1aDejefBNwpMUDcreBink3KxHP56ArwZqkkgY",
+      "dex": "pumpswap",
+      "name": "DEPTH / SOL",
+      "reserveUsd": 0.0174,
+      "baseTokenAddress": "2MrV2oGML7YSCdWt7vY8rTCPwm428BwbAZyeRXbpxF7C",
+      "createdAt": "2026-12-12T13:06:43Z"
+    },
+    {
+      "address": "DGijr97pmcaqNxmx4tggoqd2WUaKszezLrm6V1k3VgYo",
+      "dex": "meteora-dbc",
+      "name": "DEPTH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2MrV2oGML7YSCdWt7vY8rTCPwm428BwbAZyeRXbpxF7C",
+      "createdAt": "2026-12-12T13:06:35Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

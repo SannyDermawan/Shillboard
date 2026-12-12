@@ -1,0 +1,46 @@
+{
+  "address": "BMX6L8s3TEEgEQzhHHByMJzYxpBLwbpio2mWzVzwRLQC",
+  "kind": "token",
+  "mint": "BMX6L8s3TEEgEQzhHHByMJzYxpBLwbpio2mWzVzwRLQC",
+  "meta": {
+    "address": "BMX6L8s3TEEgEQzhHHByMJzYxpBLwbpio2mWzVzwRLQC",
+    "name": "wagies.fun",
+    "symbol": "WAGIES",
+    "imageUrl": "https://assets.geckoterminal.com/rh8qz6qns6bximiizxntwn88lbcf"
+  },
+  "pools": [
+    {
+      "address": "5TEeEJMf79rdDtNfhQU1UztnAMk2Hp728hSMn3ZGumGR",
+      "dex": "pump-fun",
+      "name": "COOKED / WAGIES",
+      "reserveUsd": 2564.8959,
+      "baseTokenAddress": "J1i2yRKYL3tTsXUQFTKBXjv3SDQBwYiFe1xA5bgL34Kj",
+      "createdAt": "2026-12-04T18:55:21Z"
+    },
+    {
+      "address": "BpdpV5ZSZoAUHvWcdjN8G7HBHA61n6aR83vGdw25QrCw",
+      "dex": "pumpswap",
+      "name": "WAGIES / SOL",
+      "reserveUsd": 1187.3161,
+      "baseTokenAddress": "BMX6L8s3TEEgEQzhHHByMJzYxpBLwbpio2mWzVzwRLQC",
+      "createdAt": "2026-12-04T21:07:20Z"
+    },
+    {
+      "address": "7qsKFZos5SbP6LBeJTJ2RJXAXQaeaGiKYNCPKxaCMPD7",
+      "dex": "pump-fun",
+      "name": "WAGIE / WAGIES",
+      "reserveUsd": 74.0623,
+      "baseTokenAddress": "FtUCxEshwtn6HnFa3BseZn6fxWonMUvJyUJVPRrDvtcZ",
+      "createdAt": "2026-12-04T18:30:55Z"
+    },
+    {
+      "address": "qs4thJY11Kp3iWNwUjJydXuZ3k1LyButaVtRP1tN2ge",
+      "dex": "pump-fun",
+      "name": "WAGIES / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BMX6L8s3TEEgEQzhHHByMJzYxpBLwbpio2mWzVzwRLQC",
+      "createdAt": "2026-12-04T18:05:26Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

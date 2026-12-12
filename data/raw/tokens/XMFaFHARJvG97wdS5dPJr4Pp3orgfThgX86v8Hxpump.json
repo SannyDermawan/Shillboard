@@ -1,0 +1,30 @@
+{
+  "address": "XMFaFHARJvG97wdS5dPJr4Pp3orgfThgX86v8Hxpump",
+  "kind": "token",
+  "mint": "XMFaFHARJvG97wdS5dPJr4Pp3orgfThgX86v8Hxpump",
+  "meta": {
+    "address": "XMFaFHARJvG97wdS5dPJr4Pp3orgfThgX86v8Hxpump",
+    "name": "Jet Cat",
+    "symbol": "JetCat",
+    "imageUrl": "https://assets.geckoterminal.com/e4oodfz3hejwnz400qrulbozd13o"
+  },
+  "pools": [
+    {
+      "address": "2DFzshF4WtZ7mod1z3njZhbaPkuYCZy2xFBjKjgx9QBR",
+      "dex": "pumpswap",
+      "name": "JetCat / SOL",
+      "reserveUsd": 1426.8086,
+      "baseTokenAddress": "XMFaFHARJvG97wdS5dPJr4Pp3orgfThgX86v8Hxpump",
+      "createdAt": "2026-10-26T08:59:55Z"
+    },
+    {
+      "address": "MqmCT5WCRy113bG3UYn9PAwi1kKf6ZuxUt8EgRZXPq7",
+      "dex": "pump-fun",
+      "name": "JetCat / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "XMFaFHARJvG97wdS5dPJr4Pp3orgfThgX86v8Hxpump",
+      "createdAt": "2026-10-26T08:55:57Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

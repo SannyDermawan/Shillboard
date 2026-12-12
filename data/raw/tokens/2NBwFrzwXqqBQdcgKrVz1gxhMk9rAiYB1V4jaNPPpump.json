@@ -1,0 +1,30 @@
+{
+  "address": "2NBwFrzwXqqBQdcgKrVz1gxhMk9rAiYB1V4jaNPPpump",
+  "kind": "token",
+  "mint": "2NBwFrzwXqqBQdcgKrVz1gxhMk9rAiYB1V4jaNPPpump",
+  "meta": {
+    "address": "2NBwFrzwXqqBQdcgKrVz1gxhMk9rAiYB1V4jaNPPpump",
+    "name": "Virgin Mary",
+    "symbol": "Mary",
+    "imageUrl": "https://assets.geckoterminal.com/37ct3fjvwz445v2z4j2g7365gdxq"
+  },
+  "pools": [
+    {
+      "address": "4pxRFPVLxXuWhmWWGavt7WopG1hSeGCwwYtnoMV5ZncW",
+      "dex": "pump-fun",
+      "name": "Mary / Jesus",
+      "reserveUsd": 1303.8064,
+      "baseTokenAddress": "2NBwFrzwXqqBQdcgKrVz1gxhMk9rAiYB1V4jaNPPpump",
+      "createdAt": "2026-12-04T06:01:17Z"
+    },
+    {
+      "address": "EKgEm4UeZ1XHCDPqPg1Aysr8sU1RUEQ3rvHxT3HNAiVy",
+      "dex": "meteora-damm-v2",
+      "name": "Mary / SOL",
+      "reserveUsd": 1.69320079855077e-7,
+      "baseTokenAddress": "2NBwFrzwXqqBQdcgKrVz1gxhMk9rAiYB1V4jaNPPpump",
+      "createdAt": "2026-12-04T20:42:52Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

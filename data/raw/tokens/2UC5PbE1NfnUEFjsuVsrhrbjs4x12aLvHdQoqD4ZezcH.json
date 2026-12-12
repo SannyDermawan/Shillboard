@@ -1,0 +1,38 @@
+{
+  "address": "2UC5PbE1NfnUEFjsuVsrhrbjs4x12aLvHdQoqD4ZezcH",
+  "kind": "token",
+  "mint": "2UC5PbE1NfnUEFjsuVsrhrbjs4x12aLvHdQoqD4ZezcH",
+  "meta": {
+    "address": "2UC5PbE1NfnUEFjsuVsrhrbjs4x12aLvHdQoqD4ZezcH",
+    "name": "The Quantum",
+    "symbol": "MUSK",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "BkBFQzXc2nAigKJJj3h6RxCmUSx9uKhiovCot6EXzxC5",
+      "dex": "pumpswap",
+      "name": "MUSK / SOL",
+      "reserveUsd": 0.0463498557292533,
+      "baseTokenAddress": "2UC5PbE1NfnUEFjsuVsrhrbjs4x12aLvHdQoqD4ZezcH",
+      "createdAt": "2026-12-04T10:51:44Z"
+    },
+    {
+      "address": "FjbjHesuWGZx1bDy8tzMFQfi4cY3HoGjeEsbtZ9KRxNN",
+      "dex": "meteora-damm-v2",
+      "name": "MUSK / SOL",
+      "reserveUsd": 0.012,
+      "baseTokenAddress": "2UC5PbE1NfnUEFjsuVsrhrbjs4x12aLvHdQoqD4ZezcH",
+      "createdAt": "2026-12-04T10:51:44Z"
+    },
+    {
+      "address": "BFYpGjVi1MsEvfi1ptp6yRV89BgLrqn5bsErZe2mRNCK",
+      "dex": "meteora-dbc",
+      "name": "MUSK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2UC5PbE1NfnUEFjsuVsrhrbjs4x12aLvHdQoqD4ZezcH",
+      "createdAt": "2026-12-04T10:51:44Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "56A4As1Ed5qkzHy1oTeNnd17YbrDeWFYri4aCNNqpump",
+  "kind": "token",
+  "mint": "56A4As1Ed5qkzHy1oTeNnd17YbrDeWFYri4aCNNqpump",
+  "meta": {
+    "address": "56A4As1Ed5qkzHy1oTeNnd17YbrDeWFYri4aCNNqpump",
+    "name": "P=NP",
+    "symbol": "P=NP",
+    "imageUrl": "https://assets.geckoterminal.com/t0if4tmi4z1kcoww1jauj8t1iyop"
+  },
+  "pools": [
+    {
+      "address": "4LU6iC4Qw9pkkGXqGYeGEb9jxNFba72P2uRsFN6qCu14",
+      "dex": "pumpswap",
+      "name": "P=NP / SOL",
+      "reserveUsd": 1255.2935,
+      "baseTokenAddress": "56A4As1Ed5qkzHy1oTeNnd17YbrDeWFYri4aCNNqpump",
+      "createdAt": "2026-12-05T01:50:24Z"
+    },
+    {
+      "address": "4wpuZPrr3yQZPgSHym47UDRD6FbEsp6dTxFaZjK5wo4G",
+      "dex": "pump-fun",
+      "name": "P=NP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "56A4As1Ed5qkzHy1oTeNnd17YbrDeWFYri4aCNNqpump",
+      "createdAt": "2026-12-05T01:50:24Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

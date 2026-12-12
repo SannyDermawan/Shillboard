@@ -1,0 +1,30 @@
+{
+  "address": "SH5PRNv1NctVQKnYN29jryi9XXALur4G5eouqC5pump",
+  "kind": "token",
+  "mint": "SH5PRNv1NctVQKnYN29jryi9XXALur4G5eouqC5pump",
+  "meta": {
+    "address": "SH5PRNv1NctVQKnYN29jryi9XXALur4G5eouqC5pump",
+    "name": "der",
+    "symbol": "der",
+    "imageUrl": "https://assets.geckoterminal.com/jg554929gyw1ll4w070rvv48dgbj"
+  },
+  "pools": [
+    {
+      "address": "Hj1iQKyo6Z9kLGM5jxd2yQEjGCFh2CWtMPrR1sSJEUDa",
+      "dex": "pumpswap",
+      "name": "der / SOL",
+      "reserveUsd": 1384.343,
+      "baseTokenAddress": "SH5PRNv1NctVQKnYN29jryi9XXALur4G5eouqC5pump",
+      "createdAt": "2026-12-09T07:38:55Z"
+    },
+    {
+      "address": "9EXv64FxxZvgWWRPR4kZe2e5kJhqubkFiHMF5mAU67GX",
+      "dex": "pump-fun",
+      "name": "der / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "SH5PRNv1NctVQKnYN29jryi9XXALur4G5eouqC5pump",
+      "createdAt": "2026-12-09T07:36:29Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

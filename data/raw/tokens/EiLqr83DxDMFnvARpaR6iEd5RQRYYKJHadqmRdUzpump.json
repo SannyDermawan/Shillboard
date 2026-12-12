@@ -1,0 +1,46 @@
+{
+  "address": "EiLqr83DxDMFnvARpaR6iEd5RQRYYKJHadqmRdUzpump",
+  "kind": "token",
+  "mint": "EiLqr83DxDMFnvARpaR6iEd5RQRYYKJHadqmRdUzpump",
+  "meta": {
+    "address": "EiLqr83DxDMFnvARpaR6iEd5RQRYYKJHadqmRdUzpump",
+    "name": "Lemon",
+    "symbol": "Lemon",
+    "imageUrl": "https://assets.geckoterminal.com/ifzvo2efd8tsg7k089ewaiu9uelf"
+  },
+  "pools": [
+    {
+      "address": "BNrXsLohAMCoKo2uNnvjAwhAfMYrYyxZz93iD9on3Nz8",
+      "dex": "pumpswap",
+      "name": "Lemon / SOL",
+      "reserveUsd": 1304.4029,
+      "baseTokenAddress": "EiLqr83DxDMFnvARpaR6iEd5RQRYYKJHadqmRdUzpump",
+      "createdAt": "2026-11-08T09:18:12Z"
+    },
+    {
+      "address": "13AEUbQJZax5zRVNFjnLoD5MpFTT4FTw84gsFFsd9bJ6",
+      "dex": "pump-fun",
+      "name": "Blemon / Lemon",
+      "reserveUsd": 877.3477,
+      "baseTokenAddress": "2YEdhaFiEfBL2JYDGJV4MfvfBT69K7BaRf2TieH2pump",
+      "createdAt": "2026-11-08T09:18:40Z"
+    },
+    {
+      "address": "4vmowZnncEpCkvi8qdW7EPaM4aqjes8N7CuaHUZBUNSe",
+      "dex": "pump-fun",
+      "name": "Melon / Lemon",
+      "reserveUsd": 44.3204,
+      "baseTokenAddress": "Cr23bpFspHU7UooFcgX2r6rRXGf9eMiBSFxtK952pump",
+      "createdAt": "2026-11-08T09:19:35Z"
+    },
+    {
+      "address": "F4ooUPEu2L9vF1fEitZVpw8U1d2kNcEP8fsphnXqXris",
+      "dex": "pump-fun",
+      "name": "Lemon / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EiLqr83DxDMFnvARpaR6iEd5RQRYYKJHadqmRdUzpump",
+      "createdAt": "2026-11-08T09:00:03Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

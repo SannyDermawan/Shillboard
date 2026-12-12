@@ -1,0 +1,30 @@
+{
+  "address": "DQG5U4L2NCooK2yQGPRugcbJf3QgBnZmzAu99angpump",
+  "kind": "token",
+  "mint": "DQG5U4L2NCooK2yQGPRugcbJf3QgBnZmzAu99angpump",
+  "meta": {
+    "address": "DQG5U4L2NCooK2yQGPRugcbJf3QgBnZmzAu99angpump",
+    "name": "Bonocoin",
+    "symbol": "Bono",
+    "imageUrl": "https://assets.geckoterminal.com/id22t5ajha6zjp6b0h915dv224nj"
+  },
+  "pools": [
+    {
+      "address": "5FgJaFF76FBeuBnMHkLzVLxjNWhbq41jdFr7ZjrX5xqv",
+      "dex": "pumpswap",
+      "name": "Bono / SOL",
+      "reserveUsd": 1190.3242,
+      "baseTokenAddress": "DQG5U4L2NCooK2yQGPRugcbJf3QgBnZmzAu99angpump",
+      "createdAt": "2026-12-02T20:56:02Z"
+    },
+    {
+      "address": "GWmtgdsVbauxAuWyBApRfvY5enM21uKSpLRQJCcAjpzS",
+      "dex": "pump-fun",
+      "name": "Bono / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DQG5U4L2NCooK2yQGPRugcbJf3QgBnZmzAu99angpump",
+      "createdAt": "2026-12-02T20:54:23Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

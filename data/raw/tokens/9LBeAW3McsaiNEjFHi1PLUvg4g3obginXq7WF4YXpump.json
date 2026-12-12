@@ -1,0 +1,38 @@
+{
+  "address": "9LBeAW3McsaiNEjFHi1PLUvg4g3obginXq7WF4YXpump",
+  "kind": "token",
+  "mint": "9LBeAW3McsaiNEjFHi1PLUvg4g3obginXq7WF4YXpump",
+  "meta": {
+    "address": "9LBeAW3McsaiNEjFHi1PLUvg4g3obginXq7WF4YXpump",
+    "name": "PokeClash League",
+    "symbol": "PKL",
+    "imageUrl": "https://assets.geckoterminal.com/30jov9xvq3g847ngec5tapkp1myo"
+  },
+  "pools": [
+    {
+      "address": "48qna6KLa4AQi6PYqP1SnMWswnC9L3fhsssHuJ7H5oPM",
+      "dex": "pumpswap",
+      "name": "PKL / SOL",
+      "reserveUsd": 6131.6633,
+      "baseTokenAddress": "9LBeAW3McsaiNEjFHi1PLUvg4g3obginXq7WF4YXpump",
+      "createdAt": "2026-11-08T00:30:22Z"
+    },
+    {
+      "address": "FMmt6DsmMtfyrdNbEDYrtQfrmS6GX9VQzivyjKNsg32W",
+      "dex": "pump-fun",
+      "name": "PKLCAT / PKL",
+      "reserveUsd": 559.9606,
+      "baseTokenAddress": "7DGXAkPfwrUoLZLQtZPrsV7gJSj2nH3VG4aZN4Qgpump",
+      "createdAt": "2026-11-05T10:22:58Z"
+    },
+    {
+      "address": "HTD6iygudSzPEk4XnpA9WKh8Ybe9g5g168E89a6A245F",
+      "dex": "pump-fun",
+      "name": "PKL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9LBeAW3McsaiNEjFHi1PLUvg4g3obginXq7WF4YXpump",
+      "createdAt": "2026-11-04T15:00:11Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

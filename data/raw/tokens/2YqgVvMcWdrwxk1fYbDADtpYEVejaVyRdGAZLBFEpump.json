@@ -1,0 +1,30 @@
+{
+  "address": "2YqgVvMcWdrwxk1fYbDADtpYEVejaVyRdGAZLBFEpump",
+  "kind": "token",
+  "mint": "2YqgVvMcWdrwxk1fYbDADtpYEVejaVyRdGAZLBFEpump",
+  "meta": {
+    "address": "2YqgVvMcWdrwxk1fYbDADtpYEVejaVyRdGAZLBFEpump",
+    "name": "CARDIFIER",
+    "symbol": "CARDIFIER",
+    "imageUrl": "https://assets.geckoterminal.com/xv07kbd736l75ca8leiowldtrvvy"
+  },
+  "pools": [
+    {
+      "address": "7VbpGRfDQfcAs7v4YZePg7NZ56G5cLJ2xZVSjmRunuUt",
+      "dex": "meteora-damm-v2",
+      "name": "CARDIFIER / SOL",
+      "reserveUsd": 1.9939,
+      "baseTokenAddress": "2YqgVvMcWdrwxk1fYbDADtpYEVejaVyRdGAZLBFEpump",
+      "createdAt": "2026-11-05T20:28:34Z"
+    },
+    {
+      "address": "3QE5bcF1kppyFRWJ4fbxgbAdLzk6MKRgLUsXHzdTLYko",
+      "dex": "pump-fun",
+      "name": "CARDIFIER / CARDS",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2YqgVvMcWdrwxk1fYbDADtpYEVejaVyRdGAZLBFEpump",
+      "createdAt": "2026-11-05T20:27:22Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

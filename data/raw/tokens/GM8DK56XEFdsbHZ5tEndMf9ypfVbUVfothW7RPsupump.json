@@ -1,0 +1,38 @@
+{
+  "address": "GM8DK56XEFdsbHZ5tEndMf9ypfVbUVfothW7RPsupump",
+  "kind": "token",
+  "mint": "GM8DK56XEFdsbHZ5tEndMf9ypfVbUVfothW7RPsupump",
+  "meta": {
+    "address": "GM8DK56XEFdsbHZ5tEndMf9ypfVbUVfothW7RPsupump",
+    "name": "Butthole",
+    "symbol": "BUTTHOLE",
+    "imageUrl": "https://assets.geckoterminal.com/4lblrit0d47nypjviruily2jhcal"
+  },
+  "pools": [
+    {
+      "address": "GGJz3W4Q5Hvq6mcr7WSepc3cHWh6zeERtetSKyAfs3YK",
+      "dex": "pump-fun",
+      "name": "BUTTHOLE / SOL",
+      "reserveUsd": 5851.34693199274,
+      "baseTokenAddress": "GM8DK56XEFdsbHZ5tEndMf9ypfVbUVfothW7RPsupump",
+      "createdAt": "2026-11-21T20:16:48Z"
+    },
+    {
+      "address": "8QDDdB6jKS41zvPDmetQPUxabNCMPL6FSsqvcU1KzNbm",
+      "dex": "pumpswap",
+      "name": "BUTTHOLE / SOL",
+      "reserveUsd": 1283.7066,
+      "baseTokenAddress": "GM8DK56XEFdsbHZ5tEndMf9ypfVbUVfothW7RPsupump",
+      "createdAt": "2026-11-21T20:19:06Z"
+    },
+    {
+      "address": "3HNyDZ2nR4XnTNeksSAoEnEWatvnZHj6Nc5vY4KH5EzF",
+      "dex": "meteora-damm-v2",
+      "name": "BUTTHOLE / SOL",
+      "reserveUsd": 3.13241762882297,
+      "baseTokenAddress": "GM8DK56XEFdsbHZ5tEndMf9ypfVbUVfothW7RPsupump",
+      "createdAt": "2026-11-21T20:19:59Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

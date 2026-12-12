@@ -1,0 +1,30 @@
+{
+  "address": "7r8BHAyyAdvkYEsa2M72EW86Ni9NQFv9SbopNrVWpump",
+  "kind": "token",
+  "mint": "7r8BHAyyAdvkYEsa2M72EW86Ni9NQFv9SbopNrVWpump",
+  "meta": {
+    "address": "7r8BHAyyAdvkYEsa2M72EW86Ni9NQFv9SbopNrVWpump",
+    "name": "Horsecoin",
+    "symbol": "HORSE",
+    "imageUrl": "https://assets.geckoterminal.com/cd1l98by7t05bc4lla2if76r8n9v"
+  },
+  "pools": [
+    {
+      "address": "36xERi5Fi4rHYmcCALbwWYY5NZXW4AhPHZ4aENaLT5uZ",
+      "dex": "pumpswap",
+      "name": "HORSE / SOL",
+      "reserveUsd": 1191.1604,
+      "baseTokenAddress": "7r8BHAyyAdvkYEsa2M72EW86Ni9NQFv9SbopNrVWpump",
+      "createdAt": "2026-12-12T03:52:24Z"
+    },
+    {
+      "address": "EdgYxZeyRDLFBkq9nRDT1ZP3uwHdZfvvAmDyheMfz2oP",
+      "dex": "pump-fun",
+      "name": "HORSE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7r8BHAyyAdvkYEsa2M72EW86Ni9NQFv9SbopNrVWpump",
+      "createdAt": "2026-12-12T03:52:24Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

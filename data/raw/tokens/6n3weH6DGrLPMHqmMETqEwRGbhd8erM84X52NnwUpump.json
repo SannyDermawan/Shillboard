@@ -1,0 +1,38 @@
+{
+  "address": "6n3weH6DGrLPMHqmMETqEwRGbhd8erM84X52NnwUpump",
+  "kind": "token",
+  "mint": "6n3weH6DGrLPMHqmMETqEwRGbhd8erM84X52NnwUpump",
+  "meta": {
+    "address": "6n3weH6DGrLPMHqmMETqEwRGbhd8erM84X52NnwUpump",
+    "name": "Vanish labs",
+    "symbol": "Vanish",
+    "imageUrl": "https://assets.geckoterminal.com/gf7ozetlfi9zqwassiy0oio9yu21"
+  },
+  "pools": [
+    {
+      "address": "EEKBRLc6UmwkMhVErJJPBr5mwwD6gbnjF4VGaq2EhpXa",
+      "dex": "pumpswap",
+      "name": "Vanish / SOL",
+      "reserveUsd": 1376.8076,
+      "baseTokenAddress": "6n3weH6DGrLPMHqmMETqEwRGbhd8erM84X52NnwUpump",
+      "createdAt": "2026-12-09T21:50:38Z"
+    },
+    {
+      "address": "BLTDhRvNgkWX4TdidqYZoyvzjzrAHuYBRVyUu2Uvxhcw",
+      "dex": "meteora-dlmm-pro",
+      "name": "Vanish / SOL",
+      "reserveUsd": 2.9683,
+      "baseTokenAddress": "6n3weH6DGrLPMHqmMETqEwRGbhd8erM84X52NnwUpump",
+      "createdAt": "2026-12-09T21:52:54Z"
+    },
+    {
+      "address": "CLMoqocLfiF53ZEXhvzPQ7wnj2DedT6Jaht21oViPnmi",
+      "dex": "pump-fun",
+      "name": "Vanish / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6n3weH6DGrLPMHqmMETqEwRGbhd8erM84X52NnwUpump",
+      "createdAt": "2026-12-09T21:48:53Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

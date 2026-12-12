@@ -1,0 +1,30 @@
+{
+  "address": "LzzrRKbZ6M4KccXZ8f4h5hNNtcQWaF4h9SHJuVwpump",
+  "kind": "token",
+  "mint": "LzzrRKbZ6M4KccXZ8f4h5hNNtcQWaF4h9SHJuVwpump",
+  "meta": {
+    "address": "LzzrRKbZ6M4KccXZ8f4h5hNNtcQWaF4h9SHJuVwpump",
+    "name": "Snack Narc",
+    "symbol": "SNACKNARC",
+    "imageUrl": "https://assets.geckoterminal.com/yt1c3udpfz4z9eep7rt75qfnue62"
+  },
+  "pools": [
+    {
+      "address": "94PNuxKtofrdZkHZYtCY4tXdXQk7EVNVEBZtjrJuPzvy",
+      "dex": "pumpswap",
+      "name": "SNACKNARC / SOL",
+      "reserveUsd": 1142.3211,
+      "baseTokenAddress": "LzzrRKbZ6M4KccXZ8f4h5hNNtcQWaF4h9SHJuVwpump",
+      "createdAt": "2026-12-09T05:16:41Z"
+    },
+    {
+      "address": "kL5xrPfDWDqmWtg24Z9QFJUUYZKByWWJXakeqsrzqUe",
+      "dex": "pump-fun",
+      "name": "SNACKNARC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "LzzrRKbZ6M4KccXZ8f4h5hNNtcQWaF4h9SHJuVwpump",
+      "createdAt": "2026-12-09T05:14:32Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

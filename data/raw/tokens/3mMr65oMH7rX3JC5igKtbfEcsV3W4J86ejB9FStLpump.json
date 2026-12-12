@@ -1,0 +1,30 @@
+{
+  "address": "3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump",
+  "kind": "token",
+  "mint": "3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump",
+  "meta": {
+    "address": "3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump",
+    "name": "Bubblana",
+    "symbol": "Bubblana",
+    "imageUrl": "https://assets.geckoterminal.com/afbovljujrwxyutmrsv2s595mvar"
+  },
+  "pools": [
+    {
+      "address": "5KKAVShG7te453pB5kV7mzdoSS1efcZT4FhNgARWVk4G",
+      "dex": "pumpswap",
+      "name": "Bubblana / SOL",
+      "reserveUsd": 4486.1124,
+      "baseTokenAddress": "3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump",
+      "createdAt": "2026-12-11T04:26:52Z"
+    },
+    {
+      "address": "GzG5JMaam1rEXeGunjiceXd3HqiFnxHwNaDVPQgc4Y7L",
+      "dex": "pump-fun",
+      "name": "Bubblana / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump",
+      "createdAt": "2026-12-11T04:22:52Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

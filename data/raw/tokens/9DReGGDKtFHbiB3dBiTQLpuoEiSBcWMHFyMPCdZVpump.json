@@ -1,0 +1,38 @@
+{
+  "address": "9DReGGDKtFHbiB3dBiTQLpuoEiSBcWMHFyMPCdZVpump",
+  "kind": "token",
+  "mint": "9DReGGDKtFHbiB3dBiTQLpuoEiSBcWMHFyMPCdZVpump",
+  "meta": {
+    "address": "9DReGGDKtFHbiB3dBiTQLpuoEiSBcWMHFyMPCdZVpump",
+    "name": "Schrödinger's Dog",
+    "symbol": "Schrödinger",
+    "imageUrl": "https://assets.geckoterminal.com/joe2c6m5zlyeiiqbd73x1hw6llqa"
+  },
+  "pools": [
+    {
+      "address": "EngiudujasyhSLHeFjLfX3BMem5BuXNWqLCbM29EXJnf",
+      "dex": "pumpswap",
+      "name": "Schrödinger / SOL",
+      "reserveUsd": 1197.6541,
+      "baseTokenAddress": "9DReGGDKtFHbiB3dBiTQLpuoEiSBcWMHFyMPCdZVpump",
+      "createdAt": "2026-12-04T07:51:31Z"
+    },
+    {
+      "address": "RfFFn7uXeoMYfMnwPUnL4NoucSkTWYLSF6E68LagjN2",
+      "dex": "meteora-damm-v2",
+      "name": "Schrödinger / SOL",
+      "reserveUsd": 8.02845696062565e-7,
+      "baseTokenAddress": "9DReGGDKtFHbiB3dBiTQLpuoEiSBcWMHFyMPCdZVpump",
+      "createdAt": "2026-12-04T07:53:49Z"
+    },
+    {
+      "address": "84qChMGR9u1ZyAn9moJmRVeoz7MKaKWx64vUVeJJrGbn",
+      "dex": "pump-fun",
+      "name": "Schrödinger / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9DReGGDKtFHbiB3dBiTQLpuoEiSBcWMHFyMPCdZVpump",
+      "createdAt": "2026-12-04T07:51:31Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

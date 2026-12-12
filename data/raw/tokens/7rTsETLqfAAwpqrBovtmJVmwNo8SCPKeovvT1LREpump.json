@@ -1,0 +1,46 @@
+{
+  "address": "7rTsETLqfAAwpqrBovtmJVmwNo8SCPKeovvT1LREpump",
+  "kind": "token",
+  "mint": "7rTsETLqfAAwpqrBovtmJVmwNo8SCPKeovvT1LREpump",
+  "meta": {
+    "address": "7rTsETLqfAAwpqrBovtmJVmwNo8SCPKeovvT1LREpump",
+    "name": "krog",
+    "symbol": "KROG",
+    "imageUrl": "https://assets.geckoterminal.com/z0q7tgr5hz1b5hzav3gil6kqi9bs"
+  },
+  "pools": [
+    {
+      "address": "4CKskFmwr4BGDB3eNjXhFcZvpBozRETYqCrsbo1ZqFdD",
+      "dex": "pumpswap",
+      "name": "KROG / SOL",
+      "reserveUsd": 1703.2468,
+      "baseTokenAddress": "7rTsETLqfAAwpqrBovtmJVmwNo8SCPKeovvT1LREpump",
+      "createdAt": "2026-12-04T00:30:50Z"
+    },
+    {
+      "address": "9Kz9MeYa23Gu47baw9FtnKqz5QXXZFR4oacRB5iP3jjv",
+      "dex": "orca",
+      "name": "KROG / TENEX",
+      "reserveUsd": 2.4541,
+      "baseTokenAddress": "7rTsETLqfAAwpqrBovtmJVmwNo8SCPKeovvT1LREpump",
+      "createdAt": "2026-12-04T01:45:49Z"
+    },
+    {
+      "address": "Ajysu18F79hfw2UaEigEf8jquGed8ToExksB9Tv5fR8A",
+      "dex": "meteora-damm-v2",
+      "name": "KROG / SOL",
+      "reserveUsd": 0.00000149843702100168,
+      "baseTokenAddress": "7rTsETLqfAAwpqrBovtmJVmwNo8SCPKeovvT1LREpump",
+      "createdAt": "2026-12-04T00:10:36Z"
+    },
+    {
+      "address": "Am5nXxc2UeqzdSP6SVeh2KHADjZFoJQuoewPMHjRSYDs",
+      "dex": "pump-fun",
+      "name": "KROG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7rTsETLqfAAwpqrBovtmJVmwNo8SCPKeovvT1LREpump",
+      "createdAt": "2026-12-04T00:09:59Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

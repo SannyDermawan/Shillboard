@@ -1,0 +1,30 @@
+{
+  "address": "FWrtYbukgGRxozggKzxgMJ78PQDFqgBHSJ8sd1MF1dPx",
+  "kind": "token",
+  "mint": "FWrtYbukgGRxozggKzxgMJ78PQDFqgBHSJ8sd1MF1dPx",
+  "meta": {
+    "address": "FWrtYbukgGRxozggKzxgMJ78PQDFqgBHSJ8sd1MF1dPx",
+    "name": "Koda",
+    "symbol": "Koda",
+    "imageUrl": "https://assets.geckoterminal.com/zeaphiv0wg5b4u2qrgyr5jsghepd"
+  },
+  "pools": [
+    {
+      "address": "6mcdY4KeGcUj5f7eD3pjCwyxXUSgYQEcQMcLcB2d7h9b",
+      "dex": "meteora-damm-v2",
+      "name": "Koda / SOL",
+      "reserveUsd": 0.00000123692452846554,
+      "baseTokenAddress": "FWrtYbukgGRxozggKzxgMJ78PQDFqgBHSJ8sd1MF1dPx",
+      "createdAt": "2026-11-18T13:45:58Z"
+    },
+    {
+      "address": "7VzDC1r3jEEWAq1mM33budLfDYgU7qUUnfq8k3Zjgbyn",
+      "dex": "pump-fun",
+      "name": "Koda / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FWrtYbukgGRxozggKzxgMJ78PQDFqgBHSJ8sd1MF1dPx",
+      "createdAt": "2026-11-18T13:23:39Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

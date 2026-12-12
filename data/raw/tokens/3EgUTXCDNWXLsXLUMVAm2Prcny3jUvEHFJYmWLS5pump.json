@@ -1,0 +1,38 @@
+{
+  "address": "3EgUTXCDNWXLsXLUMVAm2Prcny3jUvEHFJYmWLS5pump",
+  "kind": "token",
+  "mint": "3EgUTXCDNWXLsXLUMVAm2Prcny3jUvEHFJYmWLS5pump",
+  "meta": {
+    "address": "3EgUTXCDNWXLsXLUMVAm2Prcny3jUvEHFJYmWLS5pump",
+    "name": "OMEGALUL",
+    "symbol": "OMEGALUL",
+    "imageUrl": "https://assets.geckoterminal.com/a37nfiny4p3wt6jys2w48tya4n92"
+  },
+  "pools": [
+    {
+      "address": "61bEcxEAe9rv6RZGcBsY8XGLVYFA1WkaHqakgY7SxHku",
+      "dex": "pumpswap",
+      "name": "OMEGALUL / SOL",
+      "reserveUsd": 1235.4785,
+      "baseTokenAddress": "3EgUTXCDNWXLsXLUMVAm2Prcny3jUvEHFJYmWLS5pump",
+      "createdAt": "2026-12-04T00:10:38Z"
+    },
+    {
+      "address": "FgG4RR4P6rePU1BtCKHw41tEXfh7ptShc7bcYXs7GaYD",
+      "dex": "meteora-damm-v2",
+      "name": "OMEGALUL / SOL",
+      "reserveUsd": 6.80858929164353e-7,
+      "baseTokenAddress": "3EgUTXCDNWXLsXLUMVAm2Prcny3jUvEHFJYmWLS5pump",
+      "createdAt": "2026-12-04T00:10:31Z"
+    },
+    {
+      "address": "3LvUQ2q9AsEGfDyBdQwUjzJQeMTvZ5L3xfQ83zC7YnuR",
+      "dex": "pump-fun",
+      "name": "OMEGALUL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3EgUTXCDNWXLsXLUMVAm2Prcny3jUvEHFJYmWLS5pump",
+      "createdAt": "2026-12-04T00:01:40Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

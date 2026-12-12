@@ -1,0 +1,38 @@
+{
+  "address": "DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump",
+  "kind": "token",
+  "mint": "DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump",
+  "meta": {
+    "address": "DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump",
+    "name": "Buy and Do Nothing",
+    "symbol": "NOTHING",
+    "imageUrl": "https://assets.geckoterminal.com/fbda4c9h7vp41mt7lucy9m56ome0"
+  },
+  "pools": [
+    {
+      "address": "EfzkqAjn32Pu5CAXFXwaPxSv4bDfLWZmhGn94Fej6WtJ",
+      "dex": "pumpswap",
+      "name": "NOTHING / SOL",
+      "reserveUsd": 1212.256,
+      "baseTokenAddress": "DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump",
+      "createdAt": "2026-12-08T17:49:52Z"
+    },
+    {
+      "address": "998nTa1vqjNPxgk3VFTazBLmdCE9iCnAeb8nnNZffa7Y",
+      "dex": "pump-fun",
+      "name": "NOTHING / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump",
+      "createdAt": "2026-12-08T17:49:52Z"
+    },
+    {
+      "address": "8A6LBSWDPCXSHX6iwvQhi6Syc1mc7E5dEfZLnuX3gEUK",
+      "dex": "pump-fun",
+      "name": "SENDR / NOTHING",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6UiR4eiFRK2KPW6DYmwcw2nxCtxqcwbb4NwjwPqSqUvc",
+      "createdAt": "2026-12-08T17:57:53Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

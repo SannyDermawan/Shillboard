@@ -1,0 +1,38 @@
+{
+  "address": "9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump",
+  "kind": "token",
+  "mint": "9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump",
+  "meta": {
+    "address": "9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump",
+    "name": "Seg",
+    "symbol": "Seg",
+    "imageUrl": "https://assets.geckoterminal.com/5a2f64vd0seclrpa3y9zb1s9uy6o"
+  },
+  "pools": [
+    {
+      "address": "GDJ2VD7xBdy7VTts2xZnrnV6psVTPW2upB41pUVEWyVw",
+      "dex": "pumpswap",
+      "name": "Seg / SOL",
+      "reserveUsd": 1369.2119,
+      "baseTokenAddress": "9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump",
+      "createdAt": "2026-12-04T14:32:27Z"
+    },
+    {
+      "address": "ESUfNJWCNc4MucuS1vbnnhvAasvYdULfzYZ3F8TqPXQg",
+      "dex": "meteora",
+      "name": "Seg / SOL",
+      "reserveUsd": 15.4307,
+      "baseTokenAddress": "9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump",
+      "createdAt": "2026-12-04T16:54:10Z"
+    },
+    {
+      "address": "648usCCx5mkKennktxG384jrK7neB3QYYwccZKazkm3S",
+      "dex": "pump-fun",
+      "name": "Seg / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump",
+      "createdAt": "2026-12-04T14:21:22Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

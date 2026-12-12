@@ -1,0 +1,38 @@
+{
+  "address": "HNZ4ZUb8T7wV3ZDSqhSQ4cuVBpeNS5ur41WycQjvpump",
+  "kind": "token",
+  "mint": "HNZ4ZUb8T7wV3ZDSqhSQ4cuVBpeNS5ur41WycQjvpump",
+  "meta": {
+    "address": "HNZ4ZUb8T7wV3ZDSqhSQ4cuVBpeNS5ur41WycQjvpump",
+    "name": "Pairball",
+    "symbol": "PAIRBALL",
+    "imageUrl": "https://assets.geckoterminal.com/0jz8utggy4l51447h2f2u15rmtij"
+  },
+  "pools": [
+    {
+      "address": "EEkdCEUFyMSBjx3d7fnVgx2CK18Zv4MKoGNvTDsyVn3G",
+      "dex": "pumpswap",
+      "name": "PAIRBALL / SOL",
+      "reserveUsd": 1299.4879,
+      "baseTokenAddress": "HNZ4ZUb8T7wV3ZDSqhSQ4cuVBpeNS5ur41WycQjvpump",
+      "createdAt": "2026-11-27T23:59:10Z"
+    },
+    {
+      "address": "EuRKGdhnm8vQ17y7mitKnEf37NCChEJKLDvwVb8tKe1H",
+      "dex": "pump-fun",
+      "name": "PCAT / PAIRBALL",
+      "reserveUsd": 108.4234,
+      "baseTokenAddress": "DtABCPGnJUQFYb2ustQEFFnkJCAjrv7WaaoFy5YoVwk8",
+      "createdAt": "2026-11-27T23:34:36Z"
+    },
+    {
+      "address": "9w5Z8GEzGXGFix6Uy1N1y5yqf6jgoRWzvBMVsYa2d9qD",
+      "dex": "pump-fun",
+      "name": "PAIRBALL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HNZ4ZUb8T7wV3ZDSqhSQ4cuVBpeNS5ur41WycQjvpump",
+      "createdAt": "2026-11-27T23:32:58Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

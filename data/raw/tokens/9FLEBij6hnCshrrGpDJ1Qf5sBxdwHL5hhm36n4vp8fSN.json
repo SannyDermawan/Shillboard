@@ -1,0 +1,46 @@
+{
+  "address": "9FLEBij6hnCshrrGpDJ1Qf5sBxdwHL5hhm36n4vp8fSN",
+  "kind": "token",
+  "mint": "9FLEBij6hnCshrrGpDJ1Qf5sBxdwHL5hhm36n4vp8fSN",
+  "meta": {
+    "address": "9FLEBij6hnCshrrGpDJ1Qf5sBxdwHL5hhm36n4vp8fSN",
+    "name": "Quantcum",
+    "symbol": "Quantcum",
+    "imageUrl": "https://assets.geckoterminal.com/u01ybgq98ygn7pu3xkmwuro0w9jg"
+  },
+  "pools": [
+    {
+      "address": "EpdGBNPwUQgk6RKug8a6wkwSMAniT4uQJXBuP5W5fgoM",
+      "dex": "pumpswap",
+      "name": "Quantcum / SOL",
+      "reserveUsd": 1765.7086,
+      "baseTokenAddress": "9FLEBij6hnCshrrGpDJ1Qf5sBxdwHL5hhm36n4vp8fSN",
+      "createdAt": "2026-12-03T10:47:27Z"
+    },
+    {
+      "address": "9RcrwzrvmQmfSHBtigDZUpwXnjj788kBJWSgATw3WUjP",
+      "dex": "pump-fun",
+      "name": "Quantpump / Quantcum",
+      "reserveUsd": 671.0015,
+      "baseTokenAddress": "EYd669oKsozAGMRkpMtRs3tH2G6We8zLbpEEyBUXpump",
+      "createdAt": "2026-12-03T11:27:46Z"
+    },
+    {
+      "address": "9yxa4LbhVYe53D2p3cUfANMQSpXWzJWUxrozNv69ZrhE",
+      "dex": "pump-fun",
+      "name": "CUM / Quantcum",
+      "reserveUsd": 662.6198,
+      "baseTokenAddress": "F6sPLX7pMSr2brWu4BWU3peTnpWxDV7RdgcA7tnNpump",
+      "createdAt": "2026-12-03T11:16:00Z"
+    },
+    {
+      "address": "C4z6gNKjJFJzMTjM3PVcyEwaoxsemfnwffCQAYpSPx2v",
+      "dex": "pump-fun",
+      "name": "Quantcum / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9FLEBij6hnCshrrGpDJ1Qf5sBxdwHL5hhm36n4vp8fSN",
+      "createdAt": "2026-12-03T10:29:05Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

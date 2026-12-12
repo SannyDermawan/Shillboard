@@ -1,0 +1,38 @@
+{
+  "address": "3jfkfmwdd7e9pqZWkgEFGoWX3NXbvEBFbxkBBVbgpump",
+  "kind": "token",
+  "mint": "3jfkfmwdd7e9pqZWkgEFGoWX3NXbvEBFbxkBBVbgpump",
+  "meta": {
+    "address": "3jfkfmwdd7e9pqZWkgEFGoWX3NXbvEBFbxkBBVbgpump",
+    "name": "Timmy",
+    "symbol": "TIMMY",
+    "imageUrl": "https://assets.geckoterminal.com/xlbl75m64ugndy4btt47cgiqykt1"
+  },
+  "pools": [
+    {
+      "address": "HuQfkSzKYspYr6ArGAH3oDME2bvd9PhPDHN2kbCUkXeo",
+      "dex": "pumpswap",
+      "name": "TIMMY / SOL",
+      "reserveUsd": 1243.6368,
+      "baseTokenAddress": "3jfkfmwdd7e9pqZWkgEFGoWX3NXbvEBFbxkBBVbgpump",
+      "createdAt": "2026-12-03T20:54:24Z"
+    },
+    {
+      "address": "7se5YMFUPWksz6rDhjZnJCcMHMumt6Fw6fLsvvQRaBDx",
+      "dex": "meteora-damm-v2",
+      "name": "TIMMY / SOL",
+      "reserveUsd": 0.00000117346391163558,
+      "baseTokenAddress": "3jfkfmwdd7e9pqZWkgEFGoWX3NXbvEBFbxkBBVbgpump",
+      "createdAt": "2026-12-03T20:59:50Z"
+    },
+    {
+      "address": "EczbBc6Xi1q2Ed7wLrykcPpjdbJDhxBxKXoZtRcZCrqq",
+      "dex": "pump-fun",
+      "name": "TIMMY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3jfkfmwdd7e9pqZWkgEFGoWX3NXbvEBFbxkBBVbgpump",
+      "createdAt": "2026-11-28T16:04:00Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

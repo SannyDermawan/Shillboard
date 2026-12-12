@@ -1,0 +1,30 @@
+{
+  "address": "AQiTiTtpnkYwnnJWuGakQWCcLgicEYhhBjd9HBKhpump",
+  "kind": "token",
+  "mint": "AQiTiTtpnkYwnnJWuGakQWCcLgicEYhhBjd9HBKhpump",
+  "meta": {
+    "address": "AQiTiTtpnkYwnnJWuGakQWCcLgicEYhhBjd9HBKhpump",
+    "name": "TESLA COIN",
+    "symbol": "TESLA",
+    "imageUrl": "https://assets.geckoterminal.com/wvq76hen7xfew5isc0hsdtv0gciz"
+  },
+  "pools": [
+    {
+      "address": "ENLqioUouKPNBENUqZ98rbpH6anZoycKfhRdUf7Fuan7",
+      "dex": "pumpswap",
+      "name": "TESLA / SOL",
+      "reserveUsd": 1294.0821,
+      "baseTokenAddress": "AQiTiTtpnkYwnnJWuGakQWCcLgicEYhhBjd9HBKhpump",
+      "createdAt": "2026-12-11T00:35:47Z"
+    },
+    {
+      "address": "1HQvdZEnbkbJWyYoGpfL2XUFTVaW8DRMZTg2bMUDYBN",
+      "dex": "pump-fun",
+      "name": "TESLA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AQiTiTtpnkYwnnJWuGakQWCcLgicEYhhBjd9HBKhpump",
+      "createdAt": "2026-12-11T00:35:36Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

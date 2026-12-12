@@ -1,0 +1,30 @@
+{
+  "address": "CcTwKBS9AdiFbH6LNyQinAea1D4Yhh7nM8tQZ3BKpump",
+  "kind": "token",
+  "mint": "CcTwKBS9AdiFbH6LNyQinAea1D4Yhh7nM8tQZ3BKpump",
+  "meta": {
+    "address": "CcTwKBS9AdiFbH6LNyQinAea1D4Yhh7nM8tQZ3BKpump",
+    "name": "Ring Cat",
+    "symbol": "RCAT",
+    "imageUrl": "https://assets.geckoterminal.com/2uajnyabmpmlaksh5b2drka2dagg"
+  },
+  "pools": [
+    {
+      "address": "9GdR16tJZ1ygDBs8PJeyY13uEBaq4TPZFkHvvPjhQjXa",
+      "dex": "meteora-damm-v2",
+      "name": "RCAT / SOL",
+      "reserveUsd": 5.94835899771007e-7,
+      "baseTokenAddress": "CcTwKBS9AdiFbH6LNyQinAea1D4Yhh7nM8tQZ3BKpump",
+      "createdAt": "2026-11-10T15:12:46Z"
+    },
+    {
+      "address": "BgvMBGn11nWQTyBAXzW9FMoAuphuYxjTSDkMuCXn16Wf",
+      "dex": "pump-fun",
+      "name": "RCAT / hSOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CcTwKBS9AdiFbH6LNyQinAea1D4Yhh7nM8tQZ3BKpump",
+      "createdAt": "2026-11-10T14:40:02Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,54 @@
+{
+  "address": "FxYMLiGye21twjrobubsHhgzffX4ma1QWygBvxHTLnPS",
+  "kind": "token",
+  "mint": "FxYMLiGye21twjrobubsHhgzffX4ma1QWygBvxHTLnPS",
+  "meta": {
+    "address": "FxYMLiGye21twjrobubsHhgzffX4ma1QWygBvxHTLnPS",
+    "name": "black swan event",
+    "symbol": "dodo",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FGwjBQYi7BA54c5j6UWUz5pJwwWiVQG7CbtAu3zcAp7A",
+      "dex": "pumpswap",
+      "name": "dodo / SOL",
+      "reserveUsd": 4174.5325,
+      "baseTokenAddress": "FxYMLiGye21twjrobubsHhgzffX4ma1QWygBvxHTLnPS",
+      "createdAt": "2026-12-05T23:05:14Z"
+    },
+    {
+      "address": "Yhrh3ZcitXmBp2MFH5wHy2nRNbEmGhriQmuPn7miEKd",
+      "dex": "pump-fun",
+      "name": "qDODO / dodo",
+      "reserveUsd": 815.3238,
+      "baseTokenAddress": "BWZ7EKsaH8iTZ7Cic4NCF6VkxSyPfx5LaEnbDTcdvDCF",
+      "createdAt": "2026-12-05T23:18:31Z"
+    },
+    {
+      "address": "5HJrJQtom1QEM95PzV8eSpVwBZvjsh8BZqKr71UAmT1Y",
+      "dex": "meteora",
+      "name": "dodo / SOL",
+      "reserveUsd": 80.4587,
+      "baseTokenAddress": "FxYMLiGye21twjrobubsHhgzffX4ma1QWygBvxHTLnPS",
+      "createdAt": "2026-12-06T01:23:00Z"
+    },
+    {
+      "address": "8Ro1jiuPRxvX6kRW4UmJgQmWMk6ifDKSjkAExatZy7QU",
+      "dex": "meteora-damm-v2",
+      "name": "dodo / SOL",
+      "reserveUsd": 24.0504,
+      "baseTokenAddress": "FxYMLiGye21twjrobubsHhgzffX4ma1QWygBvxHTLnPS",
+      "createdAt": "2025-09-28T17:20:02Z"
+    },
+    {
+      "address": "7FSfaKpqmS4asNeBcFL7hp1DVhFG5BiTQPo1tM5FVkhJ",
+      "dex": "pump-fun",
+      "name": "dodo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FxYMLiGye21twjrobubsHhgzffX4ma1QWygBvxHTLnPS",
+      "createdAt": "2025-07-22T02:52:03Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "AynzTiFZFAwszWMmrmoBj6SSRw9U3eaQ15hq8cbWpump",
+  "kind": "token",
+  "mint": "AynzTiFZFAwszWMmrmoBj6SSRw9U3eaQ15hq8cbWpump",
+  "meta": {
+    "address": "AynzTiFZFAwszWMmrmoBj6SSRw9U3eaQ15hq8cbWpump",
+    "name": "Clavicular",
+    "symbol": "CLAVICULAR",
+    "imageUrl": "https://assets.geckoterminal.com/lzjj9h4m5iy9s6nul19o2zghr5eo"
+  },
+  "pools": [
+    {
+      "address": "8KQeN4kDLzU9bQWf2gMfLki4xmXmAJueFPVUsqHJp5WX",
+      "dex": "pumpswap",
+      "name": "CLAVICULAR / SOL",
+      "reserveUsd": 1171.2368,
+      "baseTokenAddress": "AynzTiFZFAwszWMmrmoBj6SSRw9U3eaQ15hq8cbWpump",
+      "createdAt": "2026-12-09T02:46:56Z"
+    },
+    {
+      "address": "7qaMdsMCZZKVSurXq5NykzXjhWfdrmvBHs4BRGN11hSX",
+      "dex": "pump-fun",
+      "name": "CLAVICULAR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AynzTiFZFAwszWMmrmoBj6SSRw9U3eaQ15hq8cbWpump",
+      "createdAt": "2026-12-09T02:46:56Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

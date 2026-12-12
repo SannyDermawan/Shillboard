@@ -1,0 +1,30 @@
+{
+  "address": "8jgShVRG8WSmBnUgS3pfeTsxYNQFYeghcPsbowukpump",
+  "kind": "token",
+  "mint": "8jgShVRG8WSmBnUgS3pfeTsxYNQFYeghcPsbowukpump",
+  "meta": {
+    "address": "8jgShVRG8WSmBnUgS3pfeTsxYNQFYeghcPsbowukpump",
+    "name": "$1 and a dream",
+    "symbol": "$1",
+    "imageUrl": "https://assets.geckoterminal.com/3gyep0kivrrl8mjdp4havud6zrqd"
+  },
+  "pools": [
+    {
+      "address": "34DYpcVUNieJT4b11KuetjXyXLxzDT9zcTsth5Yb3vpW",
+      "dex": "pumpswap",
+      "name": "$1 / SOL",
+      "reserveUsd": 1310.1387,
+      "baseTokenAddress": "8jgShVRG8WSmBnUgS3pfeTsxYNQFYeghcPsbowukpump",
+      "createdAt": "2026-12-09T23:00:18Z"
+    },
+    {
+      "address": "HPinB2eAm6gG7LJHZVh6QF7U2nW1DeWWCJarjii5J1xb",
+      "dex": "pump-fun",
+      "name": "$1 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8jgShVRG8WSmBnUgS3pfeTsxYNQFYeghcPsbowukpump",
+      "createdAt": "2026-12-09T22:52:19Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

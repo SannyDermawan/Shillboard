@@ -1,0 +1,38 @@
+{
+  "address": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump",
+  "kind": "token",
+  "mint": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump",
+  "meta": {
+    "address": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump",
+    "name": "HOLD Act",
+    "symbol": "HOLD",
+    "imageUrl": "https://assets.geckoterminal.com/1cuysf36dklr43k7ghr3s37wafej"
+  },
+  "pools": [
+    {
+      "address": "HpHVgYFGpr7oH5v3w8DEJP2GiyRAyWa4xe77T51LNd9E",
+      "dex": "pumpswap",
+      "name": "HOLD / SOL",
+      "reserveUsd": 1541.7125,
+      "baseTokenAddress": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump",
+      "createdAt": "2026-12-09T21:58:13Z"
+    },
+    {
+      "address": "EMFLsx2yeJEa83wBmG6upr3Ax3vqgtKth1RxjkR91LPB",
+      "dex": "meteora-damm-v2",
+      "name": "PEPE / HOLD",
+      "reserveUsd": 0.0811,
+      "baseTokenAddress": "21Dt6Ne2tQ8wQ5j6G2zahtF1tskJqRmtSaaSwXjyBJVz",
+      "createdAt": "2026-12-10T04:31:13Z"
+    },
+    {
+      "address": "J44VC68K4w9KT4tY6PimYt7xaCCitRcArmR9wLr14LFB",
+      "dex": "pump-fun",
+      "name": "HOLD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump",
+      "createdAt": "2026-12-09T21:58:13Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

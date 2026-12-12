@@ -1,0 +1,30 @@
+{
+  "address": "9GD3CxLHz9LJfAkTDKMn25GTxoCN6HoNqYcYWz7fpump",
+  "kind": "token",
+  "mint": "9GD3CxLHz9LJfAkTDKMn25GTxoCN6HoNqYcYWz7fpump",
+  "meta": {
+    "address": "9GD3CxLHz9LJfAkTDKMn25GTxoCN6HoNqYcYWz7fpump",
+    "name": "Bitcoin Pepe",
+    "symbol": "BITPE",
+    "imageUrl": "https://assets.geckoterminal.com/vn7advctyrsmtp92bfkoqqqq28n0"
+  },
+  "pools": [
+    {
+      "address": "EYeTkkbqrKHjyyjNgH6KPpNPGrseBeGYD2NLiNw2sHfZ",
+      "dex": "pumpswap",
+      "name": "BITPE / SOL",
+      "reserveUsd": 1237.4022,
+      "baseTokenAddress": "9GD3CxLHz9LJfAkTDKMn25GTxoCN6HoNqYcYWz7fpump",
+      "createdAt": "2026-12-08T21:23:37Z"
+    },
+    {
+      "address": "8m7FHCLVK1tmkoEddTCqk3TK68TFtKj6z4iMJd5QMzQx",
+      "dex": "pump-fun",
+      "name": "BITPE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9GD3CxLHz9LJfAkTDKMn25GTxoCN6HoNqYcYWz7fpump",
+      "createdAt": "2026-12-08T21:23:37Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

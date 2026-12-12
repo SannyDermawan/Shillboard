@@ -1,0 +1,30 @@
+{
+  "address": "EFhm3BocqHJEviw4cAFJ5HWddZYy1sqpTyMADxMBpump",
+  "kind": "token",
+  "mint": "EFhm3BocqHJEviw4cAFJ5HWddZYy1sqpTyMADxMBpump",
+  "meta": {
+    "address": "EFhm3BocqHJEviw4cAFJ5HWddZYy1sqpTyMADxMBpump",
+    "name": "Soltum",
+    "symbol": "SOLTUM",
+    "imageUrl": "https://assets.geckoterminal.com/q7rwkwqqqqsqa8apjuz8ieqcnui8"
+  },
+  "pools": [
+    {
+      "address": "NVsquG6Bvo5FEhLEtXB7YmdQEZaMCzXynoCtgqNnZg4",
+      "dex": "pumpswap",
+      "name": "SOLTUM / SOL",
+      "reserveUsd": 5935.7443,
+      "baseTokenAddress": "EFhm3BocqHJEviw4cAFJ5HWddZYy1sqpTyMADxMBpump",
+      "createdAt": "2026-12-08T03:25:04Z"
+    },
+    {
+      "address": "4Ywp8UYrQGUMD99BDnn5EZz5c3x5SkkLJnEMnwD1AvqF",
+      "dex": "pump-fun",
+      "name": "SOLTUM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EFhm3BocqHJEviw4cAFJ5HWddZYy1sqpTyMADxMBpump",
+      "createdAt": "2026-12-07T15:20:46Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

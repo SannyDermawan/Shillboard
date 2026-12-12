@@ -1,0 +1,30 @@
+{
+  "address": "5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump",
+  "kind": "token",
+  "mint": "5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump",
+  "meta": {
+    "address": "5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump",
+    "name": "MoonPepe",
+    "symbol": "MoonPepe",
+    "imageUrl": "https://assets.geckoterminal.com/ka2lncdakyor08gagufkx7lnn4le"
+  },
+  "pools": [
+    {
+      "address": "GNtJkpiQpofZHKFdMN1RcR5gi1jBCuA3fWQnZr28RBCX",
+      "dex": "pumpswap",
+      "name": "MoonPepe / SOL",
+      "reserveUsd": 1218.4013,
+      "baseTokenAddress": "5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump",
+      "createdAt": "2026-12-12T03:32:44Z"
+    },
+    {
+      "address": "5johhyi38zhuHhsZ6LTQex856LApJ3an5EK291Bgk5Td",
+      "dex": "pump-fun",
+      "name": "MoonPepe / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump",
+      "createdAt": "2026-12-12T03:32:44Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

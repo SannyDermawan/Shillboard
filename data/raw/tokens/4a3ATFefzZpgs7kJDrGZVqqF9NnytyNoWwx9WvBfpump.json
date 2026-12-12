@@ -1,0 +1,30 @@
+{
+  "address": "4a3ATFefzZpgs7kJDrGZVqqF9NnytyNoWwx9WvBfpump",
+  "kind": "token",
+  "mint": "4a3ATFefzZpgs7kJDrGZVqqF9NnytyNoWwx9WvBfpump",
+  "meta": {
+    "address": "4a3ATFefzZpgs7kJDrGZVqqF9NnytyNoWwx9WvBfpump",
+    "name": "DugeCoin",
+    "symbol": "DUGE",
+    "imageUrl": "https://assets.geckoterminal.com/sq15zozkrqs4q2u8yzcvgxco8a6p"
+  },
+  "pools": [
+    {
+      "address": "EhNFKQ4PEEtcA6MxFhCs1ZgrERCp7K1NYBgM6mYM4Q19",
+      "dex": "pumpswap",
+      "name": "DUGE / SOL",
+      "reserveUsd": 1244.9009,
+      "baseTokenAddress": "4a3ATFefzZpgs7kJDrGZVqqF9NnytyNoWwx9WvBfpump",
+      "createdAt": "2026-12-09T03:26:15Z"
+    },
+    {
+      "address": "2CGgtUkvmctSZnVVZZZfKHQGqp9jcAD7DXtHYME66tWk",
+      "dex": "pump-fun",
+      "name": "DUGE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4a3ATFefzZpgs7kJDrGZVqqF9NnytyNoWwx9WvBfpump",
+      "createdAt": "2026-12-09T03:26:15Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

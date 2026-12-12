@@ -1,0 +1,30 @@
+{
+  "address": "2BybRkv4fLKisswNjPcsYjL18qfwHoBdUKQpps2zpump",
+  "kind": "token",
+  "mint": "2BybRkv4fLKisswNjPcsYjL18qfwHoBdUKQpps2zpump",
+  "meta": {
+    "address": "2BybRkv4fLKisswNjPcsYjL18qfwHoBdUKQpps2zpump",
+    "name": "SCATCOIN",
+    "symbol": "SCAT",
+    "imageUrl": "https://assets.geckoterminal.com/hzpvxlxzsx0t3ix6op0dfja8trgb"
+  },
+  "pools": [
+    {
+      "address": "BtaAHFuBQZmV2tA4zXMEHniFD88jXA59A5aaFNvxqEfv",
+      "dex": "pumpswap",
+      "name": "SCAT / SOL",
+      "reserveUsd": 1624.81,
+      "baseTokenAddress": "2BybRkv4fLKisswNjPcsYjL18qfwHoBdUKQpps2zpump",
+      "createdAt": "2026-12-12T14:49:56Z"
+    },
+    {
+      "address": "55ZsNS6U2KQT2gS4MRhLx2QKYRULGaGrZaURK1eupxGt",
+      "dex": "pump-fun",
+      "name": "SCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2BybRkv4fLKisswNjPcsYjL18qfwHoBdUKQpps2zpump",
+      "createdAt": "2026-12-12T14:49:20Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

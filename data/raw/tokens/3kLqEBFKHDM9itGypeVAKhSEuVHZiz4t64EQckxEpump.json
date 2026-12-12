@@ -1,0 +1,30 @@
+{
+  "address": "3kLqEBFKHDM9itGypeVAKhSEuVHZiz4t64EQckxEpump",
+  "kind": "token",
+  "mint": "3kLqEBFKHDM9itGypeVAKhSEuVHZiz4t64EQckxEpump",
+  "meta": {
+    "address": "3kLqEBFKHDM9itGypeVAKhSEuVHZiz4t64EQckxEpump",
+    "name": "ちびちゃん",
+    "symbol": "Chibi",
+    "imageUrl": "https://assets.geckoterminal.com/lo1rwm3gctn4e7bpz3agf9cl4pj4"
+  },
+  "pools": [
+    {
+      "address": "733Baybn7u3MgKV5h9zxuJMjNCSXtCBkRV8GzvdY3t6G",
+      "dex": "pumpswap",
+      "name": "Chibi / SOL",
+      "reserveUsd": 1261.817,
+      "baseTokenAddress": "3kLqEBFKHDM9itGypeVAKhSEuVHZiz4t64EQckxEpump",
+      "createdAt": "2026-12-10T23:26:05Z"
+    },
+    {
+      "address": "84wW9fh3LCZPgCj78xKgUEWJX2fWTz2McQUcxSpPc7pg",
+      "dex": "pump-fun",
+      "name": "Chibi / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3kLqEBFKHDM9itGypeVAKhSEuVHZiz4t64EQckxEpump",
+      "createdAt": "2026-12-10T23:24:48Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,46 @@
+{
+  "address": "EMqhxiPtkmZPzYEtT3JS9z9iESQFNfsKfTdbihgEpump",
+  "kind": "token",
+  "mint": "EMqhxiPtkmZPzYEtT3JS9z9iESQFNfsKfTdbihgEpump",
+  "meta": {
+    "address": "EMqhxiPtkmZPzYEtT3JS9z9iESQFNfsKfTdbihgEpump",
+    "name": "Animal Influencers",
+    "symbol": "AI",
+    "imageUrl": "https://assets.geckoterminal.com/lwbt2zmrrpdigka0veq8it6s1teh"
+  },
+  "pools": [
+    {
+      "address": "EXGC1ioDc3Zd8DoaixbUT7orsUoerPq1gcfPeSE7EWT9",
+      "dex": "pumpswap",
+      "name": "AI / SOL",
+      "reserveUsd": 1277.1569,
+      "baseTokenAddress": "EMqhxiPtkmZPzYEtT3JS9z9iESQFNfsKfTdbihgEpump",
+      "createdAt": "2026-12-06T00:53:51Z"
+    },
+    {
+      "address": "F7WuLTtpexFov9Tv78LjmpSH6LQ9RzdJSsbY8q4oxuaM",
+      "dex": "pump-fun",
+      "name": "Ham / AI",
+      "reserveUsd": 14.2718,
+      "baseTokenAddress": "8BBtkoCfAWCmhGGWZi9Jypb65pv7m4ci7wBjyJu3pump",
+      "createdAt": "2026-12-06T01:10:07Z"
+    },
+    {
+      "address": "4tX275TtL54xPLLeA3RvbXkyVeDjdMfd7WLS2Wu7LADp",
+      "dex": "meteora-dlmm-pro",
+      "name": "AI / SOL",
+      "reserveUsd": 3.184,
+      "baseTokenAddress": "EMqhxiPtkmZPzYEtT3JS9z9iESQFNfsKfTdbihgEpump",
+      "createdAt": "2026-12-06T01:02:35Z"
+    },
+    {
+      "address": "DjEsohtNnbZCXJsDumfPEJeKs6SrUCrxCne2cbg7B7oV",
+      "dex": "pump-fun",
+      "name": "AI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EMqhxiPtkmZPzYEtT3JS9z9iESQFNfsKfTdbihgEpump",
+      "createdAt": "2026-12-06T00:53:07Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

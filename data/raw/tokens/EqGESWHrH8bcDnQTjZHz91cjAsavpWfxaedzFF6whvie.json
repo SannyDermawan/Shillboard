@@ -1,0 +1,38 @@
+{
+  "address": "EqGESWHrH8bcDnQTjZHz91cjAsavpWfxaedzFF6whvie",
+  "kind": "token",
+  "mint": "EqGESWHrH8bcDnQTjZHz91cjAsavpWfxaedzFF6whvie",
+  "meta": {
+    "address": "EqGESWHrH8bcDnQTjZHz91cjAsavpWfxaedzFF6whvie",
+    "name": "Universal Epic Income",
+    "symbol": "UEI",
+    "imageUrl": "https://assets.geckoterminal.com/4iurg2rq2zbtuwwgg0bce9s4hb4m"
+  },
+  "pools": [
+    {
+      "address": "H8wtge2dMMjS8KtRuisDURygQxk2SAMxacoMMrQCsW9v",
+      "dex": "meteora",
+      "name": "UEI / SOL",
+      "reserveUsd": 235.9715,
+      "baseTokenAddress": "EqGESWHrH8bcDnQTjZHz91cjAsavpWfxaedzFF6whvie",
+      "createdAt": "2026-12-08T20:00:27Z"
+    },
+    {
+      "address": "7Cq7RTuDc34eWTPE2Yv1Xqcd4DWLKs7bMdYDM84WEGBC",
+      "dex": "meteora-dlmm-pro",
+      "name": "UEI / SOL",
+      "reserveUsd": 1.5889,
+      "baseTokenAddress": "EqGESWHrH8bcDnQTjZHz91cjAsavpWfxaedzFF6whvie",
+      "createdAt": "2026-12-08T19:57:43Z"
+    },
+    {
+      "address": "8BmgrYsUd685Jef9h7UrQetJqWokMTcPLeLLR99qAUKR",
+      "dex": "pump-fun",
+      "name": "UEI / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EqGESWHrH8bcDnQTjZHz91cjAsavpWfxaedzFF6whvie",
+      "createdAt": "2026-12-07T02:01:23Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

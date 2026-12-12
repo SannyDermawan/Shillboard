@@ -1,0 +1,30 @@
+{
+  "address": "48Ex2eDRkUgaxaEFUCQhivf2ekLzuK63yyj6EA2uFfMo",
+  "kind": "token",
+  "mint": "48Ex2eDRkUgaxaEFUCQhivf2ekLzuK63yyj6EA2uFfMo",
+  "meta": {
+    "address": "48Ex2eDRkUgaxaEFUCQhivf2ekLzuK63yyj6EA2uFfMo",
+    "name": "DOME",
+    "symbol": "DOME",
+    "imageUrl": "https://assets.geckoterminal.com/45vbcvz3uj4aoubleshr61u748a8"
+  },
+  "pools": [
+    {
+      "address": "9T71Ndx3Jd7zeA6W2yXHNdV9wgr4vmL5W69BeUXVxfLx",
+      "dex": "raydium",
+      "name": "DOME / SOL",
+      "reserveUsd": 2416.8816,
+      "baseTokenAddress": "48Ex2eDRkUgaxaEFUCQhivf2ekLzuK63yyj6EA2uFfMo",
+      "createdAt": "2026-11-16T22:59:55Z"
+    },
+    {
+      "address": "6tQ4uaps6AEhWGkjN5gqQrJ12p5TEBHWzzsSHTMwTAeB",
+      "dex": "raydium-launchlab",
+      "name": "DOME / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "48Ex2eDRkUgaxaEFUCQhivf2ekLzuK63yyj6EA2uFfMo",
+      "createdAt": "2026-11-16T14:47:30Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

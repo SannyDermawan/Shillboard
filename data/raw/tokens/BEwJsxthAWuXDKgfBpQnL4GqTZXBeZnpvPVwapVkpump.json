@@ -1,0 +1,30 @@
+{
+  "address": "BEwJsxthAWuXDKgfBpQnL4GqTZXBeZnpvPVwapVkpump",
+  "kind": "token",
+  "mint": "BEwJsxthAWuXDKgfBpQnL4GqTZXBeZnpvPVwapVkpump",
+  "meta": {
+    "address": "BEwJsxthAWuXDKgfBpQnL4GqTZXBeZnpvPVwapVkpump",
+    "name": "RWA INU",
+    "symbol": "RWAINU",
+    "imageUrl": "https://assets.geckoterminal.com/qj8p735d6if4ubr14k89sokvli0b"
+  },
+  "pools": [
+    {
+      "address": "8uS3WhiDRMjzGY9eDMpv6FbqBk4U9YdTgqXXyAgcWdc4",
+      "dex": "pump-fun",
+      "name": "RWAINU / OPNW",
+      "reserveUsd": 9580.84529762511,
+      "baseTokenAddress": "BEwJsxthAWuXDKgfBpQnL4GqTZXBeZnpvPVwapVkpump",
+      "createdAt": "2026-11-23T22:00:12Z"
+    },
+    {
+      "address": "BppDdco7E89HF7Rutc3rzyf1joamrxscT1cMVpq2XoYd",
+      "dex": "meteora-damm-v2",
+      "name": "RWAINU / SOL",
+      "reserveUsd": 3.50142518182262e-7,
+      "baseTokenAddress": "BEwJsxthAWuXDKgfBpQnL4GqTZXBeZnpvPVwapVkpump",
+      "createdAt": "2026-11-23T22:38:25Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

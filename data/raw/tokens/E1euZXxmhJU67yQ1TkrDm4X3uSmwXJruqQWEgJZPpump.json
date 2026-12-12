@@ -1,0 +1,30 @@
+{
+  "address": "E1euZXxmhJU67yQ1TkrDm4X3uSmwXJruqQWEgJZPpump",
+  "kind": "token",
+  "mint": "E1euZXxmhJU67yQ1TkrDm4X3uSmwXJruqQWEgJZPpump",
+  "meta": {
+    "address": "E1euZXxmhJU67yQ1TkrDm4X3uSmwXJruqQWEgJZPpump",
+    "name": "Zanara",
+    "symbol": "Zanara",
+    "imageUrl": "https://assets.geckoterminal.com/tp6953tuurs3y4c4vpyswhsx0qky"
+  },
+  "pools": [
+    {
+      "address": "3bcPSbFvTk91FLyMxcvmeogvxcpaF6jdxCgGazc7ZLJt",
+      "dex": "pumpswap",
+      "name": "Zanara / SOL",
+      "reserveUsd": 1357.4086,
+      "baseTokenAddress": "E1euZXxmhJU67yQ1TkrDm4X3uSmwXJruqQWEgJZPpump",
+      "createdAt": "2026-12-06T19:22:32Z"
+    },
+    {
+      "address": "xD81QJvBb2qPmhnq1BBQh3wH8CtscRwQbooJREYtFU6",
+      "dex": "pump-fun",
+      "name": "Zanara / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E1euZXxmhJU67yQ1TkrDm4X3uSmwXJruqQWEgJZPpump",
+      "createdAt": "2026-12-06T19:21:40Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

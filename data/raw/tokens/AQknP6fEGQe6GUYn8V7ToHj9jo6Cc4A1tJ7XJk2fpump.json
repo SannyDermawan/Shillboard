@@ -1,0 +1,38 @@
+{
+  "address": "AQknP6fEGQe6GUYn8V7ToHj9jo6Cc4A1tJ7XJk2fpump",
+  "kind": "token",
+  "mint": "AQknP6fEGQe6GUYn8V7ToHj9jo6Cc4A1tJ7XJk2fpump",
+  "meta": {
+    "address": "AQknP6fEGQe6GUYn8V7ToHj9jo6Cc4A1tJ7XJk2fpump",
+    "name": "Fiona the Hippo",
+    "symbol": "Fiona",
+    "imageUrl": "https://assets.geckoterminal.com/xhel25zief0ildpzpfk9nhi65xu8"
+  },
+  "pools": [
+    {
+      "address": "iY1eXpmHoxuH9TjKCjRckKxQR2wLDCrb4i38qbPujbr",
+      "dex": "pump-fun",
+      "name": "Fiona / SOL",
+      "reserveUsd": 6019.1409,
+      "baseTokenAddress": "AQknP6fEGQe6GUYn8V7ToHj9jo6Cc4A1tJ7XJk2fpump",
+      "createdAt": "2026-05-30T01:39:13Z"
+    },
+    {
+      "address": "BfYn9GZ3as2SL2DWpJd7XnXhyDm4v1WuGwJ6csqUAMs5",
+      "dex": "pumpswap",
+      "name": "Fiona / SOL",
+      "reserveUsd": 1218.1083,
+      "baseTokenAddress": "AQknP6fEGQe6GUYn8V7ToHj9jo6Cc4A1tJ7XJk2fpump",
+      "createdAt": "2026-11-24T05:42:03Z"
+    },
+    {
+      "address": "3cVk5mpX692ZkcDrRJSXmeUvwctVcRPPPgwzdCkyaPnS",
+      "dex": "raydium",
+      "name": "Fiona / FIONA",
+      "reserveUsd": 121.2129,
+      "baseTokenAddress": "AQknP6fEGQe6GUYn8V7ToHj9jo6Cc4A1tJ7XJk2fpump",
+      "createdAt": "2026-11-24T07:08:03Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

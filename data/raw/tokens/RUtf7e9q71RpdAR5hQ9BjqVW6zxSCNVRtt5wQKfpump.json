@@ -1,0 +1,38 @@
+{
+  "address": "RUtf7e9q71RpdAR5hQ9BjqVW6zxSCNVRtt5wQKfpump",
+  "kind": "token",
+  "mint": "RUtf7e9q71RpdAR5hQ9BjqVW6zxSCNVRtt5wQKfpump",
+  "meta": {
+    "address": "RUtf7e9q71RpdAR5hQ9BjqVW6zxSCNVRtt5wQKfpump",
+    "name": "Quantum Solana",
+    "symbol": "QSOL",
+    "imageUrl": "https://assets.geckoterminal.com/95empu64evjzjpuwypv4fui3isqf"
+  },
+  "pools": [
+    {
+      "address": "ChjjpUYb7bL4RPnjx9XQWcEVd4jq83TSdVqq2kKHtQ21",
+      "dex": "pump-fun",
+      "name": "QSOL / SOL",
+      "reserveUsd": 4942.071,
+      "baseTokenAddress": "RUtf7e9q71RpdAR5hQ9BjqVW6zxSCNVRtt5wQKfpump",
+      "createdAt": "2026-12-10T04:43:07Z"
+    },
+    {
+      "address": "ELTSnK8wRRKHgjbhKiyrFtQERPPXKa5baa1zw4aKVVyP",
+      "dex": "pumpswap",
+      "name": "QSOL / SOL",
+      "reserveUsd": 1384.6242,
+      "baseTokenAddress": "RUtf7e9q71RpdAR5hQ9BjqVW6zxSCNVRtt5wQKfpump",
+      "createdAt": "2026-12-10T05:01:48Z"
+    },
+    {
+      "address": "2R1BMq54X37hpGseJstF1sk8Sm8qSEpziGs8psAdTXa1",
+      "dex": "pump-fun",
+      "name": "QEPE / QSOL",
+      "reserveUsd": 520.7866,
+      "baseTokenAddress": "HzeqjzhUTbunioXGRUqNr8quCKQCcept8TTmU6dnpump",
+      "createdAt": "2026-12-10T05:10:01Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

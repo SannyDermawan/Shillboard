@@ -1,0 +1,30 @@
+{
+  "address": "572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump",
+  "kind": "token",
+  "mint": "572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump",
+  "meta": {
+    "address": "572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump",
+    "name": "Potatude",
+    "symbol": "Potatude",
+    "imageUrl": "https://assets.geckoterminal.com/z4tz898rcyxjw35lhtyg1lase8zb"
+  },
+  "pools": [
+    {
+      "address": "2cGdmFsJgrXiuwAGjjNuJvDWeQUKRtWtLaLeYi9aD5Be",
+      "dex": "pumpswap",
+      "name": "Potatude / SOL",
+      "reserveUsd": 1532.5142,
+      "baseTokenAddress": "572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump",
+      "createdAt": "2026-12-05T02:20:13Z"
+    },
+    {
+      "address": "DvKT81NyTPS2so5fd5cFpkRNqu2gm8SGF7sn2vdS7K8q",
+      "dex": "pump-fun",
+      "name": "Potatude / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump",
+      "createdAt": "2026-12-05T02:07:52Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

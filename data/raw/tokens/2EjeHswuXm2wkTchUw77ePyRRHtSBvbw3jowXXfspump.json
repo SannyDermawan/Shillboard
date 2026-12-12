@@ -1,0 +1,30 @@
+{
+  "address": "2EjeHswuXm2wkTchUw77ePyRRHtSBvbw3jowXXfspump",
+  "kind": "token",
+  "mint": "2EjeHswuXm2wkTchUw77ePyRRHtSBvbw3jowXXfspump",
+  "meta": {
+    "address": "2EjeHswuXm2wkTchUw77ePyRRHtSBvbw3jowXXfspump",
+    "name": "Pois Cat",
+    "symbol": "POCAT",
+    "imageUrl": "https://assets.geckoterminal.com/mqklhprnktt2prxvyerxl64ulgy8"
+  },
+  "pools": [
+    {
+      "address": "4WELZ8Cj5gdSmQEWAS2sP7rauFdCjgcXwwxCKk1SSWTn",
+      "dex": "pumpswap",
+      "name": "POCAT / SOL",
+      "reserveUsd": 1222.3022,
+      "baseTokenAddress": "2EjeHswuXm2wkTchUw77ePyRRHtSBvbw3jowXXfspump",
+      "createdAt": "2026-12-04T17:40:57Z"
+    },
+    {
+      "address": "A9WnAdzF4JarUpT2iZwn7YsNq4D8s3WU8KiJFqFaPfEv",
+      "dex": "pump-fun",
+      "name": "POCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2EjeHswuXm2wkTchUw77ePyRRHtSBvbw3jowXXfspump",
+      "createdAt": "2026-12-04T17:40:57Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

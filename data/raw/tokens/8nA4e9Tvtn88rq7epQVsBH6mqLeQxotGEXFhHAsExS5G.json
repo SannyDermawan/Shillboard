@@ -1,0 +1,38 @@
+{
+  "address": "8nA4e9Tvtn88rq7epQVsBH6mqLeQxotGEXFhHAsExS5G",
+  "kind": "token",
+  "mint": "8nA4e9Tvtn88rq7epQVsBH6mqLeQxotGEXFhHAsExS5G",
+  "meta": {
+    "address": "8nA4e9Tvtn88rq7epQVsBH6mqLeQxotGEXFhHAsExS5G",
+    "name": "So Did Jesus",
+    "symbol": "JESUS",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FSrnXB7JJNQoesJa9cfUGbfwMb8xsC57AN4rUs9DpRvZ",
+      "dex": "pumpswap",
+      "name": "JESUS / SOL",
+      "reserveUsd": 25260.3956,
+      "baseTokenAddress": "8nA4e9Tvtn88rq7epQVsBH6mqLeQxotGEXFhHAsExS5G",
+      "createdAt": "2026-12-04T09:00:21Z"
+    },
+    {
+      "address": "BcsbvPbyXM8tRgtD4iu1JYVp42Puz9mD6rPAN328nJn3",
+      "dex": "meteora-damm-v2",
+      "name": "JESUS / SOL",
+      "reserveUsd": 0.0476,
+      "baseTokenAddress": "8nA4e9Tvtn88rq7epQVsBH6mqLeQxotGEXFhHAsExS5G",
+      "createdAt": "2026-12-04T09:00:21Z"
+    },
+    {
+      "address": "7mLX21K1DzdKPiBTz2FBVeDbuwcZLSXWuebvZEJVvyXW",
+      "dex": "meteora-dbc",
+      "name": "JESUS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8nA4e9Tvtn88rq7epQVsBH6mqLeQxotGEXFhHAsExS5G",
+      "createdAt": "2026-12-04T09:00:21Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

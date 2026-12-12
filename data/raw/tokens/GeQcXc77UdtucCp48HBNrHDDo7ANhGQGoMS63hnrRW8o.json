@@ -1,0 +1,38 @@
+{
+  "address": "GeQcXc77UdtucCp48HBNrHDDo7ANhGQGoMS63hnrRW8o",
+  "kind": "token",
+  "mint": "GeQcXc77UdtucCp48HBNrHDDo7ANhGQGoMS63hnrRW8o",
+  "meta": {
+    "address": "GeQcXc77UdtucCp48HBNrHDDo7ANhGQGoMS63hnrRW8o",
+    "name": "Solvex",
+    "symbol": "SOLVEX",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "EC9zZVipW3acFYV9WDbGJaXAD8uzd2qTdPjJCtYW1k3x",
+      "dex": "meteora-damm-v2",
+      "name": "SOLVEX / SOL",
+      "reserveUsd": 0.0124,
+      "baseTokenAddress": "GeQcXc77UdtucCp48HBNrHDDo7ANhGQGoMS63hnrRW8o",
+      "createdAt": "2026-12-08T00:54:43Z"
+    },
+    {
+      "address": "7Gh9GzZndJHd9TqiSArYAWZCdpDwbXnRNsHzEkRMjXbC",
+      "dex": "pumpswap",
+      "name": "SOLVEX / SOL",
+      "reserveUsd": 0.00002198378459,
+      "baseTokenAddress": "GeQcXc77UdtucCp48HBNrHDDo7ANhGQGoMS63hnrRW8o",
+      "createdAt": "2026-12-08T00:54:43Z"
+    },
+    {
+      "address": "5S6ooqvgr56CiJ9h1JtMDDxKe6xLDCMncm4a1jfzJwmW",
+      "dex": "meteora-dbc",
+      "name": "SOLVEX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GeQcXc77UdtucCp48HBNrHDDo7ANhGQGoMS63hnrRW8o",
+      "createdAt": "2026-12-08T00:54:43Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

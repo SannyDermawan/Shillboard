@@ -1,0 +1,54 @@
+{
+  "address": "F5eymT86pT8TEV81WbNviTX9RgyNTJ4jausUgfnipump",
+  "kind": "token",
+  "mint": "F5eymT86pT8TEV81WbNviTX9RgyNTJ4jausUgfnipump",
+  "meta": {
+    "address": "F5eymT86pT8TEV81WbNviTX9RgyNTJ4jausUgfnipump",
+    "name": "Super intelligent Beauty",
+    "symbol": "SI-01",
+    "imageUrl": "https://assets.geckoterminal.com/ws8yf3xjmyy59dwu8ivvachs2bfw"
+  },
+  "pools": [
+    {
+      "address": "H9c87iYqaeeecyoSx6fyCZWj9xpDghVFkCVCxNbEmr54",
+      "dex": "meteora-dlmm-pro",
+      "name": "SI-01 / SOL",
+      "reserveUsd": 0.000644995706353531,
+      "baseTokenAddress": "F5eymT86pT8TEV81WbNviTX9RgyNTJ4jausUgfnipump",
+      "createdAt": "2026-12-10T06:18:02Z"
+    },
+    {
+      "address": "F26wTXrj8bQzHhLXPDRj1EeKB49uvt7sPskzf1WnCzfp",
+      "dex": "meteora",
+      "name": "SI-01 / SOL",
+      "reserveUsd": 0.00006565176913,
+      "baseTokenAddress": "F5eymT86pT8TEV81WbNviTX9RgyNTJ4jausUgfnipump",
+      "createdAt": "2026-12-08T00:02:54Z"
+    },
+    {
+      "address": "4jLHDLiG1go1EKQMVRTFqNWjWux832f2Vd55K6BkaoTa",
+      "dex": "meteora-damm-v2",
+      "name": "SI-01 / SOL",
+      "reserveUsd": 4.18651874127142e-7,
+      "baseTokenAddress": "F5eymT86pT8TEV81WbNviTX9RgyNTJ4jausUgfnipump",
+      "createdAt": "2026-12-07T06:52:34Z"
+    },
+    {
+      "address": "9yySJ7dADBoTLKoRLSvRofUVmK8GZdmrwfYAcbjk2svG",
+      "dex": "meteora-damm-v2",
+      "name": "SI-01 / SOL",
+      "reserveUsd": 2.40528185869865e-7,
+      "baseTokenAddress": "F5eymT86pT8TEV81WbNviTX9RgyNTJ4jausUgfnipump",
+      "createdAt": "2026-12-07T21:06:22Z"
+    },
+    {
+      "address": "9FopBjPYaDrbn4ehzS32WWVeDZoHUSTCvUSyAVhKapnP",
+      "dex": "pump-fun",
+      "name": "SI-01 / AgenC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F5eymT86pT8TEV81WbNviTX9RgyNTJ4jausUgfnipump",
+      "createdAt": "2026-10-26T08:32:36Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

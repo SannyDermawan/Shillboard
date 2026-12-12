@@ -1,0 +1,38 @@
+{
+  "address": "AZmSsYKyTc6SwvPnbKeB7fxmyRGVmaJJSuWdDLC9YS5e",
+  "kind": "token",
+  "mint": "AZmSsYKyTc6SwvPnbKeB7fxmyRGVmaJJSuWdDLC9YS5e",
+  "meta": {
+    "address": "AZmSsYKyTc6SwvPnbKeB7fxmyRGVmaJJSuWdDLC9YS5e",
+    "name": "Speter",
+    "symbol": "Speter",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "AxEQdqXqSpFegMRQwNMhzyfwDVoN5Eo7v1QtgihJiDUp",
+      "dex": "pumpswap",
+      "name": "Speter / SOL",
+      "reserveUsd": 0.0001982314956,
+      "baseTokenAddress": "AZmSsYKyTc6SwvPnbKeB7fxmyRGVmaJJSuWdDLC9YS5e",
+      "createdAt": "2026-12-04T09:40:36Z"
+    },
+    {
+      "address": "H6RiCsW1RXmYXGTnSZ1PazPjTbaWhV8ko5YvhCDzCFsK",
+      "dex": "meteora-damm-v2",
+      "name": "Speter / SOL",
+      "reserveUsd": 0.00000130649691756235,
+      "baseTokenAddress": "AZmSsYKyTc6SwvPnbKeB7fxmyRGVmaJJSuWdDLC9YS5e",
+      "createdAt": "2026-12-04T09:40:36Z"
+    },
+    {
+      "address": "8nXwXsKcBJFWDZt56DZ2cARsoMuKFF2GaXUyepSKgFVZ",
+      "dex": "meteora-dbc",
+      "name": "Speter / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AZmSsYKyTc6SwvPnbKeB7fxmyRGVmaJJSuWdDLC9YS5e",
+      "createdAt": "2026-12-04T09:40:36Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

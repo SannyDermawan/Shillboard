@@ -1,0 +1,30 @@
+{
+  "address": "9NYARwcxuf41oph31mDrjbwpcq4w96cVyvCqdDCJpump",
+  "kind": "token",
+  "mint": "9NYARwcxuf41oph31mDrjbwpcq4w96cVyvCqdDCJpump",
+  "meta": {
+    "address": "9NYARwcxuf41oph31mDrjbwpcq4w96cVyvCqdDCJpump",
+    "name": "Reputation",
+    "symbol": "REP",
+    "imageUrl": "https://assets.geckoterminal.com/tdl5b8aclq12o3kx3764o2s2c381"
+  },
+  "pools": [
+    {
+      "address": "CLHknprGV4nKaPEab3Z8DxEcVnVhDvgJMpB3EDRFDpM9",
+      "dex": "pumpswap",
+      "name": "REP / SOL",
+      "reserveUsd": 1425.122,
+      "baseTokenAddress": "9NYARwcxuf41oph31mDrjbwpcq4w96cVyvCqdDCJpump",
+      "createdAt": "2026-10-14T20:29:18Z"
+    },
+    {
+      "address": "SEQa88aDjjG18ukAwdbRqW3QeYJd9LAtn7uy5hQthBb",
+      "dex": "pump-fun",
+      "name": "REP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9NYARwcxuf41oph31mDrjbwpcq4w96cVyvCqdDCJpump",
+      "createdAt": "2026-10-14T18:33:19Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

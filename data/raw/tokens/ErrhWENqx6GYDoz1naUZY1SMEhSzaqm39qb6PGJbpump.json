@@ -1,0 +1,38 @@
+{
+  "address": "ErrhWENqx6GYDoz1naUZY1SMEhSzaqm39qb6PGJbpump",
+  "kind": "token",
+  "mint": "ErrhWENqx6GYDoz1naUZY1SMEhSzaqm39qb6PGJbpump",
+  "meta": {
+    "address": "ErrhWENqx6GYDoz1naUZY1SMEhSzaqm39qb6PGJbpump",
+    "name": "Copycats",
+    "symbol": "CCATS",
+    "imageUrl": "https://assets.geckoterminal.com/mysnbbc8r8pvhb2sgaqtl2m2xlal"
+  },
+  "pools": [
+    {
+      "address": "5e22cFaShn7mcp7pZEgQ4CTBvRU6bH1Z7VhxxJnoQTPC",
+      "dex": "pump-fun",
+      "name": "CCATS / SOL",
+      "reserveUsd": 5982.6379,
+      "baseTokenAddress": "ErrhWENqx6GYDoz1naUZY1SMEhSzaqm39qb6PGJbpump",
+      "createdAt": "2026-11-26T12:56:40Z"
+    },
+    {
+      "address": "HYLsDRU1EVHdBMxyDX8vcuGpUVYKNNijLTvXeafbeXDk",
+      "dex": "pumpswap",
+      "name": "CCATS / SOL",
+      "reserveUsd": 1720.6338,
+      "baseTokenAddress": "ErrhWENqx6GYDoz1naUZY1SMEhSzaqm39qb6PGJbpump",
+      "createdAt": "2026-11-26T13:14:55Z"
+    },
+    {
+      "address": "FXoCqs2dBgcfQV1VnEznMX2GJ5XbWoxnH5oikhmratcz",
+      "dex": "hadron",
+      "name": "CCATS / SOL",
+      "reserveUsd": 12.7735,
+      "baseTokenAddress": "ErrhWENqx6GYDoz1naUZY1SMEhSzaqm39qb6PGJbpump",
+      "createdAt": "2026-11-26T13:16:57Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,38 @@
+{
+  "address": "2YV1ccAy3fDepK8BUzYiPvm1iNUbNxPcWxRR2SLjpump",
+  "kind": "token",
+  "mint": "2YV1ccAy3fDepK8BUzYiPvm1iNUbNxPcWxRR2SLjpump",
+  "meta": {
+    "address": "2YV1ccAy3fDepK8BUzYiPvm1iNUbNxPcWxRR2SLjpump",
+    "name": "PORK",
+    "symbol": "PORK",
+    "imageUrl": "https://assets.geckoterminal.com/5w76bfqexj17sovw0ax583du71ip"
+  },
+  "pools": [
+    {
+      "address": "3QV3JAsNQUyFLWygHhcCQt1PbwUPsmsY68eQdreuCVQe",
+      "dex": "orca",
+      "name": "PORK / SOL",
+      "reserveUsd": 87.7336,
+      "baseTokenAddress": "2YV1ccAy3fDepK8BUzYiPvm1iNUbNxPcWxRR2SLjpump",
+      "createdAt": "2026-11-23T22:01:21Z"
+    },
+    {
+      "address": "7EkhnRUWxpKRkvnBHg5s39eeq7om3yB5p2dN9JvdvgBg",
+      "dex": "meteora-damm-v2",
+      "name": "PORK / SOL",
+      "reserveUsd": 0.9837,
+      "baseTokenAddress": "2YV1ccAy3fDepK8BUzYiPvm1iNUbNxPcWxRR2SLjpump",
+      "createdAt": "2026-11-23T21:16:49Z"
+    },
+    {
+      "address": "5Xsy2cHaP6tRNm2q8VKwZ36ZLEaJvYSUuJUNrJ5tJ4BK",
+      "dex": "pump-fun",
+      "name": "PORK / pepe",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2YV1ccAy3fDepK8BUzYiPvm1iNUbNxPcWxRR2SLjpump",
+      "createdAt": "2026-11-23T21:10:51Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

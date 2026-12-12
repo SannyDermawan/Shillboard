@@ -1,0 +1,38 @@
+{
+  "address": "6a2shyo9ZATW2ajWgRXACMW97PnR8DEYiyNdmeeu5ahz",
+  "kind": "token",
+  "mint": "6a2shyo9ZATW2ajWgRXACMW97PnR8DEYiyNdmeeu5ahz",
+  "meta": {
+    "address": "6a2shyo9ZATW2ajWgRXACMW97PnR8DEYiyNdmeeu5ahz",
+    "name": "Jeff",
+    "symbol": "Jeff",
+    "imageUrl": "https://assets.geckoterminal.com/s8wfr2re5lvtbz6zfskeyr79cnbk"
+  },
+  "pools": [
+    {
+      "address": "9j3UkWUXeGe86ceMxJiyAd8ZvNeeJH6gfhNWW7Rr8kyS",
+      "dex": "meteora-damm-v2",
+      "name": "Jeff / SOL",
+      "reserveUsd": 0.1461,
+      "baseTokenAddress": "6a2shyo9ZATW2ajWgRXACMW97PnR8DEYiyNdmeeu5ahz",
+      "createdAt": "2026-12-04T22:31:39Z"
+    },
+    {
+      "address": "FNifiHXSnkPa46HhXREYbp8GoVnFEqcHkoVrWwkhnUZx",
+      "dex": "pumpswap",
+      "name": "Jeff / SOL",
+      "reserveUsd": 0.0061,
+      "baseTokenAddress": "6a2shyo9ZATW2ajWgRXACMW97PnR8DEYiyNdmeeu5ahz",
+      "createdAt": "2026-12-04T22:31:48Z"
+    },
+    {
+      "address": "2oWiQJzhhu4nFgvAYLusNQURyAu2nKMamnjyjt2kWqwZ",
+      "dex": "meteora-dbc",
+      "name": "Jeff / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6a2shyo9ZATW2ajWgRXACMW97PnR8DEYiyNdmeeu5ahz",
+      "createdAt": "2026-12-04T22:31:39Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

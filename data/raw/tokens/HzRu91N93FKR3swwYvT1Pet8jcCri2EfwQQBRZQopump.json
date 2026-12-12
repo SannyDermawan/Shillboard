@@ -1,0 +1,30 @@
+{
+  "address": "HzRu91N93FKR3swwYvT1Pet8jcCri2EfwQQBRZQopump",
+  "kind": "token",
+  "mint": "HzRu91N93FKR3swwYvT1Pet8jcCri2EfwQQBRZQopump",
+  "meta": {
+    "address": "HzRu91N93FKR3swwYvT1Pet8jcCri2EfwQQBRZQopump",
+    "name": "Nothing Burger",
+    "symbol": "Burger",
+    "imageUrl": "https://assets.geckoterminal.com/zigi3zvb03feides074ikvl1i8rq"
+  },
+  "pools": [
+    {
+      "address": "5iCxT79w7w9REdbvRfW2WxUHqJvKaVo2i61qPEcWkZgB",
+      "dex": "pumpswap",
+      "name": "Burger / SOL",
+      "reserveUsd": 1414.8116,
+      "baseTokenAddress": "HzRu91N93FKR3swwYvT1Pet8jcCri2EfwQQBRZQopump",
+      "createdAt": "2026-12-04T19:33:16Z"
+    },
+    {
+      "address": "EfDRwuh9j6d7dRVx1xwszbSnd5CCxD4wFeQXtu6ifdsb",
+      "dex": "pump-fun",
+      "name": "Burger / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HzRu91N93FKR3swwYvT1Pet8jcCri2EfwQQBRZQopump",
+      "createdAt": "2026-12-04T19:19:20Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

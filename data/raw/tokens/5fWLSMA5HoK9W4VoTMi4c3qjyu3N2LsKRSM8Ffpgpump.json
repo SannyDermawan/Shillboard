@@ -1,0 +1,38 @@
+{
+  "address": "5fWLSMA5HoK9W4VoTMi4c3qjyu3N2LsKRSM8Ffpgpump",
+  "kind": "token",
+  "mint": "5fWLSMA5HoK9W4VoTMi4c3qjyu3N2LsKRSM8Ffpgpump",
+  "meta": {
+    "address": "5fWLSMA5HoK9W4VoTMi4c3qjyu3N2LsKRSM8Ffpgpump",
+    "name": "Santa Hat Cult",
+    "symbol": "SANTAHAT",
+    "imageUrl": "https://assets.geckoterminal.com/6au99gor2aj8ulr7bd1ehcnfd32h"
+  },
+  "pools": [
+    {
+      "address": "8HiZDC3u6LNKVuSY8pfN9QbnnWrFgE3V8GvZQw3xgBKz",
+      "dex": "pump-fun",
+      "name": "SANTAHAT / SOL",
+      "reserveUsd": 5915.44585513557,
+      "baseTokenAddress": "5fWLSMA5HoK9W4VoTMi4c3qjyu3N2LsKRSM8Ffpgpump",
+      "createdAt": "2026-11-22T00:43:42Z"
+    },
+    {
+      "address": "GYXYoHHykFXQro7DgCuYbL9XdY1hTA2txSwQ9We7xMFe",
+      "dex": "pumpswap",
+      "name": "SANTAHAT / SOL",
+      "reserveUsd": 1304.0213,
+      "baseTokenAddress": "5fWLSMA5HoK9W4VoTMi4c3qjyu3N2LsKRSM8Ffpgpump",
+      "createdAt": "2026-11-22T01:04:53Z"
+    },
+    {
+      "address": "9ZkzJPRiPrqmWrU4jLWagDwc5bDBDVK5fFUeBvvuWcBY",
+      "dex": "meteora-damm-v2",
+      "name": "SANTAHAT / SOL",
+      "reserveUsd": 2.11198326889343,
+      "baseTokenAddress": "5fWLSMA5HoK9W4VoTMi4c3qjyu3N2LsKRSM8Ffpgpump",
+      "createdAt": "2026-11-22T00:53:04Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,46 @@
+{
+  "address": "4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump",
+  "kind": "token",
+  "mint": "4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump",
+  "meta": {
+    "address": "4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump",
+    "name": "OpenTimestamps",
+    "symbol": "TIME",
+    "imageUrl": "https://assets.geckoterminal.com/tgtlf97o5te12onggdri0bdzv36g"
+  },
+  "pools": [
+    {
+      "address": "ANzzyL4wJ9HjX26iYF7ToxwyUn2mFKgrvbcQMBTAvDPK",
+      "dex": "pumpswap",
+      "name": "TIME / SOL",
+      "reserveUsd": 2227.2744,
+      "baseTokenAddress": "4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump",
+      "createdAt": "2026-12-03T14:30:20Z"
+    },
+    {
+      "address": "Zc2KkbW21z4H2BibdidZAuFk821DXWrGpSSdvssBPRG",
+      "dex": "pump-fun",
+      "name": "peter / TIME",
+      "reserveUsd": 471.6037,
+      "baseTokenAddress": "Fk65XP12LX54KLRH4jFQkHVbH1BtuAWpBt1ZXg4Spump",
+      "createdAt": "2026-12-03T14:43:12Z"
+    },
+    {
+      "address": "3aLf1h8bZUQGdRwkg2ScP3DCZCqdT7V2xWFat3STnAyY",
+      "dex": "pump-fun",
+      "name": "TODD / TIME",
+      "reserveUsd": 222.5589,
+      "baseTokenAddress": "D3SPFeYk2wYY4wSKGtNkhskXxciAqvTeKBdiyRmdpump",
+      "createdAt": "2026-12-03T14:59:51Z"
+    },
+    {
+      "address": "7QGdP8pem4ycYJnw9SsxS2qy6M7vZUWG6FarRLqkjydd",
+      "dex": "pump-fun",
+      "name": "TIME / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump",
+      "createdAt": "2026-12-03T14:23:30Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,38 @@
+{
+  "address": "883ML5NvLmrkBJmMxbDcAZJmkdsQBbskmrxMWtUypump",
+  "kind": "token",
+  "mint": "883ML5NvLmrkBJmMxbDcAZJmkdsQBbskmrxMWtUypump",
+  "meta": {
+    "address": "883ML5NvLmrkBJmMxbDcAZJmkdsQBbskmrxMWtUypump",
+    "name": "Crime is Legal",
+    "symbol": "Crime",
+    "imageUrl": "https://assets.geckoterminal.com/cft1hwdv6jenzx7kmhtutjqvtuyp"
+  },
+  "pools": [
+    {
+      "address": "7qWpVt9UEVek8cJkf1S6HmDZjBMWVfpcQCvtx894Piot",
+      "dex": "pumpswap",
+      "name": "Crime / SOL",
+      "reserveUsd": 1321.594,
+      "baseTokenAddress": "883ML5NvLmrkBJmMxbDcAZJmkdsQBbskmrxMWtUypump",
+      "createdAt": "2026-12-04T15:14:26Z"
+    },
+    {
+      "address": "3Dn6Zj9w6xE672soWbDybyARt8ipMBekesExpM1AhzkC",
+      "dex": "meteora-damm-v2",
+      "name": "Crime / SOL",
+      "reserveUsd": 7.73044298943667e-7,
+      "baseTokenAddress": "883ML5NvLmrkBJmMxbDcAZJmkdsQBbskmrxMWtUypump",
+      "createdAt": "2026-12-04T15:15:55Z"
+    },
+    {
+      "address": "BJ1vxJv2YKMUgiD7oQ8CWQ6Si25W2cUdEroTc83ErMD5",
+      "dex": "pump-fun",
+      "name": "Crime / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "883ML5NvLmrkBJmMxbDcAZJmkdsQBbskmrxMWtUypump",
+      "createdAt": "2026-12-04T15:12:06Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

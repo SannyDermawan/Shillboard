@@ -1,0 +1,38 @@
+{
+  "address": "GUBwJzT4XkJrGdCSZ5LTx1FjoJQsmxgDda8DFcqsSTRT",
+  "kind": "token",
+  "mint": "GUBwJzT4XkJrGdCSZ5LTx1FjoJQsmxgDda8DFcqsSTRT",
+  "meta": {
+    "address": "GUBwJzT4XkJrGdCSZ5LTx1FjoJQsmxgDda8DFcqsSTRT",
+    "name": "Stratum",
+    "symbol": "Stratum",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "8EAY9AiaW1sxRDNWf3v7FKeJ32WBE6oTSPCsyCd5jzff",
+      "dex": "raydium",
+      "name": "Stratum / SOL",
+      "reserveUsd": 2368.2604,
+      "baseTokenAddress": "GUBwJzT4XkJrGdCSZ5LTx1FjoJQsmxgDda8DFcqsSTRT",
+      "createdAt": "2026-12-11T15:50:49Z"
+    },
+    {
+      "address": "4YAHU4tJEpYHWhMQWRUrqzFWrowFh3PGwwHCw6xqwQhK",
+      "dex": "meteora-damm-v2",
+      "name": "Stratum / SOL",
+      "reserveUsd": 7.94923823162524e-7,
+      "baseTokenAddress": "GUBwJzT4XkJrGdCSZ5LTx1FjoJQsmxgDda8DFcqsSTRT",
+      "createdAt": "2026-12-11T15:11:26Z"
+    },
+    {
+      "address": "94ocpLevCxTSnPggDeHwX934n9sCNK3GmVCT6j1Paxm1",
+      "dex": "raydium-launchlab",
+      "name": "Stratum / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GUBwJzT4XkJrGdCSZ5LTx1FjoJQsmxgDda8DFcqsSTRT",
+      "createdAt": "2026-12-11T14:56:37Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

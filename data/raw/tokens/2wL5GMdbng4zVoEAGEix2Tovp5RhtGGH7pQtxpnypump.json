@@ -1,0 +1,38 @@
+{
+  "address": "2wL5GMdbng4zVoEAGEix2Tovp5RhtGGH7pQtxpnypump",
+  "kind": "token",
+  "mint": "2wL5GMdbng4zVoEAGEix2Tovp5RhtGGH7pQtxpnypump",
+  "meta": {
+    "address": "2wL5GMdbng4zVoEAGEix2Tovp5RhtGGH7pQtxpnypump",
+    "name": "Justice For Prince",
+    "symbol": "Prince",
+    "imageUrl": "https://assets.geckoterminal.com/9b5n9ekvoikkotg0hwd09ur9jjj2"
+  },
+  "pools": [
+    {
+      "address": "BvpQ1AfUDDmJXMQQ9qhPpSURyTFfgTN9XpgV4o57knpP",
+      "dex": "pumpswap",
+      "name": "Prince / SOL",
+      "reserveUsd": 1480.7172,
+      "baseTokenAddress": "2wL5GMdbng4zVoEAGEix2Tovp5RhtGGH7pQtxpnypump",
+      "createdAt": "2026-11-19T19:15:54Z"
+    },
+    {
+      "address": "9NznKcDFvipNamoNto9pXABW6Ky6Hr9euYhqkjino9Xv",
+      "dex": "meteora-damm-v2",
+      "name": "Prince / SOL",
+      "reserveUsd": 3.65179327034536e-7,
+      "baseTokenAddress": "2wL5GMdbng4zVoEAGEix2Tovp5RhtGGH7pQtxpnypump",
+      "createdAt": "2026-11-19T19:21:32Z"
+    },
+    {
+      "address": "Hi15duik1q8jc9PKX17ShnaA831DzAFMkb8qM1qWjmLi",
+      "dex": "pump-fun",
+      "name": "Prince / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2wL5GMdbng4zVoEAGEix2Tovp5RhtGGH7pQtxpnypump",
+      "createdAt": "2026-11-19T19:13:35Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

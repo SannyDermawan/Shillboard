@@ -1,0 +1,54 @@
+{
+  "address": "m7SihqeaWimE1zpBzjHBwKJbbhuaczX5fHvGoNupump",
+  "kind": "token",
+  "mint": "m7SihqeaWimE1zpBzjHBwKJbbhuaczX5fHvGoNupump",
+  "meta": {
+    "address": "m7SihqeaWimE1zpBzjHBwKJbbhuaczX5fHvGoNupump",
+    "name": "Peace Frog",
+    "symbol": "PEACEFROG",
+    "imageUrl": "https://assets.geckoterminal.com/v9y3rre3o9z2iq14srqzpugspv8y"
+  },
+  "pools": [
+    {
+      "address": "8cXat7ipJ8kAm2c1kRfM33qahggHMs3NtSq41Q6PyGDc",
+      "dex": "pumpswap",
+      "name": "PEACEFROG / SOL",
+      "reserveUsd": 2161.7008,
+      "baseTokenAddress": "m7SihqeaWimE1zpBzjHBwKJbbhuaczX5fHvGoNupump",
+      "createdAt": "2026-11-13T20:36:47Z"
+    },
+    {
+      "address": "B9AWDi2eP5c1J79ECBBebBs9fGXADKdMpnkn8UdcoBf",
+      "dex": "pump-fun",
+      "name": "PINU / PEACEFROG",
+      "reserveUsd": 1219.8841,
+      "baseTokenAddress": "7Ez1dbt6oSA5sTpCHWCqsGaWG31QrTfVTb2tCVVqpump",
+      "createdAt": "2026-11-13T23:03:06Z"
+    },
+    {
+      "address": "FjdB7QGEu3FL4PuB8mZbhD42SaNx9A8ZSDKhgXZBcUgD",
+      "dex": "pump-fun",
+      "name": "PEACECAT / PEACEFROG",
+      "reserveUsd": 1207.0906,
+      "baseTokenAddress": "53knR27CrnYqdMWXidrQfcAeLinURncuTFQboXicpump",
+      "createdAt": "2026-11-13T23:07:13Z"
+    },
+    {
+      "address": "GYBhFyZVwT1xWLk7XgrBzd7BKVo3Dxfe8hLdwJr85PZS",
+      "dex": "meteora-damm-v2",
+      "name": "PEACEFROG / SOL",
+      "reserveUsd": 3.96081787034032e-7,
+      "baseTokenAddress": "m7SihqeaWimE1zpBzjHBwKJbbhuaczX5fHvGoNupump",
+      "createdAt": "2026-11-13T20:36:47Z"
+    },
+    {
+      "address": "ByAUjv1zWYxxzHqnGtTc9av9Me8BepjPvvN56viQpYKR",
+      "dex": "pump-fun",
+      "name": "PEACEFROG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "m7SihqeaWimE1zpBzjHBwKJbbhuaczX5fHvGoNupump",
+      "createdAt": "2026-11-13T20:05:39Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "E8NBmD3YXRq3dsBHnhztYvsJVLzEysKoBhJVCuotpump",
+  "kind": "token",
+  "mint": "E8NBmD3YXRq3dsBHnhztYvsJVLzEysKoBhJVCuotpump",
+  "meta": {
+    "address": "E8NBmD3YXRq3dsBHnhztYvsJVLzEysKoBhJVCuotpump",
+    "name": "Jackson's Red Jacket",
+    "symbol": "Jackson",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "G4dWaVoVJD2UxyhARp7hmPufm6ZwibvwnfwpMFudAFDt",
+      "dex": "pumpswap",
+      "name": "Jackson / SOL",
+      "reserveUsd": 1140.2851,
+      "baseTokenAddress": "E8NBmD3YXRq3dsBHnhztYvsJVLzEysKoBhJVCuotpump",
+      "createdAt": "2026-12-09T21:59:10Z"
+    },
+    {
+      "address": "6eemVPFmfWNconDe9QcuNwiAJFXLmqh3yEWj7TUS9eHP",
+      "dex": "pump-fun",
+      "name": "Jackson / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E8NBmD3YXRq3dsBHnhztYvsJVLzEysKoBhJVCuotpump",
+      "createdAt": "2026-12-09T21:16:29Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

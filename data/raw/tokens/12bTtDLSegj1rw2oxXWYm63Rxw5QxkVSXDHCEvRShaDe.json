@@ -1,0 +1,38 @@
+{
+  "address": "12bTtDLSegj1rw2oxXWYm63Rxw5QxkVSXDHCEvRShaDe",
+  "kind": "token",
+  "mint": "12bTtDLSegj1rw2oxXWYm63Rxw5QxkVSXDHCEvRShaDe",
+  "meta": {
+    "address": "12bTtDLSegj1rw2oxXWYm63Rxw5QxkVSXDHCEvRShaDe",
+    "name": "Shade",
+    "symbol": "SHADE",
+    "imageUrl": "https://assets.geckoterminal.com/23x2fu30gre1ogzr3m7qyq5wg5fz"
+  },
+  "pools": [
+    {
+      "address": "CLAp1NvZaAKPpJ1mdrJh8NVBLDmYgbNixCh9w66Wp4EJ",
+      "dex": "meteora-damm-v2",
+      "name": "SHADE / SOL",
+      "reserveUsd": 6448.3789,
+      "baseTokenAddress": "12bTtDLSegj1rw2oxXWYm63Rxw5QxkVSXDHCEvRShaDe",
+      "createdAt": "2026-11-12T20:53:11Z"
+    },
+    {
+      "address": "7ou9DY7NSjwSwYYZGifAJfU33iW2NRcfszpgD7X2C1Ms",
+      "dex": "meteora-damm-v2",
+      "name": "SHADE / SOL",
+      "reserveUsd": 26.0141,
+      "baseTokenAddress": "12bTtDLSegj1rw2oxXWYm63Rxw5QxkVSXDHCEvRShaDe",
+      "createdAt": "2026-11-11T20:11:40Z"
+    },
+    {
+      "address": "7CC9G2djj3WwmWuWCXzzfB17fvThZDqSVG55ByjHH4bf",
+      "dex": "meteora-dbc",
+      "name": "SHADE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "12bTtDLSegj1rw2oxXWYm63Rxw5QxkVSXDHCEvRShaDe",
+      "createdAt": "2026-11-11T00:12:33Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

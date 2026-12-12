@@ -1,0 +1,30 @@
+{
+  "address": "54zSTXvPyjcASLHv5PDfCtbZb9Hjtqv5dsdQdJxLpump",
+  "kind": "token",
+  "mint": "54zSTXvPyjcASLHv5PDfCtbZb9Hjtqv5dsdQdJxLpump",
+  "meta": {
+    "address": "54zSTXvPyjcASLHv5PDfCtbZb9Hjtqv5dsdQdJxLpump",
+    "name": "PenguinMonkeyRaccoon",
+    "symbol": "PVE",
+    "imageUrl": "https://assets.geckoterminal.com/n8wki2qibwt8g8f7fxtsvx3cemrr"
+  },
+  "pools": [
+    {
+      "address": "HQGCmdAUPGM2ntCRbpgjewCjVtABud1YVotATKxALyCt",
+      "dex": "pumpswap",
+      "name": "PVE / SOL",
+      "reserveUsd": 1390.5057,
+      "baseTokenAddress": "54zSTXvPyjcASLHv5PDfCtbZb9Hjtqv5dsdQdJxLpump",
+      "createdAt": "2026-11-05T20:19:44Z"
+    },
+    {
+      "address": "2WSGL3eiXiWcNg4xpq97synnB8jJQr6nW2u1CkGtrKsx",
+      "dex": "pump-fun",
+      "name": "PVE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "54zSTXvPyjcASLHv5PDfCtbZb9Hjtqv5dsdQdJxLpump",
+      "createdAt": "2026-11-05T20:18:32Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

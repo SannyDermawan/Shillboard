@@ -1,0 +1,30 @@
+{
+  "address": "7suRCkLB9X1Z6UY6EKsHp5vnobZ5zrsiUkq9xtNopump",
+  "kind": "token",
+  "mint": "7suRCkLB9X1Z6UY6EKsHp5vnobZ5zrsiUkq9xtNopump",
+  "meta": {
+    "address": "7suRCkLB9X1Z6UY6EKsHp5vnobZ5zrsiUkq9xtNopump",
+    "name": "INCARNA",
+    "symbol": "INCARNA",
+    "imageUrl": "https://assets.geckoterminal.com/wd721b1qxaf03u5on8y199xxyvvm"
+  },
+  "pools": [
+    {
+      "address": "2w3XkWoZCBaYi8o46uGTC4Rh5tovWpPfoFAY6An5LdY4",
+      "dex": "pumpswap",
+      "name": "INCARNA / SOL",
+      "reserveUsd": 1308.2579,
+      "baseTokenAddress": "7suRCkLB9X1Z6UY6EKsHp5vnobZ5zrsiUkq9xtNopump",
+      "createdAt": "2026-12-07T16:01:59Z"
+    },
+    {
+      "address": "78nP37RVgzdbgHTmdHiEcJzsGH9E8YG1kDRBdp2Ud9Ly",
+      "dex": "pump-fun",
+      "name": "INCARNA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7suRCkLB9X1Z6UY6EKsHp5vnobZ5zrsiUkq9xtNopump",
+      "createdAt": "2026-12-07T16:01:58Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

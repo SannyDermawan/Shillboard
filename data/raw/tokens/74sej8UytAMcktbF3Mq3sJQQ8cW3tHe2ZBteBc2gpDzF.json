@@ -1,0 +1,38 @@
+{
+  "address": "74sej8UytAMcktbF3Mq3sJQQ8cW3tHe2ZBteBc2gpDzF",
+  "kind": "token",
+  "mint": "74sej8UytAMcktbF3Mq3sJQQ8cW3tHe2ZBteBc2gpDzF",
+  "meta": {
+    "address": "74sej8UytAMcktbF3Mq3sJQQ8cW3tHe2ZBteBc2gpDzF",
+    "name": "Infinite Quantum Money",
+    "symbol": "IQM",
+    "imageUrl": "https://assets.geckoterminal.com/jyzvkoopgwn8yufi32ptu3dpl1y3"
+  },
+  "pools": [
+    {
+      "address": "9xpFuZxzYtnPyY8u1k8trk8xZBukF66iS7AGMzLBihkS",
+      "dex": "pumpswap",
+      "name": "IQM / SOL",
+      "reserveUsd": 2032.9091,
+      "baseTokenAddress": "74sej8UytAMcktbF3Mq3sJQQ8cW3tHe2ZBteBc2gpDzF",
+      "createdAt": "2026-10-17T03:05:04Z"
+    },
+    {
+      "address": "Gn5c98B6ULZuXJUDUVN1Ukf9yo2CCjUmZH9B3wa4i6Jn",
+      "dex": "pump-fun",
+      "name": "QPEPE / IQM",
+      "reserveUsd": 178.0463,
+      "baseTokenAddress": "DQgZEY8nyyauUeePMQM9NjjD9voKXn1Bw6HM4YPrpump",
+      "createdAt": "2026-12-03T18:12:57Z"
+    },
+    {
+      "address": "E3JCDUMqr9YYWdN6tGtUDSVaZDxMgo5dFKYLYzJACczT",
+      "dex": "pump-fun",
+      "name": "IQM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "74sej8UytAMcktbF3Mq3sJQQ8cW3tHe2ZBteBc2gpDzF",
+      "createdAt": "2026-10-17T00:48:47Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

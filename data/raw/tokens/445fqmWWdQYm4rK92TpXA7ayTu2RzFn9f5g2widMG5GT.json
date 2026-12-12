@@ -1,0 +1,38 @@
+{
+  "address": "445fqmWWdQYm4rK92TpXA7ayTu2RzFn9f5g2widMG5GT",
+  "kind": "token",
+  "mint": "445fqmWWdQYm4rK92TpXA7ayTu2RzFn9f5g2widMG5GT",
+  "meta": {
+    "address": "445fqmWWdQYm4rK92TpXA7ayTu2RzFn9f5g2widMG5GT",
+    "name": "Lattice Pad",
+    "symbol": "LATTICE",
+    "imageUrl": "https://assets.geckoterminal.com/65agm363q5p9utiula4ec10uvtia"
+  },
+  "pools": [
+    {
+      "address": "2ZhgN7qzeGjbgD4fApxGiJrT4xtZni5NLF5UvaKt8nMw",
+      "dex": "meteora-damm-v2",
+      "name": "LATTICE / SOL",
+      "reserveUsd": 0.0506,
+      "baseTokenAddress": "445fqmWWdQYm4rK92TpXA7ayTu2RzFn9f5g2widMG5GT",
+      "createdAt": "2026-12-03T14:51:00Z"
+    },
+    {
+      "address": "7foB81yiJ52FwtWvbdLwNHb4N3kPsQuFEi5yiiQc1y8X",
+      "dex": "pumpswap",
+      "name": "LATTICE / SOL",
+      "reserveUsd": 0.0054,
+      "baseTokenAddress": "445fqmWWdQYm4rK92TpXA7ayTu2RzFn9f5g2widMG5GT",
+      "createdAt": "2026-12-03T14:51:13Z"
+    },
+    {
+      "address": "4f736PhufAYQfaEj4oUbFARQrk1ZaQAkLEcewXo6pw9C",
+      "dex": "meteora-dbc",
+      "name": "LATTICE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "445fqmWWdQYm4rK92TpXA7ayTu2RzFn9f5g2widMG5GT",
+      "createdAt": "2026-12-03T14:51:00Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

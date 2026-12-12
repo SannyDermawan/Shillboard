@@ -1,0 +1,30 @@
+{
+  "address": "6tNEpcBbjvEmsS6KuhTXjW6BnXfXi8AHMWBaAQGwpump",
+  "kind": "token",
+  "mint": "6tNEpcBbjvEmsS6KuhTXjW6BnXfXi8AHMWBaAQGwpump",
+  "meta": {
+    "address": "6tNEpcBbjvEmsS6KuhTXjW6BnXfXi8AHMWBaAQGwpump",
+    "name": "Chloe",
+    "symbol": "CHLOE",
+    "imageUrl": "https://assets.geckoterminal.com/2eegzv3cvou02ma8055lf8k42fts"
+  },
+  "pools": [
+    {
+      "address": "D5tXS5Yauwk9ny2vGjs85WynMbf5PfuPiA4GxaQGrk6s",
+      "dex": "pumpswap",
+      "name": "CHLOE / SOL",
+      "reserveUsd": 1833.8342,
+      "baseTokenAddress": "6tNEpcBbjvEmsS6KuhTXjW6BnXfXi8AHMWBaAQGwpump",
+      "createdAt": "2026-10-29T13:56:30Z"
+    },
+    {
+      "address": "LHjs96Aa9mxHWg2FpfUgHgroysPVJaNfHKokCAt6ZxV",
+      "dex": "pump-fun",
+      "name": "CHLOE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6tNEpcBbjvEmsS6KuhTXjW6BnXfXi8AHMWBaAQGwpump",
+      "createdAt": "2026-10-29T13:56:30Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "7yD9NYqu6PpP1Lpgassdiy1P161CKCGKz9yzJzmBpump",
+  "kind": "token",
+  "mint": "7yD9NYqu6PpP1Lpgassdiy1P161CKCGKz9yzJzmBpump",
+  "meta": {
+    "address": "7yD9NYqu6PpP1Lpgassdiy1P161CKCGKz9yzJzmBpump",
+    "name": "Reject Doomerism",
+    "symbol": "OPTIMISM",
+    "imageUrl": "https://assets.geckoterminal.com/5i42umjtqxcl6m5gajieznz1q0x4"
+  },
+  "pools": [
+    {
+      "address": "2YpZjsHYDCwo8R7CM4iKYR6RPHsApcUjcEHVoitN141a",
+      "dex": "pumpswap",
+      "name": "OPTIMISM / SOL",
+      "reserveUsd": 1427.119,
+      "baseTokenAddress": "7yD9NYqu6PpP1Lpgassdiy1P161CKCGKz9yzJzmBpump",
+      "createdAt": "2026-12-03T23:48:33Z"
+    },
+    {
+      "address": "HV88hjPFuZrMFWjuj5S6QAhaPwJbPNkY5sTBhXTF9ewN",
+      "dex": "pump-fun",
+      "name": "OPTIMISM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7yD9NYqu6PpP1Lpgassdiy1P161CKCGKz9yzJzmBpump",
+      "createdAt": "2026-12-03T15:21:40Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

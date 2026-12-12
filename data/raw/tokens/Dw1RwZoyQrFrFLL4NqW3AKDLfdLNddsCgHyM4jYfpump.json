@@ -1,0 +1,30 @@
+{
+  "address": "Dw1RwZoyQrFrFLL4NqW3AKDLfdLNddsCgHyM4jYfpump",
+  "kind": "token",
+  "mint": "Dw1RwZoyQrFrFLL4NqW3AKDLfdLNddsCgHyM4jYfpump",
+  "meta": {
+    "address": "Dw1RwZoyQrFrFLL4NqW3AKDLfdLNddsCgHyM4jYfpump",
+    "name": "Drobek",
+    "symbol": "Drobek",
+    "imageUrl": "https://assets.geckoterminal.com/d0yp6h7wn61spqk1nz3cxnh3wlu9"
+  },
+  "pools": [
+    {
+      "address": "F3gSwJ6x8JGDsgcvZTQoipHnnpm5gyVjnHE2ZK3V4FNW",
+      "dex": "pumpswap",
+      "name": "Drobek / SOL",
+      "reserveUsd": 1370.4928,
+      "baseTokenAddress": "Dw1RwZoyQrFrFLL4NqW3AKDLfdLNddsCgHyM4jYfpump",
+      "createdAt": "2026-12-08T23:55:31Z"
+    },
+    {
+      "address": "DnBWAEyJhhwW2Muk9V1gV1GZmzF6kbT3BYPX9TTMTdtW",
+      "dex": "pump-fun",
+      "name": "Drobek / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Dw1RwZoyQrFrFLL4NqW3AKDLfdLNddsCgHyM4jYfpump",
+      "createdAt": "2026-12-08T23:54:36Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

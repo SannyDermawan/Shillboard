@@ -1,0 +1,38 @@
+{
+  "address": "LyDCMm1M9BoWvBziCr3Y6A1K5V7vEXW26jM1kV1vmPQ",
+  "kind": "token",
+  "mint": "LyDCMm1M9BoWvBziCr3Y6A1K5V7vEXW26jM1kV1vmPQ",
+  "meta": {
+    "address": "LyDCMm1M9BoWvBziCr3Y6A1K5V7vEXW26jM1kV1vmPQ",
+    "name": "PERSON OF THE YEAR",
+    "symbol": "ALON",
+    "imageUrl": "https://assets.geckoterminal.com/o41h1x68wj0z802m6r1lzqzimm3p"
+  },
+  "pools": [
+    {
+      "address": "CQRQ7NVDGA5VpJT7p4dsCUbqnscMMcJnsGWHpQZnDWCu",
+      "dex": "meteora-damm-v2",
+      "name": "ALON / SOL",
+      "reserveUsd": 0.0116,
+      "baseTokenAddress": "LyDCMm1M9BoWvBziCr3Y6A1K5V7vEXW26jM1kV1vmPQ",
+      "createdAt": "2026-12-10T15:16:30Z"
+    },
+    {
+      "address": "B7AKVYbMxiLamqDereadkmB4Gdnk9ULXZXLjvFjunbN9",
+      "dex": "pumpswap",
+      "name": "ALON / SOL",
+      "reserveUsd": 0.0058,
+      "baseTokenAddress": "LyDCMm1M9BoWvBziCr3Y6A1K5V7vEXW26jM1kV1vmPQ",
+      "createdAt": "2026-12-10T15:16:30Z"
+    },
+    {
+      "address": "Hk8cRryv7sjEmUQK4AALMZKNdQDWtiPsC5bJdxBLCPPX",
+      "dex": "meteora-dbc",
+      "name": "ALON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "LyDCMm1M9BoWvBziCr3Y6A1K5V7vEXW26jM1kV1vmPQ",
+      "createdAt": "2026-12-10T15:16:30Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "G5Y2gvjag43eprpKXMAxmwkEfyucf53FNaSx5LaNQ5S5",
+  "kind": "token",
+  "mint": "G5Y2gvjag43eprpKXMAxmwkEfyucf53FNaSx5LaNQ5S5",
+  "meta": {
+    "address": "G5Y2gvjag43eprpKXMAxmwkEfyucf53FNaSx5LaNQ5S5",
+    "name": "Chat Cat",
+    "symbol": "CHATCAT",
+    "imageUrl": "https://assets.geckoterminal.com/y3meozdnr5olkn5h69t0cowd5x0t"
+  },
+  "pools": [
+    {
+      "address": "EFAnhrPEMjCTGnjtNrRE1MjXi8CSZxmHzUeD2ZSiQueX",
+      "dex": "pump-fun",
+      "name": "CHATCAT / PUMP",
+      "reserveUsd": 9206.8456,
+      "baseTokenAddress": "G5Y2gvjag43eprpKXMAxmwkEfyucf53FNaSx5LaNQ5S5",
+      "createdAt": "2026-10-29T06:37:53Z"
+    },
+    {
+      "address": "FUefvbKZTa3iR1qvk9LqQjxShfYprAodBBo2P9cGdXpg",
+      "dex": "pumpswap",
+      "name": "CHATCAT / PUMP",
+      "reserveUsd": 1507.8056,
+      "baseTokenAddress": "G5Y2gvjag43eprpKXMAxmwkEfyucf53FNaSx5LaNQ5S5",
+      "createdAt": "2026-10-29T14:23:07Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

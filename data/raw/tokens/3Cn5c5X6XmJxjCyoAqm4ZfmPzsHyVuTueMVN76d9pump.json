@@ -1,0 +1,38 @@
+{
+  "address": "3Cn5c5X6XmJxjCyoAqm4ZfmPzsHyVuTueMVN76d9pump",
+  "kind": "token",
+  "mint": "3Cn5c5X6XmJxjCyoAqm4ZfmPzsHyVuTueMVN76d9pump",
+  "meta": {
+    "address": "3Cn5c5X6XmJxjCyoAqm4ZfmPzsHyVuTueMVN76d9pump",
+    "name": "chicken shrimp",
+    "symbol": "CS",
+    "imageUrl": "https://assets.geckoterminal.com/zerhw5ojiz81ai2hqq9nybkz9u3c"
+  },
+  "pools": [
+    {
+      "address": "HGumjDh15sHrSU3t9AqF2ZctR62uPYLRTxoXw1qw8QpJ",
+      "dex": "pumpswap",
+      "name": "CS / SOL",
+      "reserveUsd": 1419.8387,
+      "baseTokenAddress": "3Cn5c5X6XmJxjCyoAqm4ZfmPzsHyVuTueMVN76d9pump",
+      "createdAt": "2026-11-12T20:09:28Z"
+    },
+    {
+      "address": "CHgcM9TVmnAMNcvsMqrhkzdqCghCeet39GjDgu2XeQK4",
+      "dex": "meteora-damm-v2",
+      "name": "CS / SOL",
+      "reserveUsd": 3.26183365269015e-7,
+      "baseTokenAddress": "3Cn5c5X6XmJxjCyoAqm4ZfmPzsHyVuTueMVN76d9pump",
+      "createdAt": "2026-11-12T20:12:11Z"
+    },
+    {
+      "address": "tFNUyYt53qncq7Ek3aBcfvX48reU1TQQnvQDsmqmaDh",
+      "dex": "pump-fun",
+      "name": "CS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3Cn5c5X6XmJxjCyoAqm4ZfmPzsHyVuTueMVN76d9pump",
+      "createdAt": "2026-11-12T20:06:45Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

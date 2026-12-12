@@ -1,0 +1,54 @@
+{
+  "address": "8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump",
+  "kind": "token",
+  "mint": "8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump",
+  "meta": {
+    "address": "8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump",
+    "name": "The Black Swan",
+    "symbol": "Swan",
+    "imageUrl": "https://assets.geckoterminal.com/5kil00i8nxdc67v7f93aor2a2oqg"
+  },
+  "pools": [
+    {
+      "address": "J1AxSjbJEjzgGRRoHAkZTZvjeKhX6jQfciH4Nv7eKGN5",
+      "dex": "pumpswap",
+      "name": "Swan / SOL",
+      "reserveUsd": 1225.0838,
+      "baseTokenAddress": "8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump",
+      "createdAt": "2026-12-04T23:17:12Z"
+    },
+    {
+      "address": "A8mcUUyVDPmYAKgnfBdjakDSCwK8PcUWhmGdgqnrRAM3",
+      "dex": "pump-fun",
+      "name": "Swan Cat / Swan",
+      "reserveUsd": 103.7318,
+      "baseTokenAddress": "DYPdbncDUehdqw7xwhjXYN2pK7BQSu1mkM4RCDnkpump",
+      "createdAt": "2026-12-04T23:12:56Z"
+    },
+    {
+      "address": "5u8MLtkxbXJMTbKDCgfXkCCBXUybeDeHapqnFXr3ZdbH",
+      "dex": "meteora-dlmm-pro",
+      "name": "Swan / SOL",
+      "reserveUsd": 2.2102,
+      "baseTokenAddress": "8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump",
+      "createdAt": "2026-12-04T23:21:31Z"
+    },
+    {
+      "address": "31LVXoeVhUwJSAX9mDajrN9EePopcapxwyyZvknpv6Sb",
+      "dex": "meteora-damm-v2",
+      "name": "Swan / SOL",
+      "reserveUsd": 0.0008141144097,
+      "baseTokenAddress": "8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump",
+      "createdAt": "2026-12-04T23:19:30Z"
+    },
+    {
+      "address": "4mPreBH1V4LDDgTtcQkyojtUwvYcqhyDamH43WjCsCWN",
+      "dex": "pump-fun",
+      "name": "Swan / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump",
+      "createdAt": "2026-12-04T23:01:06Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

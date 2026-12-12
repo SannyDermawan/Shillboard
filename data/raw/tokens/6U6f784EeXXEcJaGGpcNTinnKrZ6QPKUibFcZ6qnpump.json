@@ -1,0 +1,30 @@
+{
+  "address": "6U6f784EeXXEcJaGGpcNTinnKrZ6QPKUibFcZ6qnpump",
+  "kind": "token",
+  "mint": "6U6f784EeXXEcJaGGpcNTinnKrZ6QPKUibFcZ6qnpump",
+  "meta": {
+    "address": "6U6f784EeXXEcJaGGpcNTinnKrZ6QPKUibFcZ6qnpump",
+    "name": "Quanticular",
+    "symbol": "QUANTICULAR",
+    "imageUrl": "https://assets.geckoterminal.com/yfeg3xynfibe8p69xium8sg8v00t"
+  },
+  "pools": [
+    {
+      "address": "D8tGYjyxKSrDbuYB95CmFYq6XYMWWbraPWGY9NkBjGNc",
+      "dex": "pumpswap",
+      "name": "QUANTICULAR / SOL",
+      "reserveUsd": 1247.4743,
+      "baseTokenAddress": "6U6f784EeXXEcJaGGpcNTinnKrZ6QPKUibFcZ6qnpump",
+      "createdAt": "2026-12-10T03:06:52Z"
+    },
+    {
+      "address": "C9wd7r8Ny4WngfzvKUsjPJkVeDfUUEDXKG1RJXAWxnXa",
+      "dex": "pump-fun",
+      "name": "QUANTICULAR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6U6f784EeXXEcJaGGpcNTinnKrZ6QPKUibFcZ6qnpump",
+      "createdAt": "2026-12-10T03:06:41Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

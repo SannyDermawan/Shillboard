@@ -1,0 +1,30 @@
+{
+  "address": "5ZAxpxEYbUgVjrWJRs2a1deyezbKEHaxncqp4UyCpump",
+  "kind": "token",
+  "mint": "5ZAxpxEYbUgVjrWJRs2a1deyezbKEHaxncqp4UyCpump",
+  "meta": {
+    "address": "5ZAxpxEYbUgVjrWJRs2a1deyezbKEHaxncqp4UyCpump",
+    "name": "ThreeStrangers",
+    "symbol": "THREE",
+    "imageUrl": "https://assets.geckoterminal.com/khmrrftxo5e2jna5iqejp1fjdt4v"
+  },
+  "pools": [
+    {
+      "address": "DGNkhd6VWuqfSAa8aAJqKRLFASKajSWxb7uWQYr8jf7d",
+      "dex": "pumpswap",
+      "name": "THREE / SOL",
+      "reserveUsd": 1403.8409,
+      "baseTokenAddress": "5ZAxpxEYbUgVjrWJRs2a1deyezbKEHaxncqp4UyCpump",
+      "createdAt": "2026-12-10T10:01:00Z"
+    },
+    {
+      "address": "FADtm2pZBT4Q7kAPrKRmHybnf1pkZSR5QHXxSvSxgCP7",
+      "dex": "pump-fun",
+      "name": "THREE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5ZAxpxEYbUgVjrWJRs2a1deyezbKEHaxncqp4UyCpump",
+      "createdAt": "2026-12-10T03:44:37Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

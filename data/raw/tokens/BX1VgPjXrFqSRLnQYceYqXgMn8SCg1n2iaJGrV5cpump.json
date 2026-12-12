@@ -1,0 +1,38 @@
+{
+  "address": "BX1VgPjXrFqSRLnQYceYqXgMn8SCg1n2iaJGrV5cpump",
+  "kind": "token",
+  "mint": "BX1VgPjXrFqSRLnQYceYqXgMn8SCg1n2iaJGrV5cpump",
+  "meta": {
+    "address": "BX1VgPjXrFqSRLnQYceYqXgMn8SCg1n2iaJGrV5cpump",
+    "name": "Justice For Poppy",
+    "symbol": "POPPY",
+    "imageUrl": "https://assets.geckoterminal.com/e185y4e0ak5s60v57tohlmk7bgca"
+  },
+  "pools": [
+    {
+      "address": "9tLegWsz35YttbZzVX7o1e7fhA7cgSDdotV1ouzHuGZa",
+      "dex": "pumpswap",
+      "name": "POPPY / SOL",
+      "reserveUsd": 1448.5844,
+      "baseTokenAddress": "BX1VgPjXrFqSRLnQYceYqXgMn8SCg1n2iaJGrV5cpump",
+      "createdAt": "2026-12-07T15:22:20Z"
+    },
+    {
+      "address": "C4rAyLk7vUP9gosLdkk3U8LZsLf2EZVu2myv6ghpFg19",
+      "dex": "meteora-damm-v2",
+      "name": "POPPY / SOL",
+      "reserveUsd": 5.96221701673662e-7,
+      "baseTokenAddress": "BX1VgPjXrFqSRLnQYceYqXgMn8SCg1n2iaJGrV5cpump",
+      "createdAt": "2026-12-07T15:40:03Z"
+    },
+    {
+      "address": "GmVB8CwNut6px3viSWcYQiNf4nuspcqYM59L5W83auyh",
+      "dex": "pump-fun",
+      "name": "POPPY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BX1VgPjXrFqSRLnQYceYqXgMn8SCg1n2iaJGrV5cpump",
+      "createdAt": "2026-12-07T15:21:53Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

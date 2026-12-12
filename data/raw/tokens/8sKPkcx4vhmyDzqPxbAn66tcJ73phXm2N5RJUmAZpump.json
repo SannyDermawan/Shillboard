@@ -1,0 +1,46 @@
+{
+  "address": "8sKPkcx4vhmyDzqPxbAn66tcJ73phXm2N5RJUmAZpump",
+  "kind": "token",
+  "mint": "8sKPkcx4vhmyDzqPxbAn66tcJ73phXm2N5RJUmAZpump",
+  "meta": {
+    "address": "8sKPkcx4vhmyDzqPxbAn66tcJ73phXm2N5RJUmAZpump",
+    "name": "Freeze",
+    "symbol": "FREEZE",
+    "imageUrl": "https://assets.geckoterminal.com/rlxsl7h6wtvacg3e55wlkjwd7ixh"
+  },
+  "pools": [
+    {
+      "address": "FhGpxCb7bjJeHax6fgPiSkPoq7sUDqZ6r1sr3TMTvATg",
+      "dex": "pump-fun",
+      "name": "Satoshi / FREEZE",
+      "reserveUsd": 3083.6542,
+      "baseTokenAddress": "3LoQ9zg9bGbdg7QyfCyLma3Q4nrEHD9ZWEtV1RTepump",
+      "createdAt": "2026-12-05T08:33:27Z"
+    },
+    {
+      "address": "7YXfMyVm5xN1ZDABZXNvJbFofrjeEFopDydnSeoTdnkb",
+      "dex": "pumpswap",
+      "name": "FREEZE / WBTC",
+      "reserveUsd": 2759.2479,
+      "baseTokenAddress": "8sKPkcx4vhmyDzqPxbAn66tcJ73phXm2N5RJUmAZpump",
+      "createdAt": "2026-12-05T08:51:46Z"
+    },
+    {
+      "address": "DBVCr31S1cof6CGh9WAa3uFfi4qbBuqTJFKoA4LjkyD6",
+      "dex": "pump-fun",
+      "name": "BIP-361 / FREEZE",
+      "reserveUsd": 1300.1064,
+      "baseTokenAddress": "DuRoGVWnAVMRaRu2eic7k6LmeCDir8GsnPaPTKJipkEk",
+      "createdAt": "2026-12-05T08:51:25Z"
+    },
+    {
+      "address": "93bhx7NTBLBetDbwyLk4dg48tJsAEmgkivEUg2RBuJgW",
+      "dex": "pump-fun",
+      "name": "FREEZE / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8sKPkcx4vhmyDzqPxbAn66tcJ73phXm2N5RJUmAZpump",
+      "createdAt": "2026-12-05T08:25:20Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

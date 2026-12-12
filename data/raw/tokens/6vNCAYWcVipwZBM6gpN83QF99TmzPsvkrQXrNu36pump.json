@@ -1,0 +1,30 @@
+{
+  "address": "6vNCAYWcVipwZBM6gpN83QF99TmzPsvkrQXrNu36pump",
+  "kind": "token",
+  "mint": "6vNCAYWcVipwZBM6gpN83QF99TmzPsvkrQXrNu36pump",
+  "meta": {
+    "address": "6vNCAYWcVipwZBM6gpN83QF99TmzPsvkrQXrNu36pump",
+    "name": "CNX",
+    "symbol": "CNX",
+    "imageUrl": "https://assets.geckoterminal.com/rh0w5yzu18amw6ttx2bvr0ydg6zz"
+  },
+  "pools": [
+    {
+      "address": "ADfDyK3gnJ15Fcxpduj78sX1XCgr2zWudTxif54GsnwV",
+      "dex": "pumpswap",
+      "name": "CNX / SOL",
+      "reserveUsd": 1293.55,
+      "baseTokenAddress": "6vNCAYWcVipwZBM6gpN83QF99TmzPsvkrQXrNu36pump",
+      "createdAt": "2026-11-09T16:37:55Z"
+    },
+    {
+      "address": "AhurRPqYne5MqN2r22jhBVBRdpjrmDEwvet8KJX9mmSr",
+      "dex": "pump-fun",
+      "name": "CNX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6vNCAYWcVipwZBM6gpN83QF99TmzPsvkrQXrNu36pump",
+      "createdAt": "2026-11-09T16:37:51Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

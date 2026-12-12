@@ -1,0 +1,38 @@
+{
+  "address": "EytQXW9jKDyETgmRb5QH2YwXnzcdqyP3XC5w91Wqpump",
+  "kind": "token",
+  "mint": "EytQXW9jKDyETgmRb5QH2YwXnzcdqyP3XC5w91Wqpump",
+  "meta": {
+    "address": "EytQXW9jKDyETgmRb5QH2YwXnzcdqyP3XC5w91Wqpump",
+    "name": "Doomo The Bear",
+    "symbol": "DOOMO",
+    "imageUrl": "https://assets.geckoterminal.com/sj3j6k3tnlj011zm4u6x5lcdun6x"
+  },
+  "pools": [
+    {
+      "address": "DMP1nNLmJJny2YiZLHbDu6Pf5F3tsutVw5JeEqoYDCab",
+      "dex": "pumpswap",
+      "name": "DOOMO / SOL",
+      "reserveUsd": 1227.5303,
+      "baseTokenAddress": "EytQXW9jKDyETgmRb5QH2YwXnzcdqyP3XC5w91Wqpump",
+      "createdAt": "2026-12-05T03:11:43Z"
+    },
+    {
+      "address": "C8jakC8NFHrveC9R4g4xTz19hq4MdmubVEMrc6ajBtDR",
+      "dex": "meteora-damm-v2",
+      "name": "DOOMO / SOL",
+      "reserveUsd": 0.00000138162790954637,
+      "baseTokenAddress": "EytQXW9jKDyETgmRb5QH2YwXnzcdqyP3XC5w91Wqpump",
+      "createdAt": "2026-12-03T22:06:36Z"
+    },
+    {
+      "address": "2R62z4DnbBnJd1C4VNQa4h1zpmYtiyn68dcYc7BFruSn",
+      "dex": "pump-fun",
+      "name": "DOOMO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EytQXW9jKDyETgmRb5QH2YwXnzcdqyP3XC5w91Wqpump",
+      "createdAt": "2026-12-03T21:58:32Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

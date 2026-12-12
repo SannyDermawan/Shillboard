@@ -1,0 +1,30 @@
+{
+  "address": "8umMubC574mPYiHji8Ls3hwiyMQzsZnvhaFaeyqMoTEi",
+  "kind": "token",
+  "mint": "8umMubC574mPYiHji8Ls3hwiyMQzsZnvhaFaeyqMoTEi",
+  "meta": {
+    "address": "8umMubC574mPYiHji8Ls3hwiyMQzsZnvhaFaeyqMoTEi",
+    "name": "Maple",
+    "symbol": "MAPLE",
+    "imageUrl": "https://assets.geckoterminal.com/fzcc3vrl76bk8wjb07qu32xp32qx"
+  },
+  "pools": [
+    {
+      "address": "3zwUPR9bXygTKYYeWwsEZnf1aKvjxCBMEQXPbiWANURL",
+      "dex": "meteora-damm-v2",
+      "name": "MAPLE / SOL",
+      "reserveUsd": 2.7018564313959e-7,
+      "baseTokenAddress": "8umMubC574mPYiHji8Ls3hwiyMQzsZnvhaFaeyqMoTEi",
+      "createdAt": "2026-12-02T17:43:04Z"
+    },
+    {
+      "address": "9NgNJidPtY83GjWjbPURPckZZKhAxGZ8DPvh18TWF7JN",
+      "dex": "pump-fun",
+      "name": "MAPLE / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8umMubC574mPYiHji8Ls3hwiyMQzsZnvhaFaeyqMoTEi",
+      "createdAt": "2026-12-02T17:37:09Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "7GrXi6spFyyKPi6N7BjZJeiaE8GixfKCkjrztiBcpump",
+  "kind": "token",
+  "mint": "7GrXi6spFyyKPi6N7BjZJeiaE8GixfKCkjrztiBcpump",
+  "meta": {
+    "address": "7GrXi6spFyyKPi6N7BjZJeiaE8GixfKCkjrztiBcpump",
+    "name": "Use SendFun",
+    "symbol": "SENDFUN",
+    "imageUrl": "https://assets.geckoterminal.com/kmxu5py51syp5tw29ji34jprmc2e"
+  },
+  "pools": [
+    {
+      "address": "DVg8aRCLgtVRHyjiA8JRtqpdpDsBcPwWTd29Su2HeqR3",
+      "dex": "pump-fun",
+      "name": "SENDFUN / SOL",
+      "reserveUsd": 1587.2128,
+      "baseTokenAddress": "7GrXi6spFyyKPi6N7BjZJeiaE8GixfKCkjrztiBcpump",
+      "createdAt": "2026-11-02T05:04:16Z"
+    },
+    {
+      "address": "BEoCxzx4KUPvN9DYFaYWoKMN58APq3138hRa4bzFwnic",
+      "dex": "meteora-damm-v2",
+      "name": "SENDFUN / SOL",
+      "reserveUsd": 0.00000454165357895257,
+      "baseTokenAddress": "7GrXi6spFyyKPi6N7BjZJeiaE8GixfKCkjrztiBcpump",
+      "createdAt": "2026-11-02T05:11:17Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

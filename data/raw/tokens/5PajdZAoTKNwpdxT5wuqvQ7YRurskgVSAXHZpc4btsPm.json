@@ -1,0 +1,54 @@
+{
+  "address": "5PajdZAoTKNwpdxT5wuqvQ7YRurskgVSAXHZpc4btsPm",
+  "kind": "token",
+  "mint": "5PajdZAoTKNwpdxT5wuqvQ7YRurskgVSAXHZpc4btsPm",
+  "meta": {
+    "address": "5PajdZAoTKNwpdxT5wuqvQ7YRurskgVSAXHZpc4btsPm",
+    "name": "Crypto Inu",
+    "symbol": "CI",
+    "imageUrl": "https://assets.geckoterminal.com/f20z5gte35laxuyq131bty2c3r0a"
+  },
+  "pools": [
+    {
+      "address": "G8GpTZhR8cWkt6BftCnRzK2Q75BuUWvj1gHPgqNaa1mn",
+      "dex": "raydium",
+      "name": "FRONTIER / CI",
+      "reserveUsd": 3973.0788,
+      "baseTokenAddress": "58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ",
+      "createdAt": "2026-12-11T23:54:23Z"
+    },
+    {
+      "address": "HFMayQrRcq2da1nq1ZYLdbnFf5nG4D197fXniDtB1xts",
+      "dex": "meteora-dlmm-pro",
+      "name": "CI / SOL",
+      "reserveUsd": 35.7277,
+      "baseTokenAddress": "5PajdZAoTKNwpdxT5wuqvQ7YRurskgVSAXHZpc4btsPm",
+      "createdAt": "2026-12-11T23:59:26Z"
+    },
+    {
+      "address": "DV7sdUACGgTcPZkWUZ4ouJR3f78n8Eaco7CRAnpps866",
+      "dex": "meteora-dlmm-pro",
+      "name": "CI / SOL",
+      "reserveUsd": 1.7983,
+      "baseTokenAddress": "5PajdZAoTKNwpdxT5wuqvQ7YRurskgVSAXHZpc4btsPm",
+      "createdAt": "2026-12-12T00:28:31Z"
+    },
+    {
+      "address": "8QuRGNq5UHGprSwuRRWgCp3iRZtQi36FTP1JCYThrWfp",
+      "dex": "meteora-damm-v2",
+      "name": "CI / SOL",
+      "reserveUsd": 0.00000180086822538398,
+      "baseTokenAddress": "5PajdZAoTKNwpdxT5wuqvQ7YRurskgVSAXHZpc4btsPm",
+      "createdAt": "2026-12-11T23:54:45Z"
+    },
+    {
+      "address": "Es3z5j4D8fhezimdNq3bnQZTeq5r71pXy6rW4tsnXAKn",
+      "dex": "stonkfun",
+      "name": "CI / FRONTIER",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5PajdZAoTKNwpdxT5wuqvQ7YRurskgVSAXHZpc4btsPm",
+      "createdAt": "2026-12-11T23:53:49Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "HxpGet7rqYbyGPHgxokyaUQyoKAzm5VHPAS3HVjN4fmv",
+  "kind": "token",
+  "mint": "HxpGet7rqYbyGPHgxokyaUQyoKAzm5VHPAS3HVjN4fmv",
+  "meta": {
+    "address": "HxpGet7rqYbyGPHgxokyaUQyoKAzm5VHPAS3HVjN4fmv",
+    "name": "MeroCoin",
+    "symbol": "Mero",
+    "imageUrl": "https://assets.geckoterminal.com/4mv5g3igbnq839mylrsszxqgf11k"
+  },
+  "pools": [
+    {
+      "address": "2K27EaTF4zTMVHqk14gxEYWc2nAtgpbWFgkDSJwLTyJj",
+      "dex": "meteora-damm-v2",
+      "name": "Mero / SOL",
+      "reserveUsd": 0.00000108310258511349,
+      "baseTokenAddress": "HxpGet7rqYbyGPHgxokyaUQyoKAzm5VHPAS3HVjN4fmv",
+      "createdAt": "2026-11-17T07:10:38Z"
+    },
+    {
+      "address": "F5AcNLcihq76D77VJvVBBbKcaQXdMVG5mTirujRESHy",
+      "dex": "pump-fun",
+      "name": "Mero / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HxpGet7rqYbyGPHgxokyaUQyoKAzm5VHPAS3HVjN4fmv",
+      "createdAt": "2026-11-13T22:37:15Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

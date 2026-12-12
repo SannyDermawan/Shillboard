@@ -1,0 +1,38 @@
+{
+  "address": "JAud8jM35Rg8jN6H7FhfbXxWe2jS4eoPoyvQkvQLpump",
+  "kind": "token",
+  "mint": "JAud8jM35Rg8jN6H7FhfbXxWe2jS4eoPoyvQkvQLpump",
+  "meta": {
+    "address": "JAud8jM35Rg8jN6H7FhfbXxWe2jS4eoPoyvQkvQLpump",
+    "name": "Quantum Money",
+    "symbol": "QMONEY",
+    "imageUrl": "https://assets.geckoterminal.com/w5frt2ca9wmpao7fcglxpb04koxk"
+  },
+  "pools": [
+    {
+      "address": "AgEYVD6CbxDqvmSoF2DBQ21Cp8i1AK659w8cQ7eCFePg",
+      "dex": "pumpswap",
+      "name": "QMONEY / SOL",
+      "reserveUsd": 1116.8239,
+      "baseTokenAddress": "JAud8jM35Rg8jN6H7FhfbXxWe2jS4eoPoyvQkvQLpump",
+      "createdAt": "2026-12-05T12:28:16Z"
+    },
+    {
+      "address": "9BADamXLUfQsCxf6JLb5RKB7PVuAgFbHrtqNjB4En5is",
+      "dex": "pump-fun",
+      "name": "QPENIS / QMONEY",
+      "reserveUsd": 183.405,
+      "baseTokenAddress": "DzykABs1LntUF3B2Ro47VE9xgdWA9R3oojGgrQMzpump",
+      "createdAt": "2026-12-05T12:11:48Z"
+    },
+    {
+      "address": "Ajn6GjaCFQuBtr4T9weaPuXsWc2k51RGb2G5FW1xEmeE",
+      "dex": "pump-fun",
+      "name": "QMONEY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "JAud8jM35Rg8jN6H7FhfbXxWe2jS4eoPoyvQkvQLpump",
+      "createdAt": "2026-12-05T11:43:04Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

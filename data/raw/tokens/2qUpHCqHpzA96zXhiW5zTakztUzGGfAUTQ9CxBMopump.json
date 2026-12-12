@@ -1,0 +1,38 @@
+{
+  "address": "2qUpHCqHpzA96zXhiW5zTakztUzGGfAUTQ9CxBMopump",
+  "kind": "token",
+  "mint": "2qUpHCqHpzA96zXhiW5zTakztUzGGfAUTQ9CxBMopump",
+  "meta": {
+    "address": "2qUpHCqHpzA96zXhiW5zTakztUzGGfAUTQ9CxBMopump",
+    "name": "Meme of the Year",
+    "symbol": "MOTY",
+    "imageUrl": "https://assets.geckoterminal.com/7uky9870ahun2lvdtf8h0q0uyeui"
+  },
+  "pools": [
+    {
+      "address": "GS7cvrFBnaFBkJ5xsrPQEpvvwzvsoktremec1NbDzyRP",
+      "dex": "pumpswap",
+      "name": "MOTY / SOL",
+      "reserveUsd": 1173.3971,
+      "baseTokenAddress": "2qUpHCqHpzA96zXhiW5zTakztUzGGfAUTQ9CxBMopump",
+      "createdAt": "2026-12-07T21:50:29Z"
+    },
+    {
+      "address": "8erAD7cwLpKXMBqE1bWYZPePQWyowLsT1LoWTNpJKTbD",
+      "dex": "pump-fun",
+      "name": "COLDPLAY / MOTY",
+      "reserveUsd": 23.3722,
+      "baseTokenAddress": "2PkVbcAkwG1ybDzxMgFt3Ps29wnyK8mXjtp9T1dYpump",
+      "createdAt": "2026-12-07T21:58:11Z"
+    },
+    {
+      "address": "GdiJeaAmCYkn9znnWp8jnUix2P8i1GnNGJp8jDqM9nvE",
+      "dex": "pump-fun",
+      "name": "MOTY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2qUpHCqHpzA96zXhiW5zTakztUzGGfAUTQ9CxBMopump",
+      "createdAt": "2026-12-07T21:49:18Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

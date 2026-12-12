@@ -1,0 +1,30 @@
+{
+  "address": "61iCwJVMrPcQHQvvRV1vsmnZ4YaqoyTxgsxcJFmPpump",
+  "kind": "token",
+  "mint": "61iCwJVMrPcQHQvvRV1vsmnZ4YaqoyTxgsxcJFmPpump",
+  "meta": {
+    "address": "61iCwJVMrPcQHQvvRV1vsmnZ4YaqoyTxgsxcJFmPpump",
+    "name": "Basko Finance",
+    "symbol": "BASKO",
+    "imageUrl": "https://assets.geckoterminal.com/kfxbdmu9q6y9owgyrijuwnalxdqt"
+  },
+  "pools": [
+    {
+      "address": "Hb86WkeZampraDmbicf32kZFrkJmnwy2fo4kBZVkZRDs",
+      "dex": "pumpswap",
+      "name": "BASKO / SOL",
+      "reserveUsd": 1288.1483,
+      "baseTokenAddress": "61iCwJVMrPcQHQvvRV1vsmnZ4YaqoyTxgsxcJFmPpump",
+      "createdAt": "2026-12-10T19:03:36Z"
+    },
+    {
+      "address": "GGuuSytTacXPuRoqV4efCYNmqVGpXtw4KTtK3EoGcdeZ",
+      "dex": "pump-fun",
+      "name": "BASKO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "61iCwJVMrPcQHQvvRV1vsmnZ4YaqoyTxgsxcJFmPpump",
+      "createdAt": "2026-12-10T19:02:49Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

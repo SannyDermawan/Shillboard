@@ -1,0 +1,46 @@
+{
+  "address": "CXqGJxPA4ZRQbpq8d3muE4y2tXfXp17Y6FRCykr68PCS",
+  "kind": "token",
+  "mint": "CXqGJxPA4ZRQbpq8d3muE4y2tXfXp17Y6FRCykr68PCS",
+  "meta": {
+    "address": "CXqGJxPA4ZRQbpq8d3muE4y2tXfXp17Y6FRCykr68PCS",
+    "name": "The Monkeypox",
+    "symbol": "Monkeypox",
+    "imageUrl": "https://assets.geckoterminal.com/ib5170ghn8o14to9oo4is6qpwesr"
+  },
+  "pools": [
+    {
+      "address": "7Bj2Qa7EX1oQ94dBuaZvj4J71vMu34eV5ceywcwCJyAq",
+      "dex": "pumpswap",
+      "name": "Monkeypox / SOL",
+      "reserveUsd": 1343.0177,
+      "baseTokenAddress": "CXqGJxPA4ZRQbpq8d3muE4y2tXfXp17Y6FRCykr68PCS",
+      "createdAt": "2026-12-08T12:01:14Z"
+    },
+    {
+      "address": "GoEjWPRKsa8qFL7uKTd4GDaByCSi2BkGGzRHMgMcPQD3",
+      "dex": "pump-fun",
+      "name": "POX / Monkeypox",
+      "reserveUsd": 643.4383,
+      "baseTokenAddress": "C1DN1oHpGTyoTaJU3DyQPrKzhQeApgzLqyfRMEWWpump",
+      "createdAt": "2026-12-08T12:03:29Z"
+    },
+    {
+      "address": "5Yt6jjevQv5Um7VVSiooaXn28pPCfXZyAoUfwpLuc8aY",
+      "dex": "meteora-damm-v2",
+      "name": "Monkeypox / SOL",
+      "reserveUsd": 3.64291970075107e-7,
+      "baseTokenAddress": "CXqGJxPA4ZRQbpq8d3muE4y2tXfXp17Y6FRCykr68PCS",
+      "createdAt": "2026-12-08T13:20:27Z"
+    },
+    {
+      "address": "A7w4KTUgDLnkMtncQybQXTQDw3miD4KHTUVfPevfJcww",
+      "dex": "pump-fun",
+      "name": "Monkeypox / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CXqGJxPA4ZRQbpq8d3muE4y2tXfXp17Y6FRCykr68PCS",
+      "createdAt": "2026-12-08T11:52:26Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,38 @@
+{
+  "address": "E6TsfeHzxNnWTyvMS2hFYNwHozHendyXfuUjUM9CEUgq",
+  "kind": "token",
+  "mint": "E6TsfeHzxNnWTyvMS2hFYNwHozHendyXfuUjUM9CEUgq",
+  "meta": {
+    "address": "E6TsfeHzxNnWTyvMS2hFYNwHozHendyXfuUjUM9CEUgq",
+    "name": "Smooth Brain Capital",
+    "symbol": "SMOOTH",
+    "imageUrl": "https://assets.geckoterminal.com/o90mnoavgexfz9nga0qmvauhwmo0"
+  },
+  "pools": [
+    {
+      "address": "DvqGxK7ETk3e4hCsLiYtrtBncqTAwXUjgf7pJC3EFjny",
+      "dex": "meteora-damm-v2",
+      "name": "SMOOTH / SOL",
+      "reserveUsd": 0.8318,
+      "baseTokenAddress": "E6TsfeHzxNnWTyvMS2hFYNwHozHendyXfuUjUM9CEUgq",
+      "createdAt": "2026-12-08T19:29:45Z"
+    },
+    {
+      "address": "DGdvk1qr87hYVoGT6o2NXguDfAn7gKRQh7kvCnVmqJRy",
+      "dex": "pumpswap",
+      "name": "SMOOTH / SOL",
+      "reserveUsd": 0.0000525580194765668,
+      "baseTokenAddress": "E6TsfeHzxNnWTyvMS2hFYNwHozHendyXfuUjUM9CEUgq",
+      "createdAt": "2026-12-08T19:30:11Z"
+    },
+    {
+      "address": "2JGmGavWYfgTnzmfXiZYTWY3SEt5C7W6N4SwBMdi36fv",
+      "dex": "meteora-dbc",
+      "name": "SMOOTH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E6TsfeHzxNnWTyvMS2hFYNwHozHendyXfuUjUM9CEUgq",
+      "createdAt": "2026-12-08T19:30:03Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

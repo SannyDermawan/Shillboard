@@ -1,0 +1,30 @@
+{
+  "address": "CQvS5hovmDdV8ihX2cdYKraVhbpuemh4Ztb4qqwxpump",
+  "kind": "token",
+  "mint": "CQvS5hovmDdV8ihX2cdYKraVhbpuemh4Ztb4qqwxpump",
+  "meta": {
+    "address": "CQvS5hovmDdV8ihX2cdYKraVhbpuemh4Ztb4qqwxpump",
+    "name": "BOXABL",
+    "symbol": "BOXABL",
+    "imageUrl": "https://assets.geckoterminal.com/jc132j82wf48hxzwdwmhqj51mhpz"
+  },
+  "pools": [
+    {
+      "address": "xYBEuBsY8UVEGQJxKzcuPLJEjN7be7fVUTDahDwxmQ5",
+      "dex": "pumpswap",
+      "name": "BOXABL / SOL",
+      "reserveUsd": 1127.7363,
+      "baseTokenAddress": "CQvS5hovmDdV8ihX2cdYKraVhbpuemh4Ztb4qqwxpump",
+      "createdAt": "2026-12-10T05:01:24Z"
+    },
+    {
+      "address": "9gnayBGDVo8owzgfZpuUo3yuL2hv2FgKKwmDSbFZJpcp",
+      "dex": "pump-fun",
+      "name": "BOXABL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CQvS5hovmDdV8ihX2cdYKraVhbpuemh4Ztb4qqwxpump",
+      "createdAt": "2026-12-10T05:00:03Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

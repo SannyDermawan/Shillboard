@@ -1,0 +1,30 @@
+{
+  "address": "JBuYExmuAZjsjRGfuK3mU87Mc1VEt12fR9puT6bHETCH",
+  "kind": "token",
+  "mint": "JBuYExmuAZjsjRGfuK3mU87Mc1VEt12fR9puT6bHETCH",
+  "meta": {
+    "address": "JBuYExmuAZjsjRGfuK3mU87Mc1VEt12fR9puT6bHETCH",
+    "name": "The Bitcoin Mascot",
+    "symbol": "BITTY",
+    "imageUrl": "https://assets.geckoterminal.com/1wbxc081eo7aedt4t2zefxpiqwb1"
+  },
+  "pools": [
+    {
+      "address": "8EW5WVwKd7Uh79xyeR7UWuaY6vBJSXsT6CfTnbRMm7Nu",
+      "dex": "pumpswap",
+      "name": "BITTY / WBTC",
+      "reserveUsd": 7965.0302,
+      "baseTokenAddress": "JBuYExmuAZjsjRGfuK3mU87Mc1VEt12fR9puT6bHETCH",
+      "createdAt": "2026-12-11T00:51:56Z"
+    },
+    {
+      "address": "DVbUFSsfyUTAq2sfsKJEj69y4nDwVN99bNGChhUCtyv3",
+      "dex": "pump-fun",
+      "name": "BITTY / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "JBuYExmuAZjsjRGfuK3mU87Mc1VEt12fR9puT6bHETCH",
+      "createdAt": "2026-10-19T19:42:10Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

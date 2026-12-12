@@ -1,0 +1,38 @@
+{
+  "address": "2uXRsGSVhXzUYAUkaJkGAPV2aFCYuszN8ChBSQs1XxYe",
+  "kind": "token",
+  "mint": "2uXRsGSVhXzUYAUkaJkGAPV2aFCYuszN8ChBSQs1XxYe",
+  "meta": {
+    "address": "2uXRsGSVhXzUYAUkaJkGAPV2aFCYuszN8ChBSQs1XxYe",
+    "name": "Chipmunk",
+    "symbol": "CHIPMUNK",
+    "imageUrl": "https://assets.geckoterminal.com/oq08a2fufu341v8yel47jf0qxpwz"
+  },
+  "pools": [
+    {
+      "address": "AhfTDp5z21wHrbWqpobXgps5bMGFFvMhnzA7JkiVW8xx",
+      "dex": "pumpswap",
+      "name": "CHIPMUNK / TSLAx",
+      "reserveUsd": 2240.8731,
+      "baseTokenAddress": "2uXRsGSVhXzUYAUkaJkGAPV2aFCYuszN8ChBSQs1XxYe",
+      "createdAt": "2026-10-28T14:19:14Z"
+    },
+    {
+      "address": "4dHFXLS7HhbzD5BMWxhmgq4fS5J8JnRzZ5hZWJSN5AAF",
+      "dex": "meteora-damm-v2",
+      "name": "CHIPMUNK / SOL",
+      "reserveUsd": 0.736,
+      "baseTokenAddress": "2uXRsGSVhXzUYAUkaJkGAPV2aFCYuszN8ChBSQs1XxYe",
+      "createdAt": "2026-10-28T14:22:03Z"
+    },
+    {
+      "address": "6ykYNqJPQsPpk6KA4hSrEiWxRJkPiaEt7DNqVBpJeBPM",
+      "dex": "pump-fun",
+      "name": "CHIPMUNK / TSLAx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2uXRsGSVhXzUYAUkaJkGAPV2aFCYuszN8ChBSQs1XxYe",
+      "createdAt": "2026-10-28T14:18:21Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

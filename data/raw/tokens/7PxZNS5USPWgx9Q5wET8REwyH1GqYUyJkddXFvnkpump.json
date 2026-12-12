@@ -1,0 +1,30 @@
+{
+  "address": "7PxZNS5USPWgx9Q5wET8REwyH1GqYUyJkddXFvnkpump",
+  "kind": "token",
+  "mint": "7PxZNS5USPWgx9Q5wET8REwyH1GqYUyJkddXFvnkpump",
+  "meta": {
+    "address": "7PxZNS5USPWgx9Q5wET8REwyH1GqYUyJkddXFvnkpump",
+    "name": "Justice for punch",
+    "symbol": "パンチ",
+    "imageUrl": "https://assets.geckoterminal.com/gqakxdq75l29nr4uzkcefefwlo5d"
+  },
+  "pools": [
+    {
+      "address": "3GK71w6NCdXjKDh42HWnkefwg6NbS7yRKD2oChb8PQxh",
+      "dex": "pumpswap",
+      "name": "パンチ / SOL",
+      "reserveUsd": 2619.75,
+      "baseTokenAddress": "7PxZNS5USPWgx9Q5wET8REwyH1GqYUyJkddXFvnkpump",
+      "createdAt": "2026-12-11T09:27:46Z"
+    },
+    {
+      "address": "CSCZTxnsJZkdbgy2eRYhRr3RE62hc7RGx9Wf7F7mAs95",
+      "dex": "pump-fun",
+      "name": "パンチ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7PxZNS5USPWgx9Q5wET8REwyH1GqYUyJkddXFvnkpump",
+      "createdAt": "2026-12-11T09:25:45Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

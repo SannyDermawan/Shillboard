@@ -1,0 +1,38 @@
+{
+  "address": "7Er1ixGLadDqxENnVLPQjmS53SDH17GBuQnLUY3kpump",
+  "kind": "token",
+  "mint": "7Er1ixGLadDqxENnVLPQjmS53SDH17GBuQnLUY3kpump",
+  "meta": {
+    "address": "7Er1ixGLadDqxENnVLPQjmS53SDH17GBuQnLUY3kpump",
+    "name": "The Real Pepe",
+    "symbol": "Pepe",
+    "imageUrl": "https://assets.geckoterminal.com/1g25t28u7xfnlajyeezfnvf87tsw"
+  },
+  "pools": [
+    {
+      "address": "B87WjwwFcLq2s2gS6M5bytTZtpsxLQkhM4c2UBM2AXqZ",
+      "dex": "pumpswap",
+      "name": "Pepe / SOL",
+      "reserveUsd": 11198.0943,
+      "baseTokenAddress": "7Er1ixGLadDqxENnVLPQjmS53SDH17GBuQnLUY3kpump",
+      "createdAt": "2026-12-11T19:48:14Z"
+    },
+    {
+      "address": "FZQswtoxE3XpFvQqAGk7uvLtTausAZJwPVGGwGD1C4fj",
+      "dex": "orca",
+      "name": "Pepe / SOL",
+      "reserveUsd": 104.0329,
+      "baseTokenAddress": "7Er1ixGLadDqxENnVLPQjmS53SDH17GBuQnLUY3kpump",
+      "createdAt": "2026-12-11T22:23:43Z"
+    },
+    {
+      "address": "9mJG8im8Nz7oLMcthCJdN63R2tMCuEPsoPYq4ZGAjG9M",
+      "dex": "pump-fun",
+      "name": "Pepe / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7Er1ixGLadDqxENnVLPQjmS53SDH17GBuQnLUY3kpump",
+      "createdAt": "2026-12-11T19:48:10Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

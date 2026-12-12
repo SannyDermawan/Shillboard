@@ -1,0 +1,30 @@
+{
+  "address": "89SBAzehncAYDWFZxrqfV4rZoWcRmSs1E2k43haApump",
+  "kind": "token",
+  "mint": "89SBAzehncAYDWFZxrqfV4rZoWcRmSs1E2k43haApump",
+  "meta": {
+    "address": "89SBAzehncAYDWFZxrqfV4rZoWcRmSs1E2k43haApump",
+    "name": "Attention Inu",
+    "symbol": "AI",
+    "imageUrl": "https://assets.geckoterminal.com/h9faysl4gn21gso01oldz65axcdp"
+  },
+  "pools": [
+    {
+      "address": "EKyCaMXqJ9vG7AYcW1EjqG4JcNJjCT5CKv3XmYPQCWmG",
+      "dex": "pumpswap",
+      "name": "AI / PUMP",
+      "reserveUsd": 158.2761,
+      "baseTokenAddress": "89SBAzehncAYDWFZxrqfV4rZoWcRmSs1E2k43haApump",
+      "createdAt": "2026-11-05T20:44:15Z"
+    },
+    {
+      "address": "Guh9rjykY9Y6J7cpDijmRu8NL6rPX78NfQFt7fad4rw4",
+      "dex": "pump-fun",
+      "name": "AI / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "89SBAzehncAYDWFZxrqfV4rZoWcRmSs1E2k43haApump",
+      "createdAt": "2026-10-30T19:40:34Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

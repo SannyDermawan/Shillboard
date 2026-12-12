@@ -1,0 +1,30 @@
+{
+  "address": "5mVaTUuH8JbeHJgtYWV4Cx4iUzzhMW58cQoomthrpump",
+  "kind": "token",
+  "mint": "5mVaTUuH8JbeHJgtYWV4Cx4iUzzhMW58cQoomthrpump",
+  "meta": {
+    "address": "5mVaTUuH8JbeHJgtYWV4Cx4iUzzhMW58cQoomthrpump",
+    "name": "Conscious Inu",
+    "symbol": "CI",
+    "imageUrl": "https://assets.geckoterminal.com/s431v2rgzewf9f9sm4fbdpcgosm7"
+  },
+  "pools": [
+    {
+      "address": "EVqmXErUEwNjoSoZJpDP4As6iJ1y27hbuzmPZK6dzwZk",
+      "dex": "pumpswap",
+      "name": "CI / SOL",
+      "reserveUsd": 1231.5961,
+      "baseTokenAddress": "5mVaTUuH8JbeHJgtYWV4Cx4iUzzhMW58cQoomthrpump",
+      "createdAt": "2026-12-02T17:07:41Z"
+    },
+    {
+      "address": "CtDsje2L6udW5edvhoLz8jEFPREhThPo8bKZMErfcXeY",
+      "dex": "pump-fun",
+      "name": "CI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5mVaTUuH8JbeHJgtYWV4Cx4iUzzhMW58cQoomthrpump",
+      "createdAt": "2026-12-02T17:04:25Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

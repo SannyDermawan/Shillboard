@@ -1,0 +1,30 @@
+{
+  "address": "SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump",
+  "kind": "token",
+  "mint": "SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump",
+  "meta": {
+    "address": "SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump",
+    "name": "SLOPAGANDA",
+    "symbol": "SLOP",
+    "imageUrl": "https://assets.geckoterminal.com/hcj00b3kdy0pr10zvzp99c9jce62"
+  },
+  "pools": [
+    {
+      "address": "7dsopFJhmWtCrUyUzirZbUeDL6NwhkEJMY4tzRtKLVTB",
+      "dex": "pumpswap",
+      "name": "SLOP / SOL",
+      "reserveUsd": 1368.2265,
+      "baseTokenAddress": "SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump",
+      "createdAt": "2026-12-03T06:13:51Z"
+    },
+    {
+      "address": "8Mo7Bvd1kY57uXd1wNvFyHHeBRoahdejLKXA31qvRUyr",
+      "dex": "pump-fun",
+      "name": "SLOP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump",
+      "createdAt": "2026-12-03T06:06:04Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

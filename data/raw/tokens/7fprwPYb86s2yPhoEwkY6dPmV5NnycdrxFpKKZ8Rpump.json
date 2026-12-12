@@ -1,0 +1,30 @@
+{
+  "address": "7fprwPYb86s2yPhoEwkY6dPmV5NnycdrxFpKKZ8Rpump",
+  "kind": "token",
+  "mint": "7fprwPYb86s2yPhoEwkY6dPmV5NnycdrxFpKKZ8Rpump",
+  "meta": {
+    "address": "7fprwPYb86s2yPhoEwkY6dPmV5NnycdrxFpKKZ8Rpump",
+    "name": "updog",
+    "symbol": "UPDOG",
+    "imageUrl": "https://assets.geckoterminal.com/xw9qnpfjhrb3rvt4x2f5okaa053h"
+  },
+  "pools": [
+    {
+      "address": "ExfXjrsnpgGdgirzMhgCV4Uec8BVPyboCQY6GMo5zU2A",
+      "dex": "pumpswap",
+      "name": "UPDOG / SOL",
+      "reserveUsd": 1410.068,
+      "baseTokenAddress": "7fprwPYb86s2yPhoEwkY6dPmV5NnycdrxFpKKZ8Rpump",
+      "createdAt": "2026-12-09T11:49:26Z"
+    },
+    {
+      "address": "8Z9PyBmoapsKw7etEYbaAUKap1iBBK24SzL6VnHj37Jf",
+      "dex": "pump-fun",
+      "name": "UPDOG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7fprwPYb86s2yPhoEwkY6dPmV5NnycdrxFpKKZ8Rpump",
+      "createdAt": "2026-12-09T11:49:16Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

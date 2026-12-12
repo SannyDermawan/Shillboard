@@ -1,0 +1,46 @@
+{
+  "address": "4LT4uDp694w7soJerjRjSEVr2884J33EjLNG1WGzcash",
+  "kind": "token",
+  "mint": "4LT4uDp694w7soJerjRjSEVr2884J33EjLNG1WGzcash",
+  "meta": {
+    "address": "4LT4uDp694w7soJerjRjSEVr2884J33EjLNG1WGzcash",
+    "name": "Sarah The Barista",
+    "symbol": "SARAH",
+    "imageUrl": "https://assets.geckoterminal.com/jrdched4qzu87dpesel94kaqvvzm"
+  },
+  "pools": [
+    {
+      "address": "G7rqBQRsLXJrLvA1dTw5jdYHxtzD8C498quhfHUmYqMr",
+      "dex": "raydium",
+      "name": "SARAH / ZEC",
+      "reserveUsd": 3281.8173,
+      "baseTokenAddress": "4LT4uDp694w7soJerjRjSEVr2884J33EjLNG1WGzcash",
+      "createdAt": "2026-11-03T15:39:35Z"
+    },
+    {
+      "address": "BwsGHzzYbzn3W1TzvYWSE8rs2zKsEoNP77XWxN56ycsN",
+      "dex": "meteora",
+      "name": "SARAH / SOL",
+      "reserveUsd": 234.1759,
+      "baseTokenAddress": "4LT4uDp694w7soJerjRjSEVr2884J33EjLNG1WGzcash",
+      "createdAt": "2026-11-03T16:06:34Z"
+    },
+    {
+      "address": "H5xStsx56BBoT5ZsPSpQQ72aGeNdHZXj8MVW8M6e3FGa",
+      "dex": "meteora-damm-v2",
+      "name": "SARAH / SOL",
+      "reserveUsd": 5.72364599616241e-7,
+      "baseTokenAddress": "4LT4uDp694w7soJerjRjSEVr2884J33EjLNG1WGzcash",
+      "createdAt": "2026-11-03T15:44:24Z"
+    },
+    {
+      "address": "aW41KaYHkeLEBMu9ffSzRr95SLZBoHu95Djj5Vv6Gpo",
+      "dex": "raydium-launchlab",
+      "name": "SARAH / ZEC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4LT4uDp694w7soJerjRjSEVr2884J33EjLNG1WGzcash",
+      "createdAt": "2026-11-03T15:37:34Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "6NGeNXFn2pVv3SRGKnb6Y3eMnfSz2zJVEhAfMsy7pump",
+  "kind": "token",
+  "mint": "6NGeNXFn2pVv3SRGKnb6Y3eMnfSz2zJVEhAfMsy7pump",
+  "meta": {
+    "address": "6NGeNXFn2pVv3SRGKnb6Y3eMnfSz2zJVEhAfMsy7pump",
+    "name": "Big Trashy Coin",
+    "symbol": "BTC",
+    "imageUrl": "https://assets.geckoterminal.com/xx4trloy8m79t5iqjlpdw1cl30y4"
+  },
+  "pools": [
+    {
+      "address": "Fz8Y3XYxKqzcXPbDwtfgCcpPXVH5ubcpoXQL1i1ynR2C",
+      "dex": "pump-fun",
+      "name": "BTC / WBTC",
+      "reserveUsd": 8431.7318,
+      "baseTokenAddress": "6NGeNXFn2pVv3SRGKnb6Y3eMnfSz2zJVEhAfMsy7pump",
+      "createdAt": "2026-12-04T23:45:48Z"
+    },
+    {
+      "address": "4hE2jrnp9dBmgbVnYQ7VHEoKBfxzU7QMt3K4LBtaGNQD",
+      "dex": "pumpswap",
+      "name": "BTC / WBTC",
+      "reserveUsd": 2037.5801,
+      "baseTokenAddress": "6NGeNXFn2pVv3SRGKnb6Y3eMnfSz2zJVEhAfMsy7pump",
+      "createdAt": "2026-12-05T01:19:12Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

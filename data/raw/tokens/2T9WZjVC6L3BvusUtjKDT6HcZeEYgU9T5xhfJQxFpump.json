@@ -1,0 +1,46 @@
+{
+  "address": "2T9WZjVC6L3BvusUtjKDT6HcZeEYgU9T5xhfJQxFpump",
+  "kind": "token",
+  "mint": "2T9WZjVC6L3BvusUtjKDT6HcZeEYgU9T5xhfJQxFpump",
+  "meta": {
+    "address": "2T9WZjVC6L3BvusUtjKDT6HcZeEYgU9T5xhfJQxFpump",
+    "name": "AiCoin",
+    "symbol": "AIC",
+    "imageUrl": "https://assets.geckoterminal.com/f2rolcmz1wbrvk8o3x55yfvma450"
+  },
+  "pools": [
+    {
+      "address": "8w8aYg1ydnS3ddjJCpEXnW6tXRZu2t7NC1bdZeEdD1SD",
+      "dex": "pumpswap",
+      "name": "AIC / SOL",
+      "reserveUsd": 1500.0745,
+      "baseTokenAddress": "2T9WZjVC6L3BvusUtjKDT6HcZeEYgU9T5xhfJQxFpump",
+      "createdAt": "2026-11-01T17:21:29Z"
+    },
+    {
+      "address": "DakAE6kiY3kUXJAo1uJAChT46LXYUHtvaCoWPeJoxNfh",
+      "dex": "meteora",
+      "name": "AIC / SOL",
+      "reserveUsd": 3.716,
+      "baseTokenAddress": "2T9WZjVC6L3BvusUtjKDT6HcZeEYgU9T5xhfJQxFpump",
+      "createdAt": "2026-11-01T17:23:45Z"
+    },
+    {
+      "address": "BJCbqf5wVomYUirQgbMHztZqsUruoM9GT2EoEhuSKVYu",
+      "dex": "meteora-damm-v2",
+      "name": "AIC / USDT",
+      "reserveUsd": 0.4709,
+      "baseTokenAddress": "2T9WZjVC6L3BvusUtjKDT6HcZeEYgU9T5xhfJQxFpump",
+      "createdAt": "2026-11-01T17:42:55Z"
+    },
+    {
+      "address": "9vSHvDic5v6MbrRN8UefgQZpL3BJUA56yRyNeoGjyfrB",
+      "dex": "pump-fun",
+      "name": "AIC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2T9WZjVC6L3BvusUtjKDT6HcZeEYgU9T5xhfJQxFpump",
+      "createdAt": "2026-11-01T17:16:09Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

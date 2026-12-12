@@ -1,0 +1,46 @@
+{
+  "address": "EBCpGdXuS34WZuX13thrku2KmuLSe3Tf2gMtMKndpump",
+  "kind": "token",
+  "mint": "EBCpGdXuS34WZuX13thrku2KmuLSe3Tf2gMtMKndpump",
+  "meta": {
+    "address": "EBCpGdXuS34WZuX13thrku2KmuLSe3Tf2gMtMKndpump",
+    "name": "maxi",
+    "symbol": "maxi",
+    "imageUrl": "https://assets.geckoterminal.com/0nisy61fdm8w23lhpnnmrio0e38g"
+  },
+  "pools": [
+    {
+      "address": "6XrBmim61vUtJi6eTRX4cj3xqPjT2NJVMBNuqbp7tdnK",
+      "dex": "pump-fun",
+      "name": "MAXBLOX / maxi",
+      "reserveUsd": 2047.5906,
+      "baseTokenAddress": "Jxbn51JT9BUryrgRU5eoVz51mVeSo3V6dfwBJ9Fpump",
+      "createdAt": "2026-11-18T00:46:04Z"
+    },
+    {
+      "address": "6oKentYR4k1ShEsrXPVg8J1CqDnFRxChrPu9MrJwrdLy",
+      "dex": "pumpswap",
+      "name": "maxi / SOL",
+      "reserveUsd": 2040.9142,
+      "baseTokenAddress": "EBCpGdXuS34WZuX13thrku2KmuLSe3Tf2gMtMKndpump",
+      "createdAt": "2026-11-17T23:32:30Z"
+    },
+    {
+      "address": "AVyZpT65KiwHean2t2xayw86d6Dy9BM1Ky2NteKzKi1f",
+      "dex": "pump-fun",
+      "name": "Maximus / maxi",
+      "reserveUsd": 946.0706,
+      "baseTokenAddress": "8bRZiZJDKE1qWT93zFoDkrGteySU1ZTNTUPdWE49pump",
+      "createdAt": "2026-11-22T03:16:22Z"
+    },
+    {
+      "address": "5r66pf7yobenuFp155sCpD2d1DoxjKX34dMrq585fJ3H",
+      "dex": "pump-fun",
+      "name": "maxi / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EBCpGdXuS34WZuX13thrku2KmuLSe3Tf2gMtMKndpump",
+      "createdAt": "2026-11-17T23:13:37Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

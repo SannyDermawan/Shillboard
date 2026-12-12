@@ -1,0 +1,38 @@
+{
+  "address": "4CkybHeXmynRrEqy3k8FNQkSWCGa145HEphmgWREpump",
+  "kind": "token",
+  "mint": "4CkybHeXmynRrEqy3k8FNQkSWCGa145HEphmgWREpump",
+  "meta": {
+    "address": "4CkybHeXmynRrEqy3k8FNQkSWCGa145HEphmgWREpump",
+    "name": "Liminal",
+    "symbol": "LIMINAL",
+    "imageUrl": "https://assets.geckoterminal.com/s6xpk4680j10qx1cx99xajt424ge"
+  },
+  "pools": [
+    {
+      "address": "EERhapyDyrhhgWzpmY8HHWjwDvqgHjnfF29FAaZ2XxEj",
+      "dex": "pumpswap",
+      "name": "LIMINAL / SOL",
+      "reserveUsd": 6666.7135,
+      "baseTokenAddress": "4CkybHeXmynRrEqy3k8FNQkSWCGa145HEphmgWREpump",
+      "createdAt": "2026-12-11T13:35:04Z"
+    },
+    {
+      "address": "6w3owDaqyeHL5yn8sJZuEUfwAGRyGeZ77WWdexXbA6B2",
+      "dex": "meteora-damm-v2",
+      "name": "LIMINAL / SOL",
+      "reserveUsd": 2.25658597380039e-7,
+      "baseTokenAddress": "4CkybHeXmynRrEqy3k8FNQkSWCGa145HEphmgWREpump",
+      "createdAt": "2026-12-11T13:22:21Z"
+    },
+    {
+      "address": "8hG1E8z5KLkyWLdQWGCFkMD1hqc6pngdnpLoXAPixQLF",
+      "dex": "pump-fun",
+      "name": "LIMINAL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4CkybHeXmynRrEqy3k8FNQkSWCGa145HEphmgWREpump",
+      "createdAt": "2026-12-11T13:20:16Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

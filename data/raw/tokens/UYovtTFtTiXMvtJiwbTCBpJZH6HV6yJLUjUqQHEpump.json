@@ -1,0 +1,38 @@
+{
+  "address": "UYovtTFtTiXMvtJiwbTCBpJZH6HV6yJLUjUqQHEpump",
+  "kind": "token",
+  "mint": "UYovtTFtTiXMvtJiwbTCBpJZH6HV6yJLUjUqQHEpump",
+  "meta": {
+    "address": "UYovtTFtTiXMvtJiwbTCBpJZH6HV6yJLUjUqQHEpump",
+    "name": "American Inu",
+    "symbol": "AI",
+    "imageUrl": "https://assets.geckoterminal.com/g1d0crlrmstm6r2bvi3kl0ee7vcq"
+  },
+  "pools": [
+    {
+      "address": "9pr5uNgVZ1Sn7nMYYAyYaVAyN3VDJNaTMTh7EbyBJhPj",
+      "dex": "pump-fun",
+      "name": "AI / SOL",
+      "reserveUsd": 4212.04505311421,
+      "baseTokenAddress": "UYovtTFtTiXMvtJiwbTCBpJZH6HV6yJLUjUqQHEpump",
+      "createdAt": "2026-11-23T11:38:54Z"
+    },
+    {
+      "address": "ChWkhbEdCuYEm59RfDvbdjvA5JkRvJ2gy8HxbjXTFjcH",
+      "dex": "pumpswap",
+      "name": "AI / SOL",
+      "reserveUsd": 1412.9398,
+      "baseTokenAddress": "UYovtTFtTiXMvtJiwbTCBpJZH6HV6yJLUjUqQHEpump",
+      "createdAt": "2026-11-23T11:42:10Z"
+    },
+    {
+      "address": "EdemH5oDuBmjMhSvvac2jGq9fMvHY4DhUCyJkptoMsMn",
+      "dex": "orca",
+      "name": "AI / SOL",
+      "reserveUsd": 17.8116,
+      "baseTokenAddress": "UYovtTFtTiXMvtJiwbTCBpJZH6HV6yJLUjUqQHEpump",
+      "createdAt": "2026-11-23T12:35:58Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

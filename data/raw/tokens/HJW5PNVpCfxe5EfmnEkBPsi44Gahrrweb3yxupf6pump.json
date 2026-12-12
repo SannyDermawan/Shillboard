@@ -1,0 +1,30 @@
+{
+  "address": "HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump",
+  "kind": "token",
+  "mint": "HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump",
+  "meta": {
+    "address": "HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump",
+    "name": "SCORCH",
+    "symbol": "SCORCH",
+    "imageUrl": "https://assets.geckoterminal.com/yt5kwukvs6ygnmhpfrxn07aa2d1t"
+  },
+  "pools": [
+    {
+      "address": "2q5Eyvq3o2YL4m5Ljy3PvvinZjS6ZdKjqFj6wHuYhGFX",
+      "dex": "pumpswap",
+      "name": "SCORCH / SOL",
+      "reserveUsd": 1339.4813,
+      "baseTokenAddress": "HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump",
+      "createdAt": "2026-12-12T09:29:13Z"
+    },
+    {
+      "address": "662DvdH6jT21Mge1NihkDPTsMSY95qiCEgzwsLbVw25L",
+      "dex": "pump-fun",
+      "name": "SCORCH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump",
+      "createdAt": "2026-12-12T09:16:36Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

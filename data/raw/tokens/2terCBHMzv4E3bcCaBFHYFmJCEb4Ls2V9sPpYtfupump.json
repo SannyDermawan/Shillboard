@@ -1,0 +1,38 @@
+{
+  "address": "2terCBHMzv4E3bcCaBFHYFmJCEb4Ls2V9sPpYtfupump",
+  "kind": "token",
+  "mint": "2terCBHMzv4E3bcCaBFHYFmJCEb4Ls2V9sPpYtfupump",
+  "meta": {
+    "address": "2terCBHMzv4E3bcCaBFHYFmJCEb4Ls2V9sPpYtfupump",
+    "name": "nigglykitty",
+    "symbol": "niggly",
+    "imageUrl": "https://assets.geckoterminal.com/kd6i2mw81x77012cdzb3q1b61kx4"
+  },
+  "pools": [
+    {
+      "address": "7xvUBi2TTB2i8kgADXZD37fJ6rVNMB1LGKTySUSPjNpD",
+      "dex": "pumpswap",
+      "name": "niggly / SOL",
+      "reserveUsd": 7484.2265,
+      "baseTokenAddress": "2terCBHMzv4E3bcCaBFHYFmJCEb4Ls2V9sPpYtfupump",
+      "createdAt": "2026-12-12T01:19:42Z"
+    },
+    {
+      "address": "4epU3QYY361qQQukcRjfQzYA1vX6mkiAvb3MXAkKa2op",
+      "dex": "pump-fun",
+      "name": "nigglyape / niggly",
+      "reserveUsd": 485.7921,
+      "baseTokenAddress": "Hbi6yMuaVSKnDqpMKwB6QQ9F4tLKzZhJ7vHutWxrpump",
+      "createdAt": "2026-12-12T04:57:33Z"
+    },
+    {
+      "address": "BDUkShzUCo96b7fBhZMbrYkDNvjPHhMm1wnunUbK393e",
+      "dex": "pump-fun",
+      "name": "niggly / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2terCBHMzv4E3bcCaBFHYFmJCEb4Ls2V9sPpYtfupump",
+      "createdAt": "2026-12-11T22:28:11Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

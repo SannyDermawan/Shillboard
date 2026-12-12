@@ -1,0 +1,30 @@
+{
+  "address": "e1zZUCSMtpy75Gsb7CBE3xia3xUREB1xViH4MBspump",
+  "kind": "token",
+  "mint": "e1zZUCSMtpy75Gsb7CBE3xia3xUREB1xViH4MBspump",
+  "meta": {
+    "address": "e1zZUCSMtpy75Gsb7CBE3xia3xUREB1xViH4MBspump",
+    "name": "MEMELESS COIN",
+    "symbol": "MEMELESS",
+    "imageUrl": "https://assets.geckoterminal.com/h8xe5orz1m0o5j6rau0tscfe0you"
+  },
+  "pools": [
+    {
+      "address": "CBe3pjNZS7H1wtf5x3fCNjpJdChXWpBAop7z9ZfmnK9H",
+      "dex": "pumpswap",
+      "name": "MEMELESS / SOL",
+      "reserveUsd": 1183.3554,
+      "baseTokenAddress": "e1zZUCSMtpy75Gsb7CBE3xia3xUREB1xViH4MBspump",
+      "createdAt": "2026-12-08T02:38:24Z"
+    },
+    {
+      "address": "6itk9qGEL9VSimkfmPxwH9R1wQ52GQCKKBoqK4E9Ma7K",
+      "dex": "pump-fun",
+      "name": "MEMELESS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "e1zZUCSMtpy75Gsb7CBE3xia3xUREB1xViH4MBspump",
+      "createdAt": "2026-12-08T02:38:24Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

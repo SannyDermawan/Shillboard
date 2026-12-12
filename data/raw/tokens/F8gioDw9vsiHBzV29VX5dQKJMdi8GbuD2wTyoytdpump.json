@@ -1,0 +1,38 @@
+{
+  "address": "F8gioDw9vsiHBzV29VX5dQKJMdi8GbuD2wTyoytdpump",
+  "kind": "token",
+  "mint": "F8gioDw9vsiHBzV29VX5dQKJMdi8GbuD2wTyoytdpump",
+  "meta": {
+    "address": "F8gioDw9vsiHBzV29VX5dQKJMdi8GbuD2wTyoytdpump",
+    "name": "Infinity Coin",
+    "symbol": "INFINITY",
+    "imageUrl": "https://assets.geckoterminal.com/3pf50tjm5s191e6fh6ozrxnra62u"
+  },
+  "pools": [
+    {
+      "address": "AT6HnJCpyat3WoTFKZGzkgHTsxqRfghZZ21CoHJBPMDs",
+      "dex": "pumpswap",
+      "name": "INFINITY / SOL",
+      "reserveUsd": 1316.1836,
+      "baseTokenAddress": "F8gioDw9vsiHBzV29VX5dQKJMdi8GbuD2wTyoytdpump",
+      "createdAt": "2026-11-30T19:10:06Z"
+    },
+    {
+      "address": "8bsYhMN7a7tXCrah2AMWoeK4o8hKjdGMis2gDxXEWzyK",
+      "dex": "meteora-damm-v2",
+      "name": "INFINITY / SOL",
+      "reserveUsd": 5.68044204798403e-7,
+      "baseTokenAddress": "F8gioDw9vsiHBzV29VX5dQKJMdi8GbuD2wTyoytdpump",
+      "createdAt": "2026-11-30T19:11:19Z"
+    },
+    {
+      "address": "FvvKdssH1v4KqbusvqCNzKxjayQZZPXvN5BSL8VBhgDF",
+      "dex": "pump-fun",
+      "name": "INFINITY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F8gioDw9vsiHBzV29VX5dQKJMdi8GbuD2wTyoytdpump",
+      "createdAt": "2026-11-30T19:09:43Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

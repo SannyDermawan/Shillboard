@@ -1,0 +1,30 @@
+{
+  "address": "GbV8CAB7jYsmxqsBN78PuN2JSyUvp8xLDysn3JXtoxvZ",
+  "kind": "token",
+  "mint": "GbV8CAB7jYsmxqsBN78PuN2JSyUvp8xLDysn3JXtoxvZ",
+  "meta": {
+    "address": "GbV8CAB7jYsmxqsBN78PuN2JSyUvp8xLDysn3JXtoxvZ",
+    "name": "pqc.market",
+    "symbol": "PQC",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "4ig9QFU3jm8NwLBHwERfzwJMqedkYSGyAbWXv1EVRKq1",
+      "dex": "meteora-damm-v2",
+      "name": "PQC / SOL",
+      "reserveUsd": 3.6714,
+      "baseTokenAddress": "GbV8CAB7jYsmxqsBN78PuN2JSyUvp8xLDysn3JXtoxvZ",
+      "createdAt": "2026-12-03T20:57:38Z"
+    },
+    {
+      "address": "5hzZyX65TNS8rYhDaNRM1mffuzdWGTFNja25Ue3nC6TB",
+      "dex": "meteora-dbc",
+      "name": "PQC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GbV8CAB7jYsmxqsBN78PuN2JSyUvp8xLDysn3JXtoxvZ",
+      "createdAt": "2026-12-03T20:48:25Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

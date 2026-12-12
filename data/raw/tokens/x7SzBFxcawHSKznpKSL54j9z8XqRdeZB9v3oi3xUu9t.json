@@ -1,0 +1,30 @@
+{
+  "address": "x7SzBFxcawHSKznpKSL54j9z8XqRdeZB9v3oi3xUu9t",
+  "kind": "token",
+  "mint": "x7SzBFxcawHSKznpKSL54j9z8XqRdeZB9v3oi3xUu9t",
+  "meta": {
+    "address": "x7SzBFxcawHSKznpKSL54j9z8XqRdeZB9v3oi3xUu9t",
+    "name": "Clawd",
+    "symbol": "Clawd",
+    "imageUrl": "https://assets.geckoterminal.com/ddxoatuwf5lq8j40qf5cwh0qohxr"
+  },
+  "pools": [
+    {
+      "address": "B2VeAgyykndQzxixg9TMwkg2AAg8nVwL1KKSch3WUNb5",
+      "dex": "pump-fun",
+      "name": "Clawd / ANT",
+      "reserveUsd": 3535.0057,
+      "baseTokenAddress": "x7SzBFxcawHSKznpKSL54j9z8XqRdeZB9v3oi3xUu9t",
+      "createdAt": "2026-11-19T16:56:19Z"
+    },
+    {
+      "address": "EJHsn1NYQeC3P2rvy5G7iExLnEV3cjA5M4smfLPbstT2",
+      "dex": "meteora-damm-v2",
+      "name": "Clawd / SOL",
+      "reserveUsd": 1.46613718387886e-7,
+      "baseTokenAddress": "x7SzBFxcawHSKznpKSL54j9z8XqRdeZB9v3oi3xUu9t",
+      "createdAt": "2026-11-19T17:02:34Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

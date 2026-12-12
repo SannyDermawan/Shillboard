@@ -1,0 +1,30 @@
+{
+  "address": "AQ2gmhnqAiPDd2P6jgYrrVvVh8X1de2pBKPLKQbKpump",
+  "kind": "token",
+  "mint": "AQ2gmhnqAiPDd2P6jgYrrVvVh8X1de2pBKPLKQbKpump",
+  "meta": {
+    "address": "AQ2gmhnqAiPDd2P6jgYrrVvVh8X1de2pBKPLKQbKpump",
+    "name": "Vice Cash",
+    "symbol": "VC",
+    "imageUrl": "https://assets.geckoterminal.com/h6ca01wktss0bhqahxlexwpzk8yb"
+  },
+  "pools": [
+    {
+      "address": "43AdGWQt8CDYuY6TdbDdUF5wGx9ZC91bbn6Bpnjsg8sL",
+      "dex": "meteora-damm-v2",
+      "name": "VC / SOL",
+      "reserveUsd": 9.9412,
+      "baseTokenAddress": "AQ2gmhnqAiPDd2P6jgYrrVvVh8X1de2pBKPLKQbKpump",
+      "createdAt": "2026-11-10T16:30:58Z"
+    },
+    {
+      "address": "9EFLxraq3xcV1KwRgiAoukvZBytDpneLUbCHhaZptLWV",
+      "dex": "pump-fun",
+      "name": "VC / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AQ2gmhnqAiPDd2P6jgYrrVvVh8X1de2pBKPLKQbKpump",
+      "createdAt": "2026-11-10T15:54:01Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

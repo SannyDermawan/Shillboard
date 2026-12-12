@@ -1,0 +1,30 @@
+{
+  "address": "J9298rzfgWxxTGSTmqsTiPQ1ZfdfADgV6UuFYKMFpump",
+  "kind": "token",
+  "mint": "J9298rzfgWxxTGSTmqsTiPQ1ZfdfADgV6UuFYKMFpump",
+  "meta": {
+    "address": "J9298rzfgWxxTGSTmqsTiPQ1ZfdfADgV6UuFYKMFpump",
+    "name": "GTA$",
+    "symbol": "GTA$",
+    "imageUrl": "https://assets.geckoterminal.com/901tvpg8az3uo106qsdqfea8g41h"
+  },
+  "pools": [
+    {
+      "address": "AHEPWH5C1yw8eLdX5wcJ1ojYFFQos2Cvd7dQFmr1vChz",
+      "dex": "meteora-damm-v2",
+      "name": "GTA$ / SOL",
+      "reserveUsd": 12.5784,
+      "baseTokenAddress": "J9298rzfgWxxTGSTmqsTiPQ1ZfdfADgV6UuFYKMFpump",
+      "createdAt": "2026-11-03T19:50:08Z"
+    },
+    {
+      "address": "WXKNizcuj7JBpaEaqcwrmXE7zmVmU9TTAfwVmg2XM8y",
+      "dex": "pump-fun",
+      "name": "GTA$ / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J9298rzfgWxxTGSTmqsTiPQ1ZfdfADgV6UuFYKMFpump",
+      "createdAt": "2026-11-03T17:51:31Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

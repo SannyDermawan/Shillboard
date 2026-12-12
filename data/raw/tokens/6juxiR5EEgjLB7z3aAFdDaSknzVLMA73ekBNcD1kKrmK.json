@@ -1,0 +1,54 @@
+{
+  "address": "6juxiR5EEgjLB7z3aAFdDaSknzVLMA73ekBNcD1kKrmK",
+  "kind": "token",
+  "mint": "6juxiR5EEgjLB7z3aAFdDaSknzVLMA73ekBNcD1kKrmK",
+  "meta": {
+    "address": "6juxiR5EEgjLB7z3aAFdDaSknzVLMA73ekBNcD1kKrmK",
+    "name": "Inu",
+    "symbol": "INU",
+    "imageUrl": "https://assets.geckoterminal.com/0rngwayek497z389ur4l5t5lgds8"
+  },
+  "pools": [
+    {
+      "address": "GxpdiiJwERoYw4ooacVJ9qZeRybZLn65XwsPWzyUgtzf",
+      "dex": "raydium",
+      "name": "STONK / INU",
+      "reserveUsd": 2788.8717,
+      "baseTokenAddress": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "createdAt": "2026-12-05T23:22:39Z"
+    },
+    {
+      "address": "464ZYrDtQxue5awgXdNPMox4X483fm2TmJSPEgRhmUYh",
+      "dex": "meteora",
+      "name": "INU / SOL",
+      "reserveUsd": 151.7456,
+      "baseTokenAddress": "6juxiR5EEgjLB7z3aAFdDaSknzVLMA73ekBNcD1kKrmK",
+      "createdAt": "2026-12-05T23:23:53Z"
+    },
+    {
+      "address": "F3Fn59jC7joZSUzKbkibVBg7JLVtYkQNuU1KCLrC3aaF",
+      "dex": "meteora-damm-v2",
+      "name": "INU / SOL",
+      "reserveUsd": 8.24165808185827e-7,
+      "baseTokenAddress": "6juxiR5EEgjLB7z3aAFdDaSknzVLMA73ekBNcD1kKrmK",
+      "createdAt": "2026-12-05T23:23:19Z"
+    },
+    {
+      "address": "HNhbdggNdwA66zxXRcW8ncjAExyvr9P7VthroWTWYsMz",
+      "dex": "meteora-damm-v2",
+      "name": "INU / SOL",
+      "reserveUsd": 1.8376241403832e-7,
+      "baseTokenAddress": "6juxiR5EEgjLB7z3aAFdDaSknzVLMA73ekBNcD1kKrmK",
+      "createdAt": "2026-12-05T23:41:53Z"
+    },
+    {
+      "address": "4LXKqWVpigaV1RYF46UzM1SMeZWj7J8AuTz5msFqksMq",
+      "dex": "stonkfun",
+      "name": "INU / STONK",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6juxiR5EEgjLB7z3aAFdDaSknzVLMA73ekBNcD1kKrmK",
+      "createdAt": "2026-12-05T23:22:08Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

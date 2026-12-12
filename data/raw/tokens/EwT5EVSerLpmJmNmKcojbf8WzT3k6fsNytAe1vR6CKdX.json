@@ -1,0 +1,54 @@
+{
+  "address": "EwT5EVSerLpmJmNmKcojbf8WzT3k6fsNytAe1vR6CKdX",
+  "kind": "token",
+  "mint": "EwT5EVSerLpmJmNmKcojbf8WzT3k6fsNytAe1vR6CKdX",
+  "meta": {
+    "address": "EwT5EVSerLpmJmNmKcojbf8WzT3k6fsNytAe1vR6CKdX",
+    "name": "NUGGET",
+    "symbol": "NUG",
+    "imageUrl": "https://assets.geckoterminal.com/zzv2knqu1jd6kw8jbbh3o8qwkxp8"
+  },
+  "pools": [
+    {
+      "address": "8r981XWerMueK35u5c6gXNfHnbg256Eh7rcAoDjnznNR",
+      "dex": "raydium",
+      "name": "TENDIES / NUG",
+      "reserveUsd": 2337.586,
+      "baseTokenAddress": "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
+      "createdAt": "2026-12-06T01:26:21Z"
+    },
+    {
+      "address": "2S3WwCSez8wQfguZ7vexsWuoPwJR7zw53wbnHK9qBVJE",
+      "dex": "meteora",
+      "name": "NUG / SOL",
+      "reserveUsd": 52.7007,
+      "baseTokenAddress": "EwT5EVSerLpmJmNmKcojbf8WzT3k6fsNytAe1vR6CKdX",
+      "createdAt": "2026-12-06T01:39:56Z"
+    },
+    {
+      "address": "DtBfzFMvEiWphgZ9ruY8o8XhnmsjJq6DqdyZB7HFprg7",
+      "dex": "meteora-damm-v2",
+      "name": "NUG / SOL",
+      "reserveUsd": 0.0000042054417410165,
+      "baseTokenAddress": "EwT5EVSerLpmJmNmKcojbf8WzT3k6fsNytAe1vR6CKdX",
+      "createdAt": "2026-12-06T01:09:17Z"
+    },
+    {
+      "address": "Fwknav8X1wKDqhCNUU3LrVa9RNTZrMB6gDjnh6HhATZi",
+      "dex": "meteora-damm-v2",
+      "name": "NUG / SOL",
+      "reserveUsd": 3.07455614417608e-7,
+      "baseTokenAddress": "EwT5EVSerLpmJmNmKcojbf8WzT3k6fsNytAe1vR6CKdX",
+      "createdAt": "2026-12-06T09:55:58Z"
+    },
+    {
+      "address": "37hgELbzUDepb2tWCGYS6eVfGjcAs1BqoaBevacucshw",
+      "dex": "raydium-launchlab",
+      "name": "NUG / TENDIES",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EwT5EVSerLpmJmNmKcojbf8WzT3k6fsNytAe1vR6CKdX",
+      "createdAt": "2026-12-06T01:07:03Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

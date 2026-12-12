@@ -1,0 +1,46 @@
+{
+  "address": "7f7YzKDT2APz6REKsuvVhZPuFeacfWFTbYPEoDtPpump",
+  "kind": "token",
+  "mint": "7f7YzKDT2APz6REKsuvVhZPuFeacfWFTbYPEoDtPpump",
+  "meta": {
+    "address": "7f7YzKDT2APz6REKsuvVhZPuFeacfWFTbYPEoDtPpump",
+    "name": "Atomic Debt",
+    "symbol": "AtomDebt",
+    "imageUrl": "https://assets.geckoterminal.com/dchot2hd6tre8xx5cy5wj2wbycii"
+  },
+  "pools": [
+    {
+      "address": "4TC1kTwPw4GvmWSQSZDtvNJCDsj4niqdUiGR9PxPS3PW",
+      "dex": "pumpswap",
+      "name": "AtomDebt / SOL",
+      "reserveUsd": 1243.1251,
+      "baseTokenAddress": "7f7YzKDT2APz6REKsuvVhZPuFeacfWFTbYPEoDtPpump",
+      "createdAt": "2026-12-10T14:24:04Z"
+    },
+    {
+      "address": "5jy7zEZsAWWmQ2yDqKvKPw4ShWY3jw9fnBBHHEKfStt8",
+      "dex": "meteora",
+      "name": "AtomDebt / SOL",
+      "reserveUsd": 102.388,
+      "baseTokenAddress": "7f7YzKDT2APz6REKsuvVhZPuFeacfWFTbYPEoDtPpump",
+      "createdAt": "2026-12-10T14:24:38Z"
+    },
+    {
+      "address": "7CQPbvdazSkEE3262FCXqkvardhPs8Wx5rPAqidrCqCz",
+      "dex": "meteora-damm-v2",
+      "name": "AtomDebt / SOL",
+      "reserveUsd": 0.0000013611829497782,
+      "baseTokenAddress": "7f7YzKDT2APz6REKsuvVhZPuFeacfWFTbYPEoDtPpump",
+      "createdAt": "2026-12-10T14:24:45Z"
+    },
+    {
+      "address": "HPLHN2pASc66CiG8eWyp4YzE6w5XyzFnLgHPTWhZizWx",
+      "dex": "pump-fun",
+      "name": "AtomDebt / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7f7YzKDT2APz6REKsuvVhZPuFeacfWFTbYPEoDtPpump",
+      "createdAt": "2026-12-10T14:23:35Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

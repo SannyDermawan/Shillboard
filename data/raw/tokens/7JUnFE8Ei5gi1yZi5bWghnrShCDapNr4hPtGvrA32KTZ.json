@@ -1,0 +1,38 @@
+{
+  "address": "7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ",
+  "kind": "token",
+  "mint": "7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ",
+  "meta": {
+    "address": "7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ",
+    "name": "Free Frankie",
+    "symbol": "Frankie",
+    "imageUrl": "https://assets.geckoterminal.com/o0uwzbww8e859glbn48wpko437jn"
+  },
+  "pools": [
+    {
+      "address": "5FZ9A5ciJ215NPgD61J84qEMPWLiRscZe8PHbmCKEvxt",
+      "dex": "pumpswap",
+      "name": "Frankie / SOL",
+      "reserveUsd": 1278.5226,
+      "baseTokenAddress": "7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ",
+      "createdAt": "2026-12-04T14:05:59Z"
+    },
+    {
+      "address": "2ytRb4y5BNmL6gtBS3m5AAfMfxhchyhmkHJLdxMzswqf",
+      "dex": "meteora-damm-v2",
+      "name": "Frankie / SOL",
+      "reserveUsd": 4.50995058130395e-7,
+      "baseTokenAddress": "7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ",
+      "createdAt": "2026-12-04T14:01:19Z"
+    },
+    {
+      "address": "FQGPeBhWC1K3P3LNSNSz44NQYZwnaCTEgaqzSkZRvime",
+      "dex": "pump-fun",
+      "name": "Frankie / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ",
+      "createdAt": "2026-12-04T13:45:55Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

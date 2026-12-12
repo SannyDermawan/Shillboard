@@ -1,0 +1,46 @@
+{
+  "address": "CrAY1sDwb2i2Yjx1Y57vWTwkaM2UvV8jHKZWUw2KQ1Lx",
+  "kind": "token",
+  "mint": "CrAY1sDwb2i2Yjx1Y57vWTwkaM2UvV8jHKZWUw2KQ1Lx",
+  "meta": {
+    "address": "CrAY1sDwb2i2Yjx1Y57vWTwkaM2UvV8jHKZWUw2KQ1Lx",
+    "name": "Quantum Inu",
+    "symbol": "QI",
+    "imageUrl": "https://assets.geckoterminal.com/xuvx4bjdet84qhx0cgp7wh2v3eiv"
+  },
+  "pools": [
+    {
+      "address": "DDVVh2Y3sDLePzm8DeGt72NFAcwKsLhZ9TFrpwKJqwX1",
+      "dex": "raydium",
+      "name": "QTC / QI",
+      "reserveUsd": 2716.3443,
+      "baseTokenAddress": "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8",
+      "createdAt": "2026-12-03T06:17:07Z"
+    },
+    {
+      "address": "RUUcSKXjepKjh4aVGjrtH5J1pWDAkSFWSJ1ThXoZUCa",
+      "dex": "meteora-dlmm-pro",
+      "name": "QI / SOL",
+      "reserveUsd": 1.9742,
+      "baseTokenAddress": "CrAY1sDwb2i2Yjx1Y57vWTwkaM2UvV8jHKZWUw2KQ1Lx",
+      "createdAt": "2026-12-03T07:49:38Z"
+    },
+    {
+      "address": "5azxDrZmDFvYg9uhYrvHkqzH46eqqy6wqPfjxBBbwvZn",
+      "dex": "meteora-damm-v2",
+      "name": "QI / SOL",
+      "reserveUsd": 0.656,
+      "baseTokenAddress": "CrAY1sDwb2i2Yjx1Y57vWTwkaM2UvV8jHKZWUw2KQ1Lx",
+      "createdAt": "2026-12-03T07:44:06Z"
+    },
+    {
+      "address": "H7gy7D5cMy2Wo1D8X9tLPTKYhTGAUtAiDu4acsbPvK3a",
+      "dex": "stonkfun",
+      "name": "QI / QTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CrAY1sDwb2i2Yjx1Y57vWTwkaM2UvV8jHKZWUw2KQ1Lx",
+      "createdAt": "2026-12-03T06:08:07Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

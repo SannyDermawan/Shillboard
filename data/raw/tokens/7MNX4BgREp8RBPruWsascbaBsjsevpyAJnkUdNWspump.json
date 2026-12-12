@@ -1,0 +1,38 @@
+{
+  "address": "7MNX4BgREp8RBPruWsascbaBsjsevpyAJnkUdNWspump",
+  "kind": "token",
+  "mint": "7MNX4BgREp8RBPruWsascbaBsjsevpyAJnkUdNWspump",
+  "meta": {
+    "address": "7MNX4BgREp8RBPruWsascbaBsjsevpyAJnkUdNWspump",
+    "name": "GTA Inu",
+    "symbol": "GI",
+    "imageUrl": "https://assets.geckoterminal.com/q5pt83kokrmgoolj3epwxb230bwd"
+  },
+  "pools": [
+    {
+      "address": "p2P97vjehat2HwZrKcSrdoAvw1mW5HGxKuXrMHU619i",
+      "dex": "pumpswap",
+      "name": "GI / SOL",
+      "reserveUsd": 1303.4898,
+      "baseTokenAddress": "7MNX4BgREp8RBPruWsascbaBsjsevpyAJnkUdNWspump",
+      "createdAt": "2026-11-16T09:07:01Z"
+    },
+    {
+      "address": "7zgdr9Cjkob7Drdqqsa654h5137dcHg6aZYm9Gg2MT1G",
+      "dex": "pump-fun",
+      "name": "cat / GI",
+      "reserveUsd": 1090.4293,
+      "baseTokenAddress": "qcggBF4jNrxgeGRugCvqCkshX4VbrUdKsucFWirpump",
+      "createdAt": "2026-11-16T11:57:43Z"
+    },
+    {
+      "address": "HAy99Jg5DdgxTMUwnGRbVQNdzf1rEFymvZdTPet7LRqF",
+      "dex": "pump-fun",
+      "name": "GI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7MNX4BgREp8RBPruWsascbaBsjsevpyAJnkUdNWspump",
+      "createdAt": "2026-11-16T07:17:52Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

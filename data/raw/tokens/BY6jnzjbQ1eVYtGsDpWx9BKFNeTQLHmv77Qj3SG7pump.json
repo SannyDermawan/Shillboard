@@ -1,0 +1,30 @@
+{
+  "address": "BY6jnzjbQ1eVYtGsDpWx9BKFNeTQLHmv77Qj3SG7pump",
+  "kind": "token",
+  "mint": "BY6jnzjbQ1eVYtGsDpWx9BKFNeTQLHmv77Qj3SG7pump",
+  "meta": {
+    "address": "BY6jnzjbQ1eVYtGsDpWx9BKFNeTQLHmv77Qj3SG7pump",
+    "name": "The Meme Virus",
+    "symbol": "VIRUS",
+    "imageUrl": "https://assets.geckoterminal.com/xdjpjy4kx372prhy3q5ppwwmo11t"
+  },
+  "pools": [
+    {
+      "address": "45iJBgJkgAKZT3P8oV3Tgb253hTPKv256TgMsMqSdJ2X",
+      "dex": "pump-fun",
+      "name": "VIRUS / SOL",
+      "reserveUsd": 1583.149,
+      "baseTokenAddress": "BY6jnzjbQ1eVYtGsDpWx9BKFNeTQLHmv77Qj3SG7pump",
+      "createdAt": "2026-10-28T05:46:39Z"
+    },
+    {
+      "address": "8xuAHaSdxYUmiSyPiY6gyqHYPmMJw4mAvinpubdBM4Sw",
+      "dex": "meteora-damm-v2",
+      "name": "VIRUS / SOL",
+      "reserveUsd": 0.00000164020095475581,
+      "baseTokenAddress": "BY6jnzjbQ1eVYtGsDpWx9BKFNeTQLHmv77Qj3SG7pump",
+      "createdAt": "2026-10-28T05:47:15Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

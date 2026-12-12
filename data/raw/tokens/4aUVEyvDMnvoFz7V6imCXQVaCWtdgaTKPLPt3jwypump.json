@@ -1,0 +1,30 @@
+{
+  "address": "4aUVEyvDMnvoFz7V6imCXQVaCWtdgaTKPLPt3jwypump",
+  "kind": "token",
+  "mint": "4aUVEyvDMnvoFz7V6imCXQVaCWtdgaTKPLPt3jwypump",
+  "meta": {
+    "address": "4aUVEyvDMnvoFz7V6imCXQVaCWtdgaTKPLPt3jwypump",
+    "name": "Pillgeon",
+    "symbol": "Pillgeon",
+    "imageUrl": "https://assets.geckoterminal.com/du4sci7w17xq2t6p1nqqe85l39z2"
+  },
+  "pools": [
+    {
+      "address": "8HX5X3Sa9fVPyoW2fwNHvurRtzdAZX5QTfymsi8NjyKw",
+      "dex": "pumpswap",
+      "name": "Pillgeon / SOL",
+      "reserveUsd": 1209.2227,
+      "baseTokenAddress": "4aUVEyvDMnvoFz7V6imCXQVaCWtdgaTKPLPt3jwypump",
+      "createdAt": "2026-12-04T11:11:02Z"
+    },
+    {
+      "address": "8jMS1N4gEP78fy8qygv7UeBpQXxoT3KQ41WHTS4obRV1",
+      "dex": "pump-fun",
+      "name": "Pillgeon / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4aUVEyvDMnvoFz7V6imCXQVaCWtdgaTKPLPt3jwypump",
+      "createdAt": "2026-12-03T21:35:08Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

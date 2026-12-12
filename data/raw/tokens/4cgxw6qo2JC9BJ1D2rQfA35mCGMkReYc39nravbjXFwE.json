@@ -1,0 +1,38 @@
+{
+  "address": "4cgxw6qo2JC9BJ1D2rQfA35mCGMkReYc39nravbjXFwE",
+  "kind": "token",
+  "mint": "4cgxw6qo2JC9BJ1D2rQfA35mCGMkReYc39nravbjXFwE",
+  "meta": {
+    "address": "4cgxw6qo2JC9BJ1D2rQfA35mCGMkReYc39nravbjXFwE",
+    "name": "Orbit",
+    "symbol": "ORBIT",
+    "imageUrl": "https://assets.geckoterminal.com/nfyssdhq3s2lm6gt72srw4t8yql9"
+  },
+  "pools": [
+    {
+      "address": "BbBse9E3LXDXrDq5hvA7NFXRegYjFyoBWpxByMAz2BBh",
+      "dex": "raydium",
+      "name": "ORBIT / SOL",
+      "reserveUsd": 2460.1572,
+      "baseTokenAddress": "4cgxw6qo2JC9BJ1D2rQfA35mCGMkReYc39nravbjXFwE",
+      "createdAt": "2026-10-28T14:01:55Z"
+    },
+    {
+      "address": "CmznGvhrVBzVGSbcYAPMapJNuwkBF67SG1MN4qjv3XkR",
+      "dex": "meteora",
+      "name": "ORBIT / SOL",
+      "reserveUsd": 371.0317,
+      "baseTokenAddress": "4cgxw6qo2JC9BJ1D2rQfA35mCGMkReYc39nravbjXFwE",
+      "createdAt": "2026-10-28T14:09:47Z"
+    },
+    {
+      "address": "DTyoxCe7gHaiZaSK1Qhh8mjhZE9KeX881N7d9UXrmd1T",
+      "dex": "raydium-launchlab",
+      "name": "ORBIT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4cgxw6qo2JC9BJ1D2rQfA35mCGMkReYc39nravbjXFwE",
+      "createdAt": "2026-10-28T11:38:44Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

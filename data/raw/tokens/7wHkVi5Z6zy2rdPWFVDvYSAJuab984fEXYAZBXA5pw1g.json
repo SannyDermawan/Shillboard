@@ -1,0 +1,30 @@
+{
+  "address": "7wHkVi5Z6zy2rdPWFVDvYSAJuab984fEXYAZBXA5pw1g",
+  "kind": "token",
+  "mint": "7wHkVi5Z6zy2rdPWFVDvYSAJuab984fEXYAZBXA5pw1g",
+  "meta": {
+    "address": "7wHkVi5Z6zy2rdPWFVDvYSAJuab984fEXYAZBXA5pw1g",
+    "name": "Q",
+    "symbol": "Q",
+    "imageUrl": "https://assets.geckoterminal.com/rlvrdq1tr5vjbm4afuyrb9u5kxko"
+  },
+  "pools": [
+    {
+      "address": "DqTnn2MdxvPof5kjtjtqUaRRKqP2q1nAbeUuMzepPq2B",
+      "dex": "pump-fun",
+      "name": "Q / SOL",
+      "reserveUsd": 4965.8538,
+      "baseTokenAddress": "7wHkVi5Z6zy2rdPWFVDvYSAJuab984fEXYAZBXA5pw1g",
+      "createdAt": "2026-12-05T21:55:09Z"
+    },
+    {
+      "address": "FqY4jWZJ5Frj2oSgsXCngdFU1ZVHFa3WuyHdUNVLXHof",
+      "dex": "pumpswap",
+      "name": "Q / SOL",
+      "reserveUsd": 1373.9512,
+      "baseTokenAddress": "7wHkVi5Z6zy2rdPWFVDvYSAJuab984fEXYAZBXA5pw1g",
+      "createdAt": "2026-12-05T21:55:54Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

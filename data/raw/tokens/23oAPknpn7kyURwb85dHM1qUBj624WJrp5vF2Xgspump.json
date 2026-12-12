@@ -1,0 +1,38 @@
+{
+  "address": "23oAPknpn7kyURwb85dHM1qUBj624WJrp5vF2Xgspump",
+  "kind": "token",
+  "mint": "23oAPknpn7kyURwb85dHM1qUBj624WJrp5vF2Xgspump",
+  "meta": {
+    "address": "23oAPknpn7kyURwb85dHM1qUBj624WJrp5vF2Xgspump",
+    "name": "Atlas GPU",
+    "symbol": "ATLAS",
+    "imageUrl": "https://assets.geckoterminal.com/ek7e725vi0wqnrz14xwbuu7r2f4k"
+  },
+  "pools": [
+    {
+      "address": "GbFMsvZ64C9uMFsD78gC1mPnRtwCFzcz8Kt4xdSxTu7",
+      "dex": "pumpswap",
+      "name": "ATLAS / SOL",
+      "reserveUsd": 1379.1128,
+      "baseTokenAddress": "23oAPknpn7kyURwb85dHM1qUBj624WJrp5vF2Xgspump",
+      "createdAt": "2026-11-09T18:49:32Z"
+    },
+    {
+      "address": "9xM1C9carWrWtkBD2AzXr8QMeP3Wt4KxrGnindXVCgr5",
+      "dex": "pump-fun",
+      "name": "ATLASCAT / ATLAS",
+      "reserveUsd": 55.0763,
+      "baseTokenAddress": "HQhcEhbVZMMkrePzw9kSG6wJ2AeqG6NBcLjEyuzQpump",
+      "createdAt": "2026-11-09T18:46:36Z"
+    },
+    {
+      "address": "Ac99nGprL1ExskSBgyd1fUR1ZVVj63DTUzuFkcEsmPh2",
+      "dex": "pump-fun",
+      "name": "ATLAS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "23oAPknpn7kyURwb85dHM1qUBj624WJrp5vF2Xgspump",
+      "createdAt": "2026-11-09T18:42:13Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

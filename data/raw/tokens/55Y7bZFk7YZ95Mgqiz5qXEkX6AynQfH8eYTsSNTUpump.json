@@ -1,0 +1,38 @@
+{
+  "address": "55Y7bZFk7YZ95Mgqiz5qXEkX6AynQfH8eYTsSNTUpump",
+  "kind": "token",
+  "mint": "55Y7bZFk7YZ95Mgqiz5qXEkX6AynQfH8eYTsSNTUpump",
+  "meta": {
+    "address": "55Y7bZFk7YZ95Mgqiz5qXEkX6AynQfH8eYTsSNTUpump",
+    "name": "The Pizza Bull",
+    "symbol": "LASZLO",
+    "imageUrl": "https://assets.geckoterminal.com/200sa4gh76ui75uxbi6zxchzf5ax"
+  },
+  "pools": [
+    {
+      "address": "AHBDcYDkHRzpqn48q4Y36wQfzTeXE23jjrac8Vj3ubB7",
+      "dex": "pumpswap",
+      "name": "LASZLO / SOL",
+      "reserveUsd": 3537.357,
+      "baseTokenAddress": "55Y7bZFk7YZ95Mgqiz5qXEkX6AynQfH8eYTsSNTUpump",
+      "createdAt": "2026-06-30T06:58:24Z"
+    },
+    {
+      "address": "EPMa6w2BtcBWJXbQEEpk1UeNwnnJUKDM6HXdzBhRunnK",
+      "dex": "meteora-damm-v2",
+      "name": "LASZLO / SOL",
+      "reserveUsd": 4.8945816508896e-7,
+      "baseTokenAddress": "55Y7bZFk7YZ95Mgqiz5qXEkX6AynQfH8eYTsSNTUpump",
+      "createdAt": "2026-06-30T06:58:52Z"
+    },
+    {
+      "address": "33wPduUeuWD9DE9K9xpgiyvWkEkFTsbt4YC2xqWSVs4y",
+      "dex": "pump-fun",
+      "name": "LASZLO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "55Y7bZFk7YZ95Mgqiz5qXEkX6AynQfH8eYTsSNTUpump",
+      "createdAt": "2026-06-30T06:58:05Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

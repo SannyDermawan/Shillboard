@@ -1,0 +1,54 @@
+{
+  "address": "AQBTDs9tw2Qf1Mk2NGC6xyrHPpXDLZyh2xigsynzpump",
+  "kind": "token",
+  "mint": "AQBTDs9tw2Qf1Mk2NGC6xyrHPpXDLZyh2xigsynzpump",
+  "meta": {
+    "address": "AQBTDs9tw2Qf1Mk2NGC6xyrHPpXDLZyh2xigsynzpump",
+    "name": "BIBICOIN",
+    "symbol": "bbCoin",
+    "imageUrl": "https://assets.geckoterminal.com/7df05n2m0xsv0xx29m5gn2oyu7hq"
+  },
+  "pools": [
+    {
+      "address": "E8fJFD8yeUYmhcDJQ36sR6ZwSRb5tiRdwgKVVjB1Hu9C",
+      "dex": "pumpswap",
+      "name": "bbCoin / SOL",
+      "reserveUsd": 1802.6012,
+      "baseTokenAddress": "AQBTDs9tw2Qf1Mk2NGC6xyrHPpXDLZyh2xigsynzpump",
+      "createdAt": "2026-10-24T20:24:15Z"
+    },
+    {
+      "address": "AQXpebninDJBP7dcqugebxXbZXgZRYVidWVtzafiZ4xD",
+      "dex": "pump-fun",
+      "name": "Herzlian / bbCoin",
+      "reserveUsd": 1705.8116,
+      "baseTokenAddress": "BDj48j4P7kzLdKWcomtpCk4apaiEWUV7XsoVTd6Cpump",
+      "createdAt": "2026-10-24T20:55:09Z"
+    },
+    {
+      "address": "4nCAY8nr6f3R53XiMFQuCnswbsEBTYyGWBPTgtpFkAQd",
+      "dex": "pump-fun",
+      "name": "JI / bbCoin",
+      "reserveUsd": 1485.217,
+      "baseTokenAddress": "7bzov1w9as6i6hd577byTURRwNpmt4fN2TDoXG6Upump",
+      "createdAt": "2026-10-24T20:38:13Z"
+    },
+    {
+      "address": "5ELPkCrkZqcz9GxbtbDfFt8B7uS1cHNmKbh6LGwuDiX2",
+      "dex": "pump-fun",
+      "name": "Chatul / bbCoin",
+      "reserveUsd": 522.7022,
+      "baseTokenAddress": "EqmowKzjaoheUPKnPxHeJ9cNNPsWPjXscUwZqY83pump",
+      "createdAt": "2026-10-24T20:29:26Z"
+    },
+    {
+      "address": "AUtGu4B3o7iJhPgGFUzg2AdL1uT72LfAA7jhTm5dpuyG",
+      "dex": "pump-fun",
+      "name": "bbCoin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AQBTDs9tw2Qf1Mk2NGC6xyrHPpXDLZyh2xigsynzpump",
+      "createdAt": "2026-10-24T20:24:04Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

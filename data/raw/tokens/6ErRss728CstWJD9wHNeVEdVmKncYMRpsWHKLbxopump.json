@@ -1,0 +1,54 @@
+{
+  "address": "6ErRss728CstWJD9wHNeVEdVmKncYMRpsWHKLbxopump",
+  "kind": "token",
+  "mint": "6ErRss728CstWJD9wHNeVEdVmKncYMRpsWHKLbxopump",
+  "meta": {
+    "address": "6ErRss728CstWJD9wHNeVEdVmKncYMRpsWHKLbxopump",
+    "name": "WorldCraft",
+    "symbol": "WORLDCRAFT",
+    "imageUrl": "https://assets.geckoterminal.com/8dfnev1vcynt9188v4t3z3pw2d63"
+  },
+  "pools": [
+    {
+      "address": "H9PLE6RuRf7rEk2fP5BdSHFThD4tHNB9boPSJAafDvko",
+      "dex": "pumpswap",
+      "name": "WORLDCRAFT / SOL",
+      "reserveUsd": 1645.5386,
+      "baseTokenAddress": "6ErRss728CstWJD9wHNeVEdVmKncYMRpsWHKLbxopump",
+      "createdAt": "2026-11-16T20:34:19Z"
+    },
+    {
+      "address": "GybJMcEE71USXZn8jRmRkSoPi6VQJqXtov4f3xqa5kyh",
+      "dex": "pump-fun",
+      "name": "BUIDL / WORLDCRAFT",
+      "reserveUsd": 1021.2492,
+      "baseTokenAddress": "5ebpFtvBFttX7VtErvgMtv65JWmqJKt8BQJArTTMpump",
+      "createdAt": "2026-11-17T13:32:21Z"
+    },
+    {
+      "address": "4dELgTBpeoRLyNZ4Br7jahzntrgjGvL8SKK9oKZjjP4G",
+      "dex": "pump-fun",
+      "name": "GOLD / WORLDCRAFT",
+      "reserveUsd": 625.0837,
+      "baseTokenAddress": "4xZduZ6DjqabBFveYgTcZyWMcLmCZ4xrzSbtBpvspump",
+      "createdAt": "2026-11-17T12:36:12Z"
+    },
+    {
+      "address": "AzJVGF66mtDGyeCruAkYCBVqgNMH7dRe5BVc93Jmy2dT",
+      "dex": "meteora-damm-v2",
+      "name": "WORLDCRAFT / SOL",
+      "reserveUsd": 7.19072308817637e-8,
+      "baseTokenAddress": "6ErRss728CstWJD9wHNeVEdVmKncYMRpsWHKLbxopump",
+      "createdAt": "2026-11-16T20:35:04Z"
+    },
+    {
+      "address": "45QTqHZ9bktVyWoXSMhRQPRdFM5yQt7WHC4pXDvwHtv5",
+      "dex": "pump-fun",
+      "name": "WORLDCRAFT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6ErRss728CstWJD9wHNeVEdVmKncYMRpsWHKLbxopump",
+      "createdAt": "2026-11-16T20:32:20Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

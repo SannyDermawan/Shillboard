@@ -1,0 +1,30 @@
+{
+  "address": "bU52xGKh88dNjUR75FnqTzd7CrxYxgkbxsb4wjQpump",
+  "kind": "token",
+  "mint": "bU52xGKh88dNjUR75FnqTzd7CrxYxgkbxsb4wjQpump",
+  "meta": {
+    "address": "bU52xGKh88dNjUR75FnqTzd7CrxYxgkbxsb4wjQpump",
+    "name": "Noir",
+    "symbol": "Noir",
+    "imageUrl": "https://assets.geckoterminal.com/n8r8xs830sjdqp7d6yclq7dsme1r"
+  },
+  "pools": [
+    {
+      "address": "JCUgbrUfwJrnn7ZM35X2z6UZSdAqdURDwHNqcmsqk1MS",
+      "dex": "meteora-damm-v2",
+      "name": "Noir / SOL",
+      "reserveUsd": 7.55644520372521e-7,
+      "baseTokenAddress": "bU52xGKh88dNjUR75FnqTzd7CrxYxgkbxsb4wjQpump",
+      "createdAt": "2026-12-03T14:28:55Z"
+    },
+    {
+      "address": "E1Rf4qXoYkeqzybNwPMzeKb2wuuybh3jNkpTKUiQboV6",
+      "dex": "pump-fun",
+      "name": "Noir / ZEC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "bU52xGKh88dNjUR75FnqTzd7CrxYxgkbxsb4wjQpump",
+      "createdAt": "2026-09-28T12:01:10Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

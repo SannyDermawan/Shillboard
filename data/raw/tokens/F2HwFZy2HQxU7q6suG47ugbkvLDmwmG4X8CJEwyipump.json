@@ -1,0 +1,30 @@
+{
+  "address": "F2HwFZy2HQxU7q6suG47ugbkvLDmwmG4X8CJEwyipump",
+  "kind": "token",
+  "mint": "F2HwFZy2HQxU7q6suG47ugbkvLDmwmG4X8CJEwyipump",
+  "meta": {
+    "address": "F2HwFZy2HQxU7q6suG47ugbkvLDmwmG4X8CJEwyipump",
+    "name": "Claudecoin",
+    "symbol": "CLAUDE",
+    "imageUrl": "https://assets.geckoterminal.com/lvb8xlun54afmfhwnr6g2mmhe2ra"
+  },
+  "pools": [
+    {
+      "address": "2KP9oJxkmutQVJ2LCwzHyLfFA8ej3wedHr6oS2TEUG31",
+      "dex": "pumpswap",
+      "name": "CLAUDE / SOL",
+      "reserveUsd": 1225.82,
+      "baseTokenAddress": "F2HwFZy2HQxU7q6suG47ugbkvLDmwmG4X8CJEwyipump",
+      "createdAt": "2026-11-05T19:11:01Z"
+    },
+    {
+      "address": "3YMce6fQqHLEoJS5JguY1hmCZFzYxxfiXTeMttzWNba6",
+      "dex": "pump-fun",
+      "name": "CLAUDE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F2HwFZy2HQxU7q6suG47ugbkvLDmwmG4X8CJEwyipump",
+      "createdAt": "2026-11-05T19:04:52Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

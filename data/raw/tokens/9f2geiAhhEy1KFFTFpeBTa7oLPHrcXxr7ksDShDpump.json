@@ -1,0 +1,30 @@
+{
+  "address": "9f2geiAhhEy1KFFTFpeBTa7oLPHrcXxr7ksDShDpump",
+  "kind": "token",
+  "mint": "9f2geiAhhEy1KFFTFpeBTa7oLPHrcXxr7ksDShDpump",
+  "meta": {
+    "address": "9f2geiAhhEy1KFFTFpeBTa7oLPHrcXxr7ksDShDpump",
+    "name": "Baby Intelligence",
+    "symbol": "BI",
+    "imageUrl": "https://assets.geckoterminal.com/ou5kqtl2j9s1fo1gswc7ojzhzv3a"
+  },
+  "pools": [
+    {
+      "address": "BaEASMPAwv5uNSEA9y2Xph3ikmjWVhbTsQ6wfj1dCWDC",
+      "dex": "pumpswap",
+      "name": "BI / SOL",
+      "reserveUsd": 1337.3315,
+      "baseTokenAddress": "9f2geiAhhEy1KFFTFpeBTa7oLPHrcXxr7ksDShDpump",
+      "createdAt": "2026-10-24T12:35:10Z"
+    },
+    {
+      "address": "B6aeCwACsWVMshrtRwiJ4B6BRe23eGikHj5AodsBdzxv",
+      "dex": "pump-fun",
+      "name": "BI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9f2geiAhhEy1KFFTFpeBTa7oLPHrcXxr7ksDShDpump",
+      "createdAt": "2026-10-24T12:27:13Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

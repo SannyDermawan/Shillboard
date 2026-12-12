@@ -1,0 +1,30 @@
+{
+  "address": "P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump",
+  "kind": "token",
+  "mint": "P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump",
+  "meta": {
+    "address": "P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump",
+    "name": "Quantum Jesus",
+    "symbol": "QESUS",
+    "imageUrl": "https://assets.geckoterminal.com/5465qv116qwgysdl2qo9kurfakcl"
+  },
+  "pools": [
+    {
+      "address": "J8Qx7rd3ux5VDv5nXMi8M5qJAQTZj9puo27MADLRtbuH",
+      "dex": "pumpswap",
+      "name": "QESUS / SOL",
+      "reserveUsd": 1305.4793,
+      "baseTokenAddress": "P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump",
+      "createdAt": "2026-12-05T02:39:29Z"
+    },
+    {
+      "address": "4Gef1tWDnnapwW2vDtYJjkzEGLKVhdbappE8CtvQbNan",
+      "dex": "pump-fun",
+      "name": "QESUS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump",
+      "createdAt": "2026-12-05T02:39:29Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

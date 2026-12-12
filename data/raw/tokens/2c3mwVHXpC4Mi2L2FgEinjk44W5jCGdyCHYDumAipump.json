@@ -1,0 +1,30 @@
+{
+  "address": "2c3mwVHXpC4Mi2L2FgEinjk44W5jCGdyCHYDumAipump",
+  "kind": "token",
+  "mint": "2c3mwVHXpC4Mi2L2FgEinjk44W5jCGdyCHYDumAipump",
+  "meta": {
+    "address": "2c3mwVHXpC4Mi2L2FgEinjk44W5jCGdyCHYDumAipump",
+    "name": "GTA CHAIN",
+    "symbol": "GTAC",
+    "imageUrl": "https://assets.geckoterminal.com/k68vy6j8e1mivbfarhj01j9eeuiz"
+  },
+  "pools": [
+    {
+      "address": "DWbbHuyyx7mZ27aJ786b32FwM22TmKM39Q4FvoxwHWKt",
+      "dex": "pump-fun",
+      "name": "GTAC / SOL",
+      "reserveUsd": 1662.3426,
+      "baseTokenAddress": "2c3mwVHXpC4Mi2L2FgEinjk44W5jCGdyCHYDumAipump",
+      "createdAt": "2026-11-16T16:03:43Z"
+    },
+    {
+      "address": "9ANJCxQu5XMENCy7FAzXcu8mEfEqWgzGpswQnjVLtnBW",
+      "dex": "meteora-damm-v2",
+      "name": "GTAC / SOL",
+      "reserveUsd": 1.4502150838664e-7,
+      "baseTokenAddress": "2c3mwVHXpC4Mi2L2FgEinjk44W5jCGdyCHYDumAipump",
+      "createdAt": "2026-11-16T16:15:19Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,46 @@
+{
+  "address": "zShePAovhZXZ2pkYCgVBeHaVUDMvpsx5SL2watjzero",
+  "kind": "token",
+  "mint": "zShePAovhZXZ2pkYCgVBeHaVUDMvpsx5SL2watjzero",
+  "meta": {
+    "address": "zShePAovhZXZ2pkYCgVBeHaVUDMvpsx5SL2watjzero",
+    "name": "Launch Zero",
+    "symbol": "ZERO",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "HbGTVVbDZ9HVMRUgqeaJ9UTHKXRrgkkf4s73q1X7MDC9",
+      "dex": "meteora-damm-v2",
+      "name": "ZERO / SOL",
+      "reserveUsd": 2532.6224,
+      "baseTokenAddress": "zShePAovhZXZ2pkYCgVBeHaVUDMvpsx5SL2watjzero",
+      "createdAt": "2026-11-22T20:34:05Z"
+    },
+    {
+      "address": "4f7LgZe38hPogZz5rsMHCMQuKhqTzJ1CoCSTFffqM5UQ",
+      "dex": "meteora-dbc",
+      "name": "ZERO / SOL",
+      "reserveUsd": 22.5627750640593,
+      "baseTokenAddress": "zShePAovhZXZ2pkYCgVBeHaVUDMvpsx5SL2watjzero",
+      "createdAt": "2026-11-22T14:46:08Z"
+    },
+    {
+      "address": "HT1Mk71M7CVT31WAcCtZno8bY9SS9mbqvmbkvYxRGiRx",
+      "dex": "meteora-damm-v2",
+      "name": "ZERO / SOL",
+      "reserveUsd": 0.613813185867618,
+      "baseTokenAddress": "zShePAovhZXZ2pkYCgVBeHaVUDMvpsx5SL2watjzero",
+      "createdAt": "2026-11-22T16:50:06Z"
+    },
+    {
+      "address": "2ppsDsgV2g5jjhsLJhc8QSwA8axz7cBZfpGsnAHCH2sh",
+      "dex": "meteora-damm-v2",
+      "name": "ZERO / USDC",
+      "reserveUsd": 0.00010413998288017,
+      "baseTokenAddress": "zShePAovhZXZ2pkYCgVBeHaVUDMvpsx5SL2watjzero",
+      "createdAt": "2026-11-22T21:25:35Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

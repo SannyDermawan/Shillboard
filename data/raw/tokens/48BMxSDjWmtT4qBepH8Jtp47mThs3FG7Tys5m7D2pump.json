@@ -1,0 +1,30 @@
+{
+  "address": "48BMxSDjWmtT4qBepH8Jtp47mThs3FG7Tys5m7D2pump",
+  "kind": "token",
+  "mint": "48BMxSDjWmtT4qBepH8Jtp47mThs3FG7Tys5m7D2pump",
+  "meta": {
+    "address": "48BMxSDjWmtT4qBepH8Jtp47mThs3FG7Tys5m7D2pump",
+    "name": "Quantum X Money",
+    "symbol": "QXM",
+    "imageUrl": "https://assets.geckoterminal.com/pjtqftj51hz5lkio7ch9w2trbwmk"
+  },
+  "pools": [
+    {
+      "address": "8DtGDCZ3oapmUFfQBKyqWw5HZ1GPnyDpEE3EthFfub5P",
+      "dex": "meteora-damm-v2",
+      "name": "QXM / SOL",
+      "reserveUsd": 3.70553060425061e-7,
+      "baseTokenAddress": "48BMxSDjWmtT4qBepH8Jtp47mThs3FG7Tys5m7D2pump",
+      "createdAt": "2026-12-05T18:45:06Z"
+    },
+    {
+      "address": "JAXuSxyuHNSkaqRVmm1h2CD7U4RNWEswST7ohCRgLPfn",
+      "dex": "pump-fun",
+      "name": "QXM / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "48BMxSDjWmtT4qBepH8Jtp47mThs3FG7Tys5m7D2pump",
+      "createdAt": "2026-12-05T18:33:02Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

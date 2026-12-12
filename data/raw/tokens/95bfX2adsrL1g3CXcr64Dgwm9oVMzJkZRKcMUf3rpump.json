@@ -1,0 +1,30 @@
+{
+  "address": "95bfX2adsrL1g3CXcr64Dgwm9oVMzJkZRKcMUf3rpump",
+  "kind": "token",
+  "mint": "95bfX2adsrL1g3CXcr64Dgwm9oVMzJkZRKcMUf3rpump",
+  "meta": {
+    "address": "95bfX2adsrL1g3CXcr64Dgwm9oVMzJkZRKcMUf3rpump",
+    "name": "AI decelerationism",
+    "symbol": "ai/dec",
+    "imageUrl": "https://assets.geckoterminal.com/blwqo58sm8n9hxwvb7ka0ugl5gr5"
+  },
+  "pools": [
+    {
+      "address": "9XHDdJyQ4Bqd5ArKvj7hQGdxkiA8UYZqzxDHQSCpQJ2Q",
+      "dex": "pumpswap",
+      "name": "ai/dec / SOL",
+      "reserveUsd": 7767.2527,
+      "baseTokenAddress": "95bfX2adsrL1g3CXcr64Dgwm9oVMzJkZRKcMUf3rpump",
+      "createdAt": "2026-12-06T20:09:33Z"
+    },
+    {
+      "address": "44z1wchKUp1FMTFC3jYvpjMYB5vTNi8hBXtZV4A5yY8q",
+      "dex": "pump-fun",
+      "name": "ai/dec / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "95bfX2adsrL1g3CXcr64Dgwm9oVMzJkZRKcMUf3rpump",
+      "createdAt": "2026-12-06T19:57:23Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

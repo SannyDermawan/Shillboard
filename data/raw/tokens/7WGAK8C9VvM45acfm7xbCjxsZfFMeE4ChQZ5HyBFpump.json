@@ -1,0 +1,30 @@
+{
+  "address": "7WGAK8C9VvM45acfm7xbCjxsZfFMeE4ChQZ5HyBFpump",
+  "kind": "token",
+  "mint": "7WGAK8C9VvM45acfm7xbCjxsZfFMeE4ChQZ5HyBFpump",
+  "meta": {
+    "address": "7WGAK8C9VvM45acfm7xbCjxsZfFMeE4ChQZ5HyBFpump",
+    "name": "Capiboo",
+    "symbol": "Capiboo",
+    "imageUrl": "https://assets.geckoterminal.com/shad1k6566vd30is0ka9pjb0qxaw"
+  },
+  "pools": [
+    {
+      "address": "33Do5rxhFivAqihq93pTTPka2ix1EeyxWrwS4P9m3SEF",
+      "dex": "pumpswap",
+      "name": "Capiboo / SOL",
+      "reserveUsd": 1586.0757,
+      "baseTokenAddress": "7WGAK8C9VvM45acfm7xbCjxsZfFMeE4ChQZ5HyBFpump",
+      "createdAt": "2026-11-06T07:29:41Z"
+    },
+    {
+      "address": "A7wPqJFgaiF2sYWkFfzrSnsT3txDqRUeFYoG5c9J6x5w",
+      "dex": "pump-fun",
+      "name": "Capiboo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7WGAK8C9VvM45acfm7xbCjxsZfFMeE4ChQZ5HyBFpump",
+      "createdAt": "2026-11-06T07:29:34Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

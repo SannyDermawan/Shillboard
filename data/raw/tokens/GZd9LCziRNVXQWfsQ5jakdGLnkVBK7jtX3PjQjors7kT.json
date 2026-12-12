@@ -1,0 +1,30 @@
+{
+  "address": "GZd9LCziRNVXQWfsQ5jakdGLnkVBK7jtX3PjQjors7kT",
+  "kind": "token",
+  "mint": "GZd9LCziRNVXQWfsQ5jakdGLnkVBK7jtX3PjQjors7kT",
+  "meta": {
+    "address": "GZd9LCziRNVXQWfsQ5jakdGLnkVBK7jtX3PjQjors7kT",
+    "name": "What If?",
+    "symbol": "IF",
+    "imageUrl": "https://assets.geckoterminal.com/dco2nntgnao5ikwfxmpm6rrj1won"
+  },
+  "pools": [
+    {
+      "address": "7MUSTrQwyEpaRxHZXmKXBUR7QHAKFF6QVNCBjhHJ9AJz",
+      "dex": "raydium",
+      "name": "STONK / IF",
+      "reserveUsd": 1952.5702,
+      "baseTokenAddress": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "createdAt": "2026-10-27T03:39:43Z"
+    },
+    {
+      "address": "BWfwu4wZzFDNU8J9aCG7SHiCmLf2tSqscqsXHm2gC9Td",
+      "dex": "stonkfun",
+      "name": "IF / STONK",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GZd9LCziRNVXQWfsQ5jakdGLnkVBK7jtX3PjQjors7kT",
+      "createdAt": "2026-10-27T03:27:04Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

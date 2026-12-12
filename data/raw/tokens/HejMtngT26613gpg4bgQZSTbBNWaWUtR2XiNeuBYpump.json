@@ -1,0 +1,30 @@
+{
+  "address": "HejMtngT26613gpg4bgQZSTbBNWaWUtR2XiNeuBYpump",
+  "kind": "token",
+  "mint": "HejMtngT26613gpg4bgQZSTbBNWaWUtR2XiNeuBYpump",
+  "meta": {
+    "address": "HejMtngT26613gpg4bgQZSTbBNWaWUtR2XiNeuBYpump",
+    "name": "SAM Coin",
+    "symbol": "SAM",
+    "imageUrl": "https://assets.geckoterminal.com/6x92i9ptj3yqhkrng2j6xnyv28sd"
+  },
+  "pools": [
+    {
+      "address": "AS97atZq2fy5Z9WxoLBig9dWY4Z1Ns3Z4UQpoJ7i5224",
+      "dex": "pumpswap",
+      "name": "SAM / SOL",
+      "reserveUsd": 1237.8499,
+      "baseTokenAddress": "HejMtngT26613gpg4bgQZSTbBNWaWUtR2XiNeuBYpump",
+      "createdAt": "2026-12-12T04:53:40Z"
+    },
+    {
+      "address": "Hu4spUBPPrdnZTgaBFD3A7w83XNQUMATU4Muiz9aRHtJ",
+      "dex": "pump-fun",
+      "name": "SAM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HejMtngT26613gpg4bgQZSTbBNWaWUtR2XiNeuBYpump",
+      "createdAt": "2026-12-12T04:46:43Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

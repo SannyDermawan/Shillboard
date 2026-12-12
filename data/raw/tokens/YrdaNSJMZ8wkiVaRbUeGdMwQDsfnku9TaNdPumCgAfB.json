@@ -1,0 +1,30 @@
+{
+  "address": "YrdaNSJMZ8wkiVaRbUeGdMwQDsfnku9TaNdPumCgAfB",
+  "kind": "token",
+  "mint": "YrdaNSJMZ8wkiVaRbUeGdMwQDsfnku9TaNdPumCgAfB",
+  "meta": {
+    "address": "YrdaNSJMZ8wkiVaRbUeGdMwQDsfnku9TaNdPumCgAfB",
+    "name": "CrimeCat",
+    "symbol": "CrimeCat",
+    "imageUrl": "https://assets.geckoterminal.com/z3hecdxnvcly0mld7u2musi0i2ds"
+  },
+  "pools": [
+    {
+      "address": "6tRws4tASEpBZc3oUd2q2b4YH1jCFEtgJY7iB5EUiFrW",
+      "dex": "pump-fun",
+      "name": "CrimeCat / TTWO",
+      "reserveUsd": 8239.32345538498,
+      "baseTokenAddress": "YrdaNSJMZ8wkiVaRbUeGdMwQDsfnku9TaNdPumCgAfB",
+      "createdAt": "2026-11-23T00:15:14Z"
+    },
+    {
+      "address": "B43hQjL6CkGYgbeBDRw2G7FKrM8tA8VG5zs59HKCZWGy",
+      "dex": "meteora-damm-v2",
+      "name": "CrimeCat / SOL",
+      "reserveUsd": 2.27698688392428,
+      "baseTokenAddress": "YrdaNSJMZ8wkiVaRbUeGdMwQDsfnku9TaNdPumCgAfB",
+      "createdAt": "2026-11-23T00:50:03Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

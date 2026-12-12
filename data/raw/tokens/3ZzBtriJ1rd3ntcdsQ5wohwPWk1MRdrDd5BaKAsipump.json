@@ -1,0 +1,30 @@
+{
+  "address": "3ZzBtriJ1rd3ntcdsQ5wohwPWk1MRdrDd5BaKAsipump",
+  "kind": "token",
+  "mint": "3ZzBtriJ1rd3ntcdsQ5wohwPWk1MRdrDd5BaKAsipump",
+  "meta": {
+    "address": "3ZzBtriJ1rd3ntcdsQ5wohwPWk1MRdrDd5BaKAsipump",
+    "name": "Beautiful Ass",
+    "symbol": "ASS",
+    "imageUrl": "https://assets.geckoterminal.com/4x669y125nc1euyypxrs4njp0zqs"
+  },
+  "pools": [
+    {
+      "address": "DvGofodNDphb3tJ5EGfFdCUhdy7Apv6KswAiKCJfNyNG",
+      "dex": "meteora-damm-v2",
+      "name": "ASS / SOL",
+      "reserveUsd": 6.02330803294547e-7,
+      "baseTokenAddress": "3ZzBtriJ1rd3ntcdsQ5wohwPWk1MRdrDd5BaKAsipump",
+      "createdAt": "2026-10-26T13:22:25Z"
+    },
+    {
+      "address": "9jW1C8zN4W5m2GF7sp2GSagtSFPt1WYJZU98urqQoRVL",
+      "dex": "pump-fun",
+      "name": "ASS / DJT",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3ZzBtriJ1rd3ntcdsQ5wohwPWk1MRdrDd5BaKAsipump",
+      "createdAt": "2026-10-26T13:16:40Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

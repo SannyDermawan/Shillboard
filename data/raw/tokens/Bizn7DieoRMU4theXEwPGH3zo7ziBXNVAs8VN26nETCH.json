@@ -1,0 +1,46 @@
+{
+  "address": "Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH",
+  "kind": "token",
+  "mint": "Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH",
+  "meta": {
+    "address": "Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH",
+    "name": "Anime Bitcoin",
+    "symbol": "ABTC",
+    "imageUrl": "https://assets.geckoterminal.com/lhj8hykcxazhykzzki1afbesqh9y"
+  },
+  "pools": [
+    {
+      "address": "9XzAZHTTtTYpKi7nvAZah7XG6gju4ixEr69NnNAm9h1c",
+      "dex": "pump-fun",
+      "name": "ABTC / WBTC",
+      "reserveUsd": 9065.1187,
+      "baseTokenAddress": "Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH",
+      "createdAt": "2026-12-10T17:51:29Z"
+    },
+    {
+      "address": "45gnA2PpNqomwppgSxomsoFrYE4E68E2gcKsQ85j8Qq4",
+      "dex": "pumpswap",
+      "name": "ABTC / WBTC",
+      "reserveUsd": 6665.5971,
+      "baseTokenAddress": "Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH",
+      "createdAt": "2026-12-10T18:14:54Z"
+    },
+    {
+      "address": "3my7KxxVWvdxVfoMetybRbYR9tsGE6i6v6XoD8GMUNdW",
+      "dex": "pump-fun",
+      "name": "ANIMEXBT / ABTC",
+      "reserveUsd": 3212.1111,
+      "baseTokenAddress": "G33oz9AexwdQWHwcEj4hXGLcPEdXxQdzpVrWEje8pump",
+      "createdAt": "2026-12-10T18:16:27Z"
+    },
+    {
+      "address": "5LEdKfd4ZSHhFireksNMjaTiboZ2gvPzj74ewnuyi5Dp",
+      "dex": "meteora-damm-v2",
+      "name": "ABTC / SOL",
+      "reserveUsd": 1.7714868613373e-7,
+      "baseTokenAddress": "Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH",
+      "createdAt": "2026-12-10T18:17:32Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

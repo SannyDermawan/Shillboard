@@ -1,0 +1,30 @@
+{
+  "address": "BvuoUwzsAJXFpSGBamKU1Ph4R2wYxm5X9LRpxQVTpump",
+  "kind": "token",
+  "mint": "BvuoUwzsAJXFpSGBamKU1Ph4R2wYxm5X9LRpxQVTpump",
+  "meta": {
+    "address": "BvuoUwzsAJXFpSGBamKU1Ph4R2wYxm5X9LRpxQVTpump",
+    "name": "Quantum Vault",
+    "symbol": "Qvault",
+    "imageUrl": "https://assets.geckoterminal.com/kax6lzpcqk6s1hpkea1vktpnz4lv"
+  },
+  "pools": [
+    {
+      "address": "DAFKzE7chP6RZfEw4UxJWb8VtYUKrCGfy9PnVi4X2AUa",
+      "dex": "pumpswap",
+      "name": "Qvault / SOL",
+      "reserveUsd": 1383.7731,
+      "baseTokenAddress": "BvuoUwzsAJXFpSGBamKU1Ph4R2wYxm5X9LRpxQVTpump",
+      "createdAt": "2026-12-04T21:20:00Z"
+    },
+    {
+      "address": "Hb8LoCijXgL2x1QEYaojFYNiVDWy695Jpd3bXB82gPFU",
+      "dex": "pump-fun",
+      "name": "Qvault / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BvuoUwzsAJXFpSGBamKU1Ph4R2wYxm5X9LRpxQVTpump",
+      "createdAt": "2026-12-04T21:03:54Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump",
+  "kind": "token",
+  "mint": "HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump",
+  "meta": {
+    "address": "HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump",
+    "name": "CLAWDE",
+    "symbol": "CLAWDE",
+    "imageUrl": "https://assets.geckoterminal.com/264nywa9su7hz47taefhs8d1siy3"
+  },
+  "pools": [
+    {
+      "address": "FXcydxGeshsAw9FddHnBoV7aHFDCasXpyrebnGYNYKGt",
+      "dex": "pumpswap",
+      "name": "CLAWDE / SOL",
+      "reserveUsd": 1402.5401,
+      "baseTokenAddress": "HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump",
+      "createdAt": "2026-12-09T21:28:58Z"
+    },
+    {
+      "address": "4Yh4sqojSjWtUzDJX2X99Qd1Y5f6gXKJBGT8fUuhRtye",
+      "dex": "pump-fun",
+      "name": "CLAWDE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump",
+      "createdAt": "2026-12-09T21:28:58Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

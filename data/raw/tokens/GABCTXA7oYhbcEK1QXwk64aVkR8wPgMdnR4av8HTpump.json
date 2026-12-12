@@ -1,0 +1,30 @@
+{
+  "address": "GABCTXA7oYhbcEK1QXwk64aVkR8wPgMdnR4av8HTpump",
+  "kind": "token",
+  "mint": "GABCTXA7oYhbcEK1QXwk64aVkR8wPgMdnR4av8HTpump",
+  "meta": {
+    "address": "GABCTXA7oYhbcEK1QXwk64aVkR8wPgMdnR4av8HTpump",
+    "name": "Satoshit Coin",
+    "symbol": "SATOSHIT",
+    "imageUrl": "https://assets.geckoterminal.com/czd6jr5ieinx5tkp4x74m903ljdp"
+  },
+  "pools": [
+    {
+      "address": "4AKnxLE1fduYEzRyqfirUWPQSFMNvy2zahJJzXCNxEr2",
+      "dex": "pumpswap",
+      "name": "SATOSHIT / SOL",
+      "reserveUsd": 1467.8556,
+      "baseTokenAddress": "GABCTXA7oYhbcEK1QXwk64aVkR8wPgMdnR4av8HTpump",
+      "createdAt": "2026-12-08T12:39:39Z"
+    },
+    {
+      "address": "EhtFDMJJyh36WQkFqyvxbcoNc8ySYcpAhXU9JB3geJp4",
+      "dex": "pump-fun",
+      "name": "SATOSHIT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GABCTXA7oYhbcEK1QXwk64aVkR8wPgMdnR4av8HTpump",
+      "createdAt": "2026-12-08T12:39:39Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

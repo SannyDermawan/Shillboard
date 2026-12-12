@@ -1,0 +1,38 @@
+{
+  "address": "CpzQurwACMKma4PrmH2GeFCoXzd9KmMExzR3bzyLpump",
+  "kind": "token",
+  "mint": "CpzQurwACMKma4PrmH2GeFCoXzd9KmMExzR3bzyLpump",
+  "meta": {
+    "address": "CpzQurwACMKma4PrmH2GeFCoXzd9KmMExzR3bzyLpump",
+    "name": "Satoeshi",
+    "symbol": "Satoeshi",
+    "imageUrl": "https://assets.geckoterminal.com/jr61jozyzo3rcuwwamazcjht0qk5"
+  },
+  "pools": [
+    {
+      "address": "5aLkAJqLMn6dbrJP9xWXjnaxFG1cGpb4VtVCqKBGri4Z",
+      "dex": "pumpswap",
+      "name": "Satoeshi / WBTC",
+      "reserveUsd": 2636.806,
+      "baseTokenAddress": "CpzQurwACMKma4PrmH2GeFCoXzd9KmMExzR3bzyLpump",
+      "createdAt": "2026-12-10T00:11:39Z"
+    },
+    {
+      "address": "EVGKdV7hL6xjBFzHzDHXk3yc2s1wzYWnk9sSJdEWZS5s",
+      "dex": "pump-fun",
+      "name": "sss / Satoeshi",
+      "reserveUsd": 516.5716,
+      "baseTokenAddress": "CPEDxs5X971yPbQkCw28YZaWQ38qpWMQyJYxhXzUpump",
+      "createdAt": "2026-12-10T00:13:30Z"
+    },
+    {
+      "address": "Bt4jaUd4kANshZhsJLLkeD3WDM2KVQfm2fe4MDLNno1j",
+      "dex": "pump-fun",
+      "name": "Satoeshi / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CpzQurwACMKma4PrmH2GeFCoXzd9KmMExzR3bzyLpump",
+      "createdAt": "2026-12-10T00:09:19Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

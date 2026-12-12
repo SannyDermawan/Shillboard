@@ -1,0 +1,38 @@
+{
+  "address": "Ae9KjueXk7aHuGwhtWCsG9XXWUdJwUKjfxFKKiHqhbov",
+  "kind": "token",
+  "mint": "Ae9KjueXk7aHuGwhtWCsG9XXWUdJwUKjfxFKKiHqhbov",
+  "meta": {
+    "address": "Ae9KjueXk7aHuGwhtWCsG9XXWUdJwUKjfxFKKiHqhbov",
+    "name": "Zportal",
+    "symbol": "ZP",
+    "imageUrl": "https://assets.geckoterminal.com/nl9w8vhtyxz3gf15akc5bs5qepl9"
+  },
+  "pools": [
+    {
+      "address": "FA9nKBxY4K1V4zfpyobX8GJHcYLSsxc43eCcUsu6njfj",
+      "dex": "pumpswap",
+      "name": "ZP / SOL",
+      "reserveUsd": 1230.9249,
+      "baseTokenAddress": "Ae9KjueXk7aHuGwhtWCsG9XXWUdJwUKjfxFKKiHqhbov",
+      "createdAt": "2026-12-04T04:01:47Z"
+    },
+    {
+      "address": "EiNiEYhgQFXikrkfhK86VEJBH1NrwxVrhUcF6GhSMbLY",
+      "dex": "meteora-damm-v2",
+      "name": "ZP / SOL",
+      "reserveUsd": 4.76614577713448e-7,
+      "baseTokenAddress": "Ae9KjueXk7aHuGwhtWCsG9XXWUdJwUKjfxFKKiHqhbov",
+      "createdAt": "2026-12-04T00:22:51Z"
+    },
+    {
+      "address": "29zMmSfoRDnWLvE9dZE6tG7EeFCSvB86ovMyvC7GNaJT",
+      "dex": "pump-fun",
+      "name": "ZP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Ae9KjueXk7aHuGwhtWCsG9XXWUdJwUKjfxFKKiHqhbov",
+      "createdAt": "2026-12-04T00:14:40Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

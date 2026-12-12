@@ -1,0 +1,30 @@
+{
+  "address": "7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump",
+  "kind": "token",
+  "mint": "7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump",
+  "meta": {
+    "address": "7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump",
+    "name": "GIGAPILL",
+    "symbol": "GIGAPILL",
+    "imageUrl": "https://assets.geckoterminal.com/4pc7sdztwtvqitdmmoa375m1wzrs"
+  },
+  "pools": [
+    {
+      "address": "J5ERespGPrtNTib2vGFx8zmUjSAzkBkkEQ6JiHFXkg4X",
+      "dex": "pumpswap",
+      "name": "GIGAPILL / SOL",
+      "reserveUsd": 1146.7625,
+      "baseTokenAddress": "7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump",
+      "createdAt": "2026-12-02T22:26:06Z"
+    },
+    {
+      "address": "EpxaXaJZmYXEKR7bx2b8e4UHcopLcutVWR16uFoihs4S",
+      "dex": "pump-fun",
+      "name": "GIGAPILL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump",
+      "createdAt": "2026-12-02T22:26:06Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

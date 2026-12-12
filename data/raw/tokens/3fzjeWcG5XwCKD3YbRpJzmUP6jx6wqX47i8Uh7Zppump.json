@@ -1,0 +1,30 @@
+{
+  "address": "3fzjeWcG5XwCKD3YbRpJzmUP6jx6wqX47i8Uh7Zppump",
+  "kind": "token",
+  "mint": "3fzjeWcG5XwCKD3YbRpJzmUP6jx6wqX47i8Uh7Zppump",
+  "meta": {
+    "address": "3fzjeWcG5XwCKD3YbRpJzmUP6jx6wqX47i8Uh7Zppump",
+    "name": "Greatest Of All Tokens",
+    "symbol": "GOAT",
+    "imageUrl": "https://assets.geckoterminal.com/f8ca7r56jqzw7bjlflb1mj4uxntc"
+  },
+  "pools": [
+    {
+      "address": "4sehsKneSFKYSpCfbW1GzDLrKppvLGAPyx5Y1VzRTbnm",
+      "dex": "pump-fun",
+      "name": "GOAT / SOL",
+      "reserveUsd": 4929.6715,
+      "baseTokenAddress": "3fzjeWcG5XwCKD3YbRpJzmUP6jx6wqX47i8Uh7Zppump",
+      "createdAt": "2026-12-12T01:35:56Z"
+    },
+    {
+      "address": "GMZwSiQ5ARmGKDEYxRyiVJYkw8ujwa33zZDs84dMK7cp",
+      "dex": "pumpswap",
+      "name": "GOAT / SOL",
+      "reserveUsd": 1765.1773,
+      "baseTokenAddress": "3fzjeWcG5XwCKD3YbRpJzmUP6jx6wqX47i8Uh7Zppump",
+      "createdAt": "2026-12-12T01:39:08Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

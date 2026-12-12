@@ -1,0 +1,30 @@
+{
+  "address": "47H2H37T2qszRy3KjfVN8y77CT9ctnEFFdK73hmspump",
+  "kind": "token",
+  "mint": "47H2H37T2qszRy3KjfVN8y77CT9ctnEFFdK73hmspump",
+  "meta": {
+    "address": "47H2H37T2qszRy3KjfVN8y77CT9ctnEFFdK73hmspump",
+    "name": "FIGHT",
+    "symbol": "FIGHT",
+    "imageUrl": "https://assets.geckoterminal.com/0siffvi5xyi9do42d8lg8dtdwao0"
+  },
+  "pools": [
+    {
+      "address": "BYAHdXfLWKWKe7GH6JtkuYDztYvv9kUqrwq5mzZuJDxK",
+      "dex": "pumpswap",
+      "name": "FIGHT / SOL",
+      "reserveUsd": 1233.1125,
+      "baseTokenAddress": "47H2H37T2qszRy3KjfVN8y77CT9ctnEFFdK73hmspump",
+      "createdAt": "2026-12-04T10:33:31Z"
+    },
+    {
+      "address": "FKZJDcwNJop4Vwbw2aNtMt6mHYET5S6DhhEJEjH7GXjN",
+      "dex": "pump-fun",
+      "name": "FIGHT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "47H2H37T2qszRy3KjfVN8y77CT9ctnEFFdK73hmspump",
+      "createdAt": "2026-12-04T10:31:30Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,38 @@
+{
+  "address": "Cp9o8xDDTDo83vQH27vGHj2vLbv66TGz6EpSUvZtpump",
+  "kind": "token",
+  "mint": "Cp9o8xDDTDo83vQH27vGHj2vLbv66TGz6EpSUvZtpump",
+  "meta": {
+    "address": "Cp9o8xDDTDo83vQH27vGHj2vLbv66TGz6EpSUvZtpump",
+    "name": "Quantum Cat",
+    "symbol": "Schrodinger",
+    "imageUrl": "https://assets.geckoterminal.com/r722q1lbynf1iil8j16g14suues5"
+  },
+  "pools": [
+    {
+      "address": "pkqhb6Qk2U8YhZwCmVeUzp74U4BWE5tn6HawfLz6TnC",
+      "dex": "pumpswap",
+      "name": "Schrodinger / SOL",
+      "reserveUsd": 1281.0338,
+      "baseTokenAddress": "Cp9o8xDDTDo83vQH27vGHj2vLbv66TGz6EpSUvZtpump",
+      "createdAt": "2026-12-04T00:02:34Z"
+    },
+    {
+      "address": "vT7adoks3R7ZNekLnb8HJqzdoWdTPW2WvtQUDotZpQ6",
+      "dex": "meteora-damm-v2",
+      "name": "Schrodinger / SOL",
+      "reserveUsd": 5.4752220795467e-7,
+      "baseTokenAddress": "Cp9o8xDDTDo83vQH27vGHj2vLbv66TGz6EpSUvZtpump",
+      "createdAt": "2026-12-04T00:08:02Z"
+    },
+    {
+      "address": "EVg8vfg5fJqrErJEZ9YWBDmif893nGSC8SGmxtKFCny9",
+      "dex": "pump-fun",
+      "name": "Schrodinger / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Cp9o8xDDTDo83vQH27vGHj2vLbv66TGz6EpSUvZtpump",
+      "createdAt": "2026-12-04T00:00:50Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

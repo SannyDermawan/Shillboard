@@ -1,0 +1,30 @@
+{
+  "address": "4L2D34icuv3METF8jViBrmPB4Smd15sJzZiqjrqopump",
+  "kind": "token",
+  "mint": "4L2D34icuv3METF8jViBrmPB4Smd15sJzZiqjrqopump",
+  "meta": {
+    "address": "4L2D34icuv3METF8jViBrmPB4Smd15sJzZiqjrqopump",
+    "name": "Simbacoin",
+    "symbol": "SIMBA",
+    "imageUrl": "https://assets.geckoterminal.com/pz726fugssb61qjz948871womnsv"
+  },
+  "pools": [
+    {
+      "address": "FBQttaawBwB9iMoyysCc5bbcMYHGhfGptCSLyApEpJK5",
+      "dex": "pumpswap",
+      "name": "SIMBA / SOL",
+      "reserveUsd": 1200.2102,
+      "baseTokenAddress": "4L2D34icuv3METF8jViBrmPB4Smd15sJzZiqjrqopump",
+      "createdAt": "2026-12-06T16:06:42Z"
+    },
+    {
+      "address": "3ykiWsCQim18U3nPjWP37U7etYdhL8CwfvU8masGZ3z8",
+      "dex": "pump-fun",
+      "name": "SIMBA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4L2D34icuv3METF8jViBrmPB4Smd15sJzZiqjrqopump",
+      "createdAt": "2026-12-06T16:05:26Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

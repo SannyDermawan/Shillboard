@@ -1,0 +1,54 @@
+{
+  "address": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump",
+  "kind": "token",
+  "mint": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump",
+  "meta": {
+    "address": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump",
+    "name": "Marscoin",
+    "symbol": "MARS",
+    "imageUrl": "https://assets.geckoterminal.com/q50x437gjzhu1ml4hbzfv8zlvm00"
+  },
+  "pools": [
+    {
+      "address": "43gS1ZQJAFQYhnJcunkWrKxENaDgQYaPm1aCVTKBRC5R",
+      "dex": "pumpswap",
+      "name": "MARS / SOL",
+      "reserveUsd": 1736.3064,
+      "baseTokenAddress": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump",
+      "createdAt": "2026-12-03T03:47:30Z"
+    },
+    {
+      "address": "9gCHpxr2oYRvmkvtp7ChdD4K7QFHqaYkcAhacnhQ15MF",
+      "dex": "meteora",
+      "name": "MARS / USDC",
+      "reserveUsd": 1638.5225,
+      "baseTokenAddress": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump",
+      "createdAt": "2026-12-04T01:15:05Z"
+    },
+    {
+      "address": "3UNKPA1Zz6BuDGMcxtdYeH2Uj3aDYHjMXJYymisZKxZc",
+      "dex": "meteora",
+      "name": "MARS / SOL",
+      "reserveUsd": 1420.5238,
+      "baseTokenAddress": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump",
+      "createdAt": "2026-12-03T22:11:40Z"
+    },
+    {
+      "address": "3oMfr1PvxxjdmbXM4LXw8tGbKR3H6Kft2rMBpVazJHJZ",
+      "dex": "meteora",
+      "name": "MARS / SOL",
+      "reserveUsd": 6.6144,
+      "baseTokenAddress": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump",
+      "createdAt": "2026-12-03T04:22:02Z"
+    },
+    {
+      "address": "Gd4eUUDQZfwhgAvNm8YGmLKKZ3s3fbh5hmD6Fk63LYSi",
+      "dex": "pump-fun",
+      "name": "MARS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump",
+      "createdAt": "2026-12-03T03:47:30Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

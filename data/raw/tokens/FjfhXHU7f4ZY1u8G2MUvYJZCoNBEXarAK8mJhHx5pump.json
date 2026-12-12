@@ -1,0 +1,46 @@
+{
+  "address": "FjfhXHU7f4ZY1u8G2MUvYJZCoNBEXarAK8mJhHx5pump",
+  "kind": "token",
+  "mint": "FjfhXHU7f4ZY1u8G2MUvYJZCoNBEXarAK8mJhHx5pump",
+  "meta": {
+    "address": "FjfhXHU7f4ZY1u8G2MUvYJZCoNBEXarAK8mJhHx5pump",
+    "name": "Fullport",
+    "symbol": "FULLPORT",
+    "imageUrl": "https://assets.geckoterminal.com/9lb068xvx5ucz75gvxgdevp6cpsr"
+  },
+  "pools": [
+    {
+      "address": "4xrbgvE4jx1M2fZYR9qoe183opJ2CEkE8vZb1mm27Pdu",
+      "dex": "pumpswap",
+      "name": "FULLPORT / SOL",
+      "reserveUsd": 1442.0629,
+      "baseTokenAddress": "FjfhXHU7f4ZY1u8G2MUvYJZCoNBEXarAK8mJhHx5pump",
+      "createdAt": "2026-11-27T13:12:49Z"
+    },
+    {
+      "address": "5EGvNmg7Q94TVUZTZbAvx7DLeQfZEknf8Jegq6SxdKsM",
+      "dex": "meteora",
+      "name": "FULLPORT / SOL",
+      "reserveUsd": 170.2586,
+      "baseTokenAddress": "FjfhXHU7f4ZY1u8G2MUvYJZCoNBEXarAK8mJhHx5pump",
+      "createdAt": "2026-11-27T13:22:19Z"
+    },
+    {
+      "address": "Diisgrib8Pwg74TVjGxZ6vrpFwsrpi71JEbwWgz7h9ph",
+      "dex": "meteora-damm-v2",
+      "name": "FULLPORT / SOL",
+      "reserveUsd": 7.35210303828843e-8,
+      "baseTokenAddress": "FjfhXHU7f4ZY1u8G2MUvYJZCoNBEXarAK8mJhHx5pump",
+      "createdAt": "2026-11-27T13:12:33Z"
+    },
+    {
+      "address": "2chx7q3abJjre2Cds1h1ybrn5tff1e6ZKBa1gZaaEhbP",
+      "dex": "pump-fun",
+      "name": "FULLPORT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FjfhXHU7f4ZY1u8G2MUvYJZCoNBEXarAK8mJhHx5pump",
+      "createdAt": "2026-11-27T13:10:28Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,38 @@
+{
+  "address": "9pZL5BtFgYFeSGrGMeMf8sKyNX1Mg4R7LjfbpLkJAYT",
+  "kind": "token",
+  "mint": "9pZL5BtFgYFeSGrGMeMf8sKyNX1Mg4R7LjfbpLkJAYT",
+  "meta": {
+    "address": "9pZL5BtFgYFeSGrGMeMf8sKyNX1Mg4R7LjfbpLkJAYT",
+    "name": "Jarvis",
+    "symbol": "Jarvis",
+    "imageUrl": "https://assets.geckoterminal.com/5ewsbcjh246m3mjn6k4zzzt47exh"
+  },
+  "pools": [
+    {
+      "address": "3atxWPUUTYW9P1pTmkW55EErdYYervnjqobKanz5T48j",
+      "dex": "raydium",
+      "name": "Jarvis / STRK",
+      "reserveUsd": 11525.7843,
+      "baseTokenAddress": "9pZL5BtFgYFeSGrGMeMf8sKyNX1Mg4R7LjfbpLkJAYT",
+      "createdAt": "2026-10-09T17:44:28Z"
+    },
+    {
+      "address": "7dhPDxKquGVDRLrN3sMEmJhVpe9831UxUS8PGZUgeCrs",
+      "dex": "meteora",
+      "name": "Jarvis / SOL",
+      "reserveUsd": 2659.0995,
+      "baseTokenAddress": "9pZL5BtFgYFeSGrGMeMf8sKyNX1Mg4R7LjfbpLkJAYT",
+      "createdAt": "2026-10-15T22:44:51Z"
+    },
+    {
+      "address": "8fv69bxeZFYVU6vq5jaRAQZdYkGrXHKMhVKtZbM8LDog",
+      "dex": "stonkfun",
+      "name": "Jarvis / STRK",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9pZL5BtFgYFeSGrGMeMf8sKyNX1Mg4R7LjfbpLkJAYT",
+      "createdAt": "2026-10-09T16:03:18Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "4tRE6csJ1nwRWCZ41GHLyFf49comJePogpbCSnaFpump",
+  "kind": "token",
+  "mint": "4tRE6csJ1nwRWCZ41GHLyFf49comJePogpbCSnaFpump",
+  "meta": {
+    "address": "4tRE6csJ1nwRWCZ41GHLyFf49comJePogpbCSnaFpump",
+    "name": "fat belly bob",
+    "symbol": "bob",
+    "imageUrl": "https://assets.geckoterminal.com/kanrsbmb64d22ji7uew4bssg0ota"
+  },
+  "pools": [
+    {
+      "address": "CpdDKdL7fp4V1eKKHGkHm5L8WAWSz2BvPZw7hhnjJTJc",
+      "dex": "pumpswap",
+      "name": "bob / SOL",
+      "reserveUsd": 1206.9031,
+      "baseTokenAddress": "4tRE6csJ1nwRWCZ41GHLyFf49comJePogpbCSnaFpump",
+      "createdAt": "2026-12-09T16:14:28Z"
+    },
+    {
+      "address": "3NbpTgkv4CQe21x9LsSWgF2azjMo1nPguRPEHySfSttB",
+      "dex": "pump-fun",
+      "name": "bob / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4tRE6csJ1nwRWCZ41GHLyFf49comJePogpbCSnaFpump",
+      "createdAt": "2026-12-09T16:12:40Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

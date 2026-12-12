@@ -1,0 +1,38 @@
+{
+  "address": "67fexaAq6t4eLbSQQKPpz5RTJ6stwX2vhM2B7pTopump",
+  "kind": "token",
+  "mint": "67fexaAq6t4eLbSQQKPpz5RTJ6stwX2vhM2B7pTopump",
+  "meta": {
+    "address": "67fexaAq6t4eLbSQQKPpz5RTJ6stwX2vhM2B7pTopump",
+    "name": "Musk Strategy",
+    "symbol": "MSTR",
+    "imageUrl": "https://assets.geckoterminal.com/iykzfpo2rjkjkdd3nz9zsr1nehfz"
+  },
+  "pools": [
+    {
+      "address": "37y18dPDYbbKjV9C1j7ySeYiEEKPXHizEtUN3D78YgzS",
+      "dex": "pumpswap",
+      "name": "MSTR / WBTC",
+      "reserveUsd": 3488.3815,
+      "baseTokenAddress": "67fexaAq6t4eLbSQQKPpz5RTJ6stwX2vhM2B7pTopump",
+      "createdAt": "2026-12-06T00:13:52Z"
+    },
+    {
+      "address": "BPnYmxA7WuFTYuKvK9XEijTGXF6eghY2wATQVBDX7yPF",
+      "dex": "pump-fun",
+      "name": "EMSTR / MSTR",
+      "reserveUsd": 902.7408,
+      "baseTokenAddress": "2RWtdSoz63ZVnRWyvMhg6tnJX321rHuZkz5mp7Ucpump",
+      "createdAt": "2026-12-06T00:21:14Z"
+    },
+    {
+      "address": "gsxeF3La29xCwsPcGPvRKvoPat4y2oPR7QvWwnFMBAK",
+      "dex": "pump-fun",
+      "name": "MSTR / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "67fexaAq6t4eLbSQQKPpz5RTJ6stwX2vhM2B7pTopump",
+      "createdAt": "2026-12-05T22:26:44Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

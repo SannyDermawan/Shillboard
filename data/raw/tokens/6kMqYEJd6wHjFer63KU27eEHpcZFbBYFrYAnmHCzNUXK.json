@@ -1,0 +1,38 @@
+{
+  "address": "6kMqYEJd6wHjFer63KU27eEHpcZFbBYFrYAnmHCzNUXK",
+  "kind": "token",
+  "mint": "6kMqYEJd6wHjFer63KU27eEHpcZFbBYFrYAnmHCzNUXK",
+  "meta": {
+    "address": "6kMqYEJd6wHjFer63KU27eEHpcZFbBYFrYAnmHCzNUXK",
+    "name": "Top Pedo",
+    "symbol": "TopP",
+    "imageUrl": "https://assets.geckoterminal.com/9vg0wxj59jlm0qbnbrgryp4rbwlb"
+  },
+  "pools": [
+    {
+      "address": "FBv49QbKSuHxQ1oAsM6eXepgr476usU9khyAbPStRYZo",
+      "dex": "pumpswap",
+      "name": "TopP / SOL",
+      "reserveUsd": 2054.9162,
+      "baseTokenAddress": "6kMqYEJd6wHjFer63KU27eEHpcZFbBYFrYAnmHCzNUXK",
+      "createdAt": "2026-12-09T15:35:00Z"
+    },
+    {
+      "address": "EWHKfERoZDrCdZAW5RkSP6tJrnRGdpiNjV7LEXVfpro6",
+      "dex": "pump-fun",
+      "name": "BottomDog / TopP",
+      "reserveUsd": 102.859,
+      "baseTokenAddress": "9TEFi9CBJq3vbV3Zge4JCaX9cwvn7Vsa1Pwjdm4ppump",
+      "createdAt": "2026-12-09T15:35:49Z"
+    },
+    {
+      "address": "7Yf6ZPUXcKLFexnKfzLacBgv5NGU8bJ2aPTDXJqNeBu1",
+      "dex": "pump-fun",
+      "name": "TopP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6kMqYEJd6wHjFer63KU27eEHpcZFbBYFrYAnmHCzNUXK",
+      "createdAt": "2026-12-09T15:27:21Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

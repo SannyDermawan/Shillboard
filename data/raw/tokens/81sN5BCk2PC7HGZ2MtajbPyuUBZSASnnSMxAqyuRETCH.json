@@ -1,0 +1,38 @@
+{
+  "address": "81sN5BCk2PC7HGZ2MtajbPyuUBZSASnnSMxAqyuRETCH",
+  "kind": "token",
+  "mint": "81sN5BCk2PC7HGZ2MtajbPyuUBZSASnnSMxAqyuRETCH",
+  "meta": {
+    "address": "81sN5BCk2PC7HGZ2MtajbPyuUBZSASnnSMxAqyuRETCH",
+    "name": "Honey Badger",
+    "symbol": "BADGER",
+    "imageUrl": "https://assets.geckoterminal.com/frx5fb7fp418fnhfxt81hbvhmzct"
+  },
+  "pools": [
+    {
+      "address": "EwqFGimFSuSLPJBkZs7Gt5uSvQdwycFSzobts4mWY3Ga",
+      "dex": "pumpswap",
+      "name": "BADGER / WBTC",
+      "reserveUsd": 12488.9084,
+      "baseTokenAddress": "81sN5BCk2PC7HGZ2MtajbPyuUBZSASnnSMxAqyuRETCH",
+      "createdAt": "2026-12-05T15:09:29Z"
+    },
+    {
+      "address": "9BnQt23CFKDhXmsciSxv3NsqDTXwgDsF9eVeGjLXCuEb",
+      "dex": "meteora",
+      "name": "BADGER / SOL",
+      "reserveUsd": 237.478,
+      "baseTokenAddress": "81sN5BCk2PC7HGZ2MtajbPyuUBZSASnnSMxAqyuRETCH",
+      "createdAt": "2026-12-05T16:40:27Z"
+    },
+    {
+      "address": "FgY8ygrFCNeEh4PuZZcXn784cvzXzrKo8YjtC4VfichC",
+      "dex": "pump-fun",
+      "name": "BADGER / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "81sN5BCk2PC7HGZ2MtajbPyuUBZSASnnSMxAqyuRETCH",
+      "createdAt": "2026-11-25T20:24:17Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "s1CJyMeVvsFpY9WDPih1URWaSpwL8YBXACTWHGTpump",
+  "kind": "token",
+  "mint": "s1CJyMeVvsFpY9WDPih1URWaSpwL8YBXACTWHGTpump",
+  "meta": {
+    "address": "s1CJyMeVvsFpY9WDPih1URWaSpwL8YBXACTWHGTpump",
+    "name": "Digital Buck",
+    "symbol": "DB",
+    "imageUrl": "https://assets.geckoterminal.com/5ju76j1tzaxeet2yveml2d0exlvh"
+  },
+  "pools": [
+    {
+      "address": "5cLvuhZrb2Nim3DNaZkc72AuLjGHaJ69ssJRsf5987Cc",
+      "dex": "pumpswap",
+      "name": "DB / SOL",
+      "reserveUsd": 1197.6868,
+      "baseTokenAddress": "s1CJyMeVvsFpY9WDPih1URWaSpwL8YBXACTWHGTpump",
+      "createdAt": "2026-12-08T22:09:09Z"
+    },
+    {
+      "address": "HirxiSDkfWnr6rjEqhb4M6ZyZRi9s3tqLxwLrB8kkMoG",
+      "dex": "pump-fun",
+      "name": "DB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "s1CJyMeVvsFpY9WDPih1URWaSpwL8YBXACTWHGTpump",
+      "createdAt": "2026-12-08T21:43:50Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

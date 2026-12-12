@@ -1,0 +1,38 @@
+{
+  "address": "CnSEspXWGPHYR2ocsiKRgzJofVdmYj4VPNPQBzMBkXkz",
+  "kind": "token",
+  "mint": "CnSEspXWGPHYR2ocsiKRgzJofVdmYj4VPNPQBzMBkXkz",
+  "meta": {
+    "address": "CnSEspXWGPHYR2ocsiKRgzJofVdmYj4VPNPQBzMBkXkz",
+    "name": "Stonker",
+    "symbol": "STONKER",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "DD84P6uHLQyFekkBQqsWo2avr6Sz3EZ2YA7Q71sFgt2h",
+      "dex": "meteora-damm-v2",
+      "name": "STONKER / SOL",
+      "reserveUsd": 0.0113,
+      "baseTokenAddress": "CnSEspXWGPHYR2ocsiKRgzJofVdmYj4VPNPQBzMBkXkz",
+      "createdAt": "2026-12-03T00:50:40Z"
+    },
+    {
+      "address": "AgbdiG14fZy11UwHXehTXXXamfuooNdc9PNs5n4ZgZQS",
+      "dex": "pumpswap",
+      "name": "STONKER / SOL",
+      "reserveUsd": 4.90387921665193e-7,
+      "baseTokenAddress": "CnSEspXWGPHYR2ocsiKRgzJofVdmYj4VPNPQBzMBkXkz",
+      "createdAt": "2026-12-03T00:50:40Z"
+    },
+    {
+      "address": "HjYqdcX6bAUp3HB6DwmLbAq9wKYQK6HmX1N7cHZHNxq6",
+      "dex": "meteora-dbc",
+      "name": "STONKER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CnSEspXWGPHYR2ocsiKRgzJofVdmYj4VPNPQBzMBkXkz",
+      "createdAt": "2026-12-03T00:50:40Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

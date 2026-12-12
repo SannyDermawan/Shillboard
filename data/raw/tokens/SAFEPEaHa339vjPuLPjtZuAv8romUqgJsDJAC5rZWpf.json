@@ -1,0 +1,38 @@
+{
+  "address": "SAFEPEaHa339vjPuLPjtZuAv8romUqgJsDJAC5rZWpf",
+  "kind": "token",
+  "mint": "SAFEPEaHa339vjPuLPjtZuAv8romUqgJsDJAC5rZWpf",
+  "meta": {
+    "address": "SAFEPEaHa339vjPuLPjtZuAv8romUqgJsDJAC5rZWpf",
+    "name": "quanTerm",
+    "symbol": "QTERM",
+    "imageUrl": "https://assets.geckoterminal.com/8dbsyp7wm84ab6n3kkb2i85tdnt3"
+  },
+  "pools": [
+    {
+      "address": "EAYX8XdUBQCueCm9shetFzDZ8Eo8apX7HytsyF35Y8A",
+      "dex": "pumpswap",
+      "name": "QTERM / SOL",
+      "reserveUsd": 1432.4634,
+      "baseTokenAddress": "SAFEPEaHa339vjPuLPjtZuAv8romUqgJsDJAC5rZWpf",
+      "createdAt": "2026-12-05T05:11:35Z"
+    },
+    {
+      "address": "nsEvtTeuw5HS6HBTmXuyZHCs8NxRW3kFzxgWPzLUjPo",
+      "dex": "meteora-damm-v2",
+      "name": "QTERM / SOL",
+      "reserveUsd": 7.16390687200606e-7,
+      "baseTokenAddress": "SAFEPEaHa339vjPuLPjtZuAv8romUqgJsDJAC5rZWpf",
+      "createdAt": "2026-12-05T05:09:31Z"
+    },
+    {
+      "address": "36y7YZ4bt4faBZXzAX9UQtpjifmsZAKf22TjPytMCmUm",
+      "dex": "pump-fun",
+      "name": "QTERM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "SAFEPEaHa339vjPuLPjtZuAv8romUqgJsDJAC5rZWpf",
+      "createdAt": "2026-12-05T05:08:52Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,38 @@
+{
+  "address": "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump",
+  "kind": "token",
+  "mint": "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump",
+  "meta": {
+    "address": "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump",
+    "name": "Emmy the QuantumDog",
+    "symbol": "Emmy",
+    "imageUrl": "https://assets.geckoterminal.com/rv8e69xv2hldna9081awnenax2n7"
+  },
+  "pools": [
+    {
+      "address": "C7UaS1vn83vEr3wwXJbJzS72PQxYmjEHLfbs1RVtMWUz",
+      "dex": "pumpswap",
+      "name": "Emmy / SOL",
+      "reserveUsd": 1415.294,
+      "baseTokenAddress": "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump",
+      "createdAt": "2026-12-04T03:46:29Z"
+    },
+    {
+      "address": "4Noh7hLF9Hf5u2Wbg5TmbcvRTyaWXyKuwpUsFQ7PnyFN",
+      "dex": "meteora-damm-v2",
+      "name": "Emmy / SOL",
+      "reserveUsd": 2.53427174e-7,
+      "baseTokenAddress": "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump",
+      "createdAt": "2026-12-04T03:48:07Z"
+    },
+    {
+      "address": "EEwnxbHZWnyo4Gf5fCTFp57UNjsbKqWHJ7CZutkTA4gU",
+      "dex": "pump-fun",
+      "name": "Emmy / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump",
+      "createdAt": "2026-12-04T03:46:29Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

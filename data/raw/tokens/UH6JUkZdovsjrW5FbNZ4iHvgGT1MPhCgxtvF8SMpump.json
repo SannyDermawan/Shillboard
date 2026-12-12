@@ -1,0 +1,38 @@
+{
+  "address": "UH6JUkZdovsjrW5FbNZ4iHvgGT1MPhCgxtvF8SMpump",
+  "kind": "token",
+  "mint": "UH6JUkZdovsjrW5FbNZ4iHvgGT1MPhCgxtvF8SMpump",
+  "meta": {
+    "address": "UH6JUkZdovsjrW5FbNZ4iHvgGT1MPhCgxtvF8SMpump",
+    "name": "Miaomiaocoin",
+    "symbol": "MIAOMIAO",
+    "imageUrl": "https://assets.geckoterminal.com/362py2ue4gzaoo31a7syobwemc09"
+  },
+  "pools": [
+    {
+      "address": "5zs18HGSSgDdiagWKeMz65iiXsVVnXCkPDuBcERnqqUW",
+      "dex": "pumpswap",
+      "name": "MIAOMIAO / SOL",
+      "reserveUsd": 1214.372,
+      "baseTokenAddress": "UH6JUkZdovsjrW5FbNZ4iHvgGT1MPhCgxtvF8SMpump",
+      "createdAt": "2026-12-08T16:29:33Z"
+    },
+    {
+      "address": "9v7wzNhapJcoisMoriRr3HF2hhGPFhb6FoKffuvd6KQE",
+      "dex": "pump-fun",
+      "name": "BABYMIAO / MIAOMIAO",
+      "reserveUsd": 737.2812,
+      "baseTokenAddress": "8GEuAJMvuPNVLhtxSFgVNtrjPgGqDqueXzEXnh8zpump",
+      "createdAt": "2026-12-08T16:38:31Z"
+    },
+    {
+      "address": "ARm7LVWKzZjXkG32PjCHKr72rbKGH3SYhzL15enREHwa",
+      "dex": "pump-fun",
+      "name": "MIAOMIAO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "UH6JUkZdovsjrW5FbNZ4iHvgGT1MPhCgxtvF8SMpump",
+      "createdAt": "2026-12-08T16:28:42Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

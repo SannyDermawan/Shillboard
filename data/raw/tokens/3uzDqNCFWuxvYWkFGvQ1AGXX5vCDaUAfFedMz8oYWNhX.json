@@ -1,0 +1,30 @@
+{
+  "address": "3uzDqNCFWuxvYWkFGvQ1AGXX5vCDaUAfFedMz8oYWNhX",
+  "kind": "token",
+  "mint": "3uzDqNCFWuxvYWkFGvQ1AGXX5vCDaUAfFedMz8oYWNhX",
+  "meta": {
+    "address": "3uzDqNCFWuxvYWkFGvQ1AGXX5vCDaUAfFedMz8oYWNhX",
+    "name": "Sanitary Coin",
+    "symbol": "SANITARY",
+    "imageUrl": "https://assets.geckoterminal.com/4n0lfh8q90tuhohx08dk78ngo613"
+  },
+  "pools": [
+    {
+      "address": "CmnCZ9ZpdNKEgUPRTPRmKCZJCwLpmn8Y46G88qMaQdCK",
+      "dex": "stonkfun",
+      "name": "SANITARY / STRK",
+      "reserveUsd": 1005.513,
+      "baseTokenAddress": "3uzDqNCFWuxvYWkFGvQ1AGXX5vCDaUAfFedMz8oYWNhX",
+      "createdAt": "2026-12-06T01:27:02Z"
+    },
+    {
+      "address": "BdMi2hXbMPe4dcej9fRA5gUVRPACD1YDyebecBERwb3Y",
+      "dex": "meteora-damm-v2",
+      "name": "SANITARY / SOL",
+      "reserveUsd": 9.91478000119587e-7,
+      "baseTokenAddress": "3uzDqNCFWuxvYWkFGvQ1AGXX5vCDaUAfFedMz8oYWNhX",
+      "createdAt": "2026-12-07T10:30:30Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

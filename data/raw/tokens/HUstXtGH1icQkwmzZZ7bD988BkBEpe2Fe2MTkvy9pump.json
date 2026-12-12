@@ -1,0 +1,38 @@
+{
+  "address": "HUstXtGH1icQkwmzZZ7bD988BkBEpe2Fe2MTkvy9pump",
+  "kind": "token",
+  "mint": "HUstXtGH1icQkwmzZZ7bD988BkBEpe2Fe2MTkvy9pump",
+  "meta": {
+    "address": "HUstXtGH1icQkwmzZZ7bD988BkBEpe2Fe2MTkvy9pump",
+    "name": "Picolas Cage",
+    "symbol": "Picolas",
+    "imageUrl": "https://assets.geckoterminal.com/gqv4o6l53ju7mncv75mr5npcms8x"
+  },
+  "pools": [
+    {
+      "address": "CBmswMAcF4d5SCyH4HmuNmEJt9B8a1rC9hF9ATinyAAo",
+      "dex": "pumpswap",
+      "name": "Picolas / SOL",
+      "reserveUsd": 1339.0111,
+      "baseTokenAddress": "HUstXtGH1icQkwmzZZ7bD988BkBEpe2Fe2MTkvy9pump",
+      "createdAt": "2026-12-06T09:07:20Z"
+    },
+    {
+      "address": "7ebE22imBVZJ1GGrn3PQSAbiCASoKVk6r2B53qPnxjP",
+      "dex": "meteora-damm-v2",
+      "name": "Picolas / SOL",
+      "reserveUsd": 6.01411657366719e-7,
+      "baseTokenAddress": "HUstXtGH1icQkwmzZZ7bD988BkBEpe2Fe2MTkvy9pump",
+      "createdAt": "2026-12-06T08:56:02Z"
+    },
+    {
+      "address": "238WUFyRrjNWCanTdx4CFU7gkACHHoYC82stZCL97HGu",
+      "dex": "pump-fun",
+      "name": "Picolas / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HUstXtGH1icQkwmzZZ7bD988BkBEpe2Fe2MTkvy9pump",
+      "createdAt": "2026-12-06T08:52:00Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "A9EgHqc8bPivm5rzkfAvgdZBD72dKVTGEbGfdt5Hpump",
+  "kind": "token",
+  "mint": "A9EgHqc8bPivm5rzkfAvgdZBD72dKVTGEbGfdt5Hpump",
+  "meta": {
+    "address": "A9EgHqc8bPivm5rzkfAvgdZBD72dKVTGEbGfdt5Hpump",
+    "name": "Poppy Cat",
+    "symbol": "POCAT",
+    "imageUrl": "https://assets.geckoterminal.com/o31e9egpf7phmb9xai0q9ab1hq35"
+  },
+  "pools": [
+    {
+      "address": "3UXiQzTRwZqzhwyWoqLeBukcHPdMgxJ2rGXgcv8JV2BE",
+      "dex": "pumpswap",
+      "name": "POCAT / SOL",
+      "reserveUsd": 1278.7698,
+      "baseTokenAddress": "A9EgHqc8bPivm5rzkfAvgdZBD72dKVTGEbGfdt5Hpump",
+      "createdAt": "2026-12-07T17:28:40Z"
+    },
+    {
+      "address": "NBCDkG6h5bXpvQ3yw3xvkLAmVR2aw2dB9NAHsomStgA",
+      "dex": "pump-fun",
+      "name": "POCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "A9EgHqc8bPivm5rzkfAvgdZBD72dKVTGEbGfdt5Hpump",
+      "createdAt": "2026-12-07T17:16:22Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

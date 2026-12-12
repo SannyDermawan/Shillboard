@@ -1,0 +1,30 @@
+{
+  "address": "6nkSwGTgD2Cjg4NohsJ6M7dh2UTSvWof3r8heRdWpump",
+  "kind": "token",
+  "mint": "6nkSwGTgD2Cjg4NohsJ6M7dh2UTSvWof3r8heRdWpump",
+  "meta": {
+    "address": "6nkSwGTgD2Cjg4NohsJ6M7dh2UTSvWof3r8heRdWpump",
+    "name": "Post Quantum Grok",
+    "symbol": "PQG",
+    "imageUrl": "https://assets.geckoterminal.com/v4hp0f2oqsy7t3c041elfp6xxumt"
+  },
+  "pools": [
+    {
+      "address": "BisHNhR6dH1uWMwnyCmjBG7kj5ptAuokphC65CUXWwFn",
+      "dex": "meteora-damm-v2",
+      "name": "PQG / SOL",
+      "reserveUsd": 0.001828581735,
+      "baseTokenAddress": "6nkSwGTgD2Cjg4NohsJ6M7dh2UTSvWof3r8heRdWpump",
+      "createdAt": "2026-12-05T02:14:41Z"
+    },
+    {
+      "address": "87CCi3MQHUHQby7QcH1VkE5bXqt6DYNdkck7xDSExXUs",
+      "dex": "pump-fun",
+      "name": "PQG / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6nkSwGTgD2Cjg4NohsJ6M7dh2UTSvWof3r8heRdWpump",
+      "createdAt": "2026-12-05T02:00:51Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "R2biCmoA5gVjt6Et7X65rqT5P2U2aj7hhB3ffjJpump",
+  "kind": "token",
+  "mint": "R2biCmoA5gVjt6Et7X65rqT5P2U2aj7hhB3ffjJpump",
+  "meta": {
+    "address": "R2biCmoA5gVjt6Et7X65rqT5P2U2aj7hhB3ffjJpump",
+    "name": "Party of America",
+    "symbol": "AMERICA",
+    "imageUrl": "https://assets.geckoterminal.com/9ujmk5mii94oqdd966njlf3936jq"
+  },
+  "pools": [
+    {
+      "address": "3eURpAExkFafdWdG7WVRssVGwPY4sTS3uZ1r5MpNRZhH",
+      "dex": "meteora-dlmm-pro",
+      "name": "AMERICA / SOL",
+      "reserveUsd": 0.3889,
+      "baseTokenAddress": "R2biCmoA5gVjt6Et7X65rqT5P2U2aj7hhB3ffjJpump",
+      "createdAt": "2026-12-08T23:20:27Z"
+    },
+    {
+      "address": "H4tP9w2VMxWxr7VSnNCH9Fgbcr3XkgQe3Yq7YJYLB6Jh",
+      "dex": "pump-fun",
+      "name": "AMERICA / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "R2biCmoA5gVjt6Et7X65rqT5P2U2aj7hhB3ffjJpump",
+      "createdAt": "2026-12-08T23:00:20Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

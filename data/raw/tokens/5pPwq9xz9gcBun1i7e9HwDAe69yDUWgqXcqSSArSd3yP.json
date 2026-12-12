@@ -1,0 +1,30 @@
+{
+  "address": "5pPwq9xz9gcBun1i7e9HwDAe69yDUWgqXcqSSArSd3yP",
+  "kind": "token",
+  "mint": "5pPwq9xz9gcBun1i7e9HwDAe69yDUWgqXcqSSArSd3yP",
+  "meta": {
+    "address": "5pPwq9xz9gcBun1i7e9HwDAe69yDUWgqXcqSSArSd3yP",
+    "name": "Menta Protocol",
+    "symbol": "MENTA",
+    "imageUrl": "https://assets.geckoterminal.com/47lfiealbh3nu4cir6ivda5b1bt6"
+  },
+  "pools": [
+    {
+      "address": "6DMuPASvbh5UBTyup6fQwkYX8q9jiPUMMqcjLbkkCWRf",
+      "dex": "meteora-damm-v2",
+      "name": "MENTA / SOL",
+      "reserveUsd": 3095.0407,
+      "baseTokenAddress": "5pPwq9xz9gcBun1i7e9HwDAe69yDUWgqXcqSSArSd3yP",
+      "createdAt": "2026-10-28T17:32:26Z"
+    },
+    {
+      "address": "Bn3kxBv9hnenY6m4BA41hKmDzR2Hd7kFmyNNc6qi81qZ",
+      "dex": "meteora-dbc",
+      "name": "MENTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5pPwq9xz9gcBun1i7e9HwDAe69yDUWgqXcqSSArSd3yP",
+      "createdAt": "2026-10-22T19:16:44Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

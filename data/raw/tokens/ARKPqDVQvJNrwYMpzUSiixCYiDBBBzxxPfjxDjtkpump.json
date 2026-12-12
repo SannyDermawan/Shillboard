@@ -1,0 +1,30 @@
+{
+  "address": "ARKPqDVQvJNrwYMpzUSiixCYiDBBBzxxPfjxDjtkpump",
+  "kind": "token",
+  "mint": "ARKPqDVQvJNrwYMpzUSiixCYiDBBBzxxPfjxDjtkpump",
+  "meta": {
+    "address": "ARKPqDVQvJNrwYMpzUSiixCYiDBBBzxxPfjxDjtkpump",
+    "name": "Chicxu",
+    "symbol": "CHICXU",
+    "imageUrl": "https://assets.geckoterminal.com/3lznhlgy79dgcjyulv2woy6g7rx4"
+  },
+  "pools": [
+    {
+      "address": "G9SCK2udUuotVXMyhvX4QqwiWgRXSEBsnwKhpGJetXTW",
+      "dex": "pumpswap",
+      "name": "CHICXU / SOL",
+      "reserveUsd": 1470.402,
+      "baseTokenAddress": "ARKPqDVQvJNrwYMpzUSiixCYiDBBBzxxPfjxDjtkpump",
+      "createdAt": "2026-11-06T16:09:36Z"
+    },
+    {
+      "address": "8A58if2DY38C9QyubgCDroRX7LfNktJiRYdJQR1RRf6c",
+      "dex": "pump-fun",
+      "name": "CHICXU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ARKPqDVQvJNrwYMpzUSiixCYiDBBBzxxPfjxDjtkpump",
+      "createdAt": "2026-11-06T16:01:03Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

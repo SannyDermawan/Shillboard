@@ -1,0 +1,38 @@
+{
+  "address": "3RkzUvj17tpcFrWYatMCALtv6LWgALZqJiszDCwpen49",
+  "kind": "token",
+  "mint": "3RkzUvj17tpcFrWYatMCALtv6LWgALZqJiszDCwpen49",
+  "meta": {
+    "address": "3RkzUvj17tpcFrWYatMCALtv6LWgALZqJiszDCwpen49",
+    "name": "p/acc",
+    "symbol": "pacc",
+    "imageUrl": "https://assets.geckoterminal.com/10qyx809ygvf0e8s7bvwi81jh679"
+  },
+  "pools": [
+    {
+      "address": "BXvjM5xd2EuG2AnaAiFgpianaqW3Zf7vVYGrfn6Zx22B",
+      "dex": "meteora-damm-v2",
+      "name": "pacc / SOL",
+      "reserveUsd": 7.20419460233537e-7,
+      "baseTokenAddress": "3RkzUvj17tpcFrWYatMCALtv6LWgALZqJiszDCwpen49",
+      "createdAt": "2026-11-26T18:55:28Z"
+    },
+    {
+      "address": "57ngEdUbBd2x5ib6qVkPUAV1r26HsyUuiTZ5Hhp3im5w",
+      "dex": "meteora-damm-v2",
+      "name": "pacc / SOL",
+      "reserveUsd": 7.13540255193546e-8,
+      "baseTokenAddress": "3RkzUvj17tpcFrWYatMCALtv6LWgALZqJiszDCwpen49",
+      "createdAt": "2026-11-26T18:56:32Z"
+    },
+    {
+      "address": "GGqLHT3o3frKxHVUU9ayxw4VSqmwCGGP9CEoEkeg7hM4",
+      "dex": "meteora-dbc",
+      "name": "pacc / Rings",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3RkzUvj17tpcFrWYatMCALtv6LWgALZqJiszDCwpen49",
+      "createdAt": "2026-11-25T16:04:24Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

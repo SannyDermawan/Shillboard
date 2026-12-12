@@ -1,0 +1,30 @@
+{
+  "address": "GoKvMSYuQqeSctQLsdrT8AQ7LS9GaHVRJnEagZVZpump",
+  "kind": "token",
+  "mint": "GoKvMSYuQqeSctQLsdrT8AQ7LS9GaHVRJnEagZVZpump",
+  "meta": {
+    "address": "GoKvMSYuQqeSctQLsdrT8AQ7LS9GaHVRJnEagZVZpump",
+    "name": "カリメロ",
+    "symbol": "CALIMERO",
+    "imageUrl": "https://assets.geckoterminal.com/iskyvmqq4yqyyc5z1r4c2rjut00m"
+  },
+  "pools": [
+    {
+      "address": "J2g6x1QCGJh5nHfC1oj7JwEoMq7Eh4PhpyNmkUhXMKR4",
+      "dex": "pumpswap",
+      "name": "CALIMERO / SOL",
+      "reserveUsd": 1386.1919,
+      "baseTokenAddress": "GoKvMSYuQqeSctQLsdrT8AQ7LS9GaHVRJnEagZVZpump",
+      "createdAt": "2026-12-06T12:57:44Z"
+    },
+    {
+      "address": "DEpwiYV6aZLyDq3q7Z9h4hU7T1PkB9Xa9NJX7H4y6K8T",
+      "dex": "pump-fun",
+      "name": "CALIMERO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GoKvMSYuQqeSctQLsdrT8AQ7LS9GaHVRJnEagZVZpump",
+      "createdAt": "2026-12-06T12:55:56Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,38 @@
+{
+  "address": "2VwmniHT7dEG6EjebPhWmkESV3YNekcqogFEZGaepump",
+  "kind": "token",
+  "mint": "2VwmniHT7dEG6EjebPhWmkESV3YNekcqogFEZGaepump",
+  "meta": {
+    "address": "2VwmniHT7dEG6EjebPhWmkESV3YNekcqogFEZGaepump",
+    "name": "nihuahua",
+    "symbol": "nihuahua",
+    "imageUrl": "https://assets.geckoterminal.com/28oubqj6johni8iqlbytk330fod4"
+  },
+  "pools": [
+    {
+      "address": "67tjgW4NjL7FFGEFA5FWJAsiq2HWc7Pd5by3chCHEpnV",
+      "dex": "pumpswap",
+      "name": "nihuahua / SOL",
+      "reserveUsd": 1511.5673,
+      "baseTokenAddress": "2VwmniHT7dEG6EjebPhWmkESV3YNekcqogFEZGaepump",
+      "createdAt": "2026-11-14T10:51:59Z"
+    },
+    {
+      "address": "3fUpq9zdJRG2npHZS1cwtQX7HxbYdH3eH44GyS3p5oS4",
+      "dex": "pump-fun",
+      "name": "NS / nihuahua",
+      "reserveUsd": 274.2549,
+      "baseTokenAddress": "FJEKkDem6Mm5cJw23zAbwcTE8Bq4XwiQmbNhpoBepump",
+      "createdAt": "2026-11-14T11:00:17Z"
+    },
+    {
+      "address": "FRHAHqaRY9qroRAsk9T8J2UJL4ZKuvY5zFWnfymmiBiU",
+      "dex": "pump-fun",
+      "name": "nihuahua / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2VwmniHT7dEG6EjebPhWmkESV3YNekcqogFEZGaepump",
+      "createdAt": "2026-11-14T10:47:51Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,38 @@
+{
+  "address": "72PKGo2LhBXRAXXAJjcvaqmweWT1wAyNMTxozsUcwhgs",
+  "kind": "token",
+  "mint": "72PKGo2LhBXRAXXAJjcvaqmweWT1wAyNMTxozsUcwhgs",
+  "meta": {
+    "address": "72PKGo2LhBXRAXXAJjcvaqmweWT1wAyNMTxozsUcwhgs",
+    "name": "Shitcoin",
+    "symbol": "STC",
+    "imageUrl": "https://assets.geckoterminal.com/pu3t4bvvnivhrt30tbnt0ycnp7tc"
+  },
+  "pools": [
+    {
+      "address": "7kEziaNfdkEwW7jZ4XVJjjbwjwDcibeZ78JaJwawPqJS",
+      "dex": "meteora-damm-v2",
+      "name": "STC / SOL",
+      "reserveUsd": 0.031,
+      "baseTokenAddress": "72PKGo2LhBXRAXXAJjcvaqmweWT1wAyNMTxozsUcwhgs",
+      "createdAt": "2026-12-08T18:03:33Z"
+    },
+    {
+      "address": "HChDgzFk9CLD8PHkCYiFP14gmznAViorGdhfuSTdUDT8",
+      "dex": "pumpswap",
+      "name": "STC / SOL",
+      "reserveUsd": 0.00006095285276,
+      "baseTokenAddress": "72PKGo2LhBXRAXXAJjcvaqmweWT1wAyNMTxozsUcwhgs",
+      "createdAt": "2026-12-08T18:03:45Z"
+    },
+    {
+      "address": "DKVm546LdJjvHkWwTJD5RHq9tajK1Y4coN5AGA16qQoR",
+      "dex": "meteora-dbc",
+      "name": "STC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "72PKGo2LhBXRAXXAJjcvaqmweWT1wAyNMTxozsUcwhgs",
+      "createdAt": "2026-12-08T18:03:33Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

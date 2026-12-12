@@ -1,0 +1,30 @@
+{
+  "address": "EC8RVYdSpHhcg9znGEK3mjaUhutTiEbXA2LucyKhpump",
+  "kind": "token",
+  "mint": "EC8RVYdSpHhcg9znGEK3mjaUhutTiEbXA2LucyKhpump",
+  "meta": {
+    "address": "EC8RVYdSpHhcg9znGEK3mjaUhutTiEbXA2LucyKhpump",
+    "name": "Wipeout",
+    "symbol": "WIPEOUT",
+    "imageUrl": "https://assets.geckoterminal.com/qbl343ihnjskvtspq3s59r798asd"
+  },
+  "pools": [
+    {
+      "address": "AXqe2NcjYxhufkFTKFeEocKBjubEUU1KqyR7RALUAHF4",
+      "dex": "pumpswap",
+      "name": "WIPEOUT / SOL",
+      "reserveUsd": 1225.2594,
+      "baseTokenAddress": "EC8RVYdSpHhcg9znGEK3mjaUhutTiEbXA2LucyKhpump",
+      "createdAt": "2026-12-12T13:10:27Z"
+    },
+    {
+      "address": "9MXbNPNPZUqyBHrHzxtZPXRQa9n7hYyjYDs5hYFy4hK3",
+      "dex": "pump-fun",
+      "name": "WIPEOUT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EC8RVYdSpHhcg9znGEK3mjaUhutTiEbXA2LucyKhpump",
+      "createdAt": "2026-12-12T12:32:20Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

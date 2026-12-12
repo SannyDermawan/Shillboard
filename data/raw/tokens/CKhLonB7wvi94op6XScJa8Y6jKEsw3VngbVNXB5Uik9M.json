@@ -1,0 +1,46 @@
+{
+  "address": "CKhLonB7wvi94op6XScJa8Y6jKEsw3VngbVNXB5Uik9M",
+  "kind": "token",
+  "mint": "CKhLonB7wvi94op6XScJa8Y6jKEsw3VngbVNXB5Uik9M",
+  "meta": {
+    "address": "CKhLonB7wvi94op6XScJa8Y6jKEsw3VngbVNXB5Uik9M",
+    "name": "MONKE",
+    "symbol": "MONKE",
+    "imageUrl": "https://assets.geckoterminal.com/ymwslxqao0s8hpm3ejd1qkkvda1i"
+  },
+  "pools": [
+    {
+      "address": "9cvvdqjibjFKi8129XvBaGk11KjLUCRhx8wW2vHwzDHD",
+      "dex": "raydium",
+      "name": "MONKE / USDC",
+      "reserveUsd": 22031.202,
+      "baseTokenAddress": "CKhLonB7wvi94op6XScJa8Y6jKEsw3VngbVNXB5Uik9M",
+      "createdAt": "2026-11-20T22:09:04Z"
+    },
+    {
+      "address": "58i2zEtwvH5wwjrjTLqukpszfKw2GUVzQq5GkoGx27Pj",
+      "dex": "raydium-launchlab",
+      "name": "MONKE / USDC",
+      "reserveUsd": 397.535800010195,
+      "baseTokenAddress": "CKhLonB7wvi94op6XScJa8Y6jKEsw3VngbVNXB5Uik9M",
+      "createdAt": "2026-11-20T22:06:35Z"
+    },
+    {
+      "address": "6Yd7ieT1bXWB5tzpbCynaegB9EWdKTTEypSfnDGXJahV",
+      "dex": "meteora",
+      "name": "MONKE / SOL",
+      "reserveUsd": 48.6813,
+      "baseTokenAddress": "CKhLonB7wvi94op6XScJa8Y6jKEsw3VngbVNXB5Uik9M",
+      "createdAt": "2026-11-20T22:11:04Z"
+    },
+    {
+      "address": "Fh4X5k7zpCapF3cBZQbvN9wsucU2aCAFcVQ2fCHEnU25",
+      "dex": "meteora-damm-v2",
+      "name": "H1PP0 / MONKE",
+      "reserveUsd": 27.0104548493511,
+      "baseTokenAddress": "H1PPoBrKmrcHqd178r7yRx2XyXAfhjLJvS1JEpdnyS2B",
+      "createdAt": "2026-11-20T22:20:27Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

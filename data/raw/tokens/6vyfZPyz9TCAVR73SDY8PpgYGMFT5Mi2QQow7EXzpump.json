@@ -1,0 +1,30 @@
+{
+  "address": "6vyfZPyz9TCAVR73SDY8PpgYGMFT5Mi2QQow7EXzpump",
+  "kind": "token",
+  "mint": "6vyfZPyz9TCAVR73SDY8PpgYGMFT5Mi2QQow7EXzpump",
+  "meta": {
+    "address": "6vyfZPyz9TCAVR73SDY8PpgYGMFT5Mi2QQow7EXzpump",
+    "name": "Bones",
+    "symbol": "Bones",
+    "imageUrl": "https://assets.geckoterminal.com/sao6ljv2y6g1euybleuy8rqvng0l"
+  },
+  "pools": [
+    {
+      "address": "CegbscY8GReF5f2ua9MtVcAkN2KwsKVwQwi2KrQ8S7mw",
+      "dex": "meteora-damm-v2",
+      "name": "Bones / SOL",
+      "reserveUsd": 5.05380782539755e-7,
+      "baseTokenAddress": "6vyfZPyz9TCAVR73SDY8PpgYGMFT5Mi2QQow7EXzpump",
+      "createdAt": "2026-11-17T05:57:34Z"
+    },
+    {
+      "address": "4HuRfvSBUwZvXUE4PQ7wnbUVXmS6TiaaomzxYMuYWygK",
+      "dex": "pump-fun",
+      "name": "Bones / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6vyfZPyz9TCAVR73SDY8PpgYGMFT5Mi2QQow7EXzpump",
+      "createdAt": "2026-11-09T17:59:41Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

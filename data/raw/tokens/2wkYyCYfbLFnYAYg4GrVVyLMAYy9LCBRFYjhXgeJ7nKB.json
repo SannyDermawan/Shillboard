@@ -1,0 +1,38 @@
+{
+  "address": "2wkYyCYfbLFnYAYg4GrVVyLMAYy9LCBRFYjhXgeJ7nKB",
+  "kind": "token",
+  "mint": "2wkYyCYfbLFnYAYg4GrVVyLMAYy9LCBRFYjhXgeJ7nKB",
+  "meta": {
+    "address": "2wkYyCYfbLFnYAYg4GrVVyLMAYy9LCBRFYjhXgeJ7nKB",
+    "name": "The Bitcoin Bull",
+    "symbol": "ADAM",
+    "imageUrl": "https://assets.geckoterminal.com/vhwmtgz6tnmdvjipzldijxf03fng"
+  },
+  "pools": [
+    {
+      "address": "CWCT6sCrYoGb65qJmeCZRCNc2hBexCpoqbYwZmEGXne8",
+      "dex": "meteora-damm-v2",
+      "name": "ADAM / SOL",
+      "reserveUsd": 1.927,
+      "baseTokenAddress": "2wkYyCYfbLFnYAYg4GrVVyLMAYy9LCBRFYjhXgeJ7nKB",
+      "createdAt": "2026-12-12T12:45:51Z"
+    },
+    {
+      "address": "BsdMdVKuwE1dQoVHU9jhJWHp78VV3c51tmcwoeEixHeq",
+      "dex": "pumpswap",
+      "name": "ADAM / SOL",
+      "reserveUsd": 0.0348,
+      "baseTokenAddress": "2wkYyCYfbLFnYAYg4GrVVyLMAYy9LCBRFYjhXgeJ7nKB",
+      "createdAt": "2026-12-12T12:46:03Z"
+    },
+    {
+      "address": "7cX52B7XTLJ52Nd65DjueR8gBUv33NideQx3cUa4h5K5",
+      "dex": "meteora-dbc",
+      "name": "ADAM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2wkYyCYfbLFnYAYg4GrVVyLMAYy9LCBRFYjhXgeJ7nKB",
+      "createdAt": "2026-12-12T12:45:51Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

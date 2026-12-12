@@ -1,0 +1,30 @@
+{
+  "address": "G2njUCxHCVg5u3b1KMgqE6dAdTyqagiFJ94M2ryppump",
+  "kind": "token",
+  "mint": "G2njUCxHCVg5u3b1KMgqE6dAdTyqagiFJ94M2ryppump",
+  "meta": {
+    "address": "G2njUCxHCVg5u3b1KMgqE6dAdTyqagiFJ94M2ryppump",
+    "name": "Hashcover",
+    "symbol": "HASHCOVER",
+    "imageUrl": "https://assets.geckoterminal.com/uafbw0lcvgboias6k0rcxpvyreik"
+  },
+  "pools": [
+    {
+      "address": "49W3VvskJtumNamCAhWUzAVLMQdRz8K9D2v4nPnRsBKQ",
+      "dex": "pumpswap",
+      "name": "HASHCOVER / SOL",
+      "reserveUsd": 2075.757,
+      "baseTokenAddress": "G2njUCxHCVg5u3b1KMgqE6dAdTyqagiFJ94M2ryppump",
+      "createdAt": "2026-12-11T23:11:41Z"
+    },
+    {
+      "address": "GjCmbv9tAwbe34vxzoMHg7uf5Nk4nWMTZbTNfdKwjoeu",
+      "dex": "pump-fun",
+      "name": "HASHCOVER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G2njUCxHCVg5u3b1KMgqE6dAdTyqagiFJ94M2ryppump",
+      "createdAt": "2026-12-11T22:44:39Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

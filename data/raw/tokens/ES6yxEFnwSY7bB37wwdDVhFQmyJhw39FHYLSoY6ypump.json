@@ -1,0 +1,30 @@
+{
+  "address": "ES6yxEFnwSY7bB37wwdDVhFQmyJhw39FHYLSoY6ypump",
+  "kind": "token",
+  "mint": "ES6yxEFnwSY7bB37wwdDVhFQmyJhw39FHYLSoY6ypump",
+  "meta": {
+    "address": "ES6yxEFnwSY7bB37wwdDVhFQmyJhw39FHYLSoY6ypump",
+    "name": "Santa Pepe",
+    "symbol": "SANTAPEPE",
+    "imageUrl": "https://assets.geckoterminal.com/ufzg5g4z497h7iyona38olm3dc4f"
+  },
+  "pools": [
+    {
+      "address": "GtFM6YXHp4aEv6r2qnuVvmsTv7aNte5ppA6pcUGQGJLL",
+      "dex": "pumpswap",
+      "name": "SANTAPEPE / SOL",
+      "reserveUsd": 1180.5793,
+      "baseTokenAddress": "ES6yxEFnwSY7bB37wwdDVhFQmyJhw39FHYLSoY6ypump",
+      "createdAt": "2026-12-08T00:03:27Z"
+    },
+    {
+      "address": "6xVPAgNxXS5P237YECCfVz4L5XHFUFcx3eYh5jdXgWLq",
+      "dex": "pump-fun",
+      "name": "SANTAPEPE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ES6yxEFnwSY7bB37wwdDVhFQmyJhw39FHYLSoY6ypump",
+      "createdAt": "2026-12-08T00:03:27Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

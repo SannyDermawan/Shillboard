@@ -1,0 +1,38 @@
+{
+  "address": "2ffmm3EfCjgueUr7MKWmdRuP1bSGgJF7a4jvqMnppump",
+  "kind": "token",
+  "mint": "2ffmm3EfCjgueUr7MKWmdRuP1bSGgJF7a4jvqMnppump",
+  "meta": {
+    "address": "2ffmm3EfCjgueUr7MKWmdRuP1bSGgJF7a4jvqMnppump",
+    "name": "HUSSMAS",
+    "symbol": "HUSSMAS",
+    "imageUrl": "https://assets.geckoterminal.com/vpqxtzecnptzkks9hzisu6xsa5op"
+  },
+  "pools": [
+    {
+      "address": "3EihyfJwLzL8dLPu8kcTU5j3Dit4ZkCP2XWxDMg7EgtF",
+      "dex": "pump-fun",
+      "name": "HUSSMAS / Huss",
+      "reserveUsd": 7893.51540961247,
+      "baseTokenAddress": "2ffmm3EfCjgueUr7MKWmdRuP1bSGgJF7a4jvqMnppump",
+      "createdAt": "2026-11-22T02:27:11Z"
+    },
+    {
+      "address": "BMfjcUe3Pcadzj95XnotqUz6qVCihgoprFnAr873JwEB",
+      "dex": "orca",
+      "name": "HUSSMAS / SOL",
+      "reserveUsd": 50.6209,
+      "baseTokenAddress": "2ffmm3EfCjgueUr7MKWmdRuP1bSGgJF7a4jvqMnppump",
+      "createdAt": "2026-11-22T18:30:09Z"
+    },
+    {
+      "address": "6yPrk8FBKiLogpTi4zoY1ien7h3MMvWxpTzWnPQSzvBX",
+      "dex": "meteora-damm-v2",
+      "name": "HUSSMAS / SOL",
+      "reserveUsd": 1.7776,
+      "baseTokenAddress": "2ffmm3EfCjgueUr7MKWmdRuP1bSGgJF7a4jvqMnppump",
+      "createdAt": "2026-11-22T02:40:57Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

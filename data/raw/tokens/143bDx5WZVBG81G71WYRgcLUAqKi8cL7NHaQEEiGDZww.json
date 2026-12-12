@@ -1,0 +1,30 @@
+{
+  "address": "143bDx5WZVBG81G71WYRgcLUAqKi8cL7NHaQEEiGDZww",
+  "kind": "token",
+  "mint": "143bDx5WZVBG81G71WYRgcLUAqKi8cL7NHaQEEiGDZww",
+  "meta": {
+    "address": "143bDx5WZVBG81G71WYRgcLUAqKi8cL7NHaQEEiGDZww",
+    "name": "cooked",
+    "symbol": "cooked",
+    "imageUrl": "https://assets.geckoterminal.com/xc2m03q0mf39sdfrwrkohpl5m6lh"
+  },
+  "pools": [
+    {
+      "address": "4M6yo8S1rtg58d1B8M2nDMSK4nNVvzhVTjqwPes9GqJm",
+      "dex": "pumpswap",
+      "name": "cooked / NVDAx",
+      "reserveUsd": 2233.6845,
+      "baseTokenAddress": "143bDx5WZVBG81G71WYRgcLUAqKi8cL7NHaQEEiGDZww",
+      "createdAt": "2026-12-04T18:29:22Z"
+    },
+    {
+      "address": "CdBMVQWCbpfKuoTc9g5rENfi9CyaVPc7zc5f6Gd6yqxA",
+      "dex": "pump-fun",
+      "name": "cooked / NVDAx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "143bDx5WZVBG81G71WYRgcLUAqKi8cL7NHaQEEiGDZww",
+      "createdAt": "2026-12-04T14:52:28Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

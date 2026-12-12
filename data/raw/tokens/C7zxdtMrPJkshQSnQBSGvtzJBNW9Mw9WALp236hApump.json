@@ -1,0 +1,38 @@
+{
+  "address": "C7zxdtMrPJkshQSnQBSGvtzJBNW9Mw9WALp236hApump",
+  "kind": "token",
+  "mint": "C7zxdtMrPJkshQSnQBSGvtzJBNW9Mw9WALp236hApump",
+  "meta": {
+    "address": "C7zxdtMrPJkshQSnQBSGvtzJBNW9Mw9WALp236hApump",
+    "name": "What If",
+    "symbol": "IF",
+    "imageUrl": "https://assets.geckoterminal.com/xze12gv2fdifyhl32opzns2hjrjg"
+  },
+  "pools": [
+    {
+      "address": "CpyGpMAQRYmAS3h3yDTixz39xUtULz2kuAxYAfvh3avs",
+      "dex": "pumpswap",
+      "name": "IF / PUMP",
+      "reserveUsd": 1930.5269,
+      "baseTokenAddress": "C7zxdtMrPJkshQSnQBSGvtzJBNW9Mw9WALp236hApump",
+      "createdAt": "2026-11-01T03:10:46Z"
+    },
+    {
+      "address": "9BQ4T41XuGT853YA6EQwTfk1DYeUaTMdEc6ryH3UM6az",
+      "dex": "meteora-damm-v2",
+      "name": "IF / SOL",
+      "reserveUsd": 0.00000605504181646741,
+      "baseTokenAddress": "C7zxdtMrPJkshQSnQBSGvtzJBNW9Mw9WALp236hApump",
+      "createdAt": "2026-11-01T03:09:25Z"
+    },
+    {
+      "address": "Am9C5RMTeWKtgHHgGfapqdGcezc1mEmPRvWKRE5439Et",
+      "dex": "pump-fun",
+      "name": "IF / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "C7zxdtMrPJkshQSnQBSGvtzJBNW9Mw9WALp236hApump",
+      "createdAt": "2026-11-01T02:40:49Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

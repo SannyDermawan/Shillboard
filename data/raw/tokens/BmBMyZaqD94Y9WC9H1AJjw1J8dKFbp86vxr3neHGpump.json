@@ -1,0 +1,30 @@
+{
+  "address": "BmBMyZaqD94Y9WC9H1AJjw1J8dKFbp86vxr3neHGpump",
+  "kind": "token",
+  "mint": "BmBMyZaqD94Y9WC9H1AJjw1J8dKFbp86vxr3neHGpump",
+  "meta": {
+    "address": "BmBMyZaqD94Y9WC9H1AJjw1J8dKFbp86vxr3neHGpump",
+    "name": "Buffett's $160B Legacy",
+    "symbol": "BFT's Legacy",
+    "imageUrl": "https://assets.geckoterminal.com/n6w4re1q1nopfdzheh2a7pmtv81y"
+  },
+  "pools": [
+    {
+      "address": "CZBLfdfnWg6jGreDedVDEjdcbjFj14rvxtZzici17sv3",
+      "dex": "pumpswap",
+      "name": "BFT's Legacy / SOL",
+      "reserveUsd": 1177.6705,
+      "baseTokenAddress": "BmBMyZaqD94Y9WC9H1AJjw1J8dKFbp86vxr3neHGpump",
+      "createdAt": "2026-12-02T19:22:09Z"
+    },
+    {
+      "address": "EjvgGJULb6BQPog2ET2kq9cVugVVGaK7jTaxAmqUwMC8",
+      "dex": "pump-fun",
+      "name": "BFT's Legacy / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BmBMyZaqD94Y9WC9H1AJjw1J8dKFbp86vxr3neHGpump",
+      "createdAt": "2026-12-02T19:10:53Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

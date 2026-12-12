@@ -1,0 +1,30 @@
+{
+  "address": "13Fr7NAVWSCAjjd1fDsZC1MfJpPvpRoLwrhaWXWoaLLo",
+  "kind": "token",
+  "mint": "13Fr7NAVWSCAjjd1fDsZC1MfJpPvpRoLwrhaWXWoaLLo",
+  "meta": {
+    "address": "13Fr7NAVWSCAjjd1fDsZC1MfJpPvpRoLwrhaWXWoaLLo",
+    "name": "allo",
+    "symbol": "allo",
+    "imageUrl": "https://assets.geckoterminal.com/wsvdcb5cwyuzxgnwmxd9tr8p6e4g"
+  },
+  "pools": [
+    {
+      "address": "88ixatGjMQXjUSn1W9NKdC9iFyUiyB4aUqsuzhadvcSs",
+      "dex": "meteora-damm-v2",
+      "name": "allo / SOL",
+      "reserveUsd": 2207.6319,
+      "baseTokenAddress": "13Fr7NAVWSCAjjd1fDsZC1MfJpPvpRoLwrhaWXWoaLLo",
+      "createdAt": "2026-10-30T20:09:51Z"
+    },
+    {
+      "address": "MwKrne69rK3XrqhtRrp5euGcBsQHQfYoFxCUoWeVbWo",
+      "dex": "meteora-dbc",
+      "name": "allo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "13Fr7NAVWSCAjjd1fDsZC1MfJpPvpRoLwrhaWXWoaLLo",
+      "createdAt": "2026-10-30T20:07:05Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "4sYcQgiC3aMoDL935gBUGTvfrWHhoyiUDQicGYLHbibi",
+  "kind": "token",
+  "mint": "4sYcQgiC3aMoDL935gBUGTvfrWHhoyiUDQicGYLHbibi",
+  "meta": {
+    "address": "4sYcQgiC3aMoDL935gBUGTvfrWHhoyiUDQicGYLHbibi",
+    "name": "BibiCoin",
+    "symbol": "BIBICOIN",
+    "imageUrl": "https://assets.geckoterminal.com/l1qur7cvcdc7tqc7y00z45u5fzmw"
+  },
+  "pools": [
+    {
+      "address": "GGNddJzFrQW3bkVVZMKpBav6quoU1yzTiux2GEqPddRZ",
+      "dex": "meteora-damm-v2",
+      "name": "BIBICOIN / SOL",
+      "reserveUsd": 146.6595,
+      "baseTokenAddress": "4sYcQgiC3aMoDL935gBUGTvfrWHhoyiUDQicGYLHbibi",
+      "createdAt": "2026-10-30T22:02:17Z"
+    },
+    {
+      "address": "EPgQK57Fh9K6eHoWR9M9cvnrpZTUpUY4VjRisam1kxmi",
+      "dex": "meteora-damm-v2",
+      "name": "BIBICOIN / SOL",
+      "reserveUsd": 9.53975936935747e-7,
+      "baseTokenAddress": "4sYcQgiC3aMoDL935gBUGTvfrWHhoyiUDQicGYLHbibi",
+      "createdAt": "2026-10-30T22:02:18Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,38 @@
+{
+  "address": "EY9XfxqimFgDYCzAiRqSsjBhXPKgdSQ5fFojg8Vo7emm",
+  "kind": "token",
+  "mint": "EY9XfxqimFgDYCzAiRqSsjBhXPKgdSQ5fFojg8Vo7emm",
+  "meta": {
+    "address": "EY9XfxqimFgDYCzAiRqSsjBhXPKgdSQ5fFojg8Vo7emm",
+    "name": "nigglykitty",
+    "symbol": "niggly",
+    "imageUrl": "https://assets.geckoterminal.com/8ia9xekqtlrr7u42efj482gck0w7"
+  },
+  "pools": [
+    {
+      "address": "Dkqd3LkkVgAjurQZBmPfbnZ5coZHYan82xURe8SeubXJ",
+      "dex": "meteora-damm-v2",
+      "name": "niggly / SOL",
+      "reserveUsd": 0.0519,
+      "baseTokenAddress": "EY9XfxqimFgDYCzAiRqSsjBhXPKgdSQ5fFojg8Vo7emm",
+      "createdAt": "2026-12-09T05:05:08Z"
+    },
+    {
+      "address": "2rbj6Jbz7JeFiHuAEcSQcjxjhp3mkeLLYqKrwNb4zSy1",
+      "dex": "pumpswap",
+      "name": "niggly / SOL",
+      "reserveUsd": 0.0115,
+      "baseTokenAddress": "EY9XfxqimFgDYCzAiRqSsjBhXPKgdSQ5fFojg8Vo7emm",
+      "createdAt": "2026-12-09T05:05:40Z"
+    },
+    {
+      "address": "fdDg9FTfisHnKjXV1qHybMqGt5XZYc4cDUo8Hr2onAB",
+      "dex": "meteora-dbc",
+      "name": "niggly / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EY9XfxqimFgDYCzAiRqSsjBhXPKgdSQ5fFojg8Vo7emm",
+      "createdAt": "2026-12-09T05:05:08Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

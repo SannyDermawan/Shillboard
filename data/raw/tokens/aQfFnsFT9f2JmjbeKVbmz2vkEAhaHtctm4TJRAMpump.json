@@ -1,0 +1,30 @@
+{
+  "address": "aQfFnsFT9f2JmjbeKVbmz2vkEAhaHtctm4TJRAMpump",
+  "kind": "token",
+  "mint": "aQfFnsFT9f2JmjbeKVbmz2vkEAhaHtctm4TJRAMpump",
+  "meta": {
+    "address": "aQfFnsFT9f2JmjbeKVbmz2vkEAhaHtctm4TJRAMpump",
+    "name": "Neuralese.gg",
+    "symbol": "NRLS",
+    "imageUrl": "https://assets.geckoterminal.com/u5a2kz8fcdzp7q0mrccnw9522w1p"
+  },
+  "pools": [
+    {
+      "address": "KK3ZFB3i22iqu7gY5JG8KNz1pq2UELmXnqJT4QwNxyC",
+      "dex": "pumpswap",
+      "name": "NRLS / SOL",
+      "reserveUsd": 1258.3148,
+      "baseTokenAddress": "aQfFnsFT9f2JmjbeKVbmz2vkEAhaHtctm4TJRAMpump",
+      "createdAt": "2026-12-09T22:51:21Z"
+    },
+    {
+      "address": "8kXf9fLYXGce97ra5ERYppvvEqzCuuvAnyfHRmk3qVzT",
+      "dex": "pump-fun",
+      "name": "NRLS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "aQfFnsFT9f2JmjbeKVbmz2vkEAhaHtctm4TJRAMpump",
+      "createdAt": "2026-12-09T22:51:11Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

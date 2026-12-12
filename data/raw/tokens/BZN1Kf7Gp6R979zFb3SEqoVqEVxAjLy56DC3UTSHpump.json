@@ -1,0 +1,30 @@
+{
+  "address": "BZN1Kf7Gp6R979zFb3SEqoVqEVxAjLy56DC3UTSHpump",
+  "kind": "token",
+  "mint": "BZN1Kf7Gp6R979zFb3SEqoVqEVxAjLy56DC3UTSHpump",
+  "meta": {
+    "address": "BZN1Kf7Gp6R979zFb3SEqoVqEVxAjLy56DC3UTSHpump",
+    "name": "HOLD Act",
+    "symbol": "HOLD",
+    "imageUrl": "https://assets.geckoterminal.com/itd3dmo9agrxniy3f160mm9kzxob"
+  },
+  "pools": [
+    {
+      "address": "9cf4GpfHnb7WQ5EHHAPdCV6qknoJUFDPLUtA6cypVUks",
+      "dex": "pumpswap",
+      "name": "HOLD / SOL",
+      "reserveUsd": 1180.199,
+      "baseTokenAddress": "BZN1Kf7Gp6R979zFb3SEqoVqEVxAjLy56DC3UTSHpump",
+      "createdAt": "2026-12-09T21:40:45Z"
+    },
+    {
+      "address": "SYyBfuJ9R5Z2GWX5Cgdcs9enBQJkSW2YbbXhFc26Lc9",
+      "dex": "pump-fun",
+      "name": "HOLD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BZN1Kf7Gp6R979zFb3SEqoVqEVxAjLy56DC3UTSHpump",
+      "createdAt": "2026-12-09T21:40:45Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

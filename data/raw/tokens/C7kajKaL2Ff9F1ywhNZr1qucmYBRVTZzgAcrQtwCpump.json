@@ -1,0 +1,30 @@
+{
+  "address": "C7kajKaL2Ff9F1ywhNZr1qucmYBRVTZzgAcrQtwCpump",
+  "kind": "token",
+  "mint": "C7kajKaL2Ff9F1ywhNZr1qucmYBRVTZzgAcrQtwCpump",
+  "meta": {
+    "address": "C7kajKaL2Ff9F1ywhNZr1qucmYBRVTZzgAcrQtwCpump",
+    "name": "Life Finds A Way",
+    "symbol": "Dino",
+    "imageUrl": "https://assets.geckoterminal.com/yqlfrh1ra6mf6syfx1gdhtrambq8"
+  },
+  "pools": [
+    {
+      "address": "6cenCjZbgUB526jCY66LAecEMqYFdAVNGYpsgH3oDuQk",
+      "dex": "pumpswap",
+      "name": "Dino / SOL",
+      "reserveUsd": 1387.358,
+      "baseTokenAddress": "C7kajKaL2Ff9F1ywhNZr1qucmYBRVTZzgAcrQtwCpump",
+      "createdAt": "2026-10-31T05:10:00Z"
+    },
+    {
+      "address": "Dqg9xfJgoUmzogrDrrs2UzsZE9V5GPEQ9AffWLdjANrT",
+      "dex": "pump-fun",
+      "name": "Dino / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "C7kajKaL2Ff9F1ywhNZr1qucmYBRVTZzgAcrQtwCpump",
+      "createdAt": "2026-10-31T04:49:22Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

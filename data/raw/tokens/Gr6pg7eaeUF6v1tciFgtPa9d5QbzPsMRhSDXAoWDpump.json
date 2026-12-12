@@ -1,0 +1,46 @@
+{
+  "address": "Gr6pg7eaeUF6v1tciFgtPa9d5QbzPsMRhSDXAoWDpump",
+  "kind": "token",
+  "mint": "Gr6pg7eaeUF6v1tciFgtPa9d5QbzPsMRhSDXAoWDpump",
+  "meta": {
+    "address": "Gr6pg7eaeUF6v1tciFgtPa9d5QbzPsMRhSDXAoWDpump",
+    "name": "Kiss the wall",
+    "symbol": "WALL",
+    "imageUrl": "https://assets.geckoterminal.com/jsefwo0kzn411ha79pstzzkzmee7"
+  },
+  "pools": [
+    {
+      "address": "6Z4FbM6WpsZ9Mq5K8XTVJZSaPdzxB49xn8wLF6qMgkD8",
+      "dex": "pumpswap",
+      "name": "WALL / SOL",
+      "reserveUsd": 1332.0668,
+      "baseTokenAddress": "Gr6pg7eaeUF6v1tciFgtPa9d5QbzPsMRhSDXAoWDpump",
+      "createdAt": "2026-12-04T20:43:47Z"
+    },
+    {
+      "address": "CNnKwd8oHMFvvrjcW4Kt5Uijk8WwPdNPUQnkbgAJgwuQ",
+      "dex": "meteora-damm-v2",
+      "name": "WALL / SOL",
+      "reserveUsd": 9.86595128054828e-7,
+      "baseTokenAddress": "Gr6pg7eaeUF6v1tciFgtPa9d5QbzPsMRhSDXAoWDpump",
+      "createdAt": "2026-12-04T20:44:49Z"
+    },
+    {
+      "address": "E9juf1QR1jbb8BjdNqNRPT8EcQnQLQWtB8w3mTSPjJU2",
+      "dex": "meteora-damm-v2",
+      "name": "WALL / SOL",
+      "reserveUsd": 8.55625789522718e-7,
+      "baseTokenAddress": "Gr6pg7eaeUF6v1tciFgtPa9d5QbzPsMRhSDXAoWDpump",
+      "createdAt": "2026-12-04T20:44:49Z"
+    },
+    {
+      "address": "JRd7dGqZ5twgSG1RDWeadAKTKpK2G3bsdW6Hz6ng6Xx",
+      "dex": "pump-fun",
+      "name": "WALL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Gr6pg7eaeUF6v1tciFgtPa9d5QbzPsMRhSDXAoWDpump",
+      "createdAt": "2026-12-04T20:41:17Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,46 @@
+{
+  "address": "qh6ozBjPKGMRQNFtyZwXim4yLkLAfDJBZJG7Cdmpump",
+  "kind": "token",
+  "mint": "qh6ozBjPKGMRQNFtyZwXim4yLkLAfDJBZJG7Cdmpump",
+  "meta": {
+    "address": "qh6ozBjPKGMRQNFtyZwXim4yLkLAfDJBZJG7Cdmpump",
+    "name": "copycat",
+    "symbol": "copycat",
+    "imageUrl": "https://assets.geckoterminal.com/amtkavx5gaiioe8dlnuwbc562a6p"
+  },
+  "pools": [
+    {
+      "address": "68P36S7ZhwPYgMg6Z5RugWKWxwyRsM5W2begz7dPzKRA",
+      "dex": "pumpswap",
+      "name": "copycat / SOL",
+      "reserveUsd": 1432.6807,
+      "baseTokenAddress": "qh6ozBjPKGMRQNFtyZwXim4yLkLAfDJBZJG7Cdmpump",
+      "createdAt": "2026-12-06T04:09:35Z"
+    },
+    {
+      "address": "H3pWbYhPh8MhwL5WneUq2SscphM8Sbn6Ei9smPn6tWy8",
+      "dex": "pump-fun",
+      "name": "Copyinu / copycat",
+      "reserveUsd": 126.3419,
+      "baseTokenAddress": "F63U3VDBjJZfmMFpZQgD1sYFdmTHbKnnbiM4J1kupump",
+      "createdAt": "2026-12-06T04:17:32Z"
+    },
+    {
+      "address": "Ao4LBitBk6deeKXSs4Mzocrhx1TU9VVvhRWju3rnExjy",
+      "dex": "meteora-damm-v2",
+      "name": "copycat / SOL",
+      "reserveUsd": 6.48100297934064e-7,
+      "baseTokenAddress": "qh6ozBjPKGMRQNFtyZwXim4yLkLAfDJBZJG7Cdmpump",
+      "createdAt": "2026-12-06T04:07:26Z"
+    },
+    {
+      "address": "7ixd69FhyDF59KoZk31h6kj2gz5QUSfwVVx9igBfUjn1",
+      "dex": "pump-fun",
+      "name": "copycat / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "qh6ozBjPKGMRQNFtyZwXim4yLkLAfDJBZJG7Cdmpump",
+      "createdAt": "2026-12-06T04:03:54Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

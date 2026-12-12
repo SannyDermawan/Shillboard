@@ -1,0 +1,30 @@
+{
+  "address": "3NdixJ2JfQmboEig5yPNsug9opVvVrKFBu8ShTivpump",
+  "kind": "token",
+  "mint": "3NdixJ2JfQmboEig5yPNsug9opVvVrKFBu8ShTivpump",
+  "meta": {
+    "address": "3NdixJ2JfQmboEig5yPNsug9opVvVrKFBu8ShTivpump",
+    "name": "Spike",
+    "symbol": "SPIKE",
+    "imageUrl": "https://assets.geckoterminal.com/yxvdn82iyywo9hccbvt1hap9eo5z"
+  },
+  "pools": [
+    {
+      "address": "9RCcxRDmn3nHhc1eWy3BDMhNyi7K858ZBDDVB2w4VyCG",
+      "dex": "meteora-damm-v2",
+      "name": "SPIKE / SOL",
+      "reserveUsd": 0.00000257374089229646,
+      "baseTokenAddress": "3NdixJ2JfQmboEig5yPNsug9opVvVrKFBu8ShTivpump",
+      "createdAt": "2026-12-06T06:52:46Z"
+    },
+    {
+      "address": "3yPhDaFReDQCRb9fSpooZ8X6fyNhZy7PPnBBj9bBcV7c",
+      "dex": "pump-fun",
+      "name": "SPIKE / BOYSCLUB",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3NdixJ2JfQmboEig5yPNsug9opVvVrKFBu8ShTivpump",
+      "createdAt": "2026-12-06T06:37:25Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

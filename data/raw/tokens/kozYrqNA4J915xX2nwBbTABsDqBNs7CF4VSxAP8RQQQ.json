@@ -1,0 +1,62 @@
+{
+  "address": "kozYrqNA4J915xX2nwBbTABsDqBNs7CF4VSxAP8RQQQ",
+  "kind": "token",
+  "mint": "kozYrqNA4J915xX2nwBbTABsDqBNs7CF4VSxAP8RQQQ",
+  "meta": {
+    "address": "kozYrqNA4J915xX2nwBbTABsDqBNs7CF4VSxAP8RQQQ",
+    "name": "Solana Qubit",
+    "symbol": "SOLQ",
+    "imageUrl": "https://assets.geckoterminal.com/l85zumajcf2uxm7pbf6y4pyifcxm"
+  },
+  "pools": [
+    {
+      "address": "3zJqpUau8fNvJF2kkzKVqTWEX2MawsgeVqGuFNtmNC3T",
+      "dex": "pump-fun",
+      "name": "Qkitty / SOLQ",
+      "reserveUsd": 1642.3289,
+      "baseTokenAddress": "G3DETGAxpn4PF5cF1b4tezW1kXXVwoxtExRqqmTApump",
+      "createdAt": "2026-12-03T08:59:01Z"
+    },
+    {
+      "address": "G6rNfFfqaan2PFGihX1grRfvfZ99bCAJTiTkBSSorQy5",
+      "dex": "pumpswap",
+      "name": "SOLQ / SOL",
+      "reserveUsd": 1358.327,
+      "baseTokenAddress": "kozYrqNA4J915xX2nwBbTABsDqBNs7CF4VSxAP8RQQQ",
+      "createdAt": "2026-12-03T09:17:30Z"
+    },
+    {
+      "address": "FVUdbfXyzfkBXtDzwVMU9EDSqt8Cahge2ioeSp1QYwyW",
+      "dex": "pump-fun",
+      "name": "qubits / SOLQ",
+      "reserveUsd": 955.3409,
+      "baseTokenAddress": "7ckg3fsd4srmzNJpUsYVocmS3TJQehHEJ5JkoBeApump",
+      "createdAt": "2026-12-03T22:28:08Z"
+    },
+    {
+      "address": "3Zacw3MH1gNgpQTCZP8gs9hfMC6iifqgtqnC4hUtMjM6",
+      "dex": "pump-fun",
+      "name": "quantumpad / SOLQ",
+      "reserveUsd": 454.888,
+      "baseTokenAddress": "Hi42xCZgZUedYdZd2Tv6u4XRPGgerZqAvt8Wb6gJeLNm",
+      "createdAt": "2026-12-03T10:33:18Z"
+    },
+    {
+      "address": "FtxidP8dXB1Dafsy9Ju5mxLer6J5NqFrRUwzda732PxK",
+      "dex": "pump-fun",
+      "name": "quantumpad / SOLQ",
+      "reserveUsd": 299.3534,
+      "baseTokenAddress": "46LpaMASCFYQpFHk87Zw3KyJgnY5ot8Dsh8biotTpump",
+      "createdAt": "2026-12-03T10:33:16Z"
+    },
+    {
+      "address": "8GFpGnMSJBZcDWzCEmKNoJdhtZvjGwWbc3ZW4vz2QBJf",
+      "dex": "pump-fun",
+      "name": "SOLQ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "kozYrqNA4J915xX2nwBbTABsDqBNs7CF4VSxAP8RQQQ",
+      "createdAt": "2026-12-03T08:52:02Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

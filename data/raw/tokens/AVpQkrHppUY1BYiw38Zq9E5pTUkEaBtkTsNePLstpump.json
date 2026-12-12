@@ -1,0 +1,38 @@
+{
+  "address": "AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump",
+  "kind": "token",
+  "mint": "AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump",
+  "meta": {
+    "address": "AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump",
+    "name": "VOLTA GEMS",
+    "symbol": "VOLTAGEMS",
+    "imageUrl": "https://assets.geckoterminal.com/mtmf2v9qd1nwbteyrtnra6s8kger"
+  },
+  "pools": [
+    {
+      "address": "3uhgCHa9eFLpJM3Adqj7zJyqfdGwY43vBvwmWpqMkb9E",
+      "dex": "pumpswap",
+      "name": "VOLTAGEMS / SOL",
+      "reserveUsd": 1523.1875,
+      "baseTokenAddress": "AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump",
+      "createdAt": "2026-12-05T03:55:55Z"
+    },
+    {
+      "address": "9aohM4a4zsVQpZyUUKT47w8zKh3EG5wMttyZFyYm4btG",
+      "dex": "meteora-damm-v2",
+      "name": "VOLTAGEMS / SOL",
+      "reserveUsd": 1.75441766204492e-7,
+      "baseTokenAddress": "AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump",
+      "createdAt": "2026-12-05T03:51:46Z"
+    },
+    {
+      "address": "5fWRAyCgbX622Wbz62mkYxmJWWiLTzmy7EfL7Nq8J6KV",
+      "dex": "pump-fun",
+      "name": "VOLTAGEMS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump",
+      "createdAt": "2026-12-05T03:32:56Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

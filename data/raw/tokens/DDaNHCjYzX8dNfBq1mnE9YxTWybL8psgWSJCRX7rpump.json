@@ -1,0 +1,46 @@
+{
+  "address": "DDaNHCjYzX8dNfBq1mnE9YxTWybL8psgWSJCRX7rpump",
+  "kind": "token",
+  "mint": "DDaNHCjYzX8dNfBq1mnE9YxTWybL8psgWSJCRX7rpump",
+  "meta": {
+    "address": "DDaNHCjYzX8dNfBq1mnE9YxTWybL8psgWSJCRX7rpump",
+    "name": "Drone",
+    "symbol": "Drone",
+    "imageUrl": "https://assets.geckoterminal.com/j0iy45t36n1ondypynci31cc85at"
+  },
+  "pools": [
+    {
+      "address": "BzUVAYSQjtRPBRg4ZoZZEft8LYmNxjg4sRZXcHj8wwky",
+      "dex": "pumpswap",
+      "name": "Drone / SOL",
+      "reserveUsd": 1147.0478,
+      "baseTokenAddress": "DDaNHCjYzX8dNfBq1mnE9YxTWybL8psgWSJCRX7rpump",
+      "createdAt": "2026-12-06T02:39:21Z"
+    },
+    {
+      "address": "HQqnCPKzPjDecT1cibdiLF3L4QXpDQ3orNTPUxBvQNxV",
+      "dex": "pump-fun",
+      "name": "DRONE CAT / Drone",
+      "reserveUsd": 51.2501,
+      "baseTokenAddress": "5gZ2rHBNX8fwD2dxDJe6X7vTSx6pWnTKMHzHnwh4pump",
+      "createdAt": "2026-12-06T02:14:45Z"
+    },
+    {
+      "address": "FzMwRMxxEDfodv3RGLF3geZrjhFhb9zbKAUeP66JNvs6",
+      "dex": "pump-fun",
+      "name": "DRONE INU / Drone",
+      "reserveUsd": 48.1914,
+      "baseTokenAddress": "FmmTttSurJRwZuKNfpq5VGrCH1TJEX7pUWsfCv4Hpump",
+      "createdAt": "2026-12-06T02:15:28Z"
+    },
+    {
+      "address": "CHfH8yfmenEA2VEpojbfZCs57azx2CahaUQG7VPAwNkZ",
+      "dex": "pump-fun",
+      "name": "Drone / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DDaNHCjYzX8dNfBq1mnE9YxTWybL8psgWSJCRX7rpump",
+      "createdAt": "2026-12-06T02:05:13Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

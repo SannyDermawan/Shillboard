@@ -1,0 +1,38 @@
+{
+  "address": "2HdpuKcU32KzjvMfWVUZCYmR9u56WVDArj4fJHCezfPB",
+  "kind": "token",
+  "mint": "2HdpuKcU32KzjvMfWVUZCYmR9u56WVDArj4fJHCezfPB",
+  "meta": {
+    "address": "2HdpuKcU32KzjvMfWVUZCYmR9u56WVDArj4fJHCezfPB",
+    "name": "Quantlana",
+    "symbol": "QAL",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "EWrBGoaJkjezYmwBiajZaFFQWXKw1o6NL3NmecAxfoGx",
+      "dex": "meteora-damm-v2",
+      "name": "QAL / SOL",
+      "reserveUsd": 0.0395,
+      "baseTokenAddress": "2HdpuKcU32KzjvMfWVUZCYmR9u56WVDArj4fJHCezfPB",
+      "createdAt": "2026-12-03T11:26:05Z"
+    },
+    {
+      "address": "GMudVYCncDidzRwhrZRZwboyXxkugfs4Lp6SCT9fje5N",
+      "dex": "pumpswap",
+      "name": "QAL / SOL",
+      "reserveUsd": 0.0056,
+      "baseTokenAddress": "2HdpuKcU32KzjvMfWVUZCYmR9u56WVDArj4fJHCezfPB",
+      "createdAt": "2026-12-03T11:26:05Z"
+    },
+    {
+      "address": "94Nwyr33LfGzTMpcAmjSrtyAENs9XPRm7qJFJUeH9rDT",
+      "dex": "meteora-dbc",
+      "name": "QAL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2HdpuKcU32KzjvMfWVUZCYmR9u56WVDArj4fJHCezfPB",
+      "createdAt": "2026-12-03T11:26:05Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

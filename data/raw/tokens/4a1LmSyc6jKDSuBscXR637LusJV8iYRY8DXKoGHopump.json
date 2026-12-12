@@ -1,0 +1,30 @@
+{
+  "address": "4a1LmSyc6jKDSuBscXR637LusJV8iYRY8DXKoGHopump",
+  "kind": "token",
+  "mint": "4a1LmSyc6jKDSuBscXR637LusJV8iYRY8DXKoGHopump",
+  "meta": {
+    "address": "4a1LmSyc6jKDSuBscXR637LusJV8iYRY8DXKoGHopump",
+    "name": "Pikku",
+    "symbol": "Pikku",
+    "imageUrl": "https://assets.geckoterminal.com/sdrq97zqha3wk15asl6a0pbugjuy"
+  },
+  "pools": [
+    {
+      "address": "B9J51v1WtTfQvWFpzcd6xTpNjv1ffGEz5GUgEJUJTUKw",
+      "dex": "pumpswap",
+      "name": "Pikku / SOL",
+      "reserveUsd": 1330.8106,
+      "baseTokenAddress": "4a1LmSyc6jKDSuBscXR637LusJV8iYRY8DXKoGHopump",
+      "createdAt": "2026-12-07T19:49:04Z"
+    },
+    {
+      "address": "EXYko2xAzCRW1GbXoJtoTYQawFMUFouTqyoe48R3eJH6",
+      "dex": "pump-fun",
+      "name": "Pikku / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4a1LmSyc6jKDSuBscXR637LusJV8iYRY8DXKoGHopump",
+      "createdAt": "2026-12-07T19:47:58Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,62 @@
+{
+  "address": "241WxqTr6J67q7YP3xsJ3vNmrSm8YeAfGJjTdJpRBauN",
+  "kind": "token",
+  "mint": "241WxqTr6J67q7YP3xsJ3vNmrSm8YeAfGJjTdJpRBauN",
+  "meta": {
+    "address": "241WxqTr6J67q7YP3xsJ3vNmrSm8YeAfGJjTdJpRBauN",
+    "name": "Useless Pepe",
+    "symbol": "UP",
+    "imageUrl": "https://assets.geckoterminal.com/hvu0b9066a978ylwbd8f7hhap9lq"
+  },
+  "pools": [
+    {
+      "address": "F267qyjGhWza7QYhCUGAcMGxqNcD2oK8xtjmor1BdG5d",
+      "dex": "pumpswap",
+      "name": "UP / SOL",
+      "reserveUsd": 1261.4511,
+      "baseTokenAddress": "241WxqTr6J67q7YP3xsJ3vNmrSm8YeAfGJjTdJpRBauN",
+      "createdAt": "2026-10-28T10:15:38Z"
+    },
+    {
+      "address": "BkwvzP5jk5LZx6XdJ57SSki68j6MLuEFGRLjuqKwDTHU",
+      "dex": "pump-fun",
+      "name": "FGM / UP",
+      "reserveUsd": 1136.2225,
+      "baseTokenAddress": "DvTQt7NmFwTE4JdV8sFt5STEv2ZEg1eBRw53kbFVpump",
+      "createdAt": "2026-10-28T10:21:28Z"
+    },
+    {
+      "address": "4EbajjkiSFkp62N6JC5pmTTg5FiNSHJ9ckUiGchHeaTN",
+      "dex": "pump-fun",
+      "name": "NGUP / UP",
+      "reserveUsd": 1117.9833,
+      "baseTokenAddress": "Cm9yK4cbqLRonrRbJVxA6xqswEGKYJr64RMdcp9Rpump",
+      "createdAt": "2026-10-28T10:19:30Z"
+    },
+    {
+      "address": "4qmRnbhosREk9zPdQNQPpBdTWvBPeJusm5SVFAtmArnw",
+      "dex": "pump-fun",
+      "name": "TP / UP",
+      "reserveUsd": 1057.0442,
+      "baseTokenAddress": "6kcD1CBwwoQdjNYfpaX8zK8gxv6FtvGhttv8eN8Gpump",
+      "createdAt": "2026-10-28T10:17:39Z"
+    },
+    {
+      "address": "HvN4JeDB3bybdJVZ1KHHvpFvqtS6iMtwmtGQNbCKTmRU",
+      "dex": "meteora-damm-v2",
+      "name": "UP / SOL",
+      "reserveUsd": 0.00000626018592409855,
+      "baseTokenAddress": "241WxqTr6J67q7YP3xsJ3vNmrSm8YeAfGJjTdJpRBauN",
+      "createdAt": "2026-10-28T09:55:20Z"
+    },
+    {
+      "address": "24FKukuuKWNkFv8uReSVfFMBFu18r2Gu9x26i8xtvH5i",
+      "dex": "pump-fun",
+      "name": "UP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "241WxqTr6J67q7YP3xsJ3vNmrSm8YeAfGJjTdJpRBauN",
+      "createdAt": "2026-10-28T09:54:42Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

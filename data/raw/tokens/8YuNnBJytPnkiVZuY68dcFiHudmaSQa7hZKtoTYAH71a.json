@@ -1,0 +1,30 @@
+{
+  "address": "8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a",
+  "kind": "token",
+  "mint": "8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a",
+  "meta": {
+    "address": "8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a",
+    "name": "One coin to unite the trenches",
+    "symbol": "one",
+    "imageUrl": "https://assets.geckoterminal.com/tojzh5jilliyblr2xdav8od8vomk"
+  },
+  "pools": [
+    {
+      "address": "8j2Pr9QpwGZ3LCywfywmgXWQjdgpPHiGdmaVu7po1jJ4",
+      "dex": "pumpswap",
+      "name": "one / SOL",
+      "reserveUsd": 1301.1377,
+      "baseTokenAddress": "8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a",
+      "createdAt": "2026-12-09T14:08:53Z"
+    },
+    {
+      "address": "8E1XybytjJaddsxhst1JrZ1LJZF26WukLVT975LTxMFR",
+      "dex": "pump-fun",
+      "name": "one / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a",
+      "createdAt": "2026-12-09T14:02:42Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

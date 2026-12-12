@@ -1,0 +1,54 @@
+{
+  "address": "GVEQKeEm2MeSVYQP3FM39xMnqqTdPaxLQaQrwbodpump",
+  "kind": "token",
+  "mint": "GVEQKeEm2MeSVYQP3FM39xMnqqTdPaxLQaQrwbodpump",
+  "meta": {
+    "address": "GVEQKeEm2MeSVYQP3FM39xMnqqTdPaxLQaQrwbodpump",
+    "name": "Go-Pad",
+    "symbol": "GOPAD",
+    "imageUrl": "https://assets.geckoterminal.com/cwso87fqzkcscl6npsbuij1bh24p"
+  },
+  "pools": [
+    {
+      "address": "574c7p2nbTGpFsJhKcSR9gKXZjcVHhSSGxzzbfzMnbpK",
+      "dex": "pump-fun",
+      "name": "GOPAD / SOL",
+      "reserveUsd": 8495.4342,
+      "baseTokenAddress": "GVEQKeEm2MeSVYQP3FM39xMnqqTdPaxLQaQrwbodpump",
+      "createdAt": "2026-10-27T08:04:57Z"
+    },
+    {
+      "address": "A2pmB98qmfV2EJuoMXs7RvqFevYNgKBXAPXv1hDTf37G",
+      "dex": "pumpswap",
+      "name": "GOPAD / SOL",
+      "reserveUsd": 1267.2089,
+      "baseTokenAddress": "GVEQKeEm2MeSVYQP3FM39xMnqqTdPaxLQaQrwbodpump",
+      "createdAt": "2026-10-27T09:37:40Z"
+    },
+    {
+      "address": "AKk2XMpWmbEs3NFgHYBRUDTkW15k9JtuzE3Fdom9mUEv",
+      "dex": "pump-fun",
+      "name": "SQTEST / GOPAD",
+      "reserveUsd": 330.46,
+      "baseTokenAddress": "H41CiEGQR9zDvHCTDwudGaXi1J3jLhhrmooiLKiuFQX",
+      "createdAt": "2026-10-27T10:01:28Z"
+    },
+    {
+      "address": "3nTgbRPNmephtmi8mrcpM8q4dFb1G7T3XiL6Ncwh2k8a",
+      "dex": "pump-fun",
+      "name": "GOINU / GOPAD",
+      "reserveUsd": 94.8023,
+      "baseTokenAddress": "gkNrd8Rmwg7pBRVMpH4KM73xWRCetNCXuwQxSrspump",
+      "createdAt": "2026-10-27T09:03:10Z"
+    },
+    {
+      "address": "9CLgi4NrifHMGvwxjbYLkSqkwjhW8FkxQ5aeiWpTKG44",
+      "dex": "pump-fun",
+      "name": "GOCAT / GOPAD",
+      "reserveUsd": 92.964,
+      "baseTokenAddress": "CNy4TUudYhzcjzoS6UjqxoBJCwDk41MdkuZyzbHrpump",
+      "createdAt": "2026-10-27T09:02:15Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

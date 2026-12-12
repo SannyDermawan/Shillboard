@@ -1,0 +1,30 @@
+{
+  "address": "7NrH2PhV7ynAFeVLWseRNkfdGqguXthi7bhK7fippump",
+  "kind": "token",
+  "mint": "7NrH2PhV7ynAFeVLWseRNkfdGqguXthi7bhK7fippump",
+  "meta": {
+    "address": "7NrH2PhV7ynAFeVLWseRNkfdGqguXthi7bhK7fippump",
+    "name": "America’s Warrior",
+    "symbol": "ELON",
+    "imageUrl": "https://assets.geckoterminal.com/vmqai37xzwwr0ax39rxtth5cjw74"
+  },
+  "pools": [
+    {
+      "address": "5zdhBLdQtrLYUY8m49Gv9ipzoPmNQmzWR8MH2fQZW6Nd",
+      "dex": "pumpswap",
+      "name": "ELON / SOL",
+      "reserveUsd": 1532.1872,
+      "baseTokenAddress": "7NrH2PhV7ynAFeVLWseRNkfdGqguXthi7bhK7fippump",
+      "createdAt": "2026-12-12T02:33:34Z"
+    },
+    {
+      "address": "H5BaE8S7whmdYTyMmEGZDxC8sU3rF2mMyuh1VVh9pT2X",
+      "dex": "pump-fun",
+      "name": "ELON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7NrH2PhV7ynAFeVLWseRNkfdGqguXthi7bhK7fippump",
+      "createdAt": "2026-12-12T02:33:27Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "CNQefHiHdqEKJoWbzSBLsKrV7j3YzAbN821BSm4mpump",
+  "kind": "token",
+  "mint": "CNQefHiHdqEKJoWbzSBLsKrV7j3YzAbN821BSm4mpump",
+  "meta": {
+    "address": "CNQefHiHdqEKJoWbzSBLsKrV7j3YzAbN821BSm4mpump",
+    "name": "Papa Audacity",
+    "symbol": "DacityCoin",
+    "imageUrl": "https://assets.geckoterminal.com/yhhwavbhk5jzev6g5l8ivbnzto2u"
+  },
+  "pools": [
+    {
+      "address": "8g7d3okNXdEF2uEkFkyoqV9rXrhqgpJufhaE9yxmh7DU",
+      "dex": "pump-fun",
+      "name": "DacityCoin / TTWO",
+      "reserveUsd": 3091.2674,
+      "baseTokenAddress": "CNQefHiHdqEKJoWbzSBLsKrV7j3YzAbN821BSm4mpump",
+      "createdAt": "2026-11-17T20:35:56Z"
+    },
+    {
+      "address": "A6n3a91EDo7PDV5GSZeDEYxahfsmLqnDnoLRKhSDisf1",
+      "dex": "meteora-damm-v2",
+      "name": "DacityCoin / SOL",
+      "reserveUsd": 2.23569378895428e-7,
+      "baseTokenAddress": "CNQefHiHdqEKJoWbzSBLsKrV7j3YzAbN821BSm4mpump",
+      "createdAt": "2026-11-18T11:27:59Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

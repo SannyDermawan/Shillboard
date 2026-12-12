@@ -1,0 +1,38 @@
+{
+  "address": "HFncRWB3s8vGCmDHPLj3M3QWmiTxAjPm4CfFBqX2GDdt",
+  "kind": "token",
+  "mint": "HFncRWB3s8vGCmDHPLj3M3QWmiTxAjPm4CfFBqX2GDdt",
+  "meta": {
+    "address": "HFncRWB3s8vGCmDHPLj3M3QWmiTxAjPm4CfFBqX2GDdt",
+    "name": "Q-Day",
+    "symbol": "QDAY",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FAu2VfngMmvLWuSCG15iuGr2SrmA5c3JjXpDqxeWbUjy",
+      "dex": "pumpswap",
+      "name": "QDAY / SOL",
+      "reserveUsd": 0.0006486482269,
+      "baseTokenAddress": "HFncRWB3s8vGCmDHPLj3M3QWmiTxAjPm4CfFBqX2GDdt",
+      "createdAt": "2026-12-04T23:21:06Z"
+    },
+    {
+      "address": "FQBPpo5pBpXBXhELBNAT47vZMV3Akoani2RDVPd1MbGk",
+      "dex": "meteora-damm-v2",
+      "name": "QDAY / SOL",
+      "reserveUsd": 3.55800207954615e-7,
+      "baseTokenAddress": "HFncRWB3s8vGCmDHPLj3M3QWmiTxAjPm4CfFBqX2GDdt",
+      "createdAt": "2026-12-04T23:21:06Z"
+    },
+    {
+      "address": "8UCcvSJzTG1QCFgLkpdnt37UofqDmGyC9RjVN6b1VEBM",
+      "dex": "meteora-dbc",
+      "name": "QDAY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HFncRWB3s8vGCmDHPLj3M3QWmiTxAjPm4CfFBqX2GDdt",
+      "createdAt": "2026-12-04T23:21:06Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

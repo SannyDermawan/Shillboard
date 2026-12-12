@@ -1,0 +1,30 @@
+{
+  "address": "H4JxFw816cH3XhRHBZPBhceaCKmphq3doDuEkahHpump",
+  "kind": "token",
+  "mint": "H4JxFw816cH3XhRHBZPBhceaCKmphq3doDuEkahHpump",
+  "meta": {
+    "address": "H4JxFw816cH3XhRHBZPBhceaCKmphq3doDuEkahHpump",
+    "name": "PIGOGO",
+    "symbol": "PIGOGO",
+    "imageUrl": "https://assets.geckoterminal.com/pqr5dfoh4c2sdwtm4avzuu4frsr1"
+  },
+  "pools": [
+    {
+      "address": "G1euYUBNWGz9gUn5jmrtMxLA7pNQMgyQA9tzsrqEsuXV",
+      "dex": "pumpswap",
+      "name": "PIGOGO / SOL",
+      "reserveUsd": 1400.2297,
+      "baseTokenAddress": "H4JxFw816cH3XhRHBZPBhceaCKmphq3doDuEkahHpump",
+      "createdAt": "2026-12-01T06:39:59Z"
+    },
+    {
+      "address": "Hwh4mrkxf41A5o9CD3MF6GRVbQc2yCgTUT5kegsnkSk1",
+      "dex": "pump-fun",
+      "name": "PIGOGO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "H4JxFw816cH3XhRHBZPBhceaCKmphq3doDuEkahHpump",
+      "createdAt": "2026-12-01T06:28:34Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

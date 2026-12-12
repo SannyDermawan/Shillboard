@@ -1,0 +1,46 @@
+{
+  "address": "5wkXRbpyxvYpUzvD2Uvv83fUgjFA8B5hyXMmd71BvYag",
+  "kind": "token",
+  "mint": "5wkXRbpyxvYpUzvD2Uvv83fUgjFA8B5hyXMmd71BvYag",
+  "meta": {
+    "address": "5wkXRbpyxvYpUzvD2Uvv83fUgjFA8B5hyXMmd71BvYag",
+    "name": "Quantum Coin",
+    "symbol": "QCOIN",
+    "imageUrl": "https://assets.geckoterminal.com/4qo1j3887cu0q79kjsoy0tuhm9d5"
+  },
+  "pools": [
+    {
+      "address": "2HZNGFTiXYqUJyATiGoxTyDPz4Hprm59n4RLifR1wnPn",
+      "dex": "pumpswap",
+      "name": "QCOIN / SOL",
+      "reserveUsd": 1285.2725,
+      "baseTokenAddress": "5wkXRbpyxvYpUzvD2Uvv83fUgjFA8B5hyXMmd71BvYag",
+      "createdAt": "2026-12-03T16:30:04Z"
+    },
+    {
+      "address": "9NAR5qgEsZBZjTopQ6fHtpZFCU8nyF2BMZc9UWoxu4hs",
+      "dex": "pump-fun",
+      "name": "SQL / QCOIN",
+      "reserveUsd": 112.4014,
+      "baseTokenAddress": "8iQmLvaKsz7uY6bcJoghKarTdzmcXM2N8W2y7ekpump",
+      "createdAt": "2026-12-03T16:36:05Z"
+    },
+    {
+      "address": "7oJJcvrx6Yqr2HCfggmueQa8NGaT2ep6uUaJp5BK7sDK",
+      "dex": "meteora-damm-v2",
+      "name": "QCOIN / SOL",
+      "reserveUsd": 0.00000117203887678978,
+      "baseTokenAddress": "5wkXRbpyxvYpUzvD2Uvv83fUgjFA8B5hyXMmd71BvYag",
+      "createdAt": "2026-12-03T16:34:50Z"
+    },
+    {
+      "address": "Ech69gdUvKJVACsHT4FFAoyY55J4G2uR4BYLM7PxPftF",
+      "dex": "pump-fun",
+      "name": "QCOIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5wkXRbpyxvYpUzvD2Uvv83fUgjFA8B5hyXMmd71BvYag",
+      "createdAt": "2026-12-03T16:23:16Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

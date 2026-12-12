@@ -1,0 +1,38 @@
+{
+  "address": "24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump",
+  "kind": "token",
+  "mint": "24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump",
+  "meta": {
+    "address": "24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump",
+    "name": "Koji",
+    "symbol": "Koji",
+    "imageUrl": "https://assets.geckoterminal.com/pn62obwc11h9xslfxegdgkx40uu5"
+  },
+  "pools": [
+    {
+      "address": "7MhS2vr9PiB1JhAwHUzuesNTrVxmkwVrwyED9YvPPD1K",
+      "dex": "pumpswap",
+      "name": "Koji / SOL",
+      "reserveUsd": 10141.7518,
+      "baseTokenAddress": "24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump",
+      "createdAt": "2026-12-11T09:49:21Z"
+    },
+    {
+      "address": "GyviFudVxszB8xoGQkRBNVDk4MXZmZQmN7gFtHgd6siT",
+      "dex": "pump-fun",
+      "name": "KOJI / Koji",
+      "reserveUsd": 780.2077,
+      "baseTokenAddress": "4cbTA2aw7RcgczUfjgabJ1a1Xa28xgwUZksP8AxZpump",
+      "createdAt": "2026-12-11T12:01:14Z"
+    },
+    {
+      "address": "8hhbfvrqjCiV2BMuFLKp9rrWwskA7GuC1rcjHeu2V6Un",
+      "dex": "pump-fun",
+      "name": "Koji / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump",
+      "createdAt": "2026-12-11T09:38:03Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

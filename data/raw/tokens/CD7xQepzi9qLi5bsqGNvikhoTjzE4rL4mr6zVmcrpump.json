@@ -1,0 +1,38 @@
+{
+  "address": "CD7xQepzi9qLi5bsqGNvikhoTjzE4rL4mr6zVmcrpump",
+  "kind": "token",
+  "mint": "CD7xQepzi9qLi5bsqGNvikhoTjzE4rL4mr6zVmcrpump",
+  "meta": {
+    "address": "CD7xQepzi9qLi5bsqGNvikhoTjzE4rL4mr6zVmcrpump",
+    "name": "Bitcoin Pizza",
+    "symbol": "PIZZA",
+    "imageUrl": "https://assets.geckoterminal.com/mwjmddixyseqmnawrlfecyd0bfy8"
+  },
+  "pools": [
+    {
+      "address": "2ozyzSBkh8jpBDRW4aFu7WwX4ivNQSpkN7x2haTkRtKP",
+      "dex": "pumpswap",
+      "name": "PIZZA / WBTC",
+      "reserveUsd": 2246.1482,
+      "baseTokenAddress": "CD7xQepzi9qLi5bsqGNvikhoTjzE4rL4mr6zVmcrpump",
+      "createdAt": "2026-10-19T06:14:42Z"
+    },
+    {
+      "address": "ERW6xjisNR672pQ9g9zNFhjmjv4ACPqNw5cKRaHK2BXq",
+      "dex": "meteora-damm-v2",
+      "name": "PIZZA / SOL",
+      "reserveUsd": 9.50689533185389e-7,
+      "baseTokenAddress": "CD7xQepzi9qLi5bsqGNvikhoTjzE4rL4mr6zVmcrpump",
+      "createdAt": "2026-10-19T06:13:43Z"
+    },
+    {
+      "address": "4UKuomou3F8nCzDtNqLpXJhNrnHtogQb5Wx8NDAjgBcC",
+      "dex": "pump-fun",
+      "name": "PIZZA / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CD7xQepzi9qLi5bsqGNvikhoTjzE4rL4mr6zVmcrpump",
+      "createdAt": "2026-10-19T06:10:37Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

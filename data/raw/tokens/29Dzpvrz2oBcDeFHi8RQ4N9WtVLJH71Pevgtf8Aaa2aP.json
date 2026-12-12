@@ -1,0 +1,38 @@
+{
+  "address": "29Dzpvrz2oBcDeFHi8RQ4N9WtVLJH71Pevgtf8Aaa2aP",
+  "kind": "token",
+  "mint": "29Dzpvrz2oBcDeFHi8RQ4N9WtVLJH71Pevgtf8Aaa2aP",
+  "meta": {
+    "address": "29Dzpvrz2oBcDeFHi8RQ4N9WtVLJH71Pevgtf8Aaa2aP",
+    "name": "BITCARVE",
+    "symbol": "BITCARVE",
+    "imageUrl": "https://assets.geckoterminal.com/vbn7p350obd84un6sf9l27we9qee"
+  },
+  "pools": [
+    {
+      "address": "B2Ts44tEacacrA7KziJxJYREgNjD8xn5LZvrTU6vDU8S",
+      "dex": "raydium",
+      "name": "BITCARVE / SOL",
+      "reserveUsd": 3798.6936,
+      "baseTokenAddress": "29Dzpvrz2oBcDeFHi8RQ4N9WtVLJH71Pevgtf8Aaa2aP",
+      "createdAt": "2026-12-12T02:37:27Z"
+    },
+    {
+      "address": "BspsMtMW2dBK3sZkgwPHz3yghWtV9yBudc26oT6Ttgqp",
+      "dex": "meteora-damm-v2",
+      "name": "BITCARVE / SOL",
+      "reserveUsd": 3.98734253340635e-7,
+      "baseTokenAddress": "29Dzpvrz2oBcDeFHi8RQ4N9WtVLJH71Pevgtf8Aaa2aP",
+      "createdAt": "2026-12-11T14:50:59Z"
+    },
+    {
+      "address": "C9bsdC2mJNTRV3cyfjJGwogNdBhqQVFkzm45NqcoUp8w",
+      "dex": "raydium-launchlab",
+      "name": "BITCARVE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "29Dzpvrz2oBcDeFHi8RQ4N9WtVLJH71Pevgtf8Aaa2aP",
+      "createdAt": "2026-12-11T14:50:15Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

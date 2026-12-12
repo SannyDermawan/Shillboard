@@ -1,0 +1,38 @@
+{
+  "address": "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump",
+  "kind": "token",
+  "mint": "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump",
+  "meta": {
+    "address": "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump",
+    "name": "Memestonk",
+    "symbol": "MEMESTONK",
+    "imageUrl": "https://assets.geckoterminal.com/jjhlibokiltb64glyulvdtkeaogq"
+  },
+  "pools": [
+    {
+      "address": "3QEjh8vMM5ohiKvoZ4zTuk3XXxxGT6dGYRwznktzENuM",
+      "dex": "pumpswap",
+      "name": "MEMESTONK / SOL",
+      "reserveUsd": 1724.9611,
+      "baseTokenAddress": "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump",
+      "createdAt": "2026-12-05T21:00:00Z"
+    },
+    {
+      "address": "BFssEX1YdbMF7t3KrYu7NUt8r2nFcNcpa4vjskJ87CCv",
+      "dex": "meteora-dlmm-pro",
+      "name": "MEMESTONK / SOL",
+      "reserveUsd": 0.00128862750741027,
+      "baseTokenAddress": "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump",
+      "createdAt": "2026-12-05T21:26:52Z"
+    },
+    {
+      "address": "HkdkHC7QUSreQFanBtVTuEVU2Sjj3oXtugWfY4t2gnei",
+      "dex": "pump-fun",
+      "name": "MEMESTONK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump",
+      "createdAt": "2026-12-05T21:00:00Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

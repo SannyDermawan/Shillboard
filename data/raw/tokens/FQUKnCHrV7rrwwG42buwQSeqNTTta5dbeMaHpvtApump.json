@@ -1,0 +1,30 @@
+{
+  "address": "FQUKnCHrV7rrwwG42buwQSeqNTTta5dbeMaHpvtApump",
+  "kind": "token",
+  "mint": "FQUKnCHrV7rrwwG42buwQSeqNTTta5dbeMaHpvtApump",
+  "meta": {
+    "address": "FQUKnCHrV7rrwwG42buwQSeqNTTta5dbeMaHpvtApump",
+    "name": "Neurafarm",
+    "symbol": "Neurafarm",
+    "imageUrl": "https://assets.geckoterminal.com/68yxpnawo7k1s4joz8kbd8zpgopz"
+  },
+  "pools": [
+    {
+      "address": "9dodZ3Vg22ShYFj1nYynGh3w3kz85PVYiqYf2rj9853G",
+      "dex": "pumpswap",
+      "name": "Neurafarm / SOL",
+      "reserveUsd": 1304.9361,
+      "baseTokenAddress": "FQUKnCHrV7rrwwG42buwQSeqNTTta5dbeMaHpvtApump",
+      "createdAt": "2026-12-11T03:47:46Z"
+    },
+    {
+      "address": "DLuqXeKrrSXNas5fPsDuuXmePzGABrF4ZdiCX7RydVFr",
+      "dex": "pump-fun",
+      "name": "Neurafarm / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FQUKnCHrV7rrwwG42buwQSeqNTTta5dbeMaHpvtApump",
+      "createdAt": "2026-12-11T03:34:05Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

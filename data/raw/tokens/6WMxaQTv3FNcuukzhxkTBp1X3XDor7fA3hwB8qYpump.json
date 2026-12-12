@@ -1,0 +1,38 @@
+{
+  "address": "6WMxaQTv3FNcuukzhxkTBp1X3XDor7fA3hwB8qYpump",
+  "kind": "token",
+  "mint": "6WMxaQTv3FNcuukzhxkTBp1X3XDor7fA3hwB8qYpump",
+  "meta": {
+    "address": "6WMxaQTv3FNcuukzhxkTBp1X3XDor7fA3hwB8qYpump",
+    "name": "petar",
+    "symbol": "petar",
+    "imageUrl": "https://assets.geckoterminal.com/bjyipag53lo9um2fhccfkqe7s0nb"
+  },
+  "pools": [
+    {
+      "address": "H63jTNT1N6DhzLGoCzuZXPmQ1MX8rXzGXWfdv8sfnRRo",
+      "dex": "pump-fun",
+      "name": "petar / Pois",
+      "reserveUsd": 1222.5483,
+      "baseTokenAddress": "6WMxaQTv3FNcuukzhxkTBp1X3XDor7fA3hwB8qYpump",
+      "createdAt": "2026-12-04T08:21:53Z"
+    },
+    {
+      "address": "FqU1fTEaDATn1Ukutoj2MJ2cZT35R24ucxorbquWLTZQ",
+      "dex": "meteora-damm-v2",
+      "name": "petar / SOL",
+      "reserveUsd": 7.98728646435218e-7,
+      "baseTokenAddress": "6WMxaQTv3FNcuukzhxkTBp1X3XDor7fA3hwB8qYpump",
+      "createdAt": "2026-12-04T08:51:50Z"
+    },
+    {
+      "address": "BWc38sgUNeXwfuWRYVD8izaJcs6VJM28TvVwWhCqX99y",
+      "dex": "meteora-damm-v2",
+      "name": "petar / SOL",
+      "reserveUsd": 3.34520167828263e-7,
+      "baseTokenAddress": "6WMxaQTv3FNcuukzhxkTBp1X3XDor7fA3hwB8qYpump",
+      "createdAt": "2026-12-04T08:37:09Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

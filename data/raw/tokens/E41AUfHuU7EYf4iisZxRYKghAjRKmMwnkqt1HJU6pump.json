@@ -1,0 +1,46 @@
+{
+  "address": "E41AUfHuU7EYf4iisZxRYKghAjRKmMwnkqt1HJU6pump",
+  "kind": "token",
+  "mint": "E41AUfHuU7EYf4iisZxRYKghAjRKmMwnkqt1HJU6pump",
+  "meta": {
+    "address": "E41AUfHuU7EYf4iisZxRYKghAjRKmMwnkqt1HJU6pump",
+    "name": "Bai Bai Miao",
+    "symbol": "BaiBai",
+    "imageUrl": "https://assets.geckoterminal.com/t2cbc9ftj6m6rzq7l8edrs1w5sq8"
+  },
+  "pools": [
+    {
+      "address": "p1Z5m2ynp1iYVgTUxqJnMfVvzcYEWHYZAEnSJzsmYMD",
+      "dex": "pumpswap",
+      "name": "BaiBai / mihao",
+      "reserveUsd": 11375.9633,
+      "baseTokenAddress": "E41AUfHuU7EYf4iisZxRYKghAjRKmMwnkqt1HJU6pump",
+      "createdAt": "2026-11-07T06:42:55Z"
+    },
+    {
+      "address": "A6SZ2hVQ2ovLf6u2CbAaSDTcKbMdQ5vAGtmDwfUhiTUR",
+      "dex": "meteora-damm-v2",
+      "name": "BaiBai / SOL",
+      "reserveUsd": 0.000269792702838094,
+      "baseTokenAddress": "E41AUfHuU7EYf4iisZxRYKghAjRKmMwnkqt1HJU6pump",
+      "createdAt": "2026-11-07T18:03:34Z"
+    },
+    {
+      "address": "DPSmfmgQSYatHezbg55ggk6AVbq6xUPhDujPtqz6xK2U",
+      "dex": "meteora-damm-v2",
+      "name": "BaiBai / SOL",
+      "reserveUsd": 5.36931033408956e-7,
+      "baseTokenAddress": "E41AUfHuU7EYf4iisZxRYKghAjRKmMwnkqt1HJU6pump",
+      "createdAt": "2026-11-07T04:01:36Z"
+    },
+    {
+      "address": "9cVVheWkufLS98zjtuhPGzCjnmnrvPgXZxZNk4jJ7WgY",
+      "dex": "pump-fun",
+      "name": "BaiBai / mihao",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E41AUfHuU7EYf4iisZxRYKghAjRKmMwnkqt1HJU6pump",
+      "createdAt": "2026-11-06T21:13:51Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

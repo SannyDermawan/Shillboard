@@ -1,0 +1,30 @@
+{
+  "address": "CpE8YoD6XcjEDrmx8bsDW6yeVekX9JGVLvugCdq7pump",
+  "kind": "token",
+  "mint": "CpE8YoD6XcjEDrmx8bsDW6yeVekX9JGVLvugCdq7pump",
+  "meta": {
+    "address": "CpE8YoD6XcjEDrmx8bsDW6yeVekX9JGVLvugCdq7pump",
+    "name": "Tailinu",
+    "symbol": "TAILINU",
+    "imageUrl": "https://assets.geckoterminal.com/6e6lkeps1bblc0suvk4nmf8xq7tg"
+  },
+  "pools": [
+    {
+      "address": "BA7MnEELhEgHVoQMFGS1ZQJZenTNUXfWbuGCKrPR6MaQ",
+      "dex": "pumpswap",
+      "name": "TAILINU / SOL",
+      "reserveUsd": 1257.8925,
+      "baseTokenAddress": "CpE8YoD6XcjEDrmx8bsDW6yeVekX9JGVLvugCdq7pump",
+      "createdAt": "2026-12-02T17:45:26Z"
+    },
+    {
+      "address": "2UVqLQFHNxPonFHkMajKkE6tgH2Tt8LbkvfnshkVZbLi",
+      "dex": "pump-fun",
+      "name": "TAILINU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CpE8YoD6XcjEDrmx8bsDW6yeVekX9JGVLvugCdq7pump",
+      "createdAt": "2026-12-02T17:45:26Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

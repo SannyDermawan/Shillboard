@@ -1,0 +1,38 @@
+{
+  "address": "Dbp8FPQGXEPmvsVwmV67SoUXaWCEprciRZd4xYnwpq98",
+  "kind": "token",
+  "mint": "Dbp8FPQGXEPmvsVwmV67SoUXaWCEprciRZd4xYnwpq98",
+  "meta": {
+    "address": "Dbp8FPQGXEPmvsVwmV67SoUXaWCEprciRZd4xYnwpq98",
+    "name": "Encrypted Inu",
+    "symbol": "EI",
+    "imageUrl": "https://assets.geckoterminal.com/nt7gaka6weu9ebhpv5aob6a23wtp"
+  },
+  "pools": [
+    {
+      "address": "9ni6ACNYxXcpYy6MBBmZXrEZGW7MJJ2sguisJLkqs1mq",
+      "dex": "meteora",
+      "name": "EI / SOL",
+      "reserveUsd": 46.2504,
+      "baseTokenAddress": "Dbp8FPQGXEPmvsVwmV67SoUXaWCEprciRZd4xYnwpq98",
+      "createdAt": "2026-10-30T08:54:27Z"
+    },
+    {
+      "address": "BhmdHTwQck5tqdZpXZhHPTffzHvfCLwMGvrTNgvn1NbC",
+      "dex": "meteora-damm-v2",
+      "name": "EI / SOL",
+      "reserveUsd": 2.87293149888512e-7,
+      "baseTokenAddress": "Dbp8FPQGXEPmvsVwmV67SoUXaWCEprciRZd4xYnwpq98",
+      "createdAt": "2026-10-30T08:40:06Z"
+    },
+    {
+      "address": "343F4RCnz5cXJ58Xe5q8LXKxaRuNEs8SNFdH5SAKLWem",
+      "dex": "pump-fun",
+      "name": "EI / CYPH",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Dbp8FPQGXEPmvsVwmV67SoUXaWCEprciRZd4xYnwpq98",
+      "createdAt": "2026-10-30T08:35:57Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

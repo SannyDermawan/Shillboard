@@ -1,0 +1,54 @@
+{
+  "address": "8ryYEFySsfXfQskxYmykyyA6pbNKjB4s9CfcffpQpump",
+  "kind": "token",
+  "mint": "8ryYEFySsfXfQskxYmykyyA6pbNKjB4s9CfcffpQpump",
+  "meta": {
+    "address": "8ryYEFySsfXfQskxYmykyyA6pbNKjB4s9CfcffpQpump",
+    "name": "Buncoin",
+    "symbol": "Buncoin",
+    "imageUrl": "https://assets.geckoterminal.com/tidk17d69hyx6g5n9vlvzwlw13vi"
+  },
+  "pools": [
+    {
+      "address": "9jfrXYffRe8KjnX8HDFeq6vtmk54y8HHzqdu4qzVkJz8",
+      "dex": "pumpswap",
+      "name": "Buncoin / TTWO",
+      "reserveUsd": 4091.8709,
+      "baseTokenAddress": "8ryYEFySsfXfQskxYmykyyA6pbNKjB4s9CfcffpQpump",
+      "createdAt": "2026-11-18T20:21:56Z"
+    },
+    {
+      "address": "EzEcpUVDHBgs7ZJYMhNEvv9rfGMtFVLFWAUzoqQKoNYs",
+      "dex": "meteora",
+      "name": "Buncoin / SOL",
+      "reserveUsd": 301.9492,
+      "baseTokenAddress": "8ryYEFySsfXfQskxYmykyyA6pbNKjB4s9CfcffpQpump",
+      "createdAt": "2026-11-19T02:35:02Z"
+    },
+    {
+      "address": "Dcx97XEC7FrndKMzBiGiuDpSLfsypJ4JVSCNcULsumqa",
+      "dex": "meteora-damm-v2",
+      "name": "Buncoin / SOL",
+      "reserveUsd": 0.00000615964137796609,
+      "baseTokenAddress": "8ryYEFySsfXfQskxYmykyyA6pbNKjB4s9CfcffpQpump",
+      "createdAt": "2026-11-18T20:22:58Z"
+    },
+    {
+      "address": "ChtR4JfJw5HyYD6bhix3As4cJePaRymbPF4qjoU15rUe",
+      "dex": "meteora-damm-v2",
+      "name": "Buncoin / SOL",
+      "reserveUsd": 2.90184538304211e-7,
+      "baseTokenAddress": "8ryYEFySsfXfQskxYmykyyA6pbNKjB4s9CfcffpQpump",
+      "createdAt": "2026-11-18T20:29:08Z"
+    },
+    {
+      "address": "B33uojZXEMXHQHtwCpVbBrJRhrwpWQ2gad2Tz3MxYPDk",
+      "dex": "pump-fun",
+      "name": "Buncoin / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8ryYEFySsfXfQskxYmykyyA6pbNKjB4s9CfcffpQpump",
+      "createdAt": "2026-11-18T20:21:13Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

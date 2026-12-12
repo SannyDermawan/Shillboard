@@ -1,0 +1,38 @@
+{
+  "address": "VAYMVikuYQpWz5sXCeCsQDeho2QcGqDSNq9rhCspump",
+  "kind": "token",
+  "mint": "VAYMVikuYQpWz5sXCeCsQDeho2QcGqDSNq9rhCspump",
+  "meta": {
+    "address": "VAYMVikuYQpWz5sXCeCsQDeho2QcGqDSNq9rhCspump",
+    "name": "JESTER",
+    "symbol": "JESTER",
+    "imageUrl": "https://assets.geckoterminal.com/9lzeupvx75dcyvvlpf27o80ct1w9"
+  },
+  "pools": [
+    {
+      "address": "EJHur4FVts85xqWskjUAoaUBMAvccEDXUTUpPZe9gUEn",
+      "dex": "pumpswap",
+      "name": "JESTER / SOL",
+      "reserveUsd": 1658.7177,
+      "baseTokenAddress": "VAYMVikuYQpWz5sXCeCsQDeho2QcGqDSNq9rhCspump",
+      "createdAt": "2026-11-17T14:41:15Z"
+    },
+    {
+      "address": "37xRXKbQK6vHVRmPhrqpUs7Zd781QVGcmfKAM5bkvsBf",
+      "dex": "orca",
+      "name": "JESTER / SOL",
+      "reserveUsd": 47.7954,
+      "baseTokenAddress": "VAYMVikuYQpWz5sXCeCsQDeho2QcGqDSNq9rhCspump",
+      "createdAt": "2026-11-19T18:45:37Z"
+    },
+    {
+      "address": "7wLn3VdQerbVzX5uR82dau7j86kpuwTer54e8W2uxBLR",
+      "dex": "pump-fun",
+      "name": "JESTER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "VAYMVikuYQpWz5sXCeCsQDeho2QcGqDSNq9rhCspump",
+      "createdAt": "2026-11-17T14:41:15Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

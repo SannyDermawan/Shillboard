@@ -1,0 +1,38 @@
+{
+  "address": "42qKoGmEPTRJsa5jWrYwpydL8RkBwMvg2ykYVoerpump",
+  "kind": "token",
+  "mint": "42qKoGmEPTRJsa5jWrYwpydL8RkBwMvg2ykYVoerpump",
+  "meta": {
+    "address": "42qKoGmEPTRJsa5jWrYwpydL8RkBwMvg2ykYVoerpump",
+    "name": "GHOST RIDER",
+    "symbol": "GHOST",
+    "imageUrl": "https://assets.geckoterminal.com/wz5cy2idgcs2ufji425pjbtykbu3"
+  },
+  "pools": [
+    {
+      "address": "9SPrPCpeXEoSeC37REmxg5S1Asa1oVCQS8KgANwjCuXt",
+      "dex": "pumpswap",
+      "name": "GHOST / PUMP",
+      "reserveUsd": 1700.1839,
+      "baseTokenAddress": "42qKoGmEPTRJsa5jWrYwpydL8RkBwMvg2ykYVoerpump",
+      "createdAt": "2026-11-04T18:05:30Z"
+    },
+    {
+      "address": "9k6C33vuV4EaEstiDxk2yDaffHWgCp8WGj64WkHHM7dJ",
+      "dex": "orca",
+      "name": "GHOST / SOL",
+      "reserveUsd": 44.4844,
+      "baseTokenAddress": "42qKoGmEPTRJsa5jWrYwpydL8RkBwMvg2ykYVoerpump",
+      "createdAt": "2026-11-04T18:58:05Z"
+    },
+    {
+      "address": "3RBJdJ3uAERzSCPP6LwwxoYmvA2Z3yXRwTgN4BQw6Gz1",
+      "dex": "pump-fun",
+      "name": "GHOST / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "42qKoGmEPTRJsa5jWrYwpydL8RkBwMvg2ykYVoerpump",
+      "createdAt": "2026-11-04T18:05:22Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

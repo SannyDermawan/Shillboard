@@ -1,0 +1,46 @@
+{
+  "address": "2VeUSgG7uyFdEvvPVn8vhBWDagegU3mZ6pL51r9Bvv2r",
+  "kind": "token",
+  "mint": "2VeUSgG7uyFdEvvPVn8vhBWDagegU3mZ6pL51r9Bvv2r",
+  "meta": {
+    "address": "2VeUSgG7uyFdEvvPVn8vhBWDagegU3mZ6pL51r9Bvv2r",
+    "name": "Togi Coin",
+    "symbol": "TOGI",
+    "imageUrl": "https://assets.geckoterminal.com/68kbxostkddw4obyc737xsdegq5k"
+  },
+  "pools": [
+    {
+      "address": "2t4x4gAFLaE5QumWRJp94nNrgmcTSSEEectEYwri9BHR",
+      "dex": "pumpswap",
+      "name": "TOGI / SOL",
+      "reserveUsd": 1215.9304,
+      "baseTokenAddress": "2VeUSgG7uyFdEvvPVn8vhBWDagegU3mZ6pL51r9Bvv2r",
+      "createdAt": "2026-11-26T23:41:48Z"
+    },
+    {
+      "address": "9xWCRYgyfdJfY8P2MUfxfCGYnu3RVZpDWtTMRk6pLJnk",
+      "dex": "pump-fun",
+      "name": "TOGI / TOGI",
+      "reserveUsd": 1107.423,
+      "baseTokenAddress": "5n5WQ7b1W5k92h4YCo8gQFazu3EQ957FGbRWZoX8pump",
+      "createdAt": "2026-11-27T02:05:06Z"
+    },
+    {
+      "address": "DRjdWEcTv5V1dKYJYr13TSBb1oKUjvqF3GHe8E4iDEjo",
+      "dex": "meteora-damm-v2",
+      "name": "TOGI / SOL",
+      "reserveUsd": 2.16581931317034e-7,
+      "baseTokenAddress": "2VeUSgG7uyFdEvvPVn8vhBWDagegU3mZ6pL51r9Bvv2r",
+      "createdAt": "2026-11-27T00:01:32Z"
+    },
+    {
+      "address": "GbqdNszSFJrzdXpFd85eGZPN9i33Pye2KkqLBrnB3ncv",
+      "dex": "pump-fun",
+      "name": "TOGI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2VeUSgG7uyFdEvvPVn8vhBWDagegU3mZ6pL51r9Bvv2r",
+      "createdAt": "2026-11-26T23:41:48Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

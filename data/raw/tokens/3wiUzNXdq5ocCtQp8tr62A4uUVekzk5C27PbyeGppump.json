@@ -1,0 +1,38 @@
+{
+  "address": "3wiUzNXdq5ocCtQp8tr62A4uUVekzk5C27PbyeGppump",
+  "kind": "token",
+  "mint": "3wiUzNXdq5ocCtQp8tr62A4uUVekzk5C27PbyeGppump",
+  "meta": {
+    "address": "3wiUzNXdq5ocCtQp8tr62A4uUVekzk5C27PbyeGppump",
+    "name": "POOF",
+    "symbol": "POOF",
+    "imageUrl": "https://assets.geckoterminal.com/zhe7csudj2kzhc5r3vsfsmwryvs3"
+  },
+  "pools": [
+    {
+      "address": "619Y6LF3j9Ykz59gV7Sxw5rCFyBJr1gu9QwP527iviBx",
+      "dex": "pumpswap",
+      "name": "POOF / PUMP",
+      "reserveUsd": 1535.1796,
+      "baseTokenAddress": "3wiUzNXdq5ocCtQp8tr62A4uUVekzk5C27PbyeGppump",
+      "createdAt": "2026-10-28T18:59:14Z"
+    },
+    {
+      "address": "GcJFpnAdPG7x5aZmvZ7JEZPFNB1Mt3Wi1NhCgFTXFkbR",
+      "dex": "meteora",
+      "name": "POOF / SOL",
+      "reserveUsd": 539.5901,
+      "baseTokenAddress": "3wiUzNXdq5ocCtQp8tr62A4uUVekzk5C27PbyeGppump",
+      "createdAt": "2026-10-28T21:04:38Z"
+    },
+    {
+      "address": "9QBupVdbZ1mAznhS8MNN347mWRBcZV9QmUZuTY9oFToR",
+      "dex": "pump-fun",
+      "name": "POOF / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3wiUzNXdq5ocCtQp8tr62A4uUVekzk5C27PbyeGppump",
+      "createdAt": "2026-10-28T18:52:18Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

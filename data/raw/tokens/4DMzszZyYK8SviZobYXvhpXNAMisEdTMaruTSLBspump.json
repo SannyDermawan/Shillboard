@@ -1,0 +1,62 @@
+{
+  "address": "4DMzszZyYK8SviZobYXvhpXNAMisEdTMaruTSLBspump",
+  "kind": "token",
+  "mint": "4DMzszZyYK8SviZobYXvhpXNAMisEdTMaruTSLBspump",
+  "meta": {
+    "address": "4DMzszZyYK8SviZobYXvhpXNAMisEdTMaruTSLBspump",
+    "name": "The Quant",
+    "symbol": "MUSK",
+    "imageUrl": "https://assets.geckoterminal.com/eyudfe5dlidp0p8uu6th6j9ibk9r"
+  },
+  "pools": [
+    {
+      "address": "FExyFtdr3irY3MBMQZP2LmmUPkrx6FihHCf5wg5va8uC",
+      "dex": "pumpswap",
+      "name": "MUSK / WBTC",
+      "reserveUsd": 2615.3604,
+      "baseTokenAddress": "4DMzszZyYK8SviZobYXvhpXNAMisEdTMaruTSLBspump",
+      "createdAt": "2026-12-04T10:39:58Z"
+    },
+    {
+      "address": "Fn2gDGRSHsLz35Pg1wbp76GSKBLaHNS8mFa9vzBe1BR3",
+      "dex": "pump-fun",
+      "name": "qMUSK / MUSK",
+      "reserveUsd": 343.4816,
+      "baseTokenAddress": "27d7E5FtG1bJNgThSpaTqCVUoUFdKKvZS9HNgL5cpump",
+      "createdAt": "2026-12-04T10:40:27Z"
+    },
+    {
+      "address": "Yy5cgNSnW8Vz21DSLUkSBKpr15A676LbsJzCwJa4Md7",
+      "dex": "pump-fun",
+      "name": "MERT / MUSK",
+      "reserveUsd": 100.2002,
+      "baseTokenAddress": "Aoog7pyxtxXp8rQ8Aj6rcPwGkeKdmCRZcjnF2iTDpump",
+      "createdAt": "2026-12-04T10:40:33Z"
+    },
+    {
+      "address": "BrqP73GEuBm8vLFi1i7FJrKfcxK5YkfF1ppUkvF2bigS",
+      "dex": "pump-fun",
+      "name": "MERT / MUSK",
+      "reserveUsd": 0.0542,
+      "baseTokenAddress": "GjfveYCpEiTd8dD5A4hTpswwPLE3c96FuoXajcxWpump",
+      "createdAt": "2026-12-04T10:43:11Z"
+    },
+    {
+      "address": "36YMF6mQmsowsvchVkwrTKGpBVz1FpVoDHxQZp1ZTy6Q",
+      "dex": "meteora-damm-v2",
+      "name": "MUSK / SOL",
+      "reserveUsd": 7.1120517728789e-7,
+      "baseTokenAddress": "4DMzszZyYK8SviZobYXvhpXNAMisEdTMaruTSLBspump",
+      "createdAt": "2026-12-04T10:38:07Z"
+    },
+    {
+      "address": "HpYD9XhsHSJT5kkksqbwTd2dgHKVgj3LDp5FmfJwSrhi",
+      "dex": "pump-fun",
+      "name": "MUSK / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4DMzszZyYK8SviZobYXvhpXNAMisEdTMaruTSLBspump",
+      "createdAt": "2026-12-04T10:35:27Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

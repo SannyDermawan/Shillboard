@@ -1,0 +1,38 @@
+{
+  "address": "AerK8pQpRVqG8RGmLpwQJgHwHSS9RHoMFYVJn63Vpump",
+  "kind": "token",
+  "mint": "AerK8pQpRVqG8RGmLpwQJgHwHSS9RHoMFYVJn63Vpump",
+  "meta": {
+    "address": "AerK8pQpRVqG8RGmLpwQJgHwHSS9RHoMFYVJn63Vpump",
+    "name": "ghosti",
+    "symbol": "ghosti",
+    "imageUrl": "https://assets.geckoterminal.com/gpovkum3nbkqp4p4j5vtcjd87yq8"
+  },
+  "pools": [
+    {
+      "address": "3pF5m37PrZb2eE5dwVgTowkC9JbVy1QDePYHHzXwCChc",
+      "dex": "pump-fun",
+      "name": "ghosti / PSOL",
+      "reserveUsd": 9331.1297,
+      "baseTokenAddress": "AerK8pQpRVqG8RGmLpwQJgHwHSS9RHoMFYVJn63Vpump",
+      "createdAt": "2026-12-12T08:53:56Z"
+    },
+    {
+      "address": "7o9FFi8cqFvopfcUp4xb4B2q6Y2FAYNMbMm1mpAPNwXo",
+      "dex": "meteora-dlmm-pro",
+      "name": "ghosti / SOL",
+      "reserveUsd": 0.9092,
+      "baseTokenAddress": "AerK8pQpRVqG8RGmLpwQJgHwHSS9RHoMFYVJn63Vpump",
+      "createdAt": "2026-12-12T16:45:47Z"
+    },
+    {
+      "address": "CEJTh4oeNtGcCzEqKj4cAZYRxvv4hpoxoJA7Q74nhHVJ",
+      "dex": "meteora-damm-v2",
+      "name": "ghosti / SOL",
+      "reserveUsd": 0.6787,
+      "baseTokenAddress": "AerK8pQpRVqG8RGmLpwQJgHwHSS9RHoMFYVJn63Vpump",
+      "createdAt": "2026-12-12T09:44:41Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

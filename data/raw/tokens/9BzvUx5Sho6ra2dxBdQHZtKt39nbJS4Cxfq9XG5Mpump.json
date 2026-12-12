@@ -1,0 +1,38 @@
+{
+  "address": "9BzvUx5Sho6ra2dxBdQHZtKt39nbJS4Cxfq9XG5Mpump",
+  "kind": "token",
+  "mint": "9BzvUx5Sho6ra2dxBdQHZtKt39nbJS4Cxfq9XG5Mpump",
+  "meta": {
+    "address": "9BzvUx5Sho6ra2dxBdQHZtKt39nbJS4Cxfq9XG5Mpump",
+    "name": "P=SSY",
+    "symbol": "P=SSY",
+    "imageUrl": "https://assets.geckoterminal.com/lkipeke7r29ixjalnawwxsgd98aw"
+  },
+  "pools": [
+    {
+      "address": "Xv8ecJ4h7QkkxGNdHZx1VmJEdMtYj28GULA1TZqE2qh",
+      "dex": "meteora-dlmm-pro",
+      "name": "P=SSY / SOL",
+      "reserveUsd": 9.9876,
+      "baseTokenAddress": "9BzvUx5Sho6ra2dxBdQHZtKt39nbJS4Cxfq9XG5Mpump",
+      "createdAt": "2026-12-05T01:43:23Z"
+    },
+    {
+      "address": "BNBmoCG9pv6n1y1rzZp69tTfNZG7KjmtPdzf1UTS4uE6",
+      "dex": "meteora-damm-v2",
+      "name": "P=SSY / SOL",
+      "reserveUsd": 0.00000161978188881352,
+      "baseTokenAddress": "9BzvUx5Sho6ra2dxBdQHZtKt39nbJS4Cxfq9XG5Mpump",
+      "createdAt": "2026-12-05T01:02:45Z"
+    },
+    {
+      "address": "7Tu69kvjf8zPoSjieCCGPASVfW5LLRRanFW2TrVCVbie",
+      "dex": "pump-fun",
+      "name": "P=SSY / P=NIS",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9BzvUx5Sho6ra2dxBdQHZtKt39nbJS4Cxfq9XG5Mpump",
+      "createdAt": "2026-12-05T00:54:16Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump",
+  "kind": "token",
+  "mint": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump",
+  "meta": {
+    "address": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump",
+    "name": "New York Slut Exchange",
+    "symbol": "NYSE",
+    "imageUrl": "https://assets.geckoterminal.com/8s1bp5ug8656vhphz8nyha75lry5"
+  },
+  "pools": [
+    {
+      "address": "9KU1S9UT4VAy5jRGaA1NAbfjJzfudQvCekkKJoGYusUF",
+      "dex": "pumpswap",
+      "name": "NYSE / SOL",
+      "reserveUsd": 1434.7603,
+      "baseTokenAddress": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump",
+      "createdAt": "2026-12-06T17:11:31Z"
+    },
+    {
+      "address": "3vwnFJLPQaohdMzVv1baFxfyaqdwSYY6EWjSYfixQLQr",
+      "dex": "pump-fun",
+      "name": "NYSE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump",
+      "createdAt": "2026-12-06T17:11:31Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

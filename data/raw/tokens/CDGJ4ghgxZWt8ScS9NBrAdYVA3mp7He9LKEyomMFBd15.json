@@ -1,0 +1,38 @@
+{
+  "address": "CDGJ4ghgxZWt8ScS9NBrAdYVA3mp7He9LKEyomMFBd15",
+  "kind": "token",
+  "mint": "CDGJ4ghgxZWt8ScS9NBrAdYVA3mp7He9LKEyomMFBd15",
+  "meta": {
+    "address": "CDGJ4ghgxZWt8ScS9NBrAdYVA3mp7He9LKEyomMFBd15",
+    "name": "pat",
+    "symbol": "pat",
+    "imageUrl": "https://assets.geckoterminal.com/1xm67m5pbg0ifr63jiorqgryor9c"
+  },
+  "pools": [
+    {
+      "address": "4rLBLwjD2in3wEvUVAMbQSiTgJnksDbzTAVEuBErPwB4",
+      "dex": "pump-fun",
+      "name": "pat / SOL",
+      "reserveUsd": 4921.6004,
+      "baseTokenAddress": "CDGJ4ghgxZWt8ScS9NBrAdYVA3mp7He9LKEyomMFBd15",
+      "createdAt": "2026-12-10T16:41:45Z"
+    },
+    {
+      "address": "9K6UfaymP1DkqhGXU1JNwGJ3LrJ13SMKrHRMQRtYSLeP",
+      "dex": "pumpswap",
+      "name": "pat / SOL",
+      "reserveUsd": 1581.6602,
+      "baseTokenAddress": "CDGJ4ghgxZWt8ScS9NBrAdYVA3mp7He9LKEyomMFBd15",
+      "createdAt": "2026-12-10T17:11:31Z"
+    },
+    {
+      "address": "GRnFLv71ofNcQUv1xSdS2MTkrd6dt1reAwMkgakDgPAa",
+      "dex": "pump-fun",
+      "name": "PATRICK / pat",
+      "reserveUsd": 461.5242,
+      "baseTokenAddress": "2LawzRgjadLbK8XQJTz38oZ6NSDSANEkvrYBoaGmpump",
+      "createdAt": "2026-12-10T16:49:16Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

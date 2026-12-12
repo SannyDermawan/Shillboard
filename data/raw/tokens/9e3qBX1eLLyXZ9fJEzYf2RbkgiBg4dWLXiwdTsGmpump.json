@@ -1,0 +1,46 @@
+{
+  "address": "9e3qBX1eLLyXZ9fJEzYf2RbkgiBg4dWLXiwdTsGmpump",
+  "kind": "token",
+  "mint": "9e3qBX1eLLyXZ9fJEzYf2RbkgiBg4dWLXiwdTsGmpump",
+  "meta": {
+    "address": "9e3qBX1eLLyXZ9fJEzYf2RbkgiBg4dWLXiwdTsGmpump",
+    "name": "The Butterfly Boy",
+    "symbol": "Charlie",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "342srEnTncfpKtwoFAG9K8i9ndSfBC1HfdBg7SG8uT2r",
+      "dex": "pumpswap",
+      "name": "Charlie / SOL",
+      "reserveUsd": 1463.6684,
+      "baseTokenAddress": "9e3qBX1eLLyXZ9fJEzYf2RbkgiBg4dWLXiwdTsGmpump",
+      "createdAt": "2026-11-10T13:21:42Z"
+    },
+    {
+      "address": "CdnUgtN7AsqLQDpnfcCCXYScc8gpxjLJuBncgtAiRksg",
+      "dex": "pump-fun",
+      "name": "DOG / Charlie",
+      "reserveUsd": 42.2122,
+      "baseTokenAddress": "4yGjjYnr8zb5vK4ZKbAggBchttY6YJYhyrLVcq8mpump",
+      "createdAt": "2026-11-10T13:28:14Z"
+    },
+    {
+      "address": "8ZJFAfiudi6LEt3UAtAMaYb6qCu93ZfccSH7x4PTTXQd",
+      "dex": "meteora-damm-v2",
+      "name": "Charlie / SOL",
+      "reserveUsd": 8.44350184564439e-8,
+      "baseTokenAddress": "9e3qBX1eLLyXZ9fJEzYf2RbkgiBg4dWLXiwdTsGmpump",
+      "createdAt": "2026-11-10T13:21:42Z"
+    },
+    {
+      "address": "2xUZDuY2i6FA8bZgNXGpEzqTRa3Nib3497LrvJmYPiEU",
+      "dex": "pump-fun",
+      "name": "Charlie / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9e3qBX1eLLyXZ9fJEzYf2RbkgiBg4dWLXiwdTsGmpump",
+      "createdAt": "2026-11-10T13:17:32Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

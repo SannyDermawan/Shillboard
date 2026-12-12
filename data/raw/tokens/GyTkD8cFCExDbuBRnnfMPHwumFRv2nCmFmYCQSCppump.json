@@ -1,0 +1,30 @@
+{
+  "address": "GyTkD8cFCExDbuBRnnfMPHwumFRv2nCmFmYCQSCppump",
+  "kind": "token",
+  "mint": "GyTkD8cFCExDbuBRnnfMPHwumFRv2nCmFmYCQSCppump",
+  "meta": {
+    "address": "GyTkD8cFCExDbuBRnnfMPHwumFRv2nCmFmYCQSCppump",
+    "name": "DoomCoin",
+    "symbol": "DOOM",
+    "imageUrl": "https://assets.geckoterminal.com/21pc02muwvbhe8wnlbog78j9v9zg"
+  },
+  "pools": [
+    {
+      "address": "4rXYZ8mqLXcHaKZqDaVscMWvXKq6vmPcG9meU5KznpBh",
+      "dex": "pumpswap",
+      "name": "DOOM / SOL",
+      "reserveUsd": 1283.9481,
+      "baseTokenAddress": "GyTkD8cFCExDbuBRnnfMPHwumFRv2nCmFmYCQSCppump",
+      "createdAt": "2026-12-07T08:52:46Z"
+    },
+    {
+      "address": "6CZVtKCgresKmBrdhjLPUHUxdMwwQN66mrNtp2TsyBgu",
+      "dex": "pump-fun",
+      "name": "DOOM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GyTkD8cFCExDbuBRnnfMPHwumFRv2nCmFmYCQSCppump",
+      "createdAt": "2026-12-07T08:50:01Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

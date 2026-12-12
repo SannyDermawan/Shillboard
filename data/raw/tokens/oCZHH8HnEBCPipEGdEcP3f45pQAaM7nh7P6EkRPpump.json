@@ -1,0 +1,38 @@
+{
+  "address": "oCZHH8HnEBCPipEGdEcP3f45pQAaM7nh7P6EkRPpump",
+  "kind": "token",
+  "mint": "oCZHH8HnEBCPipEGdEcP3f45pQAaM7nh7P6EkRPpump",
+  "meta": {
+    "address": "oCZHH8HnEBCPipEGdEcP3f45pQAaM7nh7P6EkRPpump",
+    "name": "A Meme Dacity",
+    "symbol": "AMD",
+    "imageUrl": "https://assets.geckoterminal.com/ocaswthq3uzihqf71u44wmxclvpi"
+  },
+  "pools": [
+    {
+      "address": "6ZV8dyRdxH56Au2EbhpZZBMKpRP5ixBKPRJ7hB2pJ3rr",
+      "dex": "pumpswap",
+      "name": "AMD / SOL",
+      "reserveUsd": 1681.1782,
+      "baseTokenAddress": "oCZHH8HnEBCPipEGdEcP3f45pQAaM7nh7P6EkRPpump",
+      "createdAt": "2026-11-06T02:31:01Z"
+    },
+    {
+      "address": "AYDpyJSfEQDLFNaQCPuuL6wf5o99M49YWwdiQ3d96UPG",
+      "dex": "orca",
+      "name": "AMD / USD1",
+      "reserveUsd": 36.3154,
+      "baseTokenAddress": "oCZHH8HnEBCPipEGdEcP3f45pQAaM7nh7P6EkRPpump",
+      "createdAt": "2026-11-06T18:24:48Z"
+    },
+    {
+      "address": "CmA5xY5bmb8RXk1BR9Qr3gcLkdKQbFzDPeLAjui3N697",
+      "dex": "pump-fun",
+      "name": "AMD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "oCZHH8HnEBCPipEGdEcP3f45pQAaM7nh7P6EkRPpump",
+      "createdAt": "2026-11-06T02:31:01Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

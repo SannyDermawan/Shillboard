@@ -1,0 +1,38 @@
+{
+  "address": "LEANkAgR1udvU4U8nqPCncEwKgZzQvjpNbKsYx4GbVf",
+  "kind": "token",
+  "mint": "LEANkAgR1udvU4U8nqPCncEwKgZzQvjpNbKsYx4GbVf",
+  "meta": {
+    "address": "LEANkAgR1udvU4U8nqPCncEwKgZzQvjpNbKsYx4GbVf",
+    "name": "Lean SVM",
+    "symbol": "LEAN",
+    "imageUrl": "https://assets.geckoterminal.com/0u9awpkxb9ay4orjixwvsa2d7plh"
+  },
+  "pools": [
+    {
+      "address": "4XPKxfGPsAqQzWtPcre4qTSHGHe7e8Kbe6uYKoc2Kcbc",
+      "dex": "pumpswap",
+      "name": "LEAN / SOL",
+      "reserveUsd": 1481.833,
+      "baseTokenAddress": "LEANkAgR1udvU4U8nqPCncEwKgZzQvjpNbKsYx4GbVf",
+      "createdAt": "2026-12-02T22:01:01Z"
+    },
+    {
+      "address": "H5QCG7evBZ78xj9fKy2Hj43CGhHhqPsejqpLcR9nEyYg",
+      "dex": "meteora-damm-v2",
+      "name": "LEAN / SOL",
+      "reserveUsd": 21.7339,
+      "baseTokenAddress": "LEANkAgR1udvU4U8nqPCncEwKgZzQvjpNbKsYx4GbVf",
+      "createdAt": "2026-12-02T21:25:05Z"
+    },
+    {
+      "address": "HyxAiu99vjbsm5BqsA6DENeZJTDmp8CgLZx7mGnsgc2r",
+      "dex": "pump-fun",
+      "name": "LEAN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "LEANkAgR1udvU4U8nqPCncEwKgZzQvjpNbKsYx4GbVf",
+      "createdAt": "2026-12-02T21:05:41Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

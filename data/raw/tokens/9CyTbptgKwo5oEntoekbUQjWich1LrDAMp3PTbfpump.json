@@ -1,0 +1,30 @@
+{
+  "address": "9CyTbptgKwo5oEntoekbUQjWich1LrDAMp3PTbfpump",
+  "kind": "token",
+  "mint": "9CyTbptgKwo5oEntoekbUQjWich1LrDAMp3PTbfpump",
+  "meta": {
+    "address": "9CyTbptgKwo5oEntoekbUQjWich1LrDAMp3PTbfpump",
+    "name": "Purr Mattress",
+    "symbol": "PURRBED",
+    "imageUrl": "https://assets.geckoterminal.com/4gw21k23exe8x0ojnzfpxmkjwws6"
+  },
+  "pools": [
+    {
+      "address": "FJTReLgoQtCQCa1t5gmVzWM2dwM2Aqgdw87mSBFRPpHN",
+      "dex": "pumpswap",
+      "name": "PURRBED / SOL",
+      "reserveUsd": 1524.1173,
+      "baseTokenAddress": "9CyTbptgKwo5oEntoekbUQjWich1LrDAMp3PTbfpump",
+      "createdAt": "2026-12-10T05:08:53Z"
+    },
+    {
+      "address": "AFqNQR75XEZJCo3xvitXiq9o85A6tun7Hsi1A845bwaD",
+      "dex": "pump-fun",
+      "name": "PURRBED / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9CyTbptgKwo5oEntoekbUQjWich1LrDAMp3PTbfpump",
+      "createdAt": "2026-12-10T05:03:10Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

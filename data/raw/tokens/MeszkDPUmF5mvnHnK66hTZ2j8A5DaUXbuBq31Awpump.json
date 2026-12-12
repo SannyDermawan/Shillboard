@@ -1,0 +1,30 @@
+{
+  "address": "MeszkDPUmF5mvnHnK66hTZ2j8A5DaUXbuBq31Awpump",
+  "kind": "token",
+  "mint": "MeszkDPUmF5mvnHnK66hTZ2j8A5DaUXbuBq31Awpump",
+  "meta": {
+    "address": "MeszkDPUmF5mvnHnK66hTZ2j8A5DaUXbuBq31Awpump",
+    "name": "1000x Before Christmas",
+    "symbol": "1000XMAS",
+    "imageUrl": "https://assets.geckoterminal.com/0w4g4wzavd1aj0xh9x7fq2rgugsm"
+  },
+  "pools": [
+    {
+      "address": "7TZ8rLAGaYsvquAFVE8WKWsHMzR9Ezb2u4uXsW88FQCB",
+      "dex": "pumpswap",
+      "name": "1000XMAS / SOL",
+      "reserveUsd": 5379.9494,
+      "baseTokenAddress": "MeszkDPUmF5mvnHnK66hTZ2j8A5DaUXbuBq31Awpump",
+      "createdAt": "2026-12-08T15:07:57Z"
+    },
+    {
+      "address": "4ppQ6jPNtwgF5PuSxaUbWshkpCWUqmKvsPznsj823utE",
+      "dex": "pump-fun",
+      "name": "1000XMAS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "MeszkDPUmF5mvnHnK66hTZ2j8A5DaUXbuBq31Awpump",
+      "createdAt": "2026-12-07T14:09:49Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

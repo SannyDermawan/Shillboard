@@ -1,0 +1,38 @@
+{
+  "address": "FYf7fALzDPKmf1aXiiUtA2WaEWxXYkodq1yP2f3Ppump",
+  "kind": "token",
+  "mint": "FYf7fALzDPKmf1aXiiUtA2WaEWxXYkodq1yP2f3Ppump",
+  "meta": {
+    "address": "FYf7fALzDPKmf1aXiiUtA2WaEWxXYkodq1yP2f3Ppump",
+    "name": "OpenToWork",
+    "symbol": "JENSEN",
+    "imageUrl": "https://assets.geckoterminal.com/m89s7tqqoaua0xzksp0ck5xt5q6p"
+  },
+  "pools": [
+    {
+      "address": "9TEM3utTxL1JwWWYY2CcqWn19MhyY8HoShX8W52h1wK",
+      "dex": "pumpswap",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 1402.0132,
+      "baseTokenAddress": "FYf7fALzDPKmf1aXiiUtA2WaEWxXYkodq1yP2f3Ppump",
+      "createdAt": "2026-11-12T14:07:20Z"
+    },
+    {
+      "address": "FaTaLYjqZ2BQAJJzDXmN3HXyoKi36dQS2GLg3iDMEu5c",
+      "dex": "meteora-damm-v2",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 8.1103729302057e-8,
+      "baseTokenAddress": "FYf7fALzDPKmf1aXiiUtA2WaEWxXYkodq1yP2f3Ppump",
+      "createdAt": "2026-11-12T14:12:29Z"
+    },
+    {
+      "address": "aKdpsfaDGMTWYP86bqxKUFZJ6ZZgzqq6cAZzfrtdG9K",
+      "dex": "pump-fun",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FYf7fALzDPKmf1aXiiUtA2WaEWxXYkodq1yP2f3Ppump",
+      "createdAt": "2026-11-12T14:04:45Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "93L2eupfRKHXeogRCC47LdDD2CKF8D1LMxhoJB1Tpump",
+  "kind": "token",
+  "mint": "93L2eupfRKHXeogRCC47LdDD2CKF8D1LMxhoJB1Tpump",
+  "meta": {
+    "address": "93L2eupfRKHXeogRCC47LdDD2CKF8D1LMxhoJB1Tpump",
+    "name": "Muskism",
+    "symbol": "Muskism",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "CZVF2bQrCo3p7WrUoDXWWPbZ2FC8adxW9TXeTqCjieew",
+      "dex": "pumpswap",
+      "name": "Muskism / SOL",
+      "reserveUsd": 1349.2783,
+      "baseTokenAddress": "93L2eupfRKHXeogRCC47LdDD2CKF8D1LMxhoJB1Tpump",
+      "createdAt": "2026-10-29T14:45:04Z"
+    },
+    {
+      "address": "t92tgUXtUUn8z8D65P4Kbgs6hp1Em7oYA67yjSYU5rK",
+      "dex": "pump-fun",
+      "name": "Muskism / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "93L2eupfRKHXeogRCC47LdDD2CKF8D1LMxhoJB1Tpump",
+      "createdAt": "2026-10-29T14:42:17Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

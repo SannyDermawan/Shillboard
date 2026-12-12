@@ -1,0 +1,54 @@
+{
+  "address": "DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump",
+  "kind": "token",
+  "mint": "DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump",
+  "meta": {
+    "address": "DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump",
+    "name": "Magic Internet Money",
+    "symbol": "MIM",
+    "imageUrl": "https://assets.geckoterminal.com/ceoixmfuq7si7sgf0a4oj1opupd1"
+  },
+  "pools": [
+    {
+      "address": "71QpFK72NdKZyDhjE4BPTkX1CSxkZZKqZASaafrmo2NR",
+      "dex": "pumpswap",
+      "name": "MIM / SOL",
+      "reserveUsd": 2120.531,
+      "baseTokenAddress": "DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump",
+      "createdAt": "2026-12-07T19:00:38Z"
+    },
+    {
+      "address": "8ApMsMNkqKQJLCkzAiYrHwdaL8Amq4mJEfqcDiHotZuE",
+      "dex": "pump-fun",
+      "name": "MIM / MIM",
+      "reserveUsd": 1792.9804,
+      "baseTokenAddress": "EJdscMi4uy1Pk7ssjrSRemuuGbpPBaZcuAuGr2odpump",
+      "createdAt": "2026-12-07T19:50:03Z"
+    },
+    {
+      "address": "BcKjve6h3wvvQpAGmofnTJbrY2ztxWcyUXztys9YiB2k",
+      "dex": "meteora",
+      "name": "MIM / SOL",
+      "reserveUsd": 196.5848,
+      "baseTokenAddress": "DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump",
+      "createdAt": "2026-12-07T20:06:26Z"
+    },
+    {
+      "address": "3aH3kSarZP44RQBSKhjQJ9o16yp4kfRnuwaZngNGBB1g",
+      "dex": "meteora",
+      "name": "MIM / SOL",
+      "reserveUsd": 32.567,
+      "baseTokenAddress": "DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump",
+      "createdAt": "2026-12-07T19:29:41Z"
+    },
+    {
+      "address": "9mjiguCy9LbXmAJnqrNMvn8XZtFb8Qa5ZbTkz4g6c7Sw",
+      "dex": "pump-fun",
+      "name": "MIM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump",
+      "createdAt": "2026-12-07T18:57:17Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

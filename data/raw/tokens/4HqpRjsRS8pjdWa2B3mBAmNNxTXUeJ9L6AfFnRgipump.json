@@ -1,0 +1,38 @@
+{
+  "address": "4HqpRjsRS8pjdWa2B3mBAmNNxTXUeJ9L6AfFnRgipump",
+  "kind": "token",
+  "mint": "4HqpRjsRS8pjdWa2B3mBAmNNxTXUeJ9L6AfFnRgipump",
+  "meta": {
+    "address": "4HqpRjsRS8pjdWa2B3mBAmNNxTXUeJ9L6AfFnRgipump",
+    "name": "HOPE",
+    "symbol": "HOPE",
+    "imageUrl": "https://assets.geckoterminal.com/38lo5u62pgtof07qgn1w2u6y9ywj"
+  },
+  "pools": [
+    {
+      "address": "9SMNBh8BpyNVcmUDc2ENMXEa5FXw6nq6CxVb1cP53SBh",
+      "dex": "pumpswap",
+      "name": "HOPE / SOL",
+      "reserveUsd": 1546.3811,
+      "baseTokenAddress": "4HqpRjsRS8pjdWa2B3mBAmNNxTXUeJ9L6AfFnRgipump",
+      "createdAt": "2026-11-07T13:44:29Z"
+    },
+    {
+      "address": "AmAjChskSeXX6jCE1zfXQ1WDgJdxAPsRUqp33WLTHeQq",
+      "dex": "orca",
+      "name": "HOPE / SOL",
+      "reserveUsd": 0.8518,
+      "baseTokenAddress": "4HqpRjsRS8pjdWa2B3mBAmNNxTXUeJ9L6AfFnRgipump",
+      "createdAt": "2026-11-07T16:26:18Z"
+    },
+    {
+      "address": "7sP5JUEtqAue7R46yM7LnS1HnkXhVRFTDJ471FYVLsXe",
+      "dex": "pump-fun",
+      "name": "HOPE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4HqpRjsRS8pjdWa2B3mBAmNNxTXUeJ9L6AfFnRgipump",
+      "createdAt": "2026-11-07T13:23:48Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

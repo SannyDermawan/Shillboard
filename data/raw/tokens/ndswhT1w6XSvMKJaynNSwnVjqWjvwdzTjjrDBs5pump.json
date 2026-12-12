@@ -1,0 +1,30 @@
+{
+  "address": "ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump",
+  "kind": "token",
+  "mint": "ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump",
+  "meta": {
+    "address": "ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump",
+    "name": "MOMMALIEN",
+    "symbol": "MOMMALIEN",
+    "imageUrl": "https://assets.geckoterminal.com/7kzxlpb7rjik0nthymbha5sq244b"
+  },
+  "pools": [
+    {
+      "address": "53aQC6kcTqqPgzD3ycmFddEHokCW7XtUbmJvtMx9MgCp",
+      "dex": "pumpswap",
+      "name": "MOMMALIEN / SOL",
+      "reserveUsd": 1377.3359,
+      "baseTokenAddress": "ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump",
+      "createdAt": "2026-12-12T06:48:28Z"
+    },
+    {
+      "address": "ASEZ23DWqvuFrnpcSrGKhJNZ5sGNYZiLvxYzpsJ9xCUJ",
+      "dex": "pump-fun",
+      "name": "MOMMALIEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump",
+      "createdAt": "2026-12-12T06:47:06Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

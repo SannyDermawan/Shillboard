@@ -1,0 +1,38 @@
+{
+  "address": "AMFVcN3gRoqyxQcTCp7UMibV11psDJxX8Xha4Jmipump",
+  "kind": "token",
+  "mint": "AMFVcN3gRoqyxQcTCp7UMibV11psDJxX8Xha4Jmipump",
+  "meta": {
+    "address": "AMFVcN3gRoqyxQcTCp7UMibV11psDJxX8Xha4Jmipump",
+    "name": "Taxi Cat",
+    "symbol": "TAXICAT",
+    "imageUrl": "https://assets.geckoterminal.com/onzl1rftq2ut4vmzdnro164xfk01"
+  },
+  "pools": [
+    {
+      "address": "4L8KkQ61Ki47sMg8xR3472hBcYWMom9vdT3W5hRrhAuK",
+      "dex": "pumpswap",
+      "name": "TAXICAT / SOL",
+      "reserveUsd": 1151.8867,
+      "baseTokenAddress": "AMFVcN3gRoqyxQcTCp7UMibV11psDJxX8Xha4Jmipump",
+      "createdAt": "2026-11-10T21:21:37Z"
+    },
+    {
+      "address": "8qwgDrfv5WwzHfwLtoYrcEGABbpCAQABTVCBiu9cgDBC",
+      "dex": "pump-fun",
+      "name": "TAXINU / TAXICAT",
+      "reserveUsd": 67.8879,
+      "baseTokenAddress": "EEpjBMhNa2y9HfqQ5f3vAz6xTFfc3bBwmV5oDVeFpump",
+      "createdAt": "2026-11-11T03:43:52Z"
+    },
+    {
+      "address": "7vwXF6JwDjH87524MJbZ28bx7zeumGymZR7ifAqN2m4x",
+      "dex": "pump-fun",
+      "name": "TAXICAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AMFVcN3gRoqyxQcTCp7UMibV11psDJxX8Xha4Jmipump",
+      "createdAt": "2026-11-10T08:45:00Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

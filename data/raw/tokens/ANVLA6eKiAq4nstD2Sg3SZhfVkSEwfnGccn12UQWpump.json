@@ -1,0 +1,54 @@
+{
+  "address": "ANVLA6eKiAq4nstD2Sg3SZhfVkSEwfnGccn12UQWpump",
+  "kind": "token",
+  "mint": "ANVLA6eKiAq4nstD2Sg3SZhfVkSEwfnGccn12UQWpump",
+  "meta": {
+    "address": "ANVLA6eKiAq4nstD2Sg3SZhfVkSEwfnGccn12UQWpump",
+    "name": "Hexncoin",
+    "symbol": "HEXN",
+    "imageUrl": "https://assets.geckoterminal.com/76z6tijvq15aaipy2w207ycpgt2m"
+  },
+  "pools": [
+    {
+      "address": "BQJzersGUgNhav8C1m3VC4WA6MgQBAE8T2W7EpTSDKW4",
+      "dex": "pumpswap",
+      "name": "HEXN / SOL",
+      "reserveUsd": 2589.8448,
+      "baseTokenAddress": "ANVLA6eKiAq4nstD2Sg3SZhfVkSEwfnGccn12UQWpump",
+      "createdAt": "2026-10-29T16:56:13Z"
+    },
+    {
+      "address": "9e1jwWbSUjCgWAqTmvDSpPXgrf7DK6gD1yqG81C7AYo7",
+      "dex": "orca",
+      "name": "HEXN / SOL",
+      "reserveUsd": 49.1985,
+      "baseTokenAddress": "ANVLA6eKiAq4nstD2Sg3SZhfVkSEwfnGccn12UQWpump",
+      "createdAt": "2026-10-30T07:09:43Z"
+    },
+    {
+      "address": "6NuhHjMoFQtdHzvPx6i53buU9ERktRei5DUk5LcxXuqT",
+      "dex": "pumpswap",
+      "name": "FORK / HEXN",
+      "reserveUsd": 0.3608,
+      "baseTokenAddress": "66LPmREAYBqPeyidL7LMW7RaJjKbfADbuUMsqatkpump",
+      "createdAt": "2026-11-04T14:16:38Z"
+    },
+    {
+      "address": "BdQpSexdT65yFY9Ki2CMNWsoUVgz3yPdXjThmqKVDGeh",
+      "dex": "pumpswap",
+      "name": "HEXN / FORK",
+      "reserveUsd": 8.99645782232524e-10,
+      "baseTokenAddress": "ANVLA6eKiAq4nstD2Sg3SZhfVkSEwfnGccn12UQWpump",
+      "createdAt": "2026-10-30T05:34:56Z"
+    },
+    {
+      "address": "3GHrqcN4w5Yc5L6vsbMJB2W1KsHboQsYidcLddig21cA",
+      "dex": "pump-fun",
+      "name": "HEXN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ANVLA6eKiAq4nstD2Sg3SZhfVkSEwfnGccn12UQWpump",
+      "createdAt": "2026-10-29T16:56:13Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

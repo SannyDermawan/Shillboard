@@ -1,0 +1,38 @@
+{
+  "address": "2QBibKuQxZd2ekEeTnEQWpsUMXhUbprtJA5GvmjApump",
+  "kind": "token",
+  "mint": "2QBibKuQxZd2ekEeTnEQWpsUMXhUbprtJA5GvmjApump",
+  "meta": {
+    "address": "2QBibKuQxZd2ekEeTnEQWpsUMXhUbprtJA5GvmjApump",
+    "name": "Magic Cat",
+    "symbol": "MAGICCAT",
+    "imageUrl": "https://assets.geckoterminal.com/tctw9cv9lmvahjsuczrci25403rv"
+  },
+  "pools": [
+    {
+      "address": "Hmte3LEkrrpkKk8inRL4KZX4gaDmiv3WbB5YevViGPot",
+      "dex": "pumpswap",
+      "name": "MAGICCAT / SOL",
+      "reserveUsd": 1472.7046,
+      "baseTokenAddress": "2QBibKuQxZd2ekEeTnEQWpsUMXhUbprtJA5GvmjApump",
+      "createdAt": "2026-12-03T22:42:49Z"
+    },
+    {
+      "address": "65u6hi34v1xozgZWtcWCCiC2W7hh19yEAgNjqPMXh6h9",
+      "dex": "meteora-damm-v2",
+      "name": "MAGICCAT / SOL",
+      "reserveUsd": 2.07173976273009e-7,
+      "baseTokenAddress": "2QBibKuQxZd2ekEeTnEQWpsUMXhUbprtJA5GvmjApump",
+      "createdAt": "2026-12-03T22:44:46Z"
+    },
+    {
+      "address": "XYDHruWUsGQtkYzDvXCF6cvxdLGbzHVBkUAn56p1ofY",
+      "dex": "pump-fun",
+      "name": "MAGICCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2QBibKuQxZd2ekEeTnEQWpsUMXhUbprtJA5GvmjApump",
+      "createdAt": "2026-12-03T22:41:15Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

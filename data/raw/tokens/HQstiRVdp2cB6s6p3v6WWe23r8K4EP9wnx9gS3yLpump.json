@@ -1,0 +1,46 @@
+{
+  "address": "HQstiRVdp2cB6s6p3v6WWe23r8K4EP9wnx9gS3yLpump",
+  "kind": "token",
+  "mint": "HQstiRVdp2cB6s6p3v6WWe23r8K4EP9wnx9gS3yLpump",
+  "meta": {
+    "address": "HQstiRVdp2cB6s6p3v6WWe23r8K4EP9wnx9gS3yLpump",
+    "name": "VETO",
+    "symbol": "VETO",
+    "imageUrl": "https://assets.geckoterminal.com/f5ascsxngiv8nl83p9j73uev1rj2"
+  },
+  "pools": [
+    {
+      "address": "Hmd4BFVNWgaDi32JT5hmFKuUGUQ79HNSKkem3cL4URP9",
+      "dex": "pumpswap",
+      "name": "VETO / DJT",
+      "reserveUsd": 3775.4891,
+      "baseTokenAddress": "HQstiRVdp2cB6s6p3v6WWe23r8K4EP9wnx9gS3yLpump",
+      "createdAt": "2026-11-04T04:40:27Z"
+    },
+    {
+      "address": "A81Zt6i5pzABhWMpwHnc95t7hV3sAV3XFQN9MaD8yve7",
+      "dex": "meteora",
+      "name": "VETO / SOL",
+      "reserveUsd": 2869.8543,
+      "baseTokenAddress": "HQstiRVdp2cB6s6p3v6WWe23r8K4EP9wnx9gS3yLpump",
+      "createdAt": "2026-11-04T04:42:21Z"
+    },
+    {
+      "address": "6fQWKFy7w8tDmAkGmscmhntz7ZjYD3uAKfZ1PNJn6HXG",
+      "dex": "meteora-damm-v2",
+      "name": "VETO / SOL",
+      "reserveUsd": 0.00000123468324667804,
+      "baseTokenAddress": "HQstiRVdp2cB6s6p3v6WWe23r8K4EP9wnx9gS3yLpump",
+      "createdAt": "2026-11-04T04:41:26Z"
+    },
+    {
+      "address": "97eEcdjgSdHPdp8maaxtaqews2nZdv75S822CcBudRoj",
+      "dex": "pump-fun",
+      "name": "VETO / DJT",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HQstiRVdp2cB6s6p3v6WWe23r8K4EP9wnx9gS3yLpump",
+      "createdAt": "2026-11-04T04:40:24Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

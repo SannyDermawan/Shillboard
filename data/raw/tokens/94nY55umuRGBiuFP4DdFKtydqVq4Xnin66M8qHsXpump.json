@@ -1,0 +1,38 @@
+{
+  "address": "94nY55umuRGBiuFP4DdFKtydqVq4Xnin66M8qHsXpump",
+  "kind": "token",
+  "mint": "94nY55umuRGBiuFP4DdFKtydqVq4Xnin66M8qHsXpump",
+  "meta": {
+    "address": "94nY55umuRGBiuFP4DdFKtydqVq4Xnin66M8qHsXpump",
+    "name": "Saturn",
+    "symbol": "STRN",
+    "imageUrl": "https://assets.geckoterminal.com/gff2aogblb9gdxhap5rmj5rtyzox"
+  },
+  "pools": [
+    {
+      "address": "5P4hUNoUXXMgAHvwmUA9WSAy8bUR2HBwoMUCmPBSSEas",
+      "dex": "pumpswap",
+      "name": "STRN / SOL",
+      "reserveUsd": 1148.5894,
+      "baseTokenAddress": "94nY55umuRGBiuFP4DdFKtydqVq4Xnin66M8qHsXpump",
+      "createdAt": "2026-12-08T09:42:14Z"
+    },
+    {
+      "address": "DxwFps7LVub3zarZPbuU6istEBGUqt2h2bRiqtLr2kzE",
+      "dex": "meteora-damm-v2",
+      "name": "STRN / SOL",
+      "reserveUsd": 0.1863,
+      "baseTokenAddress": "94nY55umuRGBiuFP4DdFKtydqVq4Xnin66M8qHsXpump",
+      "createdAt": "2026-12-08T09:56:33Z"
+    },
+    {
+      "address": "5NG93r93XboCJp5mdC4wH36zKeU3qjLbjy2nWbNxkWrv",
+      "dex": "pump-fun",
+      "name": "STRN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "94nY55umuRGBiuFP4DdFKtydqVq4Xnin66M8qHsXpump",
+      "createdAt": "2026-12-08T09:38:31Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

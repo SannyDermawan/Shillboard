@@ -1,0 +1,46 @@
+{
+  "address": "D1DPJq6g1oXqPkyujxMHsPEW24zaRUmUAjy6b3Vxpump",
+  "kind": "token",
+  "mint": "D1DPJq6g1oXqPkyujxMHsPEW24zaRUmUAjy6b3Vxpump",
+  "meta": {
+    "address": "D1DPJq6g1oXqPkyujxMHsPEW24zaRUmUAjy6b3Vxpump",
+    "name": "Zero Knowledge Snark",
+    "symbol": "zkSNARK",
+    "imageUrl": "https://assets.geckoterminal.com/a56tfi38ev6cvo57feff6uduni6w"
+  },
+  "pools": [
+    {
+      "address": "23i8mcQYZoyD94qkcwt8R9cdNXSvkpcJ5BCRUtmj8Nu2",
+      "dex": "pump-fun",
+      "name": "zkSNARK / SOL",
+      "reserveUsd": 8151.9542,
+      "baseTokenAddress": "D1DPJq6g1oXqPkyujxMHsPEW24zaRUmUAjy6b3Vxpump",
+      "createdAt": "2026-11-03T10:38:49Z"
+    },
+    {
+      "address": "9CsM2u6Qy2fzFyoSPMwvNgnky3SvHmcPm6HPU7rh6sSx",
+      "dex": "pumpswap",
+      "name": "zkSNARK / SOL",
+      "reserveUsd": 1373.8018,
+      "baseTokenAddress": "D1DPJq6g1oXqPkyujxMHsPEW24zaRUmUAjy6b3Vxpump",
+      "createdAt": "2026-11-03T10:43:08Z"
+    },
+    {
+      "address": "9dnwxYJZrr4varo9m1TBQJdEgEjc3xGy62SckyFn8BXZ",
+      "dex": "pump-fun",
+      "name": "SNARKCAT / zkSNARK",
+      "reserveUsd": 76.3096,
+      "baseTokenAddress": "GcS8dHB2sy24DaigDuEoHxBAb8QLBTZ4PNRBuip5pump",
+      "createdAt": "2026-11-03T11:03:54Z"
+    },
+    {
+      "address": "3PrX5AvhrqZv6ajnTk4DWugUP9iDFHiSJ2rZw7n7eAV2",
+      "dex": "pump-fun",
+      "name": "BABYSNARK / zkSNARK",
+      "reserveUsd": 28.9676,
+      "baseTokenAddress": "4es9Dy6sZHTX2Y3ypNYRtwmj5W7ws7nQ4qQpxS7tpump",
+      "createdAt": "2026-11-03T10:46:44Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

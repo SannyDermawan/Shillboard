@@ -1,0 +1,30 @@
+{
+  "address": "7tFCQKaRTBfP2Fx824udboQeibJEQ8pbPyYNjGjdpump",
+  "kind": "token",
+  "mint": "7tFCQKaRTBfP2Fx824udboQeibJEQ8pbPyYNjGjdpump",
+  "meta": {
+    "address": "7tFCQKaRTBfP2Fx824udboQeibJEQ8pbPyYNjGjdpump",
+    "name": "PushCoin",
+    "symbol": "PushCoin",
+    "imageUrl": "https://assets.geckoterminal.com/se9usb3j93ekathaq7v1369jebc6"
+  },
+  "pools": [
+    {
+      "address": "C5FKEw8wCw9KXDjaHPWCjPAzL8PDvKPZsP2vBChcv1LG",
+      "dex": "pumpswap",
+      "name": "PushCoin / SOL",
+      "reserveUsd": 1243.5186,
+      "baseTokenAddress": "7tFCQKaRTBfP2Fx824udboQeibJEQ8pbPyYNjGjdpump",
+      "createdAt": "2026-12-06T18:07:53Z"
+    },
+    {
+      "address": "FPW9Zmj1fwaoGongAVvTjLQmFiZACHPNiskToptBrNm7",
+      "dex": "pump-fun",
+      "name": "PushCoin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7tFCQKaRTBfP2Fx824udboQeibJEQ8pbPyYNjGjdpump",
+      "createdAt": "2026-12-06T18:07:53Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

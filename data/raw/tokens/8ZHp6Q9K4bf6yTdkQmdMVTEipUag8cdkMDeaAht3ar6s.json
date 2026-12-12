@@ -1,0 +1,30 @@
+{
+  "address": "8ZHp6Q9K4bf6yTdkQmdMVTEipUag8cdkMDeaAht3ar6s",
+  "kind": "token",
+  "mint": "8ZHp6Q9K4bf6yTdkQmdMVTEipUag8cdkMDeaAht3ar6s",
+  "meta": {
+    "address": "8ZHp6Q9K4bf6yTdkQmdMVTEipUag8cdkMDeaAht3ar6s",
+    "name": "UNITED GOLD RESERVE",
+    "symbol": "AU79",
+    "imageUrl": "https://assets.geckoterminal.com/r6885yetvddsmt2eisxbi0hgejj2"
+  },
+  "pools": [
+    {
+      "address": "8GJqFgJF3VDHsDoAsRoYjrbeXb9TSWaQivje2fK9v1G6",
+      "dex": "meteora-damm-v2",
+      "name": "AU79 / SOL",
+      "reserveUsd": 15.0303,
+      "baseTokenAddress": "8ZHp6Q9K4bf6yTdkQmdMVTEipUag8cdkMDeaAht3ar6s",
+      "createdAt": "2026-12-09T05:59:16Z"
+    },
+    {
+      "address": "DJw3TYAopX5paAogRjGR48QvWy77GQjSTEEBhN1h1Kw4",
+      "dex": "pumpswap",
+      "name": "AU79 / SOL",
+      "reserveUsd": 0.001380532775,
+      "baseTokenAddress": "8ZHp6Q9K4bf6yTdkQmdMVTEipUag8cdkMDeaAht3ar6s",
+      "createdAt": "2026-12-09T01:18:49Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

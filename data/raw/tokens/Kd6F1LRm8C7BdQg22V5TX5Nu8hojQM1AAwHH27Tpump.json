@@ -1,0 +1,30 @@
+{
+  "address": "Kd6F1LRm8C7BdQg22V5TX5Nu8hojQM1AAwHH27Tpump",
+  "kind": "token",
+  "mint": "Kd6F1LRm8C7BdQg22V5TX5Nu8hojQM1AAwHH27Tpump",
+  "meta": {
+    "address": "Kd6F1LRm8C7BdQg22V5TX5Nu8hojQM1AAwHH27Tpump",
+    "name": "Handoff",
+    "symbol": "HANDOFF",
+    "imageUrl": "https://assets.geckoterminal.com/x5gczuq26k0783eub7mygtlddqrl"
+  },
+  "pools": [
+    {
+      "address": "BrpEg7Zi2dpho6FGoFDNM27hAh3oGRRcpFdu6PopxDnj",
+      "dex": "pumpswap",
+      "name": "HANDOFF / SOL",
+      "reserveUsd": 1394.3267,
+      "baseTokenAddress": "Kd6F1LRm8C7BdQg22V5TX5Nu8hojQM1AAwHH27Tpump",
+      "createdAt": "2026-11-06T14:11:24Z"
+    },
+    {
+      "address": "6rj4RVmZm1y2B3wUa87YwxdgsoW81BfQRoLJnNoVd39u",
+      "dex": "pump-fun",
+      "name": "HANDOFF / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Kd6F1LRm8C7BdQg22V5TX5Nu8hojQM1AAwHH27Tpump",
+      "createdAt": "2026-11-06T14:05:57Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

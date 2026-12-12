@@ -1,0 +1,30 @@
+{
+  "address": "HgxcLkijvfGmUzinUiLUWLGKSF85zXmazztftC92pump",
+  "kind": "token",
+  "mint": "HgxcLkijvfGmUzinUiLUWLGKSF85zXmazztftC92pump",
+  "meta": {
+    "address": "HgxcLkijvfGmUzinUiLUWLGKSF85zXmazztftC92pump",
+    "name": "Practical Quantum Safe Bitcoin",
+    "symbol": "PQSB",
+    "imageUrl": "https://assets.geckoterminal.com/bdedxlpzo3m9vl636f3q5u1ze7ta"
+  },
+  "pools": [
+    {
+      "address": "2Bbwq8F5RgX998bm5BHLSECxWaEL3jfW7Yo9gPSUQsSA",
+      "dex": "pumpswap",
+      "name": "PQSB / SOL",
+      "reserveUsd": 1288.9622,
+      "baseTokenAddress": "HgxcLkijvfGmUzinUiLUWLGKSF85zXmazztftC92pump",
+      "createdAt": "2026-12-06T13:58:02Z"
+    },
+    {
+      "address": "4rPPGda23QDEM9srAyoDfzU7wE9iVJNXML5J29p8RXbM",
+      "dex": "pump-fun",
+      "name": "PQSB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HgxcLkijvfGmUzinUiLUWLGKSF85zXmazztftC92pump",
+      "createdAt": "2026-12-06T13:45:11Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

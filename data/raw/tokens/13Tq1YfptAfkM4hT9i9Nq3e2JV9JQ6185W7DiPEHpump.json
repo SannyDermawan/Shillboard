@@ -1,0 +1,30 @@
+{
+  "address": "13Tq1YfptAfkM4hT9i9Nq3e2JV9JQ6185W7DiPEHpump",
+  "kind": "token",
+  "mint": "13Tq1YfptAfkM4hT9i9Nq3e2JV9JQ6185W7DiPEHpump",
+  "meta": {
+    "address": "13Tq1YfptAfkM4hT9i9Nq3e2JV9JQ6185W7DiPEHpump",
+    "name": "Clownflare",
+    "symbol": "Clownflare",
+    "imageUrl": "https://assets.geckoterminal.com/a08ry3b820e67inaf4j0v4bjn375"
+  },
+  "pools": [
+    {
+      "address": "7RhoS9MwE9dSkh3szzZjb4nqCHbCqnoStkGBb86AvipY",
+      "dex": "pumpswap",
+      "name": "Clownflare / SOL",
+      "reserveUsd": 1277.5515,
+      "baseTokenAddress": "13Tq1YfptAfkM4hT9i9Nq3e2JV9JQ6185W7DiPEHpump",
+      "createdAt": "2026-12-08T21:37:18Z"
+    },
+    {
+      "address": "ByXnYosG4SoYHxjfce6x95mPsX7cB6tHziWmcxzSAgfE",
+      "dex": "pump-fun",
+      "name": "Clownflare / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "13Tq1YfptAfkM4hT9i9Nq3e2JV9JQ6185W7DiPEHpump",
+      "createdAt": "2026-12-08T21:37:07Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

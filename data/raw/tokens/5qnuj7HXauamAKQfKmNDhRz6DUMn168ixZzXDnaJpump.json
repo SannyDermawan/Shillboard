@@ -1,0 +1,54 @@
+{
+  "address": "5qnuj7HXauamAKQfKmNDhRz6DUMn168ixZzXDnaJpump",
+  "kind": "token",
+  "mint": "5qnuj7HXauamAKQfKmNDhRz6DUMn168ixZzXDnaJpump",
+  "meta": {
+    "address": "5qnuj7HXauamAKQfKmNDhRz6DUMn168ixZzXDnaJpump",
+    "name": "pippin",
+    "symbol": "pippin",
+    "imageUrl": "https://assets.geckoterminal.com/zrbobx12cn0osjveu8pu7u67x7gw"
+  },
+  "pools": [
+    {
+      "address": "6cGmNWdhYqLXvBYWVMa8KvtcwSbJifDRb7sRWK2JrBhf",
+      "dex": "pumpswap",
+      "name": "pippin / SOL",
+      "reserveUsd": 1203.8742,
+      "baseTokenAddress": "5qnuj7HXauamAKQfKmNDhRz6DUMn168ixZzXDnaJpump",
+      "createdAt": "2026-12-08T10:36:16Z"
+    },
+    {
+      "address": "9qrUCSkuV6b7GanEHCr5iMNkpLPLAQzEoviqPw7UexfB",
+      "dex": "pump-fun",
+      "name": "pippinmas / pippin",
+      "reserveUsd": 625.5593,
+      "baseTokenAddress": "8TSzFRizTeqLTmVMYL5rnR7dUP7UR1XHEmPJ7NMapump",
+      "createdAt": "2026-12-08T11:21:14Z"
+    },
+    {
+      "address": "2cuftUKsQPGPGkVj7Cac4sKWGxUzxZmuBXRx5GgEUPJo",
+      "dex": "pump-fun",
+      "name": "peppen / pippin",
+      "reserveUsd": 623.0521,
+      "baseTokenAddress": "F5SHY9Sc3AoigpRGqysHgnQPbLf8Sk2pZW9KgWzpump",
+      "createdAt": "2026-12-08T11:22:40Z"
+    },
+    {
+      "address": "AoDrjwzWLpZuoN93jigN8iZ9sUuzeAKWYVmEiss61Sca",
+      "dex": "meteora-damm-v2",
+      "name": "pippin / SOL",
+      "reserveUsd": 0.6149,
+      "baseTokenAddress": "5qnuj7HXauamAKQfKmNDhRz6DUMn168ixZzXDnaJpump",
+      "createdAt": "2026-12-08T10:29:21Z"
+    },
+    {
+      "address": "HMtX6YXHosxbFCjvv8jMkP8RyZozLooE8xcpizUGGRum",
+      "dex": "pump-fun",
+      "name": "pippin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5qnuj7HXauamAKQfKmNDhRz6DUMn168ixZzXDnaJpump",
+      "createdAt": "2026-12-08T10:25:21Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "9NrhKuTYpHhYXh4NjJ5HDA29LCVimpwAr6PgEPAQpump",
+  "kind": "token",
+  "mint": "9NrhKuTYpHhYXh4NjJ5HDA29LCVimpwAr6PgEPAQpump",
+  "meta": {
+    "address": "9NrhKuTYpHhYXh4NjJ5HDA29LCVimpwAr6PgEPAQpump",
+    "name": "Quantum Crash",
+    "symbol": "QRASH",
+    "imageUrl": "https://assets.geckoterminal.com/pyumvryj0dz6343crrvjzhwnado6"
+  },
+  "pools": [
+    {
+      "address": "8bw1Usjhi6JLhA4idWSNjxWeR3a13KwvWiKW3RN9Xh32",
+      "dex": "pumpswap",
+      "name": "QRASH / SOL",
+      "reserveUsd": 1215.8746,
+      "baseTokenAddress": "9NrhKuTYpHhYXh4NjJ5HDA29LCVimpwAr6PgEPAQpump",
+      "createdAt": "2026-12-05T16:15:24Z"
+    },
+    {
+      "address": "7Jo6X9dGgBzH9wGC9mUjGuom7EJFMjLgcUmtiVKVCvK6",
+      "dex": "pump-fun",
+      "name": "QRASH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9NrhKuTYpHhYXh4NjJ5HDA29LCVimpwAr6PgEPAQpump",
+      "createdAt": "2026-12-05T16:15:24Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

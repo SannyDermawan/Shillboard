@@ -1,0 +1,30 @@
+{
+  "address": "6Bz1K67hhZopPghj7oZTxMkWFR3ELzS3uouh73z6pump",
+  "kind": "token",
+  "mint": "6Bz1K67hhZopPghj7oZTxMkWFR3ELzS3uouh73z6pump",
+  "meta": {
+    "address": "6Bz1K67hhZopPghj7oZTxMkWFR3ELzS3uouh73z6pump",
+    "name": "Solcat",
+    "symbol": "SOLCAT",
+    "imageUrl": "https://assets.geckoterminal.com/s49e12d66tmwr02hbgjiqui1osn3"
+  },
+  "pools": [
+    {
+      "address": "9siHxjaM11cTjbdqsFJ8Qh7RsXoWFCUWpXEvkRVVm5Yh",
+      "dex": "pumpswap",
+      "name": "SOLCAT / SOL",
+      "reserveUsd": 1548.4384,
+      "baseTokenAddress": "6Bz1K67hhZopPghj7oZTxMkWFR3ELzS3uouh73z6pump",
+      "createdAt": "2026-12-07T18:35:56Z"
+    },
+    {
+      "address": "2XgfSf8Kg4bs9t9bP2VH8o3tZSxGyVKFLUmTsHg7c1m7",
+      "dex": "pump-fun",
+      "name": "SOLCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6Bz1K67hhZopPghj7oZTxMkWFR3ELzS3uouh73z6pump",
+      "createdAt": "2026-12-07T18:35:56Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,38 @@
+{
+  "address": "GD6nnJVS5Yrd5rfyFgGXVP7mXAhFNqW9DMJDHqXjETCH",
+  "kind": "token",
+  "mint": "GD6nnJVS5Yrd5rfyFgGXVP7mXAhFNqW9DMJDHqXjETCH",
+  "meta": {
+    "address": "GD6nnJVS5Yrd5rfyFgGXVP7mXAhFNqW9DMJDHqXjETCH",
+    "name": "Laura Sats",
+    "symbol": "LAURA",
+    "imageUrl": "https://assets.geckoterminal.com/hxt37c09nn4b71xfnqn4suw7yydb"
+  },
+  "pools": [
+    {
+      "address": "HzxiqLR3guuUUYAtAVxzk9SZnvPoHgNVx1y4vdDhVBz1",
+      "dex": "pumpswap",
+      "name": "LAURA / WBTC",
+      "reserveUsd": 2470.9321,
+      "baseTokenAddress": "GD6nnJVS5Yrd5rfyFgGXVP7mXAhFNqW9DMJDHqXjETCH",
+      "createdAt": "2026-12-05T17:25:14Z"
+    },
+    {
+      "address": "29HypdQW26FvkuTBcUGN7mxxnoYLFU7bZ2eNXPhWmtwY",
+      "dex": "pump-fun",
+      "name": "LAURA / LAURA",
+      "reserveUsd": 100.203,
+      "baseTokenAddress": "H3vv9b4prfjukHaUU5XELQWnDFXbdGu9SbPgPBrdpump",
+      "createdAt": "2026-12-05T17:18:01Z"
+    },
+    {
+      "address": "4wC7rn4a2YsdgzgHySJiVjQrxfYhP7RczXyWcztVvRKU",
+      "dex": "pump-fun",
+      "name": "LAURA / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GD6nnJVS5Yrd5rfyFgGXVP7mXAhFNqW9DMJDHqXjETCH",
+      "createdAt": "2026-12-05T16:30:36Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

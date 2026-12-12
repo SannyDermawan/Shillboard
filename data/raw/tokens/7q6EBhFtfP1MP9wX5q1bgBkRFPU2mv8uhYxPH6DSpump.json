@@ -1,0 +1,38 @@
+{
+  "address": "7q6EBhFtfP1MP9wX5q1bgBkRFPU2mv8uhYxPH6DSpump",
+  "kind": "token",
+  "mint": "7q6EBhFtfP1MP9wX5q1bgBkRFPU2mv8uhYxPH6DSpump",
+  "meta": {
+    "address": "7q6EBhFtfP1MP9wX5q1bgBkRFPU2mv8uhYxPH6DSpump",
+    "name": "chadlon",
+    "symbol": "CHADLON",
+    "imageUrl": "https://assets.geckoterminal.com/a1abbvneclm8hmuoly9r8tnadhfv"
+  },
+  "pools": [
+    {
+      "address": "7ESDyTkuQX9egVfe66GoPiV1AQZvz8Lj7dJRJk7PN5dt",
+      "dex": "pumpswap",
+      "name": "CHADLON / SOL",
+      "reserveUsd": 1442.1842,
+      "baseTokenAddress": "7q6EBhFtfP1MP9wX5q1bgBkRFPU2mv8uhYxPH6DSpump",
+      "createdAt": "2026-11-09T21:16:54Z"
+    },
+    {
+      "address": "FN7WoZAz8TMmRHwVjEPf8XrQLwgwUrR1tEGTZkTTKWpu",
+      "dex": "meteora-damm-v2",
+      "name": "CHADLON / SOL",
+      "reserveUsd": 2.58830953948067e-7,
+      "baseTokenAddress": "7q6EBhFtfP1MP9wX5q1bgBkRFPU2mv8uhYxPH6DSpump",
+      "createdAt": "2026-11-09T21:26:13Z"
+    },
+    {
+      "address": "7mH3Xy1LTft8pywBvngPkEDiy6CKhaAH6v4rnUsmLKBf",
+      "dex": "pump-fun",
+      "name": "CHADLON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7q6EBhFtfP1MP9wX5q1bgBkRFPU2mv8uhYxPH6DSpump",
+      "createdAt": "2026-11-09T21:14:11Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

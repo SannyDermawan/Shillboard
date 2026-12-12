@@ -1,0 +1,38 @@
+{
+  "address": "Dc3b6qr7aPM5Uqj3mYd8FdNh2u4RQfjJMGhRuZMepump",
+  "kind": "token",
+  "mint": "Dc3b6qr7aPM5Uqj3mYd8FdNh2u4RQfjJMGhRuZMepump",
+  "meta": {
+    "address": "Dc3b6qr7aPM5Uqj3mYd8FdNh2u4RQfjJMGhRuZMepump",
+    "name": "Quantum Wojak",
+    "symbol": "QWOJAK",
+    "imageUrl": "https://assets.geckoterminal.com/8rhphbo2xoq1mw9cxh2icxc09wyf"
+  },
+  "pools": [
+    {
+      "address": "6Lk11fw627UNdVh8PT6qA15JYPFfeyqADAfhTZYs2s3F",
+      "dex": "pumpswap",
+      "name": "QWOJAK / SOL",
+      "reserveUsd": 1248.7229,
+      "baseTokenAddress": "Dc3b6qr7aPM5Uqj3mYd8FdNh2u4RQfjJMGhRuZMepump",
+      "createdAt": "2026-12-10T23:36:04Z"
+    },
+    {
+      "address": "6Fj5oiYmgRxfJ3uf3f9nhUSwKuGv7ZbjwECa8YJUrvtA",
+      "dex": "pump-fun",
+      "name": "LUNARFANG / QWOJAK",
+      "reserveUsd": 676.8421,
+      "baseTokenAddress": "HKRdNiusCssYK3iBJERbUcfUUN87sMoBBaSp2QKwpump",
+      "createdAt": "2026-12-10T23:39:54Z"
+    },
+    {
+      "address": "Awe6nhdddBtUQEbk9Mh4P23UREy5UdkaWKd2F1df2WSS",
+      "dex": "pump-fun",
+      "name": "QWOJAK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Dc3b6qr7aPM5Uqj3mYd8FdNh2u4RQfjJMGhRuZMepump",
+      "createdAt": "2026-12-10T23:36:04Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

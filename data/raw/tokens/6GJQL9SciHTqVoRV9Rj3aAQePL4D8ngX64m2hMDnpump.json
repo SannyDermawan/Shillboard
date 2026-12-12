@@ -1,0 +1,54 @@
+{
+  "address": "6GJQL9SciHTqVoRV9Rj3aAQePL4D8ngX64m2hMDnpump",
+  "kind": "token",
+  "mint": "6GJQL9SciHTqVoRV9Rj3aAQePL4D8ngX64m2hMDnpump",
+  "meta": {
+    "address": "6GJQL9SciHTqVoRV9Rj3aAQePL4D8ngX64m2hMDnpump",
+    "name": "Bobcat",
+    "symbol": "BOBCAT",
+    "imageUrl": "https://assets.geckoterminal.com/j7f12lie15dkojelti5dsp06qd60"
+  },
+  "pools": [
+    {
+      "address": "HGxrbUkF3diFhTPxAbdAJXYam3ETcvV3FkQtP6sn2kjZ",
+      "dex": "pump-fun",
+      "name": "BOBCAT / SOL",
+      "reserveUsd": 6060.56386808954,
+      "baseTokenAddress": "6GJQL9SciHTqVoRV9Rj3aAQePL4D8ngX64m2hMDnpump",
+      "createdAt": "2026-11-23T10:33:37Z"
+    },
+    {
+      "address": "8DWmKURoyUudd6tSUD2i7BruFkFU3LEQPJJmq9uSd8Uc",
+      "dex": "pumpswap",
+      "name": "BOBCAT / SOL",
+      "reserveUsd": 1841.6836,
+      "baseTokenAddress": "6GJQL9SciHTqVoRV9Rj3aAQePL4D8ngX64m2hMDnpump",
+      "createdAt": "2026-11-23T10:50:19Z"
+    },
+    {
+      "address": "88xqzg3s6mvqqGMBRL7dECu9ibZj2L6b6fJqDHAtrDAo",
+      "dex": "pump-fun",
+      "name": "BOBINU / BOBCAT",
+      "reserveUsd": 888.9552,
+      "baseTokenAddress": "4ZeudHaxvYg3nwWo1hLDRxgX7GPhnLcXMsSF3d5qpump",
+      "createdAt": "2026-11-23T10:43:57Z"
+    },
+    {
+      "address": "8M87uP5MyMnfwPKdG1tkb9LdBd8yimWkjDiDmckmhtSs",
+      "dex": "pump-fun",
+      "name": "BOBINU / BOBCAT",
+      "reserveUsd": 449.4433,
+      "baseTokenAddress": "EhXvez6PisTkxTeyRBzAnoD1BdUH1R4EFs1a4Yz4pump",
+      "createdAt": "2026-11-23T10:41:37Z"
+    },
+    {
+      "address": "BeWEdZWJvFWjmCdq47LjbveR8zDCnoYUSSHahd9YfKNy",
+      "dex": "meteora-damm-v2",
+      "name": "BOBCAT / SOL",
+      "reserveUsd": 4.33724953886738e-7,
+      "baseTokenAddress": "6GJQL9SciHTqVoRV9Rj3aAQePL4D8ngX64m2hMDnpump",
+      "createdAt": "2026-11-23T10:51:09Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "3UWLCwcaLWnUiFe9si4K5AyGevRVhLUtErrRHSBApump",
+  "kind": "token",
+  "mint": "3UWLCwcaLWnUiFe9si4K5AyGevRVhLUtErrRHSBApump",
+  "meta": {
+    "address": "3UWLCwcaLWnUiFe9si4K5AyGevRVhLUtErrRHSBApump",
+    "name": "The Brooklyn Owls",
+    "symbol": "OWLS",
+    "imageUrl": "https://assets.geckoterminal.com/qglhbuwh8vck7yyj668f7vyn4b60"
+  },
+  "pools": [
+    {
+      "address": "DjfbFUqwcHKDC7J2Hc8ztN4rPvFJvj83iSBuZ3WgFwDx",
+      "dex": "pumpswap",
+      "name": "OWLS / SOL",
+      "reserveUsd": 1258.9002,
+      "baseTokenAddress": "3UWLCwcaLWnUiFe9si4K5AyGevRVhLUtErrRHSBApump",
+      "createdAt": "2026-12-11T02:34:18Z"
+    },
+    {
+      "address": "4Gq6FHzPjzAFXUqYUyfX9TzGrHXXrDybE6UeG9gaXGRJ",
+      "dex": "pump-fun",
+      "name": "OWLS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3UWLCwcaLWnUiFe9si4K5AyGevRVhLUtErrRHSBApump",
+      "createdAt": "2026-12-11T02:32:38Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

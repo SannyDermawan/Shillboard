@@ -1,0 +1,38 @@
+{
+  "address": "CVWys3F6cA8vehdFiC9xp8i4uLjEZiBq1K8cV1Wypump",
+  "kind": "token",
+  "mint": "CVWys3F6cA8vehdFiC9xp8i4uLjEZiBq1K8cV1Wypump",
+  "meta": {
+    "address": "CVWys3F6cA8vehdFiC9xp8i4uLjEZiBq1K8cV1Wypump",
+    "name": "Shor",
+    "symbol": "SHOR",
+    "imageUrl": "https://assets.geckoterminal.com/495re73wjj7i9sto185uuhfleqfi"
+  },
+  "pools": [
+    {
+      "address": "6pe79D3i5a6HqkHFe2rS2qHqS6tv3RkHrkcKdQePefNu",
+      "dex": "pumpswap",
+      "name": "SHOR / SOL",
+      "reserveUsd": 1510.3424,
+      "baseTokenAddress": "CVWys3F6cA8vehdFiC9xp8i4uLjEZiBq1K8cV1Wypump",
+      "createdAt": "2026-12-04T00:03:43Z"
+    },
+    {
+      "address": "FaBJjHCcYtjad9JHDif5aaretRND5sPekSLe76w9aJaf",
+      "dex": "meteora-damm-v2",
+      "name": "SHOR / SOL",
+      "reserveUsd": 8.84152279529049e-7,
+      "baseTokenAddress": "CVWys3F6cA8vehdFiC9xp8i4uLjEZiBq1K8cV1Wypump",
+      "createdAt": "2026-12-04T00:03:48Z"
+    },
+    {
+      "address": "6SxUx4EayhTx6mjQuHwm57Z61FWCjTLJ7WvsdSE5kDPw",
+      "dex": "pump-fun",
+      "name": "SHOR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CVWys3F6cA8vehdFiC9xp8i4uLjEZiBq1K8cV1Wypump",
+      "createdAt": "2026-12-04T00:01:12Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

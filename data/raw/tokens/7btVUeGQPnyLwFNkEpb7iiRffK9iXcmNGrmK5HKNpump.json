@@ -1,0 +1,38 @@
+{
+  "address": "7btVUeGQPnyLwFNkEpb7iiRffK9iXcmNGrmK5HKNpump",
+  "kind": "token",
+  "mint": "7btVUeGQPnyLwFNkEpb7iiRffK9iXcmNGrmK5HKNpump",
+  "meta": {
+    "address": "7btVUeGQPnyLwFNkEpb7iiRffK9iXcmNGrmK5HKNpump",
+    "name": "Quantumless Coin",
+    "symbol": "QLESS",
+    "imageUrl": "https://assets.geckoterminal.com/tzei3kfg0kohvr4dip277wkyk6e0"
+  },
+  "pools": [
+    {
+      "address": "CSsFFGCZCEGyjpsgvrcMWrnLus1hd1iC31621s4jzJDb",
+      "dex": "pumpswap",
+      "name": "QLESS / SOL",
+      "reserveUsd": 1329.4689,
+      "baseTokenAddress": "7btVUeGQPnyLwFNkEpb7iiRffK9iXcmNGrmK5HKNpump",
+      "createdAt": "2026-12-03T23:13:12Z"
+    },
+    {
+      "address": "b1y3ZxU8MUs2y4TDDpUZHAtvxsYDCSHEnm76McHUXb1",
+      "dex": "meteora-damm-v2",
+      "name": "QLESS / SOL",
+      "reserveUsd": 0.000002002905626,
+      "baseTokenAddress": "7btVUeGQPnyLwFNkEpb7iiRffK9iXcmNGrmK5HKNpump",
+      "createdAt": "2026-12-03T23:14:11Z"
+    },
+    {
+      "address": "AXQGiwZhfbpjphFtHDGg9kQJgSzFiFmN8xaxEJFdCpvZ",
+      "dex": "pump-fun",
+      "name": "QLESS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7btVUeGQPnyLwFNkEpb7iiRffK9iXcmNGrmK5HKNpump",
+      "createdAt": "2026-12-03T23:13:12Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,46 @@
+{
+  "address": "2Y9n2ngPjrVkptTaCkra1EKDangmtxytgtvS11xYpump",
+  "kind": "token",
+  "mint": "2Y9n2ngPjrVkptTaCkra1EKDangmtxytgtvS11xYpump",
+  "meta": {
+    "address": "2Y9n2ngPjrVkptTaCkra1EKDangmtxytgtvS11xYpump",
+    "name": "Boom cat",
+    "symbol": "BOOM",
+    "imageUrl": "https://assets.geckoterminal.com/0vsa5olkbmgnwona9i07bbzdvdfk"
+  },
+  "pools": [
+    {
+      "address": "3PHUtapoxCNUUG1kh3intz6uSvJPgqhZgsW2UNrWM354",
+      "dex": "pumpswap",
+      "name": "BOOM / SOL",
+      "reserveUsd": 1473.3871,
+      "baseTokenAddress": "2Y9n2ngPjrVkptTaCkra1EKDangmtxytgtvS11xYpump",
+      "createdAt": "2026-12-06T08:17:56Z"
+    },
+    {
+      "address": "AJCa4Hdwn3Aa8zosAFrsZ8jZoLo7urA2gt71CXkwqg5j",
+      "dex": "meteora",
+      "name": "BOOM / SOL",
+      "reserveUsd": 469.8726,
+      "baseTokenAddress": "2Y9n2ngPjrVkptTaCkra1EKDangmtxytgtvS11xYpump",
+      "createdAt": "2026-12-06T07:59:19Z"
+    },
+    {
+      "address": "34Yj24cjojjWQ1gtLvhYLdfAH3oUQnbJC23b6j68mk3f",
+      "dex": "meteora-damm-v2",
+      "name": "BOOM / SOL",
+      "reserveUsd": 4.81159873582906e-7,
+      "baseTokenAddress": "2Y9n2ngPjrVkptTaCkra1EKDangmtxytgtvS11xYpump",
+      "createdAt": "2026-12-06T07:48:15Z"
+    },
+    {
+      "address": "2JZZ2vxXCAxcdwABiocXXduuMYnVv3WC7XRWSVsPBDK5",
+      "dex": "pump-fun",
+      "name": "BOOM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2Y9n2ngPjrVkptTaCkra1EKDangmtxytgtvS11xYpump",
+      "createdAt": "2026-12-06T07:37:56Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

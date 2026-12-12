@@ -1,0 +1,30 @@
+{
+  "address": "CUmQsPuWxK97tYYWV44qhHXEu69oM4nj3CpYBTw796ea",
+  "kind": "token",
+  "mint": "CUmQsPuWxK97tYYWV44qhHXEu69oM4nj3CpYBTw796ea",
+  "meta": {
+    "address": "CUmQsPuWxK97tYYWV44qhHXEu69oM4nj3CpYBTw796ea",
+    "name": "Artificial Girlfriend Inu",
+    "symbol": "AGI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "8QgwkW79vSP13SLzMrqZZbYB8nHFjxr8ZTcJBNF1P8uV",
+      "dex": "meteora-damm-v2",
+      "name": "AGI / ANTHRP",
+      "reserveUsd": 1424.6273,
+      "baseTokenAddress": "CUmQsPuWxK97tYYWV44qhHXEu69oM4nj3CpYBTw796ea",
+      "createdAt": "2026-11-17T00:19:48Z"
+    },
+    {
+      "address": "Fwh5sJxYr9MrB71J4vwWcHGktZwA39Jvz9HfgGjwacFb",
+      "dex": "meteora",
+      "name": "AGI / SOL",
+      "reserveUsd": 144.67,
+      "baseTokenAddress": "CUmQsPuWxK97tYYWV44qhHXEu69oM4nj3CpYBTw796ea",
+      "createdAt": "2026-11-17T01:45:39Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

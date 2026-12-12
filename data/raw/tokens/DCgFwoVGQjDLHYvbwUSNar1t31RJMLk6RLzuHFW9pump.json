@@ -1,0 +1,38 @@
+{
+  "address": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
+  "kind": "token",
+  "mint": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
+  "meta": {
+    "address": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
+    "name": "Quantum Aura",
+    "symbol": "QAURA",
+    "imageUrl": "https://assets.geckoterminal.com/cs7moyo99tk5tnwuofrdbgdkqqnp"
+  },
+  "pools": [
+    {
+      "address": "4p7B29rZvjvCVbzjUSZDJJiMdWe6ywu8JhoduXgygn7m",
+      "dex": "pumpswap",
+      "name": "QAURA / SOL",
+      "reserveUsd": 1880.5826,
+      "baseTokenAddress": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
+      "createdAt": "2026-12-05T02:40:38Z"
+    },
+    {
+      "address": "5UcZsDQ4yyn64KwWuhjNYX6mkXVuUAt3LwHE8S6ivqSt",
+      "dex": "meteora",
+      "name": "QAURA / SOL",
+      "reserveUsd": 2.2684,
+      "baseTokenAddress": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
+      "createdAt": "2026-12-05T16:55:40Z"
+    },
+    {
+      "address": "9J6ArrXMKgFxs53jBSVJDHdYhyxjHcY54AED21wMdBGG",
+      "dex": "pump-fun",
+      "name": "QAURA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
+      "createdAt": "2026-12-05T02:40:38Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

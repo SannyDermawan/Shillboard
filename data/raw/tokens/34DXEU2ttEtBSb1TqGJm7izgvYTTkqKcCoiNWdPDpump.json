@@ -1,0 +1,46 @@
+{
+  "address": "34DXEU2ttEtBSb1TqGJm7izgvYTTkqKcCoiNWdPDpump",
+  "kind": "token",
+  "mint": "34DXEU2ttEtBSb1TqGJm7izgvYTTkqKcCoiNWdPDpump",
+  "meta": {
+    "address": "34DXEU2ttEtBSb1TqGJm7izgvYTTkqKcCoiNWdPDpump",
+    "name": "Big Guy",
+    "symbol": "BIG",
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/102180242/large/IMG_0273.jpeg?1794532759"
+  },
+  "pools": [
+    {
+      "address": "5TecgcpFLdBnJvBrpjvk32UAYABPRA1HgeFPEUjQQkYK",
+      "dex": "pumpswap",
+      "name": "BIG / TTWO",
+      "reserveUsd": 5059.911,
+      "baseTokenAddress": "34DXEU2ttEtBSb1TqGJm7izgvYTTkqKcCoiNWdPDpump",
+      "createdAt": "2026-11-08T16:11:50Z"
+    },
+    {
+      "address": "CpTBvT3viG5Lr93yM4kn5yeCH47AArANc5kAH5PGwqp5",
+      "dex": "meteora",
+      "name": "BIG / SOL",
+      "reserveUsd": 1932.9895,
+      "baseTokenAddress": "34DXEU2ttEtBSb1TqGJm7izgvYTTkqKcCoiNWdPDpump",
+      "createdAt": "2026-11-09T01:51:38Z"
+    },
+    {
+      "address": "5dwzFhxfs7LUkMZqN6jukjgTmzCNfzbT1dKmpYub28ph",
+      "dex": "meteora",
+      "name": "BIG / SOL",
+      "reserveUsd": 107.1551,
+      "baseTokenAddress": "34DXEU2ttEtBSb1TqGJm7izgvYTTkqKcCoiNWdPDpump",
+      "createdAt": "2026-11-09T00:30:01Z"
+    },
+    {
+      "address": "DZGFrramJ7iKZPrMQgLgv7ceRGARocvDnDfpupRx6uD",
+      "dex": "pump-fun",
+      "name": "BIG / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "34DXEU2ttEtBSb1TqGJm7izgvYTTkqKcCoiNWdPDpump",
+      "createdAt": "2026-11-08T12:46:43Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

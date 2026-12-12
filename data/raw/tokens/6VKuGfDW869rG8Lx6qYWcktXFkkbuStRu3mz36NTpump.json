@@ -1,0 +1,54 @@
+{
+  "address": "6VKuGfDW869rG8Lx6qYWcktXFkkbuStRu3mz36NTpump",
+  "kind": "token",
+  "mint": "6VKuGfDW869rG8Lx6qYWcktXFkkbuStRu3mz36NTpump",
+  "meta": {
+    "address": "6VKuGfDW869rG8Lx6qYWcktXFkkbuStRu3mz36NTpump",
+    "name": "Take it All",
+    "symbol": "WINNER",
+    "imageUrl": "https://assets.geckoterminal.com/sd640lles2j1rqboql3ccgn0ep2j"
+  },
+  "pools": [
+    {
+      "address": "A2P4xwsmqaYvc7EAXAJYNPqyg1KMqrMtPczNna2JvMjV",
+      "dex": "pumpswap",
+      "name": "WINNER / SOL",
+      "reserveUsd": 1492.1377,
+      "baseTokenAddress": "6VKuGfDW869rG8Lx6qYWcktXFkkbuStRu3mz36NTpump",
+      "createdAt": "2026-12-04T15:26:23Z"
+    },
+    {
+      "address": "6HSebSNJzj1RqnMi3Zkg64vxiNQXxL43mu6S4C52okzz",
+      "dex": "meteora",
+      "name": "WINNER / SOL",
+      "reserveUsd": 35.0512,
+      "baseTokenAddress": "6VKuGfDW869rG8Lx6qYWcktXFkkbuStRu3mz36NTpump",
+      "createdAt": "2026-12-04T15:28:07Z"
+    },
+    {
+      "address": "2Bsm64X9goH83nPPuvQFohiXE8g5g9jjqF2fG4zxaMkD",
+      "dex": "meteora-damm-v2",
+      "name": "WINNER / SOL",
+      "reserveUsd": 0.00000258967659868595,
+      "baseTokenAddress": "6VKuGfDW869rG8Lx6qYWcktXFkkbuStRu3mz36NTpump",
+      "createdAt": "2026-12-04T15:26:36Z"
+    },
+    {
+      "address": "FjaUEfZc9Yihocc2g8G3WrDJB9LbUgRg3FzL6jNRaUPw",
+      "dex": "meteora-damm-v2",
+      "name": "WINNER / SOL",
+      "reserveUsd": 0.0000018754623127582,
+      "baseTokenAddress": "6VKuGfDW869rG8Lx6qYWcktXFkkbuStRu3mz36NTpump",
+      "createdAt": "2026-12-04T15:28:04Z"
+    },
+    {
+      "address": "Ax2GiDjePx3ms8EaLtrWbs9zYx7zvnCW6gbwoGxDiURh",
+      "dex": "pump-fun",
+      "name": "WINNER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6VKuGfDW869rG8Lx6qYWcktXFkkbuStRu3mz36NTpump",
+      "createdAt": "2026-12-04T15:24:40Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

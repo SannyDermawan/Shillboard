@@ -1,0 +1,38 @@
+{
+  "address": "6tD5HX1tB4NJDHcgfUk65qsdgU6PquWjog7yHxTPZpwq",
+  "kind": "token",
+  "mint": "6tD5HX1tB4NJDHcgfUk65qsdgU6PquWjog7yHxTPZpwq",
+  "meta": {
+    "address": "6tD5HX1tB4NJDHcgfUk65qsdgU6PquWjog7yHxTPZpwq",
+    "name": "OP_CAT",
+    "symbol": "OPCAT",
+    "imageUrl": "https://assets.geckoterminal.com/a1vafhfze9cetb70jrvf785mfoa7"
+  },
+  "pools": [
+    {
+      "address": "84YbMhBD5x7ZSMVJCRmUhpuiRzoJFtjduDtuqXf89DSg",
+      "dex": "pumpswap",
+      "name": "OPCAT / SOL",
+      "reserveUsd": 0.0821001936896103,
+      "baseTokenAddress": "6tD5HX1tB4NJDHcgfUk65qsdgU6PquWjog7yHxTPZpwq",
+      "createdAt": "2026-12-03T21:11:25Z"
+    },
+    {
+      "address": "6FzdrM27PpHfXJDqD9Lw7t8XKY3BLPYWyCFqk23EpMmn",
+      "dex": "meteora-damm-v2",
+      "name": "OPCAT / SOL",
+      "reserveUsd": 0.0458,
+      "baseTokenAddress": "6tD5HX1tB4NJDHcgfUk65qsdgU6PquWjog7yHxTPZpwq",
+      "createdAt": "2026-12-03T21:11:25Z"
+    },
+    {
+      "address": "76ky6sjyaa87UeNMxj9HNvBm5Fr65wyPXSPVKCAuJ7DG",
+      "dex": "meteora-dbc",
+      "name": "OPCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6tD5HX1tB4NJDHcgfUk65qsdgU6PquWjog7yHxTPZpwq",
+      "createdAt": "2026-12-03T21:11:25Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

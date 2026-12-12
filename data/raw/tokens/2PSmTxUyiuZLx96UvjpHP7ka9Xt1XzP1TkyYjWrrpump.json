@@ -1,0 +1,70 @@
+{
+  "address": "2PSmTxUyiuZLx96UvjpHP7ka9Xt1XzP1TkyYjWrrpump",
+  "kind": "token",
+  "mint": "2PSmTxUyiuZLx96UvjpHP7ka9Xt1XzP1TkyYjWrrpump",
+  "meta": {
+    "address": "2PSmTxUyiuZLx96UvjpHP7ka9Xt1XzP1TkyYjWrrpump",
+    "name": "Sloth",
+    "symbol": "Sloth",
+    "imageUrl": "https://assets.geckoterminal.com/qugj01vdvq213uyejw6ehrzf4mgk"
+  },
+  "pools": [
+    {
+      "address": "HCVwsGKcPYBcnzHS58Jh11ri8CnDmLjQ4yHjL4dVG1qs",
+      "dex": "pump-fun",
+      "name": "Anthropic / Sloth",
+      "reserveUsd": 5743.7414,
+      "baseTokenAddress": "F6dmBjtFr8511Dwjycn1HactEvAzinnMFyWG5fJ5pump",
+      "createdAt": "2026-11-18T02:49:54Z"
+    },
+    {
+      "address": "D4r94eee62Gu5RmLxg1kDqShMubfbHytQZRv1d6aMtTi",
+      "dex": "pumpswap",
+      "name": "Sloth / ANTHRP",
+      "reserveUsd": 1993.1779,
+      "baseTokenAddress": "2PSmTxUyiuZLx96UvjpHP7ka9Xt1XzP1TkyYjWrrpump",
+      "createdAt": "2026-11-19T09:23:51Z"
+    },
+    {
+      "address": "CoEqTE6z1wLADwy4EnjwCbLaJEPmm6LAPesbRhHoLkrz",
+      "dex": "pump-fun",
+      "name": "ANT / Sloth",
+      "reserveUsd": 1300.9512,
+      "baseTokenAddress": "HZm1AFMDuPYTYoxGnn5adQ3wQ4DwNBpH8MwzQwYUpump",
+      "createdAt": "2026-11-19T09:28:12Z"
+    },
+    {
+      "address": "3JKqFwY9xu1TLf2WSE1KbZ81ceD1FLZfcEiHMpLzXgrE",
+      "dex": "pump-fun",
+      "name": "Sloth / Sloth",
+      "reserveUsd": 932.2997,
+      "baseTokenAddress": "Ce5TDj8mXsA1SsV4ysKK2xJdbkSkEaeHC1LnVC4bpump",
+      "createdAt": "2026-11-19T09:53:18Z"
+    },
+    {
+      "address": "9aa4bHigTX1VZUP6a882voePdME8tiNpRxQHPgaPD8m6",
+      "dex": "pump-fun",
+      "name": "SLT / Sloth",
+      "reserveUsd": 621.6467,
+      "baseTokenAddress": "Gnt8eJdBG6VwpqHvnAoUMqs7B3zZtC6HcBUNUA6Epump",
+      "createdAt": "2026-11-19T09:57:57Z"
+    },
+    {
+      "address": "Cc5oJ1Q7Cz3bKgX5daGy8KwxRZrhRXyfYyHChiHVRfNH",
+      "dex": "meteora-damm-v2",
+      "name": "Sloth / SOL",
+      "reserveUsd": 0.00000123463947953781,
+      "baseTokenAddress": "2PSmTxUyiuZLx96UvjpHP7ka9Xt1XzP1TkyYjWrrpump",
+      "createdAt": "2026-11-19T09:25:20Z"
+    },
+    {
+      "address": "9J97FXXJto7frjAyyaUvXwrKueG4ub2wwHvnDPiomhYs",
+      "dex": "pump-fun",
+      "name": "Sloth / ANTHRP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2PSmTxUyiuZLx96UvjpHP7ka9Xt1XzP1TkyYjWrrpump",
+      "createdAt": "2026-11-18T00:13:50Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

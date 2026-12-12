@@ -1,0 +1,38 @@
+{
+  "address": "2AjdeWp3W564QkoxPSL5vC4F1WNzHpK9Gc8txfBA3sCk",
+  "kind": "token",
+  "mint": "2AjdeWp3W564QkoxPSL5vC4F1WNzHpK9Gc8txfBA3sCk",
+  "meta": {
+    "address": "2AjdeWp3W564QkoxPSL5vC4F1WNzHpK9Gc8txfBA3sCk",
+    "name": "Life Before Quantum",
+    "symbol": "LIFE",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "HFcLvqMqYkQ7qMkzZfuiQdcXqnoZbnU7B7EX9QtAv4Qg",
+      "dex": "pumpswap",
+      "name": "LIFE / SOL",
+      "reserveUsd": 0.0463337107784761,
+      "baseTokenAddress": "2AjdeWp3W564QkoxPSL5vC4F1WNzHpK9Gc8txfBA3sCk",
+      "createdAt": "2026-12-05T03:51:18Z"
+    },
+    {
+      "address": "FTjen52HTdeei1ScHYKnf8rJh7AVDYGcpCnCEHR7uhUs",
+      "dex": "meteora-damm-v2",
+      "name": "LIFE / SOL",
+      "reserveUsd": 0.0431,
+      "baseTokenAddress": "2AjdeWp3W564QkoxPSL5vC4F1WNzHpK9Gc8txfBA3sCk",
+      "createdAt": "2026-12-05T03:50:47Z"
+    },
+    {
+      "address": "N5mKVe4nvMEg1hC4ykCGXjvDyGCmzauMqQAL7719b7A",
+      "dex": "meteora-dbc",
+      "name": "LIFE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2AjdeWp3W564QkoxPSL5vC4F1WNzHpK9Gc8txfBA3sCk",
+      "createdAt": "2026-12-05T03:50:47Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

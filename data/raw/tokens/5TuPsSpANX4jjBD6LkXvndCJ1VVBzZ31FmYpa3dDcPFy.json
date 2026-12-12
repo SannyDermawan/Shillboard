@@ -1,0 +1,38 @@
+{
+  "address": "5TuPsSpANX4jjBD6LkXvndCJ1VVBzZ31FmYpa3dDcPFy",
+  "kind": "token",
+  "mint": "5TuPsSpANX4jjBD6LkXvndCJ1VVBzZ31FmYpa3dDcPFy",
+  "meta": {
+    "address": "5TuPsSpANX4jjBD6LkXvndCJ1VVBzZ31FmYpa3dDcPFy",
+    "name": "Hope",
+    "symbol": "Ho-Pe",
+    "imageUrl": "https://assets.geckoterminal.com/ulityjiq6ttv5tp6illtdi3d158j"
+  },
+  "pools": [
+    {
+      "address": "B1jwDL1qZ5zTQNpjP2TZ7QTyPpKdxQ1Ht1FRUxjCPRaF",
+      "dex": "pumpswap",
+      "name": "Ho-Pe / SOL",
+      "reserveUsd": 1187.707,
+      "baseTokenAddress": "5TuPsSpANX4jjBD6LkXvndCJ1VVBzZ31FmYpa3dDcPFy",
+      "createdAt": "2026-12-09T17:24:27Z"
+    },
+    {
+      "address": "GCUfifJb7gnpEdVvhsAzfUPkmVGXGRSEbFEBoVkp8RUH",
+      "dex": "pump-fun",
+      "name": "Hope / Ho-Pe",
+      "reserveUsd": 438.6116,
+      "baseTokenAddress": "8DVwARaTRg1u7FuUnnTZ2A2DrwRafVtCLSPGBBQDpump",
+      "createdAt": "2026-12-09T17:28:32Z"
+    },
+    {
+      "address": "G6bHWdXBWd956TC6YGWvL53QUx9cCZtm5fLE9VjqF3oD",
+      "dex": "pump-fun",
+      "name": "Ho-Pe / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5TuPsSpANX4jjBD6LkXvndCJ1VVBzZ31FmYpa3dDcPFy",
+      "createdAt": "2026-12-09T16:34:19Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

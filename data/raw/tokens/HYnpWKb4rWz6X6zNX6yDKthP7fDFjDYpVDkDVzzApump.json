@@ -1,0 +1,38 @@
+{
+  "address": "HYnpWKb4rWz6X6zNX6yDKthP7fDFjDYpVDkDVzzApump",
+  "kind": "token",
+  "mint": "HYnpWKb4rWz6X6zNX6yDKthP7fDFjDYpVDkDVzzApump",
+  "meta": {
+    "address": "HYnpWKb4rWz6X6zNX6yDKthP7fDFjDYpVDkDVzzApump",
+    "name": "Vaguepost King",
+    "symbol": "Vague",
+    "imageUrl": "https://assets.geckoterminal.com/1qmy7mdet4s2jonv5fdbyr6aybx2"
+  },
+  "pools": [
+    {
+      "address": "AFBLPVgJG12Q6w5PAjMPJrp3kTRWHk1RojcoFKFC3dRV",
+      "dex": "pumpswap",
+      "name": "Vague / SOL",
+      "reserveUsd": 1380.3494,
+      "baseTokenAddress": "HYnpWKb4rWz6X6zNX6yDKthP7fDFjDYpVDkDVzzApump",
+      "createdAt": "2026-12-03T13:32:26Z"
+    },
+    {
+      "address": "13QpQMrcu4U66ZUcdf6b8RrdxbUL3uUfrBunVzfnmtZ5",
+      "dex": "pump-fun",
+      "name": "VAGUEMAS / Vague",
+      "reserveUsd": 534.7919,
+      "baseTokenAddress": "8cYnduJensaPfiphAsRPS7vkpNHWjeBgVSKKdU5apump",
+      "createdAt": "2026-12-03T14:39:27Z"
+    },
+    {
+      "address": "Gk2Vhvx53kX8G8ZZ7PSHpzzZMYMc4BJaVhhaVtPGEbyN",
+      "dex": "pump-fun",
+      "name": "Vague / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HYnpWKb4rWz6X6zNX6yDKthP7fDFjDYpVDkDVzzApump",
+      "createdAt": "2026-12-03T13:12:01Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

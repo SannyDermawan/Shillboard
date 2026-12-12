@@ -1,0 +1,46 @@
+{
+  "address": "9F3cYEdZSw3BeNerZafSsDoqBoefRg5QTAPos2vjpump",
+  "kind": "token",
+  "mint": "9F3cYEdZSw3BeNerZafSsDoqBoefRg5QTAPos2vjpump",
+  "meta": {
+    "address": "9F3cYEdZSw3BeNerZafSsDoqBoefRg5QTAPos2vjpump",
+    "name": "luticoin",
+    "symbol": "luticoin",
+    "imageUrl": "https://assets.geckoterminal.com/aa3b90tgnpzg0bquqdbfm94jre4l"
+  },
+  "pools": [
+    {
+      "address": "Hdn79hLCoMbZMneoNBe8cbbefGTtXccokKRSDMzQcRwS",
+      "dex": "pumpswap",
+      "name": "luticoin / SOL",
+      "reserveUsd": 6421.7361,
+      "baseTokenAddress": "9F3cYEdZSw3BeNerZafSsDoqBoefRg5QTAPos2vjpump",
+      "createdAt": "2026-12-04T20:40:54Z"
+    },
+    {
+      "address": "Fx37PNKaxDL7YZY2QP2thzaBXZyxThdvFfnAkAuJVNe4",
+      "dex": "pump-fun",
+      "name": "luticoin / SOL",
+      "reserveUsd": 5146.8625,
+      "baseTokenAddress": "9F3cYEdZSw3BeNerZafSsDoqBoefRg5QTAPos2vjpump",
+      "createdAt": "2026-12-04T16:15:23Z"
+    },
+    {
+      "address": "38wPkWk1P1qBoPfm49xk9BExQm4cQxXkNCewnNdYvh7T",
+      "dex": "pump-fun",
+      "name": "ROBRUN / luticoin",
+      "reserveUsd": 568.5019,
+      "baseTokenAddress": "DXmm6W3rirECwnF5xfXZVVEwEBgvVWBNf8MpwMuhpump",
+      "createdAt": "2026-12-04T22:17:40Z"
+    },
+    {
+      "address": "2ta8RHCmmufczLNr9nB8KDzXYzomGqRT9MVzKud1RPuE",
+      "dex": "meteora-damm-v2",
+      "name": "luticoin / SOL",
+      "reserveUsd": 9.12431892205133e-7,
+      "baseTokenAddress": "9F3cYEdZSw3BeNerZafSsDoqBoefRg5QTAPos2vjpump",
+      "createdAt": "2026-12-04T20:41:49Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

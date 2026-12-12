@@ -1,0 +1,38 @@
+{
+  "address": "3e4KNV6aPTtGks2cd7HNN6UFxPC3u2PC93WyFFcSpump",
+  "kind": "token",
+  "mint": "3e4KNV6aPTtGks2cd7HNN6UFxPC3u2PC93WyFFcSpump",
+  "meta": {
+    "address": "3e4KNV6aPTtGks2cd7HNN6UFxPC3u2PC93WyFFcSpump",
+    "name": "SlabScope",
+    "symbol": "SLAB",
+    "imageUrl": "https://assets.geckoterminal.com/jkn5hstyqp018x3e3qzc1h4uj9a3"
+  },
+  "pools": [
+    {
+      "address": "GLqzzXGYZ1WwtDiqWzTG56pWSV9MA532HUvdEA7xtMkZ",
+      "dex": "pumpswap",
+      "name": "SLAB / SOL",
+      "reserveUsd": 1574.2558,
+      "baseTokenAddress": "3e4KNV6aPTtGks2cd7HNN6UFxPC3u2PC93WyFFcSpump",
+      "createdAt": "2026-11-11T22:10:50Z"
+    },
+    {
+      "address": "67Xx1M1rBvVGZezQ13xmVpexBgWeNz9cdxExXqY2Byt6",
+      "dex": "meteora-damm-v2",
+      "name": "SLAB / SOL",
+      "reserveUsd": 8.30932218474348e-8,
+      "baseTokenAddress": "3e4KNV6aPTtGks2cd7HNN6UFxPC3u2PC93WyFFcSpump",
+      "createdAt": "2026-11-11T22:08:07Z"
+    },
+    {
+      "address": "DRsxbNpYwqkjmPzWVpBfdeF7ZAEP84LiNKoBfTFmHea9",
+      "dex": "pump-fun",
+      "name": "SLAB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3e4KNV6aPTtGks2cd7HNN6UFxPC3u2PC93WyFFcSpump",
+      "createdAt": "2026-11-11T22:05:09Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

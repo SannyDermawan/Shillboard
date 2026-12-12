@@ -1,0 +1,30 @@
+{
+  "address": "C2jtPYHj1e4TcqDkzS1SxiryMgntePSRYWrr8Pfrpump",
+  "kind": "token",
+  "mint": "C2jtPYHj1e4TcqDkzS1SxiryMgntePSRYWrr8Pfrpump",
+  "meta": {
+    "address": "C2jtPYHj1e4TcqDkzS1SxiryMgntePSRYWrr8Pfrpump",
+    "name": "Panik",
+    "symbol": "PANIK",
+    "imageUrl": "https://assets.geckoterminal.com/iy816ql10y1k3b20cb393x0yexvg"
+  },
+  "pools": [
+    {
+      "address": "CRrRPA7HAxgk1Ez2HkR1W8LVWxnjgPgcDJu7pzshzFyp",
+      "dex": "pumpswap",
+      "name": "PANIK / SOL",
+      "reserveUsd": 1234.3179,
+      "baseTokenAddress": "C2jtPYHj1e4TcqDkzS1SxiryMgntePSRYWrr8Pfrpump",
+      "createdAt": "2026-12-10T21:42:28Z"
+    },
+    {
+      "address": "3fGMT8DE3t16HDsDvxE6cpwHTrrNEcXJKnAPj9NBUc6M",
+      "dex": "pump-fun",
+      "name": "PANIK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "C2jtPYHj1e4TcqDkzS1SxiryMgntePSRYWrr8Pfrpump",
+      "createdAt": "2026-12-10T21:41:25Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

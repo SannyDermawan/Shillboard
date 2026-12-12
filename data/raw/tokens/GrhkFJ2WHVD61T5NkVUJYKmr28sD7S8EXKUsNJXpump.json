@@ -1,0 +1,54 @@
+{
+  "address": "GrhkFJ2WHVD61T5NkVUJYKmr28sD7S8EXKUsNJXpump",
+  "kind": "token",
+  "mint": "GrhkFJ2WHVD61T5NkVUJYKmr28sD7S8EXKUsNJXpump",
+  "meta": {
+    "address": "GrhkFJ2WHVD61T5NkVUJYKmr28sD7S8EXKUsNJXpump",
+    "name": "Quantum Intelligence",
+    "symbol": "QI",
+    "imageUrl": "https://assets.geckoterminal.com/12gu0f79vb1wcym506hb279gshlq"
+  },
+  "pools": [
+    {
+      "address": "jvo9URd4YaoEsLmF3V1MUNKarhVb2UYXrKczTu3xcRg",
+      "dex": "pumpswap",
+      "name": "QI / SOL",
+      "reserveUsd": 1201.3789,
+      "baseTokenAddress": "GrhkFJ2WHVD61T5NkVUJYKmr28sD7S8EXKUsNJXpump",
+      "createdAt": "2026-12-03T15:54:24Z"
+    },
+    {
+      "address": "ErwQDj9WPUDsp8au4doFzU9wgqCP13c4Zv5uHE3mNUkP",
+      "dex": "meteora-damm-v2",
+      "name": "QI / SOL",
+      "reserveUsd": 1.70012030991331e-7,
+      "baseTokenAddress": "GrhkFJ2WHVD61T5NkVUJYKmr28sD7S8EXKUsNJXpump",
+      "createdAt": "2026-12-03T16:02:34Z"
+    },
+    {
+      "address": "CcPSY3cVvtZpPQQNjUS9h8KkhPSNVMb6unCz2D9qtz7Z",
+      "dex": "pump-fun",
+      "name": "QI / QI",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EQLi3sPkDyjxT7Z4aE2mxDHRgGsYMTrW2WkWEQL3pump",
+      "createdAt": "2026-12-03T15:56:38Z"
+    },
+    {
+      "address": "GZyQFU4ZwPPGCgh22m4VU4pk5xJz9HgvVxGFvPXSgwXg",
+      "dex": "pump-fun",
+      "name": "QI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GrhkFJ2WHVD61T5NkVUJYKmr28sD7S8EXKUsNJXpump",
+      "createdAt": "2026-12-03T15:54:24Z"
+    },
+    {
+      "address": "GdtB1E9FUPEePfNoPtc2kDRXr4wDfSnbWGC2WB7vDpdG",
+      "dex": "pump-fun",
+      "name": "OI / QI",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6EEbybWsMZ6HtELt3nDek1iHDsWTNRPvp9eFuAmApump",
+      "createdAt": "2026-12-03T16:00:02Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

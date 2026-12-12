@@ -1,0 +1,30 @@
+{
+  "address": "GozrE22pYMJXDtouhvKEZpKgnajsbxhFCAzE2fYbpump",
+  "kind": "token",
+  "mint": "GozrE22pYMJXDtouhvKEZpKgnajsbxhFCAzE2fYbpump",
+  "meta": {
+    "address": "GozrE22pYMJXDtouhvKEZpKgnajsbxhFCAzE2fYbpump",
+    "name": "Sentry",
+    "symbol": "SENTRY",
+    "imageUrl": "https://assets.geckoterminal.com/olq5nllgo2tvnioicedvey2eq2p5"
+  },
+  "pools": [
+    {
+      "address": "C1g8wLu55QYKuarJKd1yzCvwYTFDViKAbkv5phA7NRE5",
+      "dex": "pumpswap",
+      "name": "SENTRY / SOL",
+      "reserveUsd": 1356.4505,
+      "baseTokenAddress": "GozrE22pYMJXDtouhvKEZpKgnajsbxhFCAzE2fYbpump",
+      "createdAt": "2026-12-03T02:16:40Z"
+    },
+    {
+      "address": "66NGD9FGipNP73EGS8ARacjYsbMAFkNE65ecpVSDu4jA",
+      "dex": "pump-fun",
+      "name": "SENTRY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GozrE22pYMJXDtouhvKEZpKgnajsbxhFCAzE2fYbpump",
+      "createdAt": "2026-12-03T02:09:42Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

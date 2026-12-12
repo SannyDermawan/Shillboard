@@ -1,0 +1,38 @@
+{
+  "address": "7gVRRAdKxh9dEMLwsj5xoLrWCNjWoXDHac4FYnxEpump",
+  "kind": "token",
+  "mint": "7gVRRAdKxh9dEMLwsj5xoLrWCNjWoXDHac4FYnxEpump",
+  "meta": {
+    "address": "7gVRRAdKxh9dEMLwsj5xoLrWCNjWoXDHac4FYnxEpump",
+    "name": "Pepe Doge",
+    "symbol": "POGE",
+    "imageUrl": "https://assets.geckoterminal.com/rg5ejs7xak42jj5w3eoxhdhar9lq"
+  },
+  "pools": [
+    {
+      "address": "3wa93L8rnC8uq8wu6iUcLrQLJsyUem9gokgDCirTozLY",
+      "dex": "pumpswap",
+      "name": "POGE / SOL",
+      "reserveUsd": 1614.6445,
+      "baseTokenAddress": "7gVRRAdKxh9dEMLwsj5xoLrWCNjWoXDHac4FYnxEpump",
+      "createdAt": "2026-12-06T05:34:43Z"
+    },
+    {
+      "address": "5N3yRNGTFzwbez7QM5QKURxxrjcrmu6n4DGn98TUo1zz",
+      "dex": "meteora-damm-v2",
+      "name": "POGE / SOL",
+      "reserveUsd": 5.3411013796238e-7,
+      "baseTokenAddress": "7gVRRAdKxh9dEMLwsj5xoLrWCNjWoXDHac4FYnxEpump",
+      "createdAt": "2026-12-06T05:46:00Z"
+    },
+    {
+      "address": "5phFB2nSA5oo4kDdkR4nR9YX2gpNgbRqdbtymWL5LSkr",
+      "dex": "pump-fun",
+      "name": "POGE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7gVRRAdKxh9dEMLwsj5xoLrWCNjWoXDHac4FYnxEpump",
+      "createdAt": "2026-12-06T05:34:34Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

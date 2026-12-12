@@ -1,0 +1,30 @@
+{
+  "address": "HAkB9TVBrwpb8xcenkF6Swuahw84mGUMznLfrpEJpump",
+  "kind": "token",
+  "mint": "HAkB9TVBrwpb8xcenkF6Swuahw84mGUMznLfrpEJpump",
+  "meta": {
+    "address": "HAkB9TVBrwpb8xcenkF6Swuahw84mGUMznLfrpEJpump",
+    "name": "Stripecoin",
+    "symbol": "STRIPE",
+    "imageUrl": "https://assets.geckoterminal.com/mthsmzsqrko4ns3t1koqucwpja2n"
+  },
+  "pools": [
+    {
+      "address": "D8S6RwNrmiPnD48kuUUeUUqbXgwebdtDc7T5mFSn1tmR",
+      "dex": "meteora-damm-v2",
+      "name": "STRIPE / SOL",
+      "reserveUsd": 0.00000118819226474891,
+      "baseTokenAddress": "HAkB9TVBrwpb8xcenkF6Swuahw84mGUMznLfrpEJpump",
+      "createdAt": "2026-11-10T14:59:38Z"
+    },
+    {
+      "address": "67rV6UyhT7QkWjVjAZrQ7wxboyp67jgmgj43fRq2MQaq",
+      "dex": "pump-fun",
+      "name": "STRIPE / ZEC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HAkB9TVBrwpb8xcenkF6Swuahw84mGUMznLfrpEJpump",
+      "createdAt": "2026-11-10T14:53:58Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

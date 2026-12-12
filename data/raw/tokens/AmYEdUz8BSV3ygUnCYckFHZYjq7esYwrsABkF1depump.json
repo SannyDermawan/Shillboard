@@ -1,0 +1,38 @@
+{
+  "address": "AmYEdUz8BSV3ygUnCYckFHZYjq7esYwrsABkF1depump",
+  "kind": "token",
+  "mint": "AmYEdUz8BSV3ygUnCYckFHZYjq7esYwrsABkF1depump",
+  "meta": {
+    "address": "AmYEdUz8BSV3ygUnCYckFHZYjq7esYwrsABkF1depump",
+    "name": "Cash Dog",
+    "symbol": "CASHDOG",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "B8rPmsk5je1mTsdLTFYXnFs4w8TmvmtWzBk3bZXx1tWW",
+      "dex": "pumpswap",
+      "name": "CASHDOG / SOL",
+      "reserveUsd": 1408.5272,
+      "baseTokenAddress": "AmYEdUz8BSV3ygUnCYckFHZYjq7esYwrsABkF1depump",
+      "createdAt": "2026-11-07T14:09:07Z"
+    },
+    {
+      "address": "LPrEf79Sopk3jnF2R4Vi6rQWUG5Gd8kWot83CoFXPR1",
+      "dex": "pump-fun",
+      "name": "CASHCAT20 / CASHDOG",
+      "reserveUsd": 1130.3485,
+      "baseTokenAddress": "AjpLb6xor5hvmZqaJmSJeVMhUnEy4k4wNY4jPohWpump",
+      "createdAt": "2026-11-07T14:13:13Z"
+    },
+    {
+      "address": "mTgJdvtn7nBYutoTBk9pYJNWeQXoCyaFtrP7qvyQWEn",
+      "dex": "pump-fun",
+      "name": "CASHDOG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AmYEdUz8BSV3ygUnCYckFHZYjq7esYwrsABkF1depump",
+      "createdAt": "2026-11-07T13:53:24Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

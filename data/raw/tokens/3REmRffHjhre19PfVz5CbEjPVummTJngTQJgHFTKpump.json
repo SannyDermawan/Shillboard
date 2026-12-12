@@ -1,0 +1,30 @@
+{
+  "address": "3REmRffHjhre19PfVz5CbEjPVummTJngTQJgHFTKpump",
+  "kind": "token",
+  "mint": "3REmRffHjhre19PfVz5CbEjPVummTJngTQJgHFTKpump",
+  "meta": {
+    "address": "3REmRffHjhre19PfVz5CbEjPVummTJngTQJgHFTKpump",
+    "name": "Cupsey The Grindoor",
+    "symbol": "GRINDOOR",
+    "imageUrl": "https://assets.geckoterminal.com/9fti6ff3365hu2x8b1tuwmp2tue7"
+  },
+  "pools": [
+    {
+      "address": "CghVxvYV3LPY13aVyVujE8gKoLQfibGR27g5QnGLajnR",
+      "dex": "pumpswap",
+      "name": "GRINDOOR / SOL",
+      "reserveUsd": 1206.4083,
+      "baseTokenAddress": "3REmRffHjhre19PfVz5CbEjPVummTJngTQJgHFTKpump",
+      "createdAt": "2026-12-08T02:20:44Z"
+    },
+    {
+      "address": "GEJWX3tcAWW2UTdx5oTeLtUGHEVZotngYczJw5HPnvh2",
+      "dex": "pump-fun",
+      "name": "GRINDOOR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3REmRffHjhre19PfVz5CbEjPVummTJngTQJgHFTKpump",
+      "createdAt": "2026-12-08T02:20:44Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

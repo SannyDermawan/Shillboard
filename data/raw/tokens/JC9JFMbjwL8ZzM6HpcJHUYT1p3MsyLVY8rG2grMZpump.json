@@ -1,0 +1,38 @@
+{
+  "address": "JC9JFMbjwL8ZzM6HpcJHUYT1p3MsyLVY8rG2grMZpump",
+  "kind": "token",
+  "mint": "JC9JFMbjwL8ZzM6HpcJHUYT1p3MsyLVY8rG2grMZpump",
+  "meta": {
+    "address": "JC9JFMbjwL8ZzM6HpcJHUYT1p3MsyLVY8rG2grMZpump",
+    "name": "Quantum Sphinx",
+    "symbol": "QSPHINX",
+    "imageUrl": "https://assets.geckoterminal.com/2s2a6pg3z8yam7enwc5lfcy6dhlp"
+  },
+  "pools": [
+    {
+      "address": "DeE63m3SzW1969q3PaDtKFcVyDi8J4KKKjYbqCo6v7g6",
+      "dex": "pumpswap",
+      "name": "QSPHINX / SOL",
+      "reserveUsd": 1878.1431,
+      "baseTokenAddress": "JC9JFMbjwL8ZzM6HpcJHUYT1p3MsyLVY8rG2grMZpump",
+      "createdAt": "2026-10-10T08:51:49Z"
+    },
+    {
+      "address": "JDDMCwawkLJoveXfD8NSqwjXLsYGXqYxVsfvnKKt5sUA",
+      "dex": "meteora",
+      "name": "QSPHINX / SOL",
+      "reserveUsd": 179.5558,
+      "baseTokenAddress": "JC9JFMbjwL8ZzM6HpcJHUYT1p3MsyLVY8rG2grMZpump",
+      "createdAt": "2026-10-10T09:07:31Z"
+    },
+    {
+      "address": "EYM1Hwx6StB8b4Pb5HFvk9tuQnHxfs8Rr2TCeuvuT8y6",
+      "dex": "pump-fun",
+      "name": "QSPHINX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "JC9JFMbjwL8ZzM6HpcJHUYT1p3MsyLVY8rG2grMZpump",
+      "createdAt": "2026-10-10T08:07:35Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

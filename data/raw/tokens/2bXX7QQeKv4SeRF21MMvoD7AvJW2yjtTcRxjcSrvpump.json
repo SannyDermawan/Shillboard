@@ -1,0 +1,30 @@
+{
+  "address": "2bXX7QQeKv4SeRF21MMvoD7AvJW2yjtTcRxjcSrvpump",
+  "kind": "token",
+  "mint": "2bXX7QQeKv4SeRF21MMvoD7AvJW2yjtTcRxjcSrvpump",
+  "meta": {
+    "address": "2bXX7QQeKv4SeRF21MMvoD7AvJW2yjtTcRxjcSrvpump",
+    "name": "Return To Memes",
+    "symbol": "RTM",
+    "imageUrl": "https://assets.geckoterminal.com/h6udly95unhvabekobs2f3yzfbc7"
+  },
+  "pools": [
+    {
+      "address": "EaGQ6mB1zupgCk11gdCBrNriXpTgEL5rh7V1yhZE8zcc",
+      "dex": "pumpswap",
+      "name": "RTM / SOL",
+      "reserveUsd": 1657.4967,
+      "baseTokenAddress": "2bXX7QQeKv4SeRF21MMvoD7AvJW2yjtTcRxjcSrvpump",
+      "createdAt": "2026-12-10T22:11:18Z"
+    },
+    {
+      "address": "4M3bJrHnuw4tkBgxAs8GmQuQXCVAsn4hrWffgvGxwuNo",
+      "dex": "pump-fun",
+      "name": "RTM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2bXX7QQeKv4SeRF21MMvoD7AvJW2yjtTcRxjcSrvpump",
+      "createdAt": "2026-12-10T22:05:38Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

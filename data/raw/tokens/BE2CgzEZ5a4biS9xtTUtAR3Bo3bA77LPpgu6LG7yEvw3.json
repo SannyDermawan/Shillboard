@@ -1,0 +1,38 @@
+{
+  "address": "BE2CgzEZ5a4biS9xtTUtAR3Bo3bA77LPpgu6LG7yEvw3",
+  "kind": "token",
+  "mint": "BE2CgzEZ5a4biS9xtTUtAR3Bo3bA77LPpgu6LG7yEvw3",
+  "meta": {
+    "address": "BE2CgzEZ5a4biS9xtTUtAR3Bo3bA77LPpgu6LG7yEvw3",
+    "name": "MarsCoin",
+    "symbol": "MarsCoin",
+    "imageUrl": "https://assets.geckoterminal.com/bh5o78z3ijin8vfcq2fs1w0xymnz"
+  },
+  "pools": [
+    {
+      "address": "GLEFE9qnzWRUJbvqF1UsfKNYBh3hr5ZfQ8A5sKHMzdoB",
+      "dex": "meteora",
+      "name": "MarsCoin / SOL",
+      "reserveUsd": 6.7991,
+      "baseTokenAddress": "BE2CgzEZ5a4biS9xtTUtAR3Bo3bA77LPpgu6LG7yEvw3",
+      "createdAt": "2026-10-30T14:57:43Z"
+    },
+    {
+      "address": "3cBQxyQnfwesYJcyMapCSjrhoYZZpUVw9a3umarBG5TB",
+      "dex": "meteora-damm-v2",
+      "name": "MarsCoin / SOL",
+      "reserveUsd": 0.00000297292215632368,
+      "baseTokenAddress": "BE2CgzEZ5a4biS9xtTUtAR3Bo3bA77LPpgu6LG7yEvw3",
+      "createdAt": "2026-10-30T06:59:07Z"
+    },
+    {
+      "address": "14tgvNGNzQ1KoXF9d8LDMyhgC6VYjgwrKZKfkCw9hdWj",
+      "dex": "pump-fun",
+      "name": "MarsCoin / NEURALINK",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BE2CgzEZ5a4biS9xtTUtAR3Bo3bA77LPpgu6LG7yEvw3",
+      "createdAt": "2026-10-30T06:28:27Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

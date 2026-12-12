@@ -1,0 +1,30 @@
+{
+  "address": "Zg9pp4RrEmExZGC9tnytVUBibCYDVmbvtGPfpwzpump",
+  "kind": "token",
+  "mint": "Zg9pp4RrEmExZGC9tnytVUBibCYDVmbvtGPfpwzpump",
+  "meta": {
+    "address": "Zg9pp4RrEmExZGC9tnytVUBibCYDVmbvtGPfpwzpump",
+    "name": "Mymo",
+    "symbol": "Mymo",
+    "imageUrl": "https://assets.geckoterminal.com/z14chfv97bqcp1qskuxfh7crlaod"
+  },
+  "pools": [
+    {
+      "address": "9U9kS7fTCCnVesxeSBSqyNRVDZiGsF9CYL3js5W53wHR",
+      "dex": "pumpswap",
+      "name": "Mymo / SOL",
+      "reserveUsd": 1274.7678,
+      "baseTokenAddress": "Zg9pp4RrEmExZGC9tnytVUBibCYDVmbvtGPfpwzpump",
+      "createdAt": "2026-12-08T17:54:38Z"
+    },
+    {
+      "address": "Ebfs6Rh6HA1hJ7my1uNdELG85ErxLBcQy5MPBrhW9z5M",
+      "dex": "pump-fun",
+      "name": "Mymo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Zg9pp4RrEmExZGC9tnytVUBibCYDVmbvtGPfpwzpump",
+      "createdAt": "2026-12-08T17:41:55Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

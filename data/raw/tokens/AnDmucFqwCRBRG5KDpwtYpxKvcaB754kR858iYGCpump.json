@@ -1,0 +1,30 @@
+{
+  "address": "AnDmucFqwCRBRG5KDpwtYpxKvcaB754kR858iYGCpump",
+  "kind": "token",
+  "mint": "AnDmucFqwCRBRG5KDpwtYpxKvcaB754kR858iYGCpump",
+  "meta": {
+    "address": "AnDmucFqwCRBRG5KDpwtYpxKvcaB754kR858iYGCpump",
+    "name": "The Latverian Franc",
+    "symbol": "LFranc",
+    "imageUrl": "https://assets.geckoterminal.com/rx8xmne3wnicksgztdc4fxm8pkbp"
+  },
+  "pools": [
+    {
+      "address": "A53iLBvCSDResfCd2CnWLbMkB6mAcjGm7pMqKU2R3Pv7",
+      "dex": "pumpswap",
+      "name": "LFranc / SOL",
+      "reserveUsd": 1781.7514,
+      "baseTokenAddress": "AnDmucFqwCRBRG5KDpwtYpxKvcaB754kR858iYGCpump",
+      "createdAt": "2026-12-05T02:01:20Z"
+    },
+    {
+      "address": "4pQAautbn6snE44K77u7fkwDdBVGiG1ckQjg8VryJJQg",
+      "dex": "pump-fun",
+      "name": "LFranc / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AnDmucFqwCRBRG5KDpwtYpxKvcaB754kR858iYGCpump",
+      "createdAt": "2026-11-23T01:36:34Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,46 @@
+{
+  "address": "A4MFegWy13iy5rumTBy3smFwzQ1iXP3pfHe3bqnQpump",
+  "kind": "token",
+  "mint": "A4MFegWy13iy5rumTBy3smFwzQ1iXP3pfHe3bqnQpump",
+  "meta": {
+    "address": "A4MFegWy13iy5rumTBy3smFwzQ1iXP3pfHe3bqnQpump",
+    "name": "401K Coin",
+    "symbol": "401K",
+    "imageUrl": "https://assets.geckoterminal.com/n2g3vqpqe1e3vp4l2z965z4t89vt"
+  },
+  "pools": [
+    {
+      "address": "4YsPM8nFA8cyyK3vK9B27GjKN14RdiysLrXcjUgF3jnQ",
+      "dex": "pumpswap",
+      "name": "401K / SOL",
+      "reserveUsd": 1185.4041,
+      "baseTokenAddress": "A4MFegWy13iy5rumTBy3smFwzQ1iXP3pfHe3bqnQpump",
+      "createdAt": "2026-12-09T16:09:49Z"
+    },
+    {
+      "address": "FAfLfH8bj6iPb1fpbTo4ry5cb6E3AFpRjTQbF7hD99LQ",
+      "dex": "meteora",
+      "name": "401K / SOL",
+      "reserveUsd": 205.326,
+      "baseTokenAddress": "A4MFegWy13iy5rumTBy3smFwzQ1iXP3pfHe3bqnQpump",
+      "createdAt": "2026-12-09T16:11:44Z"
+    },
+    {
+      "address": "AXWk2htwi2XSEWFCLuu4J3ABwds3xJescwfaEdiswH8n",
+      "dex": "meteora-damm-v2",
+      "name": "401K / SOL",
+      "reserveUsd": 1.87686989389549e-7,
+      "baseTokenAddress": "A4MFegWy13iy5rumTBy3smFwzQ1iXP3pfHe3bqnQpump",
+      "createdAt": "2026-12-09T16:12:51Z"
+    },
+    {
+      "address": "HBSjchSABmKWCNQWxTgzkPEqAv6QxUcPqa5C2cLF6aCw",
+      "dex": "pump-fun",
+      "name": "401K / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "A4MFegWy13iy5rumTBy3smFwzQ1iXP3pfHe3bqnQpump",
+      "createdAt": "2026-12-09T16:08:21Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

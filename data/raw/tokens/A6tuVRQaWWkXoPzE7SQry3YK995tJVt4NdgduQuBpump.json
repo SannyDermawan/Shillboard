@@ -1,0 +1,38 @@
+{
+  "address": "A6tuVRQaWWkXoPzE7SQry3YK995tJVt4NdgduQuBpump",
+  "kind": "token",
+  "mint": "A6tuVRQaWWkXoPzE7SQry3YK995tJVt4NdgduQuBpump",
+  "meta": {
+    "address": "A6tuVRQaWWkXoPzE7SQry3YK995tJVt4NdgduQuBpump",
+    "name": "Santa Claus",
+    "symbol": "SANTA",
+    "imageUrl": "https://assets.geckoterminal.com/4njrpp48etvd5juos61ghweuhjp5"
+  },
+  "pools": [
+    {
+      "address": "3CJFqxCtyduMu4teKAY7rKdofTiytA2SGfDU9tKZE8Ma",
+      "dex": "pumpswap",
+      "name": "SANTA / KOx",
+      "reserveUsd": 7716.334,
+      "baseTokenAddress": "A6tuVRQaWWkXoPzE7SQry3YK995tJVt4NdgduQuBpump",
+      "createdAt": "2026-11-19T21:59:54Z"
+    },
+    {
+      "address": "Een2qK3h4Daaym3vFQY5vmfdL7EHZUacFg8kfDLBRnRL",
+      "dex": "orca",
+      "name": "SANTA / SOL",
+      "reserveUsd": 60.0375,
+      "baseTokenAddress": "A6tuVRQaWWkXoPzE7SQry3YK995tJVt4NdgduQuBpump",
+      "createdAt": "2026-11-20T21:57:13Z"
+    },
+    {
+      "address": "GURdjaSRzr1MWxQmLH21zvuTMLjiPqNuqCdhjvuMadEx",
+      "dex": "pump-fun",
+      "name": "SANTA / KOx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "A6tuVRQaWWkXoPzE7SQry3YK995tJVt4NdgduQuBpump",
+      "createdAt": "2026-11-16T14:09:13Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

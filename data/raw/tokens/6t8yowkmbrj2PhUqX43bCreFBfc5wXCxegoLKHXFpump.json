@@ -1,0 +1,38 @@
+{
+  "address": "6t8yowkmbrj2PhUqX43bCreFBfc5wXCxegoLKHXFpump",
+  "kind": "token",
+  "mint": "6t8yowkmbrj2PhUqX43bCreFBfc5wXCxegoLKHXFpump",
+  "meta": {
+    "address": "6t8yowkmbrj2PhUqX43bCreFBfc5wXCxegoLKHXFpump",
+    "name": "Calypso",
+    "symbol": "Calypso",
+    "imageUrl": "https://assets.geckoterminal.com/jfd31p0i8989kmxjbnffr2h26zi5"
+  },
+  "pools": [
+    {
+      "address": "FtNoSeaBbz4tjg4RPPCeVjpYRCo6k9h1ddF53YjR1SdD",
+      "dex": "pumpswap",
+      "name": "Calypso / SOL",
+      "reserveUsd": 1365.6555,
+      "baseTokenAddress": "6t8yowkmbrj2PhUqX43bCreFBfc5wXCxegoLKHXFpump",
+      "createdAt": "2026-12-10T13:30:17Z"
+    },
+    {
+      "address": "Hg3UXQYDZqGFJfJ5bt5bTj1oWRxtxLZ9MZqfsyNLWmCV",
+      "dex": "meteora-damm-v2",
+      "name": "Calypso / SOL",
+      "reserveUsd": 2.96134744925285e-7,
+      "baseTokenAddress": "6t8yowkmbrj2PhUqX43bCreFBfc5wXCxegoLKHXFpump",
+      "createdAt": "2026-12-10T13:37:08Z"
+    },
+    {
+      "address": "NQRCeRBKU3bZVXgeNRJda7dZbq7LbWQmTGapUxTqc2L",
+      "dex": "pump-fun",
+      "name": "Calypso / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6t8yowkmbrj2PhUqX43bCreFBfc5wXCxegoLKHXFpump",
+      "createdAt": "2026-12-10T13:29:21Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

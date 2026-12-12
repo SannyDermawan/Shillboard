@@ -1,0 +1,30 @@
+{
+  "address": "B3T7zZk5RkTkWAfQNJv6XRsFeNFjhA8QiYv2ij6y1uD8",
+  "kind": "token",
+  "mint": "B3T7zZk5RkTkWAfQNJv6XRsFeNFjhA8QiYv2ij6y1uD8",
+  "meta": {
+    "address": "B3T7zZk5RkTkWAfQNJv6XRsFeNFjhA8QiYv2ij6y1uD8",
+    "name": "Hope the Macaw",
+    "symbol": "HOPE",
+    "imageUrl": "https://assets.geckoterminal.com/e7wgvm09bry8dpb722ukejr009ws"
+  },
+  "pools": [
+    {
+      "address": "44Ude77XvTPSGhdKYprnY5YXQkWC7WF7tbXgHK5xzjzZ",
+      "dex": "pump-fun",
+      "name": "HOPE / SOL",
+      "reserveUsd": 5591.24658997617,
+      "baseTokenAddress": "B3T7zZk5RkTkWAfQNJv6XRsFeNFjhA8QiYv2ij6y1uD8",
+      "createdAt": "2026-11-24T16:54:03Z"
+    },
+    {
+      "address": "2C34Ws69ragUpenUJNXyNVgLhtLZcqvRkEcimRK19ykY",
+      "dex": "pumpswap",
+      "name": "HOPE / SOL",
+      "reserveUsd": 1577.9856,
+      "baseTokenAddress": "B3T7zZk5RkTkWAfQNJv6XRsFeNFjhA8QiYv2ij6y1uD8",
+      "createdAt": "2026-11-24T16:57:11Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

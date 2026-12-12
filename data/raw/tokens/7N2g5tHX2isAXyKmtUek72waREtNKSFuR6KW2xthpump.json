@@ -1,0 +1,30 @@
+{
+  "address": "7N2g5tHX2isAXyKmtUek72waREtNKSFuR6KW2xthpump",
+  "kind": "token",
+  "mint": "7N2g5tHX2isAXyKmtUek72waREtNKSFuR6KW2xthpump",
+  "meta": {
+    "address": "7N2g5tHX2isAXyKmtUek72waREtNKSFuR6KW2xthpump",
+    "name": "Doge Jensen",
+    "symbol": "DOJE",
+    "imageUrl": "https://assets.geckoterminal.com/3am4c5nxoostr3zrsc9my4q3i6ha"
+  },
+  "pools": [
+    {
+      "address": "DzkV6xvkpPDDYHHUk2bCNt4yoXwF1wAvcLDyV4ifNKmr",
+      "dex": "pumpswap",
+      "name": "DOJE / SOL",
+      "reserveUsd": 1721.3943,
+      "baseTokenAddress": "7N2g5tHX2isAXyKmtUek72waREtNKSFuR6KW2xthpump",
+      "createdAt": "2026-11-14T23:27:50Z"
+    },
+    {
+      "address": "4LHiXYzvaDSGP91EYht6SF7dBofVxNUZ45wLJ3hwpqni",
+      "dex": "pump-fun",
+      "name": "DOJE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7N2g5tHX2isAXyKmtUek72waREtNKSFuR6KW2xthpump",
+      "createdAt": "2026-11-14T23:27:50Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

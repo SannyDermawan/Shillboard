@@ -1,0 +1,30 @@
+{
+  "address": "2oDTupg1k9UM6UtMsDE5fgKTBvi9rLKsSDvBgWZ9pump",
+  "kind": "token",
+  "mint": "2oDTupg1k9UM6UtMsDE5fgKTBvi9rLKsSDvBgWZ9pump",
+  "meta": {
+    "address": "2oDTupg1k9UM6UtMsDE5fgKTBvi9rLKsSDvBgWZ9pump",
+    "name": "Rex Coin",
+    "symbol": "Rex",
+    "imageUrl": "https://assets.geckoterminal.com/kgo6ubemsq7rw7lx60xeimotjeio"
+  },
+  "pools": [
+    {
+      "address": "D394kf4mt79RbWAPaFRci3JvWycMeDoc2GkSyubG8uNm",
+      "dex": "meteora-damm-v2",
+      "name": "Rex / SOL",
+      "reserveUsd": 5.61403486873784e-7,
+      "baseTokenAddress": "2oDTupg1k9UM6UtMsDE5fgKTBvi9rLKsSDvBgWZ9pump",
+      "createdAt": "2026-11-12T00:53:26Z"
+    },
+    {
+      "address": "DtmSJ3gcumKCgQHzqwDaHdjSbBXwUbD6RZSDa87xYTVK",
+      "dex": "pump-fun",
+      "name": "Rex / Max",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2oDTupg1k9UM6UtMsDE5fgKTBvi9rLKsSDvBgWZ9pump",
+      "createdAt": "2026-11-12T00:42:31Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

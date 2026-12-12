@@ -1,0 +1,38 @@
+{
+  "address": "5KtxmGhFfy6QaoU3Qtu2ouweqq1qfXfNZHg3CJH7y6ea",
+  "kind": "token",
+  "mint": "5KtxmGhFfy6QaoU3Qtu2ouweqq1qfXfNZHg3CJH7y6ea",
+  "meta": {
+    "address": "5KtxmGhFfy6QaoU3Qtu2ouweqq1qfXfNZHg3CJH7y6ea",
+    "name": "Zero Gap",
+    "symbol": "ZGAP",
+    "imageUrl": "https://assets.geckoterminal.com/1d3y6e9eap0zhe5h8b87u6vtpe3f"
+  },
+  "pools": [
+    {
+      "address": "5Y889k2E1EF2UmVPZQgC83bXvk6KZ5JQNxmKDSTEkaki",
+      "dex": "meteora-damm-v2",
+      "name": "ZGAP / SOL",
+      "reserveUsd": 2693.7247,
+      "baseTokenAddress": "5KtxmGhFfy6QaoU3Qtu2ouweqq1qfXfNZHg3CJH7y6ea",
+      "createdAt": "2026-10-25T14:22:35Z"
+    },
+    {
+      "address": "Fv53nPsPUj9rbKNbjrQAjF5YjtGZjVPNRi4f6nTcYaR",
+      "dex": "meteora",
+      "name": "ZGAP / SOL",
+      "reserveUsd": 69.9578,
+      "baseTokenAddress": "5KtxmGhFfy6QaoU3Qtu2ouweqq1qfXfNZHg3CJH7y6ea",
+      "createdAt": "2026-10-25T16:39:38Z"
+    },
+    {
+      "address": "CKvY15zjJjKQtgGqAVDWaxNUEKwFE2WaysHYoX79z5uN",
+      "dex": "meteora-damm-v2",
+      "name": "ZGAP / SOL",
+      "reserveUsd": 0.0000602021129455014,
+      "baseTokenAddress": "5KtxmGhFfy6QaoU3Qtu2ouweqq1qfXfNZHg3CJH7y6ea",
+      "createdAt": "2026-10-26T12:59:45Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

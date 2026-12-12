@@ -1,0 +1,38 @@
+{
+  "address": "A8e3iuWSYBcViwFHEw63L9maxhUqdDy71FqVWZRJpump",
+  "kind": "token",
+  "mint": "A8e3iuWSYBcViwFHEw63L9maxhUqdDy71FqVWZRJpump",
+  "meta": {
+    "address": "A8e3iuWSYBcViwFHEw63L9maxhUqdDy71FqVWZRJpump",
+    "name": "The Mountain Goat",
+    "symbol": "Goat",
+    "imageUrl": "https://assets.geckoterminal.com/8ncrbabkmnk9aip3hi57z2t5oa8j"
+  },
+  "pools": [
+    {
+      "address": "6cyUn5uvHHxMpLF8J27QXHzPrLG9iHZdi8xSNxjEY8cP",
+      "dex": "pumpswap",
+      "name": "Goat / SOL",
+      "reserveUsd": 10785.6418,
+      "baseTokenAddress": "A8e3iuWSYBcViwFHEw63L9maxhUqdDy71FqVWZRJpump",
+      "createdAt": "2026-12-10T03:57:34Z"
+    },
+    {
+      "address": "BBQbuTMYeBj6Y6k4MR3JkEqvZ7VF1JiL8RwF9CKJnm8D",
+      "dex": "meteora-dlmm-pro",
+      "name": "Goat / SOL",
+      "reserveUsd": 0.0406,
+      "baseTokenAddress": "A8e3iuWSYBcViwFHEw63L9maxhUqdDy71FqVWZRJpump",
+      "createdAt": "2026-12-10T16:21:01Z"
+    },
+    {
+      "address": "Z21jcJSh7RrrUJn4MoXadaQYwdnFqrVXXitbpN5GD2L",
+      "dex": "pump-fun",
+      "name": "Goat / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "A8e3iuWSYBcViwFHEw63L9maxhUqdDy71FqVWZRJpump",
+      "createdAt": "2026-12-09T20:22:40Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,46 @@
+{
+  "address": "AdgKxsUpJTq218bbzuSXdXVw5DvgLfM1Q8aNxC7Zpump",
+  "kind": "token",
+  "mint": "AdgKxsUpJTq218bbzuSXdXVw5DvgLfM1Q8aNxC7Zpump",
+  "meta": {
+    "address": "AdgKxsUpJTq218bbzuSXdXVw5DvgLfM1Q8aNxC7Zpump",
+    "name": "Dune: Part Three",
+    "symbol": "DUNE3",
+    "imageUrl": "https://assets.geckoterminal.com/8mb4qbn51vuylchfed5z88wk5xhd"
+  },
+  "pools": [
+    {
+      "address": "G2NcwkNzrVeRgBBrU3nh4gBwoHbVTtouUWakEbqKKi3u",
+      "dex": "meteora-damm-v2",
+      "name": "DUNE3 / SOL",
+      "reserveUsd": 18.4265,
+      "baseTokenAddress": "AdgKxsUpJTq218bbzuSXdXVw5DvgLfM1Q8aNxC7Zpump",
+      "createdAt": "2026-11-10T14:10:59Z"
+    },
+    {
+      "address": "YwQAzfB65fdGse31YUWCrVcu7MJ64eAxeN5fwg6fBr7",
+      "dex": "meteora-damm-v2",
+      "name": "DUNE3 / USDC",
+      "reserveUsd": 0.00000100132299296986,
+      "baseTokenAddress": "AdgKxsUpJTq218bbzuSXdXVw5DvgLfM1Q8aNxC7Zpump",
+      "createdAt": "2026-11-20T14:33:06Z"
+    },
+    {
+      "address": "CmxpRehiG2acty512zMzJnCu2MDmzhiqs2Z4NFBSeMZa",
+      "dex": "meteora-damm-v2",
+      "name": "DUNE3 / SOL",
+      "reserveUsd": 6.88487518334969e-8,
+      "baseTokenAddress": "AdgKxsUpJTq218bbzuSXdXVw5DvgLfM1Q8aNxC7Zpump",
+      "createdAt": "2026-11-20T14:33:06Z"
+    },
+    {
+      "address": "BBWj66qW8QCWgYvwQk7f12pwjmC8uxyVGnapfkUN1aKT",
+      "dex": "pump-fun",
+      "name": "DUNE3 / AMC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AdgKxsUpJTq218bbzuSXdXVw5DvgLfM1Q8aNxC7Zpump",
+      "createdAt": "2026-09-13T00:37:47Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

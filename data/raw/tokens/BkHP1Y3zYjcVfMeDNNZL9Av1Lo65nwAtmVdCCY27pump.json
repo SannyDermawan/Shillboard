@@ -1,0 +1,30 @@
+{
+  "address": "BkHP1Y3zYjcVfMeDNNZL9Av1Lo65nwAtmVdCCY27pump",
+  "kind": "token",
+  "mint": "BkHP1Y3zYjcVfMeDNNZL9Av1Lo65nwAtmVdCCY27pump",
+  "meta": {
+    "address": "BkHP1Y3zYjcVfMeDNNZL9Av1Lo65nwAtmVdCCY27pump",
+    "name": "Fireball-v2",
+    "symbol": "Fireball",
+    "imageUrl": "https://assets.geckoterminal.com/u76fu99nfpckjc5g557sim5nakwj"
+  },
+  "pools": [
+    {
+      "address": "DReBJyMNJZPA5Bg3D6GaYZSZ4EtxAWRP11CY6aCYVsJQ",
+      "dex": "pump-fun",
+      "name": "Fireball / SOL",
+      "reserveUsd": 1756.6627,
+      "baseTokenAddress": "BkHP1Y3zYjcVfMeDNNZL9Av1Lo65nwAtmVdCCY27pump",
+      "createdAt": "2026-11-22T13:37:16Z"
+    },
+    {
+      "address": "FioE89wgMf7iMEfZLJa3X3AZtdvucSUZf9P2rUe44AWP",
+      "dex": "meteora-damm-v2",
+      "name": "Fireball / SOL",
+      "reserveUsd": 7.02405346725516e-8,
+      "baseTokenAddress": "BkHP1Y3zYjcVfMeDNNZL9Av1Lo65nwAtmVdCCY27pump",
+      "createdAt": "2026-11-22T13:40:39Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

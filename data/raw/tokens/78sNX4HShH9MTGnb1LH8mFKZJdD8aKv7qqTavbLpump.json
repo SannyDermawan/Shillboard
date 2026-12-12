@@ -1,0 +1,30 @@
+{
+  "address": "78sNX4HShH9MTGnb1LH8mFKZJdD8aKv7qqTavbLpump",
+  "kind": "token",
+  "mint": "78sNX4HShH9MTGnb1LH8mFKZJdD8aKv7qqTavbLpump",
+  "meta": {
+    "address": "78sNX4HShH9MTGnb1LH8mFKZJdD8aKv7qqTavbLpump",
+    "name": "Clavicular Coin",
+    "symbol": "CLAVICULAR",
+    "imageUrl": "https://assets.geckoterminal.com/9vdzrd39h9d7p0c5l5xc0hqrkzoo"
+  },
+  "pools": [
+    {
+      "address": "6WB1sqytMyZfA9YL4dpb2KJ28YCF7wRHvGCMdFXNjvTA",
+      "dex": "pumpswap",
+      "name": "CLAVICULAR / SOL",
+      "reserveUsd": 1338.037,
+      "baseTokenAddress": "78sNX4HShH9MTGnb1LH8mFKZJdD8aKv7qqTavbLpump",
+      "createdAt": "2026-12-09T01:02:45Z"
+    },
+    {
+      "address": "BcVD1qa6EoQJyXdLcxpFqvEBTFDJKnWGtQbFtgGyYuWX",
+      "dex": "pump-fun",
+      "name": "CLAVICULAR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "78sNX4HShH9MTGnb1LH8mFKZJdD8aKv7qqTavbLpump",
+      "createdAt": "2026-12-09T00:59:40Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

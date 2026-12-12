@@ -1,0 +1,30 @@
+{
+  "address": "ErveptMmcN3UUoFu6Vh6kRmtgstkxD9frTF5hrK6pump",
+  "kind": "token",
+  "mint": "ErveptMmcN3UUoFu6Vh6kRmtgstkxD9frTF5hrK6pump",
+  "meta": {
+    "address": "ErveptMmcN3UUoFu6Vh6kRmtgstkxD9frTF5hrK6pump",
+    "name": "Trenchline Capital",
+    "symbol": "TRENCH",
+    "imageUrl": "https://assets.geckoterminal.com/cxeutrjs5jegjwhzigbzmewxxo78"
+  },
+  "pools": [
+    {
+      "address": "DzYwfnsmAcuNPyPbtRDjvuioKvCfzxnVcrBpsNH1zyEc",
+      "dex": "pumpswap",
+      "name": "TRENCH / SOL",
+      "reserveUsd": 1235.6334,
+      "baseTokenAddress": "ErveptMmcN3UUoFu6Vh6kRmtgstkxD9frTF5hrK6pump",
+      "createdAt": "2026-12-02T18:13:41Z"
+    },
+    {
+      "address": "BSZbZTvjGKDeuMDZQPLsPWeWEQcT3S5EXkunUmrKtSoY",
+      "dex": "pump-fun",
+      "name": "TRENCH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ErveptMmcN3UUoFu6Vh6kRmtgstkxD9frTF5hrK6pump",
+      "createdAt": "2026-12-02T17:48:33Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

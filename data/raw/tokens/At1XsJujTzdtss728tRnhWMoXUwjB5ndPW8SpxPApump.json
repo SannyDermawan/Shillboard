@@ -1,0 +1,38 @@
+{
+  "address": "At1XsJujTzdtss728tRnhWMoXUwjB5ndPW8SpxPApump",
+  "kind": "token",
+  "mint": "At1XsJujTzdtss728tRnhWMoXUwjB5ndPW8SpxPApump",
+  "meta": {
+    "address": "At1XsJujTzdtss728tRnhWMoXUwjB5ndPW8SpxPApump",
+    "name": "The Purple Bull",
+    "symbol": "TOLY",
+    "imageUrl": "https://assets.geckoterminal.com/vrblg1es2gd07ykaot4mlt397ecs"
+  },
+  "pools": [
+    {
+      "address": "C3t8tWNegfAQsuSxvJNkEGYNoPDuuaQnnkmkSmGcHaik",
+      "dex": "pump-fun",
+      "name": "TOLY / SOL",
+      "reserveUsd": 5039.1598,
+      "baseTokenAddress": "At1XsJujTzdtss728tRnhWMoXUwjB5ndPW8SpxPApump",
+      "createdAt": "2026-12-05T23:48:25Z"
+    },
+    {
+      "address": "3c2mHuk6fYoLoG7Y2y9h93q5zcpYYYjZ4aftXC8AHapT",
+      "dex": "pumpswap",
+      "name": "TOLY / SOL",
+      "reserveUsd": 1275.839,
+      "baseTokenAddress": "At1XsJujTzdtss728tRnhWMoXUwjB5ndPW8SpxPApump",
+      "createdAt": "2026-12-05T23:52:05Z"
+    },
+    {
+      "address": "Ei9eSU9JtxuvnnPSCWjxVAU8VGwuBNVu11VLpjrCDMqr",
+      "dex": "pump-fun",
+      "name": "SLINGOOR / TOLY",
+      "reserveUsd": 675.8967,
+      "baseTokenAddress": "CafdEu6ew9Gz7V1CUJ88fGz5CLf5TtMEdo161nYUpump",
+      "createdAt": "2026-12-05T23:52:53Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

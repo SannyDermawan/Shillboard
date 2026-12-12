@@ -1,0 +1,30 @@
+{
+  "address": "ACH7GW9TuyxrfHEACJs6NyHVbCRnNkRpvyt6cRHKpump",
+  "kind": "token",
+  "mint": "ACH7GW9TuyxrfHEACJs6NyHVbCRnNkRpvyt6cRHKpump",
+  "meta": {
+    "address": "ACH7GW9TuyxrfHEACJs6NyHVbCRnNkRpvyt6cRHKpump",
+    "name": "Hopecoin",
+    "symbol": "HOPE",
+    "imageUrl": "https://assets.geckoterminal.com/79g5dutcvvj654uwu0pf9xkjxi12"
+  },
+  "pools": [
+    {
+      "address": "3WeiAUc5xay1STmDewkTFFJpKrfsLQPwk75LkdmrSjkk",
+      "dex": "meteora-damm-v2",
+      "name": "HOPE / SOL",
+      "reserveUsd": 6.5148515818703e-7,
+      "baseTokenAddress": "ACH7GW9TuyxrfHEACJs6NyHVbCRnNkRpvyt6cRHKpump",
+      "createdAt": "2026-11-13T04:23:57Z"
+    },
+    {
+      "address": "2rjsXfKY911e96f9zFh7eoiaNiMViRKB2fvmefPTFPzf",
+      "dex": "pump-fun",
+      "name": "HOPE / FOOD",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ACH7GW9TuyxrfHEACJs6NyHVbCRnNkRpvyt6cRHKpump",
+      "createdAt": "2026-11-13T04:10:38Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

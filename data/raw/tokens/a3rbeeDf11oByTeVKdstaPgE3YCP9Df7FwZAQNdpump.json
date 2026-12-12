@@ -1,0 +1,38 @@
+{
+  "address": "a3rbeeDf11oByTeVKdstaPgE3YCP9Df7FwZAQNdpump",
+  "kind": "token",
+  "mint": "a3rbeeDf11oByTeVKdstaPgE3YCP9Df7FwZAQNdpump",
+  "meta": {
+    "address": "a3rbeeDf11oByTeVKdstaPgE3YCP9Df7FwZAQNdpump",
+    "name": "Baby Doge Coin",
+    "symbol": "BABYDOGE",
+    "imageUrl": "https://assets.geckoterminal.com/sd7z106zilaawc5lgamuul7boib8"
+  },
+  "pools": [
+    {
+      "address": "HrhPq7xFc1YkDkhnP6fxKK4mm6PUYsARUTwPdjJLaTUg",
+      "dex": "pumpswap",
+      "name": "BABYDOGE / SOL",
+      "reserveUsd": 1289.8267,
+      "baseTokenAddress": "a3rbeeDf11oByTeVKdstaPgE3YCP9Df7FwZAQNdpump",
+      "createdAt": "2026-12-10T00:04:02Z"
+    },
+    {
+      "address": "7dyWWCcVC3Uc67q3p3ATLoT1wEM1aHpwHyRrNeWpGSTK",
+      "dex": "pump-fun",
+      "name": "baby / BABYDOGE",
+      "reserveUsd": 105.5008,
+      "baseTokenAddress": "8JkY8VVTKzgU9vNVgWxhve8jiC9t9BYMHk6oe7FCpump",
+      "createdAt": "2026-12-10T00:03:43Z"
+    },
+    {
+      "address": "9Ne5sbnGBdK8o49T5vQ2GNBnj4tsxcy5weHoZjSXJKiG",
+      "dex": "pump-fun",
+      "name": "BABYDOGE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "a3rbeeDf11oByTeVKdstaPgE3YCP9Df7FwZAQNdpump",
+      "createdAt": "2026-12-09T23:55:10Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

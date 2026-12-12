@@ -1,0 +1,30 @@
+{
+  "address": "3nmShJV29X26GRfC32XjBtSs3qkFxzWUTadvsRmspump",
+  "kind": "token",
+  "mint": "3nmShJV29X26GRfC32XjBtSs3qkFxzWUTadvsRmspump",
+  "meta": {
+    "address": "3nmShJV29X26GRfC32XjBtSs3qkFxzWUTadvsRmspump",
+    "name": "Corporate Tiger",
+    "symbol": "Tiger",
+    "imageUrl": "https://assets.geckoterminal.com/40bj36qscbaa8ut95dwro3wmuxa6"
+  },
+  "pools": [
+    {
+      "address": "FjmMkg92vqxahGduh87pKgpSm1XUPwQzgticRacyCKx7",
+      "dex": "pumpswap",
+      "name": "Tiger / PUMP",
+      "reserveUsd": 1588.3712,
+      "baseTokenAddress": "3nmShJV29X26GRfC32XjBtSs3qkFxzWUTadvsRmspump",
+      "createdAt": "2026-10-26T19:10:43Z"
+    },
+    {
+      "address": "9b1YEE8Sd5ws6Wz5RRCsc1M4bHocXo6GFScE274JPk36",
+      "dex": "pump-fun",
+      "name": "Tiger / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3nmShJV29X26GRfC32XjBtSs3qkFxzWUTadvsRmspump",
+      "createdAt": "2026-10-26T19:02:30Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

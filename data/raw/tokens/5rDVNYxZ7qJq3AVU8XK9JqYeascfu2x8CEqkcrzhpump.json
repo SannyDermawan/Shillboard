@@ -1,0 +1,54 @@
+{
+  "address": "5rDVNYxZ7qJq3AVU8XK9JqYeascfu2x8CEqkcrzhpump",
+  "kind": "token",
+  "mint": "5rDVNYxZ7qJq3AVU8XK9JqYeascfu2x8CEqkcrzhpump",
+  "meta": {
+    "address": "5rDVNYxZ7qJq3AVU8XK9JqYeascfu2x8CEqkcrzhpump",
+    "name": "Clawd",
+    "symbol": "Clawd",
+    "imageUrl": "https://assets.geckoterminal.com/j1magmgfpf7p1qn02oqss2cujmaz"
+  },
+  "pools": [
+    {
+      "address": "GdwUbneXenjCD9REdb6BoEsDeRS2wyC22jJXJ6xE8dS9",
+      "dex": "pumpswap",
+      "name": "Clawd / ANTHRP",
+      "reserveUsd": 1650.0504,
+      "baseTokenAddress": "5rDVNYxZ7qJq3AVU8XK9JqYeascfu2x8CEqkcrzhpump",
+      "createdAt": "2026-11-19T13:32:19Z"
+    },
+    {
+      "address": "8jFUiu6yzBd1NtXrK9PMLQuUkjPDZaLt1KAMKMDf5mQG",
+      "dex": "pump-fun",
+      "name": "Gator / Clawd",
+      "reserveUsd": 121.108,
+      "baseTokenAddress": "BUttdmSSTrbafFAVjrRfx4PbwTiQta7gWR9VTCHNpump",
+      "createdAt": "2026-11-19T14:23:07Z"
+    },
+    {
+      "address": "CbxGca5qZFgcA22skdKo4H5SxjsBqspdaoQ1cMa4WJow",
+      "dex": "pump-fun",
+      "name": "claw / Clawd",
+      "reserveUsd": 106.89,
+      "baseTokenAddress": "8Q36D7LyBjXAb3T5LxPcTRTNZXwygEXmcHNePe7upump",
+      "createdAt": "2026-11-19T13:34:06Z"
+    },
+    {
+      "address": "C6RSYQSZLMe9ApUwaeC5aaw1RX4ouxyvFPrWkGJFGm4e",
+      "dex": "meteora-damm-v2",
+      "name": "Clawd / SOL",
+      "reserveUsd": 5.14655321632993e-7,
+      "baseTokenAddress": "5rDVNYxZ7qJq3AVU8XK9JqYeascfu2x8CEqkcrzhpump",
+      "createdAt": "2026-11-19T13:39:25Z"
+    },
+    {
+      "address": "568VomGQRW2T35mphmygKQaJW8U49f4e3kYi4vHwmSGr",
+      "dex": "pump-fun",
+      "name": "Clawd / ANTHRP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5rDVNYxZ7qJq3AVU8XK9JqYeascfu2x8CEqkcrzhpump",
+      "createdAt": "2026-11-18T04:51:25Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

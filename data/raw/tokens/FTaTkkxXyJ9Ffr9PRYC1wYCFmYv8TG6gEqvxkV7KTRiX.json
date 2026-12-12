@@ -1,0 +1,46 @@
+{
+  "address": "FTaTkkxXyJ9Ffr9PRYC1wYCFmYv8TG6gEqvxkV7KTRiX",
+  "kind": "token",
+  "mint": "FTaTkkxXyJ9Ffr9PRYC1wYCFmYv8TG6gEqvxkV7KTRiX",
+  "meta": {
+    "address": "FTaTkkxXyJ9Ffr9PRYC1wYCFmYv8TG6gEqvxkV7KTRiX",
+    "name": "Pepe",
+    "symbol": "PEPE",
+    "imageUrl": "https://assets.geckoterminal.com/9wzyjc1p0qwivbinys0p72li3izv"
+  },
+  "pools": [
+    {
+      "address": "3x3ZQwPxF7zCC2SNcfpFLYP1n7FH9f7xwZBjdY8n7SMy",
+      "dex": "raydium",
+      "name": "PEPE / SOL",
+      "reserveUsd": 7183.5373,
+      "baseTokenAddress": "FTaTkkxXyJ9Ffr9PRYC1wYCFmYv8TG6gEqvxkV7KTRiX",
+      "createdAt": "2026-08-26T22:02:58Z"
+    },
+    {
+      "address": "A3krMuZWDGBL2jDcuHaTntoRumoPanVRi4uDTBScnUxe",
+      "dex": "meteora",
+      "name": "PEPE / SOL",
+      "reserveUsd": 545.0297,
+      "baseTokenAddress": "FTaTkkxXyJ9Ffr9PRYC1wYCFmYv8TG6gEqvxkV7KTRiX",
+      "createdAt": "2026-08-26T22:58:21Z"
+    },
+    {
+      "address": "D299wnisEpiBX65qfXFnDXzWqBmVJLdqSKE4MWdVNPL7",
+      "dex": "meteora-damm-v2",
+      "name": "PEPE / SOL",
+      "reserveUsd": 3.0042495431633e-7,
+      "baseTokenAddress": "FTaTkkxXyJ9Ffr9PRYC1wYCFmYv8TG6gEqvxkV7KTRiX",
+      "createdAt": "2026-08-26T22:58:27Z"
+    },
+    {
+      "address": "Fiu7riPnucN16b3Y28CnXyF2u8mBH6SmwWEQMLG8MDXM",
+      "dex": "raydium-launchlab",
+      "name": "PEPE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FTaTkkxXyJ9Ffr9PRYC1wYCFmYv8TG6gEqvxkV7KTRiX",
+      "createdAt": "2026-08-26T21:02:56Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

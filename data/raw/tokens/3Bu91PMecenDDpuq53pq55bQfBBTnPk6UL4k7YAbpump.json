@@ -1,0 +1,30 @@
+{
+  "address": "3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump",
+  "kind": "token",
+  "mint": "3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump",
+  "meta": {
+    "address": "3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump",
+    "name": "Bitcoin Inu",
+    "symbol": "BI",
+    "imageUrl": "https://assets.geckoterminal.com/adfip9dv2vgypnsp8gt0f60053vo"
+  },
+  "pools": [
+    {
+      "address": "ACHrP7JAbGVXo31eD8LdNpemFL7cEhT8iCUmojXZ8oKV",
+      "dex": "pumpswap",
+      "name": "BI / SOL",
+      "reserveUsd": 1549.1619,
+      "baseTokenAddress": "3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump",
+      "createdAt": "2026-12-07T04:07:24Z"
+    },
+    {
+      "address": "DubUAAe4kzBtNED5S4ZpmaNaZMFHZG9ZaQADEJSyMWnL",
+      "dex": "pump-fun",
+      "name": "BI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump",
+      "createdAt": "2026-12-07T04:07:24Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

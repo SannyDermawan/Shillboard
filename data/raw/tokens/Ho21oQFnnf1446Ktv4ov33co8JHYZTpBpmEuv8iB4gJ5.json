@@ -1,0 +1,38 @@
+{
+  "address": "Ho21oQFnnf1446Ktv4ov33co8JHYZTpBpmEuv8iB4gJ5",
+  "kind": "token",
+  "mint": "Ho21oQFnnf1446Ktv4ov33co8JHYZTpBpmEuv8iB4gJ5",
+  "meta": {
+    "address": "Ho21oQFnnf1446Ktv4ov33co8JHYZTpBpmEuv8iB4gJ5",
+    "name": "WAIT",
+    "symbol": "WAIT",
+    "imageUrl": "https://assets.geckoterminal.com/1dyh266xl8um8flolppsj238oupj"
+  },
+  "pools": [
+    {
+      "address": "659LwngdXNQYob96G7Ti5b5iSonV9HtjBQpLNpxzAjUd",
+      "dex": "meteora-damm-v2",
+      "name": "WAIT / SOL",
+      "reserveUsd": 0.001480180222,
+      "baseTokenAddress": "Ho21oQFnnf1446Ktv4ov33co8JHYZTpBpmEuv8iB4gJ5",
+      "createdAt": "2026-12-12T12:41:17Z"
+    },
+    {
+      "address": "CLHGj5cdE9Mz4ejDtDzyvTkNSUJ1BNELPZxvezeE88rD",
+      "dex": "pumpswap",
+      "name": "WAIT / SOL",
+      "reserveUsd": 0.00001677864312,
+      "baseTokenAddress": "Ho21oQFnnf1446Ktv4ov33co8JHYZTpBpmEuv8iB4gJ5",
+      "createdAt": "2026-12-12T12:41:17Z"
+    },
+    {
+      "address": "BXi3E32LB3HnXdK3U3P7ZzE3QhHkgig7bFR6kbufqUx1",
+      "dex": "meteora-dbc",
+      "name": "WAIT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Ho21oQFnnf1446Ktv4ov33co8JHYZTpBpmEuv8iB4gJ5",
+      "createdAt": "2026-12-12T12:41:17Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

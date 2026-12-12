@@ -1,0 +1,30 @@
+{
+  "address": "92QPy1K3yiQfEf6chrq8k1LbXWgsw4sAUQWxuqxupump",
+  "kind": "token",
+  "mint": "92QPy1K3yiQfEf6chrq8k1LbXWgsw4sAUQWxuqxupump",
+  "meta": {
+    "address": "92QPy1K3yiQfEf6chrq8k1LbXWgsw4sAUQWxuqxupump",
+    "name": "BlockRunAI",
+    "symbol": "BRUN",
+    "imageUrl": "https://assets.geckoterminal.com/rs4rxvh4z6k27eis8iopfj9h63ot"
+  },
+  "pools": [
+    {
+      "address": "Aqmrqimz5wAjiYA5sbtVQhBRLQ7cvMnaVBY2fP6spMvc",
+      "dex": "pumpswap",
+      "name": "BRUN / SOL",
+      "reserveUsd": 1401.968,
+      "baseTokenAddress": "92QPy1K3yiQfEf6chrq8k1LbXWgsw4sAUQWxuqxupump",
+      "createdAt": "2026-10-07T05:55:44Z"
+    },
+    {
+      "address": "8Q9T3JJBt14m4q1V4YL3j8tSHrCLcvAk7jauZzvPgnC4",
+      "dex": "pump-fun",
+      "name": "BRUN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "92QPy1K3yiQfEf6chrq8k1LbXWgsw4sAUQWxuqxupump",
+      "createdAt": "2026-04-21T14:34:45Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

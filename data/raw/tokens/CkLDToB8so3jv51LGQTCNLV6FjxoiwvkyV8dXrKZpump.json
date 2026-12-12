@@ -1,0 +1,30 @@
+{
+  "address": "CkLDToB8so3jv51LGQTCNLV6FjxoiwvkyV8dXrKZpump",
+  "kind": "token",
+  "mint": "CkLDToB8so3jv51LGQTCNLV6FjxoiwvkyV8dXrKZpump",
+  "meta": {
+    "address": "CkLDToB8so3jv51LGQTCNLV6FjxoiwvkyV8dXrKZpump",
+    "name": "Seekia",
+    "symbol": "SEEKIA",
+    "imageUrl": "https://assets.geckoterminal.com/0l6bfi1d5wiipiehnbnfbua88gz3"
+  },
+  "pools": [
+    {
+      "address": "4KtUsJGhYg2drgQgmxPssPGGRQK66rHFiZ6akJptsrDz",
+      "dex": "pumpswap",
+      "name": "SEEKIA / SOL",
+      "reserveUsd": 1856.3966,
+      "baseTokenAddress": "CkLDToB8so3jv51LGQTCNLV6FjxoiwvkyV8dXrKZpump",
+      "createdAt": "2026-12-08T19:33:40Z"
+    },
+    {
+      "address": "4BnX7jKnvyeKaoyATvoxRoBAuANTfTyi9nSyES56oaSU",
+      "dex": "pump-fun",
+      "name": "SEEKIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CkLDToB8so3jv51LGQTCNLV6FjxoiwvkyV8dXrKZpump",
+      "createdAt": "2026-12-08T19:06:41Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "8ynqhTVtdsa88LpPTiXejth8NsZRqYuciyCh8MW1pump",
+  "kind": "token",
+  "mint": "8ynqhTVtdsa88LpPTiXejth8NsZRqYuciyCh8MW1pump",
+  "meta": {
+    "address": "8ynqhTVtdsa88LpPTiXejth8NsZRqYuciyCh8MW1pump",
+    "name": "Shekel",
+    "symbol": "Shekel",
+    "imageUrl": "https://assets.geckoterminal.com/51z88mw4ghqtj59uqlc6zk8h6d0p"
+  },
+  "pools": [
+    {
+      "address": "3knRoa81oD2XNwms3RkbEVkF8RQp4LTESmMo11kC2jyT",
+      "dex": "pumpswap",
+      "name": "Shekel / SOL",
+      "reserveUsd": 1245.8803,
+      "baseTokenAddress": "8ynqhTVtdsa88LpPTiXejth8NsZRqYuciyCh8MW1pump",
+      "createdAt": "2026-12-02T21:55:35Z"
+    },
+    {
+      "address": "7U4ZZWZtZgUiMkwmatNh2mLrGVfh8QgJrCtqjHKcKvj4",
+      "dex": "pump-fun",
+      "name": "Shekel / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8ynqhTVtdsa88LpPTiXejth8NsZRqYuciyCh8MW1pump",
+      "createdAt": "2026-12-02T21:54:46Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

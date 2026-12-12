@@ -1,0 +1,86 @@
+{
+  "address": "PP4UWdpQFXp1H3EYXQFRTpmLasdXsiuNN5o5eCDMETT",
+  "kind": "token",
+  "mint": "PP4UWdpQFXp1H3EYXQFRTpmLasdXsiuNN5o5eCDMETT",
+  "meta": {
+    "address": "PP4UWdpQFXp1H3EYXQFRTpmLasdXsiuNN5o5eCDMETT",
+    "name": "MettPad",
+    "symbol": "METT",
+    "imageUrl": "https://assets.geckoterminal.com/5hprfud9lyub4963an6t7zifgjug"
+  },
+  "pools": [
+    {
+      "address": "BhEUSjchfaVc7bUtCQarjvvQyKhiZNaFnzfL7MjMGNgm",
+      "dex": "meteora-damm-v2",
+      "name": "METT / SOL",
+      "reserveUsd": 3606.1934,
+      "baseTokenAddress": "PP4UWdpQFXp1H3EYXQFRTpmLasdXsiuNN5o5eCDMETT",
+      "createdAt": "2026-11-01T08:14:45Z"
+    },
+    {
+      "address": "6VHrxYNdSmsu3tN376CMLEp6i23ZxUPukCuFb9gLDgZ3",
+      "dex": "meteora-dbc",
+      "name": "METTCAT / METT",
+      "reserveUsd": 2065.3754,
+      "baseTokenAddress": "HaHT7x7DXFndqsTaxG4YewwFo9PH1VevH4PbcWc5ks2G",
+      "createdAt": "2026-11-01T06:11:17Z"
+    },
+    {
+      "address": "AvezAN2JiaZU8ddatEeoEJgFUe5zvrYcePfJX5CUb6xf",
+      "dex": "meteora-dbc",
+      "name": "LILMET / METT",
+      "reserveUsd": 1075.4796,
+      "baseTokenAddress": "J7YSmc5rAYsv4fdLkrwss9C8ZH7sxvXS5SapCR2GjUHY",
+      "createdAt": "2026-11-01T08:18:54Z"
+    },
+    {
+      "address": "7Yu5n2KiLQr15PxrcYxyQGv4YomQASR9ie8GagU9rKPz",
+      "dex": "meteora-dbc",
+      "name": "TTEM / METT",
+      "reserveUsd": 901.4711,
+      "baseTokenAddress": "Hd34eaxPVBFrdF8Sjq5AyVigiExHvbn2ZZ9RaQUcwPQ8",
+      "createdAt": "2026-11-01T08:23:44Z"
+    },
+    {
+      "address": "7K12kxFxqZY8MC9d76cFqUp9aVpqDTN2BLtqLdJtz3of",
+      "dex": "orca",
+      "name": "METT / SOL",
+      "reserveUsd": 47.2257,
+      "baseTokenAddress": "PP4UWdpQFXp1H3EYXQFRTpmLasdXsiuNN5o5eCDMETT",
+      "createdAt": "2026-11-02T04:11:42Z"
+    },
+    {
+      "address": "2GyFhCN3v8rnvtyoHoK4pYjsLKWjTdCL7QMwRAfAo6fq",
+      "dex": "meteora-damm-v2",
+      "name": "METT / SOL",
+      "reserveUsd": 46.8606,
+      "baseTokenAddress": "PP4UWdpQFXp1H3EYXQFRTpmLasdXsiuNN5o5eCDMETT",
+      "createdAt": "2026-11-08T13:50:11Z"
+    },
+    {
+      "address": "68Ka3RZUo82FPA3MRRKUH2dF8hospwd98Gn1aGfTfnFo",
+      "dex": "meteora-damm-v2",
+      "name": "METT / SOL",
+      "reserveUsd": 43.022,
+      "baseTokenAddress": "PP4UWdpQFXp1H3EYXQFRTpmLasdXsiuNN5o5eCDMETT",
+      "createdAt": "2026-11-02T01:05:26Z"
+    },
+    {
+      "address": "AmKuyV3LGuMKEt6uh2kZU5M6s7vmkhFhWfWNEkqmWmx3",
+      "dex": "meteora-damm-v2",
+      "name": "METT / USDC",
+      "reserveUsd": 0.00000400048458288197,
+      "baseTokenAddress": "PP4UWdpQFXp1H3EYXQFRTpmLasdXsiuNN5o5eCDMETT",
+      "createdAt": "2026-10-30T20:29:50Z"
+    },
+    {
+      "address": "9jGHUk9ckNd4owQo7boWum2MmpZGyut79pzXhpWj3bqQ",
+      "dex": "meteora-dbc",
+      "name": "METT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "PP4UWdpQFXp1H3EYXQFRTpmLasdXsiuNN5o5eCDMETT",
+      "createdAt": "2026-10-28T21:09:27Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

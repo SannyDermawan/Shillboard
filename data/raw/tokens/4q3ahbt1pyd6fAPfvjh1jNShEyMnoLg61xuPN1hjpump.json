@@ -1,0 +1,38 @@
+{
+  "address": "4q3ahbt1pyd6fAPfvjh1jNShEyMnoLg61xuPN1hjpump",
+  "kind": "token",
+  "mint": "4q3ahbt1pyd6fAPfvjh1jNShEyMnoLg61xuPN1hjpump",
+  "meta": {
+    "address": "4q3ahbt1pyd6fAPfvjh1jNShEyMnoLg61xuPN1hjpump",
+    "name": "Cryptography Coin",
+    "symbol": "CRYPTOGRAPHY",
+    "imageUrl": "https://assets.geckoterminal.com/x4rcd8kaurtb11xro3lijahc2dqg"
+  },
+  "pools": [
+    {
+      "address": "9xnvCMHh49vDXYy3us8YC62QxhHE9jDuKs5XCs84W873",
+      "dex": "pumpswap",
+      "name": "CRYPTOGRAPHY / SOL",
+      "reserveUsd": 1236.7978,
+      "baseTokenAddress": "4q3ahbt1pyd6fAPfvjh1jNShEyMnoLg61xuPN1hjpump",
+      "createdAt": "2026-12-03T22:13:11Z"
+    },
+    {
+      "address": "7Kxj1yNMhNNr8C9mZ8zVEH7SFZHc1EuBePCoWzh5SVL8",
+      "dex": "meteora-damm-v2",
+      "name": "CRYPTOGRAPHY / SOL",
+      "reserveUsd": 2.07288821549408e-7,
+      "baseTokenAddress": "4q3ahbt1pyd6fAPfvjh1jNShEyMnoLg61xuPN1hjpump",
+      "createdAt": "2026-12-03T22:13:09Z"
+    },
+    {
+      "address": "G3Aggm39q5aYtsHZ7151Xdii8ScaBqdZEPdk8i5fndmG",
+      "dex": "pump-fun",
+      "name": "CRYPTOGRAPHY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4q3ahbt1pyd6fAPfvjh1jNShEyMnoLg61xuPN1hjpump",
+      "createdAt": "2026-12-03T22:10:56Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

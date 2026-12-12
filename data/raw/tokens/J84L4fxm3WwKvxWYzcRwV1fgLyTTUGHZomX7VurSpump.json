@@ -1,0 +1,30 @@
+{
+  "address": "J84L4fxm3WwKvxWYzcRwV1fgLyTTUGHZomX7VurSpump",
+  "kind": "token",
+  "mint": "J84L4fxm3WwKvxWYzcRwV1fgLyTTUGHZomX7VurSpump",
+  "meta": {
+    "address": "J84L4fxm3WwKvxWYzcRwV1fgLyTTUGHZomX7VurSpump",
+    "name": "The Meme Dealer",
+    "symbol": "ELON",
+    "imageUrl": "https://assets.geckoterminal.com/d2s146tolxv3scelb0ql1qc8wf12"
+  },
+  "pools": [
+    {
+      "address": "cNanrxL57xUPV8MBHxyTTWe4t8BSgHkAU69zQ6RDnrE",
+      "dex": "pumpswap",
+      "name": "ELON / SOL",
+      "reserveUsd": 1479.9107,
+      "baseTokenAddress": "J84L4fxm3WwKvxWYzcRwV1fgLyTTUGHZomX7VurSpump",
+      "createdAt": "2026-11-01T05:01:31Z"
+    },
+    {
+      "address": "FESRMQbTgEWt8iPeANQpmv5qYozUJYd9CnhkZfomWEGd",
+      "dex": "pump-fun",
+      "name": "ELON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J84L4fxm3WwKvxWYzcRwV1fgLyTTUGHZomX7VurSpump",
+      "createdAt": "2026-11-01T04:55:54Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

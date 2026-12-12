@@ -1,0 +1,54 @@
+{
+  "address": "5R7Q4ZRqjX6btciX9n5R1pvDMNxMiDqJwYNKU8j6pump",
+  "kind": "token",
+  "mint": "5R7Q4ZRqjX6btciX9n5R1pvDMNxMiDqJwYNKU8j6pump",
+  "meta": {
+    "address": "5R7Q4ZRqjX6btciX9n5R1pvDMNxMiDqJwYNKU8j6pump",
+    "name": "Antropolis",
+    "symbol": "SYRUP",
+    "imageUrl": "https://assets.geckoterminal.com/k69881xsn1i5nzijdq4mtf76hpwn"
+  },
+  "pools": [
+    {
+      "address": "EYfGjnMav62YP29kr9KMxbb4WromYdUrBbLJTJg3gTgs",
+      "dex": "pumpswap",
+      "name": "SYRUP / SOL",
+      "reserveUsd": 1127.1859,
+      "baseTokenAddress": "5R7Q4ZRqjX6btciX9n5R1pvDMNxMiDqJwYNKU8j6pump",
+      "createdAt": "2026-11-13T16:34:12Z"
+    },
+    {
+      "address": "PfxwpUiHYqCQ4FN5u1Q4YWA83norCqgLm4W1bCmVXLy",
+      "dex": "meteora-damm-v2",
+      "name": "SYRUP / USDC",
+      "reserveUsd": 0.00000200165161227275,
+      "baseTokenAddress": "5R7Q4ZRqjX6btciX9n5R1pvDMNxMiDqJwYNKU8j6pump",
+      "createdAt": "2026-11-13T16:38:52Z"
+    },
+    {
+      "address": "J11YP6FGhK6Zs5s3P3c423kREn1JUaMk7tbrAMagyuhi",
+      "dex": "meteora-damm-v2",
+      "name": "SYRUP / USDT",
+      "reserveUsd": 0.00000200148391984502,
+      "baseTokenAddress": "5R7Q4ZRqjX6btciX9n5R1pvDMNxMiDqJwYNKU8j6pump",
+      "createdAt": "2026-11-13T16:38:52Z"
+    },
+    {
+      "address": "HXy8X7rqAN2WFzcgzwGoTRw2hXTSmnj3KGoK2zUZNJiY",
+      "dex": "meteora-damm-v2",
+      "name": "SYRUP / SOL",
+      "reserveUsd": 2.18030136398869e-7,
+      "baseTokenAddress": "5R7Q4ZRqjX6btciX9n5R1pvDMNxMiDqJwYNKU8j6pump",
+      "createdAt": "2026-11-13T16:35:45Z"
+    },
+    {
+      "address": "EG5bUuwsPEoP4wSYkKSqzSbc6Rc6nyZs311NzKtbF6PB",
+      "dex": "pump-fun",
+      "name": "SYRUP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5R7Q4ZRqjX6btciX9n5R1pvDMNxMiDqJwYNKU8j6pump",
+      "createdAt": "2026-11-13T16:32:10Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

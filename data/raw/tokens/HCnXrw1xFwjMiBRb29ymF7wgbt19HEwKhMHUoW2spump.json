@@ -1,0 +1,38 @@
+{
+  "address": "HCnXrw1xFwjMiBRb29ymF7wgbt19HEwKhMHUoW2spump",
+  "kind": "token",
+  "mint": "HCnXrw1xFwjMiBRb29ymF7wgbt19HEwKhMHUoW2spump",
+  "meta": {
+    "address": "HCnXrw1xFwjMiBRb29ymF7wgbt19HEwKhMHUoW2spump",
+    "name": "X Strategy",
+    "symbol": "XStrategy",
+    "imageUrl": "https://assets.geckoterminal.com/t4ft6mziaksp6dl4fi52fjgypwpj"
+  },
+  "pools": [
+    {
+      "address": "64qZWHbLrG1LxfJmVox6SsgnHF5qsVTWFT4NsRYm9d8x",
+      "dex": "pumpswap",
+      "name": "XStrategy / SPCX",
+      "reserveUsd": 4887.2668,
+      "baseTokenAddress": "HCnXrw1xFwjMiBRb29ymF7wgbt19HEwKhMHUoW2spump",
+      "createdAt": "2026-12-08T00:26:20Z"
+    },
+    {
+      "address": "EQFhmCZwuMHzXpCJMYEBxvy4nc8eBJbCMorXK7Sg8EUr",
+      "dex": "meteora",
+      "name": "XStrategy / SOL",
+      "reserveUsd": 43.9442,
+      "baseTokenAddress": "HCnXrw1xFwjMiBRb29ymF7wgbt19HEwKhMHUoW2spump",
+      "createdAt": "2026-12-08T01:14:56Z"
+    },
+    {
+      "address": "BDWuQRAbJwCZWjrpzPMv8nUtz8bzxSR67w82T1wRAFjQ",
+      "dex": "pump-fun",
+      "name": "XStrategy / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HCnXrw1xFwjMiBRb29ymF7wgbt19HEwKhMHUoW2spump",
+      "createdAt": "2026-12-07T19:07:42Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

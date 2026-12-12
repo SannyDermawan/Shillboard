@@ -1,0 +1,46 @@
+{
+  "address": "8bLo7wMpM86zAY1eME7SSrqvzsUQ529RYxo5uRsnpump",
+  "kind": "token",
+  "mint": "8bLo7wMpM86zAY1eME7SSrqvzsUQ529RYxo5uRsnpump",
+  "meta": {
+    "address": "8bLo7wMpM86zAY1eME7SSrqvzsUQ529RYxo5uRsnpump",
+    "name": "Low Poly Cat",
+    "symbol": "POLYCAT",
+    "imageUrl": "https://assets.geckoterminal.com/a0hm0xqgu6dh7gq3rr7q2z157tpo"
+  },
+  "pools": [
+    {
+      "address": "Gr5ACkWx46xXW5qo9mxdbS5r9iqoWiDMWe4eUiKfLiD6",
+      "dex": "pumpswap",
+      "name": "POLYCAT / SOL",
+      "reserveUsd": 1557.2703,
+      "baseTokenAddress": "8bLo7wMpM86zAY1eME7SSrqvzsUQ529RYxo5uRsnpump",
+      "createdAt": "2026-11-11T13:37:38Z"
+    },
+    {
+      "address": "DjVBCVuXkJdoAsTXT556YEK4ASnNKT1e8LyJSzJeBJem",
+      "dex": "pump-fun",
+      "name": "POLY / POLYCAT",
+      "reserveUsd": 864.4574,
+      "baseTokenAddress": "4gzGMWrsuVpEhsemRRKpoSthD26E61qo9ozJCWkipump",
+      "createdAt": "2026-11-11T14:59:50Z"
+    },
+    {
+      "address": "5ucQvpbv7fmGK4wbCd2f4ZDk38VKX3xbXNFCxXovYrQ",
+      "dex": "meteora-damm-v2",
+      "name": "POLYCAT / SOL",
+      "reserveUsd": 8.53859911400684e-8,
+      "baseTokenAddress": "8bLo7wMpM86zAY1eME7SSrqvzsUQ529RYxo5uRsnpump",
+      "createdAt": "2026-11-11T10:01:00Z"
+    },
+    {
+      "address": "Azh8MHhuVQ8ei5RvV2Jyh3x8cphirSciGSUbaNDH2ebt",
+      "dex": "pump-fun",
+      "name": "POLYCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8bLo7wMpM86zAY1eME7SSrqvzsUQ529RYxo5uRsnpump",
+      "createdAt": "2026-11-11T09:51:26Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

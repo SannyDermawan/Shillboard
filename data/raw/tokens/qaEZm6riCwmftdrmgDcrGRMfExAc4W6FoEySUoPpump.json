@@ -1,0 +1,38 @@
+{
+  "address": "qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump",
+  "kind": "token",
+  "mint": "qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump",
+  "meta": {
+    "address": "qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump",
+    "name": "Quantum Meow",
+    "symbol": "QMEOW",
+    "imageUrl": "https://assets.geckoterminal.com/zdlzqad995j9jritz4qocks28x4x"
+  },
+  "pools": [
+    {
+      "address": "GjvWM2qfHjgkUUkgQUnYxMz7NzJ4oTpEXfqvvvmiuscb",
+      "dex": "pumpswap",
+      "name": "QMEOW / SOL",
+      "reserveUsd": 1223.4676,
+      "baseTokenAddress": "qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump",
+      "createdAt": "2026-12-03T16:07:19Z"
+    },
+    {
+      "address": "DTtQdohU5jF1fwcPHBf1uRgbM214bChEWzsdCrMx8rMt",
+      "dex": "meteora-damm-v2",
+      "name": "QMEOW / SOL",
+      "reserveUsd": 0.00000197582138143904,
+      "baseTokenAddress": "qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump",
+      "createdAt": "2026-12-03T16:11:20Z"
+    },
+    {
+      "address": "GeRL9UxrPKDvUS54wobYWpCjBQQfg28PTSAcmYuLt79u",
+      "dex": "pump-fun",
+      "name": "QMEOW / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump",
+      "createdAt": "2026-12-03T16:07:19Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

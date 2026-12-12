@@ -1,0 +1,38 @@
+{
+  "address": "4V8HWs74NVRAsHHAoUeD26WwMS2kuEftzCrJ7Zhjpump",
+  "kind": "token",
+  "mint": "4V8HWs74NVRAsHHAoUeD26WwMS2kuEftzCrJ7Zhjpump",
+  "meta": {
+    "address": "4V8HWs74NVRAsHHAoUeD26WwMS2kuEftzCrJ7Zhjpump",
+    "name": "The Black Wolf",
+    "symbol": "WOLF",
+    "imageUrl": "https://assets.geckoterminal.com/c9817k472kro0wv6i2pgoxi4l4qo"
+  },
+  "pools": [
+    {
+      "address": "GvNstMUpHhwiczDEqakB4T6nJVTTPx5quxePtgUm9a7L",
+      "dex": "pump-fun",
+      "name": "WOLF / DJT",
+      "reserveUsd": 7604.3607,
+      "baseTokenAddress": "4V8HWs74NVRAsHHAoUeD26WwMS2kuEftzCrJ7Zhjpump",
+      "createdAt": "2026-12-04T00:07:38Z"
+    },
+    {
+      "address": "9YHeVufggEPXkXjPQqJVfA5ZiEX9U5woh5ubZbrLPgen",
+      "dex": "meteora",
+      "name": "WOLF / SOL",
+      "reserveUsd": 9.8398,
+      "baseTokenAddress": "4V8HWs74NVRAsHHAoUeD26WwMS2kuEftzCrJ7Zhjpump",
+      "createdAt": "2026-12-04T00:12:41Z"
+    },
+    {
+      "address": "FeCEAeKSpN7bwB8j4DJ1hPKKUTukhQzGB3R1G5o4UzFV",
+      "dex": "meteora-dlmm-pro",
+      "name": "WOLF / SOL",
+      "reserveUsd": 0.0631,
+      "baseTokenAddress": "4V8HWs74NVRAsHHAoUeD26WwMS2kuEftzCrJ7Zhjpump",
+      "createdAt": "2026-12-04T00:23:35Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

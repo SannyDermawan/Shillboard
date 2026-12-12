@@ -1,0 +1,38 @@
+{
+  "address": "FeBG8AEG4j7LT7xQF38gPXQFBRBtXBTNzhZjSa3bpump",
+  "kind": "token",
+  "mint": "FeBG8AEG4j7LT7xQF38gPXQFBRBtXBTNzhZjSa3bpump",
+  "meta": {
+    "address": "FeBG8AEG4j7LT7xQF38gPXQFBRBtXBTNzhZjSa3bpump",
+    "name": "Nala",
+    "symbol": "Nala",
+    "imageUrl": "https://assets.geckoterminal.com/2d1u92gdmzijl5a14585iicn0fjp"
+  },
+  "pools": [
+    {
+      "address": "BUo9ZUVhTQGqMNzkuTngDw7JZG2UuG8LWBS2B5sX4HJG",
+      "dex": "pump-fun",
+      "name": "Nala / SOL",
+      "reserveUsd": 6088.6895,
+      "baseTokenAddress": "FeBG8AEG4j7LT7xQF38gPXQFBRBtXBTNzhZjSa3bpump",
+      "createdAt": "2026-11-25T20:10:34Z"
+    },
+    {
+      "address": "3AwU6aP4cwQHbtFB2FyxPjv6E3n824eSgYKX6bNPCDQU",
+      "dex": "pumpswap",
+      "name": "Nala / SOL",
+      "reserveUsd": 1192.6372,
+      "baseTokenAddress": "FeBG8AEG4j7LT7xQF38gPXQFBRBtXBTNzhZjSa3bpump",
+      "createdAt": "2026-11-25T21:19:47Z"
+    },
+    {
+      "address": "LctT8QdHsx7ruj7LRQm4YJySrmHoH6s35K4AyuPPdvR",
+      "dex": "meteora-damm-v2",
+      "name": "Nala / CSR",
+      "reserveUsd": 2.9211,
+      "baseTokenAddress": "FeBG8AEG4j7LT7xQF38gPXQFBRBtXBTNzhZjSa3bpump",
+      "createdAt": "2026-11-25T21:10:24Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

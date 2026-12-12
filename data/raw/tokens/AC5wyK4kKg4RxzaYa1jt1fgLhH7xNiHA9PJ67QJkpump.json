@@ -1,0 +1,30 @@
+{
+  "address": "AC5wyK4kKg4RxzaYa1jt1fgLhH7xNiHA9PJ67QJkpump",
+  "kind": "token",
+  "mint": "AC5wyK4kKg4RxzaYa1jt1fgLhH7xNiHA9PJ67QJkpump",
+  "meta": {
+    "address": "AC5wyK4kKg4RxzaYa1jt1fgLhH7xNiHA9PJ67QJkpump",
+    "name": "Wudolph",
+    "symbol": "WUDOLPH",
+    "imageUrl": "https://assets.geckoterminal.com/bex44m946l18lbgh759uwskf281u"
+  },
+  "pools": [
+    {
+      "address": "77N6ddCVdKZQN1eTvER2hrHi5rd6eAxxGUgLPiNzGRf7",
+      "dex": "pumpswap",
+      "name": "WUDOLPH / SOL",
+      "reserveUsd": 1799.8796,
+      "baseTokenAddress": "AC5wyK4kKg4RxzaYa1jt1fgLhH7xNiHA9PJ67QJkpump",
+      "createdAt": "2026-12-03T23:36:03Z"
+    },
+    {
+      "address": "DRrmpkrhL75gx6ZkpuNHbi1n1NwPoapQAS5rrE5Toc64",
+      "dex": "pump-fun",
+      "name": "WUDOLPH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AC5wyK4kKg4RxzaYa1jt1fgLhH7xNiHA9PJ67QJkpump",
+      "createdAt": "2026-12-03T21:09:10Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

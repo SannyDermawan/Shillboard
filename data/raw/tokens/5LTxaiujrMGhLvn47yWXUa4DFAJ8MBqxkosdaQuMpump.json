@@ -1,0 +1,30 @@
+{
+  "address": "5LTxaiujrMGhLvn47yWXUa4DFAJ8MBqxkosdaQuMpump",
+  "kind": "token",
+  "mint": "5LTxaiujrMGhLvn47yWXUa4DFAJ8MBqxkosdaQuMpump",
+  "meta": {
+    "address": "5LTxaiujrMGhLvn47yWXUa4DFAJ8MBqxkosdaQuMpump",
+    "name": "pqm",
+    "symbol": "PQM",
+    "imageUrl": "https://assets.geckoterminal.com/q27m27zs8qv1xs53msze961eyxjk"
+  },
+  "pools": [
+    {
+      "address": "AJjn7ZfqvvmbXdrxyqpKRYgqhVFBEmyqABRrNWTj4Mag",
+      "dex": "pump-fun",
+      "name": "PQM / SOL",
+      "reserveUsd": 1498.3977,
+      "baseTokenAddress": "5LTxaiujrMGhLvn47yWXUa4DFAJ8MBqxkosdaQuMpump",
+      "createdAt": "2026-12-03T22:56:50Z"
+    },
+    {
+      "address": "8hVtwrUqQunt1UrgukKFi5iJqXTt2yawCoSg3nZgmrv9",
+      "dex": "meteora-damm-v2",
+      "name": "PQM / SOL",
+      "reserveUsd": 4.83160600355866e-7,
+      "baseTokenAddress": "5LTxaiujrMGhLvn47yWXUa4DFAJ8MBqxkosdaQuMpump",
+      "createdAt": "2026-12-03T23:01:41Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

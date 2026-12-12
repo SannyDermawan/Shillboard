@@ -1,0 +1,46 @@
+{
+  "address": "J82Gf7svJUuaZDuSMDF8WdHpcPhZQJdntAW9KgAppump",
+  "kind": "token",
+  "mint": "J82Gf7svJUuaZDuSMDF8WdHpcPhZQJdntAW9KgAppump",
+  "meta": {
+    "address": "J82Gf7svJUuaZDuSMDF8WdHpcPhZQJdntAW9KgAppump",
+    "name": "LARP",
+    "symbol": "LARPCOIN",
+    "imageUrl": "https://assets.geckoterminal.com/nv66va5gnlune3lxgd70bvvj3aqf"
+  },
+  "pools": [
+    {
+      "address": "G2twgF2suh2bRgTsdrrPiCfn6syoKASj2WHT3PEHwCqL",
+      "dex": "pumpswap",
+      "name": "LARPCOIN / SOL",
+      "reserveUsd": 1435.1123,
+      "baseTokenAddress": "J82Gf7svJUuaZDuSMDF8WdHpcPhZQJdntAW9KgAppump",
+      "createdAt": "2026-12-10T21:30:12Z"
+    },
+    {
+      "address": "4yd3biQhqFyFxxQda7NY5bsy7BzUSJp42ZtrzK9a4hGA",
+      "dex": "meteora",
+      "name": "LARPCOIN / SOL",
+      "reserveUsd": 356.5574,
+      "baseTokenAddress": "J82Gf7svJUuaZDuSMDF8WdHpcPhZQJdntAW9KgAppump",
+      "createdAt": "2026-12-10T21:36:43Z"
+    },
+    {
+      "address": "9zJnWJj3TPWnr7wtkcyJkafsq1xdDmMb2XGQvtcqjZSS",
+      "dex": "meteora-damm-v2",
+      "name": "LARPCOIN / SOL",
+      "reserveUsd": 8.6270477258893e-7,
+      "baseTokenAddress": "J82Gf7svJUuaZDuSMDF8WdHpcPhZQJdntAW9KgAppump",
+      "createdAt": "2026-12-10T21:31:12Z"
+    },
+    {
+      "address": "J1sxyMA3YsqEUSSUxKzHKaWoWwVyQwv8sBKjbr3J8LyZ",
+      "dex": "pump-fun",
+      "name": "LARPCOIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J82Gf7svJUuaZDuSMDF8WdHpcPhZQJdntAW9KgAppump",
+      "createdAt": "2026-02-16T05:12:11Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

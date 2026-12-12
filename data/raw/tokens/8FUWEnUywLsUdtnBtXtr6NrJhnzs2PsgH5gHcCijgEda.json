@@ -1,0 +1,46 @@
+{
+  "address": "8FUWEnUywLsUdtnBtXtr6NrJhnzs2PsgH5gHcCijgEda",
+  "kind": "token",
+  "mint": "8FUWEnUywLsUdtnBtXtr6NrJhnzs2PsgH5gHcCijgEda",
+  "meta": {
+    "address": "8FUWEnUywLsUdtnBtXtr6NrJhnzs2PsgH5gHcCijgEda",
+    "name": "The Runner",
+    "symbol": "Rabbit",
+    "imageUrl": "https://assets.geckoterminal.com/l1fqxz2f3udgtggbh8suzkxq16l3"
+  },
+  "pools": [
+    {
+      "address": "BrN9UfcZKaedoYQ1xJKv2i8PAJ6K2X865UvdAYYzvkAm",
+      "dex": "pump-fun",
+      "name": "Rbt / Rabbit",
+      "reserveUsd": 2633.7161,
+      "baseTokenAddress": "DsbRiccYpjhx4tdYDE65fBFzwnqsYiXAts42cgdJpump",
+      "createdAt": "2026-12-06T02:22:04Z"
+    },
+    {
+      "address": "3w6vxh2WZbub31Y9H9r8HptdDoRgAHSHPeEL1roEciG3",
+      "dex": "pumpswap",
+      "name": "Rabbit / SOL",
+      "reserveUsd": 1499.8697,
+      "baseTokenAddress": "8FUWEnUywLsUdtnBtXtr6NrJhnzs2PsgH5gHcCijgEda",
+      "createdAt": "2026-12-06T15:44:19Z"
+    },
+    {
+      "address": "DiJTe9BAzDY2w6k4scLcVUSrCSZJXwBbu8LBhPKD6ZZB",
+      "dex": "pump-fun",
+      "name": "SLINGOOR / Rabbit",
+      "reserveUsd": 697.9678,
+      "baseTokenAddress": "BEtCpCHM4tJTTRhGCjZ4hKSVzBGHyFNDPSbLA986pump",
+      "createdAt": "2026-12-06T02:25:16Z"
+    },
+    {
+      "address": "Cx6fqKfMX11ZnMqCxHoXwvzR5XDW1GjnLdYNLFuegFmg",
+      "dex": "pump-fun",
+      "name": "Rabbit / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8FUWEnUywLsUdtnBtXtr6NrJhnzs2PsgH5gHcCijgEda",
+      "createdAt": "2026-12-06T02:15:34Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

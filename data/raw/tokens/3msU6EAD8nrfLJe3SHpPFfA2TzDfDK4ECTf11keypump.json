@@ -1,0 +1,46 @@
+{
+  "address": "3msU6EAD8nrfLJe3SHpPFfA2TzDfDK4ECTf11keypump",
+  "kind": "token",
+  "mint": "3msU6EAD8nrfLJe3SHpPFfA2TzDfDK4ECTf11keypump",
+  "meta": {
+    "address": "3msU6EAD8nrfLJe3SHpPFfA2TzDfDK4ECTf11keypump",
+    "name": "Solvex",
+    "symbol": "Solvex",
+    "imageUrl": "https://assets.geckoterminal.com/1xhyb0xxg02b6l30v32xk36iziut"
+  },
+  "pools": [
+    {
+      "address": "7hYR1AczJpiXcQ2LgVwKv76W6pW1aornCq4RShA7DLhG",
+      "dex": "pumpswap",
+      "name": "Solvex / SOL",
+      "reserveUsd": 1589.2356,
+      "baseTokenAddress": "3msU6EAD8nrfLJe3SHpPFfA2TzDfDK4ECTf11keypump",
+      "createdAt": "2026-12-08T00:44:10Z"
+    },
+    {
+      "address": "45uCjYSXmQMcQHdiAZb8YGH1n3NKmaVPTQPwvyRvTXSG",
+      "dex": "meteora-dlmm-pro",
+      "name": "Solvex / SOL",
+      "reserveUsd": 2.5077,
+      "baseTokenAddress": "3msU6EAD8nrfLJe3SHpPFfA2TzDfDK4ECTf11keypump",
+      "createdAt": "2026-12-08T00:53:55Z"
+    },
+    {
+      "address": "DFqggCmAsEJ2j5ne2KmqGiry8EFcGDeQde5xcaqqpGcc",
+      "dex": "meteora-damm-v2",
+      "name": "Solvex / SOL",
+      "reserveUsd": 0.8364,
+      "baseTokenAddress": "3msU6EAD8nrfLJe3SHpPFfA2TzDfDK4ECTf11keypump",
+      "createdAt": "2026-12-08T01:05:47Z"
+    },
+    {
+      "address": "6xL4nuPp6veaFXFVytyk5NLL1zz4RYNLwEupvX8L6pFJ",
+      "dex": "pump-fun",
+      "name": "Solvex / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3msU6EAD8nrfLJe3SHpPFfA2TzDfDK4ECTf11keypump",
+      "createdAt": "2026-12-08T00:41:50Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "8vSuXCFgQFSmTx4okY687iMyZYSSSmaytnr4WSdFpump",
+  "kind": "token",
+  "mint": "8vSuXCFgQFSmTx4okY687iMyZYSSSmaytnr4WSdFpump",
+  "meta": {
+    "address": "8vSuXCFgQFSmTx4okY687iMyZYSSSmaytnr4WSdFpump",
+    "name": "The Strawberry Tiger",
+    "symbol": "Ava",
+    "imageUrl": "https://assets.geckoterminal.com/jqdsohgcyf55pw2o4lk26ecdf7mc"
+  },
+  "pools": [
+    {
+      "address": "XAVDBLiJ7uqP8VfspFWx56dGew551sDyof9phbkS9DR",
+      "dex": "pumpswap",
+      "name": "Ava / SOL",
+      "reserveUsd": 1274.6091,
+      "baseTokenAddress": "8vSuXCFgQFSmTx4okY687iMyZYSSSmaytnr4WSdFpump",
+      "createdAt": "2026-11-25T21:26:54Z"
+    },
+    {
+      "address": "E9L5XSE3EZtuN67QidLjVw3yc3z3QZvG88xKmz3s6CyA",
+      "dex": "pump-fun",
+      "name": "Ava / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8vSuXCFgQFSmTx4okY687iMyZYSSSmaytnr4WSdFpump",
+      "createdAt": "2026-11-17T17:11:50Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

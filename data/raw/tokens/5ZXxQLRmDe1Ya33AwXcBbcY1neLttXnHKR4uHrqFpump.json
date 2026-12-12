@@ -1,0 +1,30 @@
+{
+  "address": "5ZXxQLRmDe1Ya33AwXcBbcY1neLttXnHKR4uHrqFpump",
+  "kind": "token",
+  "mint": "5ZXxQLRmDe1Ya33AwXcBbcY1neLttXnHKR4uHrqFpump",
+  "meta": {
+    "address": "5ZXxQLRmDe1Ya33AwXcBbcY1neLttXnHKR4uHrqFpump",
+    "name": "American Meme Party",
+    "symbol": "AMP",
+    "imageUrl": "https://assets.geckoterminal.com/o9sw9vxyr5uck6mb3ey7yehnv7he"
+  },
+  "pools": [
+    {
+      "address": "7M6duvSV7Fc1cC9ti9LYu1DMLv18CZs3993bPofmw3q9",
+      "dex": "pumpswap",
+      "name": "AMP / SOL",
+      "reserveUsd": 1550.5282,
+      "baseTokenAddress": "5ZXxQLRmDe1Ya33AwXcBbcY1neLttXnHKR4uHrqFpump",
+      "createdAt": "2026-11-03T17:56:22Z"
+    },
+    {
+      "address": "7SBygKdLvUaQbW2VCymfo8dK4L2b3j5NE7Nks9vSPSd7",
+      "dex": "pump-fun",
+      "name": "AMP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5ZXxQLRmDe1Ya33AwXcBbcY1neLttXnHKR4uHrqFpump",
+      "createdAt": "2026-11-03T17:46:35Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

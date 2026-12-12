@@ -1,0 +1,38 @@
+{
+  "address": "9nYQ7697fabo3LsN6RG5YautyUmxNT8dWRCjU37Qpump",
+  "kind": "token",
+  "mint": "9nYQ7697fabo3LsN6RG5YautyUmxNT8dWRCjU37Qpump",
+  "meta": {
+    "address": "9nYQ7697fabo3LsN6RG5YautyUmxNT8dWRCjU37Qpump",
+    "name": "Goy Capital Markets",
+    "symbol": "GCM",
+    "imageUrl": "https://assets.geckoterminal.com/6p5jg9u792fd4lnemmb2sxuspb7o"
+  },
+  "pools": [
+    {
+      "address": "CQmTy2EaKSPWnpQYhFNmQz15Y2uBiRMzNRe77VCkJe4B",
+      "dex": "pumpswap",
+      "name": "GCM / SOL",
+      "reserveUsd": 1261.535,
+      "baseTokenAddress": "9nYQ7697fabo3LsN6RG5YautyUmxNT8dWRCjU37Qpump",
+      "createdAt": "2026-12-03T22:03:34Z"
+    },
+    {
+      "address": "AMJDCk1hwKFbHoRrNfoV3ts84W4muEwadgim85YHxqkE",
+      "dex": "meteora-damm-v2",
+      "name": "GCM / SOL",
+      "reserveUsd": 0.00000276328821086654,
+      "baseTokenAddress": "9nYQ7697fabo3LsN6RG5YautyUmxNT8dWRCjU37Qpump",
+      "createdAt": "2026-12-03T22:04:30Z"
+    },
+    {
+      "address": "9peD6N2m7KgXDwMbiqCDT3B4iNH6v3uk7nRjuKrqndPk",
+      "dex": "pump-fun",
+      "name": "GCM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9nYQ7697fabo3LsN6RG5YautyUmxNT8dWRCjU37Qpump",
+      "createdAt": "2026-12-03T21:59:51Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "9Zjp1PqrKD99StXnmayR25DvbFnWnWd1gNZTwziipump",
+  "kind": "token",
+  "mint": "9Zjp1PqrKD99StXnmayR25DvbFnWnWd1gNZTwziipump",
+  "meta": {
+    "address": "9Zjp1PqrKD99StXnmayR25DvbFnWnWd1gNZTwziipump",
+    "name": "ONE MAN ONE ROOM",
+    "symbol": "ROOM",
+    "imageUrl": "https://assets.geckoterminal.com/4o9sbks0yugo1kmaxbi843m22s5b"
+  },
+  "pools": [
+    {
+      "address": "GDFH9xm2cNDWaPRk6x3p5evHS95jD2GgbR8x25pTCWMD",
+      "dex": "pumpswap",
+      "name": "ROOM / SOL",
+      "reserveUsd": 1314.6659,
+      "baseTokenAddress": "9Zjp1PqrKD99StXnmayR25DvbFnWnWd1gNZTwziipump",
+      "createdAt": "2026-12-11T22:50:46Z"
+    },
+    {
+      "address": "Er4WnYTsgG4aXE7PBjjhXCXKxaLY5EaBRCmp2xgyFBes",
+      "dex": "pump-fun",
+      "name": "ROOM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9Zjp1PqrKD99StXnmayR25DvbFnWnWd1gNZTwziipump",
+      "createdAt": "2026-12-11T22:39:50Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "4L1Sj35H2KkCSNYDhv2S5M7YTmYZe5P2sxne8Eq7pump",
+  "kind": "token",
+  "mint": "4L1Sj35H2KkCSNYDhv2S5M7YTmYZe5P2sxne8Eq7pump",
+  "meta": {
+    "address": "4L1Sj35H2KkCSNYDhv2S5M7YTmYZe5P2sxne8Eq7pump",
+    "name": "Peetcoin",
+    "symbol": "PEET",
+    "imageUrl": "https://assets.geckoterminal.com/3ihfiimjhcrhn4kkj308p5804bd7"
+  },
+  "pools": [
+    {
+      "address": "9BBwMqVxBwjVvYSZ7bJq4DipPZko29V2q4rBDJo6jw52",
+      "dex": "pumpswap",
+      "name": "PEET / SOL",
+      "reserveUsd": 1330.1299,
+      "baseTokenAddress": "4L1Sj35H2KkCSNYDhv2S5M7YTmYZe5P2sxne8Eq7pump",
+      "createdAt": "2026-10-30T11:49:20Z"
+    },
+    {
+      "address": "D4TdYZaGLNq3FtTrLQkzvp56E574ChhU9PNoShuq719A",
+      "dex": "pump-fun",
+      "name": "PEET / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4L1Sj35H2KkCSNYDhv2S5M7YTmYZe5P2sxne8Eq7pump",
+      "createdAt": "2026-10-30T11:43:27Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

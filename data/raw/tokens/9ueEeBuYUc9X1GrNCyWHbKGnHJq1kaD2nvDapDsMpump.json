@@ -1,0 +1,30 @@
+{
+  "address": "9ueEeBuYUc9X1GrNCyWHbKGnHJq1kaD2nvDapDsMpump",
+  "kind": "token",
+  "mint": "9ueEeBuYUc9X1GrNCyWHbKGnHJq1kaD2nvDapDsMpump",
+  "meta": {
+    "address": "9ueEeBuYUc9X1GrNCyWHbKGnHJq1kaD2nvDapDsMpump",
+    "name": "Duskmoth",
+    "symbol": "DMOTH",
+    "imageUrl": "https://assets.geckoterminal.com/slnhacok6izngi15fb1471vmj9cx"
+  },
+  "pools": [
+    {
+      "address": "FanXUtu7iAjxBVNxzGGDAnYBBYzbCa4RptMzjcBuimaq",
+      "dex": "pumpswap",
+      "name": "DMOTH / SOL",
+      "reserveUsd": 1439.7587,
+      "baseTokenAddress": "9ueEeBuYUc9X1GrNCyWHbKGnHJq1kaD2nvDapDsMpump",
+      "createdAt": "2026-11-13T23:35:17Z"
+    },
+    {
+      "address": "5h74uiF6jBueiUfzWTtpAyzKq7wojekzawR3FV9XYhMt",
+      "dex": "pump-fun",
+      "name": "DMOTH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9ueEeBuYUc9X1GrNCyWHbKGnHJq1kaD2nvDapDsMpump",
+      "createdAt": "2026-11-02T17:02:16Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

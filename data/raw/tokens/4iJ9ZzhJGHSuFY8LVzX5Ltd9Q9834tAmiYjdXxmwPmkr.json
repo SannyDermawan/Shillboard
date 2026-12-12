@@ -1,0 +1,38 @@
+{
+  "address": "4iJ9ZzhJGHSuFY8LVzX5Ltd9Q9834tAmiYjdXxmwPmkr",
+  "kind": "token",
+  "mint": "4iJ9ZzhJGHSuFY8LVzX5Ltd9Q9834tAmiYjdXxmwPmkr",
+  "meta": {
+    "address": "4iJ9ZzhJGHSuFY8LVzX5Ltd9Q9834tAmiYjdXxmwPmkr",
+    "name": "Hepe the Horse",
+    "symbol": "HEPE",
+    "imageUrl": "https://assets.geckoterminal.com/hq3taagej53dusm30x68pleoftjz"
+  },
+  "pools": [
+    {
+      "address": "DZuHs8ShoLxtAn6L2LMo4M5tKgQzTgrPmP4pTm7WDfvo",
+      "dex": "pumpswap",
+      "name": "HEPE / SOL",
+      "reserveUsd": 0.2206,
+      "baseTokenAddress": "4iJ9ZzhJGHSuFY8LVzX5Ltd9Q9834tAmiYjdXxmwPmkr",
+      "createdAt": "2026-12-12T13:41:27Z"
+    },
+    {
+      "address": "5YSEJx8GqsvSitcP2VAN8NLYKspbzURo9ApM2jgrTGkh",
+      "dex": "meteora-damm-v2",
+      "name": "HEPE / SOL",
+      "reserveUsd": 0.0058,
+      "baseTokenAddress": "4iJ9ZzhJGHSuFY8LVzX5Ltd9Q9834tAmiYjdXxmwPmkr",
+      "createdAt": "2026-12-12T13:41:28Z"
+    },
+    {
+      "address": "2roi6rwHK2wpDowi34uCGQp2zFo3pzSvLBWTDfyvz5oz",
+      "dex": "meteora-dbc",
+      "name": "HEPE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4iJ9ZzhJGHSuFY8LVzX5Ltd9Q9834tAmiYjdXxmwPmkr",
+      "createdAt": "2026-12-12T13:41:27Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

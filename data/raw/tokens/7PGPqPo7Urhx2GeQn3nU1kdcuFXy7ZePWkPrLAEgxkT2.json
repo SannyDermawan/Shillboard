@@ -1,0 +1,38 @@
+{
+  "address": "7PGPqPo7Urhx2GeQn3nU1kdcuFXy7ZePWkPrLAEgxkT2",
+  "kind": "token",
+  "mint": "7PGPqPo7Urhx2GeQn3nU1kdcuFXy7ZePWkPrLAEgxkT2",
+  "meta": {
+    "address": "7PGPqPo7Urhx2GeQn3nU1kdcuFXy7ZePWkPrLAEgxkT2",
+    "name": "Kindelia",
+    "symbol": "KINDELIA",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "DcvU8Dk4UH4TMuQHoPPQhuLodewctYMia7ucZxFmNsF9",
+      "dex": "meteora-damm-v2",
+      "name": "KINDELIA / SOL",
+      "reserveUsd": 0.068,
+      "baseTokenAddress": "7PGPqPo7Urhx2GeQn3nU1kdcuFXy7ZePWkPrLAEgxkT2",
+      "createdAt": "2026-12-05T06:01:23Z"
+    },
+    {
+      "address": "HXAfAdtnHeYD9KMScwCnpR3jMfyQQPGvrBeEqRVLQ5Z1",
+      "dex": "pumpswap",
+      "name": "KINDELIA / SOL",
+      "reserveUsd": 0.0185,
+      "baseTokenAddress": "7PGPqPo7Urhx2GeQn3nU1kdcuFXy7ZePWkPrLAEgxkT2",
+      "createdAt": "2026-12-05T06:01:23Z"
+    },
+    {
+      "address": "2zzWR15pw9tEvdoGk5wU9fbUjpY1xCq9TZXm6Q1zoxH3",
+      "dex": "meteora-dbc",
+      "name": "KINDELIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7PGPqPo7Urhx2GeQn3nU1kdcuFXy7ZePWkPrLAEgxkT2",
+      "createdAt": "2026-12-05T06:01:23Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

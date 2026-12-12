@@ -1,0 +1,30 @@
+{
+  "address": "CY7VJjBJQSbzq3e447KAngL6tY3YGHZ8igtx4ardpump",
+  "kind": "token",
+  "mint": "CY7VJjBJQSbzq3e447KAngL6tY3YGHZ8igtx4ardpump",
+  "meta": {
+    "address": "CY7VJjBJQSbzq3e447KAngL6tY3YGHZ8igtx4ardpump",
+    "name": "The American Dream",
+    "symbol": "DREAM",
+    "imageUrl": "https://assets.geckoterminal.com/e3lqg541nfr6rzt2igflyd4alpar"
+  },
+  "pools": [
+    {
+      "address": "9JNZNLcDtwdP8dfbpfEFHWzsMKA7a3pM4eUMGDDb3SRS",
+      "dex": "pumpswap",
+      "name": "DREAM / SOL",
+      "reserveUsd": 1265.8557,
+      "baseTokenAddress": "CY7VJjBJQSbzq3e447KAngL6tY3YGHZ8igtx4ardpump",
+      "createdAt": "2026-12-11T21:21:14Z"
+    },
+    {
+      "address": "5N1cdrj1zNQKfrP1tB9gQrFgRiZ4XzBVj45DmutQq73W",
+      "dex": "pump-fun",
+      "name": "DREAM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CY7VJjBJQSbzq3e447KAngL6tY3YGHZ8igtx4ardpump",
+      "createdAt": "2026-12-11T21:20:19Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,38 @@
+{
+  "address": "DdoaTcWDwjLLrj9TqhVUNWgDNoEcY4fut1HgfBu731M7",
+  "kind": "token",
+  "mint": "DdoaTcWDwjLLrj9TqhVUNWgDNoEcY4fut1HgfBu731M7",
+  "meta": {
+    "address": "DdoaTcWDwjLLrj9TqhVUNWgDNoEcY4fut1HgfBu731M7",
+    "name": "Schrödinger",
+    "symbol": "QCAT",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "9GhLGQQSWYyskgVt3cmH3qGQiScXLU9WjQintDd7HfdL",
+      "dex": "meteora-damm-v2",
+      "name": "QCAT / SOL",
+      "reserveUsd": 0.0114,
+      "baseTokenAddress": "DdoaTcWDwjLLrj9TqhVUNWgDNoEcY4fut1HgfBu731M7",
+      "createdAt": "2026-12-03T09:15:23Z"
+    },
+    {
+      "address": "DRFvKWrRiq1Hw3Jutgx7KcfPgAeH61f57m6R4C6QxRyJ",
+      "dex": "pumpswap",
+      "name": "QCAT / SOL",
+      "reserveUsd": 0.0057,
+      "baseTokenAddress": "DdoaTcWDwjLLrj9TqhVUNWgDNoEcY4fut1HgfBu731M7",
+      "createdAt": "2026-12-03T09:15:23Z"
+    },
+    {
+      "address": "D3tEgGcJsH3mC8f15vcausiTyEkKiXRKUNynWwq3favk",
+      "dex": "meteora-dbc",
+      "name": "QCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DdoaTcWDwjLLrj9TqhVUNWgDNoEcY4fut1HgfBu731M7",
+      "createdAt": "2026-12-03T09:15:23Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

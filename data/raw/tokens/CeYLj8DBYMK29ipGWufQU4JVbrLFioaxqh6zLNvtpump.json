@@ -1,0 +1,30 @@
+{
+  "address": "CeYLj8DBYMK29ipGWufQU4JVbrLFioaxqh6zLNvtpump",
+  "kind": "token",
+  "mint": "CeYLj8DBYMK29ipGWufQU4JVbrLFioaxqh6zLNvtpump",
+  "meta": {
+    "address": "CeYLj8DBYMK29ipGWufQU4JVbrLFioaxqh6zLNvtpump",
+    "name": "Brok",
+    "symbol": "BROK",
+    "imageUrl": "https://assets.geckoterminal.com/ukvpn7ycxsey5b6iw46c427tcmzm"
+  },
+  "pools": [
+    {
+      "address": "GZznHvRvARYtr352muzHf8iKW5hquxmcfXojw2x4fMnV",
+      "dex": "pumpswap",
+      "name": "BROK / SOL",
+      "reserveUsd": 1320.3428,
+      "baseTokenAddress": "CeYLj8DBYMK29ipGWufQU4JVbrLFioaxqh6zLNvtpump",
+      "createdAt": "2026-12-12T13:27:13Z"
+    },
+    {
+      "address": "FpDWc9mJ8eUAbs48JWdtz7dMvcCJJBPtPS2v81D4XARr",
+      "dex": "pump-fun",
+      "name": "BROK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CeYLj8DBYMK29ipGWufQU4JVbrLFioaxqh6zLNvtpump",
+      "createdAt": "2026-12-12T13:21:39Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

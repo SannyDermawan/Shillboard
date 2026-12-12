@@ -1,0 +1,38 @@
+{
+  "address": "57Bpf3iKmD8yQVNMGc7evQwt4owPz1cxdK6szsvQCnGm",
+  "kind": "token",
+  "mint": "57Bpf3iKmD8yQVNMGc7evQwt4owPz1cxdK6szsvQCnGm",
+  "meta": {
+    "address": "57Bpf3iKmD8yQVNMGc7evQwt4owPz1cxdK6szsvQCnGm",
+    "name": "Asian Lives Matter",
+    "symbol": "ALM",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "AUs8bRUmARN94REBXn3xVAstu9rsZWQAQ5DXVwvqypJ4",
+      "dex": "pumpswap",
+      "name": "ALM / SOL",
+      "reserveUsd": 26618.4797,
+      "baseTokenAddress": "57Bpf3iKmD8yQVNMGc7evQwt4owPz1cxdK6szsvQCnGm",
+      "createdAt": "2026-12-10T15:04:18Z"
+    },
+    {
+      "address": "HeRaoJqWDFcNa5WHAUobN45HXZEGS4ek1jrxBXDvrQwT",
+      "dex": "meteora-damm-v2",
+      "name": "ALM / SOL",
+      "reserveUsd": 12507.189,
+      "baseTokenAddress": "57Bpf3iKmD8yQVNMGc7evQwt4owPz1cxdK6szsvQCnGm",
+      "createdAt": "2026-12-10T15:04:09Z"
+    },
+    {
+      "address": "8DKCLRx9cW4ASxxQYgv6rJobHe7qLbBqTpBGecx9A5PJ",
+      "dex": "meteora-dbc",
+      "name": "ALM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "57Bpf3iKmD8yQVNMGc7evQwt4owPz1cxdK6szsvQCnGm",
+      "createdAt": "2026-12-10T15:04:09Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,38 @@
+{
+  "address": "4NuUE9BMwwUoSVgAahKMnoHCJbLb4DNTxDDthfQzpump",
+  "kind": "token",
+  "mint": "4NuUE9BMwwUoSVgAahKMnoHCJbLb4DNTxDDthfQzpump",
+  "meta": {
+    "address": "4NuUE9BMwwUoSVgAahKMnoHCJbLb4DNTxDDthfQzpump",
+    "name": "HEYCLAUDIA",
+    "symbol": "HEYCLAUDIA",
+    "imageUrl": "https://assets.geckoterminal.com/bv2i1rwjk5rxpu11427aw3vzdpro"
+  },
+  "pools": [
+    {
+      "address": "Gr51wSJJY96ApFV9FsLcm6mcSNvKRpEeKEL8UQrBvmxV",
+      "dex": "pumpswap",
+      "name": "HEYCLAUDIA / SOL",
+      "reserveUsd": 1213.2059,
+      "baseTokenAddress": "4NuUE9BMwwUoSVgAahKMnoHCJbLb4DNTxDDthfQzpump",
+      "createdAt": "2026-12-02T18:03:41Z"
+    },
+    {
+      "address": "CZvBodGBrKsrdPGZBXhFv7tY7Z3T33iiTzuVK6zQJXNM",
+      "dex": "pump-fun",
+      "name": "GCLAUD / HEYCLAUDIA",
+      "reserveUsd": 196.8923,
+      "baseTokenAddress": "JBK2smwFhD676Z9zR212DqUeHPPh2eQKvwnniQBWpump",
+      "createdAt": "2026-12-02T18:14:11Z"
+    },
+    {
+      "address": "FHz6x75iMDC45CSuau6MY18wmyUvi7qwsbiFCKFD6Gsk",
+      "dex": "pump-fun",
+      "name": "HEYCLAUDIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4NuUE9BMwwUoSVgAahKMnoHCJbLb4DNTxDDthfQzpump",
+      "createdAt": "2026-12-02T17:48:44Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

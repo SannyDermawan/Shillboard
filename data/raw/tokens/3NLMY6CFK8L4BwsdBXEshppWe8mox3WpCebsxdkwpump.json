@@ -1,0 +1,30 @@
+{
+  "address": "3NLMY6CFK8L4BwsdBXEshppWe8mox3WpCebsxdkwpump",
+  "kind": "token",
+  "mint": "3NLMY6CFK8L4BwsdBXEshppWe8mox3WpCebsxdkwpump",
+  "meta": {
+    "address": "3NLMY6CFK8L4BwsdBXEshppWe8mox3WpCebsxdkwpump",
+    "name": "Post-Quantum Chan",
+    "symbol": "PQC",
+    "imageUrl": "https://assets.geckoterminal.com/n761by7d9hot0mfm0tmtvq0t6lh7"
+  },
+  "pools": [
+    {
+      "address": "HH8HKSGsjqe489LfBZ6BVqciyHPsJJeEdpV25XhnJbWt",
+      "dex": "pumpswap",
+      "name": "PQC / SOL",
+      "reserveUsd": 1169.0382,
+      "baseTokenAddress": "3NLMY6CFK8L4BwsdBXEshppWe8mox3WpCebsxdkwpump",
+      "createdAt": "2026-12-03T14:39:34Z"
+    },
+    {
+      "address": "CZrGBVFXRavsTpgLcJutWHDziJVUn2fwACrKajxjfPqm",
+      "dex": "pump-fun",
+      "name": "PQC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3NLMY6CFK8L4BwsdBXEshppWe8mox3WpCebsxdkwpump",
+      "createdAt": "2026-12-03T14:39:34Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

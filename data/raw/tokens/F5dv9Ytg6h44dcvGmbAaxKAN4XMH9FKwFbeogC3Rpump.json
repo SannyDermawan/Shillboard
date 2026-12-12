@@ -1,0 +1,38 @@
+{
+  "address": "F5dv9Ytg6h44dcvGmbAaxKAN4XMH9FKwFbeogC3Rpump",
+  "kind": "token",
+  "mint": "F5dv9Ytg6h44dcvGmbAaxKAN4XMH9FKwFbeogC3Rpump",
+  "meta": {
+    "address": "F5dv9Ytg6h44dcvGmbAaxKAN4XMH9FKwFbeogC3Rpump",
+    "name": "Somanystangers",
+    "symbol": "SMANY",
+    "imageUrl": "https://assets.geckoterminal.com/7r4a7h68ezme93soyllprv1vybpa"
+  },
+  "pools": [
+    {
+      "address": "BRg1QNntruLxSj6kWx9FtGS1Nv8yGaBBWJ13AQmyRYWT",
+      "dex": "pump-fun",
+      "name": "SMANY / SOL",
+      "reserveUsd": 4918.0436,
+      "baseTokenAddress": "F5dv9Ytg6h44dcvGmbAaxKAN4XMH9FKwFbeogC3Rpump",
+      "createdAt": "2026-12-11T17:33:01Z"
+    },
+    {
+      "address": "FStss7uauxwDGrjBWhjE8hVZFqGqc9wmnUQjpM7KyVad",
+      "dex": "pumpswap",
+      "name": "SMANY / SOL",
+      "reserveUsd": 1492.2419,
+      "baseTokenAddress": "F5dv9Ytg6h44dcvGmbAaxKAN4XMH9FKwFbeogC3Rpump",
+      "createdAt": "2026-12-11T17:41:31Z"
+    },
+    {
+      "address": "7f2zwCKrhbvhKT9YQbxpG9NHCtoD5JK3twjhonRVMPro",
+      "dex": "meteora-damm-v2",
+      "name": "SMANY / SOL",
+      "reserveUsd": 4.50217872405954e-7,
+      "baseTokenAddress": "F5dv9Ytg6h44dcvGmbAaxKAN4XMH9FKwFbeogC3Rpump",
+      "createdAt": "2026-12-11T17:36:00Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

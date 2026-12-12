@@ -1,0 +1,54 @@
+{
+  "address": "D1DrWsR5dBkYR4jd5BKFv3crsM7hcwWKDmCr6x3bpump",
+  "kind": "token",
+  "mint": "D1DrWsR5dBkYR4jd5BKFv3crsM7hcwWKDmCr6x3bpump",
+  "meta": {
+    "address": "D1DrWsR5dBkYR4jd5BKFv3crsM7hcwWKDmCr6x3bpump",
+    "name": "뚝딱감자",
+    "symbol": "Tuktakpotato",
+    "imageUrl": "https://assets.geckoterminal.com/6zh8uv6xw18vr061tkeja3cs5f26"
+  },
+  "pools": [
+    {
+      "address": "jh1u4Z8UQd9QyFhvAaWfKdLBZk2hTcKJ2MBnp992Uui",
+      "dex": "pumpswap",
+      "name": "Tuktakpotato / SOL",
+      "reserveUsd": 3862.8653,
+      "baseTokenAddress": "D1DrWsR5dBkYR4jd5BKFv3crsM7hcwWKDmCr6x3bpump",
+      "createdAt": "2026-12-03T23:56:13Z"
+    },
+    {
+      "address": "7P5MST3xMEgxnL6tZqCMCDsPwst6tdgsQXyduLhpJnzV",
+      "dex": "pump-fun",
+      "name": "DTTP / Tuktakpotato",
+      "reserveUsd": 619.6642,
+      "baseTokenAddress": "4stKuTLJ9MiV2xdCYPeLa31wLDAvweu9b5YSNLgzpump",
+      "createdAt": "2026-12-04T04:54:17Z"
+    },
+    {
+      "address": "3E1X2Hxcv5hy55S9cMK8habu7wpqQwVeDFjLq5JkSQNs",
+      "dex": "meteora-damm-v2",
+      "name": "Tuktakpotato / SOL",
+      "reserveUsd": 0.00000115742719067546,
+      "baseTokenAddress": "D1DrWsR5dBkYR4jd5BKFv3crsM7hcwWKDmCr6x3bpump",
+      "createdAt": "2026-12-03T23:55:16Z"
+    },
+    {
+      "address": "CvNxxZyK4D3eiiVruuA1JHma9ur1sX7ToEijqDsPsLhh",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / Tuktakpotato",
+      "reserveUsd": 7.95635370995552e-9,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-12-04T00:00:03Z"
+    },
+    {
+      "address": "7F7T6SaZU3Uu7mtd2DutXyoGkNbkNP6bB4u6XbxNKWPX",
+      "dex": "pump-fun",
+      "name": "Tuktakpotato / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "D1DrWsR5dBkYR4jd5BKFv3crsM7hcwWKDmCr6x3bpump",
+      "createdAt": "2026-12-03T23:50:18Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

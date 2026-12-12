@@ -1,0 +1,30 @@
+{
+  "address": "A24A7VYvudVpMED7NaKXh9KN9reeeRSYMauP9gqfpump",
+  "kind": "token",
+  "mint": "A24A7VYvudVpMED7NaKXh9KN9reeeRSYMauP9gqfpump",
+  "meta": {
+    "address": "A24A7VYvudVpMED7NaKXh9KN9reeeRSYMauP9gqfpump",
+    "name": "50K Tonight",
+    "symbol": "BTC 50K",
+    "imageUrl": "https://assets.geckoterminal.com/slee2bvoq3m4vkhv8acufevcjhau"
+  },
+  "pools": [
+    {
+      "address": "HMiNNkBd8zwmbb9VvnkDaoJt2fQtNEmThnGXheW6AiE4",
+      "dex": "pumpswap",
+      "name": "BTC 50K / SOL",
+      "reserveUsd": 1160.8424,
+      "baseTokenAddress": "A24A7VYvudVpMED7NaKXh9KN9reeeRSYMauP9gqfpump",
+      "createdAt": "2026-12-10T21:40:12Z"
+    },
+    {
+      "address": "B5SdMU8p91iZQC3Uc9e6n8g2w66raY76aWjoS4B6BsG4",
+      "dex": "pump-fun",
+      "name": "BTC 50K / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "A24A7VYvudVpMED7NaKXh9KN9reeeRSYMauP9gqfpump",
+      "createdAt": "2026-12-10T15:11:58Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

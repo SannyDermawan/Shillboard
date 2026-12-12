@@ -1,0 +1,38 @@
+{
+  "address": "Ctf8GtKgQCUY8wutAM5DH9t2i89tF5xorxxu1GEakWEr",
+  "kind": "token",
+  "mint": "Ctf8GtKgQCUY8wutAM5DH9t2i89tF5xorxxu1GEakWEr",
+  "meta": {
+    "address": "Ctf8GtKgQCUY8wutAM5DH9t2i89tF5xorxxu1GEakWEr",
+    "name": "Energy coin",
+    "symbol": "ENERGY",
+    "imageUrl": "https://assets.geckoterminal.com/zz3vvmdsu6p1rcuxiws53cgqsr1h"
+  },
+  "pools": [
+    {
+      "address": "CTdZcHocXJDxpYVcDrjHTdt4AS8NTXNeeMc21JiWk4w7",
+      "dex": "pumpswap",
+      "name": "ENERGY / SOL",
+      "reserveUsd": 0.0116,
+      "baseTokenAddress": "Ctf8GtKgQCUY8wutAM5DH9t2i89tF5xorxxu1GEakWEr",
+      "createdAt": "2026-12-12T00:22:05Z"
+    },
+    {
+      "address": "BDiXaFPmjHVCMbfiU5HQBiwqaQRJfrs4CxyyeYB9XzGZ",
+      "dex": "meteora-damm-v2",
+      "name": "ENERGY / SOL",
+      "reserveUsd": 0.0058,
+      "baseTokenAddress": "Ctf8GtKgQCUY8wutAM5DH9t2i89tF5xorxxu1GEakWEr",
+      "createdAt": "2026-12-12T00:22:05Z"
+    },
+    {
+      "address": "3hfHuv4QjQ7EG7DYS1LHLHfj25Ew7Y28o43kfXiXwVXE",
+      "dex": "meteora-dbc",
+      "name": "ENERGY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Ctf8GtKgQCUY8wutAM5DH9t2i89tF5xorxxu1GEakWEr",
+      "createdAt": "2026-12-12T00:22:05Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

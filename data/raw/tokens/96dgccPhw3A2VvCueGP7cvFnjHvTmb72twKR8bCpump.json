@@ -1,0 +1,30 @@
+{
+  "address": "96dgccPhw3A2VvCueGP7cvFnjHvTmb72twKR8bCpump",
+  "kind": "token",
+  "mint": "96dgccPhw3A2VvCueGP7cvFnjHvTmb72twKR8bCpump",
+  "meta": {
+    "address": "96dgccPhw3A2VvCueGP7cvFnjHvTmb72twKR8bCpump",
+    "name": "Peter Lite",
+    "symbol": "PETERLITE",
+    "imageUrl": "https://assets.geckoterminal.com/u5nkdrauiqjma40894qhb18dmh69"
+  },
+  "pools": [
+    {
+      "address": "ALHXQjiyv3PD62iBQssTDQPZhkBo1Eoopv8z7pAVRVZB",
+      "dex": "pumpswap",
+      "name": "PETERLITE / SOL",
+      "reserveUsd": 1174.7611,
+      "baseTokenAddress": "96dgccPhw3A2VvCueGP7cvFnjHvTmb72twKR8bCpump",
+      "createdAt": "2026-12-09T15:59:57Z"
+    },
+    {
+      "address": "GDCfhzGAMw9ZEcagHZnNNQq97SynUeu7pbp29wVP58Wg",
+      "dex": "pump-fun",
+      "name": "PETERLITE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "96dgccPhw3A2VvCueGP7cvFnjHvTmb72twKR8bCpump",
+      "createdAt": "2026-12-09T15:58:28Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

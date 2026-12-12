@@ -1,0 +1,38 @@
+{
+  "address": "FhsZqiGsBrBe3kkZZ1H3Z35ae9uCqfKhMJdJs9bPpump",
+  "kind": "token",
+  "mint": "FhsZqiGsBrBe3kkZZ1H3Z35ae9uCqfKhMJdJs9bPpump",
+  "meta": {
+    "address": "FhsZqiGsBrBe3kkZZ1H3Z35ae9uCqfKhMJdJs9bPpump",
+    "name": "Planigale Petrophila",
+    "symbol": "Petrophila",
+    "imageUrl": "https://assets.geckoterminal.com/l7yws7fj8kuriajbq4c1hbm5vjm3"
+  },
+  "pools": [
+    {
+      "address": "EmwXsyQYWPpjsVy1TWMjuKfjUneeKs6tuFNZ6TJ3XBxu",
+      "dex": "pumpswap",
+      "name": "Petrophila / SOL",
+      "reserveUsd": 1414.0032,
+      "baseTokenAddress": "FhsZqiGsBrBe3kkZZ1H3Z35ae9uCqfKhMJdJs9bPpump",
+      "createdAt": "2026-10-28T15:25:03Z"
+    },
+    {
+      "address": "HgM5x97N7u1KuSWHQsXDLwKLBN6dCFcGUQB4cZasMbZa",
+      "dex": "pump-fun",
+      "name": "GHOST / Petrophila",
+      "reserveUsd": 56.6372,
+      "baseTokenAddress": "E9S9rRCY1ErVnVFpv4tNrnZEvd4Xd2qUrYq7WGn23mqs",
+      "createdAt": "2026-10-28T15:38:45Z"
+    },
+    {
+      "address": "HGuNhYeujDKi5dEXEnmf9MRKWsvcuq7uSQPAT2syTHZk",
+      "dex": "pump-fun",
+      "name": "Petrophila / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FhsZqiGsBrBe3kkZZ1H3Z35ae9uCqfKhMJdJs9bPpump",
+      "createdAt": "2026-10-28T15:21:35Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

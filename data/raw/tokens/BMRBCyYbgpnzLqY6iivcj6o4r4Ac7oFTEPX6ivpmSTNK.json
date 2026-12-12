@@ -1,0 +1,62 @@
+{
+  "address": "BMRBCyYbgpnzLqY6iivcj6o4r4Ac7oFTEPX6ivpmSTNK",
+  "kind": "token",
+  "mint": "BMRBCyYbgpnzLqY6iivcj6o4r4Ac7oFTEPX6ivpmSTNK",
+  "meta": {
+    "address": "BMRBCyYbgpnzLqY6iivcj6o4r4Ac7oFTEPX6ivpmSTNK",
+    "name": "SuperCoin",
+    "symbol": "SC",
+    "imageUrl": "https://assets.geckoterminal.com/xbtb8p99pl6v1wp6pm9fj1727itw"
+  },
+  "pools": [
+    {
+      "address": "6pUDJ6q91B2qrNTDzppvpiJ3oHWLewMWBrmmuCokq2Q4",
+      "dex": "raydium",
+      "name": "NVDA / SC",
+      "reserveUsd": 8215.3846,
+      "baseTokenAddress": "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv",
+      "createdAt": "2026-12-03T22:49:31Z"
+    },
+    {
+      "address": "7RcAwst7CHNJ54bULVeKMTmjppycedg1dKbQ6MXNS1dZ",
+      "dex": "meteora-dlmm-pro",
+      "name": "SC / SOL",
+      "reserveUsd": 3.2535,
+      "baseTokenAddress": "BMRBCyYbgpnzLqY6iivcj6o4r4Ac7oFTEPX6ivpmSTNK",
+      "createdAt": "2026-12-03T23:24:39Z"
+    },
+    {
+      "address": "2ESmx95uUUUQJgWDhy9XfaNQhct9gkBK5j56yFFzFYTK",
+      "dex": "meteora-dlmm-pro",
+      "name": "SC / SOL",
+      "reserveUsd": 0.5271,
+      "baseTokenAddress": "BMRBCyYbgpnzLqY6iivcj6o4r4Ac7oFTEPX6ivpmSTNK",
+      "createdAt": "2026-12-03T23:24:35Z"
+    },
+    {
+      "address": "71hcp16ZdbKpSfeScxdsww4amUv813A56a3pCnqKXWoq",
+      "dex": "meteora-damm-v2",
+      "name": "SC / SOL",
+      "reserveUsd": 0.0000011746989796373,
+      "baseTokenAddress": "BMRBCyYbgpnzLqY6iivcj6o4r4Ac7oFTEPX6ivpmSTNK",
+      "createdAt": "2026-12-03T22:48:20Z"
+    },
+    {
+      "address": "4XYLCPtEBak7T3L8ecUzVCPBeTuuUMvgdyquhqzhEteL",
+      "dex": "meteora-damm-v2",
+      "name": "SC / SOL",
+      "reserveUsd": 2.75199456602142e-7,
+      "baseTokenAddress": "BMRBCyYbgpnzLqY6iivcj6o4r4Ac7oFTEPX6ivpmSTNK",
+      "createdAt": "2026-12-03T22:51:36Z"
+    },
+    {
+      "address": "FTo7tVQEXbi5x6tnPaJsd34SVoTk2HHPQ76ozA2JLDbY",
+      "dex": "stonkfun",
+      "name": "SC / NVDA",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BMRBCyYbgpnzLqY6iivcj6o4r4Ac7oFTEPX6ivpmSTNK",
+      "createdAt": "2026-12-03T22:47:23Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

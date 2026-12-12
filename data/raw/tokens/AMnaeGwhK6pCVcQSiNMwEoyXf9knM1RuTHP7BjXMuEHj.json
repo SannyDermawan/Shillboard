@@ -1,0 +1,38 @@
+{
+  "address": "AMnaeGwhK6pCVcQSiNMwEoyXf9knM1RuTHP7BjXMuEHj",
+  "kind": "token",
+  "mint": "AMnaeGwhK6pCVcQSiNMwEoyXf9knM1RuTHP7BjXMuEHj",
+  "meta": {
+    "address": "AMnaeGwhK6pCVcQSiNMwEoyXf9knM1RuTHP7BjXMuEHj",
+    "name": "Chillest Frog in the Forest",
+    "symbol": "Kweebo",
+    "imageUrl": "https://assets.geckoterminal.com/5yomjf73vg42lfntwebkynf4cb0m"
+  },
+  "pools": [
+    {
+      "address": "7B472unFJJqs73Rpt1wkYarJNcj24vbqwE4hsMLMHtW1",
+      "dex": "pumpswap",
+      "name": "Kweebo / SOL",
+      "reserveUsd": 1300.5642,
+      "baseTokenAddress": "AMnaeGwhK6pCVcQSiNMwEoyXf9knM1RuTHP7BjXMuEHj",
+      "createdAt": "2026-12-06T01:40:40Z"
+    },
+    {
+      "address": "vuygKCS9WgxynqWNzcshmmycpLHpPxZVUraa4KPuyP6",
+      "dex": "meteora-damm-v2",
+      "name": "Kweebo / SOL",
+      "reserveUsd": 5.63685326945443e-7,
+      "baseTokenAddress": "AMnaeGwhK6pCVcQSiNMwEoyXf9knM1RuTHP7BjXMuEHj",
+      "createdAt": "2026-12-05T18:15:21Z"
+    },
+    {
+      "address": "31We6j34qLeFKXyNVaDne63RnUEY542tKevnm5wop2Gk",
+      "dex": "pump-fun",
+      "name": "Kweebo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AMnaeGwhK6pCVcQSiNMwEoyXf9knM1RuTHP7BjXMuEHj",
+      "createdAt": "2026-12-05T18:07:36Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

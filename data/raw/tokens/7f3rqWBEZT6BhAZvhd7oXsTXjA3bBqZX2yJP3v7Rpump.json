@@ -1,0 +1,54 @@
+{
+  "address": "7f3rqWBEZT6BhAZvhd7oXsTXjA3bBqZX2yJP3v7Rpump",
+  "kind": "token",
+  "mint": "7f3rqWBEZT6BhAZvhd7oXsTXjA3bBqZX2yJP3v7Rpump",
+  "meta": {
+    "address": "7f3rqWBEZT6BhAZvhd7oXsTXjA3bBqZX2yJP3v7Rpump",
+    "name": "gork",
+    "symbol": "GORK",
+    "imageUrl": "https://assets.geckoterminal.com/akog9blxnp1pxyraqdey3qgx2uuk"
+  },
+  "pools": [
+    {
+      "address": "2L3wyyYwnotxTnxJXdAk9TBmhJQCCY9EWq36sNsuk1t8",
+      "dex": "pump-fun",
+      "name": "Steve / GORK",
+      "reserveUsd": 1921.3289,
+      "baseTokenAddress": "Hp5oNvvUZwEUCwf7iFh2JvXeQKpXuFJxxtqZJaP4pump",
+      "createdAt": "2026-12-02T19:09:46Z"
+    },
+    {
+      "address": "EWGz731hhAiAWEiaRRVFEbaRisikoSf6M112rJWoX3VU",
+      "dex": "pumpswap",
+      "name": "GORK / SOL",
+      "reserveUsd": 1577.618,
+      "baseTokenAddress": "7f3rqWBEZT6BhAZvhd7oXsTXjA3bBqZX2yJP3v7Rpump",
+      "createdAt": "2026-12-02T18:47:37Z"
+    },
+    {
+      "address": "HesRgaN9ZzxWiMGfRyV8TqTtQJ1MbrsDF2ZvjwJSETnp",
+      "dex": "meteora",
+      "name": "GORK / SOL",
+      "reserveUsd": 269.6206,
+      "baseTokenAddress": "7f3rqWBEZT6BhAZvhd7oXsTXjA3bBqZX2yJP3v7Rpump",
+      "createdAt": "2026-12-02T18:49:04Z"
+    },
+    {
+      "address": "DmJ1xS4XgYxixKR9kkiw2M4sgi6Wz9r3gfUYw5p4DKB4",
+      "dex": "pump-fun",
+      "name": "GAT / GORK",
+      "reserveUsd": 174.1415,
+      "baseTokenAddress": "57jbFmW5XbsSsHrHsoYaGYFW3FQXKKisNwhDKPsVLbGD",
+      "createdAt": "2026-12-03T01:54:32Z"
+    },
+    {
+      "address": "DdA1Kpmk7PSQicz61iSwukBSRjS24TFDk15LaGC3P6vM",
+      "dex": "pump-fun",
+      "name": "GORK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7f3rqWBEZT6BhAZvhd7oXsTXjA3bBqZX2yJP3v7Rpump",
+      "createdAt": "2026-12-02T18:42:08Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

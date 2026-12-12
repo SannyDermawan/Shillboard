@@ -1,0 +1,38 @@
+{
+  "address": "6ypPZ9A61YpupqbvAzoZZL3kTsNx7MuZw6tcBnLedysb",
+  "kind": "token",
+  "mint": "6ypPZ9A61YpupqbvAzoZZL3kTsNx7MuZw6tcBnLedysb",
+  "meta": {
+    "address": "6ypPZ9A61YpupqbvAzoZZL3kTsNx7MuZw6tcBnLedysb",
+    "name": "XmasPad",
+    "symbol": "XMAS",
+    "imageUrl": "https://assets.geckoterminal.com/kryx1vogy16v4k5p6bnjdmztpm09"
+  },
+  "pools": [
+    {
+      "address": "3aphPrTYehFoPw9wQUtcDceDtdsKTQzrZEY3BmsfXyPj",
+      "dex": "meteora-damm-v2",
+      "name": "XMAS / SOL",
+      "reserveUsd": 0.0249,
+      "baseTokenAddress": "6ypPZ9A61YpupqbvAzoZZL3kTsNx7MuZw6tcBnLedysb",
+      "createdAt": "2026-12-08T06:38:31Z"
+    },
+    {
+      "address": "Dz2DbRpn13m4KsdoLcy3w7Nky9t8uW4VpP1BCCFx1FLq",
+      "dex": "pumpswap",
+      "name": "XMAS / SOL",
+      "reserveUsd": 0.00242272808,
+      "baseTokenAddress": "6ypPZ9A61YpupqbvAzoZZL3kTsNx7MuZw6tcBnLedysb",
+      "createdAt": "2026-12-08T06:38:40Z"
+    },
+    {
+      "address": "HeA6wPBTpvLd4aZhS7BcY2oFRakPGrV9BssEvTbqBa1x",
+      "dex": "meteora-dbc",
+      "name": "XMAS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6ypPZ9A61YpupqbvAzoZZL3kTsNx7MuZw6tcBnLedysb",
+      "createdAt": "2026-12-08T06:38:31Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

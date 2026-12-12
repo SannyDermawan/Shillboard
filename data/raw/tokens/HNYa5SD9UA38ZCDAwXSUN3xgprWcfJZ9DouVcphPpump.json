@@ -1,0 +1,38 @@
+{
+  "address": "HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump",
+  "kind": "token",
+  "mint": "HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump",
+  "meta": {
+    "address": "HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump",
+    "name": "Plan ₿",
+    "symbol": "PlanB",
+    "imageUrl": "https://assets.geckoterminal.com/4jcj5pqn9ewf0t6avdv7i10pkuz7"
+  },
+  "pools": [
+    {
+      "address": "4Ss2DxwS5rSLEKuB9gBVZcqGQqFLCpFrJh8YY2omMW4D",
+      "dex": "pumpswap",
+      "name": "PlanB / WBTC",
+      "reserveUsd": 2312.4492,
+      "baseTokenAddress": "HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump",
+      "createdAt": "2026-12-05T09:18:11Z"
+    },
+    {
+      "address": "EcbD15zuFue6MWjdt2ZBA7gvwSajGzm6A8u9DYetaEFs",
+      "dex": "pump-fun",
+      "name": "$SATS / PlanB",
+      "reserveUsd": 1974.3849,
+      "baseTokenAddress": "AXQi35n3X72xpdbgQWbT4oeH9tx1MHZHaZ8Cghtypump",
+      "createdAt": "2026-12-05T12:04:37Z"
+    },
+    {
+      "address": "F3SABbTiMgQPBZTctGMESgVqdNnQPiyarpdG2PAjHmTq",
+      "dex": "pump-fun",
+      "name": "PlanB / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump",
+      "createdAt": "2026-12-05T06:58:13Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,54 @@
+{
+  "address": "EE6CRsqqpvHwkCYK8hF15RmNccdq32vdbcQdX4afLoat",
+  "kind": "token",
+  "mint": "EE6CRsqqpvHwkCYK8hF15RmNccdq32vdbcQdX4afLoat",
+  "meta": {
+    "address": "EE6CRsqqpvHwkCYK8hF15RmNccdq32vdbcQdX4afLoat",
+    "name": "Anthropic Inu",
+    "symbol": "AI",
+    "imageUrl": "https://assets.geckoterminal.com/ydh8m3e78etyfq2kun0l9o6v4kjv"
+  },
+  "pools": [
+    {
+      "address": "4EU1QBQWhx2DPAHxQatopNZZzgGbkiCY6RQu4RCXFCvJ",
+      "dex": "raydium",
+      "name": "AI / ANTHRP",
+      "reserveUsd": 17461.1223,
+      "baseTokenAddress": "EE6CRsqqpvHwkCYK8hF15RmNccdq32vdbcQdX4afLoat",
+      "createdAt": "2026-11-19T15:34:17Z"
+    },
+    {
+      "address": "4AmgXh8E8D1gf21F7utUxGPHEdBUFAqk1uZGmPEiSBGt",
+      "dex": "meteora",
+      "name": "AI / SOL",
+      "reserveUsd": 197.1097,
+      "baseTokenAddress": "EE6CRsqqpvHwkCYK8hF15RmNccdq32vdbcQdX4afLoat",
+      "createdAt": "2026-11-19T15:46:10Z"
+    },
+    {
+      "address": "4DSzmCP1BEzUyTe5Kw11WQ4S2Q5mxRAq8fh85vYCPUzz",
+      "dex": "orca",
+      "name": "AI / SOL",
+      "reserveUsd": 35.6841,
+      "baseTokenAddress": "EE6CRsqqpvHwkCYK8hF15RmNccdq32vdbcQdX4afLoat",
+      "createdAt": "2026-11-19T16:21:23Z"
+    },
+    {
+      "address": "FzFZRrHbHPUg9SYCWMb1GNTJx466RbPjcR2NyNtTzpDp",
+      "dex": "meteora-damm-v2",
+      "name": "AI / SOL",
+      "reserveUsd": 0.00000124878019713397,
+      "baseTokenAddress": "EE6CRsqqpvHwkCYK8hF15RmNccdq32vdbcQdX4afLoat",
+      "createdAt": "2026-11-19T14:44:49Z"
+    },
+    {
+      "address": "2ajJy4oopUuDiuGpimuMCwrxv9wGmXNmTonJykd2GNq1",
+      "dex": "raydium-launchlab",
+      "name": "AI / ANTHRP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EE6CRsqqpvHwkCYK8hF15RmNccdq32vdbcQdX4afLoat",
+      "createdAt": "2026-11-19T14:37:35Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "2VgKmiiM8G827rWMYaxjKJuW8prWjM8rTk8Qf3a8pump",
+  "kind": "token",
+  "mint": "2VgKmiiM8G827rWMYaxjKJuW8prWjM8rTk8Qf3a8pump",
+  "meta": {
+    "address": "2VgKmiiM8G827rWMYaxjKJuW8prWjM8rTk8Qf3a8pump",
+    "name": "GTACAT",
+    "symbol": "GTACAT",
+    "imageUrl": "https://assets.geckoterminal.com/7a6iasjcpffyytzb7moe6ohfz0zz"
+  },
+  "pools": [
+    {
+      "address": "HUo6y8ExKnJpUUiXj3nFutgwEAsriiWExzcZZqNMTF3g",
+      "dex": "meteora-damm-v2",
+      "name": "GTACAT / SOL",
+      "reserveUsd": 7.7233280441669e-7,
+      "baseTokenAddress": "2VgKmiiM8G827rWMYaxjKJuW8prWjM8rTk8Qf3a8pump",
+      "createdAt": "2026-11-03T15:44:02Z"
+    },
+    {
+      "address": "6Dq8ph85qKRc9En9nbDiWhm9HMCqrePwLfuHmTXLMUS9",
+      "dex": "pump-fun",
+      "name": "GTACAT / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2VgKmiiM8G827rWMYaxjKJuW8prWjM8rTk8Qf3a8pump",
+      "createdAt": "2026-11-02T19:40:56Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,38 @@
+{
+  "address": "FoBCRFxR51i59C4CPzjavNg2GZKzQT1N4FGejQTUETCH",
+  "kind": "token",
+  "mint": "FoBCRFxR51i59C4CPzjavNg2GZKzQT1N4FGejQTUETCH",
+  "meta": {
+    "address": "FoBCRFxR51i59C4CPzjavNg2GZKzQT1N4FGejQTUETCH",
+    "name": "Mempool Cat",
+    "symbol": "MEOW",
+    "imageUrl": "https://assets.geckoterminal.com/ox359yjsp5z1qi25nkcq88bku1dw"
+  },
+  "pools": [
+    {
+      "address": "3sUSRQGTAJQ8o9VYVav45inRsKEXKP5JE2C6QPtUR34s",
+      "dex": "meteora-damm-v2",
+      "name": "MEOW / WBTC",
+      "reserveUsd": 5979.5853,
+      "baseTokenAddress": "FoBCRFxR51i59C4CPzjavNg2GZKzQT1N4FGejQTUETCH",
+      "createdAt": "2026-12-08T18:41:34Z"
+    },
+    {
+      "address": "B4PY3bZeRLG7gmP3YweX9izQ2kv5oZf6yvQ5DBx85ioo",
+      "dex": "meteora",
+      "name": "MEOW / SOL",
+      "reserveUsd": 57.1459,
+      "baseTokenAddress": "FoBCRFxR51i59C4CPzjavNg2GZKzQT1N4FGejQTUETCH",
+      "createdAt": "2026-12-08T18:44:17Z"
+    },
+    {
+      "address": "AavYFY1yRES23qzaxjNxsCGM78Yu1VrnbtJsTbjqThza",
+      "dex": "meteora-dbc",
+      "name": "MEOW / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FoBCRFxR51i59C4CPzjavNg2GZKzQT1N4FGejQTUETCH",
+      "createdAt": "2026-10-13T17:07:43Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,38 @@
+{
+  "address": "CawYA7zbj13Nyegx5jASQaqhgw9h5R2tbwNU1TD4qH13",
+  "kind": "token",
+  "mint": "CawYA7zbj13Nyegx5jASQaqhgw9h5R2tbwNU1TD4qH13",
+  "meta": {
+    "address": "CawYA7zbj13Nyegx5jASQaqhgw9h5R2tbwNU1TD4qH13",
+    "name": "Warren Currency",
+    "symbol": "Warren",
+    "imageUrl": "https://assets.geckoterminal.com/c9u3jufxh50v5ksnivt5dqx5orpu"
+  },
+  "pools": [
+    {
+      "address": "BvW7JxZaaSLpq1YSfD7qa2La9sHM5MVwhoTv7V8Qn9uP",
+      "dex": "pumpswap",
+      "name": "Warren / SOL",
+      "reserveUsd": 0.115122348369416,
+      "baseTokenAddress": "CawYA7zbj13Nyegx5jASQaqhgw9h5R2tbwNU1TD4qH13",
+      "createdAt": "2026-12-02T04:46:33Z"
+    },
+    {
+      "address": "AkaVjGEmXspnEHMfqpBqJeH9TXp1sCMhxGyFE4Ggd2AB",
+      "dex": "meteora-damm-v2",
+      "name": "Warren / SOL",
+      "reserveUsd": 5.45597128140562e-7,
+      "baseTokenAddress": "CawYA7zbj13Nyegx5jASQaqhgw9h5R2tbwNU1TD4qH13",
+      "createdAt": "2026-12-02T04:46:34Z"
+    },
+    {
+      "address": "LTJMFtMcZ6LUjC4eZQMJ4NNyGvW46u9USxxvCTfm5wR",
+      "dex": "meteora-dbc",
+      "name": "Warren / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CawYA7zbj13Nyegx5jASQaqhgw9h5R2tbwNU1TD4qH13",
+      "createdAt": "2026-12-02T04:46:33Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

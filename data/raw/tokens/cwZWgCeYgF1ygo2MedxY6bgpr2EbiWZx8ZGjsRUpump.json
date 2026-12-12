@@ -1,0 +1,46 @@
+{
+  "address": "cwZWgCeYgF1ygo2MedxY6bgpr2EbiWZx8ZGjsRUpump",
+  "kind": "token",
+  "mint": "cwZWgCeYgF1ygo2MedxY6bgpr2EbiWZx8ZGjsRUpump",
+  "meta": {
+    "address": "cwZWgCeYgF1ygo2MedxY6bgpr2EbiWZx8ZGjsRUpump",
+    "name": "LockheedAndurilRTXPalantir",
+    "symbol": "LARP",
+    "imageUrl": "https://assets.geckoterminal.com/w8qdnop6604bha3aiaze5xospp60"
+  },
+  "pools": [
+    {
+      "address": "8TaEADWyc89vxofaMspZ8zQaayreEZ62iXYoJVYXJsz8",
+      "dex": "pumpswap",
+      "name": "LARP / SOL",
+      "reserveUsd": 1571.5641,
+      "baseTokenAddress": "cwZWgCeYgF1ygo2MedxY6bgpr2EbiWZx8ZGjsRUpump",
+      "createdAt": "2026-10-28T13:45:25Z"
+    },
+    {
+      "address": "B7p99Z13NQ662R9iw6Jk9e1n9QKHu6Vuyfqmxqd4vo5p",
+      "dex": "pump-fun",
+      "name": "ANDRECAT / LARP",
+      "reserveUsd": 1295.2355,
+      "baseTokenAddress": "44S5ctB5T61EVc81gSUPZWj68jQ2oeRqgUM32NYtpump",
+      "createdAt": "2026-10-28T13:58:03Z"
+    },
+    {
+      "address": "4YqUe9Br1Ff3uqhCTWqJmzNgXZPHqDmZoSu6a4Acust8",
+      "dex": "pump-fun",
+      "name": "LARP / LARP",
+      "reserveUsd": 415.4678,
+      "baseTokenAddress": "ERw3a4NyBHWiUW9iqbqb3rF8cfcXHte37mVKkyzVpump",
+      "createdAt": "2026-10-28T14:00:06Z"
+    },
+    {
+      "address": "7fDkqE5aRzb3SyQJEee1kxLLGAANLorZtGLGoakdi4E5",
+      "dex": "pump-fun",
+      "name": "LARP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "cwZWgCeYgF1ygo2MedxY6bgpr2EbiWZx8ZGjsRUpump",
+      "createdAt": "2026-10-28T13:43:17Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

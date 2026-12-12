@@ -1,0 +1,54 @@
+{
+  "address": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump",
+  "kind": "token",
+  "mint": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump",
+  "meta": {
+    "address": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump",
+    "name": "Satoshi Inu",
+    "symbol": "SATINU",
+    "imageUrl": "https://assets.geckoterminal.com/25jzei2yrmwqo9o0fwmolrdb5ho1"
+  },
+  "pools": [
+    {
+      "address": "EqPDoXhYAgtupSPYUXnGxWyiGNKH1ZiFCVqCDJvQjH9k",
+      "dex": "pumpswap",
+      "name": "SATINU / SOL",
+      "reserveUsd": 1932.3099,
+      "baseTokenAddress": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump",
+      "createdAt": "2026-12-07T04:47:44Z"
+    },
+    {
+      "address": "Cgzbv6g16oVgnX96y9bqUhdFBSUXM9quTuQCqhnCNmNQ",
+      "dex": "meteora",
+      "name": "SATINU / SYNTA",
+      "reserveUsd": 26.8765,
+      "baseTokenAddress": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump",
+      "createdAt": "2026-12-08T07:01:39Z"
+    },
+    {
+      "address": "6CLghepiRFVaKofphLyTcme7bhneQGot869S5CXGy4vL",
+      "dex": "pumpswap",
+      "name": "SATINU / Bonk",
+      "reserveUsd": 0.0062,
+      "baseTokenAddress": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump",
+      "createdAt": "2026-12-07T22:43:18Z"
+    },
+    {
+      "address": "BqykjiySNd7cudga4vCeGXgAWZrNvZi79BsKjhPpVMSj",
+      "dex": "pumpswap",
+      "name": "Bonk / SATINU",
+      "reserveUsd": 0.00001114396536,
+      "baseTokenAddress": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "createdAt": "2026-12-07T22:01:52Z"
+    },
+    {
+      "address": "EsE1JryvaAMtmo7S8K4zfKGoi5vnLy6rrG2x5B3SCjXY",
+      "dex": "pump-fun",
+      "name": "SATINU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump",
+      "createdAt": "2026-12-07T04:47:44Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

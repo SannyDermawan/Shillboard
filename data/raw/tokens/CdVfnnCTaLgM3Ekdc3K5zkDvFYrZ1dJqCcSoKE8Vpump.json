@@ -1,0 +1,30 @@
+{
+  "address": "CdVfnnCTaLgM3Ekdc3K5zkDvFYrZ1dJqCcSoKE8Vpump",
+  "kind": "token",
+  "mint": "CdVfnnCTaLgM3Ekdc3K5zkDvFYrZ1dJqCcSoKE8Vpump",
+  "meta": {
+    "address": "CdVfnnCTaLgM3Ekdc3K5zkDvFYrZ1dJqCcSoKE8Vpump",
+    "name": "Official Obama Coin",
+    "symbol": "OBAMA",
+    "imageUrl": "https://assets.geckoterminal.com/q3yijfs761zzkirmpwtfmzgbka4g"
+  },
+  "pools": [
+    {
+      "address": "7N5yMYXHYgWwygDZy3oR6oabBfNvqDyNtUfmFUWzMWmV",
+      "dex": "pump-fun",
+      "name": "OBAMA / SOL",
+      "reserveUsd": 5977.25163360467,
+      "baseTokenAddress": "CdVfnnCTaLgM3Ekdc3K5zkDvFYrZ1dJqCcSoKE8Vpump",
+      "createdAt": "2026-11-21T19:08:06Z"
+    },
+    {
+      "address": "3qx59tmdgyCYoVWydBpajaB8DWFVYSYV1Fry7f5NeW1a",
+      "dex": "pumpswap",
+      "name": "OBAMA / SOL",
+      "reserveUsd": 1411.4528,
+      "baseTokenAddress": "CdVfnnCTaLgM3Ekdc3K5zkDvFYrZ1dJqCcSoKE8Vpump",
+      "createdAt": "2026-11-21T19:09:01Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,38 @@
+{
+  "address": "9nQu9Xsb5n6MUau2NyK9JNPmjWteKTNnarF9mEbpump",
+  "kind": "token",
+  "mint": "9nQu9Xsb5n6MUau2NyK9JNPmjWteKTNnarF9mEbpump",
+  "meta": {
+    "address": "9nQu9Xsb5n6MUau2NyK9JNPmjWteKTNnarF9mEbpump",
+    "name": "Wire",
+    "symbol": "WIRE",
+    "imageUrl": "https://assets.geckoterminal.com/un0nowd6xxpd7vpc3oaq132zc4vk"
+  },
+  "pools": [
+    {
+      "address": "5NzguJfoUmDMonkrFsc3S5wXeGeJfFAfzdssN4xvcJMv",
+      "dex": "pumpswap",
+      "name": "WIRE / SOL",
+      "reserveUsd": 1299.8177,
+      "baseTokenAddress": "9nQu9Xsb5n6MUau2NyK9JNPmjWteKTNnarF9mEbpump",
+      "createdAt": "2026-12-08T05:42:22Z"
+    },
+    {
+      "address": "6qpX2jsKqaFFrPNyyLQR7hJYCMrYGziEAxqMM3BeEE3t",
+      "dex": "pump-fun",
+      "name": "WIRECAT / WIRE",
+      "reserveUsd": 159.2454,
+      "baseTokenAddress": "6XJGNwNfhVLfTiBTSUmbw8CT7tWwTqBrHUVDKJtjpump",
+      "createdAt": "2026-12-08T05:05:01Z"
+    },
+    {
+      "address": "JrZdbLoCR67FyUt933hSqCeYdgDGNsByj9DUVc49D8t",
+      "dex": "pump-fun",
+      "name": "WIRE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9nQu9Xsb5n6MUau2NyK9JNPmjWteKTNnarF9mEbpump",
+      "createdAt": "2026-12-08T05:02:57Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

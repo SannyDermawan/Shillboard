@@ -1,0 +1,30 @@
+{
+  "address": "DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump",
+  "kind": "token",
+  "mint": "DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump",
+  "meta": {
+    "address": "DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump",
+    "name": "BottomCoin",
+    "symbol": "BTC",
+    "imageUrl": "https://assets.geckoterminal.com/y0og74qbmmslzdjyie0gn34az47v"
+  },
+  "pools": [
+    {
+      "address": "rjpBUoJRnhghoFtDvHyMJV6nydNGBCqVfpSN7FubgzV",
+      "dex": "pumpswap",
+      "name": "BTC / SOL",
+      "reserveUsd": 1258.4409,
+      "baseTokenAddress": "DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump",
+      "createdAt": "2026-12-07T00:26:01Z"
+    },
+    {
+      "address": "9e4abiYWqc4zyMjWcrCf5145Ug9KCFHaKBECK8RkgnjV",
+      "dex": "pump-fun",
+      "name": "BTC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump",
+      "createdAt": "2026-12-07T00:26:01Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,38 @@
+{
+  "address": "EVGFr8x95KhSLGWZ789RXgnytSZKSwNbCTUoFzkqpump",
+  "kind": "token",
+  "mint": "EVGFr8x95KhSLGWZ789RXgnytSZKSwNbCTUoFzkqpump",
+  "meta": {
+    "address": "EVGFr8x95KhSLGWZ789RXgnytSZKSwNbCTUoFzkqpump",
+    "name": "JENSENHUNG",
+    "symbol": "JENSENHUNG",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "CY4RmVWEvUxpuNUkfFBe8s7oV6ogpMhc9xta1tPtXWKm",
+      "dex": "pumpswap",
+      "name": "JENSENHUNG / SOL",
+      "reserveUsd": 1497.5381,
+      "baseTokenAddress": "EVGFr8x95KhSLGWZ789RXgnytSZKSwNbCTUoFzkqpump",
+      "createdAt": "2026-11-09T21:44:06Z"
+    },
+    {
+      "address": "HdKUiGLznEgBnWEEEdqTUPNcu65V6YjJ9KQ8u8ZdmFHH",
+      "dex": "meteora-damm-v2",
+      "name": "JENSENHUNG / SOL",
+      "reserveUsd": 4.31388987740874e-7,
+      "baseTokenAddress": "EVGFr8x95KhSLGWZ789RXgnytSZKSwNbCTUoFzkqpump",
+      "createdAt": "2026-11-09T21:42:33Z"
+    },
+    {
+      "address": "2VF3FCcw4ZX4WvPW4BnowCSZ2YRY7SKfggnKC63Q7cCM",
+      "dex": "pump-fun",
+      "name": "JENSENHUNG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EVGFr8x95KhSLGWZ789RXgnytSZKSwNbCTUoFzkqpump",
+      "createdAt": "2026-11-09T21:35:10Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

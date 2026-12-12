@@ -1,0 +1,30 @@
+{
+  "address": "2TcJspWadRgsTnMjsRar13Z8bkYbCBv4f5dcmT1tpump",
+  "kind": "token",
+  "mint": "2TcJspWadRgsTnMjsRar13Z8bkYbCBv4f5dcmT1tpump",
+  "meta": {
+    "address": "2TcJspWadRgsTnMjsRar13Z8bkYbCBv4f5dcmT1tpump",
+    "name": "Mittens",
+    "symbol": "Mittens",
+    "imageUrl": "https://assets.geckoterminal.com/7o74laqr39on3zll88ur86wpvrae"
+  },
+  "pools": [
+    {
+      "address": "2RKgULnn6o2b2TxaSgesPotwaeBJNZ8DwJf6enioBK9n",
+      "dex": "pumpswap",
+      "name": "Mittens / SOL",
+      "reserveUsd": 1174.0465,
+      "baseTokenAddress": "2TcJspWadRgsTnMjsRar13Z8bkYbCBv4f5dcmT1tpump",
+      "createdAt": "2026-12-10T17:32:55Z"
+    },
+    {
+      "address": "5Zgpg5kHKgp2GauYSkjPmtbkjeMz4wT4PRahc9Hb8w7C",
+      "dex": "pump-fun",
+      "name": "Mittens / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2TcJspWadRgsTnMjsRar13Z8bkYbCBv4f5dcmT1tpump",
+      "createdAt": "2026-12-10T17:32:55Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

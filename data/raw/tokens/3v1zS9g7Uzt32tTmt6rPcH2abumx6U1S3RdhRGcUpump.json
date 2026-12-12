@@ -1,0 +1,30 @@
+{
+  "address": "3v1zS9g7Uzt32tTmt6rPcH2abumx6U1S3RdhRGcUpump",
+  "kind": "token",
+  "mint": "3v1zS9g7Uzt32tTmt6rPcH2abumx6U1S3RdhRGcUpump",
+  "meta": {
+    "address": "3v1zS9g7Uzt32tTmt6rPcH2abumx6U1S3RdhRGcUpump",
+    "name": "Quantum Cat",
+    "symbol": "QC",
+    "imageUrl": "https://assets.geckoterminal.com/m16ajh0gof8e80citirsx8m2u65i"
+  },
+  "pools": [
+    {
+      "address": "D9G1bLNA9xQy7mmok5GYf4tCw5yLmJi6CEQnBFRDJR4t",
+      "dex": "pumpswap",
+      "name": "QC / SOL",
+      "reserveUsd": 1382.8656,
+      "baseTokenAddress": "3v1zS9g7Uzt32tTmt6rPcH2abumx6U1S3RdhRGcUpump",
+      "createdAt": "2026-12-03T18:18:00Z"
+    },
+    {
+      "address": "3XAQ61o1GBkmazJHvmkb9LFzu16cpwAPxDJb6ezBSS78",
+      "dex": "pump-fun",
+      "name": "QC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3v1zS9g7Uzt32tTmt6rPcH2abumx6U1S3RdhRGcUpump",
+      "createdAt": "2026-12-03T14:36:06Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

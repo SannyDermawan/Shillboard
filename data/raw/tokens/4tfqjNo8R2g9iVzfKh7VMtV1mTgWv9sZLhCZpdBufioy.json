@@ -1,0 +1,30 @@
+{
+  "address": "4tfqjNo8R2g9iVzfKh7VMtV1mTgWv9sZLhCZpdBufioy",
+  "kind": "token",
+  "mint": "4tfqjNo8R2g9iVzfKh7VMtV1mTgWv9sZLhCZpdBufioy",
+  "meta": {
+    "address": "4tfqjNo8R2g9iVzfKh7VMtV1mTgWv9sZLhCZpdBufioy",
+    "name": "LASER EYES",
+    "symbol": "LASER",
+    "imageUrl": "https://assets.geckoterminal.com/tbewhnutsl8e13w7qwh2ol95h9x6"
+  },
+  "pools": [
+    {
+      "address": "FJ696om9gWfui5X1RBEcdRTUuwB6vLigTHkeNDebmPMp",
+      "dex": "pumpswap",
+      "name": "LASER / WBTC",
+      "reserveUsd": 3078.1516,
+      "baseTokenAddress": "4tfqjNo8R2g9iVzfKh7VMtV1mTgWv9sZLhCZpdBufioy",
+      "createdAt": "2026-12-09T00:15:48Z"
+    },
+    {
+      "address": "8Z92x3kqJ4gnWs3zPsQHeBAyLx1VTNANa6J1YTDKu9fu",
+      "dex": "pump-fun",
+      "name": "LASER / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4tfqjNo8R2g9iVzfKh7VMtV1mTgWv9sZLhCZpdBufioy",
+      "createdAt": "2026-12-08T23:03:39Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

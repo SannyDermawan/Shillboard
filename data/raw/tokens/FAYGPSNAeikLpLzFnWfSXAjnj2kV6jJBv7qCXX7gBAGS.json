@@ -1,0 +1,38 @@
+{
+  "address": "FAYGPSNAeikLpLzFnWfSXAjnj2kV6jJBv7qCXX7gBAGS",
+  "kind": "token",
+  "mint": "FAYGPSNAeikLpLzFnWfSXAjnj2kV6jJBv7qCXX7gBAGS",
+  "meta": {
+    "address": "FAYGPSNAeikLpLzFnWfSXAjnj2kV6jJBv7qCXX7gBAGS",
+    "name": "Asteroid The Space Shiba Inu",
+    "symbol": "ASTEROID",
+    "imageUrl": "https://assets.geckoterminal.com/7grwlq6f9og88b0i8qghlt5mfy6a"
+  },
+  "pools": [
+    {
+      "address": "F9CBguN51hepUPjAP5WnnzccWMGbB3WKs1Uak6EFYq2n",
+      "dex": "meteora-damm-v2",
+      "name": "ASTEROID / SOL",
+      "reserveUsd": 2707.356,
+      "baseTokenAddress": "FAYGPSNAeikLpLzFnWfSXAjnj2kV6jJBv7qCXX7gBAGS",
+      "createdAt": "2026-11-07T01:07:53Z"
+    },
+    {
+      "address": "2pvSrMe5AUDg91zAJgfZtWLR6iq1jStpSWBYzMSZteUF",
+      "dex": "meteora-damm-v2",
+      "name": "ASTEROID / USDC",
+      "reserveUsd": 0.0000100004389409719,
+      "baseTokenAddress": "FAYGPSNAeikLpLzFnWfSXAjnj2kV6jJBv7qCXX7gBAGS",
+      "createdAt": "2026-11-07T01:12:18Z"
+    },
+    {
+      "address": "8nj91jezcR8qxcyPFnDQQEVmD933nJcPJELyPKQbXepJ",
+      "dex": "bags-fm",
+      "name": "ASTEROID / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FAYGPSNAeikLpLzFnWfSXAjnj2kV6jJBv7qCXX7gBAGS",
+      "createdAt": "2026-11-05T03:09:27Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

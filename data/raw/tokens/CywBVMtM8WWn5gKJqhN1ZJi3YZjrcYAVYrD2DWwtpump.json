@@ -1,0 +1,38 @@
+{
+  "address": "CywBVMtM8WWn5gKJqhN1ZJi3YZjrcYAVYrD2DWwtpump",
+  "kind": "token",
+  "mint": "CywBVMtM8WWn5gKJqhN1ZJi3YZjrcYAVYrD2DWwtpump",
+  "meta": {
+    "address": "CywBVMtM8WWn5gKJqhN1ZJi3YZjrcYAVYrD2DWwtpump",
+    "name": "Quantum Compute",
+    "symbol": "qOMPUTE",
+    "imageUrl": "https://assets.geckoterminal.com/0qf5zmx0zjrir8oek8fkqi1155v4"
+  },
+  "pools": [
+    {
+      "address": "EFDXUPJWfSeEuBPYPeBLKvU1Yafqzqe4RxxKgzdvYNHa",
+      "dex": "pumpswap",
+      "name": "qOMPUTE / SOL",
+      "reserveUsd": 1201.1093,
+      "baseTokenAddress": "CywBVMtM8WWn5gKJqhN1ZJi3YZjrcYAVYrD2DWwtpump",
+      "createdAt": "2026-12-03T22:54:37Z"
+    },
+    {
+      "address": "6f4fkyGQmPBVhx4mBZYBDdqp23Y7R3kwZaRLQsTCoVAR",
+      "dex": "meteora-damm-v2",
+      "name": "qOMPUTE / SOL",
+      "reserveUsd": 2.76166738916009e-7,
+      "baseTokenAddress": "CywBVMtM8WWn5gKJqhN1ZJi3YZjrcYAVYrD2DWwtpump",
+      "createdAt": "2026-12-03T22:55:13Z"
+    },
+    {
+      "address": "BgQKBSbq4wpV9UWnV5SAqaC8gKErAACBL2A4gjBXa5ak",
+      "dex": "pump-fun",
+      "name": "qOMPUTE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CywBVMtM8WWn5gKJqhN1ZJi3YZjrcYAVYrD2DWwtpump",
+      "createdAt": "2026-12-03T22:54:37Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

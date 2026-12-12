@@ -1,0 +1,46 @@
+{
+  "address": "4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump",
+  "kind": "token",
+  "mint": "4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump",
+  "meta": {
+    "address": "4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump",
+    "name": "Anime Bitcoin",
+    "symbol": "ABTC",
+    "imageUrl": "https://assets.geckoterminal.com/jygsbx5jntjb5x11qzxexzo2otg8"
+  },
+  "pools": [
+    {
+      "address": "EB5C1Uhk3jw2AHsJcWE9iWkwFUgA1dGkHpThHP5fLpJy",
+      "dex": "pumpswap",
+      "name": "ABTC / SOL",
+      "reserveUsd": 1203.4667,
+      "baseTokenAddress": "4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump",
+      "createdAt": "2026-12-10T20:24:59Z"
+    },
+    {
+      "address": "42SRgEB7Ydxtv3ZudiY2u6MvTg74MfCTN9zxaKm96wjS",
+      "dex": "orca",
+      "name": "ABTC / TENEX",
+      "reserveUsd": 70.7556,
+      "baseTokenAddress": "4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump",
+      "createdAt": "2026-12-10T21:37:41Z"
+    },
+    {
+      "address": "AgXkKy2paxigPJ91WYyHhPqgjGCcWD4F5Js2XpFaVhrm",
+      "dex": "orca",
+      "name": "ABTC / USD1",
+      "reserveUsd": 42.3226,
+      "baseTokenAddress": "4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump",
+      "createdAt": "2026-12-10T22:40:54Z"
+    },
+    {
+      "address": "8cJBA6CsSnQJzbgMayCQQxUL7ZCbF5XUJF8jSEjkQJxr",
+      "dex": "pump-fun",
+      "name": "ABTC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump",
+      "createdAt": "2026-12-10T20:24:59Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

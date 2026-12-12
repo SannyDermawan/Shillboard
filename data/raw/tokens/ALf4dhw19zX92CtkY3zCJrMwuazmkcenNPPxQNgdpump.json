@@ -1,0 +1,30 @@
+{
+  "address": "ALf4dhw19zX92CtkY3zCJrMwuazmkcenNPPxQNgdpump",
+  "kind": "token",
+  "mint": "ALf4dhw19zX92CtkY3zCJrMwuazmkcenNPPxQNgdpump",
+  "meta": {
+    "address": "ALf4dhw19zX92CtkY3zCJrMwuazmkcenNPPxQNgdpump",
+    "name": "Dune Markets",
+    "symbol": "Dune",
+    "imageUrl": "https://assets.geckoterminal.com/d52joz841tt2021m3dkyz5n2p5ms"
+  },
+  "pools": [
+    {
+      "address": "Fbv7cyPBN2ZxUTuCBGjZRmjBSqkqBKVydsteVKmnqFTN",
+      "dex": "pumpswap",
+      "name": "Dune / SOL",
+      "reserveUsd": 1173.7777,
+      "baseTokenAddress": "ALf4dhw19zX92CtkY3zCJrMwuazmkcenNPPxQNgdpump",
+      "createdAt": "2026-12-11T11:03:19Z"
+    },
+    {
+      "address": "GnVBpmQjYdgW6U3MaxHZKvb4grRYejGT7nRMqC31H3tQ",
+      "dex": "pump-fun",
+      "name": "Dune / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ALf4dhw19zX92CtkY3zCJrMwuazmkcenNPPxQNgdpump",
+      "createdAt": "2026-12-11T11:01:50Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "J5TL16xgiwEKHHZKu4cmJLAY9SkDEhf62hQop12zuijV",
+  "kind": "token",
+  "mint": "J5TL16xgiwEKHHZKu4cmJLAY9SkDEhf62hQop12zuijV",
+  "meta": {
+    "address": "J5TL16xgiwEKHHZKu4cmJLAY9SkDEhf62hQop12zuijV",
+    "name": "FRAGOSTI",
+    "symbol": "FRAGOSTI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "A4NnjPiTv3HN8eXCVHGUq8ac1jJHASmM6Kb5dQa4v1eM",
+      "dex": "pumpswap",
+      "name": "FRAGOSTI / SOL",
+      "reserveUsd": 2316.9009,
+      "baseTokenAddress": "J5TL16xgiwEKHHZKu4cmJLAY9SkDEhf62hQop12zuijV",
+      "createdAt": "2026-10-29T11:03:51Z"
+    },
+    {
+      "address": "G7gNgdgk23GE9NhnrtJt9TasPNw3RUM9V8mUmtHygTCz",
+      "dex": "pump-fun",
+      "name": "FRAGOSTI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J5TL16xgiwEKHHZKu4cmJLAY9SkDEhf62hQop12zuijV",
+      "createdAt": "2025-09-10T14:45:28Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "3MQcHAYRjH2QvRPpEwK82Cwq2h9ns7trFcez2dFapump",
+  "kind": "token",
+  "mint": "3MQcHAYRjH2QvRPpEwK82Cwq2h9ns7trFcez2dFapump",
+  "meta": {
+    "address": "3MQcHAYRjH2QvRPpEwK82Cwq2h9ns7trFcez2dFapump",
+    "name": "z0",
+    "symbol": "z0",
+    "imageUrl": "https://assets.geckoterminal.com/3rvcaebhtwrl6vs451sx377e4696"
+  },
+  "pools": [
+    {
+      "address": "AH7X6EoVaV3bsGEFdzdwwqNgD3Vcaxnm2vi3Yb6Pb8aE",
+      "dex": "pump-fun",
+      "name": "z0 / SOL",
+      "reserveUsd": 2260.5228,
+      "baseTokenAddress": "3MQcHAYRjH2QvRPpEwK82Cwq2h9ns7trFcez2dFapump",
+      "createdAt": "2026-12-07T22:17:24Z"
+    },
+    {
+      "address": "46Tj1ZxgzXp64SQtnKpD5qNJtvoqRpzsRWKxKHiS2u8F",
+      "dex": "meteora-damm-v2",
+      "name": "z0 / SOL",
+      "reserveUsd": 2.39961349475507e-7,
+      "baseTokenAddress": "3MQcHAYRjH2QvRPpEwK82Cwq2h9ns7trFcez2dFapump",
+      "createdAt": "2026-12-08T07:50:54Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

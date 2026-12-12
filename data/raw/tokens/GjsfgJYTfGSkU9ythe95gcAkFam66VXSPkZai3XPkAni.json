@@ -1,0 +1,38 @@
+{
+  "address": "GjsfgJYTfGSkU9ythe95gcAkFam66VXSPkZai3XPkAni",
+  "kind": "token",
+  "mint": "GjsfgJYTfGSkU9ythe95gcAkFam66VXSPkZai3XPkAni",
+  "meta": {
+    "address": "GjsfgJYTfGSkU9ythe95gcAkFam66VXSPkZai3XPkAni",
+    "name": "Zoë Bread",
+    "symbol": "Zoë",
+    "imageUrl": "https://assets.geckoterminal.com/23nw833qe7l06jtr1kuorugf3rsh"
+  },
+  "pools": [
+    {
+      "address": "8bThp8rrSReLdm1uGVWz35RNdhmev2VDm3LZDedfRE8d",
+      "dex": "pumpswap",
+      "name": "Zoë / SOL",
+      "reserveUsd": 2166.1597,
+      "baseTokenAddress": "GjsfgJYTfGSkU9ythe95gcAkFam66VXSPkZai3XPkAni",
+      "createdAt": "2026-12-12T08:00:36Z"
+    },
+    {
+      "address": "13CeXznHztGSoyKtL3PuhAknKywQ9yxoSP7v49difSQH",
+      "dex": "pump-fun",
+      "name": "Breadsand / Zoë",
+      "reserveUsd": 405.1502,
+      "baseTokenAddress": "7wQy8Yp8jqUwKZk5Anw3wBFodaeEvQ7n5LVhgbtvpump",
+      "createdAt": "2026-12-12T08:09:04Z"
+    },
+    {
+      "address": "CGwuBWEGpjeL9EvL9wFmA38jdkPWq6iYZzYQdXG6gq7",
+      "dex": "pump-fun",
+      "name": "Zoë / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GjsfgJYTfGSkU9ythe95gcAkFam66VXSPkZai3XPkAni",
+      "createdAt": "2026-12-12T07:40:26Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

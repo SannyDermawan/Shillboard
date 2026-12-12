@@ -1,0 +1,30 @@
+{
+  "address": "5fFLbLNiuCFrhfK81kSoVCzfy9X1qP8drTaHv57zpump",
+  "kind": "token",
+  "mint": "5fFLbLNiuCFrhfK81kSoVCzfy9X1qP8drTaHv57zpump",
+  "meta": {
+    "address": "5fFLbLNiuCFrhfK81kSoVCzfy9X1qP8drTaHv57zpump",
+    "name": "Pepe",
+    "symbol": "PEPE",
+    "imageUrl": "https://assets.geckoterminal.com/2y6fptliqpj3f3xg927nv7yfjv1u"
+  },
+  "pools": [
+    {
+      "address": "GtK8d1WhANw4qsdoPbsKxKfK1caGTHgf5nLPz9RUXhai",
+      "dex": "meteora-damm-v2",
+      "name": "PEPE / SOL",
+      "reserveUsd": 3.87273933440332e-7,
+      "baseTokenAddress": "5fFLbLNiuCFrhfK81kSoVCzfy9X1qP8drTaHv57zpump",
+      "createdAt": "2026-10-29T01:31:08Z"
+    },
+    {
+      "address": "5PqVCsjrxXSF4ZRoqpHknESBUqV1zKmXvfo7sM2gszjc",
+      "dex": "pump-fun",
+      "name": "PEPE / PEPE",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5fFLbLNiuCFrhfK81kSoVCzfy9X1qP8drTaHv57zpump",
+      "createdAt": "2026-10-28T23:29:22Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "dX16rutag7rwrwAo77MuHNWbexGBSAbKpHSTmzchype",
+  "kind": "token",
+  "mint": "dX16rutag7rwrwAo77MuHNWbexGBSAbKpHSTmzchype",
+  "meta": {
+    "address": "dX16rutag7rwrwAo77MuHNWbexGBSAbKpHSTmzchype",
+    "name": "Elysium Flow",
+    "symbol": "ElysiumFlow",
+    "imageUrl": "https://assets.geckoterminal.com/ymwvypga9mo4jeeee59njreolzm0"
+  },
+  "pools": [
+    {
+      "address": "4QaeSBkMHuWVyW7WdyrV7LBVJDFfGuzMoBb46dzaKFHB",
+      "dex": "pump-fun",
+      "name": "ElysiumFlow / HYPE",
+      "reserveUsd": 2031.9421,
+      "baseTokenAddress": "dX16rutag7rwrwAo77MuHNWbexGBSAbKpHSTmzchype",
+      "createdAt": "2026-11-06T15:34:55Z"
+    },
+    {
+      "address": "AEr7wHmj9Ap9FPvaTPUB9kGaJyfTkPRvfy6arYkdsmPm",
+      "dex": "meteora-damm-v2",
+      "name": "ElysiumFlow / SOL",
+      "reserveUsd": 7.19346951455076e-7,
+      "baseTokenAddress": "dX16rutag7rwrwAo77MuHNWbexGBSAbKpHSTmzchype",
+      "createdAt": "2026-11-06T15:58:46Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

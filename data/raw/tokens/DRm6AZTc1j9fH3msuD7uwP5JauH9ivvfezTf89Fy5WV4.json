@@ -1,0 +1,38 @@
+{
+  "address": "DRm6AZTc1j9fH3msuD7uwP5JauH9ivvfezTf89Fy5WV4",
+  "kind": "token",
+  "mint": "DRm6AZTc1j9fH3msuD7uwP5JauH9ivvfezTf89Fy5WV4",
+  "meta": {
+    "address": "DRm6AZTc1j9fH3msuD7uwP5JauH9ivvfezTf89Fy5WV4",
+    "name": "Ecchi",
+    "symbol": "ECCHI",
+    "imageUrl": "https://assets.geckoterminal.com/u127uj16hwh8l7abm791hrqgass2"
+  },
+  "pools": [
+    {
+      "address": "4MRWEkr7Ab2mz2Sv8z9wwkFfVLFtR7Bo6VT3pf4VKUDr",
+      "dex": "pumpswap",
+      "name": "ECCHI / WBTC",
+      "reserveUsd": 4230.4199,
+      "baseTokenAddress": "DRm6AZTc1j9fH3msuD7uwP5JauH9ivvfezTf89Fy5WV4",
+      "createdAt": "2026-12-08T18:11:42Z"
+    },
+    {
+      "address": "6szKB2ELKBrJBLPBkW2Un5de1hQqwt7fGSSKyRm4L6B1",
+      "dex": "meteora-damm-v2",
+      "name": "ECCHI / SOL",
+      "reserveUsd": 1.22191335030042e-7,
+      "baseTokenAddress": "DRm6AZTc1j9fH3msuD7uwP5JauH9ivvfezTf89Fy5WV4",
+      "createdAt": "2026-12-08T17:18:59Z"
+    },
+    {
+      "address": "FHMGMfdtEBZjbQT1eNXLQxuzuPqqZRrdmrvAwGR82hG5",
+      "dex": "pump-fun",
+      "name": "ECCHI / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DRm6AZTc1j9fH3msuD7uwP5JauH9ivvfezTf89Fy5WV4",
+      "createdAt": "2026-12-08T16:38:04Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

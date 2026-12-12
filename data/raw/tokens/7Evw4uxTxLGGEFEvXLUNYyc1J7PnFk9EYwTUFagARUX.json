@@ -1,0 +1,30 @@
+{
+  "address": "7Evw4uxTxLGGEFEvXLUNYyc1J7PnFk9EYwTUFagARUX",
+  "kind": "token",
+  "mint": "7Evw4uxTxLGGEFEvXLUNYyc1J7PnFk9EYwTUFagARUX",
+  "meta": {
+    "address": "7Evw4uxTxLGGEFEvXLUNYyc1J7PnFk9EYwTUFagARUX",
+    "name": "Acrux",
+    "symbol": "ACRUX",
+    "imageUrl": "https://assets.geckoterminal.com/zs2gjsa0gthmwj5m0sddph5445g3"
+  },
+  "pools": [
+    {
+      "address": "58FQSXfMtQhJ1durY9E7rGKcuzsHTw1Sp87UDqrcr1dG",
+      "dex": "raydium",
+      "name": "ACRUX / SOL",
+      "reserveUsd": 10128.5715,
+      "baseTokenAddress": "7Evw4uxTxLGGEFEvXLUNYyc1J7PnFk9EYwTUFagARUX",
+      "createdAt": "2026-11-17T17:30:01Z"
+    },
+    {
+      "address": "8qDWbV8bbTT44gtY4zVPdQsRTrbrfW5JB5nYLjyc57Pj",
+      "dex": "raydium-launchlab",
+      "name": "ACRUX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7Evw4uxTxLGGEFEvXLUNYyc1J7PnFk9EYwTUFagARUX",
+      "createdAt": "2026-11-17T17:00:05Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

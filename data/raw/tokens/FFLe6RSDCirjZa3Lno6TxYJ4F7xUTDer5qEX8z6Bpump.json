@@ -1,0 +1,54 @@
+{
+  "address": "FFLe6RSDCirjZa3Lno6TxYJ4F7xUTDer5qEX8z6Bpump",
+  "kind": "token",
+  "mint": "FFLe6RSDCirjZa3Lno6TxYJ4F7xUTDer5qEX8z6Bpump",
+  "meta": {
+    "address": "FFLe6RSDCirjZa3Lno6TxYJ4F7xUTDer5qEX8z6Bpump",
+    "name": "CashPad: Launch with CashApp",
+    "symbol": "CPAD",
+    "imageUrl": "https://assets.geckoterminal.com/ubp3kxqebh4ej3n2kml0vg5cukdz"
+  },
+  "pools": [
+    {
+      "address": "3gbSiPZXvZBnJV2coYRW3UmGPJYHkkmHEiDrAryPwfd4",
+      "dex": "pumpswap",
+      "name": "CPAD / SOL",
+      "reserveUsd": 1376.5738,
+      "baseTokenAddress": "FFLe6RSDCirjZa3Lno6TxYJ4F7xUTDer5qEX8z6Bpump",
+      "createdAt": "2026-11-01T09:15:29Z"
+    },
+    {
+      "address": "2NTdR7wKdSiquwMyJtj1bgPedyMhoP4GxQEjD8pX7oSt",
+      "dex": "pump-fun",
+      "name": "CASHINU / CPAD",
+      "reserveUsd": 66.4778,
+      "baseTokenAddress": "HBwYKYDvSH6urabjwPW2GVDbCJz1GKNxyakx9khNpump",
+      "createdAt": "2026-11-01T09:18:21Z"
+    },
+    {
+      "address": "Djy47yUQ9R9ZBwKfXMYtCE2t57LCgA4sVohWJEohguHf",
+      "dex": "pump-fun",
+      "name": "CASHINO / CPAD",
+      "reserveUsd": 49.8492,
+      "baseTokenAddress": "6a3s79y1jzvqQCPmGSDYkKi7QaFynpxxb1WLRCiCpump",
+      "createdAt": "2026-11-01T09:20:09Z"
+    },
+    {
+      "address": "FwkMcqrA7EHrxxmk1j2RMFKDz17hxdf83G6DEfqT1fud",
+      "dex": "pump-fun",
+      "name": "CASHDOG / CPAD",
+      "reserveUsd": 38.6233,
+      "baseTokenAddress": "HYnvkDAMAdkEQKr74jatzfAcqA27iyYn9qwrFvfApump",
+      "createdAt": "2026-11-01T09:16:04Z"
+    },
+    {
+      "address": "GGBD9pyYFWaEYxZnQBseReyBbTHteqrS8wsbF9qeJ5Ym",
+      "dex": "pump-fun",
+      "name": "CPAD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FFLe6RSDCirjZa3Lno6TxYJ4F7xUTDer5qEX8z6Bpump",
+      "createdAt": "2026-11-01T08:54:31Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

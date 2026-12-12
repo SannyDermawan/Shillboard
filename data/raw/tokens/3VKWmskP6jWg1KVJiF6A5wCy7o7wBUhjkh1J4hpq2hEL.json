@@ -1,0 +1,38 @@
+{
+  "address": "3VKWmskP6jWg1KVJiF6A5wCy7o7wBUhjkh1J4hpq2hEL",
+  "kind": "token",
+  "mint": "3VKWmskP6jWg1KVJiF6A5wCy7o7wBUhjkh1J4hpq2hEL",
+  "meta": {
+    "address": "3VKWmskP6jWg1KVJiF6A5wCy7o7wBUhjkh1J4hpq2hEL",
+    "name": "Keegan's Wish Frog",
+    "symbol": "KEEGAN",
+    "imageUrl": "https://assets.geckoterminal.com/0s0i2gk2azzouonc1iktjvpxh0d6"
+  },
+  "pools": [
+    {
+      "address": "DkzsSG4kXLmQJaoRtKaSynANErJsEraN2PkKdpQQiLup",
+      "dex": "pumpswap",
+      "name": "KEEGAN / SOL",
+      "reserveUsd": 27401.9627,
+      "baseTokenAddress": "3VKWmskP6jWg1KVJiF6A5wCy7o7wBUhjkh1J4hpq2hEL",
+      "createdAt": "2026-12-12T01:41:16Z"
+    },
+    {
+      "address": "345cuBXFn3KQpPBanZgZXiPS6DeueWBh3j3eSqXbdYfe",
+      "dex": "meteora-damm-v2",
+      "name": "KEEGAN / SOL",
+      "reserveUsd": 0.0522,
+      "baseTokenAddress": "3VKWmskP6jWg1KVJiF6A5wCy7o7wBUhjkh1J4hpq2hEL",
+      "createdAt": "2026-12-12T01:41:16Z"
+    },
+    {
+      "address": "5PaQWC5c4juAmumDqvcqZpqDt86QZmYQsVBHBHjK4547",
+      "dex": "meteora-dbc",
+      "name": "KEEGAN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3VKWmskP6jWg1KVJiF6A5wCy7o7wBUhjkh1J4hpq2hEL",
+      "createdAt": "2026-12-12T01:41:16Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

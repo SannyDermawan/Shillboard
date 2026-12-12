@@ -1,0 +1,30 @@
+{
+  "address": "b1tis8FhLM7vZinPaDLQ6rPY45PiQzrezmCXqYXpump",
+  "kind": "token",
+  "mint": "b1tis8FhLM7vZinPaDLQ6rPY45PiQzrezmCXqYXpump",
+  "meta": {
+    "address": "b1tis8FhLM7vZinPaDLQ6rPY45PiQzrezmCXqYXpump",
+    "name": "STARKD",
+    "symbol": "STARKD",
+    "imageUrl": "https://assets.geckoterminal.com/ignu6xc8x4gsuci5pmcsehpgbldd"
+  },
+  "pools": [
+    {
+      "address": "BP9PpQAt3GaTnBG5zgbnj4K2hXkftiKXYNQGraEPCVP7",
+      "dex": "pumpswap",
+      "name": "STARKD / SOL",
+      "reserveUsd": 1291.4557,
+      "baseTokenAddress": "b1tis8FhLM7vZinPaDLQ6rPY45PiQzrezmCXqYXpump",
+      "createdAt": "2026-12-07T19:37:47Z"
+    },
+    {
+      "address": "Cg41nRnSqFymFyosDg9sYPz4YF458ZS36wbuopcE8tTv",
+      "dex": "pump-fun",
+      "name": "STARKD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "b1tis8FhLM7vZinPaDLQ6rPY45PiQzrezmCXqYXpump",
+      "createdAt": "2026-12-07T19:27:35Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

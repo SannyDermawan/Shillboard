@@ -1,0 +1,30 @@
+{
+  "address": "EV35Nw5xDQnJiKE2ntb2EMsM9a5x1mAutncoi7dypump",
+  "kind": "token",
+  "mint": "EV35Nw5xDQnJiKE2ntb2EMsM9a5x1mAutncoi7dypump",
+  "meta": {
+    "address": "EV35Nw5xDQnJiKE2ntb2EMsM9a5x1mAutncoi7dypump",
+    "name": "PUMPSQUADS",
+    "symbol": "SQUAD",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "GyG9RAM191W3Ta21wbVMPLh8or3Z3LG4DgmB6p12W7gy",
+      "dex": "pumpswap",
+      "name": "SQUAD / SOL",
+      "reserveUsd": 1466.5884,
+      "baseTokenAddress": "EV35Nw5xDQnJiKE2ntb2EMsM9a5x1mAutncoi7dypump",
+      "createdAt": "2026-11-04T17:33:33Z"
+    },
+    {
+      "address": "7auX3gydFYAxesrXmHLrv8w8JkUeHWCHiSHmrY5ufm9B",
+      "dex": "pump-fun",
+      "name": "SQUAD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EV35Nw5xDQnJiKE2ntb2EMsM9a5x1mAutncoi7dypump",
+      "createdAt": "2026-11-04T17:23:42Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

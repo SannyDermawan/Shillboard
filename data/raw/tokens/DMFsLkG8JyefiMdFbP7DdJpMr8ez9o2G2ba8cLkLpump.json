@@ -1,0 +1,30 @@
+{
+  "address": "DMFsLkG8JyefiMdFbP7DdJpMr8ez9o2G2ba8cLkLpump",
+  "kind": "token",
+  "mint": "DMFsLkG8JyefiMdFbP7DdJpMr8ez9o2G2ba8cLkLpump",
+  "meta": {
+    "address": "DMFsLkG8JyefiMdFbP7DdJpMr8ez9o2G2ba8cLkLpump",
+    "name": "one life, its worth an attempt",
+    "symbol": "WORTH",
+    "imageUrl": "https://assets.geckoterminal.com/59xl5f6ljutlu9pzj7vbir8qy8sj"
+  },
+  "pools": [
+    {
+      "address": "6k978BAAniMBE6txiDHZWpcSo2ibMJMoaqmMMMBffCiL",
+      "dex": "pumpswap",
+      "name": "WORTH / SOL",
+      "reserveUsd": 1212.2365,
+      "baseTokenAddress": "DMFsLkG8JyefiMdFbP7DdJpMr8ez9o2G2ba8cLkLpump",
+      "createdAt": "2026-12-07T19:39:20Z"
+    },
+    {
+      "address": "DaJAkNckaZbY1JreDBbDZLZhW2FntNZx7xSh4z5Ss7xS",
+      "dex": "pump-fun",
+      "name": "WORTH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DMFsLkG8JyefiMdFbP7DdJpMr8ez9o2G2ba8cLkLpump",
+      "createdAt": "2026-12-07T19:39:20Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

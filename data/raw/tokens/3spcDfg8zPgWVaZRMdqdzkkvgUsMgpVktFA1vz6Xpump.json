@@ -1,0 +1,30 @@
+{
+  "address": "3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump",
+  "kind": "token",
+  "mint": "3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump",
+  "meta": {
+    "address": "3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump",
+    "name": "TYRION",
+    "symbol": "TYRION",
+    "imageUrl": "https://assets.geckoterminal.com/hbq9pvkweab6czpknb2zn7qqspea"
+  },
+  "pools": [
+    {
+      "address": "2kcW9kfbtNaetCyjPEARJragDp1zkor7HuweQG9tp9oo",
+      "dex": "pumpswap",
+      "name": "TYRION / SOL",
+      "reserveUsd": 1262.3029,
+      "baseTokenAddress": "3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump",
+      "createdAt": "2026-12-09T17:54:06Z"
+    },
+    {
+      "address": "6V4gPqvBURVd8skY3qSR62esohqnHR91XTzp2o9WL5LQ",
+      "dex": "pump-fun",
+      "name": "TYRION / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump",
+      "createdAt": "2026-12-09T17:47:25Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

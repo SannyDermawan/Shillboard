@@ -1,0 +1,46 @@
+{
+  "address": "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump",
+  "kind": "token",
+  "mint": "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump",
+  "meta": {
+    "address": "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump",
+    "name": "Universal Epic Income",
+    "symbol": "UEI",
+    "imageUrl": "https://assets.geckoterminal.com/sye8ofxhpiy3wu6ezzgmrut7ugyg"
+  },
+  "pools": [
+    {
+      "address": "ChnkwCm9vQZwNJgaYV4eQM95rn3PFFEa26CCHq8i9o2T",
+      "dex": "pumpswap",
+      "name": "UEI / SOL",
+      "reserveUsd": 2133.2947,
+      "baseTokenAddress": "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump",
+      "createdAt": "2026-12-08T21:52:19Z"
+    },
+    {
+      "address": "8bdVbC1j1JgVddvJjy1eCm5pUQJzrBjFzgKjdkH2vuk3",
+      "dex": "meteora",
+      "name": "UEI / SOL",
+      "reserveUsd": 58.5529,
+      "baseTokenAddress": "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump",
+      "createdAt": "2026-12-08T23:47:12Z"
+    },
+    {
+      "address": "tsLXEKWGVujEmWLwnhjVUodKxmp7RM4zaacWu5PZ6NF",
+      "dex": "orca",
+      "name": "UEI / TENEX",
+      "reserveUsd": 35.5556,
+      "baseTokenAddress": "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump",
+      "createdAt": "2026-12-09T19:00:00Z"
+    },
+    {
+      "address": "BgZwbZc9pcUHMue2y9a1wKEiw6hq51nfwuhiuCzM6wwS",
+      "dex": "pump-fun",
+      "name": "UEI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump",
+      "createdAt": "2026-12-08T21:52:19Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

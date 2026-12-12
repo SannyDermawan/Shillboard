@@ -1,0 +1,30 @@
+{
+  "address": "4x15wApEq1iM9oJP5RV8zRnUbAuHXue4cfJcVQgqpump",
+  "kind": "token",
+  "mint": "4x15wApEq1iM9oJP5RV8zRnUbAuHXue4cfJcVQgqpump",
+  "meta": {
+    "address": "4x15wApEq1iM9oJP5RV8zRnUbAuHXue4cfJcVQgqpump",
+    "name": "Wrapped Goat Bitcoin",
+    "symbol": "WGBTC",
+    "imageUrl": "https://assets.geckoterminal.com/8mrwawe3r5ktqqyad1zpxovoxocw"
+  },
+  "pools": [
+    {
+      "address": "C3mQLBhVLByhgz4LoqCgXHSDF5cgGf9JsWwP6sy2VEc1",
+      "dex": "pump-fun",
+      "name": "WGBTC / ANT",
+      "reserveUsd": 3307.5816,
+      "baseTokenAddress": "4x15wApEq1iM9oJP5RV8zRnUbAuHXue4cfJcVQgqpump",
+      "createdAt": "2026-11-19T18:47:09Z"
+    },
+    {
+      "address": "DuEFf2e6Gyw8ziYkZ5hYi6UdGHMiH29PnZNanZt748LK",
+      "dex": "meteora-damm-v2",
+      "name": "WGBTC / SOL",
+      "reserveUsd": 7.57643958073271e-7,
+      "baseTokenAddress": "4x15wApEq1iM9oJP5RV8zRnUbAuHXue4cfJcVQgqpump",
+      "createdAt": "2026-11-19T19:06:29Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

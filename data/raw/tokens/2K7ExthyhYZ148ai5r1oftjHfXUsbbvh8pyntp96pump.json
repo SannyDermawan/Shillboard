@@ -1,0 +1,54 @@
+{
+  "address": "2K7ExthyhYZ148ai5r1oftjHfXUsbbvh8pyntp96pump",
+  "kind": "token",
+  "mint": "2K7ExthyhYZ148ai5r1oftjHfXUsbbvh8pyntp96pump",
+  "meta": {
+    "address": "2K7ExthyhYZ148ai5r1oftjHfXUsbbvh8pyntp96pump",
+    "name": "newborn alpaca",
+    "symbol": "alpaca",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "66S5MHCbKQkHhikS8SoATJSNBfNRmHotdvDCWkTn7HuA",
+      "dex": "pumpswap",
+      "name": "alpaca / SOL",
+      "reserveUsd": 1434.5912,
+      "baseTokenAddress": "2K7ExthyhYZ148ai5r1oftjHfXUsbbvh8pyntp96pump",
+      "createdAt": "2026-11-13T16:37:04Z"
+    },
+    {
+      "address": "9m5QfY4sEj9i2CHic2B3m51SuD28NUqg7ZDuxm2gBfCw",
+      "dex": "meteora-damm-v2",
+      "name": "alpaca / USDT",
+      "reserveUsd": 0.00000200280797902229,
+      "baseTokenAddress": "2K7ExthyhYZ148ai5r1oftjHfXUsbbvh8pyntp96pump",
+      "createdAt": "2026-11-13T16:38:52Z"
+    },
+    {
+      "address": "FYxWTheLmApaXxGXu88ePkMvhaRPxvsWCQs7i8vjsztk",
+      "dex": "meteora-damm-v2",
+      "name": "alpaca / USDC",
+      "reserveUsd": 0.00000100064088718316,
+      "baseTokenAddress": "2K7ExthyhYZ148ai5r1oftjHfXUsbbvh8pyntp96pump",
+      "createdAt": "2026-11-13T16:38:52Z"
+    },
+    {
+      "address": "FXUujHDU6a37UYxY8BArJ1FbF8DysZEtZB3bMHtS8QAN",
+      "dex": "meteora-damm-v2",
+      "name": "alpaca / SOL",
+      "reserveUsd": 1.59986842654778e-7,
+      "baseTokenAddress": "2K7ExthyhYZ148ai5r1oftjHfXUsbbvh8pyntp96pump",
+      "createdAt": "2026-11-13T16:38:52Z"
+    },
+    {
+      "address": "4aUXtakJaGvE67beC9ps4BzWoUyriXc5jUrcr669efT6",
+      "dex": "pump-fun",
+      "name": "alpaca / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2K7ExthyhYZ148ai5r1oftjHfXUsbbvh8pyntp96pump",
+      "createdAt": "2026-11-13T16:34:39Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

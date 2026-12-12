@@ -1,0 +1,30 @@
+{
+  "address": "AQM21N4TEXt175x7REa1f85ddJzrvqoEEvPcZPupump",
+  "kind": "token",
+  "mint": "AQM21N4TEXt175x7REa1f85ddJzrvqoEEvPcZPupump",
+  "meta": {
+    "address": "AQM21N4TEXt175x7REa1f85ddJzrvqoEEvPcZPupump",
+    "name": "catwifhat",
+    "symbol": "chuchu",
+    "imageUrl": "https://assets.geckoterminal.com/6geiluqj4wlvj3qo5s5p1po9v3jp"
+  },
+  "pools": [
+    {
+      "address": "ErWKq6RR1kasMfuTHZXuw78A7Q7Y5H2CoTbGDA57Scmf",
+      "dex": "pumpswap",
+      "name": "chuchu / SOL",
+      "reserveUsd": 1200.6076,
+      "baseTokenAddress": "AQM21N4TEXt175x7REa1f85ddJzrvqoEEvPcZPupump",
+      "createdAt": "2026-12-06T00:09:08Z"
+    },
+    {
+      "address": "GiSECJ56QxFRdjFSyn73Z3RtFiAtxHjq2dFrJBgfNKpe",
+      "dex": "pump-fun",
+      "name": "chuchu / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AQM21N4TEXt175x7REa1f85ddJzrvqoEEvPcZPupump",
+      "createdAt": "2026-12-05T23:14:49Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

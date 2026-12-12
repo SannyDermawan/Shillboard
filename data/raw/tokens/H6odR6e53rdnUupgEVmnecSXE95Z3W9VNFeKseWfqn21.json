@@ -1,0 +1,38 @@
+{
+  "address": "H6odR6e53rdnUupgEVmnecSXE95Z3W9VNFeKseWfqn21",
+  "kind": "token",
+  "mint": "H6odR6e53rdnUupgEVmnecSXE95Z3W9VNFeKseWfqn21",
+  "meta": {
+    "address": "H6odR6e53rdnUupgEVmnecSXE95Z3W9VNFeKseWfqn21",
+    "name": "The Caller",
+    "symbol": "CUPSEY",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "3RnfFaEGpAmEu7qHnnXcXBXGin1pzy7KM6sdqvzhQ5yz",
+      "dex": "meteora-dbc",
+      "name": "CUPSEY / SOL",
+      "reserveUsd": 0.0249,
+      "baseTokenAddress": "H6odR6e53rdnUupgEVmnecSXE95Z3W9VNFeKseWfqn21",
+      "createdAt": "2026-12-08T00:18:42Z"
+    },
+    {
+      "address": "HkQvrRgrghJg3PYCD1vE6QCqZMdaDV5qH8DVZ1GpBprh",
+      "dex": "meteora-damm-v2",
+      "name": "CUPSEY / SOL",
+      "reserveUsd": 0.0124,
+      "baseTokenAddress": "H6odR6e53rdnUupgEVmnecSXE95Z3W9VNFeKseWfqn21",
+      "createdAt": "2026-12-08T00:18:42Z"
+    },
+    {
+      "address": "3vDnowkLPtBjaLyoKCJfNAGsoH3wmQfpyvhWD3qiZ4EF",
+      "dex": "pumpswap",
+      "name": "CUPSEY / SOL",
+      "reserveUsd": 0.0002124876931,
+      "baseTokenAddress": "H6odR6e53rdnUupgEVmnecSXE95Z3W9VNFeKseWfqn21",
+      "createdAt": "2026-12-08T00:18:42Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

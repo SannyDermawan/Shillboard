@@ -1,0 +1,30 @@
+{
+  "address": "3K57zh6X11YQXQq6UcyQsaUAdEjtN9FgfpEq7xp1pump",
+  "kind": "token",
+  "mint": "3K57zh6X11YQXQq6UcyQsaUAdEjtN9FgfpEq7xp1pump",
+  "meta": {
+    "address": "3K57zh6X11YQXQq6UcyQsaUAdEjtN9FgfpEq7xp1pump",
+    "name": "Get Rich Once",
+    "symbol": "RICH",
+    "imageUrl": "https://assets.geckoterminal.com/2f1jydqbqcons002x4labbh0557v"
+  },
+  "pools": [
+    {
+      "address": "14c1gGo7yJXpe4fTsFsyRqMEPFC5uya3Zo2ttQEXzdV3",
+      "dex": "pumpswap",
+      "name": "RICH / SOL",
+      "reserveUsd": 1350.2296,
+      "baseTokenAddress": "3K57zh6X11YQXQq6UcyQsaUAdEjtN9FgfpEq7xp1pump",
+      "createdAt": "2026-12-10T15:45:17Z"
+    },
+    {
+      "address": "A6Ks8oj2puSJsUu8QVnzW8VsGhcLKecVnCbXz4Sa6Mw7",
+      "dex": "pump-fun",
+      "name": "RICH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3K57zh6X11YQXQq6UcyQsaUAdEjtN9FgfpEq7xp1pump",
+      "createdAt": "2026-12-10T15:40:28Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

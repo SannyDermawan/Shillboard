@@ -1,0 +1,30 @@
+{
+  "address": "HxkU8c1WMSzhSYZxBL3mMEdGDGmb6gGGrhCR7GVMLKeH",
+  "kind": "token",
+  "mint": "HxkU8c1WMSzhSYZxBL3mMEdGDGmb6gGGrhCR7GVMLKeH",
+  "meta": {
+    "address": "HxkU8c1WMSzhSYZxBL3mMEdGDGmb6gGGrhCR7GVMLKeH",
+    "name": "D33P",
+    "symbol": "D33P",
+    "imageUrl": "https://assets.geckoterminal.com/2psbvjocedfztywjs41jj8qdx47k"
+  },
+  "pools": [
+    {
+      "address": "GHtjeB3WEvQ19Re5Qx3Exsm6zK8eEuKDZy21jqBFcZAz",
+      "dex": "meteora-damm-v2",
+      "name": "D33P / SOL",
+      "reserveUsd": 1.16944023964838e-7,
+      "baseTokenAddress": "HxkU8c1WMSzhSYZxBL3mMEdGDGmb6gGGrhCR7GVMLKeH",
+      "createdAt": "2026-12-05T07:10:49Z"
+    },
+    {
+      "address": "BPijf3kTyGFG9BPWZ4Lc4SCs6955upnc9LSJPwMT5f3s",
+      "dex": "pump-fun",
+      "name": "D33P / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HxkU8c1WMSzhSYZxBL3mMEdGDGmb6gGGrhCR7GVMLKeH",
+      "createdAt": "2026-12-05T07:06:36Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

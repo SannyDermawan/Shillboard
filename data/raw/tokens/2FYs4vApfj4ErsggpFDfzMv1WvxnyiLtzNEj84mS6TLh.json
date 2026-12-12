@@ -1,0 +1,86 @@
+{
+  "address": "2FYs4vApfj4ErsggpFDfzMv1WvxnyiLtzNEj84mS6TLh",
+  "kind": "token",
+  "mint": "2FYs4vApfj4ErsggpFDfzMv1WvxnyiLtzNEj84mS6TLh",
+  "meta": {
+    "address": "2FYs4vApfj4ErsggpFDfzMv1WvxnyiLtzNEj84mS6TLh",
+    "name": "Confidential Cat",
+    "symbol": "hCAT",
+    "imageUrl": "https://assets.geckoterminal.com/3uesygjys3xq8yf2oygqlorz74rh"
+  },
+  "pools": [
+    {
+      "address": "J57k53g3MhHn9kcT6ZTn7UbGbLDDwGwB29N3h5Qd7uwm",
+      "dex": "raydium",
+      "name": "hSOL / hCAT",
+      "reserveUsd": 26582.1567,
+      "baseTokenAddress": "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+      "createdAt": "2026-11-23T02:52:37Z"
+    },
+    {
+      "address": "3xch8T14E3P6VCxFBmgoqbhVRCe642pCaYrLBzHeTh2k",
+      "dex": "meteora",
+      "name": "hCAT / SOL",
+      "reserveUsd": 359.5692,
+      "baseTokenAddress": "2FYs4vApfj4ErsggpFDfzMv1WvxnyiLtzNEj84mS6TLh",
+      "createdAt": "2026-11-23T03:03:51Z"
+    },
+    {
+      "address": "AMzBzhuKrbpFbH34CsuHeGomsXp6eiE79Up2K9CZQQbh",
+      "dex": "meteora",
+      "name": "hCAT / SOL",
+      "reserveUsd": 275.7999,
+      "baseTokenAddress": "2FYs4vApfj4ErsggpFDfzMv1WvxnyiLtzNEj84mS6TLh",
+      "createdAt": "2026-11-23T03:36:44Z"
+    },
+    {
+      "address": "FLM5Ce9MrLoN3663ETRfg8PeR1zWn7LwKv3kCrcfUxSz",
+      "dex": "raydium-launchlab",
+      "name": "hCAT / hSOL",
+      "reserveUsd": 88.8449587420062,
+      "baseTokenAddress": "2FYs4vApfj4ErsggpFDfzMv1WvxnyiLtzNEj84mS6TLh",
+      "createdAt": "2026-11-23T02:47:44Z"
+    },
+    {
+      "address": "FHyVgBD4LKQWTQcEDaGS7mzmWaYj3gPUdQaQ9oY6fSyf",
+      "dex": "orca",
+      "name": "hCAT / SOL",
+      "reserveUsd": 68.3537,
+      "baseTokenAddress": "2FYs4vApfj4ErsggpFDfzMv1WvxnyiLtzNEj84mS6TLh",
+      "createdAt": "2026-11-23T08:23:02Z"
+    },
+    {
+      "address": "C1cyjdH2mHvywQmR5UrBh94pSnHZxDBWAezDdzak8UU",
+      "dex": "meteora-damm-v2",
+      "name": "hCAT / SOL",
+      "reserveUsd": 36.2383,
+      "baseTokenAddress": "2FYs4vApfj4ErsggpFDfzMv1WvxnyiLtzNEj84mS6TLh",
+      "createdAt": "2026-11-23T06:43:31Z"
+    },
+    {
+      "address": "2eKJpGN3vvkbHskntg1zWjVuA1MetHLZ7woC4wauQ93s",
+      "dex": "meteora-dlmm-pro",
+      "name": "hCAT / SOL",
+      "reserveUsd": 0.3418,
+      "baseTokenAddress": "2FYs4vApfj4ErsggpFDfzMv1WvxnyiLtzNEj84mS6TLh",
+      "createdAt": "2026-12-01T22:25:57Z"
+    },
+    {
+      "address": "84epPrEqhNFue2gqTVanKhgX457yRrwiq2NZ7WUNpiYH",
+      "dex": "meteora-damm-v2",
+      "name": "hCAT / USDC",
+      "reserveUsd": 0.0000160180604081729,
+      "baseTokenAddress": "2FYs4vApfj4ErsggpFDfzMv1WvxnyiLtzNEj84mS6TLh",
+      "createdAt": "2026-11-23T02:55:51Z"
+    },
+    {
+      "address": "EChS4TcN2RDs6kgYUHBA7VWqPC6wQkHX6vQfswk9pzUm",
+      "dex": "meteora-damm-v2",
+      "name": "hCAT / SOL",
+      "reserveUsd": 7.27172871968784e-8,
+      "baseTokenAddress": "2FYs4vApfj4ErsggpFDfzMv1WvxnyiLtzNEj84mS6TLh",
+      "createdAt": "2026-11-23T02:53:54Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

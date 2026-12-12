@@ -1,0 +1,38 @@
+{
+  "address": "F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump",
+  "kind": "token",
+  "mint": "F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump",
+  "meta": {
+    "address": "F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump",
+    "name": "scum gates",
+    "symbol": "SCUM",
+    "imageUrl": "https://assets.geckoterminal.com/62ynvl75l1pi57yyz0xbs4015mtg"
+  },
+  "pools": [
+    {
+      "address": "B9A1fCmDLhjsXsXmwqzrMM63pDzDBH5sUQnkSyc3T2tQ",
+      "dex": "pumpswap",
+      "name": "SCUM / SOL",
+      "reserveUsd": 1285.0963,
+      "baseTokenAddress": "F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump",
+      "createdAt": "2026-12-06T08:33:12Z"
+    },
+    {
+      "address": "CXBTpZndeP5STGc64jsDG7fb433uourcDvwnVVaHNfhg",
+      "dex": "meteora-damm-v2",
+      "name": "SCUM / SOL",
+      "reserveUsd": 6.01419256406838e-7,
+      "baseTokenAddress": "F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump",
+      "createdAt": "2026-12-06T08:48:03Z"
+    },
+    {
+      "address": "4nDtVUcZkK3xCkgNWTV39gqFMCDEiD4vVsrjZtBLEojz",
+      "dex": "pump-fun",
+      "name": "SCUM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump",
+      "createdAt": "2026-12-06T08:32:52Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

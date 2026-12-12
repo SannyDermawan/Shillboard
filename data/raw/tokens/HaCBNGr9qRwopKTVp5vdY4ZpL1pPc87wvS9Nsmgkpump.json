@@ -1,0 +1,38 @@
+{
+  "address": "HaCBNGr9qRwopKTVp5vdY4ZpL1pPc87wvS9Nsmgkpump",
+  "kind": "token",
+  "mint": "HaCBNGr9qRwopKTVp5vdY4ZpL1pPc87wvS9Nsmgkpump",
+  "meta": {
+    "address": "HaCBNGr9qRwopKTVp5vdY4ZpL1pPc87wvS9Nsmgkpump",
+    "name": "Dopameme",
+    "symbol": "Dopameme",
+    "imageUrl": "https://assets.geckoterminal.com/rfz988ax61mhvopt1xgi5l9o7bkv"
+  },
+  "pools": [
+    {
+      "address": "DfXpyqqZgaZZgtuCzAQAsR5x3xRfeiauubfsCbXaVr3S",
+      "dex": "pumpswap",
+      "name": "Dopameme / SOL",
+      "reserveUsd": 2533.663,
+      "baseTokenAddress": "HaCBNGr9qRwopKTVp5vdY4ZpL1pPc87wvS9Nsmgkpump",
+      "createdAt": "2026-12-06T10:33:38Z"
+    },
+    {
+      "address": "DWie9qEEE2vAzXEX6KDLmgVMLr9NYjSnjhaCS3tg98jd",
+      "dex": "meteora-damm-v2",
+      "name": "Dopameme / SOL",
+      "reserveUsd": 0.00000157865644776036,
+      "baseTokenAddress": "HaCBNGr9qRwopKTVp5vdY4ZpL1pPc87wvS9Nsmgkpump",
+      "createdAt": "2026-12-06T09:48:02Z"
+    },
+    {
+      "address": "2nab87dTgYKFEzW9eS6jnB91XMdGVXKzy7sxUewAWEGH",
+      "dex": "pump-fun",
+      "name": "Dopameme / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HaCBNGr9qRwopKTVp5vdY4ZpL1pPc87wvS9Nsmgkpump",
+      "createdAt": "2026-12-06T09:41:57Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

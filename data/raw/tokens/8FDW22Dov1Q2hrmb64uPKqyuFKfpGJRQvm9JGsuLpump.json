@@ -1,0 +1,46 @@
+{
+  "address": "8FDW22Dov1Q2hrmb64uPKqyuFKfpGJRQvm9JGsuLpump",
+  "kind": "token",
+  "mint": "8FDW22Dov1Q2hrmb64uPKqyuFKfpGJRQvm9JGsuLpump",
+  "meta": {
+    "address": "8FDW22Dov1Q2hrmb64uPKqyuFKfpGJRQvm9JGsuLpump",
+    "name": "Huge Yams Pump Everything",
+    "symbol": "HYPE",
+    "imageUrl": "https://assets.geckoterminal.com/am9vzp0wbxb6b1o0ye20lsr2yoyo"
+  },
+  "pools": [
+    {
+      "address": "DMeUkyCN64XWN54BkXYxWmfEHEYor9xXtzW7n3TeheCm",
+      "dex": "meteora-damm-v2",
+      "name": "HYPE / SOL",
+      "reserveUsd": 0.00000651284428192132,
+      "baseTokenAddress": "8FDW22Dov1Q2hrmb64uPKqyuFKfpGJRQvm9JGsuLpump",
+      "createdAt": "2026-10-29T15:29:22Z"
+    },
+    {
+      "address": "3E49VMibD7oes2WuGhy3PvotMdzowCFxf9HkCqFUH8Ez",
+      "dex": "meteora-damm-v2",
+      "name": "HYPE / SOL",
+      "reserveUsd": 0.00000490873679795679,
+      "baseTokenAddress": "8FDW22Dov1Q2hrmb64uPKqyuFKfpGJRQvm9JGsuLpump",
+      "createdAt": "2026-10-29T11:14:37Z"
+    },
+    {
+      "address": "BBui4ccXLwbp3B6QmQ7EQQxygxTsV2LKWaRBWNJ7pwAD",
+      "dex": "meteora-damm-v2",
+      "name": "HYPE / SOL",
+      "reserveUsd": 0.00000144031830241119,
+      "baseTokenAddress": "8FDW22Dov1Q2hrmb64uPKqyuFKfpGJRQvm9JGsuLpump",
+      "createdAt": "2026-10-30T15:13:04Z"
+    },
+    {
+      "address": "8E1dsyQCaPm6Pj94MCCd257Vv7NtV8yhmb6YUd9kcNJG",
+      "dex": "pump-fun",
+      "name": "HYPE / HYPE",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8FDW22Dov1Q2hrmb64uPKqyuFKfpGJRQvm9JGsuLpump",
+      "createdAt": "2026-10-29T11:09:26Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

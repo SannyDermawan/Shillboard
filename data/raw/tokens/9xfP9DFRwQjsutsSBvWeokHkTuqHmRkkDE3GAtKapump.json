@@ -1,0 +1,30 @@
+{
+  "address": "9xfP9DFRwQjsutsSBvWeokHkTuqHmRkkDE3GAtKapump",
+  "kind": "token",
+  "mint": "9xfP9DFRwQjsutsSBvWeokHkTuqHmRkkDE3GAtKapump",
+  "meta": {
+    "address": "9xfP9DFRwQjsutsSBvWeokHkTuqHmRkkDE3GAtKapump",
+    "name": "Yūji",
+    "symbol": "Yuji",
+    "imageUrl": "https://assets.geckoterminal.com/lpl2orrn9rd8pl9xw1dy0b8xqlgp"
+  },
+  "pools": [
+    {
+      "address": "Bqo2kXxuYkTCxaYY6TLYpgke3eXahZRvKvjTjM2C1nLT",
+      "dex": "pumpswap",
+      "name": "Yuji / SOL",
+      "reserveUsd": 1276.9859,
+      "baseTokenAddress": "9xfP9DFRwQjsutsSBvWeokHkTuqHmRkkDE3GAtKapump",
+      "createdAt": "2026-12-11T10:02:39Z"
+    },
+    {
+      "address": "8Qbsk6nn2jTWbbGnEfrDwUgXSUJDSNjjqL8DvNTTS2sG",
+      "dex": "pump-fun",
+      "name": "Yuji / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9xfP9DFRwQjsutsSBvWeokHkTuqHmRkkDE3GAtKapump",
+      "createdAt": "2026-12-11T10:01:00Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

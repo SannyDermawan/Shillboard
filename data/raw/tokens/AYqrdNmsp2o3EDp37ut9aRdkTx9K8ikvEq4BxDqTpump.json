@@ -1,0 +1,38 @@
+{
+  "address": "AYqrdNmsp2o3EDp37ut9aRdkTx9K8ikvEq4BxDqTpump",
+  "kind": "token",
+  "mint": "AYqrdNmsp2o3EDp37ut9aRdkTx9K8ikvEq4BxDqTpump",
+  "meta": {
+    "address": "AYqrdNmsp2o3EDp37ut9aRdkTx9K8ikvEq4BxDqTpump",
+    "name": "Warren Buffett",
+    "symbol": "BUFFETT",
+    "imageUrl": "https://assets.geckoterminal.com/y2nvgejcjq1te9ox63e2vulwz6ks"
+  },
+  "pools": [
+    {
+      "address": "8A2RqkaHYbubx9Gwqb6tnuzKjFzyrE4EhrtWJZPDpmdD",
+      "dex": "pumpswap",
+      "name": "BUFFETT / SOL",
+      "reserveUsd": 1576.784,
+      "baseTokenAddress": "AYqrdNmsp2o3EDp37ut9aRdkTx9K8ikvEq4BxDqTpump",
+      "createdAt": "2026-12-02T16:19:29Z"
+    },
+    {
+      "address": "GR62eyvAnckwar6kKSvc67im5dfofRQoZMhyzegdcQ8S",
+      "dex": "meteora",
+      "name": "BUFFETT / SOL",
+      "reserveUsd": 21.1791,
+      "baseTokenAddress": "AYqrdNmsp2o3EDp37ut9aRdkTx9K8ikvEq4BxDqTpump",
+      "createdAt": "2026-12-02T16:35:02Z"
+    },
+    {
+      "address": "Hf95ZS8VBiWjsNPkKXARsPimRN9PYXT3Jga7JT58i8Yb",
+      "dex": "pump-fun",
+      "name": "BUFFETT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AYqrdNmsp2o3EDp37ut9aRdkTx9K8ikvEq4BxDqTpump",
+      "createdAt": "2026-12-02T16:12:40Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

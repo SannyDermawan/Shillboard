@@ -1,0 +1,30 @@
+{
+  "address": "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump",
+  "kind": "token",
+  "mint": "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump",
+  "meta": {
+    "address": "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump",
+    "name": "SI Claudia",
+    "symbol": "SICLA",
+    "imageUrl": "https://assets.geckoterminal.com/s1gcsobj0e7bxwcdlxwxxpz3ejk7"
+  },
+  "pools": [
+    {
+      "address": "5ayUtxMZkWNc4zsFJRKteX8A6UdrzMpcFfUDY5UsGDjm",
+      "dex": "pumpswap",
+      "name": "SICLA / SOL",
+      "reserveUsd": 1485.0022,
+      "baseTokenAddress": "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump",
+      "createdAt": "2026-12-01T03:42:02Z"
+    },
+    {
+      "address": "5ho377YBmPAjDsDYsbB3z4bcS2LzLNsKjsg58oZ1mFHY",
+      "dex": "pump-fun",
+      "name": "SICLA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump",
+      "createdAt": "2026-12-01T03:42:02Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

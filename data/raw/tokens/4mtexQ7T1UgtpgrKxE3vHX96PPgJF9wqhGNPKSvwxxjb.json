@@ -1,0 +1,30 @@
+{
+  "address": "4mtexQ7T1UgtpgrKxE3vHX96PPgJF9wqhGNPKSvwxxjb",
+  "kind": "token",
+  "mint": "4mtexQ7T1UgtpgrKxE3vHX96PPgJF9wqhGNPKSvwxxjb",
+  "meta": {
+    "address": "4mtexQ7T1UgtpgrKxE3vHX96PPgJF9wqhGNPKSvwxxjb",
+    "name": "ARTIFICIAL INU SUPER INU",
+    "symbol": "AI/SI",
+    "imageUrl": "https://assets.geckoterminal.com/ul7q1ubd93l8bkwc92uruu43w6zf"
+  },
+  "pools": [
+    {
+      "address": "4fRzBx3Usn5baEGeAPPBAVnK5S9oWhv8gSZDc4VNzW2Y",
+      "dex": "meteora-damm-v2",
+      "name": "AI/SI / SOL",
+      "reserveUsd": 0.00000114696995866158,
+      "baseTokenAddress": "4mtexQ7T1UgtpgrKxE3vHX96PPgJF9wqhGNPKSvwxxjb",
+      "createdAt": "2026-10-29T05:11:17Z"
+    },
+    {
+      "address": "DMdCsU7JWhEGzGouPY4byfNK9dZ3PsnNF7FqeDbU6K4N",
+      "dex": "pump-fun",
+      "name": "AI/SI / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4mtexQ7T1UgtpgrKxE3vHX96PPgJF9wqhGNPKSvwxxjb",
+      "createdAt": "2026-10-08T22:18:44Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

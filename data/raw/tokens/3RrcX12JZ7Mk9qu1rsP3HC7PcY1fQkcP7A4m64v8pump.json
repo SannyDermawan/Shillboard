@@ -1,0 +1,30 @@
+{
+  "address": "3RrcX12JZ7Mk9qu1rsP3HC7PcY1fQkcP7A4m64v8pump",
+  "kind": "token",
+  "mint": "3RrcX12JZ7Mk9qu1rsP3HC7PcY1fQkcP7A4m64v8pump",
+  "meta": {
+    "address": "3RrcX12JZ7Mk9qu1rsP3HC7PcY1fQkcP7A4m64v8pump",
+    "name": "401Kapital",
+    "symbol": "401K",
+    "imageUrl": "https://assets.geckoterminal.com/7aosbq3h64ma1wh6mqx8ge447ssf"
+  },
+  "pools": [
+    {
+      "address": "CkttjfQrDDKrQgEYhdhaq3qQF16Sqo9mTU3agrnjtsaB",
+      "dex": "pumpswap",
+      "name": "401K / SOL",
+      "reserveUsd": 1710.0963,
+      "baseTokenAddress": "3RrcX12JZ7Mk9qu1rsP3HC7PcY1fQkcP7A4m64v8pump",
+      "createdAt": "2026-12-09T18:49:01Z"
+    },
+    {
+      "address": "8BX2UVPA29SYgiezvv7LDnXUQb1XF9zS9GTpMwLgnMxb",
+      "dex": "pump-fun",
+      "name": "401K / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3RrcX12JZ7Mk9qu1rsP3HC7PcY1fQkcP7A4m64v8pump",
+      "createdAt": "2026-12-09T18:22:34Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,46 @@
+{
+  "address": "9qBPMVZuXBkpygw3doQRb11uNo6tF35qRDvCAzvEpump",
+  "kind": "token",
+  "mint": "9qBPMVZuXBkpygw3doQRb11uNo6tF35qRDvCAzvEpump",
+  "meta": {
+    "address": "9qBPMVZuXBkpygw3doQRb11uNo6tF35qRDvCAzvEpump",
+    "name": "There is still hope",
+    "symbol": "HOPE",
+    "imageUrl": "https://assets.geckoterminal.com/k0ixt0en9tvozy4g7pky9hxrhzyz"
+  },
+  "pools": [
+    {
+      "address": "6cMGwDfvihU5M1TndqDtcfXKt7K93QSyznFiXF9E2ERo",
+      "dex": "pumpswap",
+      "name": "HOPE / SOL",
+      "reserveUsd": 1625.96,
+      "baseTokenAddress": "9qBPMVZuXBkpygw3doQRb11uNo6tF35qRDvCAzvEpump",
+      "createdAt": "2026-12-05T06:49:34Z"
+    },
+    {
+      "address": "G5euKRRLn4fBxT6HhXrd65P6xL5S4m5x4yDrko5LKCDk",
+      "dex": "pump-fun",
+      "name": "HONEST / HOPE",
+      "reserveUsd": 124.3274,
+      "baseTokenAddress": "8A8QYquTBXf3YBNESLARitiH4iCmQn33gQ1ReZ2Epump",
+      "createdAt": "2026-12-05T06:50:23Z"
+    },
+    {
+      "address": "9x3dM1zweFQEpPWGHhK5E9zct5LoUiAYpiWQBm7LgMeb",
+      "dex": "pump-fun",
+      "name": "BELIEVE / HOPE",
+      "reserveUsd": 111.8618,
+      "baseTokenAddress": "BWHkxALUyJY7Xc8HaXRXANkbDub75SeT69gfVxejpump",
+      "createdAt": "2026-12-05T06:56:17Z"
+    },
+    {
+      "address": "ALeZWbGGxeWFsn9V8PjqM4zcRzEEAYMvGTrayKZSTvYV",
+      "dex": "pump-fun",
+      "name": "HOPE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9qBPMVZuXBkpygw3doQRb11uNo6tF35qRDvCAzvEpump",
+      "createdAt": "2026-12-05T06:46:14Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

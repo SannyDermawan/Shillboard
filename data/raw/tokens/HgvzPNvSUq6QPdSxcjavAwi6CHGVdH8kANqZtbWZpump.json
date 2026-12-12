@@ -1,0 +1,30 @@
+{
+  "address": "HgvzPNvSUq6QPdSxcjavAwi6CHGVdH8kANqZtbWZpump",
+  "kind": "token",
+  "mint": "HgvzPNvSUq6QPdSxcjavAwi6CHGVdH8kANqZtbWZpump",
+  "meta": {
+    "address": "HgvzPNvSUq6QPdSxcjavAwi6CHGVdH8kANqZtbWZpump",
+    "name": "Real World Assets",
+    "symbol": "RWA",
+    "imageUrl": "https://assets.geckoterminal.com/m1hpsu9wnq20ymk8hrfyiowxpbna"
+  },
+  "pools": [
+    {
+      "address": "Sn6sjdJ99vhU8aQH3yNJKpE6PFqeCoxwdeZSanhi5WV",
+      "dex": "pumpswap",
+      "name": "RWA / SOL",
+      "reserveUsd": 1298.1626,
+      "baseTokenAddress": "HgvzPNvSUq6QPdSxcjavAwi6CHGVdH8kANqZtbWZpump",
+      "createdAt": "2026-12-08T21:44:10Z"
+    },
+    {
+      "address": "5v1wezFSdNneRxUMs6wWNAHwHbMvv2YFZKo3XzvT7KZV",
+      "dex": "pump-fun",
+      "name": "RWA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HgvzPNvSUq6QPdSxcjavAwi6CHGVdH8kANqZtbWZpump",
+      "createdAt": "2026-12-08T21:44:10Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

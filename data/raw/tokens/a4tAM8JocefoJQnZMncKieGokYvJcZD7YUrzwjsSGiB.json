@@ -1,0 +1,38 @@
+{
+  "address": "a4tAM8JocefoJQnZMncKieGokYvJcZD7YUrzwjsSGiB",
+  "kind": "token",
+  "mint": "a4tAM8JocefoJQnZMncKieGokYvJcZD7YUrzwjsSGiB",
+  "meta": {
+    "address": "a4tAM8JocefoJQnZMncKieGokYvJcZD7YUrzwjsSGiB",
+    "name": "Diamond Hands",
+    "symbol": "HODL",
+    "imageUrl": "https://assets.geckoterminal.com/uy9345qfbspcd0iy4wb2bey0lx2r"
+  },
+  "pools": [
+    {
+      "address": "4jW1REt2BJyGQUnUdkV2e3yMMSHnvWrjHmfo4vx62ovj",
+      "dex": "pumpswap",
+      "name": "HODL / SOL",
+      "reserveUsd": 1571.1074,
+      "baseTokenAddress": "a4tAM8JocefoJQnZMncKieGokYvJcZD7YUrzwjsSGiB",
+      "createdAt": "2026-11-11T02:53:19Z"
+    },
+    {
+      "address": "CbsyEfjcMnQ4XhiedyWQbfdCvs8mvDndJ56qGWxC1wg2",
+      "dex": "meteora-damm-v2",
+      "name": "HODL / SOL",
+      "reserveUsd": 8.38083319191616e-8,
+      "baseTokenAddress": "a4tAM8JocefoJQnZMncKieGokYvJcZD7YUrzwjsSGiB",
+      "createdAt": "2026-11-10T22:45:33Z"
+    },
+    {
+      "address": "JCHbVfH5pEsZU1R2R8DnfNndEBTYQyMfnVQ1ZmRHduf6",
+      "dex": "pump-fun",
+      "name": "HODL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "a4tAM8JocefoJQnZMncKieGokYvJcZD7YUrzwjsSGiB",
+      "createdAt": "2026-11-10T22:30:30Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

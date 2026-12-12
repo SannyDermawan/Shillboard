@@ -1,0 +1,46 @@
+{
+  "address": "4QLtYBzQ37wFjtQoiQV9VEwTC5z2nQChvPk3v416pump",
+  "kind": "token",
+  "mint": "4QLtYBzQ37wFjtQoiQV9VEwTC5z2nQChvPk3v416pump",
+  "meta": {
+    "address": "4QLtYBzQ37wFjtQoiQV9VEwTC5z2nQChvPk3v416pump",
+    "name": "Buy and retire",
+    "symbol": "401k",
+    "imageUrl": "https://assets.geckoterminal.com/sfstkw17lwrs70lwo31fuk0j3yud"
+  },
+  "pools": [
+    {
+      "address": "Uua1djH3odMuit5XRREz37qFtPCPcJfvR8ktGyQkWWk",
+      "dex": "pumpswap",
+      "name": "401k / SOL",
+      "reserveUsd": 1499.5373,
+      "baseTokenAddress": "4QLtYBzQ37wFjtQoiQV9VEwTC5z2nQChvPk3v416pump",
+      "createdAt": "2026-12-08T17:25:39Z"
+    },
+    {
+      "address": "Ao3D9Yri1mydyrsSxnza3rYvtLX3m3tQ7ep7WxthGzEg",
+      "dex": "meteora-dlmm-pro",
+      "name": "401k / SOL",
+      "reserveUsd": 63.472,
+      "baseTokenAddress": "4QLtYBzQ37wFjtQoiQV9VEwTC5z2nQChvPk3v416pump",
+      "createdAt": "2026-12-08T17:30:05Z"
+    },
+    {
+      "address": "CeU67mZiRcgpHb7CJ5CoUMYeG7Z9hY24KNmkaAvEfCGa",
+      "dex": "meteora-dlmm-pro",
+      "name": "401k / SOL",
+      "reserveUsd": 0.3541,
+      "baseTokenAddress": "4QLtYBzQ37wFjtQoiQV9VEwTC5z2nQChvPk3v416pump",
+      "createdAt": "2026-12-08T17:36:01Z"
+    },
+    {
+      "address": "HL1YinCLeYesxq2H867mSEPk1J7CvPBYMMyKpHQPaUnj",
+      "dex": "pump-fun",
+      "name": "401k / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4QLtYBzQ37wFjtQoiQV9VEwTC5z2nQChvPk3v416pump",
+      "createdAt": "2026-12-08T17:24:54Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,38 @@
+{
+  "address": "DSXuSoiyCvp5nxdoFpsiRQY9nQxLwsmBZBb3ptEkpump",
+  "kind": "token",
+  "mint": "DSXuSoiyCvp5nxdoFpsiRQY9nQxLwsmBZBb3ptEkpump",
+  "meta": {
+    "address": "DSXuSoiyCvp5nxdoFpsiRQY9nQxLwsmBZBb3ptEkpump",
+    "name": "BuffettCoin",
+    "symbol": "Buffett",
+    "imageUrl": "https://assets.geckoterminal.com/pmi6fn75zsmuy16z2aof3kya2kaw"
+  },
+  "pools": [
+    {
+      "address": "2AEtiFNNWovByb9VcvXx1J2esqngnWjiDsm9DSWwBeTN",
+      "dex": "pumpswap",
+      "name": "Buffett / SOL",
+      "reserveUsd": 3402.3238,
+      "baseTokenAddress": "DSXuSoiyCvp5nxdoFpsiRQY9nQxLwsmBZBb3ptEkpump",
+      "createdAt": "2025-05-03T19:13:07Z"
+    },
+    {
+      "address": "26rggbFkWwHt2SZ7Cx6y5u4epDeY1HE5UithyAoQZ5BJ",
+      "dex": "meteora",
+      "name": "Buffett / SOL",
+      "reserveUsd": 575.3263,
+      "baseTokenAddress": "DSXuSoiyCvp5nxdoFpsiRQY9nQxLwsmBZBb3ptEkpump",
+      "createdAt": "2025-05-08T04:54:00Z"
+    },
+    {
+      "address": "2CdM5jCpF4AgFdMAtotSqeHD4cLsMzPZ6WAh6jG4rcM1",
+      "dex": "meteora",
+      "name": "Buffett / SOL",
+      "reserveUsd": 79.7978,
+      "baseTokenAddress": "DSXuSoiyCvp5nxdoFpsiRQY9nQxLwsmBZBb3ptEkpump",
+      "createdAt": "2025-05-04T01:59:31Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

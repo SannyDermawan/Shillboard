@@ -1,0 +1,38 @@
+{
+  "address": "FyAT8ti3LqzQW5Kdkjnr2XBp35qhJqwm2m7jiR91pump",
+  "kind": "token",
+  "mint": "FyAT8ti3LqzQW5Kdkjnr2XBp35qhJqwm2m7jiR91pump",
+  "meta": {
+    "address": "FyAT8ti3LqzQW5Kdkjnr2XBp35qhJqwm2m7jiR91pump",
+    "name": "Claude the Alligator",
+    "symbol": "CLAUDE",
+    "imageUrl": "https://assets.geckoterminal.com/xny92knkj3u42vkt0scuu2xs4af5"
+  },
+  "pools": [
+    {
+      "address": "BiH4kEWf2iUTzZtNXP8YE3WRhP1j1ptpvkidvW6cPR9H",
+      "dex": "pumpswap",
+      "name": "CLAUDE / ANTHRP",
+      "reserveUsd": 2636.9357,
+      "baseTokenAddress": "FyAT8ti3LqzQW5Kdkjnr2XBp35qhJqwm2m7jiR91pump",
+      "createdAt": "2026-11-12T08:01:03Z"
+    },
+    {
+      "address": "3CM9Ve285hAoKE7thHVdZRmTcvHLqb8FM1h5pmKY7xjJ",
+      "dex": "pump-fun",
+      "name": "CODE / CLAUDE",
+      "reserveUsd": 923.0551,
+      "baseTokenAddress": "3ZLEM9GdjxaRQpnz4pXYUTn9FDhd9vthk89DXu5Kpump",
+      "createdAt": "2026-11-12T07:54:54Z"
+    },
+    {
+      "address": "DJB2hkKMionJB4Vu6PaEJrSoMQGrF3c884VHFweCNTHy",
+      "dex": "pump-fun",
+      "name": "CLAUDE / ANTHRP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FyAT8ti3LqzQW5Kdkjnr2XBp35qhJqwm2m7jiR91pump",
+      "createdAt": "2026-10-19T17:52:25Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

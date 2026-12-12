@@ -1,0 +1,30 @@
+{
+  "address": "FecKHJGmYN5MsvmSxoue8ri4VeJWMCfyiz8jrtgSpump",
+  "kind": "token",
+  "mint": "FecKHJGmYN5MsvmSxoue8ri4VeJWMCfyiz8jrtgSpump",
+  "meta": {
+    "address": "FecKHJGmYN5MsvmSxoue8ri4VeJWMCfyiz8jrtgSpump",
+    "name": "Horse of Dario",
+    "symbol": "CALYPSO",
+    "imageUrl": "https://assets.geckoterminal.com/uv43w4gl5ldy9l8w7kpnoikq9opv"
+  },
+  "pools": [
+    {
+      "address": "HCFEit8q3xkxj1GV6qRUMDLreWHHy3njtyEFQb3KEeLr",
+      "dex": "pumpswap",
+      "name": "CALYPSO / SOL",
+      "reserveUsd": 1373.9336,
+      "baseTokenAddress": "FecKHJGmYN5MsvmSxoue8ri4VeJWMCfyiz8jrtgSpump",
+      "createdAt": "2026-12-11T20:59:03Z"
+    },
+    {
+      "address": "3kxo4P722H7RMsjFTvhY1xAVa2W7fH3YHcYpU4qbfk5t",
+      "dex": "pump-fun",
+      "name": "CALYPSO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FecKHJGmYN5MsvmSxoue8ri4VeJWMCfyiz8jrtgSpump",
+      "createdAt": "2026-12-11T20:59:03Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

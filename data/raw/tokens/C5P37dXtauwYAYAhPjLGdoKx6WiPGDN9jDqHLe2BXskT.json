@@ -1,0 +1,38 @@
+{
+  "address": "C5P37dXtauwYAYAhPjLGdoKx6WiPGDN9jDqHLe2BXskT",
+  "kind": "token",
+  "mint": "C5P37dXtauwYAYAhPjLGdoKx6WiPGDN9jDqHLe2BXskT",
+  "meta": {
+    "address": "C5P37dXtauwYAYAhPjLGdoKx6WiPGDN9jDqHLe2BXskT",
+    "name": "Vagueposting",
+    "symbol": "VAGUEPOST",
+    "imageUrl": "https://assets.geckoterminal.com/nil86hyrymh18qk2e3n9xfp3gkzc"
+  },
+  "pools": [
+    {
+      "address": "7vrNdjutXhjSxSYn2fuziNaNY6jokpngc1FxV5UcTMRV",
+      "dex": "pumpswap",
+      "name": "VAGUEPOST / SOL",
+      "reserveUsd": 2621.6665,
+      "baseTokenAddress": "C5P37dXtauwYAYAhPjLGdoKx6WiPGDN9jDqHLe2BXskT",
+      "createdAt": "2026-12-09T04:08:06Z"
+    },
+    {
+      "address": "7EhvSYcycfxBLfECmW9nc1mWgPhudgrAqUCaxturxtDX",
+      "dex": "pump-fun",
+      "name": "VAGUEPOSTER / VAGUEPOST",
+      "reserveUsd": 115.8305,
+      "baseTokenAddress": "HXbaWD8NnqLsxWqmcZMjATxDerCaWFgun5a8Yqv6pump",
+      "createdAt": "2026-12-09T04:15:19Z"
+    },
+    {
+      "address": "8L1mb9TdwFx1F87PQKgU3ZtuqCxEd2anRc1B6khbQKt5",
+      "dex": "pump-fun",
+      "name": "VAGUEPOST / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "C5P37dXtauwYAYAhPjLGdoKx6WiPGDN9jDqHLe2BXskT",
+      "createdAt": "2026-12-08T09:58:07Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

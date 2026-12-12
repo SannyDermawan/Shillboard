@@ -1,0 +1,30 @@
+{
+  "address": "3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump",
+  "kind": "token",
+  "mint": "3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump",
+  "meta": {
+    "address": "3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump",
+    "name": "Quantum Wojak",
+    "symbol": "QWOJAK",
+    "imageUrl": "https://assets.geckoterminal.com/tcwi7ylomec1ztkjmnxoec3b0gr6"
+  },
+  "pools": [
+    {
+      "address": "Ak4kGMJ9qi8vSU6q19oa9dx4tpuMdsuEjTxKCZ79ixNo",
+      "dex": "pumpswap",
+      "name": "QWOJAK / SOL",
+      "reserveUsd": 1411.0978,
+      "baseTokenAddress": "3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump",
+      "createdAt": "2026-12-11T01:54:22Z"
+    },
+    {
+      "address": "277bSSMCokQQ4jb78TerAaJJYBYJLHKvFsazFf633skB",
+      "dex": "pump-fun",
+      "name": "QWOJAK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump",
+      "createdAt": "2026-12-11T01:54:22Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

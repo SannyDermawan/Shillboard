@@ -1,0 +1,30 @@
+{
+  "address": "DvvZMJ3iPxX4g28AEssJRhWNbT4KzYAVZRgj8Sxbpump",
+  "kind": "token",
+  "mint": "DvvZMJ3iPxX4g28AEssJRhWNbT4KzYAVZRgj8Sxbpump",
+  "meta": {
+    "address": "DvvZMJ3iPxX4g28AEssJRhWNbT4KzYAVZRgj8Sxbpump",
+    "name": "Lattice 2",
+    "symbol": "LATTICE",
+    "imageUrl": "https://assets.geckoterminal.com/gv4uuf9gogd2jij3vgzouwl6i8lc"
+  },
+  "pools": [
+    {
+      "address": "3PGE2kKqnuhh8uyipyVKaDngfSwq4dFGs3Y38eMjUWdF",
+      "dex": "pumpswap",
+      "name": "LATTICE / SOL",
+      "reserveUsd": 1232.1565,
+      "baseTokenAddress": "DvvZMJ3iPxX4g28AEssJRhWNbT4KzYAVZRgj8Sxbpump",
+      "createdAt": "2026-12-06T21:28:48Z"
+    },
+    {
+      "address": "9ktYKJMWJW7MJZpqt9ZWU6TYytG6PqSRsctBUcUwPGjC",
+      "dex": "pump-fun",
+      "name": "LATTICE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DvvZMJ3iPxX4g28AEssJRhWNbT4KzYAVZRgj8Sxbpump",
+      "createdAt": "2026-12-06T21:01:29Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

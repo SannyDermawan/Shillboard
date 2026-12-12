@@ -1,0 +1,38 @@
+{
+  "address": "3PKWCXr94x14tsUZKzmmGqexCEtmhFedNVPVMhRJmc58",
+  "kind": "token",
+  "mint": "3PKWCXr94x14tsUZKzmmGqexCEtmhFedNVPVMhRJmc58",
+  "meta": {
+    "address": "3PKWCXr94x14tsUZKzmmGqexCEtmhFedNVPVMhRJmc58",
+    "name": "BOYCOTTPUMPFUN",
+    "symbol": "BPF",
+    "imageUrl": "https://assets.geckoterminal.com/ddimqubc45c8ibp5ap6yyw7id458"
+  },
+  "pools": [
+    {
+      "address": "EwdGYGAHdYiab3YFz59v9DqssnDHyF7aw5cJw1V27PX1",
+      "dex": "meteora",
+      "name": "BPF / SOL",
+      "reserveUsd": 302.4171,
+      "baseTokenAddress": "3PKWCXr94x14tsUZKzmmGqexCEtmhFedNVPVMhRJmc58",
+      "createdAt": "2026-10-27T14:29:12Z"
+    },
+    {
+      "address": "HRKHiMt1tC8eVW56pwsNRbmjQURvmKFvuxTAZLs6wesr",
+      "dex": "raydium-launchlab",
+      "name": "BPF / LAUNCH",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3PKWCXr94x14tsUZKzmmGqexCEtmhFedNVPVMhRJmc58",
+      "createdAt": "2026-10-27T10:32:45Z"
+    },
+    {
+      "address": "2t2ufPhxRBQ2JReSeELhq4w6WoUjWMxEQNz3RNuPC3TG",
+      "dex": "raydium",
+      "name": "BPF / LAUNCH",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3PKWCXr94x14tsUZKzmmGqexCEtmhFedNVPVMhRJmc58",
+      "createdAt": "2026-10-27T14:13:06Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

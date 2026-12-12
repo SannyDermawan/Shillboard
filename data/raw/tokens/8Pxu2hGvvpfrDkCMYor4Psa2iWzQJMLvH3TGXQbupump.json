@@ -1,0 +1,30 @@
+{
+  "address": "8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump",
+  "kind": "token",
+  "mint": "8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump",
+  "meta": {
+    "address": "8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump",
+    "name": "Quantum-Resistant Bitcoin",
+    "symbol": "qrBTC",
+    "imageUrl": "https://assets.geckoterminal.com/ez34fbhx5oa91sg7pr2g3gdzrj2a"
+  },
+  "pools": [
+    {
+      "address": "EUHJMcYfcUMjwp29UzfkdM9eF3NVWgLC1m7yRwif5427",
+      "dex": "pumpswap",
+      "name": "qrBTC / SOL",
+      "reserveUsd": 1376.2811,
+      "baseTokenAddress": "8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump",
+      "createdAt": "2026-12-10T17:52:58Z"
+    },
+    {
+      "address": "4upbF5oRfmVs94saeogehit9enjPbuiNbma6wDXrajRz",
+      "dex": "pump-fun",
+      "name": "qrBTC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump",
+      "createdAt": "2026-12-10T17:52:58Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

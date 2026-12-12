@@ -1,0 +1,46 @@
+{
+  "address": "GWjiAeknu98qHECNjEej5tZHPxSdp1UBUBuff6Axpump",
+  "kind": "token",
+  "mint": "GWjiAeknu98qHECNjEej5tZHPxSdp1UBUBuff6Axpump",
+  "meta": {
+    "address": "GWjiAeknu98qHECNjEej5tZHPxSdp1UBUBuff6Axpump",
+    "name": "みお Mio",
+    "symbol": "Mio",
+    "imageUrl": "https://assets.geckoterminal.com/fcger7o7hv09vvlsnfv1enefby05"
+  },
+  "pools": [
+    {
+      "address": "E6G516SEPHVtEMJ3wg6CEc3wQuSgcs49Dws3c1wKeBVQ",
+      "dex": "pumpswap",
+      "name": "Mio / SOL",
+      "reserveUsd": 1623.3414,
+      "baseTokenAddress": "GWjiAeknu98qHECNjEej5tZHPxSdp1UBUBuff6Axpump",
+      "createdAt": "2026-12-08T23:51:15Z"
+    },
+    {
+      "address": "CYMNwGhQX9DRBqkgC7CX7RuxbBtCHCrrHCCVk4sh5SnL",
+      "dex": "pump-fun",
+      "name": "MPO / Mio",
+      "reserveUsd": 253.8438,
+      "baseTokenAddress": "6rakskFjNTMtiaUsKpL6FdQn1BKQkFfqeqGPTH72pump",
+      "createdAt": "2026-12-09T02:35:46Z"
+    },
+    {
+      "address": "9NamTvMUUoYQMWJoYUQQE6HebyNmAsFBD18FnEVpEa8f",
+      "dex": "pump-fun",
+      "name": "Bepi / Mio",
+      "reserveUsd": 109.8803,
+      "baseTokenAddress": "8vUJgFn6MnFjzqrgV9CJd4GPQRdjAkHKT2d68dKtpump",
+      "createdAt": "2026-12-09T21:26:59Z"
+    },
+    {
+      "address": "Gsi4FLNoiGJDHwfcZUbhE4QsQnzfQkAs8CFkFEMmevWJ",
+      "dex": "pump-fun",
+      "name": "Mio / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GWjiAeknu98qHECNjEej5tZHPxSdp1UBUBuff6Axpump",
+      "createdAt": "2026-12-08T23:25:57Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "9GNMJdW9U67eBFP6AhdzDLfMqATqwHA9zMJccuoCpump",
+  "kind": "token",
+  "mint": "9GNMJdW9U67eBFP6AhdzDLfMqATqwHA9zMJccuoCpump",
+  "meta": {
+    "address": "9GNMJdW9U67eBFP6AhdzDLfMqATqwHA9zMJccuoCpump",
+    "name": "Oh my loss",
+    "symbol": "LOSS",
+    "imageUrl": "https://assets.geckoterminal.com/3c17p2rf3pm2kxrviwyrbkf2s15d"
+  },
+  "pools": [
+    {
+      "address": "Dp6J4j7D8sBwd51WukuNMFXXAoFefGYcNYhWe4SpB58B",
+      "dex": "pumpswap",
+      "name": "LOSS / SOL",
+      "reserveUsd": 1448.6482,
+      "baseTokenAddress": "9GNMJdW9U67eBFP6AhdzDLfMqATqwHA9zMJccuoCpump",
+      "createdAt": "2026-11-05T13:54:22Z"
+    },
+    {
+      "address": "6A43GNE59dNFgtcQVM2ocCLjMDFmocPL8f5CAnh7bYmF",
+      "dex": "pump-fun",
+      "name": "LOSS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9GNMJdW9U67eBFP6AhdzDLfMqATqwHA9zMJccuoCpump",
+      "createdAt": "2026-11-05T13:29:47Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

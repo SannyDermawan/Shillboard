@@ -1,0 +1,30 @@
+{
+  "address": "9Gt8umuHgcsY8yhfecTsmRGHLDjwK8yvYosuPDhZpump",
+  "kind": "token",
+  "mint": "9Gt8umuHgcsY8yhfecTsmRGHLDjwK8yvYosuPDhZpump",
+  "meta": {
+    "address": "9Gt8umuHgcsY8yhfecTsmRGHLDjwK8yvYosuPDhZpump",
+    "name": "The Sentient",
+    "symbol": "GUS",
+    "imageUrl": "https://assets.geckoterminal.com/4igox018neuvfum9bdq0002dse2u"
+  },
+  "pools": [
+    {
+      "address": "CRf2b6QMUHronHVLtNvmPWovLb57mtzERjM14G6V5P1Z",
+      "dex": "pump-fun",
+      "name": "GUS / SOL",
+      "reserveUsd": 1333.1587,
+      "baseTokenAddress": "9Gt8umuHgcsY8yhfecTsmRGHLDjwK8yvYosuPDhZpump",
+      "createdAt": "2026-11-21T18:48:58Z"
+    },
+    {
+      "address": "4HCkfxzTvxYQRb5PjLdHr9QWHSXspAnXrgLRUbB5bTgQ",
+      "dex": "meteora-damm-v2",
+      "name": "GUS / SOL",
+      "reserveUsd": 4.93499183425432e-7,
+      "baseTokenAddress": "9Gt8umuHgcsY8yhfecTsmRGHLDjwK8yvYosuPDhZpump",
+      "createdAt": "2026-11-21T18:51:14Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

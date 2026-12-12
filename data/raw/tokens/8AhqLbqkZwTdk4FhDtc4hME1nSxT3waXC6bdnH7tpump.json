@@ -1,0 +1,38 @@
+{
+  "address": "8AhqLbqkZwTdk4FhDtc4hME1nSxT3waXC6bdnH7tpump",
+  "kind": "token",
+  "mint": "8AhqLbqkZwTdk4FhDtc4hME1nSxT3waXC6bdnH7tpump",
+  "meta": {
+    "address": "8AhqLbqkZwTdk4FhDtc4hME1nSxT3waXC6bdnH7tpump",
+    "name": "bitnut",
+    "symbol": "BNUT",
+    "imageUrl": "https://assets.geckoterminal.com/rlh1l243cpgo39mmn1kw451l7vz4"
+  },
+  "pools": [
+    {
+      "address": "DjRmnhdo99bPqfUzzAtEMTFfK7txWJJPmMxBAk6Wnk8i",
+      "dex": "pumpswap",
+      "name": "BNUT / SOL",
+      "reserveUsd": 1375.2829,
+      "baseTokenAddress": "8AhqLbqkZwTdk4FhDtc4hME1nSxT3waXC6bdnH7tpump",
+      "createdAt": "2026-12-06T14:14:17Z"
+    },
+    {
+      "address": "GU9xdZiCUWhAaiaojTdgMLU89K4DTQ9SJvH2mxgPH7K6",
+      "dex": "meteora-damm-v2",
+      "name": "BNUT / SOL",
+      "reserveUsd": 2.47088961670253e-7,
+      "baseTokenAddress": "8AhqLbqkZwTdk4FhDtc4hME1nSxT3waXC6bdnH7tpump",
+      "createdAt": "2026-12-06T14:23:50Z"
+    },
+    {
+      "address": "5zGRniVCLNNErxLVBswq2Sa4jVPPCHWc9MMXb1S6q32s",
+      "dex": "pump-fun",
+      "name": "BNUT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8AhqLbqkZwTdk4FhDtc4hME1nSxT3waXC6bdnH7tpump",
+      "createdAt": "2026-12-06T14:09:09Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

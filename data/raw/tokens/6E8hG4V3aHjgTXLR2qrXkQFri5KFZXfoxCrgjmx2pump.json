@@ -1,0 +1,70 @@
+{
+  "address": "6E8hG4V3aHjgTXLR2qrXkQFri5KFZXfoxCrgjmx2pump",
+  "kind": "token",
+  "mint": "6E8hG4V3aHjgTXLR2qrXkQFri5KFZXfoxCrgjmx2pump",
+  "meta": {
+    "address": "6E8hG4V3aHjgTXLR2qrXkQFri5KFZXfoxCrgjmx2pump",
+    "name": "Gold Clicker Mining",
+    "symbol": "GCM",
+    "imageUrl": "https://assets.geckoterminal.com/aywuz5v0ox4kjplh2at72r4amyjz"
+  },
+  "pools": [
+    {
+      "address": "8RimFonygVAYiiWYKTcWVSfpJCYDDaH5Lte2wrxNJkCi",
+      "dex": "pumpswap",
+      "name": "GCM / GLDx",
+      "reserveUsd": 14580.1027,
+      "baseTokenAddress": "6E8hG4V3aHjgTXLR2qrXkQFri5KFZXfoxCrgjmx2pump",
+      "createdAt": "2026-11-11T10:26:28Z"
+    },
+    {
+      "address": "8h9PuzxBbvCV2DGeHeRceBFrCgiCBiwcrx7rac2Vc2VJ",
+      "dex": "pump-fun",
+      "name": "MINER / GCM",
+      "reserveUsd": 1873.6482,
+      "baseTokenAddress": "B6Fd42ePy9zCRTBUB3N2Xq3CMJiVMKrJ6LuSPC2dpump",
+      "createdAt": "2026-11-10T10:58:41Z"
+    },
+    {
+      "address": "EEXkPWgbYCW65iVZ1nZ1iL4pUvExYNpCfv9enixgqDnV",
+      "dex": "pump-fun",
+      "name": "COAL / GCM",
+      "reserveUsd": 1466.5254,
+      "baseTokenAddress": "9x1bsZeEBmmbRJnw4HFS7HrfxRgEfrP5oD6wv5Fvpump",
+      "createdAt": "2026-11-30T08:29:23Z"
+    },
+    {
+      "address": "6QT2ri8LpUS8A5RcUpdcEHcWNtBK4NTfhjMj3qtN9Bo1",
+      "dex": "pump-fun",
+      "name": "MINER / GCM",
+      "reserveUsd": 1141.5769,
+      "baseTokenAddress": "C7i3x897oNrbZDsJufNMSoBVjPk79Z3D7osRRUWXpump",
+      "createdAt": "2026-11-21T00:40:49Z"
+    },
+    {
+      "address": "9AnwhctGH5NCUBSNBY2BqdD7HB69aoGweSgwAg5cF4Ue",
+      "dex": "meteora-damm-v2",
+      "name": "GCM / 99CENTS",
+      "reserveUsd": 1029.94529088994,
+      "baseTokenAddress": "6E8hG4V3aHjgTXLR2qrXkQFri5KFZXfoxCrgjmx2pump",
+      "createdAt": "2026-11-21T08:24:34Z"
+    },
+    {
+      "address": "pNYJSDDjPyWhZDG87VQoakzM87WZ23XL2d1DZJSBRyQ",
+      "dex": "orca",
+      "name": "GCM / SOL",
+      "reserveUsd": 59.6239,
+      "baseTokenAddress": "6E8hG4V3aHjgTXLR2qrXkQFri5KFZXfoxCrgjmx2pump",
+      "createdAt": "2026-11-21T08:00:08Z"
+    },
+    {
+      "address": "Don6WmRz9DzVac9ph32w96eErAzRDMiTtVXfqbd1CumU",
+      "dex": "pump-fun",
+      "name": "GCM / GLDx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6E8hG4V3aHjgTXLR2qrXkQFri5KFZXfoxCrgjmx2pump",
+      "createdAt": "2026-11-10T01:10:49Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

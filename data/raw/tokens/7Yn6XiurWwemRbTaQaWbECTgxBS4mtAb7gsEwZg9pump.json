@@ -1,0 +1,38 @@
+{
+  "address": "7Yn6XiurWwemRbTaQaWbECTgxBS4mtAb7gsEwZg9pump",
+  "kind": "token",
+  "mint": "7Yn6XiurWwemRbTaQaWbECTgxBS4mtAb7gsEwZg9pump",
+  "meta": {
+    "address": "7Yn6XiurWwemRbTaQaWbECTgxBS4mtAb7gsEwZg9pump",
+    "name": "Gadi Eisenkot",
+    "symbol": "Eisenkot",
+    "imageUrl": "https://assets.geckoterminal.com/l9bw1p4zdfgc6mzlcybt33msy2hr"
+  },
+  "pools": [
+    {
+      "address": "JDPDfAFxnn6LZC1gzyxswZjgK3mNedLryGgC8N2hJn5d",
+      "dex": "pump-fun",
+      "name": "Eisenkot / SOL",
+      "reserveUsd": 8580.2223,
+      "baseTokenAddress": "7Yn6XiurWwemRbTaQaWbECTgxBS4mtAb7gsEwZg9pump",
+      "createdAt": "2026-03-15T02:41:19Z"
+    },
+    {
+      "address": "3fY23rPnDZ5yttdJPpUzb3GyB27CeqSa3sEeCtrShYRi",
+      "dex": "pumpswap",
+      "name": "Eisenkot / SOL",
+      "reserveUsd": 3185.6186,
+      "baseTokenAddress": "7Yn6XiurWwemRbTaQaWbECTgxBS4mtAb7gsEwZg9pump",
+      "createdAt": "2026-10-25T18:29:27Z"
+    },
+    {
+      "address": "2V5Et1YdG8eMkYxyyqz2JGVAwmin6qhDDzbhR6xHn5q3",
+      "dex": "pump-fun",
+      "name": "netcry / Eisenkot",
+      "reserveUsd": 992.5335,
+      "baseTokenAddress": "59vQQeni4K1yr1efCycKVRdpGNNDPDvCS3ZEKjcvpump",
+      "createdAt": "2026-10-25T18:32:09Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

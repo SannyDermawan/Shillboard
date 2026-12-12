@@ -1,0 +1,38 @@
+{
+  "address": "EyREnezwDqwvszHh6vot6pNCQEytA1svhsykTbjhpump",
+  "kind": "token",
+  "mint": "EyREnezwDqwvszHh6vot6pNCQEytA1svhsykTbjhpump",
+  "meta": {
+    "address": "EyREnezwDqwvszHh6vot6pNCQEytA1svhsykTbjhpump",
+    "name": "Quantlana",
+    "symbol": "QAL",
+    "imageUrl": "https://assets.geckoterminal.com/57mqn8kv82s4o6a2chfgis255gxm"
+  },
+  "pools": [
+    {
+      "address": "GJxzEjEEJKTKogbz8B3xeL4PgnoanAVWfNE4Dcwmtp5K",
+      "dex": "pumpswap",
+      "name": "QAL / SOL",
+      "reserveUsd": 1427.1312,
+      "baseTokenAddress": "EyREnezwDqwvszHh6vot6pNCQEytA1svhsykTbjhpump",
+      "createdAt": "2026-12-03T11:27:11Z"
+    },
+    {
+      "address": "ErFg2M7KETWBKrKryAAc8woib4pdv6vX4AMKxfhJo3q6",
+      "dex": "pump-fun",
+      "name": "QUANPUMP / QAL",
+      "reserveUsd": 296.805,
+      "baseTokenAddress": "ZKcNBRYsrFXBRJ9UZFmkbvYHXSSW4xhBgn9yGP5pump",
+      "createdAt": "2026-12-03T11:30:13Z"
+    },
+    {
+      "address": "Eu6KnLoyTmLL9BYscKjskQJzopJTyb1xBXMhy1uH9iYg",
+      "dex": "pump-fun",
+      "name": "QAL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EyREnezwDqwvszHh6vot6pNCQEytA1svhsykTbjhpump",
+      "createdAt": "2026-12-03T11:16:16Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

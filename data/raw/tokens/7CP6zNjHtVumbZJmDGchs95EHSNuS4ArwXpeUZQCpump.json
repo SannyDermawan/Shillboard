@@ -1,0 +1,30 @@
+{
+  "address": "7CP6zNjHtVumbZJmDGchs95EHSNuS4ArwXpeUZQCpump",
+  "kind": "token",
+  "mint": "7CP6zNjHtVumbZJmDGchs95EHSNuS4ArwXpeUZQCpump",
+  "meta": {
+    "address": "7CP6zNjHtVumbZJmDGchs95EHSNuS4ArwXpeUZQCpump",
+    "name": "Murco rubio",
+    "symbol": "Rubio",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "2A1pbfbtWR4WquCYP4p5CT2xp71KUdnuCRYHuXr4Swxe",
+      "dex": "pumpswap",
+      "name": "Rubio / SOL",
+      "reserveUsd": 6104.6118,
+      "baseTokenAddress": "7CP6zNjHtVumbZJmDGchs95EHSNuS4ArwXpeUZQCpump",
+      "createdAt": "2026-11-14T19:40:36Z"
+    },
+    {
+      "address": "Dwv71C36h2HrCEEixmyG9dGeL2hJj8Gcf8gpeLi7BtjH",
+      "dex": "pump-fun",
+      "name": "Rubio / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7CP6zNjHtVumbZJmDGchs95EHSNuS4ArwXpeUZQCpump",
+      "createdAt": "2026-03-11T02:09:51Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,46 @@
+{
+  "address": "CzvE387qiU9SWwkpR6e7RuFtVZTY46fCUHTdnftkpVWE",
+  "kind": "token",
+  "mint": "CzvE387qiU9SWwkpR6e7RuFtVZTY46fCUHTdnftkpVWE",
+  "meta": {
+    "address": "CzvE387qiU9SWwkpR6e7RuFtVZTY46fCUHTdnftkpVWE",
+    "name": "p(zoo)",
+    "symbol": "p(zoo)",
+    "imageUrl": "https://assets.geckoterminal.com/ff83psoqp70keq0dpw9akm9l7ayg"
+  },
+  "pools": [
+    {
+      "address": "5Y2dmjrRn8fBhbhGhGCH9ywHqqpc9ohGzdNF9uCnSskW",
+      "dex": "pump-fun",
+      "name": "p(zoo) / SOL",
+      "reserveUsd": 5079.1803,
+      "baseTokenAddress": "CzvE387qiU9SWwkpR6e7RuFtVZTY46fCUHTdnftkpVWE",
+      "createdAt": "2026-12-05T20:58:25Z"
+    },
+    {
+      "address": "8wFnriG3ToStV3rQuGoGFQ5yWv6fm3agvf8czFGrAXsE",
+      "dex": "pumpswap",
+      "name": "p(zoo) / SOL",
+      "reserveUsd": 1186.3909,
+      "baseTokenAddress": "CzvE387qiU9SWwkpR6e7RuFtVZTY46fCUHTdnftkpVWE",
+      "createdAt": "2026-12-05T21:02:00Z"
+    },
+    {
+      "address": "6sE4KWcikfsS6r94AKpQ7ZZih39qxtoqQcKxEoNG46G9",
+      "dex": "pump-fun",
+      "name": "p(zoo) / p(zoo)",
+      "reserveUsd": 639.2549,
+      "baseTokenAddress": "BcMZ93SJnAesRX6dr3iLbTPpZWd1RNgf91tp7hNnpump",
+      "createdAt": "2026-12-05T21:13:11Z"
+    },
+    {
+      "address": "AXQBY318XqifsEGVwKFFhS5j4RHuxhw6hmzW34S747Qe",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / p(zoo)",
+      "reserveUsd": 2.57928795391786e-10,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-12-05T21:00:21Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

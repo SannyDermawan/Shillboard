@@ -1,0 +1,38 @@
+{
+  "address": "Fp2Gh2eG6LzEdmVUhdi9abSSmW3tfMmtgJmJgcj2pump",
+  "kind": "token",
+  "mint": "Fp2Gh2eG6LzEdmVUhdi9abSSmW3tfMmtgJmJgcj2pump",
+  "meta": {
+    "address": "Fp2Gh2eG6LzEdmVUhdi9abSSmW3tfMmtgJmJgcj2pump",
+    "name": "Falqon",
+    "symbol": "FALQ",
+    "imageUrl": "https://assets.geckoterminal.com/v3dr4tx21qiq182euuv5s2t6goqs"
+  },
+  "pools": [
+    {
+      "address": "CSMnxon8fnnMfE28ZLiUyeRPkwBb4xVurmktWwiNn5DD",
+      "dex": "pumpswap",
+      "name": "FALQ / SOL",
+      "reserveUsd": 2812.9532,
+      "baseTokenAddress": "Fp2Gh2eG6LzEdmVUhdi9abSSmW3tfMmtgJmJgcj2pump",
+      "createdAt": "2026-12-03T22:22:43Z"
+    },
+    {
+      "address": "Fgvh5phyvsc5F2g3a24mPWoEWryzHuKivXC6bB2oGChT",
+      "dex": "meteora-damm-v2",
+      "name": "FALQ / SOL",
+      "reserveUsd": 6.22551310601447e-7,
+      "baseTokenAddress": "Fp2Gh2eG6LzEdmVUhdi9abSSmW3tfMmtgJmJgcj2pump",
+      "createdAt": "2026-12-03T22:17:56Z"
+    },
+    {
+      "address": "7zYvrwvJwXFeDHM6gvWXB3oiLwFPd6a1GK26jnYEvY7b",
+      "dex": "pump-fun",
+      "name": "FALQ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Fp2Gh2eG6LzEdmVUhdi9abSSmW3tfMmtgJmJgcj2pump",
+      "createdAt": "2026-12-03T22:17:16Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

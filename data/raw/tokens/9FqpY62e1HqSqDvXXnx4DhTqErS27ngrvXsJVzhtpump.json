@@ -1,0 +1,30 @@
+{
+  "address": "9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump",
+  "kind": "token",
+  "mint": "9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump",
+  "meta": {
+    "address": "9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump",
+    "name": "ForeFork",
+    "symbol": "ForeFork",
+    "imageUrl": "https://assets.geckoterminal.com/o7oi23p9m4pfgnnszqj4d2f4fnyo"
+  },
+  "pools": [
+    {
+      "address": "F3gmBo1cUAXfHUCVeik1mnVUKviYGfrhYcCHKrgvadUm",
+      "dex": "pumpswap",
+      "name": "ForeFork / SOL",
+      "reserveUsd": 2017.4137,
+      "baseTokenAddress": "9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump",
+      "createdAt": "2026-12-09T05:42:25Z"
+    },
+    {
+      "address": "8r7pNH4DhhZm3LXUkkHTdFpMbSmMKZ16z4hdPPRpiRm3",
+      "dex": "pump-fun",
+      "name": "ForeFork / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump",
+      "createdAt": "2026-12-09T05:21:14Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

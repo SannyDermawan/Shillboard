@@ -1,0 +1,46 @@
+{
+  "address": "USEu5qroduzuvrSZfvs3xM1MwyU83joapQF5LMyWiSP",
+  "kind": "token",
+  "mint": "USEu5qroduzuvrSZfvs3xM1MwyU83joapQF5LMyWiSP",
+  "meta": {
+    "address": "USEu5qroduzuvrSZfvs3xM1MwyU83joapQF5LMyWiSP",
+    "name": "WiSP",
+    "symbol": "WiSP",
+    "imageUrl": "https://assets.geckoterminal.com/uzdl991ovgketuqao34aq5rgjr1k"
+  },
+  "pools": [
+    {
+      "address": "3jB5P1dycatrbHUBZ4xuKEciBiXYUsrsGF83fViM2aCc",
+      "dex": "pumpswap",
+      "name": "WiSP / SOL",
+      "reserveUsd": 19297.0498,
+      "baseTokenAddress": "USEu5qroduzuvrSZfvs3xM1MwyU83joapQF5LMyWiSP",
+      "createdAt": "2026-10-20T13:40:25Z"
+    },
+    {
+      "address": "CX9oDcfvFzozCfW4aYdGZVqLiM4qpV4PPmLcLudXUBa",
+      "dex": "pump-fun",
+      "name": "WISP / WiSP",
+      "reserveUsd": 1334.5421,
+      "baseTokenAddress": "6wcty4HrzDCWuvv2usceTCzyFYm3WssS7m7p1RH6pump",
+      "createdAt": "2026-10-20T13:46:31Z"
+    },
+    {
+      "address": "FbbPURxG2GUroJKBcpFoPhz9vijc34bPokaAJFsKq7An",
+      "dex": "pump-fun",
+      "name": "CR / WiSP",
+      "reserveUsd": 880.9016,
+      "baseTokenAddress": "2Ju7UrqvHTXp6pNakTL3H8cpWZ4sVaDRhpMQKxYbpump",
+      "createdAt": "2026-10-20T14:52:28Z"
+    },
+    {
+      "address": "F5PTSfGGcFicEYUTLPs6tuwQtXJkoTRkn3iK3V27EcfB",
+      "dex": "pump-fun",
+      "name": "WiSP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "USEu5qroduzuvrSZfvs3xM1MwyU83joapQF5LMyWiSP",
+      "createdAt": "2026-10-20T13:27:44Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

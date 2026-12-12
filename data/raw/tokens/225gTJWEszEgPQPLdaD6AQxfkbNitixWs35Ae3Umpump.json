@@ -1,0 +1,30 @@
+{
+  "address": "225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump",
+  "kind": "token",
+  "mint": "225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump",
+  "meta": {
+    "address": "225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump",
+    "name": "PQC Panic",
+    "symbol": "PQC Panic",
+    "imageUrl": "https://assets.geckoterminal.com/aoht09qayy1gbyineiwqmir21uz6"
+  },
+  "pools": [
+    {
+      "address": "7g8pkpU45GXLDuGR8a6R9dHDARdeiioSHNUoUXJhKUje",
+      "dex": "pumpswap",
+      "name": "PQC Panic / SOL",
+      "reserveUsd": 1266.8163,
+      "baseTokenAddress": "225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump",
+      "createdAt": "2026-12-03T16:15:29Z"
+    },
+    {
+      "address": "CA223stpvzEciZXjDsgfJnxUnLNntedgFtV8LtBALYWC",
+      "dex": "pump-fun",
+      "name": "PQC Panic / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump",
+      "createdAt": "2026-12-03T15:57:53Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

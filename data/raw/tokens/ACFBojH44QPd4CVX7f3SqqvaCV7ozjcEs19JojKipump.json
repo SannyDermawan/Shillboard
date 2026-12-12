@@ -1,0 +1,46 @@
+{
+  "address": "ACFBojH44QPd4CVX7f3SqqvaCV7ozjcEs19JojKipump",
+  "kind": "token",
+  "mint": "ACFBojH44QPd4CVX7f3SqqvaCV7ozjcEs19JojKipump",
+  "meta": {
+    "address": "ACFBojH44QPd4CVX7f3SqqvaCV7ozjcEs19JojKipump",
+    "name": "Levers and Chests",
+    "symbol": "LAC",
+    "imageUrl": "https://assets.geckoterminal.com/4jz488m9ctdp7i574ucp9z4xtn1d"
+  },
+  "pools": [
+    {
+      "address": "8yw5DvQ1SLqZPGHdp1XUCDhMbbShtCfEtQQmVW4FU9dK",
+      "dex": "pumpswap",
+      "name": "LAC / SOL",
+      "reserveUsd": 1405.0878,
+      "baseTokenAddress": "ACFBojH44QPd4CVX7f3SqqvaCV7ozjcEs19JojKipump",
+      "createdAt": "2026-12-04T02:03:30Z"
+    },
+    {
+      "address": "Hn5Dw2wSFFGe378ZpFv2kbXoZu4h9gM9SgUW6NBxYob1",
+      "dex": "pump-fun",
+      "name": "MC2 / LAC",
+      "reserveUsd": 628.1811,
+      "baseTokenAddress": "47VV7cjvMab1zyEsjRszHY8oqGa4KAR4LnDJLTAqpump",
+      "createdAt": "2026-12-04T02:55:32Z"
+    },
+    {
+      "address": "7WoNg8hcMyCuYdVmHWm6czBTgf7uonaMB6fJ6mfPp6a9",
+      "dex": "meteora-damm-v2",
+      "name": "LAC / SOL",
+      "reserveUsd": 7.37152630990605e-7,
+      "baseTokenAddress": "ACFBojH44QPd4CVX7f3SqqvaCV7ozjcEs19JojKipump",
+      "createdAt": "2026-12-04T02:14:40Z"
+    },
+    {
+      "address": "CHz9Z3LpVrkonamdqHtUjp1wkEzhp2QoFFy2MNP2GouG",
+      "dex": "pump-fun",
+      "name": "LAC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ACFBojH44QPd4CVX7f3SqqvaCV7ozjcEs19JojKipump",
+      "createdAt": "2026-12-04T02:02:38Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,46 @@
+{
+  "address": "GgEi6Kt2fwf8VHE1fZJrMsNVfcZ1TqHcZyQFskjNpump",
+  "kind": "token",
+  "mint": "GgEi6Kt2fwf8VHE1fZJrMsNVfcZ1TqHcZyQFskjNpump",
+  "meta": {
+    "address": "GgEi6Kt2fwf8VHE1fZJrMsNVfcZ1TqHcZyQFskjNpump",
+    "name": "Hearing Rumors",
+    "symbol": "RUMORS",
+    "imageUrl": "https://assets.geckoterminal.com/8xj8fy6f7cthfkvvxqvaqzuicews"
+  },
+  "pools": [
+    {
+      "address": "E7g8AwiqLwE6QdsDxUgXer7TC5QiYkwoRjCtm5GYHNTM",
+      "dex": "pumpswap",
+      "name": "RUMORS / WBTC",
+      "reserveUsd": 5030.6342,
+      "baseTokenAddress": "GgEi6Kt2fwf8VHE1fZJrMsNVfcZ1TqHcZyQFskjNpump",
+      "createdAt": "2026-12-08T22:38:15Z"
+    },
+    {
+      "address": "4nucqaTWoQYfeXw26tZ8xrnHikThErZK47X5Qwbg8g5H",
+      "dex": "pump-fun",
+      "name": "RUMORS / RUMORS",
+      "reserveUsd": 656.6223,
+      "baseTokenAddress": "H66ZpsteHd3DtWJXbm7Xif831SBaDpJ6rZDTNbKfpump",
+      "createdAt": "2026-12-08T23:30:46Z"
+    },
+    {
+      "address": "BZ6Jg7YZZ1ndStfRafkFhbK7nzCHfdUiC7PSNTv2vfra",
+      "dex": "pump-fun",
+      "name": "VAMPED / RUMORS",
+      "reserveUsd": 427.7668,
+      "baseTokenAddress": "BNiLJBgGeVvVX6CzCcbTppfyrBMj4jym3gRsastVpump",
+      "createdAt": "2026-12-09T02:27:55Z"
+    },
+    {
+      "address": "75oJfTpgS5nXrZpZa9cArRUP7guroSx4FCk4VqggwDTG",
+      "dex": "pump-fun",
+      "name": "RUMORS / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GgEi6Kt2fwf8VHE1fZJrMsNVfcZ1TqHcZyQFskjNpump",
+      "createdAt": "2026-12-08T20:16:19Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

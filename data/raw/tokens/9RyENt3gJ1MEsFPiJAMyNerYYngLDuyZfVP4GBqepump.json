@@ -1,0 +1,38 @@
+{
+  "address": "9RyENt3gJ1MEsFPiJAMyNerYYngLDuyZfVP4GBqepump",
+  "kind": "token",
+  "mint": "9RyENt3gJ1MEsFPiJAMyNerYYngLDuyZfVP4GBqepump",
+  "meta": {
+    "address": "9RyENt3gJ1MEsFPiJAMyNerYYngLDuyZfVP4GBqepump",
+    "name": "TILLY",
+    "symbol": "TILLY",
+    "imageUrl": "https://assets.geckoterminal.com/zmi0rutjn5484i5xtj7o0a331oiy"
+  },
+  "pools": [
+    {
+      "address": "FUNcSoydYYhusuJd99dG3apeqZVTZuX9VtxWVtgG6ADm",
+      "dex": "pumpswap",
+      "name": "TILLY / SOL",
+      "reserveUsd": 1492.4659,
+      "baseTokenAddress": "9RyENt3gJ1MEsFPiJAMyNerYYngLDuyZfVP4GBqepump",
+      "createdAt": "2026-11-11T22:11:20Z"
+    },
+    {
+      "address": "DzhvANRJSFQEcQpHLMhx8ZDMfMuMqed4aDC5UgeZNZ9h",
+      "dex": "meteora-damm-v2",
+      "name": "TILLY / SOL",
+      "reserveUsd": 8.31543222625519e-8,
+      "baseTokenAddress": "9RyENt3gJ1MEsFPiJAMyNerYYngLDuyZfVP4GBqepump",
+      "createdAt": "2026-11-11T22:16:06Z"
+    },
+    {
+      "address": "rD1z1LKssRfupg2J2EqNGYsAMaRzN6HbfcTLVe4mRkL",
+      "dex": "pump-fun",
+      "name": "TILLY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9RyENt3gJ1MEsFPiJAMyNerYYngLDuyZfVP4GBqepump",
+      "createdAt": "2026-11-11T22:10:54Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

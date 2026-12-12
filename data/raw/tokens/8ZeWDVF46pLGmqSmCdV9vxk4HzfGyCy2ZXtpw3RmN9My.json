@@ -1,0 +1,46 @@
+{
+  "address": "8ZeWDVF46pLGmqSmCdV9vxk4HzfGyCy2ZXtpw3RmN9My",
+  "kind": "token",
+  "mint": "8ZeWDVF46pLGmqSmCdV9vxk4HzfGyCy2ZXtpw3RmN9My",
+  "meta": {
+    "address": "8ZeWDVF46pLGmqSmCdV9vxk4HzfGyCy2ZXtpw3RmN9My",
+    "name": "STONKMAS",
+    "symbol": "STONKMAS",
+    "imageUrl": "https://assets.geckoterminal.com/4qbnijbaz2nkb4zi30xz8dybfgt3"
+  },
+  "pools": [
+    {
+      "address": "2V2t51EFExmGJDeSYwU9rCAEi9d8wy6iG6MfY3c7Dkx4",
+      "dex": "raydium",
+      "name": "STONK / STONKMAS",
+      "reserveUsd": 12494.0811,
+      "baseTokenAddress": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "createdAt": "2026-11-23T20:29:34Z"
+    },
+    {
+      "address": "oQuH7zTxKRA4vHsUbNozD7MBJRNsrVbYDuhHBuoTSdP",
+      "dex": "meteora-damm-v2",
+      "name": "STONKMAS / USDC",
+      "reserveUsd": 0.00000100099773082713,
+      "baseTokenAddress": "8ZeWDVF46pLGmqSmCdV9vxk4HzfGyCy2ZXtpw3RmN9My",
+      "createdAt": "2026-11-23T20:26:49Z"
+    },
+    {
+      "address": "hUWwAQh2S94fEjFjvmV8ajCpYxqizDCtvUhybAipWq9",
+      "dex": "meteora-damm-v2",
+      "name": "STONKMAS / SOL",
+      "reserveUsd": 3.61387993499626e-7,
+      "baseTokenAddress": "8ZeWDVF46pLGmqSmCdV9vxk4HzfGyCy2ZXtpw3RmN9My",
+      "createdAt": "2026-11-23T20:26:49Z"
+    },
+    {
+      "address": "FHCQy7qCTnTnQ7JBFnuwu4pY2aiGVi2PJWbtC3uVhS6c",
+      "dex": "stonkfun",
+      "name": "STONKMAS / STONK",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8ZeWDVF46pLGmqSmCdV9vxk4HzfGyCy2ZXtpw3RmN9My",
+      "createdAt": "2026-11-23T20:23:07Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

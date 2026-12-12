@@ -1,0 +1,30 @@
+{
+  "address": "ozaqrPhFxstdCscpb8aVdb3jiFQ1i3PzunY8Zjvpump",
+  "kind": "token",
+  "mint": "ozaqrPhFxstdCscpb8aVdb3jiFQ1i3PzunY8Zjvpump",
+  "meta": {
+    "address": "ozaqrPhFxstdCscpb8aVdb3jiFQ1i3PzunY8Zjvpump",
+    "name": "Kimera Chems",
+    "symbol": "KIMERA",
+    "imageUrl": "https://assets.geckoterminal.com/mfnpsxihnmd28qh0bqfvt3wqxzj2"
+  },
+  "pools": [
+    {
+      "address": "9B2wS5uk76LQmbvDXm52Exxkkde2bS7gLFZsqz7FqBz8",
+      "dex": "pumpswap",
+      "name": "KIMERA / SOL",
+      "reserveUsd": 1161.5744,
+      "baseTokenAddress": "ozaqrPhFxstdCscpb8aVdb3jiFQ1i3PzunY8Zjvpump",
+      "createdAt": "2026-12-10T00:23:14Z"
+    },
+    {
+      "address": "CcdeAq3yDPC7ftYGFDvXJdaupvKtE3zytxpQwRkBqiQA",
+      "dex": "pump-fun",
+      "name": "KIMERA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ozaqrPhFxstdCscpb8aVdb3jiFQ1i3PzunY8Zjvpump",
+      "createdAt": "2026-12-10T00:06:21Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

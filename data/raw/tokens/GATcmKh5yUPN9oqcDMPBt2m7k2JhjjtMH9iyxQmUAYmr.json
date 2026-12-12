@@ -1,0 +1,38 @@
+{
+  "address": "GATcmKh5yUPN9oqcDMPBt2m7k2JhjjtMH9iyxQmUAYmr",
+  "kind": "token",
+  "mint": "GATcmKh5yUPN9oqcDMPBt2m7k2JhjjtMH9iyxQmUAYmr",
+  "meta": {
+    "address": "GATcmKh5yUPN9oqcDMPBt2m7k2JhjjtMH9iyxQmUAYmr",
+    "name": "QUANTON",
+    "symbol": "QNT",
+    "imageUrl": "https://assets.geckoterminal.com/flkqa71o8oetxl2pwoj52tyxnwgh"
+  },
+  "pools": [
+    {
+      "address": "ALxFs9k3CqFssYrxH5L2vzJ3fGKD6rpeirx8GaDVToAK",
+      "dex": "meteora-damm-v2",
+      "name": "QNT / WBTC",
+      "reserveUsd": 6225.697,
+      "baseTokenAddress": "GATcmKh5yUPN9oqcDMPBt2m7k2JhjjtMH9iyxQmUAYmr",
+      "createdAt": "2026-12-11T23:13:24Z"
+    },
+    {
+      "address": "9VFdQECnaFg6gedPCEU4RZZma5tgpYQze7thmef8LwuH",
+      "dex": "meteora-damm-v2",
+      "name": "QNT / SOL",
+      "reserveUsd": 3.45528722525045e-7,
+      "baseTokenAddress": "GATcmKh5yUPN9oqcDMPBt2m7k2JhjjtMH9iyxQmUAYmr",
+      "createdAt": "2026-12-11T23:13:58Z"
+    },
+    {
+      "address": "6B3neuovkDQ7MBuvJhRgkirmbvNsBmmKZHMjqnTuWLuR",
+      "dex": "meteora-dbc",
+      "name": "QNT / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GATcmKh5yUPN9oqcDMPBt2m7k2JhjjtMH9iyxQmUAYmr",
+      "createdAt": "2026-12-11T22:31:53Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

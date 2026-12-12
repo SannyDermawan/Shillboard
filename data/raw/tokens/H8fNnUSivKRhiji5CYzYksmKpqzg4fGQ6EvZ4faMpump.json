@@ -1,0 +1,38 @@
+{
+  "address": "H8fNnUSivKRhiji5CYzYksmKpqzg4fGQ6EvZ4faMpump",
+  "kind": "token",
+  "mint": "H8fNnUSivKRhiji5CYzYksmKpqzg4fGQ6EvZ4faMpump",
+  "meta": {
+    "address": "H8fNnUSivKRhiji5CYzYksmKpqzg4fGQ6EvZ4faMpump",
+    "name": "We Are Jacky",
+    "symbol": "WAJ",
+    "imageUrl": "https://assets.geckoterminal.com/gkbvybafrkfamknlgpbnbgr4ip7f"
+  },
+  "pools": [
+    {
+      "address": "EKgJXzJigvWgtAeEdvzv8bW8zJrZUsEBL6e1ndeDG3Uu",
+      "dex": "pumpswap",
+      "name": "WAJ / SOL",
+      "reserveUsd": 1336.886,
+      "baseTokenAddress": "H8fNnUSivKRhiji5CYzYksmKpqzg4fGQ6EvZ4faMpump",
+      "createdAt": "2026-12-08T08:47:07Z"
+    },
+    {
+      "address": "CUHyLn2EcaaPEJbi46YgnZZYtkxEJHbDDUYdjH2ut7KZ",
+      "dex": "meteora-damm-v2",
+      "name": "WAJ / SOL",
+      "reserveUsd": 2.39726667670836e-7,
+      "baseTokenAddress": "H8fNnUSivKRhiji5CYzYksmKpqzg4fGQ6EvZ4faMpump",
+      "createdAt": "2026-12-08T08:52:06Z"
+    },
+    {
+      "address": "GQr3Q4ft8b5TiS2GKvuRL9P1UFyqfj94HU4Ux1Vygysx",
+      "dex": "pump-fun",
+      "name": "WAJ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "H8fNnUSivKRhiji5CYzYksmKpqzg4fGQ6EvZ4faMpump",
+      "createdAt": "2026-12-08T08:46:10Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

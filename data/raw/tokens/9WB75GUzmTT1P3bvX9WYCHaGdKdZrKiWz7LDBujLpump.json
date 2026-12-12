@@ -1,0 +1,54 @@
+{
+  "address": "9WB75GUzmTT1P3bvX9WYCHaGdKdZrKiWz7LDBujLpump",
+  "kind": "token",
+  "mint": "9WB75GUzmTT1P3bvX9WYCHaGdKdZrKiWz7LDBujLpump",
+  "meta": {
+    "address": "9WB75GUzmTT1P3bvX9WYCHaGdKdZrKiWz7LDBujLpump",
+    "name": "Singularity Inu",
+    "symbol": "SI",
+    "imageUrl": "https://assets.geckoterminal.com/3xiokmuqp6qhzkuvzyzvethtysmy"
+  },
+  "pools": [
+    {
+      "address": "5R1BSvrGvrhAZU2nSBkL99h8YvspDRUARH6mqhEQNWro",
+      "dex": "pumpswap",
+      "name": "SI / SPCX",
+      "reserveUsd": 12263.5274,
+      "baseTokenAddress": "9WB75GUzmTT1P3bvX9WYCHaGdKdZrKiWz7LDBujLpump",
+      "createdAt": "2026-11-22T19:22:58Z"
+    },
+    {
+      "address": "56HfZzfcpBPz486pV6LiGvAuauwekhLphnam1nrfdCNQ",
+      "dex": "pump-fun",
+      "name": "SI / SPCX",
+      "reserveUsd": 9235.14767887384,
+      "baseTokenAddress": "9WB75GUzmTT1P3bvX9WYCHaGdKdZrKiWz7LDBujLpump",
+      "createdAt": "2026-11-22T11:44:17Z"
+    },
+    {
+      "address": "7GnjRNCcmQ8U2JYFBF5muwrqP89MyAAysnBNxb2q3GPs",
+      "dex": "pump-fun",
+      "name": "Incognito / SI",
+      "reserveUsd": 1573.8543,
+      "baseTokenAddress": "8MgTR2BNuAQ8tFgVamy8q2ufdssLhMFTw8teRpEjpump",
+      "createdAt": "2026-11-22T19:30:43Z"
+    },
+    {
+      "address": "9hb3hYS3eWehtT5W4FiD67o778u8dTokvxZfiZg4eM8w",
+      "dex": "meteora",
+      "name": "SI / SOL",
+      "reserveUsd": 4.3145,
+      "baseTokenAddress": "9WB75GUzmTT1P3bvX9WYCHaGdKdZrKiWz7LDBujLpump",
+      "createdAt": "2026-11-22T19:50:13Z"
+    },
+    {
+      "address": "4tNq1KGaXd9EkrQx8mJxYBPWNE1Q4G2pgVpzEKnnnFR5",
+      "dex": "meteora-damm-v2",
+      "name": "SI / SOL",
+      "reserveUsd": 1.3181,
+      "baseTokenAddress": "9WB75GUzmTT1P3bvX9WYCHaGdKdZrKiWz7LDBujLpump",
+      "createdAt": "2026-11-22T16:38:58Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

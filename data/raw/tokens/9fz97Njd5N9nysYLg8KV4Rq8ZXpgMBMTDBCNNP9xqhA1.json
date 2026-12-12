@@ -1,0 +1,46 @@
+{
+  "address": "9fz97Njd5N9nysYLg8KV4Rq8ZXpgMBMTDBCNNP9xqhA1",
+  "kind": "token",
+  "mint": "9fz97Njd5N9nysYLg8KV4Rq8ZXpgMBMTDBCNNP9xqhA1",
+  "meta": {
+    "address": "9fz97Njd5N9nysYLg8KV4Rq8ZXpgMBMTDBCNNP9xqhA1",
+    "name": "Neuralese",
+    "symbol": "NEURALESE",
+    "imageUrl": "https://assets.geckoterminal.com/m2x1t1bcs8g0pbagh8ghqg4qcwss"
+  },
+  "pools": [
+    {
+      "address": "2s5nMEKbGhvntKPL1DPzzE6KczYp5DU49tsQKfaypEE6",
+      "dex": "pumpswap",
+      "name": "NEURALESE / SOL",
+      "reserveUsd": 12749.3425,
+      "baseTokenAddress": "9fz97Njd5N9nysYLg8KV4Rq8ZXpgMBMTDBCNNP9xqhA1",
+      "createdAt": "2026-06-09T19:19:51Z"
+    },
+    {
+      "address": "Q9AEPSTWiTnvHa3gQj6pJeonB5Us1AE2HPD4TNqj1vP",
+      "dex": "pump-fun",
+      "name": "inu / NEURALESE",
+      "reserveUsd": 873.3433,
+      "baseTokenAddress": "8RNZHWC3JEsmX98SwwS5GUhMvdxxgXE1UyMKq3YApump",
+      "createdAt": "2026-12-08T23:00:59Z"
+    },
+    {
+      "address": "EAmCiny9B7z3AeWpLGbXz4dfQDM92YSnzuJWPKjwQKst",
+      "dex": "pump-fun",
+      "name": "INU / NEURALESE",
+      "reserveUsd": 401.5159,
+      "baseTokenAddress": "2LvPEHwXBmxU1B6hhG7R4dsNsZ4sPpPe9jBpoeejpump",
+      "createdAt": "2026-12-08T23:22:23Z"
+    },
+    {
+      "address": "3YVCE16bQ5iHr7cnV593zAMBR6CtV8AWPWRua9R2zQ4t",
+      "dex": "pump-fun",
+      "name": "NEURALESE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9fz97Njd5N9nysYLg8KV4Rq8ZXpgMBMTDBCNNP9xqhA1",
+      "createdAt": "2026-06-09T19:16:09Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

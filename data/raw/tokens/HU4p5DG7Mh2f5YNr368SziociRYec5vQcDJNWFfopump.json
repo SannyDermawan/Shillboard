@@ -1,0 +1,38 @@
+{
+  "address": "HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump",
+  "kind": "token",
+  "mint": "HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump",
+  "meta": {
+    "address": "HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump",
+    "name": "BuffettCoin",
+    "symbol": "BUFFETT",
+    "imageUrl": "https://assets.geckoterminal.com/4gryylj0omydaqnkov32g12o4nob"
+  },
+  "pools": [
+    {
+      "address": "8FZVQu5jYrabYWYmuJWfUuAb97SftdjMyxMWxAndZdeZ",
+      "dex": "pumpswap",
+      "name": "BUFFETT / SOL",
+      "reserveUsd": 1552.1361,
+      "baseTokenAddress": "HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump",
+      "createdAt": "2026-12-02T17:07:00Z"
+    },
+    {
+      "address": "JpPoBhgwtPhq1vD3aBYaZJ1UZKXdNCHuUv82exuMXV4",
+      "dex": "orca",
+      "name": "TENEX / BUFFETT",
+      "reserveUsd": 10.5416,
+      "baseTokenAddress": "GpCiqGaWm9Lk98r8iFr5W32dkFMVq8suBRDdkfqbpump",
+      "createdAt": "2026-12-02T17:30:19Z"
+    },
+    {
+      "address": "2rhKz1tnfvCbQz68DXKWzuKeHQeY12V5NqRnXJWEYejY",
+      "dex": "pump-fun",
+      "name": "BUFFETT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump",
+      "createdAt": "2026-12-02T17:07:00Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

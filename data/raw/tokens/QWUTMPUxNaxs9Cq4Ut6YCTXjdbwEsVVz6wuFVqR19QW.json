@@ -1,0 +1,38 @@
+{
+  "address": "QWUTMPUxNaxs9Cq4Ut6YCTXjdbwEsVVz6wuFVqR19QW",
+  "kind": "token",
+  "mint": "QWUTMPUxNaxs9Cq4Ut6YCTXjdbwEsVVz6wuFVqR19QW",
+  "meta": {
+    "address": "QWUTMPUxNaxs9Cq4Ut6YCTXjdbwEsVVz6wuFVqR19QW",
+    "name": "QWallet",
+    "symbol": "QWALLET",
+    "imageUrl": "https://assets.geckoterminal.com/hu0bqyc2w7vep4wkly83vmrjboy9"
+  },
+  "pools": [
+    {
+      "address": "3fuxqNPRsQ3ohmqBpHQ4kWYeRpkgWsGtyBbdcFfhZZJZ",
+      "dex": "pumpswap",
+      "name": "QWALLET / SOL",
+      "reserveUsd": 1978.2249,
+      "baseTokenAddress": "QWUTMPUxNaxs9Cq4Ut6YCTXjdbwEsVVz6wuFVqR19QW",
+      "createdAt": "2026-12-09T21:35:46Z"
+    },
+    {
+      "address": "G1g9NF3hdBDRB29Ksj1jCyanAAkrioyDXKa2QXToScC3",
+      "dex": "meteora-damm-v2",
+      "name": "QWALLET / SOL",
+      "reserveUsd": 0.00000113206644497581,
+      "baseTokenAddress": "QWUTMPUxNaxs9Cq4Ut6YCTXjdbwEsVVz6wuFVqR19QW",
+      "createdAt": "2026-12-09T23:17:57Z"
+    },
+    {
+      "address": "GnUiroD2ojoWvPRP6UV6JioaHQXxc8BnYGefa74dfnmN",
+      "dex": "pump-fun",
+      "name": "QWALLET / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "QWUTMPUxNaxs9Cq4Ut6YCTXjdbwEsVVz6wuFVqR19QW",
+      "createdAt": "2026-12-09T20:55:27Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

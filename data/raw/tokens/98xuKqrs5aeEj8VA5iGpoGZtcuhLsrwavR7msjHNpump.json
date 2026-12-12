@@ -1,0 +1,30 @@
+{
+  "address": "98xuKqrs5aeEj8VA5iGpoGZtcuhLsrwavR7msjHNpump",
+  "kind": "token",
+  "mint": "98xuKqrs5aeEj8VA5iGpoGZtcuhLsrwavR7msjHNpump",
+  "meta": {
+    "address": "98xuKqrs5aeEj8VA5iGpoGZtcuhLsrwavR7msjHNpump",
+    "name": "Official Rand Paul",
+    "symbol": "Paul",
+    "imageUrl": "https://assets.geckoterminal.com/xpujyqxxaeqv2qn9w9qvft1x6obr"
+  },
+  "pools": [
+    {
+      "address": "3FJL7KBYDrYZtFJhLiwUPVdPx2fpc3mcCUTwB2Yn1Mth",
+      "dex": "pump-fun",
+      "name": "Paul / SOL",
+      "reserveUsd": 1327.6405,
+      "baseTokenAddress": "98xuKqrs5aeEj8VA5iGpoGZtcuhLsrwavR7msjHNpump",
+      "createdAt": "2026-12-11T14:17:25Z"
+    },
+    {
+      "address": "4KxP6VNEb7RCd1P2g7n2CCACkubHFW82hpkq3a9mGrjj",
+      "dex": "meteora-damm-v2",
+      "name": "Paul / SOL",
+      "reserveUsd": 3.40714662409005e-7,
+      "baseTokenAddress": "98xuKqrs5aeEj8VA5iGpoGZtcuhLsrwavR7msjHNpump",
+      "createdAt": "2026-12-11T14:33:42Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

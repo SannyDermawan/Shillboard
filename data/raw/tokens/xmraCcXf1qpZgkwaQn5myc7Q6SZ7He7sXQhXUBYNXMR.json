@@ -1,0 +1,110 @@
+{
+  "address": "xmraCcXf1qpZgkwaQn5myc7Q6SZ7He7sXQhXUBYNXMR",
+  "kind": "token",
+  "mint": "xmraCcXf1qpZgkwaQn5myc7Q6SZ7He7sXQhXUBYNXMR",
+  "meta": {
+    "address": "xmraCcXf1qpZgkwaQn5myc7Q6SZ7He7sXQhXUBYNXMR",
+    "name": "Crime Cat",
+    "symbol": "CRIME",
+    "imageUrl": "https://assets.geckoterminal.com/0np7xpwwqrdh0djx8icarbd5q3pu"
+  },
+  "pools": [
+    {
+      "address": "75LT7z91Zh95X5UUDZgqsJrsBTqA714YgrTcLeBkFigB",
+      "dex": "pumpswap",
+      "name": "CRIME / wXMR",
+      "reserveUsd": 4158.5879,
+      "baseTokenAddress": "xmraCcXf1qpZgkwaQn5myc7Q6SZ7He7sXQhXUBYNXMR",
+      "createdAt": "2026-11-25T18:48:36Z"
+    },
+    {
+      "address": "DcrexyZYCTwq9TbhNXvL4QDj3fSiR5scy5AfzGgRdCjn",
+      "dex": "meteora",
+      "name": "CRIME / SOL",
+      "reserveUsd": 66.972,
+      "baseTokenAddress": "xmraCcXf1qpZgkwaQn5myc7Q6SZ7He7sXQhXUBYNXMR",
+      "createdAt": "2026-11-25T19:18:01Z"
+    },
+    {
+      "address": "AXsmb6DM7fnQDLmc13CUoQ5fzCnhsApAEfz5RW6Us2zR",
+      "dex": "meteora",
+      "name": "CRIME / SOL",
+      "reserveUsd": 29.2084,
+      "baseTokenAddress": "xmraCcXf1qpZgkwaQn5myc7Q6SZ7He7sXQhXUBYNXMR",
+      "createdAt": "2026-11-25T19:16:19Z"
+    },
+    {
+      "address": "C44c6RwbSjvTgechPSMaH3ga2fbYZSdK1K7y2nqg9Grc",
+      "dex": "meteora-damm-v2",
+      "name": "CRIME / SOL",
+      "reserveUsd": 16.3001,
+      "baseTokenAddress": "xmraCcXf1qpZgkwaQn5myc7Q6SZ7He7sXQhXUBYNXMR",
+      "createdAt": "2026-11-25T18:49:46Z"
+    },
+    {
+      "address": "5VT3wJawdB2kXdCbRmiACmubTXQtQ1fSdJ2jurjekiMQ",
+      "dex": "meteora-damm-v2",
+      "name": "CRIME / BRK.Bx",
+      "reserveUsd": 0.0000343991983199452,
+      "baseTokenAddress": "xmraCcXf1qpZgkwaQn5myc7Q6SZ7He7sXQhXUBYNXMR",
+      "createdAt": "2026-12-02T00:02:49Z"
+    },
+    {
+      "address": "cQd557nBurD41yoXVyU5jxT8QdCJn91aAFUA7ABeNMk",
+      "dex": "meteora-damm-v2",
+      "name": "MONEY / CRIME",
+      "reserveUsd": 1.89322529902927e-9,
+      "baseTokenAddress": "Bg74niwsyZFFxPhY8J47crDtDSUctKZEb1AuZL93pump",
+      "createdAt": "2026-11-25T19:08:23Z"
+    },
+    {
+      "address": "B7bSnRDoMMSGNi5tMD1UA1Duesd2cRkLSzv5SQQiopjd",
+      "dex": "pump-fun",
+      "name": "shroom / CRIME",
+      "reserveUsd": 0,
+      "baseTokenAddress": "89CNReRZA5F1nvAriSGSe3pV42Zq4736c24v7PkTpump",
+      "createdAt": "2026-10-19T04:18:13Z"
+    },
+    {
+      "address": "46qjnkpfT8xozyUTeZtQyt7XouG9z7AzjmNHdrAXRBhj",
+      "dex": "pump-fun",
+      "name": "CRIME / CRIME",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5Q5y3h7rZexEFPR1TJUrVg8324gRb2CHnwRae3DSpump",
+      "createdAt": "2026-11-25T18:38:02Z"
+    },
+    {
+      "address": "CKbwadr6BThbZDJk8yGyVRbE6dV6PFmnRNsbgmdfauk1",
+      "dex": "pump-fun",
+      "name": "MChan / CRIME",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9GZvFrYNb9ocwM8ZTnZq9vbXrEZ9VhL29rGpxTYVpump",
+      "createdAt": "2026-11-25T19:03:14Z"
+    },
+    {
+      "address": "HC5bBQX5rfDDBDG6hY5yv9kR69u3Yc1ni3YPSCXFdGXz",
+      "dex": "pump-fun",
+      "name": "CRIME / wXMR",
+      "reserveUsd": 0,
+      "baseTokenAddress": "xmraCcXf1qpZgkwaQn5myc7Q6SZ7He7sXQhXUBYNXMR",
+      "createdAt": "2026-10-19T03:27:09Z"
+    },
+    {
+      "address": "4G9mWrRSHSLHjs5unXvBJVaoxonn7bxtLHW58qX7nFx9",
+      "dex": "pump-fun",
+      "name": "MLC / CRIME",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BbuTzT4LX6Q18F9ufU2tZbk83bxtadHNxvMhCmrBpump",
+      "createdAt": "2026-11-25T19:13:57Z"
+    },
+    {
+      "address": "PxmptVShNV4w38N577Ei2CKJQjUzUFEnPs1YQ3gMjfC",
+      "dex": "pump-fun",
+      "name": "CRIMA / CRIME",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9kHEsvTB9bfYMv4yTEhP7MZ2vt588BNJWe484QLopump",
+      "createdAt": "2026-11-25T19:12:39Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "5dnrZPYhBnMt31zzapPk21hL8PRtbfMn1a8pPHospump",
+  "kind": "token",
+  "mint": "5dnrZPYhBnMt31zzapPk21hL8PRtbfMn1a8pPHospump",
+  "meta": {
+    "address": "5dnrZPYhBnMt31zzapPk21hL8PRtbfMn1a8pPHospump",
+    "name": "KokoCoin",
+    "symbol": "KOKO",
+    "imageUrl": "https://assets.geckoterminal.com/tcq0ch2n403gbzpztd0g0vkddbln"
+  },
+  "pools": [
+    {
+      "address": "FEKQYXBX4mDvYppw2NwsH3yCodZaD7adwvJPK7wEgYGu",
+      "dex": "pump-fun",
+      "name": "KOKO / SOL",
+      "reserveUsd": 1641.1493,
+      "baseTokenAddress": "5dnrZPYhBnMt31zzapPk21hL8PRtbfMn1a8pPHospump",
+      "createdAt": "2026-11-14T00:34:16Z"
+    },
+    {
+      "address": "9LxGG6uoyMtPRtfB9yNyP2VcimaSHG4X8kvPLRSZLugT",
+      "dex": "meteora-damm-v2",
+      "name": "KOKO / SOL",
+      "reserveUsd": 1.51261401495634e-7,
+      "baseTokenAddress": "5dnrZPYhBnMt31zzapPk21hL8PRtbfMn1a8pPHospump",
+      "createdAt": "2026-11-14T00:39:40Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

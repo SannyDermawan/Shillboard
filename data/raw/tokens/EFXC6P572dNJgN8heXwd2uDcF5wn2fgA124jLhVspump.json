@@ -1,0 +1,38 @@
+{
+  "address": "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump",
+  "kind": "token",
+  "mint": "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump",
+  "meta": {
+    "address": "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump",
+    "name": "Fusion",
+    "symbol": "$Fusion",
+    "imageUrl": "https://assets.geckoterminal.com/68k55qt7hnc61m1upx70fv3ukglg"
+  },
+  "pools": [
+    {
+      "address": "13K11SwpkGeg3qbWwT7RMzY7Fo2431afYaBqZxjHdJzA",
+      "dex": "pumpswap",
+      "name": "$Fusion / SOL",
+      "reserveUsd": 3361.7165,
+      "baseTokenAddress": "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump",
+      "createdAt": "2026-12-06T18:44:38Z"
+    },
+    {
+      "address": "BRJFFKMsFbvZnhoWCXqq2j6Z5ifyBg4NKntkCcFEJbcf",
+      "dex": "raydium",
+      "name": "$Fusion / SOL",
+      "reserveUsd": 27.269,
+      "baseTokenAddress": "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump",
+      "createdAt": "2026-11-30T14:06:23Z"
+    },
+    {
+      "address": "6yCYWHUuYt38uzSEFwrx2nPcDULAzqjvursxFFxSC3tr",
+      "dex": "pump-fun",
+      "name": "$Fusion / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump",
+      "createdAt": "2026-11-24T15:41:16Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

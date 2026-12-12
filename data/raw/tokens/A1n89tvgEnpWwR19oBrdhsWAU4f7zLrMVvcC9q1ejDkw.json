@@ -1,0 +1,38 @@
+{
+  "address": "A1n89tvgEnpWwR19oBrdhsWAU4f7zLrMVvcC9q1ejDkw",
+  "kind": "token",
+  "mint": "A1n89tvgEnpWwR19oBrdhsWAU4f7zLrMVvcC9q1ejDkw",
+  "meta": {
+    "address": "A1n89tvgEnpWwR19oBrdhsWAU4f7zLrMVvcC9q1ejDkw",
+    "name": "Argentine Peso",
+    "symbol": "ARS",
+    "imageUrl": "https://assets.geckoterminal.com/xas9052xqspszcnwnb280b0p8we3"
+  },
+  "pools": [
+    {
+      "address": "5Egj9FYGWsZzB8VoZPihyoGnMnPyXjR1PjX7KVwZiB6M",
+      "dex": "meteora-damm-v2",
+      "name": "ARS / SOL",
+      "reserveUsd": 0.0187,
+      "baseTokenAddress": "A1n89tvgEnpWwR19oBrdhsWAU4f7zLrMVvcC9q1ejDkw",
+      "createdAt": "2026-12-08T00:09:34Z"
+    },
+    {
+      "address": "4waWmzSLVG1yTuZeA1MD3KuD2dvwkwQxKy8RSesHQdTw",
+      "dex": "pumpswap",
+      "name": "ARS / SOL",
+      "reserveUsd": 0.0124,
+      "baseTokenAddress": "A1n89tvgEnpWwR19oBrdhsWAU4f7zLrMVvcC9q1ejDkw",
+      "createdAt": "2026-12-08T00:09:44Z"
+    },
+    {
+      "address": "CFhosMZBTSuTCVRm2uR9Zpe8L3uGdAYvvjzCoTxBCcaj",
+      "dex": "meteora-dbc",
+      "name": "ARS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "A1n89tvgEnpWwR19oBrdhsWAU4f7zLrMVvcC9q1ejDkw",
+      "createdAt": "2026-12-08T00:09:34Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

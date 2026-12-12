@@ -1,0 +1,38 @@
+{
+  "address": "C3AT5ryBeXkfoAHPiW4J9fXWLLxGxaE6s5P4vL14pump",
+  "kind": "token",
+  "mint": "C3AT5ryBeXkfoAHPiW4J9fXWLLxGxaE6s5P4vL14pump",
+  "meta": {
+    "address": "C3AT5ryBeXkfoAHPiW4J9fXWLLxGxaE6s5P4vL14pump",
+    "name": "QMARKETS",
+    "symbol": "QMARKETS",
+    "imageUrl": "https://assets.geckoterminal.com/kl7l13dcqrlks7z001bdu7gi3tpj"
+  },
+  "pools": [
+    {
+      "address": "BidwHQ7pGsASDvAPgdjsgvnr8QjPt5HUG9M3BtUAZfTg",
+      "dex": "pumpswap",
+      "name": "QMARKETS / SOL",
+      "reserveUsd": 1177.1705,
+      "baseTokenAddress": "C3AT5ryBeXkfoAHPiW4J9fXWLLxGxaE6s5P4vL14pump",
+      "createdAt": "2026-12-03T17:29:56Z"
+    },
+    {
+      "address": "8NAPUhEsjZP3LoRrruW3aYsXjfqY35vwyAGxSDXd8jf4",
+      "dex": "pump-fun",
+      "name": "Qcat / QMARKETS",
+      "reserveUsd": 462.5316,
+      "baseTokenAddress": "DxyTfA47EcRPVQPd5akbQJNKcVFGN7ZTHqSaxjXipump",
+      "createdAt": "2026-12-03T17:40:08Z"
+    },
+    {
+      "address": "DTDYqQMFLrYfwg7EpqYEpa4CmDmTWr2pmqU3NQfLt5p1",
+      "dex": "pump-fun",
+      "name": "QMARKETS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "C3AT5ryBeXkfoAHPiW4J9fXWLLxGxaE6s5P4vL14pump",
+      "createdAt": "2026-12-03T16:17:47Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

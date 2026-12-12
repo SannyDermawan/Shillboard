@@ -1,0 +1,30 @@
+{
+  "address": "BY3hJm9HDTNhbHdqLw9NxxifyzErAwuiSuN2RqT5LTtu",
+  "kind": "token",
+  "mint": "BY3hJm9HDTNhbHdqLw9NxxifyzErAwuiSuN2RqT5LTtu",
+  "meta": {
+    "address": "BY3hJm9HDTNhbHdqLw9NxxifyzErAwuiSuN2RqT5LTtu",
+    "name": "Post Quantum Charizard",
+    "symbol": "PQC",
+    "imageUrl": "https://assets.geckoterminal.com/he65k51jt2y5qnrqj6znu7y4mqxh"
+  },
+  "pools": [
+    {
+      "address": "2eJ817KGe1JkEGwow9cDWryjeGXmuAqMK79Ma1uG9rk1",
+      "dex": "meteora-damm-v2",
+      "name": "PQC / SOL",
+      "reserveUsd": 6.08185592318728e-7,
+      "baseTokenAddress": "BY3hJm9HDTNhbHdqLw9NxxifyzErAwuiSuN2RqT5LTtu",
+      "createdAt": "2026-12-04T19:38:52Z"
+    },
+    {
+      "address": "ztj8Vo5zyWpphKbHL5gJkSxWp2xuUAXpnGoXDyTQq3H",
+      "dex": "pump-fun",
+      "name": "PQC / CARDS",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BY3hJm9HDTNhbHdqLw9NxxifyzErAwuiSuN2RqT5LTtu",
+      "createdAt": "2026-12-04T12:10:53Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

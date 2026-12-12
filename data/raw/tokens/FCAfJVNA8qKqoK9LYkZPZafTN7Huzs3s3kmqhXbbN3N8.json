@@ -1,0 +1,38 @@
+{
+  "address": "FCAfJVNA8qKqoK9LYkZPZafTN7Huzs3s3kmqhXbbN3N8",
+  "kind": "token",
+  "mint": "FCAfJVNA8qKqoK9LYkZPZafTN7Huzs3s3kmqhXbbN3N8",
+  "meta": {
+    "address": "FCAfJVNA8qKqoK9LYkZPZafTN7Huzs3s3kmqhXbbN3N8",
+    "name": "Ottocoin",
+    "symbol": "OTTO",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "3hKLJ7xN74QAoTb5iWtRJSjJXP6rAvJJwoMRYoMTE3z4",
+      "dex": "meteora-damm-v2",
+      "name": "OTTO / SOL",
+      "reserveUsd": 0.0535,
+      "baseTokenAddress": "FCAfJVNA8qKqoK9LYkZPZafTN7Huzs3s3kmqhXbbN3N8",
+      "createdAt": "2026-12-05T22:41:44Z"
+    },
+    {
+      "address": "C7irXYLGxDaErJf3vbueYuLUtR5CmDHVq2YhCS69x5BJ",
+      "dex": "pumpswap",
+      "name": "OTTO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FCAfJVNA8qKqoK9LYkZPZafTN7Huzs3s3kmqhXbbN3N8",
+      "createdAt": "2026-12-05T22:41:44Z"
+    },
+    {
+      "address": "5YZNwC2J898AUrsrEKWTLNUt92WNPZZFxtMqkRnDJhQb",
+      "dex": "meteora-dbc",
+      "name": "OTTO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FCAfJVNA8qKqoK9LYkZPZafTN7Huzs3s3kmqhXbbN3N8",
+      "createdAt": "2026-12-05T22:41:44Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

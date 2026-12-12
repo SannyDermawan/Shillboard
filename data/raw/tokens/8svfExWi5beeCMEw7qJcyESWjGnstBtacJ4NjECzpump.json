@@ -1,0 +1,38 @@
+{
+  "address": "8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump",
+  "kind": "token",
+  "mint": "8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump",
+  "meta": {
+    "address": "8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump",
+    "name": "Blackout",
+    "symbol": "BLACKOUT",
+    "imageUrl": "https://assets.geckoterminal.com/cbewx7bktvbvl3e2ce44kmuvi6xy"
+  },
+  "pools": [
+    {
+      "address": "34joAtqzBMyA5vN4jAcUxGvL26GJMcn2UoDNsxZDz3VF",
+      "dex": "pumpswap",
+      "name": "BLACKOUT / SOL",
+      "reserveUsd": 2088.4893,
+      "baseTokenAddress": "8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump",
+      "createdAt": "2026-12-02T16:10:39Z"
+    },
+    {
+      "address": "6wc1yGnPYNvAZxC4zeVE771GTYG7Md4HdATDLjQwXHYK",
+      "dex": "meteora-damm-v2",
+      "name": "ETH2 / BLACKOUT",
+      "reserveUsd": 6.62904753840963e-10,
+      "baseTokenAddress": "GGNe5pwe3pGjvmYC7QtaLpU2JzCmqcksX8dTs59mDUSD",
+      "createdAt": "2026-12-02T19:30:15Z"
+    },
+    {
+      "address": "Ghp5MbBZfhtTia2wBrTKmRqpWup4RydzDteeGAxYHtaL",
+      "dex": "pump-fun",
+      "name": "BLACKOUT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump",
+      "createdAt": "2026-12-02T16:10:39Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

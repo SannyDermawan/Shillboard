@@ -1,0 +1,30 @@
+{
+  "address": "NARrXxAWuZLgqeiKNkruYo7d89Juc2h43ygjS6k83Cs",
+  "kind": "token",
+  "mint": "NARrXxAWuZLgqeiKNkruYo7d89Juc2h43ygjS6k83Cs",
+  "meta": {
+    "address": "NARrXxAWuZLgqeiKNkruYo7d89Juc2h43ygjS6k83Cs",
+    "name": "Bitcoin Cat",
+    "symbol": "BITCAT",
+    "imageUrl": "https://assets.geckoterminal.com/a30f50k66t7rwihgjucixxugdt7r"
+  },
+  "pools": [
+    {
+      "address": "9D8xRodMuyeN1YyTJbWK2BNFpP9mJNEAt1cQE2pt2VXB",
+      "dex": "meteora-dbc",
+      "name": "BITCAT / WBTC",
+      "reserveUsd": 2930.9148,
+      "baseTokenAddress": "NARrXxAWuZLgqeiKNkruYo7d89Juc2h43ygjS6k83Cs",
+      "createdAt": "2026-12-07T02:15:59Z"
+    },
+    {
+      "address": "71u4pFo9pBDJQ9cJAY8tJ4aos3J9mDtw4ekrCsAYz5wL",
+      "dex": "meteora-damm-v2",
+      "name": "BITCAT / SOL",
+      "reserveUsd": 6.0316,
+      "baseTokenAddress": "NARrXxAWuZLgqeiKNkruYo7d89Juc2h43ygjS6k83Cs",
+      "createdAt": "2026-12-08T16:27:54Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

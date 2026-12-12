@@ -1,0 +1,62 @@
+{
+  "address": "5tAB1DMgrsJKgaKcfCfj1RzumuqovQP1LuxzQ7thpump",
+  "kind": "token",
+  "mint": "5tAB1DMgrsJKgaKcfCfj1RzumuqovQP1LuxzQ7thpump",
+  "meta": {
+    "address": "5tAB1DMgrsJKgaKcfCfj1RzumuqovQP1LuxzQ7thpump",
+    "name": "Cool Dog",
+    "symbol": "CDOG",
+    "imageUrl": "https://assets.geckoterminal.com/osh108gt596cr3pg1kd58p24lmrq"
+  },
+  "pools": [
+    {
+      "address": "JAngfww1huHpmPTPqRuyR5tbkSrYhWmJCkfPisMXMpib",
+      "dex": "pumpswap",
+      "name": "CDOG / TTWO",
+      "reserveUsd": 4183.1467,
+      "baseTokenAddress": "5tAB1DMgrsJKgaKcfCfj1RzumuqovQP1LuxzQ7thpump",
+      "createdAt": "2026-11-18T20:34:14Z"
+    },
+    {
+      "address": "5mzqX936HKegXf5aHu8LWTiGnpGhofevEx8Mka2tP1gk",
+      "dex": "pump-fun",
+      "name": "LOOSEY / CDOG",
+      "reserveUsd": 2420.5083,
+      "baseTokenAddress": "AUx1D2Mych76wWygZywyHejujJLa4YnpVU1bzjPPpump",
+      "createdAt": "2026-11-19T20:12:17Z"
+    },
+    {
+      "address": "94eXfie4dC8BVeyCwg8p71vc3ZvtCXhMHfd89s5TQyo",
+      "dex": "meteora",
+      "name": "CDOG / USDC",
+      "reserveUsd": 2005.4515,
+      "baseTokenAddress": "5tAB1DMgrsJKgaKcfCfj1RzumuqovQP1LuxzQ7thpump",
+      "createdAt": "2026-11-19T05:55:32Z"
+    },
+    {
+      "address": "FKCFuh8uRqeDsfRLqBWXJVdGKwRK5cL4eBowHi3WN78B",
+      "dex": "meteora",
+      "name": "CDOG / SOL",
+      "reserveUsd": 39.7263,
+      "baseTokenAddress": "5tAB1DMgrsJKgaKcfCfj1RzumuqovQP1LuxzQ7thpump",
+      "createdAt": "2026-11-19T05:55:32Z"
+    },
+    {
+      "address": "B14nzNKsLEg3dbtMxEs8Kj2LrW1fwTEaEpbLScRoc6de",
+      "dex": "meteora-damm-v2",
+      "name": "CDOG / SOL",
+      "reserveUsd": 6.05602289199834e-7,
+      "baseTokenAddress": "5tAB1DMgrsJKgaKcfCfj1RzumuqovQP1LuxzQ7thpump",
+      "createdAt": "2026-11-19T08:03:52Z"
+    },
+    {
+      "address": "BJ4CUYLQV9LRGj6AkY1ZvV6QWJgXb9mfyLVYyA6QNT3r",
+      "dex": "pump-fun",
+      "name": "CDOG / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5tAB1DMgrsJKgaKcfCfj1RzumuqovQP1LuxzQ7thpump",
+      "createdAt": "2026-11-18T17:23:47Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

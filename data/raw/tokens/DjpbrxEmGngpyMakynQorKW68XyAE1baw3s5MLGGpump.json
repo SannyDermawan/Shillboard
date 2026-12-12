@@ -1,0 +1,46 @@
+{
+  "address": "DjpbrxEmGngpyMakynQorKW68XyAE1baw3s5MLGGpump",
+  "kind": "token",
+  "mint": "DjpbrxEmGngpyMakynQorKW68XyAE1baw3s5MLGGpump",
+  "meta": {
+    "address": "DjpbrxEmGngpyMakynQorKW68XyAE1baw3s5MLGGpump",
+    "name": "The Last Trencher",
+    "symbol": "ONODA",
+    "imageUrl": "https://assets.geckoterminal.com/uamblyqzdih1rgx90resoo1yeq5y"
+  },
+  "pools": [
+    {
+      "address": "8s5LSjmXdwmHRXssYwF4Pgo2CfcWG4vWDpADA49f8tPW",
+      "dex": "pumpswap",
+      "name": "ONODA / SOL",
+      "reserveUsd": 2311.046,
+      "baseTokenAddress": "DjpbrxEmGngpyMakynQorKW68XyAE1baw3s5MLGGpump",
+      "createdAt": "2026-11-11T06:14:23Z"
+    },
+    {
+      "address": "A5SDhmqxHdzrT9AL4wvp4BBZioqVsww1Z6HqkrAKo3hK",
+      "dex": "pump-fun",
+      "name": "$War / ONODA",
+      "reserveUsd": 797.4985,
+      "baseTokenAddress": "8RT1kWBQPDXtL72dQqGe4aoLJsGsejsaKrBMfsddpump",
+      "createdAt": "2026-11-11T06:15:41Z"
+    },
+    {
+      "address": "6qZwpyRzZoVUVFuxAwQRPQVqLzREJUeNnMdrt6YS5Epv",
+      "dex": "meteora-damm-v2",
+      "name": "ONODA / SOL",
+      "reserveUsd": 8.3970576107772e-8,
+      "baseTokenAddress": "DjpbrxEmGngpyMakynQorKW68XyAE1baw3s5MLGGpump",
+      "createdAt": "2026-11-11T06:11:26Z"
+    },
+    {
+      "address": "7Vaapmx1HogSs3wv95SbFeay2S5JPpuYbsxqVemZ3WBK",
+      "dex": "pump-fun",
+      "name": "ONODA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DjpbrxEmGngpyMakynQorKW68XyAE1baw3s5MLGGpump",
+      "createdAt": "2026-11-11T05:58:48Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "Cosk2rc1assWW2brGrpHdYPAEzHjsuHjUqb9Hbt6pump",
+  "kind": "token",
+  "mint": "Cosk2rc1assWW2brGrpHdYPAEzHjsuHjUqb9Hbt6pump",
+  "meta": {
+    "address": "Cosk2rc1assWW2brGrpHdYPAEzHjsuHjUqb9Hbt6pump",
+    "name": "Pumpball",
+    "symbol": "Pumpball",
+    "imageUrl": "https://assets.geckoterminal.com/2kd0gymaguat3xh0wh4gfku54dny"
+  },
+  "pools": [
+    {
+      "address": "8qFa8qh76rdMBvQj2fsmok4UoYf4Bx3v8UV2JifEyiVn",
+      "dex": "pumpswap",
+      "name": "Pumpball / SOL",
+      "reserveUsd": 1116.8675,
+      "baseTokenAddress": "Cosk2rc1assWW2brGrpHdYPAEzHjsuHjUqb9Hbt6pump",
+      "createdAt": "2026-12-09T15:49:55Z"
+    },
+    {
+      "address": "4njXBU7MyKt3BvQ8PpZ7CxC2zmhnMzW4wCTq8uHeVVYY",
+      "dex": "pump-fun",
+      "name": "Pumpball / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Cosk2rc1assWW2brGrpHdYPAEzHjsuHjUqb9Hbt6pump",
+      "createdAt": "2026-12-09T15:45:00Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

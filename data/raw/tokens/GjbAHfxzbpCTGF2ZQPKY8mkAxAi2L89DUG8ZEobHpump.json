@@ -1,0 +1,30 @@
+{
+  "address": "GjbAHfxzbpCTGF2ZQPKY8mkAxAi2L89DUG8ZEobHpump",
+  "kind": "token",
+  "mint": "GjbAHfxzbpCTGF2ZQPKY8mkAxAi2L89DUG8ZEobHpump",
+  "meta": {
+    "address": "GjbAHfxzbpCTGF2ZQPKY8mkAxAi2L89DUG8ZEobHpump",
+    "name": "QUANTANA",
+    "symbol": "QUANTANA",
+    "imageUrl": "https://assets.geckoterminal.com/9qj2fav2vfykhsbajsew5ntyjjfv"
+  },
+  "pools": [
+    {
+      "address": "GeLApHAaB3fPNZi2ycM714LTimraCGiz4Ju57ZPpTdYP",
+      "dex": "pumpswap",
+      "name": "QUANTANA / SOL",
+      "reserveUsd": 1174.9948,
+      "baseTokenAddress": "GjbAHfxzbpCTGF2ZQPKY8mkAxAi2L89DUG8ZEobHpump",
+      "createdAt": "2026-12-07T22:26:22Z"
+    },
+    {
+      "address": "ga2HQXJd5ar4fmD5UxWbfpLvocUnaKPu4dcu7niaWaD",
+      "dex": "pump-fun",
+      "name": "QUANTANA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GjbAHfxzbpCTGF2ZQPKY8mkAxAi2L89DUG8ZEobHpump",
+      "createdAt": "2026-12-07T22:05:51Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

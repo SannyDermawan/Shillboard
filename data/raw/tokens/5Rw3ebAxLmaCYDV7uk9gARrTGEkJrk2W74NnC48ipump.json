@@ -1,0 +1,38 @@
+{
+  "address": "5Rw3ebAxLmaCYDV7uk9gARrTGEkJrk2W74NnC48ipump",
+  "kind": "token",
+  "mint": "5Rw3ebAxLmaCYDV7uk9gARrTGEkJrk2W74NnC48ipump",
+  "meta": {
+    "address": "5Rw3ebAxLmaCYDV7uk9gARrTGEkJrk2W74NnC48ipump",
+    "name": "Tenso",
+    "symbol": "TENSO",
+    "imageUrl": "https://assets.geckoterminal.com/tynpjf1d681cw20m6uqalezv0axk"
+  },
+  "pools": [
+    {
+      "address": "4P3UNTfBgN1eTRQZcxVrJoTmCdMtA7hcgaatQoZCYhof",
+      "dex": "pumpswap",
+      "name": "TENSO / SOL",
+      "reserveUsd": 1364.494,
+      "baseTokenAddress": "5Rw3ebAxLmaCYDV7uk9gARrTGEkJrk2W74NnC48ipump",
+      "createdAt": "2026-12-11T19:02:08Z"
+    },
+    {
+      "address": "5rGwpmbV8K1owwtNsj4CxZJLFTHonUC2pUD3GyJWMBnt",
+      "dex": "meteora-damm-v2",
+      "name": "TENSO / SOL",
+      "reserveUsd": 7.92374900433494e-7,
+      "baseTokenAddress": "5Rw3ebAxLmaCYDV7uk9gARrTGEkJrk2W74NnC48ipump",
+      "createdAt": "2026-12-11T19:01:18Z"
+    },
+    {
+      "address": "C9uQyNyRjv3dSRPpQ9gWumA61cEEtWSyLqodsL6iZPhF",
+      "dex": "pump-fun",
+      "name": "TENSO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5Rw3ebAxLmaCYDV7uk9gARrTGEkJrk2W74NnC48ipump",
+      "createdAt": "2026-12-11T18:55:43Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

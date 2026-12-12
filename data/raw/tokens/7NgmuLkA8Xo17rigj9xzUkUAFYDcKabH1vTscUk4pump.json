@@ -1,0 +1,38 @@
+{
+  "address": "7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump",
+  "kind": "token",
+  "mint": "7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump",
+  "meta": {
+    "address": "7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump",
+    "name": "หมูชาซู",
+    "symbol": "Suzy",
+    "imageUrl": "https://assets.geckoterminal.com/kb7ulhgacx6el7n70w84uo89o9zl"
+  },
+  "pools": [
+    {
+      "address": "BBckU8nTADWfzHBWTD4jv4ehohcDtNE6nDP28oDC9zue",
+      "dex": "pumpswap",
+      "name": "Suzy / SOL",
+      "reserveUsd": 1565.64,
+      "baseTokenAddress": "7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump",
+      "createdAt": "2026-12-04T13:26:57Z"
+    },
+    {
+      "address": "Ec727N1p1xUiDnWT3p61GSsY3aLK4Q9kCaiAoW5cMZw1",
+      "dex": "meteora-damm-v2",
+      "name": "Suzy / SOL",
+      "reserveUsd": 8.38792976701227e-7,
+      "baseTokenAddress": "7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump",
+      "createdAt": "2026-12-04T13:32:09Z"
+    },
+    {
+      "address": "CJhd32zwmNEAGxS5pYNrSXkczqpLfGHgmff8G7sCuPvw",
+      "dex": "pump-fun",
+      "name": "Suzy / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump",
+      "createdAt": "2026-12-04T13:26:49Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,38 @@
+{
+  "address": "DirptU3Snn3Qz5fgBVF5cjVRxNFHStg7ZrBFVcMapump",
+  "kind": "token",
+  "mint": "DirptU3Snn3Qz5fgBVF5cjVRxNFHStg7ZrBFVcMapump",
+  "meta": {
+    "address": "DirptU3Snn3Qz5fgBVF5cjVRxNFHStg7ZrBFVcMapump",
+    "name": "Hello Clicky",
+    "symbol": "CLICKY",
+    "imageUrl": "https://assets.geckoterminal.com/xrnwaxxtga7cw2va00zrheg06fih"
+  },
+  "pools": [
+    {
+      "address": "5THbwbs6ENtJEggJdwbgjzCxpthRkbjcpZiNt6zTooeV",
+      "dex": "pumpswap",
+      "name": "CLICKY / SOL",
+      "reserveUsd": 1154.3838,
+      "baseTokenAddress": "DirptU3Snn3Qz5fgBVF5cjVRxNFHStg7ZrBFVcMapump",
+      "createdAt": "2026-12-04T20:23:33Z"
+    },
+    {
+      "address": "3eFUjbKGMvHy3En57enSE641McijEEGAu5MvXop5hmVs",
+      "dex": "meteora-damm-v2",
+      "name": "CLICKY / SOL",
+      "reserveUsd": 5.13113617078941e-7,
+      "baseTokenAddress": "DirptU3Snn3Qz5fgBVF5cjVRxNFHStg7ZrBFVcMapump",
+      "createdAt": "2026-12-04T20:23:42Z"
+    },
+    {
+      "address": "Daa22LCqWLENdityFBBQjxf2hNAEVFky2rHeTYCkrhUM",
+      "dex": "pump-fun",
+      "name": "CLICKY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DirptU3Snn3Qz5fgBVF5cjVRxNFHStg7ZrBFVcMapump",
+      "createdAt": "2026-12-04T20:06:53Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

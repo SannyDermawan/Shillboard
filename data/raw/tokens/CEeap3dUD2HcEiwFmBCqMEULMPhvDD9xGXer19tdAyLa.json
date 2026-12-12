@@ -1,0 +1,38 @@
+{
+  "address": "CEeap3dUD2HcEiwFmBCqMEULMPhvDD9xGXer19tdAyLa",
+  "kind": "token",
+  "mint": "CEeap3dUD2HcEiwFmBCqMEULMPhvDD9xGXer19tdAyLa",
+  "meta": {
+    "address": "CEeap3dUD2HcEiwFmBCqMEULMPhvDD9xGXer19tdAyLa",
+    "name": "Shrinc's Cat",
+    "symbol": "SCAT",
+    "imageUrl": "https://assets.geckoterminal.com/f1y239f0uvqw9reqpfm6aowlylej"
+  },
+  "pools": [
+    {
+      "address": "Dp2cTW1EntKwVt47hSGuFwsECU6mMuMvNtaS2YkJ5r2B",
+      "dex": "pumpswap",
+      "name": "SCAT / WBTC",
+      "reserveUsd": 2843.1184,
+      "baseTokenAddress": "CEeap3dUD2HcEiwFmBCqMEULMPhvDD9xGXer19tdAyLa",
+      "createdAt": "2026-12-10T04:05:03Z"
+    },
+    {
+      "address": "7vyKqoBSp5Bz3AKQxaeQz28hu7V9a5n9ezJU5nY4rktT",
+      "dex": "meteora-damm-v2",
+      "name": "SCAT / SOL",
+      "reserveUsd": 1.22151099702537e-7,
+      "baseTokenAddress": "CEeap3dUD2HcEiwFmBCqMEULMPhvDD9xGXer19tdAyLa",
+      "createdAt": "2026-12-10T04:05:50Z"
+    },
+    {
+      "address": "CJaaCQSNREmRVrcPXGBRgbLy9mreWGuwsMDrHTEBujqs",
+      "dex": "pump-fun",
+      "name": "SCAT / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CEeap3dUD2HcEiwFmBCqMEULMPhvDD9xGXer19tdAyLa",
+      "createdAt": "2026-12-10T00:49:05Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

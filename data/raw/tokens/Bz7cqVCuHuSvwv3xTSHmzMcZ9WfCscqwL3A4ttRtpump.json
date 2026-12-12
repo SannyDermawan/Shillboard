@@ -1,0 +1,30 @@
+{
+  "address": "Bz7cqVCuHuSvwv3xTSHmzMcZ9WfCscqwL3A4ttRtpump",
+  "kind": "token",
+  "mint": "Bz7cqVCuHuSvwv3xTSHmzMcZ9WfCscqwL3A4ttRtpump",
+  "meta": {
+    "address": "Bz7cqVCuHuSvwv3xTSHmzMcZ9WfCscqwL3A4ttRtpump",
+    "name": "Quantum Panic",
+    "symbol": "QPANIC",
+    "imageUrl": "https://assets.geckoterminal.com/io4rhs28flz0lj56ha5lq6p7fexk"
+  },
+  "pools": [
+    {
+      "address": "B2GBBc9sBkWAaYas3ZtqfEiFVmwb2G3ncq5HgBCq3cx5",
+      "dex": "pumpswap",
+      "name": "QPANIC / SOL",
+      "reserveUsd": 1122.281,
+      "baseTokenAddress": "Bz7cqVCuHuSvwv3xTSHmzMcZ9WfCscqwL3A4ttRtpump",
+      "createdAt": "2026-12-05T00:56:40Z"
+    },
+    {
+      "address": "47dFmiaBtVekJhVAmohS8feXbf73h43yDdSkhKaZmbUX",
+      "dex": "pump-fun",
+      "name": "QPANIC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Bz7cqVCuHuSvwv3xTSHmzMcZ9WfCscqwL3A4ttRtpump",
+      "createdAt": "2026-12-05T00:56:40Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

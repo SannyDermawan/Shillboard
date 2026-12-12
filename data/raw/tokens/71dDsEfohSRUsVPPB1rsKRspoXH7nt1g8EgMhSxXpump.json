@@ -1,0 +1,30 @@
+{
+  "address": "71dDsEfohSRUsVPPB1rsKRspoXH7nt1g8EgMhSxXpump",
+  "kind": "token",
+  "mint": "71dDsEfohSRUsVPPB1rsKRspoXH7nt1g8EgMhSxXpump",
+  "meta": {
+    "address": "71dDsEfohSRUsVPPB1rsKRspoXH7nt1g8EgMhSxXpump",
+    "name": "Dan Soder",
+    "symbol": "DANSODER",
+    "imageUrl": "https://assets.geckoterminal.com/khkibd7mpbqukssacpguzltv2m5h"
+  },
+  "pools": [
+    {
+      "address": "HTeEz4QhbBU528YDu9CJ7jcKhVyyjQkyoypF5kBji18o",
+      "dex": "pump-fun",
+      "name": "DANSODER / SOL",
+      "reserveUsd": 1617.9256,
+      "baseTokenAddress": "71dDsEfohSRUsVPPB1rsKRspoXH7nt1g8EgMhSxXpump",
+      "createdAt": "2026-11-05T17:23:39Z"
+    },
+    {
+      "address": "H9eQL1jmPGVdbbS5nZXpmXvTSrLiYz9mX2bBj7bma9xU",
+      "dex": "meteora-damm-v2",
+      "name": "DANSODER / SOL",
+      "reserveUsd": 17.4152,
+      "baseTokenAddress": "71dDsEfohSRUsVPPB1rsKRspoXH7nt1g8EgMhSxXpump",
+      "createdAt": "2026-11-14T16:19:52Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

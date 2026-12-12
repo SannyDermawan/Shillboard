@@ -1,0 +1,46 @@
+{
+  "address": "6EJidhNDtvraPcgEjRQtSRXCpwwFJk4SZsqGogpEpump",
+  "kind": "token",
+  "mint": "6EJidhNDtvraPcgEjRQtSRXCpwwFJk4SZsqGogpEpump",
+  "meta": {
+    "address": "6EJidhNDtvraPcgEjRQtSRXCpwwFJk4SZsqGogpEpump",
+    "name": "House + Gold",
+    "symbol": "HOLD",
+    "imageUrl": "https://assets.geckoterminal.com/76so1k2v68dz6s4onsg8jfa2uvua"
+  },
+  "pools": [
+    {
+      "address": "o8swmNUtDti7USkxcCbmjsvDY1Ar2rKroocfkv1oEDk",
+      "dex": "pumpswap",
+      "name": "HOLD / GLDx",
+      "reserveUsd": 2335.3996,
+      "baseTokenAddress": "6EJidhNDtvraPcgEjRQtSRXCpwwFJk4SZsqGogpEpump",
+      "createdAt": "2026-12-03T12:24:29Z"
+    },
+    {
+      "address": "8day5PWdof3xdyLri4b1eeLetp1A4Tvz8P7FP39VA3Xa",
+      "dex": "pump-fun",
+      "name": "GC / HOLD",
+      "reserveUsd": 1266.0843,
+      "baseTokenAddress": "Hv49P3hZpCwQpiKQHDyVqxBzDNrCB8Jsv7Pqp9F6pump",
+      "createdAt": "2026-12-03T12:17:23Z"
+    },
+    {
+      "address": "F2Cum9RKQhhCjpDexU7J7L2YyAtgbw135ZKHe6E98DbP",
+      "dex": "meteora-damm-v2",
+      "name": "HOLD / SOL",
+      "reserveUsd": 1.95563064181421e-7,
+      "baseTokenAddress": "6EJidhNDtvraPcgEjRQtSRXCpwwFJk4SZsqGogpEpump",
+      "createdAt": "2026-12-03T12:22:22Z"
+    },
+    {
+      "address": "3KyWXEzFLZKK6wJafs6aN4foPWxe4rJsQYGD31mWPK5Q",
+      "dex": "pump-fun",
+      "name": "HOLD / GLDx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6EJidhNDtvraPcgEjRQtSRXCpwwFJk4SZsqGogpEpump",
+      "createdAt": "2026-12-03T12:10:36Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

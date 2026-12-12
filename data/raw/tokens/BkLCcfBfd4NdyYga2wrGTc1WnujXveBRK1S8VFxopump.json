@@ -1,0 +1,30 @@
+{
+  "address": "BkLCcfBfd4NdyYga2wrGTc1WnujXveBRK1S8VFxopump",
+  "kind": "token",
+  "mint": "BkLCcfBfd4NdyYga2wrGTc1WnujXveBRK1S8VFxopump",
+  "meta": {
+    "address": "BkLCcfBfd4NdyYga2wrGTc1WnujXveBRK1S8VFxopump",
+    "name": "Hidden Cat",
+    "symbol": "HCAT",
+    "imageUrl": "https://assets.geckoterminal.com/1i26k5o7q99myqjy75udnbtdt5hy"
+  },
+  "pools": [
+    {
+      "address": "9uUxq7MGggJU3mPHxWjG8wQsUvJj7otBcCoPg68ywYzN",
+      "dex": "meteora-damm-v2",
+      "name": "HCAT / SOL",
+      "reserveUsd": 9.35907194360635e-7,
+      "baseTokenAddress": "BkLCcfBfd4NdyYga2wrGTc1WnujXveBRK1S8VFxopump",
+      "createdAt": "2026-11-10T15:00:39Z"
+    },
+    {
+      "address": "4nSGE25EiCzxcYDxgLX1SvY7Gt26YKDFrpSryQF4KfkP",
+      "dex": "pump-fun",
+      "name": "HCAT / hSOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BkLCcfBfd4NdyYga2wrGTc1WnujXveBRK1S8VFxopump",
+      "createdAt": "2026-11-10T14:58:33Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

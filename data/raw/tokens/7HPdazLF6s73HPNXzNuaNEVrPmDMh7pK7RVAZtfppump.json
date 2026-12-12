@@ -1,0 +1,30 @@
+{
+  "address": "7HPdazLF6s73HPNXzNuaNEVrPmDMh7pK7RVAZtfppump",
+  "kind": "token",
+  "mint": "7HPdazLF6s73HPNXzNuaNEVrPmDMh7pK7RVAZtfppump",
+  "meta": {
+    "address": "7HPdazLF6s73HPNXzNuaNEVrPmDMh7pK7RVAZtfppump",
+    "name": "Arabic Inu",
+    "symbol": "AI",
+    "imageUrl": "https://assets.geckoterminal.com/19l6lesgw0hzwhrxcc3m5j0n3sa8"
+  },
+  "pools": [
+    {
+      "address": "6cgusj9mD55VKmrZCPhtyK8Z98zoJQUDgM68JJpjrXau",
+      "dex": "pump-fun",
+      "name": "AI / OPENAI",
+      "reserveUsd": 2824.2503,
+      "baseTokenAddress": "7HPdazLF6s73HPNXzNuaNEVrPmDMh7pK7RVAZtfppump",
+      "createdAt": "2026-11-02T05:38:17Z"
+    },
+    {
+      "address": "FEfswT9chRwJT5Gt7iy3TvVjVETKg5tNwWMYjoUjoqyu",
+      "dex": "meteora-damm-v2",
+      "name": "AI / SOL",
+      "reserveUsd": 4.58190879641452e-7,
+      "baseTokenAddress": "7HPdazLF6s73HPNXzNuaNEVrPmDMh7pK7RVAZtfppump",
+      "createdAt": "2026-11-02T05:51:50Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

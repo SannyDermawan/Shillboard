@@ -1,0 +1,86 @@
+{
+  "address": "99V36NFUcueC2tHjd1JV5bfhFux73NKWRiSBnxJ8pump",
+  "kind": "token",
+  "mint": "99V36NFUcueC2tHjd1JV5bfhFux73NKWRiSBnxJ8pump",
+  "meta": {
+    "address": "99V36NFUcueC2tHjd1JV5bfhFux73NKWRiSBnxJ8pump",
+    "name": "faucet",
+    "symbol": "faucet",
+    "imageUrl": "https://assets.geckoterminal.com/b2my62nnlqvdsip4q9y00jsbovwk"
+  },
+  "pools": [
+    {
+      "address": "FxrFGn3gux7zh9zDRKLnAuZ21BBTwf8ZcY2n9mrCCiYn",
+      "dex": "pump-fun",
+      "name": "roben / faucet",
+      "reserveUsd": 3587.2419,
+      "baseTokenAddress": "DQnQx4WChPFJ7BoF9YGWH6q9QTi43wPaZA46GuxTpump",
+      "createdAt": "2026-11-02T05:35:26Z"
+    },
+    {
+      "address": "EhaqRMuSiquv7fkupGq2QynTxgk9dqByaKz14RqMFd6K",
+      "dex": "pumpswap",
+      "name": "faucet / SOL",
+      "reserveUsd": 1487.1356,
+      "baseTokenAddress": "99V36NFUcueC2tHjd1JV5bfhFux73NKWRiSBnxJ8pump",
+      "createdAt": "2026-11-02T06:03:38Z"
+    },
+    {
+      "address": "8FWYqdcFR3oKn9gkD6nCaMc3HYAJu3ckmWSxkDvP6sZq",
+      "dex": "pump-fun",
+      "name": "SOL / faucet",
+      "reserveUsd": 1312.9446,
+      "baseTokenAddress": "4y6CJ8pUFkjJozZLdvX9aXZbeCaDtD1GDck1oQ4Upump",
+      "createdAt": "2026-11-02T06:21:45Z"
+    },
+    {
+      "address": "6UghmWGPkxaw2hGbWLU3EuVnG8L7UZZWd9iZ1EN3gyX5",
+      "dex": "pump-fun",
+      "name": "SOL / faucet",
+      "reserveUsd": 1067.7188,
+      "baseTokenAddress": "CHmNvq9SxDnFx4g3yVuuo9tb7aByTN95P24x5efPpump",
+      "createdAt": "2026-11-02T06:08:29Z"
+    },
+    {
+      "address": "AyNVZrBQdjTURXusACYLS8AuKUcTbjT19TSECC7Ypv68",
+      "dex": "pump-fun",
+      "name": "BTC / faucet",
+      "reserveUsd": 1016.7476,
+      "baseTokenAddress": "73bPjaRVuBQr4k5iXCeJLdkJq8STe14Q6wKjs9wPpump",
+      "createdAt": "2026-11-02T06:08:15Z"
+    },
+    {
+      "address": "EjWCkmbssXjysr9MnKmZdY47799XE5MfyXSaKD5p2FXn",
+      "dex": "pump-fun",
+      "name": "FCAT / faucet",
+      "reserveUsd": 987.9456,
+      "baseTokenAddress": "J4PZYZt31ssY8eSDqqeN45MsjENryqyVR2mMgTnDpump",
+      "createdAt": "2026-11-02T06:31:47Z"
+    },
+    {
+      "address": "J9aQKKxKrZin1QmAjNoobusyyGLPAL5hYcXZMU36M6i8",
+      "dex": "hadron",
+      "name": "faucet / SOL",
+      "reserveUsd": 232.5858,
+      "baseTokenAddress": "99V36NFUcueC2tHjd1JV5bfhFux73NKWRiSBnxJ8pump",
+      "createdAt": "2026-11-02T07:07:00Z"
+    },
+    {
+      "address": "4FU7a3ddJGgUTQXZ7vqK7EzMvKKAa8V1APV6pbEAZzm6",
+      "dex": "pump-fun",
+      "name": "faucet / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "99V36NFUcueC2tHjd1JV5bfhFux73NKWRiSBnxJ8pump",
+      "createdAt": "2026-11-02T05:32:25Z"
+    },
+    {
+      "address": "DegdhLvnG8MLVineCiX7BFM2KTK7FMwKjh7S86oje66v",
+      "dex": "pump-fun",
+      "name": "water / faucet",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5S4BPgXA58tXqGGQZFVpy1jEpoK5TwDTPskFm6dNpump",
+      "createdAt": "2026-11-02T06:23:13Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

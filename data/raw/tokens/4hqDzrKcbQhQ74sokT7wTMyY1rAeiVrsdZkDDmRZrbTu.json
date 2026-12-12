@@ -1,0 +1,30 @@
+{
+  "address": "4hqDzrKcbQhQ74sokT7wTMyY1rAeiVrsdZkDDmRZrbTu",
+  "kind": "token",
+  "mint": "4hqDzrKcbQhQ74sokT7wTMyY1rAeiVrsdZkDDmRZrbTu",
+  "meta": {
+    "address": "4hqDzrKcbQhQ74sokT7wTMyY1rAeiVrsdZkDDmRZrbTu",
+    "name": "Supercurrency",
+    "symbol": "SC",
+    "imageUrl": "https://assets.geckoterminal.com/jptug96tnw3lg7fgic45txgvdlfc"
+  },
+  "pools": [
+    {
+      "address": "6kpVmT1ssoJ8avtvaWpQsaFeweLfYBrS1rNbBLMSirNU",
+      "dex": "pumpswap",
+      "name": "SC / SOL",
+      "reserveUsd": 1326.4975,
+      "baseTokenAddress": "4hqDzrKcbQhQ74sokT7wTMyY1rAeiVrsdZkDDmRZrbTu",
+      "createdAt": "2026-10-30T03:21:40Z"
+    },
+    {
+      "address": "4QVJsUnrryNRT54XRJvFz7kmBDDTdfeEfDPVC33EJfH6",
+      "dex": "pump-fun",
+      "name": "SC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4hqDzrKcbQhQ74sokT7wTMyY1rAeiVrsdZkDDmRZrbTu",
+      "createdAt": "2026-10-30T03:20:40Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

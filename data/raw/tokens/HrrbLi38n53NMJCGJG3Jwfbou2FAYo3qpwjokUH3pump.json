@@ -1,0 +1,30 @@
+{
+  "address": "HrrbLi38n53NMJCGJG3Jwfbou2FAYo3qpwjokUH3pump",
+  "kind": "token",
+  "mint": "HrrbLi38n53NMJCGJG3Jwfbou2FAYo3qpwjokUH3pump",
+  "meta": {
+    "address": "HrrbLi38n53NMJCGJG3Jwfbou2FAYo3qpwjokUH3pump",
+    "name": "Jjalcoin",
+    "symbol": "짤코인",
+    "imageUrl": "https://assets.geckoterminal.com/1fwcdf6s8kr75dfthwcwoa24vb8w"
+  },
+  "pools": [
+    {
+      "address": "DaM2BiZoGf4ccySxmwxmZWcvCr4sQVCig7xQ91ihFM2y",
+      "dex": "pumpswap",
+      "name": "짤코인 / SOL",
+      "reserveUsd": 1437.8704,
+      "baseTokenAddress": "HrrbLi38n53NMJCGJG3Jwfbou2FAYo3qpwjokUH3pump",
+      "createdAt": "2026-12-11T23:45:46Z"
+    },
+    {
+      "address": "F7QCnGaTCEDyyRVrLG4ZzhWUEGZJnzL99rEHCNFNFy89",
+      "dex": "pump-fun",
+      "name": "짤코인 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HrrbLi38n53NMJCGJG3Jwfbou2FAYo3qpwjokUH3pump",
+      "createdAt": "2026-12-11T23:44:50Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

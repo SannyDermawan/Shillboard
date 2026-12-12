@@ -1,0 +1,38 @@
+{
+  "address": "B4utdzo8wxPGZ7x7HotAUsczJUSXUXRL26saf1UJKCiu",
+  "kind": "token",
+  "mint": "B4utdzo8wxPGZ7x7HotAUsczJUSXUXRL26saf1UJKCiu",
+  "meta": {
+    "address": "B4utdzo8wxPGZ7x7HotAUsczJUSXUXRL26saf1UJKCiu",
+    "name": "Crypto Bros",
+    "symbol": "BROS",
+    "imageUrl": "https://assets.geckoterminal.com/l0m6xxt2vhq7fht00zwhj492jtcz"
+  },
+  "pools": [
+    {
+      "address": "D3comdoJq9N73SdZm2HJbmVWBopYncUKcPYaiXhz7H2m",
+      "dex": "pumpswap",
+      "name": "BROS / SOL",
+      "reserveUsd": 2444.2943,
+      "baseTokenAddress": "B4utdzo8wxPGZ7x7HotAUsczJUSXUXRL26saf1UJKCiu",
+      "createdAt": "2026-12-11T19:33:05Z"
+    },
+    {
+      "address": "FHvR4q9nbRMnzwWaxbMb6TaAbganjUeKcH35sHyY9TaE",
+      "dex": "meteora-dlmm-pro",
+      "name": "BROS / SOL",
+      "reserveUsd": 1.554,
+      "baseTokenAddress": "B4utdzo8wxPGZ7x7HotAUsczJUSXUXRL26saf1UJKCiu",
+      "createdAt": "2026-12-11T19:46:31Z"
+    },
+    {
+      "address": "9afn5RftbgexXhyxQ5ocD1uXBPTz43yoVayLGQXBoXAZ",
+      "dex": "pump-fun",
+      "name": "BROS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B4utdzo8wxPGZ7x7HotAUsczJUSXUXRL26saf1UJKCiu",
+      "createdAt": "2026-12-11T19:25:30Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

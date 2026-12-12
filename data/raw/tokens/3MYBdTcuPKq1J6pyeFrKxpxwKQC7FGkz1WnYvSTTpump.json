@@ -1,0 +1,38 @@
+{
+  "address": "3MYBdTcuPKq1J6pyeFrKxpxwKQC7FGkz1WnYvSTTpump",
+  "kind": "token",
+  "mint": "3MYBdTcuPKq1J6pyeFrKxpxwKQC7FGkz1WnYvSTTpump",
+  "meta": {
+    "address": "3MYBdTcuPKq1J6pyeFrKxpxwKQC7FGkz1WnYvSTTpump",
+    "name": "The Addict",
+    "symbol": "ADDICT",
+    "imageUrl": "https://assets.geckoterminal.com/bwd0wmphbckhutydjc00hf357pjv"
+  },
+  "pools": [
+    {
+      "address": "6WaQiwd3o9n6Apb5rnzpTVH1zw5AWMcCyxUPcx2LZ4Dw",
+      "dex": "pumpswap",
+      "name": "ADDICT / PUMP",
+      "reserveUsd": 183.635,
+      "baseTokenAddress": "3MYBdTcuPKq1J6pyeFrKxpxwKQC7FGkz1WnYvSTTpump",
+      "createdAt": "2026-10-26T07:10:48Z"
+    },
+    {
+      "address": "9skVMnwSnC2f1EPbuiyoJiSV4CHNrGmjL9stskTS1vBm",
+      "dex": "meteora-damm-v2",
+      "name": "ADDICT / SOL",
+      "reserveUsd": 9.15329037776251e-7,
+      "baseTokenAddress": "3MYBdTcuPKq1J6pyeFrKxpxwKQC7FGkz1WnYvSTTpump",
+      "createdAt": "2026-10-26T07:09:23Z"
+    },
+    {
+      "address": "89KDdtqjyjL9XuBbfcb9q4vxNi4xNZM6fUjMBPFtt9gP",
+      "dex": "pump-fun",
+      "name": "ADDICT / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3MYBdTcuPKq1J6pyeFrKxpxwKQC7FGkz1WnYvSTTpump",
+      "createdAt": "2026-10-26T07:03:13Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

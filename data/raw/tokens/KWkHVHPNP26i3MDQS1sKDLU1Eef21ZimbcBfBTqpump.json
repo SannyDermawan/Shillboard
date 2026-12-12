@@ -1,0 +1,30 @@
+{
+  "address": "KWkHVHPNP26i3MDQS1sKDLU1Eef21ZimbcBfBTqpump",
+  "kind": "token",
+  "mint": "KWkHVHPNP26i3MDQS1sKDLU1Eef21ZimbcBfBTqpump",
+  "meta": {
+    "address": "KWkHVHPNP26i3MDQS1sKDLU1Eef21ZimbcBfBTqpump",
+    "name": "Clavtoshi",
+    "symbol": "CLAVTOSHI",
+    "imageUrl": "https://assets.geckoterminal.com/i7h59shh53hsqvkhswzej7b2p0am"
+  },
+  "pools": [
+    {
+      "address": "12jJHfqF1gBH82uv3hkiFcf98aSLBiWpUB1pDxKDHkVk",
+      "dex": "pumpswap",
+      "name": "CLAVTOSHI / SOL",
+      "reserveUsd": 2273.0368,
+      "baseTokenAddress": "KWkHVHPNP26i3MDQS1sKDLU1Eef21ZimbcBfBTqpump",
+      "createdAt": "2026-12-10T23:39:29Z"
+    },
+    {
+      "address": "54a8muw8dmY8UC33ZRKW2UYvq6BQJ5QpquUmr4CN7mTU",
+      "dex": "pump-fun",
+      "name": "CLAVTOSHI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "KWkHVHPNP26i3MDQS1sKDLU1Eef21ZimbcBfBTqpump",
+      "createdAt": "2026-12-10T23:39:29Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

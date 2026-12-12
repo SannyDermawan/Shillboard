@@ -1,0 +1,38 @@
+{
+  "address": "JCPAaUXNnHjFWFG69HcdVh4QNWS1Ec5B1DYwZgsqpump",
+  "kind": "token",
+  "mint": "JCPAaUXNnHjFWFG69HcdVh4QNWS1Ec5B1DYwZgsqpump",
+  "meta": {
+    "address": "JCPAaUXNnHjFWFG69HcdVh4QNWS1Ec5B1DYwZgsqpump",
+    "name": "GTA 1s",
+    "symbol": "GTA1s",
+    "imageUrl": "https://assets.geckoterminal.com/z490g09dwzizkx5c1q5ku1m8qobk"
+  },
+  "pools": [
+    {
+      "address": "63SUftk3xRuTx9SuUQH6gxKhJq7PHxAkuMwz44aKYFGk",
+      "dex": "pumpswap",
+      "name": "GTA1s / SOL",
+      "reserveUsd": 1235.1398,
+      "baseTokenAddress": "JCPAaUXNnHjFWFG69HcdVh4QNWS1Ec5B1DYwZgsqpump",
+      "createdAt": "2026-11-01T13:57:22Z"
+    },
+    {
+      "address": "3mPLjTTHfaiFUVoqpgq49nru68wHgPsgZGfAaG65HS39",
+      "dex": "pump-fun",
+      "name": "shoe / GTA1s",
+      "reserveUsd": 145.3028,
+      "baseTokenAddress": "2Lg7twTh32rLRnN4BdSrh5ddFeuhsVMCWoTPMZ2Npump",
+      "createdAt": "2026-11-01T14:08:11Z"
+    },
+    {
+      "address": "2qeMqk4VaW2BeYAe8dDt1GgkjtjvsgonymCNXwwwBPJJ",
+      "dex": "pump-fun",
+      "name": "GTA1s / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "JCPAaUXNnHjFWFG69HcdVh4QNWS1Ec5B1DYwZgsqpump",
+      "createdAt": "2026-11-01T13:55:00Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

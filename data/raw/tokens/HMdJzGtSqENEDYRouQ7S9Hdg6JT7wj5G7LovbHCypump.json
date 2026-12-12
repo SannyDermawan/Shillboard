@@ -1,0 +1,30 @@
+{
+  "address": "HMdJzGtSqENEDYRouQ7S9Hdg6JT7wj5G7LovbHCypump",
+  "kind": "token",
+  "mint": "HMdJzGtSqENEDYRouQ7S9Hdg6JT7wj5G7LovbHCypump",
+  "meta": {
+    "address": "HMdJzGtSqENEDYRouQ7S9Hdg6JT7wj5G7LovbHCypump",
+    "name": "Yukoncoin",
+    "symbol": "YUKON",
+    "imageUrl": "https://assets.geckoterminal.com/ry54yn0di2ipu480h238cztany7o"
+  },
+  "pools": [
+    {
+      "address": "EUuoaVzU6RijPjcFyfV3ELoqgZi9jnyQRpH9UGsT49PD",
+      "dex": "meteora-damm-v2",
+      "name": "YUKON / SOL",
+      "reserveUsd": 0.00000122431013002998,
+      "baseTokenAddress": "HMdJzGtSqENEDYRouQ7S9Hdg6JT7wj5G7LovbHCypump",
+      "createdAt": "2026-11-18T14:59:03Z"
+    },
+    {
+      "address": "464edRq61TfkorR2Ua9UEfKWNEZWTfRJVDxgEQmBoDup",
+      "dex": "pump-fun",
+      "name": "YUKON / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HMdJzGtSqENEDYRouQ7S9Hdg6JT7wj5G7LovbHCypump",
+      "createdAt": "2026-11-18T11:56:05Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,46 @@
+{
+  "address": "E2q5u8VvrCQZ2DEacMRVZG5f25rqCkzDfWTsEEUXpump",
+  "kind": "token",
+  "mint": "E2q5u8VvrCQZ2DEacMRVZG5f25rqCkzDfWTsEEUXpump",
+  "meta": {
+    "address": "E2q5u8VvrCQZ2DEacMRVZG5f25rqCkzDfWTsEEUXpump",
+    "name": "Flying Dog",
+    "symbol": "FlyingDog",
+    "imageUrl": "https://assets.geckoterminal.com/9d7av86wmcrej5phgjvq9jdvo7xu"
+  },
+  "pools": [
+    {
+      "address": "DDbYVB9Dmz3hyyMnFp9VhbvN6wn6Qut8k9joizWAXNxQ",
+      "dex": "pumpswap",
+      "name": "FlyingDog / SOL",
+      "reserveUsd": 1312.0485,
+      "baseTokenAddress": "E2q5u8VvrCQZ2DEacMRVZG5f25rqCkzDfWTsEEUXpump",
+      "createdAt": "2026-10-28T23:15:28Z"
+    },
+    {
+      "address": "8Zt92M35WVdy4B7QqZeaRkHJHZnaA5KU3B4rpdJ51dM6",
+      "dex": "pump-fun",
+      "name": "flyingcow / FlyingDog",
+      "reserveUsd": 861.5631,
+      "baseTokenAddress": "2YrnHNMrSTTmgQPwzwp2zLeHEQELq1wUFfYhgLwqpump",
+      "createdAt": "2026-10-28T23:26:09Z"
+    },
+    {
+      "address": "6SkGpZBJCvK66jdGzwH4adrHRjBLzCWfA8qe25jAkGPN",
+      "dex": "pump-fun",
+      "name": "FlyingCat / FlyingDog",
+      "reserveUsd": 68.8172,
+      "baseTokenAddress": "8d6zC4AiL4KvnM3S9YJN3bvszHNx9mNcWXotRYC1pump",
+      "createdAt": "2026-10-28T23:39:41Z"
+    },
+    {
+      "address": "GdiMr6woVwGZ3pzY5bEAHGjQN1yrM8LAF3faysSKAxoB",
+      "dex": "pump-fun",
+      "name": "FlyingDog / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E2q5u8VvrCQZ2DEacMRVZG5f25rqCkzDfWTsEEUXpump",
+      "createdAt": "2026-10-18T06:02:16Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

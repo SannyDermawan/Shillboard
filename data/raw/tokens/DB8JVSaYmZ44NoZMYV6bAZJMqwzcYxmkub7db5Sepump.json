@@ -1,0 +1,30 @@
+{
+  "address": "DB8JVSaYmZ44NoZMYV6bAZJMqwzcYxmkub7db5Sepump",
+  "kind": "token",
+  "mint": "DB8JVSaYmZ44NoZMYV6bAZJMqwzcYxmkub7db5Sepump",
+  "meta": {
+    "address": "DB8JVSaYmZ44NoZMYV6bAZJMqwzcYxmkub7db5Sepump",
+    "name": "The cage is all I know",
+    "symbol": "Cage",
+    "imageUrl": "https://assets.geckoterminal.com/v0vg5jpu7c9qaclg75sr97t667h3"
+  },
+  "pools": [
+    {
+      "address": "FG2RyPDyv4Xr85xN2Dx7NQgoSTu1ZVUYaGpiGNrDSSt6",
+      "dex": "pumpswap",
+      "name": "Cage / SOL",
+      "reserveUsd": 1435.7758,
+      "baseTokenAddress": "DB8JVSaYmZ44NoZMYV6bAZJMqwzcYxmkub7db5Sepump",
+      "createdAt": "2026-10-27T13:54:35Z"
+    },
+    {
+      "address": "64PFAxJXuR5j1hLyxe3JpRk2erV6NSpQx9zPU13Xmzhp",
+      "dex": "pump-fun",
+      "name": "Cage / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DB8JVSaYmZ44NoZMYV6bAZJMqwzcYxmkub7db5Sepump",
+      "createdAt": "2026-10-27T13:50:01Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

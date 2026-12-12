@@ -1,0 +1,78 @@
+{
+  "address": "GuLhPtVevAzZqAMAGGU8JpeeykNBFBnGc1Cd4ejaETCH",
+  "kind": "token",
+  "mint": "GuLhPtVevAzZqAMAGGU8JpeeykNBFBnGc1Cd4ejaETCH",
+  "meta": {
+    "address": "GuLhPtVevAzZqAMAGGU8JpeeykNBFBnGc1Cd4ejaETCH",
+    "name": "Quantum Bitcoin",
+    "symbol": "QBTC",
+    "imageUrl": "https://assets.geckoterminal.com/lcp5czfkineron6yunsmq15sggj3"
+  },
+  "pools": [
+    {
+      "address": "F3FaKz4zxmQzcohtEx6JUVYkJrEV3Emv68pLtK4iNq52",
+      "dex": "pumpswap",
+      "name": "QBTC / WBTC",
+      "reserveUsd": 10544.7254,
+      "baseTokenAddress": "GuLhPtVevAzZqAMAGGU8JpeeykNBFBnGc1Cd4ejaETCH",
+      "createdAt": "2026-12-10T14:25:09Z"
+    },
+    {
+      "address": "HbPbCKq7vvUo79xhFV12th5s6rHAzxqHChXJHeKNdttW",
+      "dex": "pumpswap",
+      "name": "QBTC / SOL",
+      "reserveUsd": 1422.1611,
+      "baseTokenAddress": "GuLhPtVevAzZqAMAGGU8JpeeykNBFBnGc1Cd4ejaETCH",
+      "createdAt": "2026-12-12T03:08:40Z"
+    },
+    {
+      "address": "Apf5d2dwuV4YSUyZdCLBggRNoa2scpa8zZUiovEbvm9N",
+      "dex": "pump-fun",
+      "name": "QINU / QBTC",
+      "reserveUsd": 515.7342,
+      "baseTokenAddress": "2DD638rbQ7yFkwtmxs8Wy1najrzbq8gyFdWrT43Upump",
+      "createdAt": "2026-12-10T14:37:11Z"
+    },
+    {
+      "address": "48XaHcVYvVrxtHujHuoAKfAZXiqYdHC9Hdrv5zT7XJx9",
+      "dex": "pump-fun",
+      "name": "QSOL / QBTC",
+      "reserveUsd": 388.7627,
+      "baseTokenAddress": "3B1H74yvBkeZ1QuQ4zbWEZTPPGsTCqJtTaxkB6udpump",
+      "createdAt": "2026-12-10T14:40:54Z"
+    },
+    {
+      "address": "GqjJYjEZKmuEnEB6QJsbGYjrs7XG9ZYBipFEnR5suSfU",
+      "dex": "pump-fun",
+      "name": "TTPEPE / QBTC",
+      "reserveUsd": 234.9641,
+      "baseTokenAddress": "Am2Pmf4wwQwkEgxdC4ozKxNn2pshvNpfakT6Qx4rpump",
+      "createdAt": "2026-12-10T14:44:08Z"
+    },
+    {
+      "address": "455dxgHpjmqWUHFZ1kUiMPYvENEsEZvCwBoNjmFCxZUh",
+      "dex": "meteora-dlmm-pro",
+      "name": "QBTC / SOL",
+      "reserveUsd": 0.0233,
+      "baseTokenAddress": "GuLhPtVevAzZqAMAGGU8JpeeykNBFBnGc1Cd4ejaETCH",
+      "createdAt": "2026-12-10T14:55:42Z"
+    },
+    {
+      "address": "3ecarq4Ufaressn9PG5k6VXf55c7529sjxGQLEAgAXZC",
+      "dex": "meteora-damm-v2",
+      "name": "QBTC / SOL",
+      "reserveUsd": 1.18954230768709e-7,
+      "baseTokenAddress": "GuLhPtVevAzZqAMAGGU8JpeeykNBFBnGc1Cd4ejaETCH",
+      "createdAt": "2026-12-10T12:13:24Z"
+    },
+    {
+      "address": "6k9uj4AFa9L8y3mzQSrfHTUbroQENGaPZY3dwh1v5AZ7",
+      "dex": "pump-fun",
+      "name": "QBTC / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GuLhPtVevAzZqAMAGGU8JpeeykNBFBnGc1Cd4ejaETCH",
+      "createdAt": "2026-12-10T02:21:10Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "GGBn2QzwtKQj6i3rS1bawZHGh4reGadnsFC3EcrB6LCm",
+  "kind": "token",
+  "mint": "GGBn2QzwtKQj6i3rS1bawZHGh4reGadnsFC3EcrB6LCm",
+  "meta": {
+    "address": "GGBn2QzwtKQj6i3rS1bawZHGh4reGadnsFC3EcrB6LCm",
+    "name": "Work For Bob",
+    "symbol": "Bob",
+    "imageUrl": "https://assets.geckoterminal.com/12jvaqh7e1g553k5inw97a2p8ehc"
+  },
+  "pools": [
+    {
+      "address": "A8s9LAqyoz1Fgr7561Qw76MzHBCgeqv233VBuHjUfYUW",
+      "dex": "pump-fun",
+      "name": "Bob / SOL",
+      "reserveUsd": 1613.9535,
+      "baseTokenAddress": "GGBn2QzwtKQj6i3rS1bawZHGh4reGadnsFC3EcrB6LCm",
+      "createdAt": "2026-11-10T11:20:34Z"
+    },
+    {
+      "address": "9ME3p3HfspxbuWb1JTP9uxEE1qtmFZgyiE6R4wKmow95",
+      "dex": "meteora-damm-v2",
+      "name": "Bob / SOL",
+      "reserveUsd": 8.46801934675071e-8,
+      "baseTokenAddress": "GGBn2QzwtKQj6i3rS1bawZHGh4reGadnsFC3EcrB6LCm",
+      "createdAt": "2026-11-10T11:25:59Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

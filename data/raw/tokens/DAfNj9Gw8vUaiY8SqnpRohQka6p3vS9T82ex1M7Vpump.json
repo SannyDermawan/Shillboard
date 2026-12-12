@@ -1,0 +1,30 @@
+{
+  "address": "DAfNj9Gw8vUaiY8SqnpRohQka6p3vS9T82ex1M7Vpump",
+  "kind": "token",
+  "mint": "DAfNj9Gw8vUaiY8SqnpRohQka6p3vS9T82ex1M7Vpump",
+  "meta": {
+    "address": "DAfNj9Gw8vUaiY8SqnpRohQka6p3vS9T82ex1M7Vpump",
+    "name": "奶蛙",
+    "symbol": "奶蛙",
+    "imageUrl": "https://assets.geckoterminal.com/t2620h7ccpb3b0tp76wps567zbon"
+  },
+  "pools": [
+    {
+      "address": "7BBGvcaNuvWJ1TzZpq8WkgbCvoWc2TmgEqzYZwgo7UBf",
+      "dex": "pump-fun",
+      "name": "奶蛙 / SOL",
+      "reserveUsd": 1581.2457,
+      "baseTokenAddress": "DAfNj9Gw8vUaiY8SqnpRohQka6p3vS9T82ex1M7Vpump",
+      "createdAt": "2026-11-09T14:08:35Z"
+    },
+    {
+      "address": "9f3NPFhL6SPwByYff6joExYMVZy6QZd43sCkbHJq4JtV",
+      "dex": "meteora-damm-v2",
+      "name": "奶蛙 / SOL",
+      "reserveUsd": 8.74222104820016e-8,
+      "baseTokenAddress": "DAfNj9Gw8vUaiY8SqnpRohQka6p3vS9T82ex1M7Vpump",
+      "createdAt": "2026-11-09T14:24:18Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

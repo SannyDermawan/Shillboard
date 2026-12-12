@@ -1,0 +1,38 @@
+{
+  "address": "8tcjik5z5GF8CLThJkeKTRvf739sGu68tC1DLTwEeFPa",
+  "kind": "token",
+  "mint": "8tcjik5z5GF8CLThJkeKTRvf739sGu68tC1DLTwEeFPa",
+  "meta": {
+    "address": "8tcjik5z5GF8CLThJkeKTRvf739sGu68tC1DLTwEeFPa",
+    "name": "Retail",
+    "symbol": "Retail",
+    "imageUrl": "https://assets.geckoterminal.com/0pm97bxlu8rhlhkiwpb4butmawsm"
+  },
+  "pools": [
+    {
+      "address": "GuGwbkHUcb92vz8qW1bUpq6RGAPYrbtSzYyfGCz6j1q8",
+      "dex": "meteora-damm-v2",
+      "name": "Retail / SOL",
+      "reserveUsd": 0.0174,
+      "baseTokenAddress": "8tcjik5z5GF8CLThJkeKTRvf739sGu68tC1DLTwEeFPa",
+      "createdAt": "2026-12-09T05:10:48Z"
+    },
+    {
+      "address": "BDXUc52vsa8DxnkPsBfkBp1eyAkR8GFssdqbAbNQRqzD",
+      "dex": "pumpswap",
+      "name": "Retail / SOL",
+      "reserveUsd": 0.00000468006243463775,
+      "baseTokenAddress": "8tcjik5z5GF8CLThJkeKTRvf739sGu68tC1DLTwEeFPa",
+      "createdAt": "2026-12-09T05:10:48Z"
+    },
+    {
+      "address": "FdXkwBXchmZi4VSHPZv1dJTgM1dPULfWw4ttJJxgo44p",
+      "dex": "meteora-dbc",
+      "name": "Retail / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8tcjik5z5GF8CLThJkeKTRvf739sGu68tC1DLTwEeFPa",
+      "createdAt": "2026-12-09T05:10:48Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

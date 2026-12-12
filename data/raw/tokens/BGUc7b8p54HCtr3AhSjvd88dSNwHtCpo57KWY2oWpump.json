@@ -1,0 +1,54 @@
+{
+  "address": "BGUc7b8p54HCtr3AhSjvd88dSNwHtCpo57KWY2oWpump",
+  "kind": "token",
+  "mint": "BGUc7b8p54HCtr3AhSjvd88dSNwHtCpo57KWY2oWpump",
+  "meta": {
+    "address": "BGUc7b8p54HCtr3AhSjvd88dSNwHtCpo57KWY2oWpump",
+    "name": "Act II: The AI Prohibition",
+    "symbol": "ACTII",
+    "imageUrl": "https://assets.geckoterminal.com/p5f5xzej48ci6kroy0cbjawuk1a8"
+  },
+  "pools": [
+    {
+      "address": "ExXLPJRF8oPpH31qE11iZnnGvmvCAHtFKfhznjdrn4iC",
+      "dex": "pumpswap",
+      "name": "ACTII / SOL",
+      "reserveUsd": 1206.2173,
+      "baseTokenAddress": "BGUc7b8p54HCtr3AhSjvd88dSNwHtCpo57KWY2oWpump",
+      "createdAt": "2026-11-05T19:37:43Z"
+    },
+    {
+      "address": "3vAH2BAeia1vPsWGGDa4syPveygbHpoLDJzZfYAnt4Um",
+      "dex": "meteora-damm-v2",
+      "name": "ACTII / Domino",
+      "reserveUsd": 85.9217,
+      "baseTokenAddress": "BGUc7b8p54HCtr3AhSjvd88dSNwHtCpo57KWY2oWpump",
+      "createdAt": "2026-11-05T22:55:59Z"
+    },
+    {
+      "address": "BAcUu63ZGmgpweRvN5j2G5kfNLWWJpVh5Ss5UE8RJips",
+      "dex": "meteora-damm-v2",
+      "name": "ACTII / Sheep",
+      "reserveUsd": 31.7263,
+      "baseTokenAddress": "BGUc7b8p54HCtr3AhSjvd88dSNwHtCpo57KWY2oWpump",
+      "createdAt": "2026-11-09T10:41:04Z"
+    },
+    {
+      "address": "CS6FeEqDXxSw1zeMnGXG9z7W6jhEhdZgzgm2o89rikKb",
+      "dex": "meteora-damm-v2",
+      "name": "LOOP / ACTII",
+      "reserveUsd": 2.96004746059506e-11,
+      "baseTokenAddress": "F3gA9AMExaqraw3uHmt2QhTDqLWAZ49B9j48mf7yvREV",
+      "createdAt": "2026-11-05T22:48:04Z"
+    },
+    {
+      "address": "5HFwMR75HhAR1UhTAxAcWNPLbJFAWunmfGE4eD5x28mh",
+      "dex": "pump-fun",
+      "name": "ACTII / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BGUc7b8p54HCtr3AhSjvd88dSNwHtCpo57KWY2oWpump",
+      "createdAt": "2026-11-05T19:14:01Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,46 @@
+{
+  "address": "BNYhb2nsPMk9HsrrqvqtL9vWnjTZYNFYZm1V5saRsAth",
+  "kind": "token",
+  "mint": "BNYhb2nsPMk9HsrrqvqtL9vWnjTZYNFYZm1V5saRsAth",
+  "meta": {
+    "address": "BNYhb2nsPMk9HsrrqvqtL9vWnjTZYNFYZm1V5saRsAth",
+    "name": "The Poor Goat",
+    "symbol": "POORGOAT",
+    "imageUrl": "https://assets.geckoterminal.com/i89tvgtgb4frsuyj44ofkzoo8xrc"
+  },
+  "pools": [
+    {
+      "address": "51TMeCAD1FNwZYvZJSHou9BtB1eFxXzeGabPXJz6rXAU",
+      "dex": "pumpswap",
+      "name": "POORGOAT / SOL",
+      "reserveUsd": 1240.3539,
+      "baseTokenAddress": "BNYhb2nsPMk9HsrrqvqtL9vWnjTZYNFYZm1V5saRsAth",
+      "createdAt": "2026-11-24T14:17:26Z"
+    },
+    {
+      "address": "BvUPGNK6tYdMvGG7JKUMFhpJ3pdtAJ6BscPRwYbBFpqg",
+      "dex": "pump-fun",
+      "name": "Poorgoat / POORGOAT",
+      "reserveUsd": 1075.1543,
+      "baseTokenAddress": "BTETpnbRcVyQUi8C559ipwbJu89dKJaX2fLGbGRspump",
+      "createdAt": "2026-11-24T14:21:53Z"
+    },
+    {
+      "address": "CEN3vP9TTivwqFgfMbVa4wvEigG1D9Dw5aVR94SEzgVW",
+      "dex": "pump-fun",
+      "name": "BGOAT / POORGOAT",
+      "reserveUsd": 922.0647,
+      "baseTokenAddress": "GJa8mLZjdZ91T8H7rcpqj4KnJ8zEr8YEAVnLM7SKpump",
+      "createdAt": "2026-11-24T14:29:50Z"
+    },
+    {
+      "address": "7KA3UdkxX6g8Bo59y4fno8rCN5nTTKuN8w3Nody3UBY9",
+      "dex": "pump-fun",
+      "name": "POORGOAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BNYhb2nsPMk9HsrrqvqtL9vWnjTZYNFYZm1V5saRsAth",
+      "createdAt": "2026-11-24T14:17:26Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

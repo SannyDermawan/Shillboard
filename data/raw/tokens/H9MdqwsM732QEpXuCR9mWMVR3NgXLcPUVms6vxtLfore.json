@@ -1,0 +1,38 @@
+{
+  "address": "H9MdqwsM732QEpXuCR9mWMVR3NgXLcPUVms6vxtLfore",
+  "kind": "token",
+  "mint": "H9MdqwsM732QEpXuCR9mWMVR3NgXLcPUVms6vxtLfore",
+  "meta": {
+    "address": "H9MdqwsM732QEpXuCR9mWMVR3NgXLcPUVms6vxtLfore",
+    "name": "Foregone",
+    "symbol": "FOREGONE",
+    "imageUrl": "https://assets.geckoterminal.com/enr7y6wri95xdml1woow7fsj7dli"
+  },
+  "pools": [
+    {
+      "address": "99UyfRPgs6Rof71igQ2P4R6YJxhFMNUo9kw5eTquUvRY",
+      "dex": "meteora-damm-v2",
+      "name": "FOREGONE / SOL",
+      "reserveUsd": 2308.5362,
+      "baseTokenAddress": "H9MdqwsM732QEpXuCR9mWMVR3NgXLcPUVms6vxtLfore",
+      "createdAt": "2026-12-09T19:42:46Z"
+    },
+    {
+      "address": "3rGZ66kvXsnvuq8C2H6NruCBpN1y7rRRPe6vaEKjt3rU",
+      "dex": "meteora-dlmm-pro",
+      "name": "FOREGONE / SOL",
+      "reserveUsd": 9.8344,
+      "baseTokenAddress": "H9MdqwsM732QEpXuCR9mWMVR3NgXLcPUVms6vxtLfore",
+      "createdAt": "2026-12-09T20:34:13Z"
+    },
+    {
+      "address": "5ubu3eaEr88VXwxofPgANc85S493iEWWhh9hawFn6foX",
+      "dex": "meteora-dbc",
+      "name": "FOREGONE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "H9MdqwsM732QEpXuCR9mWMVR3NgXLcPUVms6vxtLfore",
+      "createdAt": "2026-12-09T19:34:15Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

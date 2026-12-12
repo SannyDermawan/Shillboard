@@ -1,0 +1,38 @@
+{
+  "address": "C8bG2rkQyTpw4o6iWKgEcrLwKdw7AX13mNYn1P7EpzAy",
+  "kind": "token",
+  "mint": "C8bG2rkQyTpw4o6iWKgEcrLwKdw7AX13mNYn1P7EpzAy",
+  "meta": {
+    "address": "C8bG2rkQyTpw4o6iWKgEcrLwKdw7AX13mNYn1P7EpzAy",
+    "name": "eCash Cat",
+    "symbol": "ECC",
+    "imageUrl": "https://assets.geckoterminal.com/h4mcjg092wdj7do90o7sl3n7o8k1"
+  },
+  "pools": [
+    {
+      "address": "6XRXuDywpbsBSAu29Qn7Qmd6Ra5BPALPoQax9Cdioxam",
+      "dex": "meteora-damm-v2",
+      "name": "ECC / SOL",
+      "reserveUsd": 0.00000107930096784354,
+      "baseTokenAddress": "C8bG2rkQyTpw4o6iWKgEcrLwKdw7AX13mNYn1P7EpzAy",
+      "createdAt": "2026-10-12T13:41:43Z"
+    },
+    {
+      "address": "GpnWisefprSd5cLM5U82xmxyqbsBq4s6rgmjLMM2tVMa",
+      "dex": "meteora-damm-v2",
+      "name": "ECC / SOL",
+      "reserveUsd": 5.22209047647056e-7,
+      "baseTokenAddress": "C8bG2rkQyTpw4o6iWKgEcrLwKdw7AX13mNYn1P7EpzAy",
+      "createdAt": "2026-10-16T23:44:26Z"
+    },
+    {
+      "address": "CPVoHqmGzQPFM38Y6fAxoseXFSezHZM254H7doNXJK3E",
+      "dex": "meteora-dbc",
+      "name": "ECC / wECX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "C8bG2rkQyTpw4o6iWKgEcrLwKdw7AX13mNYn1P7EpzAy",
+      "createdAt": "2026-10-12T13:02:28Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

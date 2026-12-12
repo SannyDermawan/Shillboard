@@ -1,0 +1,30 @@
+{
+  "address": "8QCqrCmjCTmFarmq8SxCryuxzMBLVEWasbFaZQgXpump",
+  "kind": "token",
+  "mint": "8QCqrCmjCTmFarmq8SxCryuxzMBLVEWasbFaZQgXpump",
+  "meta": {
+    "address": "8QCqrCmjCTmFarmq8SxCryuxzMBLVEWasbFaZQgXpump",
+    "name": "$h1tcoin",
+    "symbol": "h1t",
+    "imageUrl": "https://assets.geckoterminal.com/bcrcbied333jhdmnlx1r0f5i41oy"
+  },
+  "pools": [
+    {
+      "address": "5RzUmKxLKFBAXTfhEySevPaZbSJ84C62HoeY2Nq9WcqN",
+      "dex": "meteora-damm-v2",
+      "name": "h1t / SOL",
+      "reserveUsd": 0.0000024379588703443,
+      "baseTokenAddress": "8QCqrCmjCTmFarmq8SxCryuxzMBLVEWasbFaZQgXpump",
+      "createdAt": "2026-11-10T13:26:09Z"
+    },
+    {
+      "address": "DikvCThstNERTBXwXMbuLd7V8USG2YPo1XNiCdPtFsr6",
+      "dex": "pump-fun",
+      "name": "h1t / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8QCqrCmjCTmFarmq8SxCryuxzMBLVEWasbFaZQgXpump",
+      "createdAt": "2026-11-10T13:18:08Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

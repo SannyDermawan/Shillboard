@@ -1,0 +1,38 @@
+{
+  "address": "ChEirpognM8smcTLsq5ifaMT3ifbeHnQFYFDjqXTKh7",
+  "kind": "token",
+  "mint": "ChEirpognM8smcTLsq5ifaMT3ifbeHnQFYFDjqXTKh7",
+  "meta": {
+    "address": "ChEirpognM8smcTLsq5ifaMT3ifbeHnQFYFDjqXTKh7",
+    "name": "Quantus-Cat",
+    "symbol": "Q-Cat",
+    "imageUrl": "https://assets.geckoterminal.com/171dwg52ef58xe2nsc5y7cq78tdi"
+  },
+  "pools": [
+    {
+      "address": "CpjzXq2BpQaU44DyyhyzcznP7zCjYoh8vMcSqpKvHVb9",
+      "dex": "raydium",
+      "name": "Q-Cat / QTC",
+      "reserveUsd": 1845.2546,
+      "baseTokenAddress": "ChEirpognM8smcTLsq5ifaMT3ifbeHnQFYFDjqXTKh7",
+      "createdAt": "2026-12-03T06:12:11Z"
+    },
+    {
+      "address": "DX13ogBTND3LCcKoaHjA5ydzztFwx6xyd1kQpLLpeJmn",
+      "dex": "stonkfun",
+      "name": "Q-Cat / QTC",
+      "reserveUsd": 32.391,
+      "baseTokenAddress": "ChEirpognM8smcTLsq5ifaMT3ifbeHnQFYFDjqXTKh7",
+      "createdAt": "2026-12-03T06:11:29Z"
+    },
+    {
+      "address": "827ZckrYRsuppsQTvvzkCZbmnbcZWXyMtgFGRnLkxo8x",
+      "dex": "meteora-damm-v2",
+      "name": "Q-Cat / SOL",
+      "reserveUsd": 0.4651,
+      "baseTokenAddress": "ChEirpognM8smcTLsq5ifaMT3ifbeHnQFYFDjqXTKh7",
+      "createdAt": "2026-12-03T06:15:54Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

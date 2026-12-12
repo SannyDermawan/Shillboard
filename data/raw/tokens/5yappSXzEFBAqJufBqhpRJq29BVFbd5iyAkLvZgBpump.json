@@ -1,0 +1,30 @@
+{
+  "address": "5yappSXzEFBAqJufBqhpRJq29BVFbd5iyAkLvZgBpump",
+  "kind": "token",
+  "mint": "5yappSXzEFBAqJufBqhpRJq29BVFbd5iyAkLvZgBpump",
+  "meta": {
+    "address": "5yappSXzEFBAqJufBqhpRJq29BVFbd5iyAkLvZgBpump",
+    "name": "The Mouse Brain surgeon",
+    "symbol": "DAEMON",
+    "imageUrl": "https://assets.geckoterminal.com/rn5tzbmxa8zqdzm66th3c78llidh"
+  },
+  "pools": [
+    {
+      "address": "AbznyKcK1gdmvaz3QrkxudC7HHR1YrFQxwPskV7R9MHn",
+      "dex": "pump-fun",
+      "name": "DAEMON / SOL",
+      "reserveUsd": 8102.8779,
+      "baseTokenAddress": "5yappSXzEFBAqJufBqhpRJq29BVFbd5iyAkLvZgBpump",
+      "createdAt": "2026-10-30T10:36:09Z"
+    },
+    {
+      "address": "5p59Y7TmK3QTpPZhC3XWXGxxTUyfzSyfVwVWFE4JyvBb",
+      "dex": "pumpswap",
+      "name": "DAEMON / SOL",
+      "reserveUsd": 1301.1432,
+      "baseTokenAddress": "5yappSXzEFBAqJufBqhpRJq29BVFbd5iyAkLvZgBpump",
+      "createdAt": "2026-10-30T10:50:43Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

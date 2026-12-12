@@ -1,0 +1,38 @@
+{
+  "address": "CbGrZ3Q2XxSV2oiZsLkDWW1GFjrqUDAzTH9XwVr1pump",
+  "kind": "token",
+  "mint": "CbGrZ3Q2XxSV2oiZsLkDWW1GFjrqUDAzTH9XwVr1pump",
+  "meta": {
+    "address": "CbGrZ3Q2XxSV2oiZsLkDWW1GFjrqUDAzTH9XwVr1pump",
+    "name": "Pay Per View",
+    "symbol": "PPV",
+    "imageUrl": "https://assets.geckoterminal.com/n1otzy4z307puz4jrvwv0il4cgg3"
+  },
+  "pools": [
+    {
+      "address": "57kBBnNS8nCpvBKTsH28aqFmG6Gu69oSNnGnsYejKvqY",
+      "dex": "pumpswap",
+      "name": "PPV / SOL",
+      "reserveUsd": 1626.892,
+      "baseTokenAddress": "CbGrZ3Q2XxSV2oiZsLkDWW1GFjrqUDAzTH9XwVr1pump",
+      "createdAt": "2026-11-26T09:27:50Z"
+    },
+    {
+      "address": "FkDbpMsBxX9mZyKWAYZnH9EvhRtLjX5tk2yT89Dnz9mr",
+      "dex": "meteora-damm-v2",
+      "name": "PPV / SOL",
+      "reserveUsd": 0.00000142235642,
+      "baseTokenAddress": "CbGrZ3Q2XxSV2oiZsLkDWW1GFjrqUDAzTH9XwVr1pump",
+      "createdAt": "2026-11-26T09:46:54Z"
+    },
+    {
+      "address": "FWkjm3tVAkiXgNPoafUetb2fjUjmtwyze5sys948f8KV",
+      "dex": "pump-fun",
+      "name": "PPV / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CbGrZ3Q2XxSV2oiZsLkDWW1GFjrqUDAzTH9XwVr1pump",
+      "createdAt": "2026-11-26T08:49:40Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "7FVMuhnaRS8G3WgGBJgGemUA5Ve7UudqiwPYV2aapump",
+  "kind": "token",
+  "mint": "7FVMuhnaRS8G3WgGBJgGemUA5Ve7UudqiwPYV2aapump",
+  "meta": {
+    "address": "7FVMuhnaRS8G3WgGBJgGemUA5Ve7UudqiwPYV2aapump",
+    "name": "TOAD MODE",
+    "symbol": "TOADMODE",
+    "imageUrl": "https://assets.geckoterminal.com/cvwjuve6ffh0t4u5u0juss9a0k7u"
+  },
+  "pools": [
+    {
+      "address": "3L3YCvuqkMX5EBj1RtkHyzo7aVSvTtR1LKpeaUKRk8Mx",
+      "dex": "pumpswap",
+      "name": "TOADMODE / SOL",
+      "reserveUsd": 1225.6039,
+      "baseTokenAddress": "7FVMuhnaRS8G3WgGBJgGemUA5Ve7UudqiwPYV2aapump",
+      "createdAt": "2026-11-02T09:28:06Z"
+    },
+    {
+      "address": "HbnvJEEAZgXyAxJAPB7sjQTj8PBwi5KPGCRET2MDRnvq",
+      "dex": "pump-fun",
+      "name": "TOADMODE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7FVMuhnaRS8G3WgGBJgGemUA5Ve7UudqiwPYV2aapump",
+      "createdAt": "2026-11-02T05:11:13Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

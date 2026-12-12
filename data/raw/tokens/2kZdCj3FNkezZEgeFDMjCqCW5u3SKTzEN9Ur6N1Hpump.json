@@ -1,0 +1,30 @@
+{
+  "address": "2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump",
+  "kind": "token",
+  "mint": "2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump",
+  "meta": {
+    "address": "2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump",
+    "name": "Baby Lou",
+    "symbol": "LOU",
+    "imageUrl": "https://assets.geckoterminal.com/ham89g1ig0ve02nprmhdfcmodavz"
+  },
+  "pools": [
+    {
+      "address": "GMbZn88Vc4XjVgEmtp65sqXknUDp8n9amyNVmQCtNkNX",
+      "dex": "pumpswap",
+      "name": "LOU / SOL",
+      "reserveUsd": 1304.488,
+      "baseTokenAddress": "2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump",
+      "createdAt": "2026-12-07T13:47:26Z"
+    },
+    {
+      "address": "97nSGgnQab7mrYfRkTLwqZpv8qx6q6DPSoXzFR3HVbfe",
+      "dex": "pump-fun",
+      "name": "LOU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump",
+      "createdAt": "2026-12-07T13:47:26Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

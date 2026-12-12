@@ -1,0 +1,38 @@
+{
+  "address": "5bDtxo7ytnRQUTi72XNfzYA2YWCSdmRbQ3mgKJozpump",
+  "kind": "token",
+  "mint": "5bDtxo7ytnRQUTi72XNfzYA2YWCSdmRbQ3mgKJozpump",
+  "meta": {
+    "address": "5bDtxo7ytnRQUTi72XNfzYA2YWCSdmRbQ3mgKJozpump",
+    "name": "TOMAMI",
+    "symbol": "TOMAMI",
+    "imageUrl": "https://assets.geckoterminal.com/ogel5t4a4pc4of4m6eng6svj2xsl"
+  },
+  "pools": [
+    {
+      "address": "4ADC2vgYkXHFSKQzmYvqaBh9RcAiPitHSMk5xN7BtT3o",
+      "dex": "pumpswap",
+      "name": "TOMAMI / SOL",
+      "reserveUsd": 1874.8451,
+      "baseTokenAddress": "5bDtxo7ytnRQUTi72XNfzYA2YWCSdmRbQ3mgKJozpump",
+      "createdAt": "2026-10-27T10:03:07Z"
+    },
+    {
+      "address": "2bZn6yhT3fTcfzw7VbFBJuF2w3KZh5nM6eEEEnKBJgLL",
+      "dex": "meteora",
+      "name": "TOMAMI / SOL",
+      "reserveUsd": 19.0332,
+      "baseTokenAddress": "5bDtxo7ytnRQUTi72XNfzYA2YWCSdmRbQ3mgKJozpump",
+      "createdAt": "2026-10-27T10:35:14Z"
+    },
+    {
+      "address": "EqNoAEhdkxYNJARaMigkH3KqaXJtmoheFgnzCCFNRBv9",
+      "dex": "pump-fun",
+      "name": "TOMAMI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5bDtxo7ytnRQUTi72XNfzYA2YWCSdmRbQ3mgKJozpump",
+      "createdAt": "2026-10-27T10:01:29Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

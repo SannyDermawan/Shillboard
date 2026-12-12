@@ -1,0 +1,38 @@
+{
+  "address": "6USthxiSZFoCJWhd5bUTcStagAJ2rFd8q8SiF2kupump",
+  "kind": "token",
+  "mint": "6USthxiSZFoCJWhd5bUTcStagAJ2rFd8q8SiF2kupump",
+  "meta": {
+    "address": "6USthxiSZFoCJWhd5bUTcStagAJ2rFd8q8SiF2kupump",
+    "name": "OrbitPad",
+    "symbol": "ORBIT",
+    "imageUrl": "https://assets.geckoterminal.com/d386jm0sw4pqzgeo37n79c7amnu2"
+  },
+  "pools": [
+    {
+      "address": "9jXtNZwzuk3Z2ieQoexeL39MLCQn8FecDqcyGMGHW97o",
+      "dex": "pumpswap",
+      "name": "ORBIT / SOL",
+      "reserveUsd": 1389.2789,
+      "baseTokenAddress": "6USthxiSZFoCJWhd5bUTcStagAJ2rFd8q8SiF2kupump",
+      "createdAt": "2026-11-09T19:28:38Z"
+    },
+    {
+      "address": "AbnYmpQHbDsF5QtfznF5Zp88ZAKhLhdWVEK19uE7jTzY",
+      "dex": "meteora",
+      "name": "ORBIT / USDC",
+      "reserveUsd": 9.9978,
+      "baseTokenAddress": "6USthxiSZFoCJWhd5bUTcStagAJ2rFd8q8SiF2kupump",
+      "createdAt": "2026-11-09T20:27:35Z"
+    },
+    {
+      "address": "A2x7bSv2VsL4X9ww9aLy9JzrPRyGCW8CMgKjdaHZrx1x",
+      "dex": "pump-fun",
+      "name": "ORBIT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6USthxiSZFoCJWhd5bUTcStagAJ2rFd8q8SiF2kupump",
+      "createdAt": "2026-11-09T19:28:38Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

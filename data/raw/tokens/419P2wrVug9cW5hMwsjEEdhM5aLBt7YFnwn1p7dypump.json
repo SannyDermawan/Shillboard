@@ -1,0 +1,38 @@
+{
+  "address": "419P2wrVug9cW5hMwsjEEdhM5aLBt7YFnwn1p7dypump",
+  "kind": "token",
+  "mint": "419P2wrVug9cW5hMwsjEEdhM5aLBt7YFnwn1p7dypump",
+  "meta": {
+    "address": "419P2wrVug9cW5hMwsjEEdhM5aLBt7YFnwn1p7dypump",
+    "name": "Artificial Tax Intelligence",
+    "symbol": "ATI",
+    "imageUrl": "https://assets.geckoterminal.com/biyccv48bjh5pmmtqcz21wv8rm98"
+  },
+  "pools": [
+    {
+      "address": "Hjcgmfy7XAhXGLtgs4NSid2aXQtsrU9r7F8MADhQ2W1H",
+      "dex": "pumpswap",
+      "name": "ATI / SOL",
+      "reserveUsd": 1626.4431,
+      "baseTokenAddress": "419P2wrVug9cW5hMwsjEEdhM5aLBt7YFnwn1p7dypump",
+      "createdAt": "2026-10-31T08:38:51Z"
+    },
+    {
+      "address": "5DYXU61oyfzmRZRSx6CxAKJuQaNiEvM6gBFpSN16zZp3",
+      "dex": "orca",
+      "name": "ATI / USDT",
+      "reserveUsd": 24.9753,
+      "baseTokenAddress": "419P2wrVug9cW5hMwsjEEdhM5aLBt7YFnwn1p7dypump",
+      "createdAt": "2026-10-31T10:16:11Z"
+    },
+    {
+      "address": "Fb64pBRPcnARdvaY48qEhvXKN9mVHGZrMguzNUhpzRFZ",
+      "dex": "pump-fun",
+      "name": "ATI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "419P2wrVug9cW5hMwsjEEdhM5aLBt7YFnwn1p7dypump",
+      "createdAt": "2026-10-31T08:38:51Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

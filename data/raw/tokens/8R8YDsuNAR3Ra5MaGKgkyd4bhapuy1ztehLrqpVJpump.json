@@ -1,0 +1,30 @@
+{
+  "address": "8R8YDsuNAR3Ra5MaGKgkyd4bhapuy1ztehLrqpVJpump",
+  "kind": "token",
+  "mint": "8R8YDsuNAR3Ra5MaGKgkyd4bhapuy1ztehLrqpVJpump",
+  "meta": {
+    "address": "8R8YDsuNAR3Ra5MaGKgkyd4bhapuy1ztehLrqpVJpump",
+    "name": "Claudeligula",
+    "symbol": "CALYPSO",
+    "imageUrl": "https://assets.geckoterminal.com/jqfgd38n7k4k540pf45co905a6tt"
+  },
+  "pools": [
+    {
+      "address": "8YJXVc7gdcE4HeJjWLLtwLnjo7yFy9VHvmtXMbHVU4QF",
+      "dex": "pump-fun",
+      "name": "CALYPSO / SOL",
+      "reserveUsd": 4929.2069,
+      "baseTokenAddress": "8R8YDsuNAR3Ra5MaGKgkyd4bhapuy1ztehLrqpVJpump",
+      "createdAt": "2026-12-11T20:31:51Z"
+    },
+    {
+      "address": "GiF3ekS6gtRp95QEGoaqPhmzvQDXwTjEKYk7rUzt72qU",
+      "dex": "pumpswap",
+      "name": "CALYPSO / SOL",
+      "reserveUsd": 1259.4193,
+      "baseTokenAddress": "8R8YDsuNAR3Ra5MaGKgkyd4bhapuy1ztehLrqpVJpump",
+      "createdAt": "2026-12-11T20:32:31Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

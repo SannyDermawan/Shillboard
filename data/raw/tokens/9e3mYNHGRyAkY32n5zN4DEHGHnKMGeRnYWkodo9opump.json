@@ -1,0 +1,30 @@
+{
+  "address": "9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump",
+  "kind": "token",
+  "mint": "9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump",
+  "meta": {
+    "address": "9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump",
+    "name": "Fishy Bill",
+    "symbol": "FISHBILL",
+    "imageUrl": "https://assets.geckoterminal.com/7vm0g0lvdyf2ppd2p82rqg63853w"
+  },
+  "pools": [
+    {
+      "address": "H4gRHXjtfBCMkwnBFbDxCUriJ9XuB5KyA6Rb3bt4HfaR",
+      "dex": "pumpswap",
+      "name": "FISHBILL / SOL",
+      "reserveUsd": 1640.5967,
+      "baseTokenAddress": "9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump",
+      "createdAt": "2026-12-07T05:08:59Z"
+    },
+    {
+      "address": "7eNTPqYGpKJ5sRvZhfa3AKpqBuPgKUu3JWrAMNhogC6H",
+      "dex": "pump-fun",
+      "name": "FISHBILL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump",
+      "createdAt": "2026-12-07T04:37:35Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

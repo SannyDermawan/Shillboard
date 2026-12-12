@@ -1,0 +1,38 @@
+{
+  "address": "FmnrghRKA5LhRVbtsnjzEPcse86S5d2mHqY6ph6qpump",
+  "kind": "token",
+  "mint": "FmnrghRKA5LhRVbtsnjzEPcse86S5d2mHqY6ph6qpump",
+  "meta": {
+    "address": "FmnrghRKA5LhRVbtsnjzEPcse86S5d2mHqY6ph6qpump",
+    "name": "Sakura Inu",
+    "symbol": "SI",
+    "imageUrl": "https://assets.geckoterminal.com/zq3dybp5mb4clntrpovjbycgcq3s"
+  },
+  "pools": [
+    {
+      "address": "61BpdYaENpuPuyGt1AMMd16UZiqeFEMSrYHudGYySjNm",
+      "dex": "pumpswap",
+      "name": "SI / SOL",
+      "reserveUsd": 1370.706,
+      "baseTokenAddress": "FmnrghRKA5LhRVbtsnjzEPcse86S5d2mHqY6ph6qpump",
+      "createdAt": "2026-11-30T19:06:40Z"
+    },
+    {
+      "address": "59PyMYTeGzHQxyVdaE7XPe69VVrNpX8ypdctzy4PtTHB",
+      "dex": "meteora-damm-v2",
+      "name": "SI / SOL",
+      "reserveUsd": 0.00000120802961097738,
+      "baseTokenAddress": "FmnrghRKA5LhRVbtsnjzEPcse86S5d2mHqY6ph6qpump",
+      "createdAt": "2026-11-30T19:07:24Z"
+    },
+    {
+      "address": "3J9XxRW7Hsc1rZ35PnX611AC6zPDf6GuQcwRMyLJXSTK",
+      "dex": "pump-fun",
+      "name": "SI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FmnrghRKA5LhRVbtsnjzEPcse86S5d2mHqY6ph6qpump",
+      "createdAt": "2026-11-30T19:05:04Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

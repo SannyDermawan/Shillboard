@@ -1,0 +1,38 @@
+{
+  "address": "Hv7SsbLArYsGcyp68bho6YgvqC4bAwxVfUy3Cz9qpump",
+  "kind": "token",
+  "mint": "Hv7SsbLArYsGcyp68bho6YgvqC4bAwxVfUy3Cz9qpump",
+  "meta": {
+    "address": "Hv7SsbLArYsGcyp68bho6YgvqC4bAwxVfUy3Cz9qpump",
+    "name": "Punch Fund",
+    "symbol": "PunchFund",
+    "imageUrl": "https://assets.geckoterminal.com/bv1bsfowtds1hkz0hz7znsxljn5e"
+  },
+  "pools": [
+    {
+      "address": "Gej7asa38gFRDpv53hdPy9RagHHV8uJ6vjqrKV3K57Bs",
+      "dex": "pumpswap",
+      "name": "PunchFund / SOL",
+      "reserveUsd": 1218.7163,
+      "baseTokenAddress": "Hv7SsbLArYsGcyp68bho6YgvqC4bAwxVfUy3Cz9qpump",
+      "createdAt": "2026-12-11T18:51:35Z"
+    },
+    {
+      "address": "HfSN8CgNuvGvVMXAscx6V4rKbJ8SDh5SiCqW3ZCCeFgw",
+      "dex": "meteora-damm-v2",
+      "name": "PunchFund / SOL",
+      "reserveUsd": 3.3789127016612e-7,
+      "baseTokenAddress": "Hv7SsbLArYsGcyp68bho6YgvqC4bAwxVfUy3Cz9qpump",
+      "createdAt": "2026-12-11T18:45:13Z"
+    },
+    {
+      "address": "GqUuWjKa74HJqohUvqQ2FED3QtzaFXDhxZKciWp9quy5",
+      "dex": "pump-fun",
+      "name": "PunchFund / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Hv7SsbLArYsGcyp68bho6YgvqC4bAwxVfUy3Cz9qpump",
+      "createdAt": "2026-12-11T18:42:56Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

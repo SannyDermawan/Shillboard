@@ -1,0 +1,30 @@
+{
+  "address": "3kN7dt9Z7pjNoqsBbxCGB3XnWB4WwCtDH5xJt2P5STNK",
+  "kind": "token",
+  "mint": "3kN7dt9Z7pjNoqsBbxCGB3XnWB4WwCtDH5xJt2P5STNK",
+  "meta": {
+    "address": "3kN7dt9Z7pjNoqsBbxCGB3XnWB4WwCtDH5xJt2P5STNK",
+    "name": "krill",
+    "symbol": "krill",
+    "imageUrl": "https://assets.geckoterminal.com/h2q1dtmrisnhut8fetv201qvvpi8"
+  },
+  "pools": [
+    {
+      "address": "2W2so5W6jY5uehJi7HKnMhQL2vK28amMFf7VcK6KyEFv",
+      "dex": "raydium",
+      "name": "RUSH / krill",
+      "reserveUsd": 8901.735,
+      "baseTokenAddress": "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH",
+      "createdAt": "2026-09-29T20:36:04Z"
+    },
+    {
+      "address": "DWeGswqwNcG3xLAMVUaQkxaFkgbXko2agHLaZsabjgr9",
+      "dex": "meteora",
+      "name": "krill / SOL",
+      "reserveUsd": 20.6983,
+      "baseTokenAddress": "3kN7dt9Z7pjNoqsBbxCGB3XnWB4WwCtDH5xJt2P5STNK",
+      "createdAt": "2026-10-01T14:30:01Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,46 @@
+{
+  "address": "3fvgG9Bjd8FeoRh9TgAoZbMCZQbuuXtZkDeTwE6rjS4u",
+  "kind": "token",
+  "mint": "3fvgG9Bjd8FeoRh9TgAoZbMCZQbuuXtZkDeTwE6rjS4u",
+  "meta": {
+    "address": "3fvgG9Bjd8FeoRh9TgAoZbMCZQbuuXtZkDeTwE6rjS4u",
+    "name": "Singra",
+    "symbol": "SINGRA",
+    "imageUrl": "https://assets.geckoterminal.com/2si5uog290lragfc1kbxrtgj4esg"
+  },
+  "pools": [
+    {
+      "address": "91SDVCznvURB1W7RGd6BnUw8HNTMSFA88YpouPgFWR7k",
+      "dex": "pumpswap",
+      "name": "SINGRA / SOL",
+      "reserveUsd": 1256.5111,
+      "baseTokenAddress": "3fvgG9Bjd8FeoRh9TgAoZbMCZQbuuXtZkDeTwE6rjS4u",
+      "createdAt": "2026-12-08T02:32:07Z"
+    },
+    {
+      "address": "68dC47GCj3bGVpcQy6Stkek2DWuBZmvgpwuVfj7Y5RgP",
+      "dex": "pump-fun",
+      "name": "SI / SINGRA",
+      "reserveUsd": 716.8909,
+      "baseTokenAddress": "7squk8xrM3igEUYDaynv13R3zjXQKSBBzWcf5Kwcpump",
+      "createdAt": "2026-12-08T02:37:22Z"
+    },
+    {
+      "address": "7WKvPF82DBedVYcbpixCk12Gg9WV3odEEu2iAUx47orQ",
+      "dex": "pump-fun",
+      "name": "SCAT / SINGRA",
+      "reserveUsd": 38.2381,
+      "baseTokenAddress": "8dBEK2A3D4EQJL2JQtJMNj48kNTxzjJZBr8HJNoBpump",
+      "createdAt": "2026-12-08T02:32:27Z"
+    },
+    {
+      "address": "7xiWp4eRWyTvurqWxtLw3semFRtE3xVihxB3nj5X4QY",
+      "dex": "pump-fun",
+      "name": "SINGRA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3fvgG9Bjd8FeoRh9TgAoZbMCZQbuuXtZkDeTwE6rjS4u",
+      "createdAt": "2026-12-08T02:21:41Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

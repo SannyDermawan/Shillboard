@@ -1,0 +1,46 @@
+{
+  "address": "HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump",
+  "kind": "token",
+  "mint": "HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump",
+  "meta": {
+    "address": "HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump",
+    "name": "Pump Fun Pilly",
+    "symbol": "PFP",
+    "imageUrl": "https://assets.geckoterminal.com/jqrrrpzeh61qjkvk9v8armrcpcd7"
+  },
+  "pools": [
+    {
+      "address": "8pvS7kRQAPENMWio3dLCrJ4K31Uyzpt7SC3fsy2hE2tp",
+      "dex": "pumpswap",
+      "name": "PFP / SOL",
+      "reserveUsd": 1966.6057,
+      "baseTokenAddress": "HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump",
+      "createdAt": "2026-12-08T08:28:12Z"
+    },
+    {
+      "address": "D7jyPjB3LkdTwHoCh76gguszzdFSsifspBNpRU6FqiNL",
+      "dex": "meteora-dlmm-pro",
+      "name": "PFP / SOL",
+      "reserveUsd": 0.5716,
+      "baseTokenAddress": "HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump",
+      "createdAt": "2026-12-08T09:44:36Z"
+    },
+    {
+      "address": "5epNWv2QvPRsoKi3zRbLa8ZzSfL8SCLFHFPLHZqgFjr4",
+      "dex": "meteora-damm-v2",
+      "name": "PFP / SOL",
+      "reserveUsd": 0.00000173993694754394,
+      "baseTokenAddress": "HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump",
+      "createdAt": "2026-12-08T08:27:30Z"
+    },
+    {
+      "address": "Eu3V68KHJ4p2YN9BESbpTGmDR3TqVa9o9aecr8JZUYiS",
+      "dex": "pump-fun",
+      "name": "PFP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump",
+      "createdAt": "2026-12-08T08:25:50Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

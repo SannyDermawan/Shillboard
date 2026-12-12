@@ -1,0 +1,30 @@
+{
+  "address": "6PockCsoXZWUfteUASsLkW7LpPVEPj8nXhB1B3ujpump",
+  "kind": "token",
+  "mint": "6PockCsoXZWUfteUASsLkW7LpPVEPj8nXhB1B3ujpump",
+  "meta": {
+    "address": "6PockCsoXZWUfteUASsLkW7LpPVEPj8nXhB1B3ujpump",
+    "name": "HASHCASH",
+    "symbol": "HASH",
+    "imageUrl": "https://assets.geckoterminal.com/0a6xno4sq7w0hzuxrhombk4k8ay4"
+  },
+  "pools": [
+    {
+      "address": "hy86iYYyZyN5o2JuwcWacNj6bCnDVbmed2H75pVsdBQ",
+      "dex": "pumpswap",
+      "name": "HASH / SOL",
+      "reserveUsd": 1296.3874,
+      "baseTokenAddress": "6PockCsoXZWUfteUASsLkW7LpPVEPj8nXhB1B3ujpump",
+      "createdAt": "2026-12-07T15:24:08Z"
+    },
+    {
+      "address": "Dshwa6vJinwkUD9GNkarAvANQYQehqoRg9QgNzS671wG",
+      "dex": "pump-fun",
+      "name": "HASH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6PockCsoXZWUfteUASsLkW7LpPVEPj8nXhB1B3ujpump",
+      "createdAt": "2026-12-07T15:23:02Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

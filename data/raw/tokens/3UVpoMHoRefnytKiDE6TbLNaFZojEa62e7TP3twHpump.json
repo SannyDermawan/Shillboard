@@ -1,0 +1,30 @@
+{
+  "address": "3UVpoMHoRefnytKiDE6TbLNaFZojEa62e7TP3twHpump",
+  "kind": "token",
+  "mint": "3UVpoMHoRefnytKiDE6TbLNaFZojEa62e7TP3twHpump",
+  "meta": {
+    "address": "3UVpoMHoRefnytKiDE6TbLNaFZojEa62e7TP3twHpump",
+    "name": "Forge",
+    "symbol": "Forge",
+    "imageUrl": "https://assets.geckoterminal.com/faezkd88td4gvmos2x01t0uqkjm0"
+  },
+  "pools": [
+    {
+      "address": "HKYH8ADJYMkLbhzV7LPyBojjLzPcAWwYBAinvNY74E82",
+      "dex": "pumpswap",
+      "name": "Forge / SOL",
+      "reserveUsd": 1065.8098,
+      "baseTokenAddress": "3UVpoMHoRefnytKiDE6TbLNaFZojEa62e7TP3twHpump",
+      "createdAt": "2026-12-02T21:27:50Z"
+    },
+    {
+      "address": "CgZ2jmJFdjpYgTE2eKD2GduqS7EQcDg9JkbYxfEyyk7M",
+      "dex": "pump-fun",
+      "name": "Forge / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3UVpoMHoRefnytKiDE6TbLNaFZojEa62e7TP3twHpump",
+      "createdAt": "2026-12-02T21:27:50Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

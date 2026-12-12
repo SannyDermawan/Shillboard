@@ -1,0 +1,30 @@
+{
+  "address": "4fPwnFyizRFxPnccWj1vG5Lvs2MVoonzAYvuemd1pump",
+  "kind": "token",
+  "mint": "4fPwnFyizRFxPnccWj1vG5Lvs2MVoonzAYvuemd1pump",
+  "meta": {
+    "address": "4fPwnFyizRFxPnccWj1vG5Lvs2MVoonzAYvuemd1pump",
+    "name": "hearsay",
+    "symbol": "hearsay",
+    "imageUrl": "https://assets.geckoterminal.com/82qieiirz1h53b4lwc7vscjywtx3"
+  },
+  "pools": [
+    {
+      "address": "A9owP9en6XPdGFjmMaVyC3a4X27vrmiJ5oMPWmyCGVgQ",
+      "dex": "pumpswap",
+      "name": "hearsay / SOL",
+      "reserveUsd": 1394.8216,
+      "baseTokenAddress": "4fPwnFyizRFxPnccWj1vG5Lvs2MVoonzAYvuemd1pump",
+      "createdAt": "2026-12-11T01:43:02Z"
+    },
+    {
+      "address": "BV4n2DXe9x6M4W5fnuvWHsgyYHQJkk4rhxJspS1x2nRr",
+      "dex": "pump-fun",
+      "name": "hearsay / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4fPwnFyizRFxPnccWj1vG5Lvs2MVoonzAYvuemd1pump",
+      "createdAt": "2026-12-11T01:42:30Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

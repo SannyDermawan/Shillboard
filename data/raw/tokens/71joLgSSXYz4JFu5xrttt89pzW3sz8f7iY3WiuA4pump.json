@@ -1,0 +1,38 @@
+{
+  "address": "71joLgSSXYz4JFu5xrttt89pzW3sz8f7iY3WiuA4pump",
+  "kind": "token",
+  "mint": "71joLgSSXYz4JFu5xrttt89pzW3sz8f7iY3WiuA4pump",
+  "meta": {
+    "address": "71joLgSSXYz4JFu5xrttt89pzW3sz8f7iY3WiuA4pump",
+    "name": "krakla",
+    "symbol": "krakla",
+    "imageUrl": "https://assets.geckoterminal.com/iosx36i1u6kp1e9gg1cneja12tlx"
+  },
+  "pools": [
+    {
+      "address": "81GT2sDnuTjq6bgFKQLv5B8B3HxuRuNYAczF4VF1adQi",
+      "dex": "pumpswap",
+      "name": "krakla / SOL",
+      "reserveUsd": 1311.6164,
+      "baseTokenAddress": "71joLgSSXYz4JFu5xrttt89pzW3sz8f7iY3WiuA4pump",
+      "createdAt": "2026-12-10T01:36:14Z"
+    },
+    {
+      "address": "3fipxyf3jKMimmJ76TXK5oaFabKVuiZH1Pwii2kEYWJe",
+      "dex": "meteora-dlmm-pro",
+      "name": "krakla / SOL",
+      "reserveUsd": 6.5099,
+      "baseTokenAddress": "71joLgSSXYz4JFu5xrttt89pzW3sz8f7iY3WiuA4pump",
+      "createdAt": "2026-12-10T01:40:17Z"
+    },
+    {
+      "address": "FUqr1R9VuyL7iM985uzP7HvjA5Dro5rJeeoqQeLknc6X",
+      "dex": "pump-fun",
+      "name": "krakla / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "71joLgSSXYz4JFu5xrttt89pzW3sz8f7iY3WiuA4pump",
+      "createdAt": "2026-12-10T01:35:54Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

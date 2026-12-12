@@ -1,0 +1,30 @@
+{
+  "address": "7Y6QNhQ2FxL6JEqZHooqgkXQubeQNC6N9emJxytdWp65",
+  "kind": "token",
+  "mint": "7Y6QNhQ2FxL6JEqZHooqgkXQubeQNC6N9emJxytdWp65",
+  "meta": {
+    "address": "7Y6QNhQ2FxL6JEqZHooqgkXQubeQNC6N9emJxytdWp65",
+    "name": "Raydium Dog",
+    "symbol": "RAYDOG",
+    "imageUrl": "https://assets.geckoterminal.com/3nwtteajkvmh2urioqc9xfd4e6xb"
+  },
+  "pools": [
+    {
+      "address": "418SZdubR5aMHJaGr88yda1QGeJw7pMAw5evXAra7epo",
+      "dex": "raydium",
+      "name": "RAY / RAYDOG",
+      "reserveUsd": 3224.9099,
+      "baseTokenAddress": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+      "createdAt": "2026-11-01T17:42:05Z"
+    },
+    {
+      "address": "3h8d6M9rpiu65wQ5vfHcpNPsPipfsMaqFtxCKJwg2xby",
+      "dex": "raydium-launchlab",
+      "name": "RAYDOG / RAY",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7Y6QNhQ2FxL6JEqZHooqgkXQubeQNC6N9emJxytdWp65",
+      "createdAt": "2026-10-28T19:34:16Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

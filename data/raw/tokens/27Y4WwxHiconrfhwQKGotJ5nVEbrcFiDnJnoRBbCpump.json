@@ -1,0 +1,38 @@
+{
+  "address": "27Y4WwxHiconrfhwQKGotJ5nVEbrcFiDnJnoRBbCpump",
+  "kind": "token",
+  "mint": "27Y4WwxHiconrfhwQKGotJ5nVEbrcFiDnJnoRBbCpump",
+  "meta": {
+    "address": "27Y4WwxHiconrfhwQKGotJ5nVEbrcFiDnJnoRBbCpump",
+    "name": "tism",
+    "symbol": "tism",
+    "imageUrl": "https://assets.geckoterminal.com/12gwnp8lfxtyackvifzvr5aug7ry"
+  },
+  "pools": [
+    {
+      "address": "9A8VehaQLjA9BGAfM5kuVjEM7ZZuCkb8SaYwjD7N3ngb",
+      "dex": "pumpswap",
+      "name": "tism / SOL",
+      "reserveUsd": 1766.9931,
+      "baseTokenAddress": "27Y4WwxHiconrfhwQKGotJ5nVEbrcFiDnJnoRBbCpump",
+      "createdAt": "2026-11-04T21:05:14Z"
+    },
+    {
+      "address": "6nJnVxBdNJ483VnibzMh36mNsyMkPX5qeVMEpxocfC9p",
+      "dex": "meteora-damm-v2",
+      "name": "tism / LPPP",
+      "reserveUsd": 5.7144,
+      "baseTokenAddress": "27Y4WwxHiconrfhwQKGotJ5nVEbrcFiDnJnoRBbCpump",
+      "createdAt": "2026-11-04T21:18:05Z"
+    },
+    {
+      "address": "J647Ag38Yau4PNRDw9ZMCtbVc2ZURSFPR8Ag2oQVYdWy",
+      "dex": "pump-fun",
+      "name": "tism / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "27Y4WwxHiconrfhwQKGotJ5nVEbrcFiDnJnoRBbCpump",
+      "createdAt": "2026-11-04T20:06:18Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

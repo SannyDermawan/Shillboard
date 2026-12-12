@@ -1,0 +1,54 @@
+{
+  "address": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+  "kind": "token",
+  "mint": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+  "meta": {
+    "address": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+    "name": "Bitcoin Pepe",
+    "symbol": "BITPE",
+    "imageUrl": "https://assets.geckoterminal.com/pkqjkzgi4vl3wwyfsjvjijsldzn6"
+  },
+  "pools": [
+    {
+      "address": "BMjsP7h1TerxAipU2sakiEw2T1NnriVhHYfSEK3CZ5Ds",
+      "dex": "pumpswap",
+      "name": "BITPE / SOL",
+      "reserveUsd": 1683.7174,
+      "baseTokenAddress": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+      "createdAt": "2026-12-10T17:50:14Z"
+    },
+    {
+      "address": "531GCxHKUaBtPGpi5G5MXB34jkZeypTyfhT2hnQqranm",
+      "dex": "meteora",
+      "name": "BITPE / SOL",
+      "reserveUsd": 72.2093,
+      "baseTokenAddress": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+      "createdAt": "2026-12-10T20:33:11Z"
+    },
+    {
+      "address": "EwJXmK6wZF3mh1iyqwc4pe18a7BnCtfj1L55BkwJuBZU",
+      "dex": "meteora-damm-v2",
+      "name": "PEPE / BITPE",
+      "reserveUsd": 0.2203,
+      "baseTokenAddress": "21Dt6Ne2tQ8wQ5j6G2zahtF1tskJqRmtSaaSwXjyBJVz",
+      "createdAt": "2026-12-11T04:35:54Z"
+    },
+    {
+      "address": "3A6EHKcZiaVQ7HvcoKdnWH4VDYjP2V7vTj3yWiuUTpFk",
+      "dex": "meteora-damm-v2",
+      "name": "BITPE / TRILLELON",
+      "reserveUsd": 1.02501283443706e-8,
+      "baseTokenAddress": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+      "createdAt": "2026-12-11T02:57:13Z"
+    },
+    {
+      "address": "DfaaPyMwZZMrr34K5YwtAK2bWEGyoWpQttXtiesUooJf",
+      "dex": "pump-fun",
+      "name": "BITPE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+      "createdAt": "2026-12-10T17:50:14Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

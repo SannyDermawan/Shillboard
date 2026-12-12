@@ -1,0 +1,38 @@
+{
+  "address": "GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn",
+  "kind": "token",
+  "mint": "GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn",
+  "meta": {
+    "address": "GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn",
+    "name": "Arcadia",
+    "symbol": "ARC",
+    "imageUrl": "https://assets.geckoterminal.com/ho9ow5vh6sqedpcguok5vlepb1ki"
+  },
+  "pools": [
+    {
+      "address": "J8essYfLxWH1RXST4w4NQZfnSr9tbMGVmBDokrhiAVZB",
+      "dex": "pumpswap",
+      "name": "ARC / SOL",
+      "reserveUsd": 1769.4129,
+      "baseTokenAddress": "GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn",
+      "createdAt": "2026-12-04T17:42:28Z"
+    },
+    {
+      "address": "7JPpY3V3NGTHPZqMy76DyqiXLFbobAU1HiPbmFQJHhBo",
+      "dex": "pump-fun",
+      "name": "PVE / ARC",
+      "reserveUsd": 691.3086,
+      "baseTokenAddress": "CfE9NRrsdKZUDk66to4tptiNafijsqN8MmXAojRvpump",
+      "createdAt": "2026-12-04T17:47:47Z"
+    },
+    {
+      "address": "3PdKjZ3UmW5urSFB3LwzbvQ4sB4R695nnQJJqzNoRjQo",
+      "dex": "pump-fun",
+      "name": "ARC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn",
+      "createdAt": "2026-12-04T17:04:19Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

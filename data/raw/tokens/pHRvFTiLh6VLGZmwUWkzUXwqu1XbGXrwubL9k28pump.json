@@ -1,0 +1,30 @@
+{
+  "address": "pHRvFTiLh6VLGZmwUWkzUXwqu1XbGXrwubL9k28pump",
+  "kind": "token",
+  "mint": "pHRvFTiLh6VLGZmwUWkzUXwqu1XbGXrwubL9k28pump",
+  "meta": {
+    "address": "pHRvFTiLh6VLGZmwUWkzUXwqu1XbGXrwubL9k28pump",
+    "name": "Post-Quantum Cat",
+    "symbol": "PQC",
+    "imageUrl": "https://assets.geckoterminal.com/1re0lou1hn5g5ydvboeg5voetz4t"
+  },
+  "pools": [
+    {
+      "address": "6EPGDuSnrSYfHXb7JMvXkDx4q1aoDWVbCkLvJo1dBLCS",
+      "dex": "pumpswap",
+      "name": "PQC / SOL",
+      "reserveUsd": 1110.6914,
+      "baseTokenAddress": "pHRvFTiLh6VLGZmwUWkzUXwqu1XbGXrwubL9k28pump",
+      "createdAt": "2026-12-10T17:54:47Z"
+    },
+    {
+      "address": "BfjC6MUrdbpgc8uRMRjgkmCaVLRpHsdKeQ2qdYVbr2Kt",
+      "dex": "pump-fun",
+      "name": "PQC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "pHRvFTiLh6VLGZmwUWkzUXwqu1XbGXrwubL9k28pump",
+      "createdAt": "2026-12-10T17:54:47Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,38 @@
+{
+  "address": "9z1qe6JnhwYQfu9qhAkGsZghKrpdiAdKH3NpErazpump",
+  "kind": "token",
+  "mint": "9z1qe6JnhwYQfu9qhAkGsZghKrpdiAdKH3NpErazpump",
+  "meta": {
+    "address": "9z1qe6JnhwYQfu9qhAkGsZghKrpdiAdKH3NpErazpump",
+    "name": "Qauntum Doge",
+    "symbol": "QDOGE",
+    "imageUrl": "https://assets.geckoterminal.com/tumr5ix6qiauqihu9gz6w5lxg50r"
+  },
+  "pools": [
+    {
+      "address": "B7J56j9imjnKZ1VUv9Y293NcjT4qRfy5hECVXK3ojC2F",
+      "dex": "meteora-damm-v2",
+      "name": "QDOGE / SOL",
+      "reserveUsd": 80.8487,
+      "baseTokenAddress": "9z1qe6JnhwYQfu9qhAkGsZghKrpdiAdKH3NpErazpump",
+      "createdAt": "2026-12-10T02:59:40Z"
+    },
+    {
+      "address": "8Us83SrP16muksEdnaaci7kEDLgTx5xxFz7V1axfTNY4",
+      "dex": "meteora-dlmm-pro",
+      "name": "QDOGE / SOL",
+      "reserveUsd": 0.0522,
+      "baseTokenAddress": "9z1qe6JnhwYQfu9qhAkGsZghKrpdiAdKH3NpErazpump",
+      "createdAt": "2026-12-10T04:11:02Z"
+    },
+    {
+      "address": "2nNbRwmC6iQTcWQkuPLZHnsRdwhFdJDPS4ZJ9p8ZJpWj",
+      "dex": "pump-fun",
+      "name": "QDOGE / QEPE",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9z1qe6JnhwYQfu9qhAkGsZghKrpdiAdKH3NpErazpump",
+      "createdAt": "2026-12-10T02:58:59Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

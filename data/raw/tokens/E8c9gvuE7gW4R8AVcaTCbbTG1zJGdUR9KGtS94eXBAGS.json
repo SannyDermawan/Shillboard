@@ -1,0 +1,46 @@
+{
+  "address": "E8c9gvuE7gW4R8AVcaTCbbTG1zJGdUR9KGtS94eXBAGS",
+  "kind": "token",
+  "mint": "E8c9gvuE7gW4R8AVcaTCbbTG1zJGdUR9KGtS94eXBAGS",
+  "meta": {
+    "address": "E8c9gvuE7gW4R8AVcaTCbbTG1zJGdUR9KGtS94eXBAGS",
+    "name": "The Roaring Kitty",
+    "symbol": "TRK",
+    "imageUrl": "https://assets.geckoterminal.com/jzbydbxssa5c43xzkm6g4vptu30f"
+  },
+  "pools": [
+    {
+      "address": "9KWqDDBnybNeDF56dR2ACkZEiz2aK6AnrWTjhnZLhtLC",
+      "dex": "meteora-damm-v2",
+      "name": "TRK / SOL",
+      "reserveUsd": 8411.6226,
+      "baseTokenAddress": "E8c9gvuE7gW4R8AVcaTCbbTG1zJGdUR9KGtS94eXBAGS",
+      "createdAt": "2026-10-30T18:21:46Z"
+    },
+    {
+      "address": "J2fAjLRtT7pt6PzaqgnUMWRHYZrdhbYnYkFKSZaq9SmR",
+      "dex": "meteora",
+      "name": "TRK / SOL",
+      "reserveUsd": 34.1117,
+      "baseTokenAddress": "E8c9gvuE7gW4R8AVcaTCbbTG1zJGdUR9KGtS94eXBAGS",
+      "createdAt": "2026-10-30T20:15:26Z"
+    },
+    {
+      "address": "3vhGzfWPtMFMoXBP64DQvkJcX8HmVoSbZx71obgNxoCL",
+      "dex": "meteora-damm-v2",
+      "name": "TRK / SOL",
+      "reserveUsd": 3.61428261339302e-7,
+      "baseTokenAddress": "E8c9gvuE7gW4R8AVcaTCbbTG1zJGdUR9KGtS94eXBAGS",
+      "createdAt": "2026-11-07T15:13:09Z"
+    },
+    {
+      "address": "Emv1UcEz2tXcGAAc5DeA1argu1j1TPTThLBMiEqceSvP",
+      "dex": "bags-fm",
+      "name": "TRK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E8c9gvuE7gW4R8AVcaTCbbTG1zJGdUR9KGtS94eXBAGS",
+      "createdAt": "2026-10-27T21:34:40Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,62 @@
+{
+  "address": "9622oMoEnGskyip8K4N5xSnw3T3vuaPf9U3mx6wNpump",
+  "kind": "token",
+  "mint": "9622oMoEnGskyip8K4N5xSnw3T3vuaPf9U3mx6wNpump",
+  "meta": {
+    "address": "9622oMoEnGskyip8K4N5xSnw3T3vuaPf9U3mx6wNpump",
+    "name": "Justice For Poppy",
+    "symbol": "Poppy",
+    "imageUrl": "https://assets.geckoterminal.com/y5cgtkkfpuy44pq7nfjznp9w5v1b"
+  },
+  "pools": [
+    {
+      "address": "6M831N7azxdkmGMhuA7wG1qGUoXQYo62qLKbMn3Hvsas",
+      "dex": "pumpswap",
+      "name": "Poppy / SOL",
+      "reserveUsd": 1864.014,
+      "baseTokenAddress": "9622oMoEnGskyip8K4N5xSnw3T3vuaPf9U3mx6wNpump",
+      "createdAt": "2026-12-08T18:07:52Z"
+    },
+    {
+      "address": "8tDnRGMcbKCC4hCGFJdVzn2uqXgoNkjPgoFZz8gy2snr",
+      "dex": "orca",
+      "name": "Poppy / USDC",
+      "reserveUsd": 76.2049,
+      "baseTokenAddress": "9622oMoEnGskyip8K4N5xSnw3T3vuaPf9U3mx6wNpump",
+      "createdAt": "2026-12-08T18:22:44Z"
+    },
+    {
+      "address": "5ii8uWTu8o7iCXXRWdz56HU8tyQuS3FXwEryG2Qqd4sz",
+      "dex": "orca",
+      "name": "Poppy / USDC",
+      "reserveUsd": 53.5328,
+      "baseTokenAddress": "9622oMoEnGskyip8K4N5xSnw3T3vuaPf9U3mx6wNpump",
+      "createdAt": "2026-12-08T18:31:24Z"
+    },
+    {
+      "address": "5Q6SYR6kYQ3mMzgzt7KnGxs4BGT3UWoChfUwvEVzdCMS",
+      "dex": "meteora",
+      "name": "Poppy / SOL",
+      "reserveUsd": 15.7252,
+      "baseTokenAddress": "9622oMoEnGskyip8K4N5xSnw3T3vuaPf9U3mx6wNpump",
+      "createdAt": "2026-12-08T18:23:48Z"
+    },
+    {
+      "address": "pmSVHqgVH4pcdoyv3rQYw8xeVTCRKEk9fN4LsdFDQvD",
+      "dex": "meteora-dlmm-pro",
+      "name": "Poppy / SOL",
+      "reserveUsd": 3.0172,
+      "baseTokenAddress": "9622oMoEnGskyip8K4N5xSnw3T3vuaPf9U3mx6wNpump",
+      "createdAt": "2026-12-08T18:18:24Z"
+    },
+    {
+      "address": "DqArDahRHQvsKUZ8W8Jfk8piVXX3HyrBAmhwiT41YoFf",
+      "dex": "pump-fun",
+      "name": "Poppy / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9622oMoEnGskyip8K4N5xSnw3T3vuaPf9U3mx6wNpump",
+      "createdAt": "2026-12-08T18:06:56Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

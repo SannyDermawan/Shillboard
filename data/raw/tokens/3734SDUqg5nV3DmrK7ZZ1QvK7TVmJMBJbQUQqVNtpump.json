@@ -1,0 +1,30 @@
+{
+  "address": "3734SDUqg5nV3DmrK7ZZ1QvK7TVmJMBJbQUQqVNtpump",
+  "kind": "token",
+  "mint": "3734SDUqg5nV3DmrK7ZZ1QvK7TVmJMBJbQUQqVNtpump",
+  "meta": {
+    "address": "3734SDUqg5nV3DmrK7ZZ1QvK7TVmJMBJbQUQqVNtpump",
+    "name": "SOLVET",
+    "symbol": "SOLVET",
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/102179815/large/v3u85dlvkxmw1trn74ueskhtpv43.?1793164241"
+  },
+  "pools": [
+    {
+      "address": "56g7AudCWMkQfsHovShC8aHL4kXLG7rsDjmxS5qHyDjK",
+      "dex": "pump-fun",
+      "name": "SOLVET / SOL",
+      "reserveUsd": 8654.2601,
+      "baseTokenAddress": "3734SDUqg5nV3DmrK7ZZ1QvK7TVmJMBJbQUQqVNtpump",
+      "createdAt": "2026-10-26T04:48:25Z"
+    },
+    {
+      "address": "7BnDfu2QLJo6nFvPiGdGVGoVEEJdRrYgAxD4N7qyA945",
+      "dex": "pumpswap",
+      "name": "SOLVET / SOL",
+      "reserveUsd": 2037.5702,
+      "baseTokenAddress": "3734SDUqg5nV3DmrK7ZZ1QvK7TVmJMBJbQUQqVNtpump",
+      "createdAt": "2026-10-26T18:41:38Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

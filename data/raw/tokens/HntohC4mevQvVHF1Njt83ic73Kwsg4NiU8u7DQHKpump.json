@@ -1,0 +1,30 @@
+{
+  "address": "HntohC4mevQvVHF1Njt83ic73Kwsg4NiU8u7DQHKpump",
+  "kind": "token",
+  "mint": "HntohC4mevQvVHF1Njt83ic73Kwsg4NiU8u7DQHKpump",
+  "meta": {
+    "address": "HntohC4mevQvVHF1Njt83ic73Kwsg4NiU8u7DQHKpump",
+    "name": "股票",
+    "symbol": "股票",
+    "imageUrl": "https://assets.geckoterminal.com/mlzz8pzef9m7w8rgtuhsvut4lb0f"
+  },
+  "pools": [
+    {
+      "address": "5HvDKxUnCXMkC8EQx3vkpjZEh8RiUfFeHSGwsbfyeyGB",
+      "dex": "pump-fun",
+      "name": "股票 / SOL",
+      "reserveUsd": 7791.7932,
+      "baseTokenAddress": "HntohC4mevQvVHF1Njt83ic73Kwsg4NiU8u7DQHKpump",
+      "createdAt": "2026-10-31T10:04:35Z"
+    },
+    {
+      "address": "3mrXkwYTWUxSmNyKyy1GYBfZjPZrNJvtwAwWbG4CLeBd",
+      "dex": "pumpswap",
+      "name": "股票 / SOL",
+      "reserveUsd": 1383.8241,
+      "baseTokenAddress": "HntohC4mevQvVHF1Njt83ic73Kwsg4NiU8u7DQHKpump",
+      "createdAt": "2026-10-31T10:22:57Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

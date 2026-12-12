@@ -1,0 +1,46 @@
+{
+  "address": "Ch8cTQfV9qtp6HyYcFMbbx85FF5W3JxVYrb3fo9Tpump",
+  "kind": "token",
+  "mint": "Ch8cTQfV9qtp6HyYcFMbbx85FF5W3JxVYrb3fo9Tpump",
+  "meta": {
+    "address": "Ch8cTQfV9qtp6HyYcFMbbx85FF5W3JxVYrb3fo9Tpump",
+    "name": "Muninn Network",
+    "symbol": "MUNINN",
+    "imageUrl": "https://assets.geckoterminal.com/tnyj2j4xnhgg8mkjxvvbmlfh4d7y"
+  },
+  "pools": [
+    {
+      "address": "AVm79whBoN1LbyXkbdG8YJehxQ69eorXiBqkY3fDX9Gz",
+      "dex": "pumpswap",
+      "name": "MUNINN / SOL",
+      "reserveUsd": 1332.4614,
+      "baseTokenAddress": "Ch8cTQfV9qtp6HyYcFMbbx85FF5W3JxVYrb3fo9Tpump",
+      "createdAt": "2026-10-31T15:41:01Z"
+    },
+    {
+      "address": "FidwBt4mNLnPv98ABLdHJrbq5MQQfSDHTDrcSmsB7QP5",
+      "dex": "pump-fun",
+      "name": "MUNINN / MUNINN",
+      "reserveUsd": 117.7088,
+      "baseTokenAddress": "FGcZ5iofJtWX3t8ks899Rw8Zg83xsYTigBtogAjKpump",
+      "createdAt": "2026-10-31T13:44:39Z"
+    },
+    {
+      "address": "4U8c3Q5vfXy3TXDduu17Uzhf8USvDh7AM9fr52C71vhx",
+      "dex": "pump-fun",
+      "name": "HUGINN / MUNINN",
+      "reserveUsd": 35.2418,
+      "baseTokenAddress": "2riqf2QQXFeL7noSpGifvKqZfjkschzJi2HXUeSnpump",
+      "createdAt": "2026-10-31T15:54:30Z"
+    },
+    {
+      "address": "4xQ3zWx7gdixiCNCuvvvmZhKnYzAzoq9LxxhezMHFJGK",
+      "dex": "pump-fun",
+      "name": "MUNINN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Ch8cTQfV9qtp6HyYcFMbbx85FF5W3JxVYrb3fo9Tpump",
+      "createdAt": "2026-10-31T13:02:30Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

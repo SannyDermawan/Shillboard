@@ -1,0 +1,38 @@
+{
+  "address": "BVV11QtdnKktVaznTovMWcxUygr4xPSVXJyaSCmtpump",
+  "kind": "token",
+  "mint": "BVV11QtdnKktVaznTovMWcxUygr4xPSVXJyaSCmtpump",
+  "meta": {
+    "address": "BVV11QtdnKktVaznTovMWcxUygr4xPSVXJyaSCmtpump",
+    "name": "greater-fool asset",
+    "symbol": "FOOL",
+    "imageUrl": "https://assets.geckoterminal.com/2j8bo3z5jqfujucqz7yf4hgsntiy"
+  },
+  "pools": [
+    {
+      "address": "99mYwu2syFqQ2BgHJddbtajikHGBKhGuYvAybMT9SUNo",
+      "dex": "pumpswap",
+      "name": "FOOL / SOL",
+      "reserveUsd": 1484.4552,
+      "baseTokenAddress": "BVV11QtdnKktVaznTovMWcxUygr4xPSVXJyaSCmtpump",
+      "createdAt": "2026-12-11T16:26:39Z"
+    },
+    {
+      "address": "8Mq5CToiCX4PQVaVeLErhosmiLz49YyKbsKpBFj7b4aP",
+      "dex": "meteora-damm-v2",
+      "name": "FOOL / SOL",
+      "reserveUsd": 0.00000136319670318164,
+      "baseTokenAddress": "BVV11QtdnKktVaznTovMWcxUygr4xPSVXJyaSCmtpump",
+      "createdAt": "2026-12-11T16:31:39Z"
+    },
+    {
+      "address": "CU6w6QZN6ER1t4JN7zjmxSdQGSPNqdCjDP1zf3ETTQ8Y",
+      "dex": "pump-fun",
+      "name": "FOOL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BVV11QtdnKktVaznTovMWcxUygr4xPSVXJyaSCmtpump",
+      "createdAt": "2026-12-11T16:25:50Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

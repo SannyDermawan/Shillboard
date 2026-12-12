@@ -1,0 +1,38 @@
+{
+  "address": "Fh9ud1oHLdyp8gZg2jZNDfzAmNkuiDRZr73Q2n2F2WVK",
+  "kind": "token",
+  "mint": "Fh9ud1oHLdyp8gZg2jZNDfzAmNkuiDRZr73Q2n2F2WVK",
+  "meta": {
+    "address": "Fh9ud1oHLdyp8gZg2jZNDfzAmNkuiDRZr73Q2n2F2WVK",
+    "name": "Secure Cat",
+    "symbol": "SCAT",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "D9iCrWqzpxhA59MFFVm7ACZsLSykNBKuq2iHbWnBKjBy",
+      "dex": "meteora-damm-v2",
+      "name": "SCAT / SOL",
+      "reserveUsd": 0.0114,
+      "baseTokenAddress": "Fh9ud1oHLdyp8gZg2jZNDfzAmNkuiDRZr73Q2n2F2WVK",
+      "createdAt": "2026-12-03T09:25:32Z"
+    },
+    {
+      "address": "A5d1GvgSv6tkBZfmLZjSHeV4LhJULbRtGHxZjsEDVxgu",
+      "dex": "pumpswap",
+      "name": "SCAT / SOL",
+      "reserveUsd": 0.0057,
+      "baseTokenAddress": "Fh9ud1oHLdyp8gZg2jZNDfzAmNkuiDRZr73Q2n2F2WVK",
+      "createdAt": "2026-12-03T09:25:32Z"
+    },
+    {
+      "address": "C4XuBen3G1mqsVZXQrVhk3Wu17R4fJmLdbocs4ZAse1U",
+      "dex": "meteora-dbc",
+      "name": "SCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Fh9ud1oHLdyp8gZg2jZNDfzAmNkuiDRZr73Q2n2F2WVK",
+      "createdAt": "2026-12-03T09:25:32Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

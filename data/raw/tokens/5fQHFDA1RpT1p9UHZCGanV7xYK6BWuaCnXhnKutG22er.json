@@ -1,0 +1,38 @@
+{
+  "address": "5fQHFDA1RpT1p9UHZCGanV7xYK6BWuaCnXhnKutG22er",
+  "kind": "token",
+  "mint": "5fQHFDA1RpT1p9UHZCGanV7xYK6BWuaCnXhnKutG22er",
+  "meta": {
+    "address": "5fQHFDA1RpT1p9UHZCGanV7xYK6BWuaCnXhnKutG22er",
+    "name": "Jordglob",
+    "symbol": "Jordglob",
+    "imageUrl": "https://assets.geckoterminal.com/qg57dnbbtqtqf1nng88zggfyu8l8"
+  },
+  "pools": [
+    {
+      "address": "A78pN3ooGVhFaxJeM1igzn2QMSATXzPu9d33WFHTLrfa",
+      "dex": "meteora-damm-v2",
+      "name": "Jordglob / SOL",
+      "reserveUsd": 1.9431,
+      "baseTokenAddress": "5fQHFDA1RpT1p9UHZCGanV7xYK6BWuaCnXhnKutG22er",
+      "createdAt": "2026-12-04T02:06:23Z"
+    },
+    {
+      "address": "9seF7bpF3GBTg5WYDh8cLJ1xpHTPwx4Ntd5Ap4tU4sbQ",
+      "dex": "pumpswap",
+      "name": "Jordglob / SOL",
+      "reserveUsd": 0.0059,
+      "baseTokenAddress": "5fQHFDA1RpT1p9UHZCGanV7xYK6BWuaCnXhnKutG22er",
+      "createdAt": "2026-12-04T02:06:32Z"
+    },
+    {
+      "address": "3VYVNs9Z1ZzwoohmGE5JULLEG22xcrMDQTisQ2Joy2nD",
+      "dex": "meteora-dbc",
+      "name": "Jordglob / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5fQHFDA1RpT1p9UHZCGanV7xYK6BWuaCnXhnKutG22er",
+      "createdAt": "2026-12-04T02:06:23Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

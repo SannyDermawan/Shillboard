@@ -1,0 +1,38 @@
+{
+  "address": "HsXo7d9bFQZTbhAquXJBmykCJoPnzZVnx92GNrZTpump",
+  "kind": "token",
+  "mint": "HsXo7d9bFQZTbhAquXJBmykCJoPnzZVnx92GNrZTpump",
+  "meta": {
+    "address": "HsXo7d9bFQZTbhAquXJBmykCJoPnzZVnx92GNrZTpump",
+    "name": "PEPEMUSI",
+    "symbol": "PMUSI",
+    "imageUrl": "https://assets.geckoterminal.com/lnl10mepdsbaonwho6v199i0yleb"
+  },
+  "pools": [
+    {
+      "address": "3iFoRSqGPfgPPvQhoZKbewjarfm7uPUqKeuuvf6LKZPo",
+      "dex": "pumpswap",
+      "name": "PMUSI / SOL",
+      "reserveUsd": 1663.6714,
+      "baseTokenAddress": "HsXo7d9bFQZTbhAquXJBmykCJoPnzZVnx92GNrZTpump",
+      "createdAt": "2026-11-08T10:40:58Z"
+    },
+    {
+      "address": "HF5oNPjF3aCgyVm65KTGVqD7YnyqfJ7PdwmTUoRL5qUQ",
+      "dex": "meteora",
+      "name": "PMUSI / SOL",
+      "reserveUsd": 352.3067,
+      "baseTokenAddress": "HsXo7d9bFQZTbhAquXJBmykCJoPnzZVnx92GNrZTpump",
+      "createdAt": "2026-11-08T11:06:02Z"
+    },
+    {
+      "address": "GWTHxx5D579CPEtDuc1fv6y9TVMWHLZ69DZCE6rSyQ93",
+      "dex": "pump-fun",
+      "name": "PMUSI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HsXo7d9bFQZTbhAquXJBmykCJoPnzZVnx92GNrZTpump",
+      "createdAt": "2026-11-08T10:40:58Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

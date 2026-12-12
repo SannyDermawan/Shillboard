@@ -1,0 +1,38 @@
+{
+  "address": "BAHxmmtqdoet3qLAeCTxc1wPeSdjBtBmu51iceRhizod",
+  "kind": "token",
+  "mint": "BAHxmmtqdoet3qLAeCTxc1wPeSdjBtBmu51iceRhizod",
+  "meta": {
+    "address": "BAHxmmtqdoet3qLAeCTxc1wPeSdjBtBmu51iceRhizod",
+    "name": "STONKE",
+    "symbol": "STONKE",
+    "imageUrl": "https://assets.geckoterminal.com/p4b1g5obg7eo0bhoua0u7kp7pnkw"
+  },
+  "pools": [
+    {
+      "address": "6JQ1NzcyVV39m8VbHQecgNYcaCVAbhwBuNkfA2gp6DGv",
+      "dex": "raydium",
+      "name": "STONK / STONKE",
+      "reserveUsd": 15726.4621,
+      "baseTokenAddress": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "createdAt": "2026-12-10T16:21:59Z"
+    },
+    {
+      "address": "2SdxKXo3Cs2RXHA4Nf5vzWAHwdCvikbwuMkhJbeKVMiW",
+      "dex": "meteora-damm-v2",
+      "name": "STONKE / SOL",
+      "reserveUsd": 2.83430150954114e-7,
+      "baseTokenAddress": "BAHxmmtqdoet3qLAeCTxc1wPeSdjBtBmu51iceRhizod",
+      "createdAt": "2026-12-10T16:28:50Z"
+    },
+    {
+      "address": "2aLYDw8M3j5tCzgZaQXr1favVRSvihh8gUwfWSRCTyNV",
+      "dex": "stonkfun",
+      "name": "STONKE / STONK",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BAHxmmtqdoet3qLAeCTxc1wPeSdjBtBmu51iceRhizod",
+      "createdAt": "2026-12-10T16:21:49Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

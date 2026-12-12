@@ -1,0 +1,46 @@
+{
+  "address": "22QLkaa8ojmW2gq681VTAAeVKPMHwk4w56CVzXCNpump",
+  "kind": "token",
+  "mint": "22QLkaa8ojmW2gq681VTAAeVKPMHwk4w56CVzXCNpump",
+  "meta": {
+    "address": "22QLkaa8ojmW2gq681VTAAeVKPMHwk4w56CVzXCNpump",
+    "name": "Snowfall",
+    "symbol": "SNOWFALL",
+    "imageUrl": "https://assets.geckoterminal.com/4noogjd8temyd0s1wgd0kcez5xwk"
+  },
+  "pools": [
+    {
+      "address": "5g4VqvwQkthhaqKLZeL7JzUkvxSKRXoVncozyB1c9797",
+      "dex": "pumpswap",
+      "name": "SNOWFALL / SOL",
+      "reserveUsd": 6359.2911,
+      "baseTokenAddress": "22QLkaa8ojmW2gq681VTAAeVKPMHwk4w56CVzXCNpump",
+      "createdAt": "2026-12-02T20:35:50Z"
+    },
+    {
+      "address": "5U62PhyJGmra3Awhoyq4WBt6J5FGLrofHwKQcyCMTGHL",
+      "dex": "pump-fun",
+      "name": "SNOWBALL / SNOWFALL",
+      "reserveUsd": 2120.18,
+      "baseTokenAddress": "2YwsnqcgvTb3ET1EeLSW4UMoHNndF6sWVNmsnURWUGFa",
+      "createdAt": "2026-12-03T02:58:15Z"
+    },
+    {
+      "address": "tmjuKEKFsXDDbbd3yVE2awjYyqM6vDxNtyi7uk5KheN",
+      "dex": "meteora",
+      "name": "SNOWFALL / SOL",
+      "reserveUsd": 64.7331,
+      "baseTokenAddress": "22QLkaa8ojmW2gq681VTAAeVKPMHwk4w56CVzXCNpump",
+      "createdAt": "2026-12-02T20:39:21Z"
+    },
+    {
+      "address": "DaxFpbK57EgVTgTMruwJWq7KH29RK5CTpSzv7owhy8DN",
+      "dex": "pump-fun",
+      "name": "SNOWFALL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "22QLkaa8ojmW2gq681VTAAeVKPMHwk4w56CVzXCNpump",
+      "createdAt": "2026-12-02T20:35:31Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

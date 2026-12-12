@@ -1,0 +1,30 @@
+{
+  "address": "74xFKmxYk33yFdnWHh6VbKECnBw2cEhEa1dBqnmDHPNX",
+  "kind": "token",
+  "mint": "74xFKmxYk33yFdnWHh6VbKECnBw2cEhEa1dBqnmDHPNX",
+  "meta": {
+    "address": "74xFKmxYk33yFdnWHh6VbKECnBw2cEhEa1dBqnmDHPNX",
+    "name": "Grand Theft Auto Dollars",
+    "symbol": "GTA$",
+    "imageUrl": "https://assets.geckoterminal.com/1raq1gj2npzym8uxfqi9ll2u8i54"
+  },
+  "pools": [
+    {
+      "address": "GWGRKCsGjmx8uD6rRm7T16LGv3g7sBXyJKnR54W7HhyE",
+      "dex": "meteora-damm-v2",
+      "name": "GTA$ / SOL",
+      "reserveUsd": 3.26016112848675e-7,
+      "baseTokenAddress": "74xFKmxYk33yFdnWHh6VbKECnBw2cEhEa1dBqnmDHPNX",
+      "createdAt": "2026-11-11T17:08:21Z"
+    },
+    {
+      "address": "5u88W3q1383XqWCtqjjPaRpwJghbEN5yh8QhhDCw3qCL",
+      "dex": "pump-fun",
+      "name": "GTA$ / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "74xFKmxYk33yFdnWHh6VbKECnBw2cEhEa1dBqnmDHPNX",
+      "createdAt": "2026-11-03T17:52:08Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

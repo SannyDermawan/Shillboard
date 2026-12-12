@@ -1,0 +1,38 @@
+{
+  "address": "4LRJpvds12k36z9Uep1YaBwnzuNzhPVdm56Lkcx7RTRe",
+  "kind": "token",
+  "mint": "4LRJpvds12k36z9Uep1YaBwnzuNzhPVdm56Lkcx7RTRe",
+  "meta": {
+    "address": "4LRJpvds12k36z9Uep1YaBwnzuNzhPVdm56Lkcx7RTRe",
+    "name": "usebunker.fun",
+    "symbol": "bunker",
+    "imageUrl": "https://assets.geckoterminal.com/jl62bzlx45tlik4bvfuo14vwfbpq"
+  },
+  "pools": [
+    {
+      "address": "DeoyhNCNa7G93JZrZNuvuh4CgmJ4Gii8vneTDrkQQ34v",
+      "dex": "pumpswap",
+      "name": "bunker / SOL",
+      "reserveUsd": 1248.2416,
+      "baseTokenAddress": "4LRJpvds12k36z9Uep1YaBwnzuNzhPVdm56Lkcx7RTRe",
+      "createdAt": "2026-12-03T20:51:08Z"
+    },
+    {
+      "address": "FeruUHrn6gpQBdbpUtqUWsH7222Gukim99T1pdp1puZS",
+      "dex": "meteora-damm-v2",
+      "name": "bunker / SOL",
+      "reserveUsd": 0.00000113591267411121,
+      "baseTokenAddress": "4LRJpvds12k36z9Uep1YaBwnzuNzhPVdm56Lkcx7RTRe",
+      "createdAt": "2026-12-03T20:52:26Z"
+    },
+    {
+      "address": "AwLeWKCpMvj1MUL1xCK7A3xPQQ5g1p3mCNc2zmqG2c6d",
+      "dex": "pump-fun",
+      "name": "bunker / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4LRJpvds12k36z9Uep1YaBwnzuNzhPVdm56Lkcx7RTRe",
+      "createdAt": "2026-12-03T20:50:02Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "DH13TS4TWbiQfiFgdPQEKEo9QFH7jsegN58cyCfDpump",
+  "kind": "token",
+  "mint": "DH13TS4TWbiQfiFgdPQEKEo9QFH7jsegN58cyCfDpump",
+  "meta": {
+    "address": "DH13TS4TWbiQfiFgdPQEKEo9QFH7jsegN58cyCfDpump",
+    "name": "3D Damien",
+    "symbol": "DAMIEN",
+    "imageUrl": "https://assets.geckoterminal.com/7cdezioby0qv9ekury1l7k0ddgxm"
+  },
+  "pools": [
+    {
+      "address": "DL3hVexxvhtgd2s1DVgbguM1VWqZuLvZUpWXpm4TNBiM",
+      "dex": "pumpswap",
+      "name": "DAMIEN / SOL",
+      "reserveUsd": 1354.8836,
+      "baseTokenAddress": "DH13TS4TWbiQfiFgdPQEKEo9QFH7jsegN58cyCfDpump",
+      "createdAt": "2026-12-04T17:41:39Z"
+    },
+    {
+      "address": "EqbqPwyHdVcaKgqgn3uA259vLmgbdcAVb2NucSTfiNFG",
+      "dex": "pump-fun",
+      "name": "DAMIEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DH13TS4TWbiQfiFgdPQEKEo9QFH7jsegN58cyCfDpump",
+      "createdAt": "2026-12-04T17:41:39Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

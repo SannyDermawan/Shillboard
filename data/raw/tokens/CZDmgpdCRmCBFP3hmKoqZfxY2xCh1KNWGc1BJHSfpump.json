@@ -1,0 +1,62 @@
+{
+  "address": "CZDmgpdCRmCBFP3hmKoqZfxY2xCh1KNWGc1BJHSfpump",
+  "kind": "token",
+  "mint": "CZDmgpdCRmCBFP3hmKoqZfxY2xCh1KNWGc1BJHSfpump",
+  "meta": {
+    "address": "CZDmgpdCRmCBFP3hmKoqZfxY2xCh1KNWGc1BJHSfpump",
+    "name": "P=BQP",
+    "symbol": "P=BQP",
+    "imageUrl": "https://assets.geckoterminal.com/sio55u3yegf6aoqy40kp2qxzts8y"
+  },
+  "pools": [
+    {
+      "address": "EGyDKyDfJXxEzr22Mo488Lvk3pVvsjhe5N2jjLBqZZvu",
+      "dex": "pumpswap",
+      "name": "P=BQP / SOL",
+      "reserveUsd": 2567.3881,
+      "baseTokenAddress": "CZDmgpdCRmCBFP3hmKoqZfxY2xCh1KNWGc1BJHSfpump",
+      "createdAt": "2026-12-04T20:06:33Z"
+    },
+    {
+      "address": "4pyjp9vQET932CoYHaYhxGcCNESECkViv2E1CyYvQ5f4",
+      "dex": "pump-fun",
+      "name": "BQP=P / P=BQP",
+      "reserveUsd": 771.2021,
+      "baseTokenAddress": "9TwsX6XwA6mpDvutUYjQiJTdkLDFbRLGxHokSvuopump",
+      "createdAt": "2026-12-04T22:56:24Z"
+    },
+    {
+      "address": "AgczSNh6eB6bF4nEJsep2bRAHv2bepDQt9yzB5G7P6Md",
+      "dex": "meteora",
+      "name": "P=BQP / SOL",
+      "reserveUsd": 192.4409,
+      "baseTokenAddress": "CZDmgpdCRmCBFP3hmKoqZfxY2xCh1KNWGc1BJHSfpump",
+      "createdAt": "2026-12-04T20:41:40Z"
+    },
+    {
+      "address": "GwYhsfN5qnA2cgnZpfma4TdCTCH4XsSP4yzFeaYJF9o6",
+      "dex": "meteora-dlmm-pro",
+      "name": "P=BQP / SOL",
+      "reserveUsd": 0.0804,
+      "baseTokenAddress": "CZDmgpdCRmCBFP3hmKoqZfxY2xCh1KNWGc1BJHSfpump",
+      "createdAt": "2026-12-04T21:05:00Z"
+    },
+    {
+      "address": "8MNfLznynqYHZCAcBwVF4e2S4kVBR6TYgM7ixupuf5kh",
+      "dex": "meteora-damm-v2",
+      "name": "P=BQP / SOL",
+      "reserveUsd": 0.00000195162697721881,
+      "baseTokenAddress": "CZDmgpdCRmCBFP3hmKoqZfxY2xCh1KNWGc1BJHSfpump",
+      "createdAt": "2026-12-04T20:09:16Z"
+    },
+    {
+      "address": "2yF2U4vkURA7tz8Fr9QJ7b733n4z35bSCrxuDo44QSu4",
+      "dex": "pump-fun",
+      "name": "P=BQP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CZDmgpdCRmCBFP3hmKoqZfxY2xCh1KNWGc1BJHSfpump",
+      "createdAt": "2026-11-27T03:26:24Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "CLDUcbSJ9vdM5SB9aUfm7wa8SQWiHVcusfsxdvk2pump",
+  "kind": "token",
+  "mint": "CLDUcbSJ9vdM5SB9aUfm7wa8SQWiHVcusfsxdvk2pump",
+  "meta": {
+    "address": "CLDUcbSJ9vdM5SB9aUfm7wa8SQWiHVcusfsxdvk2pump",
+    "name": "Hasan Piker",
+    "symbol": "CHUD",
+    "imageUrl": "https://assets.geckoterminal.com/cf44ybvbyzw4kjgvndpwp4xouw53"
+  },
+  "pools": [
+    {
+      "address": "FX52kJ2oKM8sGjQDNjrTGgD6pNygWVEYiB4YkmJAd3dy",
+      "dex": "pumpswap",
+      "name": "CHUD / SOL",
+      "reserveUsd": 1273.9597,
+      "baseTokenAddress": "CLDUcbSJ9vdM5SB9aUfm7wa8SQWiHVcusfsxdvk2pump",
+      "createdAt": "2026-11-29T07:11:39Z"
+    },
+    {
+      "address": "9uX7yx5P5QJUnafL81m2u1jG1N6Ph66XGPW6nxyhQYfp",
+      "dex": "pump-fun",
+      "name": "CHUD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CLDUcbSJ9vdM5SB9aUfm7wa8SQWiHVcusfsxdvk2pump",
+      "createdAt": "2026-08-29T11:29:50Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

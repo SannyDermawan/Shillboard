@@ -1,0 +1,46 @@
+{
+  "address": "HricrxBN3QXC3SN5VLtNhaEzoGrYea5ZtaTxQDfKSTNK",
+  "kind": "token",
+  "mint": "HricrxBN3QXC3SN5VLtNhaEzoGrYea5ZtaTxQDfKSTNK",
+  "meta": {
+    "address": "HricrxBN3QXC3SN5VLtNhaEzoGrYea5ZtaTxQDfKSTNK",
+    "name": "Virtual Inu",
+    "symbol": "VI",
+    "imageUrl": "https://assets.geckoterminal.com/wlokv7vodq1isfill3kgebglzjcl"
+  },
+  "pools": [
+    {
+      "address": "EsmHygVBvekUdPa9iTWJgnXF9KG1tbXpE6nhvmxsH2xd",
+      "dex": "meteora",
+      "name": "VI / SOL",
+      "reserveUsd": 71776.0815,
+      "baseTokenAddress": "HricrxBN3QXC3SN5VLtNhaEzoGrYea5ZtaTxQDfKSTNK",
+      "createdAt": "2026-11-18T12:01:14Z"
+    },
+    {
+      "address": "Ghooj5bdSAuZQzUYq6BSn763Sp9dkUrHdbdrNyZTWQPN",
+      "dex": "raydium",
+      "name": "TTWO / VI",
+      "reserveUsd": 5799.5091,
+      "baseTokenAddress": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "createdAt": "2026-11-18T11:59:28Z"
+    },
+    {
+      "address": "14aMG2MZGarL5naDe7YBawVGsSJUwHHPpnVJgnm2d9bX",
+      "dex": "stonkfun",
+      "name": "VI / TTWO",
+      "reserveUsd": 15.5064,
+      "baseTokenAddress": "HricrxBN3QXC3SN5VLtNhaEzoGrYea5ZtaTxQDfKSTNK",
+      "createdAt": "2026-11-18T11:59:27Z"
+    },
+    {
+      "address": "KQ6qP9ikiP6oeDFxT9NqUYFVoDBvS4YYmsCgWqR11SU",
+      "dex": "meteora-damm-v2",
+      "name": "VI / SOL",
+      "reserveUsd": 7.46610385510466e-8,
+      "baseTokenAddress": "HricrxBN3QXC3SN5VLtNhaEzoGrYea5ZtaTxQDfKSTNK",
+      "createdAt": "2026-11-18T12:12:00Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

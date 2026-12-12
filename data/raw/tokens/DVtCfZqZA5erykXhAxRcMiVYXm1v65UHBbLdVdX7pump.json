@@ -1,0 +1,30 @@
+{
+  "address": "DVtCfZqZA5erykXhAxRcMiVYXm1v65UHBbLdVdX7pump",
+  "kind": "token",
+  "mint": "DVtCfZqZA5erykXhAxRcMiVYXm1v65UHBbLdVdX7pump",
+  "meta": {
+    "address": "DVtCfZqZA5erykXhAxRcMiVYXm1v65UHBbLdVdX7pump",
+    "name": "Ascend",
+    "symbol": "ASCEND",
+    "imageUrl": "https://assets.geckoterminal.com/yn9uo7m6c7fe33wizz26c26gvr7r"
+  },
+  "pools": [
+    {
+      "address": "4UCjt3nwnstsbBUJfb6Ld3yMmRHBqP8TUH7xZoD2KkgP",
+      "dex": "pumpswap",
+      "name": "ASCEND / SOL",
+      "reserveUsd": 3517.7372,
+      "baseTokenAddress": "DVtCfZqZA5erykXhAxRcMiVYXm1v65UHBbLdVdX7pump",
+      "createdAt": "2026-02-12T00:05:30Z"
+    },
+    {
+      "address": "2eU9iAi4bvw2Bo9F64Qk68kXBe6prKc6eVYfX9FMUPTN",
+      "dex": "pump-fun",
+      "name": "ASCEND / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DVtCfZqZA5erykXhAxRcMiVYXm1v65UHBbLdVdX7pump",
+      "createdAt": "2026-02-12T00:01:29Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

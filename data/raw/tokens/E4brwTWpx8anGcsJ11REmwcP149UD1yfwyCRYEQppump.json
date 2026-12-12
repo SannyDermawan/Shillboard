@@ -1,0 +1,38 @@
+{
+  "address": "E4brwTWpx8anGcsJ11REmwcP149UD1yfwyCRYEQppump",
+  "kind": "token",
+  "mint": "E4brwTWpx8anGcsJ11REmwcP149UD1yfwyCRYEQppump",
+  "meta": {
+    "address": "E4brwTWpx8anGcsJ11REmwcP149UD1yfwyCRYEQppump",
+    "name": "Against All Odds",
+    "symbol": "Aren",
+    "imageUrl": "https://assets.geckoterminal.com/w2hugh2eo55o471fxp5slk7zo0yj"
+  },
+  "pools": [
+    {
+      "address": "2nrp3b9VifsnDsRJxCFHYueNeEr35xs3kFkkiZ4mBedz",
+      "dex": "pump-fun",
+      "name": "Aren / SOL",
+      "reserveUsd": 7642.0081,
+      "baseTokenAddress": "E4brwTWpx8anGcsJ11REmwcP149UD1yfwyCRYEQppump",
+      "createdAt": "2026-11-04T17:55:24Z"
+    },
+    {
+      "address": "HYUuTFVjoeznQkKsPXyu4qnN318q9q53H5viehDpFoXp",
+      "dex": "pumpswap",
+      "name": "Aren / SOL",
+      "reserveUsd": 1382.8039,
+      "baseTokenAddress": "E4brwTWpx8anGcsJ11REmwcP149UD1yfwyCRYEQppump",
+      "createdAt": "2026-11-04T20:58:58Z"
+    },
+    {
+      "address": "Pz27JTQGvxgBDMWPC2c8zeHbCAGYZ2zMpEdcbGEtnLf",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / Aren",
+      "reserveUsd": 5.05010366442431e-10,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-11-04T21:12:28Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

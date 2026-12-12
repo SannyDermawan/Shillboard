@@ -1,0 +1,30 @@
+{
+  "address": "8qxaEvtbzDwqh6K5Lhm4YsH6jxHV7HtKtkgZWcvrpump",
+  "kind": "token",
+  "mint": "8qxaEvtbzDwqh6K5Lhm4YsH6jxHV7HtKtkgZWcvrpump",
+  "meta": {
+    "address": "8qxaEvtbzDwqh6K5Lhm4YsH6jxHV7HtKtkgZWcvrpump",
+    "name": "Permanent Time Off",
+    "symbol": "PTO",
+    "imageUrl": "https://assets.geckoterminal.com/odhv5u34vkl7hj1vfxjraqo0mse0"
+  },
+  "pools": [
+    {
+      "address": "B22bKYdkYbS1QkXF8iEAhYfwPy26x63Rwbjb1aHTuKtX",
+      "dex": "meteora-damm-v2",
+      "name": "PTO / SOL",
+      "reserveUsd": 1.3093,
+      "baseTokenAddress": "8qxaEvtbzDwqh6K5Lhm4YsH6jxHV7HtKtkgZWcvrpump",
+      "createdAt": "2026-11-25T19:51:23Z"
+    },
+    {
+      "address": "7etzmv6R9QT3kQtnfrKXywbk2BYphWUxwd8KyzoVXLG8",
+      "dex": "pump-fun",
+      "name": "PTO / jobcoin",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8qxaEvtbzDwqh6K5Lhm4YsH6jxHV7HtKtkgZWcvrpump",
+      "createdAt": "2026-11-25T19:42:07Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

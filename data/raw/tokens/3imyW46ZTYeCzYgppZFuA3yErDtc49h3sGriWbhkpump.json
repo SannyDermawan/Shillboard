@@ -1,0 +1,30 @@
+{
+  "address": "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump",
+  "kind": "token",
+  "mint": "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump",
+  "meta": {
+    "address": "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump",
+    "name": "Spartan",
+    "symbol": "SPRTN",
+    "imageUrl": "https://assets.geckoterminal.com/zt73zjkfqk8htwfmfi0u0wwg6q4e"
+  },
+  "pools": [
+    {
+      "address": "57JWMxDJAFpGv98cvffhLopkqA8HzEf3QFk7fPc6eLSo",
+      "dex": "pumpswap",
+      "name": "SPRTN / SOL",
+      "reserveUsd": 26185.8141,
+      "baseTokenAddress": "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump",
+      "createdAt": "2026-12-09T23:58:07Z"
+    },
+    {
+      "address": "6bvbAnCC3SRF4RgAiQsTeZsQdJVjev8Uo1yGoKiGNu5Y",
+      "dex": "pump-fun",
+      "name": "SPRTN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump",
+      "createdAt": "2026-12-09T23:57:32Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

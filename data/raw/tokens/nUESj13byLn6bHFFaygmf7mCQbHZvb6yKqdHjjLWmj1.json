@@ -1,0 +1,38 @@
+{
+  "address": "nUESj13byLn6bHFFaygmf7mCQbHZvb6yKqdHjjLWmj1",
+  "kind": "token",
+  "mint": "nUESj13byLn6bHFFaygmf7mCQbHZvb6yKqdHjjLWmj1",
+  "meta": {
+    "address": "nUESj13byLn6bHFFaygmf7mCQbHZvb6yKqdHjjLWmj1",
+    "name": "Artcoin",
+    "symbol": "ARTCOIN",
+    "imageUrl": "https://assets.geckoterminal.com/0mp6n8hsdcxrxixfpwdp6mzv994q"
+  },
+  "pools": [
+    {
+      "address": "7uUQep5GAarVygdXw1kuehLgRjbtkq1CPhzJrv4W1v3r",
+      "dex": "raydium",
+      "name": "ARTCOIN / SOL",
+      "reserveUsd": 13527.9471,
+      "baseTokenAddress": "nUESj13byLn6bHFFaygmf7mCQbHZvb6yKqdHjjLWmj1",
+      "createdAt": "2026-11-08T18:37:15Z"
+    },
+    {
+      "address": "6D33rF9ERea3iQuW3ZuNRacsnw6vee7pmS3PyFsnvAuN",
+      "dex": "meteora",
+      "name": "ARTCOIN / SOL",
+      "reserveUsd": 463.3666,
+      "baseTokenAddress": "nUESj13byLn6bHFFaygmf7mCQbHZvb6yKqdHjjLWmj1",
+      "createdAt": "2026-11-08T18:41:11Z"
+    },
+    {
+      "address": "FLoTY1ru6WCVEoc8P8KW62FuUF123j78yNBAqYcfHjTM",
+      "dex": "raydium-launchlab",
+      "name": "ARTCOIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "nUESj13byLn6bHFFaygmf7mCQbHZvb6yKqdHjjLWmj1",
+      "createdAt": "2026-11-08T18:26:24Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

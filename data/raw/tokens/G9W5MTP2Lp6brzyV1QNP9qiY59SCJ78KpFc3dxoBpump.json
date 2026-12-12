@@ -1,0 +1,30 @@
+{
+  "address": "G9W5MTP2Lp6brzyV1QNP9qiY59SCJ78KpFc3dxoBpump",
+  "kind": "token",
+  "mint": "G9W5MTP2Lp6brzyV1QNP9qiY59SCJ78KpFc3dxoBpump",
+  "meta": {
+    "address": "G9W5MTP2Lp6brzyV1QNP9qiY59SCJ78KpFc3dxoBpump",
+    "name": "UPDUCK",
+    "symbol": "UPDUCK",
+    "imageUrl": "https://assets.geckoterminal.com/c8grzvbos2n0t0es91ptojf1ba2w"
+  },
+  "pools": [
+    {
+      "address": "CCnd1qnthYWizxiwZCtdZKtRWKL1khsp24wBU5LDbkr4",
+      "dex": "pumpswap",
+      "name": "UPDUCK / SOL",
+      "reserveUsd": 1192.6018,
+      "baseTokenAddress": "G9W5MTP2Lp6brzyV1QNP9qiY59SCJ78KpFc3dxoBpump",
+      "createdAt": "2026-12-09T17:54:57Z"
+    },
+    {
+      "address": "Fz9EhRbuNaQwY6nCWEgguLYrDih1h3rTHndhVfUSmX2N",
+      "dex": "pump-fun",
+      "name": "UPDUCK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G9W5MTP2Lp6brzyV1QNP9qiY59SCJ78KpFc3dxoBpump",
+      "createdAt": "2026-12-09T17:54:57Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

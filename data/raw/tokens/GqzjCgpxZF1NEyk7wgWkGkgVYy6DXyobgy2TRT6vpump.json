@@ -1,0 +1,30 @@
+{
+  "address": "GqzjCgpxZF1NEyk7wgWkGkgVYy6DXyobgy2TRT6vpump",
+  "kind": "token",
+  "mint": "GqzjCgpxZF1NEyk7wgWkGkgVYy6DXyobgy2TRT6vpump",
+  "meta": {
+    "address": "GqzjCgpxZF1NEyk7wgWkGkgVYy6DXyobgy2TRT6vpump",
+    "name": "Sexy Onchain Lady",
+    "symbol": "SOL",
+    "imageUrl": "https://assets.geckoterminal.com/p3kxeekz3so7jsvm7ua1yvqdyxr1"
+  },
+  "pools": [
+    {
+      "address": "2KbzG3fxG3fKXiTMGxE53zTQmz7Xupohqqm84uv7ypFd",
+      "dex": "pumpswap",
+      "name": "SOL / SOL",
+      "reserveUsd": 1167.0382,
+      "baseTokenAddress": "GqzjCgpxZF1NEyk7wgWkGkgVYy6DXyobgy2TRT6vpump",
+      "createdAt": "2026-10-27T11:45:13Z"
+    },
+    {
+      "address": "GRcJwQqwe6keehxawSdycp3zGtupkVv2Pb1xY14Zz4ae",
+      "dex": "pump-fun",
+      "name": "SOL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GqzjCgpxZF1NEyk7wgWkGkgVYy6DXyobgy2TRT6vpump",
+      "createdAt": "2026-10-26T14:00:06Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

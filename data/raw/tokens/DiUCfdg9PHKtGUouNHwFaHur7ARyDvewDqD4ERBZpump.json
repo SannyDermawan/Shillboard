@@ -1,0 +1,38 @@
+{
+  "address": "DiUCfdg9PHKtGUouNHwFaHur7ARyDvewDqD4ERBZpump",
+  "kind": "token",
+  "mint": "DiUCfdg9PHKtGUouNHwFaHur7ARyDvewDqD4ERBZpump",
+  "meta": {
+    "address": "DiUCfdg9PHKtGUouNHwFaHur7ARyDvewDqD4ERBZpump",
+    "name": "The Next Apple",
+    "symbol": "TESLA ERA",
+    "imageUrl": "https://assets.geckoterminal.com/rfydueyjqbg8r4yeykzrueqxilaq"
+  },
+  "pools": [
+    {
+      "address": "At3jJZkWBc9fsFPdNWCN8ubJd2bNcSPc2XmHDPiZb4wH",
+      "dex": "pump-fun",
+      "name": "TESLA ERA / SOL",
+      "reserveUsd": 4851.3596,
+      "baseTokenAddress": "DiUCfdg9PHKtGUouNHwFaHur7ARyDvewDqD4ERBZpump",
+      "createdAt": "2026-12-11T15:24:28Z"
+    },
+    {
+      "address": "CtbGo6HAisxkycEDVQocEtnQNEW4r59CZMQTb3i8HvVS",
+      "dex": "pumpswap",
+      "name": "TESLA ERA / SOL",
+      "reserveUsd": 1157.8563,
+      "baseTokenAddress": "DiUCfdg9PHKtGUouNHwFaHur7ARyDvewDqD4ERBZpump",
+      "createdAt": "2026-12-11T16:01:07Z"
+    },
+    {
+      "address": "2HPrWyW8jh8hnswBV5Tuv6cFwMpfuwno1WvhSfvtbiRC",
+      "dex": "meteora-damm-v2",
+      "name": "TESLA ERA / SOL",
+      "reserveUsd": 5.10741346179201e-7,
+      "baseTokenAddress": "DiUCfdg9PHKtGUouNHwFaHur7ARyDvewDqD4ERBZpump",
+      "createdAt": "2026-12-11T16:08:20Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

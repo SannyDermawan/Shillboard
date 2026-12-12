@@ -1,0 +1,46 @@
+{
+  "address": "JDAEYyQswqJga9NmhmL7F2Ruf1CFa6iuS9Kvj8neSTNK",
+  "kind": "token",
+  "mint": "JDAEYyQswqJga9NmhmL7F2Ruf1CFa6iuS9Kvj8neSTNK",
+  "meta": {
+    "address": "JDAEYyQswqJga9NmhmL7F2Ruf1CFa6iuS9Kvj8neSTNK",
+    "name": "Stonker",
+    "symbol": "Stonker",
+    "imageUrl": "https://assets.geckoterminal.com/nqoca6w2hu3crtosj8bwc0vi98y0"
+  },
+  "pools": [
+    {
+      "address": "FRrAgMh8u1n19MgoW3SFLUQdbakg9yFb4qFigbEpuWaG",
+      "dex": "raydium",
+      "name": "STONK / Stonker",
+      "reserveUsd": 2394.8608,
+      "baseTokenAddress": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "createdAt": "2026-10-28T10:49:36Z"
+    },
+    {
+      "address": "3NV5P1Gd91QcLXBrdPyH1F8qAJhmZVhMYhLaWGZRvuKD",
+      "dex": "meteora",
+      "name": "Stonker / SOL",
+      "reserveUsd": 76.8905,
+      "baseTokenAddress": "JDAEYyQswqJga9NmhmL7F2Ruf1CFa6iuS9Kvj8neSTNK",
+      "createdAt": "2026-10-28T11:09:08Z"
+    },
+    {
+      "address": "4HaBy2BoqHRiPnqKYfacotJhUgqVQxmSXa3aq6Zff4rt",
+      "dex": "meteora-damm-v2",
+      "name": "Stonker / SOL",
+      "reserveUsd": 0.0000019472961732243,
+      "baseTokenAddress": "JDAEYyQswqJga9NmhmL7F2Ruf1CFa6iuS9Kvj8neSTNK",
+      "createdAt": "2026-10-28T10:53:13Z"
+    },
+    {
+      "address": "9NPjmxFbFFrkaB5P6HSpwQdR9xvwdRWS9fqNfS4me99Z",
+      "dex": "stonkfun",
+      "name": "Stonker / STONK",
+      "reserveUsd": 0,
+      "baseTokenAddress": "JDAEYyQswqJga9NmhmL7F2Ruf1CFa6iuS9Kvj8neSTNK",
+      "createdAt": "2026-10-28T10:41:32Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

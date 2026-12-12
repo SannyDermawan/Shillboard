@@ -1,0 +1,38 @@
+{
+  "address": "HGHJCdysTaaYDJKwwQ3UmcodCw9xjpfFDvcShVVBpump",
+  "kind": "token",
+  "mint": "HGHJCdysTaaYDJKwwQ3UmcodCw9xjpfFDvcShVVBpump",
+  "meta": {
+    "address": "HGHJCdysTaaYDJKwwQ3UmcodCw9xjpfFDvcShVVBpump",
+    "name": "sexcoin",
+    "symbol": "sexcoin",
+    "imageUrl": "https://assets.geckoterminal.com/809txqaict39fv66vjigh7045smr"
+  },
+  "pools": [
+    {
+      "address": "BqUTtDRnW1WBKfzRRySJVkXWj71T5q9VWhCjX6T2Yw6u",
+      "dex": "orca",
+      "name": "sexcoin / SOL",
+      "reserveUsd": 68.5985,
+      "baseTokenAddress": "HGHJCdysTaaYDJKwwQ3UmcodCw9xjpfFDvcShVVBpump",
+      "createdAt": "2026-11-22T15:55:43Z"
+    },
+    {
+      "address": "Z98zwMjnkHfqXswDcmp8SbSsHhaV2xDkTRBudkwUKQt",
+      "dex": "meteora-damm-v2",
+      "name": "sexcoin / SOL",
+      "reserveUsd": 4.44172304888539e-7,
+      "baseTokenAddress": "HGHJCdysTaaYDJKwwQ3UmcodCw9xjpfFDvcShVVBpump",
+      "createdAt": "2026-11-06T20:43:17Z"
+    },
+    {
+      "address": "DTp833J6zYdK7aHTDAooHYRLbSguwvg2mvBHKLHcEkB3",
+      "dex": "pump-fun",
+      "name": "sexcoin / Fapcoin",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HGHJCdysTaaYDJKwwQ3UmcodCw9xjpfFDvcShVVBpump",
+      "createdAt": "2026-11-06T20:35:50Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

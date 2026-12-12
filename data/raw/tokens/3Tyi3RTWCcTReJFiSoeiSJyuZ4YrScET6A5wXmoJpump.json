@@ -1,0 +1,70 @@
+{
+  "address": "3Tyi3RTWCcTReJFiSoeiSJyuZ4YrScET6A5wXmoJpump",
+  "kind": "token",
+  "mint": "3Tyi3RTWCcTReJFiSoeiSJyuZ4YrScET6A5wXmoJpump",
+  "meta": {
+    "address": "3Tyi3RTWCcTReJFiSoeiSJyuZ4YrScET6A5wXmoJpump",
+    "name": "Kindelia",
+    "symbol": "KNDL",
+    "imageUrl": "https://assets.geckoterminal.com/cl3jnrqx3bybo5krp29jdt92dvzd"
+  },
+  "pools": [
+    {
+      "address": "6L1LcfRHHNuCV2Hg7cYJgGGctTChwVJjda1KCVJW2y2S",
+      "dex": "pumpswap",
+      "name": "KNDL / SOL",
+      "reserveUsd": 1356.1494,
+      "baseTokenAddress": "3Tyi3RTWCcTReJFiSoeiSJyuZ4YrScET6A5wXmoJpump",
+      "createdAt": "2026-12-05T06:02:06Z"
+    },
+    {
+      "address": "4bXYiwHtWW27CXz58wefFhbVsgDNkmUmLArv8g9UrGdA",
+      "dex": "pump-fun",
+      "name": "K-CHAN / KNDL",
+      "reserveUsd": 912.1162,
+      "baseTokenAddress": "6qr8ab7GYiAPXGNJNmzKzsNae4FsVHGBfLKZK6rApump",
+      "createdAt": "2026-12-05T06:19:41Z"
+    },
+    {
+      "address": "EzDR9UP7DGrSuMvdchhbMM5rJpHj43HW29WinB6nYrJQ",
+      "dex": "pump-fun",
+      "name": "ppp / KNDL",
+      "reserveUsd": 314.4953,
+      "baseTokenAddress": "5y1xhxdm1FbcH2Q9wUrSm3JviifjNMyDzNT5erirpump",
+      "createdAt": "2026-12-05T06:09:04Z"
+    },
+    {
+      "address": "PePCXBkzkg7HJkSFieaFSfXsQCJbgPQzt14YoZuQhBC",
+      "dex": "pump-fun",
+      "name": "KCAT / KNDL",
+      "reserveUsd": 83.4056,
+      "baseTokenAddress": "6QhEyk7HhpQoDriaRUokHkGcPAaAcukE1PQxKYUPpump",
+      "createdAt": "2026-12-05T06:06:03Z"
+    },
+    {
+      "address": "UYRfYjAF8D4j9yG6p7trqq1TS8ZLucwGynmF9DdbGCM",
+      "dex": "pump-fun",
+      "name": "KCAT / KNDL",
+      "reserveUsd": 82.2724,
+      "baseTokenAddress": "9oPEx5ZSx6TE2AHD5jHJkED8LMBNbaWVRgj8WfdDpump",
+      "createdAt": "2026-12-05T06:06:18Z"
+    },
+    {
+      "address": "GbqeKjeeeEyCEfpzaoXktVzTn4PBdwxJL8ZVPKcgdsq1",
+      "dex": "meteora-damm-v2",
+      "name": "KNDL / SOL",
+      "reserveUsd": 0.00000110776490466121,
+      "baseTokenAddress": "3Tyi3RTWCcTReJFiSoeiSJyuZ4YrScET6A5wXmoJpump",
+      "createdAt": "2026-12-05T06:03:21Z"
+    },
+    {
+      "address": "FC2fZJdUTvE5fyuvbRVXb6gUUxAnvPDuEAowjirskpV2",
+      "dex": "pump-fun",
+      "name": "KNDL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3Tyi3RTWCcTReJFiSoeiSJyuZ4YrScET6A5wXmoJpump",
+      "createdAt": "2026-12-05T05:51:20Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

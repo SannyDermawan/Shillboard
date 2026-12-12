@@ -1,0 +1,30 @@
+{
+  "address": "5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump",
+  "kind": "token",
+  "mint": "5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump",
+  "meta": {
+    "address": "5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump",
+    "name": "dickdog",
+    "symbol": "dickdog",
+    "imageUrl": "https://assets.geckoterminal.com/0nrn6pxh5f3x1sub4awf0bx5gyyj"
+  },
+  "pools": [
+    {
+      "address": "J89aNyRYE4JAZNGS8SdQNCcrNmuqhE6zHtT3wtodxZZZ",
+      "dex": "pump-fun",
+      "name": "dickdog / SOL",
+      "reserveUsd": 5152.2114,
+      "baseTokenAddress": "5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump",
+      "createdAt": "2026-12-04T12:28:24Z"
+    },
+    {
+      "address": "CDY6yCYDcknjQikMNSrqtYGEs7cVPiqXaqaSyDsKwch3",
+      "dex": "pumpswap",
+      "name": "dickdog / SOL",
+      "reserveUsd": 1386.1268,
+      "baseTokenAddress": "5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump",
+      "createdAt": "2026-12-04T14:46:14Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

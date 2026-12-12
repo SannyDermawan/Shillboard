@@ -1,0 +1,30 @@
+{
+  "address": "FFECWRPTKViNTePwc8Rvuz95ExrfZbptKXe9jXK3pump",
+  "kind": "token",
+  "mint": "FFECWRPTKViNTePwc8Rvuz95ExrfZbptKXe9jXK3pump",
+  "meta": {
+    "address": "FFECWRPTKViNTePwc8Rvuz95ExrfZbptKXe9jXK3pump",
+    "name": "Quantum Claudia",
+    "symbol": "Qlaudia",
+    "imageUrl": "https://assets.geckoterminal.com/y6am1wkwcqz6ihh6lj0n1w48weuv"
+  },
+  "pools": [
+    {
+      "address": "9d3msSjedf889AHoeYy8AuTGhG3YTYNaPPNbNJ5t9a3q",
+      "dex": "pumpswap",
+      "name": "Qlaudia / SOL",
+      "reserveUsd": 1213.217,
+      "baseTokenAddress": "FFECWRPTKViNTePwc8Rvuz95ExrfZbptKXe9jXK3pump",
+      "createdAt": "2026-12-03T19:10:29Z"
+    },
+    {
+      "address": "ACL5f3A7XwGZtR6UQAsoFeWhA6ASRGuGqox9ncv8N6Y5",
+      "dex": "pump-fun",
+      "name": "Qlaudia / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FFECWRPTKViNTePwc8Rvuz95ExrfZbptKXe9jXK3pump",
+      "createdAt": "2026-12-03T18:48:09Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

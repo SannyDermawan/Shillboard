@@ -1,0 +1,54 @@
+{
+  "address": "6wwwcmBGNFRg29yPQUKy9nuZBmPKDs5dRdAyRW8Rpump",
+  "kind": "token",
+  "mint": "6wwwcmBGNFRg29yPQUKy9nuZBmPKDs5dRdAyRW8Rpump",
+  "meta": {
+    "address": "6wwwcmBGNFRg29yPQUKy9nuZBmPKDs5dRdAyRW8Rpump",
+    "name": "PUMP CHAIN",
+    "symbol": "CHAIN",
+    "imageUrl": "https://assets.geckoterminal.com/soj6lv036x1754j08f1y8bfewo8o"
+  },
+  "pools": [
+    {
+      "address": "jRpAmXgtsKCQUxt7NV76mAFUJuCXJ32uAjjPyWRhMqQ",
+      "dex": "pumpswap",
+      "name": "CHAIN / PUMP",
+      "reserveUsd": 2755.1748,
+      "baseTokenAddress": "6wwwcmBGNFRg29yPQUKy9nuZBmPKDs5dRdAyRW8Rpump",
+      "createdAt": "2026-12-04T16:00:45Z"
+    },
+    {
+      "address": "Ge8yGhRevNZTQrrXtRmMrcdMED5R7GCwQg9uWuJ3MEVw",
+      "dex": "pump-fun",
+      "name": "PROPE / CHAIN",
+      "reserveUsd": 1624.0711,
+      "baseTokenAddress": "BhHzaC5cMWA4rNEReogooY8JD2TCX9YjLhn7hGXBpump",
+      "createdAt": "2026-12-04T17:23:28Z"
+    },
+    {
+      "address": "2TAMEZzr1HWxmTDoH4k81of72C7TBEEU4KkPGC3Wgdnp",
+      "dex": "pump-fun",
+      "name": "CI / CHAIN",
+      "reserveUsd": 1361.8995,
+      "baseTokenAddress": "CTNXf8GeRKzP95QzoLys2mfmiruAU4V1nX51NCvDpump",
+      "createdAt": "2026-12-04T17:16:15Z"
+    },
+    {
+      "address": "2B3FzdryWM4kUAQiKLcwEnBrRqZhquDobUjC6ZD5aYgU",
+      "dex": "meteora-damm-v2",
+      "name": "CHAIN / SOL",
+      "reserveUsd": 2.25104180188864e-7,
+      "baseTokenAddress": "6wwwcmBGNFRg29yPQUKy9nuZBmPKDs5dRdAyRW8Rpump",
+      "createdAt": "2026-12-04T16:08:11Z"
+    },
+    {
+      "address": "EPj3CLXHHkRhJuaHc9SfrPbUBWhtn1Y7ixAQop6z1MmW",
+      "dex": "pump-fun",
+      "name": "CHAIN / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6wwwcmBGNFRg29yPQUKy9nuZBmPKDs5dRdAyRW8Rpump",
+      "createdAt": "2026-12-04T16:00:45Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

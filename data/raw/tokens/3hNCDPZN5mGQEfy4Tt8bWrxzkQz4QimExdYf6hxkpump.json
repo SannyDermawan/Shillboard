@@ -1,0 +1,30 @@
+{
+  "address": "3hNCDPZN5mGQEfy4Tt8bWrxzkQz4QimExdYf6hxkpump",
+  "kind": "token",
+  "mint": "3hNCDPZN5mGQEfy4Tt8bWrxzkQz4QimExdYf6hxkpump",
+  "meta": {
+    "address": "3hNCDPZN5mGQEfy4Tt8bWrxzkQz4QimExdYf6hxkpump",
+    "name": "SHRINCS",
+    "symbol": "SHRINCS",
+    "imageUrl": "https://assets.geckoterminal.com/6wfsvodkwkqkq4noz51du729ybr5"
+  },
+  "pools": [
+    {
+      "address": "CwVUFuRjSievZuwjtys4KBqqmP83qRExcpz5qMWGYWwz",
+      "dex": "pumpswap",
+      "name": "SHRINCS / WBTC",
+      "reserveUsd": 2874.1429,
+      "baseTokenAddress": "3hNCDPZN5mGQEfy4Tt8bWrxzkQz4QimExdYf6hxkpump",
+      "createdAt": "2026-12-03T22:50:21Z"
+    },
+    {
+      "address": "48oRTtNAWSFnKR2fGcvBFEDMXv2WedZzAMkhjxUegRx2",
+      "dex": "pump-fun",
+      "name": "SHRINCS / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3hNCDPZN5mGQEfy4Tt8bWrxzkQz4QimExdYf6hxkpump",
+      "createdAt": "2026-11-19T20:47:30Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

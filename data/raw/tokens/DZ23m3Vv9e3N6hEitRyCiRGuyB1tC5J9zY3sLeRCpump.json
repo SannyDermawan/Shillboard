@@ -1,0 +1,30 @@
+{
+  "address": "DZ23m3Vv9e3N6hEitRyCiRGuyB1tC5J9zY3sLeRCpump",
+  "kind": "token",
+  "mint": "DZ23m3Vv9e3N6hEitRyCiRGuyB1tC5J9zY3sLeRCpump",
+  "meta": {
+    "address": "DZ23m3Vv9e3N6hEitRyCiRGuyB1tC5J9zY3sLeRCpump",
+    "name": "The Quantum",
+    "symbol": "MUSK",
+    "imageUrl": "https://assets.geckoterminal.com/croowy74fabi6qtcl9uzgpj76xxd"
+  },
+  "pools": [
+    {
+      "address": "FfmS3QHCcB5eYhknodymPiA8fr9RpKqHp8ruBYX5o9N7",
+      "dex": "pumpswap",
+      "name": "MUSK / SOL",
+      "reserveUsd": 1251.3467,
+      "baseTokenAddress": "DZ23m3Vv9e3N6hEitRyCiRGuyB1tC5J9zY3sLeRCpump",
+      "createdAt": "2026-12-04T11:50:32Z"
+    },
+    {
+      "address": "D8DzJouNXMcbzPMDdq4zLuR15Hb1anS3X1MryVmsYo3y",
+      "dex": "pump-fun",
+      "name": "MUSK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DZ23m3Vv9e3N6hEitRyCiRGuyB1tC5J9zY3sLeRCpump",
+      "createdAt": "2026-12-04T11:50:32Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

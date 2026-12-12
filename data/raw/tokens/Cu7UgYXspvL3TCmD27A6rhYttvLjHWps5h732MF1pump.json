@@ -1,0 +1,30 @@
+{
+  "address": "Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump",
+  "kind": "token",
+  "mint": "Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump",
+  "meta": {
+    "address": "Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump",
+    "name": "Worthless Bitcoin",
+    "symbol": "WBTC",
+    "imageUrl": "https://assets.geckoterminal.com/jdslzuxmh5gcl9o9dwrgn6wusci8"
+  },
+  "pools": [
+    {
+      "address": "3Q3o4xEczKh6TuHwX86ouzjPM7JKNvw6TAd8wiBjuTKs",
+      "dex": "pumpswap",
+      "name": "WBTC / SOL",
+      "reserveUsd": 1404.2306,
+      "baseTokenAddress": "Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump",
+      "createdAt": "2026-12-06T21:58:59Z"
+    },
+    {
+      "address": "F6X9SJBGEYpU6yaxMPUo858ap8RK23KF7ViQDAvSLtbU",
+      "dex": "pump-fun",
+      "name": "WBTC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump",
+      "createdAt": "2026-12-06T21:58:59Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

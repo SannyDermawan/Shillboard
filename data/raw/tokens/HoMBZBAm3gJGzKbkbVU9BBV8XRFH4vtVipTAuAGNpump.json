@@ -1,0 +1,38 @@
+{
+  "address": "HoMBZBAm3gJGzKbkbVU9BBV8XRFH4vtVipTAuAGNpump",
+  "kind": "token",
+  "mint": "HoMBZBAm3gJGzKbkbVU9BBV8XRFH4vtVipTAuAGNpump",
+  "meta": {
+    "address": "HoMBZBAm3gJGzKbkbVU9BBV8XRFH4vtVipTAuAGNpump",
+    "name": "Aftershock",
+    "symbol": "Aftershock",
+    "imageUrl": "https://assets.geckoterminal.com/fn7okuw6jzh4y78ins5ibxe6u2k9"
+  },
+  "pools": [
+    {
+      "address": "6tNEguaYpc2TnEwzA3zCSJG2xS1Yo6VFVUh9T9wdsjBd",
+      "dex": "pumpswap",
+      "name": "Aftershock / SOL",
+      "reserveUsd": 3815.6843,
+      "baseTokenAddress": "HoMBZBAm3gJGzKbkbVU9BBV8XRFH4vtVipTAuAGNpump",
+      "createdAt": "2026-12-11T23:33:15Z"
+    },
+    {
+      "address": "FAYzkec3yobZjjKKHUgSbQeLBmhoeTq4cZ1Dq8hjGu3W",
+      "dex": "meteora-dlmm-pro",
+      "name": "Aftershock / SOL",
+      "reserveUsd": 124.3768,
+      "baseTokenAddress": "HoMBZBAm3gJGzKbkbVU9BBV8XRFH4vtVipTAuAGNpump",
+      "createdAt": "2026-12-11T23:37:53Z"
+    },
+    {
+      "address": "4HDPwwDXsC6a3nkmHhsHf6McusoaP8t4i23Ls6NzkUZQ",
+      "dex": "pump-fun",
+      "name": "Aftershock / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HoMBZBAm3gJGzKbkbVU9BBV8XRFH4vtVipTAuAGNpump",
+      "createdAt": "2026-12-11T23:27:50Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

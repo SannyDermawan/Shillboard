@@ -1,0 +1,38 @@
+{
+  "address": "Bd7mSgkiBbMs6jGG2651KXGnUNqFW89u5gTEMieppump",
+  "kind": "token",
+  "mint": "Bd7mSgkiBbMs6jGG2651KXGnUNqFW89u5gTEMieppump",
+  "meta": {
+    "address": "Bd7mSgkiBbMs6jGG2651KXGnUNqFW89u5gTEMieppump",
+    "name": "PIPITOAD",
+    "symbol": "PIPI",
+    "imageUrl": "https://assets.geckoterminal.com/oapuva8r4c0rrpco8x8peo9s4bq0"
+  },
+  "pools": [
+    {
+      "address": "CUqj4mAskZsDjh1naZL4XdV6XZdnPYs827TwJQu6xkg",
+      "dex": "meteora-damm-v2",
+      "name": "PIPI / SOL",
+      "reserveUsd": 0.00000275926868754535,
+      "baseTokenAddress": "Bd7mSgkiBbMs6jGG2651KXGnUNqFW89u5gTEMieppump",
+      "createdAt": "2026-11-19T18:04:27Z"
+    },
+    {
+      "address": "kb883CC2QDJnC8q2fmhDiQncgVtoxbpwcQEYz4Z2t6b",
+      "dex": "meteora-damm-v2",
+      "name": "PIPI / SOL",
+      "reserveUsd": 5.92489027132668e-7,
+      "baseTokenAddress": "Bd7mSgkiBbMs6jGG2651KXGnUNqFW89u5gTEMieppump",
+      "createdAt": "2026-11-19T12:12:40Z"
+    },
+    {
+      "address": "9jKi2fWwGUxVuDdmW5goL39rtBvxy9LMvNfuzAquivH7",
+      "dex": "pump-fun",
+      "name": "PIPI / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Bd7mSgkiBbMs6jGG2651KXGnUNqFW89u5gTEMieppump",
+      "createdAt": "2026-11-19T11:58:08Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "7FTXtipUx2wjSSEwzAgHLRrKxEtJsEipX4qj4nfcpump",
+  "kind": "token",
+  "mint": "7FTXtipUx2wjSSEwzAgHLRrKxEtJsEipX4qj4nfcpump",
+  "meta": {
+    "address": "7FTXtipUx2wjSSEwzAgHLRrKxEtJsEipX4qj4nfcpump",
+    "name": "Musk’s Dense &amp; Intense",
+    "symbol": "MUSKDI",
+    "imageUrl": "https://assets.geckoterminal.com/0dnsmn6bldc2jlop5b2wfth0anut"
+  },
+  "pools": [
+    {
+      "address": "7AUVgfz82AVbDBnWCnXi5JYsSgFUcRVKautNkBVReidq",
+      "dex": "pumpswap",
+      "name": "MUSKDI / SOL",
+      "reserveUsd": 1149.9676,
+      "baseTokenAddress": "7FTXtipUx2wjSSEwzAgHLRrKxEtJsEipX4qj4nfcpump",
+      "createdAt": "2026-12-02T18:15:28Z"
+    },
+    {
+      "address": "GyV7wHpnbdKbKKvb55MWRCeDZzq3JMJQ6ku9k5gR5p38",
+      "dex": "pump-fun",
+      "name": "MUSKDI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7FTXtipUx2wjSSEwzAgHLRrKxEtJsEipX4qj4nfcpump",
+      "createdAt": "2026-12-02T17:20:04Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

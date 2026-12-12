@@ -1,0 +1,30 @@
+{
+  "address": "J44KjF1xApBk9E2uQkR8xv3kPnuCjLjMRGWmv1RFpump",
+  "kind": "token",
+  "mint": "J44KjF1xApBk9E2uQkR8xv3kPnuCjLjMRGWmv1RFpump",
+  "meta": {
+    "address": "J44KjF1xApBk9E2uQkR8xv3kPnuCjLjMRGWmv1RFpump",
+    "name": "Official Asteroid",
+    "symbol": "Asteroid",
+    "imageUrl": "https://assets.geckoterminal.com/t4lxvn1ls8ri8oz1b8v8sh6gf0sk"
+  },
+  "pools": [
+    {
+      "address": "5Thd6EQia1ojWiMBtQwqk3kRVey9mYFn9RS55grdmmXn",
+      "dex": "pumpswap",
+      "name": "Asteroid / SOL",
+      "reserveUsd": 1250.5703,
+      "baseTokenAddress": "J44KjF1xApBk9E2uQkR8xv3kPnuCjLjMRGWmv1RFpump",
+      "createdAt": "2026-12-11T01:30:48Z"
+    },
+    {
+      "address": "DEL8MSPYhmANVmibTDi8fYxYAJbtA5NciFvZv26vVGif",
+      "dex": "pump-fun",
+      "name": "Asteroid / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J44KjF1xApBk9E2uQkR8xv3kPnuCjLjMRGWmv1RFpump",
+      "createdAt": "2026-12-11T01:30:40Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

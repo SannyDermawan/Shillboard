@@ -1,0 +1,30 @@
+{
+  "address": "B4vzhX872TgMqKkAotBjE7Bsu3AAUDnFTjvjm7nUpump",
+  "kind": "token",
+  "mint": "B4vzhX872TgMqKkAotBjE7Bsu3AAUDnFTjvjm7nUpump",
+  "meta": {
+    "address": "B4vzhX872TgMqKkAotBjE7Bsu3AAUDnFTjvjm7nUpump",
+    "name": "Magic Quantum Internet Money",
+    "symbol": "MQIM",
+    "imageUrl": "https://assets.geckoterminal.com/m9wf64w160w5rs82afee3lhh8cj3"
+  },
+  "pools": [
+    {
+      "address": "AEYXW7qCAr78NJCabTsQdfQbyecGVChPcpYMPsTqrKxV",
+      "dex": "pumpswap",
+      "name": "MQIM / SOL",
+      "reserveUsd": 1368.2827,
+      "baseTokenAddress": "B4vzhX872TgMqKkAotBjE7Bsu3AAUDnFTjvjm7nUpump",
+      "createdAt": "2026-12-04T21:15:28Z"
+    },
+    {
+      "address": "Drunuyx3AEPkQrDmbxrpVoHAe7XbMDpRWrA72s7n9XVX",
+      "dex": "pump-fun",
+      "name": "MQIM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B4vzhX872TgMqKkAotBjE7Bsu3AAUDnFTjvjm7nUpump",
+      "createdAt": "2026-12-04T21:11:18Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

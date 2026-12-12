@@ -1,0 +1,30 @@
+{
+  "address": "7yJ5EJTsDCwtMjxzd3DXVR891SqnXCUxbZjs5zrdpump",
+  "kind": "token",
+  "mint": "7yJ5EJTsDCwtMjxzd3DXVR891SqnXCUxbZjs5zrdpump",
+  "meta": {
+    "address": "7yJ5EJTsDCwtMjxzd3DXVR891SqnXCUxbZjs5zrdpump",
+    "name": "Hyper Neko",
+    "symbol": "HN",
+    "imageUrl": "https://assets.geckoterminal.com/q2zvghgyk1uyey5tppzy0bth6f2a"
+  },
+  "pools": [
+    {
+      "address": "CrEPCrquLxTa58zeUL5FKT6ukFNK72nND1BpA7aneGc6",
+      "dex": "meteora-damm-v2",
+      "name": "HN / SOL",
+      "reserveUsd": 0.0000017107354122123,
+      "baseTokenAddress": "7yJ5EJTsDCwtMjxzd3DXVR891SqnXCUxbZjs5zrdpump",
+      "createdAt": "2026-10-29T16:47:13Z"
+    },
+    {
+      "address": "GWSCxub8Vh9xCxbUhRq4V7tHGUqF9nEuXvqD31rMWbP7",
+      "dex": "pump-fun",
+      "name": "HN / HYPE",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7yJ5EJTsDCwtMjxzd3DXVR891SqnXCUxbZjs5zrdpump",
+      "createdAt": "2026-10-29T16:42:33Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

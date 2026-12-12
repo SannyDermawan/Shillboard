@@ -1,0 +1,38 @@
+{
+  "address": "J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump",
+  "kind": "token",
+  "mint": "J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump",
+  "meta": {
+    "address": "J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump",
+    "name": "Pointless Coin",
+    "symbol": "POINTLESS",
+    "imageUrl": "https://assets.geckoterminal.com/xh3g2a9ssprh8qwgv60nry01nsxp"
+  },
+  "pools": [
+    {
+      "address": "B9JkQrNiaJ3WozdRfTeZfHouFoRsiqzxSSnxyTyFuqAG",
+      "dex": "pumpswap",
+      "name": "POINTLESS / SOL",
+      "reserveUsd": 1311.3267,
+      "baseTokenAddress": "J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump",
+      "createdAt": "2026-12-04T16:25:05Z"
+    },
+    {
+      "address": "34y5P6HhgcMHmsybr7FQQKRVvTzR8dL6o5btj3Siirxe",
+      "dex": "orca",
+      "name": "TENEX / POINTLESS",
+      "reserveUsd": 22.2002,
+      "baseTokenAddress": "GpCiqGaWm9Lk98r8iFr5W32dkFMVq8suBRDdkfqbpump",
+      "createdAt": "2026-12-05T01:19:01Z"
+    },
+    {
+      "address": "9sUqiTP6u8ijCuns8nNnPCCSHgN4zV73MMLHzqcuZDsU",
+      "dex": "pump-fun",
+      "name": "POINTLESS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump",
+      "createdAt": "2026-12-04T16:25:05Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

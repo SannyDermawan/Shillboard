@@ -1,0 +1,38 @@
+{
+  "address": "AGrVSbU45oWjW88F4qKPzdwr7tvsDsNAiJZkH8Pb84RC",
+  "kind": "token",
+  "mint": "AGrVSbU45oWjW88F4qKPzdwr7tvsDsNAiJZkH8Pb84RC",
+  "meta": {
+    "address": "AGrVSbU45oWjW88F4qKPzdwr7tvsDsNAiJZkH8Pb84RC",
+    "name": "gat",
+    "symbol": "gat",
+    "imageUrl": "https://assets.geckoterminal.com/lnfkyrxq23w7kgl7o6hcc2jg3lp7"
+  },
+  "pools": [
+    {
+      "address": "77cqv83xTGft5M1mkiTvzRPPwZAndRVCUUWZQJm1fX5S",
+      "dex": "pumpswap",
+      "name": "gat / SOL",
+      "reserveUsd": 1625.0284,
+      "baseTokenAddress": "AGrVSbU45oWjW88F4qKPzdwr7tvsDsNAiJZkH8Pb84RC",
+      "createdAt": "2026-12-12T00:42:32Z"
+    },
+    {
+      "address": "AEPtcL9D7kCms1Tvkw86WH9aAsNf2cficf7Fve5mxMj8",
+      "dex": "pump-fun",
+      "name": "kat / gat",
+      "reserveUsd": 574.8332,
+      "baseTokenAddress": "Ch48269QmcXZwZP3xmPtemNSDGyn67L7Djiaw3Wdpump",
+      "createdAt": "2026-12-12T00:41:11Z"
+    },
+    {
+      "address": "2oasqM1URM3zvpA1hhvyfaucpM8U8ED7rK9HbySAjsHF",
+      "dex": "pump-fun",
+      "name": "gat / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AGrVSbU45oWjW88F4qKPzdwr7tvsDsNAiJZkH8Pb84RC",
+      "createdAt": "2026-12-12T00:36:57Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

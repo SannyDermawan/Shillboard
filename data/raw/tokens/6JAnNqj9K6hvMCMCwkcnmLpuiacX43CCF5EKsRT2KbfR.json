@@ -1,0 +1,54 @@
+{
+  "address": "6JAnNqj9K6hvMCMCwkcnmLpuiacX43CCF5EKsRT2KbfR",
+  "kind": "token",
+  "mint": "6JAnNqj9K6hvMCMCwkcnmLpuiacX43CCF5EKsRT2KbfR",
+  "meta": {
+    "address": "6JAnNqj9K6hvMCMCwkcnmLpuiacX43CCF5EKsRT2KbfR",
+    "name": "Soratan",
+    "symbol": "Soratan",
+    "imageUrl": "https://assets.geckoterminal.com/uvd8s1vfqg70e7kooia1iz94v0y3"
+  },
+  "pools": [
+    {
+      "address": "3keLHPgb3z1SNDx64EVu4XCtmaGyBMkkUVhvYqiw7AZm",
+      "dex": "raydium",
+      "name": "Soratan / SPCXx",
+      "reserveUsd": 7318.3689,
+      "baseTokenAddress": "6JAnNqj9K6hvMCMCwkcnmLpuiacX43CCF5EKsRT2KbfR",
+      "createdAt": "2026-12-02T21:13:57Z"
+    },
+    {
+      "address": "HM3C7J18yhbvqNWhQMoz8bwquqgKBNgVzjCY63cFNS7K",
+      "dex": "meteora",
+      "name": "Soratan / SOL",
+      "reserveUsd": 244.8628,
+      "baseTokenAddress": "6JAnNqj9K6hvMCMCwkcnmLpuiacX43CCF5EKsRT2KbfR",
+      "createdAt": "2026-12-02T22:26:39Z"
+    },
+    {
+      "address": "A8atkwKxdvsW2pahuKUrbMPaZTRBGbPFX42K3tttCvP9",
+      "dex": "meteora-damm-v2",
+      "name": "Soratan / SOL",
+      "reserveUsd": 0.00000254681125982157,
+      "baseTokenAddress": "6JAnNqj9K6hvMCMCwkcnmLpuiacX43CCF5EKsRT2KbfR",
+      "createdAt": "2026-12-02T21:18:13Z"
+    },
+    {
+      "address": "DQ3XErGq2xhwzRTjXJmCaysPZZtu6GFqgqb9143M31WM",
+      "dex": "meteora-damm-v2",
+      "name": "Soratan / SOL",
+      "reserveUsd": 9.05200335505323e-7,
+      "baseTokenAddress": "6JAnNqj9K6hvMCMCwkcnmLpuiacX43CCF5EKsRT2KbfR",
+      "createdAt": "2026-12-02T21:40:01Z"
+    },
+    {
+      "address": "6CCRTroDfJcukJf9ZsBXKz28dGnAxMPzzVpcqJZbkWk2",
+      "dex": "stonkfun",
+      "name": "Soratan / SPCXx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6JAnNqj9K6hvMCMCwkcnmLpuiacX43CCF5EKsRT2KbfR",
+      "createdAt": "2026-12-02T21:10:03Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

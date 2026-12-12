@@ -1,0 +1,30 @@
+{
+  "address": "B4MWhjYMREBZBmrFuvj5ipo2MQqJRg7gaMNiWmJG96qH",
+  "kind": "token",
+  "mint": "B4MWhjYMREBZBmrFuvj5ipo2MQqJRg7gaMNiWmJG96qH",
+  "meta": {
+    "address": "B4MWhjYMREBZBmrFuvj5ipo2MQqJRg7gaMNiWmJG96qH",
+    "name": "Levers and Chests",
+    "symbol": "LAC",
+    "imageUrl": "https://assets.geckoterminal.com/7tfwaeroy50fl18gimyiif9egzfs"
+  },
+  "pools": [
+    {
+      "address": "D1KCdrE3chbntoQBJRSeLT61MvNSThvBz17dtqFigeQB",
+      "dex": "pumpswap",
+      "name": "LAC / SOL",
+      "reserveUsd": 1187.9028,
+      "baseTokenAddress": "B4MWhjYMREBZBmrFuvj5ipo2MQqJRg7gaMNiWmJG96qH",
+      "createdAt": "2026-12-04T01:30:17Z"
+    },
+    {
+      "address": "C44rTcCeGMQhXwsEZgNVM1hvEGtUYyHD48LqFeVD2BGP",
+      "dex": "pump-fun",
+      "name": "LAC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B4MWhjYMREBZBmrFuvj5ipo2MQqJRg7gaMNiWmJG96qH",
+      "createdAt": "2026-12-04T01:16:55Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "HMiYRoD2C6m9xjk81GVpqjpTJ1nD6Cmjy7jaQ7xDpump",
+  "kind": "token",
+  "mint": "HMiYRoD2C6m9xjk81GVpqjpTJ1nD6Cmjy7jaQ7xDpump",
+  "meta": {
+    "address": "HMiYRoD2C6m9xjk81GVpqjpTJ1nD6Cmjy7jaQ7xDpump",
+    "name": "Awkward Cat",
+    "symbol": "ACAT",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "4FdoYDFse5D1MUHdNpEvSKQkcjDPkV9CgycCPaD6QDk6",
+      "dex": "pumpswap",
+      "name": "ACAT / SOL",
+      "reserveUsd": 1668.3677,
+      "baseTokenAddress": "HMiYRoD2C6m9xjk81GVpqjpTJ1nD6Cmjy7jaQ7xDpump",
+      "createdAt": "2026-10-30T19:20:44Z"
+    },
+    {
+      "address": "BNPVFjEc5niEGdCWBJQCC2ByvGK3fe88H3cMsi3CTuHK",
+      "dex": "pump-fun",
+      "name": "ACAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HMiYRoD2C6m9xjk81GVpqjpTJ1nD6Cmjy7jaQ7xDpump",
+      "createdAt": "2026-10-30T19:17:08Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

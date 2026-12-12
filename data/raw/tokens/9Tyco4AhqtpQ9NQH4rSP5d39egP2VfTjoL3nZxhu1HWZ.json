@@ -1,0 +1,38 @@
+{
+  "address": "9Tyco4AhqtpQ9NQH4rSP5d39egP2VfTjoL3nZxhu1HWZ",
+  "kind": "token",
+  "mint": "9Tyco4AhqtpQ9NQH4rSP5d39egP2VfTjoL3nZxhu1HWZ",
+  "meta": {
+    "address": "9Tyco4AhqtpQ9NQH4rSP5d39egP2VfTjoL3nZxhu1HWZ",
+    "name": "Puffcoin",
+    "symbol": "PUFF",
+    "imageUrl": "https://assets.geckoterminal.com/8q6x1xj5cnpbnvp4evdnrih8jmjm"
+  },
+  "pools": [
+    {
+      "address": "AFZmAs18DvRC53Udra7phAJMa4PHW5ZP6fUo1eddNBfp",
+      "dex": "meteora-damm-v2",
+      "name": "PUFF / SOL",
+      "reserveUsd": 0.0504,
+      "baseTokenAddress": "9Tyco4AhqtpQ9NQH4rSP5d39egP2VfTjoL3nZxhu1HWZ",
+      "createdAt": "2026-12-04T15:36:07Z"
+    },
+    {
+      "address": "Aqr5tVDCFJQ8hu2nwjG6g19eR1iyQLeYMMuS4Wvz4oGH",
+      "dex": "pumpswap",
+      "name": "PUFF / SOL",
+      "reserveUsd": 0.0063,
+      "baseTokenAddress": "9Tyco4AhqtpQ9NQH4rSP5d39egP2VfTjoL3nZxhu1HWZ",
+      "createdAt": "2026-12-04T15:36:22Z"
+    },
+    {
+      "address": "CtSxcMu36dyZy6qgxsCPrqh2tWvvNqLZUW1y5H2Rpa3r",
+      "dex": "meteora-dbc",
+      "name": "PUFF / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9Tyco4AhqtpQ9NQH4rSP5d39egP2VfTjoL3nZxhu1HWZ",
+      "createdAt": "2026-12-04T15:36:07Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

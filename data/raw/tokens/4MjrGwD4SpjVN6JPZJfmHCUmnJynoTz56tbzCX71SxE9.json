@@ -1,0 +1,38 @@
+{
+  "address": "4MjrGwD4SpjVN6JPZJfmHCUmnJynoTz56tbzCX71SxE9",
+  "kind": "token",
+  "mint": "4MjrGwD4SpjVN6JPZJfmHCUmnJynoTz56tbzCX71SxE9",
+  "meta": {
+    "address": "4MjrGwD4SpjVN6JPZJfmHCUmnJynoTz56tbzCX71SxE9",
+    "name": "This is Fine",
+    "symbol": "FINE",
+    "imageUrl": "https://assets.geckoterminal.com/sfaqofrrjjv1lrvm5jvaw9zx8dbv"
+  },
+  "pools": [
+    {
+      "address": "7XP9mvZbdPkg62EkUPLE3aEBrqCTMU6Ee1z3gEtkMDzp",
+      "dex": "meteora-damm-v2",
+      "name": "FINE / EMBER",
+      "reserveUsd": 956.3544,
+      "baseTokenAddress": "4MjrGwD4SpjVN6JPZJfmHCUmnJynoTz56tbzCX71SxE9",
+      "createdAt": "2026-09-11T14:41:46Z"
+    },
+    {
+      "address": "7Xa29JssF1bFR2ADjrMhigxFy9wDbvmeHJGiXy6nCe5e",
+      "dex": "meteora-damm-v2",
+      "name": "FINE / SOL",
+      "reserveUsd": 0.2561,
+      "baseTokenAddress": "4MjrGwD4SpjVN6JPZJfmHCUmnJynoTz56tbzCX71SxE9",
+      "createdAt": "2026-09-11T14:39:37Z"
+    },
+    {
+      "address": "Hx2Gytx9G7ssDAv2t51Ep4QgEebwfvr3aw24M2TS37wT",
+      "dex": "meteora-damm-v2",
+      "name": "FINE / SOL",
+      "reserveUsd": 0.0000058921494461125,
+      "baseTokenAddress": "4MjrGwD4SpjVN6JPZJfmHCUmnJynoTz56tbzCX71SxE9",
+      "createdAt": "2026-09-11T14:25:17Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

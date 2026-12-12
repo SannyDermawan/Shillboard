@@ -1,0 +1,54 @@
+{
+  "address": "D17SxEVPaBHrKncB63VGkZaEdRJX55KEm6pjuXjdpump",
+  "kind": "token",
+  "mint": "D17SxEVPaBHrKncB63VGkZaEdRJX55KEm6pjuXjdpump",
+  "meta": {
+    "address": "D17SxEVPaBHrKncB63VGkZaEdRJX55KEm6pjuXjdpump",
+    "name": "Quantitty",
+    "symbol": "QUANTITTY",
+    "imageUrl": "https://assets.geckoterminal.com/009fjce0i2wy7dfs7besh28wu8k5"
+  },
+  "pools": [
+    {
+      "address": "GxMPpoMbcjywa4teC3UadQJi2ZcQ5S3qPvTL7yLjEqc6",
+      "dex": "pumpswap",
+      "name": "QUANTITTY / SOL",
+      "reserveUsd": 1236.8663,
+      "baseTokenAddress": "D17SxEVPaBHrKncB63VGkZaEdRJX55KEm6pjuXjdpump",
+      "createdAt": "2026-12-03T18:53:32Z"
+    },
+    {
+      "address": "DPUMeqo6vwZvG6UPBqCUpYmKSke4u2D5LDgG3DwanHbz",
+      "dex": "meteora-damm-v2",
+      "name": "QUANTITTY / USDT",
+      "reserveUsd": 0.00000100264766251335,
+      "baseTokenAddress": "D17SxEVPaBHrKncB63VGkZaEdRJX55KEm6pjuXjdpump",
+      "createdAt": "2026-12-03T19:02:43Z"
+    },
+    {
+      "address": "21TbF8fDcJeCWGCxVQc3biXeUf2hKXwVz3gqAPB6xD5N",
+      "dex": "meteora-damm-v2",
+      "name": "QUANTITTY / USDC",
+      "reserveUsd": 0.00000100146525381349,
+      "baseTokenAddress": "D17SxEVPaBHrKncB63VGkZaEdRJX55KEm6pjuXjdpump",
+      "createdAt": "2026-12-03T18:57:51Z"
+    },
+    {
+      "address": "J3P5vb5U72sDBb6ZBohswakSKXkg8mkXyZXLnH7cDuPV",
+      "dex": "meteora-damm-v2",
+      "name": "QUANTITTY / SOL",
+      "reserveUsd": 6.81997339299333e-8,
+      "baseTokenAddress": "D17SxEVPaBHrKncB63VGkZaEdRJX55KEm6pjuXjdpump",
+      "createdAt": "2026-12-03T18:57:51Z"
+    },
+    {
+      "address": "BwgzWbzwftXd2b3CCWk4wET8kRUoeQkLBDWMZZCEAobx",
+      "dex": "pump-fun",
+      "name": "QUANTITTY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "D17SxEVPaBHrKncB63VGkZaEdRJX55KEm6pjuXjdpump",
+      "createdAt": "2026-12-03T18:53:32Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

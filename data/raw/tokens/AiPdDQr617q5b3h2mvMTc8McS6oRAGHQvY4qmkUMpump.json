@@ -1,0 +1,30 @@
+{
+  "address": "AiPdDQr617q5b3h2mvMTc8McS6oRAGHQvY4qmkUMpump",
+  "kind": "token",
+  "mint": "AiPdDQr617q5b3h2mvMTc8McS6oRAGHQvY4qmkUMpump",
+  "meta": {
+    "address": "AiPdDQr617q5b3h2mvMTc8McS6oRAGHQvY4qmkUMpump",
+    "name": "Pois Bean",
+    "symbol": "Pean",
+    "imageUrl": "https://assets.geckoterminal.com/50cchr15uay5c6kuok0s2eiqmt3d"
+  },
+  "pools": [
+    {
+      "address": "DXya1WXy5HX7HcPYqn3wzKbhgSsnR7ihzNbmChatxqbc",
+      "dex": "pumpswap",
+      "name": "Pean / SOL",
+      "reserveUsd": 1306.5618,
+      "baseTokenAddress": "AiPdDQr617q5b3h2mvMTc8McS6oRAGHQvY4qmkUMpump",
+      "createdAt": "2026-12-04T16:19:29Z"
+    },
+    {
+      "address": "6NyhyRd96jvLAZPfFu5LJPFaX8kPhzMm8jgdknNsDDnA",
+      "dex": "meteora",
+      "name": "Pean / SOL",
+      "reserveUsd": 6.97,
+      "baseTokenAddress": "AiPdDQr617q5b3h2mvMTc8McS6oRAGHQvY4qmkUMpump",
+      "createdAt": "2026-12-04T16:54:48Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

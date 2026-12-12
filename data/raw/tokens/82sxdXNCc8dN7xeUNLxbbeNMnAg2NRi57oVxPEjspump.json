@@ -1,0 +1,30 @@
+{
+  "address": "82sxdXNCc8dN7xeUNLxbbeNMnAg2NRi57oVxPEjspump",
+  "kind": "token",
+  "mint": "82sxdXNCc8dN7xeUNLxbbeNMnAg2NRi57oVxPEjspump",
+  "meta": {
+    "address": "82sxdXNCc8dN7xeUNLxbbeNMnAg2NRi57oVxPEjspump",
+    "name": "Kotako",
+    "symbol": "KOTAKO",
+    "imageUrl": "https://assets.geckoterminal.com/vxdthzjb15fer88ty29q7jh6m7qr"
+  },
+  "pools": [
+    {
+      "address": "7fZ9AgGfTdehvGwBKdLTcMsCVnBfWFLSogytmrYXjAMq",
+      "dex": "pumpswap",
+      "name": "KOTAKO / SOL",
+      "reserveUsd": 4823.6226,
+      "baseTokenAddress": "82sxdXNCc8dN7xeUNLxbbeNMnAg2NRi57oVxPEjspump",
+      "createdAt": "2026-12-09T17:27:54Z"
+    },
+    {
+      "address": "5n78r9q9ohm76CbzP4ZxPW1sBiULMANinzKCqpuniGvp",
+      "dex": "pump-fun",
+      "name": "KOTAKO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "82sxdXNCc8dN7xeUNLxbbeNMnAg2NRi57oVxPEjspump",
+      "createdAt": "2026-12-09T09:51:25Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

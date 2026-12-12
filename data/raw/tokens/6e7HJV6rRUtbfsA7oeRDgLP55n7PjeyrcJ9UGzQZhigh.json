@@ -1,0 +1,38 @@
+{
+  "address": "6e7HJV6rRUtbfsA7oeRDgLP55n7PjeyrcJ9UGzQZhigh",
+  "kind": "token",
+  "mint": "6e7HJV6rRUtbfsA7oeRDgLP55n7PjeyrcJ9UGzQZhigh",
+  "meta": {
+    "address": "6e7HJV6rRUtbfsA7oeRDgLP55n7PjeyrcJ9UGzQZhigh",
+    "name": "Higher Cat",
+    "symbol": "HCAT",
+    "imageUrl": "https://assets.geckoterminal.com/1wane93yoh1hkqxwcj8j8mhx7xqf"
+  },
+  "pools": [
+    {
+      "address": "5vocuRJXD9f6y2qojvKCnLynfka5LSdiSnmyw2CQh79s",
+      "dex": "raydium",
+      "name": "HCAT / SOL",
+      "reserveUsd": 1165.8723,
+      "baseTokenAddress": "6e7HJV6rRUtbfsA7oeRDgLP55n7PjeyrcJ9UGzQZhigh",
+      "createdAt": "2026-11-04T21:12:26Z"
+    },
+    {
+      "address": "9SxDfnUdy1gvM2uLsAvNuBWJn2xApbscoHUA816341gh",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / HCAT",
+      "reserveUsd": 7.7989,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-11-04T21:47:15Z"
+    },
+    {
+      "address": "6qotf9wDBEYUF41AGtgzAt6YZDWyn6XfhCvPDmotW9t5",
+      "dex": "raydium-launchlab",
+      "name": "HCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6e7HJV6rRUtbfsA7oeRDgLP55n7PjeyrcJ9UGzQZhigh",
+      "createdAt": "2026-11-03T17:18:43Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,70 @@
+{
+  "address": "EdSuZVh4ypz8cUqgi1Rjo1SE88wrRahPg85KStdpump",
+  "kind": "token",
+  "mint": "EdSuZVh4ypz8cUqgi1Rjo1SE88wrRahPg85KStdpump",
+  "meta": {
+    "address": "EdSuZVh4ypz8cUqgi1Rjo1SE88wrRahPg85KStdpump",
+    "name": "pumpcat",
+    "symbol": "pumpcat",
+    "imageUrl": "https://assets.geckoterminal.com/u2zytp6ez1evpr5h9v4sfrqdnewy"
+  },
+  "pools": [
+    {
+      "address": "7QynoQExfc7M2xS9kjpNvHcYRiyizFkRoX8CFbVg1Pcq",
+      "dex": "pumpswap",
+      "name": "pumpcat / PUMP",
+      "reserveUsd": 1909.9917,
+      "baseTokenAddress": "EdSuZVh4ypz8cUqgi1Rjo1SE88wrRahPg85KStdpump",
+      "createdAt": "2026-10-25T18:38:28Z"
+    },
+    {
+      "address": "3jHhNRKuPCdogpPQ8Xno4zTDsf3ESRz7qbhjqQCTB5ea",
+      "dex": "pump-fun",
+      "name": "pumpdog / pumpcat",
+      "reserveUsd": 9.2033,
+      "baseTokenAddress": "F74Pqb35wtjuMUpft7s87YbfrGoVBw68crM6nSjMpump",
+      "createdAt": "2026-10-26T17:34:26Z"
+    },
+    {
+      "address": "9hCK8nCQYxuhv8bzbZ1Vp4rLe38WDpT1ieVYrKkU3mzF",
+      "dex": "pump-fun",
+      "name": "pumpinu / pumpcat",
+      "reserveUsd": 7.0751,
+      "baseTokenAddress": "FxW6xYqHnWX4KBVqXmQBGYhdTPGhV5onxcUYRg8Rpump",
+      "createdAt": "2026-10-26T17:49:11Z"
+    },
+    {
+      "address": "Bm7r7uAQ8rGXxwphmEanx7PbJfpQBaaEC49VkKCtQQFq",
+      "dex": "pumpswap",
+      "name": "pumpcat / PUMPDOG",
+      "reserveUsd": 0.303,
+      "baseTokenAddress": "EdSuZVh4ypz8cUqgi1Rjo1SE88wrRahPg85KStdpump",
+      "createdAt": "2026-10-27T18:06:09Z"
+    },
+    {
+      "address": "HrrsoUsjhUNKKnxDeYaocuyMNAmhNcpVLopCgJbd4x8V",
+      "dex": "pumpswap",
+      "name": "FORK / pumpcat",
+      "reserveUsd": 0.1156,
+      "baseTokenAddress": "66LPmREAYBqPeyidL7LMW7RaJjKbfADbuUMsqatkpump",
+      "createdAt": "2026-10-27T18:37:44Z"
+    },
+    {
+      "address": "DAsp5eipfGzMCkPi3m4KrY66mLt8c5pxcnTXjgBU5zRh",
+      "dex": "meteora-damm-v2",
+      "name": "pumpcat / SOL",
+      "reserveUsd": 2.82691290651454e-7,
+      "baseTokenAddress": "EdSuZVh4ypz8cUqgi1Rjo1SE88wrRahPg85KStdpump",
+      "createdAt": "2026-10-25T19:59:06Z"
+    },
+    {
+      "address": "KRSmFVEBn32f1UomwMyU9JksS3f4b3EPcDAomapJEbx",
+      "dex": "pump-fun",
+      "name": "pumpcat / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EdSuZVh4ypz8cUqgi1Rjo1SE88wrRahPg85KStdpump",
+      "createdAt": "2026-10-25T18:21:34Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

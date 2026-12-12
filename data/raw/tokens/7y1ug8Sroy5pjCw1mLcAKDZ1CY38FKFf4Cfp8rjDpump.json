@@ -1,0 +1,30 @@
+{
+  "address": "7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump",
+  "kind": "token",
+  "mint": "7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump",
+  "meta": {
+    "address": "7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump",
+    "name": "LMEOW",
+    "symbol": "LMEOW",
+    "imageUrl": "https://assets.geckoterminal.com/85i2nwu9ybe0f6iu2on0yq68u67b"
+  },
+  "pools": [
+    {
+      "address": "FCh8LAYdAdLUJjwAJu8vPLAoCyYNkc5aemzrmjxXUEv7",
+      "dex": "pumpswap",
+      "name": "LMEOW / SOL",
+      "reserveUsd": 1268.9948,
+      "baseTokenAddress": "7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump",
+      "createdAt": "2026-12-03T15:09:47Z"
+    },
+    {
+      "address": "F9X9Kxv8Uhspy5Mr2eWFpMnHNAXmH89parthztBvvzwM",
+      "dex": "pump-fun",
+      "name": "LMEOW / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump",
+      "createdAt": "2026-12-03T15:09:47Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

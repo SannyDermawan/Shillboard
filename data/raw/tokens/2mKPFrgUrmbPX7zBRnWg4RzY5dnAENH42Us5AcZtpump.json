@@ -1,0 +1,38 @@
+{
+  "address": "2mKPFrgUrmbPX7zBRnWg4RzY5dnAENH42Us5AcZtpump",
+  "kind": "token",
+  "mint": "2mKPFrgUrmbPX7zBRnWg4RzY5dnAENH42Us5AcZtpump",
+  "meta": {
+    "address": "2mKPFrgUrmbPX7zBRnWg4RzY5dnAENH42Us5AcZtpump",
+    "name": "ピング",
+    "symbol": "PINGU",
+    "imageUrl": "https://assets.geckoterminal.com/bfym72bt8qb7d3cdjt9btdc2yhcj"
+  },
+  "pools": [
+    {
+      "address": "Ag9Q9YioMH8BcMFPbB2sTFuMq6S9wvCVLHDsddFZF57V",
+      "dex": "pumpswap",
+      "name": "PINGU / SOL",
+      "reserveUsd": 1781.6907,
+      "baseTokenAddress": "2mKPFrgUrmbPX7zBRnWg4RzY5dnAENH42Us5AcZtpump",
+      "createdAt": "2026-10-28T17:13:21Z"
+    },
+    {
+      "address": "33AnJNT22CojD5BA7gSggehwYifg6HbSNnazsHW7JgVp",
+      "dex": "meteora-damm-v2",
+      "name": "PINGU / LPPP",
+      "reserveUsd": 5.164211659e-11,
+      "baseTokenAddress": "2mKPFrgUrmbPX7zBRnWg4RzY5dnAENH42Us5AcZtpump",
+      "createdAt": "2026-10-30T22:43:31Z"
+    },
+    {
+      "address": "BH1VCZj33h6jsmZSxgJJwSsAbddsxF6akwMfSc5RUVmQ",
+      "dex": "pump-fun",
+      "name": "PINGU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2mKPFrgUrmbPX7zBRnWg4RzY5dnAENH42Us5AcZtpump",
+      "createdAt": "2026-10-28T14:09:01Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

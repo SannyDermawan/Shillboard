@@ -1,0 +1,38 @@
+{
+  "address": "8F3oV5RtUBfYfqqmHLW8YZxKx9JXE1zeyLm8NZfyQUCB",
+  "kind": "token",
+  "mint": "8F3oV5RtUBfYfqqmHLW8YZxKx9JXE1zeyLm8NZfyQUCB",
+  "meta": {
+    "address": "8F3oV5RtUBfYfqqmHLW8YZxKx9JXE1zeyLm8NZfyQUCB",
+    "name": "Fries",
+    "symbol": "FRIES",
+    "imageUrl": "https://assets.geckoterminal.com/lzj4izanr5bk1y278miwhj9onjhu"
+  },
+  "pools": [
+    {
+      "address": "E3hGmDwq6TCXeJ2X1RoeNGqwFrgwfQeeFD4XZduYnV6u",
+      "dex": "raydium",
+      "name": "FRIES / MCDx",
+      "reserveUsd": 25873.2348,
+      "baseTokenAddress": "8F3oV5RtUBfYfqqmHLW8YZxKx9JXE1zeyLm8NZfyQUCB",
+      "createdAt": "2026-11-05T16:14:06Z"
+    },
+    {
+      "address": "qbkur3pZbpne77etpGD29EbA12WYhmTXTnVQHY5ZYnD",
+      "dex": "meteora",
+      "name": "FRIES / SOL",
+      "reserveUsd": 124.4505,
+      "baseTokenAddress": "8F3oV5RtUBfYfqqmHLW8YZxKx9JXE1zeyLm8NZfyQUCB",
+      "createdAt": "2026-11-05T16:16:33Z"
+    },
+    {
+      "address": "FcZSqxRg3WuM3ZB5fC7U6v2HWrzTqqFHjDC51KJff2b4",
+      "dex": "raydium-launchlab",
+      "name": "FRIES / MCDx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8F3oV5RtUBfYfqqmHLW8YZxKx9JXE1zeyLm8NZfyQUCB",
+      "createdAt": "2026-10-28T18:27:17Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

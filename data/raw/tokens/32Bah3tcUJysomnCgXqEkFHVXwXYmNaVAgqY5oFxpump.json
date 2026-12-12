@@ -1,0 +1,46 @@
+{
+  "address": "32Bah3tcUJysomnCgXqEkFHVXwXYmNaVAgqY5oFxpump",
+  "kind": "token",
+  "mint": "32Bah3tcUJysomnCgXqEkFHVXwXYmNaVAgqY5oFxpump",
+  "meta": {
+    "address": "32Bah3tcUJysomnCgXqEkFHVXwXYmNaVAgqY5oFxpump",
+    "name": "Flying Maga Eagle",
+    "symbol": "FME",
+    "imageUrl": "https://assets.geckoterminal.com/vb243zflmlou3fub04l82alg1av4"
+  },
+  "pools": [
+    {
+      "address": "CXRcxeKy4GbNVeDo2gAdkTUhkGTTJbAaf3sUD93bXjDB",
+      "dex": "pumpswap",
+      "name": "FME / SOL",
+      "reserveUsd": 2129.5427,
+      "baseTokenAddress": "32Bah3tcUJysomnCgXqEkFHVXwXYmNaVAgqY5oFxpump",
+      "createdAt": "2026-11-10T20:24:13Z"
+    },
+    {
+      "address": "2pZqyuvwDb29sQD3Nk9NL2pzwFBUhNTrb1xuTHYVcXDg",
+      "dex": "meteora-damm-v2",
+      "name": "FME / SOL",
+      "reserveUsd": 7.54481506204381e-7,
+      "baseTokenAddress": "32Bah3tcUJysomnCgXqEkFHVXwXYmNaVAgqY5oFxpump",
+      "createdAt": "2026-11-10T20:25:45Z"
+    },
+    {
+      "address": "JBTyoe2ntjQPuokgStz6PRXUNFHW5BqL49zUbVLomT6g",
+      "dex": "meteora-damm-v2",
+      "name": "FME / SOL",
+      "reserveUsd": 3.3410042627188e-7,
+      "baseTokenAddress": "32Bah3tcUJysomnCgXqEkFHVXwXYmNaVAgqY5oFxpump",
+      "createdAt": "2026-11-10T21:10:28Z"
+    },
+    {
+      "address": "A2DmJp3FHjfj2i477fujN6wTeG17jBiDfFtiJ9BHATHV",
+      "dex": "pump-fun",
+      "name": "FME / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "32Bah3tcUJysomnCgXqEkFHVXwXYmNaVAgqY5oFxpump",
+      "createdAt": "2026-11-10T20:23:00Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

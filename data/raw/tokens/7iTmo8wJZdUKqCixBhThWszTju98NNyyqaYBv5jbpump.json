@@ -1,0 +1,30 @@
+{
+  "address": "7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump",
+  "kind": "token",
+  "mint": "7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump",
+  "meta": {
+    "address": "7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump",
+    "name": "QuantBot",
+    "symbol": "QUANT",
+    "imageUrl": "https://assets.geckoterminal.com/363wc9c08wxzg8hggybxemiykn3s"
+  },
+  "pools": [
+    {
+      "address": "CQK42wyTZgQAdTmCGrMuMdFvaVD83cuNg8vyWpcwmand",
+      "dex": "pumpswap",
+      "name": "QUANT / SOL",
+      "reserveUsd": 1629.1663,
+      "baseTokenAddress": "7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump",
+      "createdAt": "2026-11-28T23:34:56Z"
+    },
+    {
+      "address": "6EHMgu45SgoRkMcxY3cmWygsMGesJGLpfFKy3DwWt71d",
+      "dex": "pump-fun",
+      "name": "QUANT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump",
+      "createdAt": "2026-11-28T23:25:32Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

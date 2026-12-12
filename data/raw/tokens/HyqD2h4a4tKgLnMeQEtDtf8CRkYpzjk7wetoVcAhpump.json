@@ -1,0 +1,38 @@
+{
+  "address": "HyqD2h4a4tKgLnMeQEtDtf8CRkYpzjk7wetoVcAhpump",
+  "kind": "token",
+  "mint": "HyqD2h4a4tKgLnMeQEtDtf8CRkYpzjk7wetoVcAhpump",
+  "meta": {
+    "address": "HyqD2h4a4tKgLnMeQEtDtf8CRkYpzjk7wetoVcAhpump",
+    "name": "RUNEBELL",
+    "symbol": "RUNEBELL",
+    "imageUrl": "https://assets.geckoterminal.com/drgounx1657edy0gk6aym87yhfni"
+  },
+  "pools": [
+    {
+      "address": "96TBj77oDjYxmZ6JrB8S7JHyuucKb1GVbDXFUBMUxHMa",
+      "dex": "pumpswap",
+      "name": "RUNEBELL / SOL",
+      "reserveUsd": 1614.4885,
+      "baseTokenAddress": "HyqD2h4a4tKgLnMeQEtDtf8CRkYpzjk7wetoVcAhpump",
+      "createdAt": "2026-12-10T08:41:03Z"
+    },
+    {
+      "address": "8EsmoAMceweTVKyoiB6Fgy2TP1oFCu7UGxcaNoHAxAbP",
+      "dex": "pump-fun",
+      "name": "rb / RUNEBELL",
+      "reserveUsd": 346.5526,
+      "baseTokenAddress": "DqZZwXVBhvnNzNxx6MGfgYw26ovQ5we9tNjYSMzfpump",
+      "createdAt": "2026-12-10T10:54:51Z"
+    },
+    {
+      "address": "3W81z9Z8gRbpatVhxCgkpqewFvY3x8GwYtUysa3SeZdu",
+      "dex": "pump-fun",
+      "name": "RUNEBELL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HyqD2h4a4tKgLnMeQEtDtf8CRkYpzjk7wetoVcAhpump",
+      "createdAt": "2026-12-10T07:59:05Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

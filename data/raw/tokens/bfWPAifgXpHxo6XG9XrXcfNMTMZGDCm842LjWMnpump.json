@@ -1,0 +1,30 @@
+{
+  "address": "bfWPAifgXpHxo6XG9XrXcfNMTMZGDCm842LjWMnpump",
+  "kind": "token",
+  "mint": "bfWPAifgXpHxo6XG9XrXcfNMTMZGDCm842LjWMnpump",
+  "meta": {
+    "address": "bfWPAifgXpHxo6XG9XrXcfNMTMZGDCm842LjWMnpump",
+    "name": "midwit",
+    "symbol": "MIDWIT",
+    "imageUrl": "https://assets.geckoterminal.com/10rj9fnfaecaqaqzb4dut1g3ft0k"
+  },
+  "pools": [
+    {
+      "address": "HvEuUzFqLCJGPXmMVRW1czysk3c5bTgWa6P36pc6w7LH",
+      "dex": "pumpswap",
+      "name": "MIDWIT / SOL",
+      "reserveUsd": 1250.1706,
+      "baseTokenAddress": "bfWPAifgXpHxo6XG9XrXcfNMTMZGDCm842LjWMnpump",
+      "createdAt": "2026-12-04T17:13:14Z"
+    },
+    {
+      "address": "HY1gHkehFcjp4DvL2c5QwijurBrkzHvkBCqF93TUBoMd",
+      "dex": "pump-fun",
+      "name": "MIDWIT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "bfWPAifgXpHxo6XG9XrXcfNMTMZGDCm842LjWMnpump",
+      "createdAt": "2026-12-04T17:10:46Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,30 @@
+{
+  "address": "3kQMBdVwGTFbWwvqNBDxLAPdaisA6eutWACnYN8Wpump",
+  "kind": "token",
+  "mint": "3kQMBdVwGTFbWwvqNBDxLAPdaisA6eutWACnYN8Wpump",
+  "meta": {
+    "address": "3kQMBdVwGTFbWwvqNBDxLAPdaisA6eutWACnYN8Wpump",
+    "name": "a=nus",
+    "symbol": "A=NUS",
+    "imageUrl": "https://assets.geckoterminal.com/0xcwy0fj0u6hj1u0sy2mqzbupaxl"
+  },
+  "pools": [
+    {
+      "address": "cUv41viAaBZWSHyxLoVLoiTkUxRzz87rifb3UjSsGcH",
+      "dex": "pumpswap",
+      "name": "A=NUS / SOL",
+      "reserveUsd": 1286.846,
+      "baseTokenAddress": "3kQMBdVwGTFbWwvqNBDxLAPdaisA6eutWACnYN8Wpump",
+      "createdAt": "2026-12-05T19:13:00Z"
+    },
+    {
+      "address": "GhSQVCtJLwoy3rFS7fLLN6dKXFxvNwmD1PWio5MQaWTz",
+      "dex": "pump-fun",
+      "name": "A=NUS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3kQMBdVwGTFbWwvqNBDxLAPdaisA6eutWACnYN8Wpump",
+      "createdAt": "2026-12-05T19:13:00Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

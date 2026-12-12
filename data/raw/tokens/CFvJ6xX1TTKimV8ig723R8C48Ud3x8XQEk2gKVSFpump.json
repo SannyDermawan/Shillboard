@@ -1,0 +1,30 @@
+{
+  "address": "CFvJ6xX1TTKimV8ig723R8C48Ud3x8XQEk2gKVSFpump",
+  "kind": "token",
+  "mint": "CFvJ6xX1TTKimV8ig723R8C48Ud3x8XQEk2gKVSFpump",
+  "meta": {
+    "address": "CFvJ6xX1TTKimV8ig723R8C48Ud3x8XQEk2gKVSFpump",
+    "name": "goldcoin",
+    "symbol": "goldcoin",
+    "imageUrl": "https://assets.geckoterminal.com/ocjsg2phwacdfakrbh2dta4pqotz"
+  },
+  "pools": [
+    {
+      "address": "wnJCuNH4G4BSSkW3gUg2fKVAqx3tDVja85k1Pevsu1L",
+      "dex": "pumpswap",
+      "name": "goldcoin / SOL",
+      "reserveUsd": 1316.9863,
+      "baseTokenAddress": "CFvJ6xX1TTKimV8ig723R8C48Ud3x8XQEk2gKVSFpump",
+      "createdAt": "2026-12-03T12:52:17Z"
+    },
+    {
+      "address": "BVYEJv5bDuiDBuzGU6Q58dLTj3LSAfoGdAEdb6HxjowA",
+      "dex": "pump-fun",
+      "name": "goldcoin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CFvJ6xX1TTKimV8ig723R8C48Ud3x8XQEk2gKVSFpump",
+      "createdAt": "2026-12-03T12:48:35Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

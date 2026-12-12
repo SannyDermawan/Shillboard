@@ -1,0 +1,54 @@
+{
+  "address": "D3g7TDE64JvXDQkoVnswXPEv1i28kovsDYCvBs89pump",
+  "kind": "token",
+  "mint": "D3g7TDE64JvXDQkoVnswXPEv1i28kovsDYCvBs89pump",
+  "meta": {
+    "address": "D3g7TDE64JvXDQkoVnswXPEv1i28kovsDYCvBs89pump",
+    "name": "Petryk The Hare",
+    "symbol": "BIGP",
+    "imageUrl": "https://assets.geckoterminal.com/dez7y0k1nu36258qenjgq6qm9yeq"
+  },
+  "pools": [
+    {
+      "address": "D27X3Bq2aZuBEKvv5gkrfrupwJQ3hc5Cpa8xHXDaTWzs",
+      "dex": "pumpswap",
+      "name": "BIGP / SOL",
+      "reserveUsd": 19118.4042,
+      "baseTokenAddress": "D3g7TDE64JvXDQkoVnswXPEv1i28kovsDYCvBs89pump",
+      "createdAt": "2026-11-17T00:18:47Z"
+    },
+    {
+      "address": "EjxFQNBsd5qXSeFeqx4UX3SDmRShYpBKLWXNSS4K4x3R",
+      "dex": "pump-fun",
+      "name": "MISHA / BIGP",
+      "reserveUsd": 869.6355,
+      "baseTokenAddress": "5mUygLDQ4JJ1WXnvYKQfirqGpqfnpfmBb6ExF5wUGr3U",
+      "createdAt": "2026-12-09T14:08:15Z"
+    },
+    {
+      "address": "9n8b41MEAnrWQvbHdBNPzp4wvoryrfy3cxmp4wSxY7jP",
+      "dex": "pump-fun",
+      "name": "LILB / BIGP",
+      "reserveUsd": 818.1249,
+      "baseTokenAddress": "2xsiTart1N9nMyM5S85EkxzEBkHmWHb8Bi5Z6AZxGQTo",
+      "createdAt": "2026-12-12T16:24:12Z"
+    },
+    {
+      "address": "3LrNaBLgnrUWfEM8QGQNco5EdetEvGtPwAUQSkJQtDBe",
+      "dex": "meteora-damm-v2",
+      "name": "BIGP / SOL",
+      "reserveUsd": 2.16425421496839e-7,
+      "baseTokenAddress": "D3g7TDE64JvXDQkoVnswXPEv1i28kovsDYCvBs89pump",
+      "createdAt": "2026-11-17T00:11:55Z"
+    },
+    {
+      "address": "49Lu48nSwUh9BPunnJVvRZ3njzvRhpDZBe22zg6snFVZ",
+      "dex": "pump-fun",
+      "name": "BIGP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "D3g7TDE64JvXDQkoVnswXPEv1i28kovsDYCvBs89pump",
+      "createdAt": "2026-11-17T00:10:23Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

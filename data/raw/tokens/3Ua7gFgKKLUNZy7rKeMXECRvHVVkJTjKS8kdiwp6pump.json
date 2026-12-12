@@ -1,0 +1,30 @@
+{
+  "address": "3Ua7gFgKKLUNZy7rKeMXECRvHVVkJTjKS8kdiwp6pump",
+  "kind": "token",
+  "mint": "3Ua7gFgKKLUNZy7rKeMXECRvHVVkJTjKS8kdiwp6pump",
+  "meta": {
+    "address": "3Ua7gFgKKLUNZy7rKeMXECRvHVVkJTjKS8kdiwp6pump",
+    "name": "The Elf on the Shelf",
+    "symbol": "ELF",
+    "imageUrl": "https://assets.geckoterminal.com/uwb27tkxs2sb271qe2ydfx0qfkni"
+  },
+  "pools": [
+    {
+      "address": "7EPfhgKvBx2BWxujKRq7wHaP4TGrYURbBfvPhsLicPnX",
+      "dex": "pump-fun",
+      "name": "ELF / SOL",
+      "reserveUsd": 6155.8769,
+      "baseTokenAddress": "3Ua7gFgKKLUNZy7rKeMXECRvHVVkJTjKS8kdiwp6pump",
+      "createdAt": "2026-11-29T22:08:10Z"
+    },
+    {
+      "address": "HJTQf1eBNg5XoJ8UVdWz55wKsGuPi6ZqZXeCYrFz7X3e",
+      "dex": "pumpswap",
+      "name": "ELF / SOL",
+      "reserveUsd": 1277.0362,
+      "baseTokenAddress": "3Ua7gFgKKLUNZy7rKeMXECRvHVVkJTjKS8kdiwp6pump",
+      "createdAt": "2026-11-30T02:03:14Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

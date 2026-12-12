@@ -1,0 +1,30 @@
+{
+  "address": "7MvcEUAf6i5SWgEVJckm5WsaVWapyRsppZ25RHB2pump",
+  "kind": "token",
+  "mint": "7MvcEUAf6i5SWgEVJckm5WsaVWapyRsppZ25RHB2pump",
+  "meta": {
+    "address": "7MvcEUAf6i5SWgEVJckm5WsaVWapyRsppZ25RHB2pump",
+    "name": "Quantum Aura",
+    "symbol": "QAURA",
+    "imageUrl": "https://assets.geckoterminal.com/u6ox2cb4dnzysabcet8ijvd8q8h4"
+  },
+  "pools": [
+    {
+      "address": "5t3HtAZya5Yab41XkL8hiBfCXa1EJskzUASRLuBQG5xb",
+      "dex": "pumpswap",
+      "name": "QAURA / SOL",
+      "reserveUsd": 1113.5787,
+      "baseTokenAddress": "7MvcEUAf6i5SWgEVJckm5WsaVWapyRsppZ25RHB2pump",
+      "createdAt": "2026-12-05T02:30:19Z"
+    },
+    {
+      "address": "6nYSst9FRe3oy3dA49attxpWQHLVWeQA3WDAseAJuWs5",
+      "dex": "pump-fun",
+      "name": "QAURA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7MvcEUAf6i5SWgEVJckm5WsaVWapyRsppZ25RHB2pump",
+      "createdAt": "2026-12-05T02:30:19Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

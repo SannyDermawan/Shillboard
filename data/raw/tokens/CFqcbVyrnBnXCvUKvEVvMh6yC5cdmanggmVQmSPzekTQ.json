@@ -1,0 +1,30 @@
+{
+  "address": "CFqcbVyrnBnXCvUKvEVvMh6yC5cdmanggmVQmSPzekTQ",
+  "kind": "token",
+  "mint": "CFqcbVyrnBnXCvUKvEVvMh6yC5cdmanggmVQmSPzekTQ",
+  "meta": {
+    "address": "CFqcbVyrnBnXCvUKvEVvMh6yC5cdmanggmVQmSPzekTQ",
+    "name": "AudaCity",
+    "symbol": "AUDCTY",
+    "imageUrl": "https://assets.geckoterminal.com/jpjvaqu6veg3juusey69xt8ydy3t"
+  },
+  "pools": [
+    {
+      "address": "ERQ46QxCwRUbrAXcfAiZWvqc2tLYHiXEFfkHbpPHUVV1",
+      "dex": "meteora-damm-v2",
+      "name": "AUDCTY / SOL",
+      "reserveUsd": 0.0000011667408064696,
+      "baseTokenAddress": "CFqcbVyrnBnXCvUKvEVvMh6yC5cdmanggmVQmSPzekTQ",
+      "createdAt": "2026-11-10T19:38:22Z"
+    },
+    {
+      "address": "4WU93hphtAtwdnTwL8LvsT8QpHpu4GifokCWCVhh8mm2",
+      "dex": "pump-fun",
+      "name": "AUDCTY / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CFqcbVyrnBnXCvUKvEVvMh6yC5cdmanggmVQmSPzekTQ",
+      "createdAt": "2026-11-10T19:24:27Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

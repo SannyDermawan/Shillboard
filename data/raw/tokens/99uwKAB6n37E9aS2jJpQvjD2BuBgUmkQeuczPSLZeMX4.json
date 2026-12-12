@@ -1,0 +1,30 @@
+{
+  "address": "99uwKAB6n37E9aS2jJpQvjD2BuBgUmkQeuczPSLZeMX4",
+  "kind": "token",
+  "mint": "99uwKAB6n37E9aS2jJpQvjD2BuBgUmkQeuczPSLZeMX4",
+  "meta": {
+    "address": "99uwKAB6n37E9aS2jJpQvjD2BuBgUmkQeuczPSLZeMX4",
+    "name": "Sola-tan",
+    "symbol": "Sola-tan",
+    "imageUrl": "https://assets.geckoterminal.com/ojeyo8mof8hn0txs3skgn86z4p0n"
+  },
+  "pools": [
+    {
+      "address": "9KkKZMXJvwmgKNUw5vBvcekYrcdgpWXFCDuZ2wAm5fY5",
+      "dex": "meteora-damm-v2",
+      "name": "Sola-tan / SOL",
+      "reserveUsd": 2.71028449294405e-7,
+      "baseTokenAddress": "99uwKAB6n37E9aS2jJpQvjD2BuBgUmkQeuczPSLZeMX4",
+      "createdAt": "2026-12-02T20:40:46Z"
+    },
+    {
+      "address": "6EUb8Uy9pJV9SvzZ5gZXPJZCsrhE8D93HWYcYvtKeDk4",
+      "dex": "pump-fun",
+      "name": "Sola-tan / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "99uwKAB6n37E9aS2jJpQvjD2BuBgUmkQeuczPSLZeMX4",
+      "createdAt": "2026-12-02T20:16:12Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

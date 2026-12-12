@@ -1,0 +1,30 @@
+{
+  "address": "CJgMKV9N5Uajtdb67tSKF4KemUUQAqYeF6kbk8EUpump",
+  "kind": "token",
+  "mint": "CJgMKV9N5Uajtdb67tSKF4KemUUQAqYeF6kbk8EUpump",
+  "meta": {
+    "address": "CJgMKV9N5Uajtdb67tSKF4KemUUQAqYeF6kbk8EUpump",
+    "name": "inumas",
+    "symbol": "INUMAS",
+    "imageUrl": "https://assets.geckoterminal.com/4lv3lr2y4aikws41bvq5vo4bno2n"
+  },
+  "pools": [
+    {
+      "address": "CLudEvMMZ9HQUfXzkffeWNZhj6ReLyoWn2AgmdZ5qXmu",
+      "dex": "pumpswap",
+      "name": "INUMAS / SOL",
+      "reserveUsd": 1595.8576,
+      "baseTokenAddress": "CJgMKV9N5Uajtdb67tSKF4KemUUQAqYeF6kbk8EUpump",
+      "createdAt": "2026-12-02T12:54:49Z"
+    },
+    {
+      "address": "D4t1TiMMhMbBEzki5ijCg66DdfkPieTyHdEqS6apc7Gq",
+      "dex": "pump-fun",
+      "name": "INUMAS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CJgMKV9N5Uajtdb67tSKF4KemUUQAqYeF6kbk8EUpump",
+      "createdAt": "2026-12-01T12:59:25Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

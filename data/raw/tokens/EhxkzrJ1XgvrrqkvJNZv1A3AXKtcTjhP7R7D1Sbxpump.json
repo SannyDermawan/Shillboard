@@ -1,0 +1,38 @@
+{
+  "address": "EhxkzrJ1XgvrrqkvJNZv1A3AXKtcTjhP7R7D1Sbxpump",
+  "kind": "token",
+  "mint": "EhxkzrJ1XgvrrqkvJNZv1A3AXKtcTjhP7R7D1Sbxpump",
+  "meta": {
+    "address": "EhxkzrJ1XgvrrqkvJNZv1A3AXKtcTjhP7R7D1Sbxpump",
+    "name": "Meme Coin Dog",
+    "symbol": "MCD",
+    "imageUrl": "https://assets.geckoterminal.com/qowoj83fgo1p6gm9g6mguy8kp343"
+  },
+  "pools": [
+    {
+      "address": "AswL3vGRG24m4iUB8ikMmPiJcfdf17NAUstsK1C7BqJN",
+      "dex": "pumpswap",
+      "name": "MCD / MCDx",
+      "reserveUsd": 3021.1,
+      "baseTokenAddress": "EhxkzrJ1XgvrrqkvJNZv1A3AXKtcTjhP7R7D1Sbxpump",
+      "createdAt": "2026-11-05T15:01:21Z"
+    },
+    {
+      "address": "edGCAVKtYoUTcb3i4vtA3LDT9Gg5rTnq6ykAdVna1Ej",
+      "dex": "meteora-damm-v2",
+      "name": "MCD / SOL",
+      "reserveUsd": 0.4924,
+      "baseTokenAddress": "EhxkzrJ1XgvrrqkvJNZv1A3AXKtcTjhP7R7D1Sbxpump",
+      "createdAt": "2026-11-05T15:02:34Z"
+    },
+    {
+      "address": "D3nqLoLZPqyxMdGZmvtX29rYsNuBa8zFo7tvxUkXEGDw",
+      "dex": "pump-fun",
+      "name": "MCD / MCDx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EhxkzrJ1XgvrrqkvJNZv1A3AXKtcTjhP7R7D1Sbxpump",
+      "createdAt": "2026-11-05T14:55:57Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

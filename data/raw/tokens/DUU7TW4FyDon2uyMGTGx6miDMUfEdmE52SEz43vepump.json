@@ -1,0 +1,30 @@
+{
+  "address": "DUU7TW4FyDon2uyMGTGx6miDMUfEdmE52SEz43vepump",
+  "kind": "token",
+  "mint": "DUU7TW4FyDon2uyMGTGx6miDMUfEdmE52SEz43vepump",
+  "meta": {
+    "address": "DUU7TW4FyDon2uyMGTGx6miDMUfEdmE52SEz43vepump",
+    "name": "SHADE",
+    "symbol": "SHADE",
+    "imageUrl": "https://assets.geckoterminal.com/1jr24ffaq1dugd0jm5sqypgh9rbk"
+  },
+  "pools": [
+    {
+      "address": "G63oB6R1R8Dr1W8UoUg1juXboxAyc1wLAD8Hx2XHeU6",
+      "dex": "pumpswap",
+      "name": "SHADE / SOL",
+      "reserveUsd": 1245.9781,
+      "baseTokenAddress": "DUU7TW4FyDon2uyMGTGx6miDMUfEdmE52SEz43vepump",
+      "createdAt": "2026-12-11T04:41:08Z"
+    },
+    {
+      "address": "FheU6PwPwMj6mMqknsaDxjmwGEgSuJXHg8kh5ciqvVYP",
+      "dex": "pump-fun",
+      "name": "SHADE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DUU7TW4FyDon2uyMGTGx6miDMUfEdmE52SEz43vepump",
+      "createdAt": "2026-12-11T03:53:47Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

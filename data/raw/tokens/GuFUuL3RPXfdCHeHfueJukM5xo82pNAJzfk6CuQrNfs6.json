@@ -1,0 +1,38 @@
+{
+  "address": "GuFUuL3RPXfdCHeHfueJukM5xo82pNAJzfk6CuQrNfs6",
+  "kind": "token",
+  "mint": "GuFUuL3RPXfdCHeHfueJukM5xo82pNAJzfk6CuQrNfs6",
+  "meta": {
+    "address": "GuFUuL3RPXfdCHeHfueJukM5xo82pNAJzfk6CuQrNfs6",
+    "name": "Bob",
+    "symbol": "BOB",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "jwmkLFtPjyFqg86iUHXVjvfGVu7CHSYwkNtNdWZeqXQ",
+      "dex": "meteora-damm-v2",
+      "name": "BOB / SOL",
+      "reserveUsd": 0.003111779281,
+      "baseTokenAddress": "GuFUuL3RPXfdCHeHfueJukM5xo82pNAJzfk6CuQrNfs6",
+      "createdAt": "2026-12-04T03:56:45Z"
+    },
+    {
+      "address": "3pMicfxhua4yQnYsfuESeAVYrsVmecQBAopajJNw7cfk",
+      "dex": "pumpswap",
+      "name": "BOB / SOL",
+      "reserveUsd": 5.80430092812909e-7,
+      "baseTokenAddress": "GuFUuL3RPXfdCHeHfueJukM5xo82pNAJzfk6CuQrNfs6",
+      "createdAt": "2026-12-04T03:56:45Z"
+    },
+    {
+      "address": "CRNtYymVKPXbf2kRs1mowNvDNVkdww6ncbUaaw14qLUN",
+      "dex": "meteora-dbc",
+      "name": "BOB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GuFUuL3RPXfdCHeHfueJukM5xo82pNAJzfk6CuQrNfs6",
+      "createdAt": "2026-12-04T03:56:45Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

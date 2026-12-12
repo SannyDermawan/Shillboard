@@ -1,0 +1,38 @@
+{
+  "address": "r6kHCBzzgtyq746bJdV6ZJTcZmam4bua32yzaGxpump",
+  "kind": "token",
+  "mint": "r6kHCBzzgtyq746bJdV6ZJTcZmam4bua32yzaGxpump",
+  "meta": {
+    "address": "r6kHCBzzgtyq746bJdV6ZJTcZmam4bua32yzaGxpump",
+    "name": "Mememon",
+    "symbol": "MEMEMON",
+    "imageUrl": "https://assets.geckoterminal.com/gqyhr40hidl9ilrz16dm9qdl30xi"
+  },
+  "pools": [
+    {
+      "address": "GrB9cnVmUqmGdGdaUckd9KEuVMZuu1duV8t7z4K7xhXr",
+      "dex": "pumpswap",
+      "name": "MEMEMON / SOL",
+      "reserveUsd": 1439.3923,
+      "baseTokenAddress": "r6kHCBzzgtyq746bJdV6ZJTcZmam4bua32yzaGxpump",
+      "createdAt": "2026-10-22T21:03:39Z"
+    },
+    {
+      "address": "AiLwKqRXUoMLftAXVFfuXBuHF68NRpSM8T9y5oBgnocq",
+      "dex": "meteora-damm-v2",
+      "name": "MEMEMON / SOL",
+      "reserveUsd": 0.00000156714441019559,
+      "baseTokenAddress": "r6kHCBzzgtyq746bJdV6ZJTcZmam4bua32yzaGxpump",
+      "createdAt": "2026-10-22T20:34:43Z"
+    },
+    {
+      "address": "5zbhXGBeV9BnH5RXGji555nb2L2XakndmPc9vn7a2LnL",
+      "dex": "pump-fun",
+      "name": "MEMEMON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "r6kHCBzzgtyq746bJdV6ZJTcZmam4bua32yzaGxpump",
+      "createdAt": "2026-10-22T20:29:23Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

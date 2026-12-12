@@ -1,0 +1,38 @@
+{
+  "address": "DPMfWCdn5LSP16jE7LDUUKtLS13ghTLFzzqfUk2LETCH",
+  "kind": "token",
+  "mint": "DPMfWCdn5LSP16jE7LDUUKtLS13ghTLFzzqfUk2LETCH",
+  "meta": {
+    "address": "DPMfWCdn5LSP16jE7LDUUKtLS13ghTLFzzqfUk2LETCH",
+    "name": "YHCTE",
+    "symbol": "YHCTE",
+    "imageUrl": "https://assets.geckoterminal.com/7i9ig8ukk58rpjbnax9vhbsqpmdz"
+  },
+  "pools": [
+    {
+      "address": "Aj9gN2jbJ3TbUWoBAB8LbXGy4VjSG4Wqvq7ZQ8dUiZUR",
+      "dex": "meteora-damm-v2",
+      "name": "YHCTE / WBTC",
+      "reserveUsd": 6068.6513,
+      "baseTokenAddress": "DPMfWCdn5LSP16jE7LDUUKtLS13ghTLFzzqfUk2LETCH",
+      "createdAt": "2026-12-10T16:36:29Z"
+    },
+    {
+      "address": "TwPJYfJ37jvhVxL1FerxG8wPXjAh5bgG8uAD7HdFGkt",
+      "dex": "meteora-damm-v2",
+      "name": "YHCTE / SOL",
+      "reserveUsd": 4.15986016819353e-7,
+      "baseTokenAddress": "DPMfWCdn5LSP16jE7LDUUKtLS13ghTLFzzqfUk2LETCH",
+      "createdAt": "2026-12-10T16:38:08Z"
+    },
+    {
+      "address": "4DdjXQTEj2gYCRL9A2qSddwtvSoM7cotear3Df7CzzE9",
+      "dex": "meteora-dbc",
+      "name": "YHCTE / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DPMfWCdn5LSP16jE7LDUUKtLS13ghTLFzzqfUk2LETCH",
+      "createdAt": "2026-11-11T00:36:17Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

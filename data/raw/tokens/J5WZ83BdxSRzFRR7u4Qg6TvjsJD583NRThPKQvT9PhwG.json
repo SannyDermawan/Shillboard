@@ -1,0 +1,54 @@
+{
+  "address": "J5WZ83BdxSRzFRR7u4Qg6TvjsJD583NRThPKQvT9PhwG",
+  "kind": "token",
+  "mint": "J5WZ83BdxSRzFRR7u4Qg6TvjsJD583NRThPKQvT9PhwG",
+  "meta": {
+    "address": "J5WZ83BdxSRzFRR7u4Qg6TvjsJD583NRThPKQvT9PhwG",
+    "name": "Blueberry",
+    "symbol": "Blueberry",
+    "imageUrl": "https://assets.geckoterminal.com/rdl7yb0ajkwdb5wy4handljocepi"
+  },
+  "pools": [
+    {
+      "address": "6NWGUDCDqYRCgXHJvLJoCWJJ3fkSYGaP3wqwoBJtJoxv",
+      "dex": "pump-fun",
+      "name": "Blueberry / AMZNx",
+      "reserveUsd": 8651.4719,
+      "baseTokenAddress": "J5WZ83BdxSRzFRR7u4Qg6TvjsJD583NRThPKQvT9PhwG",
+      "createdAt": "2026-12-02T13:55:40Z"
+    },
+    {
+      "address": "DLzghyZe1f7bRkfaDzZ5UxEhqXQT6nK4UrkZpVdgG8pz",
+      "dex": "pumpswap",
+      "name": "Blueberry / AMZNx",
+      "reserveUsd": 2422.7504,
+      "baseTokenAddress": "J5WZ83BdxSRzFRR7u4Qg6TvjsJD583NRThPKQvT9PhwG",
+      "createdAt": "2026-12-02T13:58:57Z"
+    },
+    {
+      "address": "DjMVnFkaLWJGsym5cUkW427pHDVDQmrTF8NngZdzkwd7",
+      "dex": "pump-fun",
+      "name": "BDOG / Blueberry",
+      "reserveUsd": 1118.8041,
+      "baseTokenAddress": "2wX1CYGmpHb3ZBh3KVtNgwz1AaqSxkkSpuiK95Vipump",
+      "createdAt": "2026-12-02T14:03:57Z"
+    },
+    {
+      "address": "BDPopGw6JXEuaVr8hkEK3xyisJdkjQLgesNSJsxBXaet",
+      "dex": "pump-fun",
+      "name": "BLUEDOGE / Blueberry",
+      "reserveUsd": 325.3001,
+      "baseTokenAddress": "3KUGXhADrAF14ouKJdnkXxtLwrr2de69fQa2M5C3pump",
+      "createdAt": "2026-12-02T14:03:24Z"
+    },
+    {
+      "address": "FAgbCzs91h583L8TbUyvvqpChVTrcXyBzdTdBuQizqVM",
+      "dex": "meteora-damm-v2",
+      "name": "Blueberry / SOL",
+      "reserveUsd": 4.67373611373582e-7,
+      "baseTokenAddress": "J5WZ83BdxSRzFRR7u4Qg6TvjsJD583NRThPKQvT9PhwG",
+      "createdAt": "2026-12-02T14:00:22Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

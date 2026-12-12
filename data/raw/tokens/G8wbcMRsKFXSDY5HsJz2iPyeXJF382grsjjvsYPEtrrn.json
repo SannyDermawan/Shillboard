@@ -1,0 +1,30 @@
+{
+  "address": "G8wbcMRsKFXSDY5HsJz2iPyeXJF382grsjjvsYPEtrrn",
+  "kind": "token",
+  "mint": "G8wbcMRsKFXSDY5HsJz2iPyeXJF382grsjjvsYPEtrrn",
+  "meta": {
+    "address": "G8wbcMRsKFXSDY5HsJz2iPyeXJF382grsjjvsYPEtrrn",
+    "name": "Terrainia",
+    "symbol": "Terrainia",
+    "imageUrl": "https://assets.geckoterminal.com/fd862a510o2ryhli350ixfpf7dp6"
+  },
+  "pools": [
+    {
+      "address": "8SmCE3egpZupaoZHH8ZDn2BYWvF9tBshc7WCfNwZvQLG",
+      "dex": "pump-fun",
+      "name": "Terrainia / SOL",
+      "reserveUsd": 5267.6077,
+      "baseTokenAddress": "G8wbcMRsKFXSDY5HsJz2iPyeXJF382grsjjvsYPEtrrn",
+      "createdAt": "2026-12-04T18:38:32Z"
+    },
+    {
+      "address": "JfcmLV31SwKgQT4PEx3nVcVTvfGDF3m1pLxiVoBa7g6",
+      "dex": "pumpswap",
+      "name": "Terrainia / SOL",
+      "reserveUsd": 1223.9245,
+      "baseTokenAddress": "G8wbcMRsKFXSDY5HsJz2iPyeXJF382grsjjvsYPEtrrn",
+      "createdAt": "2026-12-04T19:38:36Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

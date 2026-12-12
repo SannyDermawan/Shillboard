@@ -1,0 +1,38 @@
+{
+  "address": "742zTjjBihdBrhzG1QNbJVyTGAwwz2soYnfCbSYPpump",
+  "kind": "token",
+  "mint": "742zTjjBihdBrhzG1QNbJVyTGAwwz2soYnfCbSYPpump",
+  "meta": {
+    "address": "742zTjjBihdBrhzG1QNbJVyTGAwwz2soYnfCbSYPpump",
+    "name": "PQC Wallet",
+    "symbol": "PQCWALLET",
+    "imageUrl": "https://assets.geckoterminal.com/fwtaz7742rh1bllfd0z1cb3lvqd8"
+  },
+  "pools": [
+    {
+      "address": "49DyVfLFHeGcpauyCbCnLKGdnWZZogZnAhLeDyVnB9nL",
+      "dex": "pumpswap",
+      "name": "PQCWALLET / SOL",
+      "reserveUsd": 2263.9846,
+      "baseTokenAddress": "742zTjjBihdBrhzG1QNbJVyTGAwwz2soYnfCbSYPpump",
+      "createdAt": "2026-11-30T21:07:01Z"
+    },
+    {
+      "address": "6epy6ev6Z1Ssa2eC6RFYC9f48SJRJs3WobbKxyH1GfKF",
+      "dex": "meteora-damm-v2",
+      "name": "PQCWALLET / SOL",
+      "reserveUsd": 0.00000223737697479942,
+      "baseTokenAddress": "742zTjjBihdBrhzG1QNbJVyTGAwwz2soYnfCbSYPpump",
+      "createdAt": "2026-11-30T21:04:19Z"
+    },
+    {
+      "address": "GvPDzAindPnh43bj393vM6z3VBpFoJRZYxuQdwVdyEDg",
+      "dex": "pump-fun",
+      "name": "PQCWALLET / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "742zTjjBihdBrhzG1QNbJVyTGAwwz2soYnfCbSYPpump",
+      "createdAt": "2026-11-30T21:03:53Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

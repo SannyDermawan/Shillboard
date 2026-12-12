@@ -1,0 +1,30 @@
+{
+  "address": "mgR1XByapRb8ZYbru6K48EHpkhyb9qmeqtDsomnpump",
+  "kind": "token",
+  "mint": "mgR1XByapRb8ZYbru6K48EHpkhyb9qmeqtDsomnpump",
+  "meta": {
+    "address": "mgR1XByapRb8ZYbru6K48EHpkhyb9qmeqtDsomnpump",
+    "name": "In Real Life",
+    "symbol": "IRL",
+    "imageUrl": "https://assets.geckoterminal.com/sdtktkx5p1p9lrvt1acu1rofwjcv"
+  },
+  "pools": [
+    {
+      "address": "7AW4d8JR8wy8CUgGD7msyyAfSbM1XDXJwncUce71FJNj",
+      "dex": "pumpswap",
+      "name": "IRL / SOL",
+      "reserveUsd": 1467.7414,
+      "baseTokenAddress": "mgR1XByapRb8ZYbru6K48EHpkhyb9qmeqtDsomnpump",
+      "createdAt": "2026-12-06T23:25:48Z"
+    },
+    {
+      "address": "D8pJXztnvuRgtPDGL8Ba3GScbUH8y3G216SjENVbafiN",
+      "dex": "pump-fun",
+      "name": "IRL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "mgR1XByapRb8ZYbru6K48EHpkhyb9qmeqtDsomnpump",
+      "createdAt": "2026-12-06T23:25:16Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

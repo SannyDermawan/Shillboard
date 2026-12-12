@@ -1,0 +1,30 @@
+{
+  "address": "UZakUPaWN8WmyZMyatweVMhBmzSMkGBKRm6oRTTpump",
+  "kind": "token",
+  "mint": "UZakUPaWN8WmyZMyatweVMhBmzSMkGBKRm6oRTTpump",
+  "meta": {
+    "address": "UZakUPaWN8WmyZMyatweVMhBmzSMkGBKRm6oRTTpump",
+    "name": "FAKEBEAR",
+    "symbol": "FAKEBEAR",
+    "imageUrl": "https://assets.geckoterminal.com/b58pv33skoeyc70q9iasbtsx8yz5"
+  },
+  "pools": [
+    {
+      "address": "FB3cs8LjUn4yf8rrNFv2MEGxx5zR8JEhvYbqokXRyuVK",
+      "dex": "pumpswap",
+      "name": "FAKEBEAR / SOL",
+      "reserveUsd": 39952.9701,
+      "baseTokenAddress": "UZakUPaWN8WmyZMyatweVMhBmzSMkGBKRm6oRTTpump",
+      "createdAt": "2026-12-09T16:25:30Z"
+    },
+    {
+      "address": "FQ7iU9DcYsobrrjhgDYjZtnu8PisoQwm4Bv2YZ4skbwn",
+      "dex": "pump-fun",
+      "name": "FAKEBEAR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "UZakUPaWN8WmyZMyatweVMhBmzSMkGBKRm6oRTTpump",
+      "createdAt": "2026-12-09T15:50:01Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

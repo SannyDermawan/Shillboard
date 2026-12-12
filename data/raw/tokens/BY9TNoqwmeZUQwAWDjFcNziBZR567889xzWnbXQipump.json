@@ -1,0 +1,30 @@
+{
+  "address": "BY9TNoqwmeZUQwAWDjFcNziBZR567889xzWnbXQipump",
+  "kind": "token",
+  "mint": "BY9TNoqwmeZUQwAWDjFcNziBZR567889xzWnbXQipump",
+  "meta": {
+    "address": "BY9TNoqwmeZUQwAWDjFcNziBZR567889xzWnbXQipump",
+    "name": "KEKW!",
+    "symbol": "KEKW",
+    "imageUrl": "https://assets.geckoterminal.com/2cuo7yh8su09de9ax18wq78bhsoc"
+  },
+  "pools": [
+    {
+      "address": "5FjEwqpp8SBenzTn94DngviBga7G1NRgWTd8B6MzheEC",
+      "dex": "meteora-damm-v2",
+      "name": "KEKW / SOL",
+      "reserveUsd": 0.0000017173092400353,
+      "baseTokenAddress": "BY9TNoqwmeZUQwAWDjFcNziBZR567889xzWnbXQipump",
+      "createdAt": "2026-10-25T13:28:07Z"
+    },
+    {
+      "address": "HBtAkzBuZaHmG8kMHBfBRNNNaL14SrR8UfwN3WuFekC8",
+      "dex": "pump-fun",
+      "name": "KEKW / LMAO!",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BY9TNoqwmeZUQwAWDjFcNziBZR567889xzWnbXQipump",
+      "createdAt": "2026-10-25T12:56:09Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

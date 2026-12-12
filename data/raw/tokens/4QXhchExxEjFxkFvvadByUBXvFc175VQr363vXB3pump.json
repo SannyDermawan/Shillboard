@@ -1,0 +1,38 @@
+{
+  "address": "4QXhchExxEjFxkFvvadByUBXvFc175VQr363vXB3pump",
+  "kind": "token",
+  "mint": "4QXhchExxEjFxkFvvadByUBXvFc175VQr363vXB3pump",
+  "meta": {
+    "address": "4QXhchExxEjFxkFvvadByUBXvFc175VQr363vXB3pump",
+    "name": "Justice for Victor Rielly",
+    "symbol": "Victor",
+    "imageUrl": "https://assets.geckoterminal.com/tf6blarjt09iwtypiop7ee60rxe4"
+  },
+  "pools": [
+    {
+      "address": "9qFf68EHLSbHEcMZfohvQoLAEnCYLRnJy93sCkF53MYG",
+      "dex": "pumpswap",
+      "name": "Victor / SOL",
+      "reserveUsd": 1512.3555,
+      "baseTokenAddress": "4QXhchExxEjFxkFvvadByUBXvFc175VQr363vXB3pump",
+      "createdAt": "2026-11-04T00:32:40Z"
+    },
+    {
+      "address": "G4XGAoDuoRTZaRdpBXXgRx5KoiRYzhExrc4TKGCpWFdu",
+      "dex": "meteora-damm-v2",
+      "name": "Victor / SOL",
+      "reserveUsd": 9.21270784876823e-8,
+      "baseTokenAddress": "4QXhchExxEjFxkFvvadByUBXvFc175VQr363vXB3pump",
+      "createdAt": "2026-11-04T00:18:15Z"
+    },
+    {
+      "address": "DPJFpzwFAeKtyDtzTnjjqCup8gFjVC8qrjECQSaa7XeX",
+      "dex": "pump-fun",
+      "name": "Victor / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4QXhchExxEjFxkFvvadByUBXvFc175VQr363vXB3pump",
+      "createdAt": "2026-11-04T00:15:01Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

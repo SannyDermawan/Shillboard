@@ -1,0 +1,38 @@
+{
+  "address": "6mWFYDJdbhuspkYuZFar1drnJTWUwfrewZaMFmhspump",
+  "kind": "token",
+  "mint": "6mWFYDJdbhuspkYuZFar1drnJTWUwfrewZaMFmhspump",
+  "meta": {
+    "address": "6mWFYDJdbhuspkYuZFar1drnJTWUwfrewZaMFmhspump",
+    "name": "Buy and Do Nothing",
+    "symbol": "NOTHING",
+    "imageUrl": "https://assets.geckoterminal.com/yokdlzujta6ydbq6ofl0d4rk9h8z"
+  },
+  "pools": [
+    {
+      "address": "8nsmXdhCdWUG6ZbxVsPmat6yC32mn1BmRJtGwdP9jbR9",
+      "dex": "pumpswap",
+      "name": "NOTHING / SOL",
+      "reserveUsd": 1169.4358,
+      "baseTokenAddress": "6mWFYDJdbhuspkYuZFar1drnJTWUwfrewZaMFmhspump",
+      "createdAt": "2026-12-11T17:17:41Z"
+    },
+    {
+      "address": "9APGX2ett1SR9joZmJ3DQYR4ggJuSLZdFDaZUCC8HGvz",
+      "dex": "meteora-damm-v2",
+      "name": "NOTHING / SOL",
+      "reserveUsd": 2.82162019762342e-7,
+      "baseTokenAddress": "6mWFYDJdbhuspkYuZFar1drnJTWUwfrewZaMFmhspump",
+      "createdAt": "2026-12-11T17:21:46Z"
+    },
+    {
+      "address": "FFLwSofzMpuRDNRkk12NuvjxdYX9EfCjDMXJvx6TUJWG",
+      "dex": "pump-fun",
+      "name": "NOTHING / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6mWFYDJdbhuspkYuZFar1drnJTWUwfrewZaMFmhspump",
+      "createdAt": "2026-12-11T17:17:41Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

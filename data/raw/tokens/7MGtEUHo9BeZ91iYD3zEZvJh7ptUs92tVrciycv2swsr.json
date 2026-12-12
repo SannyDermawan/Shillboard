@@ -1,0 +1,38 @@
+{
+  "address": "7MGtEUHo9BeZ91iYD3zEZvJh7ptUs92tVrciycv2swsr",
+  "kind": "token",
+  "mint": "7MGtEUHo9BeZ91iYD3zEZvJh7ptUs92tVrciycv2swsr",
+  "meta": {
+    "address": "7MGtEUHo9BeZ91iYD3zEZvJh7ptUs92tVrciycv2swsr",
+    "name": "CallCoin",
+    "symbol": "CALL",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "7oYfWZbc5DFPvRfv9T2u3MkBSNxBbPVcJkWF6GvXXpkV",
+      "dex": "meteora-damm-v2",
+      "name": "CALL / SOL",
+      "reserveUsd": 0.0249,
+      "baseTokenAddress": "7MGtEUHo9BeZ91iYD3zEZvJh7ptUs92tVrciycv2swsr",
+      "createdAt": "2026-12-08T06:33:11Z"
+    },
+    {
+      "address": "BcPvFPMnGWDtzg8tBacej3kwkU6piyGzAGX4fdKfXLyt",
+      "dex": "pumpswap",
+      "name": "CALL / SOL",
+      "reserveUsd": 8.6258239532177e-7,
+      "baseTokenAddress": "7MGtEUHo9BeZ91iYD3zEZvJh7ptUs92tVrciycv2swsr",
+      "createdAt": "2026-12-08T06:33:11Z"
+    },
+    {
+      "address": "4V9qeRa6sEatxL23s62BpDeLzXs4Rn35VEf5tLEVrrVi",
+      "dex": "meteora-dbc",
+      "name": "CALL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7MGtEUHo9BeZ91iYD3zEZvJh7ptUs92tVrciycv2swsr",
+      "createdAt": "2026-12-08T06:33:11Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

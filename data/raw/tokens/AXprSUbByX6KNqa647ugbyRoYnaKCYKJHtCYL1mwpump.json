@@ -1,0 +1,30 @@
+{
+  "address": "AXprSUbByX6KNqa647ugbyRoYnaKCYKJHtCYL1mwpump",
+  "kind": "token",
+  "mint": "AXprSUbByX6KNqa647ugbyRoYnaKCYKJHtCYL1mwpump",
+  "meta": {
+    "address": "AXprSUbByX6KNqa647ugbyRoYnaKCYKJHtCYL1mwpump",
+    "name": "Buffett Vault",
+    "symbol": "BUFFVAULT",
+    "imageUrl": "https://assets.geckoterminal.com/nd47xk3fpfflqhkzdz9djkezj9xt"
+  },
+  "pools": [
+    {
+      "address": "57iNCjmKJ2e11Es59uWeZTywM2eWpjy7JVFh83KZg1n2",
+      "dex": "pumpswap",
+      "name": "BUFFVAULT / SOL",
+      "reserveUsd": 1173.0136,
+      "baseTokenAddress": "AXprSUbByX6KNqa647ugbyRoYnaKCYKJHtCYL1mwpump",
+      "createdAt": "2026-12-03T23:04:58Z"
+    },
+    {
+      "address": "CMvCFwymSASyimJZv5m1PTA6WxGFz7CBoP9kGweHW9kw",
+      "dex": "pump-fun",
+      "name": "BUFFVAULT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AXprSUbByX6KNqa647ugbyRoYnaKCYKJHtCYL1mwpump",
+      "createdAt": "2026-12-03T03:23:31Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,38 @@
+{
+  "address": "B7e4nEFFZcPj5i1E3pg8HNfm4LFucAUNVQZ82Yd3tech",
+  "kind": "token",
+  "mint": "B7e4nEFFZcPj5i1E3pg8HNfm4LFucAUNVQZ82Yd3tech",
+  "meta": {
+    "address": "B7e4nEFFZcPj5i1E3pg8HNfm4LFucAUNVQZ82Yd3tech",
+    "name": "Mermail",
+    "symbol": "MER",
+    "imageUrl": "https://assets.geckoterminal.com/fb9fydl6pge22oxott8ntevk6uhk"
+  },
+  "pools": [
+    {
+      "address": "8rPbjJQKbdy55j8TPpJvKioPes1cy6ztSPJhf8eEJH89",
+      "dex": "meteora-damm-v2",
+      "name": "MER / SOL",
+      "reserveUsd": 13665.7381,
+      "baseTokenAddress": "B7e4nEFFZcPj5i1E3pg8HNfm4LFucAUNVQZ82Yd3tech",
+      "createdAt": "2026-12-08T08:41:55Z"
+    },
+    {
+      "address": "H6taeAsz71jpzYv7E6sF3qvGYn4iDWtvcEWXi3Pa2jNf",
+      "dex": "orca",
+      "name": "MER / SOL",
+      "reserveUsd": 446.0544,
+      "baseTokenAddress": "B7e4nEFFZcPj5i1E3pg8HNfm4LFucAUNVQZ82Yd3tech",
+      "createdAt": "2026-12-09T07:31:03Z"
+    },
+    {
+      "address": "BW4DWwShNASS9gjmUUmAXL3WZVRURcX8VV92inpi9Xnt",
+      "dex": "orca",
+      "name": "MER / SOL",
+      "reserveUsd": 153.2904,
+      "baseTokenAddress": "B7e4nEFFZcPj5i1E3pg8HNfm4LFucAUNVQZ82Yd3tech",
+      "createdAt": "2026-12-11T12:33:57Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,46 @@
+{
+  "address": "ELdqPyV3mvA1Qvii2PEbjMV7LtBSqmT7igRRYuF9pump",
+  "kind": "token",
+  "mint": "ELdqPyV3mvA1Qvii2PEbjMV7LtBSqmT7igRRYuF9pump",
+  "meta": {
+    "address": "ELdqPyV3mvA1Qvii2PEbjMV7LtBSqmT7igRRYuF9pump",
+    "name": "Pepe",
+    "symbol": "페페",
+    "imageUrl": "https://assets.geckoterminal.com/q7tfu2s3gucid45dm946ey7glitx"
+  },
+  "pools": [
+    {
+      "address": "7kfMkiAnBzMm3z4cYH8VPm1eVbVh5tNhnSX2W2FJybQw",
+      "dex": "pumpswap",
+      "name": "페페 / SOL",
+      "reserveUsd": 2073.9523,
+      "baseTokenAddress": "ELdqPyV3mvA1Qvii2PEbjMV7LtBSqmT7igRRYuF9pump",
+      "createdAt": "2026-12-01T13:27:59Z"
+    },
+    {
+      "address": "6hrQzjRvJ9doek75wnrNFSU3PbAvx3BMtSGgjFUENbDy",
+      "dex": "pump-fun",
+      "name": "PVP / 페페",
+      "reserveUsd": 677.9735,
+      "baseTokenAddress": "5gXHkgszbVf43F9rZ72fmGRrhpcQuu1zfQsz5LjCpump",
+      "createdAt": "2026-12-01T13:55:13Z"
+    },
+    {
+      "address": "6Ddr2fxKpg7k2KYYmwXZqW9z8qTdBbTnbefGdmS2rBR7",
+      "dex": "meteora-dlmm-pro",
+      "name": "페페 / SOL",
+      "reserveUsd": 0.2612,
+      "baseTokenAddress": "ELdqPyV3mvA1Qvii2PEbjMV7LtBSqmT7igRRYuF9pump",
+      "createdAt": "2026-12-01T13:30:59Z"
+    },
+    {
+      "address": "AWUXRkpCRptR9tXGxRFTi7inFMgbkipCGo3nhHpQQYHa",
+      "dex": "pump-fun",
+      "name": "페페 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ELdqPyV3mvA1Qvii2PEbjMV7LtBSqmT7igRRYuF9pump",
+      "createdAt": "2026-12-01T13:26:10Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

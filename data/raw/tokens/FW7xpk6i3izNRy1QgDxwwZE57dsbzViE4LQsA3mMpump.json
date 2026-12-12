@@ -1,0 +1,30 @@
+{
+  "address": "FW7xpk6i3izNRy1QgDxwwZE57dsbzViE4LQsA3mMpump",
+  "kind": "token",
+  "mint": "FW7xpk6i3izNRy1QgDxwwZE57dsbzViE4LQsA3mMpump",
+  "meta": {
+    "address": "FW7xpk6i3izNRy1QgDxwwZE57dsbzViE4LQsA3mMpump",
+    "name": "AudaCity",
+    "symbol": "ACC",
+    "imageUrl": "https://assets.geckoterminal.com/r0lsgtlcc6le8nf9y8r3dnbsvujr"
+  },
+  "pools": [
+    {
+      "address": "GQWepm1PCknv6HGUurFfrXdhHAV4Z24PUXTxFxJLVJKr",
+      "dex": "pump-fun",
+      "name": "ACC / TTWO",
+      "reserveUsd": 2562.0218,
+      "baseTokenAddress": "FW7xpk6i3izNRy1QgDxwwZE57dsbzViE4LQsA3mMpump",
+      "createdAt": "2026-11-12T10:59:13Z"
+    },
+    {
+      "address": "6h773mHYNFvaPi8GEo6taD85H4RdUAGawdDEzNt89fZ",
+      "dex": "meteora-damm-v2",
+      "name": "ACC / SOL",
+      "reserveUsd": 4.02381588313354e-7,
+      "baseTokenAddress": "FW7xpk6i3izNRy1QgDxwwZE57dsbzViE4LQsA3mMpump",
+      "createdAt": "2026-11-12T11:31:26Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

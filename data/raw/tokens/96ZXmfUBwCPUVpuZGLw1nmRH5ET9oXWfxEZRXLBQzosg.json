@@ -1,0 +1,38 @@
+{
+  "address": "96ZXmfUBwCPUVpuZGLw1nmRH5ET9oXWfxEZRXLBQzosg",
+  "kind": "token",
+  "mint": "96ZXmfUBwCPUVpuZGLw1nmRH5ET9oXWfxEZRXLBQzosg",
+  "meta": {
+    "address": "96ZXmfUBwCPUVpuZGLw1nmRH5ET9oXWfxEZRXLBQzosg",
+    "name": "NYRAA",
+    "symbol": "NYRAA",
+    "imageUrl": "https://assets.geckoterminal.com/cvctn6yrenqh3r75cp5u6kwd0c8a"
+  },
+  "pools": [
+    {
+      "address": "4a3XUeLhcaZcuMjtoA2NeL5tuGR6eJDwBS9cjTqk87oX",
+      "dex": "meteora-damm-v2",
+      "name": "NYRAA / SOL",
+      "reserveUsd": 12836.325,
+      "baseTokenAddress": "96ZXmfUBwCPUVpuZGLw1nmRH5ET9oXWfxEZRXLBQzosg",
+      "createdAt": "2026-12-07T22:51:12Z"
+    },
+    {
+      "address": "BvuDnBp15X7uuT8x2EYatuaSWz4QVJdkYTGePQpayYPb",
+      "dex": "meteora-damm-v2",
+      "name": "NYRAA / SOL",
+      "reserveUsd": 2.39027231094436e-7,
+      "baseTokenAddress": "96ZXmfUBwCPUVpuZGLw1nmRH5ET9oXWfxEZRXLBQzosg",
+      "createdAt": "2026-12-07T22:53:18Z"
+    },
+    {
+      "address": "GqbEoW4yUt4t6HgYw6LpYzcXavyKAR3vd7Y2AKYdnxDr",
+      "dex": "meteora-dbc",
+      "name": "NYRAA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "96ZXmfUBwCPUVpuZGLw1nmRH5ET9oXWfxEZRXLBQzosg",
+      "createdAt": "2026-10-28T13:50:48Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

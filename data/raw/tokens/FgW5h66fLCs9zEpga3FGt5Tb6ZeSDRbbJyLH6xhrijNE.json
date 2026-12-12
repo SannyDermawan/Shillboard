@@ -1,0 +1,30 @@
+{
+  "address": "FgW5h66fLCs9zEpga3FGt5Tb6ZeSDRbbJyLH6xhrijNE",
+  "kind": "token",
+  "mint": "FgW5h66fLCs9zEpga3FGt5Tb6ZeSDRbbJyLH6xhrijNE",
+  "meta": {
+    "address": "FgW5h66fLCs9zEpga3FGt5Tb6ZeSDRbbJyLH6xhrijNE",
+    "name": "Infinite Royale",
+    "symbol": "IR",
+    "imageUrl": "https://assets.geckoterminal.com/h480vur6k7f5ev0selpygoopsgcg"
+  },
+  "pools": [
+    {
+      "address": "A3MW1QUwAEH2uaREn8wXpTqEyLCo2CAWm8Q7V5tdTXU",
+      "dex": "pumpswap",
+      "name": "IR / SOL",
+      "reserveUsd": 1152.4557,
+      "baseTokenAddress": "FgW5h66fLCs9zEpga3FGt5Tb6ZeSDRbbJyLH6xhrijNE",
+      "createdAt": "2026-12-05T14:33:21Z"
+    },
+    {
+      "address": "54e1xWywM8zMRJc7KwozwQE8bZt5vYq29hSy3R3r962p",
+      "dex": "pump-fun",
+      "name": "IR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FgW5h66fLCs9zEpga3FGt5Tb6ZeSDRbbJyLH6xhrijNE",
+      "createdAt": "2026-12-05T14:28:15Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

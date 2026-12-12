@@ -1,0 +1,30 @@
+{
+  "address": "8VmhV4utppsL2TGYYx6GPT4M16ZSh9FD4TKJxtY6pump",
+  "kind": "token",
+  "mint": "8VmhV4utppsL2TGYYx6GPT4M16ZSh9FD4TKJxtY6pump",
+  "meta": {
+    "address": "8VmhV4utppsL2TGYYx6GPT4M16ZSh9FD4TKJxtY6pump",
+    "name": "Freedom and feathers",
+    "symbol": "FnF",
+    "imageUrl": "https://assets.geckoterminal.com/bpuoyknwweasqmq8mblw3izh5jxk"
+  },
+  "pools": [
+    {
+      "address": "C12NbhmuGimKJeybnd8yeN7NoZH4tgzygAiVP34qLJLy",
+      "dex": "pump-fun",
+      "name": "FnF / SOL",
+      "reserveUsd": 5827.99857541409,
+      "baseTokenAddress": "8VmhV4utppsL2TGYYx6GPT4M16ZSh9FD4TKJxtY6pump",
+      "createdAt": "2026-11-24T15:22:40Z"
+    },
+    {
+      "address": "3UbKH6xBfnR72uHwJby2wQX3KwkejPfyWRTDEqsntPzz",
+      "dex": "pumpswap",
+      "name": "FnF / SOL",
+      "reserveUsd": 1641.724,
+      "baseTokenAddress": "8VmhV4utppsL2TGYYx6GPT4M16ZSh9FD4TKJxtY6pump",
+      "createdAt": "2026-11-24T15:24:08Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

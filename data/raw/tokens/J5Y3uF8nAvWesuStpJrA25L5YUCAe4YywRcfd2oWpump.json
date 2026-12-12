@@ -1,0 +1,38 @@
+{
+  "address": "J5Y3uF8nAvWesuStpJrA25L5YUCAe4YywRcfd2oWpump",
+  "kind": "token",
+  "mint": "J5Y3uF8nAvWesuStpJrA25L5YUCAe4YywRcfd2oWpump",
+  "meta": {
+    "address": "J5Y3uF8nAvWesuStpJrA25L5YUCAe4YywRcfd2oWpump",
+    "name": "Bottom Coin",
+    "symbol": "BOTTOM",
+    "imageUrl": "https://assets.geckoterminal.com/hhmz1le56xqic1n5b8049q4v5njt"
+  },
+  "pools": [
+    {
+      "address": "3QECsNc2zs7T57btZrU33sT5uP2fHyxB7mSXTMuLeBEr",
+      "dex": "pumpswap",
+      "name": "BOTTOM / WBTC",
+      "reserveUsd": 2214.2185,
+      "baseTokenAddress": "J5Y3uF8nAvWesuStpJrA25L5YUCAe4YywRcfd2oWpump",
+      "createdAt": "2026-12-05T19:13:13Z"
+    },
+    {
+      "address": "BkTTbKFdm3p1ziaEbsNvtpZbM6hHWQbz8CzUhGPDRayi",
+      "dex": "pump-fun",
+      "name": "BIC / BOTTOM",
+      "reserveUsd": 185.3574,
+      "baseTokenAddress": "3BcFA9ifphPBeNey2QyKb7RG49NgNBV81XSQuTftpump",
+      "createdAt": "2026-12-05T19:14:58Z"
+    },
+    {
+      "address": "5L5f4neZTSf2eFjJztDde5V46Z5WjZPquMMGX427bNV3",
+      "dex": "pump-fun",
+      "name": "BOTTOM / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J5Y3uF8nAvWesuStpJrA25L5YUCAe4YywRcfd2oWpump",
+      "createdAt": "2026-12-05T19:05:00Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

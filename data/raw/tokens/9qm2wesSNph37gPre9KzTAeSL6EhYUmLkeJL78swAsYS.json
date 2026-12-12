@@ -1,0 +1,38 @@
+{
+  "address": "9qm2wesSNph37gPre9KzTAeSL6EhYUmLkeJL78swAsYS",
+  "kind": "token",
+  "mint": "9qm2wesSNph37gPre9KzTAeSL6EhYUmLkeJL78swAsYS",
+  "meta": {
+    "address": "9qm2wesSNph37gPre9KzTAeSL6EhYUmLkeJL78swAsYS",
+    "name": "Blep",
+    "symbol": "Blep",
+    "imageUrl": "https://assets.geckoterminal.com/ryo30on33u18l2ejs9otpg4rxqqd"
+  },
+  "pools": [
+    {
+      "address": "DT3uHK4KdRRGKAyUDa9H4HvmcpurF5KQY7DVaf7P5Fwf",
+      "dex": "meteora-damm-v2",
+      "name": "Blep / SOL",
+      "reserveUsd": 1.1022,
+      "baseTokenAddress": "9qm2wesSNph37gPre9KzTAeSL6EhYUmLkeJL78swAsYS",
+      "createdAt": "2026-12-05T17:14:58Z"
+    },
+    {
+      "address": "C611L17TtwXkd7D1PDxyA5GLfNQaig31wbfDcJ4zQRny",
+      "dex": "pumpswap",
+      "name": "Blep / SOL",
+      "reserveUsd": 0.006,
+      "baseTokenAddress": "9qm2wesSNph37gPre9KzTAeSL6EhYUmLkeJL78swAsYS",
+      "createdAt": "2026-12-05T17:15:12Z"
+    },
+    {
+      "address": "tHioMSrFArkwM5srk9xR3kXtY46YVWrGkguwp2o7C5S",
+      "dex": "meteora-dbc",
+      "name": "Blep / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9qm2wesSNph37gPre9KzTAeSL6EhYUmLkeJL78swAsYS",
+      "createdAt": "2026-12-05T17:14:58Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

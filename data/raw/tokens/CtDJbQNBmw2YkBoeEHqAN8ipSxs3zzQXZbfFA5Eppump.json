@@ -1,0 +1,38 @@
+{
+  "address": "CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump",
+  "kind": "token",
+  "mint": "CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump",
+  "meta": {
+    "address": "CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump",
+    "name": "The Orange Bull",
+    "symbol": "ELON",
+    "imageUrl": "https://assets.geckoterminal.com/lmarscelq8m8depws6djlg3d9gvj"
+  },
+  "pools": [
+    {
+      "address": "BxtMVnpGxqTbF1GVMsC3B1aUq8YZzo4BC5pqipumgSH9",
+      "dex": "pumpswap",
+      "name": "ELON / SOL",
+      "reserveUsd": 1387.9086,
+      "baseTokenAddress": "CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump",
+      "createdAt": "2026-12-04T05:55:08Z"
+    },
+    {
+      "address": "FGZSDCkV1f9pHXjXyq5Uu3q9Fie2fJaXq1HXy7e1FLQp",
+      "dex": "meteora-damm-v2",
+      "name": "ELON / SOL",
+      "reserveUsd": 4.01299455724549e-7,
+      "baseTokenAddress": "CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump",
+      "createdAt": "2026-12-04T06:01:26Z"
+    },
+    {
+      "address": "CVay3p8YyK89ZGZsyWDmSL6nxevcRtvhdxotLDBwBTNb",
+      "dex": "pump-fun",
+      "name": "ELON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump",
+      "createdAt": "2026-12-04T05:55:08Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

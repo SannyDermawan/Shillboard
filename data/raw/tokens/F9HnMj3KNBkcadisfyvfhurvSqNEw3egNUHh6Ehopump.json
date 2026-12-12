@@ -1,0 +1,30 @@
+{
+  "address": "F9HnMj3KNBkcadisfyvfhurvSqNEw3egNUHh6Ehopump",
+  "kind": "token",
+  "mint": "F9HnMj3KNBkcadisfyvfhurvSqNEw3egNUHh6Ehopump",
+  "meta": {
+    "address": "F9HnMj3KNBkcadisfyvfhurvSqNEw3egNUHh6Ehopump",
+    "name": "Quantum SOL",
+    "symbol": "QSOL",
+    "imageUrl": "https://assets.geckoterminal.com/n85tqqir4l5no2856ol8pgree71l"
+  },
+  "pools": [
+    {
+      "address": "YZ8Z8Y1JTdQmdCvmfXenSMQzCJdenXPgmiGPdToqT7v",
+      "dex": "pumpswap",
+      "name": "QSOL / SOL",
+      "reserveUsd": 1258.778,
+      "baseTokenAddress": "F9HnMj3KNBkcadisfyvfhurvSqNEw3egNUHh6Ehopump",
+      "createdAt": "2026-12-08T16:33:23Z"
+    },
+    {
+      "address": "CMaTY6N87C1RuAevHPGneNMnLhkE1WFGEG6MvAbzB7XK",
+      "dex": "pump-fun",
+      "name": "QSOL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F9HnMj3KNBkcadisfyvfhurvSqNEw3egNUHh6Ehopump",
+      "createdAt": "2026-12-08T16:29:03Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,38 @@
+{
+  "address": "5mY22SG46PY6nnawsqM6E4HL2fh1ECKNRqiEFd2Ppump",
+  "kind": "token",
+  "mint": "5mY22SG46PY6nnawsqM6E4HL2fh1ECKNRqiEFd2Ppump",
+  "meta": {
+    "address": "5mY22SG46PY6nnawsqM6E4HL2fh1ECKNRqiEFd2Ppump",
+    "name": "KROOBERT",
+    "symbol": "KROOBERT",
+    "imageUrl": "https://assets.geckoterminal.com/7srzlw1pgg416b1itrza4a37oz54"
+  },
+  "pools": [
+    {
+      "address": "BPM8cmX8S2GeAtEgpbUfevps9X51pWyG9VAKFap4pB4D",
+      "dex": "pumpswap",
+      "name": "KROOBERT / SOL",
+      "reserveUsd": 1370.4043,
+      "baseTokenAddress": "5mY22SG46PY6nnawsqM6E4HL2fh1ECKNRqiEFd2Ppump",
+      "createdAt": "2026-12-04T06:55:44Z"
+    },
+    {
+      "address": "GT8WgPfDPdbCj98vpNAPDoD3wYwtxzqbJzb6pwRLsRD2",
+      "dex": "meteora-damm-v2",
+      "name": "KROOBERT / SOL",
+      "reserveUsd": 6.0203808282534e-7,
+      "baseTokenAddress": "5mY22SG46PY6nnawsqM6E4HL2fh1ECKNRqiEFd2Ppump",
+      "createdAt": "2026-12-04T06:58:55Z"
+    },
+    {
+      "address": "G6dUqTAfxReRujzLR57SemYxrkaUTkWn8AG2LudYDsbj",
+      "dex": "pump-fun",
+      "name": "KROOBERT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5mY22SG46PY6nnawsqM6E4HL2fh1ECKNRqiEFd2Ppump",
+      "createdAt": "2026-12-04T06:25:33Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

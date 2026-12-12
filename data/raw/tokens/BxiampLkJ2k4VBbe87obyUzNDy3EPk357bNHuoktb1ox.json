@@ -1,0 +1,38 @@
+{
+  "address": "BxiampLkJ2k4VBbe87obyUzNDy3EPk357bNHuoktb1ox",
+  "kind": "token",
+  "mint": "BxiampLkJ2k4VBbe87obyUzNDy3EPk357bNHuoktb1ox",
+  "meta": {
+    "address": "BxiampLkJ2k4VBbe87obyUzNDy3EPk357bNHuoktb1ox",
+    "name": "Blox",
+    "symbol": "BLOX",
+    "imageUrl": "https://assets.geckoterminal.com/qp6bpzb6qxd3ol0iu4txbso09pjh"
+  },
+  "pools": [
+    {
+      "address": "H9MsMtYZRNzVw4BDGG5CzXYVEky3WstDUC4YTAqybQUq",
+      "dex": "pumpswap",
+      "name": "BLOX / SOL",
+      "reserveUsd": 6206.6411,
+      "baseTokenAddress": "BxiampLkJ2k4VBbe87obyUzNDy3EPk357bNHuoktb1ox",
+      "createdAt": "2026-12-12T15:51:56Z"
+    },
+    {
+      "address": "CoU447K6FSaTZmguYvAxS1ggTsz4mwgAYXViQnpavRvd",
+      "dex": "pump-fun",
+      "name": "[invalid] / BLOX",
+      "reserveUsd": 1349.5675,
+      "baseTokenAddress": "4ov8aaakTVUCx3NwnXU4rG5Z8uG9y1516rh6TjxgyvmW",
+      "createdAt": "2026-12-12T15:49:12Z"
+    },
+    {
+      "address": "8AFgmoNEJmZLF2R5wA5XuEybniQyK9e6TguG7MxKXTYg",
+      "dex": "pump-fun",
+      "name": "BLOX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BxiampLkJ2k4VBbe87obyUzNDy3EPk357bNHuoktb1ox",
+      "createdAt": "2026-12-12T15:44:07Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

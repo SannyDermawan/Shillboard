@@ -1,0 +1,38 @@
+{
+  "address": "4H5UcbsDoWVBEgTogdAuNr94Ay1wtangsZGtoad9pump",
+  "kind": "token",
+  "mint": "4H5UcbsDoWVBEgTogdAuNr94Ay1wtangsZGtoad9pump",
+  "meta": {
+    "address": "4H5UcbsDoWVBEgTogdAuNr94Ay1wtangsZGtoad9pump",
+    "name": "mumble",
+    "symbol": "mumble",
+    "imageUrl": "https://assets.geckoterminal.com/vx4i6d5hnrk5pd69b83ynea6iu5i"
+  },
+  "pools": [
+    {
+      "address": "9HfryWy8FcfB72Z48za3D8MqTdLy6jJjx2vLAsNG6Tdb",
+      "dex": "pumpswap",
+      "name": "mumble / SOL",
+      "reserveUsd": 1212.6708,
+      "baseTokenAddress": "4H5UcbsDoWVBEgTogdAuNr94Ay1wtangsZGtoad9pump",
+      "createdAt": "2026-12-08T16:11:45Z"
+    },
+    {
+      "address": "9jcd8P8woEZTHHfuimuAwmuSg7qVmJBJZtsyqgyw5K89",
+      "dex": "meteora",
+      "name": "mumble / SOL",
+      "reserveUsd": 199.5686,
+      "baseTokenAddress": "4H5UcbsDoWVBEgTogdAuNr94Ay1wtangsZGtoad9pump",
+      "createdAt": "2026-12-08T16:19:26Z"
+    },
+    {
+      "address": "LY8WrRtKXnnRGMjkxG7aKo36AkQZoeAHekiB77SPvM3",
+      "dex": "pump-fun",
+      "name": "mumble / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4H5UcbsDoWVBEgTogdAuNr94Ay1wtangsZGtoad9pump",
+      "createdAt": "2026-12-08T16:10:46Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

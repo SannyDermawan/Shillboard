@@ -1,0 +1,38 @@
+{
+  "address": "AFEzw1CwXY4NTLB7BREp6SLD5HBMGos8ycaadSheXjYv",
+  "kind": "token",
+  "mint": "AFEzw1CwXY4NTLB7BREp6SLD5HBMGos8ycaadSheXjYv",
+  "meta": {
+    "address": "AFEzw1CwXY4NTLB7BREp6SLD5HBMGos8ycaadSheXjYv",
+    "name": "Post Quantum Stonks",
+    "symbol": "PQS",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "8Kv6dbgqxD4yw5RygVJz51AxRZXHbyLuu949f7MtYfVj",
+      "dex": "pumpswap",
+      "name": "PQS / SOL",
+      "reserveUsd": 0.0460723944551922,
+      "baseTokenAddress": "AFEzw1CwXY4NTLB7BREp6SLD5HBMGos8ycaadSheXjYv",
+      "createdAt": "2026-12-03T18:15:53Z"
+    },
+    {
+      "address": "di93JK6c2VuKMrWxKiwisDUsVJxRThLvMH6HoM2Bqpn",
+      "dex": "meteora-damm-v2",
+      "name": "PQS / SOL",
+      "reserveUsd": 0.0169,
+      "baseTokenAddress": "AFEzw1CwXY4NTLB7BREp6SLD5HBMGos8ycaadSheXjYv",
+      "createdAt": "2026-12-03T18:15:53Z"
+    },
+    {
+      "address": "5B2hGiozp1W64xds6RL62T7nnkqRnGJwfBJgjQVYyBid",
+      "dex": "meteora-dbc",
+      "name": "PQS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AFEzw1CwXY4NTLB7BREp6SLD5HBMGos8ycaadSheXjYv",
+      "createdAt": "2026-12-03T18:15:53Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

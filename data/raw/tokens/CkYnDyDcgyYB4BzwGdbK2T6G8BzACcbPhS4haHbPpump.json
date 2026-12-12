@@ -1,0 +1,30 @@
+{
+  "address": "CkYnDyDcgyYB4BzwGdbK2T6G8BzACcbPhS4haHbPpump",
+  "kind": "token",
+  "mint": "CkYnDyDcgyYB4BzwGdbK2T6G8BzACcbPhS4haHbPpump",
+  "meta": {
+    "address": "CkYnDyDcgyYB4BzwGdbK2T6G8BzACcbPhS4haHbPpump",
+    "name": "Dark Ring",
+    "symbol": "DRING",
+    "imageUrl": "https://assets.geckoterminal.com/4tzcwdb5gia4z67f2wxdz1bce2wz"
+  },
+  "pools": [
+    {
+      "address": "5egoqQPJ7QXAXE5jxTb2uf6ZsU5aFMGmpD6m2goPjRZg",
+      "dex": "pump-fun",
+      "name": "DRING / hSOL",
+      "reserveUsd": 9234.3690108933,
+      "baseTokenAddress": "CkYnDyDcgyYB4BzwGdbK2T6G8BzACcbPhS4haHbPpump",
+      "createdAt": "2026-11-21T15:45:30Z"
+    },
+    {
+      "address": "87MAzcoqUgg2uncuC8Dj3WeKQsbQSsguzq5fsWSTrLG9",
+      "dex": "meteora-damm-v2",
+      "name": "DRING / SOL",
+      "reserveUsd": 1.38808101258916,
+      "baseTokenAddress": "CkYnDyDcgyYB4BzwGdbK2T6G8BzACcbPhS4haHbPpump",
+      "createdAt": "2026-11-21T16:48:48Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

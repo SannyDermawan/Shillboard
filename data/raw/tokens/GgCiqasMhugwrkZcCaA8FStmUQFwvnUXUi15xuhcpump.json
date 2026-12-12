@@ -1,0 +1,54 @@
+{
+  "address": "GgCiqasMhugwrkZcCaA8FStmUQFwvnUXUi15xuhcpump",
+  "kind": "token",
+  "mint": "GgCiqasMhugwrkZcCaA8FStmUQFwvnUXUi15xuhcpump",
+  "meta": {
+    "address": "GgCiqasMhugwrkZcCaA8FStmUQFwvnUXUi15xuhcpump",
+    "name": "Galactic Inu",
+    "symbol": "GI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "3CvXpNCPNpGL8eGkmYfxkWxfmkZpne8TNK3UuZ7ExVWL",
+      "dex": "pumpswap",
+      "name": "GI / SOL",
+      "reserveUsd": 1283.728,
+      "baseTokenAddress": "GgCiqasMhugwrkZcCaA8FStmUQFwvnUXUi15xuhcpump",
+      "createdAt": "2026-12-04T20:00:36Z"
+    },
+    {
+      "address": "9ZoTiLFmgiXapiey3v3ZT1RJmxdnY7hVvFucGsasyR7C",
+      "dex": "meteora-damm-v2",
+      "name": "GI / USDC",
+      "reserveUsd": 0.0000210395887494507,
+      "baseTokenAddress": "GgCiqasMhugwrkZcCaA8FStmUQFwvnUXUi15xuhcpump",
+      "createdAt": "2026-12-04T20:42:49Z"
+    },
+    {
+      "address": "86haG5E6xmaeXVhp4BKufXCdCsLua1h3d7gD7teRrocK",
+      "dex": "meteora-damm-v2",
+      "name": "GI / USDT",
+      "reserveUsd": 0.0000149873322300323,
+      "baseTokenAddress": "GgCiqasMhugwrkZcCaA8FStmUQFwvnUXUi15xuhcpump",
+      "createdAt": "2026-12-04T20:42:50Z"
+    },
+    {
+      "address": "5iSqDbaGo8VyiGu88WVnWzUkRQrn4wgDxqLLiWxyKgop",
+      "dex": "meteora-damm-v2",
+      "name": "GI / SOL",
+      "reserveUsd": 0.00000229552512310268,
+      "baseTokenAddress": "GgCiqasMhugwrkZcCaA8FStmUQFwvnUXUi15xuhcpump",
+      "createdAt": "2026-12-04T20:00:32Z"
+    },
+    {
+      "address": "3bscCd7aNjbUyXKkjB7zQukD6UnKNeRTqLqZ5bya4QVE",
+      "dex": "pump-fun",
+      "name": "GI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GgCiqasMhugwrkZcCaA8FStmUQFwvnUXUi15xuhcpump",
+      "createdAt": "2026-12-04T19:59:29Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

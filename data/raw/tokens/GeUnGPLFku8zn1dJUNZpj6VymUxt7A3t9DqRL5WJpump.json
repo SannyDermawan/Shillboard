@@ -1,0 +1,30 @@
+{
+  "address": "GeUnGPLFku8zn1dJUNZpj6VymUxt7A3t9DqRL5WJpump",
+  "kind": "token",
+  "mint": "GeUnGPLFku8zn1dJUNZpj6VymUxt7A3t9DqRL5WJpump",
+  "meta": {
+    "address": "GeUnGPLFku8zn1dJUNZpj6VymUxt7A3t9DqRL5WJpump",
+    "name": "Thorne",
+    "symbol": "ð",
+    "imageUrl": "https://assets.geckoterminal.com/ou30iwzyiarlcgxqmcq40exl33vy"
+  },
+  "pools": [
+    {
+      "address": "EJxKwomwyNM5jFh3V6UeL5t3vsYm7Pcvbnn2AzNPAj2K",
+      "dex": "pumpswap",
+      "name": "ð / SOL",
+      "reserveUsd": 1203.8466,
+      "baseTokenAddress": "GeUnGPLFku8zn1dJUNZpj6VymUxt7A3t9DqRL5WJpump",
+      "createdAt": "2026-11-25T23:06:19Z"
+    },
+    {
+      "address": "51aYM3ej2gawtGG3SEik5dJFBK4P5BEhXXT1YPY2SWsn",
+      "dex": "pump-fun",
+      "name": "ð / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GeUnGPLFku8zn1dJUNZpj6VymUxt7A3t9DqRL5WJpump",
+      "createdAt": "2026-11-24T20:46:01Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

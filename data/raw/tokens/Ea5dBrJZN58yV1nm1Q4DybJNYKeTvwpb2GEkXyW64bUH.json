@@ -1,0 +1,30 @@
+{
+  "address": "Ea5dBrJZN58yV1nm1Q4DybJNYKeTvwpb2GEkXyW64bUH",
+  "kind": "token",
+  "mint": "Ea5dBrJZN58yV1nm1Q4DybJNYKeTvwpb2GEkXyW64bUH",
+  "meta": {
+    "address": "Ea5dBrJZN58yV1nm1Q4DybJNYKeTvwpb2GEkXyW64bUH",
+    "name": "Philcoin",
+    "symbol": "PHILCOIN",
+    "imageUrl": "https://assets.geckoterminal.com/ibrqlo6s15quen3t1elxhdkr0myg"
+  },
+  "pools": [
+    {
+      "address": "7trrZ4UAcd8QkuXpfL1zvnFzaZVfH1wTTT15sHSXP1yd",
+      "dex": "raydium",
+      "name": "PHILCOIN / SOL",
+      "reserveUsd": 13507.9496,
+      "baseTokenAddress": "Ea5dBrJZN58yV1nm1Q4DybJNYKeTvwpb2GEkXyW64bUH",
+      "createdAt": "2026-11-04T22:06:04Z"
+    },
+    {
+      "address": "DVdwzU98oG45P23BmWXHVRU2Bjf8NPFxE8RPFyh63Jwe",
+      "dex": "raydium-launchlab",
+      "name": "PHILCOIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Ea5dBrJZN58yV1nm1Q4DybJNYKeTvwpb2GEkXyW64bUH",
+      "createdAt": "2026-11-04T22:06:34Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

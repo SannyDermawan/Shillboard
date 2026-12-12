@@ -1,0 +1,30 @@
+{
+  "address": "5GNDhmKmNks2ELBCmLHPZYBeYu2NCDqnrhKnBBr99xmr",
+  "kind": "token",
+  "mint": "5GNDhmKmNks2ELBCmLHPZYBeYu2NCDqnrhKnBBr99xmr",
+  "meta": {
+    "address": "5GNDhmKmNks2ELBCmLHPZYBeYu2NCDqnrhKnBBr99xmr",
+    "name": "XMRise",
+    "symbol": "XMRISE",
+    "imageUrl": "https://assets.geckoterminal.com/wjzvv7o64z2fr4npmf7w9xz3t1nu"
+  },
+  "pools": [
+    {
+      "address": "4Pg22g5ThPjsb69hgFnRFTN2vrno4fYsb6JBR1ZMAk5J",
+      "dex": "meteora-damm-v2",
+      "name": "XMRISE / SOL",
+      "reserveUsd": 0.00000379938519477133,
+      "baseTokenAddress": "5GNDhmKmNks2ELBCmLHPZYBeYu2NCDqnrhKnBBr99xmr",
+      "createdAt": "2026-11-02T05:26:36Z"
+    },
+    {
+      "address": "FHGaHgjT2zX1L5myDcYUNjpz3QCc1Y2W6vrbyWdkxM2i",
+      "dex": "pump-fun",
+      "name": "XMRISE / wXMR",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5GNDhmKmNks2ELBCmLHPZYBeYu2NCDqnrhKnBBr99xmr",
+      "createdAt": "2026-11-02T05:14:05Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

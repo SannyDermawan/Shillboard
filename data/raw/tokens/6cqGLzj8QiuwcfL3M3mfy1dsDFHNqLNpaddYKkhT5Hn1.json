@@ -1,0 +1,46 @@
+{
+  "address": "6cqGLzj8QiuwcfL3M3mfy1dsDFHNqLNpaddYKkhT5Hn1",
+  "kind": "token",
+  "mint": "6cqGLzj8QiuwcfL3M3mfy1dsDFHNqLNpaddYKkhT5Hn1",
+  "meta": {
+    "address": "6cqGLzj8QiuwcfL3M3mfy1dsDFHNqLNpaddYKkhT5Hn1",
+    "name": "Goji",
+    "symbol": "Goji",
+    "imageUrl": "https://assets.geckoterminal.com/edtftprqujkkl4bvhl51nsyyrzgz"
+  },
+  "pools": [
+    {
+      "address": "CzgjgGL3qPFXvXeKgUyiyv3PkS5NiL5joWzS7sNofbxG",
+      "dex": "pumpswap",
+      "name": "Goji / SOL",
+      "reserveUsd": 2079.4588,
+      "baseTokenAddress": "6cqGLzj8QiuwcfL3M3mfy1dsDFHNqLNpaddYKkhT5Hn1",
+      "createdAt": "2026-12-08T18:20:37Z"
+    },
+    {
+      "address": "96yNCVGJGpKo2AnuBXNSysvcbuJGbUeDCSoZMPyQz2Jb",
+      "dex": "pump-fun",
+      "name": "GOJI / Goji",
+      "reserveUsd": 757.0079,
+      "baseTokenAddress": "Ga1WLHUt7aufXJNCqBmcwpkPQRPLTopmhWcd8pZmpump",
+      "createdAt": "2026-12-08T18:33:01Z"
+    },
+    {
+      "address": "85D5hM6D7RXYaC7kTxsuX6ck2F62XjPFG6JQzu8PdJqi",
+      "dex": "pump-fun",
+      "name": "SGOJI / Goji",
+      "reserveUsd": 297.4505,
+      "baseTokenAddress": "9pwLaiaSNNy6mnQENgqEA9UegbQjayRCC4ZfByXwpump",
+      "createdAt": "2026-12-08T18:40:20Z"
+    },
+    {
+      "address": "E4FyCSfcEbnaGGNJ9Msxm1VsottbKQwxoLuV89HrTCwM",
+      "dex": "pump-fun",
+      "name": "Goji / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6cqGLzj8QiuwcfL3M3mfy1dsDFHNqLNpaddYKkhT5Hn1",
+      "createdAt": "2026-12-08T17:45:57Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

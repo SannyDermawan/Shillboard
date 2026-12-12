@@ -1,0 +1,38 @@
+{
+  "address": "CQcWzKp3HtE8tQPxrTvhP3E1CNukRFw9JLsBaYEwpump",
+  "kind": "token",
+  "mint": "CQcWzKp3HtE8tQPxrTvhP3E1CNukRFw9JLsBaYEwpump",
+  "meta": {
+    "address": "CQcWzKp3HtE8tQPxrTvhP3E1CNukRFw9JLsBaYEwpump",
+    "name": "Quanticular",
+    "symbol": "Quanticular",
+    "imageUrl": "https://assets.geckoterminal.com/nhc0sgpatsr6zs478byroyanzdkf"
+  },
+  "pools": [
+    {
+      "address": "9Qv7QaBykkoga7uyJ8fvpEkumh7Q2QZngRmtnkaRyswd",
+      "dex": "pumpswap",
+      "name": "Quanticular / WBTC",
+      "reserveUsd": 4177.6544,
+      "baseTokenAddress": "CQcWzKp3HtE8tQPxrTvhP3E1CNukRFw9JLsBaYEwpump",
+      "createdAt": "2026-12-09T01:29:40Z"
+    },
+    {
+      "address": "3XqX4Hth47ZUmAvPenxZptAUcqGEWSDQ1mFSe1pwegLa",
+      "dex": "pump-fun",
+      "name": "QuanEth / Quanticular",
+      "reserveUsd": 759.4353,
+      "baseTokenAddress": "JBvPXBdvmhM95iTrvN92V3gmSZ6vVarcrQVbXfzfpump",
+      "createdAt": "2026-12-09T02:49:04Z"
+    },
+    {
+      "address": "5xguBeQJ28hPrZDzpN6zy9rbebA9CF99JicMDyPNsHwM",
+      "dex": "pump-fun",
+      "name": "Quanticular / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CQcWzKp3HtE8tQPxrTvhP3E1CNukRFw9JLsBaYEwpump",
+      "createdAt": "2026-12-09T01:25:53Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

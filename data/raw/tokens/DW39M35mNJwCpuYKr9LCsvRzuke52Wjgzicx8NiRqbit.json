@@ -1,0 +1,30 @@
+{
+  "address": "DW39M35mNJwCpuYKr9LCsvRzuke52Wjgzicx8NiRqbit",
+  "kind": "token",
+  "mint": "DW39M35mNJwCpuYKr9LCsvRzuke52Wjgzicx8NiRqbit",
+  "meta": {
+    "address": "DW39M35mNJwCpuYKr9LCsvRzuke52Wjgzicx8NiRqbit",
+    "name": "Quantum Bitcoin",
+    "symbol": "QBTC",
+    "imageUrl": "https://assets.geckoterminal.com/y9epgse2dhqfb77c899xzh068u12"
+  },
+  "pools": [
+    {
+      "address": "6AQxxDKwCVi9TR8N4cMfrsi1GodkZpfr8JsqRHEZSSYh",
+      "dex": "pumpswap",
+      "name": "QBTC / SOL",
+      "reserveUsd": 2245.9566,
+      "baseTokenAddress": "DW39M35mNJwCpuYKr9LCsvRzuke52Wjgzicx8NiRqbit",
+      "createdAt": "2026-12-08T18:26:30Z"
+    },
+    {
+      "address": "FzR58gy6nSXRr62f8VLiLFVzM7LubMcNq6FkMEHuCXp6",
+      "dex": "pump-fun",
+      "name": "QBTC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DW39M35mNJwCpuYKr9LCsvRzuke52Wjgzicx8NiRqbit",
+      "createdAt": "2026-10-09T21:33:20Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

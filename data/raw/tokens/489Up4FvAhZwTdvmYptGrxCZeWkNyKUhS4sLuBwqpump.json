@@ -1,0 +1,30 @@
+{
+  "address": "489Up4FvAhZwTdvmYptGrxCZeWkNyKUhS4sLuBwqpump",
+  "kind": "token",
+  "mint": "489Up4FvAhZwTdvmYptGrxCZeWkNyKUhS4sLuBwqpump",
+  "meta": {
+    "address": "489Up4FvAhZwTdvmYptGrxCZeWkNyKUhS4sLuBwqpump",
+    "name": "INUMORTAL",
+    "symbol": "INUMORTAL",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "HZCTkEjN1Qi25oE1NadJsYPWqwo8GkaQVYkoUrAwZvP2",
+      "dex": "pump-fun",
+      "name": "INUMORTAL / SOL",
+      "reserveUsd": 5819.12291294964,
+      "baseTokenAddress": "489Up4FvAhZwTdvmYptGrxCZeWkNyKUhS4sLuBwqpump",
+      "createdAt": "2026-11-24T14:57:02Z"
+    },
+    {
+      "address": "EeBkug6boi3uUehfj3ZgHhY3s9d48D8Afi9uyo5eypai",
+      "dex": "pumpswap",
+      "name": "INUMORTAL / SOL",
+      "reserveUsd": 1283.333,
+      "baseTokenAddress": "489Up4FvAhZwTdvmYptGrxCZeWkNyKUhS4sLuBwqpump",
+      "createdAt": "2026-11-24T14:59:19Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

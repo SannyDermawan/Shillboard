@@ -1,0 +1,30 @@
+{
+  "address": "7bSnUmQ9CqYbVy21KguPpEF4n33kRFpFmcQNnD7opump",
+  "kind": "token",
+  "mint": "7bSnUmQ9CqYbVy21KguPpEF4n33kRFpFmcQNnD7opump",
+  "meta": {
+    "address": "7bSnUmQ9CqYbVy21KguPpEF4n33kRFpFmcQNnD7opump",
+    "name": "Poopcoin",
+    "symbol": "POOPCOIN",
+    "imageUrl": "https://assets.geckoterminal.com/y5no7v7nl3gqzf6f4smv3adm6fud"
+  },
+  "pools": [
+    {
+      "address": "81QyerUcRSBj9PK2G4GoQrUUXMoEcXys79X3Bknwqoup",
+      "dex": "meteora-damm-v2",
+      "name": "POOPCOIN / SOL",
+      "reserveUsd": 8.10412950672913e-7,
+      "baseTokenAddress": "7bSnUmQ9CqYbVy21KguPpEF4n33kRFpFmcQNnD7opump",
+      "createdAt": "2026-12-11T09:02:12Z"
+    },
+    {
+      "address": "HwiqPosE72GjXj9e6HrxpHUeuzGPdGsTXEddcRDdkbAp",
+      "dex": "pump-fun",
+      "name": "POOPCOIN / Punch",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7bSnUmQ9CqYbVy21KguPpEF4n33kRFpFmcQNnD7opump",
+      "createdAt": "2026-12-11T08:31:27Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

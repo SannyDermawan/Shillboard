@@ -1,0 +1,38 @@
+{
+  "address": "HRtcoHqcFCBrKST5fb6uRgFtRbDVvbiLz5k46auspump",
+  "kind": "token",
+  "mint": "HRtcoHqcFCBrKST5fb6uRgFtRbDVvbiLz5k46auspump",
+  "meta": {
+    "address": "HRtcoHqcFCBrKST5fb6uRgFtRbDVvbiLz5k46auspump",
+    "name": "Tanga",
+    "symbol": "TANGA",
+    "imageUrl": "https://assets.geckoterminal.com/kyziit531yqpjeb5hwxmeu8ftlga"
+  },
+  "pools": [
+    {
+      "address": "8VvNLGXFfFJNUtsnATgpNyj9YzXjY4kDe3vGUNx4ma4S",
+      "dex": "pumpswap",
+      "name": "TANGA / SOL",
+      "reserveUsd": 1427.269,
+      "baseTokenAddress": "HRtcoHqcFCBrKST5fb6uRgFtRbDVvbiLz5k46auspump",
+      "createdAt": "2026-11-17T21:13:10Z"
+    },
+    {
+      "address": "5zttf7TbB2f4vPWpk8MkgM1k4ezYjpr3upLTUAJDd9dA",
+      "dex": "meteora-damm-v2",
+      "name": "TANGA / SOL",
+      "reserveUsd": 5.95769008482134e-7,
+      "baseTokenAddress": "HRtcoHqcFCBrKST5fb6uRgFtRbDVvbiLz5k46auspump",
+      "createdAt": "2026-11-17T21:12:52Z"
+    },
+    {
+      "address": "BTCS3Ym9ysQkbSQH69wGCajRq4CoVkL4fKEbTqq1BWs3",
+      "dex": "pump-fun",
+      "name": "TANGA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HRtcoHqcFCBrKST5fb6uRgFtRbDVvbiLz5k46auspump",
+      "createdAt": "2026-11-17T21:08:37Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

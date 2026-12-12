@@ -1,0 +1,30 @@
+{
+  "address": "DNerJKigs1xZ5rCBDtU9a2ACxvskScMnSihWY9yYpump",
+  "kind": "token",
+  "mint": "DNerJKigs1xZ5rCBDtU9a2ACxvskScMnSihWY9yYpump",
+  "meta": {
+    "address": "DNerJKigs1xZ5rCBDtU9a2ACxvskScMnSihWY9yYpump",
+    "name": "Bubbles",
+    "symbol": "Bubbles",
+    "imageUrl": "https://assets.geckoterminal.com/d4kchzww95tub8favdmghupqiz0b"
+  },
+  "pools": [
+    {
+      "address": "6ueDsMAK1STfvb4uNBUjU9YJBnW5vQHVjXd1LYr8Wwpb",
+      "dex": "pumpswap",
+      "name": "Bubbles / PUMP",
+      "reserveUsd": 2255.6453,
+      "baseTokenAddress": "DNerJKigs1xZ5rCBDtU9a2ACxvskScMnSihWY9yYpump",
+      "createdAt": "2026-11-05T21:50:04Z"
+    },
+    {
+      "address": "A4quMJ8iXVh3a5qyFTDcMNs4GbAVJv9JTo6R5tU1oXZs",
+      "dex": "pump-fun",
+      "name": "Bubbles / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DNerJKigs1xZ5rCBDtU9a2ACxvskScMnSihWY9yYpump",
+      "createdAt": "2026-11-05T20:31:48Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

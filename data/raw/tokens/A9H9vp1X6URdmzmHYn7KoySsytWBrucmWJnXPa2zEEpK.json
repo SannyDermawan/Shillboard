@@ -1,0 +1,30 @@
+{
+  "address": "A9H9vp1X6URdmzmHYn7KoySsytWBrucmWJnXPa2zEEpK",
+  "kind": "token",
+  "mint": "A9H9vp1X6URdmzmHYn7KoySsytWBrucmWJnXPa2zEEpK",
+  "meta": {
+    "address": "A9H9vp1X6URdmzmHYn7KoySsytWBrucmWJnXPa2zEEpK",
+    "name": "MUFFINS",
+    "symbol": "MUFFINS",
+    "imageUrl": "https://assets.geckoterminal.com/t8j1k6gxym2mw04uo6axriqgdu6f"
+  },
+  "pools": [
+    {
+      "address": "CtWZTpC7GbP3gzkmFY2uF8ohEbidBb3ayfY9s4a328VU",
+      "dex": "meteora-damm-v2",
+      "name": "MUFFINS / SOL",
+      "reserveUsd": 0.00000184748721547625,
+      "baseTokenAddress": "A9H9vp1X6URdmzmHYn7KoySsytWBrucmWJnXPa2zEEpK",
+      "createdAt": "2026-11-18T21:25:40Z"
+    },
+    {
+      "address": "D64jyUXJiJ672t2vEQBFgASkmkgUZMsNTf73zQACoESA",
+      "dex": "pump-fun",
+      "name": "MUFFINS / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "A9H9vp1X6URdmzmHYn7KoySsytWBrucmWJnXPa2zEEpK",
+      "createdAt": "2026-11-18T21:22:03Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

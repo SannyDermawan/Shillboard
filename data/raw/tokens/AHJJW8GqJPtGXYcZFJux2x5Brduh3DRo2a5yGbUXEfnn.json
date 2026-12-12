@@ -1,0 +1,54 @@
+{
+  "address": "AHJJW8GqJPtGXYcZFJux2x5Brduh3DRo2a5yGbUXEfnn",
+  "kind": "token",
+  "mint": "AHJJW8GqJPtGXYcZFJux2x5Brduh3DRo2a5yGbUXEfnn",
+  "meta": {
+    "address": "AHJJW8GqJPtGXYcZFJux2x5Brduh3DRo2a5yGbUXEfnn",
+    "name": "Believe",
+    "symbol": "Believe",
+    "imageUrl": "https://assets.geckoterminal.com/dclu8fnj9gckkxu755005hzw5ln7"
+  },
+  "pools": [
+    {
+      "address": "6CZmDEn9P4VC6AJnNgR3Tfa2gpJKouCYC2bV7C7fFjBT",
+      "dex": "pumpswap",
+      "name": "Believe / WBTC",
+      "reserveUsd": 2197.7844,
+      "baseTokenAddress": "AHJJW8GqJPtGXYcZFJux2x5Brduh3DRo2a5yGbUXEfnn",
+      "createdAt": "2026-12-03T14:42:43Z"
+    },
+    {
+      "address": "E7MDFRPMRB3mhBrZ1zY4jbfjCvM53tP7hQx52kuHpPY7",
+      "dex": "pump-fun",
+      "name": "LMEOW / Believe",
+      "reserveUsd": 936.7751,
+      "baseTokenAddress": "FWpXTaJVMrwJ8tb7u9jyXdyqghSgSYQFJHznjYnjpump",
+      "createdAt": "2026-12-03T14:45:57Z"
+    },
+    {
+      "address": "3kZL9vrDrsX9Q8Qu4WosKyQQSVwkAkkiRNRrWkcdU3au",
+      "dex": "pump-fun",
+      "name": "1 SOL / Believe",
+      "reserveUsd": 541.8674,
+      "baseTokenAddress": "3p2uPgH28osN57W5wDDGU95q81Lq5yGXom4Go52Vpump",
+      "createdAt": "2026-12-03T14:46:14Z"
+    },
+    {
+      "address": "8eEpgyJuSmmg86zKHGaSJwGzUSuzRZb2akhkoV7Sp1rg",
+      "dex": "meteora-damm-v2",
+      "name": "Believe / SOL",
+      "reserveUsd": 1.6148,
+      "baseTokenAddress": "AHJJW8GqJPtGXYcZFJux2x5Brduh3DRo2a5yGbUXEfnn",
+      "createdAt": "2026-12-03T14:44:24Z"
+    },
+    {
+      "address": "HXhs7VoeAKFRJQAhZvUbQvNhPvFYenmYzMk16AKYSqCS",
+      "dex": "pump-fun",
+      "name": "Believe / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AHJJW8GqJPtGXYcZFJux2x5Brduh3DRo2a5yGbUXEfnn",
+      "createdAt": "2026-12-03T14:37:11Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

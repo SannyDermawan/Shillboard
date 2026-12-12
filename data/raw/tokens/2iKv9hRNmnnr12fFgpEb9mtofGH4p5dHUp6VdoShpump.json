@@ -1,0 +1,30 @@
+{
+  "address": "2iKv9hRNmnnr12fFgpEb9mtofGH4p5dHUp6VdoShpump",
+  "kind": "token",
+  "mint": "2iKv9hRNmnnr12fFgpEb9mtofGH4p5dHUp6VdoShpump",
+  "meta": {
+    "address": "2iKv9hRNmnnr12fFgpEb9mtofGH4p5dHUp6VdoShpump",
+    "name": "Merry Grinchmas",
+    "symbol": "GRINCH",
+    "imageUrl": "https://assets.geckoterminal.com/w45wpu816gcofl3s4eixoqpv3dyi"
+  },
+  "pools": [
+    {
+      "address": "TcvbTfDs7nUDNM7KHGwnDsZkUdUrctYf7PCEsQqi8tM",
+      "dex": "pumpswap",
+      "name": "GRINCH / SOL",
+      "reserveUsd": 1184.8532,
+      "baseTokenAddress": "2iKv9hRNmnnr12fFgpEb9mtofGH4p5dHUp6VdoShpump",
+      "createdAt": "2026-12-07T15:54:18Z"
+    },
+    {
+      "address": "5sJPFBHxj9VjPd7stJzwGP5bvfvoewh1xbzThaRjQQQ6",
+      "dex": "pump-fun",
+      "name": "GRINCH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2iKv9hRNmnnr12fFgpEb9mtofGH4p5dHUp6VdoShpump",
+      "createdAt": "2026-12-06T19:16:30Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

@@ -1,0 +1,38 @@
+{
+  "address": "Hz6WCHUu5jx63ujxm5o58jWfVwtrcvX2MQeFteynpump",
+  "kind": "token",
+  "mint": "Hz6WCHUu5jx63ujxm5o58jWfVwtrcvX2MQeFteynpump",
+  "meta": {
+    "address": "Hz6WCHUu5jx63ujxm5o58jWfVwtrcvX2MQeFteynpump",
+    "name": "HO-PE",
+    "symbol": "HO-PE",
+    "imageUrl": "https://assets.geckoterminal.com/x2lh9855aottdhny1tikhx8il09h"
+  },
+  "pools": [
+    {
+      "address": "3e2cobAQWjWJTxJSf6K9YNAyk8Rs3fKqvumQWMmN5wSk",
+      "dex": "pumpswap",
+      "name": "HO-PE / SOL",
+      "reserveUsd": 1615.7142,
+      "baseTokenAddress": "Hz6WCHUu5jx63ujxm5o58jWfVwtrcvX2MQeFteynpump",
+      "createdAt": "2026-12-08T03:07:52Z"
+    },
+    {
+      "address": "CwNBBwDJMNdwCA6fm62HmmbBdEyJaSeoVxN4PrtCmKkk",
+      "dex": "pump-fun",
+      "name": "POPE / HO-PE",
+      "reserveUsd": 654.7205,
+      "baseTokenAddress": "6cGf42oU272v8xP9GiXxEbitF4SUBkNsJbY6XWsRpump",
+      "createdAt": "2026-12-08T03:10:09Z"
+    },
+    {
+      "address": "6GfQBub9tgcM2r8qccvBuFsoaAsyfjM6qgiMzxNSrkdk",
+      "dex": "pump-fun",
+      "name": "HO-PE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Hz6WCHUu5jx63ujxm5o58jWfVwtrcvX2MQeFteynpump",
+      "createdAt": "2026-12-08T03:04:57Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

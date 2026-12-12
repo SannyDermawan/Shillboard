@@ -1,0 +1,38 @@
+{
+  "address": "FUXk5CEaxboMPt46zBX6MvamQQeTxAPQ4L37rmgBpump",
+  "kind": "token",
+  "mint": "FUXk5CEaxboMPt46zBX6MvamQQeTxAPQ4L37rmgBpump",
+  "meta": {
+    "address": "FUXk5CEaxboMPt46zBX6MvamQQeTxAPQ4L37rmgBpump",
+    "name": "nut",
+    "symbol": "nut",
+    "imageUrl": "https://assets.geckoterminal.com/qz3wcub1smqe0iv9r87pr3s6c1iv"
+  },
+  "pools": [
+    {
+      "address": "2CbGPELJM5R8KGpGeLskCxm9X2KMZcv1CTETn1YSfBXV",
+      "dex": "pumpswap",
+      "name": "nut / PUMP",
+      "reserveUsd": 194.082,
+      "baseTokenAddress": "FUXk5CEaxboMPt46zBX6MvamQQeTxAPQ4L37rmgBpump",
+      "createdAt": "2026-11-01T18:30:25Z"
+    },
+    {
+      "address": "FUH5eTL1fNeFgybcoxP1LXsZAFtUTiVWdd9jiRZGFUjZ",
+      "dex": "meteora-damm-v2",
+      "name": "nut / SOL",
+      "reserveUsd": 0.00000131370138521761,
+      "baseTokenAddress": "FUXk5CEaxboMPt46zBX6MvamQQeTxAPQ4L37rmgBpump",
+      "createdAt": "2026-11-01T18:30:29Z"
+    },
+    {
+      "address": "3WVxGhyWNWGN89gMwTgBPVEuE8b9nyWDQKQjjCquwFdG",
+      "dex": "pump-fun",
+      "name": "nut / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FUXk5CEaxboMPt46zBX6MvamQQeTxAPQ4L37rmgBpump",
+      "createdAt": "2026-11-01T18:24:27Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

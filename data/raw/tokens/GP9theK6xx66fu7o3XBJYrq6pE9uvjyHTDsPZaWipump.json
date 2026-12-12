@@ -1,0 +1,38 @@
+{
+  "address": "GP9theK6xx66fu7o3XBJYrq6pE9uvjyHTDsPZaWipump",
+  "kind": "token",
+  "mint": "GP9theK6xx66fu7o3XBJYrq6pE9uvjyHTDsPZaWipump",
+  "meta": {
+    "address": "GP9theK6xx66fu7o3XBJYrq6pE9uvjyHTDsPZaWipump",
+    "name": "Buy and retire",
+    "symbol": "401k",
+    "imageUrl": "https://assets.geckoterminal.com/8mamguqb1tdieo0fx66pidp44sat"
+  },
+  "pools": [
+    {
+      "address": "Fs3NRodizjz1JPMdXmzS4f1Hsapj1Mykh6RBKLGUGoyx",
+      "dex": "pumpswap",
+      "name": "401k / SOL",
+      "reserveUsd": 1208.6247,
+      "baseTokenAddress": "GP9theK6xx66fu7o3XBJYrq6pE9uvjyHTDsPZaWipump",
+      "createdAt": "2026-12-08T17:29:02Z"
+    },
+    {
+      "address": "61FhkFynv1adu8iN4f5Cj3YxrBa7VRVrz1cqN4EZS1qe",
+      "dex": "meteora",
+      "name": "401k / SOL",
+      "reserveUsd": 129.1485,
+      "baseTokenAddress": "GP9theK6xx66fu7o3XBJYrq6pE9uvjyHTDsPZaWipump",
+      "createdAt": "2026-12-08T17:34:06Z"
+    },
+    {
+      "address": "H6BZxa8GeUwr6Aw93Ky27icUBjrJWuPwg9Cikp8cHRN",
+      "dex": "pump-fun",
+      "name": "401k / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GP9theK6xx66fu7o3XBJYrq6pE9uvjyHTDsPZaWipump",
+      "createdAt": "2026-12-08T17:26:37Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

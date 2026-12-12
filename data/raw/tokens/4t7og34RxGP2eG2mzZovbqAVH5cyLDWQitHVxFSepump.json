@@ -1,0 +1,38 @@
+{
+  "address": "4t7og34RxGP2eG2mzZovbqAVH5cyLDWQitHVxFSepump",
+  "kind": "token",
+  "mint": "4t7og34RxGP2eG2mzZovbqAVH5cyLDWQitHVxFSepump",
+  "meta": {
+    "address": "4t7og34RxGP2eG2mzZovbqAVH5cyLDWQitHVxFSepump",
+    "name": "doginsweater",
+    "symbol": "sweater",
+    "imageUrl": "https://assets.geckoterminal.com/89wycan73xh6nuoexphgvrllv4t8"
+  },
+  "pools": [
+    {
+      "address": "6v4cvnmEn16DE3Pk2puihhe7BP3PvNJ2xYn524UKSa4w",
+      "dex": "pumpswap",
+      "name": "sweater / SOL",
+      "reserveUsd": 1532.55,
+      "baseTokenAddress": "4t7og34RxGP2eG2mzZovbqAVH5cyLDWQitHVxFSepump",
+      "createdAt": "2026-11-11T21:12:39Z"
+    },
+    {
+      "address": "DCZipTAfwbHEaaD4Mc1eFKsBe3P2sW3NjeUq9PppGR7D",
+      "dex": "meteora-damm-v2",
+      "name": "sweater / SOL",
+      "reserveUsd": 2.54174404500305e-7,
+      "baseTokenAddress": "4t7og34RxGP2eG2mzZovbqAVH5cyLDWQitHVxFSepump",
+      "createdAt": "2026-11-11T21:16:57Z"
+    },
+    {
+      "address": "3gNDpTaJ1NbG9mgmtzwhgVoNDVDG1T1KfpQ2w85doEjD",
+      "dex": "pump-fun",
+      "name": "sweater / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4t7og34RxGP2eG2mzZovbqAVH5cyLDWQitHVxFSepump",
+      "createdAt": "2026-11-11T21:09:49Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}

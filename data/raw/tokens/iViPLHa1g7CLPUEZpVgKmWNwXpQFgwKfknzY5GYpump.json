@@ -1,0 +1,38 @@
+{
+  "address": "iViPLHa1g7CLPUEZpVgKmWNwXpQFgwKfknzY5GYpump",
+  "kind": "token",
+  "mint": "iViPLHa1g7CLPUEZpVgKmWNwXpQFgwKfknzY5GYpump",
+  "meta": {
+    "address": "iViPLHa1g7CLPUEZpVgKmWNwXpQFgwKfknzY5GYpump",
+    "name": "Ghost Labs",
+    "symbol": "GHOSTLHQ",
+    "imageUrl": "https://assets.geckoterminal.com/7qrdt8akxeiv8i953h6nb3inrae0"
+  },
+  "pools": [
+    {
+      "address": "EtfHb9q4gnnj2ue9RKaGBUmeQEnxSeeEZL2tRX4SZmHD",
+      "dex": "pumpswap",
+      "name": "GHOSTLHQ / SOL",
+      "reserveUsd": 1906.7322,
+      "baseTokenAddress": "iViPLHa1g7CLPUEZpVgKmWNwXpQFgwKfknzY5GYpump",
+      "createdAt": "2026-12-05T08:43:52Z"
+    },
+    {
+      "address": "5UPjPUihrDmziXrdMVtuQUcXwHunWwiHduHPEYk48XL7",
+      "dex": "pump-fun",
+      "name": "GCAT / GHOSTLHQ",
+      "reserveUsd": 1079.1834,
+      "baseTokenAddress": "5JK5dbxLcZi3U6ZkhWuWyfxWvXCvG1zuVb74oZh8pump",
+      "createdAt": "2026-12-05T08:09:27Z"
+    },
+    {
+      "address": "J7dhCAAGCpbH4xrFnLvzoY8iq8kNrZN13RrgsjqX8Exw",
+      "dex": "pump-fun",
+      "name": "GHOSTLHQ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "iViPLHa1g7CLPUEZpVgKmWNwXpQFgwKfknzY5GYpump",
+      "createdAt": "2026-12-05T07:56:57Z"
+    }
+  ],
+  "checkedAt": 1797094277
+}
