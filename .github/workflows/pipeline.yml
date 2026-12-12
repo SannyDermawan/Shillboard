@@ -1,0 +1,68 @@
+name: Data pipeline
+
+# Reads public Telegram channels, scores every call with CoinGecko on-chain data and
+# commits the results (data/public) back to the repo. The website is built from those files.
+on:
+  schedule:
+    - cron: "17 1,13 * * *" # twice a day, UTC
+  workflow_dispatch:
+    inputs:
+      args:
+        description: "Extra pipeline flags, e.g. --skip-telegram or --channels a,b"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-pipeline
+  cancel-in-progress: false
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci --legacy-peer-deps
+
+      # Raw candles and the CoinGecko response cache are kept in the Actions cache, not in git.
+      - name: Restore market cache
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            data/cache
+            data/raw/market
+          key: market-${{ github.run_id }}
+          restore-keys: market-
+
+      - name: Run pipeline
+        env:
+          COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
+        run: npx tsx scripts/pipeline.ts ${{ github.event.inputs.args }}
+
+      - name: Save market cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            data/cache
+            data/raw/market
+          key: market-${{ github.run_id }}
+
+      - name: Commit data
+        run: |
+          git config user.name "shillboard-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/public data/raw/telegram data/raw/tokens
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "data: refresh $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main

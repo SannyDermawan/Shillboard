@@ -39,3 +39,16 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# shillboard: secrets never committed
+!.env.example
+.secrets/
+*.keypair.json
+*-keypair.json
+id.json
+*.log
+
+# pipeline caches (kept in the GitHub Actions cache, not in git)
+data/cache/
+data/raw/market/
+*.tmp
