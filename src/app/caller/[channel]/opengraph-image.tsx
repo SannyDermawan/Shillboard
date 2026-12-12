@@ -13,6 +13,9 @@ export function generateStaticParams() {
   return getLeaderboard().rows.map((r) => ({ channel: r.channel }));
 }
 
+/** The OG renderer fetches extra fonts for emoji and non-Latin glyphs; keep the card to Latin text so builds never need the network. */
+const latin = (s: string) => s.replace(/[^\u0020-\u024F]/g, "").replace(/\s+/g, " ").trim();
+
 export default async function Image({ params }: { params: Promise<{ channel: string }> }) {
   const { channel } = await params;
   const c = getCaller(channel);
@@ -31,7 +34,7 @@ export default async function Image({ params }: { params: Promise<{ channel: str
         <div style={{ display: "flex", flexDirection: "column", justifyContent: "space-between", flex: 1 }}>
           <div style={{ fontSize: 28, color: "#8B7CFF", fontWeight: 600 }}>Shillboard · 30-day report card</div>
           <div style={{ display: "flex", flexDirection: "column" }}>
-            <div style={{ fontSize: 68, fontWeight: 600, letterSpacing: -2, lineHeight: 1.05 }}>{r?.title ?? channel}</div>
+            <div style={{ fontSize: 68, fontWeight: 600, letterSpacing: -2, lineHeight: 1.05 }}>{latin(r?.title ?? "") || channel}</div>
             <div style={{ fontSize: 28, color: "#A8AFBB", marginTop: 12 }}>{`@${r?.username ?? channel}`}</div>
           </div>
           <div style={{ display: "flex", gap: 16 }}>
