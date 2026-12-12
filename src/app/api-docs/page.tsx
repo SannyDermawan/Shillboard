@@ -38,7 +38,7 @@ export default function ApiDocs() {
         2,
       )
     : "{}";
-  const base = "https://shillboard.vercel.app";
+  const base = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://shillboard.vercel.app").replace(/\/$/, "");
   return (
     <div className="mx-auto max-w-[1200px] px-4 pt-12 sm:px-6">
       <header className="max-w-[760px]">

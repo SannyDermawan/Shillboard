@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { DocToc } from "@/components/DocToc";
 import { GradeBadge } from "@/components/GradeBadge";
@@ -142,7 +143,7 @@ Peak 7d = max(high within 7 days) / P0 − 1   (peak, not achievable)`}</Formula
             <li>Grades describe past calls. They say nothing about intent, honesty or future results.</li>
           </ul>
           <p>
-            Think a call was read wrong? Use the <a href="/for-channels#corrections">correction form</a>. Every correction is reviewed and logged.
+            Think a call was read wrong? Use the <Link href="/for-channels#corrections">correction form</Link>. Every correction is reviewed and logged.
           </p>
 
           <H2 id="changelog" n={10}>Changelog</H2>

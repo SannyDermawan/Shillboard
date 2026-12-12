@@ -62,7 +62,7 @@ export default function Verify() {
           <ol className="mt-4 list-decimal space-y-2 pl-5 text-[15px] leading-relaxed text-fg-2">
             <li>Open the transaction on Solana Explorer and read the memo. It holds the root and the snapshot time.</li>
             <li>
-              Download <a className="text-accent hover:underline" href="/api/v1/snapshot">/api/v1/snapshot</a>. Each leaf is a plain line:
+              Download <a className="text-accent hover:underline" href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/api/v1/snapshot`}>/api/v1/snapshot</a>. Each leaf is a plain line:
               channel, grade, score, scored calls, median 24h, % up after 7d, % died.
             </li>
             <li>SHA-256 each line, then hash pairs left to right until one hash is left. An odd hash moves up unchanged.</li>

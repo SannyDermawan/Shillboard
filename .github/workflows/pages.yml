@@ -1,0 +1,71 @@
+name: Deploy site (GitHub Pages)
+
+# Builds the static site from data/public and publishes it. Runs on every push to main and after each
+# data refresh (commits made by the bot's token do not trigger push events on their own).
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: ["Data pipeline", "Audit 20 calls", "Publish snapshot (devnet)"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  # Pages must be switched on once in Settings → Pages → Source: GitHub Actions. Until then, skip quietly.
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      enabled: ${{ steps.p.outputs.enabled }}
+    steps:
+      - id: p
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh api "repos/${{ github.repository }}/pages" >/dev/null 2>&1; then echo "enabled=true" >> "$GITHUB_OUTPUT";
+          else echo "enabled=false" >> "$GITHUB_OUTPUT"; echo "::notice::GitHub Pages is not enabled for this repository yet."; fi
+
+  build:
+    needs: check
+    if: needs.check.outputs.enabled == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --legacy-peer-deps
+      - name: Build static site
+        env:
+          STATIC_EXPORT: "1"
+          BASE_PATH: /${{ github.event.repository.name }}
+          NEXT_PUBLIC_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+        run: |
+          npx next build
+          # JSON API: also serve each endpoint with a .json extension so it gets a JSON content type.
+          find out/api -type f ! -name "*.*" -exec sh -c 'cp "$1" "$1.json"' _ {} \;
+          touch out/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
