@@ -22,16 +22,25 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci --legacy-peer-deps
+
+      # Throwaway devnet signer. Lives only in the Actions cache: never in git, never printed.
+      - name: Devnet signer
+        uses: actions/cache@v4
+        with:
+          path: .secrets
+          key: devnet-signer-v1
       - name: Publish
         env:
           SOLANA_KEYPAIR: ${{ secrets.SOLANA_DEVNET_KEYPAIR }}
+          SOLANA_KEYPAIR_PATH: .secrets/devnet-keypair.json
+          SOLANA_GENERATE_IF_MISSING: "1"
           SOLANA_RPC_URL: https://api.devnet.solana.com
         run: npx tsx scripts/publish-snapshot.ts
       - name: Commit
         run: |
           git config user.name "shillboard-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/public/snapshot.json data/public/snapshots.json 2>/dev/null || true
+          for f in snapshot.json snapshots.json signer.json; do [ -f "data/public/$f" ] && git add "data/public/$f"; done
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "data: devnet snapshot memo"
           git pull --rebase --autostash origin main

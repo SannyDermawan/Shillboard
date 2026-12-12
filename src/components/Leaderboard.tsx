@@ -238,10 +238,12 @@ export function Leaderboard({ rows, now, compact = false }: { rows: CallerRow[];
                       )}
                     </span>
                     <span className="flex min-w-0 items-center gap-3">
-                      <Tip width={280} content={<HoverCardBody r={r} />} className="hidden sm:inline-flex">
-                        <Avatar name={r.title} seed={r.channel} size={36} />
-                      </Tip>
-                      <span className="sm:hidden">
+                      <span className="hidden shrink-0 sm:inline-flex">
+                        <Tip width={280} content={<HoverCardBody r={r} />}>
+                          <Avatar name={r.title} seed={r.channel} size={36} />
+                        </Tip>
+                      </span>
+                      <span className="shrink-0 sm:hidden">
                         <Avatar name={r.title} seed={r.channel} size={32} />
                       </span>
                       <span className="min-w-0">

@@ -49,7 +49,7 @@ Every call page lists the exact requests behind its numbers under "Data sources"
 ## How Solana is used
 
 1. **The calls are Solana tokens.** Addresses are validated as base58 32-byte public keys and resolved through Solana pools on CoinGecko on-chain.
-2. **Every leaderboard is anchored on Solana devnet.** After each refresh, each graded caller becomes one line (`shillboard/v1|channel|grade|score|calls|median24h|%up7d|%died`). The lines are hashed into a SHA-256 Merkle tree (`src/lib/merkle.ts`) and the root is written in a **Memo program** transaction (`scripts/publish-snapshot.ts`). The transaction is hand-built and signed with Node's ed25519 (`scripts/lib/solana.ts`), and the RPC client refuses any URL that is not devnet.
+2. **Every leaderboard is anchored on Solana devnet.** After each refresh, each graded caller becomes one line (`shillboard/v1|channel|grade|score|calls|median24h|%up7d|%died`). The lines are hashed into a SHA-256 Merkle tree (`src/lib/merkle.ts`) and the root is written in a **Memo program** transaction (`scripts/publish-snapshot.ts`). The transaction is hand-built and signed with Node's ed25519 (`scripts/lib/solana.ts`), and the RPC client refuses any URL that is not devnet. The signer is a throwaway devnet key created inside GitHub Actions and kept only in the Actions cache: it is never committed, printed or shared, and only its public address is published (`data/public/signer.json`).
 3. **Anyone can check it.** `/verify` recomputes the root in your browser, shows a Merkle proof for any caller, and links the transaction on Solana Explorer.
 
 ## Architecture

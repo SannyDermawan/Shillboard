@@ -33,6 +33,13 @@ jobs:
 
       - run: npm ci --legacy-peer-deps
 
+      # Throwaway devnet signer. Lives only in the Actions cache: never in git, never printed.
+      - name: Devnet signer
+        uses: actions/cache@v4
+        with:
+          path: .secrets
+          key: devnet-signer-v1
+
       # Raw candles and the CoinGecko response cache are kept in the Actions cache, not in git.
       - name: Restore market cache
         uses: actions/cache/restore@v4
@@ -54,6 +61,8 @@ jobs:
         continue-on-error: true
         env:
           SOLANA_KEYPAIR: ${{ secrets.SOLANA_DEVNET_KEYPAIR }}
+          SOLANA_KEYPAIR_PATH: .secrets/devnet-keypair.json
+          SOLANA_GENERATE_IF_MISSING: "1"
           SOLANA_RPC_URL: https://api.devnet.solana.com
         run: npx tsx scripts/publish-snapshot.ts
 
