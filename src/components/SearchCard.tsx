@@ -18,11 +18,11 @@ export interface SearchItem {
 }
 
 /** Arkham-style hero search: typewriter placeholder, trending list, ↑↓ + Enter. */
-export function SearchCard({ items }: { items: SearchItem[] }) {
+export function SearchCard({ items, defaultOpen = false }: { items: SearchItem[]; defaultOpen?: boolean }) {
   const router = useRouter();
   const reduce = useReducedMotion();
   const [q, setQ] = useState("");
-  const [open, setOpen] = useState(false);
+  const [open, setOpen] = useState(defaultOpen);
   const [active, setActive] = useState(0);
   const [ph, setPh] = useState("");
   const box = useRef<HTMLDivElement>(null);
@@ -58,11 +58,11 @@ export function SearchCard({ items }: { items: SearchItem[] }) {
 
   useEffect(() => {
     const close = (e: MouseEvent) => {
-      if (box.current && !box.current.contains(e.target as Node)) setOpen(false);
+      if (!defaultOpen && box.current && !box.current.contains(e.target as Node)) setOpen(false);
     };
     document.addEventListener("mousedown", close);
     return () => document.removeEventListener("mousedown", close);
-  }, []);
+  }, [defaultOpen]);
 
   const results = useMemo(() => {
     const n = q.trim().toLowerCase().replace(/^@/, "");
@@ -73,7 +73,7 @@ export function SearchCard({ items }: { items: SearchItem[] }) {
   const go = (ch: string) => router.push(`/caller/${ch}`);
 
   return (
-    <div ref={box} className="relative mx-auto w-full max-w-[640px] text-left">
+    <div ref={box} className={`relative mx-auto w-full max-w-[680px] text-left ${defaultOpen ? "rounded-2xl border border-border/70 bg-surface-1/40 p-2 backdrop-blur-sm" : ""}`}>
       <div
         className={`rounded-xl border bg-surface-1 transition-[border-color,box-shadow] duration-200 ${open ? "border-border-strong shadow-[0_24px_60px_-20px_#000000cc]" : "border-border"}`}
       >
@@ -97,7 +97,7 @@ export function SearchCard({ items }: { items: SearchItem[] }) {
                 setActive((a) => Math.max(a - 1, 0));
               } else if (e.key === "Enter" && results[active]) go(results[active].channel);
               else if (e.key === "Escape") {
-                setOpen(false);
+                if (!defaultOpen) setOpen(false);
                 (e.target as HTMLInputElement).blur();
               }
             }}
@@ -118,7 +118,7 @@ export function SearchCard({ items }: { items: SearchItem[] }) {
               className="overflow-hidden border-t border-border"
             >
               <div className="px-3 pt-3 pb-3">
-                <div className="label px-2 pb-2 text-fg-3">{q ? "Matching callers" : "Top graded callers"}</div>
+                <div className="label px-2 pb-2 text-fg-3">{q ? "Matching callers" : "Trending callers"}</div>
                 <ul className={results.length > 5 ? "fade-mask-b" : ""}>
                   {results.map((r, i) => (
                     <li key={r.channel}>

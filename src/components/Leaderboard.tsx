@@ -16,9 +16,9 @@ type Period = "30d" | "7d";
 type SortKey = "score" | "median" | "pos7d" | "dead" | "calls" | "subs";
 
 const MEDAL = [
-  "bg-[linear-gradient(90deg,#E8C76A1F,transparent_55%)] shadow-[inset_2px_0_0_#E8C76A]",
-  "bg-[linear-gradient(90deg,#C9D1DC17,transparent_55%)] shadow-[inset_2px_0_0_#C9D1DC]",
-  "bg-[linear-gradient(90deg,#D9A27A17,transparent_55%)] shadow-[inset_2px_0_0_#D9A27A]",
+  "!border-[#E8C76A40] bg-[linear-gradient(90deg,#E8C76A2E,#E8C76A0A_85%)] shadow-[inset_2px_0_0_#E8C76A]",
+  "!border-[#C9D1DC33] bg-[linear-gradient(90deg,#C9D1DC21,#C9D1DC08_85%)] shadow-[inset_2px_0_0_#C9D1DC]",
+  "!border-[#D9A27A38] bg-[linear-gradient(90deg,#D9A27A24,#D9A27A08_85%)] shadow-[inset_2px_0_0_#D9A27A]",
 ];
 const MEDAL_TEXT = ["text-medal-1", "text-medal-2", "text-medal-3"];
 

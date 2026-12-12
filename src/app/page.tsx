@@ -72,7 +72,7 @@ export default function Home() {
               <LiveDot ts={meta.generatedAtTs} now={now} />
             </div>
             <p className="label text-accent">Telegram caller report cards · Solana</p>
-            <h1 className="mx-auto mt-4 max-w-[820px] text-[40px] leading-[1.05] font-semibold tracking-[-0.03em] text-fg sm:text-[64px]">
+            <h1 className="mx-auto mt-4 max-w-[820px] text-[40px] leading-[1.05] font-medium tracking-[-0.035em] text-fg sm:text-[64px]">
               Every caller gets a grade.
             </h1>
             <p className="mx-auto mt-5 max-w-[620px] text-[17px] text-fg-2 sm:text-[18px]">
@@ -80,11 +80,8 @@ export default function Home() {
               Dead tokens count too.
             </p>
           </Reveal>
-          <Reveal delay={0.1} className="mt-10">
-            <SearchCard items={search} />
-          </Reveal>
-          <Reveal delay={0.2}>
-            <div className="label mt-10 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-fg-3">
+          <Reveal delay={0.1}>
+            <div className="label mt-8 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-fg-3">
               <span>
                 <CountUp value={meta.calls} className="text-fg" /> calls tracked
               </span>
@@ -101,6 +98,9 @@ export default function Home() {
                 median 24h <CountUp value={meta.medianR24hAll ?? 0} decimals={1} suffix="%" signed className={signClass(meta.medianR24hAll)} />
               </span>
             </div>
+          </Reveal>
+          <Reveal delay={0.2} className="mt-10">
+            <SearchCard items={search} defaultOpen />
           </Reveal>
         </div>
       </section>

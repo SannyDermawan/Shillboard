@@ -109,10 +109,8 @@ export default async function CallerPage({ params }: PageProps<"/caller/[channel
               <dd className="num mt-1 text-fg">{first ? utcDate(first, false) : "–"}</dd>
             </div>
             <div>
-              <dt className="label text-fg-3">Region</dt>
-              <dd className="mt-1 text-fg capitalize">
-                {row.region} · {row.language.toUpperCase()}
-              </dd>
+              <dt className="label text-fg-3">Language</dt>
+              <dd className="mt-1 text-fg">{langName(row.language)}</dd>
             </div>
           </dl>
           <div className="mt-auto flex flex-wrap gap-2 pt-6">
@@ -249,4 +247,12 @@ export default async function CallerPage({ params }: PageProps<"/caller/[channel
       <Attribution className="mt-6" />
     </div>
   );
+}
+
+function langName(code: string) {
+  try {
+    return new Intl.DisplayNames(["en"], { type: "language" }).of(code) ?? code;
+  } catch {
+    return code;
+  }
 }

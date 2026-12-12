@@ -166,8 +166,8 @@ export default async function CallPage({ params }: PageProps<"/call/[slug]">) {
 
           <div className="grid grid-cols-3 overflow-hidden rounded-md border border-border bg-surface-1">
             {checkpoints.map((k) => (
-              <div key={k.key} className="border-r border-border p-3 text-center last:border-r-0">
-                <div className="label text-fg-3">{k.key.toUpperCase()}</div>
+              <div key={k.key} className={`border-r border-border p-3 text-center last:border-r-0 ${k.key === "24h" ? "bg-surface-3" : ""}`} title={k.key === "24h" ? "Used for the grade" : undefined}>
+                <div className={`label ${k.key === "24h" ? "text-fg" : "text-fg-3"}`}>{k.key.toUpperCase()}</div>
                 <div className={`num mt-1 text-[15px] font-semibold ${signClass(k.ret)}`}>{fmtPct(k.ret)}</div>
               </div>
             ))}

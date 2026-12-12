@@ -1,36 +1,103 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Shillboard
 
-## Getting Started
+**Every Solana Telegram caller gets a grade.**
 
-First, run the development server:
+Public Telegram "call" channels post token addresses all day. Followers buy, and nobody keeps score: the winners get screenshotted, the losers get deleted, and the tokens that died disappear. Shillboard keeps the score. It logs every token a public channel calls, checks the price 1 hour, 24 hours and 7 days later with CoinGecko on-chain data, keeps the dead tokens in the sample, and gives each caller an A to F report card. Every leaderboard is anchored on Solana so nobody, including us, can quietly change a grade later.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+Built for the Long Tail hackathon (CoinGecko × Superteam), Analytics, Data & Media track.
+
+| Landing | Leaderboard |
+|---|---|
+| ![Landing](docs/screenshots/home.png) | ![Leaderboard](docs/screenshots/lb.png) |
+| **Caller report card** | **Call detail** |
+| ![Caller](docs/screenshots/caller.png) | ![Call](docs/screenshots/call.png) |
+
+Past performance, not financial advice. Shillboard shows measured outcomes of public posts. It does not judge intent.
+
+## What it does
+
+- **Leaderboard** of public Solana call channels, ranked by score over 30 days, with search, grade filters, 7D/30D view and sortable columns.
+- **Caller report card**: grade, the three metrics behind it, how the caller compares with the median caller, outcome split, return histogram, timeline, best and worst calls, and every call in a table.
+- **Call detail**: the original public message, the token's price chart around the call with the 1h, 24h and 7d checkpoints marked, entry price, peak, liquidity, outcome and the exact CoinGecko requests used.
+- **Methodology** with a live grade calculator, **Audit** of 20 random calls recomputed independently, **Verify** page that recomputes the on-chain Merkle root in your browser, and a free **JSON API**.
+
+## How the grade works
+
+A call is a public message containing a valid Solana token address. Entry price P0 is the close of the first 1-minute candle within 10 minutes after the post, from the token's most liquid pool. Returns are measured at exactly 1h, 24h and 7d. A token **died** if, at day 7, liquidity is under $10k or its last 48h volume is under $1k. Dead tokens stay in every metric.
+
+```
+score = 0.4 × percentile(median 24h return) + 0.3 × %up after 7d + 0.3 × (100 − %died)
+A ≥ 80 · B ≥ 65 · C ≥ 50 · D ≥ 35 · F below 35   (needs ≥ 20 scored calls in 30 days)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Full rules: [docs/METHODOLOGY.md](docs/METHODOLOGY.md) and `/methodology` on the site. The code is in `src/lib/scoring/`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## How the CoinGecko API is used
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+All CoinGecko calls run server-side in the data pipeline (`scripts/lib/coingecko.ts`); the key never reaches the browser. Responses for closed time windows are cached, so a refresh only asks for what is new. The plan is detected automatically (Pro → Demo → keyless GeckoTerminal fallback).
 
-## Learn More
+| Endpoint (on-chain API) | Used for |
+|---|---|
+| `GET /onchain/networks/solana/tokens/{address}/pools` | Find the token's most liquid pools (up to 3 are tried) and the liquidity at call time |
+| `GET /onchain/networks/solana/tokens/{address}` | Symbol, name and logo |
+| `GET /onchain/networks/solana/pools/{pool}` | Which side of the pool is the called token; current liquidity |
+| `GET /onchain/networks/solana/pools/{pool}/ohlcv/minute` | Entry price P0 and the exact 1h, 24h and 7d prices (`before_timestamp`, `token=`, `currency=usd`) |
+| `GET /onchain/networks/solana/pools/{pool}/ohlcv/hour` | The 7-day price path, the peak, and 48h volume for the "died" test |
 
-To learn more about Next.js, take a look at the following resources:
+Every call page lists the exact requests behind its numbers under "Data sources". The audit job (`scripts/audit.ts`) re-fetches 20 random calls through GeckoTerminal's free public API, with no cache, and compares.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## How Solana is used
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. **The calls are Solana tokens.** Addresses are validated as base58 32-byte public keys and resolved through Solana pools on CoinGecko on-chain.
+2. **Every leaderboard is anchored on Solana devnet.** After each refresh, each graded caller becomes one line (`shillboard/v1|channel|grade|score|calls|median24h|%up7d|%died`). The lines are hashed into a SHA-256 Merkle tree (`src/lib/merkle.ts`) and the root is written in a **Memo program** transaction (`scripts/publish-snapshot.ts`). The transaction is hand-built and signed with Node's ed25519 (`scripts/lib/solana.ts`), and the RPC client refuses any URL that is not devnet.
+3. **Anyone can check it.** `/verify` recomputes the root in your browser, shows a Merkle proof for any caller, and links the transaction on Solana Explorer.
 
-## Deploy on Vercel
+## Architecture
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```
+GitHub Actions (twice a day)
+  scripts/pipeline.ts
+    1. read public channels via t.me/s/<channel>  (1 request / 2.1 s, cached)
+    2. detect calls (src/lib/scoring/detect.ts)
+    3. CoinGecko on-chain: pools, token info, minute + hour OHLCV (cached)
+    4. score every call, grade every caller (src/lib/scoring/)
+    5. write data/public/*.json + Merkle snapshot
+  scripts/publish-snapshot.ts → Solana devnet Memo
+  scripts/audit.ts → 20-call independent check
+        │ commits data/public
+        ▼
+Next.js 16 (static) reads data/public → pages + /api/v1 JSON
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Run it locally
+
+```bash
+git clone https://github.com/SannyDermawan/Shillboard
+cd Shillboard
+npm install --legacy-peer-deps
+cp .env.example .env          # add COINGECKO_API_KEY (Demo or Pro); optional otherwise
+npm test                      # unit, parser, pipeline end-to-end and Solana tests
+npm run dev                   # website on http://localhost:3000, using the committed data
+npm run pipeline              # refresh data (reads Telegram + CoinGecko; takes a while)
+```
+
+`.env.example` lists every variable: `COINGECKO_API_KEY`, `COINGECKO_PLAN`, `BACKFILL_DAYS`, `MAX_CALLS_PER_CHANNEL`, `MAX_TELEGRAM_PAGES`, `SOLANA_KEYPAIR_PATH`, `SOLANA_RPC_URL`. Never commit `.env` or a keypair; both are git-ignored.
+
+## API
+
+Free, read-only, static JSON with open CORS: `/api/v1/leaderboard`, `/api/v1/callers/{channel}`, `/api/v1/calls/{slug}`, `/api/v1/snapshot`, `/api/v1/meta`. See `/api-docs`.
+
+## Fairness
+
+Only public channels that anyone can open at `t.me/s/…` are read, slowly and cached. Pages show numbers only and never label people. Anyone can [request a correction](https://github.com/SannyDermawan/Shillboard/issues/new?template=correction.yml). See `/for-channels`.
+
+## Attribution
+
+Data provided by [CoinGecko](https://www.coingecko.com/en/api). On-chain data provided by [GeckoTerminal](https://www.geckoterminal.com).
+
+## Docs
+
+- [docs/METHODOLOGY.md](docs/METHODOLOGY.md): every rule and edge case
+- [docs/CHANNELS.md](docs/CHANNELS.md): which channels are tracked and why
+- [docs/DESIGN-RESEARCH.md](docs/DESIGN-RESEARCH.md) and [docs/DESIGN-SCORES.md](docs/DESIGN-SCORES.md): design references and similarity scores
+- [docs/STORY.md](docs/STORY.md): demo video script and submission text
