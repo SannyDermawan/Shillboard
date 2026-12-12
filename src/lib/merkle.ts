@@ -45,26 +45,31 @@ export async function hashLeaf(s: string): Promise<string> {
 /** Returns the root and every level (level 0 = leaf hashes, sorted by channel). */
 export async function merkle(leaves: LeaderboardLeaf[]): Promise<{ root: string; levels: string[][] }> {
   const sorted = [...leaves].sort((a, b) => a.channel.toLowerCase().localeCompare(b.channel.toLowerCase()));
-  let level = await Promise.all(sorted.map((l) => hashLeaf(leafString(l))));
+  return merkleFromStrings(sorted.map(leafString));
+}
+
+/** Same tree from already formatted leaf strings, kept in the order given. Used by the Verify page. */
+export async function merkleFromStrings(leafStrings: string[]): Promise<{ root: string; levels: string[][] }> {
+  let level = await Promise.all(leafStrings.map((s) => hashLeaf(s)));
   const levels = [level];
   if (!level.length) return { root: await sha256(new Uint8Array()), levels };
   while (level.length > 1) {
     const next: string[] = [];
     for (let i = 0; i < level.length; i += 2) {
       if (i + 1 === level.length) next.push(level[i]);
-      else {
-        const a = fromHex(level[i]);
-        const b = fromHex(level[i + 1]);
-        const joined = new Uint8Array(a.length + b.length);
-        joined.set(a);
-        joined.set(b, a.length);
-        next.push(await sha256(joined));
-      }
+      else next.push(await sha256(concat(fromHex(level[i]), fromHex(level[i + 1]))));
     }
     level = next;
     levels.push(level);
   }
   return { root: level[0], levels };
+}
+
+function concat(a: Uint8Array, b: Uint8Array) {
+  const joined = new Uint8Array(a.length + b.length);
+  joined.set(a);
+  joined.set(b, a.length);
+  return joined;
 }
 
 /** Proof for one leaf: sibling hashes bottom-up with their side. */

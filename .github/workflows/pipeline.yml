@@ -46,7 +46,16 @@ jobs:
       - name: Run pipeline
         env:
           COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
-        run: npx tsx scripts/pipeline.ts ${{ github.event.inputs.args }}
+          PIPELINE_ARGS: ${{ github.event.inputs.args }}
+        run: npx tsx scripts/pipeline.ts $PIPELINE_ARGS
+
+      # Anchors the leaderboard's Merkle root on Solana DEVNET (Memo program). Skips when no key is set.
+      - name: Publish snapshot to Solana devnet
+        continue-on-error: true
+        env:
+          SOLANA_KEYPAIR: ${{ secrets.SOLANA_DEVNET_KEYPAIR }}
+          SOLANA_RPC_URL: https://api.devnet.solana.com
+        run: npx tsx scripts/publish-snapshot.ts
 
       - name: Save market cache
         if: always()

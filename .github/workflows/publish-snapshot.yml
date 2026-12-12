@@ -1,0 +1,38 @@
+name: Publish snapshot (devnet)
+
+# Re-publishes the current leaderboard Merkle root to Solana DEVNET without re-running the pipeline.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-pipeline
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --legacy-peer-deps
+      - name: Publish
+        env:
+          SOLANA_KEYPAIR: ${{ secrets.SOLANA_DEVNET_KEYPAIR }}
+          SOLANA_RPC_URL: https://api.devnet.solana.com
+        run: npx tsx scripts/publish-snapshot.ts
+      - name: Commit
+        run: |
+          git config user.name "shillboard-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/public/snapshot.json data/public/snapshots.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "data: devnet snapshot memo"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main

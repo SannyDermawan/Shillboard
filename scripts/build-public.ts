@@ -1,3 +1,4 @@
+import { cleanName } from "../src/lib/format";
 import fs from "node:fs";
 import path from "node:path";
 import { merkle } from "../src/lib/merkle";
@@ -30,8 +31,8 @@ export function toPublicCall(call: Call, r: CallResult, token: TokenStore | null
     url: call.url,
     excerpt: call.excerpt,
     mint: call.mint,
-    symbol: token?.meta?.symbol || null,
-    name: token?.meta?.name || null,
+    symbol: token?.meta?.symbol ? cleanName(token.meta.symbol) : null,
+    name: token?.meta?.name ? cleanName(token.meta.name) : null,
     image: token?.meta?.imageUrl ?? null,
     status: r.status,
     pool: r.pool ?? null,

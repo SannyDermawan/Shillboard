@@ -1,0 +1,29 @@
+name: Correction request
+description: A call was read wrong, or a grade looks off.
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Shillboard page
+      description: Link to the call or caller page.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong?
+      options:
+        - The post was not a recommendation (a warning, a reply, a joke)
+        - Wrong token or address
+        - Wrong time or entry price
+        - Channel should not be listed
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Please do not post private information.
