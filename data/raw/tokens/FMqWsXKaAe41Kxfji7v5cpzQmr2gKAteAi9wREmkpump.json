@@ -1,0 +1,46 @@
+{
+  "address": "FMqWsXKaAe41Kxfji7v5cpzQmr2gKAteAi9wREmkpump",
+  "kind": "token",
+  "mint": "FMqWsXKaAe41Kxfji7v5cpzQmr2gKAteAi9wREmkpump",
+  "meta": {
+    "address": "FMqWsXKaAe41Kxfji7v5cpzQmr2gKAteAi9wREmkpump",
+    "name": "Donna Dollars",
+    "symbol": "DONNA",
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/102179803/large/Donna_logo_200x200_-_intreg.png?1793101374"
+  },
+  "pools": [
+    {
+      "address": "7vURUpBXG3Z5qJTCSTvG3VxumXEnQfnUPJDZ3Cgw2tkT",
+      "dex": "pumpswap",
+      "name": "DONNA / SOL",
+      "reserveUsd": 30390.0291,
+      "baseTokenAddress": "FMqWsXKaAe41Kxfji7v5cpzQmr2gKAteAi9wREmkpump",
+      "createdAt": "2026-10-23T22:49:22Z"
+    },
+    {
+      "address": "E5phQKNs2RTxDRaSFF3gRukBZXmpwgCvCXPXqYyxx8dd",
+      "dex": "pump-fun",
+      "name": "HEADBAND / DONNA",
+      "reserveUsd": 1485.0738,
+      "baseTokenAddress": "GG1ffvJex5uHKQuQjPRgmNH6PmZmrDTpCDiJaTBEpump",
+      "createdAt": "2026-10-23T23:22:34Z"
+    },
+    {
+      "address": "GiZVfaLPeGPmdzFFuAyE6dryXCKzj2hWGEpNmMFiczVd",
+      "dex": "orca",
+      "name": "DONNA / SOL",
+      "reserveUsd": 48.1268,
+      "baseTokenAddress": "FMqWsXKaAe41Kxfji7v5cpzQmr2gKAteAi9wREmkpump",
+      "createdAt": "2026-11-02T19:11:15Z"
+    },
+    {
+      "address": "AHv6dmbUTsDA5bH5BeVtVKvQdAtz4SJu5PP6xCCtpppJ",
+      "dex": "pump-fun",
+      "name": "DONNA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FMqWsXKaAe41Kxfji7v5cpzQmr2gKAteAi9wREmkpump",
+      "createdAt": "2026-10-23T22:34:46Z"
+    }
+  ],
+  "checkedAt": 1797093919
+}

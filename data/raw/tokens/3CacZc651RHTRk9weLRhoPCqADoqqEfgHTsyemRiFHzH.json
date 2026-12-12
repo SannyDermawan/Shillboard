@@ -1,0 +1,46 @@
+{
+  "address": "3CacZc651RHTRk9weLRhoPCqADoqqEfgHTsyemRiFHzH",
+  "kind": "token",
+  "mint": "3CacZc651RHTRk9weLRhoPCqADoqqEfgHTsyemRiFHzH",
+  "meta": {
+    "address": "3CacZc651RHTRk9weLRhoPCqADoqqEfgHTsyemRiFHzH",
+    "name": "FibDip",
+    "symbol": "FIBDIP",
+    "imageUrl": "https://assets.geckoterminal.com/pt2g260byp0h30j64hkig3egc7p8"
+  },
+  "pools": [
+    {
+      "address": "DCTJQganeHnYbJ91p57uoscVFteadiw3f1GrU5qrJtGd",
+      "dex": "pumpswap",
+      "name": "FIBDIP / SOL",
+      "reserveUsd": 1443.9372,
+      "baseTokenAddress": "3CacZc651RHTRk9weLRhoPCqADoqqEfgHTsyemRiFHzH",
+      "createdAt": "2026-11-16T11:28:57Z"
+    },
+    {
+      "address": "5c8PT9AdHEB9cJfoUKi13ruFJ3ocTE7sdLL9grCM5ADQ",
+      "dex": "pump-fun",
+      "name": "FIBONACCI / FIBDIP",
+      "reserveUsd": 94.8798,
+      "baseTokenAddress": "AnmUVQiYwFYahaw8hgVFPmH6GR7PZmSn3aZDVvYMpump",
+      "createdAt": "2026-11-16T11:02:07Z"
+    },
+    {
+      "address": "2WAmpJA7fY8BYijL3CuJEcevHkv3275nMYWYZAeFQhdC",
+      "dex": "meteora-damm-v2",
+      "name": "FIBDIP / SOL",
+      "reserveUsd": 7.17674594670383e-8,
+      "baseTokenAddress": "3CacZc651RHTRk9weLRhoPCqADoqqEfgHTsyemRiFHzH",
+      "createdAt": "2026-11-16T10:33:17Z"
+    },
+    {
+      "address": "7RyvPybnV6owEgwwum642Yp9RdT3HUzxpyKzsBhDzLUo",
+      "dex": "pump-fun",
+      "name": "FIBDIP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3CacZc651RHTRk9weLRhoPCqADoqqEfgHTsyemRiFHzH",
+      "createdAt": "2026-11-16T10:12:18Z"
+    }
+  ],
+  "checkedAt": 1797093919
+}

@@ -1,0 +1,38 @@
+{
+  "address": "4i5muJFFaTX7a6u9QhpZYs8Q1BwwCU4jSuRxAwuSHELL",
+  "kind": "token",
+  "mint": "4i5muJFFaTX7a6u9QhpZYs8Q1BwwCU4jSuRxAwuSHELL",
+  "meta": {
+    "address": "4i5muJFFaTX7a6u9QhpZYs8Q1BwwCU4jSuRxAwuSHELL",
+    "name": "Shell City",
+    "symbol": "SHELL",
+    "imageUrl": "https://assets.geckoterminal.com/y4ql23w8dps4e6h1kkujumosaytk"
+  },
+  "pools": [
+    {
+      "address": "EeH8QcinKPMicVQgzuQMiW1WeDLUaKyzF73DbJ9CmyAH",
+      "dex": "pumpswap",
+      "name": "SHELL / SOL",
+      "reserveUsd": 1373.5965,
+      "baseTokenAddress": "4i5muJFFaTX7a6u9QhpZYs8Q1BwwCU4jSuRxAwuSHELL",
+      "createdAt": "2026-11-08T20:53:07Z"
+    },
+    {
+      "address": "4k4PmfF1A3WWFgFG7JrLnfdmSvq6QGd5348TzXMGqYmp",
+      "dex": "meteora-damm-v2",
+      "name": "SHELL / SOL",
+      "reserveUsd": 3.45030751608633e-7,
+      "baseTokenAddress": "4i5muJFFaTX7a6u9QhpZYs8Q1BwwCU4jSuRxAwuSHELL",
+      "createdAt": "2026-11-08T20:54:42Z"
+    },
+    {
+      "address": "9TAc5gVRMSq2Y6jgCf7BiugLjvSEHXCzosWVv6Cw71x1",
+      "dex": "pump-fun",
+      "name": "SHELL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4i5muJFFaTX7a6u9QhpZYs8Q1BwwCU4jSuRxAwuSHELL",
+      "createdAt": "2026-11-08T20:52:48Z"
+    }
+  ],
+  "checkedAt": 1797093919
+}

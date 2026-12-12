@@ -1,0 +1,38 @@
+{
+  "address": "HypE7MrnPxeieohFfrKCqEr572q9eNRAT2zAq4bihYpe",
+  "kind": "token",
+  "mint": "HypE7MrnPxeieohFfrKCqEr572q9eNRAT2zAq4bihYpe",
+  "meta": {
+    "address": "HypE7MrnPxeieohFfrKCqEr572q9eNRAT2zAq4bihYpe",
+    "name": "Huge Yams Perpetual Exchange",
+    "symbol": "HYPE",
+    "imageUrl": "https://assets.geckoterminal.com/tab31q5vd4jf2p4vuaq1kixmtz7a"
+  },
+  "pools": [
+    {
+      "address": "Bop2E4z1xYWdh1VJRV2PdFWvfK8MN8gMfKcyRQ3HMtXp",
+      "dex": "pump-fun",
+      "name": "HYPE / HYPE",
+      "reserveUsd": 1864.6342,
+      "baseTokenAddress": "HypE7MrnPxeieohFfrKCqEr572q9eNRAT2zAq4bihYpe",
+      "createdAt": "2026-10-28T15:18:15Z"
+    },
+    {
+      "address": "FxgJQhSLUEHWTFGPp3bxV8Wa2tbtk7Mfnn7viHcJJDY2",
+      "dex": "meteora-damm-v2",
+      "name": "HYPE / SOL",
+      "reserveUsd": 2.1655,
+      "baseTokenAddress": "HypE7MrnPxeieohFfrKCqEr572q9eNRAT2zAq4bihYpe",
+      "createdAt": "2026-10-28T15:43:36Z"
+    },
+    {
+      "address": "CfgfYiBCTp9YKPjbgjh5LheoBXBTGJd5n2tZnmjXAcLN",
+      "dex": "meteora-damm-v2",
+      "name": "HYPE / SOL",
+      "reserveUsd": 0.046,
+      "baseTokenAddress": "HypE7MrnPxeieohFfrKCqEr572q9eNRAT2zAq4bihYpe",
+      "createdAt": "2026-10-30T14:11:37Z"
+    }
+  ],
+  "checkedAt": 1797093919
+}

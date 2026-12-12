@@ -1,0 +1,62 @@
+{
+  "address": "6dhKENbCU9M9hsjvsG7GahMmxVXpRKkf3Q7zCXgUpump",
+  "kind": "token",
+  "mint": "6dhKENbCU9M9hsjvsG7GahMmxVXpRKkf3Q7zCXgUpump",
+  "meta": {
+    "address": "6dhKENbCU9M9hsjvsG7GahMmxVXpRKkf3Q7zCXgUpump",
+    "name": "DacityCoin",
+    "symbol": "DTC",
+    "imageUrl": "https://assets.geckoterminal.com/hlkczkuugems08ng9t5s5vuscx40"
+  },
+  "pools": [
+    {
+      "address": "7eZjcwGJckw9FDWvWSy8LZR1nqjtiGPTrTsJEBuBjGoQ",
+      "dex": "pumpswap",
+      "name": "DTC / TTWO",
+      "reserveUsd": 3856.4622,
+      "baseTokenAddress": "6dhKENbCU9M9hsjvsG7GahMmxVXpRKkf3Q7zCXgUpump",
+      "createdAt": "2026-10-20T03:01:39Z"
+    },
+    {
+      "address": "HUQZMUEHhXVMniQASAqLHS1w3VQNYf9wtaXbk8YXWGr6",
+      "dex": "pump-fun",
+      "name": "DTC / DTC",
+      "reserveUsd": 2140.1877,
+      "baseTokenAddress": "FADPgtCfZu87uzStUL4S4nKvLEr5zdUwYV884eupump",
+      "createdAt": "2026-11-10T18:25:56Z"
+    },
+    {
+      "address": "55KCo4dgneRfLjN2uV5rNazfsk3Ms2pjk6gZZ2RKQyTz",
+      "dex": "meteora",
+      "name": "DTC / SOL",
+      "reserveUsd": 156.3404,
+      "baseTokenAddress": "6dhKENbCU9M9hsjvsG7GahMmxVXpRKkf3Q7zCXgUpump",
+      "createdAt": "2026-11-10T18:21:13Z"
+    },
+    {
+      "address": "6RJAk6oGDQvvmfLfZ76d9iZobCjLBxJcKVQNUa4ZCsb2",
+      "dex": "meteora",
+      "name": "DTC / SOL",
+      "reserveUsd": 113.7647,
+      "baseTokenAddress": "6dhKENbCU9M9hsjvsG7GahMmxVXpRKkf3Q7zCXgUpump",
+      "createdAt": "2026-10-21T14:30:55Z"
+    },
+    {
+      "address": "3GzDciuC5SBRNQ16RGLum92YXCQZqYSh2HBTwPoJQSHe",
+      "dex": "meteora-damm-v2",
+      "name": "DTC / SOL",
+      "reserveUsd": 1.6642,
+      "baseTokenAddress": "6dhKENbCU9M9hsjvsG7GahMmxVXpRKkf3Q7zCXgUpump",
+      "createdAt": "2026-10-20T03:07:04Z"
+    },
+    {
+      "address": "AYM9ppeqEVb5aVm9Qr9u87EucTP6mMQWQaAz4htsriEd",
+      "dex": "pump-fun",
+      "name": "DTC / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6dhKENbCU9M9hsjvsG7GahMmxVXpRKkf3Q7zCXgUpump",
+      "createdAt": "2026-10-15T13:35:46Z"
+    }
+  ],
+  "checkedAt": 1797093919
+}

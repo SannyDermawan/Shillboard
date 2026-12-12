@@ -1,0 +1,30 @@
+{
+  "address": "2uqXwpNMXpiDzrJMGu2NVyszzteAbUHVx1GtFpBupump",
+  "kind": "token",
+  "mint": "2uqXwpNMXpiDzrJMGu2NVyszzteAbUHVx1GtFpBupump",
+  "meta": {
+    "address": "2uqXwpNMXpiDzrJMGu2NVyszzteAbUHVx1GtFpBupump",
+    "name": "shalom cat",
+    "symbol": "shalom",
+    "imageUrl": "https://assets.geckoterminal.com/luukpylt0t602npc6jq75p5l3e22"
+  },
+  "pools": [
+    {
+      "address": "9ZzoA5DbhuPFNk8BHoKeqfMcZ8s3wNoCDD6dwBCQtpbC",
+      "dex": "pumpswap",
+      "name": "shalom / PUMP",
+      "reserveUsd": 2275.3384,
+      "baseTokenAddress": "2uqXwpNMXpiDzrJMGu2NVyszzteAbUHVx1GtFpBupump",
+      "createdAt": "2026-11-11T20:59:13Z"
+    },
+    {
+      "address": "GTUsr1JSMckqnu3FpMwatRzTkwMTpZKF4Yw7tbp5kftm",
+      "dex": "pump-fun",
+      "name": "shalom / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2uqXwpNMXpiDzrJMGu2NVyszzteAbUHVx1GtFpBupump",
+      "createdAt": "2026-11-11T17:54:15Z"
+    }
+  ],
+  "checkedAt": 1797093919
+}

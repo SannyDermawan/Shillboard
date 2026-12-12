@@ -1,0 +1,38 @@
+{
+  "address": "EQWzDRdFt6BTnKm3KEQ7ax16mEjpuoaoy4FEhWgmpump",
+  "kind": "token",
+  "mint": "EQWzDRdFt6BTnKm3KEQ7ax16mEjpuoaoy4FEhWgmpump",
+  "meta": {
+    "address": "EQWzDRdFt6BTnKm3KEQ7ax16mEjpuoaoy4FEhWgmpump",
+    "name": "Wen",
+    "symbol": "Wen",
+    "imageUrl": "https://assets.geckoterminal.com/t7bqf878xaaaoombz38dupem7wm8"
+  },
+  "pools": [
+    {
+      "address": "F3mnsuZUoYjpVBTSMV7sBgxLaeupG7RR9MGDEH5Zmkqq",
+      "dex": "pumpswap",
+      "name": "Wen / PUMP",
+      "reserveUsd": 1173.9931,
+      "baseTokenAddress": "EQWzDRdFt6BTnKm3KEQ7ax16mEjpuoaoy4FEhWgmpump",
+      "createdAt": "2026-11-01T16:19:39Z"
+    },
+    {
+      "address": "EdFuaX8KbmRAYijQJ1H3jKFf5cnXFeig8msCkEPn4D4N",
+      "dex": "meteora-damm-v2",
+      "name": "Wen / SOL",
+      "reserveUsd": 7.56723056637826e-7,
+      "baseTokenAddress": "EQWzDRdFt6BTnKm3KEQ7ax16mEjpuoaoy4FEhWgmpump",
+      "createdAt": "2026-11-01T15:29:49Z"
+    },
+    {
+      "address": "CWSPaPuCttVgsyrKtfZLSqg6yNptGcwAR9znFZMvBjne",
+      "dex": "pump-fun",
+      "name": "Wen / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EQWzDRdFt6BTnKm3KEQ7ax16mEjpuoaoy4FEhWgmpump",
+      "createdAt": "2026-11-01T15:06:47Z"
+    }
+  ],
+  "checkedAt": 1797093919
+}

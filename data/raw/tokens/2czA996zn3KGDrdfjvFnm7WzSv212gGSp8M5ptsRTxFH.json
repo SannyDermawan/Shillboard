@@ -1,0 +1,70 @@
+{
+  "address": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH",
+  "kind": "token",
+  "mint": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH",
+  "meta": {
+    "address": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH",
+    "name": "This is fine",
+    "symbol": "FINE",
+    "imageUrl": "https://assets.geckoterminal.com/m0z78bqoaw7dkzw2u61pfwg7zub5"
+  },
+  "pools": [
+    {
+      "address": "FwREH7h9YepBjvTQaH2o9J7vK3D8uuKbp8Ucim6u11dw",
+      "dex": "pumpswap",
+      "name": "FINE / SOL",
+      "reserveUsd": 53876.5344,
+      "baseTokenAddress": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH",
+      "createdAt": "2026-12-03T22:48:05Z"
+    },
+    {
+      "address": "6a11YxBvGemcwwVC72SeXe6Wz4Utj2Xih7HjRJYyd1yK",
+      "dex": "meteora-damm-v2",
+      "name": "FINE / SOL",
+      "reserveUsd": 43395.4568,
+      "baseTokenAddress": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH",
+      "createdAt": "2026-12-08T03:47:36Z"
+    },
+    {
+      "address": "FDCya1H7Hh2Gxz4FbAJrhWznH5TMGcaAvdHK73wd2Ae4",
+      "dex": "pump-fun",
+      "name": "FINE / FINE",
+      "reserveUsd": 1140.4152,
+      "baseTokenAddress": "TNoJ4ANUbuve7fdRZ95Pp6SbA3rUombFNTz6vRppump",
+      "createdAt": "2026-12-12T10:45:36Z"
+    },
+    {
+      "address": "8xQFxvzSw9XX45L5reSs4D4StdH1MyGTt71pHhtKpJLR",
+      "dex": "meteora-damm-v2",
+      "name": "FINE / SOL",
+      "reserveUsd": 22.561,
+      "baseTokenAddress": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH",
+      "createdAt": "2026-12-08T03:48:00Z"
+    },
+    {
+      "address": "D5u6BtoB6CqKj1Dj6neFm3SUinCCoUYGCapwJjtLbJhr",
+      "dex": "meteora-damm-v2",
+      "name": "PEPE / FINE",
+      "reserveUsd": 3.5678,
+      "baseTokenAddress": "21Dt6Ne2tQ8wQ5j6G2zahtF1tskJqRmtSaaSwXjyBJVz",
+      "createdAt": "2026-12-10T03:23:35Z"
+    },
+    {
+      "address": "DYqzWncT2ZLHuMJ28VNCeTmSkgPxP75ZSWr2AccP8eAX",
+      "dex": "meteora-damm-v2",
+      "name": "FINE / SOL",
+      "reserveUsd": 5.9624626745672e-8,
+      "baseTokenAddress": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH",
+      "createdAt": "2026-12-08T04:30:12Z"
+    },
+    {
+      "address": "BW5aaT5MeVsQjmiZtUed6Pr1ZyEMCWhCEjmRz5GvmEeB",
+      "dex": "pump-fun",
+      "name": "FINE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH",
+      "createdAt": "2026-12-03T11:02:35Z"
+    }
+  ],
+  "checkedAt": 1797093919
+}

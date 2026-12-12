@@ -1,0 +1,30 @@
+{
+  "address": "2gTbp2gwH46rqExzabSyrdR3294SLwCp2rSqWDS6Sim1",
+  "kind": "token",
+  "mint": "2gTbp2gwH46rqExzabSyrdR3294SLwCp2rSqWDS6Sim1",
+  "meta": {
+    "address": "2gTbp2gwH46rqExzabSyrdR3294SLwCp2rSqWDS6Sim1",
+    "name": "CATPAD",
+    "symbol": "CATPAD",
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/102179936/large/66wch4uyneql5y1bpusq4sr7s82o.?1793431960"
+  },
+  "pools": [
+    {
+      "address": "GU2ajBKEBpvXumm27t41XEteVUsbvrwGhDmJW7FDc4BN",
+      "dex": "pumpswap",
+      "name": "CATPAD / SOL",
+      "reserveUsd": 2896.3904,
+      "baseTokenAddress": "2gTbp2gwH46rqExzabSyrdR3294SLwCp2rSqWDS6Sim1",
+      "createdAt": "2026-10-30T14:58:31Z"
+    },
+    {
+      "address": "BaurKNN7zSs1zFexx8UVTp6pU6YWevs1Ke4tVdNbZcpE",
+      "dex": "pump-fun",
+      "name": "CATPAD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2gTbp2gwH46rqExzabSyrdR3294SLwCp2rSqWDS6Sim1",
+      "createdAt": "2026-10-30T14:58:18Z"
+    }
+  ],
+  "checkedAt": 1797093919
+}

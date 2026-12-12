@@ -1,0 +1,38 @@
+{
+  "address": "CcpN5RXTEjbRqbtuHoxyiMZorzsghbfpeyYQjSvTgS27",
+  "kind": "token",
+  "mint": "CcpN5RXTEjbRqbtuHoxyiMZorzsghbfpeyYQjSvTgS27",
+  "meta": {
+    "address": "CcpN5RXTEjbRqbtuHoxyiMZorzsghbfpeyYQjSvTgS27",
+    "name": "Santa Coin",
+    "symbol": "Santa",
+    "imageUrl": "https://assets.geckoterminal.com/778evtxeuu3h0rca41430pcpzwyx"
+  },
+  "pools": [
+    {
+      "address": "4P4WjRDEihtBCa4M1Fnrvf1f9JuLspqzo1smCR1Mnr7v",
+      "dex": "raydium",
+      "name": "Santa / SOL",
+      "reserveUsd": 4409.4366,
+      "baseTokenAddress": "CcpN5RXTEjbRqbtuHoxyiMZorzsghbfpeyYQjSvTgS27",
+      "createdAt": "2026-11-25T15:00:00Z"
+    },
+    {
+      "address": "AZ6o3b94yXE3RMiHtS5bG6GfxXjGw8wxg55cLxzgLGBp",
+      "dex": "meteora-damm-v2",
+      "name": "Santa / SOL",
+      "reserveUsd": 0.00000537017514489438,
+      "baseTokenAddress": "CcpN5RXTEjbRqbtuHoxyiMZorzsghbfpeyYQjSvTgS27",
+      "createdAt": "2026-11-24T21:59:30Z"
+    },
+    {
+      "address": "EPMF3Vk2ftXSsu1wnujiNzQVqaZKzidp69wGxd247TjY",
+      "dex": "meteora-damm-v2",
+      "name": "Santa / SOL",
+      "reserveUsd": 1.42658003060225e-7,
+      "baseTokenAddress": "CcpN5RXTEjbRqbtuHoxyiMZorzsghbfpeyYQjSvTgS27",
+      "createdAt": "2026-11-25T15:00:34Z"
+    }
+  ],
+  "checkedAt": 1797093919
+}

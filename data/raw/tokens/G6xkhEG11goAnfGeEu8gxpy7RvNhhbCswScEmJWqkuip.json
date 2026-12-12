@@ -1,0 +1,38 @@
+{
+  "address": "G6xkhEG11goAnfGeEu8gxpy7RvNhhbCswScEmJWqkuip",
+  "kind": "token",
+  "mint": "G6xkhEG11goAnfGeEu8gxpy7RvNhhbCswScEmJWqkuip",
+  "meta": {
+    "address": "G6xkhEG11goAnfGeEu8gxpy7RvNhhbCswScEmJWqkuip",
+    "name": "Kuip",
+    "symbol": "KUIP",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "GzUe9qio1HYkHYMhAaoyba2GY7aFkFkEnN2x25iSF5hx",
+      "dex": "meteora-damm-v2",
+      "name": "KUIP / SOL",
+      "reserveUsd": 1948.4799,
+      "baseTokenAddress": "G6xkhEG11goAnfGeEu8gxpy7RvNhhbCswScEmJWqkuip",
+      "createdAt": "2026-11-01T23:09:49Z"
+    },
+    {
+      "address": "FgVmwTagAJBKGtuRxPHAd3LDWz9SSvx7cXMSUQzFTvZG",
+      "dex": "meteora-damm-v2",
+      "name": "KUIP / USDC",
+      "reserveUsd": 0.00001700154031,
+      "baseTokenAddress": "G6xkhEG11goAnfGeEu8gxpy7RvNhhbCswScEmJWqkuip",
+      "createdAt": "2026-11-01T23:42:43Z"
+    },
+    {
+      "address": "HX3hWfprAiFHYgNyi6dLa4PJZiZmaCr23qqg2JTozawY",
+      "dex": "meteora-damm-v2",
+      "name": "KUIP / SOL",
+      "reserveUsd": 0.000001236351708,
+      "baseTokenAddress": "G6xkhEG11goAnfGeEu8gxpy7RvNhhbCswScEmJWqkuip",
+      "createdAt": "2026-11-01T23:42:43Z"
+    }
+  ],
+  "checkedAt": 1797093919
+}

@@ -1,0 +1,30 @@
+{
+  "address": "5Fif6veEGM3DKeh8WiE5FkafRHFYdchDfFJV8LHaXL7n",
+  "kind": "token",
+  "mint": "5Fif6veEGM3DKeh8WiE5FkafRHFYdchDfFJV8LHaXL7n",
+  "meta": {
+    "address": "5Fif6veEGM3DKeh8WiE5FkafRHFYdchDfFJV8LHaXL7n",
+    "name": "Propeller Hat Dog",
+    "symbol": "Roscoe",
+    "imageUrl": "https://assets.geckoterminal.com/pio64ebh6np4z6smqtx2gdq2l81e"
+  },
+  "pools": [
+    {
+      "address": "DTkFCyDt1rHR5YNFXkL9BYckTTNbDNFY8wPyFVhMMHx1",
+      "dex": "raydium",
+      "name": "Roscoe / SOL",
+      "reserveUsd": 2770.205,
+      "baseTokenAddress": "5Fif6veEGM3DKeh8WiE5FkafRHFYdchDfFJV8LHaXL7n",
+      "createdAt": "2026-11-29T15:03:30Z"
+    },
+    {
+      "address": "9kNJjQTF9KJT5bPJCLmEvmYK8kAtwbondScZ6yy22yDa",
+      "dex": "raydium-launchlab",
+      "name": "Roscoe / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5Fif6veEGM3DKeh8WiE5FkafRHFYdchDfFJV8LHaXL7n",
+      "createdAt": "2026-11-29T14:13:36Z"
+    }
+  ],
+  "checkedAt": 1797093919
+}
