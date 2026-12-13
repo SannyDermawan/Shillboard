@@ -1,3 +1,4 @@
+import { markSvg } from "@/components/Mark";
 import { ImageResponse } from "next/og";
 import { getMeta } from "@/lib/data";
 
@@ -19,13 +20,8 @@ export default function Image() {
   return new ImageResponse(
     (
       <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", background: "#0A0A0A", padding: 72, color: "#F2F2F2" }}>
-        <div style={{ display: "flex", alignItems: "center", gap: 16, fontSize: 30, fontWeight: 600 }}>
-          <svg width="48" height="48" viewBox="0 0 24 24">
-            <rect width="24" height="24" rx="6.5" fill="#F2F2F2" />
-            <rect x="4.5" y="11" width="4.2" height="8" rx="1.1" fill="#0A0A0A" />
-            <rect x="9.9" y="6" width="4.2" height="13" rx="1.1" fill="#0A0A0A" />
-            <rect x="15.3" y="13.5" width="4.2" height="5.5" rx="1.1" fill="#0A0A0A" />
-          </svg>
+        <div style={{ display: "flex", alignItems: "center", gap: 16, fontSize: 32, fontWeight: 600, letterSpacing: -1 }}>
+          <img src={`data:image/svg+xml;base64,${Buffer.from(markSvg("#F2F2F2", "#0A0A0A", 96)).toString("base64")}`} width={48} height={48} alt="" />
           Shillboard
         </div>
         <div style={{ display: "flex", flexDirection: "column" }}>

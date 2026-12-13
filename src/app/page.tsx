@@ -6,6 +6,7 @@ import { ReportCard } from "@/components/ReportCard";
 import { Reveal } from "@/components/Reveal";
 import { SearchCard } from "@/components/SearchCard";
 import { BlurIn, Typewriter } from "@/components/HeroMotion";
+import { HeroScene, type SceneItem } from "@/components/HeroScene";
 import { Ticker } from "@/components/Ticker";
 import { getLeaderboard, getMeta, getRecentCalls, getSnapshot } from "@/lib/data";
 import { fmtPct, signClass } from "@/lib/format";
@@ -40,6 +41,27 @@ function MiniList({ title, rows, tone }: { title: string; rows: CallerRow[]; ton
   );
 }
 
+/** A varied wall of real calls: graded callers first, one call per channel per round. */
+function sceneItems(calls: ReturnType<typeof getRecentCalls>, gradeOf: Map<string, string | null>): SceneItem[] {
+  const rude = /(bitch|fuck|shit|cum|dick|cock|nig|fag|rape|porn|sex|nazi|hitler|retard|ass|ball|tit|piss)/i;
+  const by = new Map<string, typeof calls>();
+  for (const c of calls) {
+    if (!c.mint || !/^[A-Za-z0-9._-]{1,10}$/.test(c.symbol ?? "") || rude.test(c.symbol ?? "")) continue;
+    const l = by.get(c.channel) ?? [];
+    if (l.length < 6) l.push(c);
+    by.set(c.channel, l);
+  }
+  const lists = [...by.entries()].sort(([a], [b]) => Number(!gradeOf.get(a)) - Number(!gradeOf.get(b))).map(([, l]) => l);
+  const out: SceneItem[] = [];
+  for (let k = 0; out.length < 63 && k < 6; k++)
+    for (const l of lists) {
+      const c = l[k];
+      if (c && out.length < 63)
+        out.push({ id: c.id, caller: c.callerTitle, sym: c.symbol as string, mint: c.mint, r24h: c.r24h, dead: !!c.dead, grade: gradeOf.get(c.channel) ?? null });
+    }
+  return out;
+}
+
 export default function Home() {
   const meta = getMeta();
   const { rows } = getLeaderboard();
@@ -58,17 +80,22 @@ export default function Home() {
     medianR24h: r.stats30.medianR24h,
   }));
   const recent = getRecentCalls(24);
+  const gradeOf = new Map(rows.map((r) => [r.channel, r.stats30.grade]));
+  const scene = sceneItems(getRecentCalls(600), gradeOf);
 
   return (
     <>
-      <section className="relative isolate -mt-[106px] flex min-h-[100svh] flex-col overflow-hidden md:-mt-[61px]">
+      <section className="relative isolate -mt-[108px] flex min-h-[100svh] flex-col overflow-hidden md:-mt-[63px]">
         <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
-          <div className="absolute inset-0 bg-[radial-gradient(70%_55%_at_50%_0%,#ffffff14,transparent_70%)]" />
-          <div className="hero-grid absolute inset-0" />
-          <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-bg to-transparent" />
+          <div className="absolute inset-0 opacity-75 max-sm:opacity-50">
+            <HeroScene items={scene} />
+          </div>
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_48%_42%_at_50%_50%,#0a0a0a_25%,#0a0a0ad9_55%,#0a0a0a73_100%)] max-sm:bg-[radial-gradient(ellipse_85%_38%_at_50%_50%,#0a0a0a_30%,#0a0a0ae6_60%,#0a0a0a99_100%)]" />
+          <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-bg to-transparent" />
+          <div className="absolute inset-x-0 bottom-0 h-56 bg-gradient-to-t from-bg via-bg/80 to-transparent" />
         </div>
 
-        <div className="flex flex-1 items-center justify-center px-5 pt-[106px] pb-24 text-center md:pt-[61px]">
+        <div className="flex flex-1 items-center justify-center px-5 pt-[108px] pb-24 text-center md:pt-[63px]">
           <div>
             <BlurIn>
               <h1 className="mx-auto text-[42px] leading-[1.02] font-semibold tracking-[-0.045em] text-fg sm:text-[76px]">
@@ -125,7 +152,7 @@ export default function Home() {
         <Reveal>
           <div className="text-center">
             <p className="label text-fg-3">Look up a caller</p>
-            <h2 className="mt-2 text-[24px] font-semibold tracking-[-0.01em]">Check a channel before you follow it</h2>
+            <h2 className="mt-3 text-[30px] leading-[1.1] font-semibold tracking-[-0.035em] sm:text-[40px]">Check a channel before you follow it</h2>
           </div>
         </Reveal>
         <Reveal delay={0.08} className="mt-6">
@@ -142,7 +169,7 @@ export default function Home() {
           <div className="flex items-end justify-between gap-4">
             <div>
               <p className="label text-fg-3">Report cards</p>
-              <h2 className="mt-2 text-[24px] font-semibold tracking-[-0.01em]">One glance, one verdict</h2>
+              <h2 className="mt-3 text-[30px] leading-[1.1] font-semibold tracking-[-0.035em] sm:text-[40px]">One glance, one verdict</h2>
             </div>
             <Link href="/leaderboard" className="text-[14px] text-accent transition-colors hover:text-accent-hover">
               Full leaderboard →
@@ -168,7 +195,7 @@ export default function Home() {
       <section className="mx-auto mt-24 max-w-[1200px] px-4 sm:px-6">
         <Reveal>
           <p className="label text-fg-3">How grading works</p>
-          <h2 className="mt-2 text-[24px] font-semibold tracking-[-0.01em]">Measured, not voted</h2>
+          <h2 className="mt-3 text-[30px] leading-[1.1] font-semibold tracking-[-0.035em] sm:text-[40px]">Measured, not voted</h2>
         </Reveal>
         <div className="mt-6 grid gap-4 md:grid-cols-3">
           {[
@@ -216,6 +243,28 @@ export default function Home() {
             </pre>
             <span className="mt-4 inline-block text-[14px] text-accent group-hover:text-accent-hover">API docs →</span>
           </Link>
+        </Reveal>
+      </section>
+
+      <section className="mx-auto mt-28 max-w-[1200px] px-4 sm:px-6">
+        <Reveal>
+          <div className="relative isolate overflow-hidden rounded-2xl border border-border bg-surface-1 px-6 py-16 text-center sm:py-20">
+            <div aria-hidden className="hero-grid absolute inset-0 -z-10 opacity-70" />
+            <div aria-hidden className="absolute inset-x-0 top-0 -z-10 h-full bg-[radial-gradient(60%_70%_at_50%_0%,#ffffff12,transparent_70%)]" />
+            <p className="label text-fg-3">Before the next call</p>
+            <h2 className="mx-auto mt-3 max-w-[640px] text-[30px] leading-[1.1] font-semibold tracking-[-0.035em] sm:text-[44px]">Check the caller first. It takes ten seconds.</h2>
+            <p className="mx-auto mt-4 max-w-[520px] text-[15px] text-fg-2">
+              {meta.channels} public channels, every call priced at 1 hour, 24 hours and 7 days. Past performance, not financial advice.
+            </p>
+            <div className="mt-8 flex flex-wrap justify-center gap-3">
+              <Link href="/leaderboard" className="group inline-flex h-11 items-center gap-2 rounded-full bg-fg px-6 text-[15px] font-medium text-bg transition-transform duration-200 active:scale-[0.97]">
+                See the leaderboard <span className="transition-transform duration-200 group-hover:translate-x-0.5">→</span>
+              </Link>
+              <Link href="/for-channels" className="inline-flex h-11 items-center rounded-full border border-border-strong px-6 text-[15px] text-fg-2 transition-colors hover:border-fg-3 hover:text-fg">
+                For channel owners
+              </Link>
+            </div>
+          </div>
         </Reveal>
       </section>
     </>

@@ -15,8 +15,8 @@ const NAV = [
 export function Logo() {
   return (
     <Link href="/" className="group inline-flex items-center gap-2" aria-label="Shillboard home">
-      <Mark size={28} className="text-fg transition-transform duration-300 group-hover:-rotate-3" />
-      <span className="text-[16px] font-semibold tracking-[-0.02em] text-fg">Shillboard</span>
+      <Mark size={28} className="text-fg" />
+      <span className="text-[16.5px] font-semibold tracking-[-0.035em] text-fg">Shillboard</span>
     </Link>
   );
 }
@@ -32,6 +32,7 @@ export function TopBar() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
   const clear = path === "/" && !scrolled;
+  const float = scrolled;
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       const t = e.target as HTMLElement;
@@ -45,8 +46,18 @@ export function TopBar() {
     return () => window.removeEventListener("keydown", onKey);
   }, [router]);
   return (
-    <header className={`sticky top-0 z-40 border-b transition-[background-color,border-color,backdrop-filter] duration-300 ${clear ? "border-transparent bg-transparent" : "border-border bg-bg/80 backdrop-blur-md"}`}>
-      <div className="mx-auto flex h-[60px] max-w-[1200px] items-center gap-6 px-4 sm:px-6">
+    <header
+      data-float={float || undefined}
+      className={`sticky top-0 z-40 border-b transition-[background-color,border-color] duration-300 ${clear || float ? "border-transparent bg-transparent" : "border-border bg-bg/80 backdrop-blur-md"}`}
+    >
+      <div
+        className={`mx-auto w-[calc(100%-20px)] border transition-[max-width,transform,background-color,border-color,border-radius,box-shadow] duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] md:w-[calc(100%-48px)] ${
+          float
+            ? "max-w-[1100px] translate-y-3 rounded-[20px] border-white/[0.09] bg-[#141414]/75 shadow-[0_16px_48px_-16px_rgba(0,0,0,0.9)] backdrop-blur-xl"
+            : "max-w-[1152px] translate-y-0 rounded-none border-transparent bg-transparent"
+        }`}
+      >
+      <div className={`flex h-[60px] items-center gap-6 transition-[padding] duration-500 ${float ? "pr-2.5 pl-4" : "px-1.5 md:px-0"}`}>
         <Logo />
         <nav className="hidden items-center gap-1 md:flex">
           {NAV.map((n) => {
@@ -83,13 +94,14 @@ export function TopBar() {
           </Link>
         </div>
       </div>
-      <nav className={`flex gap-1 overflow-x-auto border-t px-3 py-1.5 transition-colors duration-300 md:hidden ${clear ? "border-transparent" : "border-border"}`}>
+      <nav className={`flex gap-1 overflow-x-auto border-t py-1.5 transition-colors duration-300 md:hidden ${float ? "border-white/[0.07] px-2" : clear ? "border-transparent" : "border-border"}`}>
         {NAV.map((n) => (
           <Link key={n.href} href={n.href} className={`shrink-0 rounded-full px-3 py-1.5 text-[13px] ${path.startsWith(n.href) ? "bg-surface-2 text-fg" : "text-fg-2"}`}>
             {n.label}
           </Link>
         ))}
       </nav>
+      </div>
     </header>
   );
 }

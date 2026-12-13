@@ -259,3 +259,40 @@ body {
   -webkit-mask-image: radial-gradient(ellipse 60% 55% at 50% 45%, #000 20%, transparent 75%);
   mask-image: radial-gradient(ellipse 60% 55% at 50% 45%, #000 20%, transparent 75%);
 }
+
+/* Hero scene: a wall of real calls scrolling past */
+.scene-tilt {
+  transform: translate(-50%, -50%) perspective(2200px) rotateX(18deg) rotateZ(-7deg);
+  transform-origin: center;
+}
+@keyframes scene-up {
+  from { transform: translateY(0); }
+  to { transform: translateY(-50%); }
+}
+.scene-col {
+  animation: scene-up 80s linear infinite;
+  will-change: transform;
+}
+@keyframes scene-stamp {
+  0%, 8% { opacity: 0; transform: scale(1.8) rotate(-14deg); }
+  14% { opacity: 1; transform: scale(1) rotate(-6deg); }
+  100% { opacity: 1; transform: scale(1) rotate(-6deg); }
+}
+.scene-stamp {
+  animation: scene-stamp 7.7s cubic-bezier(0.2, 0.9, 0.3, 1.2) infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .scene-col, .scene-stamp { animation: none !important; }
+  .scene-stamp { transform: rotate(-6deg); }
+}
+
+/* Logo: the top flap ticks over once on hover */
+@keyframes flap {
+  0% { transform: scaleY(1); }
+  45% { transform: scaleY(0); }
+  55% { transform: scaleY(0); }
+  100% { transform: scaleY(1); }
+}
+.flap { transform-origin: 16px 16px; }
+.group:hover .flap { animation: flap 0.5s cubic-bezier(0.65, 0, 0.35, 1); }
+@media (prefers-reduced-motion: reduce) { .group:hover .flap { animation: none; } }

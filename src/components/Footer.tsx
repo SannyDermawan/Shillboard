@@ -59,8 +59,15 @@ export function Footer() {
           <div className="max-w-[340px]">
             <Link href="/" className="group inline-flex items-center gap-2.5" aria-label="Shillboard home">
               <Mark size={30} className="text-fg" />
-              <span className="text-[17px] font-semibold tracking-[-0.02em]">Shillboard</span>
+              <span className="text-[17.5px] font-semibold tracking-[-0.035em]">Shillboard</span>
             </Link>
+            <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-border bg-surface-1 py-1 pr-3 pl-2 text-[12px] text-fg-2">
+              <span className="relative flex h-2 w-2">
+                <span className="absolute inset-0 animate-ping rounded-full bg-pos/60 motion-reduce:animate-none" />
+                <span className="relative h-2 w-2 rounded-full bg-pos" />
+              </span>
+              Refreshed twice a day, anchored on Solana
+            </div>
             <p className="mt-4 text-[14px] leading-relaxed text-fg-2">
               Report cards for public Solana Telegram callers, measured on on-chain prices at 1 hour, 24 hours and 7 days. Dead tokens included.
             </p>
@@ -116,8 +123,8 @@ export function Footer() {
         </div>
       </div>
       <div aria-hidden className="pointer-events-none overflow-hidden select-none">
-        <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
-          <div className="translate-y-[22%] bg-[linear-gradient(to_bottom,#1c1c1c,#0a0a0a_85%)] bg-clip-text text-center text-[clamp(72px,17vw,220px)] leading-none font-semibold tracking-[-0.06em] text-transparent">
+        <div className="mx-auto max-w-[1200px] px-4 pb-6 sm:px-6">
+          <div className="bg-[linear-gradient(to_bottom,#262626,#0f0f0f_90%)] bg-clip-text text-center text-[clamp(64px,16.5vw,212px)] leading-[0.95] font-semibold tracking-[-0.065em] text-transparent">
             Shillboard
           </div>
         </div>

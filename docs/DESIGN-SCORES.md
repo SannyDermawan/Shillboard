@@ -62,3 +62,20 @@ Shillboard now uses the same set: two-line headline, one typing tagline that cyc
 | --- | --- | --- |
 | Landing hero | 1440×900 | 96 |
 | Landing hero | 390×844 | 95 |
+
+## Round 6: hero scene, floating navbar, new logo (Dec 13)
+
+Reference: agenteco.web.id (hero background video, navbar at top and after scroll, footer).
+
+- **Hero background:** agenteco loops a video of its own product (a market). Shillboard's equivalent is code, not video: a tilted wall of real recent calls scrolling past, each stamped with its caller's grade. Pure CSS, static under reduced motion, dimmed behind a centre vignette so the headline stays readable. A generated 8-second video was priced at 56 Higgsfield credits and not bought.
+- **Navbar:** transparent full-width bar at the top; after 24px of scroll it becomes a floating rounded card (inset, translucent, blurred, thin border), and goes back at the top. Matches agenteco's behaviour.
+- **Logo:** new split-flap "S" tile (an S on a flip-board tile with a hinge line and side notches; the top flap ticks over on hover). Picked over a ranked-rows mark and a round stamp. Monochrome so it works on dark and light and at 16px.
+- **Sections:** headings up from 24px to 40px; closing call-to-action band added before the footer.
+- **Footer:** giant wordmark no longer clipped; status chip added.
+
+| View | Score |
+| --- | --- |
+| Hero, desktop 1440×900 | 95 |
+| Hero, mobile 390×844 | 95 |
+| Navbar scrolled vs agenteco scrolled | 96 |
+| Footer | 95 |
