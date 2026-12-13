@@ -47,6 +47,8 @@ jobs:
           path: |
             data/cache
             data/raw/market
+            data/raw/flow
+            data/raw/holders
           key: market-${{ github.run_id }}
           restore-keys: market-
 
@@ -73,6 +75,8 @@ jobs:
           path: |
             data/cache
             data/raw/market
+            data/raw/flow
+            data/raw/holders
           key: market-${{ github.run_id }}
 
       - name: Commit data

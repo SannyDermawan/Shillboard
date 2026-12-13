@@ -15,11 +15,19 @@ import {
 } from "../src/lib/scoring";
 import { safeId, slug, tgFile, tokenFile, marketFile, type ChannelInfo, type ChannelStore, type MarketStore, type TokenStore } from "./lib/stores";
 import { DATA, log, readJson, writeJson } from "./lib/util";
+import { flowFile, holdersAround, holdersFile } from "./lib/enrich";
+import type { CallFlow } from "../src/lib/public-types";
 
 const PUB = path.join(DATA, "public");
 const r4 = (x: number | null | undefined) => (x === null || x === undefined || !Number.isFinite(x) ? null : round(x, 4));
 
-export function toPublicCall(call: Call, r: CallResult, token: TokenStore | null, m: MarketStore | null): PublicCall {
+export function toPublicCall(
+  call: Call,
+  r: CallResult,
+  token: TokenStore | null,
+  m: MarketStore | null,
+  extra: { author?: string | null; flow?: CallFlow | null; holders?: [number, number][] | null } = {},
+): PublicCall {
   const liqKind = m?.liquidityKind ?? null;
   const liq = m?.liquidityUsd ?? null;
   return {
@@ -47,6 +55,9 @@ export function toPublicCall(call: Call, r: CallResult, token: TokenStore | null
     liquidityUsd: liq === null ? null : Math.round(liq),
     liquidityKind: liqKind,
     follow100: r.r24h !== null && liqKind === "at_call" && liq ? r4(follow100(r.r24h, liq)) : null,
+    author: extra.author ? cleanName(extra.author) : null,
+    flow: r.status === "scored" ? (extra.flow ?? null) : null,
+    holders: extra.holders?.length ? holdersAround(extra.holders, call.ts) : null,
   };
 }
 
@@ -70,6 +81,18 @@ export async function buildPublic(opts: {
     return tokenCache.get(mint)!;
   };
 
+  // Post signatures, by channel and message id.
+  const authors = new Map<string, string>();
+  for (const info of channels) {
+    const st = readJson<ChannelStore | null>(tgFile(info.username), null);
+    for (const msg of st?.messages ?? []) if (msg.author) authors.set(`${slug(info.username)}/${msg.messageId}`, msg.author);
+  }
+  const holdersCache = new Map<string, [number, number][] | null>();
+  const holdersOf = (mint: string) => {
+    if (!holdersCache.has(mint)) holdersCache.set(mint, readJson<{ points: [number, number][] } | null>(holdersFile(mint), null)?.points ?? null);
+    return holdersCache.get(mint)!;
+  };
+
   const pubCalls = new Map<string, PublicCall>();
   const markets = new Map<string, MarketStore | null>();
   for (const c of calls) {
@@ -77,7 +100,14 @@ export async function buildPublic(opts: {
     if (!r) continue;
     const m = readJson<MarketStore | null>(marketFile(c.id), null);
     markets.set(c.id, m);
-    pubCalls.set(c.id, toPublicCall(c, r, token(c.mint), m));
+    pubCalls.set(
+      c.id,
+      toPublicCall(c, r, token(c.mint), m, {
+        author: authors.get(`${c.channel}/${c.messageId}`) ?? null,
+        flow: readJson<CallFlow | null>(flowFile(safeId(c.id)), null),
+        holders: holdersOf(c.mint),
+      }),
+    );
   }
 
   const stats30 = computeCallerStats(calls, results, now, 30 * DAY);
@@ -99,6 +129,10 @@ export async function buildPublic(opts: {
     const bestC = scored.filter((c) => c.peak7d !== null && c.ts >= now - 30 * DAY).sort((a, b) => (b.peak7d as number) - (a.peak7d as number))[0];
     const worstC = scored.filter((c) => c.r7d !== null && c.ts >= now - 30 * DAY).sort((a, b) => (a.r7d as number) - (b.r7d as number))[0];
     const store = readJson<ChannelStore | null>(tgFile(info.username), null);
+    const last30 = scored.filter((c) => c.ts >= now - 30 * DAY);
+    const withFlow = last30.filter((c) => c.flow && c.flow.trades > 0);
+    const lifts = withFlow.filter((c) => c.flow!.preBuyUsd > 0).map((c) => c.flow!.postBuyUsd / c.flow!.preBuyUsd);
+    const withHolders = last30.filter((c) => c.holders?.growth7dPct != null);
     rows.push({
       rank: null,
       channel: ch,
@@ -128,6 +162,14 @@ export async function buildPublic(opts: {
       lastCallTs: list[0]?.ts ?? null,
       totalTracked: list.length,
       previewDisabled: store?.previewDisabled ?? false,
+      group: info.group ?? "curated",
+      insights: {
+        medianPostBuyUsd: withFlow.length ? Math.round(median(withFlow.map((c) => c.flow!.postBuyUsd)) as number) : null,
+        medianBuyLift: lifts.length ? r4(median(lifts)) : null,
+        medianHolderGrowth7d: withHolders.length ? r4(median(withHolders.map((c) => c.holders!.growth7dPct as number))) : null,
+        flowCalls: withFlow.length,
+        holderCalls: withHolders.length,
+      },
     });
   }
   rows.sort(
@@ -137,7 +179,8 @@ export async function buildPublic(opts: {
       a.channel.localeCompare(b.channel),
   );
   let rank = 0;
-  for (const r of rows) r.rank = r.stats30.grade ? ++rank : null;
+  // Community-suggested channels get a grade but no rank, so they never move the curated board.
+  for (const r of rows) r.rank = r.stats30.grade && r.group !== "community" ? ++rank : null;
 
   // --- write ---
   rmrf(path.join(PUB, "callers"));

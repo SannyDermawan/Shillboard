@@ -11,6 +11,8 @@ export interface ChannelInfo {
   subscribers: number | null;
   region: string;
   language: string;
+  /** Curated list (data/channels.json) or suggested through the Check a channel form (data/channels.community.json). */
+  group?: "curated" | "community";
 }
 
 export interface ChannelStore {

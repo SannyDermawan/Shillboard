@@ -7,6 +7,10 @@ export interface ChannelMessage {
   text: string;
   /** Public permalink, e.g. https://t.me/<channel>/<id> */
   url: string;
+  /** Post signature (channels that sign posts), if shown in the preview. */
+  author?: string;
+  /** Name shown in "Forwarded from", if the post was forwarded. */
+  forwardedFrom?: string;
 }
 
 /** [timestamp (candle start, UTC s), open, high, low, close, volume USD] */

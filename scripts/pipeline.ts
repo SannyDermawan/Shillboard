@@ -40,6 +40,8 @@ import {
 import { fetchChannel } from "./lib/telegram";
 import { DATA, log, nowSec, readJson, writeJson } from "./lib/util";
 import { buildPublic } from "./build-public";
+import { callFlow, tokenHolders } from "./lib/enrich";
+import { safeId } from "./lib/stores";
 import { marketFile, tgFile, tokenFile, type ChannelInfo, type ChannelStore, type MarketStore, type TokenStore } from "./lib/stores";
 
 
@@ -197,8 +199,16 @@ async function fetchMarket(call: Call, token: TokenStore, now: number): Promise<
   return st;
 }
 
+/** Telegram public usernames: 5-32 chars, letters, digits and underscores, starting with a letter. */
+export const USERNAME_RE = /^[A-Za-z][A-Za-z0-9_]{4,31}$/;
+
 export function loadChannels(): ChannelInfo[] {
-  return readJson<ChannelInfo[]>(path.join(DATA, "channels.json"), []);
+  const curated = readJson<ChannelInfo[]>(path.join(DATA, "channels.json"), []).map((c) => ({ ...c, group: "curated" as const }));
+  const seen = new Set(curated.map((c) => c.username.toLowerCase()));
+  const community = readJson<ChannelInfo[]>(path.join(DATA, "channels.community.json"), [])
+    .filter((c) => USERNAME_RE.test(c.username) && !seen.has(c.username.toLowerCase()))
+    .map((c) => ({ ...c, group: "community" as const }));
+  return [...curated, ...community];
 }
 
 export function loadMessages(channels: ChannelInfo[]): ChannelMessage[] {
@@ -216,6 +226,36 @@ export function capCalls(calls: Call[], now: number): Call[] {
   return [...byCh.values()].flatMap((cs) => cs.sort((a, b) => b.ts - a.ts).slice(0, MAX_CALLS_PER_CHANNEL));
 }
 
+const ENRICH_MAX_FLOWS = Number(process.env.ENRICH_MAX_FLOWS ?? 900);
+const ENRICH_MAX_HOLDERS = Number(process.env.ENRICH_MAX_HOLDERS ?? 900);
+
+/** Analyst-plan extras: trade flow around each call and holder counts per token (newest calls first). */
+async function stepEnrich(calls: Call[], results: Map<string, CallResult>, now: number) {
+  if (currentPlan() !== "pro") {
+    log("enrich: skipped (needs a CoinGecko Analyst or higher plan)");
+    return;
+  }
+  const scored = calls
+    .filter((c) => results.get(c.id)?.status === "scored" && results.get(c.id)?.pool)
+    .sort((a, b) => b.ts - a.ts);
+  let flows = 0;
+  for (const c of scored) {
+    if (flows >= ENRICH_MAX_FLOWS) break;
+    const before = callsMade;
+    await callFlow(safeId(c.id), results.get(c.id)!.pool!, c.mint, c.ts, now);
+    if (callsMade > before) flows++;
+  }
+  const mints = [...new Set(scored.filter((c) => c.ts >= now - 45 * DAY).map((c) => c.mint))];
+  let holders = 0;
+  for (const m of mints) {
+    if (holders >= ENRICH_MAX_HOLDERS) break;
+    const before = callsMade;
+    await tokenHolders(m, now);
+    if (callsMade > before) holders++;
+  }
+  log(`enrich: ${flows} trade windows and ${holders} holder charts fetched (api calls ${callsMade})`);
+}
+
 export async function runPipeline(argv: string[] = process.argv.slice(2), now = nowSec()) {
   const flag = (f: string) => argv.includes(f);
   const opt = (f: string) => {
@@ -227,7 +267,9 @@ export async function runPipeline(argv: string[] = process.argv.slice(2), now = 
   if (only) channels = channels.filter((c) => only.split(",").includes(c.username));
   log(`pipeline start: ${channels.length} channels, backfill ${BACKFILL_DAYS}d, methodology v${METHODOLOGY_VERSION}`);
 
-  if (!flag("--skip-telegram")) await stepTelegram(channels, now);
+  // --telegram-only a,b: read Telegram for these channels only, but score and publish everything (used by Check a channel).
+  const tgOnly = opt("--telegram-only")?.split(",").map((x) => x.toLowerCase());
+  if (!flag("--skip-telegram")) await stepTelegram(tgOnly ? channels.filter((c) => tgOnly.includes(c.username.toLowerCase())) : channels, now);
 
   const messages = loadMessages(channels).filter((m) => m.ts >= now - (BACKFILL_DAYS + 8) * DAY);
   const results = new Map<string, CallResult>();
@@ -281,6 +323,8 @@ export async function runPipeline(argv: string[] = process.argv.slice(2), now = 
     results.set(call.id, r);
     if (++n % 50 === 0) log(`  scored ${n}/${calls.length} (api calls ${callsMade}, cache hits ${cacheHits})`);
   }
+
+  if (!flag("--skip-market") && !flag("--skip-enrich")) await stepEnrich(calls, results, now);
 
   await buildPublic({
     now,

@@ -44,12 +44,16 @@ export function parsePreviewHtml(html: string, channel: string): PageResult {
       const h = $(a).attr("href");
       if (h) hrefs.push(h);
     });
+    const author = $(el).find(".tgme_widget_message_from_author").first().text().trim();
+    const fwd = $(el).find(".tgme_widget_message_forwarded_from_name").first().text().trim();
     out.push({
       channel: channel.toLowerCase(),
       messageId: id,
       ts,
       text: [text, ...hrefs].join("\n").trim(),
       url: `https://t.me/${ch}/${id}`,
+      ...(author ? { author: author.slice(0, 64) } : {}),
+      ...(fwd ? { forwardedFrom: fwd.slice(0, 64) } : {}),
     });
   });
   const ids = out.map((m) => m.messageId);

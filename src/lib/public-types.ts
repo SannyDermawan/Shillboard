@@ -1,6 +1,30 @@
 /** JSON files the pipeline writes to data/public/ and the website reads. */
 import type { CallStatus, CallerStats } from "./scoring/types";
 
+/** Buy and sell flow in the pool around the post (CoinGecko trades by time range, Analyst plan). */
+export interface CallFlow {
+  windowMin: number;
+  preBuyUsd: number;
+  preSellUsd: number;
+  postBuyUsd: number;
+  postSellUsd: number;
+  /** Distinct wallets that bought in each window. */
+  preBuyers: number;
+  postBuyers: number;
+  trades: number;
+  /** True when the window had more trades than we page through. */
+  truncated: boolean;
+}
+
+/** Holder counts around the call (CoinGecko holders chart, Analyst plan). */
+export interface CallHolders {
+  atCall: number | null;
+  after7d: number | null;
+  growth7dPct: number | null;
+  latest: number;
+  latestTs: number;
+}
+
 export interface PublicCall {
   id: string;
   slug: string; // safe id used in URLs
@@ -27,6 +51,10 @@ export interface PublicCall {
   liquidityKind: "at_call" | "at_window_close" | "current" | null;
   /** Estimated value of $100 after 24h, fees and price impact included (live calls only). */
   follow100: number | null;
+  /** Telegram post signature, when the channel signs its posts. */
+  author?: string | null;
+  flow?: CallFlow | null;
+  holders?: CallHolders | null;
 }
 
 export interface RecentStats {
@@ -54,6 +82,19 @@ export interface CallerRow {
   /** All calls in the backfill window. */
   totalTracked: number;
   previewDisabled: boolean;
+  /** "community" channels were suggested through the Check a channel form and are not ranked. */
+  group?: "curated" | "community";
+  /** On-chain context over the last 30 days (null when not available). */
+  insights?: {
+    /** Median USD bought in the pool in the 30 minutes after a post. */
+    medianPostBuyUsd: number | null;
+    /** Median of (bought after) / (bought before) the post. */
+    medianBuyLift: number | null;
+    /** Median change in holder count 7 days after the call, in %. */
+    medianHolderGrowth7d: number | null;
+    flowCalls: number;
+    holderCalls: number;
+  };
 }
 
 export interface Meta {
