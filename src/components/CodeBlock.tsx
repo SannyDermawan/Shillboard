@@ -36,7 +36,7 @@ export function CodeBlock({ tabs }: { tabs: { label: string; code: string; lang?
   );
 }
 
-const GRADE_HEX: Record<string, string> = { A: "#5BE3A6", B: "#B8E05C", C: "#F2CF4A", D: "#F59A4C", F: "#F0506E" };
+const GRADE_HEX: Record<string, string> = { A: "#22C55E", B: "#A3E635", C: "#FACC15", D: "#FB923C", F: "#EF4444" };
 function tint(code: string) {
   const parts = code.split(/("grade": "[A-F]")/g);
   return parts.map((p, k) => {

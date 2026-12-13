@@ -12,7 +12,7 @@ export function ReportCard({ r, delay = 0 }: { r: CallerRow; delay?: number }) {
   return (
     <Link
       href={`/caller/${r.channel}`}
-      className="group relative flex w-[280px] shrink-0 snap-start flex-col overflow-hidden rounded-lg border border-border bg-surface-1 p-5 transition-[border-color,transform,background-color] duration-150 hover:-translate-y-0.5 hover:border-border-strong hover:bg-surface-2 sm:w-auto"
+      className="spot group relative flex w-[280px] shrink-0 snap-start flex-col overflow-hidden rounded-lg border border-border bg-surface-1 p-5 transition-[border-color,transform,background-color] duration-150 hover:-translate-y-0.5 hover:border-border-strong hover:bg-surface-2 sm:w-auto"
     >
       <span
         aria-hidden

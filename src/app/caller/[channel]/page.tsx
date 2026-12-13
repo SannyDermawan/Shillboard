@@ -6,6 +6,7 @@ import { Avatar } from "@/components/Avatar";
 import { CallsTable } from "@/components/CallsTable";
 import { ReturnHistogram, Timeline } from "@/components/Charts";
 import { GradeBadge } from "@/components/GradeBadge";
+import { Tilt } from "@/components/Tilt";
 import { OutcomeTag, outcomeOf } from "@/components/OutcomeTag";
 import { PanelTabs } from "@/components/PanelTabs";
 import { SplitBar } from "@/components/SplitBar";
@@ -139,9 +140,9 @@ export default async function CallerPage({ params }: PageProps<"/caller/[channel
           <div className="relative flex flex-col gap-6 sm:flex-row sm:items-center">
             <div className="flex shrink-0 flex-col items-start gap-3">
               <span className="label text-fg-3">30-day grade</span>
-              <span className="hidden sm:block">
+              <Tilt className="hidden sm:block">
                 <GradeBadge grade={g} size="xl" stamp />
-              </span>
+              </Tilt>
               <span className="sm:hidden">
                 <GradeBadge grade={g} size="lg" stamp />
               </span>

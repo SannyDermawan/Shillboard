@@ -42,7 +42,7 @@ export default function ApiDocs() {
   return (
     <div className="mx-auto max-w-[1200px] px-4 pt-12 sm:px-6">
       <header className="max-w-[760px]">
-        <div className="label text-accent">API</div>
+        <div className="label text-fg-3">API</div>
         <h1 className="mt-3 text-[40px] font-semibold leading-[1.05] tracking-tight text-fg sm:text-[52px]">Grades as JSON.</h1>
         <p className="mt-4 text-[17px] leading-relaxed text-fg-2">
           Everything on the site is available as static, read-only JSON. No key, open CORS, refreshed twice a day. Last refresh:{" "}

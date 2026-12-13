@@ -55,10 +55,10 @@ export function Timeline({ calls }: { calls: PublicCall[] }) {
   return (
     <div>
       <svg viewBox={`0 0 ${W} ${HH}`} className="h-auto w-full" onMouseLeave={() => setH(null)}>
-        <line x1={0} x2={W} y1={Y(0)} y2={Y(0)} stroke="#343A44" strokeDasharray="3 4" />
+        <line x1={0} x2={W} y1={Y(0)} y2={Y(0)} stroke="#343434" strokeDasharray="3 4" />
         {pts.map((c) => {
           const v = (c.r7d ?? c.r24h) as number;
-          const fill = c.dead ? "#7A808C" : v >= 0 ? "#2FD08A" : "#F2596B";
+          const fill = c.dead ? "#737373" : v >= 0 ? "#22C55E" : "#EF4444";
           return (
             <Link key={c.id} href={`/call/${c.slug}`}>
               <circle
@@ -67,7 +67,7 @@ export function Timeline({ calls }: { calls: PublicCall[] }) {
                 r={h?.id === c.id ? 6 : 4}
                 fill={fill}
                 fillOpacity={0.85}
-                stroke="#111317"
+                stroke="#111111"
                 strokeWidth={1.5}
                 onMouseEnter={() => setH(c)}
                 className="cursor-pointer transition-[r] duration-100"

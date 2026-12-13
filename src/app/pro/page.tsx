@@ -40,7 +40,7 @@ export default function Pro() {
   return (
     <div className="mx-auto max-w-[1200px] px-4 pt-12 sm:px-6">
       <header className="mx-auto max-w-[720px] text-center">
-        <div className="label text-accent">Pro · preview</div>
+        <div className="label text-fg-3">Pro · preview</div>
         <h1 className="mt-3 text-[40px] font-semibold leading-[1.05] tracking-tight text-fg sm:text-[52px]">Know who is calling before you click.</h1>
         <p className="mt-4 text-[17px] leading-relaxed text-fg-2">
           Shillboard is free to read. Pro is a planned add-on for people who follow many channels. It is not on sale yet and nothing on this page

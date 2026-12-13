@@ -78,7 +78,7 @@ export function CallChart({
   const d = pts.map(([t, p], i) => `${i ? "L" : "M"}${X(t).toFixed(1)},${Y(p).toFixed(1)}`).join("");
   const last = pts[pts.length - 1][1];
   const up = last >= p0;
-  const color = dead ? "#7A808C" : up ? "#2FD08A" : "#F2596B";
+  const color = dead ? "#737373" : up ? "#22C55E" : "#EF4444";
   const area = `${d}L${X(pts[pts.length - 1][0]).toFixed(1)},${height - PAD.b}L${X(pts[0][0]).toFixed(1)},${height - PAD.b}Z`;
   const cps = checkpoints.filter((c) => c.ret !== null && c.ts >= t0 && c.ts <= t1);
   const ticks = Array.from({ length: 5 }, (_, i) => t0 + ((t1 - t0) * (i + 0.5)) / 5);
@@ -140,21 +140,21 @@ export function CallChart({
         </defs>
         {yTicks.map((v) => (
           <g key={v}>
-            <line x1={PAD.l} x2={W - PAD.r} y1={Y(v)} y2={Y(v)} stroke="#1F232A" />
-            <text x={W - PAD.r + 8} y={Y(v) + 4} fill="#6B7380" fontSize="11" fontFamily="var(--font-mono)">
+            <line x1={PAD.l} x2={W - PAD.r} y1={Y(v)} y2={Y(v)} stroke="#1F1F1F" />
+            <text x={W - PAD.r + 8} y={Y(v) + 4} fill="#737373" fontSize="11" fontFamily="var(--font-mono)">
               {fmtPrice(v)}
             </text>
           </g>
         ))}
         {ticks.map((t) => (
-          <text key={t} x={X(t)} y={height - 8} fill="#6B7380" fontSize="11" textAnchor="middle" fontFamily="var(--font-mono)">
+          <text key={t} x={X(t)} y={height - 8} fill="#737373" fontSize="11" textAnchor="middle" fontFamily="var(--font-mono)">
             {range === "7d"
               ? new Date(t * 1000).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" })
               : new Date(t * 1000).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: "UTC" })}
           </text>
         ))}
         {/* entry price line */}
-        <line x1={X(callTs)} x2={W - PAD.r} y1={Y(p0)} y2={Y(p0)} stroke="#8B7CFF" strokeOpacity="0.45" strokeDasharray="3 4" />
+        <line x1={X(callTs)} x2={W - PAD.r} y1={Y(p0)} y2={Y(p0)} stroke="#F2F2F2" strokeOpacity="0.45" strokeDasharray="3 4" />
         <motion.path
           key={`a-${range}`}
           d={area}
@@ -176,9 +176,9 @@ export function CallChart({
         />
         {/* call marker */}
         <motion.g initial={reduce ? false : { opacity: 0, y: -12 }} animate={{ opacity: 1, y: 0 }} transition={{ type: "spring", stiffness: 300, damping: 20, delay: 0.5 }}>
-          <line x1={X(callTs)} x2={X(callTs)} y1={22} y2={height - PAD.b} stroke="#8B7CFF" strokeWidth="1" />
-          <rect x={Math.max(X(callTs) - 30, 2)} y={6} width={60} height={18} rx={9} fill="#8B7CFF" />
-          <text x={Math.max(X(callTs), 32)} y={19} fill="#0A0B0D" fontSize="10.5" fontWeight="700" textAnchor="middle" fontFamily="var(--font-mono)" letterSpacing="0.06em">
+          <line x1={X(callTs)} x2={X(callTs)} y1={22} y2={height - PAD.b} stroke="#F2F2F2" strokeWidth="1" />
+          <rect x={Math.max(X(callTs) - 30, 2)} y={6} width={60} height={18} rx={9} fill="#F2F2F2" />
+          <text x={Math.max(X(callTs), 32)} y={19} fill="#0A0A0A" fontSize="10.5" fontWeight="700" textAnchor="middle" fontFamily="var(--font-mono)" letterSpacing="0.06em">
             CALLED
           </text>
         </motion.g>
@@ -200,10 +200,10 @@ export function CallChart({
               transition={{ delay: 0.9 + i * 0.12, type: "spring", stiffness: 400, damping: 22 }}
             >
               <line x1={X(callTs)} x2={cx} y1={Y(p0)} y2={Y(p0)} stroke="transparent" />
-              <line x1={cx} x2={cx} y1={Y(p0)} y2={cy} stroke={pos ? "#2FD08A" : "#F2596B"} strokeOpacity="0.5" strokeDasharray="2 3" />
-              <circle cx={cx} cy={cy} r={5} fill={pos ? "#2FD08A" : "#F2596B"} stroke="#111317" strokeWidth="3" />
-              <rect x={lx} y={ly} width={w} height={20} rx={6} fill="#1F232A" stroke="#343A44" />
-              <text x={lx + w / 2} y={ly + 14} fontSize="11" textAnchor="middle" fontFamily="var(--font-mono)" fill={pos ? "#2FD08A" : "#F2596B"}>
+              <line x1={cx} x2={cx} y1={Y(p0)} y2={cy} stroke={pos ? "#22C55E" : "#EF4444"} strokeOpacity="0.5" strokeDasharray="2 3" />
+              <circle cx={cx} cy={cy} r={5} fill={pos ? "#22C55E" : "#EF4444"} stroke="#111111" strokeWidth="3" />
+              <rect x={lx} y={ly} width={w} height={20} rx={6} fill="#1F1F1F" stroke="#343434" />
+              <text x={lx + w / 2} y={ly + 14} fontSize="11" textAnchor="middle" fontFamily="var(--font-mono)" fill={pos ? "#22C55E" : "#EF4444"}>
                 {label}
               </text>
             </motion.g>
@@ -211,8 +211,8 @@ export function CallChart({
         })}
         {hover && (
           <g pointerEvents="none">
-            <line x1={hover.x} x2={hover.x} y1={PAD.t - 10} y2={height - PAD.b} stroke="#A4ABB8" strokeOpacity="0.4" strokeDasharray="2 3" />
-            <circle cx={hover.x} cy={Y(hover.p)} r={4} fill="#ECEEF2" stroke="#111317" strokeWidth="2" />
+            <line x1={hover.x} x2={hover.x} y1={PAD.t - 10} y2={height - PAD.b} stroke="#A3A3A3" strokeOpacity="0.4" strokeDasharray="2 3" />
+            <circle cx={hover.x} cy={Y(hover.p)} r={4} fill="#F2F2F2" stroke="#111111" strokeWidth="2" />
           </g>
         )}
       </svg>

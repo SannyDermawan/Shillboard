@@ -17,7 +17,7 @@ type SortKey = "score" | "median" | "pos7d" | "dead" | "calls" | "subs";
 
 const MEDAL = [
   "!border-[#E8C76A40] bg-[linear-gradient(90deg,#E8C76A2E,#E8C76A0A_85%)] shadow-[inset_2px_0_0_#E8C76A]",
-  "!border-[#C9D1DC33] bg-[linear-gradient(90deg,#C9D1DC21,#C9D1DC08_85%)] shadow-[inset_2px_0_0_#C9D1DC]",
+  "!border-[#D4D4D433] bg-[linear-gradient(90deg,#D4D4D421,#D4D4D408_85%)] shadow-[inset_2px_0_0_#D4D4D4]",
   "!border-[#D9A27A38] bg-[linear-gradient(90deg,#D9A27A24,#D9A27A08_85%)] shadow-[inset_2px_0_0_#D9A27A]",
 ];
 const MEDAL_TEXT = ["text-medal-1", "text-medal-2", "text-medal-3"];
@@ -228,7 +228,7 @@ export function Leaderboard({ rows, now, compact = false }: { rows: CallerRow[];
                 >
                   <Link
                     href={`/caller/${r.channel}`}
-                    className={`group grid ${cols} min-h-16 items-center gap-3 rounded-md border border-border bg-surface-1 px-4 py-2.5 transition-[background-color,border-color,transform] duration-[120ms] ease-out hover:-translate-y-px hover:border-border-strong hover:bg-surface-2 ${top >= 0 ? MEDAL[top] : ""}`}
+                    className={`spot group grid ${cols} min-h-16 items-center gap-2.5 rounded-md border border-border bg-surface-1 px-3 py-2.5 sm:gap-3 sm:px-4 transition-[background-color,border-color,transform] duration-[120ms] ease-out hover:-translate-y-px hover:border-border-strong hover:bg-surface-2 ${top >= 0 ? MEDAL[top] : ""}`}
                   >
                     <span className={`num text-[14px] font-semibold ${top >= 0 ? MEDAL_TEXT[top] : "text-fg-3"}`}>
                       {top === 0 ? (
@@ -242,9 +242,6 @@ export function Leaderboard({ rows, now, compact = false }: { rows: CallerRow[];
                         <Tip width={280} content={<HoverCardBody r={r} />}>
                           <Avatar name={r.title} seed={r.channel} size={36} />
                         </Tip>
-                      </span>
-                      <span className="shrink-0 sm:hidden">
-                        <Avatar name={r.title} seed={r.channel} size={32} />
                       </span>
                       <span className="min-w-0">
                         <span className="block truncate text-[15px] font-semibold text-fg">{r.title}</span>

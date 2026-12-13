@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { Attribution } from "@/components/Attribution";
 import { Avatar } from "@/components/Avatar";
 import { CountUp } from "@/components/CountUp";
 import { GradeChip } from "@/components/GradeBadge";
@@ -7,14 +6,16 @@ import { LiveDot } from "@/components/LiveDot";
 import { ReportCard } from "@/components/ReportCard";
 import { Reveal } from "@/components/Reveal";
 import { SearchCard } from "@/components/SearchCard";
-import { getLeaderboard, getMeta, getSnapshot } from "@/lib/data";
+import { HERO_ENTRY_PCT, HeroPaths } from "@/components/HeroPaths";
+import { Ticker } from "@/components/Ticker";
+import { getHeroPaths, getLeaderboard, getMeta, getRecentCalls, getSnapshot } from "@/lib/data";
 import { fmtPct, signClass } from "@/lib/format";
 import { gradeKey } from "@/lib/grade-style";
 import type { CallerRow } from "@/lib/public-types";
 
 function MiniList({ title, rows, tone }: { title: string; rows: CallerRow[]; tone: "top" | "low" }) {
   return (
-    <div className="rounded-lg border border-border bg-surface-1 p-2">
+    <div className="spot rounded-lg border border-border bg-surface-1 p-2">
       <div className="flex items-center justify-between px-3 pt-2 pb-3">
         <h3 className="label text-fg-2">{title}</h3>
         <span className={`h-1.5 w-1.5 rounded-full ${tone === "top" ? "bg-grade-a" : "bg-grade-f"}`} />
@@ -58,52 +59,101 @@ export default function Home() {
     medianR24h: r.stats30.medianR24h,
   }));
   const now = meta.generatedAtTs;
+  const paths = getHeroPaths(90);
+  const recent = getRecentCalls(24);
+  const ended = {
+    all: paths.length,
+    up: paths.filter((p) => p.outcome === "up").length,
+    down: paths.filter((p) => p.outcome === "down").length,
+    dead: paths.filter((p) => p.outcome === "dead").length,
+  };
 
   return (
     <>
-      <section className="hero-glow relative overflow-hidden">
-        <div
-          aria-hidden
-          className="pointer-events-none absolute inset-0 opacity-[0.35] [background-image:linear-gradient(#ffffff08_1px,transparent_1px),linear-gradient(90deg,#ffffff08_1px,transparent_1px)] [background-size:48px_48px] [mask-image:radial-gradient(70%_60%_at_50%_0%,black,transparent)]"
-        />
-        <div className="relative mx-auto max-w-[1200px] px-4 pt-20 pb-14 text-center sm:px-6 sm:pt-28">
+      <section className="relative">
+        <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 h-[560px] bg-[radial-gradient(50%_60%_at_50%_0%,#ffffff0d,transparent)]" />
+        <div className="relative mx-auto max-w-[1200px] px-4 pt-20 text-center sm:px-6 sm:pt-28">
           <Reveal y={8}>
-            <div className="mb-5 flex justify-center">
+            <div className="mb-6 flex justify-center">
               <LiveDot ts={meta.generatedAtTs} now={now} />
             </div>
-            <p className="label text-accent">Telegram caller report cards · Solana</p>
-            <h1 className="mx-auto mt-4 max-w-[820px] text-[40px] leading-[1.05] font-medium tracking-[-0.035em] text-fg sm:text-[64px]">
+            <h1 className="mx-auto max-w-[900px] text-[38px] leading-[1.04] text-balance font-medium tracking-[-0.045em] text-fg sm:text-[76px]">
               Every caller gets a grade.
+              <span className="block text-balance text-fg-3">Dead tokens count too.</span>
             </h1>
-            <p className="mx-auto mt-5 max-w-[620px] text-[17px] text-fg-2 sm:text-[18px]">
-              We log every token a public Telegram channel calls, then check the price 1 hour, 24 hours and 7 days later on CoinGecko on-chain data.
-              Dead tokens count too.
+            <p className="mx-auto mt-6 max-w-[560px] text-[17px] leading-relaxed text-fg-2">
+              We log every token public Solana Telegram channels call, then check its price 1 hour, 24 hours and 7 days later on CoinGecko on-chain data.
             </p>
-          </Reveal>
-          <Reveal delay={0.1}>
-            <div className="label mt-8 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-fg-3">
-              <span>
-                <CountUp value={meta.calls} className="text-fg" /> calls tracked
-              </span>
-              <span className="text-border-strong">|</span>
-              <span>
-                <CountUp value={graded.length} className="text-fg" /> of <CountUp value={meta.channels} className="text-fg" /> callers graded
-              </span>
-              <span className="text-border-strong">|</span>
-              <span>
-                <CountUp value={meta.pctDeadAll ?? 0} decimals={0} suffix="%" className="text-fg" /> of called tokens died within 7 days
-              </span>
-              <span className="text-border-strong">|</span>
-              <span>
-                median 24h <CountUp value={meta.medianR24hAll ?? 0} decimals={1} suffix="%" signed className={signClass(meta.medianR24hAll)} />
-              </span>
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
+              <Link
+                href="/leaderboard"
+                className="group inline-flex h-11 items-center gap-2 rounded-full bg-fg px-6 text-[14px] font-medium text-bg transition-[transform,box-shadow] duration-200 hover:shadow-glow-accent active:scale-[0.97]"
+              >
+                See the leaderboard
+                <span className="transition-transform duration-200 group-hover:translate-x-0.5">→</span>
+              </Link>
+              <Link
+                href="/methodology"
+                className="inline-flex h-11 items-center rounded-full border border-border-strong px-6 text-[14px] font-medium text-fg transition-colors duration-200 hover:bg-surface-2"
+              >
+                How grading works
+              </Link>
             </div>
           </Reveal>
-          <Reveal delay={0.2} className="mt-10">
-            <SearchCard items={search} defaultOpen />
+
+          <Reveal delay={0.15} className="mt-16">
+            <figure className="overflow-hidden rounded-2xl border border-border bg-surface-1/70 text-left shadow-[0_40px_120px_-40px_#000]">
+              <figcaption className="flex flex-wrap items-center justify-between gap-3 border-b border-border px-5 py-3.5">
+                <span className="label text-fg-2">{ended.all} real calls · 7 days after the post</span>
+                <span className="label flex items-center gap-4 text-fg-3">
+                  <span className="flex items-center gap-1.5"><span className="h-1.5 w-1.5 rounded-full bg-pos" />ended up {ended.up}</span>
+                  <span className="flex items-center gap-1.5"><span className="h-1.5 w-1.5 rounded-full bg-neg" />ended down {ended.down}</span>
+                  <span className="flex items-center gap-1.5"><span className="h-1.5 w-1.5 rounded-full bg-dead" />died {ended.dead}</span>
+                </span>
+              </figcaption>
+              <div className="relative h-[220px] sm:h-[320px]">
+                <HeroPaths paths={paths} />
+                <span className="label absolute left-4 -translate-y-1/2 rounded-full border border-border-strong bg-bg px-2 py-1 text-fg-2" style={{ top: `${HERO_ENTRY_PCT}%` }}>
+                  Entry price
+                </span>
+                <div className="label pointer-events-none absolute inset-x-4 bottom-2 flex justify-between text-fg-3">
+                  <span>Post</span>
+                  <span>Day 7</span>
+                </div>
+              </div>
+              <dl className="grid grid-cols-2 border-t border-border sm:grid-cols-4">
+                {[
+                  { k: "Calls tracked", v: <CountUp value={meta.calls} /> },
+                  { k: "Callers graded", v: <><CountUp value={graded.length} /><span className="text-fg-3"> / {meta.channels}</span></> },
+                  { k: "Tokens dead by day 7", v: <CountUp value={meta.pctDeadAll ?? 0} decimals={0} suffix="%" /> },
+                  { k: "Median 24h return", v: <CountUp value={meta.medianR24hAll ?? 0} decimals={1} suffix="%" signed className={signClass(meta.medianR24hAll)} /> },
+                ].map((s, i) => (
+                  <div key={s.k} className={`px-5 py-5 ${i % 2 ? "border-l" : ""} ${i > 1 ? "border-t sm:border-t-0" : ""} ${i === 2 ? "sm:border-l" : ""} border-border`}>
+                    <dt className="label text-fg-3">{s.k}</dt>
+                    <dd className="num mt-2 text-[26px] tracking-[-0.02em] text-fg">{s.v}</dd>
+                  </div>
+                ))}
+              </dl>
+            </figure>
           </Reveal>
         </div>
       </section>
+
+      <section className="mx-auto mt-20 max-w-[1200px] px-4 sm:px-6">
+        <Reveal>
+          <div className="text-center">
+            <p className="label text-fg-3">Look up a caller</p>
+            <h2 className="mt-2 text-[24px] font-semibold tracking-[-0.01em]">Check a channel before you follow it</h2>
+          </div>
+        </Reveal>
+        <Reveal delay={0.08} className="mt-6">
+          <SearchCard items={search} defaultOpen />
+        </Reveal>
+      </section>
+      <div className="mt-20">
+        <Ticker calls={recent} />
+      </div>
+      <div className="mb-16" />
 
       <section className="mx-auto max-w-[1200px] px-4 sm:px-6">
         <Reveal>
@@ -145,8 +195,8 @@ export default function Home() {
             ["03", "We grade the caller", "40% how the median 24h return ranks against other callers, 30% share of calls up after 7 days, 30% share of tokens still alive. Needs 20 calls in 30 days."],
           ].map(([n, t, d], i) => (
             <Reveal key={n} delay={i * 0.08}>
-              <div className="h-full rounded-lg border border-border bg-surface-1 p-6">
-                <span className="num text-[13px] text-accent">{n}</span>
+              <div className="spot h-full rounded-lg border border-border bg-surface-1 p-6 transition-transform duration-300 hover:-translate-y-0.5">
+                <span className="num text-[13px] text-fg-3">{n}</span>
                 <h3 className="mt-3 text-[18px] font-semibold">{t}</h3>
                 <p className="mt-2 text-[14px] text-fg-2">{d}</p>
               </div>
@@ -162,7 +212,7 @@ export default function Home() {
 
       <section className="mx-auto mt-24 grid max-w-[1200px] gap-4 px-4 sm:px-6 md:grid-cols-2">
         <Reveal>
-          <Link href="/verify" className="group block h-full rounded-xl border border-border bg-surface-1 p-7 transition-colors hover:border-border-strong">
+          <Link href="/verify" className="spot group block h-full rounded-xl border border-border bg-surface-1 p-7 transition-[border-color,transform] duration-300 hover:-translate-y-0.5 hover:border-border-strong">
             <p className="label text-fg-3">Tamper-evident</p>
             <h3 className="mt-2 text-[22px] font-semibold">Grades are anchored on Solana</h3>
             <p className="mt-2 text-[14px] text-fg-2">
@@ -174,7 +224,7 @@ export default function Home() {
           </Link>
         </Reveal>
         <Reveal delay={0.08}>
-          <Link href="/api-docs" className="group block h-full rounded-xl border border-border bg-surface-1 p-7 transition-colors hover:border-border-strong">
+          <Link href="/api-docs" className="spot group block h-full rounded-xl border border-border bg-surface-1 p-7 transition-[border-color,transform] duration-300 hover:-translate-y-0.5 hover:border-border-strong">
             <p className="label text-fg-3">Open data</p>
             <h3 className="mt-2 text-[22px] font-semibold">Grades as a feed</h3>
             <pre className="num mt-4 overflow-hidden rounded-md border border-border bg-surface-2 p-4 text-[12.5px] leading-relaxed text-fg-2">
@@ -186,9 +236,6 @@ export default function Home() {
           </Link>
         </Reveal>
       </section>
-      <div className="mx-auto mt-10 max-w-[1200px] px-4 sm:px-6">
-        <Attribution />
-      </div>
     </>
   );
 }

@@ -18,7 +18,7 @@ export function WinnerRow({
       </span>
       <span className="text-center text-[13px] text-fg-2">{label}</span>
       <span className="justify-self-end">
-        <span className={`num text-[14px] ${leftBetter === false ? `${pill} bg-surface-3 text-fg shadow-[inset_0_0_0_1px_#343A44]` : "text-fg-2"}`}>{right}</span>
+        <span className={`num text-[14px] ${leftBetter === false ? `${pill} bg-surface-3 text-fg shadow-[inset_0_0_0_1px_#343434]` : "text-fg-2"}`}>{right}</span>
       </span>
     </div>
   );

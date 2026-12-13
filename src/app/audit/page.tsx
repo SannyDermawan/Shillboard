@@ -16,7 +16,7 @@ export default function AuditPage() {
   return (
     <div className="mx-auto max-w-[1200px] px-4 pt-12 sm:px-6">
       <header className="max-w-[760px]">
-        <div className="label text-accent">Audit</div>
+        <div className="label text-fg-3">Audit</div>
         <h1 className="mt-3 text-[40px] font-semibold leading-[1.05] tracking-tight text-fg sm:text-[52px]">Twenty calls, checked twice.</h1>
         <p className="mt-4 text-[17px] leading-relaxed text-fg-2">
           After every data refresh a separate job picks 20 random scored calls and recomputes the entry price and the 24h return from scratch,

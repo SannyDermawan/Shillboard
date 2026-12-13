@@ -3,6 +3,7 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect } from "react";
 import { motion } from "motion/react";
+import { Mark } from "./Mark";
 
 const NAV = [
   { href: "/leaderboard", label: "Leaderboard" },
@@ -14,9 +15,7 @@ const NAV = [
 export function Logo() {
   return (
     <Link href="/" className="group inline-flex items-center gap-2" aria-label="Shillboard home">
-      <span className="inline-flex h-7 w-7 items-center justify-center rounded-[8px] bg-accent text-[15px] font-extrabold text-bg shadow-[inset_0_1px_0_#ffffff40] transition-transform duration-200 group-hover:-rotate-6">
-        S
-      </span>
+      <Mark size={28} className="text-fg transition-transform duration-300 group-hover:-rotate-3" />
       <span className="text-[16px] font-semibold tracking-[-0.02em] text-fg">Shillboard</span>
     </Link>
   );

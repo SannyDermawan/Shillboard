@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { Footer } from "@/components/Footer";
+import { SpotlightRoot } from "@/components/SpotlightRoot";
 import { TopBar } from "@/components/TopBar";
 import "./globals.css";
 
@@ -18,15 +19,16 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image" },
 };
 
-export const viewport: Viewport = { themeColor: "#0A0B0D", colorScheme: "dark" };
+export const viewport: Viewport = { themeColor: "#0A0A0A", colorScheme: "dark" };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
-      <body className="flex min-h-full flex-col bg-bg font-sans text-fg">
+      <body id="top" className="flex min-h-full flex-col bg-bg font-sans text-fg">
         <TopBar />
         <main className="flex-1">{children}</main>
         <Footer />
+        <SpotlightRoot />
       </body>
     </html>
   );

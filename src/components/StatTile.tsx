@@ -15,7 +15,7 @@ export function StatTile({
   className?: string;
 }) {
   return (
-    <div className={`rounded-md border border-border bg-surface-1 p-4 ${className}`}>
+    <div className={`spot rounded-md border border-border bg-surface-1 p-4 ${className}`}>
       <div className="label text-fg-3">
         {hint ? (
           <Tip content={hint}>

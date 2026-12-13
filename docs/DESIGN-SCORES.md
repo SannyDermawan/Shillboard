@@ -15,6 +15,10 @@ The brief asks for every design change to be screenshotted next to its reference
 | Caller `/caller/…` | Kolscan profile panels + FotMob rating badge and winner-pill stat rows | 19 | 19 | 19 | 19 | 20 | **96** |
 | Call `/call/…` (round 1) | DexScreener pair page: chart with timeframe toolbar, right stats rail, 4-cell change strip | 19 | 17 | 19 | 19 | 20 | 94 |
 | Call `/call/…` (round 2) | same | 19 | 19 | 19 | 19 | 20 | **96** |
+| Landing `/` (round 3, polish) | same patterns; hero rebuilt as a framed data exhibit, search card moved just below | 18 | 19 | 19 | 20 | 20 | **96** |
+| Leaderboard (round 3, polish) | same | 19 | 19 | 19 | 20 | 20 | **97** |
+| Caller (round 3, polish) | same | 19 | 19 | 19 | 20 | 20 | **97** |
+| Call (round 3, polish) | same | 19 | 19 | 19 | 19 | 20 | **96** |
 | Methodology | Docs layout with sticky scrollspy TOC (spec 3.8) | 20 | 19 | 19 | 19 | 20 | **97** |
 | Pro | Pricing cards, highlighted middle plan, FAQ accordion (spec 3.8) | 19 | 19 | 19 | 19 | 20 | **96** |
 
@@ -24,5 +28,15 @@ The brief asks for every design change to be screenshotted next to its reference
 - **Leaderboard.** Top-3 rows now get a full-width gold, silver or bronze wash and a tinted border, like the Kolscan podium rows, instead of a faint left fade.
 - **Call.** The 24H cell in the change strip is highlighted, like DexScreener's selected timeframe cell, and marked as the metric used for the grade.
 - **Fixes found while comparing.** The chart's CALLED flag and price labels were clipped; token logos that fail to load (or are blocked) now fall back to the symbol; offensive words in launchpad token names are masked.
+
+## Round 3: polish pass (Dec 13)
+
+Feedback from the project owner: drop the purple and anything that reads as a generic AI template, make it more interactive, use a clean logo, and make the hero and footer feel premium.
+
+- **Colour.** The interface is now neutral black and white. Colour is kept for data only: green up, red down, grey dead, and the A to F grade ramp. No purple, no blue-violet glow, no tinted greys.
+- **Logo.** A new podium mark (three bars: 2nd, 1st, 3rd) drawn as plain SVG, used in the top bar, favicon, footer and share images. The bars rise on hover.
+- **Hero.** A clean two-line headline, two buttons, and a framed exhibit: the real 7-day price paths of 90 sampled calls drawn outward from the entry price, with the four headline numbers underneath. The picture is generated from the data, not stock art.
+- **Motion.** Cursor spotlight on every card and leaderboard row, sparklines and hero paths that draw themselves, the caller grade badge tilts toward the pointer, soft page transitions, and a hover-to-pause ticker of the newest scored calls.
+- **Footer.** Brand column with live refresh time, methodology version and snapshot root, three link columns, the data credits and disclaimer, and back to top.
 
 Current screenshots are in `docs/screenshots/`.

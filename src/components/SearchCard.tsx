@@ -78,7 +78,7 @@ export function SearchCard({ items, defaultOpen = false }: { items: SearchItem[]
         className={`rounded-xl border bg-surface-1 transition-[border-color,box-shadow] duration-200 ${open ? "border-border-strong shadow-[0_24px_60px_-20px_#000000cc]" : "border-border"}`}
       >
         <label className="flex h-14 items-center gap-3 px-5">
-          <svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="#6B7380" strokeWidth="1.6"><circle cx="7" cy="7" r="4.5" /><path d="M10.5 10.5L14 14" /></svg>
+          <svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="#737373" strokeWidth="1.6"><circle cx="7" cy="7" r="4.5" /><path d="M10.5 10.5L14 14" /></svg>
           <input
             id="caller-search"
             value={q}

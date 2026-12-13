@@ -30,7 +30,7 @@ export function SegmentedControl<T extends string>({
             {active && (
               <motion.span
                 layoutId={`seg-${id}`}
-                className="absolute inset-0 rounded-[5px] bg-surface-3 shadow-[inset_0_0_0_1px_#343A44]"
+                className="absolute inset-0 rounded-[5px] bg-surface-3 shadow-[inset_0_0_0_1px_#343434]"
                 transition={{ type: "spring", stiffness: 500, damping: 38 }}
               />
             )}

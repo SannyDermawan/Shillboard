@@ -20,7 +20,7 @@ export default function ForChannels() {
   return (
     <div className="mx-auto max-w-[860px] px-4 pt-12 sm:px-6">
       <header>
-        <div className="label text-accent">For channels</div>
+        <div className="label text-fg-3">For channels</div>
         <h1 className="mt-3 text-[40px] font-semibold leading-[1.05] tracking-tight text-fg sm:text-[52px]">Fair to the people we grade.</h1>
         <p className="mt-4 text-[17px] leading-relaxed text-fg-2">
           If you run a channel listed here, this page explains what we measure, what we never do, and how to ask for a fix.

@@ -12,13 +12,13 @@ export function Sparkline({ values, width = 100, height = 28, className = "" }: 
   const d = vs.map((v, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join("");
   const sorted = [...values].sort((a, b) => a - b);
   const med = sorted[Math.floor(sorted.length / 2)];
-  const color = med >= 0 ? "#2FD08A" : "#F2596B";
+  const color = med >= 0 ? "#22C55E" : "#EF4444";
   const zero = y(0);
   return (
     <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} className={className} aria-hidden>
-      <line x1={0} x2={width} y1={zero} y2={zero} stroke="#343A44" strokeDasharray="2 3" />
-      <path d={`${d}L${x(vs.length - 1)},${zero}L${x(0)},${zero}Z`} fill={color} opacity={0.1} />
-      <path d={d} fill="none" stroke={color} strokeWidth={1.5} strokeLinejoin="round" strokeLinecap="round" />
+      <line x1={0} x2={width} y1={zero} y2={zero} stroke="#343434" strokeDasharray="2 3" />
+      <path d={`${d}L${x(vs.length - 1)},${zero}L${x(0)},${zero}Z`} fill={color} opacity={0.1} className="animate-[fade-in_0.8s_ease-out_0.5s_both]" />
+      <path d={d} pathLength={1} className="draw" fill="none" stroke={color} strokeWidth={1.5} strokeLinejoin="round" strokeLinecap="round" />
     </svg>
   );
 }

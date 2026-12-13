@@ -52,7 +52,7 @@ export default function Methodology() {
   return (
     <div className="mx-auto max-w-[1200px] px-4 pt-12 sm:px-6">
       <header className="max-w-[720px]">
-        <div className="label text-accent">Methodology v{METHODOLOGY_VERSION}</div>
+        <div className="label text-fg-3">Methodology v{METHODOLOGY_VERSION}</div>
         <h1 className="mt-3 text-[40px] font-semibold leading-[1.05] tracking-tight text-fg sm:text-[52px]">How a caller earns a grade.</h1>
         <p className="mt-4 text-[17px] leading-relaxed text-fg-2">
           Every number on Shillboard comes from public Telegram posts and CoinGecko on-chain prices. The rules are fixed in code, the same for every
