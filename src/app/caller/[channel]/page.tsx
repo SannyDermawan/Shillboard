@@ -11,6 +11,8 @@ import { OutcomeTag, outcomeOf } from "@/components/OutcomeTag";
 import { PanelTabs } from "@/components/PanelTabs";
 import { SplitBar } from "@/components/SplitBar";
 import { StatTile } from "@/components/StatTile";
+import { Moved, PlainWords } from "@/components/PlainWords";
+import { Term } from "@/components/Term";
 import { WinnerRow } from "@/components/WinnerRow";
 import { ChannelDetailPanels } from "@/components/ChannelDetailPanels";
 import { channelDetail } from "@/lib/channel-detail";
@@ -92,6 +94,28 @@ export default async function CallerPage({ params }: PageProps<"/caller/[channel
         <span>›</span>
         <span className="text-fg-2">@{row.username}</span>
       </nav>
+
+      <PlainWords className="mb-4">
+        {s.grade ? (
+          <>
+            Over the last 30 days, the typical tip from {row.title} was <Moved v={s.medianR24h} plain /> one day after it was posted.{" "}
+            <span className="num">{Math.round(s.pctPositive7d ?? 0)}</span> in 100 tips were in profit after a week, and{" "}
+            <span className="num">{Math.round(s.pctDead ?? 0)}</span> in 100 tokens had stopped trading. That earns grade{" "}
+            <span className={`font-semibold ${GRADE_STYLE[g].text}`}>{g}</span>
+            {row.rank ? (
+              <>
+                , rank <span className="num">{row.rank}</span> of <span className="num">{all.filter((r) => r.rank).length}</span> graded channels
+              </>
+            ) : null}
+            .
+          </>
+        ) : (
+          <>
+            {row.title} has <span className="num">{s.scoredCalls}</span> finished <Term k="scored">calls</Term> in the last 30 days, and a grade needs 20. So far its typical
+            tip was <Moved v={s.medianR24h} plain /> one day after it was posted. Every call is listed below.
+          </>
+        )}
+      </PlainWords>
 
       <section className="grid gap-4 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
         <div className="order-2 flex flex-col rounded-xl border border-border bg-surface-1 p-6 lg:order-1">

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Attribution } from "@/components/Attribution";
 import { Leaderboard } from "@/components/Leaderboard";
 import { LiveDot } from "@/components/LiveDot";
+import { ReadingGuide } from "@/components/ReadingGuide";
 import { getLeaderboard, getMeta } from "@/lib/data";
 
 export const metadata: Metadata = {
@@ -36,6 +37,15 @@ export default function LeaderboardPage() {
           <LiveDot ts={meta.generatedAtTs} now={meta.generatedAtTs} />
         </div>
       </div>
+      <ReadingGuide
+        items={[
+          { k: "grade", label: "Grade", good: "A is best" },
+          { k: "median24h", label: "Median 24h", good: "higher is better" },
+          { k: "up7d", label: "Up after 7d", good: "higher is better" },
+          { k: "died", label: "Died", good: "lower is better" },
+          { k: "scored", label: "Calls", good: "20+ for a grade" },
+        ]}
+      />
       <Suspense>
         <Leaderboard rows={rows} now={meta.generatedAtTs} />
       </Suspense>

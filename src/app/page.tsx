@@ -8,7 +8,14 @@ import { SearchCard } from "@/components/SearchCard";
 import { BlurIn, Typewriter } from "@/components/HeroMotion";
 import { HeroScene, type SceneItem } from "@/components/HeroScene";
 import { Ticker } from "@/components/Ticker";
-import { getLeaderboard, getMeta, getRecentCalls, getSnapshot } from "@/lib/data";
+import { Faq } from "@/components/Faq";
+import { GradeScale, type ScaleExample } from "@/components/GradeScale";
+import { HowItWorks, type HowExample } from "@/components/HowItWorks";
+import { QuickStart } from "@/components/QuickStart";
+import { Term } from "@/components/Term";
+import { FAQ, FAQ_TOP_IDS, faqById } from "@/lib/faq";
+import type { Grade } from "@/lib/scoring/types";
+import { getCaller, getLeaderboard, getMeta, getRecentCalls, getSnapshot } from "@/lib/data";
 import { fmtPct, signClass } from "@/lib/format";
 import { gradeKey } from "@/lib/grade-style";
 import type { CallerRow } from "@/lib/public-types";
@@ -62,6 +69,33 @@ function sceneItems(calls: ReturnType<typeof getRecentCalls>, gradeOf: Map<strin
   return out;
 }
 
+function howExample(graded: CallerRow[]): HowExample | null {
+  const order = ["C", "D", "B", "F", "A"];
+  const callers = [...graded].sort((a, b) => order.indexOf(a.stats30.grade ?? "") - order.indexOf(b.stats30.grade ?? ""));
+  const ok = (c: NonNullable<ReturnType<typeof getCaller>>["calls"][number]) =>
+    c.status === "scored" && c.r1h != null && c.r24h != null && c.r7d != null && /^[A-Za-z0-9]{2,8}$/.test(c.symbol ?? "");
+  for (const r of callers) {
+    const calls = (getCaller(r.channel)?.calls ?? []).filter(ok).sort((a, b) => b.ts - a.ts);
+    const c = calls.find((x) => (x.r1h ?? 0) > 5 && (x.r7d ?? 0) < (x.r1h ?? 0)) ?? calls[0];
+    if (!c) continue;
+    return {
+      call: { slug: c.slug, symbol: c.symbol as string, mint: c.mint, image: c.image, ts: c.ts, r1h: c.r1h, r24h: c.r24h, r7d: c.r7d, dead: c.dead },
+      caller: {
+        channel: r.channel,
+        title: r.title,
+        grade: gradeKey(r.stats30.grade),
+        score: r.stats30.score,
+        medianR24h: r.stats30.medianR24h,
+        medianPercentile: r.stats30.medianPercentile,
+        pctPositive7d: r.stats30.pctPositive7d,
+        pctDead: r.stats30.pctDead,
+        scoredCalls: r.stats30.scoredCalls,
+      },
+    };
+  }
+  return null;
+}
+
 export default function Home() {
   const meta = getMeta();
   const { rows } = getLeaderboard();
@@ -82,6 +116,17 @@ export default function Home() {
   const recent = getRecentCalls(24);
   const gradeOf = new Map(rows.map((r) => [r.channel, r.stats30.grade]));
   const scene = sceneItems(getRecentCalls(600), gradeOf);
+  const how = howExample(graded);
+  const G: Grade[] = ["A", "B", "C", "D", "F"];
+  const scaleEx = Object.fromEntries(
+    G.map((g) => {
+      const r = graded.find((x) => x.stats30.grade === g);
+      return [g, r ? ({ channel: r.channel, title: r.title, medianR24h: r.stats30.medianR24h, pctDead: r.stats30.pctDead } as ScaleExample) : null];
+    }),
+  ) as Record<Grade, ScaleExample>;
+  const scaleCount = Object.fromEntries(G.map((g) => [g, graded.filter((x) => x.stats30.grade === g).length])) as Record<Grade, number>;
+  const top = graded[0];
+  const faqTop = FAQ_TOP_IDS.map(faqById).filter((x) => !!x);
 
   return (
     <>
@@ -132,19 +177,41 @@ export default function Home() {
 
       <section id="numbers" className="mx-auto max-w-[1200px] scroll-mt-24 px-4 pt-8 sm:px-6">
         <Reveal>
-          <dl className="grid grid-cols-2 overflow-hidden rounded-2xl border border-border bg-surface-1/70 sm:grid-cols-4">
+          <dl className="grid grid-cols-2 rounded-2xl border border-border bg-surface-1/70 sm:grid-cols-4">
             {[
-              { k: "Calls tracked", v: <CountUp value={meta.calls} /> },
-              { k: "Callers graded", v: <><CountUp value={graded.length} /><span className="text-fg-3"> / {meta.channels}</span></> },
-              { k: "Tokens dead by day 7", v: <CountUp value={meta.pctDeadAll ?? 0} decimals={0} suffix="%" /> },
-              { k: "Median 24h return", v: <CountUp value={meta.medianR24hAll ?? 0} decimals={1} suffix="%" signed className={signClass(meta.medianR24hAll)} /> },
+              { id: "calls", k: <Term k="call" align="start">Calls tracked</Term>, v: <CountUp value={meta.calls} /> },
+              { id: "graded", k: <Term k="grade">Callers graded</Term>, v: <><CountUp value={graded.length} /><span className="text-fg-3"> / {meta.channels}</span></> },
+              { id: "dead", k: <Term k="dead">Tokens dead by day 7</Term>, v: <CountUp value={meta.pctDeadAll ?? 0} decimals={0} suffix="%" /> },
+              { id: "median", k: <Term k="median24h" width={280} align="end">Median 24h return</Term>, v: <CountUp value={meta.medianR24hAll ?? 0} decimals={1} suffix="%" signed className={signClass(meta.medianR24hAll)} /> },
             ].map((s, i) => (
-              <div key={s.k} className={`spot px-5 py-6 sm:px-6 ${i % 2 ? "border-l" : ""} ${i > 1 ? "border-t sm:border-t-0" : ""} ${i === 2 ? "sm:border-l" : ""} border-border`}>
+              <div key={s.id} className={`spot px-5 py-6 sm:px-6 ${i % 2 ? "border-l" : ""} ${i > 1 ? "border-t sm:border-t-0" : ""} ${i === 2 ? "sm:border-l" : ""} border-border`}>
                 <dt className="label text-fg-3">{s.k}</dt>
                 <dd className="num mt-2 text-[30px] tracking-[-0.02em] text-fg">{s.v}</dd>
               </div>
             ))}
           </dl>
+          <p className="mt-4 text-center text-[14px] text-fg-2">
+            In plain words: across every channel we follow, the typical tip was{" "}
+            <span className={signClass(meta.medianR24hAll)}>
+              {(meta.medianR24hAll ?? 0) < 0 ? "down" : "up"} <span className="num">{Math.abs(meta.medianR24hAll ?? 0).toFixed(0)}%</span>
+            </span> a day later, and{" "}
+            <span className="num text-fg">{(meta.pctDeadAll ?? 0).toFixed(0)}%</span> of the tokens had stopped trading within a week.
+          </p>
+        </Reveal>
+        <Reveal delay={0.05} className="mt-10">
+          <QuickStart
+            steps={[
+              { t: "See who's good", d: "The leaderboard ranks every channel by how its calls actually did.", href: "/leaderboard", cta: "Open leaderboard" },
+              {
+                t: "Open one channel",
+                d: top ? `Every call behind ${top.title}'s grade, with prices at 1h, 24h and 7 days.` : "Every call behind a grade, with prices at 1h, 24h and 7 days.",
+                href: top ? `/caller/${top.channel}` : "/leaderboard",
+                cta: "See the report",
+              },
+              { t: "Check any channel", d: "Paste a public Telegram link. A bot posts its grade in about 15 minutes.", href: "/check", cta: "Check a channel" },
+              { t: "Prove nothing changed", d: "Your browser recomputes all grades and matches them to a public Solana record.", href: "/verify", cta: "Verify on Solana" },
+            ]}
+          />
         </Reveal>
       </section>
 
@@ -153,6 +220,7 @@ export default function Home() {
           <div className="text-center">
             <p className="label text-fg-3">Look up a caller</p>
             <h2 className="mt-3 text-[30px] leading-[1.1] font-semibold tracking-[-0.035em] sm:text-[40px]">Check a channel before you follow it</h2>
+            <p className="mx-auto mt-3 max-w-[560px] text-[15px] text-fg-2">Type a channel name. You get its grade and its typical result one day after a tip, before you buy anything it posts.</p>
           </div>
         </Reveal>
         <Reveal delay={0.08} className="mt-6">
@@ -170,6 +238,7 @@ export default function Home() {
             <div>
               <p className="label text-fg-3">Report cards</p>
               <h2 className="mt-3 text-[30px] leading-[1.1] font-semibold tracking-[-0.035em] sm:text-[40px]">One glance, one verdict</h2>
+              <p className="mt-3 max-w-[560px] text-[15px] text-fg-2">Each card sums up a channel&apos;s last 30 days. A strong, a middle and a weak channel, picked from today&apos;s data.</p>
             </div>
             <Link href="/leaderboard" className="text-[14px] text-accent transition-colors hover:text-accent-hover">
               Full leaderboard →
@@ -192,29 +261,27 @@ export default function Home() {
         </Reveal>
       </section>
 
-      <section className="mx-auto mt-24 max-w-[1200px] px-4 sm:px-6">
+      <section id="how" className="mx-auto mt-24 max-w-[1200px] scroll-mt-24 px-4 sm:px-6">
         <Reveal>
           <p className="label text-fg-3">How grading works</p>
           <h2 className="mt-3 text-[30px] leading-[1.1] font-semibold tracking-[-0.035em] sm:text-[40px]">Measured, not voted</h2>
+          <p className="mt-3 max-w-[620px] text-[15px] text-fg-2">Three steps, played with a real call from our data. Click a step, or let it run.</p>
         </Reveal>
-        <div className="mt-6 grid gap-4 md:grid-cols-3">
-          {[
-            ["01", "We log every call", "A call is any message in a public channel that contains a Solana token address. Ticker-only posts are ignored. A repeat within 7 days is not a new call."],
-            ["02", "We check the price", "Entry is the first 1-minute candle after the message. Then we read the price at 1 hour, 24 hours and 7 days on the token's most liquid pool."],
-            ["03", "We grade the caller", "40% how the median 24h return ranks against other callers, 30% share of calls up after 7 days, 30% share of tokens still alive. Needs 20 calls in 30 days."],
-          ].map(([n, t, d], i) => (
-            <Reveal key={n} delay={i * 0.08}>
-              <div className="spot h-full rounded-lg border border-border bg-surface-1 p-6 transition-transform duration-300 hover:-translate-y-0.5">
-                <span className="num text-[13px] text-fg-3">{n}</span>
-                <h3 className="mt-3 text-[18px] font-semibold">{t}</h3>
-                <p className="mt-2 text-[14px] text-fg-2">{d}</p>
-              </div>
-            </Reveal>
-          ))}
-        </div>
+        {how && (
+          <Reveal delay={0.06} className="mt-6">
+            <HowItWorks ex={how} />
+          </Reveal>
+        )}
+        <Reveal className="mt-14">
+          <h3 className="text-[22px] font-semibold tracking-[-0.02em]">What each grade means</h3>
+          <p className="mt-2 max-w-[620px] text-[15px] text-fg-2">Point at a grade, or use the arrow keys, to see what it says about a channel and who has it today.</p>
+        </Reveal>
+        <Reveal delay={0.06} className="mt-5">
+          <GradeScale examples={scaleEx} counts={scaleCount} />
+        </Reveal>
         <Reveal>
           <Link href="/methodology" className="mt-5 inline-block text-[14px] text-accent hover:text-accent-hover">
-            Read the full methodology →
+            Try the grade calculator in the methodology →
           </Link>
         </Reveal>
       </section>
@@ -225,10 +292,10 @@ export default function Home() {
             <p className="label text-fg-3">Tamper-evident</p>
             <h3 className="mt-2 text-[22px] font-semibold">Grades are anchored on Solana</h3>
             <p className="mt-2 text-[14px] text-fg-2">
-              Every refresh hashes the leaderboard into a Merkle root and writes it to a Solana memo, so nobody can quietly rewrite a grade later. Check it yourself in
-              your browser.
+              After every refresh, all grades are turned into one short fingerprint and written into a public Solana record that nobody can edit. Your browser can
+              rebuild the fingerprint and check that no grade was changed afterwards.
             </p>
-            <p className="num mt-5 truncate text-[12px] text-fg-3">root {snap?.root ?? "pending first run"}</p>
+            <p className="num mt-5 truncate text-[12px] text-fg-3">fingerprint {snap?.root ?? "pending first run"}</p>
             <span className="mt-4 inline-block text-[14px] text-accent group-hover:text-accent-hover">Verify a grade →</span>
           </Link>
         </Reveal>
@@ -246,6 +313,20 @@ export default function Home() {
         </Reveal>
       </section>
 
+      <section id="faq" className="mx-auto mt-28 grid max-w-[1200px] scroll-mt-24 gap-8 px-4 sm:px-6 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)]">
+        <Reveal>
+          <p className="label text-fg-3">FAQ</p>
+          <h2 className="mt-3 text-[30px] leading-[1.1] font-semibold tracking-[-0.035em] sm:text-[40px]">Questions, in plain words</h2>
+          <p className="mt-3 text-[15px] text-fg-2">New to memecoins? These six answers cover what you need to read the site.</p>
+          <Link href="/faq" className="mt-5 inline-flex h-10 items-center gap-2 rounded-full border border-border-strong px-5 text-[14px] text-fg-2 transition-colors hover:border-fg-3 hover:text-fg">
+            All {FAQ.reduce((n, g) => n + g.items.length, 0)} questions →
+          </Link>
+        </Reveal>
+        <Reveal delay={0.06}>
+          <Faq items={faqTop} />
+        </Reveal>
+      </section>
+
       <section className="mx-auto mt-28 max-w-[1200px] px-4 sm:px-6">
         <Reveal>
           <div className="relative isolate overflow-hidden rounded-2xl border border-border bg-surface-1 px-6 py-16 text-center sm:py-20">
@@ -260,8 +341,11 @@ export default function Home() {
               <Link href="/leaderboard" className="group inline-flex h-11 items-center gap-2 rounded-full bg-fg px-6 text-[15px] font-medium text-bg transition-transform duration-200 active:scale-[0.97]">
                 See the leaderboard <span className="transition-transform duration-200 group-hover:translate-x-0.5">→</span>
               </Link>
-              <Link href="/for-channels" className="inline-flex h-11 items-center rounded-full border border-border-strong px-6 text-[15px] text-fg-2 transition-colors hover:border-fg-3 hover:text-fg">
-                For channel owners
+              <Link href="/check" className="inline-flex h-11 items-center rounded-full border border-border-strong px-6 text-[15px] text-fg-2 transition-colors hover:border-fg-3 hover:text-fg">
+                Check a channel
+              </Link>
+              <Link href="/compare" className="inline-flex h-11 items-center rounded-full border border-border-strong px-6 text-[15px] text-fg-2 transition-colors hover:border-fg-3 hover:text-fg">
+                Compare channels
               </Link>
             </div>
           </div>

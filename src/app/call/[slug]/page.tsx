@@ -8,6 +8,8 @@ import { CallChart } from "@/components/CallChart";
 import { GradeChip } from "@/components/GradeBadge";
 import { OutcomeTag, outcomeOf } from "@/components/OutcomeTag";
 import { StepKeys } from "@/components/StepKeys";
+import { Moved, PlainWords } from "@/components/PlainWords";
+import { Term } from "@/components/Term";
 import { TokenImg } from "@/components/TokenImg";
 import { getCall, getCaller, listCallSlugs } from "@/lib/data";
 import { fmtPct, fmtPrice, fmtUsd, signClass, utcDate } from "@/lib/format";
@@ -90,6 +92,18 @@ export default async function CallPage({ params }: PageProps<"/call/[slug]">) {
           </div>
         )}
       </div>
+
+      <PlainWords className="mb-4">
+        {f.callerTitle} posted {c.symbol ? `$${c.symbol}` : "this token"} on {utcDate(c.ts, false)}. Compared with the <Term k="entry">price in the first minute</Term> after the post,
+        it was <Moved v={c.r1h} /> after 1 hour, <Moved v={c.r24h} /> after a day and{" "}
+        {c.r7d == null ? <span className="text-fg-3">still waiting for its 7-day check</span> : <><Moved v={c.r7d} /> after a week</>}
+        {c.dead ? (
+          <>
+            , and by then the token was <Term k="dead">dead</Term>
+          </>
+        ) : null}
+        . This call counts toward the channel&apos;s grade the same way as every other.
+      </PlainWords>
 
       <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_320px]">
         <div className="min-w-0">

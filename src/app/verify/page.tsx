@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Term } from "@/components/Term";
 import { AddressPill } from "@/components/AddressPill";
 import { VerifyPanel } from "@/components/VerifyPanel";
 import { getSigner, getSnapshot, getSnapshotHistory } from "@/lib/data";
@@ -21,10 +22,27 @@ export default function Verify() {
         <div className="label text-fg-3">Verify on Solana</div>
         <h1 className="mt-3 text-[40px] font-semibold leading-[1.05] tracking-tight text-fg sm:text-[52px]">Grades you can check.</h1>
         <p className="mt-4 text-[17px] leading-relaxed text-fg-2">
-          Each time the leaderboard is rebuilt, every graded caller becomes one line of text. Those lines are hashed into a single Merkle root, and the
-          root is written to Solana in a Memo transaction. If anyone, including us, changed a grade afterwards, the root would no longer match.
+          Each time the leaderboard is rebuilt, every graded caller becomes one line of text. Those lines are hashed into a single{" "}
+          <Term k="merkle">Merkle root</Term>, and the root is written to Solana in a <Term k="memo">Memo transaction</Term> on{" "}
+          <Term k="devnet">devnet</Term>. If anyone, including us, changed a grade afterwards, the root would no longer match.
         </p>
       </header>
+
+      <ol className="mt-8 grid gap-3 sm:grid-cols-3">
+        {[
+          ["Fingerprint", "All of today's grades are boiled down into one short code. Change a single grade and the code changes completely."],
+          ["Public record", "That code is written into a Solana transaction. Nobody can edit or delete it afterwards, including us."],
+          ["Your check", "Press Recompute below. Your own browser rebuilds the code from the grades on this page and compares the two."],
+        ].map(([t, d], i) => (
+          <li key={t} className="flex gap-3 rounded-xl border border-border bg-surface-1 p-5">
+            <span className="num grid h-6 w-6 shrink-0 place-items-center rounded-full border border-border-strong text-[12px] text-fg-2">{i + 1}</span>
+            <div>
+              <div className="text-[15px] font-semibold text-fg">{t}</div>
+              <p className="mt-1 text-[13.5px] leading-relaxed text-fg-2">{d}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
 
       <div className="mt-10 grid gap-3 sm:grid-cols-3">
         <div className="rounded-xl border border-border bg-surface-1 p-5">
