@@ -1,0 +1,25 @@
+name: Check a channel
+description: Ask Shillboard to read and grade a public Solana Telegram call channel.
+title: "Check a channel"
+labels: ["check-channel"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Paste the public link of one Telegram channel, like `https://t.me/examplecalls` or `@examplecalls`.
+        A bot reads it, scores its calls with CoinGecko on-chain data and replies here with a link. It usually takes under an hour.
+        Only public channels with web preview work. Private groups and invite links cannot be read.
+  - type: input
+    id: channel
+    attributes:
+      label: Telegram channel
+      placeholder: https://t.me/examplecalls
+    validations:
+      required: true
+  - type: checkboxes
+    id: ack
+    attributes:
+      label: Please confirm
+      options:
+        - label: I understand the grade shows past price outcomes of public posts, not a judgement of the people behind the channel, and is not financial advice.
+          required: true

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
+import Link from "next/link";
 import { Attribution } from "@/components/Attribution";
 import { Leaderboard } from "@/components/Leaderboard";
 import { LiveDot } from "@/components/LiveDot";
@@ -12,7 +13,9 @@ export const metadata: Metadata = {
 
 export default function LeaderboardPage() {
   const meta = getMeta();
-  const { rows } = getLeaderboard();
+  const { rows: all } = getLeaderboard();
+  const rows = all.filter((r) => r.group !== "community");
+  const community = all.filter((r) => r.group === "community");
   return (
     <div className="mx-auto max-w-[1200px] px-4 pt-10 sm:px-6 sm:pt-14">
       <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
@@ -23,11 +26,32 @@ export default function LeaderboardPage() {
             call behind the grade.
           </p>
         </div>
-        <LiveDot ts={meta.generatedAtTs} now={meta.generatedAtTs} />
+        <div className="flex items-center gap-3">
+          <Link href="/check" className="rounded-md border border-border px-3 py-1.5 text-[13px] text-fg-2 transition-colors hover:border-border-strong hover:text-fg">
+            Check a channel
+          </Link>
+          <Link href="/compare" className="rounded-md border border-border px-3 py-1.5 text-[13px] text-fg-2 transition-colors hover:border-border-strong hover:text-fg">
+            Compare
+          </Link>
+          <LiveDot ts={meta.generatedAtTs} now={meta.generatedAtTs} />
+        </div>
       </div>
       <Suspense>
         <Leaderboard rows={rows} now={meta.generatedAtTs} />
       </Suspense>
+      {community.length > 0 && (
+        <section className="mt-10">
+          <h2 className="label text-fg-3">Community-submitted · not ranked</h2>
+          <div className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+            {community.map((r) => (
+              <Link key={r.channel} href={`/caller/${r.channel}`} className="flex items-center justify-between rounded-md border border-border bg-surface-1 px-4 py-3 hover:border-border-strong">
+                <span className="truncate text-fg">{r.title}</span>
+                <span className="num shrink-0 text-[13px] text-fg-3">{r.stats30.grade ? `Grade ${r.stats30.grade}` : "No grade yet"}</span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
       <Attribution className="mt-8" />
     </div>
   );

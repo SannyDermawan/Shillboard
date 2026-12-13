@@ -14,6 +14,17 @@ export interface PageResult {
   /** Smallest message id on the page (for ?before= paging). */
   minId: number | null;
   previewDisabled: boolean;
+  /** Channel header (only on t.me/s pages that show it). */
+  title?: string;
+  subscribers?: number | null;
+}
+
+/** "12.3K subscribers" -> 12300 */
+export function parseCount(s: string): number | null {
+  const m = s.replace(/[\s,]/g, "").match(/^([\d.]+)([KkMm]?)/);
+  if (!m) return null;
+  const n = parseFloat(m[1]) * (/[Kk]/.test(m[2]) ? 1e3 : /[Mm]/.test(m[2]) ? 1e6 : 1);
+  return Number.isFinite(n) ? Math.round(n) : null;
 }
 
 /** Parse one t.me/s page. Exported for unit tests. */
@@ -57,7 +68,14 @@ export function parsePreviewHtml(html: string, channel: string): PageResult {
     });
   });
   const ids = out.map((m) => m.messageId);
+  const title = $(".tgme_channel_info_header_title").first().text().trim().slice(0, 80);
+  let subscribers: number | null = null;
+  $(".tgme_channel_info_counter").each((_, el) => {
+    if (/subscriber|member/i.test($(el).find(".counter_type").text())) subscribers = parseCount($(el).find(".counter_value").text());
+  });
   return {
+    ...(title ? { title } : {}),
+    subscribers,
     messages: out,
     minId: ids.length ? Math.min(...ids) : null,
     previewDisabled: out.length === 0 && !html.includes("tgme_channel_history"),
@@ -91,15 +109,21 @@ export async function fetchPage(channel: string, before?: number): Promise<PageR
 export async function fetchChannel(
   channel: string,
   opts: { sinceTs: number; knownMaxId?: number; knownMinId?: number; knownMinTs?: number; maxPages: number },
-): Promise<{ messages: ChannelMessage[]; previewDisabled: boolean }> {
+): Promise<{ messages: ChannelMessage[]; previewDisabled: boolean; title?: string; subscribers?: number | null }> {
   const all = new Map<number, ChannelMessage>();
   let before: number | undefined;
   let pages = 0;
   let previewDisabled = false;
+  let title: string | undefined;
+  let subscribers: number | null | undefined;
   while (pages < opts.maxPages) {
     const page = await fetchPage(channel, before);
     pages++;
-    if (pages === 1 && page.previewDisabled) previewDisabled = true;
+    if (pages === 1) {
+      if (page.previewDisabled) previewDisabled = true;
+      title = page.title;
+      subscribers = page.subscribers;
+    }
     if (!page.messages.length || page.minId === null) break;
     for (const m of page.messages) all.set(m.messageId, m);
     const oldest = Math.min(...page.messages.map((m) => m.ts));
@@ -112,5 +136,5 @@ export async function fetchChannel(
     before = reachedKnown && opts.knownMinId !== undefined ? Math.min(page.minId, opts.knownMinId) : page.minId;
   }
   log(`telegram ${channel}: ${all.size} messages in ${pages} pages`);
-  return { messages: [...all.values()], previewDisabled };
+  return { messages: [...all.values()], previewDisabled, title, subscribers };
 }

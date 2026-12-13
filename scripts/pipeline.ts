@@ -10,6 +10,7 @@
  * Usage: npx tsx scripts/pipeline.ts [--skip-telegram] [--skip-market] [--channels a,b]
  * Env:   COINGECKO_API_KEY (optional; keyless GeckoTerminal fallback otherwise)
  */
+import fs from "node:fs";
 import path from "node:path";
 import {
   DAY,
@@ -62,7 +63,7 @@ async function stepTelegram(channels: ChannelInfo[], now: number) {
     const knownMaxId = ids.length ? Math.max(...ids) : undefined;
     const knownMinId = ids.length ? Math.min(...ids) : undefined;
     const knownMinTs = store.messages.length ? Math.min(...store.messages.map((m) => m.ts)) : undefined;
-    const { messages, previewDisabled } = await fetchChannel(ch.username, {
+    const { messages, previewDisabled, title, subscribers } = await fetchChannel(ch.username, {
       sinceTs: since,
       knownMaxId,
       knownMinId,
@@ -74,7 +75,14 @@ async function stepTelegram(channels: ChannelInfo[], now: number) {
     const keep = [...merged.values()]
       .filter((m) => m.ts >= now - 90 * DAY)
       .sort((a, b) => a.messageId - b.messageId);
-    writeJson(file, { username: ch.username, fetchedAt: new Date(now * 1000).toISOString(), previewDisabled, messages: keep });
+    writeJson(file, {
+      username: ch.username,
+      fetchedAt: new Date(now * 1000).toISOString(),
+      previewDisabled,
+      title: title ?? store.title,
+      subscribers: subscribers ?? store.subscribers ?? null,
+      messages: keep,
+    });
   }
 }
 
@@ -268,8 +276,15 @@ export async function runPipeline(argv: string[] = process.argv.slice(2), now = 
   log(`pipeline start: ${channels.length} channels, backfill ${BACKFILL_DAYS}d, methodology v${METHODOLOGY_VERSION}`);
 
   // --telegram-only a,b: read Telegram for these channels only, but score and publish everything (used by Check a channel).
+  // --telegram-new: read Telegram only for channels that have never been read (new community submissions).
   const tgOnly = opt("--telegram-only")?.split(",").map((x) => x.toLowerCase());
-  if (!flag("--skip-telegram")) await stepTelegram(tgOnly ? channels.filter((c) => tgOnly.includes(c.username.toLowerCase())) : channels, now);
+  const tgTargets = flag("--telegram-new")
+    ? channels.filter((c) => !fs.existsSync(tgFile(c.username)))
+    : tgOnly
+      ? channels.filter((c) => tgOnly.includes(c.username.toLowerCase()))
+      : channels;
+  if (flag("--telegram-new")) log(`telegram-new: ${tgTargets.map((c) => c.username).join(", ") || "nothing new"}`);
+  if (!flag("--skip-telegram")) await stepTelegram(tgTargets, now);
 
   const messages = loadMessages(channels).filter((m) => m.ts >= now - (BACKFILL_DAYS + 8) * DAY);
   const results = new Map<string, CallResult>();

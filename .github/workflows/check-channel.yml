@@ -1,0 +1,187 @@
+name: Check a channel
+
+# A visitor opens a "Check a channel" issue with a public t.me link.
+#  1. intake  (issue opened): validate the username, rate-limit, add it to data/channels.community.json,
+#     ask the data pipeline to read it, and tell the visitor how long it takes.
+#  2. report  (after each data pipeline run): reply on every queued issue with the channel's result and close it.
+#
+# Safety: this workflow never sees repository secrets (it only uses the built-in GITHUB_TOKEN), and the
+# issue text is only read inside JavaScript (actions/github-script). Nothing from the issue reaches a shell.
+# The username must match ^[A-Za-z][A-Za-z0-9_]{4,31}$ before it is stored or passed anywhere.
+on:
+  issues:
+    types: [opened]
+  workflow_run:
+    workflows: ["Data pipeline"]
+    types: [completed]
+  schedule:
+    - cron: "40 * * * *" # fallback: answer queued requests even if a completion event is missed
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+env:
+  SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
+  PER_USER_PER_DAY: "3"
+  NEW_CHANNELS_PER_DAY: "20"
+
+jobs:
+  intake:
+    if: github.event_name == 'issues' && contains(github.event.issue.labels.*.name, 'check-channel')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts/check-channel.cjs
+            data/channels.json
+            data/channels.community.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("fs");
+            const { parseChannel, USERNAME_RE } = require("./scripts/check-channel.cjs");
+            const issue = context.payload.issue;
+            const labels = issue.labels.map((l) => l.name);
+            if (issue.state !== "open" || ["queued", "done", "rejected", "try-later"].some((l) => labels.includes(l))) return;
+            const repo = context.repo;
+            const site = process.env.SITE_URL.replace(/\/$/, "");
+            const say = (body) => github.rest.issues.createComment({ ...repo, issue_number: issue.number, body });
+            const finish = async (label, reason = "completed") => {
+              await github.rest.issues.addLabels({ ...repo, issue_number: issue.number, labels: [label] });
+              await github.rest.issues.update({ ...repo, issue_number: issue.number, state: "closed", state_reason: reason });
+            };
+
+            const r = parseChannel(issue.body || "");
+            if (!r.ok) {
+              await say(`Sorry, Shillboard could not use this request. ${r.reason}\n\nYou can open a new request with a public link like \`https://t.me/examplecalls\`.`);
+              return finish("rejected", "not_planned");
+            }
+            const user = r.username;
+            if (!USERNAME_RE.test(user)) throw new Error("validation mismatch");
+            const key = user.toLowerCase();
+
+            const readList = (f) => { try { return JSON.parse(fs.readFileSync(f, "utf8")); } catch { return []; } };
+            const curated = readList("data/channels.json");
+            const community = readList("data/channels.community.json");
+            if (curated.some((c) => c.username.toLowerCase() === key)) {
+              await say(`@${user} is already on the curated leaderboard: ${site}/caller/${key}`);
+              return finish("done");
+            }
+            if (community.some((c) => c.username.toLowerCase() === key)) {
+              await say(`@${user} was already submitted. Its page is ${site}/caller/${key} (it appears after the next data refresh if it is not there yet).`);
+              return finish("done");
+            }
+
+            // Rate limits: per person, and new channels per day overall.
+            const since = new Date(Date.now() - 86400e3);
+            const { data: mine } = await github.rest.issues.listForRepo({ ...repo, labels: "check-channel", creator: issue.user.login, state: "all", since: since.toISOString(), per_page: 100 });
+            const recent = mine.filter((i) => i.number !== issue.number && new Date(i.created_at) > since);
+            if (recent.length >= Number(process.env.PER_USER_PER_DAY)) {
+              await say(`Thanks! To keep the free data budget fair, each person can ask for ${process.env.PER_USER_PER_DAY} channels a day. Please try again tomorrow.`);
+              return finish("try-later", "not_planned");
+            }
+            const today = community.filter((c) => c.addedAt && new Date(c.addedAt) > since).length;
+            if (today >= Number(process.env.NEW_CHANNELS_PER_DAY)) {
+              await say(`Thanks! Shillboard has reached today's limit of new channels. Please try again tomorrow.`);
+              return finish("try-later", "not_planned");
+            }
+
+            // Append to data/channels.community.json through the contents API (retry if another request wrote first).
+            const path = "data/channels.community.json";
+            for (let attempt = 0; ; attempt++) {
+              let sha, list = [];
+              try {
+                const { data } = await github.rest.repos.getContent({ ...repo, path, ref: "main" });
+                sha = data.sha;
+                list = JSON.parse(Buffer.from(data.content, "base64").toString("utf8"));
+              } catch (e) { if (e.status !== 404) throw e; }
+              if (list.some((c) => c.username.toLowerCase() === key)) break;
+              list.push({ username: user, title: "", subscribers: null, region: "global", language: "unknown", addedAt: new Date().toISOString(), issue: issue.number });
+              try {
+                await github.rest.repos.createOrUpdateFileContents({
+                  ...repo, path, branch: "main", sha,
+                  message: `community: add @${user} (#${issue.number})`,
+                  content: Buffer.from(JSON.stringify(list, null, 2) + "\n").toString("base64"),
+                });
+                break;
+              } catch (e) {
+                if (![409, 422].includes(e.status) || attempt >= 4) throw e;
+                await new Promise((res) => setTimeout(res, 1500 * (attempt + 1)));
+              }
+            }
+
+            await github.rest.issues.addLabels({ ...repo, issue_number: issue.number, labels: ["queued"] });
+            await say([
+              `<!-- shillboard-channel:${key} -->`,
+              `Got it. @${user} is in the queue.`,
+              ``,
+              `1. The data pipeline reads the public channel at t.me/s/${user} (slowly, one page every 2 seconds).`,
+              `2. Every token address in its posts is priced with CoinGecko on-chain data at 1 hour, 24 hours and 7 days.`,
+              `3. When the run finishes, this issue gets a reply with the result and closes.`,
+              ``,
+              `This usually takes 15 to 60 minutes, longer if a refresh is already running. The channel shows up as **community-submitted**, apart from the curated ranking.`,
+              ``,
+              `Past performance, not financial advice.`,
+            ].join("\n"));
+
+            await github.rest.actions.createWorkflowDispatch({ ...repo, workflow_id: "pipeline.yml", ref: "main", inputs: { args: "--telegram-new" } });
+
+  report:
+    if: github.event_name != 'issues'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            data/public/leaderboard.json
+            data/public/meta.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("fs");
+            const repo = context.repo;
+            const site = process.env.SITE_URL.replace(/\/$/, "");
+            const lb = JSON.parse(fs.readFileSync("data/public/leaderboard.json", "utf8"));
+            const meta = JSON.parse(fs.readFileSync("data/public/meta.json", "utf8"));
+            const rows = new Map(lb.rows.map((r) => [r.channel, r]));
+            const issues = await github.paginate(github.rest.issues.listForRepo, { ...repo, labels: "check-channel,queued", state: "open", per_page: 100 });
+            for (const issue of issues) {
+              const comments = await github.paginate(github.rest.issues.listComments, { ...repo, issue_number: issue.number, per_page: 100 });
+              const mark = comments.filter((c) => c.user.type === "Bot").map((c) => (c.body || "").match(/<!-- shillboard-channel:([a-z][a-z0-9_]{4,31}) -->/)).find(Boolean);
+              if (!mark) continue;
+              const key = mark[1];
+              const row = rows.get(key);
+              if (!row) continue; // not read yet: the next run picks it up
+              const s = row.stats30;
+              const pct = (x) => (x === null || x === undefined ? "n/a" : `${x > 0 ? "+" : ""}${x.toFixed(1)}%`);
+              let body;
+              if (row.previewDisabled) {
+                body = `@${row.username} has its public web preview switched off, so Shillboard cannot read its posts. Nothing was graded.`;
+              } else if (s.grade) {
+                body = [
+                  `**@${row.username}: grade ${s.grade}** (score ${s.score.toFixed(1)} of 100) from ${s.scoredCalls} scored calls in the last 30 days.`,
+                  ``,
+                  `- Median return 24h after a call: ${pct(s.medianR24h)}`,
+                  `- Calls up after 7 days: ${s.pctPositive7d === null ? "n/a" : Math.round(s.pctPositive7d) + "%"}`,
+                  `- Tokens that died: ${s.pctDead === null ? "n/a" : Math.round(s.pctDead) + "%"}`,
+                  ``,
+                  `Full report with every call: ${site}/caller/${key}`,
+                ].join("\n");
+              } else {
+                body = `@${row.username} was read: ${row.totalTracked} calls found, ${s.scoredCalls} scored in the last 30 days. That is not enough for a grade yet, so the page shows its calls without one: ${site}/caller/${key}. It is refreshed twice a day and gets a grade once it has enough calls.`;
+              }
+              body += `\n\nData provided by CoinGecko, refreshed ${meta.generatedAt}. Past performance, not financial advice. Something wrong? Open a correction: https://github.com/${repo.owner}/${repo.repo}/issues/new?template=correction.yml`;
+              await github.rest.issues.createComment({ ...repo, issue_number: issue.number, body });
+              await github.rest.issues.removeLabel({ ...repo, issue_number: issue.number, name: "queued" }).catch(() => {});
+              await github.rest.issues.addLabels({ ...repo, issue_number: issue.number, labels: ["done"] });
+              await github.rest.issues.update({ ...repo, issue_number: issue.number, state: "closed", state_reason: "completed" });
+            }

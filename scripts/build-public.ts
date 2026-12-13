@@ -137,8 +137,8 @@ export async function buildPublic(opts: {
       rank: null,
       channel: ch,
       username: info.username,
-      title: info.title,
-      subscribers: info.subscribers,
+      title: info.title || store?.title || info.username,
+      subscribers: info.subscribers ?? store?.subscribers ?? null,
       region: info.region,
       language: info.language,
       stats30: {

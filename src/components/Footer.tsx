@@ -26,6 +26,7 @@ const COLUMNS: { title: string; links: [string, string][] }[] = [
   {
     title: "Channels",
     links: [
+      ["Check a channel", "/check"],
       ["For channels", "/for-channels"],
       ["Request a correction", "/for-channels#corrections"],
       ["Pro waitlist", "/pro"],

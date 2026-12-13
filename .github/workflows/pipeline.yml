@@ -52,6 +52,13 @@ jobs:
           key: market-${{ github.run_id }}
           restore-keys: market-
 
+      # Only plain flags, channel names and commas may reach the command line.
+      - name: Check arguments
+        env:
+          PIPELINE_ARGS: ${{ github.event.inputs.args }}
+        run: |
+          if [[ ! "$PIPELINE_ARGS" =~ ^[A-Za-z0-9_,\ -]*$ ]]; then echo "rejected pipeline args"; exit 1; fi
+
       - name: Run pipeline
         env:
           COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}

@@ -19,6 +19,9 @@ export interface ChannelStore {
   username: string;
   fetchedAt: string | null;
   previewDisabled: boolean;
+  /** From the channel header on t.me/s (used for community channels, whose title nobody typed in). */
+  title?: string;
+  subscribers?: number | null;
   messages: ChannelMessage[];
 }
 
