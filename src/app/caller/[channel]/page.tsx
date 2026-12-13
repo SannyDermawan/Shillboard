@@ -180,10 +180,10 @@ export default async function CallerPage({ params }: PageProps<"/caller/[channel
             <div className="flex shrink-0 flex-col items-start gap-3">
               <span className="label text-fg-3">30-day grade</span>
               <Tilt className="hidden sm:block">
-                <GradeBadge grade={g} size="xl" stamp />
+                <GradeBadge grade={g} score={s.score} size="xl" stamp />
               </Tilt>
               <span className="sm:hidden">
-                <GradeBadge grade={g} size="lg" stamp />
+                <GradeBadge grade={g} score={s.score} size="lg" stamp />
               </span>
             </div>
             <div className="min-w-0 flex-1">

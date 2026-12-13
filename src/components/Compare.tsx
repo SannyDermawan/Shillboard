@@ -180,7 +180,7 @@ export function Compare({ rows, now }: { rows: CompareRow[]; now: number }) {
                       >
                         {win && <span className="label absolute top-3 right-3 rounded-full bg-fg px-2 py-0.5 text-[10px] text-bg">Best grade</span>}
                         <div className="flex items-center gap-3">
-                          <GradeBadge grade={gradeKey(c.grade)} size="md" />
+                          <GradeBadge grade={gradeKey(c.grade)} score={c.score} size="md" />
                           <div className="min-w-0">
                             <Link href={`/caller/${c.channel}`} className="block truncate font-semibold text-fg hover:underline">
                               {c.title}

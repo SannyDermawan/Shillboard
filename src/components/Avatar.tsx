@@ -23,7 +23,7 @@ export function Avatar({ name, seed, size = 36, grade }: { name: string; seed: s
       </span>
       {grade && (
         <span className="absolute -right-1.5 -bottom-1 rounded-[5px] ring-2 ring-bg">
-          <GradeChip grade={grade} className="!h-4 !min-w-4 !px-1 !text-[10px]" />
+          <GradeChip grade={grade} className="!h-4 !w-4 !border-[1.5px] !text-[9px]" />
         </span>
       )}
     </span>

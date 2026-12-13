@@ -50,7 +50,7 @@ export function GradeCalculator() {
       <div className="flex flex-col items-center justify-center gap-3 rounded-lg bg-surface-2 p-5">
         <AnimatePresence mode="wait">
           <motion.div key={grade}>
-            <GradeBadge grade={grade} size="lg" stamp delay={0} />
+            <GradeBadge grade={grade} score={score} size="lg" />
           </motion.div>
         </AnimatePresence>
         <div className="num text-[28px] text-fg">{score.toFixed(1)}</div>

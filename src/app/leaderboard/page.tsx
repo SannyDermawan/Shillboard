@@ -4,7 +4,6 @@ import Link from "next/link";
 import { Attribution } from "@/components/Attribution";
 import { Leaderboard } from "@/components/Leaderboard";
 import { LiveDot } from "@/components/LiveDot";
-import { ReadingGuide } from "@/components/ReadingGuide";
 import { getLeaderboard, getMeta } from "@/lib/data";
 
 export const metadata: Metadata = {
@@ -23,29 +22,19 @@ export default function LeaderboardPage() {
         <div>
           <h1 className="text-[32px] leading-[1.15] font-semibold tracking-[-0.02em] sm:text-[36px]">Leaderboard</h1>
           <p className="mt-2 max-w-[640px] text-fg-2">
-            {meta.channels} public Solana channels, {meta.calls.toLocaleString("en-US")} calls. Ranked by score over the last 30 days. Click any caller to see every
-            call behind the grade.
+            {meta.channels} public Solana Telegram channels, graded A to F on what their {meta.calls.toLocaleString("en-US")} calls did next.
           </p>
         </div>
-        <div className="flex items-center gap-3">
-          <Link href="/check" className="rounded-md border border-border px-3 py-1.5 text-[13px] text-fg-2 transition-colors hover:border-border-strong hover:text-fg">
+        <div className="flex flex-wrap items-center gap-2 sm:gap-3">
+          <Link href="/check" className="whitespace-nowrap rounded-md border border-border px-3 py-1.5 text-[13px] text-fg-2 transition-colors hover:border-border-strong hover:text-fg">
             Check a channel
           </Link>
-          <Link href="/compare" className="rounded-md border border-border px-3 py-1.5 text-[13px] text-fg-2 transition-colors hover:border-border-strong hover:text-fg">
+          <Link href="/compare" className="whitespace-nowrap rounded-md border border-border px-3 py-1.5 text-[13px] text-fg-2 transition-colors hover:border-border-strong hover:text-fg">
             Compare
           </Link>
           <LiveDot ts={meta.generatedAtTs} now={meta.generatedAtTs} />
         </div>
       </div>
-      <ReadingGuide
-        items={[
-          { k: "grade", label: "Grade", good: "A is best" },
-          { k: "median24h", label: "Median 24h", good: "higher is better" },
-          { k: "up7d", label: "Up after 7d", good: "higher is better" },
-          { k: "died", label: "Died", good: "lower is better" },
-          { k: "scored", label: "Calls", good: "20+ for a grade" },
-        ]}
-      />
       <Suspense>
         <Leaderboard rows={rows} now={meta.generatedAtTs} />
       </Suspense>

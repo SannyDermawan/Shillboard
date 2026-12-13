@@ -150,7 +150,7 @@ function StepGrade({ ex }: { ex: HowExample }) {
         <Meter label="Tokens that died" term="died" value={c.pctDead} good="low" delay={0.55} />
       </div>
       <div className="flex flex-col items-center gap-2 rounded-xl bg-surface-2 p-4">
-        <GradeBadge grade={c.grade} size="lg" stamp delay={1.0} />
+        <GradeBadge grade={c.grade} score={c.score} size="lg" stamp delay={1.0} />
         <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.3 }} className="num text-[20px] text-fg">
           {c.score?.toFixed(1) ?? "–"}
           <span className="text-[12px] text-fg-3"> / 100</span>

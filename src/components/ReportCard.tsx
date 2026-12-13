@@ -31,7 +31,7 @@ export function ReportCard({ r, delay = 0 }: { r: CallerRow; delay?: number }) {
         </div>
       </div>
       <div className="mt-5 flex items-end justify-between">
-        <GradeBadge grade={g} size="lg" stamp inView delay={delay} />
+        <GradeBadge grade={g} score={r.stats30.score} size="lg" stamp inView delay={delay} />
         <Sparkline values={r.spark} width={120} height={40} />
       </div>
       <dl className="mt-5 grid grid-cols-3 gap-2 border-t border-border pt-4">

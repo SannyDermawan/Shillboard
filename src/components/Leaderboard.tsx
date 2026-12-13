@@ -1,11 +1,12 @@
 "use client";
 import Link from "next/link";
 import { AnimatePresence, LayoutGroup, motion, useReducedMotion } from "motion/react";
-import { useMemo, useState, useEffect, useRef } from "react";
+import { useMemo, useState, useEffect, useRef, type ReactNode } from "react";
 import { useSearchParams } from "next/navigation";
 import type { CallerRow } from "@/lib/public-types";
-import { fmtCompact, fmtPct, fmtPlainPct, relTime, signClass } from "@/lib/format";
-import { gradeKey, GRADE_STYLE, type GradeKey } from "@/lib/grade-style";
+import { fmtCompact, fmtPct, fmtPlainPct, relTime } from "@/lib/format";
+import { gradeKey, type GradeKey } from "@/lib/grade-style";
+import { MIN_CALLS_FOR_GRADE } from "@/lib/scoring/constants";
 import { Avatar } from "./Avatar";
 import { GradeBadge, GradeChip } from "./GradeBadge";
 import { SegmentedControl } from "./SegmentedControl";
@@ -13,14 +14,10 @@ import { Sparkline } from "./Sparkline";
 import { Tip } from "./Tip";
 
 type Period = "30d" | "7d";
-type SortKey = "score" | "median" | "pos7d" | "dead" | "calls" | "subs";
+type SortKey = "score" | "median" | "pos7d" | "dead" | "calls";
 
-const MEDAL = [
-  "!border-[#E8C76A40] bg-[linear-gradient(90deg,#E8C76A2E,#E8C76A0A_85%)] shadow-[inset_2px_0_0_#E8C76A]",
-  "!border-[#D4D4D433] bg-[linear-gradient(90deg,#D4D4D421,#D4D4D408_85%)] shadow-[inset_2px_0_0_#D4D4D4]",
-  "!border-[#D9A27A38] bg-[linear-gradient(90deg,#D9A27A24,#D9A27A08_85%)] shadow-[inset_2px_0_0_#D9A27A]",
-];
-const MEDAL_TEXT = ["text-medal-1", "text-medal-2", "text-medal-3"];
+const MEDAL = ["#E8C76A", "#D4D4D4", "#D9A27A"];
+const PLACE = ["1st", "2nd", "3rd"];
 
 function val(r: CallerRow, k: SortKey, p: Period): number | null {
   if (p === "7d") {
@@ -39,8 +36,6 @@ function val(r: CallerRow, k: SortKey, p: Period): number | null {
       return r.stats30.pctDead;
     case "calls":
       return r.stats30.totalCalls;
-    case "subs":
-      return r.subscribers;
   }
   return null;
 }
@@ -57,13 +52,6 @@ export function HoverCardBody({ r }: { r: CallerRow }) {
         </span>
         <GradeChip grade={g} className="ml-auto" />
       </span>
-      <span className="mt-3 flex items-end justify-between gap-3">
-        <span>
-          <span className="label block text-fg-3">Median 24h</span>
-          <span className={`num text-[18px] font-semibold ${signClass(r.stats30.medianR24h)}`}>{fmtPct(r.stats30.medianR24h)}</span>
-        </span>
-        <Sparkline values={r.spark} width={120} height={32} />
-      </span>
       <span className="mt-2 block text-[12px] text-fg-3">
         {fmtCompact(r.subscribers)} subscribers · last {r.spark.length} scored calls
       </span>
@@ -71,25 +59,162 @@ export function HoverCardBody({ r }: { r: CallerRow }) {
   );
 }
 
-export function Leaderboard({ rows, now, compact = false }: { rows: CallerRow[]; now: number; compact?: boolean }) {
+/** Signed return with an arrow, so green and red are never the only cue. */
+function Move({ v, className = "" }: { v: number | null; className?: string }) {
+  if (v === null || v === undefined) return <span className={`num text-fg-3 ${className}`}>–</span>;
+  const up = v >= 0;
+  return (
+    <span className={`num inline-flex items-center gap-1 font-semibold ${up ? "text-pos" : "text-neg"} ${className}`}>
+      <svg width="9" height="9" viewBox="0 0 10 10" fill="currentColor" aria-hidden className={up ? "" : "rotate-180"}>
+        <path d="M5 1.5L9 8H1z" />
+      </svg>
+      <span className="sr-only">{up ? "up" : "down"}</span>
+      {fmtPct(v).replace(/^[+-]/, "")}
+    </span>
+  );
+}
+
+/** Share bar: the value fills a short track; `tone` says whether more is good or bad. */
+function Share({ v, tone }: { v: number | null; tone: "good" | "bad" }) {
+  if (v === null || v === undefined) return <span className="num text-fg-3">–</span>;
+  return (
+    <span className="flex items-center gap-2.5">
+      <span className="relative h-1.5 w-[60px] overflow-hidden rounded-full bg-surface-3">
+        <motion.span
+          className={`absolute inset-y-0 left-0 rounded-full ${tone === "good" ? "bg-pos" : "bg-neg/75"}`}
+          initial={{ width: 0 }}
+          animate={{ width: `${Math.max(2, v)}%` }}
+          transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+        />
+      </span>
+      <span className="num w-9 text-[14px] text-fg">{fmtPlainPct(v)}</span>
+    </span>
+  );
+}
+
+function Podium({ rows }: { rows: CallerRow[] }) {
+  const reduce = useReducedMotion();
+  const top = rows.filter((r) => r.rank && r.rank <= 3).sort((a, b) => (a.rank ?? 9) - (b.rank ?? 9));
+  if (top.length < 3) return null;
+  // Desktop order: 2nd, 1st, 3rd, with 1st raised like a podium.
+  const order = [top[1], top[0], top[2]];
+  return (
+    <section aria-label="Top three channels" className="mb-8 grid gap-3 md:grid-cols-3 md:items-end">
+      {order.map((r) => {
+        const i = (r.rank ?? 1) - 1;
+        const s = r.stats30;
+        const g = gradeKey(s.grade);
+        return (
+          <motion.div
+            key={r.channel}
+            className={i === 0 ? "order-first md:order-none" : ""}
+            initial={reduce ? { opacity: 0 } : { opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.08 * (i === 0 ? 0 : i + 1), ease: [0.16, 1, 0.3, 1] }}
+          >
+            <Link
+              href={`/caller/${r.channel}`}
+              className={`spot group relative block overflow-hidden rounded-xl border bg-surface-1 p-5 transition-[transform,border-color,background-color] duration-200 ease-out hover:-translate-y-1 hover:bg-surface-2 ${i === 0 ? "border-[#E8C76A40] md:pb-9" : "border-border hover:border-border-strong"}`}
+            >
+              <span aria-hidden className="pointer-events-none absolute inset-x-0 top-0 h-px" style={{ background: `linear-gradient(90deg, transparent, ${MEDAL[i]}, transparent)` }} />
+              <span
+                aria-hidden
+                className="pointer-events-none absolute -top-28 left-1/2 h-48 w-72 -translate-x-1/2 rounded-full blur-3xl"
+                style={{ background: `${MEDAL[i]}${i === 0 ? "1c" : "0f"}` }}
+              />
+              <span className="relative flex items-center justify-between">
+                <span
+                  className="inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 font-mono text-[11px] font-semibold tracking-[0.06em] uppercase"
+                  style={{ color: MEDAL[i], borderColor: `${MEDAL[i]}40`, background: `${MEDAL[i]}10` }}
+                >
+                  {i === 0 && (
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden>
+                      <path d="M7 3h10v2h3v3a4 4 0 01-4 4h-.3A5 5 0 0113 15v2h3v3H8v-3h3v-2a5 5 0 01-2.7-3H8a4 4 0 01-4-4V5h3V3zm0 4H6v1a2 2 0 001 1.7V7zm10 0v2.7A2 2 0 0018 8V7h-1z" />
+                    </svg>
+                  )}
+                  {PLACE[i]}
+                </span>
+                <span className="text-[12px] text-fg-3 transition-colors group-hover:text-fg">View report →</span>
+              </span>
+              <span className="relative mt-5 flex items-center gap-4">
+                <GradeBadge grade={g} score={s.score} size="lg" stamp delay={0.2 + i * 0.1} />
+                <span className="min-w-0">
+                  <span className="block truncate text-[18px] font-semibold tracking-[-0.01em] text-fg">{r.title}</span>
+                  <span className="block truncate font-mono text-[12px] text-fg-3">
+                    @{r.username} · {fmtCompact(r.subscribers)}
+                  </span>
+                  <span className="num mt-1.5 block text-[13px] text-fg-3">
+                    <span className="text-[17px] font-semibold text-fg">{s.score?.toFixed(1) ?? "–"}</span> / 100
+                  </span>
+                </span>
+              </span>
+              <span className={`relative mt-5 grid-cols-3 gap-2 border-t border-border pt-4 ${i === 0 ? "grid" : "hidden md:grid"}`}>
+                <span>
+                  <span className="block text-[11px] text-fg-3">Day after</span>
+                  <Move v={s.medianR24h} className="mt-1 text-[15px]" />
+                </span>
+                <span>
+                  <span className="block text-[11px] text-fg-3">Up at 7 days</span>
+                  <span className="num mt-1 block text-[15px] font-semibold text-fg">{fmtPlainPct(s.pctPositive7d)}</span>
+                </span>
+                <span>
+                  <span className="block text-[11px] text-fg-3">Died</span>
+                  <span className="num mt-1 block text-[15px] font-semibold text-fg-2">{fmtPlainPct(s.pctDead)}</span>
+                </span>
+              </span>
+              <span className="relative mt-4 hidden md:block">
+                <Sparkline values={r.spark} width={300} height={36} className="h-9 w-full" />
+              </span>
+            </Link>
+          </motion.div>
+        );
+      })}
+    </section>
+  );
+}
+
+type Sort = { k: SortKey; dir: 1 | -1 };
+
+function SortHead({ k, children, tip, className = "", sort, setSort }: { k: SortKey; children: ReactNode; tip: string; className?: string; sort: Sort; setSort: (f: (s: Sort) => Sort) => void }) {
+  return (
+    <Tip content={tip} width={220} side="top" className={className}>
+      <button
+        type="button"
+        onClick={() => setSort((s) => (s.k === k ? { k, dir: (s.dir * -1) as 1 | -1 } : { k, dir: k === "dead" ? 1 : -1 }))}
+        className={`inline-flex items-center gap-1 text-[12px] font-medium transition-colors hover:text-fg ${sort.k === k ? "text-fg" : "text-fg-3"}`}
+      >
+        {children}
+        <span aria-hidden className={`text-[8px] ${sort.k === k ? "opacity-100" : "opacity-0"}`}>
+          {sort.dir === 1 ? "▲" : "▼"}
+        </span>
+      </button>
+    </Tip>
+  );
+}
+
+export function Leaderboard({ rows, now }: { rows: CallerRow[]; now: number }) {
   const reduce = useReducedMotion();
   const params = useSearchParams();
   const [period, setPeriod] = useState<Period>("30d");
-  const [sort, setSort] = useState<{ k: SortKey; dir: 1 | -1 }>({ k: "score", dir: -1 });
-  const [grades, setGrades] = useState<Set<GradeKey>>(new Set());
+  const [sort, setSort] = useState<Sort>({ k: "score", dir: -1 });
+  const [grade, setGrade] = useState<GradeKey | null>(null);
   const [q, setQ] = useState("");
-  const [onlyGraded, setOnlyGraded] = useState(false);
   const search = useRef<HTMLInputElement>(null);
   useEffect(() => {
     if (params.get("focus")) search.current?.focus();
   }, [params]);
 
+  const counts = useMemo(() => {
+    const c: Record<GradeKey, number> = { A: 0, B: 0, C: 0, D: 0, F: 0, NA: 0 };
+    for (const r of rows) c[gradeKey(r.stats30.grade)]++;
+    return c;
+  }, [rows]);
+
   const list = useMemo(() => {
     const needle = q.trim().toLowerCase().replace(/^@/, "");
     const out = rows.filter((r) => {
       if (needle && !r.username.toLowerCase().includes(needle) && !r.title.toLowerCase().includes(needle)) return false;
-      if (grades.size && !grades.has(gradeKey(r.stats30.grade))) return false;
-      if (onlyGraded && !r.stats30.grade) return false;
+      if (grade && gradeKey(r.stats30.grade) !== grade) return false;
       return true;
     });
     return out.sort((a, b) => {
@@ -100,213 +225,222 @@ export function Leaderboard({ rows, now, compact = false }: { rows: CallerRow[];
       if (vb === null) return -1;
       return sort.dir * (va - vb) || b.stats30.scoredCalls - a.stats30.scoredCalls;
     });
-  }, [rows, q, grades, onlyGraded, sort, period]);
+  }, [rows, q, grade, sort, period]);
 
-  const Head = ({ k, children, className = "" }: { k: SortKey; children: React.ReactNode; className?: string }) => (
-    <button
-      type="button"
-      onClick={() => setSort((s) => (s.k === k ? { k, dir: (s.dir * -1) as 1 | -1 } : { k, dir: k === "dead" ? 1 : -1 }))}
-      className={`label inline-flex items-center gap-1 transition-colors hover:text-fg ${sort.k === k ? "text-fg" : "text-fg-3"} ${className}`}
-    >
-      {children}
-      <span className={`text-[9px] ${sort.k === k ? "opacity-100" : "opacity-30"}`}>{sort.k === k && sort.dir === 1 ? "▲" : "▼"}</span>
-    </button>
-  );
+  const byScore = sort.k === "score" && sort.dir === -1 && period === "30d";
+  const firstUngraded = byScore ? list.findIndex((r) => !r.stats30.grade) : -1;
 
-  const cols = "grid-cols-[28px_minmax(0,1fr)_52px_86px] md:grid-cols-[40px_minmax(0,1fr)_60px_100px_120px_76px_60px_104px_16px]";
+  const cols = "grid-cols-[22px_minmax(0,1fr)_auto_74px] md:grid-cols-[36px_minmax(0,1fr)_118px_100px_124px_116px_52px_104px_14px]";
 
   return (
     <div>
-      {!compact && (
-        <div className="mb-4 flex flex-col gap-3">
-          <div className="flex flex-wrap items-center gap-2">
-            <div className="relative min-w-[220px] flex-1 sm:max-w-[320px]">
-              <svg className="pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-fg-3" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.6"><circle cx="7" cy="7" r="4.5" /><path d="M10.5 10.5L14 14" /></svg>
-              <input
-                id="caller-search"
-                ref={search}
-                value={q}
-                onChange={(e) => setQ(e.target.value)}
-                placeholder="Search callers…"
-                className="h-9 w-full rounded-sm border border-border bg-surface-1 pr-3 pl-9 text-[14px] text-fg placeholder:text-fg-3 transition-colors outline-none hover:border-border-strong focus:border-accent"
-              />
-            </div>
-            <div className="flex flex-wrap items-center gap-1.5">
-              {(["A", "B", "C", "D", "F"] as GradeKey[]).map((g) => {
-                const on = grades.has(g);
-                const st = GRADE_STYLE[g];
-                return (
-                  <button
-                    key={g}
-                    type="button"
-                    aria-pressed={on}
-                    onClick={() =>
-                      setGrades((s) => {
-                        const n = new Set(s);
-                        if (on) n.delete(g);
-                        else n.add(g);
-                        return n;
-                      })
-                    }
-                    className={`h-8 w-8 rounded-sm border font-mono text-[13px] font-bold transition-colors duration-100 ${on ? `${st.soft} ${st.text} ${st.border}` : "border-border bg-surface-1 text-fg-3 hover:border-border-strong hover:text-fg-2"}`}
-                  >
-                    {g}
-                  </button>
-                );
-              })}
-              <button
-                type="button"
-                aria-pressed={onlyGraded}
-                onClick={() => setOnlyGraded((v) => !v)}
-                className={`label h-8 rounded-sm border px-3 transition-colors duration-100 ${onlyGraded ? "border-accent/50 bg-accent/12 text-fg" : "border-border bg-surface-1 text-fg-3 hover:text-fg-2"}`}
-              >
-                Graded only
-              </button>
-            </div>
-            <SegmentedControl
-              id="period"
-              className="ml-auto"
-              value={period}
-              onChange={setPeriod}
-              options={[
-                { value: "7d", label: "7D" },
-                { value: "30d", label: "30D" },
-              ]}
-            />
-          </div>
-          {period === "7d" && (
-            <p className="text-[13px] text-fg-3">
-              7D shows calls from the last 7 days ranked by median 24h return. Grades always use the full 30-day window, because a 7-day result needs 7 days to finish.
-            </p>
-          )}
+      <Podium rows={rows} />
+
+      <div className="mb-3 flex flex-col gap-3 lg:flex-row lg:items-center">
+        <div className="relative min-w-[220px] lg:w-[260px]">
+          <svg className="pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-fg-3" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.6">
+            <circle cx="7" cy="7" r="4.5" />
+            <path d="M10.5 10.5L14 14" />
+          </svg>
+          <input
+            id="caller-search"
+            ref={search}
+            value={q}
+            onChange={(e) => setQ(e.target.value)}
+            placeholder="Search a channel"
+            aria-label="Search a channel"
+            className="h-10 w-full rounded-md border border-border bg-surface-1 pr-3 pl-9 text-[14px] text-fg placeholder:text-fg-3 transition-colors outline-none hover:border-border-strong focus:border-fg-3"
+          />
         </div>
-      )}
-
-      <div className={`grid ${cols} items-center gap-3 px-4 pb-2`}>
-        <span className="label text-fg-3">#</span>
-        <span className="label text-fg-3">Caller</span>
-        <Head k="score">Grade</Head>
-        <Head k="median" className="justify-self-end">
-          {period === "7d" ? "Med 24h 7D" : "Median 24h"}
-        </Head>
-        <span className="hidden md:inline-flex">
-          <Head k="pos7d">{period === "7d" ? "24h > 0" : "Up after 7d"}</Head>
-        </span>
-        <span className="hidden justify-self-end md:inline-flex">
-          <Head k="dead">Died</Head>
-        </span>
-        <span className="hidden justify-self-end md:inline-flex">
-          <Head k="calls">Calls</Head>
-        </span>
-        <span className="label hidden text-fg-3 md:inline">Last 20</span>
-        <span className="hidden md:inline" />
-      </div>
-
-      <LayoutGroup>
-        <ol className="flex flex-col gap-2">
-          <AnimatePresence initial={false}>
-            {list.map((r, i) => {
-              const g = gradeKey(r.stats30.grade);
-              const rank = r.rank;
-              const top = sort.k === "score" && sort.dir === -1 && period === "30d" && rank && rank <= 3 ? rank - 1 : -1;
-              const med = period === "7d" ? r.stats7.medianR24h : r.stats30.medianR24h;
-              const pos = period === "7d" ? r.stats7.hitRate24h : r.stats30.pctPositive7d;
-              const calls = period === "7d" ? r.stats7.calls : r.stats30.totalCalls;
-              return (
-                <motion.li
-                  key={r.channel}
-                  layout={reduce ? false : "position"}
-                  initial={reduce ? { opacity: 0 } : { opacity: 0, y: 6 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0 }}
-                  transition={{
-                    layout: { type: "spring", stiffness: 500, damping: 38 },
-                    duration: 0.3,
-                    delay: Math.min(i, 15) * 0.03,
-                    ease: [0.16, 1, 0.3, 1],
-                  }}
-                >
-                  <Link
-                    href={`/caller/${r.channel}`}
-                    className={`spot group grid ${cols} min-h-16 items-center gap-2.5 rounded-md border border-border bg-surface-1 px-3 py-2.5 sm:gap-3 sm:px-4 transition-[background-color,border-color,transform] duration-[120ms] ease-out hover:-translate-y-px hover:border-border-strong hover:bg-surface-2 ${top >= 0 ? MEDAL[top] : ""}`}
-                  >
-                    <span className={`num text-[14px] font-semibold ${top >= 0 ? MEDAL_TEXT[top] : "text-fg-3"}`}>
-                      {top === 0 ? (
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-label="1st"><path d="M7 3h10v2h3v3a4 4 0 01-4 4h-.3A5 5 0 0113 15v2h3v3H8v-3h3v-2a5 5 0 01-2.7-3H8a4 4 0 01-4-4V5h3V3zm0 4H6v1a2 2 0 001 1.7V7zm10 0v2.7A2 2 0 0018 8V7h-1z" /></svg>
-                      ) : (
-                        rank ?? "–"
-                      )}
-                    </span>
-                    <span className="flex min-w-0 items-center gap-3">
-                      <span className="hidden shrink-0 sm:inline-flex">
-                        <Tip width={280} content={<HoverCardBody r={r} />}>
-                          <Avatar name={r.title} seed={r.channel} size={36} />
-                        </Tip>
-                      </span>
-                      <span className="min-w-0">
-                        <span className="block truncate text-[15px] font-semibold text-fg">{r.title}</span>
-                        <span className="flex items-center gap-1.5 truncate font-mono text-[12px] text-fg-3">
-                          @{r.username}
-                          {r.subscribers ? <span className="hidden sm:inline">· {fmtCompact(r.subscribers)}</span> : null}
-                          {r.region !== "global" && (
-                            <span className="rounded-xs border border-border px-1 text-[10px] uppercase">{r.region}</span>
-                          )}
-                        </span>
-                      </span>
-                    </span>
-                    <span>
-                      {g === "NA" ? (
-                        <Tip content={`Needs 20 scored calls in 30 days with finished 7-day windows. Has ${r.stats30.scoredCalls}.`} width={220}>
-                          <span className="inline-flex items-center gap-1">
-                            <GradeChip grade="NA" />
-                            <span className="h-1.5 w-1.5 rounded-full bg-warn" />
-                          </span>
-                        </Tip>
-                      ) : (
-                        <GradeBadge grade={g} size={compact ? "sm" : "md"} stamp={!compact} delay={0.1 + Math.min(i, 15) * 0.03} />
-                      )}
-                    </span>
-                    <span className={`num justify-self-end text-[15px] font-semibold ${signClass(med)}`}>{fmtPct(med)}</span>
-                    <span className="hidden items-center gap-2 md:flex">
-                      <span className="num w-10 text-[14px] text-fg">{fmtPlainPct(pos)}</span>
-                      <span className="h-1.5 w-[52px] overflow-hidden rounded-full bg-surface-3">
-                        <span className="block h-full rounded-full bg-pos/80" style={{ width: `${pos ?? 0}%` }} />
-                      </span>
-                    </span>
-                    <span className="num hidden justify-self-end text-[14px] text-dead md:inline">
-                      {period === "7d" ? "–" : r.stats30.pctDead === null ? "–" : `✕ ${fmtPlainPct(r.stats30.pctDead)}`}
-                    </span>
-                    <span className="num hidden justify-self-end text-[14px] text-fg-2 md:inline">{calls}</span>
-                    <span className="hidden md:inline">
-                      <Sparkline values={r.spark} width={100} height={28} />
-                    </span>
-                    <svg className="hidden text-fg-3 transition-transform duration-150 group-hover:translate-x-0.5 group-hover:text-fg md:block" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.8"><path d="M6 3l5 5-5 5" /></svg>
-                  </Link>
-                </motion.li>
-              );
-            })}
-          </AnimatePresence>
-        </ol>
-      </LayoutGroup>
-      {list.length === 0 && (
-        <div className="rounded-md border border-dashed border-border p-10 text-center text-fg-2">
-          No callers match those filters.{" "}
+        <div role="group" aria-label="Filter by grade" className="flex flex-1 flex-wrap items-center gap-1 rounded-md border border-border bg-surface-1 p-1">
           <button
             type="button"
-            className="text-accent hover:text-accent-hover"
-            onClick={() => {
-              setQ("");
-              setGrades(new Set());
-              setOnlyGraded(false);
-            }}
+            aria-pressed={grade === null}
+            onClick={() => setGrade(null)}
+            className={`h-8 rounded-sm px-3 text-[13px] transition-colors ${grade === null ? "bg-surface-3 text-fg" : "text-fg-3 hover:text-fg"}`}
           >
-            Reset filters
+            All <span className="num text-fg-3">{rows.length}</span>
           </button>
+          {(["A", "B", "C", "D", "F", "NA"] as GradeKey[]).map((g) => {
+            const on = grade === g;
+            const n = counts[g];
+            return (
+              <button
+                key={g}
+                type="button"
+                aria-pressed={on}
+                aria-label={g === "NA" ? `No grade yet, ${n}` : `Grade ${g}, ${n}`}
+                disabled={n === 0}
+                onClick={() => setGrade(on ? null : g)}
+                className={`inline-flex h-8 items-center gap-1.5 rounded-sm pr-2.5 pl-1 text-[13px] transition-colors disabled:opacity-30 ${on ? "bg-surface-3 text-fg" : "text-fg-2 enabled:hover:bg-surface-2 enabled:hover:text-fg"}`}
+              >
+                <GradeBadge grade={g} size="xs" />
+                {g === "NA" && <span>No grade yet</span>}
+                <span className="num text-fg-3">{n}</span>
+              </button>
+            );
+          })}
         </div>
-      )}
-      {!compact && list.length > 0 && (
+        <SegmentedControl
+          id="period"
+          value={period}
+          onChange={setPeriod}
+          options={[
+            { value: "7d", label: "7D" },
+            { value: "30d", label: "30D" },
+          ]}
+        />
+      </div>
+      {period === "7d" && <p className="mb-3 text-[13px] text-fg-3">Last 7 days, ranked by the typical result one day after a call. Grades still use 30 days.</p>}
+
+      <div className="overflow-hidden rounded-xl border border-border bg-surface-1">
+        <div className={`grid ${cols} items-center gap-3 border-b border-border bg-surface-2/60 px-3 py-2.5 sm:px-4`}>
+          <span className="text-[12px] text-fg-3">#</span>
+          <span className="text-[12px] font-medium text-fg-3">Channel</span>
+          <SortHead sort={sort} setSort={setSort} k="score" tip="A is best. The ring fills to the 0 to 100 score behind the letter.">
+            Grade
+          </SortHead>
+          <SortHead sort={sort} setSort={setSort} k="median" className="justify-self-end md:justify-self-start" tip="Typical price change one day after a call. Higher is better.">
+            {period === "7d" ? "Day after, 7D" : "Day after"}
+          </SortHead>
+          <SortHead sort={sort} setSort={setSort}
+            k="pos7d"
+            className="hidden md:inline-flex"
+            tip={period === "7d" ? "Share of calls up one day later. Higher is better." : "Share of calls still above the call price a week later. Higher is better."}
+          >
+            {period === "7d" ? "Up next day" : "Up at 7 days"}
+          </SortHead>
+          <SortHead sort={sort} setSort={setSort} k="dead" className="hidden md:inline-flex" tip="Share of called tokens with almost no trading left a week later. Lower is better.">
+            Died
+          </SortHead>
+          <SortHead sort={sort} setSort={setSort} k="calls" className="hidden justify-self-end md:inline-flex" tip={`Calls in the window. A grade needs ${MIN_CALLS_FOR_GRADE} with a full week of results.`}>
+            Calls
+          </SortHead>
+          <span className="hidden text-[12px] text-fg-3 md:inline">Last 20 calls</span>
+          <span className="hidden md:inline" />
+        </div>
+
+        <LayoutGroup>
+          <ol className="divide-y divide-border">
+            <AnimatePresence initial={false}>
+              {list.map((r, i) => {
+                const g = gradeKey(r.stats30.grade);
+                const s = r.stats30;
+                const medal = byScore && r.rank && r.rank <= 3 ? r.rank - 1 : -1;
+                const med = period === "7d" ? r.stats7.medianR24h : s.medianR24h;
+                const pos = period === "7d" ? r.stats7.hitRate24h : s.pctPositive7d;
+                const calls = period === "7d" ? r.stats7.calls : s.totalCalls;
+                return (
+                  <motion.li
+                    key={r.channel}
+                    layout={reduce ? false : "position"}
+                    initial={reduce ? { opacity: 0 } : { opacity: 0, y: 6 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0 }}
+                    transition={{ layout: { type: "spring", stiffness: 500, damping: 38 }, duration: 0.3, delay: Math.min(i, 15) * 0.025, ease: [0.16, 1, 0.3, 1] }}
+                  >
+                    {i === firstUngraded && (
+                      <div className="flex items-center gap-3 border-b border-border bg-bg/40 px-4 py-2.5 text-[12px] text-fg-3">
+                        <span className="h-px flex-1 bg-border" />
+                        Not graded yet · needs {MIN_CALLS_FOR_GRADE} calls with a full week of results
+                        <span className="h-px flex-1 bg-border" />
+                      </div>
+                    )}
+                    <Link
+                      href={`/caller/${r.channel}`}
+                      className={`spot group relative grid ${cols} min-h-[68px] items-center gap-3 px-3 py-3 transition-colors duration-150 hover:bg-surface-2 sm:px-4`}
+                    >
+                      {medal >= 0 && <span aria-hidden className="absolute inset-y-3 left-0 w-[2px] rounded-full" style={{ background: MEDAL[medal] }} />}
+                      <span className={`num text-[14px] font-semibold ${medal >= 0 ? "" : "text-fg-3"}`} style={{ color: medal >= 0 ? MEDAL[medal] : undefined }}>
+                        {r.rank ?? "–"}
+                      </span>
+                      <span className="flex min-w-0 items-center gap-3">
+                        <span className="hidden shrink-0 sm:inline-flex">
+                          <Avatar name={r.title} seed={r.channel} size={36} />
+                        </span>
+                        <span className="min-w-0">
+                          <span className="flex items-center gap-1.5">
+                            <span className="truncate text-[15px] font-semibold text-fg">{r.title}</span>
+                            {r.region !== "global" && <span className="shrink-0 rounded-xs border border-border px-1 font-mono text-[10px] text-fg-3 uppercase">{r.region}</span>}
+                          </span>
+                          <span className="block truncate font-mono text-[12px] text-fg-3">
+                            @{r.username}
+                            {r.subscribers ? <span className="hidden sm:inline"> · {fmtCompact(r.subscribers)} subs</span> : null}
+                          </span>
+                        </span>
+                      </span>
+                      <span className="flex items-center gap-2.5">
+                        {g === "NA" ? (
+                          <>
+                            <GradeBadge grade="NA" size="sm" className="md:mx-[7px]" />
+                            {s.scoredCalls >= MIN_CALLS_FOR_GRADE ? (
+                              <span className="hidden text-[12px] leading-tight text-fg-3 md:inline">
+                                Week
+                                <br />
+                                pending
+                              </span>
+                            ) : (
+                              <span className="hidden flex-col gap-1 md:flex">
+                                <span className="num text-[12px] text-fg-3">
+                                  {s.scoredCalls}/{MIN_CALLS_FOR_GRADE}
+                                </span>
+                                <span className="h-1 w-10 overflow-hidden rounded-full bg-surface-3">
+                                  <span className="block h-full rounded-full bg-fg-3" style={{ width: `${(s.scoredCalls / MIN_CALLS_FOR_GRADE) * 100}%` }} />
+                                </span>
+                              </span>
+                            )}
+                          </>
+                        ) : (
+                          <>
+                            <GradeBadge grade={g} score={s.score} size="md" stamp delay={0.1 + Math.min(i, 15) * 0.03} className="max-md:hidden" />
+                            <GradeBadge grade={g} score={s.score} size="sm" className="md:hidden" />
+                            <span className="num hidden text-[14px] text-fg-2 md:inline">{s.score?.toFixed(1)}</span>
+                          </>
+                        )}
+                      </span>
+                      <span className="justify-self-end md:justify-self-start">
+                        <Move v={med} className="text-[15px]" />
+                      </span>
+                      <span className="hidden md:block">
+                        <Share v={pos} tone="good" />
+                      </span>
+                      <span className="hidden md:block">{period === "7d" ? <span className="num text-fg-3">–</span> : <Share v={s.pctDead} tone="bad" />}</span>
+                      <span className="num hidden justify-self-end text-[14px] text-fg-2 md:inline">{calls}</span>
+                      <span className="hidden md:inline">
+                        <Sparkline values={r.spark} width={100} height={28} />
+                      </span>
+                      <svg className="hidden text-fg-3 transition-transform duration-150 group-hover:translate-x-0.5 group-hover:text-fg md:block" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.8">
+                        <path d="M6 3l5 5-5 5" />
+                      </svg>
+                    </Link>
+                  </motion.li>
+                );
+              })}
+            </AnimatePresence>
+          </ol>
+        </LayoutGroup>
+        {list.length === 0 && (
+          <div className="p-10 text-center text-fg-2">
+            No channel matches that.{" "}
+            <button
+              type="button"
+              className="text-fg underline underline-offset-4 hover:text-fg-2"
+              onClick={() => {
+                setQ("");
+                setGrade(null);
+              }}
+            >
+              Show all
+            </button>
+          </div>
+        )}
+      </div>
+      {list.length > 0 && (
         <p className="mt-3 text-[12px] text-fg-3">
-          Last call seen {list[0].lastCallTs ? relTime(Math.max(...list.map((r) => r.lastCallTs ?? 0)), now) : "–"}. Grades need at least 20 scored calls in 30 days.
+          Newest call {relTime(Math.max(...rows.map((r) => r.lastCallTs ?? 0)), now)} · Past performance, not financial advice ·{" "}
+          <Link href="/faq#grade" className="underline underline-offset-4 hover:text-fg">
+            How grades work
+          </Link>
         </p>
       )}
     </div>

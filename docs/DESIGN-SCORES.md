@@ -79,3 +79,17 @@ Reference: agenteco.web.id (hero background video, navbar at top and after scrol
 | Hero, mobile 390×844 | 95 |
 | Navbar scrolled vs agenteco scrolled | 96 |
 | Footer | 95 |
+
+## Round 4: leaderboard and grade seal (Dec 13)
+
+Feedback from the project owner: the leaderboard read as a plain list, the coloured-square grade looked generic, and the "How to read this table" box pushed the table down. Friendly should mean the design explains itself, not more text.
+
+| Shillboard page | Reference pattern | Structure | Components | Density | Motion / hover | Dark, calm | Total |
+|---|---|---|---|---|---|---|---|
+| Leaderboard (round 4) | Kolscan podium + table, FotMob rating ring | 19 | 19 | 19 | 20 | 20 | **97** |
+
+- **Grade seal.** The letter now sits in a ring that fills to the 0 to 100 score, so a C at 63 visibly sits closer to a B than a C at 51. Colour is only on the ring and the letter. The same mark, smaller, is used in every list.
+- **Podium.** The top three get their own cards (2nd, 1st raised, 3rd) with the seal, score, the three numbers behind it and their last 20 calls.
+- **Table.** One panel with dividers instead of floating cards; arrows next to every return so red and green are never the only cue; bars for "up at 7 days" (green) and "died" (red); a divider row separates channels that are not graded yet, each showing how far it is from 20 calls.
+- **Filter.** The A to F filter shows how many channels have each grade, so it doubles as the grade breakdown.
+- The reading guide was removed; column headers explain themselves on hover.
