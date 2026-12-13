@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { motion } from "motion/react";
 import { Mark } from "./Mark";
 
@@ -24,6 +24,14 @@ export function Logo() {
 export function TopBar() {
   const path = usePathname();
   const router = useRouter();
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+  const clear = path === "/" && !scrolled;
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       const t = e.target as HTMLElement;
@@ -37,7 +45,7 @@ export function TopBar() {
     return () => window.removeEventListener("keydown", onKey);
   }, [router]);
   return (
-    <header className="sticky top-0 z-40 border-b border-border bg-bg/80 backdrop-blur-md">
+    <header className={`sticky top-0 z-40 border-b transition-[background-color,border-color,backdrop-filter] duration-300 ${clear ? "border-transparent bg-transparent" : "border-border bg-bg/80 backdrop-blur-md"}`}>
       <div className="mx-auto flex h-[60px] max-w-[1200px] items-center gap-6 px-4 sm:px-6">
         <Logo />
         <nav className="hidden items-center gap-1 md:flex">
@@ -75,7 +83,7 @@ export function TopBar() {
           </Link>
         </div>
       </div>
-      <nav className="flex gap-1 overflow-x-auto border-t border-border px-3 py-1.5 md:hidden">
+      <nav className={`flex gap-1 overflow-x-auto border-t px-3 py-1.5 transition-colors duration-300 md:hidden ${clear ? "border-transparent" : "border-border"}`}>
         {NAV.map((n) => (
           <Link key={n.href} href={n.href} className={`shrink-0 rounded-full px-3 py-1.5 text-[13px] ${path.startsWith(n.href) ? "bg-surface-2 text-fg" : "text-fg-2"}`}>
             {n.label}

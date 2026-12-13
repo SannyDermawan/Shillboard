@@ -40,3 +40,14 @@ Feedback from the project owner: drop the purple and anything that reads as a ge
 - **Footer.** Brand column with live refresh time, methodology version and snapshot root, three link columns, the data credits and disclaimer, and back to top.
 
 Current screenshots are in `docs/screenshots/`.
+
+## Round 4: full-screen hero (Dec 13)
+
+Reference: agenteco.web.id hero at 1440×900 and 390×844 (layout and motion only; their purple palette and art are not used).
+
+| Page | Viewport | What matches | Score |
+| --- | --- | --- | --- |
+| Landing hero | 1440×900 | Hero fills exactly one screen, clear nav over the hero that turns solid on scroll, centered blur-in headline, typing mono tagline, white pill CTA with round arrow, floating glass chips with live data, Scroll cue with animated line | 95 |
+| Landing hero | 390×844 | Same, one chip, nothing of the next section visible | 95 |
+
+Differences kept on purpose: the background is our own data (90 real 7-day price paths) instead of an illustration, and colors stay neutral with green/red only for data.
