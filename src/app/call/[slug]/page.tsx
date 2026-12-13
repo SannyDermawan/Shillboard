@@ -116,6 +116,64 @@ export default async function CallPage({ params }: PageProps<"/call/[slug]">) {
             <p className="mt-3 text-[12px] text-fg-3">Excerpt of the public message. The full post is on Telegram.</p>
           </figure>
 
+          {(c.flow || c.holders) && (
+            <div className="mt-6 rounded-lg border border-border bg-surface-1 p-5">
+              <div className="flex flex-wrap items-baseline justify-between gap-2">
+                <h2 className="label text-fg-2">Market reaction around the post</h2>
+                <span className="text-[12px] text-fg-3">CoinGecko on-chain trades and holders</span>
+              </div>
+              {c.flow && (
+                <>
+                  <div className="mt-4 grid grid-cols-2 gap-3">
+                    {[
+                      ["30 min before", c.flow.preBuyUsd, c.flow.preSellUsd, c.flow.preBuyers],
+                      ["30 min after", c.flow.postBuyUsd, c.flow.postSellUsd, c.flow.postBuyers],
+                    ].map(([label, buy, sell, buyers]) => (
+                      <div key={String(label)} className="rounded-md border border-border p-3">
+                        <div className="label text-fg-3">{label}</div>
+                        <div className="num mt-1.5 text-[18px] font-semibold text-pos">{fmtUsd(Number(buy))} bought</div>
+                        <div className="num text-[13px] text-neg">{fmtUsd(Number(sell))} sold</div>
+                        <div className="mt-1 text-[12px] text-fg-3">{Number(buyers)} buying wallets</div>
+                      </div>
+                    ))}
+                  </div>
+                  {(() => {
+                    const tot = c.flow.preBuyUsd + c.flow.postBuyUsd || 1;
+                    const pre = (100 * c.flow.preBuyUsd) / tot;
+                    return (
+                      <div className="mt-4">
+                        <div className="flex h-2 overflow-hidden rounded-full bg-surface-3" aria-hidden>
+                          <span className="bg-fg-3" style={{ width: `${pre}%` }} />
+                          <span className="bg-pos" style={{ width: `${100 - pre}%` }} />
+                        </div>
+                        <p className="mt-2 text-[12px] text-fg-3">
+                          {Math.round(pre)}% of the buying in this hour happened before the post, {Math.round(100 - pre)}% after it.
+                          {c.flow.truncated ? " Very busy pool: only the first trades of the window were counted." : ""}
+                        </p>
+                      </div>
+                    );
+                  })()}
+                </>
+              )}
+              {c.holders && (c.holders.atCall !== null || c.holders.after7d !== null) && (
+                <div className="mt-4 grid grid-cols-3 gap-3 border-t border-border pt-4 text-center">
+                  <div>
+                    <div className="label text-fg-3">Holders at call</div>
+                    <div className="num mt-1 text-[16px] font-semibold text-fg">{c.holders.atCall?.toLocaleString("en-US") ?? "–"}</div>
+                  </div>
+                  <div>
+                    <div className="label text-fg-3">7 days later</div>
+                    <div className="num mt-1 text-[16px] font-semibold text-fg">{c.holders.after7d?.toLocaleString("en-US") ?? "–"}</div>
+                  </div>
+                  <div>
+                    <div className="label text-fg-3">Change</div>
+                    <div className={`num mt-1 text-[16px] font-semibold ${signClass(c.holders.growth7dPct)}`}>{fmtPct(c.holders.growth7dPct)}</div>
+                  </div>
+                </div>
+              )}
+            </div>
+          )}
+
           {f.alsoCalledBy.length > 0 && (
             <div className="mt-6 rounded-lg border border-border bg-surface-1 p-5">
               <h2 className="label text-fg-2">Also called within 7 days by</h2>
@@ -195,7 +253,7 @@ export default async function CallPage({ params }: PageProps<"/call/[slug]">) {
               <Avatar name={f.callerTitle} seed={c.channel} size={32} />
               <span className="min-w-0 flex-1">
                 <span className="block truncate text-[14px] font-semibold text-fg">{f.callerTitle}</span>
-                <span className="block text-[12px] text-fg-3">Caller&apos;s 30-day grade</span>
+                <span className="block text-[12px] text-fg-3">{c.author ? `Signed by ${c.author} · ` : ""}Caller&apos;s 30-day grade</span>
               </span>
               <GradeChip grade={g} />
             </Link>

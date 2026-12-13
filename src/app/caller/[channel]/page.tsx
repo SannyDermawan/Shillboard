@@ -12,6 +12,9 @@ import { PanelTabs } from "@/components/PanelTabs";
 import { SplitBar } from "@/components/SplitBar";
 import { StatTile } from "@/components/StatTile";
 import { WinnerRow } from "@/components/WinnerRow";
+import { ChannelDetailPanels } from "@/components/ChannelDetailPanels";
+import { channelDetail } from "@/lib/channel-detail";
+import { getMeta } from "@/lib/data";
 import { getCaller, getLeaderboard } from "@/lib/data";
 import { fmtCompact, fmtPct, fmtPlainPct, signClass, utcDate } from "@/lib/format";
 import { gradeKey, GRADE_STYLE } from "@/lib/grade-style";
@@ -61,15 +64,18 @@ export default async function CallerPage({ params }: PageProps<"/caller/[channel
   const best = [...calls].filter((c) => c.peak7d !== null).sort((a, b) => (b.r24h ?? -1e9) - (a.r24h ?? -1e9)).slice(0, 5);
   const worst = [...calls].filter((c) => c.r24h !== null).sort((a, b) => (a.r24h as number) - (b.r24h as number)).slice(0, 5);
   const first = calls.length ? Math.min(...calls.map((c) => c.ts)) : null;
+  const detail = channelDetail(calls, getMeta().generatedAtTs || s.windowEnd);
 
-  const MiniCalls = ({ list }: { list: typeof calls }) => (
+  const MiniCalls = ({ list, metric = "r24h" }: { list: typeof calls; metric?: "r24h" | "r7d" | "peak7d" }) => (
     <ol className="divide-y divide-border">
       {list.map((c) => (
         <li key={c.id}>
           <Link href={`/call/${c.slug}`} className="flex items-center gap-3 px-1 py-2.5 transition-colors hover:bg-surface-2">
             <span className="w-24 truncate font-semibold text-fg">${c.symbol}</span>
             <span className="num flex-1 text-[12px] text-fg-3">{utcDate(c.ts, false)}</span>
-            <span className={`num w-20 text-right font-semibold ${signClass(c.r24h)}`}>{fmtPct(c.r24h)}</span>
+            <span className={`num w-20 text-right font-semibold ${signClass(metric === "r7d" ? c.r7d : metric === "peak7d" ? c.peak7d : c.r24h)}`}>
+              {fmtPct(metric === "r7d" ? c.r7d : metric === "peak7d" ? c.peak7d : c.r24h, metric === "peak7d" ? 0 : 1)}
+            </span>
             <OutcomeTag outcome={outcomeOf(c)} />
           </Link>
         </li>
@@ -93,7 +99,10 @@ export default async function CallerPage({ params }: PageProps<"/caller/[channel
             <Avatar name={row.title} seed={row.channel} size={72} />
             <div className="min-w-0">
               <h1 className="truncate text-[28px] leading-tight font-semibold tracking-[-0.02em] sm:text-[32px]">{row.title}</h1>
-              <p className="font-mono text-[13px] text-fg-3">@{row.username}</p>
+              <p className="font-mono text-[13px] text-fg-3">
+                @{row.username}
+                {row.group === "community" && <span className="label ml-2 rounded-full border border-border px-2 py-0.5 text-fg-2">Community-submitted</span>}
+              </p>
             </div>
           </div>
           <dl className="mt-6 grid grid-cols-2 gap-4 text-[14px]">
@@ -123,6 +132,12 @@ export default async function CallerPage({ params }: PageProps<"/caller/[channel
             >
               Open public channel ↗
             </a>
+            <Link
+              href={`/compare?c=${row.channel}`}
+              className="inline-flex h-9 items-center gap-2 rounded-full border border-border bg-surface-2 px-4 text-[13px] text-fg transition-colors hover:border-border-strong"
+            >
+              Compare
+            </Link>
             <Link href="/for-channels" className="inline-flex h-9 items-center rounded-full px-3 text-[13px] text-fg-3 transition-colors hover:text-fg">
               Is this your channel?
             </Link>
@@ -188,6 +203,8 @@ export default async function CallerPage({ params }: PageProps<"/caller/[channel
         </div>
       </section>
 
+      <ChannelDetailPanels d={detail} row={row} />
+
       <section className="mt-4 grid gap-4 lg:grid-cols-2">
         <div className="rounded-lg border border-border bg-surface-1 p-5">
           <div className="mb-2 grid grid-cols-[1fr_auto_1fr] text-[12px]">
@@ -237,6 +254,8 @@ export default async function CallerPage({ params }: PageProps<"/caller/[channel
           id="bw"
           tabs={[
             { key: "best", label: "Best 24h", content: <MiniCalls list={best} /> },
+            { key: "best7", label: "Best 7d", content: <MiniCalls list={detail.best7d} metric="r7d" /> },
+            { key: "peak", label: "Highest peak", content: <MiniCalls list={detail.bestByPeak} metric="peak7d" /> },
             { key: "worst", label: "Worst 24h", content: <MiniCalls list={worst} /> },
           ]}
         />
