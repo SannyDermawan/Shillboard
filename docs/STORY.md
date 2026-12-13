@@ -4,6 +4,10 @@
 
 Shillboard grades every public Solana Telegram caller from A to F. Call channels post token addresses all day; followers buy, the winners get screenshotted and the losers vanish. Shillboard keeps the score. It reads public channels, finds every called token, and uses CoinGecko's on-chain API to price it at the exact minute of the post and again 1 hour, 24 hours and 7 days later. Tokens that died stay in the sample. Each caller gets a report card built from three numbers: median 24h return, share of calls up after a week, and share that died. Every call links to its chart, its original message and the exact CoinGecko requests used. Each leaderboard is hashed into a Merkle root and written to Solana devnet, and anyone can recompute it in the browser. A free JSON API and a 20-call independent audit are included. Past performance, not financial advice.
 
+## Business model (for the submission form)
+
+Grades stay free; the tools around them pay. Traders pay $9 a month for alerts when a followed channel posts, with its grade attached. Channel owners pay $29 a month for a verified-owner badge and an embeddable live grade card; the badge never changes the grade. Bots, wallets and launchpads pay from $199 a month for webhooks, history and a commercial licence to show caller reputation next to a buy button. Costs are low because the site is static and the pipeline runs on GitHub Actions; the main cost is the CoinGecko API plan. Example scenario (assumptions, not traction): 1,000 traders, 100 channels and 10 API customers would be about $13.9K a month. Nothing is on sale yet; the Pro page is a waitlist.
+
 ## Demo video (under 3 minutes)
 
 | Time | Screen | Voice-over |

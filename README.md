@@ -180,7 +180,7 @@ A ≥ 80 · B ≥ 65 · C ≥ 50 · D ≥ 35 · F below 35        (needs ≥ 20 
 
 Full rules and edge cases: [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) and `/methodology` on the site. The code is in [`src/lib/scoring/`](src/lib/scoring/).
 
-## How the CoinGecko API is used
+## How CoinGecko API is used
 
 All CoinGecko calls run server-side in the pipeline ([`scripts/lib/coingecko.ts`](scripts/lib/coingecko.ts)); the key never reaches the browser. Responses for closed time windows are cached, so a refresh only asks for what is new. The plan is detected automatically (Pro, then Demo, then the keyless GeckoTerminal API).
 
@@ -334,6 +334,23 @@ STATIC_EXPORT=1 npm run build # the same static build GitHub Pages serves
 - **Twice-daily refresh.** Calls from the last 7 days are still open and count by their 24h result until day 7.
 - **Devnet anchoring.** The snapshot memo is on devnet, which proves the mechanism but is not permanent storage.
 - **Not financial advice.** Grades describe past, measured outcomes of public posts. They do not predict future calls.
+
+## Business model
+
+Grades stay free for everyone. That is what makes them useful and what makes them trusted. Money comes from the tools around the same data. Nothing is on sale yet: the [Pro page](https://sannydermawan.github.io/Shillboard/pro/) is a waitlist and takes no payment.
+
+| Plan | Who pays | Why they pay | Planned price |
+|---|---|---|---|
+| Free | Everyone | Leaderboard, report cards, compare, JSON API, on-chain verification | $0 |
+| Trader | People who follow many call channels | An alert the moment a followed channel posts, with its grade and past results attached | $9 / month |
+| Verified channel | Channel owners | A badge that proves the channel is theirs, an embeddable live grade card and a monthly report. The badge never changes the grade | $29 / month |
+| Data API | Trading bots, wallets, launchpads, research desks | Webhooks, full history and a commercial licence to show caller reputation next to a buy button | from $199 / month |
+
+**Why this can work.** The expensive step, reading channels and matching every call to on-chain prices, is done once in the pipeline. Each buyer gets a different view of the same dataset. The site is static and the pipeline runs on GitHub Actions, so the main running cost is the CoinGecko API plan.
+
+**Rough numbers (assumptions, not traction).** 1,000 Trader subscribers at $9, 100 verified channels at $29 and 10 API customers at $199 would bring about $13,890 a month. Shillboard has no paying users today; the table only shows the scale at which it pays for itself.
+
+**What we will not sell.** A better grade, a hidden call or a removed bad call. Every leaderboard is hashed and anchored on Solana, so a quiet edit after a payment would be visible.
 
 ## Roadmap
 
