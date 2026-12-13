@@ -1,0 +1,30 @@
+{
+  "address": "EssJ1Y8hNk8S9LGvjmJouh7Zh3EACtCkz6v6hw6Mpump",
+  "kind": "token",
+  "mint": "EssJ1Y8hNk8S9LGvjmJouh7Zh3EACtCkz6v6hw6Mpump",
+  "meta": {
+    "address": "EssJ1Y8hNk8S9LGvjmJouh7Zh3EACtCkz6v6hw6Mpump",
+    "name": "Generational Bottom",
+    "symbol": "Bottom",
+    "imageUrl": "https://assets.geckoterminal.com/9cngy72j418suo61ovam7xlmk8d2"
+  },
+  "pools": [
+    {
+      "address": "3pgecWA8t7DUqyE4wLYs1V5bta3MALm7zo9QoBDKyZiJ",
+      "dex": "meteora-damm-v2",
+      "name": "Bottom / SOL",
+      "reserveUsd": 4.6583,
+      "baseTokenAddress": "EssJ1Y8hNk8S9LGvjmJouh7Zh3EACtCkz6v6hw6Mpump",
+      "createdAt": "2026-11-19T10:07:35Z"
+    },
+    {
+      "address": "8Qu4GYUQkGQPT7VR1PqqSJE8vninBwK59hcJuuoQTQYF",
+      "dex": "pump-fun",
+      "name": "Bottom / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EssJ1Y8hNk8S9LGvjmJouh7Zh3EACtCkz6v6hw6Mpump",
+      "createdAt": "2026-11-19T09:58:48Z"
+    }
+  ],
+  "checkedAt": 1797145972
+}

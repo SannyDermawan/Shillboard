@@ -1,0 +1,30 @@
+{
+  "address": "142AQ5FBhyRjffCnhmTtySqMXLKi47MwtjL164mXpump",
+  "kind": "token",
+  "mint": "142AQ5FBhyRjffCnhmTtySqMXLKi47MwtjL164mXpump",
+  "meta": {
+    "address": "142AQ5FBhyRjffCnhmTtySqMXLKi47MwtjL164mXpump",
+    "name": "Cash Inu",
+    "symbol": "CASHINU",
+    "imageUrl": "https://assets.geckoterminal.com/mnhefwatyz2oirjr8dc2vy44nwqb"
+  },
+  "pools": [
+    {
+      "address": "CRW36u9WPf7WGXnpopuuhLALhWsKGYPMPRKkAyvZCzXf",
+      "dex": "pump-fun",
+      "name": "CASHINU / USDC",
+      "reserveUsd": 3226.6957,
+      "baseTokenAddress": "142AQ5FBhyRjffCnhmTtySqMXLKi47MwtjL164mXpump",
+      "createdAt": "2026-11-16T14:56:23Z"
+    },
+    {
+      "address": "9YNKHALcuhQDiem4ahbKrdu2vBHwJeefNE9CU7qVWEuA",
+      "dex": "meteora-damm-v2",
+      "name": "CASHINU / SOL",
+      "reserveUsd": 1.45022007605494e-7,
+      "baseTokenAddress": "142AQ5FBhyRjffCnhmTtySqMXLKi47MwtjL164mXpump",
+      "createdAt": "2026-11-16T15:02:28Z"
+    }
+  ],
+  "checkedAt": 1797145972
+}

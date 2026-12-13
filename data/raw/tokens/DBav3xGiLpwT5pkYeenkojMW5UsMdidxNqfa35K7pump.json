@@ -1,0 +1,30 @@
+{
+  "address": "DBav3xGiLpwT5pkYeenkojMW5UsMdidxNqfa35K7pump",
+  "kind": "token",
+  "mint": "DBav3xGiLpwT5pkYeenkojMW5UsMdidxNqfa35K7pump",
+  "meta": {
+    "address": "DBav3xGiLpwT5pkYeenkojMW5UsMdidxNqfa35K7pump",
+    "name": "Mimikyu",
+    "symbol": "Mimikyu",
+    "imageUrl": "https://assets.geckoterminal.com/ulbud6v32m69bkfagbjybk0c415p"
+  },
+  "pools": [
+    {
+      "address": "7MTMPXyBStDdX4WyC1EXVA7vAeRPRLRC189xpmt4GAwS",
+      "dex": "pump-fun",
+      "name": "Mimikyu / CARDS",
+      "reserveUsd": 2424.6099,
+      "baseTokenAddress": "DBav3xGiLpwT5pkYeenkojMW5UsMdidxNqfa35K7pump",
+      "createdAt": "2026-10-13T14:23:02Z"
+    },
+    {
+      "address": "H6de5XhSLgZMMQMGVnmVNjg93AaxFgf12ktq5UXBLVDw",
+      "dex": "meteora-damm-v2",
+      "name": "Mimikyu / SOL",
+      "reserveUsd": 0.00000200208169583966,
+      "baseTokenAddress": "DBav3xGiLpwT5pkYeenkojMW5UsMdidxNqfa35K7pump",
+      "createdAt": "2026-11-16T13:14:00Z"
+    }
+  ],
+  "checkedAt": 1797145972
+}

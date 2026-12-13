@@ -10,20 +10,20 @@
   },
   "pools": [
     {
-      "address": "H4jeJ9wfQ69Yw2rok28Fhnj9MHPKUts4AZbKifKN8XKm",
-      "dex": "pumpswap",
-      "name": "LMSM / SOL",
-      "reserveUsd": 2784.2104,
-      "baseTokenAddress": "8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump",
-      "createdAt": "2026-12-01T00:53:14Z"
-    },
-    {
       "address": "EHYoayJCoGKwfDTyCxYpLXE1utRGNTChWurV7GEARnkr",
       "dex": "pump-fun",
       "name": "KIMCHI / LMSM",
       "reserveUsd": 2202.4306,
       "baseTokenAddress": "ArVFZwYeBUiLZ9NDFs3tR9KKfYbZK12EjrA1jwnbpump",
       "createdAt": "2026-12-01T00:58:16Z"
+    },
+    {
+      "address": "H4jeJ9wfQ69Yw2rok28Fhnj9MHPKUts4AZbKifKN8XKm",
+      "dex": "pumpswap",
+      "name": "LMSM / SOL",
+      "reserveUsd": 2062.8304,
+      "baseTokenAddress": "8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump",
+      "createdAt": "2026-12-01T00:53:14Z"
     },
     {
       "address": "A2yuBDte6ZbfoHtvwoEhZHfN6TRgPtsazk5UWjCX1sJF",
@@ -170,5 +170,5 @@
       "createdAt": "2026-12-01T04:26:31Z"
     }
   ],
-  "checkedAt": 1797094277
+  "checkedAt": 1797145972
 }

@@ -1,0 +1,30 @@
+{
+  "address": "HdhcScMaAsuAYpa8NjCoX51afQwYMTZ6eicCsJPpump",
+  "kind": "token",
+  "mint": "HdhcScMaAsuAYpa8NjCoX51afQwYMTZ6eicCsJPpump",
+  "meta": {
+    "address": "HdhcScMaAsuAYpa8NjCoX51afQwYMTZ6eicCsJPpump",
+    "name": "offrecord",
+    "symbol": "OFF",
+    "imageUrl": "https://assets.geckoterminal.com/c4uszi6sc9mfeu1qor1a8r9htybb"
+  },
+  "pools": [
+    {
+      "address": "8GxBJmmVF7L38hGmoSZbZD2GPXVFi9VHcPgiJQKnSk39",
+      "dex": "pump-fun",
+      "name": "OFF / ZEC",
+      "reserveUsd": 2567.4157,
+      "baseTokenAddress": "HdhcScMaAsuAYpa8NjCoX51afQwYMTZ6eicCsJPpump",
+      "createdAt": "2026-11-13T16:48:46Z"
+    },
+    {
+      "address": "7roT7Dz8fgaqSmbWKXCnNQ8bKc34i6yNgXgTTj65M6yv",
+      "dex": "meteora-damm-v2",
+      "name": "OFF / SOL",
+      "reserveUsd": 3.78651899075e-7,
+      "baseTokenAddress": "HdhcScMaAsuAYpa8NjCoX51afQwYMTZ6eicCsJPpump",
+      "createdAt": "2026-11-13T17:03:12Z"
+    }
+  ],
+  "checkedAt": 1797145972
+}

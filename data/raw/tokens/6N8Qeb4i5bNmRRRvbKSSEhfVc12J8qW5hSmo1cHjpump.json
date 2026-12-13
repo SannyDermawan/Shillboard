@@ -1,0 +1,30 @@
+{
+  "address": "6N8Qeb4i5bNmRRRvbKSSEhfVc12J8qW5hSmo1cHjpump",
+  "kind": "token",
+  "mint": "6N8Qeb4i5bNmRRRvbKSSEhfVc12J8qW5hSmo1cHjpump",
+  "meta": {
+    "address": "6N8Qeb4i5bNmRRRvbKSSEhfVc12J8qW5hSmo1cHjpump",
+    "name": "Real World Asses",
+    "symbol": "RWA",
+    "imageUrl": "https://assets.geckoterminal.com/ixvzz9hmxdtj4g6upjvnlnvlxhdh"
+  },
+  "pools": [
+    {
+      "address": "26FMJrqX1GqhMBaP45SExjLynR1KCvHayYc5JN2a8zbt",
+      "dex": "meteora-damm-v2",
+      "name": "RWA / SOL",
+      "reserveUsd": 6.82301915427891e-7,
+      "baseTokenAddress": "6N8Qeb4i5bNmRRRvbKSSEhfVc12J8qW5hSmo1cHjpump",
+      "createdAt": "2026-11-13T06:50:33Z"
+    },
+    {
+      "address": "73EPRKY7qNS8Qn6DbANsS84YmJX4xWB6g7pyvhC2DP4q",
+      "dex": "pump-fun",
+      "name": "RWA / OPNW",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6N8Qeb4i5bNmRRRvbKSSEhfVc12J8qW5hSmo1cHjpump",
+      "createdAt": "2026-11-13T06:46:56Z"
+    }
+  ],
+  "checkedAt": 1797145972
+}

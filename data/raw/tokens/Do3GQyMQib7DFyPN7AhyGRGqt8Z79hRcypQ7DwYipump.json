@@ -1,0 +1,38 @@
+{
+  "address": "Do3GQyMQib7DFyPN7AhyGRGqt8Z79hRcypQ7DwYipump",
+  "kind": "token",
+  "mint": "Do3GQyMQib7DFyPN7AhyGRGqt8Z79hRcypQ7DwYipump",
+  "meta": {
+    "address": "Do3GQyMQib7DFyPN7AhyGRGqt8Z79hRcypQ7DwYipump",
+    "name": "The Chud",
+    "symbol": "CHUD",
+    "imageUrl": "https://assets.geckoterminal.com/z82vlyt8g39e352cvt8q2ynyufik"
+  },
+  "pools": [
+    {
+      "address": "FyeuG6gDzsHd71EphtQccgzhSNRHyBawXuL74G2FmWas",
+      "dex": "pumpswap",
+      "name": "CHUD / PUMP",
+      "reserveUsd": 2093.8952,
+      "baseTokenAddress": "Do3GQyMQib7DFyPN7AhyGRGqt8Z79hRcypQ7DwYipump",
+      "createdAt": "2026-11-13T16:58:54Z"
+    },
+    {
+      "address": "99Uz983zBsFHXajhcAYvXMA7Wcw853NAqUnbQMikRa55",
+      "dex": "meteora-damm-v2",
+      "name": "CHUD / SOL",
+      "reserveUsd": 2.32132043452904e-7,
+      "baseTokenAddress": "Do3GQyMQib7DFyPN7AhyGRGqt8Z79hRcypQ7DwYipump",
+      "createdAt": "2026-11-13T17:00:31Z"
+    },
+    {
+      "address": "5WNNt97KTrs355SN3vtGH7Ft5x7Z62aR3VZfVUrymKvA",
+      "dex": "pump-fun",
+      "name": "CHUD / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Do3GQyMQib7DFyPN7AhyGRGqt8Z79hRcypQ7DwYipump",
+      "createdAt": "2026-11-13T16:57:15Z"
+    }
+  ],
+  "checkedAt": 1797145972
+}

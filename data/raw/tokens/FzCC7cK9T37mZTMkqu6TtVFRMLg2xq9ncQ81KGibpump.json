@@ -1,0 +1,30 @@
+{
+  "address": "FzCC7cK9T37mZTMkqu6TtVFRMLg2xq9ncQ81KGibpump",
+  "kind": "token",
+  "mint": "FzCC7cK9T37mZTMkqu6TtVFRMLg2xq9ncQ81KGibpump",
+  "meta": {
+    "address": "FzCC7cK9T37mZTMkqu6TtVFRMLg2xq9ncQ81KGibpump",
+    "name": "capytrade",
+    "symbol": "capytrade",
+    "imageUrl": "https://assets.geckoterminal.com/o3hsd0m5k3q0uvigtg9t04c5xbn0"
+  },
+  "pools": [
+    {
+      "address": "3N3QjqrQ1AM5VKSviScgrjYPg1GuS5XPtWcE46rfWYF5",
+      "dex": "pump-fun",
+      "name": "capytrade / PUMP",
+      "reserveUsd": 2049.3649,
+      "baseTokenAddress": "FzCC7cK9T37mZTMkqu6TtVFRMLg2xq9ncQ81KGibpump",
+      "createdAt": "2026-11-16T05:33:49Z"
+    },
+    {
+      "address": "vWeuFQs82F4jDm9NMUe9ydJsY7C3bzBu79YfEYEZ4VS",
+      "dex": "meteora-damm-v2",
+      "name": "capytrade / SOL",
+      "reserveUsd": 0.00000162843800399186,
+      "baseTokenAddress": "FzCC7cK9T37mZTMkqu6TtVFRMLg2xq9ncQ81KGibpump",
+      "createdAt": "2026-11-16T05:51:28Z"
+    }
+  ],
+  "checkedAt": 1797145972
+}

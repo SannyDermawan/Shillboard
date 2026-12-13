@@ -10,20 +10,20 @@
   },
   "pools": [
     {
+      "address": "6oKentYR4k1ShEsrXPVg8J1CqDnFRxChrPu9MrJwrdLy",
+      "dex": "pumpswap",
+      "name": "maxi / SOL",
+      "reserveUsd": 2048.3061,
+      "baseTokenAddress": "EBCpGdXuS34WZuX13thrku2KmuLSe3Tf2gMtMKndpump",
+      "createdAt": "2026-11-17T23:32:30Z"
+    },
+    {
       "address": "6XrBmim61vUtJi6eTRX4cj3xqPjT2NJVMBNuqbp7tdnK",
       "dex": "pump-fun",
       "name": "MAXBLOX / maxi",
       "reserveUsd": 2047.5906,
       "baseTokenAddress": "Jxbn51JT9BUryrgRU5eoVz51mVeSo3V6dfwBJ9Fpump",
       "createdAt": "2026-11-18T00:46:04Z"
-    },
-    {
-      "address": "6oKentYR4k1ShEsrXPVg8J1CqDnFRxChrPu9MrJwrdLy",
-      "dex": "pumpswap",
-      "name": "maxi / SOL",
-      "reserveUsd": 2040.9142,
-      "baseTokenAddress": "EBCpGdXuS34WZuX13thrku2KmuLSe3Tf2gMtMKndpump",
-      "createdAt": "2026-11-17T23:32:30Z"
     },
     {
       "address": "AVyZpT65KiwHean2t2xayw86d6Dy9BM1Ky2NteKzKi1f",
@@ -42,5 +42,5 @@
       "createdAt": "2026-11-17T23:13:37Z"
     }
   ],
-  "checkedAt": 1797094277
+  "checkedAt": 1797145972
 }

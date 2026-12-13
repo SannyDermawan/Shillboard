@@ -1,0 +1,30 @@
+{
+  "address": "7Uyko7dmpxh95vVqeoXeGjasVRXV31JEAqcN2jEkpump",
+  "kind": "token",
+  "mint": "7Uyko7dmpxh95vVqeoXeGjasVRXV31JEAqcN2jEkpump",
+  "meta": {
+    "address": "7Uyko7dmpxh95vVqeoXeGjasVRXV31JEAqcN2jEkpump",
+    "name": "AgentPaid",
+    "symbol": "AgentPaid",
+    "imageUrl": "https://assets.geckoterminal.com/qyefhuxvb2pnuq980o0d35e61bv3"
+  },
+  "pools": [
+    {
+      "address": "9Y1Wu28gUn43ZhesTZUrd4MEHo6V3CmsNmgpe2Gus6wC",
+      "dex": "meteora-damm-v2",
+      "name": "AgentPaid / SOL",
+      "reserveUsd": 6.51353828340448e-7,
+      "baseTokenAddress": "7Uyko7dmpxh95vVqeoXeGjasVRXV31JEAqcN2jEkpump",
+      "createdAt": "2026-11-16T23:51:50Z"
+    },
+    {
+      "address": "NwFC6kKh1aZntDh6jy1UdS1KAqgVmxXuk5b436of5y6",
+      "dex": "pump-fun",
+      "name": "AgentPaid / PAID",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7Uyko7dmpxh95vVqeoXeGjasVRXV31JEAqcN2jEkpump",
+      "createdAt": "2026-11-16T23:42:09Z"
+    }
+  ],
+  "checkedAt": 1797145972
+}

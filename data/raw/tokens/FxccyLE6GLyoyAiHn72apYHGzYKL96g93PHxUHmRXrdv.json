@@ -1,0 +1,38 @@
+{
+  "address": "FxccyLE6GLyoyAiHn72apYHGzYKL96g93PHxUHmRXrdv",
+  "kind": "token",
+  "mint": "FxccyLE6GLyoyAiHn72apYHGzYKL96g93PHxUHmRXrdv",
+  "meta": {
+    "address": "FxccyLE6GLyoyAiHn72apYHGzYKL96g93PHxUHmRXrdv",
+    "name": "Viceification",
+    "symbol": "VICE",
+    "imageUrl": "https://assets.geckoterminal.com/g427t431g2xbyssnwpuro0y946bh"
+  },
+  "pools": [
+    {
+      "address": "DxYiJXNnNyRXEz7K1jo9ZUhm1C7mx3MA8X5sDC4RAC5W",
+      "dex": "pump-fun",
+      "name": "VICE / TTWO",
+      "reserveUsd": 9553.8842,
+      "baseTokenAddress": "FxccyLE6GLyoyAiHn72apYHGzYKL96g93PHxUHmRXrdv",
+      "createdAt": "2026-11-16T18:01:51Z"
+    },
+    {
+      "address": "22mTju41U7TXNpGHujaToGJxaC5ghNzUJ6FY9vC9sGCV",
+      "dex": "meteora",
+      "name": "VICE / SOL",
+      "reserveUsd": 276.1615,
+      "baseTokenAddress": "FxccyLE6GLyoyAiHn72apYHGzYKL96g93PHxUHmRXrdv",
+      "createdAt": "2026-11-19T06:38:49Z"
+    },
+    {
+      "address": "4ZrgffoHW2qCW1p6Q1hBTHSKjpsk6uonmZuYXYFV1wVq",
+      "dex": "meteora-damm-v2",
+      "name": "VICE / SOL",
+      "reserveUsd": 7.29110935568014e-7,
+      "baseTokenAddress": "FxccyLE6GLyoyAiHn72apYHGzYKL96g93PHxUHmRXrdv",
+      "createdAt": "2026-11-16T18:21:38Z"
+    }
+  ],
+  "checkedAt": 1797145972
+}

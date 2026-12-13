@@ -1,0 +1,38 @@
+{
+  "address": "EcCpMnjc3wJQrCKSsyrzyJiXRwY6AZPLzSaWR2bPpump",
+  "kind": "token",
+  "mint": "EcCpMnjc3wJQrCKSsyrzyJiXRwY6AZPLzSaWR2bPpump",
+  "meta": {
+    "address": "EcCpMnjc3wJQrCKSsyrzyJiXRwY6AZPLzSaWR2bPpump",
+    "name": "GTAFICATION",
+    "symbol": "GTAFY",
+    "imageUrl": "https://assets.geckoterminal.com/v3fb6snr486sueld8w8ufbxvm09v"
+  },
+  "pools": [
+    {
+      "address": "CXdxJZUeHdfgznZft5X1aTwLHyRL17vk3ESsjqyxw7eg",
+      "dex": "meteora",
+      "name": "GTAFY / SOL",
+      "reserveUsd": 221.6864,
+      "baseTokenAddress": "EcCpMnjc3wJQrCKSsyrzyJiXRwY6AZPLzSaWR2bPpump",
+      "createdAt": "2026-11-15T04:55:37Z"
+    },
+    {
+      "address": "FFJwTQ2eGzrQ3c3C2nvJW5bX1BAKdWy3fzi31zp51urg",
+      "dex": "meteora-damm-v2",
+      "name": "GTAFY / SOL",
+      "reserveUsd": 0.0007312125902,
+      "baseTokenAddress": "EcCpMnjc3wJQrCKSsyrzyJiXRwY6AZPLzSaWR2bPpump",
+      "createdAt": "2026-11-15T05:39:56Z"
+    },
+    {
+      "address": "DNEey6PQMcwhp5KWHG9WP1CZBwQpNPe7aceDQxdDifqc",
+      "dex": "pump-fun",
+      "name": "GTAFY / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EcCpMnjc3wJQrCKSsyrzyJiXRwY6AZPLzSaWR2bPpump",
+      "createdAt": "2026-10-29T20:17:24Z"
+    }
+  ],
+  "checkedAt": 1797145972
+}

@@ -1,0 +1,38 @@
+{
+  "address": "GcysoPNXmmwgRRdQZB3SUcMQSnSCZ7KJrGmgUymBpump",
+  "kind": "token",
+  "mint": "GcysoPNXmmwgRRdQZB3SUcMQSnSCZ7KJrGmgUymBpump",
+  "meta": {
+    "address": "GcysoPNXmmwgRRdQZB3SUcMQSnSCZ7KJrGmgUymBpump",
+    "name": "Space Squirrel",
+    "symbol": "SNUT",
+    "imageUrl": "https://assets.geckoterminal.com/h0pfpkxcbx3bkgezhjtftgy0bh4n"
+  },
+  "pools": [
+    {
+      "address": "A7zx5F6t5Qmk9gWm2mpxVJSrNgNxRTWK9P4t7hquoRmV",
+      "dex": "pumpswap",
+      "name": "SNUT / SOL",
+      "reserveUsd": 1480.3064,
+      "baseTokenAddress": "GcysoPNXmmwgRRdQZB3SUcMQSnSCZ7KJrGmgUymBpump",
+      "createdAt": "2026-11-16T11:56:12Z"
+    },
+    {
+      "address": "AJGkvHC2wbDSToCGBEhKGwBvTD8FQti9XmKWiAmfALs3",
+      "dex": "meteora-damm-v2",
+      "name": "SNUT / SOL",
+      "reserveUsd": 4.95382109301088e-7,
+      "baseTokenAddress": "GcysoPNXmmwgRRdQZB3SUcMQSnSCZ7KJrGmgUymBpump",
+      "createdAt": "2026-11-16T11:56:12Z"
+    },
+    {
+      "address": "6dNdjPUu2SqVZ73EVkB56qJR9FZkgNqfyjbYqfwa6rjM",
+      "dex": "pump-fun",
+      "name": "SNUT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GcysoPNXmmwgRRdQZB3SUcMQSnSCZ7KJrGmgUymBpump",
+      "createdAt": "2026-11-16T11:50:42Z"
+    }
+  ],
+  "checkedAt": 1797145972
+}

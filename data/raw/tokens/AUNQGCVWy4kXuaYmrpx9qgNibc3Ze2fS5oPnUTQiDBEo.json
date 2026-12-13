@@ -13,23 +13,15 @@
       "address": "6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK",
       "dex": "pumpswap",
       "name": "FAUCAT / SOL",
-      "reserveUsd": 26819.7044,
+      "reserveUsd": 20960.5555,
       "baseTokenAddress": "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo",
       "createdAt": "2026-12-12T16:03:15Z"
-    },
-    {
-      "address": "2LRf46ckrEdRxKXm3GAwkEgtQEUM4YCqbo8JRGQUjfzw",
-      "dex": "pump-fun",
-      "name": "FAUDOG / FAUCAT",
-      "reserveUsd": 4281.1429,
-      "baseTokenAddress": "rceRYMWDKcxoLiKF8D8a4rc8xK7ZB6pPNRJZTACpump",
-      "createdAt": "2026-12-12T16:06:01Z"
     },
     {
       "address": "4p3Y34wvZ6X3mLfdRqBQhFmv99QQYXwkMoG16CRWifJ8",
       "dex": "meteora",
       "name": "FAUCAT / SOL",
-      "reserveUsd": 4252.1604,
+      "reserveUsd": 3933.8246,
       "baseTokenAddress": "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo",
       "createdAt": "2026-12-12T16:12:28Z"
     },
@@ -37,50 +29,146 @@
       "address": "5c7EVoVqVbHVCDkx3JpiZd471y6y8455X9bhgBMRxS2Q",
       "dex": "pump-fun",
       "name": "[invalid] / FAUCAT",
-      "reserveUsd": 2760.6684,
+      "reserveUsd": 2768.5027,
       "baseTokenAddress": "PdKE7DupLdadcMy8qiog2ZRgKqAiuxhKFfqPMHg2XTy",
       "createdAt": "2026-12-12T16:01:01Z"
     },
     {
-      "address": "CUgJJYGRkPmAFuLBhfdyKG2cAj75qDUEjmFEvWCTgBYk",
+      "address": "2LRf46ckrEdRxKXm3GAwkEgtQEUM4YCqbo8JRGQUjfzw",
       "dex": "pump-fun",
-      "name": "Drip / FAUCAT",
-      "reserveUsd": 970.2034,
-      "baseTokenAddress": "AdtT8hbB3pCc369vBpENuyRjJwvYJxVUVYRV7Lrgpump",
-      "createdAt": "2026-12-12T17:14:41Z"
+      "name": "FAUDOG / FAUCAT",
+      "reserveUsd": 2745.6973,
+      "baseTokenAddress": "rceRYMWDKcxoLiKF8D8a4rc8xK7ZB6pPNRJZTACpump",
+      "createdAt": "2026-12-12T16:06:01Z"
     },
     {
       "address": "6c3aADbbq8bdivNhQxUJCu6KSUTCTjtWgpeErmVGFY2f",
       "dex": "pump-fun",
       "name": "Inuvestor / FAUCAT",
-      "reserveUsd": 632.1751,
+      "reserveUsd": 1211.0294,
       "baseTokenAddress": "2ZSgbx3P9fEGz6Siqy7Znst3G4cFrASmhPxduim9pump",
       "createdAt": "2026-12-12T16:40:25Z"
     },
     {
-      "address": "DxCd7pzymj1trXuK4ji3Dao2a6ESbBb9CseLYqyVqujJ",
-      "dex": "meteora-dlmm-pro",
+      "address": "CUgJJYGRkPmAFuLBhfdyKG2cAj75qDUEjmFEvWCTgBYk",
+      "dex": "pump-fun",
+      "name": "Drip / FAUCAT",
+      "reserveUsd": 1047.7765,
+      "baseTokenAddress": "AdtT8hbB3pCc369vBpENuyRjJwvYJxVUVYRV7Lrgpump",
+      "createdAt": "2026-12-12T17:14:41Z"
+    },
+    {
+      "address": "8TJFdNwK3pH6EvnkrYoHU4rHN4Yq4qfRXZaiFnPE63xS",
+      "dex": "pump-fun",
+      "name": "Drip / FAUCAT",
+      "reserveUsd": 973.7078,
+      "baseTokenAddress": "6aKRoC3SaeDV8jbJUc1UWz69tzam8eUqSjsxXHiJqy4Y",
+      "createdAt": "2026-12-12T17:38:09Z"
+    },
+    {
+      "address": "5isdgLy7ynzW11DbjGEP5JZ8iaFU4zQ2eqzDuizvToDw",
+      "dex": "pump-fun",
+      "name": "QC / FAUCAT",
+      "reserveUsd": 973.5159,
+      "baseTokenAddress": "Heeedv6oWDZcUhqoQash2cgUpsr9fCkNoHfphY9Wpump",
+      "createdAt": "2026-12-12T18:34:04Z"
+    },
+    {
+      "address": "HmstaGnhTFiXFDG1H2D53yQxLNrpt5MHmBn4SDZjj8G9",
+      "dex": "pump-fun",
+      "name": "PUMPCAT / FAUCAT",
+      "reserveUsd": 963.6152,
+      "baseTokenAddress": "2NtKANwjftk6cFtgua9kKRhv39ShGHm6mAmSfG5mpump",
+      "createdAt": "2026-12-12T18:32:00Z"
+    },
+    {
+      "address": "EaYGEzzM9afoMX8JUsoWr1YxLj2tNbz2HEjU894C87it",
+      "dex": "pump-fun",
+      "name": "FEECAT / FAUCAT",
+      "reserveUsd": 961.1874,
+      "baseTokenAddress": "ijhydqswsdTvEuBmn3wBhBXsNNoUZCA2UunZCkjpump",
+      "createdAt": "2026-12-12T18:28:09Z"
+    },
+    {
+      "address": "DosS1PJjdn1C3W1RUZQkn2Tjf1PzDYv9y3qNWgYtaea3",
+      "dex": "pump-fun",
+      "name": "PumpInu / FAUCAT",
+      "reserveUsd": 861.55,
+      "baseTokenAddress": "BWS4mD5ns7wz4QxeN1BJTSZqBm1hKjQM8KoC3qAtpump",
+      "createdAt": "2026-12-12T18:16:19Z"
+    },
+    {
+      "address": "5NKq4VwqcfVpemYyabzGdsKFyXFq4uvnPLwgKy1RDLKX",
+      "dex": "pump-fun",
+      "name": "Drip / FAUCAT",
+      "reserveUsd": 819.4453,
+      "baseTokenAddress": "6kPzxWsUYYzcttTw4E6j9aFs4DZgggHCPZ5MVyVYkt5j",
+      "createdAt": "2026-12-12T17:39:10Z"
+    },
+    {
+      "address": "96Vi3QooTS7V2tQZ1RHGu6p7bByXFJVboWjppDj824zJ",
+      "dex": "pump-fun",
+      "name": "WAP / FAUCAT",
+      "reserveUsd": 608.184,
+      "baseTokenAddress": "7SkFgCWGA7FUV73V4C83u1YFeX9gYyWJpF4QoSShpump",
+      "createdAt": "2026-12-12T20:01:20Z"
+    },
+    {
+      "address": "Eo7vptnSMMfvqbsPKjd7dmK775cdJafWM2iSe9uX9LpU",
+      "dex": "pump-fun",
+      "name": "FSCAT / FAUCAT",
+      "reserveUsd": 316.7371,
+      "baseTokenAddress": "AazDUPLwvxxn7PwTC9Q7wMhYcqPfbrCCeKfcRqgzpump",
+      "createdAt": "2026-12-12T18:10:58Z"
+    },
+    {
+      "address": "6a147kHpYN8nKa2KC54m4e4K9P6Dh6hdwnY3aExg5VcA",
+      "dex": "meteora-damm-v2",
       "name": "FAUCAT / SOL",
-      "reserveUsd": 260.054,
+      "reserveUsd": 290.8865,
       "baseTokenAddress": "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo",
-      "createdAt": "2026-12-12T16:24:15Z"
+      "createdAt": "2026-12-12T17:34:41Z"
     },
     {
       "address": "6xoGMiDRVFSuMKRQTZwgEGWiCcCj5pRwDrAkMJ3sNPRJ",
       "dex": "meteora",
       "name": "FAUCAT / USDC",
-      "reserveUsd": 60.1058,
+      "reserveUsd": 60.2955,
       "baseTokenAddress": "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo",
       "createdAt": "2026-12-12T16:22:07Z"
     },
     {
-      "address": "131eZEucRDigTLC8Da1dPXG4gZjAQev4iTJnswVeMjxo",
-      "dex": "pump-fun",
+      "address": "DxCd7pzymj1trXuK4ji3Dao2a6ESbBb9CseLYqyVqujJ",
+      "dex": "meteora-dlmm-pro",
       "name": "FAUCAT / SOL",
-      "reserveUsd": 0,
+      "reserveUsd": 57.2656,
       "baseTokenAddress": "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo",
-      "createdAt": "2026-12-12T15:54:01Z"
+      "createdAt": "2026-12-12T16:24:15Z"
+    },
+    {
+      "address": "okubuvZUrHZs47qrbGG87Km6rt8DPg2pCnHdsX4Aa6D",
+      "dex": "meteora",
+      "name": "FAUCAT / SOL",
+      "reserveUsd": 22.9213,
+      "baseTokenAddress": "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo",
+      "createdAt": "2026-12-12T17:27:20Z"
+    },
+    {
+      "address": "7UeoYXsAgF7uWaLLFtLtpY4NcAhcs8BBDetHismLAVb7",
+      "dex": "meteora-dlmm-pro",
+      "name": "FAUCAT / SOL",
+      "reserveUsd": 1.6503,
+      "baseTokenAddress": "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo",
+      "createdAt": "2026-12-12T18:15:52Z"
+    },
+    {
+      "address": "EhYYVLD2BaB7hw5dmfFLkTVFifhQTfLEauC9RhYWai6L",
+      "dex": "meteora-dlmm-pro",
+      "name": "FAUCAT / SOL",
+      "reserveUsd": 0.5742,
+      "baseTokenAddress": "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo",
+      "createdAt": "2026-12-13T04:21:44Z"
     }
   ],
-  "checkedAt": 1797094277
+  "checkedAt": 1797145972
 }
