@@ -87,10 +87,10 @@ export default function Home() {
     <>
       <section className="relative isolate -mt-[108px] flex min-h-[100svh] flex-col overflow-hidden md:-mt-[63px]">
         <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
-          <div className="absolute inset-0 opacity-75 max-sm:opacity-50">
+          <div className="absolute inset-0 opacity-90 max-sm:opacity-60">
             <HeroScene items={scene} />
           </div>
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_48%_42%_at_50%_50%,#0a0a0a_25%,#0a0a0ad9_55%,#0a0a0a73_100%)] max-sm:bg-[radial-gradient(ellipse_85%_38%_at_50%_50%,#0a0a0a_30%,#0a0a0ae6_60%,#0a0a0a99_100%)]" />
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_48%_42%_at_50%_50%,#0a0a0a_25%,#0a0a0ac7_55%,#0a0a0a59_100%)] max-sm:bg-[radial-gradient(ellipse_85%_38%_at_50%_50%,#0a0a0a_30%,#0a0a0ae6_60%,#0a0a0a99_100%)]" />
           <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-bg to-transparent" />
           <div className="absolute inset-x-0 bottom-0 h-56 bg-gradient-to-t from-bg via-bg/80 to-transparent" />
         </div>

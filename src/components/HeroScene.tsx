@@ -68,7 +68,7 @@ export function HeroScene({ items }: { items: SceneItem[] }) {
           const list = Array.from({ length: per }, (_, k) => items[(c + k * cols) % items.length]);
           return (
             <div key={c} className={`flex-1 overflow-hidden ${c % 2 ? "pt-24" : ""}`}>
-              <div className="scene-col flex flex-col gap-4 max-sm:gap-3" style={{ animationDuration: `${70 + (c % 3) * 18}s`, animationDirection: c % 2 ? "reverse" : "normal" }}>
+              <div className="scene-col flex flex-col gap-4 max-sm:gap-3" style={{ animationDuration: `${36 + (c % 3) * 9}s`, animationDirection: c % 2 ? "reverse" : "normal" }}>
                 {[...list, ...list].map((it, k) => (
                   <Post key={`${c}-${k}`} it={it} i={k + c} />
                 ))}

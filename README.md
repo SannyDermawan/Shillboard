@@ -1,103 +1,355 @@
-# Shillboard
+<div align="center">
+  <img src="docs/readme/logo.svg" alt="Shillboard" width="96">
+  <br><br>
+  <h1>Shillboard</h1>
+  <p><strong>Every Solana Telegram caller gets a grade.</strong></p>
+  <p>Shillboard logs every token that public Telegram call channels post, checks the price 1 hour, 24 hours and 7 days later with CoinGecko on-chain data, keeps the tokens that died, and gives each caller an A to F report card anchored on Solana.</p>
+  <p>
+    <a href="https://sannydermawan.github.io/Shillboard"><strong>Live App</strong></a>
+    &nbsp;|&nbsp;
+    <a href="https://sannydermawan.github.io/Shillboard/leaderboard"><strong>Leaderboard</strong></a>
+    &nbsp;|&nbsp;
+    <a href="docs/METHODOLOGY.md"><strong>Methodology</strong></a>
+    &nbsp;|&nbsp;
+    <a href="https://sannydermawan.github.io/Shillboard/verify"><strong>Verify</strong></a>
+    &nbsp;|&nbsp;
+    <a href="https://sannydermawan.github.io/Shillboard/api-docs"><strong>API</strong></a>
+    &nbsp;|&nbsp;
+    <a href="data/public/audit.json"><strong>Audit</strong></a>
+    &nbsp;|&nbsp;
+    <a href="src/lib/scoring/"><strong>Source</strong></a>
+  </p>
+  <p>
+    <a href="https://www.coingecko.com/en/api"><img alt="CoinGecko on-chain API" src="https://img.shields.io/badge/CoinGecko_On--chain_API-8DC63F?style=for-the-badge&logoColor=111111"></a>
+    <a href="https://explorer.solana.com/?cluster=devnet"><img alt="Solana devnet" src="https://img.shields.io/badge/Solana_Devnet-000000?style=for-the-badge&logo=solana&logoColor=14F195"></a>
+    <a href="https://nextjs.org/"><img alt="Next.js 16" src="https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"></a>
+    <a href="https://www.typescriptlang.org/"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"></a>
+    <a href="https://vitest.dev/"><img alt="Vitest, 32 tests" src="https://img.shields.io/badge/Vitest_32_tests-6E9F18?style=for-the-badge&logo=vitest&logoColor=white"></a>
+    <a href=".github/workflows/"><img alt="Refreshed twice a day" src="https://img.shields.io/badge/Refreshed_twice_a_day-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"></a>
+    <a href="data/public/audit.json"><img alt="Audit 20 of 20 match" src="https://img.shields.io/badge/Audit-20%2F20_match-22C55E?style=for-the-badge"></a>
+  </p>
+</div>
 
-**Every Solana Telegram caller gets a grade.**
+<img src="docs/readme/landing.png" alt="Shillboard landing page: a wall of real calls, each stamped with its caller's grade, behind the headline Every caller gets a grade" width="100%">
 
-Public Telegram "call" channels post token addresses all day. Followers buy, and nobody keeps score: the winners get screenshotted, the losers get deleted, and the tokens that died disappear. Shillboard keeps the score. It logs every token a public channel calls, checks the price 1 hour, 24 hours and 7 days later with CoinGecko on-chain data, keeps the dead tokens in the sample, and gives each caller an A to F report card. Every leaderboard is anchored on Solana so nobody, including us, can quietly change a grade later.
+<img src="docs/readme/hero.gif" alt="Animated hero: columns of real public calls scroll past, each stamped with the caller's A to F grade" width="100%">
 
-Built for the Long Tail hackathon (CoinGecko × Superteam), Analytics, Data & Media track.
+| Real data | Checked twice | Tamper-evident |
+|---|---|---|
+| **2,161 calls** from **37** public Solana call channels, **1,980** priced with CoinGecko on-chain minute candles, dead tokens included | An [independent audit](data/public/audit.json) re-fetches 20 random calls with no cache: **20 of 20 match**. Plus [32 tests](#tests) for the parser, the scoring and the Solana code | Every leaderboard is hashed into a Merkle root and written to a **Solana devnet memo**. The [Verify page](https://sannydermawan.github.io/Shillboard/verify) recomputes it in your browser |
 
-| Landing | Leaderboard |
+Public Telegram "call" channels post token addresses all day, and tens of thousands of people buy what they post. Nobody keeps score: the winners get screenshotted, the losers get deleted, and the tokens that died disappear. **Shillboard keeps the score.** It reads only public channels, prices every call at fixed checkpoints from the token's own pool, and turns each caller's last 30 days into one grade with the three numbers behind it.
+
+**Data status.** The pipeline runs in GitHub Actions at **01:17 and 13:17 UTC**, commits the new data and redeploys the site. The current dataset covers 45 days of history, 1,524 distinct tokens and **19 graded callers** (a grade needs at least 20 scored calls in 30 days). Across every scored call, the **median 24-hour return is −58.2%** and **74% of called tokens were dead by day 7**.
+
+**Deployment record:**
+
+| Field | Value |
 |---|---|
-| ![Landing](docs/screenshots/home.png) | ![Leaderboard](docs/screenshots/lb.png) |
-| **Caller report card** | **Call detail** |
-| ![Caller](docs/screenshots/caller.png) | ![Call](docs/screenshots/call.png) |
+| Live app | https://sannydermawan.github.io/Shillboard (static export on GitHub Pages) |
+| Data refresh | [`pipeline.yml`](.github/workflows/pipeline.yml) twice a day, then [`audit.yml`](.github/workflows/audit.yml) and [`pages.yml`](.github/workflows/pages.yml) |
+| Market data | CoinGecko on-chain API (server-side only, cached), with the keyless GeckoTerminal API as fallback |
+| Methodology version | `1.0.0`, see [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) |
+| Latest snapshot root | `b11716aa3819a1e0d65208cdd37e38aaabb2a62014a8a7eb8480baa9fad6ac5b` (19 leaves) |
+| Snapshot network | Solana **devnet**, Memo program |
+| Snapshot signer | [`2MXCCjs7C9oRJz9cKZb9GsgM9ncUWaDW6HdJtjLtYzyx`](https://explorer.solana.com/address/2MXCCjs7C9oRJz9cKZb9GsgM9ncUWaDW6HdJtjLtYzyx?cluster=devnet), a throwaway devnet key that lives only in the Actions cache |
+| Audit | 20 random calls re-fetched from GeckoTerminal with no cache, tolerance 0.5% on entry price and 1 point on the 24h return: **20 / 20 match** |
+| Public API | Static JSON with open CORS: `/api/v1/leaderboard`, `/callers/{channel}`, `/calls/{slug}`, `/snapshot`, `/meta` |
+| Hackathon | Long Tail (CoinGecko × Superteam), Analytics, Data & Media track |
 
-Past performance, not financial advice. Shillboard shows measured outcomes of public posts. It does not judge intent.
+---
 
-## What it does
+## The problem
 
-- **Leaderboard** of public Solana call channels, ranked by score over 30 days, with search, grade filters, 7D/30D view and sortable columns.
-- **Caller report card**: grade, the three metrics behind it, how the caller compares with the median caller, outcome split, return histogram, timeline, best and worst calls, and every call in a table.
-- **Call detail**: the original public message, the token's price chart around the call with the 1h, 24h and 7d checkpoints marked, entry price, peak, liquidity, outcome and the exact CoinGecko requests used.
-- **Methodology** with a live grade calculator, **Audit** of 20 random calls recomputed independently, **Verify** page that recomputes the on-chain Merkle root in your browser, and a free **JSON API**.
+Solana memecoin trading runs on Telegram. Call channels with tens of thousands of subscribers post a contract address, and followers buy within minutes. Choosing which channel to follow is mostly guesswork.
+
+- **Only the wins are shown.** Channels repost their best calls. The calls that went to zero are deleted or never mentioned again.
+- **Dead tokens vanish from the record.** A token whose pool was drained has no price page anymore, so it quietly drops out of any track record.
+- **Peaks are not returns.** "Up 40x" usually means the highest candle, which almost nobody sold at.
+- **There is no shared yardstick.** Every channel measures itself with its own rules, at its own times, from its own screenshots.
+- **Records can be rewritten.** Even an honest tracker could change a number later, and nobody would know.
+
+## The solution
+
+| Problem | How Shillboard handles it |
+|---|---|
+| Only the wins are shown | Every message with a valid Solana token address counts as a call, read from the channel's public page. Repeat calls of the same token within 7 days count once |
+| Dead tokens vanish | A token is **dead** when, at day 7, its liquidity is under $10k or its last 48 hours of volume is under $1k. Dead tokens stay in every metric |
+| Peaks are not returns | The entry price is the close of the first 1-minute candle after the post. Returns are measured at exactly 1h, 24h and 7d. The peak is shown, labelled "peak, not achievable" |
+| No shared yardstick | One published formula for everyone, one data source, the same checkpoints for every caller |
+| Records can be rewritten | Each refresh is hashed into a Merkle root and written to a Solana memo. `/verify` recomputes it in the browser and shows a proof for any caller |
+| Fairness to channels | Numbers only, never labels about people. "Past performance, not financial advice" on every page with a grade, and a [correction request](https://github.com/SannyDermawan/Shillboard/issues/new?template=correction.yml) form for channel owners |
+
+## Why Shillboard
+
+- **Built on the long tail.** Most called tokens are hours old and have no CoinGecko coin page. Shillboard prices them from their own pools through the CoinGecko on-chain API, minute by minute.
+- **Honest by construction.** Dead tokens are kept, peaks are not counted as returns, and a grade needs at least 20 scored calls, so one lucky call cannot make an A.
+- **Explainable.** Every grade shows the three numbers behind it. Every call page shows the chart, the checkpoints and the exact CoinGecko requests behind its numbers.
+- **Checked from outside.** A separate audit job re-derives 20 random calls from another source with no cache, and the result is published.
+- **Verifiable.** The snapshot root on Solana lets anyone check that today's grades are the ones that were published.
+- **Open data.** Every number on the site is also a JSON file anyone can use.
+
+## Built during the hackathon
+
+Shillboard was built from scratch during the Long Tail hackathon. The first commit is from 12 December 2026, and the full history is in this repo. The design research and each design round's similarity score are in [`docs/DESIGN-RESEARCH.md`](docs/DESIGN-RESEARCH.md) and [`docs/DESIGN-SCORES.md`](docs/DESIGN-SCORES.md).
+
+---
+
+## 60-second tour
+
+1. **Look up a caller.** Type a channel name on the landing page or press <kbd>/</kbd> anywhere. Trending callers show their median 24h return and grade.
+2. **Read the leaderboard.** Every tracked channel, ranked by score over 30 days, with grade filters, a 7D/30D switch and sortable columns.
+3. **Open a report card.** The grade, the three metrics behind it, how the caller compares with the median caller, the outcome split, a return histogram, the best and worst calls, and every call in a table.
+4. **Open a call.** The original public message, the price chart around the post with the 1h, 24h and 7d checkpoints, entry price, peak, liquidity and outcome.
+5. **Verify.** Recompute the Merkle root in your browser and see the proof for any caller.
+
+| Leaderboard | Caller report card |
+|---|---|
+| <img src="docs/readme/leaderboard.png" alt="Leaderboard of public Solana call channels ranked by 30-day score" width="100%"> | <img src="docs/readme/caller.png" alt="Caller report card with a B grade and the three metrics behind it" width="100%"> |
+| Ranked by score over 30 days. Callers with fewer than 20 scored calls are listed without a grade. | The grade, the three metrics behind it and how the caller compares with the median caller. |
+
+| Call detail | Verify on Solana |
+|---|---|
+| <img src="docs/readme/call.png" alt="Call detail page with the price chart and the 1h, 24h and 7d checkpoints" width="100%"> | <img src="docs/readme/verify.png" alt="Verify page that recomputes the Merkle root in the browser" width="100%"> |
+| Entry price from the first 1-minute candle after the post, and exact prices at each checkpoint. | The root is rebuilt from the published leaderboard and compared with the snapshot. |
+
+| Methodology |
+|---|
+| <img src="docs/readme/methodology.png" alt="Methodology page with a live grade calculator" width="100%"> |
+| Every rule in plain words, with a live grade calculator. |
+
+### Proof
+
+| Check | Result |
+|---|---|
+| Independent audit, 20 random calls, GeckoTerminal public API, no cache | [**20 / 20 match**](data/public/audit.json) (seed `20261212`) |
+| Merkle root of the current leaderboard | `b11716aa…6ac5b`, computed by [`src/lib/merkle.ts`](src/lib/merkle.ts) and again by `/verify` in the browser |
+| Solana devnet memo | Published automatically after each refresh once the signer holds devnet SOL. The transaction is then linked from `/verify` and [`data/public/snapshot.json`](data/public/snapshot.json) |
+
+All Solana activity uses devnet and a throwaway key. No mainnet transaction is ever sent.
+
+---
+
+## How a refresh works
+
+```mermaid
+sequenceDiagram
+    participant GH as GitHub Actions (01:17, 13:17 UTC)
+    participant TG as t.me/s (public channels)
+    participant P as Pipeline (scripts/pipeline.ts)
+    participant CG as CoinGecko on-chain API
+    participant S as Solana devnet
+    participant W as Website (GitHub Pages)
+
+    GH->>P: run
+    loop each tracked channel
+        P->>TG: read new public posts (1 request / 2.1 s, cached)
+    end
+    P->>P: detect calls: valid base58 mint, dedupe within 7 days
+    loop each new call
+        P->>CG: token pools and token info
+        P->>CG: minute OHLCV around the post (entry, 1h, 24h, 7d)
+        P->>CG: hourly OHLCV (7-day path, peak, 48h volume)
+    end
+    P->>P: score calls, grade callers, write data/public/*.json
+    P->>P: Merkle root over one line per graded caller
+    P->>S: Memo transaction with the root (devnet only)
+    GH->>GH: audit job re-checks 20 random calls
+    GH->>W: static rebuild and deploy
+```
 
 ## How the grade works
 
-A call is a public message containing a valid Solana token address. Entry price P0 is the close of the first 1-minute candle within 10 minutes after the post, from the token's most liquid pool. Returns are measured at exactly 1h, 24h and 7d. A token **died** if, at day 7, liquidity is under $10k or its last 48h volume is under $1k. Dead tokens stay in every metric.
+A **call** is a public message containing a valid Solana token address. The entry price **P0** is the close of the first 1-minute candle within 10 minutes after the post, from the token's most liquid pool. Returns are measured at exactly **1h, 24h and 7d**.
 
 ```
-score = 0.4 × percentile(median 24h return) + 0.3 × %up after 7d + 0.3 × (100 − %died)
-A ≥ 80 · B ≥ 65 · C ≥ 50 · D ≥ 35 · F below 35   (needs ≥ 20 scored calls in 30 days)
+score = 0.4 × percentile(median 24h return)
+      + 0.3 × % of calls up after 7 days
+      + 0.3 × (100 − % of tokens that died)
+
+A ≥ 80 · B ≥ 65 · C ≥ 50 · D ≥ 35 · F below 35        (needs ≥ 20 scored calls in 30 days)
 ```
 
-Full rules: [docs/METHODOLOGY.md](docs/METHODOLOGY.md) and `/methodology` on the site. The code is in `src/lib/scoring/`.
+| Metric | Weight | Why |
+|---|---|---|
+| Median 24h return, as a percentile among callers | 40% | What a follower who bought the call typically had a day later. The median ignores one lucky moonshot |
+| Share of calls up after 7 days | 30% | Whether calls hold up past the first spike |
+| Share of tokens still alive at day 7 | 30% | Calling tokens that die is the most common way followers lose everything |
+
+Full rules and edge cases: [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) and `/methodology` on the site. The code is in [`src/lib/scoring/`](src/lib/scoring/).
 
 ## How the CoinGecko API is used
 
-All CoinGecko calls run server-side in the data pipeline (`scripts/lib/coingecko.ts`); the key never reaches the browser. Responses for closed time windows are cached, so a refresh only asks for what is new. The plan is detected automatically (Pro → Demo → keyless GeckoTerminal fallback).
+All CoinGecko calls run server-side in the pipeline ([`scripts/lib/coingecko.ts`](scripts/lib/coingecko.ts)); the key never reaches the browser. Responses for closed time windows are cached, so a refresh only asks for what is new. The plan is detected automatically (Pro, then Demo, then the keyless GeckoTerminal API).
 
 | Endpoint (on-chain API) | Used for |
 |---|---|
-| `GET /onchain/networks/solana/tokens/{address}/pools` | Find the token's most liquid pools (up to 3 are tried) and the liquidity at call time |
+| `GET /onchain/networks/solana/tokens/{address}/pools` | The token's most liquid pools (up to 3 are tried) and the liquidity at call time |
 | `GET /onchain/networks/solana/tokens/{address}` | Symbol, name and logo |
-| `GET /onchain/networks/solana/pools/{pool}` | Which side of the pool is the called token; current liquidity |
+| `GET /onchain/networks/solana/pools/{pool}` | Which side of the pool is the called token, and current liquidity |
 | `GET /onchain/networks/solana/pools/{pool}/ohlcv/minute` | Entry price P0 and the exact 1h, 24h and 7d prices (`before_timestamp`, `token=`, `currency=usd`) |
 | `GET /onchain/networks/solana/pools/{pool}/ohlcv/hour` | The 7-day price path, the peak, and 48h volume for the "died" test |
 
-Every call page lists the exact requests behind its numbers under "Data sources". The audit job (`scripts/audit.ts`) re-fetches 20 random calls through GeckoTerminal's free public API, with no cache, and compares.
+Every call page lists the exact requests behind its numbers under "Data sources".
 
 ## How Solana is used
 
 1. **The calls are Solana tokens.** Addresses are validated as base58 32-byte public keys and resolved through Solana pools on CoinGecko on-chain.
-2. **Every leaderboard is anchored on Solana devnet.** After each refresh, each graded caller becomes one line (`shillboard/v1|channel|grade|score|calls|median24h|%up7d|%died`). The lines are hashed into a SHA-256 Merkle tree (`src/lib/merkle.ts`) and the root is written in a **Memo program** transaction (`scripts/publish-snapshot.ts`). The transaction is hand-built and signed with Node's ed25519 (`scripts/lib/solana.ts`), and the RPC client refuses any URL that is not devnet. The signer is a throwaway devnet key created inside GitHub Actions and kept only in the Actions cache: it is never committed, printed or shared, and only its public address is published (`data/public/signer.json`).
-3. **Anyone can check it.** `/verify` recomputes the root in your browser, shows a Merkle proof for any caller, and links the transaction on Solana Explorer.
+2. **Every leaderboard is anchored on Solana devnet.** After each refresh, each graded caller becomes one line (`shillboard/v1|channel|grade|score|calls|median24h|%up7d|%died`). The lines are hashed into a SHA-256 Merkle tree ([`src/lib/merkle.ts`](src/lib/merkle.ts)) and the root is written in a **Memo program** transaction ([`scripts/publish-snapshot.ts`](scripts/publish-snapshot.ts)). The transaction is built by hand and signed with Node's ed25519 ([`scripts/lib/solana.ts`](scripts/lib/solana.ts)), and the RPC client refuses any URL that is not devnet.
+3. **Anyone can check it.** `/verify` recomputes the root in the browser, shows a Merkle proof for any caller and links the transaction on Solana Explorer.
+
+---
 
 ## Architecture
 
 ```
-GitHub Actions (twice a day)
-  scripts/pipeline.ts
-    1. read public channels via t.me/s/<channel>  (1 request / 2.1 s, cached)
-    2. detect calls (src/lib/scoring/detect.ts)
-    3. CoinGecko on-chain: pools, token info, minute + hour OHLCV (cached)
-    4. score every call, grade every caller (src/lib/scoring/)
-    5. write data/public/*.json + Merkle snapshot
-  scripts/publish-snapshot.ts → Solana devnet Memo
-  scripts/audit.ts → 20-call independent check
-        │ commits data/public
-        ▼
-Next.js 16 (static) reads data/public → pages + /api/v1 JSON
+┌────────────────────────────────────────┐        ┌──────────────────────────────┐
+│ GitHub Actions (twice a day)           │ ─────▶ │ t.me/s/<channel>             │
+│  pipeline.ts   read, detect, price,    │  read  │ public pages only, cached    │
+│                score, grade            │        └──────────────────────────────┘
+│  publish-snapshot.ts   Merkle → memo   │ ─────▶ ┌──────────────────────────────┐
+│  audit.ts      20-call outside check   │ price  │ CoinGecko on-chain API       │
+└──────────────┬──────────────┬──────────┘        │ (GeckoTerminal for the audit)│
+               │ commits      │ memo              └──────────────────────────────┘
+               ▼              ▼
+┌──────────────────────────┐  ┌──────────────────────────────┐
+│ data/public/*.json       │  │ Solana devnet, Memo program  │
+│ leaderboard, callers,    │  │ one root per refresh         │
+│ calls, snapshot, audit   │  └──────────────▲───────────────┘
+└──────────────┬───────────┘                 │ link + browser recompute
+               │ static build                │
+               ▼                             │
+┌────────────────────────────────────────────┴───┐
+│ Next.js 16 static site on GitHub Pages         │
+│ landing, leaderboard, report cards, calls,     │
+│ methodology, audit, verify, /api/v1 JSON       │
+└────────────────────────────────────────────────┘
 ```
 
-## Run it locally
+| Layer | Tech | Responsibility |
+|---|---|---|
+| Pipeline | Node.js, TypeScript, tsx, cheerio | Reads public channel pages, detects calls, fetches prices, scores and grades, writes the public JSON |
+| Scoring | TypeScript library ([`src/lib/scoring/`](src/lib/scoring/)) | Call detection, deduplication, returns at fixed checkpoints, the "died" test, percentiles and grades. Shared by the pipeline, the site and the tests |
+| Market data | CoinGecko on-chain API | Pools, token info, minute and hourly OHLCV. Key server-side only, responses cached |
+| Anchoring | Solana devnet, Memo program | SHA-256 Merkle root of each leaderboard, signed with a throwaway devnet key |
+| Website | Next.js 16, React 19, Tailwind v4, motion | Static pages generated from the data, plus the static JSON API |
+| Automation | GitHub Actions | Twice-daily refresh, audit, snapshot and deploy |
+
+**Secrets.** The CoinGecko key is a repository secret, used only inside Actions. The devnet signer is created inside Actions and kept only in the Actions cache: it is never committed, printed or shared, and only its public address is published ([`data/public/signer.json`](data/public/signer.json)). `.env` and any keypair are git-ignored.
+
+---
+
+## Testing guide for judges
+
+1. Open the [live app](https://sannydermawan.github.io/Shillboard) and search for a channel, or open the [leaderboard](https://sannydermawan.github.io/Shillboard/leaderboard).
+2. Open any graded caller and check that the three numbers on the report card produce the grade, using the calculator on `/methodology`.
+3. Open any call and compare its entry price and 24h price with the pool on [GeckoTerminal](https://www.geckoterminal.com), using the pool link on the page.
+4. Open `/verify`: the page rebuilds the Merkle root from the published leaderboard in your browser and compares it with the snapshot.
+5. Read [`data/public/audit.json`](data/public/audit.json) for the 20-call outside check, or run it yourself with `npx tsx scripts/audit.ts`.
+
+## Privacy, fairness and safety
+
+- **Public sources only.** Only channels that anyone can open at `t.me/s/<channel>` without an account are read, at most one request every 2.1 seconds, and cached.
+- **Numbers, not labels.** Pages show measured outcomes of public posts. They never call a person anything, and they do not judge intent.
+- **Not financial advice.** "Past performance, not financial advice" is on every page with a grade.
+- **Corrections.** Channel owners can [request a correction](https://github.com/SannyDermawan/Shillboard/issues/new?template=correction.yml) or read [`/for-channels`](https://sannydermawan.github.io/Shillboard/for-channels).
+- **Devnet only.** The Solana client refuses any RPC URL that is not devnet, and the signer holds only devnet SOL.
+
+---
+
+## Public API
+
+Free, read-only, static JSON with open CORS. Full reference on [`/api-docs`](https://sannydermawan.github.io/Shillboard/api-docs).
+
+```bash
+curl https://sannydermawan.github.io/Shillboard/api/v1/leaderboard.json
+curl https://sannydermawan.github.io/Shillboard/api/v1/callers/cryptoizoffice.json
+curl https://sannydermawan.github.io/Shillboard/api/v1/snapshot.json
+```
+
+| Endpoint | Returns |
+|---|---|
+| `/api/v1/leaderboard` | Every tracked channel with its 7-day and 30-day stats and grade |
+| `/api/v1/callers/{channel}` | One caller's report card and every call |
+| `/api/v1/calls/{slug}` | One call with its prices, outcome and data sources |
+| `/api/v1/snapshot` | The current Merkle root, its leaves and the memo transaction |
+| `/api/v1/meta` | Dataset size, refresh time and methodology version |
+
+---
+
+## Running locally
+
+Requires Node.js 22+.
 
 ```bash
 git clone https://github.com/SannyDermawan/Shillboard
 cd Shillboard
 npm install --legacy-peer-deps
-cp .env.example .env          # add COINGECKO_API_KEY (Demo or Pro); optional otherwise
-npm test                      # unit, parser, pipeline end-to-end and Solana tests
+cp .env.example .env          # COINGECKO_API_KEY (Demo or Pro); optional, the keyless API works too
 npm run dev                   # website on http://localhost:3000, using the committed data
-npm run pipeline              # refresh data (reads Telegram + CoinGecko; takes a while)
+npm run pipeline              # refresh the data (reads Telegram and CoinGecko; takes a while)
 ```
 
-`.env.example` lists every variable: `COINGECKO_API_KEY`, `COINGECKO_PLAN`, `BACKFILL_DAYS`, `MAX_CALLS_PER_CHANNEL`, `MAX_TELEGRAM_PAGES`, `SOLANA_KEYPAIR_PATH`, `SOLANA_RPC_URL`. Never commit `.env` or a keypair; both are git-ignored.
+`.env.example` documents every variable: `COINGECKO_API_KEY`, `COINGECKO_PLAN`, `BACKFILL_DAYS`, `MAX_CALLS_PER_CHANNEL`, `MAX_TELEGRAM_PAGES`, `SOLANA_KEYPAIR_PATH`, `SOLANA_RPC_URL`. Never commit `.env` or a keypair; both are git-ignored.
 
-## API
+### Tests
 
-Free, read-only, static JSON with open CORS: `/api/v1/leaderboard`, `/api/v1/callers/{channel}`, `/api/v1/calls/{slug}`, `/api/v1/snapshot`, `/api/v1/meta`. See `/api-docs`.
+```bash
+npm test                      # 32 tests: scoring, Telegram parser, pipeline end to end, Solana memo and Merkle
+npx tsc --noEmit              # type check
+STATIC_EXPORT=1 npm run build # the same static build GitHub Pages serves
+```
 
-## Fairness
+## Repository structure
 
-Only public channels that anyone can open at `t.me/s/…` are read, slowly and cached. Pages show numbers only and never label people. Anyone can [request a correction](https://github.com/SannyDermawan/Shillboard/issues/new?template=correction.yml). See `/for-channels`.
+```
+├── .github/workflows/   pipeline.yml (twice a day), audit.yml, publish-snapshot.yml, pages.yml
+├── scripts/
+│   ├── pipeline.ts          Read channels, detect calls, price, score, grade, write data/public
+│   ├── publish-snapshot.ts  Merkle root → Solana devnet memo
+│   ├── audit.ts             20-call independent check against GeckoTerminal
+│   ├── build-public.ts      Public JSON and snapshot
+│   ├── lib/                 coingecko.ts, telegram.ts, solana.ts, stores.ts (caches)
+│   └── __tests__/           Parser, pipeline end-to-end and Solana tests
+├── src/
+│   ├── lib/scoring/         detect.ts, returns.ts, grade.ts, constants.ts and their tests
+│   ├── lib/merkle.ts        SHA-256 Merkle tree shared by the pipeline and /verify
+│   ├── app/                 Pages: landing, leaderboard, caller, call, methodology, audit, verify, api-docs, api/v1
+│   └── components/          UI components
+├── data/
+│   ├── channels.json        Tracked public channels (see docs/CHANNELS.md)
+│   └── public/              Everything the site and the API serve
+└── docs/                    METHODOLOGY.md, CHANNELS.md, STORY.md, design research and scores, README images
+```
 
-## Attribution
+---
 
-Data provided by [CoinGecko](https://www.coingecko.com/en/api). On-chain data provided by [GeckoTerminal](https://www.geckoterminal.com).
+## Limitations
 
-## Docs
+- **Public channels only.** Private groups and paid channels are out of scope, and a post deleted before the next read is never seen.
+- **Fixed checkpoints.** Returns use exact 1h, 24h and 7d prices. A follower who sold at another time had a different result.
+- **Pool data.** Tokens whose pools never reached a priceable state are listed as "no data" and are not scored.
+- **Twice-daily refresh.** Calls from the last 7 days are still open and count by their 24h result until day 7.
+- **Devnet anchoring.** The snapshot memo is on devnet, which proves the mechanism but is not permanent storage.
+- **Not financial advice.** Grades describe past, measured outcomes of public posts. They do not predict future calls.
 
-- [docs/METHODOLOGY.md](docs/METHODOLOGY.md): every rule and edge case
-- [docs/CHANNELS.md](docs/CHANNELS.md): which channels are tracked and why
-- [docs/DESIGN-RESEARCH.md](docs/DESIGN-RESEARCH.md) and [docs/DESIGN-SCORES.md](docs/DESIGN-SCORES.md): design references and similarity scores
-- [docs/STORY.md](docs/STORY.md): demo video script and submission text
+## Roadmap
+
+Done during the hackathon:
+
+- Call detection from public channel pages, with deduplication and a curated list of 37 Solana call channels.
+- Pricing at fixed checkpoints from CoinGecko on-chain minute candles, the "died" test and the A to F grade.
+- Leaderboard, caller report cards, call pages, methodology with a live calculator, audit and verify pages.
+- Twice-daily refresh in GitHub Actions, the 20-call outside audit and the Merkle snapshot on Solana devnet.
+- A free static JSON API.
+
+Next:
+
+- More channels, suggested by users and reviewed before they are added.
+- Alerts when a followed caller posts, with the caller's grade attached.
+- A Telegram bot that answers "what grade does this channel have?".
+- Mainnet anchoring of each snapshot.
+
+---
+
+Data provided by [CoinGecko](https://www.coingecko.com/en/api). On-chain data provided by [GeckoTerminal](https://www.geckoterminal.com). Past performance, not financial advice.
