@@ -1,0 +1,46 @@
+{
+  "address": "H3e9ixXY9eFZ5S5JrnNB163mazpL9ePT1sDMjBUKpump",
+  "kind": "token",
+  "mint": "H3e9ixXY9eFZ5S5JrnNB163mazpL9ePT1sDMjBUKpump",
+  "meta": {
+    "address": "H3e9ixXY9eFZ5S5JrnNB163mazpL9ePT1sDMjBUKpump",
+    "name": "DacityCoin",
+    "symbol": "DCTY",
+    "imageUrl": "https://assets.geckoterminal.com/crdh3hoeh4a234hsbqhbb2wzwgm5"
+  },
+  "pools": [
+    {
+      "address": "H1nK6tdPt7GMCNG9ToF5EZAdnW2h77PtoXr26P3n5ENL",
+      "dex": "pump-fun",
+      "name": "DCTY / SOL",
+      "reserveUsd": 5720.40057790793,
+      "baseTokenAddress": "H3e9ixXY9eFZ5S5JrnNB163mazpL9ePT1sDMjBUKpump",
+      "createdAt": "2026-11-21T11:37:53Z"
+    },
+    {
+      "address": "7RHR5uBszVQeknAjiMNhmMQR6HRFkStq2JCbCVsT44M",
+      "dex": "pumpswap",
+      "name": "DCTY / SOL",
+      "reserveUsd": 1405.2928,
+      "baseTokenAddress": "H3e9ixXY9eFZ5S5JrnNB163mazpL9ePT1sDMjBUKpump",
+      "createdAt": "2026-11-21T11:43:26Z"
+    },
+    {
+      "address": "54GKJCFKmqArWABuZoVrEWUmarQ89vr2KpgF4uTbrpf8",
+      "dex": "orca",
+      "name": "DCTY / SOL",
+      "reserveUsd": 53.1966,
+      "baseTokenAddress": "H3e9ixXY9eFZ5S5JrnNB163mazpL9ePT1sDMjBUKpump",
+      "createdAt": "2026-11-21T12:49:59Z"
+    },
+    {
+      "address": "6tVBxU2SnKc5jKXhCEMiUQvEQG7fQwRZrnh6qvj6Kx9R",
+      "dex": "meteora-damm-v2",
+      "name": "DCTY / SOL",
+      "reserveUsd": 0.448254892698078,
+      "baseTokenAddress": "H3e9ixXY9eFZ5S5JrnNB163mazpL9ePT1sDMjBUKpump",
+      "createdAt": "2026-11-21T12:20:54Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

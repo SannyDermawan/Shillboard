@@ -1,0 +1,38 @@
+{
+  "address": "EPNy2zvT8hs4yaYZVmtFEtcBkiZf1WGJFYE6K6AMpump",
+  "kind": "token",
+  "mint": "EPNy2zvT8hs4yaYZVmtFEtcBkiZf1WGJFYE6K6AMpump",
+  "meta": {
+    "address": "EPNy2zvT8hs4yaYZVmtFEtcBkiZf1WGJFYE6K6AMpump",
+    "name": "DacityCat",
+    "symbol": "DCTYCAT",
+    "imageUrl": "https://assets.geckoterminal.com/al7z7j0st11ad9bte7podaqgetiu"
+  },
+  "pools": [
+    {
+      "address": "FMs6iHei8osfXaCqEk5Z5TzS6Q8TEJrsJSjXdSc2CbEC",
+      "dex": "pumpswap",
+      "name": "DCTYCAT / SOL",
+      "reserveUsd": 1384.2813,
+      "baseTokenAddress": "EPNy2zvT8hs4yaYZVmtFEtcBkiZf1WGJFYE6K6AMpump",
+      "createdAt": "2026-11-19T18:55:03Z"
+    },
+    {
+      "address": "DGg3GtzHmyAfD2wrshYmduxoUVxnEqj1Jm6DSxpQY5xN",
+      "dex": "meteora-damm-v2",
+      "name": "DCTYCAT / SOL",
+      "reserveUsd": 0.00000109551466188602,
+      "baseTokenAddress": "EPNy2zvT8hs4yaYZVmtFEtcBkiZf1WGJFYE6K6AMpump",
+      "createdAt": "2026-11-19T19:29:52Z"
+    },
+    {
+      "address": "5QZKhxUMn6UncykAhWxBdmryEfpAYaGmo6umKu2cQbWy",
+      "dex": "pump-fun",
+      "name": "DCTYCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EPNy2zvT8hs4yaYZVmtFEtcBkiZf1WGJFYE6K6AMpump",
+      "createdAt": "2026-11-19T18:55:03Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

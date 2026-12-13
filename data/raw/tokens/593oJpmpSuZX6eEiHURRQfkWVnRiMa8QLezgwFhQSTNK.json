@@ -1,0 +1,62 @@
+{
+  "address": "593oJpmpSuZX6eEiHURRQfkWVnRiMa8QLezgwFhQSTNK",
+  "kind": "token",
+  "mint": "593oJpmpSuZX6eEiHURRQfkWVnRiMa8QLezgwFhQSTNK",
+  "meta": {
+    "address": "593oJpmpSuZX6eEiHURRQfkWVnRiMa8QLezgwFhQSTNK",
+    "name": "Fatcoin",
+    "symbol": "Fatcoin",
+    "imageUrl": "https://assets.geckoterminal.com/zobcjp8orhfqlrlvjf0wmowchgde"
+  },
+  "pools": [
+    {
+      "address": "2wxUFr5EjcCuwvvU2UWtHvXyuVyn9V2DDwycRLPiDpqe",
+      "dex": "raydium",
+      "name": "FRONTIER / Fatcoin",
+      "reserveUsd": 11239.5978,
+      "baseTokenAddress": "58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ",
+      "createdAt": "2026-12-13T02:27:05Z"
+    },
+    {
+      "address": "3pbDawpymqY2732nYQXEqTbtz1kUEfJrVxEd7bjxQtEf",
+      "dex": "meteora-dlmm-pro",
+      "name": "Fatcoin / SOL",
+      "reserveUsd": 648.3955,
+      "baseTokenAddress": "593oJpmpSuZX6eEiHURRQfkWVnRiMa8QLezgwFhQSTNK",
+      "createdAt": "2026-12-13T02:27:54Z"
+    },
+    {
+      "address": "GagQTGoQimHdaPm3eDMCMZ73bq3fC9UXcLB1KDaEkDtV",
+      "dex": "meteora",
+      "name": "Fatcoin / SOL",
+      "reserveUsd": 82.4832,
+      "baseTokenAddress": "593oJpmpSuZX6eEiHURRQfkWVnRiMa8QLezgwFhQSTNK",
+      "createdAt": "2026-12-13T02:44:01Z"
+    },
+    {
+      "address": "DSnG1QqxBWkSpkTDirdFppDaNiHjyX7YLfrBsL2itZNj",
+      "dex": "meteora-dlmm-pro",
+      "name": "Fatcoin / SOL",
+      "reserveUsd": 6.2727,
+      "baseTokenAddress": "593oJpmpSuZX6eEiHURRQfkWVnRiMa8QLezgwFhQSTNK",
+      "createdAt": "2026-12-13T02:42:31Z"
+    },
+    {
+      "address": "B8RJiiZygDx2SQXCKbGLoXwA4SbsdtqP6jDxcswMTNR3",
+      "dex": "meteora-damm-v2",
+      "name": "Fatcoin / SOL",
+      "reserveUsd": 0.0692,
+      "baseTokenAddress": "593oJpmpSuZX6eEiHURRQfkWVnRiMa8QLezgwFhQSTNK",
+      "createdAt": "2026-12-13T02:29:37Z"
+    },
+    {
+      "address": "FBVdnCckKUbeGvxG4BAYZocyXwNvK2a8q4XKY2chCofj",
+      "dex": "raydium-launchlab",
+      "name": "Fatcoin / FRONTIER",
+      "reserveUsd": 0,
+      "baseTokenAddress": "593oJpmpSuZX6eEiHURRQfkWVnRiMa8QLezgwFhQSTNK",
+      "createdAt": "2026-12-13T02:25:00Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

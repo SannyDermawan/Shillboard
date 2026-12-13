@@ -1,0 +1,54 @@
+{
+  "address": "AniTsLxVLrBxVrFubVDbMb1g657m6g57hBG18819pump",
+  "kind": "token",
+  "mint": "AniTsLxVLrBxVrFubVDbMb1g657m6g57hBG18819pump",
+  "meta": {
+    "address": "AniTsLxVLrBxVrFubVDbMb1g657m6g57hBG18819pump",
+    "name": "Trumpcoin",
+    "symbol": "TRUMPCOIN",
+    "imageUrl": "https://assets.geckoterminal.com/6sogvrli73byycyh5dcpmbw7spbd"
+  },
+  "pools": [
+    {
+      "address": "EX5fLioMSCnsbQxWcBusttQ3qFLW3iaCvnae71oc4atA",
+      "dex": "pump-fun",
+      "name": "TRUMPCOIN / SOL",
+      "reserveUsd": 5927.68496696212,
+      "baseTokenAddress": "AniTsLxVLrBxVrFubVDbMb1g657m6g57hBG18819pump",
+      "createdAt": "2026-11-21T13:28:28Z"
+    },
+    {
+      "address": "9feXinAMvXLXG2TRr2LVzYwjgYnfmp3eypB4gKu7yqEP",
+      "dex": "pumpswap",
+      "name": "TRUMPCOIN / SOL",
+      "reserveUsd": 1518.4561,
+      "baseTokenAddress": "AniTsLxVLrBxVrFubVDbMb1g657m6g57hBG18819pump",
+      "createdAt": "2026-11-21T13:35:59Z"
+    },
+    {
+      "address": "EzFzx4F8dbtXhwQkweJzg6Tak3moQMJTmxo2TMY5n7ZU",
+      "dex": "pump-fun",
+      "name": "ST / TRUMPCOIN",
+      "reserveUsd": 1079.4363,
+      "baseTokenAddress": "Ft2GJ3CG4XvSbKe4BddcyNeatcJQvoRPCP9DUpq1pump",
+      "createdAt": "2026-11-21T13:35:21Z"
+    },
+    {
+      "address": "CHHVttc3v39PUo2WEDK395AXC2BNojDw9hrb3PV6uETM",
+      "dex": "pump-fun",
+      "name": "penny / TRUMPCOIN",
+      "reserveUsd": 704.1582,
+      "baseTokenAddress": "HKBwtNeKNyfRsBahgYY3aJPgLzDnYXQgSV8V7AiXpump",
+      "createdAt": "2026-11-21T13:35:42Z"
+    },
+    {
+      "address": "GHpZnQX9KkiY1FipMnaVLAwjz9jPvdRhtdD1sCg1oJW9",
+      "dex": "meteora-damm-v2",
+      "name": "TRUMPCOIN / SOL",
+      "reserveUsd": 6.33944639546821e-7,
+      "baseTokenAddress": "AniTsLxVLrBxVrFubVDbMb1g657m6g57hBG18819pump",
+      "createdAt": "2026-11-21T13:34:07Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

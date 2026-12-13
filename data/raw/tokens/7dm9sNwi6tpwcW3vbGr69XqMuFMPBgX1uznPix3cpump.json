@@ -1,0 +1,38 @@
+{
+  "address": "7dm9sNwi6tpwcW3vbGr69XqMuFMPBgX1uznPix3cpump",
+  "kind": "token",
+  "mint": "7dm9sNwi6tpwcW3vbGr69XqMuFMPBgX1uznPix3cpump",
+  "meta": {
+    "address": "7dm9sNwi6tpwcW3vbGr69XqMuFMPBgX1uznPix3cpump",
+    "name": "pride coin",
+    "symbol": "pride",
+    "imageUrl": "https://assets.geckoterminal.com/re2de6yg2n4b88upt2jmaud2dne0"
+  },
+  "pools": [
+    {
+      "address": "2ygnPHtaGxuuP49ucSE5aPz6ZZTAbFTiCwkd81SpqjgZ",
+      "dex": "pump-fun",
+      "name": "pride / SOL",
+      "reserveUsd": 5568.91591612772,
+      "baseTokenAddress": "7dm9sNwi6tpwcW3vbGr69XqMuFMPBgX1uznPix3cpump",
+      "createdAt": "2026-11-20T20:49:18Z"
+    },
+    {
+      "address": "HATyPQtGuRYz3W7GWaX91V2Jgd8FoNqBcroTieuc5Mwv",
+      "dex": "pumpswap",
+      "name": "pride / SOL",
+      "reserveUsd": 2170.749,
+      "baseTokenAddress": "7dm9sNwi6tpwcW3vbGr69XqMuFMPBgX1uznPix3cpump",
+      "createdAt": "2026-11-20T20:50:21Z"
+    },
+    {
+      "address": "8zopL7deXBdyuVV4ZSnjvxj96hZbKtUinpZxnskeM9c1",
+      "dex": "meteora-damm-v2",
+      "name": "pride / SOL",
+      "reserveUsd": 5.51990240349719e-7,
+      "baseTokenAddress": "7dm9sNwi6tpwcW3vbGr69XqMuFMPBgX1uznPix3cpump",
+      "createdAt": "2026-11-20T20:51:52Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

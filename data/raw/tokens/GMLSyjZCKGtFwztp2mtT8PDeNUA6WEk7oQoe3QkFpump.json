@@ -1,0 +1,38 @@
+{
+  "address": "GMLSyjZCKGtFwztp2mtT8PDeNUA6WEk7oQoe3QkFpump",
+  "kind": "token",
+  "mint": "GMLSyjZCKGtFwztp2mtT8PDeNUA6WEk7oQoe3QkFpump",
+  "meta": {
+    "address": "GMLSyjZCKGtFwztp2mtT8PDeNUA6WEk7oQoe3QkFpump",
+    "name": "Phil Jean",
+    "symbol": "Phil",
+    "imageUrl": "https://assets.geckoterminal.com/7d5madjl46tvyqc3zohjbzsfrup6"
+  },
+  "pools": [
+    {
+      "address": "CGwZU2UJeq5HQ8vG2xyxkibfD5AjdGHZYQvCAnsAZQix",
+      "dex": "pump-fun",
+      "name": "Phil / SOL",
+      "reserveUsd": 6100.7466626511,
+      "baseTokenAddress": "GMLSyjZCKGtFwztp2mtT8PDeNUA6WEk7oQoe3QkFpump",
+      "createdAt": "2026-11-23T22:23:35Z"
+    },
+    {
+      "address": "EhniMDRzgsupg5cKyF3Vn8tKnQ9GzGb31TwpcDQF7Y6K",
+      "dex": "pumpswap",
+      "name": "Phil / SOL",
+      "reserveUsd": 1347.1628,
+      "baseTokenAddress": "GMLSyjZCKGtFwztp2mtT8PDeNUA6WEk7oQoe3QkFpump",
+      "createdAt": "2026-11-23T23:04:28Z"
+    },
+    {
+      "address": "uDDwKvqkqjGw6VxyGLVaDHtxo3r9s6Kv7ywN3qsf6Ha",
+      "dex": "pump-fun",
+      "name": "BabyPhil / Phil",
+      "reserveUsd": 90.7518,
+      "baseTokenAddress": "DujmffVePVAj6T4p4hqzmvqTrRfx65R2T2tfr39Dpump",
+      "createdAt": "2026-11-23T23:10:51Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

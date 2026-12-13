@@ -1,0 +1,38 @@
+{
+  "address": "AN1acsfrRhSaToxihrbEjs5oHXGzvFuC9xXKLtompump",
+  "kind": "token",
+  "mint": "AN1acsfrRhSaToxihrbEjs5oHXGzvFuC9xXKLtompump",
+  "meta": {
+    "address": "AN1acsfrRhSaToxihrbEjs5oHXGzvFuC9xXKLtompump",
+    "name": "MY FRIEND",
+    "symbol": "FRIEND",
+    "imageUrl": "https://assets.geckoterminal.com/prjfcpwqtng8cg8phrtsbo1iuk2l"
+  },
+  "pools": [
+    {
+      "address": "Hm2mdcGJCnRph34CJUuend9Cmqss2vJYpjcKEkDKa1iG",
+      "dex": "pumpswap",
+      "name": "FRIEND / SOL",
+      "reserveUsd": 1524.9302,
+      "baseTokenAddress": "AN1acsfrRhSaToxihrbEjs5oHXGzvFuC9xXKLtompump",
+      "createdAt": "2026-11-22T02:58:31Z"
+    },
+    {
+      "address": "8gZpkW4Ye93jHivRg1fKv5bfgnwo61LJgpbuhtuqzxsi",
+      "dex": "meteora-damm-v2",
+      "name": "FRIEND / SOL",
+      "reserveUsd": 6.87661970600837e-8,
+      "baseTokenAddress": "AN1acsfrRhSaToxihrbEjs5oHXGzvFuC9xXKLtompump",
+      "createdAt": "2026-11-22T03:07:31Z"
+    },
+    {
+      "address": "7S8NwFiZrJdeTzDBbjgCmRYse6sdrXvusvvia3jZ1MWg",
+      "dex": "pump-fun",
+      "name": "FRIEND / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AN1acsfrRhSaToxihrbEjs5oHXGzvFuC9xXKLtompump",
+      "createdAt": "2026-11-22T02:58:31Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,38 @@
+{
+  "address": "8UYxjXZJYpk1a8sBKC7GKAZAoqq9EZSCRUMwnzHTpump",
+  "kind": "token",
+  "mint": "8UYxjXZJYpk1a8sBKC7GKAZAoqq9EZSCRUMwnzHTpump",
+  "meta": {
+    "address": "8UYxjXZJYpk1a8sBKC7GKAZAoqq9EZSCRUMwnzHTpump",
+    "name": "Starcoin",
+    "symbol": "STAR",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "3tEcGZnNXjGhMgHeQs97vkRm6V8zP3cyKsqLu83aGPtJ",
+      "dex": "pumpswap",
+      "name": "STAR / SOL",
+      "reserveUsd": 1462.5353,
+      "baseTokenAddress": "8UYxjXZJYpk1a8sBKC7GKAZAoqq9EZSCRUMwnzHTpump",
+      "createdAt": "2026-11-16T14:56:54Z"
+    },
+    {
+      "address": "CEN2Sq9QwXWm63uJqkd96qdPCpuAuk2eXVCzWNzbZZe",
+      "dex": "meteora-damm-v2",
+      "name": "STAR / SOL",
+      "reserveUsd": 2.90253470852815e-7,
+      "baseTokenAddress": "8UYxjXZJYpk1a8sBKC7GKAZAoqq9EZSCRUMwnzHTpump",
+      "createdAt": "2026-11-16T14:59:54Z"
+    },
+    {
+      "address": "3Qubq5BsigSCLtsU1tWQyTq9Ao5jRCMaLEkvVrx7g4DW",
+      "dex": "pump-fun",
+      "name": "STAR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8UYxjXZJYpk1a8sBKC7GKAZAoqq9EZSCRUMwnzHTpump",
+      "createdAt": "2026-11-16T14:54:21Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

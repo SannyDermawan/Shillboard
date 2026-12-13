@@ -1,0 +1,30 @@
+{
+  "address": "4EDmr9KPqUfFBgoC7WVYgGet1QJ5f85T4Whr3aJfpump",
+  "kind": "token",
+  "mint": "4EDmr9KPqUfFBgoC7WVYgGet1QJ5f85T4Whr3aJfpump",
+  "meta": {
+    "address": "4EDmr9KPqUfFBgoC7WVYgGet1QJ5f85T4Whr3aJfpump",
+    "name": "BUCKZ",
+    "symbol": "BUCKZ",
+    "imageUrl": "https://assets.geckoterminal.com/m2wxvigmey5j5h7z5up8gsh8gtxo"
+  },
+  "pools": [
+    {
+      "address": "3ZX3qJLCChkfVP4Mzfu6cgP82YBF1zFELsb7EyD2ETmZ",
+      "dex": "pumpswap",
+      "name": "BUCKZ / SOL",
+      "reserveUsd": 1503.7977,
+      "baseTokenAddress": "4EDmr9KPqUfFBgoC7WVYgGet1QJ5f85T4Whr3aJfpump",
+      "createdAt": "2026-11-18T12:42:57Z"
+    },
+    {
+      "address": "CiRpDh6nFFn8ZXydK6ZKSwY3MBNykWPmKZFUM5WzZniY",
+      "dex": "pump-fun",
+      "name": "BUCKZ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4EDmr9KPqUfFBgoC7WVYgGet1QJ5f85T4Whr3aJfpump",
+      "createdAt": "2026-11-18T12:42:57Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,38 @@
+{
+  "address": "8m7sCVngbi5TfKARfhAHU6B71yfEMNPDWteECGmJpump",
+  "kind": "token",
+  "mint": "8m7sCVngbi5TfKARfhAHU6B71yfEMNPDWteECGmJpump",
+  "meta": {
+    "address": "8m7sCVngbi5TfKARfhAHU6B71yfEMNPDWteECGmJpump",
+    "name": "Forever Alone",
+    "symbol": "ALONE",
+    "imageUrl": "https://assets.geckoterminal.com/gepmp9czhl8y2wfv2ifzcuuwuss7"
+  },
+  "pools": [
+    {
+      "address": "8BPqCz5332P3zaLchQXCDWqDRrNkqhYjCQMzmKD9XuYe",
+      "dex": "pump-fun",
+      "name": "ALONE / SOL",
+      "reserveUsd": 5724.90316852727,
+      "baseTokenAddress": "8m7sCVngbi5TfKARfhAHU6B71yfEMNPDWteECGmJpump",
+      "createdAt": "2026-11-23T00:47:17Z"
+    },
+    {
+      "address": "8ADCgwByv1XUca2kXcJBzZnAVJmUya9Kqxe4TTjuX8rm",
+      "dex": "pumpswap",
+      "name": "ALONE / SOL",
+      "reserveUsd": 1481.3933,
+      "baseTokenAddress": "8m7sCVngbi5TfKARfhAHU6B71yfEMNPDWteECGmJpump",
+      "createdAt": "2026-11-23T00:55:51Z"
+    },
+    {
+      "address": "CHUc8kcPmLXNmJExiQrozWu9FuMz2JcWHyWoL7p4iQxL",
+      "dex": "meteora-damm-v2",
+      "name": "ALONE / SOL",
+      "reserveUsd": 5.77121570775548e-7,
+      "baseTokenAddress": "8m7sCVngbi5TfKARfhAHU6B71yfEMNPDWteECGmJpump",
+      "createdAt": "2026-11-23T00:47:44Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

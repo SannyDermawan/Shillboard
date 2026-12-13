@@ -1,0 +1,30 @@
+{
+  "address": "5Ksis35Ht47K3KsgzCQuR58Yx17fHYNsD42R6n3R4EAd",
+  "kind": "token",
+  "mint": "5Ksis35Ht47K3KsgzCQuR58Yx17fHYNsD42R6n3R4EAd",
+  "meta": {
+    "address": "5Ksis35Ht47K3KsgzCQuR58Yx17fHYNsD42R6n3R4EAd",
+    "name": "Velius",
+    "symbol": "VELIUS",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "2AxrXVJ3ZtjSLJHJ3frXHWh65t5VSVkPrPnQRSTL2yU8",
+      "dex": "pump-fun",
+      "name": "VELIUS / SOL",
+      "reserveUsd": 5831.76126144309,
+      "baseTokenAddress": "5Ksis35Ht47K3KsgzCQuR58Yx17fHYNsD42R6n3R4EAd",
+      "createdAt": "2026-11-24T15:26:43Z"
+    },
+    {
+      "address": "C9qycCBAPMopqMgyCVUiC7uwGktxXmTEfdjpgrEx5sah",
+      "dex": "pumpswap",
+      "name": "VELIUS / SOL",
+      "reserveUsd": 1430.3652,
+      "baseTokenAddress": "5Ksis35Ht47K3KsgzCQuR58Yx17fHYNsD42R6n3R4EAd",
+      "createdAt": "2026-11-24T15:45:32Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

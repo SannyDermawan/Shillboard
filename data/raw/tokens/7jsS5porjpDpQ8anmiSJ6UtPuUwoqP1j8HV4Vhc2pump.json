@@ -1,0 +1,46 @@
+{
+  "address": "7jsS5porjpDpQ8anmiSJ6UtPuUwoqP1j8HV4Vhc2pump",
+  "kind": "token",
+  "mint": "7jsS5porjpDpQ8anmiSJ6UtPuUwoqP1j8HV4Vhc2pump",
+  "meta": {
+    "address": "7jsS5porjpDpQ8anmiSJ6UtPuUwoqP1j8HV4Vhc2pump",
+    "name": "The Green Bull",
+    "symbol": "Cupsey",
+    "imageUrl": "https://assets.geckoterminal.com/jwphnbehrlqcdok8jtu85foyrrmb"
+  },
+  "pools": [
+    {
+      "address": "4b4y92d93v8EYGRkP3z9LKQEzDrcQXJo1ydcXSEVQzup",
+      "dex": "pump-fun",
+      "name": "Cupsey / SOL",
+      "reserveUsd": 5978.50260322884,
+      "baseTokenAddress": "7jsS5porjpDpQ8anmiSJ6UtPuUwoqP1j8HV4Vhc2pump",
+      "createdAt": "2026-11-24T10:28:44Z"
+    },
+    {
+      "address": "HzUjD8Wsqihch7pJg6pGAx25jQ9Kw5aRvEFSpRzY7e6j",
+      "dex": "pumpswap",
+      "name": "Cupsey / SOL",
+      "reserveUsd": 1295.0234,
+      "baseTokenAddress": "7jsS5porjpDpQ8anmiSJ6UtPuUwoqP1j8HV4Vhc2pump",
+      "createdAt": "2026-11-24T10:40:50Z"
+    },
+    {
+      "address": "6hsDwRac8sx22RhgwKmdDe6miVLxGfXMWjKa99wA3Bvo",
+      "dex": "pump-fun",
+      "name": "Pupsey / Cupsey",
+      "reserveUsd": 168.2669,
+      "baseTokenAddress": "3ZC7LXQUVSEbE9B4mLZMc97ekGHsjLCHAPpViTujpump",
+      "createdAt": "2026-11-24T10:51:50Z"
+    },
+    {
+      "address": "CeXkXaiLCpypW8KeyMUcpKocicDySUkz44rVj9Hsy7ts",
+      "dex": "pump-fun",
+      "name": "CUPSEY / Cupsey",
+      "reserveUsd": 122.2536,
+      "baseTokenAddress": "8zTFtzxadcmx5TVjsnVFMf6hGQ7RJEnaKbzT9wcKpump",
+      "createdAt": "2026-11-24T10:43:51Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

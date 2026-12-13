@@ -1,0 +1,86 @@
+{
+  "address": "72Uxzwsgv99kfMtXzmK9LnwQ4Y2P7A9XG926haKtpump",
+  "kind": "token",
+  "mint": "72Uxzwsgv99kfMtXzmK9LnwQ4Y2P7A9XG926haKtpump",
+  "meta": {
+    "address": "72Uxzwsgv99kfMtXzmK9LnwQ4Y2P7A9XG926haKtpump",
+    "name": "Cash Inu",
+    "symbol": "CI",
+    "imageUrl": "https://assets.geckoterminal.com/hn5gnr7ptvt9qp9bqhcz5rgn0u3m"
+  },
+  "pools": [
+    {
+      "address": "B1Wvmv7S7T6R5BSfK1A9wNBdjAgjoDJRLSyh8fNNZWiZ",
+      "dex": "pump-fun",
+      "name": "CI / USDC",
+      "reserveUsd": 12074.8151873269,
+      "baseTokenAddress": "72Uxzwsgv99kfMtXzmK9LnwQ4Y2P7A9XG926haKtpump",
+      "createdAt": "2026-11-20T00:29:11Z"
+    },
+    {
+      "address": "5HZQJtpeLFJC4nSP7JQ7kRZUb4CvXpy34cPvHJvhhCLM",
+      "dex": "pumpswap",
+      "name": "CI / USDC",
+      "reserveUsd": 4717.0657,
+      "baseTokenAddress": "72Uxzwsgv99kfMtXzmK9LnwQ4Y2P7A9XG926haKtpump",
+      "createdAt": "2026-11-20T00:46:17Z"
+    },
+    {
+      "address": "PAeRdrujxNMNmDFtTYKamkEFMojMdSeKF39JffdNmZm",
+      "dex": "pump-fun",
+      "name": "CC / CI",
+      "reserveUsd": 3291.7953,
+      "baseTokenAddress": "5ftZnd8jgAaSQ8ybWbCGdFJMQePo88Y47PHqYvzDpump",
+      "createdAt": "2026-11-20T00:54:59Z"
+    },
+    {
+      "address": "DztYaiusxWPVVeGZaUFe81wTGgaNwAtxLq9MBVCoiPS9",
+      "dex": "pump-fun",
+      "name": "PI / CI",
+      "reserveUsd": 591.0651,
+      "baseTokenAddress": "BTRz59V7UP4Thf5GZqFnfkcAKkLjH8mnXed5x3XGpump",
+      "createdAt": "2026-11-20T16:57:30Z"
+    },
+    {
+      "address": "CvTApivurXAf1MqVwEGuN297kvMuAG545JnQs5Bzqt9J",
+      "dex": "pump-fun",
+      "name": "CASHCAT / CI",
+      "reserveUsd": 556.0112,
+      "baseTokenAddress": "P4ATzUXmCtYeESNBWseqHFyyRZfEmEoMg3aZgMPpump",
+      "createdAt": "2026-11-20T16:48:32Z"
+    },
+    {
+      "address": "73TTL6bdJQEJgwuQ9C5bokEtGfcz8AMRVNRwhgFXGzgW",
+      "dex": "pump-fun",
+      "name": "SC / CI",
+      "reserveUsd": 346.4305,
+      "baseTokenAddress": "GDXkjxqVEj23Gg7GUpjnnp8LSop3chpxVqdy13CZpump",
+      "createdAt": "2026-11-20T00:50:10Z"
+    },
+    {
+      "address": "PZNUZSK5Lyj4iSiG67RNzaLbLFnR4wvSyB5d83BbrrT",
+      "dex": "meteora",
+      "name": "CI / USDC",
+      "reserveUsd": 112.0909,
+      "baseTokenAddress": "72Uxzwsgv99kfMtXzmK9LnwQ4Y2P7A9XG926haKtpump",
+      "createdAt": "2026-11-20T16:45:57Z"
+    },
+    {
+      "address": "8jt2KwYLXKFVPTtMm75oBzJyeLpD5jtNUjeWwgXyVo7F",
+      "dex": "meteora-damm-v2",
+      "name": "CI / SOL",
+      "reserveUsd": 2.80743478606203,
+      "baseTokenAddress": "72Uxzwsgv99kfMtXzmK9LnwQ4Y2P7A9XG926haKtpump",
+      "createdAt": "2026-11-20T00:31:19Z"
+    },
+    {
+      "address": "G2ZokhxTKMLiVgxV9wCcCf5joRR7yQfc9QXDKtUNJA59",
+      "dex": "meteora-damm-v2",
+      "name": "CI / SOL",
+      "reserveUsd": 2.75216066989323e-7,
+      "baseTokenAddress": "72Uxzwsgv99kfMtXzmK9LnwQ4Y2P7A9XG926haKtpump",
+      "createdAt": "2026-11-20T18:56:19Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,38 @@
+{
+  "address": "4z7LXmQewWk5LLDTbTZEeGpeUhTFR1dHGvg7ckhbpump",
+  "kind": "token",
+  "mint": "4z7LXmQewWk5LLDTbTZEeGpeUhTFR1dHGvg7ckhbpump",
+  "meta": {
+    "address": "4z7LXmQewWk5LLDTbTZEeGpeUhTFR1dHGvg7ckhbpump",
+    "name": "Cyber Super Inu",
+    "symbol": "CSI",
+    "imageUrl": "https://assets.geckoterminal.com/8rzf7rxcta8c8vp4zdccz9yzm2mm"
+  },
+  "pools": [
+    {
+      "address": "E4jmvvNSis97xVXvswiWa888MrQ5zwbfC9otNMFdaate",
+      "dex": "pumpswap",
+      "name": "CSI / SOL",
+      "reserveUsd": 1517.5641,
+      "baseTokenAddress": "4z7LXmQewWk5LLDTbTZEeGpeUhTFR1dHGvg7ckhbpump",
+      "createdAt": "2026-11-17T19:27:39Z"
+    },
+    {
+      "address": "6xbdXP9ZG7xGmY2m2B9kMT31qCUmz8MZYGvEWieQoGgn",
+      "dex": "meteora-damm-v2",
+      "name": "CSI / SOL",
+      "reserveUsd": 0.00000262415123423491,
+      "baseTokenAddress": "4z7LXmQewWk5LLDTbTZEeGpeUhTFR1dHGvg7ckhbpump",
+      "createdAt": "2026-11-17T19:32:43Z"
+    },
+    {
+      "address": "9nPsGR3vy7vKcYysNBsoUgP1arNeVAgkqJzitxfFBMqw",
+      "dex": "pump-fun",
+      "name": "CSI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4z7LXmQewWk5LLDTbTZEeGpeUhTFR1dHGvg7ckhbpump",
+      "createdAt": "2026-11-17T19:27:39Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

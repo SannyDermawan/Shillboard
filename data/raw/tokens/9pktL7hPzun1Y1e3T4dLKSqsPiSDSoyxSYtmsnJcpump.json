@@ -1,0 +1,46 @@
+{
+  "address": "9pktL7hPzun1Y1e3T4dLKSqsPiSDSoyxSYtmsnJcpump",
+  "kind": "token",
+  "mint": "9pktL7hPzun1Y1e3T4dLKSqsPiSDSoyxSYtmsnJcpump",
+  "meta": {
+    "address": "9pktL7hPzun1Y1e3T4dLKSqsPiSDSoyxSYtmsnJcpump",
+    "name": "Chip",
+    "symbol": "Chip",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "HSqn6h9FfWpxmRJe6hTu48bSJjv5pUkrHTtd4egXyHfb",
+      "dex": "pumpswap",
+      "name": "Chip / SOL",
+      "reserveUsd": 1133.2278,
+      "baseTokenAddress": "9pktL7hPzun1Y1e3T4dLKSqsPiSDSoyxSYtmsnJcpump",
+      "createdAt": "2026-11-20T13:34:51Z"
+    },
+    {
+      "address": "9gsrtowPBmg3g4TBxBhhfUYcYJSJ2oSArfwzkj8rNXXG",
+      "dex": "pump-fun",
+      "name": "RedChip / Chip",
+      "reserveUsd": 17.5684,
+      "baseTokenAddress": "2QTsRWTbPTvDm4cYsJgu3n6eDdpnj55cxRsjhgiipump",
+      "createdAt": "2026-11-20T13:41:14Z"
+    },
+    {
+      "address": "J29CnDv4p5HU2JE4cW5V8oYShuCVmZWXtqUTRVQxt5VV",
+      "dex": "meteora-damm-v2",
+      "name": "Chip / SOL",
+      "reserveUsd": 2.18879337871886,
+      "baseTokenAddress": "9pktL7hPzun1Y1e3T4dLKSqsPiSDSoyxSYtmsnJcpump",
+      "createdAt": "2026-11-20T13:34:31Z"
+    },
+    {
+      "address": "Gt4ph36DW5vrrDDDixBpkecC298ppJojCnWhjAzxF3K3",
+      "dex": "pump-fun",
+      "name": "Chip / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9pktL7hPzun1Y1e3T4dLKSqsPiSDSoyxSYtmsnJcpump",
+      "createdAt": "2026-11-20T13:33:07Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

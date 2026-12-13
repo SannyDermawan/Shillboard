@@ -1,0 +1,38 @@
+{
+  "address": "BceJePrcRcwvZUQ4k9jytsnWyb7eUh554ZZ1H7m2fcH8",
+  "kind": "token",
+  "mint": "BceJePrcRcwvZUQ4k9jytsnWyb7eUh554ZZ1H7m2fcH8",
+  "meta": {
+    "address": "BceJePrcRcwvZUQ4k9jytsnWyb7eUh554ZZ1H7m2fcH8",
+    "name": "Chair Man",
+    "symbol": "CHAIRMAN",
+    "imageUrl": "https://assets.geckoterminal.com/io5ryqk5neog1bvjocplekh539xn"
+  },
+  "pools": [
+    {
+      "address": "BgD9KgmE1j6x9bSgE4c9gZ2y8qNiyxYCK8F7ULdH6T7K",
+      "dex": "pump-fun",
+      "name": "CHAIRMAN / SOL",
+      "reserveUsd": 5606.94980280737,
+      "baseTokenAddress": "BceJePrcRcwvZUQ4k9jytsnWyb7eUh554ZZ1H7m2fcH8",
+      "createdAt": "2026-11-24T14:05:05Z"
+    },
+    {
+      "address": "D1ychPQdp46Pr4vusVEak6mAjuTbZiDvNG54uTbK1uBs",
+      "dex": "pumpswap",
+      "name": "CHAIRMAN / SOL",
+      "reserveUsd": 1237.1225,
+      "baseTokenAddress": "BceJePrcRcwvZUQ4k9jytsnWyb7eUh554ZZ1H7m2fcH8",
+      "createdAt": "2026-11-24T14:06:38Z"
+    },
+    {
+      "address": "8RyzHFbKPiEEfqmgzs4Pz4iaPahCtjuHMVp8aFW6FHsF",
+      "dex": "pump-fun",
+      "name": "DUWALL / CHAIRMAN",
+      "reserveUsd": 627.1391,
+      "baseTokenAddress": "GRkCcH7W5FRSVs9KMwQ6vhDZP5vx9k3RUGJinqdSpump",
+      "createdAt": "2026-11-24T14:11:48Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,46 @@
+{
+  "address": "2QhagH2d9iDBoW8mCR6Ag7tF7SKXbL8KudpP4A32pump",
+  "kind": "token",
+  "mint": "2QhagH2d9iDBoW8mCR6Ag7tF7SKXbL8KudpP4A32pump",
+  "meta": {
+    "address": "2QhagH2d9iDBoW8mCR6Ag7tF7SKXbL8KudpP4A32pump",
+    "name": "cigrat",
+    "symbol": "CIGRAT",
+    "imageUrl": "https://assets.geckoterminal.com/z4sp3qi8kiqzj72jw4u42sihx7nm"
+  },
+  "pools": [
+    {
+      "address": "8zHmU5tnEkXQQM88me8JSfSz1r1q55dnNa8M5NZ4bcxo",
+      "dex": "pumpswap",
+      "name": "CIGRAT / SOL",
+      "reserveUsd": 1747.5965,
+      "baseTokenAddress": "2QhagH2d9iDBoW8mCR6Ag7tF7SKXbL8KudpP4A32pump",
+      "createdAt": "2026-11-17T15:30:52Z"
+    },
+    {
+      "address": "EEiZmWgyB2VhSaoAaDHC4aCV7vDj6cnomj2t5hbLHMtg",
+      "dex": "pump-fun",
+      "name": "Catilla / CIGRAT",
+      "reserveUsd": 671.972,
+      "baseTokenAddress": "EadZvcfGNP8m488gUXq6HU17gAuFroYNZMwhZ8kepump",
+      "createdAt": "2026-11-17T17:44:01Z"
+    },
+    {
+      "address": "ABHuwHzY8Hs4aZANJSSeNFXGCJYdW8sX6fKVVSTGzc3y",
+      "dex": "pump-fun",
+      "name": "Barkadi / CIGRAT",
+      "reserveUsd": 470.9826,
+      "baseTokenAddress": "5kpwGijKHAjgW11u7F9SMMaXnbX3x55PqfhLi3TUpump",
+      "createdAt": "2026-11-17T17:42:04Z"
+    },
+    {
+      "address": "6Vsq1HS7P2xVksV1Kr4jCh3vyzN9LaUNvDbL2ZdGGyiX",
+      "dex": "pump-fun",
+      "name": "CIGRAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2QhagH2d9iDBoW8mCR6Ag7tF7SKXbL8KudpP4A32pump",
+      "createdAt": "2026-11-17T15:13:54Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

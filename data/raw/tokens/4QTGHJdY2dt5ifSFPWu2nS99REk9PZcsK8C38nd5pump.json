@@ -1,0 +1,38 @@
+{
+  "address": "4QTGHJdY2dt5ifSFPWu2nS99REk9PZcsK8C38nd5pump",
+  "kind": "token",
+  "mint": "4QTGHJdY2dt5ifSFPWu2nS99REk9PZcsK8C38nd5pump",
+  "meta": {
+    "address": "4QTGHJdY2dt5ifSFPWu2nS99REk9PZcsK8C38nd5pump",
+    "name": "Shushed",
+    "symbol": "SHUSHED",
+    "imageUrl": "https://assets.geckoterminal.com/5fdwq7yneo0vyejnwb1b4kb3so8x"
+  },
+  "pools": [
+    {
+      "address": "B5WK6oo4LQJeyKC8kMxtMQFLjpCW2r5KpAg8qTjVB85Q",
+      "dex": "pumpswap",
+      "name": "SHUSHED / SOL",
+      "reserveUsd": 1409.6837,
+      "baseTokenAddress": "4QTGHJdY2dt5ifSFPWu2nS99REk9PZcsK8C38nd5pump",
+      "createdAt": "2026-11-18T20:20:08Z"
+    },
+    {
+      "address": "7Vy4gShXYb19v7v4tWvAprooUfiacrEGRmLYzmSrJJda",
+      "dex": "meteora-damm-v2",
+      "name": "SHUSHED / SOL",
+      "reserveUsd": 3.64988606101189e-7,
+      "baseTokenAddress": "4QTGHJdY2dt5ifSFPWu2nS99REk9PZcsK8C38nd5pump",
+      "createdAt": "2026-11-18T20:27:49Z"
+    },
+    {
+      "address": "DBZuiMc6E5M7zbVTGpZGsiq1QmBj63sZ72K68U8WzFd5",
+      "dex": "pump-fun",
+      "name": "SHUSHED / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4QTGHJdY2dt5ifSFPWu2nS99REk9PZcsK8C38nd5pump",
+      "createdAt": "2026-11-18T20:20:07Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

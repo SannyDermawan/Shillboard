@@ -1,0 +1,38 @@
+{
+  "address": "8WA8GMe431nra91ZXkDqtimPRnqkdMa3nHTqqho9pump",
+  "kind": "token",
+  "mint": "8WA8GMe431nra91ZXkDqtimPRnqkdMa3nHTqqho9pump",
+  "meta": {
+    "address": "8WA8GMe431nra91ZXkDqtimPRnqkdMa3nHTqqho9pump",
+    "name": "tailinu",
+    "symbol": "tailinu",
+    "imageUrl": "https://assets.geckoterminal.com/41dhqm8isbwi6jezrx34zwue66o3"
+  },
+  "pools": [
+    {
+      "address": "ECw3qyqwKFby2jKSLvPuTYpynaHP1GLEnK4gAXDoDEbH",
+      "dex": "pump-fun",
+      "name": "tailinu / PUMP",
+      "reserveUsd": 8685.77392956346,
+      "baseTokenAddress": "8WA8GMe431nra91ZXkDqtimPRnqkdMa3nHTqqho9pump",
+      "createdAt": "2026-11-23T03:52:40Z"
+    },
+    {
+      "address": "FfSzD9eChwyCLKZBX3gMynvtGAjmwPueSv1s3tDApZCb",
+      "dex": "pumpswap",
+      "name": "tailinu / PUMP",
+      "reserveUsd": 2170.1732,
+      "baseTokenAddress": "8WA8GMe431nra91ZXkDqtimPRnqkdMa3nHTqqho9pump",
+      "createdAt": "2026-11-23T04:08:21Z"
+    },
+    {
+      "address": "4E6ebRThF1DfbAvuu7opAKf3z2CgeQcnqKWGpzrsRtWa",
+      "dex": "pump-fun",
+      "name": "Tailcat / tailinu",
+      "reserveUsd": 86.2874,
+      "baseTokenAddress": "2r4epk82t9Pk9QvYNhjdSarr2pZ6KvyNtG8bvDrSpump",
+      "createdAt": "2026-11-23T04:05:16Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

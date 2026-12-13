@@ -1,0 +1,38 @@
+{
+  "address": "FqjZnuzRv3QYQQQrRRxt6fAGtrnaXnPXFabExM7Ppump",
+  "kind": "token",
+  "mint": "FqjZnuzRv3QYQQQrRRxt6fAGtrnaXnPXFabExM7Ppump",
+  "meta": {
+    "address": "FqjZnuzRv3QYQQQrRRxt6fAGtrnaXnPXFabExM7Ppump",
+    "name": "Fiena The Autism Hippo",
+    "symbol": "FIENA",
+    "imageUrl": "https://assets.geckoterminal.com/4tzrfmuh12wntvwn0c0ueovw622a"
+  },
+  "pools": [
+    {
+      "address": "M7XsxP1Z6W4CnSBwR2voAifVdDCRQeF4CPJdhqyXxHy",
+      "dex": "pumpswap",
+      "name": "FIENA / SOL",
+      "reserveUsd": 1381.3548,
+      "baseTokenAddress": "FqjZnuzRv3QYQQQrRRxt6fAGtrnaXnPXFabExM7Ppump",
+      "createdAt": "2026-11-20T18:44:58Z"
+    },
+    {
+      "address": "54Pzv7cL9ijdPGzP31PtTS2EfXy4746wMC2o3aSmhBAX",
+      "dex": "meteora-damm-v2",
+      "name": "FIENA / SOL",
+      "reserveUsd": 26.8778335645325,
+      "baseTokenAddress": "FqjZnuzRv3QYQQQrRRxt6fAGtrnaXnPXFabExM7Ppump",
+      "createdAt": "2026-11-20T18:51:02Z"
+    },
+    {
+      "address": "JAfFpQDfZ5mdvkLB2F7juJUydmCJP6BPpBYsQRCGwBJ4",
+      "dex": "pump-fun",
+      "name": "FIENA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FqjZnuzRv3QYQQQrRRxt6fAGtrnaXnPXFabExM7Ppump",
+      "createdAt": "2026-11-20T18:44:58Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

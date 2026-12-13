@@ -1,0 +1,30 @@
+{
+  "address": "5MqUjtbTd5KPTCpat9bQgDErjSjbu23NxaCXj44Npump",
+  "kind": "token",
+  "mint": "5MqUjtbTd5KPTCpat9bQgDErjSjbu23NxaCXj44Npump",
+  "meta": {
+    "address": "5MqUjtbTd5KPTCpat9bQgDErjSjbu23NxaCXj44Npump",
+    "name": "Official Jensen Huang",
+    "symbol": "JENSEN",
+    "imageUrl": "https://assets.geckoterminal.com/p4l0sbcrlxshmkb2h877pmetl5wk"
+  },
+  "pools": [
+    {
+      "address": "2oz8ZzLogdB46UqJbWvmFQ1Jvgduoz3e2ivg9rKPKukz",
+      "dex": "pumpswap",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 1365.9547,
+      "baseTokenAddress": "5MqUjtbTd5KPTCpat9bQgDErjSjbu23NxaCXj44Npump",
+      "createdAt": "2026-11-23T17:12:45Z"
+    },
+    {
+      "address": "EuAhJ2McFbH2zRKCVog2VLgvXvpzx7YhiiTSvZuCHcu9",
+      "dex": "pump-fun",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5MqUjtbTd5KPTCpat9bQgDErjSjbu23NxaCXj44Npump",
+      "createdAt": "2026-11-23T17:12:45Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

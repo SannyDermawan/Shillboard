@@ -1,0 +1,38 @@
+{
+  "address": "2cMcMEX3Eqo86tUrVe5dgHp5GZNwqQ6crqm22UeZpump",
+  "kind": "token",
+  "mint": "2cMcMEX3Eqo86tUrVe5dgHp5GZNwqQ6crqm22UeZpump",
+  "meta": {
+    "address": "2cMcMEX3Eqo86tUrVe5dgHp5GZNwqQ6crqm22UeZpump",
+    "name": "Leonida Games",
+    "symbol": "LEOSTAR",
+    "imageUrl": "https://assets.geckoterminal.com/tk2luji43r30f9swoac185rzro7f"
+  },
+  "pools": [
+    {
+      "address": "Hm7Nvb4bxSDYZhtbm2yHEMHCMC6Lq4XTedY4q1we9r7Q",
+      "dex": "pumpswap",
+      "name": "LEOSTAR / SOL",
+      "reserveUsd": 1367.3303,
+      "baseTokenAddress": "2cMcMEX3Eqo86tUrVe5dgHp5GZNwqQ6crqm22UeZpump",
+      "createdAt": "2026-11-16T23:02:29Z"
+    },
+    {
+      "address": "FaE9vGJ9nagkTYaMYwXAzYhiRX6iXuKtLitvPwAuKXub",
+      "dex": "meteora-damm-v2",
+      "name": "LEOSTAR / SOL",
+      "reserveUsd": 4.39990112029948e-7,
+      "baseTokenAddress": "2cMcMEX3Eqo86tUrVe5dgHp5GZNwqQ6crqm22UeZpump",
+      "createdAt": "2026-11-16T23:04:17Z"
+    },
+    {
+      "address": "HPkKnzJcwZv8i8JjRAprZY8vU6h8pv6dNhTFQYmvrCfw",
+      "dex": "pump-fun",
+      "name": "LEOSTAR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2cMcMEX3Eqo86tUrVe5dgHp5GZNwqQ6crqm22UeZpump",
+      "createdAt": "2026-11-16T23:02:29Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

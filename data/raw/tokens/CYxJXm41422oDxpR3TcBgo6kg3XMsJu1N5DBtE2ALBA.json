@@ -1,0 +1,38 @@
+{
+  "address": "CYxJXm41422oDxpR3TcBgo6kg3XMsJu1N5DBtE2ALBA",
+  "kind": "token",
+  "mint": "CYxJXm41422oDxpR3TcBgo6kg3XMsJu1N5DBtE2ALBA",
+  "meta": {
+    "address": "CYxJXm41422oDxpR3TcBgo6kg3XMsJu1N5DBtE2ALBA",
+    "name": "Alba",
+    "symbol": "ALBA",
+    "imageUrl": "https://assets.geckoterminal.com/4dfnu9pjhd68iomjqlt6zy470qmi"
+  },
+  "pools": [
+    {
+      "address": "Amk5dxP824Y4rgiWyvv84zEQN3mMsx5QAvLDZ2yazCtQ",
+      "dex": "meteora-damm-v2",
+      "name": "ALBA / SOL",
+      "reserveUsd": 2273.5379,
+      "baseTokenAddress": "CYxJXm41422oDxpR3TcBgo6kg3XMsJu1N5DBtE2ALBA",
+      "createdAt": "2026-11-22T18:54:19Z"
+    },
+    {
+      "address": "jaBFKMJ8uDP9XyZvidp6dJyk5wSNT9AnJaCGB9iPT3H",
+      "dex": "meteora-dbc",
+      "name": "ALBA / SOL",
+      "reserveUsd": 19.8548741526011,
+      "baseTokenAddress": "CYxJXm41422oDxpR3TcBgo6kg3XMsJu1N5DBtE2ALBA",
+      "createdAt": "2026-11-22T16:45:21Z"
+    },
+    {
+      "address": "2gMeWrMnRe9JTVb74kEDSncpzA97cYDsi6x9Xx4Wi9Jc",
+      "dex": "meteora-damm-v2",
+      "name": "ALBA / SOL",
+      "reserveUsd": 1.6928942738347,
+      "baseTokenAddress": "CYxJXm41422oDxpR3TcBgo6kg3XMsJu1N5DBtE2ALBA",
+      "createdAt": "2026-11-22T19:05:46Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

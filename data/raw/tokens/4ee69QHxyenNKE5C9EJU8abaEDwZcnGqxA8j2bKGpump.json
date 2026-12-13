@@ -1,0 +1,38 @@
+{
+  "address": "4ee69QHxyenNKE5C9EJU8abaEDwZcnGqxA8j2bKGpump",
+  "kind": "token",
+  "mint": "4ee69QHxyenNKE5C9EJU8abaEDwZcnGqxA8j2bKGpump",
+  "meta": {
+    "address": "4ee69QHxyenNKE5C9EJU8abaEDwZcnGqxA8j2bKGpump",
+    "name": "Samite",
+    "symbol": "SAMITE",
+    "imageUrl": "https://assets.geckoterminal.com/bifclr30yafwudwz9bmrhsstdnvp"
+  },
+  "pools": [
+    {
+      "address": "DruxBhDUB4gUh3YGuwWet9uRM1yW46vmCXZ4qkad2an7",
+      "dex": "pumpswap",
+      "name": "SAMITE / SOL",
+      "reserveUsd": 1208.1224,
+      "baseTokenAddress": "4ee69QHxyenNKE5C9EJU8abaEDwZcnGqxA8j2bKGpump",
+      "createdAt": "2026-11-17T12:25:37Z"
+    },
+    {
+      "address": "Fwk979FuU79bCsamkQHMpb9Pm8DQYBpgNL7NVcf48i2k",
+      "dex": "meteora-damm-v2",
+      "name": "SAMITE / SOL",
+      "reserveUsd": 2.20019703299723e-7,
+      "baseTokenAddress": "4ee69QHxyenNKE5C9EJU8abaEDwZcnGqxA8j2bKGpump",
+      "createdAt": "2026-11-17T12:36:26Z"
+    },
+    {
+      "address": "CwcNw4pZtKyg2ykfgF62WpnK3Q8ghxMj9E6f3eaMYgvh",
+      "dex": "pump-fun",
+      "name": "SAMITE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4ee69QHxyenNKE5C9EJU8abaEDwZcnGqxA8j2bKGpump",
+      "createdAt": "2026-11-17T12:22:38Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

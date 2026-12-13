@@ -1,0 +1,30 @@
+{
+  "address": "HJ2d2NS5a3FCrGNB39ij6KmkLVhXFw7F47ggjxa6pump",
+  "kind": "token",
+  "mint": "HJ2d2NS5a3FCrGNB39ij6KmkLVhXFw7F47ggjxa6pump",
+  "meta": {
+    "address": "HJ2d2NS5a3FCrGNB39ij6KmkLVhXFw7F47ggjxa6pump",
+    "name": "The Accomplished Beaver",
+    "symbol": "Beaver",
+    "imageUrl": "https://assets.geckoterminal.com/38x8vgduq9exjns2oahpssgnei6s"
+  },
+  "pools": [
+    {
+      "address": "3otsMzmWwQnjgTk1cfKEHMeDLCVH91QfTwS48uMsE89L",
+      "dex": "pumpswap",
+      "name": "Beaver / SOL",
+      "reserveUsd": 2593.302,
+      "baseTokenAddress": "HJ2d2NS5a3FCrGNB39ij6KmkLVhXFw7F47ggjxa6pump",
+      "createdAt": "2026-12-13T09:54:16Z"
+    },
+    {
+      "address": "2obHb529gTjjjMjQLvU3uwutyXZxGHErzcDLxVkg9Gon",
+      "dex": "pump-fun",
+      "name": "Beaver / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HJ2d2NS5a3FCrGNB39ij6KmkLVhXFw7F47ggjxa6pump",
+      "createdAt": "2026-12-12T23:43:01Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

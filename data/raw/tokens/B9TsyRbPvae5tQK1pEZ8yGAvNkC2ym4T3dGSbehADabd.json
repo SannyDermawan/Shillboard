@@ -1,0 +1,38 @@
+{
+  "address": "B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd",
+  "kind": "token",
+  "mint": "B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd",
+  "meta": {
+    "address": "B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd",
+    "name": "ZKCOIN",
+    "symbol": "ZKCOIN",
+    "imageUrl": "https://assets.geckoterminal.com/7re5crpfatck9de393hloufdxq4l"
+  },
+  "pools": [
+    {
+      "address": "5JEnqTiC5QKaEKRKxKrd1wt75zLJDYRiE5makzKVRkkv",
+      "dex": "pumpswap",
+      "name": "ZKCOIN / SOL",
+      "reserveUsd": 3651.0326,
+      "baseTokenAddress": "B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd",
+      "createdAt": "2026-12-13T05:32:46Z"
+    },
+    {
+      "address": "35FqB2btpcmwd66M97H9eyEifZfTGnQSPtdtesvMnFKP",
+      "dex": "meteora-dlmm-pro",
+      "name": "ZKCOIN / SOL",
+      "reserveUsd": 2.7395,
+      "baseTokenAddress": "B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd",
+      "createdAt": "2026-12-13T05:35:51Z"
+    },
+    {
+      "address": "GbZtzTNRq7Jwdo1nSPoSXJr5jBdgfKQcbCtGjBveKoMc",
+      "dex": "pump-fun",
+      "name": "ZKCOIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd",
+      "createdAt": "2026-12-13T04:47:38Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

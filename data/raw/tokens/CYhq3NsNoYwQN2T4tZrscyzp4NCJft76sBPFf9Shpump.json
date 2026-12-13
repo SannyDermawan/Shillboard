@@ -1,0 +1,30 @@
+{
+  "address": "CYhq3NsNoYwQN2T4tZrscyzp4NCJft76sBPFf9Shpump",
+  "kind": "token",
+  "mint": "CYhq3NsNoYwQN2T4tZrscyzp4NCJft76sBPFf9Shpump",
+  "meta": {
+    "address": "CYhq3NsNoYwQN2T4tZrscyzp4NCJft76sBPFf9Shpump",
+    "name": "Dialed",
+    "symbol": "DIALED",
+    "imageUrl": "https://assets.geckoterminal.com/w5l9g72re7kzg8q3n7748ala5x3p"
+  },
+  "pools": [
+    {
+      "address": "JAxbau23iDYWwkP2c3y3NWCFxVPGXRUBVCTMNi7Wm7Kt",
+      "dex": "pump-fun",
+      "name": "DIALED / SOL",
+      "reserveUsd": 5925.93690453664,
+      "baseTokenAddress": "CYhq3NsNoYwQN2T4tZrscyzp4NCJft76sBPFf9Shpump",
+      "createdAt": "2026-11-24T14:47:01Z"
+    },
+    {
+      "address": "6xe3axBd35qMDXs1kpzo1r7Tshx1dLLBunL7Bihb7H5G",
+      "dex": "pumpswap",
+      "name": "DIALED / SOL",
+      "reserveUsd": 1508.5947,
+      "baseTokenAddress": "CYhq3NsNoYwQN2T4tZrscyzp4NCJft76sBPFf9Shpump",
+      "createdAt": "2026-11-24T14:50:20Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,30 @@
+{
+  "address": "2kXxWxKJRNScZEL8vN2UKjbtpMArkXvEMbRgDnq4pump",
+  "kind": "token",
+  "mint": "2kXxWxKJRNScZEL8vN2UKjbtpMArkXvEMbRgDnq4pump",
+  "meta": {
+    "address": "2kXxWxKJRNScZEL8vN2UKjbtpMArkXvEMbRgDnq4pump",
+    "name": "Jensen Pepe",
+    "symbol": "JENPE",
+    "imageUrl": "https://assets.geckoterminal.com/y8mk9ulgwg10xpkwfvd41zkacje3"
+  },
+  "pools": [
+    {
+      "address": "484UAMKbKyhzFCMe2j11FZhjLfPuWV3aeLR5LL9Edyg4",
+      "dex": "pumpswap",
+      "name": "JENPE / SOL",
+      "reserveUsd": 1444.5304,
+      "baseTokenAddress": "2kXxWxKJRNScZEL8vN2UKjbtpMArkXvEMbRgDnq4pump",
+      "createdAt": "2026-11-23T23:20:55Z"
+    },
+    {
+      "address": "G6n6DsujshWzGzpnRu1pqRVB25VbjeYJgtTCvbTDaf5Z",
+      "dex": "pump-fun",
+      "name": "JENPE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2kXxWxKJRNScZEL8vN2UKjbtpMArkXvEMbRgDnq4pump",
+      "createdAt": "2026-11-23T23:20:55Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

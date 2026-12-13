@@ -1,0 +1,30 @@
+{
+  "address": "HvVnuBgXVVyRZxooQ41zmCcjVfVnF6i9CbFH9925pump",
+  "kind": "token",
+  "mint": "HvVnuBgXVVyRZxooQ41zmCcjVfVnF6i9CbFH9925pump",
+  "meta": {
+    "address": "HvVnuBgXVVyRZxooQ41zmCcjVfVnF6i9CbFH9925pump",
+    "name": "Showboating Caracal",
+    "symbol": "Caracal",
+    "imageUrl": "https://assets.geckoterminal.com/548kwhb4jjfhb7jcjkiefskn7t4i"
+  },
+  "pools": [
+    {
+      "address": "7Dhfrnwrrtjxy5zk5gdXMChMT62s6qFwbhDYpAKMNPg7",
+      "dex": "pumpswap",
+      "name": "Caracal / SOL",
+      "reserveUsd": 1328.6852,
+      "baseTokenAddress": "HvVnuBgXVVyRZxooQ41zmCcjVfVnF6i9CbFH9925pump",
+      "createdAt": "2026-11-18T00:19:27Z"
+    },
+    {
+      "address": "C78Kv4bh42bvaPMDvFAGYGTndXjhYTFD3PZBUyuDSXmT",
+      "dex": "pump-fun",
+      "name": "Caracal / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HvVnuBgXVVyRZxooQ41zmCcjVfVnF6i9CbFH9925pump",
+      "createdAt": "2026-11-18T00:16:01Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

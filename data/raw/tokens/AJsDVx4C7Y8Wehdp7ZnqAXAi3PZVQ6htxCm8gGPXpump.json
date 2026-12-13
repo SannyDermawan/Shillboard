@@ -1,0 +1,54 @@
+{
+  "address": "AJsDVx4C7Y8Wehdp7ZnqAXAi3PZVQ6htxCm8gGPXpump",
+  "kind": "token",
+  "mint": "AJsDVx4C7Y8Wehdp7ZnqAXAi3PZVQ6htxCm8gGPXpump",
+  "meta": {
+    "address": "AJsDVx4C7Y8Wehdp7ZnqAXAi3PZVQ6htxCm8gGPXpump",
+    "name": "表情包",
+    "symbol": "BIAOQING",
+    "imageUrl": "https://assets.geckoterminal.com/x7l4gqmjyqonbkra4nyw9qp99358"
+  },
+  "pools": [
+    {
+      "address": "EVa9QC4Eovfth2n2xUwsKTLAskwjWnnQoagid53r8VfC",
+      "dex": "pumpswap",
+      "name": "BIAOQING / SOL",
+      "reserveUsd": 1599.6939,
+      "baseTokenAddress": "AJsDVx4C7Y8Wehdp7ZnqAXAi3PZVQ6htxCm8gGPXpump",
+      "createdAt": "2026-11-19T23:19:12Z"
+    },
+    {
+      "address": "EUFtJYwKv6A8UMR5bJhWHfs7Xk7aqBbZfQ7W5Su9T4zB",
+      "dex": "pump-fun",
+      "name": "BIAO / BIAOQING",
+      "reserveUsd": 405.9721,
+      "baseTokenAddress": "2tuNRmwobNeoFb6mqKo81jtMKjsaLr7yEPdXXJd5pump",
+      "createdAt": "2026-11-19T23:37:44Z"
+    },
+    {
+      "address": "6WhDpmffXdB7PrcWv2Zx1QGTe4Jit2FasbkhBTM415eE",
+      "dex": "meteora",
+      "name": "BIAOQING / SOL",
+      "reserveUsd": 153.528,
+      "baseTokenAddress": "AJsDVx4C7Y8Wehdp7ZnqAXAi3PZVQ6htxCm8gGPXpump",
+      "createdAt": "2026-11-20T00:09:36Z"
+    },
+    {
+      "address": "DqbFrMXHMYQyH9BTaXbcJ5D2MncbbHXw9WfEihqJnkD6",
+      "dex": "meteora-damm-v2",
+      "name": "BIAOQING / SOL",
+      "reserveUsd": 3.08174343514197,
+      "baseTokenAddress": "AJsDVx4C7Y8Wehdp7ZnqAXAi3PZVQ6htxCm8gGPXpump",
+      "createdAt": "2026-11-19T23:17:29Z"
+    },
+    {
+      "address": "E8ZzhQoh343LCpx8i8JQ8vnwbUvHrN8bbVPvPSqd484t",
+      "dex": "pump-fun",
+      "name": "BIAOQING / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AJsDVx4C7Y8Wehdp7ZnqAXAi3PZVQ6htxCm8gGPXpump",
+      "createdAt": "2026-11-19T23:14:58Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,54 @@
+{
+  "address": "tmZXn6N9rmPqh6LnU49jmAARqnmsPhyUKKNbvvkpump",
+  "kind": "token",
+  "mint": "tmZXn6N9rmPqh6LnU49jmAARqnmsPhyUKKNbvvkpump",
+  "meta": {
+    "address": "tmZXn6N9rmPqh6LnU49jmAARqnmsPhyUKKNbvvkpump",
+    "name": "Giftcoin",
+    "symbol": "GIFT",
+    "imageUrl": "https://assets.geckoterminal.com/3igbeufv7tmi8g5p912pbz1x6bsa"
+  },
+  "pools": [
+    {
+      "address": "CK1w9QAKkFcWnSjTbUMiw73D4MXEGymMM3nY5QJuaL9N",
+      "dex": "pump-fun",
+      "name": "Santa / GIFT",
+      "reserveUsd": 1572.9569,
+      "baseTokenAddress": "ANyuQBYTqWxmtTm2cQznNTC2gDsXcsLwqaL6TNTupump",
+      "createdAt": "2026-11-16T13:35:03Z"
+    },
+    {
+      "address": "3hdXGQX7AjJw1beQ1NY6PKUhcALC9vfCXX5MMZSmga7T",
+      "dex": "pumpswap",
+      "name": "GIFT / SOL",
+      "reserveUsd": 1444.2357,
+      "baseTokenAddress": "tmZXn6N9rmPqh6LnU49jmAARqnmsPhyUKKNbvvkpump",
+      "createdAt": "2026-11-16T14:27:53Z"
+    },
+    {
+      "address": "FrnQ3d8J56ZJPEnoDChgPhfhBmjv2S8SGzrYJ5wg5JCj",
+      "dex": "pump-fun",
+      "name": "JESUS / GIFT",
+      "reserveUsd": 72.1636,
+      "baseTokenAddress": "87LvazSFhXnad2DW3cwkUBzpRbLeoenCWHQXdT9Gpump",
+      "createdAt": "2026-11-16T13:56:31Z"
+    },
+    {
+      "address": "3oj9ZVMqVvHLAnuhZtrc7rY85AKDqcWpJ7JSxRMYGntg",
+      "dex": "meteora-damm-v2",
+      "name": "GIFT / SOL",
+      "reserveUsd": 1.42165440406998e-7,
+      "baseTokenAddress": "tmZXn6N9rmPqh6LnU49jmAARqnmsPhyUKKNbvvkpump",
+      "createdAt": "2026-11-16T13:28:00Z"
+    },
+    {
+      "address": "AvcafMwt8YuSEhtmgrCzDv2KAM97BpKv2ifcfqRan235",
+      "dex": "pump-fun",
+      "name": "GIFT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "tmZXn6N9rmPqh6LnU49jmAARqnmsPhyUKKNbvvkpump",
+      "createdAt": "2026-11-16T13:23:14Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

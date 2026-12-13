@@ -1,0 +1,38 @@
+{
+  "address": "7nqA5P4iHvxTpt4WwSeyrdfToVcqxVARCPr96xSDpump",
+  "kind": "token",
+  "mint": "7nqA5P4iHvxTpt4WwSeyrdfToVcqxVARCPr96xSDpump",
+  "meta": {
+    "address": "7nqA5P4iHvxTpt4WwSeyrdfToVcqxVARCPr96xSDpump",
+    "name": "Grand Theft Errands",
+    "symbol": "GTE",
+    "imageUrl": "https://assets.geckoterminal.com/t1333b18uxrh5od74aespmdcursc"
+  },
+  "pools": [
+    {
+      "address": "66WbHDLqBnY7u1pFnwqZQkzrQ2T5JgnTptCEhCgNvoqc",
+      "dex": "pumpswap",
+      "name": "GTE / SOL",
+      "reserveUsd": 1430.2358,
+      "baseTokenAddress": "7nqA5P4iHvxTpt4WwSeyrdfToVcqxVARCPr96xSDpump",
+      "createdAt": "2026-11-19T17:05:35Z"
+    },
+    {
+      "address": "U7Gt8fL7zDAJk4oawv5rRmawhz5dCqfWAhWwqExdB1i",
+      "dex": "meteora-damm-v2",
+      "name": "GTE / SOL",
+      "reserveUsd": 0.00000147333425170307,
+      "baseTokenAddress": "7nqA5P4iHvxTpt4WwSeyrdfToVcqxVARCPr96xSDpump",
+      "createdAt": "2026-11-19T17:06:17Z"
+    },
+    {
+      "address": "Bx9duDBJfNEHZe61Yk5eCYVWFVxRpGLPwR6cSoGbPVQi",
+      "dex": "pump-fun",
+      "name": "GTE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7nqA5P4iHvxTpt4WwSeyrdfToVcqxVARCPr96xSDpump",
+      "createdAt": "2026-11-19T17:05:35Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

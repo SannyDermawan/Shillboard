@@ -1,0 +1,46 @@
+{
+  "address": "3z1owyRkfnASZsYxzPphvzQp5pbKHRC3wn6nujjZtQ8k",
+  "kind": "token",
+  "mint": "3z1owyRkfnASZsYxzPphvzQp5pbKHRC3wn6nujjZtQ8k",
+  "meta": {
+    "address": "3z1owyRkfnASZsYxzPphvzQp5pbKHRC3wn6nujjZtQ8k",
+    "name": "Chupa The Chupacabra",
+    "symbol": "CHUPA",
+    "imageUrl": "https://assets.geckoterminal.com/l1esv2on4tgf73pchv5vgedua1ex"
+  },
+  "pools": [
+    {
+      "address": "E3N4XhUVPZmtgM6sWFvYXbD6sR3ZKz11R6pFK1PY8tCA",
+      "dex": "pump-fun",
+      "name": "CHUPA / SOL",
+      "reserveUsd": 6020.2836,
+      "baseTokenAddress": "3z1owyRkfnASZsYxzPphvzQp5pbKHRC3wn6nujjZtQ8k",
+      "createdAt": "2026-11-24T16:36:01Z"
+    },
+    {
+      "address": "CWgQkMsvimNcNHXgoaoLe8ieFkFNhA1H7DF9chcoZmFC",
+      "dex": "pumpswap",
+      "name": "CHUPA / SOL",
+      "reserveUsd": 1620.0298,
+      "baseTokenAddress": "3z1owyRkfnASZsYxzPphvzQp5pbKHRC3wn6nujjZtQ8k",
+      "createdAt": "2026-11-24T16:44:24Z"
+    },
+    {
+      "address": "DfLCXPaB2HkGowVZZhY6ovXrsjG2Xa9UK7BRF9ZUrAHS",
+      "dex": "pump-fun",
+      "name": "ANSEM / CHUPA",
+      "reserveUsd": 914.9683,
+      "baseTokenAddress": "Gny6MWafcSWH9JYT3D9NJgyi7T8aaZXrryVEuLiVpump",
+      "createdAt": "2026-11-24T16:49:30Z"
+    },
+    {
+      "address": "6HRYPBGbKRRgBiKYJtuH9jsFUsBg7kgtKHA6t35AFZsf",
+      "dex": "pump-fun",
+      "name": "LongChupa / CHUPA",
+      "reserveUsd": 166.7654,
+      "baseTokenAddress": "8MG5EqkiLzgFacrYUj51Hy4SrNnDy4xnBTEPXQYapump",
+      "createdAt": "2026-11-24T16:59:07Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

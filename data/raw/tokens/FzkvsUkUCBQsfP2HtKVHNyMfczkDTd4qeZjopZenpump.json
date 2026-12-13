@@ -1,0 +1,38 @@
+{
+  "address": "FzkvsUkUCBQsfP2HtKVHNyMfczkDTd4qeZjopZenpump",
+  "kind": "token",
+  "mint": "FzkvsUkUCBQsfP2HtKVHNyMfczkDTd4qeZjopZenpump",
+  "meta": {
+    "address": "FzkvsUkUCBQsfP2HtKVHNyMfczkDTd4qeZjopZenpump",
+    "name": "Brutal Mogging",
+    "symbol": "BRUTAL",
+    "imageUrl": "https://assets.geckoterminal.com/dpm8bgeyuupy07vyy01epsjern4j"
+  },
+  "pools": [
+    {
+      "address": "2Ug48B7tn7LFBCVZtqocJzpiJ1178ZGAH4VAXaGSAhZ1",
+      "dex": "pumpswap",
+      "name": "BRUTAL / SOL",
+      "reserveUsd": 1476.2851,
+      "baseTokenAddress": "FzkvsUkUCBQsfP2HtKVHNyMfczkDTd4qeZjopZenpump",
+      "createdAt": "2026-11-16T21:13:34Z"
+    },
+    {
+      "address": "8NzanNeF5e1ZnA4hUuURS2z8Ab7GNrzyTH9EKNZDntwE",
+      "dex": "meteora-damm-v2",
+      "name": "BRUTAL / SOL",
+      "reserveUsd": 3.61648479615196e-7,
+      "baseTokenAddress": "FzkvsUkUCBQsfP2HtKVHNyMfczkDTd4qeZjopZenpump",
+      "createdAt": "2026-11-16T21:15:35Z"
+    },
+    {
+      "address": "BvQE94crn3FZs9HXuSCcakBJjmCnnr1RdseFckcuDKyU",
+      "dex": "pump-fun",
+      "name": "BRUTAL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FzkvsUkUCBQsfP2HtKVHNyMfczkDTd4qeZjopZenpump",
+      "createdAt": "2026-11-16T21:12:17Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

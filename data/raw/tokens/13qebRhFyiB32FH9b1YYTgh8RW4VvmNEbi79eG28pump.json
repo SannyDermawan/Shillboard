@@ -1,0 +1,38 @@
+{
+  "address": "13qebRhFyiB32FH9b1YYTgh8RW4VvmNEbi79eG28pump",
+  "kind": "token",
+  "mint": "13qebRhFyiB32FH9b1YYTgh8RW4VvmNEbi79eG28pump",
+  "meta": {
+    "address": "13qebRhFyiB32FH9b1YYTgh8RW4VvmNEbi79eG28pump",
+    "name": "Boobillions",
+    "symbol": "BOOBILLIONS",
+    "imageUrl": "https://assets.geckoterminal.com/cedxalte1diw01kmtf8dopp4o8ib"
+  },
+  "pools": [
+    {
+      "address": "2sNNjQfr4VmJMwEKeKRf5jMT95wY3CUPjf47kPuNSeSM",
+      "dex": "pumpswap",
+      "name": "BOOBILLIONS / SOL",
+      "reserveUsd": 1470.4497,
+      "baseTokenAddress": "13qebRhFyiB32FH9b1YYTgh8RW4VvmNEbi79eG28pump",
+      "createdAt": "2026-11-21T23:39:18Z"
+    },
+    {
+      "address": "HJHF4irnbMmjtXz4Vk1ez9Zz8XmKm6B3mPmSrQWnSDGf",
+      "dex": "meteora-damm-v2",
+      "name": "BOOBILLIONS / SOL",
+      "reserveUsd": 0.00000126656078838184,
+      "baseTokenAddress": "13qebRhFyiB32FH9b1YYTgh8RW4VvmNEbi79eG28pump",
+      "createdAt": "2026-11-22T00:23:19Z"
+    },
+    {
+      "address": "4gftDTLPqWUf7JzrAoP5pgtWew9BcmGEDiPXN8soKbog",
+      "dex": "pump-fun",
+      "name": "BOOBILLIONS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "13qebRhFyiB32FH9b1YYTgh8RW4VvmNEbi79eG28pump",
+      "createdAt": "2026-11-21T23:39:18Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

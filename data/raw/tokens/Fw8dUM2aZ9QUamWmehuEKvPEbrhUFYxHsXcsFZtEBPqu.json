@@ -1,0 +1,38 @@
+{
+  "address": "Fw8dUM2aZ9QUamWmehuEKvPEbrhUFYxHsXcsFZtEBPqu",
+  "kind": "token",
+  "mint": "Fw8dUM2aZ9QUamWmehuEKvPEbrhUFYxHsXcsFZtEBPqu",
+  "meta": {
+    "address": "Fw8dUM2aZ9QUamWmehuEKvPEbrhUFYxHsXcsFZtEBPqu",
+    "name": "The Predictor",
+    "symbol": "PREDICTOR",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "v52NoqFyUiq1UAvA3abuvnGseX7DtCmRYUEsjuSQPke",
+      "dex": "meteora-damm-v2",
+      "name": "PREDICTOR / SOL",
+      "reserveUsd": 0.0212,
+      "baseTokenAddress": "Fw8dUM2aZ9QUamWmehuEKvPEbrhUFYxHsXcsFZtEBPqu",
+      "createdAt": "2026-11-14T21:22:35Z"
+    },
+    {
+      "address": "7EUp2GZwBVjo3vNNqjx6FuXRT2LCmmweYKiqqFK3qrNk",
+      "dex": "pumpswap",
+      "name": "PREDICTOR / SOL",
+      "reserveUsd": 0.0072,
+      "baseTokenAddress": "Fw8dUM2aZ9QUamWmehuEKvPEbrhUFYxHsXcsFZtEBPqu",
+      "createdAt": "2026-11-14T21:22:35Z"
+    },
+    {
+      "address": "H7XncUKtL6Wjxxer127oBreU9my4MZbnx88xKfRBEjP7",
+      "dex": "meteora-dbc",
+      "name": "PREDICTOR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Fw8dUM2aZ9QUamWmehuEKvPEbrhUFYxHsXcsFZtEBPqu",
+      "createdAt": "2026-11-14T21:22:35Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,38 @@
+{
+  "address": "3vnopepmrB8S3ENkv6wcuCJqgb7FQH98c49HyBWnpump",
+  "kind": "token",
+  "mint": "3vnopepmrB8S3ENkv6wcuCJqgb7FQH98c49HyBWnpump",
+  "meta": {
+    "address": "3vnopepmrB8S3ENkv6wcuCJqgb7FQH98c49HyBWnpump",
+    "name": "Solana The Rhino",
+    "symbol": "Solana",
+    "imageUrl": "https://assets.geckoterminal.com/h97pzex9vv75cjw192dxjudpvjim"
+  },
+  "pools": [
+    {
+      "address": "DqnJ3pGKAbdjwA4BYH3p4XAiiRyZf3aNJWJYfeVJnCsS",
+      "dex": "pump-fun",
+      "name": "Solana / SOL",
+      "reserveUsd": 5986.99529281364,
+      "baseTokenAddress": "3vnopepmrB8S3ENkv6wcuCJqgb7FQH98c49HyBWnpump",
+      "createdAt": "2026-11-21T15:36:57Z"
+    },
+    {
+      "address": "2sthwqccu7LEdjvnAtREaYwEosXMgmygFB9jBMFaADek",
+      "dex": "pumpswap",
+      "name": "Solana / SOL",
+      "reserveUsd": 1374.6543,
+      "baseTokenAddress": "3vnopepmrB8S3ENkv6wcuCJqgb7FQH98c49HyBWnpump",
+      "createdAt": "2026-11-21T15:47:24Z"
+    },
+    {
+      "address": "271x2PeaWtiWq1wpPMFo5FHjfAfFYXZztoLiKCF6n39m",
+      "dex": "meteora-damm-v2",
+      "name": "Solana / SOL",
+      "reserveUsd": 3.60911402553464,
+      "baseTokenAddress": "3vnopepmrB8S3ENkv6wcuCJqgb7FQH98c49HyBWnpump",
+      "createdAt": "2026-11-21T15:41:39Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

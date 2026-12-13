@@ -1,0 +1,30 @@
+{
+  "address": "6GddwNVPAs6iisbseMWq4NHGY5uqEaNZyY1g9AAqpump",
+  "kind": "token",
+  "mint": "6GddwNVPAs6iisbseMWq4NHGY5uqEaNZyY1g9AAqpump",
+  "meta": {
+    "address": "6GddwNVPAs6iisbseMWq4NHGY5uqEaNZyY1g9AAqpump",
+    "name": "DacityCoin",
+    "symbol": "DCCN",
+    "imageUrl": "https://assets.geckoterminal.com/qwhadw4sxu0skrr77h9yaljot8dj"
+  },
+  "pools": [
+    {
+      "address": "GuthnZEJ2dqJejeZraWWToEqUER2zKNXzfDhN3SFbTH9",
+      "dex": "meteora-damm-v2",
+      "name": "DCCN / SOL",
+      "reserveUsd": 0.00000110771033867787,
+      "baseTokenAddress": "6GddwNVPAs6iisbseMWq4NHGY5uqEaNZyY1g9AAqpump",
+      "createdAt": "2026-11-17T10:24:09Z"
+    },
+    {
+      "address": "DgetjLaKZeEVfRja6By9sPAoAyxrxTWXTLQEURgAnm7e",
+      "dex": "pump-fun",
+      "name": "DCCN / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6GddwNVPAs6iisbseMWq4NHGY5uqEaNZyY1g9AAqpump",
+      "createdAt": "2026-11-17T10:19:32Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

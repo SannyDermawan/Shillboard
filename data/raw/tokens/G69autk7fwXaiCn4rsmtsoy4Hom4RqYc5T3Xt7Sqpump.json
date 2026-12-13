@@ -1,0 +1,30 @@
+{
+  "address": "G69autk7fwXaiCn4rsmtsoy4Hom4RqYc5T3Xt7Sqpump",
+  "kind": "token",
+  "mint": "G69autk7fwXaiCn4rsmtsoy4Hom4RqYc5T3Xt7Sqpump",
+  "meta": {
+    "address": "G69autk7fwXaiCn4rsmtsoy4Hom4RqYc5T3Xt7Sqpump",
+    "name": "FomoFund",
+    "symbol": "FomoFund",
+    "imageUrl": "https://assets.geckoterminal.com/beu276unzmkukkvoumvp7tq558pp"
+  },
+  "pools": [
+    {
+      "address": "Az9mYbzoDxAWyGZNN6JCqqynPRmgV1sw5wb8fnAagg5s",
+      "dex": "pumpswap",
+      "name": "FomoFund / SOL",
+      "reserveUsd": 1316.4809,
+      "baseTokenAddress": "G69autk7fwXaiCn4rsmtsoy4Hom4RqYc5T3Xt7Sqpump",
+      "createdAt": "2026-11-17T18:59:06Z"
+    },
+    {
+      "address": "46KukvYZBpK7e2NsFUpDYmSh7DAuECvJgTmfgtdTL8Pe",
+      "dex": "pump-fun",
+      "name": "FomoFund / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G69autk7fwXaiCn4rsmtsoy4Hom4RqYc5T3Xt7Sqpump",
+      "createdAt": "2026-11-17T18:57:51Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

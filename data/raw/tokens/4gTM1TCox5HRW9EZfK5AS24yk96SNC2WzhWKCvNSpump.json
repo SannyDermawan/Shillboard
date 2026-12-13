@@ -1,0 +1,30 @@
+{
+  "address": "4gTM1TCox5HRW9EZfK5AS24yk96SNC2WzhWKCvNSpump",
+  "kind": "token",
+  "mint": "4gTM1TCox5HRW9EZfK5AS24yk96SNC2WzhWKCvNSpump",
+  "meta": {
+    "address": "4gTM1TCox5HRW9EZfK5AS24yk96SNC2WzhWKCvNSpump",
+    "name": "Rockstar Games",
+    "symbol": "Rockstar",
+    "imageUrl": "https://assets.geckoterminal.com/suej5fv2vf4bi3a9owf5bz0sd8m2"
+  },
+  "pools": [
+    {
+      "address": "Hv7uaUW91zRufVMiW7GN4NpsJQZvjsgeWdzRc6m4fu2W",
+      "dex": "pumpswap",
+      "name": "Rockstar / SOL",
+      "reserveUsd": 1436.2551,
+      "baseTokenAddress": "4gTM1TCox5HRW9EZfK5AS24yk96SNC2WzhWKCvNSpump",
+      "createdAt": "2026-11-17T17:24:20Z"
+    },
+    {
+      "address": "De1WhKG3eFFraivqDwh754cKTyaYPZZUb8n6p5AXzz4r",
+      "dex": "pump-fun",
+      "name": "Rockstar / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4gTM1TCox5HRW9EZfK5AS24yk96SNC2WzhWKCvNSpump",
+      "createdAt": "2026-11-17T17:10:59Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

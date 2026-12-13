@@ -1,0 +1,38 @@
+{
+  "address": "DfayZpNk3uCoi1qJEKtMTvhiuMQeUkf8LsCzxEqqpump",
+  "kind": "token",
+  "mint": "DfayZpNk3uCoi1qJEKtMTvhiuMQeUkf8LsCzxEqqpump",
+  "meta": {
+    "address": "DfayZpNk3uCoi1qJEKtMTvhiuMQeUkf8LsCzxEqqpump",
+    "name": "SolCaps",
+    "symbol": "SOLCAPS",
+    "imageUrl": "https://assets.geckoterminal.com/maorh7lilwax7228mjzdrwois38g"
+  },
+  "pools": [
+    {
+      "address": "3kjQ2x7YGG8BR8vnxG3xcXj9ReYf5tf5d5pDCJNBRcjo",
+      "dex": "pumpswap",
+      "name": "SOLCAPS / SOL",
+      "reserveUsd": 1511.4698,
+      "baseTokenAddress": "DfayZpNk3uCoi1qJEKtMTvhiuMQeUkf8LsCzxEqqpump",
+      "createdAt": "2026-11-14T17:32:02Z"
+    },
+    {
+      "address": "HpXyjcmWke23TKSkQ9TCkrBtK1iKeFfAeKRicfeHeRzm",
+      "dex": "meteora-damm-v2",
+      "name": "SOLCAPS / SOL",
+      "reserveUsd": 2.17111786326838e-7,
+      "baseTokenAddress": "DfayZpNk3uCoi1qJEKtMTvhiuMQeUkf8LsCzxEqqpump",
+      "createdAt": "2026-11-14T17:34:17Z"
+    },
+    {
+      "address": "8tSFrp1fmAMhVBbLu9Z6QckZDcmgAk2XHDQhpX3SJAoG",
+      "dex": "pump-fun",
+      "name": "SOLCAPS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DfayZpNk3uCoi1qJEKtMTvhiuMQeUkf8LsCzxEqqpump",
+      "createdAt": "2026-11-14T17:29:44Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

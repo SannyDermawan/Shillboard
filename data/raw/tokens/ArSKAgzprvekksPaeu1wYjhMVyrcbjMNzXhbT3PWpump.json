@@ -1,0 +1,30 @@
+{
+  "address": "ArSKAgzprvekksPaeu1wYjhMVyrcbjMNzXhbT3PWpump",
+  "kind": "token",
+  "mint": "ArSKAgzprvekksPaeu1wYjhMVyrcbjMNzXhbT3PWpump",
+  "meta": {
+    "address": "ArSKAgzprvekksPaeu1wYjhMVyrcbjMNzXhbT3PWpump",
+    "name": "VICEPEPE",
+    "symbol": "VEPE",
+    "imageUrl": "https://assets.geckoterminal.com/vxb5bgneinhwp7ir8ra829kchybq"
+  },
+  "pools": [
+    {
+      "address": "6BEwsGujc8moYSNr3nbiMEc1DyFgQZxZjaeFRJ5uuu5B",
+      "dex": "meteora-damm-v2",
+      "name": "VEPE / SOL",
+      "reserveUsd": 4.50143473013161e-7,
+      "baseTokenAddress": "ArSKAgzprvekksPaeu1wYjhMVyrcbjMNzXhbT3PWpump",
+      "createdAt": "2026-11-18T11:40:04Z"
+    },
+    {
+      "address": "44cQTVu6ege7RHuCQzHPKF72pj1cZksE36C2NGBiPG4k",
+      "dex": "pump-fun",
+      "name": "VEPE / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ArSKAgzprvekksPaeu1wYjhMVyrcbjMNzXhbT3PWpump",
+      "createdAt": "2026-11-18T11:30:30Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

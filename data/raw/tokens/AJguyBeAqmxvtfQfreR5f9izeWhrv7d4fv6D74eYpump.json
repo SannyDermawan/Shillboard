@@ -1,0 +1,38 @@
+{
+  "address": "AJguyBeAqmxvtfQfreR5f9izeWhrv7d4fv6D74eYpump",
+  "kind": "token",
+  "mint": "AJguyBeAqmxvtfQfreR5f9izeWhrv7d4fv6D74eYpump",
+  "meta": {
+    "address": "AJguyBeAqmxvtfQfreR5f9izeWhrv7d4fv6D74eYpump",
+    "name": "Rancoin",
+    "symbol": "RAN",
+    "imageUrl": "https://assets.geckoterminal.com/rm7do39p4qnzktn75cyclkrqb692"
+  },
+  "pools": [
+    {
+      "address": "4MEbvb3T8Kv69BuBPmMAYfNdK3TVnYfCW3kf5NTwQfsx",
+      "dex": "pump-fun",
+      "name": "RAN / SOL",
+      "reserveUsd": 4634.13395442896,
+      "baseTokenAddress": "AJguyBeAqmxvtfQfreR5f9izeWhrv7d4fv6D74eYpump",
+      "createdAt": "2026-11-23T11:00:25Z"
+    },
+    {
+      "address": "BjTt1WXuUzK3BAU2CVXYTJR4iMLexP5hw44tCjwpNjBh",
+      "dex": "pumpswap",
+      "name": "RAN / SOL",
+      "reserveUsd": 1322.4888,
+      "baseTokenAddress": "AJguyBeAqmxvtfQfreR5f9izeWhrv7d4fv6D74eYpump",
+      "createdAt": "2026-11-23T11:06:44Z"
+    },
+    {
+      "address": "9LgtZUUx3YbWaehArKLeePJWtF2eotHpsFEoW2TbbqyA",
+      "dex": "pump-fun",
+      "name": "BABYRAN / RAN",
+      "reserveUsd": 98.1937,
+      "baseTokenAddress": "8UkmtdKXTobSJXWg5xqSTPeCtDQU6g9d9FxPkXrupump",
+      "createdAt": "2026-11-23T11:29:06Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

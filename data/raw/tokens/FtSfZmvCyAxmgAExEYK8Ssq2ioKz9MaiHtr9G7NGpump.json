@@ -1,0 +1,38 @@
+{
+  "address": "FtSfZmvCyAxmgAExEYK8Ssq2ioKz9MaiHtr9G7NGpump",
+  "kind": "token",
+  "mint": "FtSfZmvCyAxmgAExEYK8Ssq2ioKz9MaiHtr9G7NGpump",
+  "meta": {
+    "address": "FtSfZmvCyAxmgAExEYK8Ssq2ioKz9MaiHtr9G7NGpump",
+    "name": "Houston Rocket",
+    "symbol": "Rocket",
+    "imageUrl": "https://assets.geckoterminal.com/a012vjnsa4wvvo968p6qmp1qvk9q"
+  },
+  "pools": [
+    {
+      "address": "AyejpX86PCUAgEjZRX7wJ3U4D1gg3kEpSKPSUUHs1adn",
+      "dex": "pump-fun",
+      "name": "Rocket / SOL",
+      "reserveUsd": 6013.49103422131,
+      "baseTokenAddress": "FtSfZmvCyAxmgAExEYK8Ssq2ioKz9MaiHtr9G7NGpump",
+      "createdAt": "2026-11-20T21:49:38Z"
+    },
+    {
+      "address": "AnT5Cjooi9eGNxJMbZvNnAuHZnDAAaykKSp35Qdn36dW",
+      "dex": "pumpswap",
+      "name": "Rocket / SOL",
+      "reserveUsd": 1425.7344,
+      "baseTokenAddress": "FtSfZmvCyAxmgAExEYK8Ssq2ioKz9MaiHtr9G7NGpump",
+      "createdAt": "2026-11-20T21:50:37Z"
+    },
+    {
+      "address": "2TZgxMs2Ghibcmt8JToUe9m2WbZpwcL21YtxTnWt4AJi",
+      "dex": "meteora-damm-v2",
+      "name": "Rocket / SOL",
+      "reserveUsd": 2.78070886425525e-7,
+      "baseTokenAddress": "FtSfZmvCyAxmgAExEYK8Ssq2ioKz9MaiHtr9G7NGpump",
+      "createdAt": "2026-11-20T21:51:51Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

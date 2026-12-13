@@ -1,0 +1,38 @@
+{
+  "address": "DoxPhTrWWBLFecQNew1dqLNgzrbA1mLFg9cG7aMVpump",
+  "kind": "token",
+  "mint": "DoxPhTrWWBLFecQNew1dqLNgzrbA1mLFg9cG7aMVpump",
+  "meta": {
+    "address": "DoxPhTrWWBLFecQNew1dqLNgzrbA1mLFg9cG7aMVpump",
+    "name": "Operation Tornado",
+    "symbol": "TORNADO",
+    "imageUrl": "https://assets.geckoterminal.com/uc1w6wqdq2phwook4n9zifhoicw5"
+  },
+  "pools": [
+    {
+      "address": "BDoXHGDkNoPssY1WwnGH7boXignRaSU14dUA3Dc3hJ9i",
+      "dex": "pumpswap",
+      "name": "TORNADO / SOL",
+      "reserveUsd": 1110.686,
+      "baseTokenAddress": "DoxPhTrWWBLFecQNew1dqLNgzrbA1mLFg9cG7aMVpump",
+      "createdAt": "2026-11-14T21:42:41Z"
+    },
+    {
+      "address": "3DagamRoUX7BeTLekMkopVnjufbcGY7oq1k26xbgX759",
+      "dex": "meteora-damm-v2",
+      "name": "TORNADO / SOL",
+      "reserveUsd": 1.40586316050236e-7,
+      "baseTokenAddress": "DoxPhTrWWBLFecQNew1dqLNgzrbA1mLFg9cG7aMVpump",
+      "createdAt": "2026-11-14T21:46:11Z"
+    },
+    {
+      "address": "8uyEebCg9ANws5XhCUiAmPnLuNSyKbHoMzKwcezfsRzL",
+      "dex": "pump-fun",
+      "name": "TORNADO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DoxPhTrWWBLFecQNew1dqLNgzrbA1mLFg9cG7aMVpump",
+      "createdAt": "2026-11-14T21:41:27Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,46 @@
+{
+  "address": "FztWN8TPyZfy47NkPKoUA5WEzvU1arQHBrjnHHDRpump",
+  "kind": "token",
+  "mint": "FztWN8TPyZfy47NkPKoUA5WEzvU1arQHBrjnHHDRpump",
+  "meta": {
+    "address": "FztWN8TPyZfy47NkPKoUA5WEzvU1arQHBrjnHHDRpump",
+    "name": "Clip Inu",
+    "symbol": "CLIPINU",
+    "imageUrl": "https://assets.geckoterminal.com/2em0mehj132773hcagptnqxlvdta"
+  },
+  "pools": [
+    {
+      "address": "3MnFTKnjgqEesv9P9WgZTBBurfTudo5VWjenc518vrcq",
+      "dex": "pump-fun",
+      "name": "CLIPINU / SOL",
+      "reserveUsd": 5672.04049470522,
+      "baseTokenAddress": "FztWN8TPyZfy47NkPKoUA5WEzvU1arQHBrjnHHDRpump",
+      "createdAt": "2026-11-23T20:49:34Z"
+    },
+    {
+      "address": "GdmtRUBupQjp2zdVCnFAkwzLBh7t1S48psrj6W8M8VY2",
+      "dex": "pumpswap",
+      "name": "CLIPINU / SOL",
+      "reserveUsd": 1430.7298,
+      "baseTokenAddress": "FztWN8TPyZfy47NkPKoUA5WEzvU1arQHBrjnHHDRpump",
+      "createdAt": "2026-11-23T20:50:44Z"
+    },
+    {
+      "address": "9GFQUbm54z8UPrxL6iVi7eTy81pBdxmxC2MNHhTk56W1",
+      "dex": "meteora-damm-v2",
+      "name": "CLIPINU / USDC",
+      "reserveUsd": 0.00000500640996134906,
+      "baseTokenAddress": "FztWN8TPyZfy47NkPKoUA5WEzvU1arQHBrjnHHDRpump",
+      "createdAt": "2026-11-23T20:55:13Z"
+    },
+    {
+      "address": "AfCVtzKrf7KSJkKi2E5Yw4CoZNtprfpsab8NDnQawzPd",
+      "dex": "meteora-damm-v2",
+      "name": "CLIPINU / SOL",
+      "reserveUsd": 7.98070523024464e-7,
+      "baseTokenAddress": "FztWN8TPyZfy47NkPKoUA5WEzvU1arQHBrjnHHDRpump",
+      "createdAt": "2026-11-23T20:55:13Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

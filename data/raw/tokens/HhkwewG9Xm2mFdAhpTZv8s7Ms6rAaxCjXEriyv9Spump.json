@@ -1,0 +1,38 @@
+{
+  "address": "HhkwewG9Xm2mFdAhpTZv8s7Ms6rAaxCjXEriyv9Spump",
+  "kind": "token",
+  "mint": "HhkwewG9Xm2mFdAhpTZv8s7Ms6rAaxCjXEriyv9Spump",
+  "meta": {
+    "address": "HhkwewG9Xm2mFdAhpTZv8s7Ms6rAaxCjXEriyv9Spump",
+    "name": "The 7 Hippos",
+    "symbol": "Hippos",
+    "imageUrl": "https://assets.geckoterminal.com/j3hvey9ssh12ocnjw8qq97il8gms"
+  },
+  "pools": [
+    {
+      "address": "APeMEK7T336wBo3LLug5zicgVaVERicndqs33LpigvRZ",
+      "dex": "pump-fun",
+      "name": "Hippos / SOL",
+      "reserveUsd": 5639.73222220229,
+      "baseTokenAddress": "HhkwewG9Xm2mFdAhpTZv8s7Ms6rAaxCjXEriyv9Spump",
+      "createdAt": "2026-11-22T23:56:00Z"
+    },
+    {
+      "address": "9Myb4wi3K1kJtGZRxGSm3hp6u87zdf1t28DLTos9G8qd",
+      "dex": "pumpswap",
+      "name": "Hippos / SOL",
+      "reserveUsd": 1656.5385,
+      "baseTokenAddress": "HhkwewG9Xm2mFdAhpTZv8s7Ms6rAaxCjXEriyv9Spump",
+      "createdAt": "2026-11-22T23:58:20Z"
+    },
+    {
+      "address": "5uMgPp54ebR5WTPn4rneWXRnH2F6x5bynmeyjSLedezU",
+      "dex": "meteora-damm-v2",
+      "name": "Hippos / SOL",
+      "reserveUsd": 7.21844873591846e-8,
+      "baseTokenAddress": "HhkwewG9Xm2mFdAhpTZv8s7Ms6rAaxCjXEriyv9Spump",
+      "createdAt": "2026-11-23T00:27:00Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

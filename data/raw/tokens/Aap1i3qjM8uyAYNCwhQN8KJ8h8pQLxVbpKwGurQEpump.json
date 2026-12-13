@@ -1,0 +1,38 @@
+{
+  "address": "Aap1i3qjM8uyAYNCwhQN8KJ8h8pQLxVbpKwGurQEpump",
+  "kind": "token",
+  "mint": "Aap1i3qjM8uyAYNCwhQN8KJ8h8pQLxVbpKwGurQEpump",
+  "meta": {
+    "address": "Aap1i3qjM8uyAYNCwhQN8KJ8h8pQLxVbpKwGurQEpump",
+    "name": "Fih and Fuh",
+    "symbol": "FAP",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "DDiz3BBcRxACaXx5FJh3v9cDUqzFYFuLAN3fvxpmzW7X",
+      "dex": "pumpswap",
+      "name": "FAP / SOL",
+      "reserveUsd": 1558.8252,
+      "baseTokenAddress": "Aap1i3qjM8uyAYNCwhQN8KJ8h8pQLxVbpKwGurQEpump",
+      "createdAt": "2026-11-21T15:51:39Z"
+    },
+    {
+      "address": "FvFSCuNSsjZd6LcdbFgntxJn2S7JPhHwCKxfuc47ASF2",
+      "dex": "meteora-damm-v2",
+      "name": "FAP / SOL",
+      "reserveUsd": 1.41192322198465e-7,
+      "baseTokenAddress": "Aap1i3qjM8uyAYNCwhQN8KJ8h8pQLxVbpKwGurQEpump",
+      "createdAt": "2026-11-21T15:52:34Z"
+    },
+    {
+      "address": "H7x8rvxZ7eJZBv6W2UNwDhj85srRoUHq665MzW56jLBz",
+      "dex": "pump-fun",
+      "name": "FAP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Aap1i3qjM8uyAYNCwhQN8KJ8h8pQLxVbpKwGurQEpump",
+      "createdAt": "2026-11-21T15:49:31Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

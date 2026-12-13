@@ -1,0 +1,38 @@
+{
+  "address": "CTerwsBK7QFQBJWgTTSKV9LUYYJhRUouHPd8ijKXpump",
+  "kind": "token",
+  "mint": "CTerwsBK7QFQBJWgTTSKV9LUYYJhRUouHPd8ijKXpump",
+  "meta": {
+    "address": "CTerwsBK7QFQBJWgTTSKV9LUYYJhRUouHPd8ijKXpump",
+    "name": "Farmcoin",
+    "symbol": "FARM",
+    "imageUrl": "https://assets.geckoterminal.com/euigvv9vg0ujz5bifr5og20g4zrf"
+  },
+  "pools": [
+    {
+      "address": "GEt9B6rj1uyDqK9fK3bJATGSoggjVADibEtFCoUwu144",
+      "dex": "pumpswap",
+      "name": "FARM / SOL",
+      "reserveUsd": 1449.8972,
+      "baseTokenAddress": "CTerwsBK7QFQBJWgTTSKV9LUYYJhRUouHPd8ijKXpump",
+      "createdAt": "2026-11-20T23:00:59Z"
+    },
+    {
+      "address": "83uJdBoNe2EM8CaEyr6Q4yUn9pFBMXmEnjrMz3qxRQRk",
+      "dex": "meteora-damm-v2",
+      "name": "FARM / SOL",
+      "reserveUsd": 0.223707715231941,
+      "baseTokenAddress": "CTerwsBK7QFQBJWgTTSKV9LUYYJhRUouHPd8ijKXpump",
+      "createdAt": "2026-11-20T23:03:25Z"
+    },
+    {
+      "address": "H3VPdR3kzdMWPhBZNQE3VrToxYj5BsUtYbkVT5tjcQx2",
+      "dex": "pump-fun",
+      "name": "FARM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CTerwsBK7QFQBJWgTTSKV9LUYYJhRUouHPd8ijKXpump",
+      "createdAt": "2026-11-20T23:00:59Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

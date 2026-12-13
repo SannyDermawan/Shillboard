@@ -1,0 +1,46 @@
+{
+  "address": "8yHPExxnmrXsbqSvmouMD5u829HuMgkTjpcvb4BUvWqb",
+  "kind": "token",
+  "mint": "8yHPExxnmrXsbqSvmouMD5u829HuMgkTjpcvb4BUvWqb",
+  "meta": {
+    "address": "8yHPExxnmrXsbqSvmouMD5u829HuMgkTjpcvb4BUvWqb",
+    "name": "Peggy",
+    "symbol": "PEGGY",
+    "imageUrl": "https://assets.geckoterminal.com/m8m5brp7wjxjz56whj82fh7svxxb"
+  },
+  "pools": [
+    {
+      "address": "8pQHw9jtnRcesAgvFXZRDX9TZKYRcoqGKddq9DtUUH6x",
+      "dex": "pumpswap",
+      "name": "PEGGY / USDC",
+      "reserveUsd": 2535.5985,
+      "baseTokenAddress": "8yHPExxnmrXsbqSvmouMD5u829HuMgkTjpcvb4BUvWqb",
+      "createdAt": "2026-11-15T10:02:58Z"
+    },
+    {
+      "address": "2xEKn5a8Rw8VKCRR4j6RxsnSFR5GUdqJQUx5P6pr7azM",
+      "dex": "pump-fun",
+      "name": "pDOG / PEGGY",
+      "reserveUsd": 994.7416,
+      "baseTokenAddress": "BCJqFnKb4T3EBUkppE3XQytZhDVJm5d26ofXxcS6pump",
+      "createdAt": "2026-11-15T09:46:49Z"
+    },
+    {
+      "address": "DcpBGgEpAzGz1QRkNJ5DxLYSr17MDS9rLE77FCtStBB1",
+      "dex": "pump-fun",
+      "name": "USDC / PEGGY",
+      "reserveUsd": 104.5763,
+      "baseTokenAddress": "BuBf8Xe9JUoS6WMzWNkpw689cyaJ92QTaRVJSyAdpump",
+      "createdAt": "2026-11-15T06:42:39Z"
+    },
+    {
+      "address": "CVWuERaMewLa9c9LqoAya9mdk8eF2tSbc28cA4pKjaDF",
+      "dex": "pump-fun",
+      "name": "PEGGY / USDC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8yHPExxnmrXsbqSvmouMD5u829HuMgkTjpcvb4BUvWqb",
+      "createdAt": "2026-11-14T11:46:52Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

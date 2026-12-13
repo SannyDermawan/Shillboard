@@ -1,0 +1,30 @@
+{
+  "address": "HxrsBU7EQb6z9X3ifi8EwFF7TDF3tB8iro13ERa8pump",
+  "kind": "token",
+  "mint": "HxrsBU7EQb6z9X3ifi8EwFF7TDF3tB8iro13ERa8pump",
+  "meta": {
+    "address": "HxrsBU7EQb6z9X3ifi8EwFF7TDF3tB8iro13ERa8pump",
+    "name": "KATIA",
+    "symbol": "KATIA",
+    "imageUrl": "https://assets.geckoterminal.com/3c2vx5y8d67hxi5d8okn85bq9q7a"
+  },
+  "pools": [
+    {
+      "address": "4d6BPyGVrMNPMcqtCAZJMrLSRxrHNG8PUuxAqeUNjyvW",
+      "dex": "pumpswap",
+      "name": "KATIA / SOL",
+      "reserveUsd": 1527.5453,
+      "baseTokenAddress": "HxrsBU7EQb6z9X3ifi8EwFF7TDF3tB8iro13ERa8pump",
+      "createdAt": "2026-11-18T08:33:10Z"
+    },
+    {
+      "address": "3D9FtvA2J4jWMnUYojAEgm7jqNwpC7NZiQRSpn3aqgwZ",
+      "dex": "pump-fun",
+      "name": "KATIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HxrsBU7EQb6z9X3ifi8EwFF7TDF3tB8iro13ERa8pump",
+      "createdAt": "2026-11-18T07:20:00Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

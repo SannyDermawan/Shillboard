@@ -1,0 +1,38 @@
+{
+  "address": "BxGZvrTCWyoSf3gfk9Wfsi12GLnbSzN6pVaWECyV5yHd",
+  "kind": "token",
+  "mint": "BxGZvrTCWyoSf3gfk9Wfsi12GLnbSzN6pVaWECyV5yHd",
+  "meta": {
+    "address": "BxGZvrTCWyoSf3gfk9Wfsi12GLnbSzN6pVaWECyV5yHd",
+    "name": "The Shrimp",
+    "symbol": "SHRIMP",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "HQhBHXoJkfHKDMHbiHw3ky57ogo7bSJVaJzwTJKAh7y1",
+      "dex": "pumpswap",
+      "name": "SHRIMP / SOL",
+      "reserveUsd": 0.0461585096807171,
+      "baseTokenAddress": "BxGZvrTCWyoSf3gfk9Wfsi12GLnbSzN6pVaWECyV5yHd",
+      "createdAt": "2026-11-24T16:12:05Z"
+    },
+    {
+      "address": "8YJ22cUu6nB4gvLzeohEeVGpEUd569PcffPkUYEv5bmb",
+      "dex": "meteora-damm-v2",
+      "name": "SHRIMP / SOL",
+      "reserveUsd": 0.0071,
+      "baseTokenAddress": "BxGZvrTCWyoSf3gfk9Wfsi12GLnbSzN6pVaWECyV5yHd",
+      "createdAt": "2026-11-24T16:12:05Z"
+    },
+    {
+      "address": "BMBAF1Wm13yu3qbWpbiZGnEi41RQbp4yXX6tKj9F1p3e",
+      "dex": "meteora-dbc",
+      "name": "SHRIMP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BxGZvrTCWyoSf3gfk9Wfsi12GLnbSzN6pVaWECyV5yHd",
+      "createdAt": "2026-11-24T16:12:05Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

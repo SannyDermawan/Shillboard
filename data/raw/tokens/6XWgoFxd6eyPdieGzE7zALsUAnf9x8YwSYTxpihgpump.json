@@ -1,0 +1,38 @@
+{
+  "address": "6XWgoFxd6eyPdieGzE7zALsUAnf9x8YwSYTxpihgpump",
+  "kind": "token",
+  "mint": "6XWgoFxd6eyPdieGzE7zALsUAnf9x8YwSYTxpihgpump",
+  "meta": {
+    "address": "6XWgoFxd6eyPdieGzE7zALsUAnf9x8YwSYTxpihgpump",
+    "name": "Make.fun",
+    "symbol": "make",
+    "imageUrl": "https://assets.geckoterminal.com/foyt3g48kv4oyft42rsmmkc211gl"
+  },
+  "pools": [
+    {
+      "address": "GV9SwjCszjN6PXQSVWEcZseSLGUBoQ8cg9Hd8WG48Ls7",
+      "dex": "pump-fun",
+      "name": "make / SOL",
+      "reserveUsd": 6016.4927791618,
+      "baseTokenAddress": "6XWgoFxd6eyPdieGzE7zALsUAnf9x8YwSYTxpihgpump",
+      "createdAt": "2026-11-23T18:04:18Z"
+    },
+    {
+      "address": "2kkQMpf74M8ow1U1CaFNqrQA4k4CVcjaUg1GQTNRNf5V",
+      "dex": "pumpswap",
+      "name": "make / SOL",
+      "reserveUsd": 1284.9925,
+      "baseTokenAddress": "6XWgoFxd6eyPdieGzE7zALsUAnf9x8YwSYTxpihgpump",
+      "createdAt": "2026-11-23T18:05:32Z"
+    },
+    {
+      "address": "8E6V2ve8c9YDKsgUYKD59q6gT1sopubm52enmUwn2g6F",
+      "dex": "pump-fun",
+      "name": "CORAL / make",
+      "reserveUsd": 355.9664,
+      "baseTokenAddress": "CnpQbiMr4JuWS1JSU9pgwD8xNLLwnD6Wr1R4WzQ9pump",
+      "createdAt": "2026-11-23T18:06:41Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

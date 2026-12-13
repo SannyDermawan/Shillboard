@@ -1,0 +1,46 @@
+{
+  "address": "9Zuyqg35CMjgxQfLdY9ocwonhVN8eLEgdDtTpK2Ppump",
+  "kind": "token",
+  "mint": "9Zuyqg35CMjgxQfLdY9ocwonhVN8eLEgdDtTpK2Ppump",
+  "meta": {
+    "address": "9Zuyqg35CMjgxQfLdY9ocwonhVN8eLEgdDtTpK2Ppump",
+    "name": "bruv",
+    "symbol": "BRUV",
+    "imageUrl": "https://assets.geckoterminal.com/9adspncyktwqgxfqsvf7m5liqbjy"
+  },
+  "pools": [
+    {
+      "address": "9bhTKTBkoq4mJF2fjnH3XgTqcN7yYxxfNwn6epXS4srn",
+      "dex": "pumpswap",
+      "name": "BRUV / SOL",
+      "reserveUsd": 1521.4327,
+      "baseTokenAddress": "9Zuyqg35CMjgxQfLdY9ocwonhVN8eLEgdDtTpK2Ppump",
+      "createdAt": "2026-11-17T19:34:55Z"
+    },
+    {
+      "address": "Gmdsff1zxnqnoAUQkU4h9yfeMXeuQeknH8Mbqwyj9qpP",
+      "dex": "pump-fun",
+      "name": "Cruv / BRUV",
+      "reserveUsd": 14.2853,
+      "baseTokenAddress": "GB2oydtfFGNSzht1eiAob9GfCsZm2QzYsPL86KxApump",
+      "createdAt": "2026-11-17T19:56:22Z"
+    },
+    {
+      "address": "DZKJ9mMr2gGweyjgdH3QyjbHxjy86GTyYkJq4NthseKQ",
+      "dex": "meteora-damm-v2",
+      "name": "BRUV / SOL",
+      "reserveUsd": 5.11899997730266e-7,
+      "baseTokenAddress": "9Zuyqg35CMjgxQfLdY9ocwonhVN8eLEgdDtTpK2Ppump",
+      "createdAt": "2026-11-17T19:34:55Z"
+    },
+    {
+      "address": "87gNRANrxeDsy35NT7Goz6B24Z1PABLHPWZtuJkRcW5p",
+      "dex": "pump-fun",
+      "name": "BRUV / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9Zuyqg35CMjgxQfLdY9ocwonhVN8eLEgdDtTpK2Ppump",
+      "createdAt": "2026-11-17T19:31:14Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

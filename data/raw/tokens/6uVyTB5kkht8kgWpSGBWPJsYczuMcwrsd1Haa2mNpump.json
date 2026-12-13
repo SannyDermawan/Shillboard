@@ -1,0 +1,30 @@
+{
+  "address": "6uVyTB5kkht8kgWpSGBWPJsYczuMcwrsd1Haa2mNpump",
+  "kind": "token",
+  "mint": "6uVyTB5kkht8kgWpSGBWPJsYczuMcwrsd1Haa2mNpump",
+  "meta": {
+    "address": "6uVyTB5kkht8kgWpSGBWPJsYczuMcwrsd1Haa2mNpump",
+    "name": "Dior's Hospital Fund",
+    "symbol": "Dior",
+    "imageUrl": "https://assets.geckoterminal.com/glyd7s1lgiidwzgc3rr8dpfyy2zy"
+  },
+  "pools": [
+    {
+      "address": "Cz18AKcTJGJuX2bBFzf2TkWRwybX1yCNL63KexNjEswi",
+      "dex": "pumpswap",
+      "name": "Dior / SOL",
+      "reserveUsd": 1463.7838,
+      "baseTokenAddress": "6uVyTB5kkht8kgWpSGBWPJsYczuMcwrsd1Haa2mNpump",
+      "createdAt": "2026-11-18T01:22:34Z"
+    },
+    {
+      "address": "5qeP1NhTTRmfcXJa8AGiZJGnQxvDMzwRowLXsCh8jNty",
+      "dex": "pump-fun",
+      "name": "Dior / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6uVyTB5kkht8kgWpSGBWPJsYczuMcwrsd1Haa2mNpump",
+      "createdAt": "2026-11-18T01:00:02Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

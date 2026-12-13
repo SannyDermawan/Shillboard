@@ -1,0 +1,46 @@
+{
+  "address": "8RToHNsa9eD6yGb7B3PkmFoXEfkF6bj5EjAzti6ypump",
+  "kind": "token",
+  "mint": "8RToHNsa9eD6yGb7B3PkmFoXEfkF6bj5EjAzti6ypump",
+  "meta": {
+    "address": "8RToHNsa9eD6yGb7B3PkmFoXEfkF6bj5EjAzti6ypump",
+    "name": "The GPU Father",
+    "symbol": "DONJENSEN",
+    "imageUrl": "https://assets.geckoterminal.com/3jb1p72qzzbts9lhtcl5qc5xo3er"
+  },
+  "pools": [
+    {
+      "address": "yk1ZwDAHLCyGJv1Z3JMrV3nsEDWFCphB2py9Np63Vjf",
+      "dex": "pumpswap",
+      "name": "DONJENSEN / SOL",
+      "reserveUsd": 1291.8566,
+      "baseTokenAddress": "8RToHNsa9eD6yGb7B3PkmFoXEfkF6bj5EjAzti6ypump",
+      "createdAt": "2026-11-24T02:24:45Z"
+    },
+    {
+      "address": "7zW8SSLyRZxtFcqPSRGqfeLAAGdcJRy3hT5jBgwFsZy5",
+      "dex": "meteora-damm-v2",
+      "name": "DONJENSEN / USDC",
+      "reserveUsd": 0.00000300369267963666,
+      "baseTokenAddress": "8RToHNsa9eD6yGb7B3PkmFoXEfkF6bj5EjAzti6ypump",
+      "createdAt": "2026-11-24T02:28:07Z"
+    },
+    {
+      "address": "6KjpLbZBGqJPtzPnqfZ7VsR7N5NyCvm9Sb1mjA5FgHGi",
+      "dex": "meteora-damm-v2",
+      "name": "DONJENSEN / SOL",
+      "reserveUsd": 7.05096953719183e-8,
+      "baseTokenAddress": "8RToHNsa9eD6yGb7B3PkmFoXEfkF6bj5EjAzti6ypump",
+      "createdAt": "2026-11-24T02:28:43Z"
+    },
+    {
+      "address": "4Smi1wioDa4A12ZANf9XS5k3YBChkeoQ7LhADq5FUC6u",
+      "dex": "pump-fun",
+      "name": "DONJENSEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8RToHNsa9eD6yGb7B3PkmFoXEfkF6bj5EjAzti6ypump",
+      "createdAt": "2026-11-24T02:24:45Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

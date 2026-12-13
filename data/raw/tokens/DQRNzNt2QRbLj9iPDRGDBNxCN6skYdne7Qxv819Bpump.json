@@ -1,0 +1,30 @@
+{
+  "address": "DQRNzNt2QRbLj9iPDRGDBNxCN6skYdne7Qxv819Bpump",
+  "kind": "token",
+  "mint": "DQRNzNt2QRbLj9iPDRGDBNxCN6skYdne7Qxv819Bpump",
+  "meta": {
+    "address": "DQRNzNt2QRbLj9iPDRGDBNxCN6skYdne7Qxv819Bpump",
+    "name": "cepump",
+    "symbol": "cepump",
+    "imageUrl": "https://assets.geckoterminal.com/3q9i27j9pxkzij0pth5gf44n3ke3"
+  },
+  "pools": [
+    {
+      "address": "CMMLckQdqCfhsohGaePuiWGTAN5hwhBY9AYLkRp9X9xA",
+      "dex": "pumpswap",
+      "name": "cepump / SOL",
+      "reserveUsd": 1649.0918,
+      "baseTokenAddress": "DQRNzNt2QRbLj9iPDRGDBNxCN6skYdne7Qxv819Bpump",
+      "createdAt": "2026-11-17T06:57:22Z"
+    },
+    {
+      "address": "De9ssgsGzaCeKwL9v2uxBoSLhTgJ5puJi7DrWburX9g1",
+      "dex": "pump-fun",
+      "name": "cepump / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DQRNzNt2QRbLj9iPDRGDBNxCN6skYdne7Qxv819Bpump",
+      "createdAt": "2026-11-02T11:07:05Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

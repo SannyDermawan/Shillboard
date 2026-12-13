@@ -1,0 +1,38 @@
+{
+  "address": "4XDD7PtZVKcsKf6ndBqQSEyqgJJfUnUfpDTJpHB4pump",
+  "kind": "token",
+  "mint": "4XDD7PtZVKcsKf6ndBqQSEyqgJJfUnUfpDTJpHB4pump",
+  "meta": {
+    "address": "4XDD7PtZVKcsKf6ndBqQSEyqgJJfUnUfpDTJpHB4pump",
+    "name": "Chibicoin",
+    "symbol": "CHIBI",
+    "imageUrl": "https://assets.geckoterminal.com/dzfn0nfbrqju2eh3ng9uc7shy3l6"
+  },
+  "pools": [
+    {
+      "address": "7diwqSYbvZyhTadmQ69z96f9nZAFj7aiWMw5zQMft4vh",
+      "dex": "pump-fun",
+      "name": "CHIBI / SOL",
+      "reserveUsd": 6039.93197380499,
+      "baseTokenAddress": "4XDD7PtZVKcsKf6ndBqQSEyqgJJfUnUfpDTJpHB4pump",
+      "createdAt": "2026-11-24T01:14:42Z"
+    },
+    {
+      "address": "9uJJS9eiAGoMGssXhnXxY4FxLfMTuFjH7DhRCrucx3jV",
+      "dex": "pumpswap",
+      "name": "CHIBI / SOL",
+      "reserveUsd": 1399.2204,
+      "baseTokenAddress": "4XDD7PtZVKcsKf6ndBqQSEyqgJJfUnUfpDTJpHB4pump",
+      "createdAt": "2026-11-24T01:17:09Z"
+    },
+    {
+      "address": "7y6UjGuXV5ebMRUsbNrArP74WhTPfSom2vcueF85oXYw",
+      "dex": "pump-fun",
+      "name": "BABYCHIBI / CHIBI",
+      "reserveUsd": 814.9125,
+      "baseTokenAddress": "9wMNwDCkcqHjfan3rehmJxXaudT9HWsk9mhQpwbbpump",
+      "createdAt": "2026-11-24T01:18:17Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,38 @@
+{
+  "address": "3iGFj9QnASb7UCNArYjVd44LqvmSECFgjoy24gkEpump",
+  "kind": "token",
+  "mint": "3iGFj9QnASb7UCNArYjVd44LqvmSECFgjoy24gkEpump",
+  "meta": {
+    "address": "3iGFj9QnASb7UCNArYjVd44LqvmSECFgjoy24gkEpump",
+    "name": "Real Space Asset",
+    "symbol": "RSA",
+    "imageUrl": "https://assets.geckoterminal.com/0kboaama3ijn3a1ge5oih0x4jd3i"
+  },
+  "pools": [
+    {
+      "address": "B2GvPsUgBvit6EvgMNjDkEWxENY4SbEq4jeKn7RrmUv7",
+      "dex": "pumpswap",
+      "name": "RSA / SOL",
+      "reserveUsd": 1391.2203,
+      "baseTokenAddress": "3iGFj9QnASb7UCNArYjVd44LqvmSECFgjoy24gkEpump",
+      "createdAt": "2026-11-19T19:40:38Z"
+    },
+    {
+      "address": "685PaUAKGc3gDrnfiwdmBSXZeDbjZ5SuLpV3kvHF2wNJ",
+      "dex": "meteora-damm-v2",
+      "name": "RSA / SOL",
+      "reserveUsd": 9.49311129873551e-7,
+      "baseTokenAddress": "3iGFj9QnASb7UCNArYjVd44LqvmSECFgjoy24gkEpump",
+      "createdAt": "2026-11-19T19:40:39Z"
+    },
+    {
+      "address": "BqFBN8K8MBHfrwwrUWGcAjDnEb7VxDep56un4jZGVuQA",
+      "dex": "pump-fun",
+      "name": "RSA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3iGFj9QnASb7UCNArYjVd44LqvmSECFgjoy24gkEpump",
+      "createdAt": "2026-11-19T19:38:12Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

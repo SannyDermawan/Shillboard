@@ -1,0 +1,30 @@
+{
+  "address": "HBJkENdLpH1wwe6haLdUEQV4RQ8mcM1MYuHox4mBpump",
+  "kind": "token",
+  "mint": "HBJkENdLpH1wwe6haLdUEQV4RQ8mcM1MYuHox4mBpump",
+  "meta": {
+    "address": "HBJkENdLpH1wwe6haLdUEQV4RQ8mcM1MYuHox4mBpump",
+    "name": "Timothy the Hippo",
+    "symbol": "TIMOTHY",
+    "imageUrl": "https://assets.geckoterminal.com/qrcwuup7vg7o9agdckrxe2hcm31d"
+  },
+  "pools": [
+    {
+      "address": "9W6vGc6tzwaX1hHGRXDy44Md2Barh3mYgCyiBhDZ7cPY",
+      "dex": "pump-fun",
+      "name": "TIMOTHY / SOL",
+      "reserveUsd": 6143.65696511104,
+      "baseTokenAddress": "HBJkENdLpH1wwe6haLdUEQV4RQ8mcM1MYuHox4mBpump",
+      "createdAt": "2026-11-23T20:17:55Z"
+    },
+    {
+      "address": "2Eds5Mj5P4WSX2NF4yQmvKFYo2hM81yFsSAy2SCFP6fz",
+      "dex": "pumpswap",
+      "name": "TIMOTHY / SOL",
+      "reserveUsd": 1411.6314,
+      "baseTokenAddress": "HBJkENdLpH1wwe6haLdUEQV4RQ8mcM1MYuHox4mBpump",
+      "createdAt": "2026-11-23T20:19:02Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

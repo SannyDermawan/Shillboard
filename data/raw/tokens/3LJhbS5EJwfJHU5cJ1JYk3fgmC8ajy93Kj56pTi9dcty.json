@@ -1,0 +1,30 @@
+{
+  "address": "3LJhbS5EJwfJHU5cJ1JYk3fgmC8ajy93Kj56pTi9dcty",
+  "kind": "token",
+  "mint": "3LJhbS5EJwfJHU5cJ1JYk3fgmC8ajy93Kj56pTi9dcty",
+  "meta": {
+    "address": "3LJhbS5EJwfJHU5cJ1JYk3fgmC8ajy93Kj56pTi9dcty",
+    "name": "AUDACITY",
+    "symbol": "AUDACITY",
+    "imageUrl": "https://assets.geckoterminal.com/k6zojbe56r8lgq8w0ynvp6audope"
+  },
+  "pools": [
+    {
+      "address": "8iBRrqgWiqafTBRaLki14rVAWLZygS4C2AHH2fNzDW7i",
+      "dex": "pumpswap",
+      "name": "AUDACITY / SOL",
+      "reserveUsd": 1365.3287,
+      "baseTokenAddress": "3LJhbS5EJwfJHU5cJ1JYk3fgmC8ajy93Kj56pTi9dcty",
+      "createdAt": "2026-11-19T23:24:46Z"
+    },
+    {
+      "address": "Ei4Z3wBAxy2FMcsXUuocUgEfJkj3Mje6JkJsSJGy73kU",
+      "dex": "pump-fun",
+      "name": "AUDACITY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3LJhbS5EJwfJHU5cJ1JYk3fgmC8ajy93Kj56pTi9dcty",
+      "createdAt": "2026-11-19T23:24:46Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

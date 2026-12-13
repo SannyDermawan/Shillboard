@@ -1,0 +1,38 @@
+{
+  "address": "CHuLmJXz8F3YXUyv984PRxeECfSvqD5MZ3W1FoDmpump",
+  "kind": "token",
+  "mint": "CHuLmJXz8F3YXUyv984PRxeECfSvqD5MZ3W1FoDmpump",
+  "meta": {
+    "address": "CHuLmJXz8F3YXUyv984PRxeECfSvqD5MZ3W1FoDmpump",
+    "name": "Bring Jensen Back",
+    "symbol": "BJB",
+    "imageUrl": "https://assets.geckoterminal.com/k9hievxmnmcnjsii3jw10pm8qoy1"
+  },
+  "pools": [
+    {
+      "address": "8184MbYDwZxDZsWSNvDXcdvbffQqJnZqUkm1Qa5LL17k",
+      "dex": "pumpswap",
+      "name": "BJB / SOL",
+      "reserveUsd": 1614.6557,
+      "baseTokenAddress": "CHuLmJXz8F3YXUyv984PRxeECfSvqD5MZ3W1FoDmpump",
+      "createdAt": "2026-11-15T21:10:29Z"
+    },
+    {
+      "address": "BzRdNMUpZmRVNWNVpc4tmWBapeDYpwNy5kWUFsWRRouV",
+      "dex": "meteora-damm-v2",
+      "name": "BJB / SOL",
+      "reserveUsd": 7.768636959e-8,
+      "baseTokenAddress": "CHuLmJXz8F3YXUyv984PRxeECfSvqD5MZ3W1FoDmpump",
+      "createdAt": "2026-11-15T21:13:00Z"
+    },
+    {
+      "address": "EKzLkjnfdMVHyczVgcjHTQzRSXSbmcfJy1BBfspuJi5z",
+      "dex": "pump-fun",
+      "name": "BJB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CHuLmJXz8F3YXUyv984PRxeECfSvqD5MZ3W1FoDmpump",
+      "createdAt": "2026-11-15T21:10:29Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

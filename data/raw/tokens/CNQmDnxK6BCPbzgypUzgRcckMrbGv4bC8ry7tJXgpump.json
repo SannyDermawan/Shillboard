@@ -1,0 +1,46 @@
+{
+  "address": "CNQmDnxK6BCPbzgypUzgRcckMrbGv4bC8ry7tJXgpump",
+  "kind": "token",
+  "mint": "CNQmDnxK6BCPbzgypUzgRcckMrbGv4bC8ry7tJXgpump",
+  "meta": {
+    "address": "CNQmDnxK6BCPbzgypUzgRcckMrbGv4bC8ry7tJXgpump",
+    "name": "grand theft bucket",
+    "symbol": "bucket VI",
+    "imageUrl": "https://assets.geckoterminal.com/4kqb8k09rnpf0nivxte4tkz0jh9e"
+  },
+  "pools": [
+    {
+      "address": "689rh6KR24LTh7141kqz8CGUu1yGmFWLkAvjoyTMbndR",
+      "dex": "pumpswap",
+      "name": "bucket VI / SOL",
+      "reserveUsd": 1397.688,
+      "baseTokenAddress": "CNQmDnxK6BCPbzgypUzgRcckMrbGv4bC8ry7tJXgpump",
+      "createdAt": "2026-11-19T19:41:37Z"
+    },
+    {
+      "address": "8HJVJCoQqCAM5SzZfeAimV7Kv9hnkookdor4ZLugpbgk",
+      "dex": "meteora-damm-v2",
+      "name": "bucket VI / SOL",
+      "reserveUsd": 0.000001622894677,
+      "baseTokenAddress": "CNQmDnxK6BCPbzgypUzgRcckMrbGv4bC8ry7tJXgpump",
+      "createdAt": "2026-11-19T19:46:09Z"
+    },
+    {
+      "address": "A7cJDLRiJeTBuK5i2fcNZyfMzqWji2kdd7W1Q83cwuw9",
+      "dex": "meteora-damm-v2",
+      "name": "bucket VI / SOL",
+      "reserveUsd": 0.00000102230986448745,
+      "baseTokenAddress": "CNQmDnxK6BCPbzgypUzgRcckMrbGv4bC8ry7tJXgpump",
+      "createdAt": "2026-11-19T19:43:27Z"
+    },
+    {
+      "address": "29KrZJhYvebxaVAWPiwk3tASSXBMiwqN7JK258hVciSs",
+      "dex": "pump-fun",
+      "name": "bucket VI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CNQmDnxK6BCPbzgypUzgRcckMrbGv4bC8ry7tJXgpump",
+      "createdAt": "2026-11-19T19:41:36Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

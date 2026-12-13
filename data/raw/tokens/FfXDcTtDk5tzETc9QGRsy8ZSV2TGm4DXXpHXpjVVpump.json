@@ -1,0 +1,38 @@
+{
+  "address": "FfXDcTtDk5tzETc9QGRsy8ZSV2TGm4DXXpHXpjVVpump",
+  "kind": "token",
+  "mint": "FfXDcTtDk5tzETc9QGRsy8ZSV2TGm4DXXpHXpjVVpump",
+  "meta": {
+    "address": "FfXDcTtDk5tzETc9QGRsy8ZSV2TGm4DXXpHXpjVVpump",
+    "name": "Hensen Juang",
+    "symbol": "HENSEN",
+    "imageUrl": "https://assets.geckoterminal.com/1kgomma7u8lwleosehprxbx2citu"
+  },
+  "pools": [
+    {
+      "address": "C2bLxdrDEeDATfmAwG3UGiLUcxRS5HHMa2goV1cPoeNU",
+      "dex": "pumpswap",
+      "name": "HENSEN / SOL",
+      "reserveUsd": 1397.2899,
+      "baseTokenAddress": "FfXDcTtDk5tzETc9QGRsy8ZSV2TGm4DXXpHXpjVVpump",
+      "createdAt": "2026-11-15T20:32:50Z"
+    },
+    {
+      "address": "CttdTLUifCGwQgJccVPWF8VsvvLqYbJDRNqCWTtNCBH2",
+      "dex": "meteora-damm-v2",
+      "name": "HENSEN / SOL",
+      "reserveUsd": 2.88508958591574e-7,
+      "baseTokenAddress": "FfXDcTtDk5tzETc9QGRsy8ZSV2TGm4DXXpHXpjVVpump",
+      "createdAt": "2026-11-15T20:34:00Z"
+    },
+    {
+      "address": "C4Ba2yUhRNV7q68S89DnRiDxuCM56YBR4zAUexLLkDXC",
+      "dex": "pump-fun",
+      "name": "HENSEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FfXDcTtDk5tzETc9QGRsy8ZSV2TGm4DXXpHXpjVVpump",
+      "createdAt": "2026-11-15T20:32:50Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,38 @@
+{
+  "address": "93uamrbDerKbUh8MSjNF1wDtxYvEUD1CS9BcHn1apump",
+  "kind": "token",
+  "mint": "93uamrbDerKbUh8MSjNF1wDtxYvEUD1CS9BcHn1apump",
+  "meta": {
+    "address": "93uamrbDerKbUh8MSjNF1wDtxYvEUD1CS9BcHn1apump",
+    "name": "PumpMeme",
+    "symbol": "PumpMeme",
+    "imageUrl": "https://assets.geckoterminal.com/2pjnfb16v75fwrd2pwk32jccixoy"
+  },
+  "pools": [
+    {
+      "address": "6dbFy11iEz64Hg8G67e1CodqYtEZRPLLNCameicuD2Qq",
+      "dex": "pumpswap",
+      "name": "PumpMeme / SOL",
+      "reserveUsd": 1601.0267,
+      "baseTokenAddress": "93uamrbDerKbUh8MSjNF1wDtxYvEUD1CS9BcHn1apump",
+      "createdAt": "2026-11-23T05:24:15Z"
+    },
+    {
+      "address": "3R2VoZmcBy9q6fyJEsD7WfN4sVgUiquKEnLajn2b6UoR",
+      "dex": "pump-fun",
+      "name": "HYPEMAN / PumpMeme",
+      "reserveUsd": 1298.2205,
+      "baseTokenAddress": "3QyFGzGGdD6cayMzZPJrVAnW113xVo98Wj2GkCmHpump",
+      "createdAt": "2026-11-23T12:58:42Z"
+    },
+    {
+      "address": "hysWQZUAheiURoV7pK5xeTvsTUQ71Bj4yRHBjhTthnK",
+      "dex": "pump-fun",
+      "name": "PumpMeme / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "93uamrbDerKbUh8MSjNF1wDtxYvEUD1CS9BcHn1apump",
+      "createdAt": "2026-11-23T05:24:15Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

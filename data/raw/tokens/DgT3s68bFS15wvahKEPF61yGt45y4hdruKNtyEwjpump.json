@@ -1,0 +1,30 @@
+{
+  "address": "DgT3s68bFS15wvahKEPF61yGt45y4hdruKNtyEwjpump",
+  "kind": "token",
+  "mint": "DgT3s68bFS15wvahKEPF61yGt45y4hdruKNtyEwjpump",
+  "meta": {
+    "address": "DgT3s68bFS15wvahKEPF61yGt45y4hdruKNtyEwjpump",
+    "name": "Float or miss out",
+    "symbol": "FOM0",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "3Q7TehpvPncNhBSsZvF9CSAyVfuuwKcoZqFQgTg9KZhs",
+      "dex": "pumpswap",
+      "name": "FOM0 / SOL",
+      "reserveUsd": 1351.0578,
+      "baseTokenAddress": "DgT3s68bFS15wvahKEPF61yGt45y4hdruKNtyEwjpump",
+      "createdAt": "2026-11-17T15:07:29Z"
+    },
+    {
+      "address": "4CLa5S3ZnkVVmwEpdKt3LrNwcdCBh7MQPQ3gKmDYVxYU",
+      "dex": "pump-fun",
+      "name": "FOM0 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DgT3s68bFS15wvahKEPF61yGt45y4hdruKNtyEwjpump",
+      "createdAt": "2026-11-17T15:05:51Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

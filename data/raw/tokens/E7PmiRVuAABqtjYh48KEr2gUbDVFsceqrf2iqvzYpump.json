@@ -1,0 +1,30 @@
+{
+  "address": "E7PmiRVuAABqtjYh48KEr2gUbDVFsceqrf2iqvzYpump",
+  "kind": "token",
+  "mint": "E7PmiRVuAABqtjYh48KEr2gUbDVFsceqrf2iqvzYpump",
+  "meta": {
+    "address": "E7PmiRVuAABqtjYh48KEr2gUbDVFsceqrf2iqvzYpump",
+    "name": "Official Baby Trump",
+    "symbol": "BABYTRUMP",
+    "imageUrl": "https://assets.geckoterminal.com/61ii3htb9fka01x2q2r625ts1934"
+  },
+  "pools": [
+    {
+      "address": "2xx2QfdCn4gNfXL4M2HcPL7eFEVBUUecC6yZ8SiPjFFe",
+      "dex": "meteora-damm-v2",
+      "name": "BABYTRUMP / SOL",
+      "reserveUsd": 0.00000221459624231726,
+      "baseTokenAddress": "E7PmiRVuAABqtjYh48KEr2gUbDVFsceqrf2iqvzYpump",
+      "createdAt": "2026-11-16T08:00:15Z"
+    },
+    {
+      "address": "FLWy1ZNATsjGwzYta3Xsuzww6aCyLHdasqF45DsjhCgU",
+      "dex": "pump-fun",
+      "name": "BABYTRUMP / TRUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E7PmiRVuAABqtjYh48KEr2gUbDVFsceqrf2iqvzYpump",
+      "createdAt": "2026-11-16T07:55:19Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

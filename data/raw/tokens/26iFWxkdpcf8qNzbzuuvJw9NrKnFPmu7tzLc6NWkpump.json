@@ -1,0 +1,30 @@
+{
+  "address": "26iFWxkdpcf8qNzbzuuvJw9NrKnFPmu7tzLc6NWkpump",
+  "kind": "token",
+  "mint": "26iFWxkdpcf8qNzbzuuvJw9NrKnFPmu7tzLc6NWkpump",
+  "meta": {
+    "address": "26iFWxkdpcf8qNzbzuuvJw9NrKnFPmu7tzLc6NWkpump",
+    "name": "Meme Wars General",
+    "symbol": "MWG",
+    "imageUrl": "https://assets.geckoterminal.com/ud4hogwnqmxixcy6gpnb49uw5mph"
+  },
+  "pools": [
+    {
+      "address": "4UnmrXkBZu1q6QcvC1FUo8N4NQs6RCrm2bGRwu1MxJNB",
+      "dex": "pump-fun",
+      "name": "MWG / DJT",
+      "reserveUsd": 9280.77098217361,
+      "baseTokenAddress": "26iFWxkdpcf8qNzbzuuvJw9NrKnFPmu7tzLc6NWkpump",
+      "createdAt": "2026-11-22T07:05:45Z"
+    },
+    {
+      "address": "8kSe8TNMD35ZuNDaFaVZWM8yroRrpQ7T8bjdaStzArgq",
+      "dex": "meteora-damm-v2",
+      "name": "MWG / SOL",
+      "reserveUsd": 0.00000104906333176086,
+      "baseTokenAddress": "26iFWxkdpcf8qNzbzuuvJw9NrKnFPmu7tzLc6NWkpump",
+      "createdAt": "2026-11-22T07:13:08Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

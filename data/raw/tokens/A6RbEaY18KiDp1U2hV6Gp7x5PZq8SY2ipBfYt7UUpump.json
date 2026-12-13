@@ -1,0 +1,30 @@
+{
+  "address": "A6RbEaY18KiDp1U2hV6Gp7x5PZq8SY2ipBfYt7UUpump",
+  "kind": "token",
+  "mint": "A6RbEaY18KiDp1U2hV6Gp7x5PZq8SY2ipBfYt7UUpump",
+  "meta": {
+    "address": "A6RbEaY18KiDp1U2hV6Gp7x5PZq8SY2ipBfYt7UUpump",
+    "name": "Nvidia Cat",
+    "symbol": "NCAT",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "75yWHUE1d57QDYHTgjZWnEhytcaefN6eMwtTRWWMEDQ6",
+      "dex": "pumpswap",
+      "name": "NCAT / SOL",
+      "reserveUsd": 1522.603,
+      "baseTokenAddress": "A6RbEaY18KiDp1U2hV6Gp7x5PZq8SY2ipBfYt7UUpump",
+      "createdAt": "2026-11-18T15:47:32Z"
+    },
+    {
+      "address": "BFVoxQtSyNoMur1qDMytornQqNa6rMG2hZnCh7B19Cmn",
+      "dex": "pump-fun",
+      "name": "NCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "A6RbEaY18KiDp1U2hV6Gp7x5PZq8SY2ipBfYt7UUpump",
+      "createdAt": "2026-11-18T15:45:41Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

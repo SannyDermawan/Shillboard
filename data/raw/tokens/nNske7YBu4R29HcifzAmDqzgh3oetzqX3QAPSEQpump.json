@@ -1,0 +1,46 @@
+{
+  "address": "nNske7YBu4R29HcifzAmDqzgh3oetzqX3QAPSEQpump",
+  "kind": "token",
+  "mint": "nNske7YBu4R29HcifzAmDqzgh3oetzqX3QAPSEQpump",
+  "meta": {
+    "address": "nNske7YBu4R29HcifzAmDqzgh3oetzqX3QAPSEQpump",
+    "name": "The Jacket Stays On",
+    "symbol": "JACKET",
+    "imageUrl": "https://assets.geckoterminal.com/zjgvag70f1n7gtu4ixr8b69zalqr"
+  },
+  "pools": [
+    {
+      "address": "BzwJKuTLHQChxsX9xJXZdokkCBiCxWXwbxiPJBM9A652",
+      "dex": "pumpswap",
+      "name": "JACKET / SOL",
+      "reserveUsd": 1560.7255,
+      "baseTokenAddress": "nNske7YBu4R29HcifzAmDqzgh3oetzqX3QAPSEQpump",
+      "createdAt": "2026-11-23T14:48:35Z"
+    },
+    {
+      "address": "5QcwBNBj6VaRJnnHtVJ9WaQLLdMFgWSm9VnoL3j6CAVo",
+      "dex": "meteora-damm-v2",
+      "name": "JACKET / USDC",
+      "reserveUsd": 0.00000300248502244744,
+      "baseTokenAddress": "nNske7YBu4R29HcifzAmDqzgh3oetzqX3QAPSEQpump",
+      "createdAt": "2026-11-23T14:51:57Z"
+    },
+    {
+      "address": "8ANGhkE8FHzD9tNqXx8j8RkyqTUfBXwvo3NVtXnHyL29",
+      "dex": "meteora-damm-v2",
+      "name": "JACKET / SOL",
+      "reserveUsd": 2.27002460351408e-7,
+      "baseTokenAddress": "nNske7YBu4R29HcifzAmDqzgh3oetzqX3QAPSEQpump",
+      "createdAt": "2026-11-23T14:51:52Z"
+    },
+    {
+      "address": "7KbftsUsjSNfQJSxN527KTzBQweJPhkobtf9aphP4rKK",
+      "dex": "pump-fun",
+      "name": "JACKET / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "nNske7YBu4R29HcifzAmDqzgh3oetzqX3QAPSEQpump",
+      "createdAt": "2026-11-23T14:48:35Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

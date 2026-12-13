@@ -1,0 +1,46 @@
+{
+  "address": "Cza8qQwR659D6j9rHdxJvHmuwEJg81QZGMCQz43Kpump",
+  "kind": "token",
+  "mint": "Cza8qQwR659D6j9rHdxJvHmuwEJg81QZGMCQz43Kpump",
+  "meta": {
+    "address": "Cza8qQwR659D6j9rHdxJvHmuwEJg81QZGMCQz43Kpump",
+    "name": "Blackout",
+    "symbol": "BLACKOUT",
+    "imageUrl": "https://assets.geckoterminal.com/54dcnm0pe08afp416kvwzmp7tnhm"
+  },
+  "pools": [
+    {
+      "address": "3ikrxPJCDQQz3ZJA7du5VkzVaM839LWBbQYMUY95R8FJ",
+      "dex": "pump-fun",
+      "name": "greenout / BLACKOUT",
+      "reserveUsd": 1457.1336,
+      "baseTokenAddress": "AeKU61Q8877nWB2pjtUa3UroJdcZchFJVzKnFdmCpump",
+      "createdAt": "2026-11-16T22:58:11Z"
+    },
+    {
+      "address": "GLCiXuYxDNR3kumW6DU1H56MvmkuiRRFBLjzg2Xg9ZX9",
+      "dex": "pumpswap",
+      "name": "BLACKOUT / SOL",
+      "reserveUsd": 1297.8556,
+      "baseTokenAddress": "Cza8qQwR659D6j9rHdxJvHmuwEJg81QZGMCQz43Kpump",
+      "createdAt": "2026-11-16T22:44:11Z"
+    },
+    {
+      "address": "MXzdK1fLAoMAYS4vUtEmxorTAYiW7fYmtrpHoirYtnY",
+      "dex": "meteora-damm-v2",
+      "name": "BLACKOUT / SOL",
+      "reserveUsd": 1.44280907288045e-7,
+      "baseTokenAddress": "Cza8qQwR659D6j9rHdxJvHmuwEJg81QZGMCQz43Kpump",
+      "createdAt": "2026-11-16T22:34:52Z"
+    },
+    {
+      "address": "D5RBQAmBBBbb5mkZqRU8KTszqahDmzDXYRa2MFBLLh5w",
+      "dex": "pump-fun",
+      "name": "BLACKOUT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Cza8qQwR659D6j9rHdxJvHmuwEJg81QZGMCQz43Kpump",
+      "createdAt": "2026-11-16T22:31:34Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

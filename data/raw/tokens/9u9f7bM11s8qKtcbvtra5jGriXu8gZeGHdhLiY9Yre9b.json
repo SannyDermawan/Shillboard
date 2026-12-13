@@ -1,0 +1,38 @@
+{
+  "address": "9u9f7bM11s8qKtcbvtra5jGriXu8gZeGHdhLiY9Yre9b",
+  "kind": "token",
+  "mint": "9u9f7bM11s8qKtcbvtra5jGriXu8gZeGHdhLiY9Yre9b",
+  "meta": {
+    "address": "9u9f7bM11s8qKtcbvtra5jGriXu8gZeGHdhLiY9Yre9b",
+    "name": "马上有钱",
+    "symbol": "马上有¥",
+    "imageUrl": "https://assets.geckoterminal.com/mssjdlswshwublq2gxzdjcy1pnex"
+  },
+  "pools": [
+    {
+      "address": "FDZis7Zk6qZypXjCDjogmU2H8YnvcDmAhLxpauRYDx5X",
+      "dex": "pumpswap",
+      "name": "马上有¥ / SOL",
+      "reserveUsd": 0.0173,
+      "baseTokenAddress": "9u9f7bM11s8qKtcbvtra5jGriXu8gZeGHdhLiY9Yre9b",
+      "createdAt": "2026-12-13T09:56:57Z"
+    },
+    {
+      "address": "H3F38Q3pexpEzuQd9mhqMjPRg1y34dLT5E5ZBemVbKY1",
+      "dex": "meteora-damm-v2",
+      "name": "马上有¥ / SOL",
+      "reserveUsd": 0.0173,
+      "baseTokenAddress": "9u9f7bM11s8qKtcbvtra5jGriXu8gZeGHdhLiY9Yre9b",
+      "createdAt": "2026-12-13T09:56:57Z"
+    },
+    {
+      "address": "G6N6PYhkvWixgUA3uWm6gr5x8UK5F1JAMAv6nihmnPkd",
+      "dex": "meteora-dbc",
+      "name": "马上有¥ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9u9f7bM11s8qKtcbvtra5jGriXu8gZeGHdhLiY9Yre9b",
+      "createdAt": "2026-12-13T09:56:57Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

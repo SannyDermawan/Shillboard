@@ -1,0 +1,38 @@
+{
+  "address": "45GpojBuHbiE4W7vBsvNy2ZxyzfeeUrbj3cPDhZnUAyJ",
+  "kind": "token",
+  "mint": "45GpojBuHbiE4W7vBsvNy2ZxyzfeeUrbj3cPDhZnUAyJ",
+  "meta": {
+    "address": "45GpojBuHbiE4W7vBsvNy2ZxyzfeeUrbj3cPDhZnUAyJ",
+    "name": "ni hao cat",
+    "symbol": "mihao",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FV4GuMgEKeTVCv4qTLMiuRDxC7NYKwhXcEdf8tghXKAG",
+      "dex": "meteora-damm-v2",
+      "name": "mihao / SOL",
+      "reserveUsd": 2.7308,
+      "baseTokenAddress": "45GpojBuHbiE4W7vBsvNy2ZxyzfeeUrbj3cPDhZnUAyJ",
+      "createdAt": "2026-11-15T05:12:10Z"
+    },
+    {
+      "address": "3GnZ2ajLHUtTVdd5ugWzg3PC8hHWai9nj5NT3M7kJEue",
+      "dex": "pumpswap",
+      "name": "mihao / SOL",
+      "reserveUsd": 0.0072,
+      "baseTokenAddress": "45GpojBuHbiE4W7vBsvNy2ZxyzfeeUrbj3cPDhZnUAyJ",
+      "createdAt": "2026-11-15T05:12:17Z"
+    },
+    {
+      "address": "CwoXf3FcT8dmQTgwpDRbmTRWZHtc6Nyk323Z3jZv9eYH",
+      "dex": "meteora-dbc",
+      "name": "mihao / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "45GpojBuHbiE4W7vBsvNy2ZxyzfeeUrbj3cPDhZnUAyJ",
+      "createdAt": "2026-11-15T05:12:10Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

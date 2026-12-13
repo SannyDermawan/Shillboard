@@ -1,0 +1,30 @@
+{
+  "address": "GLTriRXa9or4bMDs5yyBz52wstM7KUzXRcBsEHoupump",
+  "kind": "token",
+  "mint": "GLTriRXa9or4bMDs5yyBz52wstM7KUzXRcBsEHoupump",
+  "meta": {
+    "address": "GLTriRXa9or4bMDs5yyBz52wstM7KUzXRcBsEHoupump",
+    "name": "Smoke The Doge",
+    "symbol": "Smoke",
+    "imageUrl": "https://assets.geckoterminal.com/gyy08wcoajjybl6zu9061y17530z"
+  },
+  "pools": [
+    {
+      "address": "5EeCvwE5x62QWh5xDawp5thvMuEy795U9TmyM3c2p7L1",
+      "dex": "meteora-damm-v2",
+      "name": "Smoke / SOL",
+      "reserveUsd": 1.7229,
+      "baseTokenAddress": "GLTriRXa9or4bMDs5yyBz52wstM7KUzXRcBsEHoupump",
+      "createdAt": "2026-11-17T00:01:20Z"
+    },
+    {
+      "address": "CN4ioQqR1Cpj3Jvy8pyiKvfjww7yBHftKw8vqs5PyEmo",
+      "dex": "pump-fun",
+      "name": "Smoke / DOGE",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GLTriRXa9or4bMDs5yyBz52wstM7KUzXRcBsEHoupump",
+      "createdAt": "2026-11-16T23:59:27Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,46 @@
+{
+  "address": "8LiYzFsD2WySHR26ZAZdZkYZHgEvjdE9SrSfchhwpump",
+  "kind": "token",
+  "mint": "8LiYzFsD2WySHR26ZAZdZkYZHgEvjdE9SrSfchhwpump",
+  "meta": {
+    "address": "8LiYzFsD2WySHR26ZAZdZkYZHgEvjdE9SrSfchhwpump",
+    "name": "DPRK",
+    "symbol": "DPRK",
+    "imageUrl": "https://assets.geckoterminal.com/w0d078msty04u00war5dj3cby9h2"
+  },
+  "pools": [
+    {
+      "address": "DZmiR9FedeCmkdC9viqRJryS8MDUqyF7DniT7u8dYVMi",
+      "dex": "pump-fun",
+      "name": "DPRK / SOL",
+      "reserveUsd": 5384.68584857469,
+      "baseTokenAddress": "8LiYzFsD2WySHR26ZAZdZkYZHgEvjdE9SrSfchhwpump",
+      "createdAt": "2026-11-21T12:44:05Z"
+    },
+    {
+      "address": "B3HhejEG5RomjP2JbVffcj1tWUygCiWbGoKVrjvyqAd",
+      "dex": "pumpswap",
+      "name": "DPRK / SOL",
+      "reserveUsd": 1356.2876,
+      "baseTokenAddress": "8LiYzFsD2WySHR26ZAZdZkYZHgEvjdE9SrSfchhwpump",
+      "createdAt": "2026-11-21T13:05:24Z"
+    },
+    {
+      "address": "2YoFPudq2emuvi4gCtBTHrXbqFYrB9oPvrB6MQxKRLX5",
+      "dex": "pump-fun",
+      "name": "SK / DPRK",
+      "reserveUsd": 21.5149,
+      "baseTokenAddress": "4HtRfAkP5NJtGcQFM6JdoEmF6hPFcwgJHZ2pwmFppump",
+      "createdAt": "2026-11-21T13:33:40Z"
+    },
+    {
+      "address": "CFykaAJWB3uYfy5ao8JAmxa8GspuG5FroVSMhV12TTRU",
+      "dex": "meteora-damm-v2",
+      "name": "DPRK / SOL",
+      "reserveUsd": 4.93237868458266e-7,
+      "baseTokenAddress": "8LiYzFsD2WySHR26ZAZdZkYZHgEvjdE9SrSfchhwpump",
+      "createdAt": "2026-11-21T13:06:07Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

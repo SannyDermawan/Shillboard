@@ -1,0 +1,30 @@
+{
+  "address": "CwyLkq16XigYtYaZQiCnZL4RdmakNfEMxvz6ybAopump",
+  "kind": "token",
+  "mint": "CwyLkq16XigYtYaZQiCnZL4RdmakNfEMxvz6ybAopump",
+  "meta": {
+    "address": "CwyLkq16XigYtYaZQiCnZL4RdmakNfEMxvz6ybAopump",
+    "name": "Long Live Snowflake",
+    "symbol": "SNOWFLAKE",
+    "imageUrl": "https://assets.geckoterminal.com/dvjyoox6g3h9modteecanxtt9ely"
+  },
+  "pools": [
+    {
+      "address": "ea1X6T3uwNb8s4sit5NnjchscsjEGSqzHRSaSYefiMy",
+      "dex": "pump-fun",
+      "name": "SNOWFLAKE / SOL",
+      "reserveUsd": 5936.33700503409,
+      "baseTokenAddress": "CwyLkq16XigYtYaZQiCnZL4RdmakNfEMxvz6ybAopump",
+      "createdAt": "2026-11-19T01:02:45Z"
+    },
+    {
+      "address": "2NDELuSuRv8xSCFR7nTEtEG1SiBptSstJEwtUCy95xnY",
+      "dex": "pumpswap",
+      "name": "SNOWFLAKE / SOL",
+      "reserveUsd": 1402.5274,
+      "baseTokenAddress": "CwyLkq16XigYtYaZQiCnZL4RdmakNfEMxvz6ybAopump",
+      "createdAt": "2026-11-20T05:49:46Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

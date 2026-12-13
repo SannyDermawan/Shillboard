@@ -1,0 +1,30 @@
+{
+  "address": "FaEooFnn22fcz27CBw93VvFAiE6KMKkB34Q6CT2Ypump",
+  "kind": "token",
+  "mint": "FaEooFnn22fcz27CBw93VvFAiE6KMKkB34Q6CT2Ypump",
+  "meta": {
+    "address": "FaEooFnn22fcz27CBw93VvFAiE6KMKkB34Q6CT2Ypump",
+    "name": "BUSTED",
+    "symbol": "BUSTED",
+    "imageUrl": "https://assets.geckoterminal.com/702f610wluujo73p4pzctq4br3zr"
+  },
+  "pools": [
+    {
+      "address": "E9DWeeWPbnLK3hREDq99CsEjYPJqz3W31ziQw8RKJHFX",
+      "dex": "meteora-damm-v2",
+      "name": "BUSTED / SOL",
+      "reserveUsd": 0.00000150350473139931,
+      "baseTokenAddress": "FaEooFnn22fcz27CBw93VvFAiE6KMKkB34Q6CT2Ypump",
+      "createdAt": "2026-11-14T13:37:54Z"
+    },
+    {
+      "address": "Hvud26oj7Ma32MN7AUkfuAUXxHHi1Mxd5SnHEo39MQu3",
+      "dex": "pump-fun",
+      "name": "BUSTED / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FaEooFnn22fcz27CBw93VvFAiE6KMKkB34Q6CT2Ypump",
+      "createdAt": "2026-11-14T13:15:33Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

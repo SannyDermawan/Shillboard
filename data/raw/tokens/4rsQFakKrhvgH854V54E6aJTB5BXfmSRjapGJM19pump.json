@@ -1,0 +1,30 @@
+{
+  "address": "4rsQFakKrhvgH854V54E6aJTB5BXfmSRjapGJM19pump",
+  "kind": "token",
+  "mint": "4rsQFakKrhvgH854V54E6aJTB5BXfmSRjapGJM19pump",
+  "meta": {
+    "address": "4rsQFakKrhvgH854V54E6aJTB5BXfmSRjapGJM19pump",
+    "name": "PlayGTA",
+    "symbol": "PLAYGTA",
+    "imageUrl": "https://assets.geckoterminal.com/0zpw9xp6u83pohc9lufyxnt888n1"
+  },
+  "pools": [
+    {
+      "address": "H8cai2y98x5k4pFrbQ3nacf8K9iazTSThsnGdh3QtCoL",
+      "dex": "pump-fun",
+      "name": "PLAYGTA / SOL",
+      "reserveUsd": 5971.5123152407,
+      "baseTokenAddress": "4rsQFakKrhvgH854V54E6aJTB5BXfmSRjapGJM19pump",
+      "createdAt": "2026-11-22T21:39:16Z"
+    },
+    {
+      "address": "85GEvnaDK5YkPg11rLVcZHS9FBVXiq3HMLgLvMdrC6Z",
+      "dex": "pumpswap",
+      "name": "PLAYGTA / SOL",
+      "reserveUsd": 1220.2956,
+      "baseTokenAddress": "4rsQFakKrhvgH854V54E6aJTB5BXfmSRjapGJM19pump",
+      "createdAt": "2026-11-22T21:50:13Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

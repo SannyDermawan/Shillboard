@@ -1,0 +1,38 @@
+{
+  "address": "HsWkLse36Aog3pK8n6cNHRG6s1kc9KVgz5VNMBcRpump",
+  "kind": "token",
+  "mint": "HsWkLse36Aog3pK8n6cNHRG6s1kc9KVgz5VNMBcRpump",
+  "meta": {
+    "address": "HsWkLse36Aog3pK8n6cNHRG6s1kc9KVgz5VNMBcRpump",
+    "name": "Vice Cat",
+    "symbol": "VICECAT",
+    "imageUrl": "https://assets.geckoterminal.com/fsign4ncy0pwaw6yij19k0yuv43w"
+  },
+  "pools": [
+    {
+      "address": "ASZgyrwQ5VkKeLZqbvhZsnTB2XLLyvuKJsyng1KyUiKo",
+      "dex": "pumpswap",
+      "name": "VICECAT / SOL",
+      "reserveUsd": 1389.839,
+      "baseTokenAddress": "HsWkLse36Aog3pK8n6cNHRG6s1kc9KVgz5VNMBcRpump",
+      "createdAt": "2026-11-16T18:53:30Z"
+    },
+    {
+      "address": "7RWykTKLp5auBAjNscFo64YzRKdd1JzLECaZXe5HadVX",
+      "dex": "meteora-damm-v2",
+      "name": "VICECAT / SOL",
+      "reserveUsd": 4.29140099287972e-7,
+      "baseTokenAddress": "HsWkLse36Aog3pK8n6cNHRG6s1kc9KVgz5VNMBcRpump",
+      "createdAt": "2026-11-16T19:12:49Z"
+    },
+    {
+      "address": "DywCgtxQciPiaT7vVZeSAKqG48iJAX9w1e2UYqzCiXDc",
+      "dex": "pump-fun",
+      "name": "VICECAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HsWkLse36Aog3pK8n6cNHRG6s1kc9KVgz5VNMBcRpump",
+      "createdAt": "2026-11-16T18:53:30Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

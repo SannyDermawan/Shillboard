@@ -1,0 +1,30 @@
+{
+  "address": "EJErwY8arrpF67qey5u1LCaUTMwGVoZzTikswyx1pump",
+  "kind": "token",
+  "mint": "EJErwY8arrpF67qey5u1LCaUTMwGVoZzTikswyx1pump",
+  "meta": {
+    "address": "EJErwY8arrpF67qey5u1LCaUTMwGVoZzTikswyx1pump",
+    "name": "Green Monday",
+    "symbol": "GM",
+    "imageUrl": "https://assets.geckoterminal.com/z5uvjfqnagqnrh2kuvcsy0ygkrc5"
+  },
+  "pools": [
+    {
+      "address": "3mcR6nTF8gNq8dxs46CLjnuHhxK8woXdh5VnrVqvrsBK",
+      "dex": "pump-fun",
+      "name": "GM / NVDAx",
+      "reserveUsd": 2282.9961,
+      "baseTokenAddress": "EJErwY8arrpF67qey5u1LCaUTMwGVoZzTikswyx1pump",
+      "createdAt": "2026-11-23T14:42:06Z"
+    },
+    {
+      "address": "A4ep8ST3CRPTPqfURWJ9ZivdDbwHoDUr2esu78Z6xMz7",
+      "dex": "meteora-damm-v2",
+      "name": "GM / SOL",
+      "reserveUsd": 5.69406255325481,
+      "baseTokenAddress": "EJErwY8arrpF67qey5u1LCaUTMwGVoZzTikswyx1pump",
+      "createdAt": "2026-11-23T14:48:11Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,30 @@
+{
+  "address": "23SaCrvoAZeUd9gPikpqEbdnP6XsSxnczJrDwFPrUgat",
+  "kind": "token",
+  "mint": "23SaCrvoAZeUd9gPikpqEbdnP6XsSxnczJrDwFPrUgat",
+  "meta": {
+    "address": "23SaCrvoAZeUd9gPikpqEbdnP6XsSxnczJrDwFPrUgat",
+    "name": "Super Neko",
+    "symbol": "Emily",
+    "imageUrl": "https://assets.geckoterminal.com/c07xbv09pyd2azqgvb7vgca6xpta"
+  },
+  "pools": [
+    {
+      "address": "B2yFhibVrj6FNbGAKGDRdpgNcbzc9eQHHzR9M2bdU5hQ",
+      "dex": "pump-fun",
+      "name": "Emily / SOL",
+      "reserveUsd": 5810.68213004905,
+      "baseTokenAddress": "23SaCrvoAZeUd9gPikpqEbdnP6XsSxnczJrDwFPrUgat",
+      "createdAt": "2026-11-19T18:59:48Z"
+    },
+    {
+      "address": "FpE4ai6Xw4gZtP5wy1G1b9GFNN3JgpVNwdXkoYr3LSqA",
+      "dex": "pumpswap",
+      "name": "Emily / SOL",
+      "reserveUsd": 1551.7446,
+      "baseTokenAddress": "23SaCrvoAZeUd9gPikpqEbdnP6XsSxnczJrDwFPrUgat",
+      "createdAt": "2026-11-21T12:30:18Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

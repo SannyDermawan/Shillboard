@@ -1,0 +1,30 @@
+{
+  "address": "9ZG9qoTzKzNgcnn7y7D62eZ44cSPiLsmwuUsyY85pump",
+  "kind": "token",
+  "mint": "9ZG9qoTzKzNgcnn7y7D62eZ44cSPiLsmwuUsyY85pump",
+  "meta": {
+    "address": "9ZG9qoTzKzNgcnn7y7D62eZ44cSPiLsmwuUsyY85pump",
+    "name": "Singularity",
+    "symbol": "SINGU",
+    "imageUrl": "https://assets.geckoterminal.com/b65c70jxlfuhcww2kvqo510730x4"
+  },
+  "pools": [
+    {
+      "address": "CsLi7T8g8Z63TgWZUsvV2Koad3UKJWq7ep9g21MpbKRN",
+      "dex": "pump-fun",
+      "name": "SINGU / SOL",
+      "reserveUsd": 5910.42089404892,
+      "baseTokenAddress": "9ZG9qoTzKzNgcnn7y7D62eZ44cSPiLsmwuUsyY85pump",
+      "createdAt": "2026-11-22T08:30:11Z"
+    },
+    {
+      "address": "5Ahtdw7eiKZte6Fuw1ZDeCz7hwLZ9sMJeynXG2Amg97Z",
+      "dex": "pumpswap",
+      "name": "SINGU / SOL",
+      "reserveUsd": 1452.0398,
+      "baseTokenAddress": "9ZG9qoTzKzNgcnn7y7D62eZ44cSPiLsmwuUsyY85pump",
+      "createdAt": "2026-11-22T08:47:16Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

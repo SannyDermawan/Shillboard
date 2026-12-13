@@ -1,0 +1,30 @@
+{
+  "address": "e88wzyWFZhBvj4w5erYMMdP2cvYX4zLmxXHkG3Apump",
+  "kind": "token",
+  "mint": "e88wzyWFZhBvj4w5erYMMdP2cvYX4zLmxXHkG3Apump",
+  "meta": {
+    "address": "e88wzyWFZhBvj4w5erYMMdP2cvYX4zLmxXHkG3Apump",
+    "name": "GTA Trading Cards",
+    "symbol": "TCG6",
+    "imageUrl": "https://assets.geckoterminal.com/lsl7z2ypf0vf8mic8jtb12x0k35a"
+  },
+  "pools": [
+    {
+      "address": "3nf3c47a2Qrbc2bPb32vAsvDbYYjcCzpCm68GnHkWLUi",
+      "dex": "pumpswap",
+      "name": "TCG6 / SOL",
+      "reserveUsd": 1600.6508,
+      "baseTokenAddress": "e88wzyWFZhBvj4w5erYMMdP2cvYX4zLmxXHkG3Apump",
+      "createdAt": "2026-11-18T19:05:40Z"
+    },
+    {
+      "address": "9obkVFfnNsEXJPyHgy7Tnkpa9SLhVbRP7XVi9YyXtUa1",
+      "dex": "pump-fun",
+      "name": "TCG6 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "e88wzyWFZhBvj4w5erYMMdP2cvYX4zLmxXHkG3Apump",
+      "createdAt": "2026-11-18T18:51:26Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

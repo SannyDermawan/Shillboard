@@ -1,0 +1,30 @@
+{
+  "address": "3wyRvbB6nFD7Y9cuozSXrUajZs1EoJxrcBCDBxwupump",
+  "kind": "token",
+  "mint": "3wyRvbB6nFD7Y9cuozSXrUajZs1EoJxrcBCDBxwupump",
+  "meta": {
+    "address": "3wyRvbB6nFD7Y9cuozSXrUajZs1EoJxrcBCDBxwupump",
+    "name": "GTA 6 Wasted",
+    "symbol": "WASTED6",
+    "imageUrl": "https://assets.geckoterminal.com/edwgy10i59fnmwwamhetyvhvl3as"
+  },
+  "pools": [
+    {
+      "address": "4V1zT5VAixLkZpqRMxNgmgmpoQAnKm3YpHNhq1bxrSZS",
+      "dex": "pumpswap",
+      "name": "WASTED6 / SOL",
+      "reserveUsd": 1780.5457,
+      "baseTokenAddress": "3wyRvbB6nFD7Y9cuozSXrUajZs1EoJxrcBCDBxwupump",
+      "createdAt": "2026-11-16T11:26:11Z"
+    },
+    {
+      "address": "84oT6MMRhbQ5r8L1Hzbh6JNZQtuUjc5tbR33EqH4QFYc",
+      "dex": "pump-fun",
+      "name": "WASTED6 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3wyRvbB6nFD7Y9cuozSXrUajZs1EoJxrcBCDBxwupump",
+      "createdAt": "2026-11-16T11:26:10Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

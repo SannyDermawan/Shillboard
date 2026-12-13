@@ -1,0 +1,38 @@
+{
+  "address": "RDBH77f3ZvW6P7NVhV9CuZqrCXVTVoNRahbM9Ynpump",
+  "kind": "token",
+  "mint": "RDBH77f3ZvW6P7NVhV9CuZqrCXVTVoNRahbM9Ynpump",
+  "meta": {
+    "address": "RDBH77f3ZvW6P7NVhV9CuZqrCXVTVoNRahbM9Ynpump",
+    "name": "Solana Gossip",
+    "symbol": "GOSSIP",
+    "imageUrl": "https://assets.geckoterminal.com/walt6ati1pibq3i5inffnlx2zizx"
+  },
+  "pools": [
+    {
+      "address": "7iL7qBfQYpNsQHy7hAtE81exApkrx6coZbpXvVbtqbGJ",
+      "dex": "pumpswap",
+      "name": "GOSSIP / SOL",
+      "reserveUsd": 1521.1453,
+      "baseTokenAddress": "RDBH77f3ZvW6P7NVhV9CuZqrCXVTVoNRahbM9Ynpump",
+      "createdAt": "2026-11-16T11:48:42Z"
+    },
+    {
+      "address": "2dUjKABzVYzurCD4bcvfVoYUBnZeT1Xywkh93i8ExHqu",
+      "dex": "meteora-damm-v2",
+      "name": "GOSSIP / SOL",
+      "reserveUsd": 1.41952100404815e-7,
+      "baseTokenAddress": "RDBH77f3ZvW6P7NVhV9CuZqrCXVTVoNRahbM9Ynpump",
+      "createdAt": "2026-11-16T11:51:27Z"
+    },
+    {
+      "address": "As4ovWMud5T7sAipumHuNf3u3uDt2usMdBarxXzcj6mM",
+      "dex": "pump-fun",
+      "name": "GOSSIP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "RDBH77f3ZvW6P7NVhV9CuZqrCXVTVoNRahbM9Ynpump",
+      "createdAt": "2026-11-16T11:45:42Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

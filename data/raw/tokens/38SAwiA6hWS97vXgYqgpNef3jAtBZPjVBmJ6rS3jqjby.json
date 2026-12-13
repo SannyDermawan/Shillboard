@@ -1,0 +1,38 @@
+{
+  "address": "38SAwiA6hWS97vXgYqgpNef3jAtBZPjVBmJ6rS3jqjby",
+  "kind": "token",
+  "mint": "38SAwiA6hWS97vXgYqgpNef3jAtBZPjVBmJ6rS3jqjby",
+  "meta": {
+    "address": "38SAwiA6hWS97vXgYqgpNef3jAtBZPjVBmJ6rS3jqjby",
+    "name": "做一只特立独行的黑羊",
+    "symbol": "黑羊",
+    "imageUrl": "https://assets.geckoterminal.com/xe3kvajzmt7mwedje7xahxo4ewwk"
+  },
+  "pools": [
+    {
+      "address": "9CfDDX6y7Gv7sgHmkr2D2kngzFG5QyuS4YrR82YV4hh8",
+      "dex": "meteora-damm-v2",
+      "name": "黑羊 / SOL",
+      "reserveUsd": 1.7822,
+      "baseTokenAddress": "38SAwiA6hWS97vXgYqgpNef3jAtBZPjVBmJ6rS3jqjby",
+      "createdAt": "2026-12-13T13:06:13Z"
+    },
+    {
+      "address": "6TivT8qnTMSZ4rsTQc9hzSCg3oHrDAB1YYjGYvWNh439",
+      "dex": "pumpswap",
+      "name": "黑羊 / SOL",
+      "reserveUsd": 0.0346,
+      "baseTokenAddress": "38SAwiA6hWS97vXgYqgpNef3jAtBZPjVBmJ6rS3jqjby",
+      "createdAt": "2026-12-13T13:06:22Z"
+    },
+    {
+      "address": "B43wHuAQTVgsVjt71ciqyepW3nFgpePHJnrP7xvd2hJc",
+      "dex": "meteora-dbc",
+      "name": "黑羊 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "38SAwiA6hWS97vXgYqgpNef3jAtBZPjVBmJ6rS3jqjby",
+      "createdAt": "2026-12-13T13:06:13Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

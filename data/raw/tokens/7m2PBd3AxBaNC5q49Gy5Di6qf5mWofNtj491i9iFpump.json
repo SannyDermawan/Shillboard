@@ -1,0 +1,38 @@
+{
+  "address": "7m2PBd3AxBaNC5q49Gy5Di6qf5mWofNtj491i9iFpump",
+  "kind": "token",
+  "mint": "7m2PBd3AxBaNC5q49Gy5Di6qf5mWofNtj491i9iFpump",
+  "meta": {
+    "address": "7m2PBd3AxBaNC5q49Gy5Di6qf5mWofNtj491i9iFpump",
+    "name": "Hippocoin",
+    "symbol": "HIPPO",
+    "imageUrl": "https://assets.geckoterminal.com/dxkg9u0afg3utqdmwzd2ob938jnf"
+  },
+  "pools": [
+    {
+      "address": "CEY7ErqKAmRdmZAbzAPnYLsKVNU9qBfoR3MScsuq26QG",
+      "dex": "pumpswap",
+      "name": "HIPPO / SOL",
+      "reserveUsd": 1523.8471,
+      "baseTokenAddress": "7m2PBd3AxBaNC5q49Gy5Di6qf5mWofNtj491i9iFpump",
+      "createdAt": "2026-11-19T22:41:38Z"
+    },
+    {
+      "address": "H77gn6iE7MRxQq5nTWCgugEB8aa3EfRgejsN3j4tzdF3",
+      "dex": "meteora-damm-v2",
+      "name": "HIPPO / SOL",
+      "reserveUsd": 8.77526437604383e-7,
+      "baseTokenAddress": "7m2PBd3AxBaNC5q49Gy5Di6qf5mWofNtj491i9iFpump",
+      "createdAt": "2026-11-19T22:37:58Z"
+    },
+    {
+      "address": "HjowZ48nVpp1zrTptoDBPwD8VU1NEKpZ7xo1DwCyDNC1",
+      "dex": "pump-fun",
+      "name": "HIPPO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7m2PBd3AxBaNC5q49Gy5Di6qf5mWofNtj491i9iFpump",
+      "createdAt": "2026-11-19T22:32:36Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

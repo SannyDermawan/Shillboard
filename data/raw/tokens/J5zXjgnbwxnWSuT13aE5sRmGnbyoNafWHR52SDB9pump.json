@@ -1,0 +1,38 @@
+{
+  "address": "J5zXjgnbwxnWSuT13aE5sRmGnbyoNafWHR52SDB9pump",
+  "kind": "token",
+  "mint": "J5zXjgnbwxnWSuT13aE5sRmGnbyoNafWHR52SDB9pump",
+  "meta": {
+    "address": "J5zXjgnbwxnWSuT13aE5sRmGnbyoNafWHR52SDB9pump",
+    "name": "DAY AFTER THE HACK",
+    "symbol": "H4CK",
+    "imageUrl": "https://assets.geckoterminal.com/27ejjwfgd0onoulx9rdp98mdhufe"
+  },
+  "pools": [
+    {
+      "address": "8ShJEg6ZTqjKtAKNkLRrMWxjgnXCY2AVXmNEvNxzdgAV",
+      "dex": "pump-fun",
+      "name": "H4CK / SOL",
+      "reserveUsd": 5797.92820791762,
+      "baseTokenAddress": "J5zXjgnbwxnWSuT13aE5sRmGnbyoNafWHR52SDB9pump",
+      "createdAt": "2026-11-20T16:20:07Z"
+    },
+    {
+      "address": "3urzU7w7PR6HgrWiA8xJMwZnXvhf7tDgCUdzBxDue7sU",
+      "dex": "pumpswap",
+      "name": "H4CK / SOL",
+      "reserveUsd": 1174.3362,
+      "baseTokenAddress": "J5zXjgnbwxnWSuT13aE5sRmGnbyoNafWHR52SDB9pump",
+      "createdAt": "2026-11-20T16:25:08Z"
+    },
+    {
+      "address": "2KojT3FgCARRUTz82jFqjthBghpmCjgxAM1FuyAJ9Wf7",
+      "dex": "meteora-damm-v2",
+      "name": "H4CK / SOL",
+      "reserveUsd": 2.16056712322446,
+      "baseTokenAddress": "J5zXjgnbwxnWSuT13aE5sRmGnbyoNafWHR52SDB9pump",
+      "createdAt": "2026-11-20T16:25:30Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,30 @@
+{
+  "address": "7RfHtFUMncEPpPtpjmRnqLe8QcHaEWLmBeohyex4pump",
+  "kind": "token",
+  "mint": "7RfHtFUMncEPpPtpjmRnqLe8QcHaEWLmBeohyex4pump",
+  "meta": {
+    "address": "7RfHtFUMncEPpPtpjmRnqLe8QcHaEWLmBeohyex4pump",
+    "name": "Hiyori",
+    "symbol": "ヒヨリ",
+    "imageUrl": "https://assets.geckoterminal.com/wk6rtl6ykvz0o12lp9hq3qxsgsf2"
+  },
+  "pools": [
+    {
+      "address": "B2jqwTrKFRwp2bQBBaWiN5pwtqZMDrcCFiqEoUxBBaPe",
+      "dex": "pumpswap",
+      "name": "ヒヨリ / SOL",
+      "reserveUsd": 1476.9648,
+      "baseTokenAddress": "7RfHtFUMncEPpPtpjmRnqLe8QcHaEWLmBeohyex4pump",
+      "createdAt": "2026-12-13T12:17:19Z"
+    },
+    {
+      "address": "AsBw6f832ibr38KmS61HFU7y1M5FNfBW2cWJrZZSphAj",
+      "dex": "pump-fun",
+      "name": "ヒヨリ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7RfHtFUMncEPpPtpjmRnqLe8QcHaEWLmBeohyex4pump",
+      "createdAt": "2026-12-13T12:16:17Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

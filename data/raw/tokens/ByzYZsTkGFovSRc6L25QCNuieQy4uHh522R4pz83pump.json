@@ -1,0 +1,30 @@
+{
+  "address": "ByzYZsTkGFovSRc6L25QCNuieQy4uHh522R4pz83pump",
+  "kind": "token",
+  "mint": "ByzYZsTkGFovSRc6L25QCNuieQy4uHh522R4pz83pump",
+  "meta": {
+    "address": "ByzYZsTkGFovSRc6L25QCNuieQy4uHh522R4pz83pump",
+    "name": "SullyCoin",
+    "symbol": "SULLY",
+    "imageUrl": "https://assets.geckoterminal.com/ap4g992dhw564xpkamskjasirmfl"
+  },
+  "pools": [
+    {
+      "address": "FoSdntqohrhPmvXNmmK2QZrVaKj7ib9Er2Q4YNpVq1R",
+      "dex": "pumpswap",
+      "name": "SULLY / SOL",
+      "reserveUsd": 1606.3908,
+      "baseTokenAddress": "ByzYZsTkGFovSRc6L25QCNuieQy4uHh522R4pz83pump",
+      "createdAt": "2026-11-18T18:55:11Z"
+    },
+    {
+      "address": "E57C7udpNTXpKM4FvtVUMQJF1gfnXgtuoaMLaRhcRxdV",
+      "dex": "pump-fun",
+      "name": "SULLY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ByzYZsTkGFovSRc6L25QCNuieQy4uHh522R4pz83pump",
+      "createdAt": "2026-11-18T18:53:59Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

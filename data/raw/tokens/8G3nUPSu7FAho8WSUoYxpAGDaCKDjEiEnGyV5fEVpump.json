@@ -1,0 +1,38 @@
+{
+  "address": "8G3nUPSu7FAho8WSUoYxpAGDaCKDjEiEnGyV5fEVpump",
+  "kind": "token",
+  "mint": "8G3nUPSu7FAho8WSUoYxpAGDaCKDjEiEnGyV5fEVpump",
+  "meta": {
+    "address": "8G3nUPSu7FAho8WSUoYxpAGDaCKDjEiEnGyV5fEVpump",
+    "name": "Turkey Wif Mask",
+    "symbol": "Mask",
+    "imageUrl": "https://assets.geckoterminal.com/o32wgshnmjdlt3teccrq5ufphb57"
+  },
+  "pools": [
+    {
+      "address": "BjBe83axqqHPxxU2KyAbK33vRjLEnEts7LCWVGtg3vqg",
+      "dex": "pump-fun",
+      "name": "Mask / SOL",
+      "reserveUsd": 5662.75496951298,
+      "baseTokenAddress": "8G3nUPSu7FAho8WSUoYxpAGDaCKDjEiEnGyV5fEVpump",
+      "createdAt": "2026-11-22T22:23:44Z"
+    },
+    {
+      "address": "6Gg1JrdU4sjhT6pgNR5RqDb4osxPLM4YtPS48M137QFa",
+      "dex": "pumpswap",
+      "name": "Mask / SOL",
+      "reserveUsd": 1455.9746,
+      "baseTokenAddress": "8G3nUPSu7FAho8WSUoYxpAGDaCKDjEiEnGyV5fEVpump",
+      "createdAt": "2026-11-22T22:25:38Z"
+    },
+    {
+      "address": "CYpD5DxGbjD3jvUepVJyG244v7bbmP4B7V1f2e6Q2Kqh",
+      "dex": "pump-fun",
+      "name": "TER / Mask",
+      "reserveUsd": 57.6453,
+      "baseTokenAddress": "7Jifxr7N5QvkwjSqzgek23W54NTSdeQKhDG6yV9wpump",
+      "createdAt": "2026-11-22T22:29:11Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

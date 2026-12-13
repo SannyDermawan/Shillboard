@@ -1,0 +1,38 @@
+{
+  "address": "9bTaC8F88E2UuZy5bhH9uPrd3pWhXQetcEQFs8DNpump",
+  "kind": "token",
+  "mint": "9bTaC8F88E2UuZy5bhH9uPrd3pWhXQetcEQFs8DNpump",
+  "meta": {
+    "address": "9bTaC8F88E2UuZy5bhH9uPrd3pWhXQetcEQFs8DNpump",
+    "name": "pbuddy",
+    "symbol": "BUDDY",
+    "imageUrl": "https://assets.geckoterminal.com/rm263cvf8z2wnj0v8x93keqbia98"
+  },
+  "pools": [
+    {
+      "address": "4q3EQc2HdJ2QgVFkpeKr54pMFqczXxnV7KruVVognyXq",
+      "dex": "pumpswap",
+      "name": "BUDDY / SOL",
+      "reserveUsd": 1453.3883,
+      "baseTokenAddress": "9bTaC8F88E2UuZy5bhH9uPrd3pWhXQetcEQFs8DNpump",
+      "createdAt": "2026-11-17T10:44:31Z"
+    },
+    {
+      "address": "G5QduTe42Nn4SZAKoUCcobkgVcshBWLYHpimu3CNaPWR",
+      "dex": "pump-fun",
+      "name": "pocke / BUDDY",
+      "reserveUsd": 250.054,
+      "baseTokenAddress": "AWme8NJ8kYZHL7tMyJ6sJ7jnbzMrAVn8S17r3emTpump",
+      "createdAt": "2026-11-17T10:08:42Z"
+    },
+    {
+      "address": "FhF4e89rW9czZveXnRyVSw1Md1WQMnFxoBGBeXSVbrpw",
+      "dex": "pump-fun",
+      "name": "BUDDY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9bTaC8F88E2UuZy5bhH9uPrd3pWhXQetcEQFs8DNpump",
+      "createdAt": "2026-11-17T10:02:17Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

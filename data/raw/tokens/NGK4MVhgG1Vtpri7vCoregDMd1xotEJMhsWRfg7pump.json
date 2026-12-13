@@ -1,0 +1,38 @@
+{
+  "address": "NGK4MVhgG1Vtpri7vCoregDMd1xotEJMhsWRfg7pump",
+  "kind": "token",
+  "mint": "NGK4MVhgG1Vtpri7vCoregDMd1xotEJMhsWRfg7pump",
+  "meta": {
+    "address": "NGK4MVhgG1Vtpri7vCoregDMd1xotEJMhsWRfg7pump",
+    "name": "Milkyverse",
+    "symbol": "Milky",
+    "imageUrl": "https://assets.geckoterminal.com/bblixi5v721jtanrkft77xileagv"
+  },
+  "pools": [
+    {
+      "address": "3k1cwtAu4ai6QbfBiy888bL7tK51YoQa2XmFJhbHAuVc",
+      "dex": "pump-fun",
+      "name": "Milky / SOL",
+      "reserveUsd": 5982.76857870371,
+      "baseTokenAddress": "NGK4MVhgG1Vtpri7vCoregDMd1xotEJMhsWRfg7pump",
+      "createdAt": "2026-11-21T14:08:55Z"
+    },
+    {
+      "address": "EefNiBggGEL49PBu3bwv1j6b6kPzs8wgnA47wqjYC2AY",
+      "dex": "pumpswap",
+      "name": "Milky / SOL",
+      "reserveUsd": 1246.4422,
+      "baseTokenAddress": "NGK4MVhgG1Vtpri7vCoregDMd1xotEJMhsWRfg7pump",
+      "createdAt": "2026-11-21T14:15:45Z"
+    },
+    {
+      "address": "J7vy2GpQkBeQa7yAyzs5NrfQxdMSvXQqDy4ZUnjYqPHx",
+      "dex": "meteora-damm-v2",
+      "name": "Milky / SOL",
+      "reserveUsd": 0.59079155542633,
+      "baseTokenAddress": "NGK4MVhgG1Vtpri7vCoregDMd1xotEJMhsWRfg7pump",
+      "createdAt": "2026-11-21T14:10:38Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

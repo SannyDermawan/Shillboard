@@ -1,0 +1,46 @@
+{
+  "address": "8zHjeXjf5zs3v9cQ116GGfbTqAP6BYkkucNF1f8Hpump",
+  "kind": "token",
+  "mint": "8zHjeXjf5zs3v9cQ116GGfbTqAP6BYkkucNF1f8Hpump",
+  "meta": {
+    "address": "8zHjeXjf5zs3v9cQ116GGfbTqAP6BYkkucNF1f8Hpump",
+    "name": "MAGA CITY XLVII",
+    "symbol": "MAGACITY",
+    "imageUrl": "https://assets.geckoterminal.com/xt5g2gkldy3xuvm5rc9z5qu10b3t"
+  },
+  "pools": [
+    {
+      "address": "HxSpTM436waRTVCii3y6mx79HPJ1AQTSzaYsuGDGMMna",
+      "dex": "pump-fun",
+      "name": "MAGACITY / DJT",
+      "reserveUsd": 8724.5273,
+      "baseTokenAddress": "8zHjeXjf5zs3v9cQ116GGfbTqAP6BYkkucNF1f8Hpump",
+      "createdAt": "2026-11-19T01:42:07Z"
+    },
+    {
+      "address": "HaDzaM25VmxFPyKQuGoLz9r8vnLiieXnuLcc7TC7Z83x",
+      "dex": "pumpswap",
+      "name": "MAGACITY / DJT",
+      "reserveUsd": 2448.2596,
+      "baseTokenAddress": "8zHjeXjf5zs3v9cQ116GGfbTqAP6BYkkucNF1f8Hpump",
+      "createdAt": "2026-11-19T02:01:59Z"
+    },
+    {
+      "address": "Bdrd58AiYwibcu8hPXxD1MEYAyEAppSR8MZasfsUdQWs",
+      "dex": "meteora",
+      "name": "MAGACITY / SOL",
+      "reserveUsd": 121.6697,
+      "baseTokenAddress": "8zHjeXjf5zs3v9cQ116GGfbTqAP6BYkkucNF1f8Hpump",
+      "createdAt": "2026-11-19T02:20:02Z"
+    },
+    {
+      "address": "9m9wEgmdmoAJLzTetfDr75V7ZW5UwJs6qWVBARzMkJ5N",
+      "dex": "pump-fun",
+      "name": "GTA TRUMP / MAGACITY",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F5ujQWULwJWaqgmP3SLTZ4Sn7PTMh8oikWjYjueBpump",
+      "createdAt": "2026-11-19T02:18:33Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

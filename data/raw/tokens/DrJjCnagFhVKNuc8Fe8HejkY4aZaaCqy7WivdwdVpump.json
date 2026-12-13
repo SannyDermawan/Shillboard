@@ -1,0 +1,38 @@
+{
+  "address": "DrJjCnagFhVKNuc8Fe8HejkY4aZaaCqy7WivdwdVpump",
+  "kind": "token",
+  "mint": "DrJjCnagFhVKNuc8Fe8HejkY4aZaaCqy7WivdwdVpump",
+  "meta": {
+    "address": "DrJjCnagFhVKNuc8Fe8HejkY4aZaaCqy7WivdwdVpump",
+    "name": "Jensen Is Back",
+    "symbol": "JENSEN",
+    "imageUrl": "https://assets.geckoterminal.com/r5dt6qxdmu5f4z7qo3p2cata9brw"
+  },
+  "pools": [
+    {
+      "address": "C3bL5mu86F83JoqJ1GBcmU19XoUoi3FubewBYZqP2BYY",
+      "dex": "pump-fun",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 5749.83858778,
+      "baseTokenAddress": "DrJjCnagFhVKNuc8Fe8HejkY4aZaaCqy7WivdwdVpump",
+      "createdAt": "2026-11-23T15:01:29Z"
+    },
+    {
+      "address": "2WyEVWqqbs9Tc4HDzSYyVTWqEBWoTQxsBBcsoagvjBzv",
+      "dex": "pumpswap",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 1154.2652,
+      "baseTokenAddress": "DrJjCnagFhVKNuc8Fe8HejkY4aZaaCqy7WivdwdVpump",
+      "createdAt": "2026-11-23T20:16:58Z"
+    },
+    {
+      "address": "3Ns9zXULAep1hu26BdYqgb8R3rLZxvznpT3anBkS3Xit",
+      "dex": "orca",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 141.4323,
+      "baseTokenAddress": "DrJjCnagFhVKNuc8Fe8HejkY4aZaaCqy7WivdwdVpump",
+      "createdAt": "2026-11-23T22:34:00Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

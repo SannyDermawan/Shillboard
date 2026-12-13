@@ -1,0 +1,38 @@
+{
+  "address": "AxmfNJ8SB4pwCYXsS49SkGeAKZ2XisXZfHV8bt716m84",
+  "kind": "token",
+  "mint": "AxmfNJ8SB4pwCYXsS49SkGeAKZ2XisXZfHV8bt716m84",
+  "meta": {
+    "address": "AxmfNJ8SB4pwCYXsS49SkGeAKZ2XisXZfHV8bt716m84",
+    "name": "The Green Bull",
+    "symbol": "CUPSEY",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "9TPVvknfkkTb6vTpLC1kJtt9WFbiS1spRZgrD7MJgPjc",
+      "dex": "meteora-damm-v2",
+      "name": "CUPSEY / SOL",
+      "reserveUsd": 0.17,
+      "baseTokenAddress": "AxmfNJ8SB4pwCYXsS49SkGeAKZ2XisXZfHV8bt716m84",
+      "createdAt": "2026-11-24T10:41:23Z"
+    },
+    {
+      "address": "AZKUsnNi4vZyXqwAtsZgdUK4iD62CtH6KkvKJXbrheo",
+      "dex": "pumpswap",
+      "name": "CUPSEY / SOL",
+      "reserveUsd": 0.0071,
+      "baseTokenAddress": "AxmfNJ8SB4pwCYXsS49SkGeAKZ2XisXZfHV8bt716m84",
+      "createdAt": "2026-11-24T10:41:23Z"
+    },
+    {
+      "address": "6P2eKim8cZUUTRUjxvrrcHNZM1Z8HE2nqq7N4dxq4UzT",
+      "dex": "meteora-dbc",
+      "name": "CUPSEY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AxmfNJ8SB4pwCYXsS49SkGeAKZ2XisXZfHV8bt716m84",
+      "createdAt": "2026-11-24T10:41:23Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

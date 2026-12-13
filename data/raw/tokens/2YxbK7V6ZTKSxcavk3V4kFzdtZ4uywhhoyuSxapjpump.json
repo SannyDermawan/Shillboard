@@ -1,0 +1,38 @@
+{
+  "address": "2YxbK7V6ZTKSxcavk3V4kFzdtZ4uywhhoyuSxapjpump",
+  "kind": "token",
+  "mint": "2YxbK7V6ZTKSxcavk3V4kFzdtZ4uywhhoyuSxapjpump",
+  "meta": {
+    "address": "2YxbK7V6ZTKSxcavk3V4kFzdtZ4uywhhoyuSxapjpump",
+    "name": "GRAND THEFT CRYPTO",
+    "symbol": "FiveM",
+    "imageUrl": "https://assets.geckoterminal.com/c5osu0z9rfkc3wiks2l63ch01uh1"
+  },
+  "pools": [
+    {
+      "address": "6nwmQSgHWtRfXw9xqQM3hseyKzWrQq2gzamoSbjKqs32",
+      "dex": "pumpswap",
+      "name": "FiveM / SOL",
+      "reserveUsd": 1521.3565,
+      "baseTokenAddress": "2YxbK7V6ZTKSxcavk3V4kFzdtZ4uywhhoyuSxapjpump",
+      "createdAt": "2026-11-16T00:25:02Z"
+    },
+    {
+      "address": "Ank4BE8i2ri4626eYzWhbxMj4kcTtVrP36D2mCPFeZRR",
+      "dex": "meteora-damm-v2",
+      "name": "FiveM / SOL",
+      "reserveUsd": 7.25811650951056e-8,
+      "baseTokenAddress": "2YxbK7V6ZTKSxcavk3V4kFzdtZ4uywhhoyuSxapjpump",
+      "createdAt": "2026-11-16T00:29:09Z"
+    },
+    {
+      "address": "132Uv2pFcTs9mupbro9oVyrdN7coZj6r8W1vQzpJgqGE",
+      "dex": "pump-fun",
+      "name": "FiveM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2YxbK7V6ZTKSxcavk3V4kFzdtZ4uywhhoyuSxapjpump",
+      "createdAt": "2026-11-16T00:25:02Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

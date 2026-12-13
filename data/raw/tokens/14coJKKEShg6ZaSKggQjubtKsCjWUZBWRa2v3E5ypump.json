@@ -1,0 +1,30 @@
+{
+  "address": "14coJKKEShg6ZaSKggQjubtKsCjWUZBWRa2v3E5ypump",
+  "kind": "token",
+  "mint": "14coJKKEShg6ZaSKggQjubtKsCjWUZBWRa2v3E5ypump",
+  "meta": {
+    "address": "14coJKKEShg6ZaSKggQjubtKsCjWUZBWRa2v3E5ypump",
+    "name": "HodlCat",
+    "symbol": "HODL",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "7y3ZpNw2oan6uuDTrAyRQFBjaKScDHjGhKEQPwwktM39",
+      "dex": "pumpswap",
+      "name": "HODL / SOL",
+      "reserveUsd": 2283.9961,
+      "baseTokenAddress": "14coJKKEShg6ZaSKggQjubtKsCjWUZBWRa2v3E5ypump",
+      "createdAt": "2025-05-21T18:24:13Z"
+    },
+    {
+      "address": "AD1BtTvpGLU2NH4PKjm411rHUE3xs4MMZAkVkuCXEMYB",
+      "dex": "orca",
+      "name": "HODL / SOL",
+      "reserveUsd": 45.8533,
+      "baseTokenAddress": "14coJKKEShg6ZaSKggQjubtKsCjWUZBWRa2v3E5ypump",
+      "createdAt": "2026-11-21T23:05:58Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

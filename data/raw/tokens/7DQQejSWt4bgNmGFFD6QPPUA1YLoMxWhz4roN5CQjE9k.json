@@ -1,0 +1,62 @@
+{
+  "address": "7DQQejSWt4bgNmGFFD6QPPUA1YLoMxWhz4roN5CQjE9k",
+  "kind": "token",
+  "mint": "7DQQejSWt4bgNmGFFD6QPPUA1YLoMxWhz4roN5CQjE9k",
+  "meta": {
+    "address": "7DQQejSWt4bgNmGFFD6QPPUA1YLoMxWhz4roN5CQjE9k",
+    "name": "DacityCoin",
+    "symbol": "DCTY",
+    "imageUrl": "https://assets.geckoterminal.com/7oao1a2y0zf1rvnefw2cqq9o9kpc"
+  },
+  "pools": [
+    {
+      "address": "FxQZwW9Jf2Rup6XntWgRTKEd9NGxqU2xoJRZ4gDyTToJ",
+      "dex": "raydium",
+      "name": "TTWO / DCTY",
+      "reserveUsd": 27545.6879,
+      "baseTokenAddress": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "createdAt": "2026-11-20T20:15:49Z"
+    },
+    {
+      "address": "PFSrtBNiXASfZ1NiS3KjQ5iF7Roq1hhC1825GuQ9Koz",
+      "dex": "raydium-launchlab",
+      "name": "DCTY / TTWO",
+      "reserveUsd": 888.727410368054,
+      "baseTokenAddress": "7DQQejSWt4bgNmGFFD6QPPUA1YLoMxWhz4roN5CQjE9k",
+      "createdAt": "2026-11-18T16:01:21Z"
+    },
+    {
+      "address": "HcJv2vbvpZnaKLFkTzY9cfNck7VMDJtZPyKBVtbikYS3",
+      "dex": "meteora",
+      "name": "DCTY / SOL",
+      "reserveUsd": 114.8142,
+      "baseTokenAddress": "7DQQejSWt4bgNmGFFD6QPPUA1YLoMxWhz4roN5CQjE9k",
+      "createdAt": "2026-11-20T20:21:50Z"
+    },
+    {
+      "address": "6NjSZ8eQGJhw6vzEgajS8S8JMu8UdpaqDj87MyBkTDhW",
+      "dex": "meteora",
+      "name": "DCTY / SOL",
+      "reserveUsd": 106.5947,
+      "baseTokenAddress": "7DQQejSWt4bgNmGFFD6QPPUA1YLoMxWhz4roN5CQjE9k",
+      "createdAt": "2026-11-20T20:18:46Z"
+    },
+    {
+      "address": "3d9aBdtY1eHHB1BtWcTqsqpsJg85gPDyZLs95AYFBaUb",
+      "dex": "meteora-damm-v2",
+      "name": "DCTY / SOL",
+      "reserveUsd": 0.3166,
+      "baseTokenAddress": "7DQQejSWt4bgNmGFFD6QPPUA1YLoMxWhz4roN5CQjE9k",
+      "createdAt": "2026-11-20T20:26:04Z"
+    },
+    {
+      "address": "7ayMHN9tfd81f15pFvdRLZ6sZVXkdoHednRjmdZLuGdR",
+      "dex": "meteora-damm-v2",
+      "name": "DCTY / SOL",
+      "reserveUsd": 2.02701582800554e-7,
+      "baseTokenAddress": "7DQQejSWt4bgNmGFFD6QPPUA1YLoMxWhz4roN5CQjE9k",
+      "createdAt": "2026-11-18T16:11:49Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

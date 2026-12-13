@@ -1,0 +1,38 @@
+{
+  "address": "55gMNq5aNtYmVkECsPsjS8sTSSsbuL6JuAWxo1UGpump",
+  "kind": "token",
+  "mint": "55gMNq5aNtYmVkECsPsjS8sTSSsbuL6JuAWxo1UGpump",
+  "meta": {
+    "address": "55gMNq5aNtYmVkECsPsjS8sTSSsbuL6JuAWxo1UGpump",
+    "name": "Jensen drove brilliantly",
+    "symbol": "JENSEN",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "9HnMCZtjQGv5CShAsTmMXGc1KzaH7hhwTE4QxBUabXUs",
+      "dex": "pumpswap",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 1502.9848,
+      "baseTokenAddress": "55gMNq5aNtYmVkECsPsjS8sTSSsbuL6JuAWxo1UGpump",
+      "createdAt": "2026-11-14T15:57:18Z"
+    },
+    {
+      "address": "HfkQSegSk47tA1wP9ETCtAHagRo9ouZi83NGvtRRjEim",
+      "dex": "meteora-damm-v2",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 1.45528092485634e-7,
+      "baseTokenAddress": "55gMNq5aNtYmVkECsPsjS8sTSSsbuL6JuAWxo1UGpump",
+      "createdAt": "2026-11-14T16:02:17Z"
+    },
+    {
+      "address": "BjEeRpgsYr4YR5jPcKEWYbJdG9Txz5g9bhswf3gkyxcg",
+      "dex": "pump-fun",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "55gMNq5aNtYmVkECsPsjS8sTSSsbuL6JuAWxo1UGpump",
+      "createdAt": "2026-11-14T15:54:33Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

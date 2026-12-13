@@ -1,0 +1,54 @@
+{
+  "address": "D1noy4QtZiWkH3A8QJGq31HGaAvfvA3bti4C6HLEpump",
+  "kind": "token",
+  "mint": "D1noy4QtZiWkH3A8QJGq31HGaAvfvA3bti4C6HLEpump",
+  "meta": {
+    "address": "D1noy4QtZiWkH3A8QJGq31HGaAvfvA3bti4C6HLEpump",
+    "name": "Dogecoin",
+    "symbol": "DOGE",
+    "imageUrl": "https://assets.geckoterminal.com/d29wm9b1pldvvmjs3v9qh5z8zmaf"
+  },
+  "pools": [
+    {
+      "address": "71mLTM5oyPofK2ote42GXaVhDyXfToRrwRsjNCJmphob",
+      "dex": "pumpswap",
+      "name": "DOGE / USDC",
+      "reserveUsd": 3057.6123,
+      "baseTokenAddress": "D1noy4QtZiWkH3A8QJGq31HGaAvfvA3bti4C6HLEpump",
+      "createdAt": "2026-11-15T05:04:25Z"
+    },
+    {
+      "address": "FYpUFT3Z8SCMevge1yvfcqdv8vafTFrRyaYfdJxv5CMU",
+      "dex": "pump-fun",
+      "name": "dog / DOGE",
+      "reserveUsd": 1861.8504,
+      "baseTokenAddress": "HwjUmaNQ8GXAFW1jTSQ6rWcQYc5qzVuZfUFNyAC7pump",
+      "createdAt": "2026-11-15T05:13:51Z"
+    },
+    {
+      "address": "9hEVj7cbEsGZ837T8vkj7BQUz4XV2GBGBcuo3Feu3WEi",
+      "dex": "pump-fun",
+      "name": "doge / DOGE",
+      "reserveUsd": 1842.4771,
+      "baseTokenAddress": "DiQ47qr9p2TZBfzVGSe7KU9RVjerTViVsuNU82Bqpump",
+      "createdAt": "2026-11-15T05:13:44Z"
+    },
+    {
+      "address": "5GUpnLrG57kpRLMAd9Vz9bdn1cPukMoRDoC9cfsBmfRY",
+      "dex": "meteora-damm-v2",
+      "name": "DOGE / SOL",
+      "reserveUsd": 2.15322306030639e-7,
+      "baseTokenAddress": "D1noy4QtZiWkH3A8QJGq31HGaAvfvA3bti4C6HLEpump",
+      "createdAt": "2026-11-15T05:08:40Z"
+    },
+    {
+      "address": "31ezzwQUajviwcwqwTyYkkbqK9wzUc6RB4ZBtYiTbp5x",
+      "dex": "pump-fun",
+      "name": "DOGE / USDC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "D1noy4QtZiWkH3A8QJGq31HGaAvfvA3bti4C6HLEpump",
+      "createdAt": "2026-11-15T05:03:54Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

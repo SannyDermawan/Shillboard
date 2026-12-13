@@ -1,0 +1,46 @@
+{
+  "address": "6jrb9NxTa7PHv6PWHaF5mo3ETgeFNJj7oLKzA4jFpump",
+  "kind": "token",
+  "mint": "6jrb9NxTa7PHv6PWHaF5mo3ETgeFNJj7oLKzA4jFpump",
+  "meta": {
+    "address": "6jrb9NxTa7PHv6PWHaF5mo3ETgeFNJj7oLKzA4jFpump",
+    "name": "Santa Cat",
+    "symbol": "SANTACAT",
+    "imageUrl": "https://assets.geckoterminal.com/w22lp0fikjtitq3jzn9udl76j7h9"
+  },
+  "pools": [
+    {
+      "address": "HF2FC7qdWiLXrcW7NwJbDeuGLFMRsLMnZuuvCWwb5vDi",
+      "dex": "pump-fun",
+      "name": "SANTACAT / SOL",
+      "reserveUsd": 6476.81775621807,
+      "baseTokenAddress": "6jrb9NxTa7PHv6PWHaF5mo3ETgeFNJj7oLKzA4jFpump",
+      "createdAt": "2026-11-23T14:37:56Z"
+    },
+    {
+      "address": "Gps2EAMbVpULewgzRjG8WCwoKVujahqZSX5jsLeinvWH",
+      "dex": "pumpswap",
+      "name": "SANTACAT / SOL",
+      "reserveUsd": 1443.387,
+      "baseTokenAddress": "6jrb9NxTa7PHv6PWHaF5mo3ETgeFNJj7oLKzA4jFpump",
+      "createdAt": "2026-11-23T15:00:51Z"
+    },
+    {
+      "address": "7EYxA5VCnHeqf9zX5uQFMJ9EzCFbFcpvgaefF79eBfu1",
+      "dex": "meteora-damm-v2",
+      "name": "SANTACAT / USDC",
+      "reserveUsd": 0.00000100088581873459,
+      "baseTokenAddress": "6jrb9NxTa7PHv6PWHaF5mo3ETgeFNJj7oLKzA4jFpump",
+      "createdAt": "2026-11-23T14:43:12Z"
+    },
+    {
+      "address": "CajHxSfw44eFtXNQtMj7T858EtpedNUdL64U7mMo4f5M",
+      "dex": "meteora-damm-v2",
+      "name": "SANTACAT / SOL",
+      "reserveUsd": 7.56641589239425e-8,
+      "baseTokenAddress": "6jrb9NxTa7PHv6PWHaF5mo3ETgeFNJj7oLKzA4jFpump",
+      "createdAt": "2026-11-23T14:43:03Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

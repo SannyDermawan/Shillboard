@@ -1,0 +1,30 @@
+{
+  "address": "5qCoiRAxPBWQ6P1DpEGFA8DWXAkn5QUUBRotubiWpump",
+  "kind": "token",
+  "mint": "5qCoiRAxPBWQ6P1DpEGFA8DWXAkn5QUUBRotubiWpump",
+  "meta": {
+    "address": "5qCoiRAxPBWQ6P1DpEGFA8DWXAkn5QUUBRotubiWpump",
+    "name": "Helioswarm AI",
+    "symbol": "SWARM",
+    "imageUrl": "https://assets.geckoterminal.com/2dkx0mwhbz0zyczqcnbxkd3xcqz1"
+  },
+  "pools": [
+    {
+      "address": "52zzjhGowtKnGfSmLxibtHnQW2B68YqyKpyyrSsXzTpi",
+      "dex": "pumpswap",
+      "name": "SWARM / SOL",
+      "reserveUsd": 1187.4393,
+      "baseTokenAddress": "5qCoiRAxPBWQ6P1DpEGFA8DWXAkn5QUUBRotubiWpump",
+      "createdAt": "2026-11-16T05:31:28Z"
+    },
+    {
+      "address": "4w2mPTFbKMF7cRyF5KGsquJqCU47nzNcxjYbSiBJCNuY",
+      "dex": "pump-fun",
+      "name": "SWARM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5qCoiRAxPBWQ6P1DpEGFA8DWXAkn5QUUBRotubiWpump",
+      "createdAt": "2026-11-16T05:18:50Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

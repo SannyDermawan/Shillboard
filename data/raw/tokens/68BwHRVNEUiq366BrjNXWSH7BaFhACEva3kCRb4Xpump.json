@@ -1,0 +1,38 @@
+{
+  "address": "68BwHRVNEUiq366BrjNXWSH7BaFhACEva3kCRb4Xpump",
+  "kind": "token",
+  "mint": "68BwHRVNEUiq366BrjNXWSH7BaFhACEva3kCRb4Xpump",
+  "meta": {
+    "address": "68BwHRVNEUiq366BrjNXWSH7BaFhACEva3kCRb4Xpump",
+    "name": "CoolDog",
+    "symbol": "CD",
+    "imageUrl": "https://assets.geckoterminal.com/wjhn0xwqmatxyoqnrjjg0v38z7h6"
+  },
+  "pools": [
+    {
+      "address": "Co3xt3bvvsYx2e97pBUMTw3nfTBMD9qbrCicAD6yvtoH",
+      "dex": "pumpswap",
+      "name": "CD / SOL",
+      "reserveUsd": 1567.5586,
+      "baseTokenAddress": "68BwHRVNEUiq366BrjNXWSH7BaFhACEva3kCRb4Xpump",
+      "createdAt": "2026-11-19T17:16:26Z"
+    },
+    {
+      "address": "2cKn1o3Uj8X6LpDGecuWadyz4Re7X49Q8kouGL68Ze3c",
+      "dex": "meteora-damm-v2",
+      "name": "CD / SOL",
+      "reserveUsd": 0.00000125346699005003,
+      "baseTokenAddress": "68BwHRVNEUiq366BrjNXWSH7BaFhACEva3kCRb4Xpump",
+      "createdAt": "2026-11-19T17:17:05Z"
+    },
+    {
+      "address": "DFwU9NZ4YCZACSvuSwPXwrQQJsEhkeHCTrD4AoUqYWDg",
+      "dex": "pump-fun",
+      "name": "CD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "68BwHRVNEUiq366BrjNXWSH7BaFhACEva3kCRb4Xpump",
+      "createdAt": "2026-11-19T17:14:12Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,30 @@
+{
+  "address": "8mJmkdnmdpdVg7K8DurM6bdjpEqFta2BRYBgFsD8pump",
+  "kind": "token",
+  "mint": "8mJmkdnmdpdVg7K8DurM6bdjpEqFta2BRYBgFsD8pump",
+  "meta": {
+    "address": "8mJmkdnmdpdVg7K8DurM6bdjpEqFta2BRYBgFsD8pump",
+    "name": "COPIUM",
+    "symbol": "COPIUM",
+    "imageUrl": "https://assets.geckoterminal.com/wl17gu8gdujc1qt0z90wnalm1ac8"
+  },
+  "pools": [
+    {
+      "address": "7M834V6iY4AbpxYEAsNQPoBcSHzGywGjWXXDKLNFF5Y1",
+      "dex": "pumpswap",
+      "name": "COPIUM / SOL",
+      "reserveUsd": 1449.2664,
+      "baseTokenAddress": "8mJmkdnmdpdVg7K8DurM6bdjpEqFta2BRYBgFsD8pump",
+      "createdAt": "2026-11-22T20:03:27Z"
+    },
+    {
+      "address": "AnWbZG6jcWT4E3k4UmNFmmB8xAGh5aj9Bm1MHb7FCHaW",
+      "dex": "pump-fun",
+      "name": "COPIUM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8mJmkdnmdpdVg7K8DurM6bdjpEqFta2BRYBgFsD8pump",
+      "createdAt": "2026-11-22T20:03:27Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

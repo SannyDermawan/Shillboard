@@ -1,0 +1,46 @@
+{
+  "address": "G8yRcY9LgtsTbj3J2kgBhQeo5mzUPryK78iHJUXrpump",
+  "kind": "token",
+  "mint": "G8yRcY9LgtsTbj3J2kgBhQeo5mzUPryK78iHJUXrpump",
+  "meta": {
+    "address": "G8yRcY9LgtsTbj3J2kgBhQeo5mzUPryK78iHJUXrpump",
+    "name": "Snoopy",
+    "symbol": "Snoopy",
+    "imageUrl": "https://assets.geckoterminal.com/nmjqp6d8duo129m9vg7cf80lixh8"
+  },
+  "pools": [
+    {
+      "address": "S75Fa3BcDn7nqbviCkVCW1Jmk7CR7ehdZbKGowGVZC8",
+      "dex": "pumpswap",
+      "name": "Snoopy / SOL",
+      "reserveUsd": 1754.8101,
+      "baseTokenAddress": "G8yRcY9LgtsTbj3J2kgBhQeo5mzUPryK78iHJUXrpump",
+      "createdAt": "2026-11-14T16:57:23Z"
+    },
+    {
+      "address": "FDfim57fnTZQFC6hX7H4WdfFYeMyaZ2U9NqBtriX2fXi",
+      "dex": "pump-fun",
+      "name": "Woodstock / Snoopy",
+      "reserveUsd": 421.7535,
+      "baseTokenAddress": "6H1n9ambATo9hvSatC5UtTdRNA4tWV5fheThNhbCpump",
+      "createdAt": "2026-11-14T16:58:18Z"
+    },
+    {
+      "address": "FRfHtDKMtGthyujisAY29ufLuwfBKKBNxwGXTjaHpNHQ",
+      "dex": "meteora-damm-v2",
+      "name": "Snoopy / SOL",
+      "reserveUsd": 7.25609755107842e-8,
+      "baseTokenAddress": "G8yRcY9LgtsTbj3J2kgBhQeo5mzUPryK78iHJUXrpump",
+      "createdAt": "2026-11-14T17:03:56Z"
+    },
+    {
+      "address": "8dRg13RYDZ5eGgXEoZgmnTshy8659DQm9feqPfSyB7ZJ",
+      "dex": "pump-fun",
+      "name": "Snoopy / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G8yRcY9LgtsTbj3J2kgBhQeo5mzUPryK78iHJUXrpump",
+      "createdAt": "2026-11-14T16:54:09Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

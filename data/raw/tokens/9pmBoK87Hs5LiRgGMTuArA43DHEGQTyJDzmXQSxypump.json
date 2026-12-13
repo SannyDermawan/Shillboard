@@ -1,0 +1,38 @@
+{
+  "address": "9pmBoK87Hs5LiRgGMTuArA43DHEGQTyJDzmXQSxypump",
+  "kind": "token",
+  "mint": "9pmBoK87Hs5LiRgGMTuArA43DHEGQTyJDzmXQSxypump",
+  "meta": {
+    "address": "9pmBoK87Hs5LiRgGMTuArA43DHEGQTyJDzmXQSxypump",
+    "name": "A Mario Cat",
+    "symbol": "AMC",
+    "imageUrl": "https://assets.geckoterminal.com/v93dysuhb9w73ybxpmhzprp54bez"
+  },
+  "pools": [
+    {
+      "address": "DdynWyW4iJeHAY6nz2ih5rswCLMuaZow6EPsukQ5kfkL",
+      "dex": "pumpswap",
+      "name": "AMC / SOL",
+      "reserveUsd": 1368.5148,
+      "baseTokenAddress": "9pmBoK87Hs5LiRgGMTuArA43DHEGQTyJDzmXQSxypump",
+      "createdAt": "2026-11-20T17:08:48Z"
+    },
+    {
+      "address": "FbkVaSFo4xaaWngTnhXo8Agxfv8fiHGx5bkTt2X58qzQ",
+      "dex": "meteora-damm-v2",
+      "name": "AMC / SOL",
+      "reserveUsd": 6.90138258875151e-7,
+      "baseTokenAddress": "9pmBoK87Hs5LiRgGMTuArA43DHEGQTyJDzmXQSxypump",
+      "createdAt": "2026-11-20T17:15:23Z"
+    },
+    {
+      "address": "6J3fDXWGNqXmJBCRi7EUmxkAR9E8b5FjX5yMGwcaeUX4",
+      "dex": "pump-fun",
+      "name": "AMC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9pmBoK87Hs5LiRgGMTuArA43DHEGQTyJDzmXQSxypump",
+      "createdAt": "2026-11-20T17:08:48Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

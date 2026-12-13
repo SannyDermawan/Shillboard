@@ -1,0 +1,38 @@
+{
+  "address": "Eu86dUctNwW5BvobkhBZ5oene9VqUw1DTmu163CXpump",
+  "kind": "token",
+  "mint": "Eu86dUctNwW5BvobkhBZ5oene9VqUw1DTmu163CXpump",
+  "meta": {
+    "address": "Eu86dUctNwW5BvobkhBZ5oene9VqUw1DTmu163CXpump",
+    "name": "Swamis",
+    "symbol": "SWAMIS",
+    "imageUrl": "https://assets.geckoterminal.com/jogv66r3wpp5m4wjacmh8bc1ymqq"
+  },
+  "pools": [
+    {
+      "address": "9xHF5PABt6gbHnKyCihPtdQsBnWanJedh74e8eCBXH6R",
+      "dex": "pumpswap",
+      "name": "SWAMIS / SOL",
+      "reserveUsd": 1809.1302,
+      "baseTokenAddress": "Eu86dUctNwW5BvobkhBZ5oene9VqUw1DTmu163CXpump",
+      "createdAt": "2026-11-14T10:49:49Z"
+    },
+    {
+      "address": "7gSwPwMizHoVR2pj5TyUZAGnUuAxUBNFixSjwNxa4Doc",
+      "dex": "pump-fun",
+      "name": "Water / SWAMIS",
+      "reserveUsd": 204.8313,
+      "baseTokenAddress": "F3B1etmaW8Bp4i4BaRgNiaXGwbSqwTMAbizyUBa8pump",
+      "createdAt": "2026-11-14T10:51:29Z"
+    },
+    {
+      "address": "Hf2CTtvCzdCEdtjyrP3xCMe94nMPpGvDCM6o61MFFdtQ",
+      "dex": "pump-fun",
+      "name": "SWAMIS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Eu86dUctNwW5BvobkhBZ5oene9VqUw1DTmu163CXpump",
+      "createdAt": "2026-11-14T10:36:51Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

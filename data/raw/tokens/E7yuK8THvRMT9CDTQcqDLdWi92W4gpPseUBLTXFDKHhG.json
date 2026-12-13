@@ -1,0 +1,38 @@
+{
+  "address": "E7yuK8THvRMT9CDTQcqDLdWi92W4gpPseUBLTXFDKHhG",
+  "kind": "token",
+  "mint": "E7yuK8THvRMT9CDTQcqDLdWi92W4gpPseUBLTXFDKHhG",
+  "meta": {
+    "address": "E7yuK8THvRMT9CDTQcqDLdWi92W4gpPseUBLTXFDKHhG",
+    "name": "OPTIMJACK",
+    "symbol": "OPTIMJACK",
+    "imageUrl": "https://assets.geckoterminal.com/pxr2ol8z0apovadygt64z2gskc4n"
+  },
+  "pools": [
+    {
+      "address": "CBj1cZdymJ8Ao6UaPKz7JNyz2iSUmmt3cRrDHpUtWDBt",
+      "dex": "pumpswap",
+      "name": "OPTIMJACK / SOL",
+      "reserveUsd": 1278.846,
+      "baseTokenAddress": "E7yuK8THvRMT9CDTQcqDLdWi92W4gpPseUBLTXFDKHhG",
+      "createdAt": "2026-11-17T00:39:53Z"
+    },
+    {
+      "address": "CcbMph3nxNEyYQrXa7vDXgB1sMJNz1Rmcb5toc3jWLaf",
+      "dex": "meteora-damm-v2",
+      "name": "OPTIMJACK / SOL",
+      "reserveUsd": 2.15202366932713e-7,
+      "baseTokenAddress": "E7yuK8THvRMT9CDTQcqDLdWi92W4gpPseUBLTXFDKHhG",
+      "createdAt": "2026-11-16T21:33:08Z"
+    },
+    {
+      "address": "Ars1tuQsXXiYFQoVsxLph6y5BbCqPGXWwh4rR34qmiFs",
+      "dex": "pump-fun",
+      "name": "OPTIMJACK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E7yuK8THvRMT9CDTQcqDLdWi92W4gpPseUBLTXFDKHhG",
+      "createdAt": "2026-11-16T21:27:11Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

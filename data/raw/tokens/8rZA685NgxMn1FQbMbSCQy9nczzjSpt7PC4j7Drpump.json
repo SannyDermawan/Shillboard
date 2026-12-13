@@ -1,0 +1,30 @@
+{
+  "address": "8rZA685NgxMn1FQbMbSCQy9nczzjSpt7PC4j7Drpump",
+  "kind": "token",
+  "mint": "8rZA685NgxMn1FQbMbSCQy9nczzjSpt7PC4j7Drpump",
+  "meta": {
+    "address": "8rZA685NgxMn1FQbMbSCQy9nczzjSpt7PC4j7Drpump",
+    "name": "GTAVI Fund",
+    "symbol": "GTAVI",
+    "imageUrl": "https://assets.geckoterminal.com/6sjy2zqxcmlkgnpzk42apnm1lpst"
+  },
+  "pools": [
+    {
+      "address": "8vHQBjeY8imp1fVUyC3RXsAJhufkMSrkDWDUd6GSjH6f",
+      "dex": "pump-fun",
+      "name": "GTAVI / SOL",
+      "reserveUsd": 6262.6330314029,
+      "baseTokenAddress": "8rZA685NgxMn1FQbMbSCQy9nczzjSpt7PC4j7Drpump",
+      "createdAt": "2026-11-18T18:25:12Z"
+    },
+    {
+      "address": "2QJjeSd4ZstGqc4i6Tekzc7wC8DsoTM1k88dVi6FWEtq",
+      "dex": "pumpswap",
+      "name": "GTAVI / SOL",
+      "reserveUsd": 1395.6371,
+      "baseTokenAddress": "8rZA685NgxMn1FQbMbSCQy9nczzjSpt7PC4j7Drpump",
+      "createdAt": "2026-11-18T18:29:09Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

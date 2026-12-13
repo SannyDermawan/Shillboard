@@ -1,0 +1,38 @@
+{
+  "address": "4mSMHb6jcsFrMDAkbRGABBiKMGVVKdbvPeU7aS9Qpump",
+  "kind": "token",
+  "mint": "4mSMHb6jcsFrMDAkbRGABBiKMGVVKdbvPeU7aS9Qpump",
+  "meta": {
+    "address": "4mSMHb6jcsFrMDAkbRGABBiKMGVVKdbvPeU7aS9Qpump",
+    "name": "Retarded Spongebob",
+    "symbol": "SPONGEBOB",
+    "imageUrl": "https://assets.geckoterminal.com/f5k5qagst50tu6run31urxd7iewp"
+  },
+  "pools": [
+    {
+      "address": "2j4Tq5Am4zfLPnw5AAaQUgAxeYhn7zu1GskN4iXJpNvY",
+      "dex": "pumpswap",
+      "name": "SPONGEBOB / SOL",
+      "reserveUsd": 1285.8872,
+      "baseTokenAddress": "4mSMHb6jcsFrMDAkbRGABBiKMGVVKdbvPeU7aS9Qpump",
+      "createdAt": "2026-11-21T01:04:11Z"
+    },
+    {
+      "address": "37aeTtmaoeJoG9VfVGtC2dttu1oMbzGBnjqhrTVJiJVM",
+      "dex": "meteora-damm-v2",
+      "name": "SPONGEBOB / SOL",
+      "reserveUsd": 2.64290609138825e-7,
+      "baseTokenAddress": "4mSMHb6jcsFrMDAkbRGABBiKMGVVKdbvPeU7aS9Qpump",
+      "createdAt": "2026-11-21T01:10:04Z"
+    },
+    {
+      "address": "7D7eRkmt7VGY3NSxRgRY4jcbdmTr6g4DQ1ipW749kyRp",
+      "dex": "pump-fun",
+      "name": "SPONGEBOB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4mSMHb6jcsFrMDAkbRGABBiKMGVVKdbvPeU7aS9Qpump",
+      "createdAt": "2026-11-21T01:04:11Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

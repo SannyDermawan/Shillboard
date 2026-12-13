@@ -1,0 +1,38 @@
+{
+  "address": "G128WcDRks1y5gsEpYdHbrre5Wc5ERw2D4Wp5HpdDc72",
+  "kind": "token",
+  "mint": "G128WcDRks1y5gsEpYdHbrre5Wc5ERw2D4Wp5HpdDc72",
+  "meta": {
+    "address": "G128WcDRks1y5gsEpYdHbrre5Wc5ERw2D4Wp5HpdDc72",
+    "name": "The Groypers",
+    "symbol": "GROYPERS",
+    "imageUrl": "https://assets.geckoterminal.com/b98rvo2v89cf3acfnul4jnmbcqgj"
+  },
+  "pools": [
+    {
+      "address": "6YasJG5zw98eYES8F5ZqHrMU6VnGHMkXUW27gzD5Nsd3",
+      "dex": "pumpswap",
+      "name": "GROYPERS / SOL",
+      "reserveUsd": 1237.7939,
+      "baseTokenAddress": "G128WcDRks1y5gsEpYdHbrre5Wc5ERw2D4Wp5HpdDc72",
+      "createdAt": "2026-11-16T21:56:48Z"
+    },
+    {
+      "address": "CUJcJseeWJSfUsAw8XQncakWQUCNTz7Bewcxd2KYGrNW",
+      "dex": "meteora-damm-v2",
+      "name": "GROYPERS / SOL",
+      "reserveUsd": 4.33896473390433e-7,
+      "baseTokenAddress": "G128WcDRks1y5gsEpYdHbrre5Wc5ERw2D4Wp5HpdDc72",
+      "createdAt": "2026-11-16T21:27:41Z"
+    },
+    {
+      "address": "FH1DZsHB6ftttY4UCwAgjezQ8JYSomw6sHBz5deq4tKC",
+      "dex": "pump-fun",
+      "name": "GROYPERS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G128WcDRks1y5gsEpYdHbrre5Wc5ERw2D4Wp5HpdDc72",
+      "createdAt": "2026-11-16T21:25:38Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

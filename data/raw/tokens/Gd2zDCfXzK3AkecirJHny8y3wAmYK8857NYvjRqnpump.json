@@ -1,0 +1,46 @@
+{
+  "address": "Gd2zDCfXzK3AkecirJHny8y3wAmYK8857NYvjRqnpump",
+  "kind": "token",
+  "mint": "Gd2zDCfXzK3AkecirJHny8y3wAmYK8857NYvjRqnpump",
+  "meta": {
+    "address": "Gd2zDCfXzK3AkecirJHny8y3wAmYK8857NYvjRqnpump",
+    "name": "Machines Make Money",
+    "symbol": "MMM",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "HzvZeWPtDN9QJxLjjpUBPDoNc4dBo5bJYof9YpFCH8ea",
+      "dex": "pumpswap",
+      "name": "MMM / SOL",
+      "reserveUsd": 1279.5103,
+      "baseTokenAddress": "Gd2zDCfXzK3AkecirJHny8y3wAmYK8857NYvjRqnpump",
+      "createdAt": "2026-11-14T14:49:20Z"
+    },
+    {
+      "address": "F2q3MfeVyjvybt8oV7kWEXrrPvJDRyfnqpCJVrRTapg1",
+      "dex": "pump-fun",
+      "name": "MONEYPILL / MMM",
+      "reserveUsd": 30.7125,
+      "baseTokenAddress": "7md4gUqTzVn96zQYY4esWSeHSKrcUmk3DTuD7To5pump",
+      "createdAt": "2026-11-14T14:53:09Z"
+    },
+    {
+      "address": "CKCzLNounQhJHcpZg2zSXECu1fDuSf8Ej9S584vg7TFY",
+      "dex": "meteora-damm-v2",
+      "name": "MMM / SOL",
+      "reserveUsd": 2.17842687285271e-7,
+      "baseTokenAddress": "Gd2zDCfXzK3AkecirJHny8y3wAmYK8857NYvjRqnpump",
+      "createdAt": "2026-11-14T14:51:32Z"
+    },
+    {
+      "address": "43u969fGXoomV9TGjodT3aD8s3hKLNx4Xcb4CQeJWvfB",
+      "dex": "pump-fun",
+      "name": "MMM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Gd2zDCfXzK3AkecirJHny8y3wAmYK8857NYvjRqnpump",
+      "createdAt": "2026-11-14T14:47:39Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,30 @@
+{
+  "address": "81F3a7CihhMQEsk4TnEs34XVQgRr8QcbghBjNAZnpump",
+  "kind": "token",
+  "mint": "81F3a7CihhMQEsk4TnEs34XVQgRr8QcbghBjNAZnpump",
+  "meta": {
+    "address": "81F3a7CihhMQEsk4TnEs34XVQgRr8QcbghBjNAZnpump",
+    "name": "VIctory",
+    "symbol": "VIctory",
+    "imageUrl": "https://assets.geckoterminal.com/ljoqe05f70jcj96nfvrapa6qoyo7"
+  },
+  "pools": [
+    {
+      "address": "BTjae87MFtyPbPoQkRtdc1vGiSZnXeit7RTkPfWJRxv3",
+      "dex": "pump-fun",
+      "name": "VIctory / SOL",
+      "reserveUsd": 5529.26229269313,
+      "baseTokenAddress": "81F3a7CihhMQEsk4TnEs34XVQgRr8QcbghBjNAZnpump",
+      "createdAt": "2026-11-24T02:06:47Z"
+    },
+    {
+      "address": "HUaQ19fzAgKURJtbLSQraEfNSkju5zfEk663q6jFq2xH",
+      "dex": "pumpswap",
+      "name": "VIctory / SOL",
+      "reserveUsd": 2046.7037,
+      "baseTokenAddress": "81F3a7CihhMQEsk4TnEs34XVQgRr8QcbghBjNAZnpump",
+      "createdAt": "2026-11-24T02:56:04Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

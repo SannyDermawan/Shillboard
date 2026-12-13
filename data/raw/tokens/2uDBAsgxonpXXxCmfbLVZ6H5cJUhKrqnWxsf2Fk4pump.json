@@ -1,0 +1,38 @@
+{
+  "address": "2uDBAsgxonpXXxCmfbLVZ6H5cJUhKrqnWxsf2Fk4pump",
+  "kind": "token",
+  "mint": "2uDBAsgxonpXXxCmfbLVZ6H5cJUhKrqnWxsf2Fk4pump",
+  "meta": {
+    "address": "2uDBAsgxonpXXxCmfbLVZ6H5cJUhKrqnWxsf2Fk4pump",
+    "name": "GTAVI $1 Coin",
+    "symbol": "1GTA",
+    "imageUrl": "https://assets.geckoterminal.com/08kj9jdfwd4b3ykw6cjw98cj4ggn"
+  },
+  "pools": [
+    {
+      "address": "DFw8NFKtRtbHjjfpHkvKoQT2XpW4v98zAgFfEM83wSiP",
+      "dex": "pumpswap",
+      "name": "1GTA / SOL",
+      "reserveUsd": 1333.4118,
+      "baseTokenAddress": "2uDBAsgxonpXXxCmfbLVZ6H5cJUhKrqnWxsf2Fk4pump",
+      "createdAt": "2026-11-18T19:11:54Z"
+    },
+    {
+      "address": "H8PBBbuJgnhFYEGz2nP6stL6jbGggyr4AhcYWaDtkSgE",
+      "dex": "meteora-damm-v2",
+      "name": "1GTA / SOL",
+      "reserveUsd": 5.11090501115613e-7,
+      "baseTokenAddress": "2uDBAsgxonpXXxCmfbLVZ6H5cJUhKrqnWxsf2Fk4pump",
+      "createdAt": "2026-11-18T19:13:03Z"
+    },
+    {
+      "address": "HZsBAiw2FLSBW4CCaDAAK44T8M7ri1KsUdtVBwtqNJsH",
+      "dex": "pump-fun",
+      "name": "1GTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2uDBAsgxonpXXxCmfbLVZ6H5cJUhKrqnWxsf2Fk4pump",
+      "createdAt": "2026-11-18T19:11:54Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

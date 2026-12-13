@@ -1,0 +1,30 @@
+{
+  "address": "EMjVCbyVHVZ88zvmQPVZffB6Nk2eksS6aCACGVGnpump",
+  "kind": "token",
+  "mint": "EMjVCbyVHVZ88zvmQPVZffB6Nk2eksS6aCACGVGnpump",
+  "meta": {
+    "address": "EMjVCbyVHVZ88zvmQPVZffB6Nk2eksS6aCACGVGnpump",
+    "name": "Bigfoot",
+    "symbol": "BIGFOOT",
+    "imageUrl": "https://assets.geckoterminal.com/572osq8olbjeeqo5n7y8pwscimbo"
+  },
+  "pools": [
+    {
+      "address": "BH45ngjtYobQNKu91SXbrM5VFTSNZa3F2Q6SiLh9hgA7",
+      "dex": "pumpswap",
+      "name": "BIGFOOT / SOL",
+      "reserveUsd": 1310.7084,
+      "baseTokenAddress": "EMjVCbyVHVZ88zvmQPVZffB6Nk2eksS6aCACGVGnpump",
+      "createdAt": "2026-11-21T23:26:12Z"
+    },
+    {
+      "address": "Ya4tPDDEh5tZWWcFcg4zVQ5beQzhoioEZfVZ3nMNujF",
+      "dex": "pump-fun",
+      "name": "BIGFOOT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EMjVCbyVHVZ88zvmQPVZffB6Nk2eksS6aCACGVGnpump",
+      "createdAt": "2026-11-21T23:26:12Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

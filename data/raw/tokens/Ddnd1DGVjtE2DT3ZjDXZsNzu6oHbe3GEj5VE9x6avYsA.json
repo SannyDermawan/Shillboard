@@ -1,0 +1,38 @@
+{
+  "address": "Ddnd1DGVjtE2DT3ZjDXZsNzu6oHbe3GEj5VE9x6avYsA",
+  "kind": "token",
+  "mint": "Ddnd1DGVjtE2DT3ZjDXZsNzu6oHbe3GEj5VE9x6avYsA",
+  "meta": {
+    "address": "Ddnd1DGVjtE2DT3ZjDXZsNzu6oHbe3GEj5VE9x6avYsA",
+    "name": "The Gambling Retard",
+    "symbol": "TUGI",
+    "imageUrl": "https://assets.geckoterminal.com/1wwvizmpk2rvt26ss896qcbe9k6c"
+  },
+  "pools": [
+    {
+      "address": "baV3my7tVxnSwrSqbHTDREgNbGkcazgP9QMaFM3BYHq",
+      "dex": "pump-fun",
+      "name": "TUGI / SOL",
+      "reserveUsd": 6386.91230072865,
+      "baseTokenAddress": "Ddnd1DGVjtE2DT3ZjDXZsNzu6oHbe3GEj5VE9x6avYsA",
+      "createdAt": "2026-11-23T15:25:52Z"
+    },
+    {
+      "address": "G48Kv2GouPxSunkUBESj4QwY7Fo1eMx3t3C6i8UQ4xyn",
+      "dex": "pumpswap",
+      "name": "TUGI / SOL",
+      "reserveUsd": 1389.7348,
+      "baseTokenAddress": "Ddnd1DGVjtE2DT3ZjDXZsNzu6oHbe3GEj5VE9x6avYsA",
+      "createdAt": "2026-11-23T16:29:20Z"
+    },
+    {
+      "address": "xWqYHyo4qegL8nYEaUu1snLF6L7kSsU16T9PEr8dxJz",
+      "dex": "pump-fun",
+      "name": "natty / TUGI",
+      "reserveUsd": 73.3894,
+      "baseTokenAddress": "xh8bE5NTJzy3ZDPQHtFx24L9tSUtBV9jSokdwTnpump",
+      "createdAt": "2026-11-23T16:45:42Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

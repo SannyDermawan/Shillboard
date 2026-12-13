@@ -1,0 +1,38 @@
+{
+  "address": "5Aj4qvLbvvnwokyNeHGWAFfgiRcpH8KodD1jLACqrYzf",
+  "kind": "token",
+  "mint": "5Aj4qvLbvvnwokyNeHGWAFfgiRcpH8KodD1jLACqrYzf",
+  "meta": {
+    "address": "5Aj4qvLbvvnwokyNeHGWAFfgiRcpH8KodD1jLACqrYzf",
+    "name": "Yield",
+    "symbol": "YIELD",
+    "imageUrl": "https://assets.geckoterminal.com/fyldsmk7yzviwxvhjf88p4p7s8n3"
+  },
+  "pools": [
+    {
+      "address": "FipXdywAvW7WQmuLzFeyJSRmdK8WzeRpc9ooKqeDyZQk",
+      "dex": "pumpswap",
+      "name": "YIELD / SOL",
+      "reserveUsd": 1420.8263,
+      "baseTokenAddress": "5Aj4qvLbvvnwokyNeHGWAFfgiRcpH8KodD1jLACqrYzf",
+      "createdAt": "2026-11-15T17:31:05Z"
+    },
+    {
+      "address": "4tFQCZ4cYF1FR2MShjhhAh79nBMG68zXAVNio9xnFUqp",
+      "dex": "meteora-damm-v2",
+      "name": "YIELD / SOL",
+      "reserveUsd": 7.09018083740256e-8,
+      "baseTokenAddress": "5Aj4qvLbvvnwokyNeHGWAFfgiRcpH8KodD1jLACqrYzf",
+      "createdAt": "2026-11-15T17:28:13Z"
+    },
+    {
+      "address": "DPXRvKNYMkuHJfMHv8T1iMJfuQC9E2McQM8oKydi5vyT",
+      "dex": "pump-fun",
+      "name": "YIELD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5Aj4qvLbvvnwokyNeHGWAFfgiRcpH8KodD1jLACqrYzf",
+      "createdAt": "2026-11-15T17:23:31Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

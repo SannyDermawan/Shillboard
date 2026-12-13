@@ -1,0 +1,38 @@
+{
+  "address": "De6A7BZNQnamHeJFzNs4T47cfon21KULR1MLbbmdpump",
+  "kind": "token",
+  "mint": "De6A7BZNQnamHeJFzNs4T47cfon21KULR1MLbbmdpump",
+  "meta": {
+    "address": "De6A7BZNQnamHeJFzNs4T47cfon21KULR1MLbbmdpump",
+    "name": "Vulnpocalypse",
+    "symbol": "Vulnpocalypse",
+    "imageUrl": "https://assets.geckoterminal.com/45dhys6zsr8g4didd84lhymd09gi"
+  },
+  "pools": [
+    {
+      "address": "E7dw4mTKGegYxqDgEJXd4rAcSrLLWaWopVyLDms3SKjK",
+      "dex": "pumpswap",
+      "name": "Vulnpocalypse / SOL",
+      "reserveUsd": 1379.5059,
+      "baseTokenAddress": "De6A7BZNQnamHeJFzNs4T47cfon21KULR1MLbbmdpump",
+      "createdAt": "2026-11-21T18:24:01Z"
+    },
+    {
+      "address": "DPLtdtYKaKByjfKKPNKCiU51MYKYRnqNE4YtbYABmN39",
+      "dex": "meteora-damm-v2",
+      "name": "Vulnpocalypse / SOL",
+      "reserveUsd": 2.11432257471508e-7,
+      "baseTokenAddress": "De6A7BZNQnamHeJFzNs4T47cfon21KULR1MLbbmdpump",
+      "createdAt": "2026-11-21T18:24:01Z"
+    },
+    {
+      "address": "AmhEin7gHBBdTAvwAZ4DEhcmUzHYG3sv7T97NZ2no7Fs",
+      "dex": "pump-fun",
+      "name": "Vulnpocalypse / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "De6A7BZNQnamHeJFzNs4T47cfon21KULR1MLbbmdpump",
+      "createdAt": "2026-11-21T18:22:30Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

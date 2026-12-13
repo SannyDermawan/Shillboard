@@ -1,0 +1,30 @@
+{
+  "address": "EHf4wjtcJm9kdiTaFBPVP6v4UfZ2m52uUJPYVZ97pump",
+  "kind": "token",
+  "mint": "EHf4wjtcJm9kdiTaFBPVP6v4UfZ2m52uUJPYVZ97pump",
+  "meta": {
+    "address": "EHf4wjtcJm9kdiTaFBPVP6v4UfZ2m52uUJPYVZ97pump",
+    "name": "DacityCoin",
+    "symbol": "DCA",
+    "imageUrl": "https://assets.geckoterminal.com/833heq5qn5jlmul59uomrfomids5"
+  },
+  "pools": [
+    {
+      "address": "85reLEZCgjeEtiJerXLTEzF57Xatyr72pz2bHRdLKTea",
+      "dex": "meteora-damm-v2",
+      "name": "DCA / SOL",
+      "reserveUsd": 2.6022,
+      "baseTokenAddress": "EHf4wjtcJm9kdiTaFBPVP6v4UfZ2m52uUJPYVZ97pump",
+      "createdAt": "2026-11-19T07:22:05Z"
+    },
+    {
+      "address": "7mNbPtc1P2UdGVAEtoCwCzRKW26jMbxhYePs6k1xN9sZ",
+      "dex": "pump-fun",
+      "name": "DCA / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EHf4wjtcJm9kdiTaFBPVP6v4UfZ2m52uUJPYVZ97pump",
+      "createdAt": "2026-10-21T16:20:07Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,46 @@
+{
+  "address": "9kaQR3dorDz4vwim3iGaoRa9amoLcUHPp6wuLHpEpump",
+  "kind": "token",
+  "mint": "9kaQR3dorDz4vwim3iGaoRa9amoLcUHPp6wuLHpEpump",
+  "meta": {
+    "address": "9kaQR3dorDz4vwim3iGaoRa9amoLcUHPp6wuLHpEpump",
+    "name": "Karen Coin",
+    "symbol": "KAREN",
+    "imageUrl": "https://assets.geckoterminal.com/rrlhkyu30ll4adz1fmkak7hd7kyc"
+  },
+  "pools": [
+    {
+      "address": "2vivYtbch2DdYrEtb5e1TsWn4qTiUcUug1h3Tz17p6f5",
+      "dex": "pump-fun",
+      "name": "KAREN / SOL",
+      "reserveUsd": 5959.30804657856,
+      "baseTokenAddress": "9kaQR3dorDz4vwim3iGaoRa9amoLcUHPp6wuLHpEpump",
+      "createdAt": "2026-11-21T19:13:28Z"
+    },
+    {
+      "address": "9Air2baaMqFFKwoVGep43vxT7XS7mZe8A16ghexMJTsy",
+      "dex": "pumpswap",
+      "name": "KAREN / SOL",
+      "reserveUsd": 1409.8254,
+      "baseTokenAddress": "9kaQR3dorDz4vwim3iGaoRa9amoLcUHPp6wuLHpEpump",
+      "createdAt": "2026-11-21T23:41:47Z"
+    },
+    {
+      "address": "H1xnkL7ZXRCzoyHExtskYw4xKye9AfWUH6RuiBBqerFy",
+      "dex": "pump-fun",
+      "name": "KAREN / KAREN",
+      "reserveUsd": 1124.8404,
+      "baseTokenAddress": "GwXCC3hVY5L3hsbS2s9xe2pxhja7Fi25tJNfRKLgpump",
+      "createdAt": "2026-11-22T00:11:55Z"
+    },
+    {
+      "address": "BHyjJuVZnxaqGiT1vopavTffuoaWv1zzeNqseCxFVKV6",
+      "dex": "pump-fun",
+      "name": "FRANKIE / KAREN",
+      "reserveUsd": 979.0589,
+      "baseTokenAddress": "HQt2ziebQSpJ7amYAskd9WhsEC7rZJk3cNsrxNNUpump",
+      "createdAt": "2026-11-22T00:15:33Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

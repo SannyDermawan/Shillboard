@@ -1,0 +1,38 @@
+{
+  "address": "DonJApNyWhGqLLYhg82NZLVHQESv9dLvWYzKGpoSpump",
+  "kind": "token",
+  "mint": "DonJApNyWhGqLLYhg82NZLVHQESv9dLvWYzKGpoSpump",
+  "meta": {
+    "address": "DonJApNyWhGqLLYhg82NZLVHQESv9dLvWYzKGpoSpump",
+    "name": "FEAR",
+    "symbol": "FEAR",
+    "imageUrl": "https://assets.geckoterminal.com/38uk8omdgcq12f9uegmaao48f2ei"
+  },
+  "pools": [
+    {
+      "address": "GN8msSgm5PUA79Nk6pHbU2Er24uX1nbK4nAspi9uH6uK",
+      "dex": "pumpswap",
+      "name": "FEAR / SOL",
+      "reserveUsd": 1488.3826,
+      "baseTokenAddress": "DonJApNyWhGqLLYhg82NZLVHQESv9dLvWYzKGpoSpump",
+      "createdAt": "2026-11-19T20:40:35Z"
+    },
+    {
+      "address": "3j1ZfK7KWKJHE1yajoui1VAh3t5MJQr34XR4UGRhEUP4",
+      "dex": "meteora-damm-v2",
+      "name": "FEAR / SOL",
+      "reserveUsd": 6.50354741870763e-7,
+      "baseTokenAddress": "DonJApNyWhGqLLYhg82NZLVHQESv9dLvWYzKGpoSpump",
+      "createdAt": "2026-11-19T20:42:26Z"
+    },
+    {
+      "address": "DCqH1NXyqud8sg8JXUxopHpjv7DD48WQ4FA1FRM37PMU",
+      "dex": "pump-fun",
+      "name": "FEAR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DonJApNyWhGqLLYhg82NZLVHQESv9dLvWYzKGpoSpump",
+      "createdAt": "2026-11-19T20:39:14Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

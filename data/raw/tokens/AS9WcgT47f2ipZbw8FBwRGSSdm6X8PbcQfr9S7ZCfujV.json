@@ -1,0 +1,38 @@
+{
+  "address": "AS9WcgT47f2ipZbw8FBwRGSSdm6X8PbcQfr9S7ZCfujV",
+  "kind": "token",
+  "mint": "AS9WcgT47f2ipZbw8FBwRGSSdm6X8PbcQfr9S7ZCfujV",
+  "meta": {
+    "address": "AS9WcgT47f2ipZbw8FBwRGSSdm6X8PbcQfr9S7ZCfujV",
+    "name": "Chemo",
+    "symbol": "loco",
+    "imageUrl": "https://assets.geckoterminal.com/3xrtbgk3j8kt9i4vdg6xd52w092k"
+  },
+  "pools": [
+    {
+      "address": "F6bkjPweRcqkAUrfrBvQtuBjhJKdaebDkqfuWXA12TX1",
+      "dex": "meteora-damm-v2",
+      "name": "loco / SOL",
+      "reserveUsd": 0.0441,
+      "baseTokenAddress": "AS9WcgT47f2ipZbw8FBwRGSSdm6X8PbcQfr9S7ZCfujV",
+      "createdAt": "2026-11-14T20:51:41Z"
+    },
+    {
+      "address": "BmFozM8jkSmNM21orS8fC7rk9bvNWzTZjE6pvRozxLZX",
+      "dex": "pumpswap",
+      "name": "loco / SOL",
+      "reserveUsd": 5.97459123388788e-7,
+      "baseTokenAddress": "AS9WcgT47f2ipZbw8FBwRGSSdm6X8PbcQfr9S7ZCfujV",
+      "createdAt": "2026-11-14T20:51:46Z"
+    },
+    {
+      "address": "2KeMUDM6xKQtUT1xZ7s1vCEWLoegZYaSF4mfxXKDr4XH",
+      "dex": "meteora-dbc",
+      "name": "loco / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AS9WcgT47f2ipZbw8FBwRGSSdm6X8PbcQfr9S7ZCfujV",
+      "createdAt": "2026-11-14T20:51:41Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

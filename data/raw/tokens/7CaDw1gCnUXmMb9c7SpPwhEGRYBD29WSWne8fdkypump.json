@@ -1,0 +1,38 @@
+{
+  "address": "7CaDw1gCnUXmMb9c7SpPwhEGRYBD29WSWne8fdkypump",
+  "kind": "token",
+  "mint": "7CaDw1gCnUXmMb9c7SpPwhEGRYBD29WSWne8fdkypump",
+  "meta": {
+    "address": "7CaDw1gCnUXmMb9c7SpPwhEGRYBD29WSWne8fdkypump",
+    "name": "ScamCenter",
+    "symbol": "ScamCenter",
+    "imageUrl": "https://assets.geckoterminal.com/x3r8vh7cgk11yqaz2zt089gghjmh"
+  },
+  "pools": [
+    {
+      "address": "GwBR7PprpzC2tmR28zn9RhFvapU83jZfJEHEBL1Npmyb",
+      "dex": "pumpswap",
+      "name": "ScamCenter / SOL",
+      "reserveUsd": 1285.1719,
+      "baseTokenAddress": "7CaDw1gCnUXmMb9c7SpPwhEGRYBD29WSWne8fdkypump",
+      "createdAt": "2026-11-19T19:44:23Z"
+    },
+    {
+      "address": "2PcLtLGoqbrDgijC8yRYD21WnSK2L9GagZQPqQVh5PNx",
+      "dex": "meteora-damm-v2",
+      "name": "ScamCenter / SOL",
+      "reserveUsd": 0.00000124142117002485,
+      "baseTokenAddress": "7CaDw1gCnUXmMb9c7SpPwhEGRYBD29WSWne8fdkypump",
+      "createdAt": "2026-11-19T19:44:53Z"
+    },
+    {
+      "address": "HD65iLHwqL341NhPyGpcUdUYs5YKzsdLBPsjRsSq4Ufo",
+      "dex": "pump-fun",
+      "name": "ScamCenter / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7CaDw1gCnUXmMb9c7SpPwhEGRYBD29WSWne8fdkypump",
+      "createdAt": "2026-11-19T19:42:10Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

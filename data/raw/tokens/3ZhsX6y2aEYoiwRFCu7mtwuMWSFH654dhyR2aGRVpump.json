@@ -1,0 +1,38 @@
+{
+  "address": "3ZhsX6y2aEYoiwRFCu7mtwuMWSFH654dhyR2aGRVpump",
+  "kind": "token",
+  "mint": "3ZhsX6y2aEYoiwRFCu7mtwuMWSFH654dhyR2aGRVpump",
+  "meta": {
+    "address": "3ZhsX6y2aEYoiwRFCu7mtwuMWSFH654dhyR2aGRVpump",
+    "name": "Wanted Lucia",
+    "symbol": "LUCIA",
+    "imageUrl": "https://assets.geckoterminal.com/b3bifz08nqtdugl96i07ouqcxk0c"
+  },
+  "pools": [
+    {
+      "address": "9CSpGRobBDeYtq2gqdsAK9CA1nrWa3YvMUsendgxaXgM",
+      "dex": "pumpswap",
+      "name": "LUCIA / SOL",
+      "reserveUsd": 1424.9106,
+      "baseTokenAddress": "3ZhsX6y2aEYoiwRFCu7mtwuMWSFH654dhyR2aGRVpump",
+      "createdAt": "2026-11-19T00:49:12Z"
+    },
+    {
+      "address": "5JDxdx7XMNNqNGw1Z9CsWGt2yWpcdUU8sEUakdeVQaGT",
+      "dex": "meteora-damm-v2",
+      "name": "LUCIA / SOL",
+      "reserveUsd": 0.00000285084886423975,
+      "baseTokenAddress": "3ZhsX6y2aEYoiwRFCu7mtwuMWSFH654dhyR2aGRVpump",
+      "createdAt": "2026-11-19T00:55:13Z"
+    },
+    {
+      "address": "H2aNWuHoeYLeUPvAGqM7moFGb1THppN45AFKju5BfTEU",
+      "dex": "pump-fun",
+      "name": "LUCIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3ZhsX6y2aEYoiwRFCu7mtwuMWSFH654dhyR2aGRVpump",
+      "createdAt": "2026-11-19T00:49:12Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

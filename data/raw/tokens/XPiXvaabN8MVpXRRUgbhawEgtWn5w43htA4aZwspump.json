@@ -1,0 +1,30 @@
+{
+  "address": "XPiXvaabN8MVpXRRUgbhawEgtWn5w43htA4aZwspump",
+  "kind": "token",
+  "mint": "XPiXvaabN8MVpXRRUgbhawEgtWn5w43htA4aZwspump",
+  "meta": {
+    "address": "XPiXvaabN8MVpXRRUgbhawEgtWn5w43htA4aZwspump",
+    "name": "Yakko Mucko",
+    "symbol": "YAKKO",
+    "imageUrl": "https://assets.geckoterminal.com/42qzdn68k97ep43jrmj3sxj9cx86"
+  },
+  "pools": [
+    {
+      "address": "qir5z2MyBqNqVE7inpyGrZccrUbQvGiKABpeCtpoLsa",
+      "dex": "pumpswap",
+      "name": "YAKKO / SOL",
+      "reserveUsd": 1619.725,
+      "baseTokenAddress": "XPiXvaabN8MVpXRRUgbhawEgtWn5w43htA4aZwspump",
+      "createdAt": "2026-11-16T19:57:35Z"
+    },
+    {
+      "address": "C5d35AFhUCwMJq1qFQZZHaeHLusdVa8UYjtE1aXoVhmv",
+      "dex": "pump-fun",
+      "name": "YAKKO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "XPiXvaabN8MVpXRRUgbhawEgtWn5w43htA4aZwspump",
+      "createdAt": "2026-11-16T19:55:34Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,30 @@
+{
+  "address": "6L9gfTD8LfH4cfzNmTM1s7BchRsux7wnvxKdnMXipump",
+  "kind": "token",
+  "mint": "6L9gfTD8LfH4cfzNmTM1s7BchRsux7wnvxKdnMXipump",
+  "meta": {
+    "address": "6L9gfTD8LfH4cfzNmTM1s7BchRsux7wnvxKdnMXipump",
+    "name": "It's Not Over",
+    "symbol": "INO",
+    "imageUrl": "https://assets.geckoterminal.com/m62vtkv7esjda8upvikuw3gq656k"
+  },
+  "pools": [
+    {
+      "address": "GXPazNHCVMxAfJWw21eAMYtMVtsJDoCLQvAqvychBge5",
+      "dex": "pumpswap",
+      "name": "INO / SOL",
+      "reserveUsd": 1350.3659,
+      "baseTokenAddress": "6L9gfTD8LfH4cfzNmTM1s7BchRsux7wnvxKdnMXipump",
+      "createdAt": "2026-11-24T17:58:15Z"
+    },
+    {
+      "address": "79CgGHu1vZpBdhRCB5LRjrTqCNqpXCTj9syPhA5CmXBb",
+      "dex": "pump-fun",
+      "name": "INO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6L9gfTD8LfH4cfzNmTM1s7BchRsux7wnvxKdnMXipump",
+      "createdAt": "2026-11-24T17:56:58Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

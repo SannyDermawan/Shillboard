@@ -1,0 +1,30 @@
+{
+  "address": "DMTxhDS1isv7fVrYZvoJpG5stEpHqfYTFAhHAYHVpump",
+  "kind": "token",
+  "mint": "DMTxhDS1isv7fVrYZvoJpG5stEpHqfYTFAhHAYHVpump",
+  "meta": {
+    "address": "DMTxhDS1isv7fVrYZvoJpG5stEpHqfYTFAhHAYHVpump",
+    "name": "Offshore",
+    "symbol": "OFFSHORE",
+    "imageUrl": "https://assets.geckoterminal.com/otnc9n80aox2yri2zl8bbwkxgm8u"
+  },
+  "pools": [
+    {
+      "address": "HmVN4H88t4665eGxrpoyL6tqdjBPMT2VnbAR3CRPTFeq",
+      "dex": "pump-fun",
+      "name": "OFFSHORE / SOL",
+      "reserveUsd": 6265.54953134398,
+      "baseTokenAddress": "DMTxhDS1isv7fVrYZvoJpG5stEpHqfYTFAhHAYHVpump",
+      "createdAt": "2026-11-23T17:04:49Z"
+    },
+    {
+      "address": "F1zZRwyVK8qpCUmje4yCjhZwwSdpiqtpLxVKUz8gPzEE",
+      "dex": "pumpswap",
+      "name": "OFFSHORE / SOL",
+      "reserveUsd": 1606.1508,
+      "baseTokenAddress": "DMTxhDS1isv7fVrYZvoJpG5stEpHqfYTFAhHAYHVpump",
+      "createdAt": "2026-11-23T17:20:17Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

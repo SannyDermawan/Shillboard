@@ -1,0 +1,46 @@
+{
+  "address": "GXyFGTga8Znc75iKCa2xznsRBwHfnC3gPX8YVc8wpump",
+  "kind": "token",
+  "mint": "GXyFGTga8Znc75iKCa2xznsRBwHfnC3gPX8YVc8wpump",
+  "meta": {
+    "address": "GXyFGTga8Znc75iKCa2xznsRBwHfnC3gPX8YVc8wpump",
+    "name": "Shrek",
+    "symbol": "Shrek",
+    "imageUrl": "https://assets.geckoterminal.com/n56cvlm9mamp9ktej3efrotrt7le"
+  },
+  "pools": [
+    {
+      "address": "7EdbjwY1mvFmNMhEZoaU1tQb41H726GjNReqL8JwH3bU",
+      "dex": "pump-fun",
+      "name": "Shrek / SOL",
+      "reserveUsd": 6355.2506,
+      "baseTokenAddress": "GXyFGTga8Znc75iKCa2xznsRBwHfnC3gPX8YVc8wpump",
+      "createdAt": "2026-11-17T04:55:53Z"
+    },
+    {
+      "address": "3nNeRduzvuVTKdBAQm7CrH1SB9EQfZqp5NybVqGTAkKw",
+      "dex": "pumpswap",
+      "name": "Shrek / SOL",
+      "reserveUsd": 1166.9585,
+      "baseTokenAddress": "GXyFGTga8Znc75iKCa2xznsRBwHfnC3gPX8YVc8wpump",
+      "createdAt": "2026-11-17T12:46:55Z"
+    },
+    {
+      "address": "EfStvbKb359MwyYYMNXs4nmMrZSbFAiPXikS1uRLbFp1",
+      "dex": "pump-fun",
+      "name": "Fiona / Shrek",
+      "reserveUsd": 110.812,
+      "baseTokenAddress": "H3z4eyZn9zvU4BGjWNifY9vuRiPkrZbkTba8m62ppump",
+      "createdAt": "2026-11-17T08:20:49Z"
+    },
+    {
+      "address": "FYUzDcX3HABwQsQSGbihhNFiP1YMFgHrTGi1XqtBo33J",
+      "dex": "pump-fun",
+      "name": "Donkey / Shrek",
+      "reserveUsd": 108.2194,
+      "baseTokenAddress": "3RFN4zx1su7JRdnbXMkrAr4MCgNn1PMRxiYeMVpspump",
+      "createdAt": "2026-11-17T08:19:26Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

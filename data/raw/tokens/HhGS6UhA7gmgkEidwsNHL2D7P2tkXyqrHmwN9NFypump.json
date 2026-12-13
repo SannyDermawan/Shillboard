@@ -1,0 +1,30 @@
+{
+  "address": "HhGS6UhA7gmgkEidwsNHL2D7P2tkXyqrHmwN9NFypump",
+  "kind": "token",
+  "mint": "HhGS6UhA7gmgkEidwsNHL2D7P2tkXyqrHmwN9NFypump",
+  "meta": {
+    "address": "HhGS6UhA7gmgkEidwsNHL2D7P2tkXyqrHmwN9NFypump",
+    "name": "Dacity Coin",
+    "symbol": "DACT",
+    "imageUrl": "https://assets.geckoterminal.com/m3ty0rpzu3njnzmlsh0ep8j90gnx"
+  },
+  "pools": [
+    {
+      "address": "2eVua4cP85j2GKyMH8286XNt42WzFKit4fCrPzYY8r2z",
+      "dex": "pumpswap",
+      "name": "DACT / SOL",
+      "reserveUsd": 1165.9432,
+      "baseTokenAddress": "HhGS6UhA7gmgkEidwsNHL2D7P2tkXyqrHmwN9NFypump",
+      "createdAt": "2026-11-18T11:47:03Z"
+    },
+    {
+      "address": "4RSKG8RCdNguJjv2nRgSieeepN4REjqKp58NkXR66gWi",
+      "dex": "pump-fun",
+      "name": "DACT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HhGS6UhA7gmgkEidwsNHL2D7P2tkXyqrHmwN9NFypump",
+      "createdAt": "2026-10-23T18:05:56Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,38 @@
+{
+  "address": "CUfphqswgDK3VP3FX7CiShVCTdGQneFusYRFViABpump",
+  "kind": "token",
+  "mint": "CUfphqswgDK3VP3FX7CiShVCTdGQneFusYRFViABpump",
+  "meta": {
+    "address": "CUfphqswgDK3VP3FX7CiShVCTdGQneFusYRFViABpump",
+    "name": "BartCoin",
+    "symbol": "BTC",
+    "imageUrl": "https://assets.geckoterminal.com/doth6hi0yptxzh9qp72lf8b66gy7"
+  },
+  "pools": [
+    {
+      "address": "5q1eZo7m3NjacXmSuM8BZZ8iqzGt8eqU9FtqTNus7aoJ",
+      "dex": "pumpswap",
+      "name": "BTC / SOL",
+      "reserveUsd": 1526.6789,
+      "baseTokenAddress": "CUfphqswgDK3VP3FX7CiShVCTdGQneFusYRFViABpump",
+      "createdAt": "2026-11-20T20:45:13Z"
+    },
+    {
+      "address": "4361kvv5nssGUQEXAxtmZ41nqayYYm7HnyaCAWc7SBnU",
+      "dex": "meteora-damm-v2",
+      "name": "BTC / SOL",
+      "reserveUsd": 2.30875145566541,
+      "baseTokenAddress": "CUfphqswgDK3VP3FX7CiShVCTdGQneFusYRFViABpump",
+      "createdAt": "2026-11-20T20:46:41Z"
+    },
+    {
+      "address": "ACUSZ93rMjtPKGwZFkWa9tBNKjYSCeQeexsJYc84tY41",
+      "dex": "pump-fun",
+      "name": "BTC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CUfphqswgDK3VP3FX7CiShVCTdGQneFusYRFViABpump",
+      "createdAt": "2026-11-20T20:45:13Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

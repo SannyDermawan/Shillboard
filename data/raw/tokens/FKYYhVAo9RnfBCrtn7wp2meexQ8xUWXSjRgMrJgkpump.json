@@ -1,0 +1,38 @@
+{
+  "address": "FKYYhVAo9RnfBCrtn7wp2meexQ8xUWXSjRgMrJgkpump",
+  "kind": "token",
+  "mint": "FKYYhVAo9RnfBCrtn7wp2meexQ8xUWXSjRgMrJgkpump",
+  "meta": {
+    "address": "FKYYhVAo9RnfBCrtn7wp2meexQ8xUWXSjRgMrJgkpump",
+    "name": "BITEFLY",
+    "symbol": "BITEFLY",
+    "imageUrl": "https://assets.geckoterminal.com/l7cybrryqdnz5n79ie0ometyyso0"
+  },
+  "pools": [
+    {
+      "address": "DSwSRaAsZyviAJSC4a2Gf71A6ECPezhYtEaB8CMfPmjM",
+      "dex": "pump-fun",
+      "name": "BITEFLY / SOL",
+      "reserveUsd": 5793.33835975763,
+      "baseTokenAddress": "FKYYhVAo9RnfBCrtn7wp2meexQ8xUWXSjRgMrJgkpump",
+      "createdAt": "2026-11-24T02:12:01Z"
+    },
+    {
+      "address": "AdNQRcj79baiBQSuE69edejQFDSbkTu3izhpdfJ1DjY4",
+      "dex": "pumpswap",
+      "name": "BITEFLY / SOL",
+      "reserveUsd": 1594.7212,
+      "baseTokenAddress": "FKYYhVAo9RnfBCrtn7wp2meexQ8xUWXSjRgMrJgkpump",
+      "createdAt": "2026-11-24T12:20:46Z"
+    },
+    {
+      "address": "Cdo8cPNdiRhLYcHqry8nJp15KSenp9AgEq7bZNjwxYBJ",
+      "dex": "meteora",
+      "name": "BITEFLY / SOL",
+      "reserveUsd": 68.5206,
+      "baseTokenAddress": "FKYYhVAo9RnfBCrtn7wp2meexQ8xUWXSjRgMrJgkpump",
+      "createdAt": "2026-11-24T12:32:17Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,30 @@
+{
+  "address": "3BcJ4SSCfbxDMrWcUDucyCWxMjmy4M2ECCtvxu86pump",
+  "kind": "token",
+  "mint": "3BcJ4SSCfbxDMrWcUDucyCWxMjmy4M2ECCtvxu86pump",
+  "meta": {
+    "address": "3BcJ4SSCfbxDMrWcUDucyCWxMjmy4M2ECCtvxu86pump",
+    "name": "Tesla FSD v15",
+    "symbol": "FSDV15",
+    "imageUrl": "https://assets.geckoterminal.com/c5u69fcwqzpylshf4gn4d7vlbvfi"
+  },
+  "pools": [
+    {
+      "address": "DXVpx5PnefCiLVMucmUxrX2x7MgSDMTggmQgiRA2zV6W",
+      "dex": "pumpswap",
+      "name": "FSDV15 / SOL",
+      "reserveUsd": 1469.2242,
+      "baseTokenAddress": "3BcJ4SSCfbxDMrWcUDucyCWxMjmy4M2ECCtvxu86pump",
+      "createdAt": "2026-11-22T21:45:12Z"
+    },
+    {
+      "address": "GNTrnxLKVb7DmG4agT6JkYuGx2LLaXfW9DucKoSJqzGn",
+      "dex": "pump-fun",
+      "name": "FSDV15 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3BcJ4SSCfbxDMrWcUDucyCWxMjmy4M2ECCtvxu86pump",
+      "createdAt": "2026-11-22T21:45:12Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

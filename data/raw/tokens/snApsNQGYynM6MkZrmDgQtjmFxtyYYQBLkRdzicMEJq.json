@@ -1,0 +1,38 @@
+{
+  "address": "snApsNQGYynM6MkZrmDgQtjmFxtyYYQBLkRdzicMEJq",
+  "kind": "token",
+  "mint": "snApsNQGYynM6MkZrmDgQtjmFxtyYYQBLkRdzicMEJq",
+  "meta": {
+    "address": "snApsNQGYynM6MkZrmDgQtjmFxtyYYQBLkRdzicMEJq",
+    "name": "snaps",
+    "symbol": "snaps",
+    "imageUrl": "https://assets.geckoterminal.com/3usd1h7wychwsp6vii0xq5ticcoi"
+  },
+  "pools": [
+    {
+      "address": "FHr5SY2Eqen43pg7MC4y3VDdUo94iLdWvebcyYTQxD97",
+      "dex": "pumpswap",
+      "name": "snaps / SOL",
+      "reserveUsd": 1424.8213,
+      "baseTokenAddress": "snApsNQGYynM6MkZrmDgQtjmFxtyYYQBLkRdzicMEJq",
+      "createdAt": "2026-11-18T20:15:00Z"
+    },
+    {
+      "address": "CkezpzmJGy2pgqCXdn2ohNn3TnEHhJBES9XMismk6ujk",
+      "dex": "meteora-damm-v2",
+      "name": "snaps / SOL",
+      "reserveUsd": 1.46290654884633e-7,
+      "baseTokenAddress": "snApsNQGYynM6MkZrmDgQtjmFxtyYYQBLkRdzicMEJq",
+      "createdAt": "2026-11-18T19:56:23Z"
+    },
+    {
+      "address": "r1WMfztEc3468PD9MmJqFCubRA7Yyb1HWgwcAVNAUN2",
+      "dex": "pump-fun",
+      "name": "snaps / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "snApsNQGYynM6MkZrmDgQtjmFxtyYYQBLkRdzicMEJq",
+      "createdAt": "2026-11-18T19:55:59Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

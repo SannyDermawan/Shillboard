@@ -1,0 +1,38 @@
+{
+  "address": "b9JGFxnWv3CArKZ2BAWmJwKdSqbLQshDC2WAAs9pump",
+  "kind": "token",
+  "mint": "b9JGFxnWv3CArKZ2BAWmJwKdSqbLQshDC2WAAs9pump",
+  "meta": {
+    "address": "b9JGFxnWv3CArKZ2BAWmJwKdSqbLQshDC2WAAs9pump",
+    "name": "BitCat Coin",
+    "symbol": "BITCAT",
+    "imageUrl": "https://assets.geckoterminal.com/uxr9copivhojlentcb9x2d2jvxob"
+  },
+  "pools": [
+    {
+      "address": "44JLovAVXxC6uio8kuYebB7AceJsDFBw18apSTzfUjpq",
+      "dex": "pumpswap",
+      "name": "BITCAT / SOL",
+      "reserveUsd": 1375.3633,
+      "baseTokenAddress": "b9JGFxnWv3CArKZ2BAWmJwKdSqbLQshDC2WAAs9pump",
+      "createdAt": "2026-11-20T16:50:57Z"
+    },
+    {
+      "address": "4XYSJRm4sYfanyZk9yTZTmLfhEXU2zcmpFP4g6vB56AP",
+      "dex": "meteora-damm-v2",
+      "name": "BITCAT / SOL",
+      "reserveUsd": 0.192843313233376,
+      "baseTokenAddress": "b9JGFxnWv3CArKZ2BAWmJwKdSqbLQshDC2WAAs9pump",
+      "createdAt": "2026-11-20T16:53:27Z"
+    },
+    {
+      "address": "6FDopnKYyY1RrkeWWxbAckmCuLkCoJTkecfBRhCVkC8m",
+      "dex": "pump-fun",
+      "name": "BITCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "b9JGFxnWv3CArKZ2BAWmJwKdSqbLQshDC2WAAs9pump",
+      "createdAt": "2026-11-20T16:50:57Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

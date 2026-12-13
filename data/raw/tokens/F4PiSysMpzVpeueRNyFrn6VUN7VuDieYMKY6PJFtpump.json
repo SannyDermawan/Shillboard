@@ -1,0 +1,30 @@
+{
+  "address": "F4PiSysMpzVpeueRNyFrn6VUN7VuDieYMKY6PJFtpump",
+  "kind": "token",
+  "mint": "F4PiSysMpzVpeueRNyFrn6VUN7VuDieYMKY6PJFtpump",
+  "meta": {
+    "address": "F4PiSysMpzVpeueRNyFrn6VUN7VuDieYMKY6PJFtpump",
+    "name": "Temple of :3",
+    "symbol": "TEMPLE3",
+    "imageUrl": "https://assets.geckoterminal.com/tl2c8fzu6ehjrkfjmoto6g8mjjtn"
+  },
+  "pools": [
+    {
+      "address": "BqSHSZUeKw4qSVVrAq6667PU6CqeHRsdd8RvWTn2fiX2",
+      "dex": "pumpswap",
+      "name": "TEMPLE3 / SOL",
+      "reserveUsd": 1493.1042,
+      "baseTokenAddress": "F4PiSysMpzVpeueRNyFrn6VUN7VuDieYMKY6PJFtpump",
+      "createdAt": "2026-11-18T02:51:06Z"
+    },
+    {
+      "address": "HtTVqCsNVcsmWX3bVpYHcEsrxNB2SHEu6dm6HNGohQXk",
+      "dex": "pump-fun",
+      "name": "TEMPLE3 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F4PiSysMpzVpeueRNyFrn6VUN7VuDieYMKY6PJFtpump",
+      "createdAt": "2026-11-18T02:51:06Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

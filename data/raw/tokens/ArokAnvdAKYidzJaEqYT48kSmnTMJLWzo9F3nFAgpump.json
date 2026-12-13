@@ -1,0 +1,30 @@
+{
+  "address": "ArokAnvdAKYidzJaEqYT48kSmnTMJLWzo9F3nFAgpump",
+  "kind": "token",
+  "mint": "ArokAnvdAKYidzJaEqYT48kSmnTMJLWzo9F3nFAgpump",
+  "meta": {
+    "address": "ArokAnvdAKYidzJaEqYT48kSmnTMJLWzo9F3nFAgpump",
+    "name": "grand theft ape",
+    "symbol": "gta",
+    "imageUrl": "https://assets.geckoterminal.com/0getxrp6hniwkynsppbnlvehdde5"
+  },
+  "pools": [
+    {
+      "address": "5R6j3SQk79iWdF4m4r9BoJjSdJvsrorCkw8Vyxc9fFzG",
+      "dex": "meteora-damm-v2",
+      "name": "gta / SOL",
+      "reserveUsd": 3.59155298060985e-7,
+      "baseTokenAddress": "ArokAnvdAKYidzJaEqYT48kSmnTMJLWzo9F3nFAgpump",
+      "createdAt": "2026-11-14T23:16:46Z"
+    },
+    {
+      "address": "8oxjmKL7HAzt6X76RzHUBgn1KAbA7yDQ7fP8cg8zVqS5",
+      "dex": "pump-fun",
+      "name": "gta / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ArokAnvdAKYidzJaEqYT48kSmnTMJLWzo9F3nFAgpump",
+      "createdAt": "2026-11-14T15:09:27Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

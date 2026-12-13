@@ -1,0 +1,30 @@
+{
+  "address": "DjNSeCoAF1MVGc1wcacCVpJfnJ1A1FFr5eRgF3CCpump",
+  "kind": "token",
+  "mint": "DjNSeCoAF1MVGc1wcacCVpJfnJ1A1FFr5eRgF3CCpump",
+  "meta": {
+    "address": "DjNSeCoAF1MVGc1wcacCVpJfnJ1A1FFr5eRgF3CCpump",
+    "name": "Seyong coin",
+    "symbol": "SEYONG",
+    "imageUrl": "https://assets.geckoterminal.com/rx05x4b52yaio3rfbji5dhimq9k2"
+  },
+  "pools": [
+    {
+      "address": "5yZoL6B3WZiApT22ZWup9JMQeZEtAfE1voCBt6Bg3YW7",
+      "dex": "pumpswap",
+      "name": "SEYONG / SOL",
+      "reserveUsd": 1325.5681,
+      "baseTokenAddress": "DjNSeCoAF1MVGc1wcacCVpJfnJ1A1FFr5eRgF3CCpump",
+      "createdAt": "2026-11-22T21:33:47Z"
+    },
+    {
+      "address": "8pLNF9gcPsTYu8wPWmtU2TQs77obGFkhLCZ3Eqogp8Cd",
+      "dex": "pump-fun",
+      "name": "SEYONG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DjNSeCoAF1MVGc1wcacCVpJfnJ1A1FFr5eRgF3CCpump",
+      "createdAt": "2026-11-22T21:33:47Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

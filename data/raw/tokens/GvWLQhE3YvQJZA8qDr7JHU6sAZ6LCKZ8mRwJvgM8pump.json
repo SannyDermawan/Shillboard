@@ -1,0 +1,38 @@
+{
+  "address": "GvWLQhE3YvQJZA8qDr7JHU6sAZ6LCKZ8mRwJvgM8pump",
+  "kind": "token",
+  "mint": "GvWLQhE3YvQJZA8qDr7JHU6sAZ6LCKZ8mRwJvgM8pump",
+  "meta": {
+    "address": "GvWLQhE3YvQJZA8qDr7JHU6sAZ6LCKZ8mRwJvgM8pump",
+    "name": "Magaturkey",
+    "symbol": "MAGATURKEY",
+    "imageUrl": "https://assets.geckoterminal.com/w5pf6a45n53p6swgkgnsbc15le37"
+  },
+  "pools": [
+    {
+      "address": "7kykgHfQbFB12D2KGk7NdMcD5K1F62GgUnAsxWenFBea",
+      "dex": "pumpswap",
+      "name": "MAGATURKEY / SOL",
+      "reserveUsd": 1408.3389,
+      "baseTokenAddress": "GvWLQhE3YvQJZA8qDr7JHU6sAZ6LCKZ8mRwJvgM8pump",
+      "createdAt": "2026-11-19T20:07:55Z"
+    },
+    {
+      "address": "EJXyFGTM3cZY9oiEt33JG6VumPdRteyMYhwbLdHeQpnt",
+      "dex": "meteora-damm-v2",
+      "name": "MAGATURKEY / SOL",
+      "reserveUsd": 2.17008079785427e-7,
+      "baseTokenAddress": "GvWLQhE3YvQJZA8qDr7JHU6sAZ6LCKZ8mRwJvgM8pump",
+      "createdAt": "2026-11-19T20:13:10Z"
+    },
+    {
+      "address": "9qZTYKQja75rMZZxRApihfbbXT1zGdhDC9CGrC2N886U",
+      "dex": "pump-fun",
+      "name": "MAGATURKEY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GvWLQhE3YvQJZA8qDr7JHU6sAZ6LCKZ8mRwJvgM8pump",
+      "createdAt": "2026-11-19T20:06:30Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

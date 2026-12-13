@@ -1,0 +1,38 @@
+{
+  "address": "J8JjZXF6XE3zDp3zVQPYxkC9SNDuejGh8Eh6hjKgpump",
+  "kind": "token",
+  "mint": "J8JjZXF6XE3zDp3zVQPYxkC9SNDuejGh8Eh6hjKgpump",
+  "meta": {
+    "address": "J8JjZXF6XE3zDp3zVQPYxkC9SNDuejGh8Eh6hjKgpump",
+    "name": "Jet Ski Dog",
+    "symbol": "JETSKI",
+    "imageUrl": "https://assets.geckoterminal.com/2n5dlfrlkurb0jm5rlvf58eq2od6"
+  },
+  "pools": [
+    {
+      "address": "GjER9AzmazAob2PBnMqdFCkwDzp4mtXyMCijEBgAb4Vo",
+      "dex": "pumpswap",
+      "name": "JETSKI / SOL",
+      "reserveUsd": 1417.7173,
+      "baseTokenAddress": "J8JjZXF6XE3zDp3zVQPYxkC9SNDuejGh8Eh6hjKgpump",
+      "createdAt": "2026-11-19T14:53:32Z"
+    },
+    {
+      "address": "BeLSPHzcPEpS1MdcnzhMsKGMNZP8ZcTRBiLuhv9Uqvrs",
+      "dex": "meteora-damm-v2",
+      "name": "JETSKI / SOL",
+      "reserveUsd": 1.47571168959012e-7,
+      "baseTokenAddress": "J8JjZXF6XE3zDp3zVQPYxkC9SNDuejGh8Eh6hjKgpump",
+      "createdAt": "2026-11-19T14:36:18Z"
+    },
+    {
+      "address": "BGQZjom4GmoyhgnNJccyydDQAttBhWLYCRCKXEdQ1b6r",
+      "dex": "pump-fun",
+      "name": "JETSKI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J8JjZXF6XE3zDp3zVQPYxkC9SNDuejGh8Eh6hjKgpump",
+      "createdAt": "2026-11-19T14:34:51Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

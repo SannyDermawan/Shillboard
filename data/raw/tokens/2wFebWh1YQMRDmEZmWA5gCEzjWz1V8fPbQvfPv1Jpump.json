@@ -1,0 +1,46 @@
+{
+  "address": "2wFebWh1YQMRDmEZmWA5gCEzjWz1V8fPbQvfPv1Jpump",
+  "kind": "token",
+  "mint": "2wFebWh1YQMRDmEZmWA5gCEzjWz1V8fPbQvfPv1Jpump",
+  "meta": {
+    "address": "2wFebWh1YQMRDmEZmWA5gCEzjWz1V8fPbQvfPv1Jpump",
+    "name": "hamster",
+    "symbol": "hamster",
+    "imageUrl": "https://assets.geckoterminal.com/y6l5h8wg5y57nzge3t0wtcop8107"
+  },
+  "pools": [
+    {
+      "address": "FRXsn5NawNoLfvEDWJd8F4ors8vGemm6XdxwqEbuCdPW",
+      "dex": "pumpswap",
+      "name": "hamster / SOL",
+      "reserveUsd": 1706.1465,
+      "baseTokenAddress": "2wFebWh1YQMRDmEZmWA5gCEzjWz1V8fPbQvfPv1Jpump",
+      "createdAt": "2026-11-17T22:21:11Z"
+    },
+    {
+      "address": "7uBmn3SnXmHrm7fHjzBUmmB8Kvq6Uj5EHLt1sLwmFHbd",
+      "dex": "pump-fun",
+      "name": "Waffle / hamster",
+      "reserveUsd": 727.2021,
+      "baseTokenAddress": "JBkcHWgELZZgtJs5VHDqF9zrafkH8w5HWFCLufPdpump",
+      "createdAt": "2026-11-19T21:05:03Z"
+    },
+    {
+      "address": "3be4t7tZteG7XRtfNw7s4kQ541iKUcpGoTq5PKi9hqwQ",
+      "dex": "pump-fun",
+      "name": "Waffle / hamster",
+      "reserveUsd": 229.6031,
+      "baseTokenAddress": "78Mcp7Jo6BTGukyqsL1oUMAMAzUuZGodoJy5uDkGpump",
+      "createdAt": "2026-11-19T20:52:33Z"
+    },
+    {
+      "address": "HMTpXtMuFG7Ho6be4vhUJt1VQuam6qUTia2dnYqJnFD1",
+      "dex": "pump-fun",
+      "name": "hamster / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2wFebWh1YQMRDmEZmWA5gCEzjWz1V8fPbQvfPv1Jpump",
+      "createdAt": "2026-11-17T22:14:03Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

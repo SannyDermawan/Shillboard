@@ -1,0 +1,30 @@
+{
+  "address": "DUgwMUc5Wh2nU2S3dMPnqcMJYVSARgQwq26kmRSbpump",
+  "kind": "token",
+  "mint": "DUgwMUc5Wh2nU2S3dMPnqcMJYVSARgQwq26kmRSbpump",
+  "meta": {
+    "address": "DUgwMUc5Wh2nU2S3dMPnqcMJYVSARgQwq26kmRSbpump",
+    "name": "Grend Thuft Auta",
+    "symbol": "GTA",
+    "imageUrl": "https://assets.geckoterminal.com/d625z4jxi8ienny9o7mkzkrbgoxb"
+  },
+  "pools": [
+    {
+      "address": "2oUaaxVR7hkPHCukzTFQUZFeKUUMjKNdpcPce6W1ByaU",
+      "dex": "pumpswap",
+      "name": "GTA / SOL",
+      "reserveUsd": 1403.3877,
+      "baseTokenAddress": "DUgwMUc5Wh2nU2S3dMPnqcMJYVSARgQwq26kmRSbpump",
+      "createdAt": "2026-11-17T18:21:10Z"
+    },
+    {
+      "address": "89hmQLStiGBDuBTRp3HXPjrBafDtQgt9NRcPDA4Q3E5m",
+      "dex": "pump-fun",
+      "name": "GTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DUgwMUc5Wh2nU2S3dMPnqcMJYVSARgQwq26kmRSbpump",
+      "createdAt": "2026-11-17T18:21:10Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

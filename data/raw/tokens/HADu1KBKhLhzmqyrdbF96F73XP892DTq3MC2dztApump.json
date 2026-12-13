@@ -1,0 +1,38 @@
+{
+  "address": "HADu1KBKhLhzmqyrdbF96F73XP892DTq3MC2dztApump",
+  "kind": "token",
+  "mint": "HADu1KBKhLhzmqyrdbF96F73XP892DTq3MC2dztApump",
+  "meta": {
+    "address": "HADu1KBKhLhzmqyrdbF96F73XP892DTq3MC2dztApump",
+    "name": "Achicoin",
+    "symbol": "ACHI",
+    "imageUrl": "https://assets.geckoterminal.com/5m17oezcqmugox6xz5qsxmbn5gry"
+  },
+  "pools": [
+    {
+      "address": "3rPfEWu5ptLR8qV1sRhGKhmLo26wn4rYkLxB2g4VWzLo",
+      "dex": "pumpswap",
+      "name": "ACHI / SOL",
+      "reserveUsd": 1233.4034,
+      "baseTokenAddress": "HADu1KBKhLhzmqyrdbF96F73XP892DTq3MC2dztApump",
+      "createdAt": "2026-11-24T05:18:54Z"
+    },
+    {
+      "address": "94YWDiqEE9bEe2yVoL9PbWv45TCdMqeCjsXXTZDksxYk",
+      "dex": "pump-fun",
+      "name": "ACILEMBU / ACHI",
+      "reserveUsd": 759.2111,
+      "baseTokenAddress": "DbB8a36svb9pFU9oa8aGtK7BEfAjQByAVHisk4ZHpump",
+      "createdAt": "2026-11-24T05:24:06Z"
+    },
+    {
+      "address": "FqdGtrwz6KJMomPXB7birbavHmUbiErmgYhJCyAVci8Z",
+      "dex": "pump-fun",
+      "name": "ACHI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HADu1KBKhLhzmqyrdbF96F73XP892DTq3MC2dztApump",
+      "createdAt": "2026-11-24T05:05:34Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

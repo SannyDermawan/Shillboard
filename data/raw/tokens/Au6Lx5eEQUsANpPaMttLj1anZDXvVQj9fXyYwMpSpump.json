@@ -1,0 +1,46 @@
+{
+  "address": "Au6Lx5eEQUsANpPaMttLj1anZDXvVQj9fXyYwMpSpump",
+  "kind": "token",
+  "mint": "Au6Lx5eEQUsANpPaMttLj1anZDXvVQj9fXyYwMpSpump",
+  "meta": {
+    "address": "Au6Lx5eEQUsANpPaMttLj1anZDXvVQj9fXyYwMpSpump",
+    "name": "Thug Life",
+    "symbol": "TL",
+    "imageUrl": "https://assets.geckoterminal.com/565g63brd9rcg29bl3pc6gotrai7"
+  },
+  "pools": [
+    {
+      "address": "CtnxRno4xn3uz9LF4VyRWXTBrJUP6qxSCjNT5j1Zxt6z",
+      "dex": "pumpswap",
+      "name": "TL / SOL",
+      "reserveUsd": 1584.7708,
+      "baseTokenAddress": "Au6Lx5eEQUsANpPaMttLj1anZDXvVQj9fXyYwMpSpump",
+      "createdAt": "2026-11-19T13:09:18Z"
+    },
+    {
+      "address": "G1mGttM7CfbyeYXYvkfvg3MR9HtGTfhQwZW6a8HjUDvr",
+      "dex": "orca",
+      "name": "TL / SOL",
+      "reserveUsd": 47.4043,
+      "baseTokenAddress": "Au6Lx5eEQUsANpPaMttLj1anZDXvVQj9fXyYwMpSpump",
+      "createdAt": "2026-11-19T15:11:30Z"
+    },
+    {
+      "address": "81eHHcDdDXDy1XvX3XZrGBwdBYScBVFRzV2dXvAkY61q",
+      "dex": "meteora-damm-v2",
+      "name": "TL / SOL",
+      "reserveUsd": 6.01718274180947e-7,
+      "baseTokenAddress": "Au6Lx5eEQUsANpPaMttLj1anZDXvVQj9fXyYwMpSpump",
+      "createdAt": "2026-11-19T12:16:36Z"
+    },
+    {
+      "address": "3RULH6L3r3xLsTCNzwnU1EDMCEXD4f9buDDECtdsifZL",
+      "dex": "pump-fun",
+      "name": "TL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Au6Lx5eEQUsANpPaMttLj1anZDXvVQj9fXyYwMpSpump",
+      "createdAt": "2026-11-19T11:17:42Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

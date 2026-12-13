@@ -1,0 +1,38 @@
+{
+  "address": "9aPK8yAJV7HAoYg31QFtsPSMN2FC4J5muuCRvtKgpump",
+  "kind": "token",
+  "mint": "9aPK8yAJV7HAoYg31QFtsPSMN2FC4J5muuCRvtKgpump",
+  "meta": {
+    "address": "9aPK8yAJV7HAoYg31QFtsPSMN2FC4J5muuCRvtKgpump",
+    "name": "Pirate Miku",
+    "symbol": "Miku",
+    "imageUrl": "https://assets.geckoterminal.com/a13ooth9s48r09d2z24vnghvu3sn"
+  },
+  "pools": [
+    {
+      "address": "RAm6TrfR7Ksic5AV4RfC8aFfY4jRHHDuXEkbEaoRTTM",
+      "dex": "pumpswap",
+      "name": "Miku / SOL",
+      "reserveUsd": 1310.9436,
+      "baseTokenAddress": "9aPK8yAJV7HAoYg31QFtsPSMN2FC4J5muuCRvtKgpump",
+      "createdAt": "2026-11-19T20:42:36Z"
+    },
+    {
+      "address": "5zgiN2sj1gb8cnYxroRitPFGcazv7NeNxeZCcGYHJg3U",
+      "dex": "meteora-damm-v2",
+      "name": "Miku / SOL",
+      "reserveUsd": 0.0000025600298718352,
+      "baseTokenAddress": "9aPK8yAJV7HAoYg31QFtsPSMN2FC4J5muuCRvtKgpump",
+      "createdAt": "2026-11-19T20:44:26Z"
+    },
+    {
+      "address": "DdJCJ9ezYCDSmc7hxgZPNA7b8Czt2Gr8F5mMkEadekig",
+      "dex": "pump-fun",
+      "name": "Miku / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9aPK8yAJV7HAoYg31QFtsPSMN2FC4J5muuCRvtKgpump",
+      "createdAt": "2026-11-19T20:40:15Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

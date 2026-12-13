@@ -1,0 +1,38 @@
+{
+  "address": "2hg559PqkbnfaprUE3V5dSFAaDNjURnmvGs79kqepump",
+  "kind": "token",
+  "mint": "2hg559PqkbnfaprUE3V5dSFAaDNjURnmvGs79kqepump",
+  "meta": {
+    "address": "2hg559PqkbnfaprUE3V5dSFAaDNjURnmvGs79kqepump",
+    "name": "GTAHUB",
+    "symbol": "GTAHUB",
+    "imageUrl": "https://assets.geckoterminal.com/l0lld3vzjknnw9lm6esuhw9hbxsj"
+  },
+  "pools": [
+    {
+      "address": "EKZCERc4rdicyYkJir78wJHmxJ39KPy4emTJBdGvGYap",
+      "dex": "pumpswap",
+      "name": "GTAHUB / SOL",
+      "reserveUsd": 1312.354,
+      "baseTokenAddress": "2hg559PqkbnfaprUE3V5dSFAaDNjURnmvGs79kqepump",
+      "createdAt": "2026-11-16T17:37:50Z"
+    },
+    {
+      "address": "2d7N5DHsBhLYFqpYSyWxwk2fUZqtx5P9Sy2Yh6tPN7Eh",
+      "dex": "meteora-damm-v2",
+      "name": "GTAHUB / SOL",
+      "reserveUsd": 3.56223496378695e-7,
+      "baseTokenAddress": "2hg559PqkbnfaprUE3V5dSFAaDNjURnmvGs79kqepump",
+      "createdAt": "2026-11-16T17:45:07Z"
+    },
+    {
+      "address": "B3YUFzdjff6nbLE9Sp2rXEw7QYroHLM8zFojqc3DBt2w",
+      "dex": "pump-fun",
+      "name": "GTAHUB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2hg559PqkbnfaprUE3V5dSFAaDNjURnmvGs79kqepump",
+      "createdAt": "2026-11-16T17:37:50Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

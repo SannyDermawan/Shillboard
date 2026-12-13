@@ -1,0 +1,38 @@
+{
+  "address": "2QufdJUcNrPkSoAvVfQtNZ6erhkvxNUc5LKCCrV3pump",
+  "kind": "token",
+  "mint": "2QufdJUcNrPkSoAvVfQtNZ6erhkvxNUc5LKCCrV3pump",
+  "meta": {
+    "address": "2QufdJUcNrPkSoAvVfQtNZ6erhkvxNUc5LKCCrV3pump",
+    "name": "Anthropic Cat",
+    "symbol": "Brian",
+    "imageUrl": "https://assets.geckoterminal.com/083vh2y16kd9v97hqp9kv65e2721"
+  },
+  "pools": [
+    {
+      "address": "92bvPzbtgPboPVYds7564juvfmXb4SuWytrsniqY3C3n",
+      "dex": "pumpswap",
+      "name": "Brian / SOL",
+      "reserveUsd": 1400.7318,
+      "baseTokenAddress": "2QufdJUcNrPkSoAvVfQtNZ6erhkvxNUc5LKCCrV3pump",
+      "createdAt": "2026-11-19T18:27:14Z"
+    },
+    {
+      "address": "Frv2yRu9DZiZ92bmexJ9cRd9GN8LmkS8kmhbTzfFhzq2",
+      "dex": "meteora-damm-v2",
+      "name": "Brian / SOL",
+      "reserveUsd": 4.38200667997387e-7,
+      "baseTokenAddress": "2QufdJUcNrPkSoAvVfQtNZ6erhkvxNUc5LKCCrV3pump",
+      "createdAt": "2026-11-19T18:28:40Z"
+    },
+    {
+      "address": "9D81RZ6R4qcHYoJodh1wDcSAxaHJFWmSEZBjivQ5dJa4",
+      "dex": "pump-fun",
+      "name": "Brian / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2QufdJUcNrPkSoAvVfQtNZ6erhkvxNUc5LKCCrV3pump",
+      "createdAt": "2026-11-19T18:27:14Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

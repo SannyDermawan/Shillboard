@@ -1,0 +1,38 @@
+{
+  "address": "FDUktn5RyqhMqvXimZ8om9MGraFg5J6q92xEwoLFpump",
+  "kind": "token",
+  "mint": "FDUktn5RyqhMqvXimZ8om9MGraFg5J6q92xEwoLFpump",
+  "meta": {
+    "address": "FDUktn5RyqhMqvXimZ8om9MGraFg5J6q92xEwoLFpump",
+    "name": "h◡sh hippo",
+    "symbol": "h◡shippo",
+    "imageUrl": "https://assets.geckoterminal.com/a2yehld2xyse6gsjisy7qkpmf8nx"
+  },
+  "pools": [
+    {
+      "address": "bUenWEP3MJAhPTHpMp5PD5RpKLTmD84HJHrrbJnpNsz",
+      "dex": "pumpswap",
+      "name": "h◡shippo / SOL",
+      "reserveUsd": 1381.3053,
+      "baseTokenAddress": "FDUktn5RyqhMqvXimZ8om9MGraFg5J6q92xEwoLFpump",
+      "createdAt": "2026-11-20T17:07:26Z"
+    },
+    {
+      "address": "FnFkZsLtRg2DJSxwEsu9azmhTFWwcVupe7hETQd5f18s",
+      "dex": "meteora-damm-v2",
+      "name": "h◡shippo / SOL",
+      "reserveUsd": 1.69875130105499,
+      "baseTokenAddress": "FDUktn5RyqhMqvXimZ8om9MGraFg5J6q92xEwoLFpump",
+      "createdAt": "2026-11-20T17:12:43Z"
+    },
+    {
+      "address": "ArtmYtTDahtAwj4nTuCrinvzSppi1YeXZM8X4WYjBw4Q",
+      "dex": "pump-fun",
+      "name": "h◡shippo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FDUktn5RyqhMqvXimZ8om9MGraFg5J6q92xEwoLFpump",
+      "createdAt": "2026-11-20T17:07:26Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

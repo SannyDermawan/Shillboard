@@ -1,0 +1,38 @@
+{
+  "address": "HPrtvSXbb2cAM48kU4q7NAT75qwr1RrwzBs9UsCgpump",
+  "kind": "token",
+  "mint": "HPrtvSXbb2cAM48kU4q7NAT75qwr1RrwzBs9UsCgpump",
+  "meta": {
+    "address": "HPrtvSXbb2cAM48kU4q7NAT75qwr1RrwzBs9UsCgpump",
+    "name": "BERTCOIN",
+    "symbol": "BERTCOIN",
+    "imageUrl": "https://assets.geckoterminal.com/jpn8chz528p069c59rs3dadginh3"
+  },
+  "pools": [
+    {
+      "address": "2Xq1RstaVtv1Fe24forSUcQs2T8BuNGD1dUFJvUpNPiM",
+      "dex": "pump-fun",
+      "name": "BERTCOIN / PUMP",
+      "reserveUsd": 9196.30336434743,
+      "baseTokenAddress": "HPrtvSXbb2cAM48kU4q7NAT75qwr1RrwzBs9UsCgpump",
+      "createdAt": "2026-11-23T19:08:18Z"
+    },
+    {
+      "address": "DyGhXAKd8Ku9KvfuMorMyzi6pBEHfywn39PKT72rYtna",
+      "dex": "pumpswap",
+      "name": "BERTCOIN / PUMP",
+      "reserveUsd": 2609.1057,
+      "baseTokenAddress": "HPrtvSXbb2cAM48kU4q7NAT75qwr1RrwzBs9UsCgpump",
+      "createdAt": "2026-11-23T19:13:08Z"
+    },
+    {
+      "address": "FyDXa7DJT4F1sU1Zf9G54sJCwrNDmjEqvKnQz6yp3L9P",
+      "dex": "meteora-damm-v2",
+      "name": "BERTCOIN / SOL",
+      "reserveUsd": 1.29951435593799,
+      "baseTokenAddress": "HPrtvSXbb2cAM48kU4q7NAT75qwr1RrwzBs9UsCgpump",
+      "createdAt": "2026-11-23T19:16:07Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,30 @@
+{
+  "address": "FQNz7BKQejsQR3aFyCY746Km2smesUS9DWYsU9nopump",
+  "kind": "token",
+  "mint": "FQNz7BKQejsQR3aFyCY746Km2smesUS9DWYsU9nopump",
+  "meta": {
+    "address": "FQNz7BKQejsQR3aFyCY746Km2smesUS9DWYsU9nopump",
+    "name": "VAREXON",
+    "symbol": "VAREXON",
+    "imageUrl": "https://assets.geckoterminal.com/ulnqikjo00ctv0fzijm2e3oxkqh0"
+  },
+  "pools": [
+    {
+      "address": "3Ttm3Xa3Rmau65fQZ8AJc7s1oFZcKhZsuWnkzogL7Hiz",
+      "dex": "pump-fun",
+      "name": "VAREXON / SOL",
+      "reserveUsd": 5485.90034084405,
+      "baseTokenAddress": "FQNz7BKQejsQR3aFyCY746Km2smesUS9DWYsU9nopump",
+      "createdAt": "2026-11-21T04:13:30Z"
+    },
+    {
+      "address": "BQBupiYphUj8L6nN615wMrvmR5FXwkKQH65dhvcUHf8A",
+      "dex": "pumpswap",
+      "name": "VAREXON / SOL",
+      "reserveUsd": 1703.4841,
+      "baseTokenAddress": "FQNz7BKQejsQR3aFyCY746Km2smesUS9DWYsU9nopump",
+      "createdAt": "2026-11-21T04:16:00Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

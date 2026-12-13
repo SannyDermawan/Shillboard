@@ -1,0 +1,46 @@
+{
+  "address": "AHDP4wVa73GQYSP6AhrC2f5eE5CfkpCyyzwLg5WQpump",
+  "kind": "token",
+  "mint": "AHDP4wVa73GQYSP6AhrC2f5eE5CfkpCyyzwLg5WQpump",
+  "meta": {
+    "address": "AHDP4wVa73GQYSP6AhrC2f5eE5CfkpCyyzwLg5WQpump",
+    "name": "OhMyGame",
+    "symbol": "OMGAI",
+    "imageUrl": "https://assets.geckoterminal.com/5wcjsexk5m90dsb3twglvfqdejbt"
+  },
+  "pools": [
+    {
+      "address": "3Wd9ZPmp2jHmHGLPTguwZQqW5wqn9oCTdYKfvKUdyW8Y",
+      "dex": "pump-fun",
+      "name": "OMGAI / SOL",
+      "reserveUsd": 6007.68598595536,
+      "baseTokenAddress": "AHDP4wVa73GQYSP6AhrC2f5eE5CfkpCyyzwLg5WQpump",
+      "createdAt": "2026-11-22T16:37:22Z"
+    },
+    {
+      "address": "F68Nu1ridRu7jueSJFV7C6zGJdR84faGcaPmjUmqMhSK",
+      "dex": "pumpswap",
+      "name": "OMGAI / SOL",
+      "reserveUsd": 1318.8428,
+      "baseTokenAddress": "AHDP4wVa73GQYSP6AhrC2f5eE5CfkpCyyzwLg5WQpump",
+      "createdAt": "2026-11-22T16:47:38Z"
+    },
+    {
+      "address": "FiFEExwuqmUJGn3m3iipHbsoJ7mLRBWS3MtyjEPvHbJQ",
+      "dex": "pump-fun",
+      "name": "OMGDOG / OMGAI",
+      "reserveUsd": 850.5086,
+      "baseTokenAddress": "2nvMiQZgZSQg8zbwZUGpV1yg55B8VMXE6PCsVzw9pump",
+      "createdAt": "2026-11-22T17:21:43Z"
+    },
+    {
+      "address": "G7ye91Ak6KqtZkw6sq5DkgiTyhMa2J9zjsAP8LSg99xk",
+      "dex": "meteora-damm-v2",
+      "name": "OMGAI / SOL",
+      "reserveUsd": 1.08710175906773,
+      "baseTokenAddress": "AHDP4wVa73GQYSP6AhrC2f5eE5CfkpCyyzwLg5WQpump",
+      "createdAt": "2026-11-22T16:50:03Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

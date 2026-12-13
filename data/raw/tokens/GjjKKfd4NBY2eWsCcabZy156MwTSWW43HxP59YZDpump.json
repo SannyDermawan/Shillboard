@@ -1,0 +1,38 @@
+{
+  "address": "GjjKKfd4NBY2eWsCcabZy156MwTSWW43HxP59YZDpump",
+  "kind": "token",
+  "mint": "GjjKKfd4NBY2eWsCcabZy156MwTSWW43HxP59YZDpump",
+  "meta": {
+    "address": "GjjKKfd4NBY2eWsCcabZy156MwTSWW43HxP59YZDpump",
+    "name": "Catpoop Coin",
+    "symbol": "CATPOOP",
+    "imageUrl": "https://assets.geckoterminal.com/0aummz49ryfowcoyokuzd73zjk6y"
+  },
+  "pools": [
+    {
+      "address": "AYzjWPga74yrpQsKqC6JurNfifWCBk3LKBCuSpAg4W2p",
+      "dex": "pumpswap",
+      "name": "CATPOOP / SOL",
+      "reserveUsd": 1464.1356,
+      "baseTokenAddress": "GjjKKfd4NBY2eWsCcabZy156MwTSWW43HxP59YZDpump",
+      "createdAt": "2026-11-20T17:25:02Z"
+    },
+    {
+      "address": "E53GgmmCk5RZwy647iUJak2D7PQG9rfskf9sxE9KMJXT",
+      "dex": "meteora-damm-v2",
+      "name": "CATPOOP / SOL",
+      "reserveUsd": 1.82676029540489,
+      "baseTokenAddress": "GjjKKfd4NBY2eWsCcabZy156MwTSWW43HxP59YZDpump",
+      "createdAt": "2026-11-20T17:28:01Z"
+    },
+    {
+      "address": "6mVx8ZzjeCyhSLxVTfK32EuSSzNNiRWCGNA5jVLufcMd",
+      "dex": "pump-fun",
+      "name": "CATPOOP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GjjKKfd4NBY2eWsCcabZy156MwTSWW43HxP59YZDpump",
+      "createdAt": "2026-11-20T17:25:02Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

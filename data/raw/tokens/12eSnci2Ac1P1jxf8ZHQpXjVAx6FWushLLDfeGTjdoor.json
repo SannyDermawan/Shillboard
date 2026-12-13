@@ -1,0 +1,30 @@
+{
+  "address": "12eSnci2Ac1P1jxf8ZHQpXjVAx6FWushLLDfeGTjdoor",
+  "kind": "token",
+  "mint": "12eSnci2Ac1P1jxf8ZHQpXjVAx6FWushLLDfeGTjdoor",
+  "meta": {
+    "address": "12eSnci2Ac1P1jxf8ZHQpXjVAx6FWushLLDfeGTjdoor",
+    "name": "receipts.bingo",
+    "symbol": "RECEIPTS",
+    "imageUrl": "https://assets.geckoterminal.com/5vmrjyx4ds6rhoj8zs1td2ay5mof"
+  },
+  "pools": [
+    {
+      "address": "GAhKx8yMFXJzgQuKUXp3WHokWdtgpwt3c9jwvEK4xWCS",
+      "dex": "meteora-damm-v2",
+      "name": "RECEIPTS / SOL",
+      "reserveUsd": 2444.8001,
+      "baseTokenAddress": "12eSnci2Ac1P1jxf8ZHQpXjVAx6FWushLLDfeGTjdoor",
+      "createdAt": "2026-11-22T23:59:31Z"
+    },
+    {
+      "address": "vqRSDdeq8ym5rKqcPkE5spxrMEXVPoccRJMXK3ZaRe1",
+      "dex": "meteora-dbc",
+      "name": "RECEIPTS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "12eSnci2Ac1P1jxf8ZHQpXjVAx6FWushLLDfeGTjdoor",
+      "createdAt": "2026-11-22T23:59:24Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

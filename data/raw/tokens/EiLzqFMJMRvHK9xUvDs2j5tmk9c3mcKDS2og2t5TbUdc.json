@@ -1,0 +1,38 @@
+{
+  "address": "EiLzqFMJMRvHK9xUvDs2j5tmk9c3mcKDS2og2t5TbUdc",
+  "kind": "token",
+  "mint": "EiLzqFMJMRvHK9xUvDs2j5tmk9c3mcKDS2og2t5TbUdc",
+  "meta": {
+    "address": "EiLzqFMJMRvHK9xUvDs2j5tmk9c3mcKDS2og2t5TbUdc",
+    "name": "Baby Doge Coin",
+    "symbol": "BabyDoge",
+    "imageUrl": "https://assets.geckoterminal.com/qpzknsqnhuo0f58v6998oh93gp35"
+  },
+  "pools": [
+    {
+      "address": "5sgtZ7yhDcPbtGhQsKDDm3Tz76jUrZ7RCrjMyZCyEN9V",
+      "dex": "meteora-damm-v2",
+      "name": "BabyDoge / SOL",
+      "reserveUsd": 0.0594,
+      "baseTokenAddress": "EiLzqFMJMRvHK9xUvDs2j5tmk9c3mcKDS2og2t5TbUdc",
+      "createdAt": "2026-11-15T07:04:51Z"
+    },
+    {
+      "address": "8DuCVv4kznSKFcJbjH3HKqsJH4NaPQL3ofxnXqucztW9",
+      "dex": "pumpswap",
+      "name": "BabyDoge / SOL",
+      "reserveUsd": 0.0072,
+      "baseTokenAddress": "EiLzqFMJMRvHK9xUvDs2j5tmk9c3mcKDS2og2t5TbUdc",
+      "createdAt": "2026-11-15T07:05:00Z"
+    },
+    {
+      "address": "ACnLVMLrKdm2H1u8CJUueXn4Xxqygtk6sNkrGfjA6a9X",
+      "dex": "meteora-dbc",
+      "name": "BabyDoge / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EiLzqFMJMRvHK9xUvDs2j5tmk9c3mcKDS2og2t5TbUdc",
+      "createdAt": "2026-11-15T07:04:51Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

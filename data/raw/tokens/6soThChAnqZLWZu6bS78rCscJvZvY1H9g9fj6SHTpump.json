@@ -1,0 +1,38 @@
+{
+  "address": "6soThChAnqZLWZu6bS78rCscJvZvY1H9g9fj6SHTpump",
+  "kind": "token",
+  "mint": "6soThChAnqZLWZu6bS78rCscJvZvY1H9g9fj6SHTpump",
+  "meta": {
+    "address": "6soThChAnqZLWZu6bS78rCscJvZvY1H9g9fj6SHTpump",
+    "name": "ca",
+    "symbol": "ca",
+    "imageUrl": "https://assets.geckoterminal.com/aab2j90ofu8yylufhqt4k27vok5s"
+  },
+  "pools": [
+    {
+      "address": "8J1RUj3a3VG4cXQuksZ41cgSSPDo2PdZyxstS395NnkR",
+      "dex": "pump-fun",
+      "name": "ca / SOL",
+      "reserveUsd": 4438.47340839035,
+      "baseTokenAddress": "6soThChAnqZLWZu6bS78rCscJvZvY1H9g9fj6SHTpump",
+      "createdAt": "2026-11-23T03:06:34Z"
+    },
+    {
+      "address": "EDjWSKuDq2n94kxvqkF7VFNC8LGBa1K4zcVToNa35zaH",
+      "dex": "pumpswap",
+      "name": "ca / SOL",
+      "reserveUsd": 1180.9939,
+      "baseTokenAddress": "6soThChAnqZLWZu6bS78rCscJvZvY1H9g9fj6SHTpump",
+      "createdAt": "2026-11-23T03:18:51Z"
+    },
+    {
+      "address": "5kkwqH8ZwLNWY5QnCtuKcW3qyFCiQWWL6QYXjbscPapd",
+      "dex": "pump-fun",
+      "name": "other ca / ca",
+      "reserveUsd": 127.4775,
+      "baseTokenAddress": "71cHKyaHN9T4mmTyDnqnEDP2mWgzu9mQFUE6Lcsfpump",
+      "createdAt": "2026-11-23T03:31:47Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

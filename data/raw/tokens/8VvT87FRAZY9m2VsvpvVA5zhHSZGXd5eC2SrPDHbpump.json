@@ -1,0 +1,38 @@
+{
+  "address": "8VvT87FRAZY9m2VsvpvVA5zhHSZGXd5eC2SrPDHbpump",
+  "kind": "token",
+  "mint": "8VvT87FRAZY9m2VsvpvVA5zhHSZGXd5eC2SrPDHbpump",
+  "meta": {
+    "address": "8VvT87FRAZY9m2VsvpvVA5zhHSZGXd5eC2SrPDHbpump",
+    "name": "Antcap",
+    "symbol": "ANTCAP",
+    "imageUrl": "https://assets.geckoterminal.com/5bx2nzy645wmhbd46desvwvmla69"
+  },
+  "pools": [
+    {
+      "address": "wWaajP6iyE628Yce8WkMEbkQYWQDAvyTNozvuVggytB",
+      "dex": "pumpswap",
+      "name": "ANTCAP / SOL",
+      "reserveUsd": 1516.7358,
+      "baseTokenAddress": "8VvT87FRAZY9m2VsvpvVA5zhHSZGXd5eC2SrPDHbpump",
+      "createdAt": "2026-11-20T03:59:50Z"
+    },
+    {
+      "address": "DySCGjYHw1PfYD5vwMeNdbeRUjrXzFg1T7pRjoUZ3sbR",
+      "dex": "meteora-damm-v2",
+      "name": "ANTCAP / SOL",
+      "reserveUsd": 0.0000036688569157834,
+      "baseTokenAddress": "8VvT87FRAZY9m2VsvpvVA5zhHSZGXd5eC2SrPDHbpump",
+      "createdAt": "2026-11-20T04:10:28Z"
+    },
+    {
+      "address": "8eDEwczF591FgHU55Uaew6aXyZP5KkXni9nEJTpVsuvE",
+      "dex": "pump-fun",
+      "name": "ANTCAP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8VvT87FRAZY9m2VsvpvVA5zhHSZGXd5eC2SrPDHbpump",
+      "createdAt": "2026-11-18T09:00:24Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

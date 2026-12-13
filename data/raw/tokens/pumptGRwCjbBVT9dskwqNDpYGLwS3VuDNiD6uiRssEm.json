@@ -1,0 +1,38 @@
+{
+  "address": "pumptGRwCjbBVT9dskwqNDpYGLwS3VuDNiD6uiRssEm",
+  "kind": "token",
+  "mint": "pumptGRwCjbBVT9dskwqNDpYGLwS3VuDNiD6uiRssEm",
+  "meta": {
+    "address": "pumptGRwCjbBVT9dskwqNDpYGLwS3VuDNiD6uiRssEm",
+    "name": "Animalcoin",
+    "symbol": "ANIMAL",
+    "imageUrl": "https://assets.geckoterminal.com/jjudutuetth2mg17izyhubuodzhq"
+  },
+  "pools": [
+    {
+      "address": "HhxdEXYz5KQQtg6itZ4cAycCiHix7unrGYxkfgreeuCS",
+      "dex": "pump-fun",
+      "name": "ANIMAL / SOL",
+      "reserveUsd": 6210.9987,
+      "baseTokenAddress": "pumptGRwCjbBVT9dskwqNDpYGLwS3VuDNiD6uiRssEm",
+      "createdAt": "2026-11-21T20:02:29Z"
+    },
+    {
+      "address": "GEbcbmpkAgaviD9ryrVrwhXVdBRcUmYnThAZvEGVeFMN",
+      "dex": "pumpswap",
+      "name": "ANIMAL / SOL",
+      "reserveUsd": 1236.3548,
+      "baseTokenAddress": "pumptGRwCjbBVT9dskwqNDpYGLwS3VuDNiD6uiRssEm",
+      "createdAt": "2026-11-21T20:03:57Z"
+    },
+    {
+      "address": "Fa6K3Yh9YChBU6ifmZwygmpQVcNLjrTnbvWMQcPJubQs",
+      "dex": "meteora-damm-v2",
+      "name": "ANIMAL / SOL",
+      "reserveUsd": 7.0544865681689e-7,
+      "baseTokenAddress": "pumptGRwCjbBVT9dskwqNDpYGLwS3VuDNiD6uiRssEm",
+      "createdAt": "2026-11-21T20:08:19Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,38 @@
+{
+  "address": "6LJANSMjh1WiFZpecpzgN9UMx6RdcGy9iQyx8nWbpump",
+  "kind": "token",
+  "mint": "6LJANSMjh1WiFZpecpzgN9UMx6RdcGy9iQyx8nWbpump",
+  "meta": {
+    "address": "6LJANSMjh1WiFZpecpzgN9UMx6RdcGy9iQyx8nWbpump",
+    "name": "GTA Bounties",
+    "symbol": "GTAB",
+    "imageUrl": "https://assets.geckoterminal.com/bkhr8os6qrf4i0wsxxcqux38mirj"
+  },
+  "pools": [
+    {
+      "address": "13EHwvC1JguXDv6zCSc4M7Z85Lb2g3hN7jAN8F8dEuZQ",
+      "dex": "pumpswap",
+      "name": "GTAB / SOL",
+      "reserveUsd": 1374.6216,
+      "baseTokenAddress": "6LJANSMjh1WiFZpecpzgN9UMx6RdcGy9iQyx8nWbpump",
+      "createdAt": "2026-11-19T00:15:44Z"
+    },
+    {
+      "address": "BkAzjbwH5uuLWBNUhVSvT2SpU4uPUDditAh78BxLpu2N",
+      "dex": "meteora-damm-v2",
+      "name": "GTAB / SOL",
+      "reserveUsd": 0.00000212075563794716,
+      "baseTokenAddress": "6LJANSMjh1WiFZpecpzgN9UMx6RdcGy9iQyx8nWbpump",
+      "createdAt": "2026-11-18T23:37:06Z"
+    },
+    {
+      "address": "5kRR2bpgzUBS8mG6VWUngWZiJxX86Z2WY7yHvMh6pHfv",
+      "dex": "pump-fun",
+      "name": "GTAB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6LJANSMjh1WiFZpecpzgN9UMx6RdcGy9iQyx8nWbpump",
+      "createdAt": "2026-11-18T23:36:51Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

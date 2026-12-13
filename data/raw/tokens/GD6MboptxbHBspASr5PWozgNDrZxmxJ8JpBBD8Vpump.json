@@ -1,0 +1,30 @@
+{
+  "address": "GD6MboptxbHBspASr5PWozgNDrZxmxJ8JpBBD8Vpump",
+  "kind": "token",
+  "mint": "GD6MboptxbHBspASr5PWozgNDrZxmxJ8JpBBD8Vpump",
+  "meta": {
+    "address": "GD6MboptxbHBspASr5PWozgNDrZxmxJ8JpBBD8Vpump",
+    "name": "UnityCoin",
+    "symbol": "UNITY",
+    "imageUrl": "https://assets.geckoterminal.com/zkeqrfwcqfsctweha377xzc2yg9c"
+  },
+  "pools": [
+    {
+      "address": "BpSyr19mq5peohvsccxpAaDEYgXuhPjJR7J1pq7anznM",
+      "dex": "pumpswap",
+      "name": "UNITY / SOL",
+      "reserveUsd": 1380.0348,
+      "baseTokenAddress": "GD6MboptxbHBspASr5PWozgNDrZxmxJ8JpBBD8Vpump",
+      "createdAt": "2026-11-16T02:06:25Z"
+    },
+    {
+      "address": "EkQ5aHhzPiyzrNx7u4urLQoTLj8S9NuMToMeSqXUTiTX",
+      "dex": "pump-fun",
+      "name": "UNITY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GD6MboptxbHBspASr5PWozgNDrZxmxJ8JpBBD8Vpump",
+      "createdAt": "2026-11-16T00:30:08Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

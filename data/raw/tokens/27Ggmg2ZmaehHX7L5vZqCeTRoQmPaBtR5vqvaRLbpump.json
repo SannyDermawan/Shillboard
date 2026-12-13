@@ -1,0 +1,38 @@
+{
+  "address": "27Ggmg2ZmaehHX7L5vZqCeTRoQmPaBtR5vqvaRLbpump",
+  "kind": "token",
+  "mint": "27Ggmg2ZmaehHX7L5vZqCeTRoQmPaBtR5vqvaRLbpump",
+  "meta": {
+    "address": "27Ggmg2ZmaehHX7L5vZqCeTRoQmPaBtR5vqvaRLbpump",
+    "name": "Lucia Caminos",
+    "symbol": "LUCIA",
+    "imageUrl": "https://assets.geckoterminal.com/9yktmo0myx36xt1pr2ut48uoufyr"
+  },
+  "pools": [
+    {
+      "address": "36fR8yjxTgcF4Zd1TBN8gQijwfbYQNUNmpN8e1PuDNrt",
+      "dex": "pumpswap",
+      "name": "LUCIA / SOL",
+      "reserveUsd": 1396.8642,
+      "baseTokenAddress": "27Ggmg2ZmaehHX7L5vZqCeTRoQmPaBtR5vqvaRLbpump",
+      "createdAt": "2026-11-17T00:39:23Z"
+    },
+    {
+      "address": "6HYJvzWPVvpEnE3Vv5HpP2UNi396quWDLbNyZhYn2hws",
+      "dex": "meteora-damm-v2",
+      "name": "LUCIA / SOL",
+      "reserveUsd": 7.22274011998423e-7,
+      "baseTokenAddress": "27Ggmg2ZmaehHX7L5vZqCeTRoQmPaBtR5vqvaRLbpump",
+      "createdAt": "2026-11-17T00:41:59Z"
+    },
+    {
+      "address": "533gLckiTEoYGAhaigQsrs6c7KV6Ub8dPMSac9zzWESU",
+      "dex": "pump-fun",
+      "name": "LUCIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "27Ggmg2ZmaehHX7L5vZqCeTRoQmPaBtR5vqvaRLbpump",
+      "createdAt": "2026-11-17T00:39:23Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

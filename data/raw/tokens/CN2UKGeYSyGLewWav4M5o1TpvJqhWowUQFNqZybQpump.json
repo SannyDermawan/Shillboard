@@ -1,0 +1,30 @@
+{
+  "address": "CN2UKGeYSyGLewWav4M5o1TpvJqhWowUQFNqZybQpump",
+  "kind": "token",
+  "mint": "CN2UKGeYSyGLewWav4M5o1TpvJqhWowUQFNqZybQpump",
+  "meta": {
+    "address": "CN2UKGeYSyGLewWav4M5o1TpvJqhWowUQFNqZybQpump",
+    "name": "Crypto Dork",
+    "symbol": "Dork",
+    "imageUrl": "https://assets.geckoterminal.com/ljevrpopbthghucyuvxqhsq9r0x5"
+  },
+  "pools": [
+    {
+      "address": "AP8tQFQbU3VF3ExFNMAas9sQ7Z54XpHHw8S915iFS18",
+      "dex": "meteora-damm-v2",
+      "name": "Dork / SOL",
+      "reserveUsd": 8.58660474072375e-7,
+      "baseTokenAddress": "CN2UKGeYSyGLewWav4M5o1TpvJqhWowUQFNqZybQpump",
+      "createdAt": "2026-11-14T13:48:55Z"
+    },
+    {
+      "address": "8cRqg5FyiGNFitQwbR4Uq7dzuujz3SNSNhE52CfVMm6h",
+      "dex": "pump-fun",
+      "name": "Dork / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CN2UKGeYSyGLewWav4M5o1TpvJqhWowUQFNqZybQpump",
+      "createdAt": "2026-11-14T13:44:15Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

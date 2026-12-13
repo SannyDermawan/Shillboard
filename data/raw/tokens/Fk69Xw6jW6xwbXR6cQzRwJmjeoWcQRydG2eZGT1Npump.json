@@ -1,0 +1,38 @@
+{
+  "address": "Fk69Xw6jW6xwbXR6cQzRwJmjeoWcQRydG2eZGT1Npump",
+  "kind": "token",
+  "mint": "Fk69Xw6jW6xwbXR6cQzRwJmjeoWcQRydG2eZGT1Npump",
+  "meta": {
+    "address": "Fk69Xw6jW6xwbXR6cQzRwJmjeoWcQRydG2eZGT1Npump",
+    "name": "DacityCoin",
+    "symbol": "DCTC",
+    "imageUrl": "https://assets.geckoterminal.com/pghj080m416nshp6zhhxxcdrtmgk"
+  },
+  "pools": [
+    {
+      "address": "EEdwr7wrn8rMMEVXmaJhfoAvSehrSEdEinh2r8DuoLGB",
+      "dex": "pumpswap",
+      "name": "DCTC / SOL",
+      "reserveUsd": 1389.4684,
+      "baseTokenAddress": "Fk69Xw6jW6xwbXR6cQzRwJmjeoWcQRydG2eZGT1Npump",
+      "createdAt": "2026-11-19T03:19:05Z"
+    },
+    {
+      "address": "Apbk1BPGnqTvGga99HKgpAoR5nAEtyq4u9WkkLgG87p",
+      "dex": "meteora-damm-v2",
+      "name": "DCTC / SOL",
+      "reserveUsd": 0.00000194624126807637,
+      "baseTokenAddress": "Fk69Xw6jW6xwbXR6cQzRwJmjeoWcQRydG2eZGT1Npump",
+      "createdAt": "2026-11-19T03:19:12Z"
+    },
+    {
+      "address": "AkR6FfbgQcwtKeaU4cd4vnGuy9rAWCV1UpvNHkSdR9cr",
+      "dex": "pump-fun",
+      "name": "DCTC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Fk69Xw6jW6xwbXR6cQzRwJmjeoWcQRydG2eZGT1Npump",
+      "createdAt": "2026-11-19T03:03:55Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

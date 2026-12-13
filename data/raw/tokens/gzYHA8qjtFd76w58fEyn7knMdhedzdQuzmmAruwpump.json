@@ -1,0 +1,54 @@
+{
+  "address": "gzYHA8qjtFd76w58fEyn7knMdhedzdQuzmmAruwpump",
+  "kind": "token",
+  "mint": "gzYHA8qjtFd76w58fEyn7knMdhedzdQuzmmAruwpump",
+  "meta": {
+    "address": "gzYHA8qjtFd76w58fEyn7knMdhedzdQuzmmAruwpump",
+    "name": "stack.paper",
+    "symbol": "STACK",
+    "imageUrl": "https://assets.geckoterminal.com/c138q68yy128cfd6wur9k7v0ri35"
+  },
+  "pools": [
+    {
+      "address": "AN8Ey6yjSH788jmfjFYBNp74STyvjtfJLNiBdbpaVdPF",
+      "dex": "pumpswap",
+      "name": "STACK / SOL",
+      "reserveUsd": 1446.7239,
+      "baseTokenAddress": "gzYHA8qjtFd76w58fEyn7knMdhedzdQuzmmAruwpump",
+      "createdAt": "2026-11-24T01:05:24Z"
+    },
+    {
+      "address": "2La5TFuPXyXDE9fMPMmXpdSATJTm3xKDK87qYygX57Wc",
+      "dex": "pump-fun",
+      "name": "STACKCAT / STACK",
+      "reserveUsd": 185.2076,
+      "baseTokenAddress": "EJiMBcGrJCFiuVbHy3ojJ193EgwAXkWHtGjpLKhupump",
+      "createdAt": "2026-11-24T01:23:17Z"
+    },
+    {
+      "address": "5F6kCxBCTMgHJfzugE9mVQYQ7MT5Br7yTaL45cm4ZtiJ",
+      "dex": "pump-fun",
+      "name": "DOLLARS / STACK",
+      "reserveUsd": 115.1359,
+      "baseTokenAddress": "CFXxoNhLnS6sFYp3pkWfScbQqQwupMkTQtffFFqNpump",
+      "createdAt": "2026-11-24T01:24:19Z"
+    },
+    {
+      "address": "AoujmirFMuAZaSxSRnaBA2Ev7aAchxuzYQNxtBSPxU2y",
+      "dex": "pump-fun",
+      "name": "STACK / STACK",
+      "reserveUsd": 43.4899,
+      "baseTokenAddress": "6HNFwYzWCTfA8XprmTB3tNcp3G4M5KEoPSjR3Lu8pump",
+      "createdAt": "2026-11-24T01:41:25Z"
+    },
+    {
+      "address": "DJVmzyfaxQJJsGc4QqzLks8QkY7hYdomMPzWbn7JPSVc",
+      "dex": "pump-fun",
+      "name": "STACK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "gzYHA8qjtFd76w58fEyn7knMdhedzdQuzmmAruwpump",
+      "createdAt": "2026-11-24T01:00:03Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,38 @@
+{
+  "address": "7XpsCaMBnWrYuKmdN4qRVYcJcnwRcNTErgMkFrtPpump",
+  "kind": "token",
+  "mint": "7XpsCaMBnWrYuKmdN4qRVYcJcnwRcNTErgMkFrtPpump",
+  "meta": {
+    "address": "7XpsCaMBnWrYuKmdN4qRVYcJcnwRcNTErgMkFrtPpump",
+    "name": "GTA Series Dog",
+    "symbol": "CHOP",
+    "imageUrl": "https://assets.geckoterminal.com/910qqtk4oj1jkgf5d3gh6acazi4b"
+  },
+  "pools": [
+    {
+      "address": "CvapRRSnJRcXiWk3zEtnXi58DpjJEEB4u4cmZtBuMnby",
+      "dex": "pumpswap",
+      "name": "CHOP / SOL",
+      "reserveUsd": 1383.7238,
+      "baseTokenAddress": "7XpsCaMBnWrYuKmdN4qRVYcJcnwRcNTErgMkFrtPpump",
+      "createdAt": "2026-11-16T21:27:15Z"
+    },
+    {
+      "address": "EojDafJzuUbeK4XoEXKd7bXiAFkiAFMreaVLgHbrTrTm",
+      "dex": "meteora-damm-v2",
+      "name": "CHOP / SOL",
+      "reserveUsd": 7.23595865500485e-7,
+      "baseTokenAddress": "7XpsCaMBnWrYuKmdN4qRVYcJcnwRcNTErgMkFrtPpump",
+      "createdAt": "2026-11-16T21:30:10Z"
+    },
+    {
+      "address": "DmrhEiatLWLHWgi5Fphbww5o5Zd6Aqwt1qtSVGJSTQ7C",
+      "dex": "pump-fun",
+      "name": "CHOP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7XpsCaMBnWrYuKmdN4qRVYcJcnwRcNTErgMkFrtPpump",
+      "createdAt": "2026-11-16T21:27:15Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

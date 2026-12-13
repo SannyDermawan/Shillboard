@@ -1,0 +1,30 @@
+{
+  "address": "HMJgQe16AWSjr2p9cixnnA6P1S1vyCLbY2wwsgsEpump",
+  "kind": "token",
+  "mint": "HMJgQe16AWSjr2p9cixnnA6P1S1vyCLbY2wwsgsEpump",
+  "meta": {
+    "address": "HMJgQe16AWSjr2p9cixnnA6P1S1vyCLbY2wwsgsEpump",
+    "name": "Claudio",
+    "symbol": "CLAUDIO",
+    "imageUrl": "https://assets.geckoterminal.com/f27pn2o68iktkyk8ce2jwmonh30g"
+  },
+  "pools": [
+    {
+      "address": "5NgbdnKB6rK6H7r3orW9nAeEQcG3p5ohYqNbkQuotgP8",
+      "dex": "pumpswap",
+      "name": "CLAUDIO / SOL",
+      "reserveUsd": 1424.844,
+      "baseTokenAddress": "HMJgQe16AWSjr2p9cixnnA6P1S1vyCLbY2wwsgsEpump",
+      "createdAt": "2026-11-23T19:54:47Z"
+    },
+    {
+      "address": "7WChb1DG4GigE6ouPczdbr2cRH8Gk1MPpqFfbZd4WJF",
+      "dex": "pump-fun",
+      "name": "CLAUDIO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HMJgQe16AWSjr2p9cixnnA6P1S1vyCLbY2wwsgsEpump",
+      "createdAt": "2026-11-23T19:54:44Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,46 @@
+{
+  "address": "6KRRYt4irf4FVJX7dCYmMfkN9BckaLntvV4ZZwkwpump",
+  "kind": "token",
+  "mint": "6KRRYt4irf4FVJX7dCYmMfkN9BckaLntvV4ZZwkwpump",
+  "meta": {
+    "address": "6KRRYt4irf4FVJX7dCYmMfkN9BckaLntvV4ZZwkwpump",
+    "name": "Jobcoin",
+    "symbol": "JOB",
+    "imageUrl": "https://assets.geckoterminal.com/2q1bdr6c1miuaoh55xj3qwwiy32s"
+  },
+  "pools": [
+    {
+      "address": "GUFVbN2Hado6oRRTqipeLXGFNjiBUHeycuLShYfij1uQ",
+      "dex": "pumpswap",
+      "name": "JOB / SOL",
+      "reserveUsd": 1211.505,
+      "baseTokenAddress": "6KRRYt4irf4FVJX7dCYmMfkN9BckaLntvV4ZZwkwpump",
+      "createdAt": "2026-11-17T10:03:15Z"
+    },
+    {
+      "address": "4D52oKmNDDkJBhiXd1DmMXf5uijHyeAuPMPQAshvUaNK",
+      "dex": "pump-fun",
+      "name": "Ansem / JOB",
+      "reserveUsd": 73.0186,
+      "baseTokenAddress": "7ZTQ7Rbxqe91ULyUU7TNFZf38jns1sM46FfDoQb2pump",
+      "createdAt": "2026-11-17T10:08:03Z"
+    },
+    {
+      "address": "HSuvhdQW2BXsztFdw4KN9j2YhE9g24V8pk5a2vzgE8Dz",
+      "dex": "meteora-damm-v2",
+      "name": "JOB / SOL",
+      "reserveUsd": 6.70834696123358e-7,
+      "baseTokenAddress": "6KRRYt4irf4FVJX7dCYmMfkN9BckaLntvV4ZZwkwpump",
+      "createdAt": "2026-11-17T10:13:33Z"
+    },
+    {
+      "address": "qrD5dY95v76Ba5qENuKAaSYAr5HvoAcoXHtMSdfMEwc",
+      "dex": "pump-fun",
+      "name": "JOB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6KRRYt4irf4FVJX7dCYmMfkN9BckaLntvV4ZZwkwpump",
+      "createdAt": "2026-11-17T09:53:57Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

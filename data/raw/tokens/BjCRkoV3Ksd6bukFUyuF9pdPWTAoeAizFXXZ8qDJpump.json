@@ -1,0 +1,46 @@
+{
+  "address": "BjCRkoV3Ksd6bukFUyuF9pdPWTAoeAizFXXZ8qDJpump",
+  "kind": "token",
+  "mint": "BjCRkoV3Ksd6bukFUyuF9pdPWTAoeAizFXXZ8qDJpump",
+  "meta": {
+    "address": "BjCRkoV3Ksd6bukFUyuF9pdPWTAoeAizFXXZ8qDJpump",
+    "name": "Innocent Cat",
+    "symbol": "小面包",
+    "imageUrl": "https://assets.geckoterminal.com/jft2m03gffq069fm12blqb7vscsi"
+  },
+  "pools": [
+    {
+      "address": "CYYKZWihiHwAsoxqogXzRFiKLh1Ni92sVkgSmXBBtntr",
+      "dex": "pump-fun",
+      "name": "小面包 / SOL",
+      "reserveUsd": 5618.85084262973,
+      "baseTokenAddress": "BjCRkoV3Ksd6bukFUyuF9pdPWTAoeAizFXXZ8qDJpump",
+      "createdAt": "2026-11-20T14:19:17Z"
+    },
+    {
+      "address": "8oh9Kk2GwTk1WyRHUyfYr3rKPySW5TvqeDYM94occEeX",
+      "dex": "pumpswap",
+      "name": "小面包 / SOL",
+      "reserveUsd": 1798.9487,
+      "baseTokenAddress": "BjCRkoV3Ksd6bukFUyuF9pdPWTAoeAizFXXZ8qDJpump",
+      "createdAt": "2026-11-20T14:48:05Z"
+    },
+    {
+      "address": "5vwiS85raks6dLjTu6mJTgPK5Nk1tyGcDuYKEPgnZ9ca",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / 小面包",
+      "reserveUsd": 13.686949083654,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-11-20T15:16:27Z"
+    },
+    {
+      "address": "BoK69FjP7fZMog7nbZdHt5xRVE3jT9CdLhBE8Lgtnuv7",
+      "dex": "meteora-damm-v2",
+      "name": "小面包 / SOL",
+      "reserveUsd": 3.93181887410016,
+      "baseTokenAddress": "BjCRkoV3Ksd6bukFUyuF9pdPWTAoeAizFXXZ8qDJpump",
+      "createdAt": "2026-11-20T14:20:55Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

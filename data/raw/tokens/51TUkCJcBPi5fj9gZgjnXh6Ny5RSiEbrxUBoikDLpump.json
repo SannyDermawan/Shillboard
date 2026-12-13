@@ -1,0 +1,54 @@
+{
+  "address": "51TUkCJcBPi5fj9gZgjnXh6Ny5RSiEbrxUBoikDLpump",
+  "kind": "token",
+  "mint": "51TUkCJcBPi5fj9gZgjnXh6Ny5RSiEbrxUBoikDLpump",
+  "meta": {
+    "address": "51TUkCJcBPi5fj9gZgjnXh6Ny5RSiEbrxUBoikDLpump",
+    "name": "ILY",
+    "symbol": "ILY",
+    "imageUrl": "https://assets.geckoterminal.com/3hw51z9gk87s0pjq6cdk4j461d0r"
+  },
+  "pools": [
+    {
+      "address": "BLBaEqnWfjtnNYgtEvHWhnJ7WtQsARwR6M8v4Vt2gxHm",
+      "dex": "pump-fun",
+      "name": "ILY / SOL",
+      "reserveUsd": 5902.49243570748,
+      "baseTokenAddress": "51TUkCJcBPi5fj9gZgjnXh6Ny5RSiEbrxUBoikDLpump",
+      "createdAt": "2026-11-21T17:54:36Z"
+    },
+    {
+      "address": "7wf1eFVWWdFnVUMdiJ2rFChE4C3qA6QVoBVDbUXvvQ9V",
+      "dex": "pumpswap",
+      "name": "ILY / SOL",
+      "reserveUsd": 1670.7947,
+      "baseTokenAddress": "51TUkCJcBPi5fj9gZgjnXh6Ny5RSiEbrxUBoikDLpump",
+      "createdAt": "2026-11-21T18:54:16Z"
+    },
+    {
+      "address": "2DUFzPz3K3vQZuZrBG681ydoDW9HUJo1mTANqpcgFZvT",
+      "dex": "pump-fun",
+      "name": "Irpd / ILY",
+      "reserveUsd": 199.7828,
+      "baseTokenAddress": "7bXK7uD8ATXx23bc8ZBv9hRhMoCF85v96xAGxLx2pump",
+      "createdAt": "2026-11-21T18:30:25Z"
+    },
+    {
+      "address": "EoLuj1yraLJ6S2Cves1oAs8txFv23MzABWaQyRDqbgkn",
+      "dex": "pump-fun",
+      "name": "WYL / ILY",
+      "reserveUsd": 89.6045,
+      "baseTokenAddress": "3E7SwUVNm9e8ESd2TNW5YJjeb38oVcFNew2LtWdGpump",
+      "createdAt": "2026-11-21T22:09:16Z"
+    },
+    {
+      "address": "GKv4ZYCZiEYpDMeEDiWoEZnBuezEh5jSRH1htrKUV2vQ",
+      "dex": "meteora-damm-v2",
+      "name": "ILY / SOL",
+      "reserveUsd": 7.08535661777977e-8,
+      "baseTokenAddress": "51TUkCJcBPi5fj9gZgjnXh6Ny5RSiEbrxUBoikDLpump",
+      "createdAt": "2026-11-21T18:28:01Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

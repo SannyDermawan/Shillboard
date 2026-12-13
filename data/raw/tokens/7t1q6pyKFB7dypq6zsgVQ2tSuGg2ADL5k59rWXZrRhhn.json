@@ -1,0 +1,46 @@
+{
+  "address": "7t1q6pyKFB7dypq6zsgVQ2tSuGg2ADL5k59rWXZrRhhn",
+  "kind": "token",
+  "mint": "7t1q6pyKFB7dypq6zsgVQ2tSuGg2ADL5k59rWXZrRhhn",
+  "meta": {
+    "address": "7t1q6pyKFB7dypq6zsgVQ2tSuGg2ADL5k59rWXZrRhhn",
+    "name": "The Memefather",
+    "symbol": "Dawkins",
+    "imageUrl": "https://assets.geckoterminal.com/jziee3gqkbt7cf73a6dunsjw0k2y"
+  },
+  "pools": [
+    {
+      "address": "E64a8pfn8SYeKLJfoAoJcQm5h1oHCNzcJrx11AMaVqeB",
+      "dex": "pumpswap",
+      "name": "Dawkins / SOL",
+      "reserveUsd": 1240.6688,
+      "baseTokenAddress": "7t1q6pyKFB7dypq6zsgVQ2tSuGg2ADL5k59rWXZrRhhn",
+      "createdAt": "2026-11-15T17:16:21Z"
+    },
+    {
+      "address": "5FxaX1sJynpegwx5ZSw5Ygd3wQXfnjcFPj5WERgA3HW5",
+      "dex": "pump-fun",
+      "name": "DOGEDAD / Dawkins",
+      "reserveUsd": 58.2703,
+      "baseTokenAddress": "BVUgRrfjsYJ1V1UyLt3CWioWk8MQecCHoZnqUHqypump",
+      "createdAt": "2026-11-15T16:50:48Z"
+    },
+    {
+      "address": "DvvBVqTUDWKMBrrKvmo6b41yBEoWDcZDSkUYMtgH6Mur",
+      "dex": "meteora-damm-v2",
+      "name": "Dawkins / SOL",
+      "reserveUsd": 2.14161301231604e-7,
+      "baseTokenAddress": "7t1q6pyKFB7dypq6zsgVQ2tSuGg2ADL5k59rWXZrRhhn",
+      "createdAt": "2026-11-15T16:47:26Z"
+    },
+    {
+      "address": "FGsbPxSguFFoLfCCcmeYmjw6hPqw6JTHfyxTj63vFZmm",
+      "dex": "pump-fun",
+      "name": "Dawkins / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7t1q6pyKFB7dypq6zsgVQ2tSuGg2ADL5k59rWXZrRhhn",
+      "createdAt": "2026-11-15T16:40:40Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

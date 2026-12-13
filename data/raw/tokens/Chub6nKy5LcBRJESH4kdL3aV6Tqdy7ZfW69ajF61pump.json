@@ -1,0 +1,38 @@
+{
+  "address": "Chub6nKy5LcBRJESH4kdL3aV6Tqdy7ZfW69ajF61pump",
+  "kind": "token",
+  "mint": "Chub6nKy5LcBRJESH4kdL3aV6Tqdy7ZfW69ajF61pump",
+  "meta": {
+    "address": "Chub6nKy5LcBRJESH4kdL3aV6Tqdy7ZfW69ajF61pump",
+    "name": "Gestalt",
+    "symbol": "Gestalt",
+    "imageUrl": "https://assets.geckoterminal.com/mqhraok9lkl7ecw3ahgkip8d7mzs"
+  },
+  "pools": [
+    {
+      "address": "FqPHx9YQW6PxD33imXVpg8MVEeM5sDLsBZfwrJGs2WK9",
+      "dex": "pumpswap",
+      "name": "Gestalt / SOL",
+      "reserveUsd": 1287.1033,
+      "baseTokenAddress": "Chub6nKy5LcBRJESH4kdL3aV6Tqdy7ZfW69ajF61pump",
+      "createdAt": "2026-11-19T17:33:34Z"
+    },
+    {
+      "address": "CisKAR5TwwMgmd5w3avDcSV2rGHDHom9d5ofSfUiJ2Kd",
+      "dex": "meteora-damm-v2",
+      "name": "Gestalt / SOL",
+      "reserveUsd": 0.00000110518766733565,
+      "baseTokenAddress": "Chub6nKy5LcBRJESH4kdL3aV6Tqdy7ZfW69ajF61pump",
+      "createdAt": "2026-11-19T17:28:40Z"
+    },
+    {
+      "address": "CAxx459tRyUPPBXcMWMdbizTK1Rca3e5ixucJaJ38Wsi",
+      "dex": "pump-fun",
+      "name": "Gestalt / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Chub6nKy5LcBRJESH4kdL3aV6Tqdy7ZfW69ajF61pump",
+      "createdAt": "2026-11-19T17:26:34Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

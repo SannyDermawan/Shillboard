@@ -1,0 +1,38 @@
+{
+  "address": "3yxsNufZSWNrvMXw8gwCJFCuUkuTDsb1a55aR7evpump",
+  "kind": "token",
+  "mint": "3yxsNufZSWNrvMXw8gwCJFCuUkuTDsb1a55aR7evpump",
+  "meta": {
+    "address": "3yxsNufZSWNrvMXw8gwCJFCuUkuTDsb1a55aR7evpump",
+    "name": "Shark Coin",
+    "symbol": "SHARK",
+    "imageUrl": "https://assets.geckoterminal.com/96aldhhnhjtd1yklbds1ftqtwpna"
+  },
+  "pools": [
+    {
+      "address": "GrfvuJbFkWkhmvfbPyfE8DPtpCJDK4pngyTrE9dznFei",
+      "dex": "pump-fun",
+      "name": "SHARK / TTWO",
+      "reserveUsd": 9104.502,
+      "baseTokenAddress": "3yxsNufZSWNrvMXw8gwCJFCuUkuTDsb1a55aR7evpump",
+      "createdAt": "2026-11-18T08:02:54Z"
+    },
+    {
+      "address": "2pyk8jsRyCtGMTkoVbvJkGtVLLpYr8eHnr5kCCEzDYzc",
+      "dex": "meteora-damm-v2",
+      "name": "SHARK / SOL",
+      "reserveUsd": 7.31296550523865e-7,
+      "baseTokenAddress": "3yxsNufZSWNrvMXw8gwCJFCuUkuTDsb1a55aR7evpump",
+      "createdAt": "2026-11-18T09:12:53Z"
+    },
+    {
+      "address": "EGrdC1F4uPUaDoJ9d7ihSskLZ1EqEdgZQRgrS9pXcts9",
+      "dex": "meteora-damm-v2",
+      "name": "SHARK / SOL",
+      "reserveUsd": 5.92813180670031e-7,
+      "baseTokenAddress": "3yxsNufZSWNrvMXw8gwCJFCuUkuTDsb1a55aR7evpump",
+      "createdAt": "2026-11-18T08:40:49Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

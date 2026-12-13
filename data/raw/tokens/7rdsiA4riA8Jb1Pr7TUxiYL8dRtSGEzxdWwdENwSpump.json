@@ -1,0 +1,38 @@
+{
+  "address": "7rdsiA4riA8Jb1Pr7TUxiYL8dRtSGEzxdWwdENwSpump",
+  "kind": "token",
+  "mint": "7rdsiA4riA8Jb1Pr7TUxiYL8dRtSGEzxdWwdENwSpump",
+  "meta": {
+    "address": "7rdsiA4riA8Jb1Pr7TUxiYL8dRtSGEzxdWwdENwSpump",
+    "name": "Riemann Hypothesis",
+    "symbol": "RH",
+    "imageUrl": "https://assets.geckoterminal.com/aipfngloz9qzn59v33vaxzgpod87"
+  },
+  "pools": [
+    {
+      "address": "XeZTpns7RLrHzabtBnHCxW59jURnrngDkia7DrWE3k5",
+      "dex": "pumpswap",
+      "name": "RH / SOL",
+      "reserveUsd": 1373.1214,
+      "baseTokenAddress": "7rdsiA4riA8Jb1Pr7TUxiYL8dRtSGEzxdWwdENwSpump",
+      "createdAt": "2026-11-20T17:22:30Z"
+    },
+    {
+      "address": "8ZKDtLjcLrJs4y6FaziuS3ZU3zXR2Z3TgHTmjaTEEdHM",
+      "dex": "meteora-damm-v2",
+      "name": "RH / SOL",
+      "reserveUsd": 1.29967351516617,
+      "baseTokenAddress": "7rdsiA4riA8Jb1Pr7TUxiYL8dRtSGEzxdWwdENwSpump",
+      "createdAt": "2026-11-20T17:23:48Z"
+    },
+    {
+      "address": "B99H7ERvw1hdCBrM6HXBNnn1VsEDPnqAFZTHQPKSPZ4n",
+      "dex": "pump-fun",
+      "name": "RH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7rdsiA4riA8Jb1Pr7TUxiYL8dRtSGEzxdWwdENwSpump",
+      "createdAt": "2026-11-20T17:22:30Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

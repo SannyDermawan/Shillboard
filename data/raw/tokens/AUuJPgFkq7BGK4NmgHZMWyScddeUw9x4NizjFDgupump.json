@@ -1,0 +1,46 @@
+{
+  "address": "AUuJPgFkq7BGK4NmgHZMWyScddeUw9x4NizjFDgupump",
+  "kind": "token",
+  "mint": "AUuJPgFkq7BGK4NmgHZMWyScddeUw9x4NizjFDgupump",
+  "meta": {
+    "address": "AUuJPgFkq7BGK4NmgHZMWyScddeUw9x4NizjFDgupump",
+    "name": "TeslaSI XV",
+    "symbol": "XV",
+    "imageUrl": "https://assets.geckoterminal.com/d6a0ag36ohreau0j6npmbh587km9"
+  },
+  "pools": [
+    {
+      "address": "FtipDpoPnG6nNSCzuphJELKLFGq7vfVSqG2SFnR95RQQ",
+      "dex": "pump-fun",
+      "name": "XV / SOL",
+      "reserveUsd": 5070.22160265779,
+      "baseTokenAddress": "AUuJPgFkq7BGK4NmgHZMWyScddeUw9x4NizjFDgupump",
+      "createdAt": "2026-11-21T11:23:44Z"
+    },
+    {
+      "address": "7NBLTGbRA8TQKvPMFjbGuSX5qA9UzjfMGVvJ2uffwFtc",
+      "dex": "pumpswap",
+      "name": "XV / SOL",
+      "reserveUsd": 1408.6632,
+      "baseTokenAddress": "AUuJPgFkq7BGK4NmgHZMWyScddeUw9x4NizjFDgupump",
+      "createdAt": "2026-11-21T11:27:46Z"
+    },
+    {
+      "address": "CM122MmkvnHvXFB99UhyjPkVPSTrzWqbLHAK3rojKKR9",
+      "dex": "orca",
+      "name": "XV / SOL",
+      "reserveUsd": 27.6211,
+      "baseTokenAddress": "AUuJPgFkq7BGK4NmgHZMWyScddeUw9x4NizjFDgupump",
+      "createdAt": "2026-11-21T12:13:14Z"
+    },
+    {
+      "address": "GkJsr5mNjgeQBMCJ6duVvF3bZdXtUTvVxfbCgCTDghFR",
+      "dex": "meteora-damm-v2",
+      "name": "XV / SOL",
+      "reserveUsd": 2.16824528754845,
+      "baseTokenAddress": "AUuJPgFkq7BGK4NmgHZMWyScddeUw9x4NizjFDgupump",
+      "createdAt": "2026-11-21T11:32:31Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,30 @@
+{
+  "address": "3WkVuS6ZF5Y3ccnMYt62YMjB4nokD7uJzUTWFCKFngxZ",
+  "kind": "token",
+  "mint": "3WkVuS6ZF5Y3ccnMYt62YMjB4nokD7uJzUTWFCKFngxZ",
+  "meta": {
+    "address": "3WkVuS6ZF5Y3ccnMYt62YMjB4nokD7uJzUTWFCKFngxZ",
+    "name": "WIFCAT",
+    "symbol": "WIFCAT",
+    "imageUrl": "https://assets.geckoterminal.com/p4c3t114pttzygzlbh7ai88vdqh0"
+  },
+  "pools": [
+    {
+      "address": "2CqJsEjr6CkqqYu2ZAW3gfd6rpzYXa55xd1FE8jZ9x2c",
+      "dex": "meteora-damm-v2",
+      "name": "WIFCAT / SOL",
+      "reserveUsd": 5.8317,
+      "baseTokenAddress": "3WkVuS6ZF5Y3ccnMYt62YMjB4nokD7uJzUTWFCKFngxZ",
+      "createdAt": "2026-11-19T01:15:42Z"
+    },
+    {
+      "address": "BXJniuG4LRpNzAdEfsNTZuZwur5bqAptbceWEGGBFz6j",
+      "dex": "meteora-dbc",
+      "name": "WIFCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3WkVuS6ZF5Y3ccnMYt62YMjB4nokD7uJzUTWFCKFngxZ",
+      "createdAt": "2026-11-19T01:04:46Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

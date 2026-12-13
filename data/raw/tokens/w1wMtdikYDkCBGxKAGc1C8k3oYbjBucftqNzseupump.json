@@ -1,0 +1,38 @@
+{
+  "address": "w1wMtdikYDkCBGxKAGc1C8k3oYbjBucftqNzseupump",
+  "kind": "token",
+  "mint": "w1wMtdikYDkCBGxKAGc1C8k3oYbjBucftqNzseupump",
+  "meta": {
+    "address": "w1wMtdikYDkCBGxKAGc1C8k3oYbjBucftqNzseupump",
+    "name": "American Sovereign Wealth Fund",
+    "symbol": "ASWF",
+    "imageUrl": "https://assets.geckoterminal.com/cyvhkmrm97zmdor0se73b3c0xr8o"
+  },
+  "pools": [
+    {
+      "address": "EtWQ7ckEpBeidm3bWNFMFKNfeS5BnneSmeHUiU4waKtJ",
+      "dex": "pumpswap",
+      "name": "ASWF / SOL",
+      "reserveUsd": 1288.0918,
+      "baseTokenAddress": "w1wMtdikYDkCBGxKAGc1C8k3oYbjBucftqNzseupump",
+      "createdAt": "2026-11-16T19:56:39Z"
+    },
+    {
+      "address": "9aqMeoaTioZ91x9qdQjtNRHp6LBdwti8iwp5kJf2Ryxz",
+      "dex": "meteora-damm-v2",
+      "name": "ASWF / SOL",
+      "reserveUsd": 1.46824285899737e-7,
+      "baseTokenAddress": "w1wMtdikYDkCBGxKAGc1C8k3oYbjBucftqNzseupump",
+      "createdAt": "2026-11-16T19:57:04Z"
+    },
+    {
+      "address": "FMsCBbkbyU1zEqPGsWHFSbrHHnLwgY6ziHgk3hHyZq1m",
+      "dex": "pump-fun",
+      "name": "ASWF / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "w1wMtdikYDkCBGxKAGc1C8k3oYbjBucftqNzseupump",
+      "createdAt": "2026-11-16T19:56:39Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,46 @@
+{
+  "address": "5FiKb4DrQwEops3TdKkWKPf9EL7q14kaQh2Md2pLpump",
+  "kind": "token",
+  "mint": "5FiKb4DrQwEops3TdKkWKPf9EL7q14kaQh2Md2pLpump",
+  "meta": {
+    "address": "5FiKb4DrQwEops3TdKkWKPf9EL7q14kaQh2Md2pLpump",
+    "name": "Fiona Coin",
+    "symbol": "FIONA",
+    "imageUrl": "https://assets.geckoterminal.com/0brwcmvjd97lhvtcarmgwfuu6mvb"
+  },
+  "pools": [
+    {
+      "address": "9ofhT7ACdSEi6P9ZneCe6mAorySKF4GUvbE3Y4KX7XY",
+      "dex": "pumpswap",
+      "name": "FIONA / SOL",
+      "reserveUsd": 1271.9231,
+      "baseTokenAddress": "5FiKb4DrQwEops3TdKkWKPf9EL7q14kaQh2Md2pLpump",
+      "createdAt": "2026-11-19T21:55:10Z"
+    },
+    {
+      "address": "FyTHwqYfedaR2jBUbBNR3RGyWP8DPDhLdpAxDLxBCD1F",
+      "dex": "pump-fun",
+      "name": "FCoin / FIONA",
+      "reserveUsd": 1072.0336,
+      "baseTokenAddress": "63rASHHx6CdxgajzMa3TLcmT1548eNmvqXA6muwmpump",
+      "createdAt": "2026-11-19T21:59:28Z"
+    },
+    {
+      "address": "AF5YycPYXZ9Zu2C5p5eznvXTXQb1PDFR6PQH9FwHGzhA",
+      "dex": "meteora-damm-v2",
+      "name": "FIONA / SOL",
+      "reserveUsd": 0.00000255753080081949,
+      "baseTokenAddress": "5FiKb4DrQwEops3TdKkWKPf9EL7q14kaQh2Md2pLpump",
+      "createdAt": "2026-11-19T21:54:14Z"
+    },
+    {
+      "address": "3Kp6W4Ey9S46H5ByuD8bxKaYnCz96YR5Fowt7EygzLJz",
+      "dex": "pump-fun",
+      "name": "FIONA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5FiKb4DrQwEops3TdKkWKPf9EL7q14kaQh2Md2pLpump",
+      "createdAt": "2026-11-19T21:52:54Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

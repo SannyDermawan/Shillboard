@@ -1,0 +1,54 @@
+{
+  "address": "BM5wUne5TCtqVn6QTwrQCZ6LAgY7pgVr7KSMzV1Gpump",
+  "kind": "token",
+  "mint": "BM5wUne5TCtqVn6QTwrQCZ6LAgY7pgVr7KSMzV1Gpump",
+  "meta": {
+    "address": "BM5wUne5TCtqVn6QTwrQCZ6LAgY7pgVr7KSMzV1Gpump",
+    "name": "Dacity Coin",
+    "symbol": "DCTC",
+    "imageUrl": "https://assets.geckoterminal.com/d88umxwavpryep430fa71wjuga29"
+  },
+  "pools": [
+    {
+      "address": "7sPU2L66MuRusm8GJY8YijW8tjCkyYc9fxHzrV6XHGvu",
+      "dex": "pumpswap",
+      "name": "DCTC / TTWO",
+      "reserveUsd": 3784.093,
+      "baseTokenAddress": "BM5wUne5TCtqVn6QTwrQCZ6LAgY7pgVr7KSMzV1Gpump",
+      "createdAt": "2026-11-19T01:38:11Z"
+    },
+    {
+      "address": "9Nm4ekCViBXcjhVnhRpWR1PqEJQ9AeM7wQ1yBhufnCu2",
+      "dex": "meteora",
+      "name": "DCTC / SOL",
+      "reserveUsd": 127.7786,
+      "baseTokenAddress": "BM5wUne5TCtqVn6QTwrQCZ6LAgY7pgVr7KSMzV1Gpump",
+      "createdAt": "2026-11-19T02:14:04Z"
+    },
+    {
+      "address": "66NnokLBRFSLijKBcRP8U21cFvUkAEuB3PoPa2pgbJom",
+      "dex": "pump-fun",
+      "name": "gta VI / DCTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3xT7DrZkCWhkb3EwLxznGJFzDfnVwjTPRqwgP9YWpump",
+      "createdAt": "2026-11-19T02:17:41Z"
+    },
+    {
+      "address": "9sdcFHoVhjxtnjTusx7GHV6LpEsjWJr7HPUPuFKbkCVX",
+      "dex": "pump-fun",
+      "name": "DCTC / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BM5wUne5TCtqVn6QTwrQCZ6LAgY7pgVr7KSMzV1Gpump",
+      "createdAt": "2026-10-18T06:58:46Z"
+    },
+    {
+      "address": "6fnTXokgkmaL4ByRJZfB7LkePUxMWKGbhV2541PeKTcW",
+      "dex": "pump-fun",
+      "name": "Lucia / DCTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BBtPEU2MR42LgFEZr7QGpUmme5TjbM9TDi12Ra6pump",
+      "createdAt": "2026-11-19T01:43:32Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

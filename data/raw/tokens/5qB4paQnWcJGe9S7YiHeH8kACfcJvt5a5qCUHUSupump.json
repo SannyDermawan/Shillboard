@@ -1,0 +1,38 @@
+{
+  "address": "5qB4paQnWcJGe9S7YiHeH8kACfcJvt5a5qCUHUSupump",
+  "kind": "token",
+  "mint": "5qB4paQnWcJGe9S7YiHeH8kACfcJvt5a5qCUHUSupump",
+  "meta": {
+    "address": "5qB4paQnWcJGe9S7YiHeH8kACfcJvt5a5qCUHUSupump",
+    "name": "PEPE THE SURVIVOR",
+    "symbol": "PEPESURVIV",
+    "imageUrl": "https://assets.geckoterminal.com/gxz2j9naig98xcujuoqstqi5xdns"
+  },
+  "pools": [
+    {
+      "address": "6U6bUzfvqmqSDHBfnzzWkHNUKkKKw8XQmvygyhEoWyHU",
+      "dex": "pumpswap",
+      "name": "PEPESURVIV / SOL",
+      "reserveUsd": 1520.2233,
+      "baseTokenAddress": "5qB4paQnWcJGe9S7YiHeH8kACfcJvt5a5qCUHUSupump",
+      "createdAt": "2026-11-20T00:56:22Z"
+    },
+    {
+      "address": "7hzu67m54R2Bxz5dbpyskDdVxB7vmQPrfAZBMv66taMs",
+      "dex": "meteora-damm-v2",
+      "name": "PEPESURVIV / SOL",
+      "reserveUsd": 6.48174974303831e-7,
+      "baseTokenAddress": "5qB4paQnWcJGe9S7YiHeH8kACfcJvt5a5qCUHUSupump",
+      "createdAt": "2026-11-20T00:58:29Z"
+    },
+    {
+      "address": "ExW4VfhBKZyXzA9iTkAVaVLHS1vcFHUT63tQGAR81d53",
+      "dex": "pump-fun",
+      "name": "PEPESURVIV / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5qB4paQnWcJGe9S7YiHeH8kACfcJvt5a5qCUHUSupump",
+      "createdAt": "2026-11-20T00:56:11Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,46 @@
+{
+  "address": "FUJVh9hP8wCXC8grL5sy5KN1x5Mucxm8fvk1TSWkpump",
+  "kind": "token",
+  "mint": "FUJVh9hP8wCXC8grL5sy5KN1x5Mucxm8fvk1TSWkpump",
+  "meta": {
+    "address": "FUJVh9hP8wCXC8grL5sy5KN1x5Mucxm8fvk1TSWkpump",
+    "name": "The Last Hodler",
+    "symbol": "HODLER",
+    "imageUrl": "https://assets.geckoterminal.com/50jjqw8u1fht8h79ho4h5vc1mski"
+  },
+  "pools": [
+    {
+      "address": "HuXqnUyGghJWjeqF6CxXH27XfAJL4YGNQySExiz7pcjJ",
+      "dex": "pumpswap",
+      "name": "HODLER / SOL",
+      "reserveUsd": 1631.4215,
+      "baseTokenAddress": "FUJVh9hP8wCXC8grL5sy5KN1x5Mucxm8fvk1TSWkpump",
+      "createdAt": "2026-11-14T20:51:15Z"
+    },
+    {
+      "address": "JA2DM9eCw29frDQTRYMJ5xLcCjW3KMDV56wAGKJpGwwW",
+      "dex": "pump-fun",
+      "name": "HOLD / HODLER",
+      "reserveUsd": 331.9837,
+      "baseTokenAddress": "48pcUS5gVYPGPpsZ5ZEHFwXJzYE3C5uLRxcs1TWzpump",
+      "createdAt": "2026-11-14T20:48:40Z"
+    },
+    {
+      "address": "CWvG4LbBpZbU5nJnvJahgs4o7g3tzFCWpZzi8QPUxiwD",
+      "dex": "meteora-damm-v2",
+      "name": "HODLER / SOL",
+      "reserveUsd": 2.81096490140801e-7,
+      "baseTokenAddress": "FUJVh9hP8wCXC8grL5sy5KN1x5Mucxm8fvk1TSWkpump",
+      "createdAt": "2026-11-14T20:53:14Z"
+    },
+    {
+      "address": "HfvugX56Ni7kcLdN9PFFncL12VbqboS1hB9PEaeSYCHp",
+      "dex": "pump-fun",
+      "name": "HODLER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FUJVh9hP8wCXC8grL5sy5KN1x5Mucxm8fvk1TSWkpump",
+      "createdAt": "2026-11-14T20:44:28Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

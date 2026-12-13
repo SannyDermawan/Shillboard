@@ -1,0 +1,30 @@
+{
+  "address": "97WxZS9MeABFKGqhMpsV8GwoeZFx7BoGdmZCCDUhpump",
+  "kind": "token",
+  "mint": "97WxZS9MeABFKGqhMpsV8GwoeZFx7BoGdmZCCDUhpump",
+  "meta": {
+    "address": "97WxZS9MeABFKGqhMpsV8GwoeZFx7BoGdmZCCDUhpump",
+    "name": "Mandy",
+    "symbol": "Mandy",
+    "imageUrl": "https://assets.geckoterminal.com/xma90vjafiojs24s446ruw5hn0lk"
+  },
+  "pools": [
+    {
+      "address": "HKpLKemGMqCTwbUMKNaJQT7mVuDpTdYcnkS1sqbdPGwi",
+      "dex": "pump-fun",
+      "name": "Mandy / SOL",
+      "reserveUsd": 5832.75228221537,
+      "baseTokenAddress": "97WxZS9MeABFKGqhMpsV8GwoeZFx7BoGdmZCCDUhpump",
+      "createdAt": "2026-11-22T21:26:37Z"
+    },
+    {
+      "address": "5HjFr7RwUzwMKXpmHx8oiY1ykCxYoApsZsFxUPpoNt1g",
+      "dex": "pumpswap",
+      "name": "Mandy / SOL",
+      "reserveUsd": 1575.9163,
+      "baseTokenAddress": "97WxZS9MeABFKGqhMpsV8GwoeZFx7BoGdmZCCDUhpump",
+      "createdAt": "2026-11-22T22:04:27Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

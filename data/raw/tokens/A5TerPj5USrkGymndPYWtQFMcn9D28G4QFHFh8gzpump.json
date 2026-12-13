@@ -1,0 +1,30 @@
+{
+  "address": "A5TerPj5USrkGymndPYWtQFMcn9D28G4QFHFh8gzpump",
+  "kind": "token",
+  "mint": "A5TerPj5USrkGymndPYWtQFMcn9D28G4QFHFh8gzpump",
+  "meta": {
+    "address": "A5TerPj5USrkGymndPYWtQFMcn9D28G4QFHFh8gzpump",
+    "name": "Adin Ross Coin",
+    "symbol": "ADIN",
+    "imageUrl": "https://assets.geckoterminal.com/it6c5euom5zdmlht4xfq0jypxudt"
+  },
+  "pools": [
+    {
+      "address": "3kuSR3D7VXsBbBJrY8Yd6nS3XdLX9v3jHwwjJy5DX4pu",
+      "dex": "pumpswap",
+      "name": "ADIN / SOL",
+      "reserveUsd": 6003.1552,
+      "baseTokenAddress": "A5TerPj5USrkGymndPYWtQFMcn9D28G4QFHFh8gzpump",
+      "createdAt": "2026-11-17T05:00:34Z"
+    },
+    {
+      "address": "FAAHsD7xzDnsHFcUmzbL6FibofET3a9BnPeBhih7yb8c",
+      "dex": "pump-fun",
+      "name": "ADIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "A5TerPj5USrkGymndPYWtQFMcn9D28G4QFHFh8gzpump",
+      "createdAt": "2026-11-17T05:00:33Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

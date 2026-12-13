@@ -1,0 +1,38 @@
+{
+  "address": "D3PSUeS11AQNgpfX8GRFdXfVzZwmNanPX9MdGKyHpump",
+  "kind": "token",
+  "mint": "D3PSUeS11AQNgpfX8GRFdXfVzZwmNanPX9MdGKyHpump",
+  "meta": {
+    "address": "D3PSUeS11AQNgpfX8GRFdXfVzZwmNanPX9MdGKyHpump",
+    "name": "Waha",
+    "symbol": "WAHA",
+    "imageUrl": "https://assets.geckoterminal.com/ve9yrbymzc2x322iej5beu1d00h1"
+  },
+  "pools": [
+    {
+      "address": "7nGdxQAu2CkkRXdWg2QF3ucN1cnwVxL2MVgMkUhd1MQQ",
+      "dex": "pump-fun",
+      "name": "WAHA / SOL",
+      "reserveUsd": 5943.0465,
+      "baseTokenAddress": "D3PSUeS11AQNgpfX8GRFdXfVzZwmNanPX9MdGKyHpump",
+      "createdAt": "2026-11-27T02:18:54Z"
+    },
+    {
+      "address": "EYd3r9PXRAB8zV8mAM98kobcgM2i41vGYt2Cu8Mp54Rk",
+      "dex": "pumpswap",
+      "name": "WAHA / SOL",
+      "reserveUsd": 2855.8911,
+      "baseTokenAddress": "D3PSUeS11AQNgpfX8GRFdXfVzZwmNanPX9MdGKyHpump",
+      "createdAt": "2026-11-27T02:29:51Z"
+    },
+    {
+      "address": "2gomU2HoJaL1MbAeKsXAT6ArC3P541Ap8ZVfMXFCEM8E",
+      "dex": "meteora-damm-v2",
+      "name": "WAHA / SOL",
+      "reserveUsd": 0.00000117345897897021,
+      "baseTokenAddress": "D3PSUeS11AQNgpfX8GRFdXfVzZwmNanPX9MdGKyHpump",
+      "createdAt": "2026-11-27T02:30:51Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,30 @@
+{
+  "address": "CSmSeS8XkxXTVa47LHtY9Mx1FSSwqw94tjqy4te3pump",
+  "kind": "token",
+  "mint": "CSmSeS8XkxXTVa47LHtY9Mx1FSSwqw94tjqy4te3pump",
+  "meta": {
+    "address": "CSmSeS8XkxXTVa47LHtY9Mx1FSSwqw94tjqy4te3pump",
+    "name": "GTAVI Mascot",
+    "symbol": "GM",
+    "imageUrl": "https://assets.geckoterminal.com/emvfkmvoo1kd8oxk5h4jn2s0nf6e"
+  },
+  "pools": [
+    {
+      "address": "9DStvzqxJKCZ2beujpkfi39P5VK8bwVyPbFk6dHr7EEk",
+      "dex": "pumpswap",
+      "name": "GM / SOL",
+      "reserveUsd": 1468.6048,
+      "baseTokenAddress": "CSmSeS8XkxXTVa47LHtY9Mx1FSSwqw94tjqy4te3pump",
+      "createdAt": "2026-11-17T18:22:52Z"
+    },
+    {
+      "address": "9HNcEAXcMWsBbGR13mR27Tu4zghGzKx6LyqP4muawmLX",
+      "dex": "pump-fun",
+      "name": "GM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CSmSeS8XkxXTVa47LHtY9Mx1FSSwqw94tjqy4te3pump",
+      "createdAt": "2026-11-17T18:22:52Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

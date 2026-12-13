@@ -1,0 +1,38 @@
+{
+  "address": "pv6YchERZkZwXLXvg5Myo4MWesW9jZyfXTzZ37Xpump",
+  "kind": "token",
+  "mint": "pv6YchERZkZwXLXvg5Myo4MWesW9jZyfXTzZ37Xpump",
+  "meta": {
+    "address": "pv6YchERZkZwXLXvg5Myo4MWesW9jZyfXTzZ37Xpump",
+    "name": "Fiona the Giraffe",
+    "symbol": "FIONA",
+    "imageUrl": "https://assets.geckoterminal.com/06r1o1l2zytulgrlmn98okbkf15w"
+  },
+  "pools": [
+    {
+      "address": "C6gZPwHXU6JQxCYmzxmLwrwWeAgm1osbQ6gVWMJVHb3b",
+      "dex": "pump-fun",
+      "name": "FIONA / SOL",
+      "reserveUsd": 6127.26677383304,
+      "baseTokenAddress": "pv6YchERZkZwXLXvg5Myo4MWesW9jZyfXTzZ37Xpump",
+      "createdAt": "2026-11-20T09:34:32Z"
+    },
+    {
+      "address": "2cqv7Xk6hMEjdtzXV92cy6ks497tA5gxSpH1wdAYtFh2",
+      "dex": "pumpswap",
+      "name": "FIONA / SOL",
+      "reserveUsd": 1434.2882,
+      "baseTokenAddress": "pv6YchERZkZwXLXvg5Myo4MWesW9jZyfXTzZ37Xpump",
+      "createdAt": "2026-11-20T09:56:37Z"
+    },
+    {
+      "address": "8ApFafisqN6UDq1a6S8Jo8P4SYw6UkbwhLjehPMssKCC",
+      "dex": "pump-fun",
+      "name": "GIRA / FIONA",
+      "reserveUsd": 31.2944,
+      "baseTokenAddress": "8vjRmgrzKHJTZZEjTJ9tDEQy18nfDzNWrpAriR6mpump",
+      "createdAt": "2026-11-20T10:01:41Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

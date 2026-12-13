@@ -1,0 +1,38 @@
+{
+  "address": "B1oGtkaVAVZkdtWV7SXrHnFkcWC1Kd45sYpy6RYTpump",
+  "kind": "token",
+  "mint": "B1oGtkaVAVZkdtWV7SXrHnFkcWC1Kd45sYpy6RYTpump",
+  "meta": {
+    "address": "B1oGtkaVAVZkdtWV7SXrHnFkcWC1Kd45sYpy6RYTpump",
+    "name": "Graudia",
+    "symbol": "GRAUDIA",
+    "imageUrl": "https://assets.geckoterminal.com/jlamx28r1xxkolelg9erh23prxec"
+  },
+  "pools": [
+    {
+      "address": "BVLQ2J9mWiEEfcV6e9m6PcaHdtFNHr3JEZbH4NYvaoow",
+      "dex": "pumpswap",
+      "name": "GRAUDIA / SOL",
+      "reserveUsd": 1499.5928,
+      "baseTokenAddress": "B1oGtkaVAVZkdtWV7SXrHnFkcWC1Kd45sYpy6RYTpump",
+      "createdAt": "2026-11-22T00:48:08Z"
+    },
+    {
+      "address": "GKMcwf7RNzqfaWUTddhi9BJrLU2yJhYoiH4Cm9VbUfY6",
+      "dex": "meteora-damm-v2",
+      "name": "GRAUDIA / SOL",
+      "reserveUsd": 7.14766151878706e-8,
+      "baseTokenAddress": "B1oGtkaVAVZkdtWV7SXrHnFkcWC1Kd45sYpy6RYTpump",
+      "createdAt": "2026-11-22T00:54:54Z"
+    },
+    {
+      "address": "7oo2oLKxZDeun4m9sXAqHK8CoDv7zBGRbwQYbyaK4RKk",
+      "dex": "pump-fun",
+      "name": "GRAUDIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B1oGtkaVAVZkdtWV7SXrHnFkcWC1Kd45sYpy6RYTpump",
+      "createdAt": "2026-11-22T00:48:08Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

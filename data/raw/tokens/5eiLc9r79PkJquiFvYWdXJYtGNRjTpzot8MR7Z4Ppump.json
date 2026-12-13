@@ -1,0 +1,38 @@
+{
+  "address": "5eiLc9r79PkJquiFvYWdXJYtGNRjTpzot8MR7Z4Ppump",
+  "kind": "token",
+  "mint": "5eiLc9r79PkJquiFvYWdXJYtGNRjTpzot8MR7Z4Ppump",
+  "meta": {
+    "address": "5eiLc9r79PkJquiFvYWdXJYtGNRjTpzot8MR7Z4Ppump",
+    "name": "Official Wojak",
+    "symbol": "Wojak",
+    "imageUrl": "https://assets.geckoterminal.com/nsjuj9sh9p6tquseo9szd75f2fj3"
+  },
+  "pools": [
+    {
+      "address": "8dcvrGFRLoh57Nc8mo9K8DzjAiidkj3uNNKBpyMs9Fa8",
+      "dex": "pump-fun",
+      "name": "Wojak / SOL",
+      "reserveUsd": 5931.78543470059,
+      "baseTokenAddress": "5eiLc9r79PkJquiFvYWdXJYtGNRjTpzot8MR7Z4Ppump",
+      "createdAt": "2026-11-22T21:28:29Z"
+    },
+    {
+      "address": "5uYwk3bwWVD3QPTFeXzpAoAgUT62d5gtCdMKyhm94cZq",
+      "dex": "pumpswap",
+      "name": "Wojak / SOL",
+      "reserveUsd": 1628.376,
+      "baseTokenAddress": "5eiLc9r79PkJquiFvYWdXJYtGNRjTpzot8MR7Z4Ppump",
+      "createdAt": "2026-11-22T21:33:24Z"
+    },
+    {
+      "address": "9vpXMGyWXEfjK5TJBBbDtBFSYTXvA8ghgsXeEkx8Scve",
+      "dex": "meteora-damm-v2",
+      "name": "Wojak / SOL",
+      "reserveUsd": 9.14266106545449e-7,
+      "baseTokenAddress": "5eiLc9r79PkJquiFvYWdXJYtGNRjTpzot8MR7Z4Ppump",
+      "createdAt": "2026-11-22T21:38:51Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

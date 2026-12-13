@@ -1,0 +1,38 @@
+{
+  "address": "DJcHva2UJnRUPxzVfczcYyqxRtpwDTPcok6irtNmpump",
+  "kind": "token",
+  "mint": "DJcHva2UJnRUPxzVfczcYyqxRtpwDTPcok6irtNmpump",
+  "meta": {
+    "address": "DJcHva2UJnRUPxzVfczcYyqxRtpwDTPcok6irtNmpump",
+    "name": "SINGULARITY",
+    "symbol": "SINGULARTY",
+    "imageUrl": "https://assets.geckoterminal.com/8lc7v992johuhyptzr9q92pwc9jv"
+  },
+  "pools": [
+    {
+      "address": "FqNfStRLYVMwNtjsbwob5Whm42hSqn62SSUH8vogPf8C",
+      "dex": "pump-fun",
+      "name": "SINGULARTY / SOL",
+      "reserveUsd": 5862.9243,
+      "baseTokenAddress": "DJcHva2UJnRUPxzVfczcYyqxRtpwDTPcok6irtNmpump",
+      "createdAt": "2026-11-22T17:59:08Z"
+    },
+    {
+      "address": "BdCFwyfpEPcM2LizTPjjqwuJ35Y55NQ7rLtZXzZY7QGk",
+      "dex": "pumpswap",
+      "name": "SINGULARTY / SOL",
+      "reserveUsd": 1609.1951,
+      "baseTokenAddress": "DJcHva2UJnRUPxzVfczcYyqxRtpwDTPcok6irtNmpump",
+      "createdAt": "2026-11-22T18:47:58Z"
+    },
+    {
+      "address": "4K3XM8Ko4jDAKJv7B333gZnBwACEB7ynhq8KMfPZ9JEt",
+      "dex": "pump-fun",
+      "name": "Cleo / SINGULARTY",
+      "reserveUsd": 152.942,
+      "baseTokenAddress": "HNtdGZz9bp7wFBPshJakxTFDJrrfwTo1WtC2Ys8jpump",
+      "createdAt": "2026-11-22T19:30:22Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,30 @@
+{
+  "address": "Do19B14zpQW1QNXwbHc7rBcAA7kCorzTazSgrapZpump",
+  "kind": "token",
+  "mint": "Do19B14zpQW1QNXwbHc7rBcAA7kCorzTazSgrapZpump",
+  "meta": {
+    "address": "Do19B14zpQW1QNXwbHc7rBcAA7kCorzTazSgrapZpump",
+    "name": "Alice &amp; Bob",
+    "symbol": "QCAT",
+    "imageUrl": "https://assets.geckoterminal.com/atehswmbqjflvjue1wzmb0h3407n"
+  },
+  "pools": [
+    {
+      "address": "577WPcVMc8PG7gvS4jnCtJ2t89kDKHb9nUrwqQSaYz6L",
+      "dex": "pumpswap",
+      "name": "QCAT / SOL",
+      "reserveUsd": 4911.8651,
+      "baseTokenAddress": "Do19B14zpQW1QNXwbHc7rBcAA7kCorzTazSgrapZpump",
+      "createdAt": "2026-12-13T09:55:22Z"
+    },
+    {
+      "address": "EM2Ry9pUgyC6NezPPL4VLvvPLiZRgkmbLssNCjzkKAMG",
+      "dex": "pump-fun",
+      "name": "QCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Do19B14zpQW1QNXwbHc7rBcAA7kCorzTazSgrapZpump",
+      "createdAt": "2026-12-13T08:51:50Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

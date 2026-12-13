@@ -1,0 +1,54 @@
+{
+  "address": "55nekP6aFn5yhh32wMwdWwcpDC1g6FV5BpBBnrLKpump",
+  "kind": "token",
+  "mint": "55nekP6aFn5yhh32wMwdWwcpDC1g6FV5BpBBnrLKpump",
+  "meta": {
+    "address": "55nekP6aFn5yhh32wMwdWwcpDC1g6FV5BpBBnrLKpump",
+    "name": "tanooki Mario",
+    "symbol": "tanooki",
+    "imageUrl": "https://assets.geckoterminal.com/pcc9cjkonv5k9dbsmpotwrdyeuxq"
+  },
+  "pools": [
+    {
+      "address": "5AtiULMr6q8CaErRxvhw8K9QawJ2FvUZhSXmGmdEtf6",
+      "dex": "pumpswap",
+      "name": "tanooki / GMEx",
+      "reserveUsd": 2362.2581,
+      "baseTokenAddress": "55nekP6aFn5yhh32wMwdWwcpDC1g6FV5BpBBnrLKpump",
+      "createdAt": "2026-11-19T16:32:33Z"
+    },
+    {
+      "address": "9rCuZqHM4jwZHeXzHsFSxFqKbqqXUNYgf9muuUY9UddW",
+      "dex": "meteora-damm-v2",
+      "name": "tanooki / SOL",
+      "reserveUsd": 2.2828,
+      "baseTokenAddress": "55nekP6aFn5yhh32wMwdWwcpDC1g6FV5BpBBnrLKpump",
+      "createdAt": "2026-11-19T16:34:37Z"
+    },
+    {
+      "address": "AxGxBBnF67JAJdBpuGpWG3P8azVAweUXNebfsHwSK3qS",
+      "dex": "meteora-damm-v2",
+      "name": "tanooki / USDC",
+      "reserveUsd": 0.0000120122888380477,
+      "baseTokenAddress": "55nekP6aFn5yhh32wMwdWwcpDC1g6FV5BpBBnrLKpump",
+      "createdAt": "2026-11-19T16:35:32Z"
+    },
+    {
+      "address": "Ccb6U5Bc2A2AJ6ako91L8XT68P1pmhSg849QJ9UdS83d",
+      "dex": "meteora-damm-v2",
+      "name": "tanooki / SOL",
+      "reserveUsd": 0.00000206127622,
+      "baseTokenAddress": "55nekP6aFn5yhh32wMwdWwcpDC1g6FV5BpBBnrLKpump",
+      "createdAt": "2026-11-19T16:32:51Z"
+    },
+    {
+      "address": "F8eNamhKUEbwAtaJQf9cdMWRJjarNvxa8Dc84UdXAVQZ",
+      "dex": "pump-fun",
+      "name": "tanooki / GMEx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "55nekP6aFn5yhh32wMwdWwcpDC1g6FV5BpBBnrLKpump",
+      "createdAt": "2026-11-19T16:31:21Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

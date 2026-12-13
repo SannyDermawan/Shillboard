@@ -1,0 +1,30 @@
+{
+  "address": "BJNZSYEioiDD8UdKzngC8mtCXCZtkevLLYptpnSWpump",
+  "kind": "token",
+  "mint": "BJNZSYEioiDD8UdKzngC8mtCXCZtkevLLYptpnSWpump",
+  "meta": {
+    "address": "BJNZSYEioiDD8UdKzngC8mtCXCZtkevLLYptpnSWpump",
+    "name": "Munchkin",
+    "symbol": "MUNCHKIN",
+    "imageUrl": "https://assets.geckoterminal.com/8ypkrq0hb16fjd3p9cbhixsupel0"
+  },
+  "pools": [
+    {
+      "address": "81pcEbRoLbDz68FU3vWtki9rXiqzAGpBq4aP5TTPCfvv",
+      "dex": "pumpswap",
+      "name": "MUNCHKIN / SOL",
+      "reserveUsd": 1296.2858,
+      "baseTokenAddress": "BJNZSYEioiDD8UdKzngC8mtCXCZtkevLLYptpnSWpump",
+      "createdAt": "2026-11-17T22:30:18Z"
+    },
+    {
+      "address": "AArwCdV2AjMQvFh1xCiT38fDaNfjRV1i75t7D77LKkhC",
+      "dex": "pump-fun",
+      "name": "MUNCHKIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BJNZSYEioiDD8UdKzngC8mtCXCZtkevLLYptpnSWpump",
+      "createdAt": "2026-11-17T22:29:59Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

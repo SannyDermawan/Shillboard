@@ -1,0 +1,30 @@
+{
+  "address": "5irSGydtwmNTzZxwbptrJmxt22rPXJdTe5XY9yBypump",
+  "kind": "token",
+  "mint": "5irSGydtwmNTzZxwbptrJmxt22rPXJdTe5XY9yBypump",
+  "meta": {
+    "address": "5irSGydtwmNTzZxwbptrJmxt22rPXJdTe5XY9yBypump",
+    "name": "フクベエ",
+    "symbol": "Fukube",
+    "imageUrl": "https://assets.geckoterminal.com/v4q4z5j43rzefqndxfcfcv0cgjsx"
+  },
+  "pools": [
+    {
+      "address": "GBzD7gX8VFnUbEuyMTAeuWeKTHYnGAhBNVJWLcq9DmdQ",
+      "dex": "pumpswap",
+      "name": "Fukube / SOL",
+      "reserveUsd": 1596.6296,
+      "baseTokenAddress": "5irSGydtwmNTzZxwbptrJmxt22rPXJdTe5XY9yBypump",
+      "createdAt": "2026-11-23T23:33:25Z"
+    },
+    {
+      "address": "6znTCBsz6kNMajmMfjzK2reywSoPvURQdhACfA4i65dm",
+      "dex": "pump-fun",
+      "name": "Fukube / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5irSGydtwmNTzZxwbptrJmxt22rPXJdTe5XY9yBypump",
+      "createdAt": "2026-11-23T23:29:51Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

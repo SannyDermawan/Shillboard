@@ -1,0 +1,30 @@
+{
+  "address": "6VQ7wgwSrtZ7qBPtgJebtDFaUtTt6MMjuazqjjYpump",
+  "kind": "token",
+  "mint": "6VQ7wgwSrtZ7qBPtgJebtDFaUtTt6MMjuazqjjYpump",
+  "meta": {
+    "address": "6VQ7wgwSrtZ7qBPtgJebtDFaUtTt6MMjuazqjjYpump",
+    "name": "lens",
+    "symbol": "lens",
+    "imageUrl": "https://assets.geckoterminal.com/eunwg7rnskahfsq19yzr7zdu0wrq"
+  },
+  "pools": [
+    {
+      "address": "6Kq7U8uYQBr3YB9SHQNFCHFeNiPKtUD9uPQxEPH2XFRe",
+      "dex": "pump-fun",
+      "name": "lens / SOL",
+      "reserveUsd": 5459.52705999175,
+      "baseTokenAddress": "6VQ7wgwSrtZ7qBPtgJebtDFaUtTt6MMjuazqjjYpump",
+      "createdAt": "2026-11-21T23:10:11Z"
+    },
+    {
+      "address": "4RDa3SwkKH67Uwo3cozoHPzSEF62ipcEk57Pdt6HQc4e",
+      "dex": "pumpswap",
+      "name": "lens / SOL",
+      "reserveUsd": 1504.3924,
+      "baseTokenAddress": "6VQ7wgwSrtZ7qBPtgJebtDFaUtTt6MMjuazqjjYpump",
+      "createdAt": "2026-11-21T23:11:29Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

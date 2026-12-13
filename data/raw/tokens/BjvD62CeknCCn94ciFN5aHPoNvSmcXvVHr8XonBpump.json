@@ -1,0 +1,38 @@
+{
+  "address": "BjvD62CeknCCn94ciFN5aHPoNvSmcXvVHr8XonBpump",
+  "kind": "token",
+  "mint": "BjvD62CeknCCn94ciFN5aHPoNvSmcXvVHr8XonBpump",
+  "meta": {
+    "address": "BjvD62CeknCCn94ciFN5aHPoNvSmcXvVHr8XonBpump",
+    "name": "CLAWDIA",
+    "symbol": "CLAWDIA",
+    "imageUrl": "https://assets.geckoterminal.com/ymc0cebxp51omu66cyw7ddxr3fzp"
+  },
+  "pools": [
+    {
+      "address": "Fs8i5GSrFEi2tVMEW3xn8Xdn1TbDfLJqF9vZzEi1GnoU",
+      "dex": "pumpswap",
+      "name": "CLAWDIA / SOL",
+      "reserveUsd": 1399.5562,
+      "baseTokenAddress": "BjvD62CeknCCn94ciFN5aHPoNvSmcXvVHr8XonBpump",
+      "createdAt": "2026-11-21T20:39:13Z"
+    },
+    {
+      "address": "BzEJzPPgjSXZF33kRJ8kkvNdqtaw9Y4KR3wb1ihF98Zk",
+      "dex": "meteora-damm-v2",
+      "name": "CLAWDIA / SOL",
+      "reserveUsd": 0.599716201485007,
+      "baseTokenAddress": "BjvD62CeknCCn94ciFN5aHPoNvSmcXvVHr8XonBpump",
+      "createdAt": "2026-11-21T20:41:10Z"
+    },
+    {
+      "address": "Mpb1ReHJTJRRU7sVBkPtnNwxZMSp8RkP7HCa6HkSj71",
+      "dex": "pump-fun",
+      "name": "CLAWDIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BjvD62CeknCCn94ciFN5aHPoNvSmcXvVHr8XonBpump",
+      "createdAt": "2026-11-21T20:39:13Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

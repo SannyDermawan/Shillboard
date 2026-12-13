@@ -1,0 +1,30 @@
+{
+  "address": "4xLL3cQYb75J8R616dLw6Cq7HPsm8Jtq7BLszpMWpump",
+  "kind": "token",
+  "mint": "4xLL3cQYb75J8R616dLw6Cq7HPsm8Jtq7BLszpMWpump",
+  "meta": {
+    "address": "4xLL3cQYb75J8R616dLw6Cq7HPsm8Jtq7BLszpMWpump",
+    "name": "The Skunk Ape",
+    "symbol": "SkunkApe",
+    "imageUrl": "https://assets.geckoterminal.com/3g8bg9di22bhuk4d97n0w81olrg1"
+  },
+  "pools": [
+    {
+      "address": "B6zZ7q6t3dPko23uVPHd9gYXBhNjVXkZ43AfhGCsKCo8",
+      "dex": "meteora-damm-v2",
+      "name": "SkunkApe / SOL",
+      "reserveUsd": 7.36309258067774e-8,
+      "baseTokenAddress": "4xLL3cQYb75J8R616dLw6Cq7HPsm8Jtq7BLszpMWpump",
+      "createdAt": "2026-11-18T17:19:55Z"
+    },
+    {
+      "address": "7YjMKaVSdTXZAeQdXmxN19fqyUYdM83ccCPtkvxXPKZg",
+      "dex": "pump-fun",
+      "name": "SkunkApe / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4xLL3cQYb75J8R616dLw6Cq7HPsm8Jtq7BLszpMWpump",
+      "createdAt": "2026-11-18T16:32:55Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

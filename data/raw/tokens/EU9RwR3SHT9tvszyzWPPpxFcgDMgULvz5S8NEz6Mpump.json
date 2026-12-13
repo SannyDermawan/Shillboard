@@ -1,0 +1,62 @@
+{
+  "address": "EU9RwR3SHT9tvszyzWPPpxFcgDMgULvz5S8NEz6Mpump",
+  "kind": "token",
+  "mint": "EU9RwR3SHT9tvszyzWPPpxFcgDMgULvz5S8NEz6Mpump",
+  "meta": {
+    "address": "EU9RwR3SHT9tvszyzWPPpxFcgDMgULvz5S8NEz6Mpump",
+    "name": "LSD FIH",
+    "symbol": "FIH",
+    "imageUrl": "https://assets.geckoterminal.com/c7s1q4aqhfssfkb8a12mu4l7kjm9"
+  },
+  "pools": [
+    {
+      "address": "B3d61SQCPoUDzUgrdaopwtUYrKLWnyHEX9ECn7UR2w8A",
+      "dex": "pumpswap",
+      "name": "FIH / SOL",
+      "reserveUsd": 1339.6813,
+      "baseTokenAddress": "EU9RwR3SHT9tvszyzWPPpxFcgDMgULvz5S8NEz6Mpump",
+      "createdAt": "2026-11-21T15:22:43Z"
+    },
+    {
+      "address": "BJWVazjFaXb4UB3dxLaVLEHDVU5ERtKjHaD3bwWo745k",
+      "dex": "pump-fun",
+      "name": "TF / FIH",
+      "reserveUsd": 731.8723,
+      "baseTokenAddress": "8LMomGQM1XvbfrrPmbkYems2QnzXoZLJpfAPRyAPpump",
+      "createdAt": "2026-11-21T16:46:42Z"
+    },
+    {
+      "address": "GcHnhmVpCTiUqy9i9s19B4BPxxd1sS52Z9zaVM9cYYEo",
+      "dex": "pump-fun",
+      "name": "SNIPE / FIH",
+      "reserveUsd": 722.1977,
+      "baseTokenAddress": "ptVGuNiXywfQcPuxQXPKwtMo7Snt8typzDjPaTYpump",
+      "createdAt": "2026-11-21T15:52:38Z"
+    },
+    {
+      "address": "4vewL7xaEuLdbHhi9udNP8DgXCXtuyK7uyyjXCqeqdR7",
+      "dex": "pump-fun",
+      "name": "fihshing / FIH",
+      "reserveUsd": 530.0109,
+      "baseTokenAddress": "84p1e2GgDb8mhiWjchCUqWnBiPxBDGRUtpKV3r5spump",
+      "createdAt": "2026-11-21T15:27:21Z"
+    },
+    {
+      "address": "DWjNmmH7jnD39fc3DFfRCWMdnvgxmuqFkLaBxfcn4woy",
+      "dex": "meteora-damm-v2",
+      "name": "FIH / SOL",
+      "reserveUsd": 2.94812610526923,
+      "baseTokenAddress": "EU9RwR3SHT9tvszyzWPPpxFcgDMgULvz5S8NEz6Mpump",
+      "createdAt": "2026-11-21T15:16:44Z"
+    },
+    {
+      "address": "2YDe1PWY5MdnhTYetzo4fTL3jhaQemqc6f2dsck2ruUa",
+      "dex": "pump-fun",
+      "name": "FIH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EU9RwR3SHT9tvszyzWPPpxFcgDMgULvz5S8NEz6Mpump",
+      "createdAt": "2026-11-21T15:13:11Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

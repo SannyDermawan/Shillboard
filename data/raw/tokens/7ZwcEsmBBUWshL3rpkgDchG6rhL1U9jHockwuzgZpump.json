@@ -1,0 +1,38 @@
+{
+  "address": "7ZwcEsmBBUWshL3rpkgDchG6rhL1U9jHockwuzgZpump",
+  "kind": "token",
+  "mint": "7ZwcEsmBBUWshL3rpkgDchG6rhL1U9jHockwuzgZpump",
+  "meta": {
+    "address": "7ZwcEsmBBUWshL3rpkgDchG6rhL1U9jHockwuzgZpump",
+    "name": "Vice Datitty",
+    "symbol": "DATITTY",
+    "imageUrl": "https://assets.geckoterminal.com/g7cqgnetcarfhte56oaqjriukrz9"
+  },
+  "pools": [
+    {
+      "address": "G2uX4gouXxpCMgUJ5LoFaHTsY9JJwEhYmdatttABpsix",
+      "dex": "pumpswap",
+      "name": "DATITTY / SOL",
+      "reserveUsd": 1194.5527,
+      "baseTokenAddress": "7ZwcEsmBBUWshL3rpkgDchG6rhL1U9jHockwuzgZpump",
+      "createdAt": "2026-11-19T21:51:11Z"
+    },
+    {
+      "address": "FY7nCyZCi1xGDzE3vj5FyAbu9QtdhJcEftvJdSCJHBfz",
+      "dex": "meteora-damm-v2",
+      "name": "DATITTY / SOL",
+      "reserveUsd": 0.00000226531309535461,
+      "baseTokenAddress": "7ZwcEsmBBUWshL3rpkgDchG6rhL1U9jHockwuzgZpump",
+      "createdAt": "2026-11-19T21:56:39Z"
+    },
+    {
+      "address": "3nc18kaPDckTbAeoHSgVSehQLZDUcEYE63z8RfzrH15m",
+      "dex": "pump-fun",
+      "name": "DATITTY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7ZwcEsmBBUWshL3rpkgDchG6rhL1U9jHockwuzgZpump",
+      "createdAt": "2026-11-19T21:51:11Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,30 @@
+{
+  "address": "5vbzq7NwZ5fEHANiCQ2hFY79KsQT5GEjqJL1VKWFpump",
+  "kind": "token",
+  "mint": "5vbzq7NwZ5fEHANiCQ2hFY79KsQT5GEjqJL1VKWFpump",
+  "meta": {
+    "address": "5vbzq7NwZ5fEHANiCQ2hFY79KsQT5GEjqJL1VKWFpump",
+    "name": "GrandPump",
+    "symbol": "GrandPump",
+    "imageUrl": "https://assets.geckoterminal.com/pxwqjqquksg1f03pfhf3agxyoj7c"
+  },
+  "pools": [
+    {
+      "address": "3aSHjsHyUfgqeSwoh5dy2g21uvNUQjdnPTMezwQ9osPT",
+      "dex": "pumpswap",
+      "name": "GrandPump / SOL",
+      "reserveUsd": 1577.0699,
+      "baseTokenAddress": "5vbzq7NwZ5fEHANiCQ2hFY79KsQT5GEjqJL1VKWFpump",
+      "createdAt": "2026-11-18T12:24:31Z"
+    },
+    {
+      "address": "81Pa6Rt4HAhLnT2mAK6uKHWGfQXJUZob3CPtdLbFN3xM",
+      "dex": "pump-fun",
+      "name": "GrandPump / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5vbzq7NwZ5fEHANiCQ2hFY79KsQT5GEjqJL1VKWFpump",
+      "createdAt": "2026-11-18T12:23:06Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

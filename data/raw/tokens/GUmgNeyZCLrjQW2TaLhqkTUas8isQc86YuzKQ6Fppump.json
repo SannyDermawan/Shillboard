@@ -1,0 +1,30 @@
+{
+  "address": "GUmgNeyZCLrjQW2TaLhqkTUas8isQc86YuzKQ6Fppump",
+  "kind": "token",
+  "mint": "GUmgNeyZCLrjQW2TaLhqkTUas8isQc86YuzKQ6Fppump",
+  "meta": {
+    "address": "GUmgNeyZCLrjQW2TaLhqkTUas8isQc86YuzKQ6Fppump",
+    "name": "Audacity Inu",
+    "symbol": "AI",
+    "imageUrl": "https://assets.geckoterminal.com/gimcvgjl7328lxq4cw84may00rw2"
+  },
+  "pools": [
+    {
+      "address": "3U7oR3ktb4j5Gh91ryn8F4MekJnBURLY7TSteAxYRRk3",
+      "dex": "pumpswap",
+      "name": "AI / SOL",
+      "reserveUsd": 1514.8459,
+      "baseTokenAddress": "GUmgNeyZCLrjQW2TaLhqkTUas8isQc86YuzKQ6Fppump",
+      "createdAt": "2026-11-18T18:05:24Z"
+    },
+    {
+      "address": "A47pwUGNzNKfES4Nz1Xno2WFRdJeA2SiRrLa9GgyogdS",
+      "dex": "pump-fun",
+      "name": "AI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GUmgNeyZCLrjQW2TaLhqkTUas8isQc86YuzKQ6Fppump",
+      "createdAt": "2026-11-18T18:05:24Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

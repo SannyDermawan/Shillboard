@@ -1,0 +1,38 @@
+{
+  "address": "Cv4q9qcHapnz3XFm1KrHkXWmbYNKvbwKQsPaJPMt6FNF",
+  "kind": "token",
+  "mint": "Cv4q9qcHapnz3XFm1KrHkXWmbYNKvbwKQsPaJPMt6FNF",
+  "meta": {
+    "address": "Cv4q9qcHapnz3XFm1KrHkXWmbYNKvbwKQsPaJPMt6FNF",
+    "name": "Fundador",
+    "symbol": "FUNDADOR",
+    "imageUrl": "https://assets.geckoterminal.com/hmt5e29uaboesmu24gf013mbmphu"
+  },
+  "pools": [
+    {
+      "address": "E8CejXKD36ChNtC8vbQ9KHYjvN3BxL317KtZhHJz13Aw",
+      "dex": "meteora-damm-v2",
+      "name": "FUNDADOR / SOL",
+      "reserveUsd": 4.362,
+      "baseTokenAddress": "Cv4q9qcHapnz3XFm1KrHkXWmbYNKvbwKQsPaJPMt6FNF",
+      "createdAt": "2026-11-18T18:29:58Z"
+    },
+    {
+      "address": "7PNrkqeiZsXLbQoZYVqRMWENqQJyRArNKW5uHwSdhkY6",
+      "dex": "meteora",
+      "name": "FUNDADOR / SOL",
+      "reserveUsd": 2.5075,
+      "baseTokenAddress": "Cv4q9qcHapnz3XFm1KrHkXWmbYNKvbwKQsPaJPMt6FNF",
+      "createdAt": "2026-11-18T18:33:19Z"
+    },
+    {
+      "address": "3GLfLRCUwNRG9xK5XVRYYFL72JfcP1Z51YR3FoyZ8Ddk",
+      "dex": "pump-fun",
+      "name": "FUNDADOR / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Cv4q9qcHapnz3XFm1KrHkXWmbYNKvbwKQsPaJPMt6FNF",
+      "createdAt": "2026-11-18T16:03:58Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

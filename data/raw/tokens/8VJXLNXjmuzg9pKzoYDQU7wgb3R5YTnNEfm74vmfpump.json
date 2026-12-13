@@ -1,0 +1,30 @@
+{
+  "address": "8VJXLNXjmuzg9pKzoYDQU7wgb3R5YTnNEfm74vmfpump",
+  "kind": "token",
+  "mint": "8VJXLNXjmuzg9pKzoYDQU7wgb3R5YTnNEfm74vmfpump",
+  "meta": {
+    "address": "8VJXLNXjmuzg9pKzoYDQU7wgb3R5YTnNEfm74vmfpump",
+    "name": "Mustache Cat",
+    "symbol": "MUSTACHE",
+    "imageUrl": "https://assets.geckoterminal.com/g7iyouha4tyx11x4ekxorktxzd84"
+  },
+  "pools": [
+    {
+      "address": "67oFhGRT7GZsbAVqGhbc9D1ovPSiiicdbFHKceqfuytR",
+      "dex": "pumpswap",
+      "name": "MUSTACHE / SOL",
+      "reserveUsd": 1673.7362,
+      "baseTokenAddress": "8VJXLNXjmuzg9pKzoYDQU7wgb3R5YTnNEfm74vmfpump",
+      "createdAt": "2026-11-18T05:24:50Z"
+    },
+    {
+      "address": "H2f7j3BmywJw86JA651mERnpLZo6NXSggkGYiaogo7Fd",
+      "dex": "pump-fun",
+      "name": "MUSTACHE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8VJXLNXjmuzg9pKzoYDQU7wgb3R5YTnNEfm74vmfpump",
+      "createdAt": "2026-11-18T05:24:11Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

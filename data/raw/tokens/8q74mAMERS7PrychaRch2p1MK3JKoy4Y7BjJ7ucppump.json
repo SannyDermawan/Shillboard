@@ -1,0 +1,30 @@
+{
+  "address": "8q74mAMERS7PrychaRch2p1MK3JKoy4Y7BjJ7ucppump",
+  "kind": "token",
+  "mint": "8q74mAMERS7PrychaRch2p1MK3JKoy4Y7BjJ7ucppump",
+  "meta": {
+    "address": "8q74mAMERS7PrychaRch2p1MK3JKoy4Y7BjJ7ucppump",
+    "name": "Vice Discord",
+    "symbol": "VICEDORD",
+    "imageUrl": "https://assets.geckoterminal.com/5cs7bfntwbjvebadpr92ba6s5g71"
+  },
+  "pools": [
+    {
+      "address": "3fGuEFjPcoBpNBCkUZmsDjspifKbF9f9GMqkQ8BXH55V",
+      "dex": "pumpswap",
+      "name": "VICEDORD / SOL",
+      "reserveUsd": 1343.7629,
+      "baseTokenAddress": "8q74mAMERS7PrychaRch2p1MK3JKoy4Y7BjJ7ucppump",
+      "createdAt": "2026-11-16T19:23:52Z"
+    },
+    {
+      "address": "AVQDzbBVxvemEELmrWg5f6ErrgfU2PkQQT5DRjsQAXSM",
+      "dex": "pump-fun",
+      "name": "VICEDORD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8q74mAMERS7PrychaRch2p1MK3JKoy4Y7BjJ7ucppump",
+      "createdAt": "2026-11-16T19:23:52Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

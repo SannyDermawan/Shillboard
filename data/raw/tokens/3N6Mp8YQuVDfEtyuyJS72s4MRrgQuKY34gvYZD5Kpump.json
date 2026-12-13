@@ -1,0 +1,38 @@
+{
+  "address": "3N6Mp8YQuVDfEtyuyJS72s4MRrgQuKY34gvYZD5Kpump",
+  "kind": "token",
+  "mint": "3N6Mp8YQuVDfEtyuyJS72s4MRrgQuKY34gvYZD5Kpump",
+  "meta": {
+    "address": "3N6Mp8YQuVDfEtyuyJS72s4MRrgQuKY34gvYZD5Kpump",
+    "name": "PushCoin",
+    "symbol": "PushCoin",
+    "imageUrl": "https://assets.geckoterminal.com/6tafo2rczlonbopi0cj2wzjo3g33"
+  },
+  "pools": [
+    {
+      "address": "GZ6zUqpbwrCdFbL9asPyaHdmYk3fNpv1aM719rYLMYZF",
+      "dex": "pumpswap",
+      "name": "PushCoin / SOL",
+      "reserveUsd": 1518.4896,
+      "baseTokenAddress": "3N6Mp8YQuVDfEtyuyJS72s4MRrgQuKY34gvYZD5Kpump",
+      "createdAt": "2026-11-22T01:55:13Z"
+    },
+    {
+      "address": "GKDdLCBbcNEAReiDgEJWhMXA8JUPYqWNWHs3PYdc64kG",
+      "dex": "meteora-damm-v2",
+      "name": "PushCoin / SOL",
+      "reserveUsd": 3.97020095923092e-7,
+      "baseTokenAddress": "3N6Mp8YQuVDfEtyuyJS72s4MRrgQuKY34gvYZD5Kpump",
+      "createdAt": "2026-11-22T01:58:05Z"
+    },
+    {
+      "address": "AUDaLPQKvYEDfcH5RW6ESM9zGjz3wQWMRqTGCieXYFFD",
+      "dex": "pump-fun",
+      "name": "PushCoin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3N6Mp8YQuVDfEtyuyJS72s4MRrgQuKY34gvYZD5Kpump",
+      "createdAt": "2026-11-22T01:55:13Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

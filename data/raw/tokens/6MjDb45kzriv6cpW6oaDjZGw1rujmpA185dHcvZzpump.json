@@ -1,0 +1,30 @@
+{
+  "address": "6MjDb45kzriv6cpW6oaDjZGw1rujmpA185dHcvZzpump",
+  "kind": "token",
+  "mint": "6MjDb45kzriv6cpW6oaDjZGw1rujmpA185dHcvZzpump",
+  "meta": {
+    "address": "6MjDb45kzriv6cpW6oaDjZGw1rujmpA185dHcvZzpump",
+    "name": "Gecko Mascot",
+    "symbol": "Rex",
+    "imageUrl": "https://assets.geckoterminal.com/j86gpofz3ipje8e7fda6w6rxksa5"
+  },
+  "pools": [
+    {
+      "address": "59hiLL7Vz8QZdNvDpoYsE6FSrUWKzcp8chLJ3EcTeh3L",
+      "dex": "pumpswap",
+      "name": "Rex / SOL",
+      "reserveUsd": 1290.3737,
+      "baseTokenAddress": "6MjDb45kzriv6cpW6oaDjZGw1rujmpA185dHcvZzpump",
+      "createdAt": "2026-11-17T18:09:01Z"
+    },
+    {
+      "address": "CPVzW5W8GZwMdBpGHxARqoR5iAu1Yg2pk76kanuAWV5B",
+      "dex": "pump-fun",
+      "name": "Rex / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6MjDb45kzriv6cpW6oaDjZGw1rujmpA185dHcvZzpump",
+      "createdAt": "2026-11-17T18:09:01Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

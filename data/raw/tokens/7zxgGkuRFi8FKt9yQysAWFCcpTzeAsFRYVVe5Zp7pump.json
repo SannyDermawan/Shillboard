@@ -1,0 +1,30 @@
+{
+  "address": "7zxgGkuRFi8FKt9yQysAWFCcpTzeAsFRYVVe5Zp7pump",
+  "kind": "token",
+  "mint": "7zxgGkuRFi8FKt9yQysAWFCcpTzeAsFRYVVe5Zp7pump",
+  "meta": {
+    "address": "7zxgGkuRFi8FKt9yQysAWFCcpTzeAsFRYVVe5Zp7pump",
+    "name": "Bagged Goldfish",
+    "symbol": "Goldfish",
+    "imageUrl": "https://assets.geckoterminal.com/wjcmajr8bazbdg8flbfg9qu5wmhz"
+  },
+  "pools": [
+    {
+      "address": "8Q9ky2MjKQ4VYfGwfPgVTSdBXSKLz2Wm6CVZndetWtcc",
+      "dex": "pump-fun",
+      "name": "Goldfish / SOL",
+      "reserveUsd": 1575.4738,
+      "baseTokenAddress": "7zxgGkuRFi8FKt9yQysAWFCcpTzeAsFRYVVe5Zp7pump",
+      "createdAt": "2026-11-22T18:12:15Z"
+    },
+    {
+      "address": "33gdAELHvw9PHWVU64AUVCFhBHo2t3zinrphTYyhbGYK",
+      "dex": "meteora-damm-v2",
+      "name": "Goldfish / SOL",
+      "reserveUsd": 4.20322351270433e-7,
+      "baseTokenAddress": "7zxgGkuRFi8FKt9yQysAWFCcpTzeAsFRYVVe5Zp7pump",
+      "createdAt": "2026-11-22T18:14:46Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

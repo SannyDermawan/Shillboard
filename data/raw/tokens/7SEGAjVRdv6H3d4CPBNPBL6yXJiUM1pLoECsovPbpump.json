@@ -1,0 +1,30 @@
+{
+  "address": "7SEGAjVRdv6H3d4CPBNPBL6yXJiUM1pLoECsovPbpump",
+  "kind": "token",
+  "mint": "7SEGAjVRdv6H3d4CPBNPBL6yXJiUM1pLoECsovPbpump",
+  "meta": {
+    "address": "7SEGAjVRdv6H3d4CPBNPBL6yXJiUM1pLoECsovPbpump",
+    "name": "GTA Playstation 5",
+    "symbol": "PS5",
+    "imageUrl": "https://assets.geckoterminal.com/044o2vudcbqi4k0g126pzs018xgw"
+  },
+  "pools": [
+    {
+      "address": "48qVvkBY4onPHJ6Ekkhxhzz1dNsv6JHKkFxwtz9gSuAB",
+      "dex": "pumpswap",
+      "name": "PS5 / SOL",
+      "reserveUsd": 1321.5949,
+      "baseTokenAddress": "7SEGAjVRdv6H3d4CPBNPBL6yXJiUM1pLoECsovPbpump",
+      "createdAt": "2026-11-17T21:50:09Z"
+    },
+    {
+      "address": "Br7m2NCNcS6QGgHP6FwkG6KNEA71rpq7fQ57g8UnQbWr",
+      "dex": "pump-fun",
+      "name": "PS5 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7SEGAjVRdv6H3d4CPBNPBL6yXJiUM1pLoECsovPbpump",
+      "createdAt": "2026-11-17T21:50:09Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

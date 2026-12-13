@@ -1,0 +1,38 @@
+{
+  "address": "CC6NEsE5FjeVmRN9kcKgosuezi2ccnqc1LqC8z5Xpump",
+  "kind": "token",
+  "mint": "CC6NEsE5FjeVmRN9kcKgosuezi2ccnqc1LqC8z5Xpump",
+  "meta": {
+    "address": "CC6NEsE5FjeVmRN9kcKgosuezi2ccnqc1LqC8z5Xpump",
+    "name": "Last Ride of GTA Fans",
+    "symbol": "LastRide",
+    "imageUrl": "https://assets.geckoterminal.com/esjcvfczeuci33rlqhdjkg79nz1k"
+  },
+  "pools": [
+    {
+      "address": "7VcKMEYB719rvZ8nq2xyLoZK4eGTSQ6xb5wupY2EkYsa",
+      "dex": "pumpswap",
+      "name": "LastRide / SOL",
+      "reserveUsd": 1421.9431,
+      "baseTokenAddress": "CC6NEsE5FjeVmRN9kcKgosuezi2ccnqc1LqC8z5Xpump",
+      "createdAt": "2026-11-18T17:04:25Z"
+    },
+    {
+      "address": "4mpZZrjZU72zvVysSF2fJFUNv8mHd1QsAje5oCmZmFug",
+      "dex": "meteora-damm-v2",
+      "name": "LastRide / SOL",
+      "reserveUsd": 5.13049006392137e-7,
+      "baseTokenAddress": "CC6NEsE5FjeVmRN9kcKgosuezi2ccnqc1LqC8z5Xpump",
+      "createdAt": "2026-11-18T17:05:29Z"
+    },
+    {
+      "address": "9MqmaRr8bPYhvUrcHWiBybjc9mw9Jzch87xZfq8YSi9m",
+      "dex": "pump-fun",
+      "name": "LastRide / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CC6NEsE5FjeVmRN9kcKgosuezi2ccnqc1LqC8z5Xpump",
+      "createdAt": "2026-11-18T17:04:25Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,30 @@
+{
+  "address": "6wiaCq8oQiupFfeDU4ouAuYnCKXCch581HAmpvrxpump",
+  "kind": "token",
+  "mint": "6wiaCq8oQiupFfeDU4ouAuYnCKXCch581HAmpvrxpump",
+  "meta": {
+    "address": "6wiaCq8oQiupFfeDU4ouAuYnCKXCch581HAmpvrxpump",
+    "name": "GTA Vice Inu",
+    "symbol": "GTAVI",
+    "imageUrl": "https://assets.geckoterminal.com/n3mzr2nz3i656zihwdapyxsu7vfq"
+  },
+  "pools": [
+    {
+      "address": "2YP3Bw83YQHdnd9H2TqX77ZW6zVFqUjta9CHbBsvRJAJ",
+      "dex": "pumpswap",
+      "name": "GTAVI / SOL",
+      "reserveUsd": 1410.0093,
+      "baseTokenAddress": "6wiaCq8oQiupFfeDU4ouAuYnCKXCch581HAmpvrxpump",
+      "createdAt": "2026-11-18T00:10:10Z"
+    },
+    {
+      "address": "5rsmJzSbeqYrddAcK8TMpFuCyyGTQc4G7n9ZvYhxs9Fg",
+      "dex": "pump-fun",
+      "name": "GTAVI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6wiaCq8oQiupFfeDU4ouAuYnCKXCch581HAmpvrxpump",
+      "createdAt": "2026-11-18T00:10:10Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

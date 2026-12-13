@@ -1,0 +1,38 @@
+{
+  "address": "3Ag5XsdWbPZrrcdfcsQqfHPv2syhZWpNx8CDaDcWpump",
+  "kind": "token",
+  "mint": "3Ag5XsdWbPZrrcdfcsQqfHPv2syhZWpNx8CDaDcWpump",
+  "meta": {
+    "address": "3Ag5XsdWbPZrrcdfcsQqfHPv2syhZWpNx8CDaDcWpump",
+    "name": "Vice Inu",
+    "symbol": "VI",
+    "imageUrl": "https://assets.geckoterminal.com/zmgwfwoou0dz214wg1fzjnrjzjlf"
+  },
+  "pools": [
+    {
+      "address": "CaaEvscKaSiXFn14afnZHZSigYavDSSn4BFxasHbt1gn",
+      "dex": "pumpswap",
+      "name": "VI / SOL",
+      "reserveUsd": 1415.5126,
+      "baseTokenAddress": "3Ag5XsdWbPZrrcdfcsQqfHPv2syhZWpNx8CDaDcWpump",
+      "createdAt": "2026-11-16T20:21:30Z"
+    },
+    {
+      "address": "9mFNauGRiH81gUQXQiT7weNV6ppJxkhAyd7ueSfxXiih",
+      "dex": "meteora-damm-v2",
+      "name": "VI / SOL",
+      "reserveUsd": 5.06521534580242e-7,
+      "baseTokenAddress": "3Ag5XsdWbPZrrcdfcsQqfHPv2syhZWpNx8CDaDcWpump",
+      "createdAt": "2026-11-16T20:24:23Z"
+    },
+    {
+      "address": "4iosLfsA2t7W7HdcxweGFwXhV2HkzMLUi1jEXXmTKxkU",
+      "dex": "pump-fun",
+      "name": "VI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3Ag5XsdWbPZrrcdfcsQqfHPv2syhZWpNx8CDaDcWpump",
+      "createdAt": "2026-11-16T20:21:30Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

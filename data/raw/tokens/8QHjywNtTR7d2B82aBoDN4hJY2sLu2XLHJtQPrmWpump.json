@@ -1,0 +1,38 @@
+{
+  "address": "8QHjywNtTR7d2B82aBoDN4hJY2sLu2XLHJtQPrmWpump",
+  "kind": "token",
+  "mint": "8QHjywNtTR7d2B82aBoDN4hJY2sLu2XLHJtQPrmWpump",
+  "meta": {
+    "address": "8QHjywNtTR7d2B82aBoDN4hJY2sLu2XLHJtQPrmWpump",
+    "name": "green flame",
+    "symbol": "GREEN",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "B2yoS91hNHYnofiM67383jh8ZRotBCaT6aiDsocBh65A",
+      "dex": "pumpswap",
+      "name": "GREEN / SOL",
+      "reserveUsd": 1528.0248,
+      "baseTokenAddress": "8QHjywNtTR7d2B82aBoDN4hJY2sLu2XLHJtQPrmWpump",
+      "createdAt": "2026-11-14T16:58:46Z"
+    },
+    {
+      "address": "6g2hCrHkuWuvpVUNGdzrtrg52bFoxYs5Z46yQ7znajPx",
+      "dex": "meteora-damm-v2",
+      "name": "GREEN / SOL",
+      "reserveUsd": 2.17757602114496e-7,
+      "baseTokenAddress": "8QHjywNtTR7d2B82aBoDN4hJY2sLu2XLHJtQPrmWpump",
+      "createdAt": "2026-11-14T17:03:56Z"
+    },
+    {
+      "address": "2muAWSDsRQR64AVKbbC513M62DJkEnKqwmqm7LTUJk2j",
+      "dex": "pump-fun",
+      "name": "GREEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8QHjywNtTR7d2B82aBoDN4hJY2sLu2XLHJtQPrmWpump",
+      "createdAt": "2026-11-14T16:57:29Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

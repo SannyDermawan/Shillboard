@@ -1,0 +1,38 @@
+{
+  "address": "7BXL3eTs8DzS5VEQTcZcCAFQpsTTf3in87CwA3CKpump",
+  "kind": "token",
+  "mint": "7BXL3eTs8DzS5VEQTcZcCAFQpsTTf3in87CwA3CKpump",
+  "meta": {
+    "address": "7BXL3eTs8DzS5VEQTcZcCAFQpsTTf3in87CwA3CKpump",
+    "name": "LULU",
+    "symbol": "LULU",
+    "imageUrl": "https://assets.geckoterminal.com/6a4spl682soixi0hn8707b8zq38e"
+  },
+  "pools": [
+    {
+      "address": "BS1QAzFdHgvw97xbEq69311tPQ7McgW3YDxeRGDnB4wC",
+      "dex": "pumpswap",
+      "name": "LULU / SOL",
+      "reserveUsd": 2051.7172,
+      "baseTokenAddress": "7BXL3eTs8DzS5VEQTcZcCAFQpsTTf3in87CwA3CKpump",
+      "createdAt": "2026-11-16T22:57:27Z"
+    },
+    {
+      "address": "BtWLNXSVmN6mqSoxWt5EYpYBHk81M36ZKJTu2m2DdhCC",
+      "dex": "meteora-damm-v2",
+      "name": "LULU / SOL",
+      "reserveUsd": 5.04598953924139e-7,
+      "baseTokenAddress": "7BXL3eTs8DzS5VEQTcZcCAFQpsTTf3in87CwA3CKpump",
+      "createdAt": "2026-11-16T22:57:27Z"
+    },
+    {
+      "address": "ExCwdA74VYSNVGF5TMNGgMdWywWGbN6kBPAd8h1K25n1",
+      "dex": "pump-fun",
+      "name": "LULU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7BXL3eTs8DzS5VEQTcZcCAFQpsTTf3in87CwA3CKpump",
+      "createdAt": "2026-11-16T22:56:26Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

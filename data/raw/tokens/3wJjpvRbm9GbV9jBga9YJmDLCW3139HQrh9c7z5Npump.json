@@ -1,0 +1,30 @@
+{
+  "address": "3wJjpvRbm9GbV9jBga9YJmDLCW3139HQrh9c7z5Npump",
+  "kind": "token",
+  "mint": "3wJjpvRbm9GbV9jBga9YJmDLCW3139HQrh9c7z5Npump",
+  "meta": {
+    "address": "3wJjpvRbm9GbV9jBga9YJmDLCW3139HQrh9c7z5Npump",
+    "name": "#BTS",
+    "symbol": "BTS",
+    "imageUrl": "https://assets.geckoterminal.com/m0bsj6yj5qrtbk8l8gwf1zmflvw0"
+  },
+  "pools": [
+    {
+      "address": "DuDyf7wJ1J4C2khRiZ6uSoP1LiW61ohR89SVQupKfFuK",
+      "dex": "pumpswap",
+      "name": "BTS / SOL",
+      "reserveUsd": 1587.2467,
+      "baseTokenAddress": "3wJjpvRbm9GbV9jBga9YJmDLCW3139HQrh9c7z5Npump",
+      "createdAt": "2026-11-18T15:36:14Z"
+    },
+    {
+      "address": "3UvWP54UE1ayS5c98mcvMiShrfaWb5GpYq8FQcf8EwvS",
+      "dex": "pump-fun",
+      "name": "BTS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3wJjpvRbm9GbV9jBga9YJmDLCW3139HQrh9c7z5Npump",
+      "createdAt": "2026-11-18T15:34:40Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

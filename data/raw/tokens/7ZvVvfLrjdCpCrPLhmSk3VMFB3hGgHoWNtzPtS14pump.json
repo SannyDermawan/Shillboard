@@ -1,0 +1,38 @@
+{
+  "address": "7ZvVvfLrjdCpCrPLhmSk3VMFB3hGgHoWNtzPtS14pump",
+  "kind": "token",
+  "mint": "7ZvVvfLrjdCpCrPLhmSk3VMFB3hGgHoWNtzPtS14pump",
+  "meta": {
+    "address": "7ZvVvfLrjdCpCrPLhmSk3VMFB3hGgHoWNtzPtS14pump",
+    "name": "Singularity INU",
+    "symbol": "SI",
+    "imageUrl": "https://assets.geckoterminal.com/en0re0p5rp5c9by6dwa4nrurmdr7"
+  },
+  "pools": [
+    {
+      "address": "HkPkmQWqNUkiubfs8kikwdL3Ns4K23EuZArx2B8Z9cwz",
+      "dex": "pumpswap",
+      "name": "SI / SOL",
+      "reserveUsd": 1294.2878,
+      "baseTokenAddress": "7ZvVvfLrjdCpCrPLhmSk3VMFB3hGgHoWNtzPtS14pump",
+      "createdAt": "2026-11-21T20:18:51Z"
+    },
+    {
+      "address": "GkWGduFLbW3LueXuxNmSnh4cK563TNwG3YMUedA7MkgU",
+      "dex": "meteora-damm-v2",
+      "name": "SI / SOL",
+      "reserveUsd": 0.19208463458284,
+      "baseTokenAddress": "7ZvVvfLrjdCpCrPLhmSk3VMFB3hGgHoWNtzPtS14pump",
+      "createdAt": "2026-11-21T20:20:52Z"
+    },
+    {
+      "address": "9H2LjX8Qy9Utd8XAedDn5hCPqmXnCemP3WpL8rBGEakB",
+      "dex": "pump-fun",
+      "name": "SI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7ZvVvfLrjdCpCrPLhmSk3VMFB3hGgHoWNtzPtS14pump",
+      "createdAt": "2026-11-21T20:18:51Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

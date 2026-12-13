@@ -1,0 +1,30 @@
+{
+  "address": "6NZx1nyZ5bu8haaVtp3CLybcvKQ77JJpiUou6Faypump",
+  "kind": "token",
+  "mint": "6NZx1nyZ5bu8haaVtp3CLybcvKQ77JJpiUou6Faypump",
+  "meta": {
+    "address": "6NZx1nyZ5bu8haaVtp3CLybcvKQ77JJpiUou6Faypump",
+    "name": "GTA Season",
+    "symbol": "GTASZN",
+    "imageUrl": "https://assets.geckoterminal.com/4riixq1b0oi44x4jw2nz8unv4eiz"
+  },
+  "pools": [
+    {
+      "address": "6mS2aqirandpv1rLivhFRgLBXRz799LshQ6QST2c2Cu4",
+      "dex": "pumpswap",
+      "name": "GTASZN / SOL",
+      "reserveUsd": 1450.6687,
+      "baseTokenAddress": "6NZx1nyZ5bu8haaVtp3CLybcvKQ77JJpiUou6Faypump",
+      "createdAt": "2026-11-18T16:23:09Z"
+    },
+    {
+      "address": "DhqChrRA5UMoCBdc7dnePFGwYVn9Nt8zL1Eu3nK3Qkno",
+      "dex": "pump-fun",
+      "name": "GTASZN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6NZx1nyZ5bu8haaVtp3CLybcvKQ77JJpiUou6Faypump",
+      "createdAt": "2026-11-18T16:23:09Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

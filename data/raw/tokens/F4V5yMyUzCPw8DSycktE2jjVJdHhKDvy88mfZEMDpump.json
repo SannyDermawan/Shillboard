@@ -1,0 +1,30 @@
+{
+  "address": "F4V5yMyUzCPw8DSycktE2jjVJdHhKDvy88mfZEMDpump",
+  "kind": "token",
+  "mint": "F4V5yMyUzCPw8DSycktE2jjVJdHhKDvy88mfZEMDpump",
+  "meta": {
+    "address": "F4V5yMyUzCPw8DSycktE2jjVJdHhKDvy88mfZEMDpump",
+    "name": "Valueless Coin",
+    "symbol": "Valueless",
+    "imageUrl": "https://assets.geckoterminal.com/jme12n85txq5mr2ktt43b5bpc9au"
+  },
+  "pools": [
+    {
+      "address": "3cWkxV1oSUf1aNVF6p24XSvprjRYuYuWQyhvXVAdZ438",
+      "dex": "pumpswap",
+      "name": "Valueless / SOL",
+      "reserveUsd": 1352.1194,
+      "baseTokenAddress": "F4V5yMyUzCPw8DSycktE2jjVJdHhKDvy88mfZEMDpump",
+      "createdAt": "2026-11-24T20:14:26Z"
+    },
+    {
+      "address": "9MdGFWUyQe4nmnMRxhUc2JMC2o2azV79D25BAJjk5w7y",
+      "dex": "pump-fun",
+      "name": "Valueless / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F4V5yMyUzCPw8DSycktE2jjVJdHhKDvy88mfZEMDpump",
+      "createdAt": "2026-11-24T20:14:26Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

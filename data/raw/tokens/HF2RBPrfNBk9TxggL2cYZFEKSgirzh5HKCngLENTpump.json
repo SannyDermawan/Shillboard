@@ -1,0 +1,46 @@
+{
+  "address": "HF2RBPrfNBk9TxggL2cYZFEKSgirzh5HKCngLENTpump",
+  "kind": "token",
+  "mint": "HF2RBPrfNBk9TxggL2cYZFEKSgirzh5HKCngLENTpump",
+  "meta": {
+    "address": "HF2RBPrfNBk9TxggL2cYZFEKSgirzh5HKCngLENTpump",
+    "name": "Cool Dog",
+    "symbol": "LOOSY",
+    "imageUrl": "https://assets.geckoterminal.com/q19l9jpauv2n6jd16p90btetyxmf"
+  },
+  "pools": [
+    {
+      "address": "Bfiq9eaLcMjpEKcgm16GSzzGdedCpcFhRAFvivRP4QkY",
+      "dex": "pumpswap",
+      "name": "LOOSY / SOL",
+      "reserveUsd": 1771.0227,
+      "baseTokenAddress": "HF2RBPrfNBk9TxggL2cYZFEKSgirzh5HKCngLENTpump",
+      "createdAt": "2026-11-20T01:04:09Z"
+    },
+    {
+      "address": "91jeLQtsR1dnynqspd6pMrHZREUi9zo9rjsJupwrf7nD",
+      "dex": "meteora-damm-v2",
+      "name": "LOOSY / JupUSD",
+      "reserveUsd": 90.7685450393994,
+      "baseTokenAddress": "HF2RBPrfNBk9TxggL2cYZFEKSgirzh5HKCngLENTpump",
+      "createdAt": "2026-11-20T12:51:01Z"
+    },
+    {
+      "address": "6cH5hgjwARX6CM1r4Kk1uLU9MiReoLqhL6pSVeY7gBpU",
+      "dex": "meteora-damm-v2",
+      "name": "LOOSY / SOL",
+      "reserveUsd": 1.42498597330935,
+      "baseTokenAddress": "HF2RBPrfNBk9TxggL2cYZFEKSgirzh5HKCngLENTpump",
+      "createdAt": "2026-11-20T01:07:15Z"
+    },
+    {
+      "address": "CrSdrvugAojwdvNPpXoQxa8jFa99iWU4xtEKnMw5CWAJ",
+      "dex": "pump-fun",
+      "name": "LOOSY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HF2RBPrfNBk9TxggL2cYZFEKSgirzh5HKCngLENTpump",
+      "createdAt": "2026-11-20T01:04:09Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

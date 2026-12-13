@@ -1,0 +1,38 @@
+{
+  "address": "DCjRKVGybKzX62DmCnjbqwrPCmTJcu9Y6nyJDNt6sfPz",
+  "kind": "token",
+  "mint": "DCjRKVGybKzX62DmCnjbqwrPCmTJcu9Y6nyJDNt6sfPz",
+  "meta": {
+    "address": "DCjRKVGybKzX62DmCnjbqwrPCmTJcu9Y6nyJDNt6sfPz",
+    "name": "GRAND THEFT INU",
+    "symbol": "GTI",
+    "imageUrl": "https://assets.geckoterminal.com/6yeu577cpfpr55zug7yerfij81fn"
+  },
+  "pools": [
+    {
+      "address": "EyiNyRTxAY6PwNZBUpAJMeZ7WAgKhMDrZ8X2yRcRJfJ7",
+      "dex": "meteora",
+      "name": "GTI / SOL",
+      "reserveUsd": 86.1505,
+      "baseTokenAddress": "DCjRKVGybKzX62DmCnjbqwrPCmTJcu9Y6nyJDNt6sfPz",
+      "createdAt": "2026-11-14T14:16:55Z"
+    },
+    {
+      "address": "89fLD3YvF6jQDvSvbc69t3WcZRLZx395QSust8tjvVBc",
+      "dex": "meteora-damm-v2",
+      "name": "GTI / SOL",
+      "reserveUsd": 6.42749783698296e-7,
+      "baseTokenAddress": "DCjRKVGybKzX62DmCnjbqwrPCmTJcu9Y6nyJDNt6sfPz",
+      "createdAt": "2026-11-14T14:07:51Z"
+    },
+    {
+      "address": "DUhU8NtXqAMPsFyR5uTnfLjtagG3ztEfEe21MBv2PiDX",
+      "dex": "pump-fun",
+      "name": "GTI / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DCjRKVGybKzX62DmCnjbqwrPCmTJcu9Y6nyJDNt6sfPz",
+      "createdAt": "2026-11-14T13:49:17Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

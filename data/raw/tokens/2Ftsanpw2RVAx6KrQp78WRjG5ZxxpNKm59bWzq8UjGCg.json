@@ -1,0 +1,30 @@
+{
+  "address": "2Ftsanpw2RVAx6KrQp78WRjG5ZxxpNKm59bWzq8UjGCg",
+  "kind": "token",
+  "mint": "2Ftsanpw2RVAx6KrQp78WRjG5ZxxpNKm59bWzq8UjGCg",
+  "meta": {
+    "address": "2Ftsanpw2RVAx6KrQp78WRjG5ZxxpNKm59bWzq8UjGCg",
+    "name": "The Optimistic Chick",
+    "symbol": "Chick",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "7bTE2gQfCnwhWyLwKaqqKHK7tTv5sJtRPERFRiU2mphz",
+      "dex": "meteora-damm-v2",
+      "name": "Chick / SOL",
+      "reserveUsd": 8.0204,
+      "baseTokenAddress": "2Ftsanpw2RVAx6KrQp78WRjG5ZxxpNKm59bWzq8UjGCg",
+      "createdAt": "2026-11-15T06:54:25Z"
+    },
+    {
+      "address": "6V1z6b2iDZh7ZeTqTpP5JQYiDe5MCjYCUzn9b2KyMTay",
+      "dex": "meteora-dbc",
+      "name": "Chick / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2Ftsanpw2RVAx6KrQp78WRjG5ZxxpNKm59bWzq8UjGCg",
+      "createdAt": "2026-11-15T06:51:54Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

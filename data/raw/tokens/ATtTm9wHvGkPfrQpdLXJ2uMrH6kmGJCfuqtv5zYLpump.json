@@ -1,0 +1,30 @@
+{
+  "address": "ATtTm9wHvGkPfrQpdLXJ2uMrH6kmGJCfuqtv5zYLpump",
+  "kind": "token",
+  "mint": "ATtTm9wHvGkPfrQpdLXJ2uMrH6kmGJCfuqtv5zYLpump",
+  "meta": {
+    "address": "ATtTm9wHvGkPfrQpdLXJ2uMrH6kmGJCfuqtv5zYLpump",
+    "name": "Sire Protocol",
+    "symbol": "SIRE",
+    "imageUrl": "https://assets.geckoterminal.com/lfupjnkxi6ejosotv11zhl9m7sgd"
+  },
+  "pools": [
+    {
+      "address": "DM6cjssQmpvCrNLCvwGEURDLRHzFpLvfdP2DPjgUMJ6G",
+      "dex": "pumpswap",
+      "name": "SIRE / SOL",
+      "reserveUsd": 1443.1717,
+      "baseTokenAddress": "ATtTm9wHvGkPfrQpdLXJ2uMrH6kmGJCfuqtv5zYLpump",
+      "createdAt": "2026-11-24T18:31:07Z"
+    },
+    {
+      "address": "3Hbc16aNRMmmZn5wvd9hqudTKtMbLRGFhUATPM96jagf",
+      "dex": "pump-fun",
+      "name": "SIRE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ATtTm9wHvGkPfrQpdLXJ2uMrH6kmGJCfuqtv5zYLpump",
+      "createdAt": "2026-11-24T18:31:06Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

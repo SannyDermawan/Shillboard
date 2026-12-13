@@ -1,0 +1,38 @@
+{
+  "address": "2DQbV7hsqxKVWmFakXGGhBbNyY28tDJ9YuJkojYrpump",
+  "kind": "token",
+  "mint": "2DQbV7hsqxKVWmFakXGGhBbNyY28tDJ9YuJkojYrpump",
+  "meta": {
+    "address": "2DQbV7hsqxKVWmFakXGGhBbNyY28tDJ9YuJkojYrpump",
+    "name": "Just A Fly On Wall Street",
+    "symbol": "WALLSTFLY",
+    "imageUrl": "https://assets.geckoterminal.com/ag1vsjhbhcgnbx7k6c6kijglfpds"
+  },
+  "pools": [
+    {
+      "address": "eVbgmbVSQqWGdo8LrCY7wvQW1oEixSqEziVmzeaPo98",
+      "dex": "pumpswap",
+      "name": "WALLSTFLY / SOL",
+      "reserveUsd": 1510.2788,
+      "baseTokenAddress": "2DQbV7hsqxKVWmFakXGGhBbNyY28tDJ9YuJkojYrpump",
+      "createdAt": "2026-11-23T06:35:51Z"
+    },
+    {
+      "address": "FF95gtwxmAAKRXfUxYYttuAyxRcYFS4ZmgHMSksUTicc",
+      "dex": "pumpswap",
+      "name": "WALLSTFLY / SOL",
+      "reserveUsd": 0.0136,
+      "baseTokenAddress": "2DQbV7hsqxKVWmFakXGGhBbNyY28tDJ9YuJkojYrpump",
+      "createdAt": "2026-11-23T06:36:13Z"
+    },
+    {
+      "address": "H7kJdqpA3Ch1cLnWdZh3V9f1tbVt3vYtUcgrc4vyizpD",
+      "dex": "pump-fun",
+      "name": "WALLSTFLY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2DQbV7hsqxKVWmFakXGGhBbNyY28tDJ9YuJkojYrpump",
+      "createdAt": "2026-11-23T06:35:51Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

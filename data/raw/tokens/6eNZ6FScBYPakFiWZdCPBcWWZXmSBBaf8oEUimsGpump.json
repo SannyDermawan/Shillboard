@@ -1,0 +1,30 @@
+{
+  "address": "6eNZ6FScBYPakFiWZdCPBcWWZXmSBBaf8oEUimsGpump",
+  "kind": "token",
+  "mint": "6eNZ6FScBYPakFiWZdCPBcWWZXmSBBaf8oEUimsGpump",
+  "meta": {
+    "address": "6eNZ6FScBYPakFiWZdCPBcWWZXmSBBaf8oEUimsGpump",
+    "name": "KATIA the SpaceX Chan",
+    "symbol": "KATIA",
+    "imageUrl": "https://assets.geckoterminal.com/x972ajysmyi6rslm8bwbrej1tx0g"
+  },
+  "pools": [
+    {
+      "address": "B4fmVsfWqkfZFYgP9QUFtZwH55NRFrGGYnoKhEs5ZPBF",
+      "dex": "pumpswap",
+      "name": "KATIA / SOL",
+      "reserveUsd": 1632.1825,
+      "baseTokenAddress": "6eNZ6FScBYPakFiWZdCPBcWWZXmSBBaf8oEUimsGpump",
+      "createdAt": "2026-11-17T20:59:14Z"
+    },
+    {
+      "address": "AWFvXKhymimWUCtYpcayaj62HF6CqFGfD2znj2rrsy7B",
+      "dex": "pump-fun",
+      "name": "KATIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6eNZ6FScBYPakFiWZdCPBcWWZXmSBBaf8oEUimsGpump",
+      "createdAt": "2026-11-17T20:59:14Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

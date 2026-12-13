@@ -1,0 +1,38 @@
+{
+  "address": "HcFEXj7s5hbsMpNfE6eNTDEDCgq9spRAbnEBiRs4pump",
+  "kind": "token",
+  "mint": "HcFEXj7s5hbsMpNfE6eNTDEDCgq9spRAbnEBiRs4pump",
+  "meta": {
+    "address": "HcFEXj7s5hbsMpNfE6eNTDEDCgq9spRAbnEBiRs4pump",
+    "name": "gavin",
+    "symbol": "GAVIN",
+    "imageUrl": "https://assets.geckoterminal.com/1cpozi8ugxuz5ne9y9p5wxabcy91"
+  },
+  "pools": [
+    {
+      "address": "7zpdzEjZtXCRU9sJEL81nK9aXLBB6skbGk426K7adEzw",
+      "dex": "pumpswap",
+      "name": "GAVIN / SOL",
+      "reserveUsd": 1463.839,
+      "baseTokenAddress": "HcFEXj7s5hbsMpNfE6eNTDEDCgq9spRAbnEBiRs4pump",
+      "createdAt": "2026-11-16T21:36:01Z"
+    },
+    {
+      "address": "9UJrPURmcR9zkWHkc6aCm2kDtdJ1jxkEXiNpW3DFforA",
+      "dex": "meteora-damm-v2",
+      "name": "GAVIN / SOL",
+      "reserveUsd": 2.1716385128497e-7,
+      "baseTokenAddress": "HcFEXj7s5hbsMpNfE6eNTDEDCgq9spRAbnEBiRs4pump",
+      "createdAt": "2026-11-16T21:36:25Z"
+    },
+    {
+      "address": "AEK5TDw1TBccjCMHY4Q2vVgkSPBJ8cyqrzrnWWTUgggM",
+      "dex": "pump-fun",
+      "name": "GAVIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HcFEXj7s5hbsMpNfE6eNTDEDCgq9spRAbnEBiRs4pump",
+      "createdAt": "2026-11-16T21:33:41Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

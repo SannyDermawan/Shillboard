@@ -1,0 +1,38 @@
+{
+  "address": "J5R8JTa3fGKTvpsroaM7f86oA4xF5rXPpA9uPjyqpump",
+  "kind": "token",
+  "mint": "J5R8JTa3fGKTvpsroaM7f86oA4xF5rXPpA9uPjyqpump",
+  "meta": {
+    "address": "J5R8JTa3fGKTvpsroaM7f86oA4xF5rXPpA9uPjyqpump",
+    "name": "GTAVI Fund",
+    "symbol": "GTAVI",
+    "imageUrl": "https://assets.geckoterminal.com/ntie4lzn1q2f3rbwt94kx884wyel"
+  },
+  "pools": [
+    {
+      "address": "4wvug9vSCneNFpxpdPqKfEDb9LqBsuPSBtXsas2DDocv",
+      "dex": "pumpswap",
+      "name": "GTAVI / SOL",
+      "reserveUsd": 1398.9092,
+      "baseTokenAddress": "J5R8JTa3fGKTvpsroaM7f86oA4xF5rXPpA9uPjyqpump",
+      "createdAt": "2026-11-17T21:19:24Z"
+    },
+    {
+      "address": "BxG5fVU6nNnRVSnysovfRMTCopPg6EYy3XEaz633KBZS",
+      "dex": "meteora-damm-v2",
+      "name": "GTAVI / SOL",
+      "reserveUsd": 2.97691759404657e-7,
+      "baseTokenAddress": "J5R8JTa3fGKTvpsroaM7f86oA4xF5rXPpA9uPjyqpump",
+      "createdAt": "2026-11-17T21:19:24Z"
+    },
+    {
+      "address": "HqZ5SryHvmBkHPDBTYv6FdNPJGSataL5uLfxEDwfdKKz",
+      "dex": "pump-fun",
+      "name": "GTAVI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J5R8JTa3fGKTvpsroaM7f86oA4xF5rXPpA9uPjyqpump",
+      "createdAt": "2026-11-17T21:17:44Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

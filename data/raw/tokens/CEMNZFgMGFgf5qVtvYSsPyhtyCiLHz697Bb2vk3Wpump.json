@@ -1,0 +1,30 @@
+{
+  "address": "CEMNZFgMGFgf5qVtvYSsPyhtyCiLHz697Bb2vk3Wpump",
+  "kind": "token",
+  "mint": "CEMNZFgMGFgf5qVtvYSsPyhtyCiLHz697Bb2vk3Wpump",
+  "meta": {
+    "address": "CEMNZFgMGFgf5qVtvYSsPyhtyCiLHz697Bb2vk3Wpump",
+    "name": "Lily",
+    "symbol": "Lily",
+    "imageUrl": "https://assets.geckoterminal.com/dyl27ig6d0qkhc2uctdkzowjwn47"
+  },
+  "pools": [
+    {
+      "address": "GBdv7d3PX9rXeW7vSah1hbJutitrSTUnejujZnV5D1Pi",
+      "dex": "meteora-damm-v2",
+      "name": "Lily / SOL",
+      "reserveUsd": 3.00649747338197e-7,
+      "baseTokenAddress": "CEMNZFgMGFgf5qVtvYSsPyhtyCiLHz697Bb2vk3Wpump",
+      "createdAt": "2026-11-18T11:49:53Z"
+    },
+    {
+      "address": "HpyR78XT4YbTXbNMn4m5BgbRbH1BBJwHFKnmurUZxP7s",
+      "dex": "pump-fun",
+      "name": "Lily / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CEMNZFgMGFgf5qVtvYSsPyhtyCiLHz697Bb2vk3Wpump",
+      "createdAt": "2026-11-15T07:11:26Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,46 @@
+{
+  "address": "757EyTJfCqf5EQWFCQ4UV9HP2QcPHZYEdeVn9yrzpump",
+  "kind": "token",
+  "mint": "757EyTJfCqf5EQWFCQ4UV9HP2QcPHZYEdeVn9yrzpump",
+  "meta": {
+    "address": "757EyTJfCqf5EQWFCQ4UV9HP2QcPHZYEdeVn9yrzpump",
+    "name": "🤏",
+    "symbol": "🤏",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "8K9FHrQHwk4rdxCjDr27iC81vL9GoiK4GGRpD6M7abhR",
+      "dex": "pump-fun",
+      "name": "🤏² / 🤏",
+      "reserveUsd": 2006.0968,
+      "baseTokenAddress": "BvKUN9rFTWW9fMNKWrh9KZSk93puWxdpp47Egu5C3cLW",
+      "createdAt": "2026-11-20T21:13:23Z"
+    },
+    {
+      "address": "3u4GSgoWmwEjaySu2JPptBYp967GF3FbJnXtmWwHYnLB",
+      "dex": "pumpswap",
+      "name": "🤏 / SOL",
+      "reserveUsd": 1288.6562,
+      "baseTokenAddress": "757EyTJfCqf5EQWFCQ4UV9HP2QcPHZYEdeVn9yrzpump",
+      "createdAt": "2026-11-20T20:58:16Z"
+    },
+    {
+      "address": "AVwpu78Epn8261c9GXgBxn846xCBiekDwgddAfKxN5gy",
+      "dex": "meteora-damm-v2",
+      "name": "🤏 / SOL",
+      "reserveUsd": 0.288062795538019,
+      "baseTokenAddress": "757EyTJfCqf5EQWFCQ4UV9HP2QcPHZYEdeVn9yrzpump",
+      "createdAt": "2026-11-20T20:59:14Z"
+    },
+    {
+      "address": "FeQm1d28cUzViaPrkpcNVwhjFC12aGtoiYHWAhi5ciXD",
+      "dex": "pump-fun",
+      "name": "🤏 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "757EyTJfCqf5EQWFCQ4UV9HP2QcPHZYEdeVn9yrzpump",
+      "createdAt": "2026-11-20T20:57:27Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

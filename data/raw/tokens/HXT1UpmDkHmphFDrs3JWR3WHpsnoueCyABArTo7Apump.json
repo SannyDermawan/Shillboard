@@ -1,0 +1,38 @@
+{
+  "address": "HXT1UpmDkHmphFDrs3JWR3WHpsnoueCyABArTo7Apump",
+  "kind": "token",
+  "mint": "HXT1UpmDkHmphFDrs3JWR3WHpsnoueCyABArTo7Apump",
+  "meta": {
+    "address": "HXT1UpmDkHmphFDrs3JWR3WHpsnoueCyABArTo7Apump",
+    "name": "OFFICIALGTA",
+    "symbol": "OGTA",
+    "imageUrl": "https://assets.geckoterminal.com/lkf3uaaq2dmdo889mfkuhkafo7vw"
+  },
+  "pools": [
+    {
+      "address": "8pw2YnRa1uig4NKVnHD9aGj8yUoLuYqqqcKWySKMqGVA",
+      "dex": "pumpswap",
+      "name": "OGTA / SOL",
+      "reserveUsd": 1579.0601,
+      "baseTokenAddress": "HXT1UpmDkHmphFDrs3JWR3WHpsnoueCyABArTo7Apump",
+      "createdAt": "2026-11-19T12:03:36Z"
+    },
+    {
+      "address": "AZWFCPjmzaCtQsWNA3KJSz2EtfWXSdJtEsnX2GePbyjK",
+      "dex": "meteora-damm-v2",
+      "name": "OGTA / SOL",
+      "reserveUsd": 3.29509956297807e-7,
+      "baseTokenAddress": "HXT1UpmDkHmphFDrs3JWR3WHpsnoueCyABArTo7Apump",
+      "createdAt": "2026-11-19T12:05:14Z"
+    },
+    {
+      "address": "97b7eHvWZTKvPDdZrWHZUrMEozeMKXGFTNKALBaRQ7oX",
+      "dex": "pump-fun",
+      "name": "OGTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HXT1UpmDkHmphFDrs3JWR3WHpsnoueCyABArTo7Apump",
+      "createdAt": "2026-11-19T12:03:36Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

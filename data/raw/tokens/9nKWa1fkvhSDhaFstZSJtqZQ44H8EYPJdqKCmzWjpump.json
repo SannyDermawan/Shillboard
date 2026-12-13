@@ -1,0 +1,38 @@
+{
+  "address": "9nKWa1fkvhSDhaFstZSJtqZQ44H8EYPJdqKCmzWjpump",
+  "kind": "token",
+  "mint": "9nKWa1fkvhSDhaFstZSJtqZQ44H8EYPJdqKCmzWjpump",
+  "meta": {
+    "address": "9nKWa1fkvhSDhaFstZSJtqZQ44H8EYPJdqKCmzWjpump",
+    "name": "Birb",
+    "symbol": "BIRB",
+    "imageUrl": "https://assets.geckoterminal.com/5z4n1rgahz2ng3ha4njzobynrh3l"
+  },
+  "pools": [
+    {
+      "address": "Ai7Hebyi356q28kdF9hv3aPZ8qNNkjkx4rdQvwxLVTVJ",
+      "dex": "pumpswap",
+      "name": "BIRB / SOL",
+      "reserveUsd": 1617.3845,
+      "baseTokenAddress": "9nKWa1fkvhSDhaFstZSJtqZQ44H8EYPJdqKCmzWjpump",
+      "createdAt": "2026-11-14T19:11:36Z"
+    },
+    {
+      "address": "4JUtM6D66snHQKak5ZopAwoZBuMF6mS98RPMyGHvuGgF",
+      "dex": "meteora-damm-v2",
+      "name": "BIRB / SOL",
+      "reserveUsd": 1.410912495462e-7,
+      "baseTokenAddress": "9nKWa1fkvhSDhaFstZSJtqZQ44H8EYPJdqKCmzWjpump",
+      "createdAt": "2026-11-14T19:08:49Z"
+    },
+    {
+      "address": "EjRuPeG6oJCn7FvD1Wr5CCea4qFA7itQ7aH5GNSdza3W",
+      "dex": "pump-fun",
+      "name": "BIRB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9nKWa1fkvhSDhaFstZSJtqZQ44H8EYPJdqKCmzWjpump",
+      "createdAt": "2026-11-14T19:05:32Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,38 @@
+{
+  "address": "DfRRzS9bh1acd6M8hvFp2aZ7q3vzYsXiTvGsd9xUpump",
+  "kind": "token",
+  "mint": "DfRRzS9bh1acd6M8hvFp2aZ7q3vzYsXiTvGsd9xUpump",
+  "meta": {
+    "address": "DfRRzS9bh1acd6M8hvFp2aZ7q3vzYsXiTvGsd9xUpump",
+    "name": "Capybara",
+    "symbol": "CAPY",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "AWLR8qtGDLYqtAQXtf2n7gXAU6Ji26SHctyHrU7wnseN",
+      "dex": "pump-fun",
+      "name": "CAPY / SOL",
+      "reserveUsd": 5947.6466097716,
+      "baseTokenAddress": "DfRRzS9bh1acd6M8hvFp2aZ7q3vzYsXiTvGsd9xUpump",
+      "createdAt": "2026-11-21T16:18:18Z"
+    },
+    {
+      "address": "3cQ1GZF5vZf1WxKLbhoFAwThDkgmnYP1S4HeSDUcAXaZ",
+      "dex": "pumpswap",
+      "name": "CAPY / SOL",
+      "reserveUsd": 1360.753,
+      "baseTokenAddress": "DfRRzS9bh1acd6M8hvFp2aZ7q3vzYsXiTvGsd9xUpump",
+      "createdAt": "2026-11-21T16:19:47Z"
+    },
+    {
+      "address": "4itFX4wttNVpiY98SRhbEtfU9ezMTFyKjWrAyw1LE94k",
+      "dex": "meteora-damm-v2",
+      "name": "CAPY / SOL",
+      "reserveUsd": 0.324781394599759,
+      "baseTokenAddress": "DfRRzS9bh1acd6M8hvFp2aZ7q3vzYsXiTvGsd9xUpump",
+      "createdAt": "2026-11-21T16:23:58Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

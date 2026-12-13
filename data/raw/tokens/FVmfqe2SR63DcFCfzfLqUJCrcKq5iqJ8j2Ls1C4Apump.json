@@ -1,0 +1,38 @@
+{
+  "address": "FVmfqe2SR63DcFCfzfLqUJCrcKq5iqJ8j2Ls1C4Apump",
+  "kind": "token",
+  "mint": "FVmfqe2SR63DcFCfzfLqUJCrcKq5iqJ8j2Ls1C4Apump",
+  "meta": {
+    "address": "FVmfqe2SR63DcFCfzfLqUJCrcKq5iqJ8j2Ls1C4Apump",
+    "name": "The Albino Monkey",
+    "symbol": "Moshi",
+    "imageUrl": "https://assets.geckoterminal.com/eawfq8730svlg1qbm1niucdfjunh"
+  },
+  "pools": [
+    {
+      "address": "5wjPRbuRiJu2YhpNfaePw9CMWiFHkjbdouEyCEzvxBRC",
+      "dex": "pumpswap",
+      "name": "Moshi / SOL",
+      "reserveUsd": 1436.6505,
+      "baseTokenAddress": "FVmfqe2SR63DcFCfzfLqUJCrcKq5iqJ8j2Ls1C4Apump",
+      "createdAt": "2026-11-15T21:26:18Z"
+    },
+    {
+      "address": "DKGbzA2wLeVbxoTGXVJMshxAan2aHxMfsnHQR3pE46KN",
+      "dex": "meteora-damm-v2",
+      "name": "Moshi / SOL",
+      "reserveUsd": 4.34485906846826e-7,
+      "baseTokenAddress": "FVmfqe2SR63DcFCfzfLqUJCrcKq5iqJ8j2Ls1C4Apump",
+      "createdAt": "2026-11-15T21:26:18Z"
+    },
+    {
+      "address": "DhmCZwDXjdu4WEcxv5m5SsKGeyEm3x1qbG7xjT3uMR9",
+      "dex": "pump-fun",
+      "name": "Moshi / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FVmfqe2SR63DcFCfzfLqUJCrcKq5iqJ8j2Ls1C4Apump",
+      "createdAt": "2026-11-15T21:22:54Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

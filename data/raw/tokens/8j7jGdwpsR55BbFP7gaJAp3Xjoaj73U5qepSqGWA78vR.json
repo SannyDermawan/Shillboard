@@ -1,0 +1,38 @@
+{
+  "address": "8j7jGdwpsR55BbFP7gaJAp3Xjoaj73U5qepSqGWA78vR",
+  "kind": "token",
+  "mint": "8j7jGdwpsR55BbFP7gaJAp3Xjoaj73U5qepSqGWA78vR",
+  "meta": {
+    "address": "8j7jGdwpsR55BbFP7gaJAp3Xjoaj73U5qepSqGWA78vR",
+    "name": "Solana Bull",
+    "symbol": "BULL",
+    "imageUrl": "https://assets.geckoterminal.com/rb3vhihxbnyw3s4xsupkijqsa85b"
+  },
+  "pools": [
+    {
+      "address": "ACXVGjmuXnj8tHhDMy6mTzdqrXk7XM1wxs2Bq6XSp7jj",
+      "dex": "pumpswap",
+      "name": "BULL / SOL",
+      "reserveUsd": 1466.1363,
+      "baseTokenAddress": "8j7jGdwpsR55BbFP7gaJAp3Xjoaj73U5qepSqGWA78vR",
+      "createdAt": "2026-11-16T11:42:26Z"
+    },
+    {
+      "address": "Fx4oeNgXAQZPZByBnEyunrfUVLYs5fMDEft9mSKrFUYa",
+      "dex": "meteora-damm-v2",
+      "name": "BULL / SOL",
+      "reserveUsd": 2.12683037930506e-7,
+      "baseTokenAddress": "8j7jGdwpsR55BbFP7gaJAp3Xjoaj73U5qepSqGWA78vR",
+      "createdAt": "2026-11-16T11:42:26Z"
+    },
+    {
+      "address": "AJGv8U4mEmwbR8KAwpGaHzdGaUQycYAQ4m8Wb5wGsbgh",
+      "dex": "pump-fun",
+      "name": "BULL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8j7jGdwpsR55BbFP7gaJAp3Xjoaj73U5qepSqGWA78vR",
+      "createdAt": "2026-11-16T11:41:29Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

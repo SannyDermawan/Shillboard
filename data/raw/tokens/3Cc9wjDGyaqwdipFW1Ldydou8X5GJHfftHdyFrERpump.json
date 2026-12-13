@@ -1,0 +1,38 @@
+{
+  "address": "3Cc9wjDGyaqwdipFW1Ldydou8X5GJHfftHdyFrERpump",
+  "kind": "token",
+  "mint": "3Cc9wjDGyaqwdipFW1Ldydou8X5GJHfftHdyFrERpump",
+  "meta": {
+    "address": "3Cc9wjDGyaqwdipFW1Ldydou8X5GJHfftHdyFrERpump",
+    "name": "RugcityCoin",
+    "symbol": "RCTY",
+    "imageUrl": "https://assets.geckoterminal.com/her2cm607mu1wpssabhvdqsvc6th"
+  },
+  "pools": [
+    {
+      "address": "6f1BbrWfktNjfDbrABnmejCpDy1A2TQbRy7pvxinWYSW",
+      "dex": "pump-fun",
+      "name": "RCTY / TTWO",
+      "reserveUsd": 7595.83744912605,
+      "baseTokenAddress": "3Cc9wjDGyaqwdipFW1Ldydou8X5GJHfftHdyFrERpump",
+      "createdAt": "2026-11-19T12:42:25Z"
+    },
+    {
+      "address": "6LN7ZQYiTFu4YHdjduNNWR9jR34tmzXc7wizAybu9Qnv",
+      "dex": "meteora",
+      "name": "RCTY / SOL",
+      "reserveUsd": 439.4365,
+      "baseTokenAddress": "3Cc9wjDGyaqwdipFW1Ldydou8X5GJHfftHdyFrERpump",
+      "createdAt": "2026-11-20T01:30:54Z"
+    },
+    {
+      "address": "DKUeuztNsSwJ89Fqv1ocnCsy8a2eNmJUcbKcVvWLQtkH",
+      "dex": "meteora-damm-v2",
+      "name": "RCTY / SOL",
+      "reserveUsd": 4.15199466488648e-7,
+      "baseTokenAddress": "3Cc9wjDGyaqwdipFW1Ldydou8X5GJHfftHdyFrERpump",
+      "createdAt": "2026-11-19T22:38:13Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

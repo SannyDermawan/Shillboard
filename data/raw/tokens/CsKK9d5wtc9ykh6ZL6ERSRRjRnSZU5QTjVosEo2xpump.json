@@ -1,0 +1,30 @@
+{
+  "address": "CsKK9d5wtc9ykh6ZL6ERSRRjRnSZU5QTjVosEo2xpump",
+  "kind": "token",
+  "mint": "CsKK9d5wtc9ykh6ZL6ERSRRjRnSZU5QTjVosEo2xpump",
+  "meta": {
+    "address": "CsKK9d5wtc9ykh6ZL6ERSRRjRnSZU5QTjVosEo2xpump",
+    "name": "The Altruists",
+    "symbol": "Altruists",
+    "imageUrl": "https://assets.geckoterminal.com/v8ecmg9tgb9xgmic8vofqqp2jarz"
+  },
+  "pools": [
+    {
+      "address": "FmSiMvi3cEvGR5z96D9hPAYp5q7K5LwEQJ1uYfjKuDzX",
+      "dex": "pump-fun",
+      "name": "Altruists / NFLX",
+      "reserveUsd": 7147.7016086662,
+      "baseTokenAddress": "CsKK9d5wtc9ykh6ZL6ERSRRjRnSZU5QTjVosEo2xpump",
+      "createdAt": "2026-10-08T14:02:07Z"
+    },
+    {
+      "address": "Ci72YdM9fxaMbznCna6eK7BWpPzLTi8aADxua4sk78gW",
+      "dex": "meteora",
+      "name": "Altruists / SOL",
+      "reserveUsd": 20.4454,
+      "baseTokenAddress": "CsKK9d5wtc9ykh6ZL6ERSRRjRnSZU5QTjVosEo2xpump",
+      "createdAt": "2026-11-21T01:47:32Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

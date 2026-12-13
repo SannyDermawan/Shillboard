@@ -1,0 +1,38 @@
+{
+  "address": "EoZL4GXLyCyoyh9AwVMqPQSuXh6K1xEwTWp9E8yQpump",
+  "kind": "token",
+  "mint": "EoZL4GXLyCyoyh9AwVMqPQSuXh6K1xEwTWp9E8yQpump",
+  "meta": {
+    "address": "EoZL4GXLyCyoyh9AwVMqPQSuXh6K1xEwTWp9E8yQpump",
+    "name": "Justice for goat valor",
+    "symbol": "valor",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "5nMg1x7QMqNev16msTEsTJuzbPLvVwkUUVitKBg9rsKk",
+      "dex": "pump-fun",
+      "name": "valor / SOL",
+      "reserveUsd": 5942.08129911526,
+      "baseTokenAddress": "EoZL4GXLyCyoyh9AwVMqPQSuXh6K1xEwTWp9E8yQpump",
+      "createdAt": "2026-11-21T21:19:34Z"
+    },
+    {
+      "address": "5CMFnnbLjRfDtJhrtK1Ex71ntDftCsRgEET8i9icw5KU",
+      "dex": "pumpswap",
+      "name": "valor / SOL",
+      "reserveUsd": 1383.3254,
+      "baseTokenAddress": "EoZL4GXLyCyoyh9AwVMqPQSuXh6K1xEwTWp9E8yQpump",
+      "createdAt": "2026-11-21T21:21:03Z"
+    },
+    {
+      "address": "FrY8fbmibTPpGx712ooFU7eJZ6H1TzabP41uciPCktx7",
+      "dex": "meteora-damm-v2",
+      "name": "valor / SOL",
+      "reserveUsd": 2.94033314163233,
+      "baseTokenAddress": "EoZL4GXLyCyoyh9AwVMqPQSuXh6K1xEwTWp9E8yQpump",
+      "createdAt": "2026-11-21T21:22:21Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

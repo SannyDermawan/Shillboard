@@ -1,0 +1,30 @@
+{
+  "address": "453edF32x8aS8MXHBg2t6vtKLWyK7D7NKRyybcskpump",
+  "kind": "token",
+  "mint": "453edF32x8aS8MXHBg2t6vtKLWyK7D7NKRyybcskpump",
+  "meta": {
+    "address": "453edF32x8aS8MXHBg2t6vtKLWyK7D7NKRyybcskpump",
+    "name": "Grand Theft Ansem",
+    "symbol": "GTA",
+    "imageUrl": "https://assets.geckoterminal.com/trae2otrs7r0aod2t1nzurkiv3co"
+  },
+  "pools": [
+    {
+      "address": "6S4EwQLmf1vr4ftX9T16KyebEA4adLSPFHeAmL89nbJg",
+      "dex": "pumpswap",
+      "name": "GTA / SOL",
+      "reserveUsd": 1411.2498,
+      "baseTokenAddress": "453edF32x8aS8MXHBg2t6vtKLWyK7D7NKRyybcskpump",
+      "createdAt": "2026-11-17T22:25:38Z"
+    },
+    {
+      "address": "AcPgv7QSSpWGuSXNi2NmDovVubR9kNatxiHH3R8xPZkv",
+      "dex": "pump-fun",
+      "name": "GTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "453edF32x8aS8MXHBg2t6vtKLWyK7D7NKRyybcskpump",
+      "createdAt": "2026-11-17T22:09:43Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

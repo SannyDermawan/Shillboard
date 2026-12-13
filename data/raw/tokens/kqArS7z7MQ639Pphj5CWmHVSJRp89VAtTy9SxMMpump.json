@@ -1,0 +1,30 @@
+{
+  "address": "kqArS7z7MQ639Pphj5CWmHVSJRp89VAtTy9SxMMpump",
+  "kind": "token",
+  "mint": "kqArS7z7MQ639Pphj5CWmHVSJRp89VAtTy9SxMMpump",
+  "meta": {
+    "address": "kqArS7z7MQ639Pphj5CWmHVSJRp89VAtTy9SxMMpump",
+    "name": "Starlink",
+    "symbol": "STARLINK",
+    "imageUrl": "https://assets.geckoterminal.com/giaxia8bydi20qxkbig3588fmx8k"
+  },
+  "pools": [
+    {
+      "address": "J7YNHk69gjDt9tB1NB8SqdGLjXLeUQZG951EZtjwTVzN",
+      "dex": "pumpswap",
+      "name": "STARLINK / SOL",
+      "reserveUsd": 1494.2706,
+      "baseTokenAddress": "kqArS7z7MQ639Pphj5CWmHVSJRp89VAtTy9SxMMpump",
+      "createdAt": "2026-11-17T18:24:59Z"
+    },
+    {
+      "address": "abXz4dxjiUi87cXeTbyjuFaySJzXvF296qRUcdUZ63z",
+      "dex": "pump-fun",
+      "name": "STARLINK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "kqArS7z7MQ639Pphj5CWmHVSJRp89VAtTy9SxMMpump",
+      "createdAt": "2026-11-17T18:22:49Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

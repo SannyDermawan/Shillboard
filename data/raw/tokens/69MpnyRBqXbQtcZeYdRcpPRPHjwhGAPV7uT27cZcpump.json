@@ -1,0 +1,38 @@
+{
+  "address": "69MpnyRBqXbQtcZeYdRcpPRPHjwhGAPV7uT27cZcpump",
+  "kind": "token",
+  "mint": "69MpnyRBqXbQtcZeYdRcpPRPHjwhGAPV7uT27cZcpump",
+  "meta": {
+    "address": "69MpnyRBqXbQtcZeYdRcpPRPHjwhGAPV7uT27cZcpump",
+    "name": "Shatcoin",
+    "symbol": "Shatcoin",
+    "imageUrl": "https://assets.geckoterminal.com/xedkovnr5wbnd3akc6rsmwoqpana"
+  },
+  "pools": [
+    {
+      "address": "FHNm4R31c78pVMQDg8F4YBLC7Xr89rt4oGFWeXAbmxng",
+      "dex": "pumpswap",
+      "name": "Shatcoin / SOL",
+      "reserveUsd": 1303.5257,
+      "baseTokenAddress": "69MpnyRBqXbQtcZeYdRcpPRPHjwhGAPV7uT27cZcpump",
+      "createdAt": "2026-11-19T20:34:13Z"
+    },
+    {
+      "address": "5NbtWeR6HhYKjNhNHv2mpF8woCwW2AqG7q6PEjAWZ35f",
+      "dex": "meteora-damm-v2",
+      "name": "Shatcoin / SOL",
+      "reserveUsd": 7.22614497575253e-7,
+      "baseTokenAddress": "69MpnyRBqXbQtcZeYdRcpPRPHjwhGAPV7uT27cZcpump",
+      "createdAt": "2026-11-19T20:36:27Z"
+    },
+    {
+      "address": "C3H4CtDpjDgtB4z3jYGXQBD3yYASUFxSkf455RqgQ1KM",
+      "dex": "pump-fun",
+      "name": "Shatcoin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "69MpnyRBqXbQtcZeYdRcpPRPHjwhGAPV7uT27cZcpump",
+      "createdAt": "2026-11-19T20:32:46Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

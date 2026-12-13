@@ -1,0 +1,78 @@
+{
+  "address": "47HUoJ3EiL1h8kej8hEcUjFrxUkohNMSSbQHidPCpump",
+  "kind": "token",
+  "mint": "47HUoJ3EiL1h8kej8hEcUjFrxUkohNMSSbQHidPCpump",
+  "meta": {
+    "address": "47HUoJ3EiL1h8kej8hEcUjFrxUkohNMSSbQHidPCpump",
+    "name": "Cool Dog",
+    "symbol": "LOOSY",
+    "imageUrl": "https://assets.geckoterminal.com/466xrayp52d8yi1i046h5n9l6jjs"
+  },
+  "pools": [
+    {
+      "address": "Bw1cbUwbXFFn5xVBX6E7qVSDeb7vmtY8fpJPNYvDoXkA",
+      "dex": "pumpswap",
+      "name": "LOOSY / TTWO",
+      "reserveUsd": 3860.4078,
+      "baseTokenAddress": "47HUoJ3EiL1h8kej8hEcUjFrxUkohNMSSbQHidPCpump",
+      "createdAt": "2026-11-19T20:04:54Z"
+    },
+    {
+      "address": "6jFe5kmFohRftQSwCpm95HwjqTH2rsUkqXJGnk1nkrWh",
+      "dex": "meteora",
+      "name": "LOOSY / SOL",
+      "reserveUsd": 63.7971,
+      "baseTokenAddress": "47HUoJ3EiL1h8kej8hEcUjFrxUkohNMSSbQHidPCpump",
+      "createdAt": "2026-11-19T20:10:17Z"
+    },
+    {
+      "address": "GUopzfto8Lh1KLDvvYKs8SsgWJAp15sVMy5Zy5HAR5xK",
+      "dex": "meteora-damm-v2",
+      "name": "LOOSY / SOL",
+      "reserveUsd": 12.2515,
+      "baseTokenAddress": "47HUoJ3EiL1h8kej8hEcUjFrxUkohNMSSbQHidPCpump",
+      "createdAt": "2026-11-19T20:06:43Z"
+    },
+    {
+      "address": "56Hc1jWNt76qTwtNXjeyUQvdwKkc1wfhn2ZFrACMSpAK",
+      "dex": "meteora-damm-v2",
+      "name": "LOOSY / USDC",
+      "reserveUsd": 0.000003002458235359,
+      "baseTokenAddress": "47HUoJ3EiL1h8kej8hEcUjFrxUkohNMSSbQHidPCpump",
+      "createdAt": "2026-11-19T21:55:38Z"
+    },
+    {
+      "address": "HJjKGbw1rrBxZjsSAaC5tXi73bFrFFa4xYA6ECxBJu82",
+      "dex": "meteora-damm-v2",
+      "name": "LOOSY / USDT",
+      "reserveUsd": 0.00000100227391535893,
+      "baseTokenAddress": "47HUoJ3EiL1h8kej8hEcUjFrxUkohNMSSbQHidPCpump",
+      "createdAt": "2026-11-19T21:55:38Z"
+    },
+    {
+      "address": "DtHhZo8dZLVHaje8TyvJgAR8fZd8qUKnxo9QZywRdpfs",
+      "dex": "meteora-damm-v2",
+      "name": "LOOSY / SOL",
+      "reserveUsd": 3.65466771183446e-7,
+      "baseTokenAddress": "47HUoJ3EiL1h8kej8hEcUjFrxUkohNMSSbQHidPCpump",
+      "createdAt": "2026-11-19T21:55:37Z"
+    },
+    {
+      "address": "6GNMh1piB9gWctzDE3AGhrbNd5XjG1UXh3oZhQmaxQtP",
+      "dex": "pump-fun",
+      "name": "LOOSY / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "47HUoJ3EiL1h8kej8hEcUjFrxUkohNMSSbQHidPCpump",
+      "createdAt": "2026-11-19T20:00:31Z"
+    },
+    {
+      "address": "7WwnjyinJCDg1LEDgyPuHdMRjMnsEuMpVB8xyYeydqGT",
+      "dex": "pump-fun",
+      "name": "WINU / LOOSY",
+      "reserveUsd": 0,
+      "baseTokenAddress": "34P1cMGWRgE8GdUuqthDRvRUpJejiicrymfedPawpump",
+      "createdAt": "2026-11-19T20:22:47Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

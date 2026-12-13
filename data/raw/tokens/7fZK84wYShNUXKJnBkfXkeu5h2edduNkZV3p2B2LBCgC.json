@@ -1,0 +1,38 @@
+{
+  "address": "7fZK84wYShNUXKJnBkfXkeu5h2edduNkZV3p2B2LBCgC",
+  "kind": "token",
+  "mint": "7fZK84wYShNUXKJnBkfXkeu5h2edduNkZV3p2B2LBCgC",
+  "meta": {
+    "address": "7fZK84wYShNUXKJnBkfXkeu5h2edduNkZV3p2B2LBCgC",
+    "name": "Apocrycoin",
+    "symbol": "APCY",
+    "imageUrl": "https://assets.geckoterminal.com/9j9h4cxz99d6ezbimc4shstvye8x"
+  },
+  "pools": [
+    {
+      "address": "9ee4wKrbDAqbiVGTv3sjRffAUzeLLsT5BCKcF3tAr4rW",
+      "dex": "pumpswap",
+      "name": "APCY / TTWO",
+      "reserveUsd": 4659.9345,
+      "baseTokenAddress": "7fZK84wYShNUXKJnBkfXkeu5h2edduNkZV3p2B2LBCgC",
+      "createdAt": "2026-11-18T16:33:22Z"
+    },
+    {
+      "address": "Hy6AUDFzLVHPpecnxnnWnb3ChfJpEqnPpFB3YYpjVnpU",
+      "dex": "meteora",
+      "name": "APCY / SOL",
+      "reserveUsd": 24.3794,
+      "baseTokenAddress": "7fZK84wYShNUXKJnBkfXkeu5h2edduNkZV3p2B2LBCgC",
+      "createdAt": "2026-11-18T17:45:48Z"
+    },
+    {
+      "address": "KtjundqdVysJXhuA9q3xWsX7zQLszFa5BjQvKBJKSXh",
+      "dex": "pump-fun",
+      "name": "APCY / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7fZK84wYShNUXKJnBkfXkeu5h2edduNkZV3p2B2LBCgC",
+      "createdAt": "2026-11-18T15:55:33Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

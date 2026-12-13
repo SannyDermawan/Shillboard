@@ -1,0 +1,38 @@
+{
+  "address": "DTJbHA1ntTzsp6FXKRhwwD4E3CLcd5trkWhSV8ivpump",
+  "kind": "token",
+  "mint": "DTJbHA1ntTzsp6FXKRhwwD4E3CLcd5trkWhSV8ivpump",
+  "meta": {
+    "address": "DTJbHA1ntTzsp6FXKRhwwD4E3CLcd5trkWhSV8ivpump",
+    "name": "The Vice City Bawsaq",
+    "symbol": "BAWSAQ",
+    "imageUrl": "https://assets.geckoterminal.com/fl0fh5wk49lgfze2jnrzez12orep"
+  },
+  "pools": [
+    {
+      "address": "7Ly4os4kFSy2ccxVaJzmHnd4vvXjatA5CAQiZTah8wUH",
+      "dex": "pumpswap",
+      "name": "BAWSAQ / SOL",
+      "reserveUsd": 1705.0893,
+      "baseTokenAddress": "DTJbHA1ntTzsp6FXKRhwwD4E3CLcd5trkWhSV8ivpump",
+      "createdAt": "2026-11-16T00:10:21Z"
+    },
+    {
+      "address": "8PnEGmdFAiEUcZh9GXN7wMtr6PhqXXAzhSSZRi36Rcr3",
+      "dex": "meteora-damm-v2",
+      "name": "BAWSAQ / SOL",
+      "reserveUsd": 7.37839519993063e-8,
+      "baseTokenAddress": "DTJbHA1ntTzsp6FXKRhwwD4E3CLcd5trkWhSV8ivpump",
+      "createdAt": "2026-11-16T00:12:45Z"
+    },
+    {
+      "address": "Rtyy9GWq4wgdyeLkniTDWBDywTnGfvQbzLdqpWdNg3r",
+      "dex": "pump-fun",
+      "name": "BAWSAQ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DTJbHA1ntTzsp6FXKRhwwD4E3CLcd5trkWhSV8ivpump",
+      "createdAt": "2026-11-16T00:10:21Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

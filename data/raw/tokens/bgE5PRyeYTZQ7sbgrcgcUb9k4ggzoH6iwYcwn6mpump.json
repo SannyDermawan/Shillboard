@@ -1,0 +1,38 @@
+{
+  "address": "bgE5PRyeYTZQ7sbgrcgcUb9k4ggzoH6iwYcwn6mpump",
+  "kind": "token",
+  "mint": "bgE5PRyeYTZQ7sbgrcgcUb9k4ggzoH6iwYcwn6mpump",
+  "meta": {
+    "address": "bgE5PRyeYTZQ7sbgrcgcUb9k4ggzoH6iwYcwn6mpump",
+    "name": "Uranus Explorations Inc",
+    "symbol": "URANUS",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "2qtYA1DjS8BHWFKMec65BW1SoBvDXRGkvSTy2iQdHR1E",
+      "dex": "pump-fun",
+      "name": "URANUS / SOL",
+      "reserveUsd": 5356.12503719144,
+      "baseTokenAddress": "bgE5PRyeYTZQ7sbgrcgcUb9k4ggzoH6iwYcwn6mpump",
+      "createdAt": "2026-11-21T22:10:48Z"
+    },
+    {
+      "address": "9idrS3EUmLfAKcUJFqG9v8qauiZejGpJmEeM4yJXvgcB",
+      "dex": "pumpswap",
+      "name": "URANUS / SOL",
+      "reserveUsd": 1183.4327,
+      "baseTokenAddress": "bgE5PRyeYTZQ7sbgrcgcUb9k4ggzoH6iwYcwn6mpump",
+      "createdAt": "2026-11-21T22:12:50Z"
+    },
+    {
+      "address": "Acva3Mhryi6Qg1op2iN3stHyWeWgeecmfGS2rstbHbXS",
+      "dex": "meteora-damm-v2",
+      "name": "URANUS / SOL",
+      "reserveUsd": 7.74436382134905e-7,
+      "baseTokenAddress": "bgE5PRyeYTZQ7sbgrcgcUb9k4ggzoH6iwYcwn6mpump",
+      "createdAt": "2026-11-21T22:14:48Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,38 @@
+{
+  "address": "Hik9pdPZpcaAKmKKimcKF6qsR2NQPn51FDBEN8xFpump",
+  "kind": "token",
+  "mint": "Hik9pdPZpcaAKmKKimcKF6qsR2NQPn51FDBEN8xFpump",
+  "meta": {
+    "address": "Hik9pdPZpcaAKmKKimcKF6qsR2NQPn51FDBEN8xFpump",
+    "name": "ByrcexD Coin!",
+    "symbol": "BrycexD",
+    "imageUrl": "https://assets.geckoterminal.com/mesfd44dzsf757genhy5itcrk32r"
+  },
+  "pools": [
+    {
+      "address": "46AjJnvJauYXNhzzAsMhZg9RubdLdGy7DTXpoKz1fkAN",
+      "dex": "pumpswap",
+      "name": "BrycexD / SOL",
+      "reserveUsd": 1358.1682,
+      "baseTokenAddress": "Hik9pdPZpcaAKmKKimcKF6qsR2NQPn51FDBEN8xFpump",
+      "createdAt": "2026-11-19T01:42:22Z"
+    },
+    {
+      "address": "GYbgVDd2j4Rf1YuusntWBK5bhCfDU8Aisc6uUxwZ5TSs",
+      "dex": "meteora-damm-v2",
+      "name": "BrycexD / SOL",
+      "reserveUsd": 0.00000134706732420643,
+      "baseTokenAddress": "Hik9pdPZpcaAKmKKimcKF6qsR2NQPn51FDBEN8xFpump",
+      "createdAt": "2026-11-19T01:41:02Z"
+    },
+    {
+      "address": "6cPkZZnjSzTRJSxfrTenjMNA11QmdaMpy9JaPFT4aWwL",
+      "dex": "pump-fun",
+      "name": "BrycexD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Hik9pdPZpcaAKmKKimcKF6qsR2NQPn51FDBEN8xFpump",
+      "createdAt": "2026-11-19T01:40:01Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

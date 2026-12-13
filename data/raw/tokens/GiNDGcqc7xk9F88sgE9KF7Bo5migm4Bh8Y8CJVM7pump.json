@@ -1,0 +1,38 @@
+{
+  "address": "GiNDGcqc7xk9F88sgE9KF7Bo5migm4Bh8Y8CJVM7pump",
+  "kind": "token",
+  "mint": "GiNDGcqc7xk9F88sgE9KF7Bo5migm4Bh8Y8CJVM7pump",
+  "meta": {
+    "address": "GiNDGcqc7xk9F88sgE9KF7Bo5migm4Bh8Y8CJVM7pump",
+    "name": "Cookie",
+    "symbol": "COOKIE",
+    "imageUrl": "https://assets.geckoterminal.com/m17bbdn7f6wrm8wv4z52kllhsu9o"
+  },
+  "pools": [
+    {
+      "address": "E8aViXLf9pHTpd2m68xRohPVxc6hRLmAmWgHw23PFCZQ",
+      "dex": "pumpswap",
+      "name": "COOKIE / SOL",
+      "reserveUsd": 1721.2465,
+      "baseTokenAddress": "GiNDGcqc7xk9F88sgE9KF7Bo5migm4Bh8Y8CJVM7pump",
+      "createdAt": "2026-11-20T00:13:36Z"
+    },
+    {
+      "address": "AcAw5eWcK5YK7cyiJsNyutP9Y6a9bAWNC6aZZNpqcfaB",
+      "dex": "meteora-damm-v2",
+      "name": "COOKIE / SOL",
+      "reserveUsd": 2.92903601009917e-7,
+      "baseTokenAddress": "GiNDGcqc7xk9F88sgE9KF7Bo5migm4Bh8Y8CJVM7pump",
+      "createdAt": "2026-11-20T00:15:57Z"
+    },
+    {
+      "address": "BMaGJu3JNHFFyc1KGjcrhvey18aa2dnszBQEtpAZh6BV",
+      "dex": "pump-fun",
+      "name": "COOKIE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GiNDGcqc7xk9F88sgE9KF7Bo5migm4Bh8Y8CJVM7pump",
+      "createdAt": "2026-11-20T00:13:36Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

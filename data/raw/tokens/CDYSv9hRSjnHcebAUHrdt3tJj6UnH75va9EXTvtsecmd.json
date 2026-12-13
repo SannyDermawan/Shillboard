@@ -1,0 +1,38 @@
+{
+  "address": "CDYSv9hRSjnHcebAUHrdt3tJj6UnH75va9EXTvtsecmd",
+  "kind": "token",
+  "mint": "CDYSv9hRSjnHcebAUHrdt3tJj6UnH75va9EXTvtsecmd",
+  "meta": {
+    "address": "CDYSv9hRSjnHcebAUHrdt3tJj6UnH75va9EXTvtsecmd",
+    "name": "The White Bull",
+    "symbol": "DUVAL",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "ATwTwXYNzE5nt3f3xxjbPP13jYZXMvm98qDr88JJqxgg",
+      "dex": "pumpswap",
+      "name": "DUVAL / SOL",
+      "reserveUsd": 0.0461547502839202,
+      "baseTokenAddress": "CDYSv9hRSjnHcebAUHrdt3tJj6UnH75va9EXTvtsecmd",
+      "createdAt": "2026-11-24T10:21:26Z"
+    },
+    {
+      "address": "5qM1czjp19n5g6AQenqwt9xRBX6ArpxswFN5zrTDDVGf",
+      "dex": "meteora-damm-v2",
+      "name": "DUVAL / SOL",
+      "reserveUsd": 0.0354,
+      "baseTokenAddress": "CDYSv9hRSjnHcebAUHrdt3tJj6UnH75va9EXTvtsecmd",
+      "createdAt": "2026-11-24T10:21:26Z"
+    },
+    {
+      "address": "7tdUJfNgKccFuSQBzrPreQPDC5uy2qBjbJnuuWch7ryW",
+      "dex": "meteora-dbc",
+      "name": "DUVAL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CDYSv9hRSjnHcebAUHrdt3tJj6UnH75va9EXTvtsecmd",
+      "createdAt": "2026-11-24T10:21:26Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

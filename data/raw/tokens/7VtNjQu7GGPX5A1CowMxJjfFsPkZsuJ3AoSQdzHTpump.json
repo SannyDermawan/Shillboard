@@ -1,0 +1,62 @@
+{
+  "address": "7VtNjQu7GGPX5A1CowMxJjfFsPkZsuJ3AoSQdzHTpump",
+  "kind": "token",
+  "mint": "7VtNjQu7GGPX5A1CowMxJjfFsPkZsuJ3AoSQdzHTpump",
+  "meta": {
+    "address": "7VtNjQu7GGPX5A1CowMxJjfFsPkZsuJ3AoSQdzHTpump",
+    "name": "Lazarus coin",
+    "symbol": "Lazarus",
+    "imageUrl": "https://assets.geckoterminal.com/go2pfh5eq1ctxnudifbshr3r70ks"
+  },
+  "pools": [
+    {
+      "address": "276j7i41NUokAtPXVo8ba4djC73haKU3dLXG9zbafZdq",
+      "dex": "meteora",
+      "name": "Lazarus / SOL",
+      "reserveUsd": 7790.6882,
+      "baseTokenAddress": "7VtNjQu7GGPX5A1CowMxJjfFsPkZsuJ3AoSQdzHTpump",
+      "createdAt": "2026-11-21T12:06:56Z"
+    },
+    {
+      "address": "94Jrh4NHPABTM2sgGb5tDWVJpvjTuDpM8DPD6hSFBdHH",
+      "dex": "pump-fun",
+      "name": "Lazarus / SOL",
+      "reserveUsd": 5845.51735787654,
+      "baseTokenAddress": "7VtNjQu7GGPX5A1CowMxJjfFsPkZsuJ3AoSQdzHTpump",
+      "createdAt": "2026-11-21T12:00:18Z"
+    },
+    {
+      "address": "C13kacahgxenqKfP1iqLfi2UHtLt5WtPRydruKoQyrNG",
+      "dex": "pumpswap",
+      "name": "Lazarus / SOL",
+      "reserveUsd": 1375.8886,
+      "baseTokenAddress": "7VtNjQu7GGPX5A1CowMxJjfFsPkZsuJ3AoSQdzHTpump",
+      "createdAt": "2026-11-21T12:23:13Z"
+    },
+    {
+      "address": "BfqdGMQfkPsmswGsgXJX7Xbdn3QnhkThoHoJnew6nTWt",
+      "dex": "pump-fun",
+      "name": "CC / Lazarus",
+      "reserveUsd": 424.0002,
+      "baseTokenAddress": "79RqLc7n6LgebejXZF7uzKERLi8JUo9yQTehWDGrpump",
+      "createdAt": "2026-11-21T12:39:38Z"
+    },
+    {
+      "address": "BH6ztYEE6TxpdeEFevNnCRUbra2iiymQNeae58uYfizE",
+      "dex": "meteora-damm-v2",
+      "name": "Lazarus / SOL",
+      "reserveUsd": 0.00000113176735681066,
+      "baseTokenAddress": "7VtNjQu7GGPX5A1CowMxJjfFsPkZsuJ3AoSQdzHTpump",
+      "createdAt": "2026-11-21T12:20:40Z"
+    },
+    {
+      "address": "FEzR5gYLZQrrErSQKHkek1GgrBYXyby9oHrjoNuxvCN",
+      "dex": "meteora-damm-v2",
+      "name": "Lazarus / SOL",
+      "reserveUsd": 4.83963931233737e-7,
+      "baseTokenAddress": "7VtNjQu7GGPX5A1CowMxJjfFsPkZsuJ3AoSQdzHTpump",
+      "createdAt": "2026-11-21T12:27:47Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

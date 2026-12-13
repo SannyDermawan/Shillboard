@@ -1,0 +1,30 @@
+{
+  "address": "75t8Ydos4EpyuWabwMx54iwhDYVWknraKj4yP1isiURY",
+  "kind": "token",
+  "mint": "75t8Ydos4EpyuWabwMx54iwhDYVWknraKj4yP1isiURY",
+  "meta": {
+    "address": "75t8Ydos4EpyuWabwMx54iwhDYVWknraKj4yP1isiURY",
+    "name": "Hogecoin",
+    "symbol": "HOGE",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "DdwEniKgHiDqArRUqyjTCXqznzsLhJiLHsUuKpHvjYnn",
+      "dex": "meteora-damm-v2",
+      "name": "HOGE / SOL",
+      "reserveUsd": 8.0204,
+      "baseTokenAddress": "75t8Ydos4EpyuWabwMx54iwhDYVWknraKj4yP1isiURY",
+      "createdAt": "2026-11-15T07:44:30Z"
+    },
+    {
+      "address": "BsLUmxYfv6ioCTDagXM415Via8mLUZPcZJDT57Gk7qJH",
+      "dex": "meteora-dbc",
+      "name": "HOGE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "75t8Ydos4EpyuWabwMx54iwhDYVWknraKj4yP1isiURY",
+      "createdAt": "2026-11-15T07:42:20Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

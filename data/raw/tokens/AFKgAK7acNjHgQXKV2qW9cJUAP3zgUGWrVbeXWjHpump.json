@@ -1,0 +1,46 @@
+{
+  "address": "AFKgAK7acNjHgQXKV2qW9cJUAP3zgUGWrVbeXWjHpump",
+  "kind": "token",
+  "mint": "AFKgAK7acNjHgQXKV2qW9cJUAP3zgUGWrVbeXWjHpump",
+  "meta": {
+    "address": "AFKgAK7acNjHgQXKV2qW9cJUAP3zgUGWrVbeXWjHpump",
+    "name": "PumpCard",
+    "symbol": "PumpCard",
+    "imageUrl": "https://assets.geckoterminal.com/u553b91nksghv9cujl0n43tcvowp"
+  },
+  "pools": [
+    {
+      "address": "BbxbqA9rwv6pdMDkGLds9T3ESkzjVCoaKZr773gZ7eAT",
+      "dex": "pump-fun",
+      "name": "PumpCard / SOL",
+      "reserveUsd": 3148.60867915859,
+      "baseTokenAddress": "AFKgAK7acNjHgQXKV2qW9cJUAP3zgUGWrVbeXWjHpump",
+      "createdAt": "2026-11-23T11:47:08Z"
+    },
+    {
+      "address": "ATjR1etQWfrdvSsqNnRSjFuo4jAYgUSR8qtxjFtzcP8N",
+      "dex": "pumpswap",
+      "name": "PumpCard / SOL",
+      "reserveUsd": 1261.4332,
+      "baseTokenAddress": "AFKgAK7acNjHgQXKV2qW9cJUAP3zgUGWrVbeXWjHpump",
+      "createdAt": "2026-11-23T11:58:08Z"
+    },
+    {
+      "address": "8W1PMWMaiyDBjFd4wvHMoUYGi6CPcP2588n4nJz9pGiU",
+      "dex": "pump-fun",
+      "name": "PUMPHODL / PumpCard",
+      "reserveUsd": 162.2924,
+      "baseTokenAddress": "DY41a325kQ7bPSXVyzbps4w4QF74uyRYhEjDEWuupump",
+      "createdAt": "2026-11-23T11:56:46Z"
+    },
+    {
+      "address": "4npnEry3ts7K3dJ2K8MKSAqwuGnktiWpHScgeriVJmFY",
+      "dex": "meteora-damm-v2",
+      "name": "PumpCard / USDC",
+      "reserveUsd": 0.0000060051467775654,
+      "baseTokenAddress": "AFKgAK7acNjHgQXKV2qW9cJUAP3zgUGWrVbeXWjHpump",
+      "createdAt": "2026-11-23T13:51:51Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

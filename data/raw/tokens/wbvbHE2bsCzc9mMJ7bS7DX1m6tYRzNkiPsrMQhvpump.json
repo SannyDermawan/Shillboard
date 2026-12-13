@@ -1,0 +1,30 @@
+{
+  "address": "wbvbHE2bsCzc9mMJ7bS7DX1m6tYRzNkiPsrMQhvpump",
+  "kind": "token",
+  "mint": "wbvbHE2bsCzc9mMJ7bS7DX1m6tYRzNkiPsrMQhvpump",
+  "meta": {
+    "address": "wbvbHE2bsCzc9mMJ7bS7DX1m6tYRzNkiPsrMQhvpump",
+    "name": "AutoPay Agent",
+    "symbol": "AUTOPAY",
+    "imageUrl": "https://assets.geckoterminal.com/eyqt7pkwerwgdssixsu4359nbsff"
+  },
+  "pools": [
+    {
+      "address": "4ry8CvUnJub5X5EM9EM1Ky3kQEJpCKar4QqytKwmBrP4",
+      "dex": "pumpswap",
+      "name": "AUTOPAY / SOL",
+      "reserveUsd": 1405.2956,
+      "baseTokenAddress": "wbvbHE2bsCzc9mMJ7bS7DX1m6tYRzNkiPsrMQhvpump",
+      "createdAt": "2026-11-17T15:05:39Z"
+    },
+    {
+      "address": "3U9MEh2apkHEfbSs3RAbAJ4HV4n3VJAnyVMDHcXT39Yj",
+      "dex": "pump-fun",
+      "name": "AUTOPAY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "wbvbHE2bsCzc9mMJ7bS7DX1m6tYRzNkiPsrMQhvpump",
+      "createdAt": "2026-11-17T15:04:46Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

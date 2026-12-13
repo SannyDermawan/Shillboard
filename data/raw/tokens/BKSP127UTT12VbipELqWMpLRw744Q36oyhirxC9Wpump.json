@@ -1,0 +1,38 @@
+{
+  "address": "BKSP127UTT12VbipELqWMpLRw744Q36oyhirxC9Wpump",
+  "kind": "token",
+  "mint": "BKSP127UTT12VbipELqWMpLRw744Q36oyhirxC9Wpump",
+  "meta": {
+    "address": "BKSP127UTT12VbipELqWMpLRw744Q36oyhirxC9Wpump",
+    "name": "Moo Som",
+    "symbol": "MooSom",
+    "imageUrl": "https://assets.geckoterminal.com/ky4r5wnmbcq6whch91h20ljx9lwa"
+  },
+  "pools": [
+    {
+      "address": "6eq6thbDWg8T1uxw9uxUgcJzcMEAiASTVQ7NJW9eY5x1",
+      "dex": "pump-fun",
+      "name": "MooSom / SOL",
+      "reserveUsd": 5897.05997309597,
+      "baseTokenAddress": "BKSP127UTT12VbipELqWMpLRw744Q36oyhirxC9Wpump",
+      "createdAt": "2026-11-22T08:59:53Z"
+    },
+    {
+      "address": "eZeDqpiodAYfmG1fj2T9z6dhCEEocpUNYXhDHicSLnz",
+      "dex": "pumpswap",
+      "name": "MooSom / SOL",
+      "reserveUsd": 1441.4762,
+      "baseTokenAddress": "BKSP127UTT12VbipELqWMpLRw744Q36oyhirxC9Wpump",
+      "createdAt": "2026-11-22T09:05:08Z"
+    },
+    {
+      "address": "8Rg5DLg99Vid8pGgdZ839MqdTWCj2pkE35seaudnCD3Y",
+      "dex": "meteora-damm-v2",
+      "name": "MooSom / SOL",
+      "reserveUsd": 4.98446247671304e-7,
+      "baseTokenAddress": "BKSP127UTT12VbipELqWMpLRw744Q36oyhirxC9Wpump",
+      "createdAt": "2026-11-22T09:11:07Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

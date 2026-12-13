@@ -1,0 +1,38 @@
+{
+  "address": "EdKkbgeDm4QWEhiVjPVzYgQdaSVTjH9aDjWxcauQpump",
+  "kind": "token",
+  "mint": "EdKkbgeDm4QWEhiVjPVzYgQdaSVTjH9aDjWxcauQpump",
+  "meta": {
+    "address": "EdKkbgeDm4QWEhiVjPVzYgQdaSVTjH9aDjWxcauQpump",
+    "name": "X DOGE",
+    "symbol": "XDOGE",
+    "imageUrl": "https://assets.geckoterminal.com/hnahwugutoukut9xh2rtc3b4oz5o"
+  },
+  "pools": [
+    {
+      "address": "8Nwdq1CGbCEJYasTNAfYNz4MKttrQLpJ53afM5kM3AuP",
+      "dex": "pumpswap",
+      "name": "XDOGE / SOL",
+      "reserveUsd": 1246.7591,
+      "baseTokenAddress": "EdKkbgeDm4QWEhiVjPVzYgQdaSVTjH9aDjWxcauQpump",
+      "createdAt": "2026-11-17T01:55:10Z"
+    },
+    {
+      "address": "5fA3ySgAE3LYVbkcmt3efPWPPnEbjw8dSWCJbweun85H",
+      "dex": "meteora-damm-v2",
+      "name": "XDOGE / SOL",
+      "reserveUsd": 2.18923937394388e-7,
+      "baseTokenAddress": "EdKkbgeDm4QWEhiVjPVzYgQdaSVTjH9aDjWxcauQpump",
+      "createdAt": "2026-11-17T01:57:05Z"
+    },
+    {
+      "address": "5dwg7KBivJjBux5m4jdSBTLfiRpgh8ZNMTeogAc3DYc9",
+      "dex": "pump-fun",
+      "name": "XDOGE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EdKkbgeDm4QWEhiVjPVzYgQdaSVTjH9aDjWxcauQpump",
+      "createdAt": "2026-11-17T01:55:10Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

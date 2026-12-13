@@ -1,0 +1,30 @@
+{
+  "address": "7WUEEa2yEa1tbfhN3nDPhfuY31ZR4xyiZLng9DMFpump",
+  "kind": "token",
+  "mint": "7WUEEa2yEa1tbfhN3nDPhfuY31ZR4xyiZLng9DMFpump",
+  "meta": {
+    "address": "7WUEEa2yEa1tbfhN3nDPhfuY31ZR4xyiZLng9DMFpump",
+    "name": "Jensens Back",
+    "symbol": "JENSENBACK",
+    "imageUrl": "https://assets.geckoterminal.com/x142y5xl2lkuis7vt311ez0nds0b"
+  },
+  "pools": [
+    {
+      "address": "EhNK5KkrmSeEpccfZXDPP1VtpeVyHc7mGrETDvvqcK8",
+      "dex": "pumpswap",
+      "name": "JENSENBACK / SOL",
+      "reserveUsd": 1615.2418,
+      "baseTokenAddress": "7WUEEa2yEa1tbfhN3nDPhfuY31ZR4xyiZLng9DMFpump",
+      "createdAt": "2026-11-23T17:33:54Z"
+    },
+    {
+      "address": "E7xT2n4Z87xwHxxHuYADjRCqZNpNNxz9bNN2Duor2PwL",
+      "dex": "pump-fun",
+      "name": "JENSENBACK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7WUEEa2yEa1tbfhN3nDPhfuY31ZR4xyiZLng9DMFpump",
+      "createdAt": "2026-11-23T17:33:53Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

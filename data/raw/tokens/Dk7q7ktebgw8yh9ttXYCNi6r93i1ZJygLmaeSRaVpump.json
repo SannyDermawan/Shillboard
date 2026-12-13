@@ -1,0 +1,30 @@
+{
+  "address": "Dk7q7ktebgw8yh9ttXYCNi6r93i1ZJygLmaeSRaVpump",
+  "kind": "token",
+  "mint": "Dk7q7ktebgw8yh9ttXYCNi6r93i1ZJygLmaeSRaVpump",
+  "meta": {
+    "address": "Dk7q7ktebgw8yh9ttXYCNi6r93i1ZJygLmaeSRaVpump",
+    "name": "American Inu",
+    "symbol": "AI",
+    "imageUrl": "https://assets.geckoterminal.com/xf71ehlhue675qh2j880yveyh8e6"
+  },
+  "pools": [
+    {
+      "address": "CRFBzDf9xirXXanVK6FYjntFYDeEc7GjNuRS7zwiinFT",
+      "dex": "pump-fun",
+      "name": "AI / TRUMP",
+      "reserveUsd": 9422.48974074373,
+      "baseTokenAddress": "Dk7q7ktebgw8yh9ttXYCNi6r93i1ZJygLmaeSRaVpump",
+      "createdAt": "2026-11-23T09:02:54Z"
+    },
+    {
+      "address": "97MqdW2c14ChXsnyejHeDyYDmhKqNKZqVVQVhERwrGUT",
+      "dex": "meteora-damm-v2",
+      "name": "AI / SOL",
+      "reserveUsd": 5.79541515639641e-7,
+      "baseTokenAddress": "Dk7q7ktebgw8yh9ttXYCNi6r93i1ZJygLmaeSRaVpump",
+      "createdAt": "2026-11-23T09:30:40Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

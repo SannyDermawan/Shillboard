@@ -1,0 +1,30 @@
+{
+  "address": "Gg4H3vNtAcWATHBJ4wWT1YPDdkYgBgARhaWUgMdnpump",
+  "kind": "token",
+  "mint": "Gg4H3vNtAcWATHBJ4wWT1YPDdkYgBgARhaWUgMdnpump",
+  "meta": {
+    "address": "Gg4H3vNtAcWATHBJ4wWT1YPDdkYgBgARhaWUgMdnpump",
+    "name": "NVINU",
+    "symbol": "NVINU",
+    "imageUrl": "https://assets.geckoterminal.com/ese5nqzkgv6m12ptjfy3kq01titt"
+  },
+  "pools": [
+    {
+      "address": "8jauNLnYq8KMDqTxb7uhqNKfiMpG8EqhWPqPHApvvaDD",
+      "dex": "pumpswap",
+      "name": "NVINU / SOL",
+      "reserveUsd": 1433.6247,
+      "baseTokenAddress": "Gg4H3vNtAcWATHBJ4wWT1YPDdkYgBgARhaWUgMdnpump",
+      "createdAt": "2026-11-23T21:47:50Z"
+    },
+    {
+      "address": "93hUEUgpFRnmx2JTxHaTcAnbLbHsB1fAL1j2928tgosG",
+      "dex": "pump-fun",
+      "name": "NVINU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Gg4H3vNtAcWATHBJ4wWT1YPDdkYgBgARhaWUgMdnpump",
+      "createdAt": "2026-11-23T21:47:50Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

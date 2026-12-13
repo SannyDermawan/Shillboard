@@ -1,0 +1,38 @@
+{
+  "address": "6DkJawEZE7m1tnXi7WqdhoKrANfuMRPQwirXLyGKpump",
+  "kind": "token",
+  "mint": "6DkJawEZE7m1tnXi7WqdhoKrANfuMRPQwirXLyGKpump",
+  "meta": {
+    "address": "6DkJawEZE7m1tnXi7WqdhoKrANfuMRPQwirXLyGKpump",
+    "name": "Authentic Inu",
+    "symbol": "AI",
+    "imageUrl": "https://assets.geckoterminal.com/o52gz7aaw7sbeypjl90hiyf8z0gd"
+  },
+  "pools": [
+    {
+      "address": "qogJEvHB4NakX2nwyQAywgZfKn12MBUuQ9QWEGZpVdi",
+      "dex": "pump-fun",
+      "name": "AI / SOL",
+      "reserveUsd": 5450.12425441801,
+      "baseTokenAddress": "6DkJawEZE7m1tnXi7WqdhoKrANfuMRPQwirXLyGKpump",
+      "createdAt": "2026-11-21T05:34:01Z"
+    },
+    {
+      "address": "944ZwEdqx7k4kv9rZJfV1CC8x1RWygALviVVMJHgtU8D",
+      "dex": "pumpswap",
+      "name": "AI / SOL",
+      "reserveUsd": 1207.1219,
+      "baseTokenAddress": "6DkJawEZE7m1tnXi7WqdhoKrANfuMRPQwirXLyGKpump",
+      "createdAt": "2026-11-21T05:46:52Z"
+    },
+    {
+      "address": "2L3g9SEYh8Ufce6vnGpvEjDpxNiG2K2wDPNN4XAx7eAV",
+      "dex": "meteora-damm-v2",
+      "name": "AI / SOL",
+      "reserveUsd": 1.36323187448565e-7,
+      "baseTokenAddress": "6DkJawEZE7m1tnXi7WqdhoKrANfuMRPQwirXLyGKpump",
+      "createdAt": "2026-11-21T05:40:08Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

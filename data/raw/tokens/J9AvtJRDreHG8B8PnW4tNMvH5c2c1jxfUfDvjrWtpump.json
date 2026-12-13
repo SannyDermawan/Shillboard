@@ -1,0 +1,38 @@
+{
+  "address": "J9AvtJRDreHG8B8PnW4tNMvH5c2c1jxfUfDvjrWtpump",
+  "kind": "token",
+  "mint": "J9AvtJRDreHG8B8PnW4tNMvH5c2c1jxfUfDvjrWtpump",
+  "meta": {
+    "address": "J9AvtJRDreHG8B8PnW4tNMvH5c2c1jxfUfDvjrWtpump",
+    "name": "Bird MAGA",
+    "symbol": "BIRDMAGA",
+    "imageUrl": "https://assets.geckoterminal.com/jaw0h4ul6b3of8quvpcuzwhtse4j"
+  },
+  "pools": [
+    {
+      "address": "4shWzDGcNf3JR5CSrJxDx6KqnBRWtpcKEmSULWi7PVK5",
+      "dex": "pumpswap",
+      "name": "BIRDMAGA / SOL",
+      "reserveUsd": 1461.2964,
+      "baseTokenAddress": "J9AvtJRDreHG8B8PnW4tNMvH5c2c1jxfUfDvjrWtpump",
+      "createdAt": "2026-11-23T01:21:11Z"
+    },
+    {
+      "address": "D5559Hs6X8xxfhd8buKBas6uFPiEkZx1iwrGm36KdfLo",
+      "dex": "pump-fun",
+      "name": "BIRDMAGA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J9AvtJRDreHG8B8PnW4tNMvH5c2c1jxfUfDvjrWtpump",
+      "createdAt": "2026-11-23T01:21:11Z"
+    },
+    {
+      "address": "7V4hKBnAYcHQbbHYfbRBKioY1vD6cd5PEgqhjWECyAtE",
+      "dex": "pump-fun",
+      "name": "Nana / BIRDMAGA",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ExfbZsEDTao6Ff1heKn1PETxp7dnhZQR3VtR3Xxrpump",
+      "createdAt": "2026-11-23T01:30:15Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

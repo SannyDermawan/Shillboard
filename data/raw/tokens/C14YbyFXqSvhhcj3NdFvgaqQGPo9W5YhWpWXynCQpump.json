@@ -1,0 +1,46 @@
+{
+  "address": "C14YbyFXqSvhhcj3NdFvgaqQGPo9W5YhWpWXynCQpump",
+  "kind": "token",
+  "mint": "C14YbyFXqSvhhcj3NdFvgaqQGPo9W5YhWpWXynCQpump",
+  "meta": {
+    "address": "C14YbyFXqSvhhcj3NdFvgaqQGPo9W5YhWpWXynCQpump",
+    "name": "Dust",
+    "symbol": "DUST",
+    "imageUrl": "https://assets.geckoterminal.com/kg3aruw3ggw7177bsbnndrc5cb8u"
+  },
+  "pools": [
+    {
+      "address": "4Nt4Hh5moBJUceU8hwJdLBE1fKVrU4xzmGsfmejwb8Ru",
+      "dex": "pumpswap",
+      "name": "DUST / SOL",
+      "reserveUsd": 1459.309,
+      "baseTokenAddress": "C14YbyFXqSvhhcj3NdFvgaqQGPo9W5YhWpWXynCQpump",
+      "createdAt": "2026-11-16T17:47:37Z"
+    },
+    {
+      "address": "3KcxY6yqZ18gtU9YgX2rnm2HmzPurfQmUtcpaBtZBH5C",
+      "dex": "pump-fun",
+      "name": "DCAT / DUST",
+      "reserveUsd": 758.1407,
+      "baseTokenAddress": "3saTzA6D9FUKewykQqncdUcYb9uSMnV18Bzqkutbpump",
+      "createdAt": "2026-11-16T17:49:51Z"
+    },
+    {
+      "address": "3h8E2AF7HbJ1siqywwziWUWue95XidiU8PNnxQbzkxzL",
+      "dex": "pump-fun",
+      "name": "SG / DUST",
+      "reserveUsd": 51.4454,
+      "baseTokenAddress": "BwepgTscNEm897Cetin4HYgS62KfPokdTXhExeeUpump",
+      "createdAt": "2026-11-16T17:53:04Z"
+    },
+    {
+      "address": "7nPiV6HUDHhf3CvjtapYsfio6G35W2yX1CRZhUdfnwZb",
+      "dex": "pump-fun",
+      "name": "DUST / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "C14YbyFXqSvhhcj3NdFvgaqQGPo9W5YhWpWXynCQpump",
+      "createdAt": "2026-11-16T17:41:47Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

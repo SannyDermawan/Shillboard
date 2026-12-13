@@ -1,0 +1,38 @@
+{
+  "address": "C2As2w55q3V3snKVCyA3nZvmQJSx2NApM5SLK5krpump",
+  "kind": "token",
+  "mint": "C2As2w55q3V3snKVCyA3nZvmQJSx2NApM5SLK5krpump",
+  "meta": {
+    "address": "C2As2w55q3V3snKVCyA3nZvmQJSx2NApM5SLK5krpump",
+    "name": "Doge Tyson",
+    "symbol": "DYSON",
+    "imageUrl": "https://assets.geckoterminal.com/tw816w7zq92bzes7x7tt3nfo9jly"
+  },
+  "pools": [
+    {
+      "address": "JCAVnFvQPHoFcRWk9ZPtQ69AfajdfPxHLy5e8VtJz4Wf",
+      "dex": "pumpswap",
+      "name": "DYSON / SOL",
+      "reserveUsd": 1372.4495,
+      "baseTokenAddress": "C2As2w55q3V3snKVCyA3nZvmQJSx2NApM5SLK5krpump",
+      "createdAt": "2026-11-20T18:35:40Z"
+    },
+    {
+      "address": "E1rg5bbLQRy6dDBbiSpNY7F3ECPWdeee1XTp7cFcLVv7",
+      "dex": "meteora-damm-v2",
+      "name": "DYSON / SOL",
+      "reserveUsd": 2.23065519836981,
+      "baseTokenAddress": "C2As2w55q3V3snKVCyA3nZvmQJSx2NApM5SLK5krpump",
+      "createdAt": "2026-11-20T18:38:38Z"
+    },
+    {
+      "address": "GBUALiFKsa9ikABpjH169QiE8RQtFh3AoLi4FBieeC1P",
+      "dex": "pump-fun",
+      "name": "DYSON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "C2As2w55q3V3snKVCyA3nZvmQJSx2NApM5SLK5krpump",
+      "createdAt": "2026-11-20T18:35:40Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,30 @@
+{
+  "address": "BNyKdDuGNsi2KEGM46m7HVq5zRHMoyUJRj55PDA9pump",
+  "kind": "token",
+  "mint": "BNyKdDuGNsi2KEGM46m7HVq5zRHMoyUJRj55PDA9pump",
+  "meta": {
+    "address": "BNyKdDuGNsi2KEGM46m7HVq5zRHMoyUJRj55PDA9pump",
+    "name": "Gary",
+    "symbol": "Gary",
+    "imageUrl": "https://assets.geckoterminal.com/fpn4snxl46xllcbtb937qixz9j9z"
+  },
+  "pools": [
+    {
+      "address": "BdGRNvAVpnYL5ogSA4qGni3cbYPBmKdc3TNHZjqiVCuQ",
+      "dex": "pumpswap",
+      "name": "Gary / SOL",
+      "reserveUsd": 1479.7596,
+      "baseTokenAddress": "BNyKdDuGNsi2KEGM46m7HVq5zRHMoyUJRj55PDA9pump",
+      "createdAt": "2026-11-24T18:09:21Z"
+    },
+    {
+      "address": "6XS6UGSfJnMe9N6zVKKbNFM7shPFERy4WGVMJww6C8vt",
+      "dex": "pump-fun",
+      "name": "Gary / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BNyKdDuGNsi2KEGM46m7HVq5zRHMoyUJRj55PDA9pump",
+      "createdAt": "2026-11-24T18:08:05Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

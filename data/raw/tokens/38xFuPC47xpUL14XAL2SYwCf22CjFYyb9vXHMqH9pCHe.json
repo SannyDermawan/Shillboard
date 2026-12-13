@@ -1,0 +1,38 @@
+{
+  "address": "38xFuPC47xpUL14XAL2SYwCf22CjFYyb9vXHMqH9pCHe",
+  "kind": "token",
+  "mint": "38xFuPC47xpUL14XAL2SYwCf22CjFYyb9vXHMqH9pCHe",
+  "meta": {
+    "address": "38xFuPC47xpUL14XAL2SYwCf22CjFYyb9vXHMqH9pCHe",
+    "name": "菜猫猫",
+    "symbol": "菜猫猫",
+    "imageUrl": "https://assets.geckoterminal.com/0lgu2myq6wbhbuk05bix4clo4d0e"
+  },
+  "pools": [
+    {
+      "address": "2b31sVBp4JKirvSe6pJVkdFwDonLP3XRWs18Kf95KVvD",
+      "dex": "meteora-damm-v2",
+      "name": "菜猫猫 / SOL",
+      "reserveUsd": 0.0748,
+      "baseTokenAddress": "38xFuPC47xpUL14XAL2SYwCf22CjFYyb9vXHMqH9pCHe",
+      "createdAt": "2026-12-13T06:31:29Z"
+    },
+    {
+      "address": "5GCPhJr24qw5PhAkf9fdMmN8X8FRcgb62RGsJDCvpbUz",
+      "dex": "pumpswap",
+      "name": "菜猫猫 / SOL",
+      "reserveUsd": 0.0115,
+      "baseTokenAddress": "38xFuPC47xpUL14XAL2SYwCf22CjFYyb9vXHMqH9pCHe",
+      "createdAt": "2026-12-13T06:31:38Z"
+    },
+    {
+      "address": "9uVCE4dZESDBNFNpd2RZMrtK85BxjgaTKn3S2c9WRb5K",
+      "dex": "meteora-dbc",
+      "name": "菜猫猫 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "38xFuPC47xpUL14XAL2SYwCf22CjFYyb9vXHMqH9pCHe",
+      "createdAt": "2026-12-13T06:31:29Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

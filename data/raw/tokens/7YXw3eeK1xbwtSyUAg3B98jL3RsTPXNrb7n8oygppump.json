@@ -1,0 +1,46 @@
+{
+  "address": "7YXw3eeK1xbwtSyUAg3B98jL3RsTPXNrb7n8oygppump",
+  "kind": "token",
+  "mint": "7YXw3eeK1xbwtSyUAg3B98jL3RsTPXNrb7n8oygppump",
+  "meta": {
+    "address": "7YXw3eeK1xbwtSyUAg3B98jL3RsTPXNrb7n8oygppump",
+    "name": "Apocalypse Inu",
+    "symbol": "AI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "9HCuxEkTRxBqfuq1LAByrJJmMwTdTsntoweEKFYrpfPg",
+      "dex": "pumpswap",
+      "name": "AI / SOL",
+      "reserveUsd": 1384.437,
+      "baseTokenAddress": "7YXw3eeK1xbwtSyUAg3B98jL3RsTPXNrb7n8oygppump",
+      "createdAt": "2026-11-19T18:04:19Z"
+    },
+    {
+      "address": "AsS6N6drhrmC3YtVYoKgjLS2Eb9uWQHV4E4WSzmfKWqX",
+      "dex": "pump-fun",
+      "name": "inu / AI",
+      "reserveUsd": 33.7723,
+      "baseTokenAddress": "4EziLBEWxdosBZTv3u2cG1GvXfRJcPoiWvBmroXUpump",
+      "createdAt": "2026-11-19T18:12:47Z"
+    },
+    {
+      "address": "2foKerLwKxxrT2DvgZ3opCfyo4NPZhiPUZ9uoAbSgAQx",
+      "dex": "meteora-damm-v2",
+      "name": "AI / SOL",
+      "reserveUsd": 6.63750626942516e-7,
+      "baseTokenAddress": "7YXw3eeK1xbwtSyUAg3B98jL3RsTPXNrb7n8oygppump",
+      "createdAt": "2026-11-19T18:04:48Z"
+    },
+    {
+      "address": "473qpUrecMt42HGjq5ojfQ6wN5PvjeKXcmFExNQJsdkS",
+      "dex": "pump-fun",
+      "name": "AI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7YXw3eeK1xbwtSyUAg3B98jL3RsTPXNrb7n8oygppump",
+      "createdAt": "2026-11-19T18:02:33Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

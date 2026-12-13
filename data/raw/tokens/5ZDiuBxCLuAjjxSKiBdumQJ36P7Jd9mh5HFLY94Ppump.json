@@ -1,0 +1,38 @@
+{
+  "address": "5ZDiuBxCLuAjjxSKiBdumQJ36P7Jd9mh5HFLY94Ppump",
+  "kind": "token",
+  "mint": "5ZDiuBxCLuAjjxSKiBdumQJ36P7Jd9mh5HFLY94Ppump",
+  "meta": {
+    "address": "5ZDiuBxCLuAjjxSKiBdumQJ36P7Jd9mh5HFLY94Ppump",
+    "name": "Chunkee The Manatee",
+    "symbol": "Chunkee",
+    "imageUrl": "https://assets.geckoterminal.com/chxh77nk5hym2kogtaee93u1ir0q"
+  },
+  "pools": [
+    {
+      "address": "31o4hw3nLKD7U4S3N46GLS5HKEx3kEWyDW1Ys6gEtUS9",
+      "dex": "pumpswap",
+      "name": "Chunkee / SOL",
+      "reserveUsd": 1506.6199,
+      "baseTokenAddress": "5ZDiuBxCLuAjjxSKiBdumQJ36P7Jd9mh5HFLY94Ppump",
+      "createdAt": "2026-11-14T01:11:46Z"
+    },
+    {
+      "address": "2AEEvZeudNUtpjtKYYk5ducyDG9mQNsdLhvjC3LfCpoA",
+      "dex": "meteora-damm-v2",
+      "name": "Chunkee / SOL",
+      "reserveUsd": 7.64568932573408e-8,
+      "baseTokenAddress": "5ZDiuBxCLuAjjxSKiBdumQJ36P7Jd9mh5HFLY94Ppump",
+      "createdAt": "2026-11-14T01:22:36Z"
+    },
+    {
+      "address": "HP59XBhUh728phTWCuksBciwT8cT9NLssLD8fgQHXHce",
+      "dex": "pump-fun",
+      "name": "Chunkee / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5ZDiuBxCLuAjjxSKiBdumQJ36P7Jd9mh5HFLY94Ppump",
+      "createdAt": "2026-11-14T01:11:46Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

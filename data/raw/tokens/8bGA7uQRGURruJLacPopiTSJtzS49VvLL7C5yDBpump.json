@@ -1,0 +1,38 @@
+{
+  "address": "8bGA7uQRGURruJLacPopiTSJtzS49VvLL7C5yDBpump",
+  "kind": "token",
+  "mint": "8bGA7uQRGURruJLacPopiTSJtzS49VvLL7C5yDBpump",
+  "meta": {
+    "address": "8bGA7uQRGURruJLacPopiTSJtzS49VvLL7C5yDBpump",
+    "name": "This Is Not AI",
+    "symbol": "NOTAI",
+    "imageUrl": "https://assets.geckoterminal.com/gfgdnuwm7t683reffifknfmbayge"
+  },
+  "pools": [
+    {
+      "address": "FKQ2khwYPoQVW7yMDBtwB2VQNWF5egpCtck3vR3ZTwJu",
+      "dex": "pumpswap",
+      "name": "NOTAI / SOL",
+      "reserveUsd": 1403.1681,
+      "baseTokenAddress": "8bGA7uQRGURruJLacPopiTSJtzS49VvLL7C5yDBpump",
+      "createdAt": "2026-11-21T09:05:57Z"
+    },
+    {
+      "address": "5PmB66v3N2rbVxAJSUVZ8eUjs7qwu9PqeyPJtLrZu3r4",
+      "dex": "meteora-damm-v2",
+      "name": "NOTAI / SOL",
+      "reserveUsd": 6.82624905673948e-8,
+      "baseTokenAddress": "8bGA7uQRGURruJLacPopiTSJtzS49VvLL7C5yDBpump",
+      "createdAt": "2026-11-21T09:18:54Z"
+    },
+    {
+      "address": "7cjJYRMX58M5SnSozZfqHJrTLPHMRWWecMkrjJj7oxVB",
+      "dex": "pump-fun",
+      "name": "NOTAI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8bGA7uQRGURruJLacPopiTSJtzS49VvLL7C5yDBpump",
+      "createdAt": "2026-11-21T09:05:56Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

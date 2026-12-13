@@ -1,0 +1,46 @@
+{
+  "address": "13naDSyHxXexw6s35wcwiQJLgt6dHNNW5Lho9Ko9pump",
+  "kind": "token",
+  "mint": "13naDSyHxXexw6s35wcwiQJLgt6dHNNW5Lho9Ko9pump",
+  "meta": {
+    "address": "13naDSyHxXexw6s35wcwiQJLgt6dHNNW5Lho9Ko9pump",
+    "name": "Bonercoin",
+    "symbol": "BONER",
+    "imageUrl": "https://assets.geckoterminal.com/q55vw3ohlzvp3hu7fncbcbbw1ze4"
+  },
+  "pools": [
+    {
+      "address": "6faqVP9poGqotFg87YBFjDq3T8rv7PizDea3XFGSXJis",
+      "dex": "pumpswap",
+      "name": "BONER / SOL",
+      "reserveUsd": 1563.0108,
+      "baseTokenAddress": "13naDSyHxXexw6s35wcwiQJLgt6dHNNW5Lho9Ko9pump",
+      "createdAt": "2026-11-23T14:36:37Z"
+    },
+    {
+      "address": "Bzn2pTNTNwpk9hn1EFLz28n7QfHrDeTsh6esRi9QXYk6",
+      "dex": "meteora-damm-v2",
+      "name": "BONER / SOL",
+      "reserveUsd": 2.10230007094874,
+      "baseTokenAddress": "13naDSyHxXexw6s35wcwiQJLgt6dHNNW5Lho9Ko9pump",
+      "createdAt": "2026-11-23T14:37:24Z"
+    },
+    {
+      "address": "4mWTPhsnzBgA4zSE7ravKnxnDhEbWGaetH2RYJyjBuBx",
+      "dex": "meteora-damm-v2",
+      "name": "BONER / USDC",
+      "reserveUsd": 0.000029027803473422,
+      "baseTokenAddress": "13naDSyHxXexw6s35wcwiQJLgt6dHNNW5Lho9Ko9pump",
+      "createdAt": "2026-11-23T14:37:30Z"
+    },
+    {
+      "address": "C3eVxHCv1mcXj7uBnfQygB3LMqPHCuqgnMGTFoan5Zac",
+      "dex": "pump-fun",
+      "name": "BONER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "13naDSyHxXexw6s35wcwiQJLgt6dHNNW5Lho9Ko9pump",
+      "createdAt": "2026-11-23T14:36:37Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

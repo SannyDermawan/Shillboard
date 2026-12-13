@@ -1,0 +1,30 @@
+{
+  "address": "BNnXYUYBaJjmnYeBWKHVpdso6dXNKKhoT4C1rLmmpump",
+  "kind": "token",
+  "mint": "BNnXYUYBaJjmnYeBWKHVpdso6dXNKKhoT4C1rLmmpump",
+  "meta": {
+    "address": "BNnXYUYBaJjmnYeBWKHVpdso6dXNKKhoT4C1rLmmpump",
+    "name": "Heart Pulse",
+    "symbol": "PULSE",
+    "imageUrl": "https://assets.geckoterminal.com/5k7s5np4bag3mtbwadol0myz6cu2"
+  },
+  "pools": [
+    {
+      "address": "HoQLnW8irsS2veKFrYPN9HX2f2yosmP3CtgKzT8ascKC",
+      "dex": "pumpswap",
+      "name": "PULSE / SOL",
+      "reserveUsd": 1260.1111,
+      "baseTokenAddress": "BNnXYUYBaJjmnYeBWKHVpdso6dXNKKhoT4C1rLmmpump",
+      "createdAt": "2026-12-13T07:33:26Z"
+    },
+    {
+      "address": "8T7QXV637dW28QgiDANvS6VxXZPwuXtqbeGLyFfH3USB",
+      "dex": "pump-fun",
+      "name": "PULSE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BNnXYUYBaJjmnYeBWKHVpdso6dXNKKhoT4C1rLmmpump",
+      "createdAt": "2026-12-13T07:31:44Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

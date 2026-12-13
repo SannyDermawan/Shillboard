@@ -1,0 +1,30 @@
+{
+  "address": "6nFGenw2dVBsFZb5prjkTqTiczWjbGC5JaWLaK2tpump",
+  "kind": "token",
+  "mint": "6nFGenw2dVBsFZb5prjkTqTiczWjbGC5JaWLaK2tpump",
+  "meta": {
+    "address": "6nFGenw2dVBsFZb5prjkTqTiczWjbGC5JaWLaK2tpump",
+    "name": "JensengHeng",
+    "symbol": "JENSENG",
+    "imageUrl": "https://assets.geckoterminal.com/8oufk6445i4ptmxgrrn8xx86h955"
+  },
+  "pools": [
+    {
+      "address": "7bz7ksMrCC88b8urPZZz4F3cdxbQUXUuPFSzzZNWELnW",
+      "dex": "pumpswap",
+      "name": "JENSENG / SOL",
+      "reserveUsd": 1414.3604,
+      "baseTokenAddress": "6nFGenw2dVBsFZb5prjkTqTiczWjbGC5JaWLaK2tpump",
+      "createdAt": "2026-11-23T16:49:27Z"
+    },
+    {
+      "address": "CNT7KvZSaTroffRdNMZLqJ9sSdBPYT4cajbSzDBcj1F7",
+      "dex": "pump-fun",
+      "name": "JENSENG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6nFGenw2dVBsFZb5prjkTqTiczWjbGC5JaWLaK2tpump",
+      "createdAt": "2026-11-23T16:49:27Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

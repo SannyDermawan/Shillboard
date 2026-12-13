@@ -1,0 +1,30 @@
+{
+  "address": "2UwxN56YJrxAu1sDDYt2aDCUxFcCS3fHSLmNHGLWpump",
+  "kind": "token",
+  "mint": "2UwxN56YJrxAu1sDDYt2aDCUxFcCS3fHSLmNHGLWpump",
+  "meta": {
+    "address": "2UwxN56YJrxAu1sDDYt2aDCUxFcCS3fHSLmNHGLWpump",
+    "name": "PORK",
+    "symbol": "PORK",
+    "imageUrl": "https://assets.geckoterminal.com/puylsxw3pfbm1r1ne34zafso02hi"
+  },
+  "pools": [
+    {
+      "address": "DgLZ8g1UU6akZSNbLczoXU7FPMC9Boueuxr7iBGXQTpz",
+      "dex": "pumpswap",
+      "name": "PORK / SOL",
+      "reserveUsd": 1331.6375,
+      "baseTokenAddress": "2UwxN56YJrxAu1sDDYt2aDCUxFcCS3fHSLmNHGLWpump",
+      "createdAt": "2026-11-23T21:09:00Z"
+    },
+    {
+      "address": "AMXYMJz8jfMUdQdqjBzh85kmXJmMeqqTQqUt6PnW1MqH",
+      "dex": "pump-fun",
+      "name": "PORK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2UwxN56YJrxAu1sDDYt2aDCUxFcCS3fHSLmNHGLWpump",
+      "createdAt": "2026-11-23T21:09:00Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

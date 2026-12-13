@@ -1,0 +1,46 @@
+{
+  "address": "HRdyUDZjNf8Ly8Qi7LvZQ1tqCRVmxM1fMVY9SBiPpump",
+  "kind": "token",
+  "mint": "HRdyUDZjNf8Ly8Qi7LvZQ1tqCRVmxM1fMVY9SBiPpump",
+  "meta": {
+    "address": "HRdyUDZjNf8Ly8Qi7LvZQ1tqCRVmxM1fMVY9SBiPpump",
+    "name": "coolcat",
+    "symbol": "coolcat",
+    "imageUrl": "https://assets.geckoterminal.com/2zj7lnzc7m1mtwhy9mfxhdtuiyik"
+  },
+  "pools": [
+    {
+      "address": "3EiviEh8JeVaPyKUgbvEe19Qkq5MFc9G6Kf126H7CPQU",
+      "dex": "pump-fun",
+      "name": "coolcat / USDC",
+      "reserveUsd": 2832.5495,
+      "baseTokenAddress": "HRdyUDZjNf8Ly8Qi7LvZQ1tqCRVmxM1fMVY9SBiPpump",
+      "createdAt": "2026-11-15T02:49:40Z"
+    },
+    {
+      "address": "2wNZP9ib575noFMaXdqcQpuXgJnroUBM4b96h7vzScx4",
+      "dex": "pump-fun",
+      "name": "coolinu / coolcat",
+      "reserveUsd": 868.5877,
+      "baseTokenAddress": "2UQ4NgNGJRVRrnBt73xinvLNY9NA9W9muJEijMvwpump",
+      "createdAt": "2026-11-15T03:04:10Z"
+    },
+    {
+      "address": "2EF7jQPi2rDxhD3fJdSJfSUPDziWd2X56LrKY9TYZFAE",
+      "dex": "meteora",
+      "name": "coolcat / SOL",
+      "reserveUsd": 696.9084,
+      "baseTokenAddress": "HRdyUDZjNf8Ly8Qi7LvZQ1tqCRVmxM1fMVY9SBiPpump",
+      "createdAt": "2026-11-15T03:06:28Z"
+    },
+    {
+      "address": "6jq4a1GPz8zK4bhUr3mWcmxfbKk1HUAhr15RDNvXwAbb",
+      "dex": "meteora-damm-v2",
+      "name": "coolcat / SOL",
+      "reserveUsd": 7.13666165869838e-8,
+      "baseTokenAddress": "HRdyUDZjNf8Ly8Qi7LvZQ1tqCRVmxM1fMVY9SBiPpump",
+      "createdAt": "2026-11-15T02:57:58Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

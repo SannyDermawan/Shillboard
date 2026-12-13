@@ -1,0 +1,46 @@
+{
+  "address": "CxGYpWoTun4J3xD4cNwXFRn2W3RzJozTxyU9nbJ4pump",
+  "kind": "token",
+  "mint": "CxGYpWoTun4J3xD4cNwXFRn2W3RzJozTxyU9nbJ4pump",
+  "meta": {
+    "address": "CxGYpWoTun4J3xD4cNwXFRn2W3RzJozTxyU9nbJ4pump",
+    "name": "Call And Ape",
+    "symbol": "CAP",
+    "imageUrl": "https://assets.geckoterminal.com/er91f1ef6emv01a4pl0klkggzcap"
+  },
+  "pools": [
+    {
+      "address": "DtcPA9WSkUVP2sS86jE45MvJFz1qNViRPuoaAg7wARGh",
+      "dex": "pump-fun",
+      "name": "CAP / SOL",
+      "reserveUsd": 5813.26407049997,
+      "baseTokenAddress": "CxGYpWoTun4J3xD4cNwXFRn2W3RzJozTxyU9nbJ4pump",
+      "createdAt": "2026-11-20T23:46:46Z"
+    },
+    {
+      "address": "BHQtqotZtVYXECXjUD1TBttQNXxAHn1aevjJFubM3wBW",
+      "dex": "pumpswap",
+      "name": "CAP / SOL",
+      "reserveUsd": 1719.4502,
+      "baseTokenAddress": "CxGYpWoTun4J3xD4cNwXFRn2W3RzJozTxyU9nbJ4pump",
+      "createdAt": "2026-11-21T00:02:05Z"
+    },
+    {
+      "address": "748TeR1FKkJGLz1ZXS5Z2RAeZAoq47Mdb5cW2XBozBAx",
+      "dex": "pump-fun",
+      "name": "Calling / CAP",
+      "reserveUsd": 630.2907,
+      "baseTokenAddress": "FhtNf3fVgZeMS4WJtcsFzidsngsUpQrvgWefi8pTpump",
+      "createdAt": "2026-11-21T00:24:00Z"
+    },
+    {
+      "address": "UYrZNtaQBp3N3AZAqjHWP159uJPA5ivexXf5TA8M9dH",
+      "dex": "meteora-damm-v2",
+      "name": "CAP / SOL",
+      "reserveUsd": 1.32244888578069e-7,
+      "baseTokenAddress": "CxGYpWoTun4J3xD4cNwXFRn2W3RzJozTxyU9nbJ4pump",
+      "createdAt": "2026-11-20T23:55:38Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

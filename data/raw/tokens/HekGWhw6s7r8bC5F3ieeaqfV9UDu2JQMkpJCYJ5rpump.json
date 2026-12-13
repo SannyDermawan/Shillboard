@@ -1,0 +1,38 @@
+{
+  "address": "HekGWhw6s7r8bC5F3ieeaqfV9UDu2JQMkpJCYJ5rpump",
+  "kind": "token",
+  "mint": "HekGWhw6s7r8bC5F3ieeaqfV9UDu2JQMkpJCYJ5rpump",
+  "meta": {
+    "address": "HekGWhw6s7r8bC5F3ieeaqfV9UDu2JQMkpJCYJ5rpump",
+    "name": "We're All Gonna Make It",
+    "symbol": "WAGMI",
+    "imageUrl": "https://assets.geckoterminal.com/rngo7fjru2setxec9lyhtilxd1j2"
+  },
+  "pools": [
+    {
+      "address": "7fFmg8L7SywuxRgVtyXGnxYy6b1JgmSRHD7598TrWacW",
+      "dex": "pumpswap",
+      "name": "WAGMI / PUMP",
+      "reserveUsd": 2185.2146,
+      "baseTokenAddress": "HekGWhw6s7r8bC5F3ieeaqfV9UDu2JQMkpJCYJ5rpump",
+      "createdAt": "2026-11-16T16:03:46Z"
+    },
+    {
+      "address": "FT3TP1QyzTtL6NwcgrV7FKkaVpGsFaiNEzgGbVwo9LZa",
+      "dex": "meteora-damm-v2",
+      "name": "WAGMI / SOL",
+      "reserveUsd": 1.42286344110785e-7,
+      "baseTokenAddress": "HekGWhw6s7r8bC5F3ieeaqfV9UDu2JQMkpJCYJ5rpump",
+      "createdAt": "2026-11-16T00:23:48Z"
+    },
+    {
+      "address": "E2RmM6QuBqEhmyiyKCPnC9gY7Hifvdzr5sj7nD2SghRU",
+      "dex": "pump-fun",
+      "name": "WAGMI / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HekGWhw6s7r8bC5F3ieeaqfV9UDu2JQMkpJCYJ5rpump",
+      "createdAt": "2026-11-16T00:17:39Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

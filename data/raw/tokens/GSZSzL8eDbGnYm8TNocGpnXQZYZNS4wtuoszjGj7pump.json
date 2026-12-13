@@ -1,0 +1,38 @@
+{
+  "address": "GSZSzL8eDbGnYm8TNocGpnXQZYZNS4wtuoszjGj7pump",
+  "kind": "token",
+  "mint": "GSZSzL8eDbGnYm8TNocGpnXQZYZNS4wtuoszjGj7pump",
+  "meta": {
+    "address": "GSZSzL8eDbGnYm8TNocGpnXQZYZNS4wtuoszjGj7pump",
+    "name": "索啦啦",
+    "symbol": "SOLALA",
+    "imageUrl": "https://assets.geckoterminal.com/k5dg9tkz9iie0euvisobsw4jef5m"
+  },
+  "pools": [
+    {
+      "address": "Ba3dnmZ99SMWJ3fLZfhncxFQJY1AujjHFKsTcfGDK2cp",
+      "dex": "pumpswap",
+      "name": "SOLALA / SOL",
+      "reserveUsd": 1461.8976,
+      "baseTokenAddress": "GSZSzL8eDbGnYm8TNocGpnXQZYZNS4wtuoszjGj7pump",
+      "createdAt": "2026-11-24T17:34:00Z"
+    },
+    {
+      "address": "GDfoJfFZLWt3aWaU4RuNoRM1AZu2JENVS1vKQNxctSbH",
+      "dex": "meteora-damm-v2",
+      "name": "SOLALA / SOL",
+      "reserveUsd": 5.53632246717844e-7,
+      "baseTokenAddress": "GSZSzL8eDbGnYm8TNocGpnXQZYZNS4wtuoszjGj7pump",
+      "createdAt": "2026-11-24T17:34:36Z"
+    },
+    {
+      "address": "GY6Qes6Q4dYpWTKyKXZQ9viTjw2AYub6APY3HJCHkhx2",
+      "dex": "pump-fun",
+      "name": "SOLALA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GSZSzL8eDbGnYm8TNocGpnXQZYZNS4wtuoszjGj7pump",
+      "createdAt": "2026-11-24T17:32:39Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

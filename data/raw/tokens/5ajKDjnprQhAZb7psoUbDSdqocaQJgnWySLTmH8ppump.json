@@ -1,0 +1,30 @@
+{
+  "address": "5ajKDjnprQhAZb7psoUbDSdqocaQJgnWySLTmH8ppump",
+  "kind": "token",
+  "mint": "5ajKDjnprQhAZb7psoUbDSdqocaQJgnWySLTmH8ppump",
+  "meta": {
+    "address": "5ajKDjnprQhAZb7psoUbDSdqocaQJgnWySLTmH8ppump",
+    "name": "Vest",
+    "symbol": "VEST",
+    "imageUrl": "https://assets.geckoterminal.com/8da20mu1zd7ttvafiow1rx42f903"
+  },
+  "pools": [
+    {
+      "address": "CXmpohmPM2NMN5ZBU7YvrZJHZpR8jK1KEcvkvdouUxPV",
+      "dex": "pump-fun",
+      "name": "VEST / SOL",
+      "reserveUsd": 5935.0441668986,
+      "baseTokenAddress": "5ajKDjnprQhAZb7psoUbDSdqocaQJgnWySLTmH8ppump",
+      "createdAt": "2026-11-22T22:07:09Z"
+    },
+    {
+      "address": "76CSsywVZG8pBZre9oedU6Yd47CKnVgh6TCvPjCPrPj2",
+      "dex": "pumpswap",
+      "name": "VEST / SOL",
+      "reserveUsd": 1181.3026,
+      "baseTokenAddress": "5ajKDjnprQhAZb7psoUbDSdqocaQJgnWySLTmH8ppump",
+      "createdAt": "2026-11-22T22:14:03Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

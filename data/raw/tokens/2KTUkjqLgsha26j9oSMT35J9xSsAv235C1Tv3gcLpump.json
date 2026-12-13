@@ -1,0 +1,30 @@
+{
+  "address": "2KTUkjqLgsha26j9oSMT35J9xSsAv235C1Tv3gcLpump",
+  "kind": "token",
+  "mint": "2KTUkjqLgsha26j9oSMT35J9xSsAv235C1Tv3gcLpump",
+  "meta": {
+    "address": "2KTUkjqLgsha26j9oSMT35J9xSsAv235C1Tv3gcLpump",
+    "name": "FTXPE",
+    "symbol": "FTXPE",
+    "imageUrl": "https://assets.geckoterminal.com/gwe5gky7e29nu8rzr6u8qft8db8p"
+  },
+  "pools": [
+    {
+      "address": "GEDU5ZnqgmmpnkRjFSatoBzew13mEX7wqnS1LiPZLQRE",
+      "dex": "pumpswap",
+      "name": "FTXPE / SOL",
+      "reserveUsd": 1533.0978,
+      "baseTokenAddress": "2KTUkjqLgsha26j9oSMT35J9xSsAv235C1Tv3gcLpump",
+      "createdAt": "2026-11-23T19:07:31Z"
+    },
+    {
+      "address": "BRWLbZyf7N5MBCcLBUySQkptDXKtEFeJL8W4ssPcs5nX",
+      "dex": "pump-fun",
+      "name": "FTXPE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2KTUkjqLgsha26j9oSMT35J9xSsAv235C1Tv3gcLpump",
+      "createdAt": "2026-11-23T19:05:42Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

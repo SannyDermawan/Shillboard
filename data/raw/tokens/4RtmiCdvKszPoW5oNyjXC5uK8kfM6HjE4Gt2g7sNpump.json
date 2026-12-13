@@ -1,0 +1,38 @@
+{
+  "address": "4RtmiCdvKszPoW5oNyjXC5uK8kfM6HjE4Gt2g7sNpump",
+  "kind": "token",
+  "mint": "4RtmiCdvKszPoW5oNyjXC5uK8kfM6HjE4Gt2g7sNpump",
+  "meta": {
+    "address": "4RtmiCdvKszPoW5oNyjXC5uK8kfM6HjE4Gt2g7sNpump",
+    "name": "milo",
+    "symbol": "milo",
+    "imageUrl": "https://assets.geckoterminal.com/sdm8zpu8r88bncpp3kmlsoajn1fs"
+  },
+  "pools": [
+    {
+      "address": "DKxPyX1aW7mVLJBLrHN6ifiH5x3iT1a9ouHpZbVviM4C",
+      "dex": "pump-fun",
+      "name": "milo / SOL",
+      "reserveUsd": 5882.94526816299,
+      "baseTokenAddress": "4RtmiCdvKszPoW5oNyjXC5uK8kfM6HjE4Gt2g7sNpump",
+      "createdAt": "2026-11-21T20:17:06Z"
+    },
+    {
+      "address": "GTdCEk3VzjndRjsUsaTrKVS5rgbrERiPmtf6mP5kmLFh",
+      "dex": "pumpswap",
+      "name": "milo / SOL",
+      "reserveUsd": 1280.5691,
+      "baseTokenAddress": "4RtmiCdvKszPoW5oNyjXC5uK8kfM6HjE4Gt2g7sNpump",
+      "createdAt": "2026-11-21T20:31:27Z"
+    },
+    {
+      "address": "7uiYsE6Htxh78rX3k5wTpFkzs4gmmArrbYmg5KeiCQNb",
+      "dex": "meteora-damm-v2",
+      "name": "milo / SOL",
+      "reserveUsd": 1.02319098549745,
+      "baseTokenAddress": "4RtmiCdvKszPoW5oNyjXC5uK8kfM6HjE4Gt2g7sNpump",
+      "createdAt": "2026-11-21T20:22:36Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

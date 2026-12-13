@@ -1,0 +1,30 @@
+{
+  "address": "3K8KgxKAfe4iWcgD2D3wNuyGmet6RsNeusmLkVGRpump",
+  "kind": "token",
+  "mint": "3K8KgxKAfe4iWcgD2D3wNuyGmet6RsNeusmLkVGRpump",
+  "meta": {
+    "address": "3K8KgxKAfe4iWcgD2D3wNuyGmet6RsNeusmLkVGRpump",
+    "name": "The Super Plumber",
+    "symbol": "SUPERPLUMB",
+    "imageUrl": "https://assets.geckoterminal.com/ty0073c0y2ykkt0tl1e7uloch596"
+  },
+  "pools": [
+    {
+      "address": "CkePDkvsT4MFTtWUiKWWf4gWFmjNe7H2oAvycbaULx4N",
+      "dex": "pumpswap",
+      "name": "SUPERPLUMB / SOL",
+      "reserveUsd": 1714.1796,
+      "baseTokenAddress": "3K8KgxKAfe4iWcgD2D3wNuyGmet6RsNeusmLkVGRpump",
+      "createdAt": "2026-11-17T13:46:17Z"
+    },
+    {
+      "address": "3VeRbD6Bmw78oT9tRigGZjYKyfTh2bJ1R7Ekzc79jeNU",
+      "dex": "pump-fun",
+      "name": "SUPERPLUMB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3K8KgxKAfe4iWcgD2D3wNuyGmet6RsNeusmLkVGRpump",
+      "createdAt": "2026-11-17T13:46:17Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

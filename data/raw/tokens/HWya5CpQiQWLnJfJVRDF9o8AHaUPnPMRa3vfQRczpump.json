@@ -1,0 +1,38 @@
+{
+  "address": "HWya5CpQiQWLnJfJVRDF9o8AHaUPnPMRa3vfQRczpump",
+  "kind": "token",
+  "mint": "HWya5CpQiQWLnJfJVRDF9o8AHaUPnPMRa3vfQRczpump",
+  "meta": {
+    "address": "HWya5CpQiQWLnJfJVRDF9o8AHaUPnPMRa3vfQRczpump",
+    "name": "A MIHAO CAT",
+    "symbol": "AMC",
+    "imageUrl": "https://assets.geckoterminal.com/wx4mxbdlnoqt2aclqpowqbp6b4ry"
+  },
+  "pools": [
+    {
+      "address": "DxbQyPTjckQTSUWyUqJB11HpupPyLGJZ5x4z7ufHp3Gh",
+      "dex": "pumpswap",
+      "name": "AMC / SOL",
+      "reserveUsd": 1501.6646,
+      "baseTokenAddress": "HWya5CpQiQWLnJfJVRDF9o8AHaUPnPMRa3vfQRczpump",
+      "createdAt": "2026-11-13T18:39:58Z"
+    },
+    {
+      "address": "GSvA4fDp7nvMdF1zbxd3FETSpZCdnrHxszJMdrAwAquP",
+      "dex": "meteora-damm-v2",
+      "name": "AMC / SOL",
+      "reserveUsd": 1.69607214818341e-7,
+      "baseTokenAddress": "HWya5CpQiQWLnJfJVRDF9o8AHaUPnPMRa3vfQRczpump",
+      "createdAt": "2026-11-13T18:47:12Z"
+    },
+    {
+      "address": "HCLkve3BtGp7Y7uFJXWnoaTzba5wSrk7QRo1ZHTPjVFb",
+      "dex": "pump-fun",
+      "name": "AMC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HWya5CpQiQWLnJfJVRDF9o8AHaUPnPMRa3vfQRczpump",
+      "createdAt": "2026-11-13T18:39:58Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

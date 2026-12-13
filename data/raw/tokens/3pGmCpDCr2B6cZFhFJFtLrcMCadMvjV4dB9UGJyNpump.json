@@ -1,0 +1,38 @@
+{
+  "address": "3pGmCpDCr2B6cZFhFJFtLrcMCadMvjV4dB9UGJyNpump",
+  "kind": "token",
+  "mint": "3pGmCpDCr2B6cZFhFJFtLrcMCadMvjV4dB9UGJyNpump",
+  "meta": {
+    "address": "3pGmCpDCr2B6cZFhFJFtLrcMCadMvjV4dB9UGJyNpump",
+    "name": "testicles",
+    "symbol": "testicles",
+    "imageUrl": "https://assets.geckoterminal.com/gtxq5pjbngosu1henhmimwezsvtl"
+  },
+  "pools": [
+    {
+      "address": "9SDB5EX4vzH7mVHvWK8zRZswgL1PqCpUVvLxGbmVfdDs",
+      "dex": "pumpswap",
+      "name": "testicles / SOL",
+      "reserveUsd": 1509.0849,
+      "baseTokenAddress": "3pGmCpDCr2B6cZFhFJFtLrcMCadMvjV4dB9UGJyNpump",
+      "createdAt": "2026-11-22T11:45:34Z"
+    },
+    {
+      "address": "DSkMwC7vLyyRh7TZ9CndBjc5Ugsy9puLskxhNLdChZse",
+      "dex": "meteora-damm-v2",
+      "name": "testicles / SOL",
+      "reserveUsd": 7.04343713604231e-8,
+      "baseTokenAddress": "3pGmCpDCr2B6cZFhFJFtLrcMCadMvjV4dB9UGJyNpump",
+      "createdAt": "2026-11-22T11:48:53Z"
+    },
+    {
+      "address": "6XqfwJayFKyPnV3jL6z8Bnu2wFyiCP6oRZLnvTPXaNCD",
+      "dex": "pump-fun",
+      "name": "testicles / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3pGmCpDCr2B6cZFhFJFtLrcMCadMvjV4dB9UGJyNpump",
+      "createdAt": "2026-11-22T11:45:32Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

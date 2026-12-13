@@ -1,0 +1,38 @@
+{
+  "address": "dkpuQdjegjU8zcwYrBzYrLW11wvtjwonBsQhjLApump",
+  "kind": "token",
+  "mint": "dkpuQdjegjU8zcwYrBzYrLW11wvtjwonBsQhjLApump",
+  "meta": {
+    "address": "dkpuQdjegjU8zcwYrBzYrLW11wvtjwonBsQhjLApump",
+    "name": "Riemann Hypothesis",
+    "symbol": "RIEMANN",
+    "imageUrl": "https://assets.geckoterminal.com/ubr402t7bdl47lfm20ai4iepcz4y"
+  },
+  "pools": [
+    {
+      "address": "AJ5LtEuXKPTMc6SHQG8acVDdEPgRaipUpE44s8TaMWs",
+      "dex": "pumpswap",
+      "name": "RIEMANN / SOL",
+      "reserveUsd": 1301.1739,
+      "baseTokenAddress": "dkpuQdjegjU8zcwYrBzYrLW11wvtjwonBsQhjLApump",
+      "createdAt": "2026-11-21T03:59:40Z"
+    },
+    {
+      "address": "CFNHEqB9QozJWfyYrjqQR3Hvvv6QJNSchVGCs9CWj78Z",
+      "dex": "orca",
+      "name": "RIEMANN / SOL",
+      "reserveUsd": 88.963,
+      "baseTokenAddress": "dkpuQdjegjU8zcwYrBzYrLW11wvtjwonBsQhjLApump",
+      "createdAt": "2026-11-21T04:44:03Z"
+    },
+    {
+      "address": "C1hZRE3FTAHvjJA9UCTyVrPZue14c6N9upwdRtJQNEVQ",
+      "dex": "pump-fun",
+      "name": "RIEMANN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "dkpuQdjegjU8zcwYrBzYrLW11wvtjwonBsQhjLApump",
+      "createdAt": "2026-11-21T03:59:40Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

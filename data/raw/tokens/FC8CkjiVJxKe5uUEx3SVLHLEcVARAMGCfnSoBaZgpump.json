@@ -1,0 +1,38 @@
+{
+  "address": "FC8CkjiVJxKe5uUEx3SVLHLEcVARAMGCfnSoBaZgpump",
+  "kind": "token",
+  "mint": "FC8CkjiVJxKe5uUEx3SVLHLEcVARAMGCfnSoBaZgpump",
+  "meta": {
+    "address": "FC8CkjiVJxKe5uUEx3SVLHLEcVARAMGCfnSoBaZgpump",
+    "name": "iCat",
+    "symbol": "iCat",
+    "imageUrl": "https://assets.geckoterminal.com/0vlm3lb5lnwhvjyvsm8x6ipgfmqu"
+  },
+  "pools": [
+    {
+      "address": "GPvyLHQX8u2cCMEvDhZmNtQF8gUvJRaa7kDjmkUMk8EV",
+      "dex": "pumpswap",
+      "name": "iCat / SOL",
+      "reserveUsd": 1279.3785,
+      "baseTokenAddress": "FC8CkjiVJxKe5uUEx3SVLHLEcVARAMGCfnSoBaZgpump",
+      "createdAt": "2026-11-20T04:24:17Z"
+    },
+    {
+      "address": "ESzCUm7wPejmyG2dnQAKnVDUXmdSJGr6me7ncPyk3Cgy",
+      "dex": "meteora-damm-v2",
+      "name": "iCat / SOL",
+      "reserveUsd": 2.87697942327179e-7,
+      "baseTokenAddress": "FC8CkjiVJxKe5uUEx3SVLHLEcVARAMGCfnSoBaZgpump",
+      "createdAt": "2026-11-20T04:26:40Z"
+    },
+    {
+      "address": "FD4v4BHCDd5TqeiWk9cGxq7o7ZhfVCZ8dPVJvtfCFEjg",
+      "dex": "pump-fun",
+      "name": "iCat / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FC8CkjiVJxKe5uUEx3SVLHLEcVARAMGCfnSoBaZgpump",
+      "createdAt": "2026-11-20T04:24:17Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

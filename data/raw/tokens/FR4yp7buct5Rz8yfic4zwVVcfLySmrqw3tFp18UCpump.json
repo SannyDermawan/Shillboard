@@ -1,0 +1,38 @@
+{
+  "address": "FR4yp7buct5Rz8yfic4zwVVcfLySmrqw3tFp18UCpump",
+  "kind": "token",
+  "mint": "FR4yp7buct5Rz8yfic4zwVVcfLySmrqw3tFp18UCpump",
+  "meta": {
+    "address": "FR4yp7buct5Rz8yfic4zwVVcfLySmrqw3tFp18UCpump",
+    "name": "Jason Duval",
+    "symbol": "JASON",
+    "imageUrl": "https://assets.geckoterminal.com/xznaglu6jqbbdeyqtadlp5d93erk"
+  },
+  "pools": [
+    {
+      "address": "2KmX26BmZzpTbZP4VykgKSNUoy2HTXwLsSNeVVPjQro7",
+      "dex": "pumpswap",
+      "name": "JASON / SOL",
+      "reserveUsd": 1438.6643,
+      "baseTokenAddress": "FR4yp7buct5Rz8yfic4zwVVcfLySmrqw3tFp18UCpump",
+      "createdAt": "2026-11-15T03:21:31Z"
+    },
+    {
+      "address": "5YxMBNE9f3q4PxgxLsEE7W3Yo8Zr3BiCXWY2a962C5yT",
+      "dex": "meteora-damm-v2",
+      "name": "JASON / SOL",
+      "reserveUsd": 7.29339145622119e-8,
+      "baseTokenAddress": "FR4yp7buct5Rz8yfic4zwVVcfLySmrqw3tFp18UCpump",
+      "createdAt": "2026-11-15T03:24:02Z"
+    },
+    {
+      "address": "Fzp8rbTqZg2Xxx8iritwWXy5M4cZ18gWTfNz42259xny",
+      "dex": "pump-fun",
+      "name": "JASON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FR4yp7buct5Rz8yfic4zwVVcfLySmrqw3tFp18UCpump",
+      "createdAt": "2026-11-15T03:21:31Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

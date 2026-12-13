@@ -1,0 +1,38 @@
+{
+  "address": "GtoPhs5GT3HFWV6tUKTydzm67ioQfc7RAJ3M4t2Bpump",
+  "kind": "token",
+  "mint": "GtoPhs5GT3HFWV6tUKTydzm67ioQfc7RAJ3M4t2Bpump",
+  "meta": {
+    "address": "GtoPhs5GT3HFWV6tUKTydzm67ioQfc7RAJ3M4t2Bpump",
+    "name": "Aura Farming Bird",
+    "symbol": "STORK",
+    "imageUrl": "https://assets.geckoterminal.com/6jw631sgpnzmfddb8xo9l7muzagq"
+  },
+  "pools": [
+    {
+      "address": "F1qDpPcvGoSZejXdmigRPtZb876WjhmuvX7BeNf7fBRj",
+      "dex": "pumpswap",
+      "name": "STORK / SOL",
+      "reserveUsd": 1639.5563,
+      "baseTokenAddress": "GtoPhs5GT3HFWV6tUKTydzm67ioQfc7RAJ3M4t2Bpump",
+      "createdAt": "2026-11-17T14:37:32Z"
+    },
+    {
+      "address": "83DTiPrq42Juo5Abuxvbg2zqvBV5WV9sBxSLaHb22Nir",
+      "dex": "pump-fun",
+      "name": "EGGNUS / STORK",
+      "reserveUsd": 814.2217,
+      "baseTokenAddress": "5i9zan2mx7q9Ut82qmTnJFwctZWVYYehVkkvDgaGpump",
+      "createdAt": "2026-11-17T15:09:20Z"
+    },
+    {
+      "address": "B1sYHVC2de9Br6jYZLGQETtPQ9HwzepasXVLpgpwWerf",
+      "dex": "pump-fun",
+      "name": "STORK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GtoPhs5GT3HFWV6tUKTydzm67ioQfc7RAJ3M4t2Bpump",
+      "createdAt": "2026-11-17T14:09:25Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,30 @@
+{
+  "address": "74ZYY6kWhdzQD5B542cJs7JcqaQTeJT5oQFqCyc2pump",
+  "kind": "token",
+  "mint": "74ZYY6kWhdzQD5B542cJs7JcqaQTeJT5oQFqCyc2pump",
+  "meta": {
+    "address": "74ZYY6kWhdzQD5B542cJs7JcqaQTeJT5oQFqCyc2pump",
+    "name": "ViceCut",
+    "symbol": "VCUT",
+    "imageUrl": "https://assets.geckoterminal.com/humdx3bt68alg5vcrxv4u5n70h1w"
+  },
+  "pools": [
+    {
+      "address": "381Sw4HDwzXL5Vw6FGwVUDVLzZUoUBw3oaN4ELPNXsV2",
+      "dex": "pumpswap",
+      "name": "VCUT / SOL",
+      "reserveUsd": 1324.7296,
+      "baseTokenAddress": "74ZYY6kWhdzQD5B542cJs7JcqaQTeJT5oQFqCyc2pump",
+      "createdAt": "2026-11-17T23:12:43Z"
+    },
+    {
+      "address": "7WuErkM9XVtDZmGDdt5NbVzcF2QaYyPXpz81MCrJ28Sw",
+      "dex": "pump-fun",
+      "name": "VCUT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "74ZYY6kWhdzQD5B542cJs7JcqaQTeJT5oQFqCyc2pump",
+      "createdAt": "2026-11-17T22:59:54Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

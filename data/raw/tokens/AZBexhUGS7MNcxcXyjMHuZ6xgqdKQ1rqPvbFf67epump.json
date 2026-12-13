@@ -1,0 +1,38 @@
+{
+  "address": "AZBexhUGS7MNcxcXyjMHuZ6xgqdKQ1rqPvbFf67epump",
+  "kind": "token",
+  "mint": "AZBexhUGS7MNcxcXyjMHuZ6xgqdKQ1rqPvbFf67epump",
+  "meta": {
+    "address": "AZBexhUGS7MNcxcXyjMHuZ6xgqdKQ1rqPvbFf67epump",
+    "name": "Clarus the Dogcow",
+    "symbol": "Clarus",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "BWrsie567M6rUuNXt5BarqLb91iHw54aTNi13G2bbtxK",
+      "dex": "pump-fun",
+      "name": "Clarus / SOL",
+      "reserveUsd": 6011.95818353569,
+      "baseTokenAddress": "AZBexhUGS7MNcxcXyjMHuZ6xgqdKQ1rqPvbFf67epump",
+      "createdAt": "2026-11-21T15:10:17Z"
+    },
+    {
+      "address": "H4v59WQP6Ksba4Y4sMHKBC89noD1GtygRsbZieZb8dPi",
+      "dex": "pumpswap",
+      "name": "Clarus / SOL",
+      "reserveUsd": 1445.7144,
+      "baseTokenAddress": "AZBexhUGS7MNcxcXyjMHuZ6xgqdKQ1rqPvbFf67epump",
+      "createdAt": "2026-11-21T15:12:32Z"
+    },
+    {
+      "address": "6HD3HMFJPPt5NwjsBrPajXQSwJJ99YgCVjMm1SCyCT4T",
+      "dex": "meteora-damm-v2",
+      "name": "Clarus / SOL",
+      "reserveUsd": 1.40440434430497e-7,
+      "baseTokenAddress": "AZBexhUGS7MNcxcXyjMHuZ6xgqdKQ1rqPvbFf67epump",
+      "createdAt": "2026-11-21T15:16:44Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

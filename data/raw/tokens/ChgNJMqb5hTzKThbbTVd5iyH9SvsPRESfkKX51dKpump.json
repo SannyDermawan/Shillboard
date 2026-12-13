@@ -1,0 +1,38 @@
+{
+  "address": "ChgNJMqb5hTzKThbbTVd5iyH9SvsPRESfkKX51dKpump",
+  "kind": "token",
+  "mint": "ChgNJMqb5hTzKThbbTVd5iyH9SvsPRESfkKX51dKpump",
+  "meta": {
+    "address": "ChgNJMqb5hTzKThbbTVd5iyH9SvsPRESfkKX51dKpump",
+    "name": "NASDUCK",
+    "symbol": "NASDUCK",
+    "imageUrl": "https://assets.geckoterminal.com/oxrwqohebx17xwxd0y8jzqfif1ey"
+  },
+  "pools": [
+    {
+      "address": "6vdjq99onQkSNFYKBKGkLDe9VVKqEHCmzmKYapUygC3o",
+      "dex": "pumpswap",
+      "name": "NASDUCK / SOL",
+      "reserveUsd": 1847.4904,
+      "baseTokenAddress": "ChgNJMqb5hTzKThbbTVd5iyH9SvsPRESfkKX51dKpump",
+      "createdAt": "2026-11-18T22:53:26Z"
+    },
+    {
+      "address": "BQXFqNuWD2C89mzSNYcs6HUF8xx1QPeUxEGCCSbYLaLK",
+      "dex": "meteora-damm-v2",
+      "name": "NASDUCK / SOL",
+      "reserveUsd": 0.0000011769616743219,
+      "baseTokenAddress": "ChgNJMqb5hTzKThbbTVd5iyH9SvsPRESfkKX51dKpump",
+      "createdAt": "2026-11-18T22:53:10Z"
+    },
+    {
+      "address": "FgnYtzWuUzNty9ys1g8yuZebT9nHNYRPUqyBobDtKfTc",
+      "dex": "pump-fun",
+      "name": "NASDUCK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ChgNJMqb5hTzKThbbTVd5iyH9SvsPRESfkKX51dKpump",
+      "createdAt": "2026-11-18T22:52:48Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

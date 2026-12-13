@@ -1,0 +1,46 @@
+{
+  "address": "5a4KfzA3k3kGVKDcJtLP8StCeNctTVauprvz6Va7pump",
+  "kind": "token",
+  "mint": "5a4KfzA3k3kGVKDcJtLP8StCeNctTVauprvz6Va7pump",
+  "meta": {
+    "address": "5a4KfzA3k3kGVKDcJtLP8StCeNctTVauprvz6Va7pump",
+    "name": "ViceStream.fun",
+    "symbol": "vicestream",
+    "imageUrl": "https://assets.geckoterminal.com/xp2kwkdc1b7ugs3qnbyud2rbxsht"
+  },
+  "pools": [
+    {
+      "address": "9LMbUWyzbQBnzxyJvBmpBNzVFmEfroudCUCzqSFqUzaq",
+      "dex": "pumpswap",
+      "name": "vicestream / SOL",
+      "reserveUsd": 1453.4945,
+      "baseTokenAddress": "5a4KfzA3k3kGVKDcJtLP8StCeNctTVauprvz6Va7pump",
+      "createdAt": "2026-11-18T22:57:14Z"
+    },
+    {
+      "address": "DVAB7Y99byX7Z6RkPxe8pw6yL6FEr4xMTarFrkGQFL5R",
+      "dex": "meteora-damm-v2",
+      "name": "vicestream / SOL",
+      "reserveUsd": 0.000001030163324,
+      "baseTokenAddress": "5a4KfzA3k3kGVKDcJtLP8StCeNctTVauprvz6Va7pump",
+      "createdAt": "2026-11-18T22:30:11Z"
+    },
+    {
+      "address": "3mRXcbw8Zc9tKgQQYHeBmyNjE8gbwu3c7mpowsbZibuZ",
+      "dex": "meteora-damm-v2",
+      "name": "vicestream / SOL",
+      "reserveUsd": 0.000001030147993,
+      "baseTokenAddress": "5a4KfzA3k3kGVKDcJtLP8StCeNctTVauprvz6Va7pump",
+      "createdAt": "2026-11-18T22:29:57Z"
+    },
+    {
+      "address": "n4pGizCZEwnezMkdgP7BqgQFQtdxhLVxN4fA9aMxBUX",
+      "dex": "pump-fun",
+      "name": "vicestream / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5a4KfzA3k3kGVKDcJtLP8StCeNctTVauprvz6Va7pump",
+      "createdAt": "2026-11-18T22:25:00Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

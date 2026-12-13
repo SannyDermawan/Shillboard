@@ -1,0 +1,30 @@
+{
+  "address": "G65YjhbgbPUk2baqpq1CGkzfQrZogC8CzYDAQRfgpump",
+  "kind": "token",
+  "mint": "G65YjhbgbPUk2baqpq1CGkzfQrZogC8CzYDAQRfgpump",
+  "meta": {
+    "address": "G65YjhbgbPUk2baqpq1CGkzfQrZogC8CzYDAQRfgpump",
+    "name": "Leonids",
+    "symbol": "Leonids",
+    "imageUrl": "https://assets.geckoterminal.com/2wi40umlbzjnx0b37xaiyq81coyv"
+  },
+  "pools": [
+    {
+      "address": "GZcr2e8MJD1cVRrc9bYE2ureq5n4somdKmfHGHhLe8Vv",
+      "dex": "pumpswap",
+      "name": "Leonids / SOL",
+      "reserveUsd": 1561.0208,
+      "baseTokenAddress": "G65YjhbgbPUk2baqpq1CGkzfQrZogC8CzYDAQRfgpump",
+      "createdAt": "2026-11-17T16:01:36Z"
+    },
+    {
+      "address": "nRFMA9g72rp2vvAvmkSTLwx6Ybt6pmE9H7Mvf27J1Rw",
+      "dex": "pump-fun",
+      "name": "Leonids / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G65YjhbgbPUk2baqpq1CGkzfQrZogC8CzYDAQRfgpump",
+      "createdAt": "2026-11-17T15:54:04Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

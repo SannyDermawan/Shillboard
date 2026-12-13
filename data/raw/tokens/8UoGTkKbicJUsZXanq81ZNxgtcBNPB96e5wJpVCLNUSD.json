@@ -1,0 +1,46 @@
+{
+  "address": "8UoGTkKbicJUsZXanq81ZNxgtcBNPB96e5wJpVCLNUSD",
+  "kind": "token",
+  "mint": "8UoGTkKbicJUsZXanq81ZNxgtcBNPB96e5wJpVCLNUSD",
+  "meta": {
+    "address": "8UoGTkKbicJUsZXanq81ZNxgtcBNPB96e5wJpVCLNUSD",
+    "name": "Useless Shit Dollar",
+    "symbol": "USD",
+    "imageUrl": "https://assets.geckoterminal.com/spp1qlyykh7tx46dkwrpvv738pxg"
+  },
+  "pools": [
+    {
+      "address": "74W9PxtduriDmqHbKHy5cjDX5YCWPUeHSv91NxqJgRit",
+      "dex": "pumpswap",
+      "name": "USD / SOL",
+      "reserveUsd": 1580.9858,
+      "baseTokenAddress": "8UoGTkKbicJUsZXanq81ZNxgtcBNPB96e5wJpVCLNUSD",
+      "createdAt": "2026-11-15T02:33:43Z"
+    },
+    {
+      "address": "84dCkNmHwFmTHuJKVjQtH5mePuvjkhLCQzSomKiTTEZz",
+      "dex": "pump-fun",
+      "name": "Juan / USD",
+      "reserveUsd": 196.5081,
+      "baseTokenAddress": "EpsAhtdgJd78bQEpNbTRgj1UQ98dZuyrVYDXzWPzpump",
+      "createdAt": "2026-11-15T02:39:13Z"
+    },
+    {
+      "address": "9m7KYpjYaHszpJ2KcgrZgre8t4vKCbC53B66Vj8L2RcD",
+      "dex": "meteora-damm-v2",
+      "name": "USD / SOL",
+      "reserveUsd": 1.42733358058599e-7,
+      "baseTokenAddress": "8UoGTkKbicJUsZXanq81ZNxgtcBNPB96e5wJpVCLNUSD",
+      "createdAt": "2026-11-15T02:33:41Z"
+    },
+    {
+      "address": "26q4HzsS9onSxcEYyBAyh3LUM2Y3KPNTX3EcaKwUjZAv",
+      "dex": "pump-fun",
+      "name": "USD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8UoGTkKbicJUsZXanq81ZNxgtcBNPB96e5wJpVCLNUSD",
+      "createdAt": "2026-11-15T02:29:46Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

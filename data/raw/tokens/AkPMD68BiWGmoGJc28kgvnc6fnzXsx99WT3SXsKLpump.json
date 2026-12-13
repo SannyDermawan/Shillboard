@@ -1,0 +1,38 @@
+{
+  "address": "AkPMD68BiWGmoGJc28kgvnc6fnzXsx99WT3SXsKLpump",
+  "kind": "token",
+  "mint": "AkPMD68BiWGmoGJc28kgvnc6fnzXsx99WT3SXsKLpump",
+  "meta": {
+    "address": "AkPMD68BiWGmoGJc28kgvnc6fnzXsx99WT3SXsKLpump",
+    "name": "Speed Inu",
+    "symbol": "SI",
+    "imageUrl": "https://assets.geckoterminal.com/p4i3pdpc33uq8xqnhjd6ibd5z13q"
+  },
+  "pools": [
+    {
+      "address": "232uByzRnA7XSaRwUyqCagEgrvhJfZdHo7aSYf9ZbGrS",
+      "dex": "pumpswap",
+      "name": "SI / SOL",
+      "reserveUsd": 1384.5281,
+      "baseTokenAddress": "AkPMD68BiWGmoGJc28kgvnc6fnzXsx99WT3SXsKLpump",
+      "createdAt": "2026-11-16T17:51:21Z"
+    },
+    {
+      "address": "9Pt8FPy7Uj3WFPRMD3e9VtqkhvrZzFLg85F61cQtrXhH",
+      "dex": "meteora-damm-v2",
+      "name": "SI / SOL",
+      "reserveUsd": 2.84715556145825e-7,
+      "baseTokenAddress": "AkPMD68BiWGmoGJc28kgvnc6fnzXsx99WT3SXsKLpump",
+      "createdAt": "2026-11-16T17:55:12Z"
+    },
+    {
+      "address": "E7n6HpBdjfTjeKKYrBaPsjzQ1nojkEhu1dJLLVQCroAq",
+      "dex": "pump-fun",
+      "name": "SI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AkPMD68BiWGmoGJc28kgvnc6fnzXsx99WT3SXsKLpump",
+      "createdAt": "2026-11-16T17:51:21Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

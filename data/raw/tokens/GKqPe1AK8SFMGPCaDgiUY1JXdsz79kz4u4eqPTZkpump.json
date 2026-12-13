@@ -1,0 +1,54 @@
+{
+  "address": "GKqPe1AK8SFMGPCaDgiUY1JXdsz79kz4u4eqPTZkpump",
+  "kind": "token",
+  "mint": "GKqPe1AK8SFMGPCaDgiUY1JXdsz79kz4u4eqPTZkpump",
+  "meta": {
+    "address": "GKqPe1AK8SFMGPCaDgiUY1JXdsz79kz4u4eqPTZkpump",
+    "name": "Watercoin",
+    "symbol": "WATER",
+    "imageUrl": "https://assets.geckoterminal.com/85z065jfowt316m5idijkxzqpdp7"
+  },
+  "pools": [
+    {
+      "address": "FA9SmEVwgSJjVfdrv7d2gsjtFY2xJq9ow3XycSLF44Sw",
+      "dex": "pumpswap",
+      "name": "WATER / SOL",
+      "reserveUsd": 1398.2101,
+      "baseTokenAddress": "GKqPe1AK8SFMGPCaDgiUY1JXdsz79kz4u4eqPTZkpump",
+      "createdAt": "2026-11-14T10:36:57Z"
+    },
+    {
+      "address": "CWHHLayogFNmQv1xts5H3BR5y73Nei7mbQzDFagDunX7",
+      "dex": "pump-fun",
+      "name": "Water / WATER",
+      "reserveUsd": 374.7734,
+      "baseTokenAddress": "CxUq4T879rMkvR9F66z1H282oN2F2S67y98m3mr9pump",
+      "createdAt": "2026-11-14T10:40:46Z"
+    },
+    {
+      "address": "HXR2qrfxDdD1yXyFGPXhFs1t4j2HpCW9JgDCEvxA8FAt",
+      "dex": "pump-fun",
+      "name": "WaterInu / WATER",
+      "reserveUsd": 59.9545,
+      "baseTokenAddress": "D162rGMfYE39QxT11PvCcdqkYehB77wWkeCzxhiJpump",
+      "createdAt": "2026-11-14T10:41:13Z"
+    },
+    {
+      "address": "DBDuKosjz41NsLqJjnAMW8MMAGwTRGPPT8Xh4XbPjLqj",
+      "dex": "pump-fun",
+      "name": "FC / WATER",
+      "reserveUsd": 31.1579,
+      "baseTokenAddress": "HDtLYaG9Rth5H1NJPSoH5DrV7UmHxTsNstd4xtaRpump",
+      "createdAt": "2026-11-14T10:39:00Z"
+    },
+    {
+      "address": "21WXntpR48C2ZkSH4DdsPJzsuShk53GH9pvsjQscK83F",
+      "dex": "pump-fun",
+      "name": "WATER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GKqPe1AK8SFMGPCaDgiUY1JXdsz79kz4u4eqPTZkpump",
+      "createdAt": "2026-11-14T10:17:41Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

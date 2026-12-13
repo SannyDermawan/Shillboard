@@ -1,0 +1,46 @@
+{
+  "address": "532iaQrhFCD3QKFHsAtFAQ1mQZMjMdNrPXLeCS6cpump",
+  "kind": "token",
+  "mint": "532iaQrhFCD3QKFHsAtFAQ1mQZMjMdNrPXLeCS6cpump",
+  "meta": {
+    "address": "532iaQrhFCD3QKFHsAtFAQ1mQZMjMdNrPXLeCS6cpump",
+    "name": "Stick Scene",
+    "symbol": "STICK",
+    "imageUrl": "https://assets.geckoterminal.com/n0j0phg95uglt0ca7fwq2jpfvdwt"
+  },
+  "pools": [
+    {
+      "address": "8zHwaqo54Hgb1ayCvaHP9mLupUbtiq4shZaauPrvS3K2",
+      "dex": "pumpswap",
+      "name": "STICK / SOL",
+      "reserveUsd": 1217.4278,
+      "baseTokenAddress": "532iaQrhFCD3QKFHsAtFAQ1mQZMjMdNrPXLeCS6cpump",
+      "createdAt": "2026-11-20T13:04:24Z"
+    },
+    {
+      "address": "3bVGrxDnhMT3UMnc7wA7YkstssbY3s4inkG79aCZXLq2",
+      "dex": "pump-fun",
+      "name": "STICKCAT / STICK",
+      "reserveUsd": 412.7204,
+      "baseTokenAddress": "VCRyREZAtReuguWM4NLBbeRJqzxKKg2P1iHeCk6pump",
+      "createdAt": "2026-11-20T13:16:39Z"
+    },
+    {
+      "address": "EmbugmyFd8P8vRQEoPoXKTarvBGcHJnHxnGg6vPeo58",
+      "dex": "meteora-damm-v2",
+      "name": "STICK / SOL",
+      "reserveUsd": 0.00000128570618677009,
+      "baseTokenAddress": "532iaQrhFCD3QKFHsAtFAQ1mQZMjMdNrPXLeCS6cpump",
+      "createdAt": "2026-11-20T12:58:40Z"
+    },
+    {
+      "address": "DwMMhgYgXq6SrLcLWSubta3nDxnZ1rCankD1yhhNCFyf",
+      "dex": "pump-fun",
+      "name": "STICK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "532iaQrhFCD3QKFHsAtFAQ1mQZMjMdNrPXLeCS6cpump",
+      "createdAt": "2026-11-20T12:56:42Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

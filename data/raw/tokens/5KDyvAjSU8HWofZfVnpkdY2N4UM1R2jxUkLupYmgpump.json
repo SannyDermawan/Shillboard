@@ -1,0 +1,54 @@
+{
+  "address": "5KDyvAjSU8HWofZfVnpkdY2N4UM1R2jxUkLupYmgpump",
+  "kind": "token",
+  "mint": "5KDyvAjSU8HWofZfVnpkdY2N4UM1R2jxUkLupYmgpump",
+  "meta": {
+    "address": "5KDyvAjSU8HWofZfVnpkdY2N4UM1R2jxUkLupYmgpump",
+    "name": "Orblux",
+    "symbol": "ORBLUX",
+    "imageUrl": "https://assets.geckoterminal.com/3mzfnxtqjqurmr0v3hzp09zfkdt9"
+  },
+  "pools": [
+    {
+      "address": "D4zJEeB7WuHe7z5qm3B7LdZYBu4qP8Q9PtbgKf6MomsF",
+      "dex": "pump-fun",
+      "name": "ORBLUX / SOL",
+      "reserveUsd": 6048.1272,
+      "baseTokenAddress": "5KDyvAjSU8HWofZfVnpkdY2N4UM1R2jxUkLupYmgpump",
+      "createdAt": "2026-11-23T05:20:51Z"
+    },
+    {
+      "address": "QTTL2ruKBEpyYwdELCFsAspoKvMVzKsGuhTfn8e2yyp",
+      "dex": "pumpswap",
+      "name": "ORBLUX / SOL",
+      "reserveUsd": 1788.0519,
+      "baseTokenAddress": "5KDyvAjSU8HWofZfVnpkdY2N4UM1R2jxUkLupYmgpump",
+      "createdAt": "2026-11-24T05:29:35Z"
+    },
+    {
+      "address": "DVr6YWpxpVSR2MhZ2KxMvwyu65X2rQiVrGG7sZEic7PF",
+      "dex": "pump-fun",
+      "name": "OrbluxInu / ORBLUX",
+      "reserveUsd": 24.3275,
+      "baseTokenAddress": "856xRc6p3e7EREbnACejzpdBRRvsX9fGSGNKkvwDpump",
+      "createdAt": "2026-11-24T05:54:17Z"
+    },
+    {
+      "address": "Tx5kEwViiS1UZyJ1eYHymDxyU33dv3WqZ3aqEYdsEHK",
+      "dex": "pump-fun",
+      "name": "OrbluxCat / ORBLUX",
+      "reserveUsd": 22.0258,
+      "baseTokenAddress": "5LmYX4PeFcAiD8tUnhXkzXyKSwTHq8Gzyb1pdsdtpump",
+      "createdAt": "2026-11-24T05:54:49Z"
+    },
+    {
+      "address": "FUZbhacUTvDuyPKC9T9uvb2wx5vdxEWLqNMcCrp9vk8x",
+      "dex": "meteora-damm-v2",
+      "name": "ORBLUX / SOL",
+      "reserveUsd": 0.00000113432759187487,
+      "baseTokenAddress": "5KDyvAjSU8HWofZfVnpkdY2N4UM1R2jxUkLupYmgpump",
+      "createdAt": "2026-11-24T06:02:02Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

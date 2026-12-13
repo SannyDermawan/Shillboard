@@ -1,0 +1,30 @@
+{
+  "address": "2Bd3EyAxeoHsJsDx3p7kpXFqGak7VJqZY9muuDaipump",
+  "kind": "token",
+  "mint": "2Bd3EyAxeoHsJsDx3p7kpXFqGak7VJqZY9muuDaipump",
+  "meta": {
+    "address": "2Bd3EyAxeoHsJsDx3p7kpXFqGak7VJqZY9muuDaipump",
+    "name": "The Green Bull",
+    "symbol": "CUPSEY",
+    "imageUrl": "https://assets.geckoterminal.com/e9jwbiaezs6bi46n6x7zbhpmv5o9"
+  },
+  "pools": [
+    {
+      "address": "4wgcVB5du498WgNbQCb7Ce9PHcEe2dLxaLtP5qjMpSwq",
+      "dex": "pumpswap",
+      "name": "CUPSEY / SOL",
+      "reserveUsd": 1093.2092,
+      "baseTokenAddress": "2Bd3EyAxeoHsJsDx3p7kpXFqGak7VJqZY9muuDaipump",
+      "createdAt": "2026-11-24T10:44:15Z"
+    },
+    {
+      "address": "2qECVMas9y1oC62VsujtQkLSrkxjz5cM5iBrUPEXNVCq",
+      "dex": "pump-fun",
+      "name": "CUPSEY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2Bd3EyAxeoHsJsDx3p7kpXFqGak7VJqZY9muuDaipump",
+      "createdAt": "2026-11-24T10:44:15Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

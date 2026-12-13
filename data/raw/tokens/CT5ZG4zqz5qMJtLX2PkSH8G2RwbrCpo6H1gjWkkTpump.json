@@ -1,0 +1,30 @@
+{
+  "address": "CT5ZG4zqz5qMJtLX2PkSH8G2RwbrCpo6H1gjWkkTpump",
+  "kind": "token",
+  "mint": "CT5ZG4zqz5qMJtLX2PkSH8G2RwbrCpo6H1gjWkkTpump",
+  "meta": {
+    "address": "CT5ZG4zqz5qMJtLX2PkSH8G2RwbrCpo6H1gjWkkTpump",
+    "name": "House",
+    "symbol": "House",
+    "imageUrl": "https://assets.geckoterminal.com/o5bo2iebelcwz23yjdnloocft3vl"
+  },
+  "pools": [
+    {
+      "address": "BVNgqmtHPCQRsRHkjbW4cjN8ZCXnRpRgohqyv9EtixVk",
+      "dex": "pumpswap",
+      "name": "House / SOL",
+      "reserveUsd": 1359.057,
+      "baseTokenAddress": "CT5ZG4zqz5qMJtLX2PkSH8G2RwbrCpo6H1gjWkkTpump",
+      "createdAt": "2026-12-13T07:48:22Z"
+    },
+    {
+      "address": "rcUmioXTbnVuYBMHNhDHk9As1kEZaabW3jzJNSZf2xp",
+      "dex": "pump-fun",
+      "name": "House / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CT5ZG4zqz5qMJtLX2PkSH8G2RwbrCpo6H1gjWkkTpump",
+      "createdAt": "2026-12-13T07:35:17Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

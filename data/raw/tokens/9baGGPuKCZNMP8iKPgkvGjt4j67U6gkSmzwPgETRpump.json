@@ -1,0 +1,54 @@
+{
+  "address": "9baGGPuKCZNMP8iKPgkvGjt4j67U6gkSmzwPgETRpump",
+  "kind": "token",
+  "mint": "9baGGPuKCZNMP8iKPgkvGjt4j67U6gkSmzwPgETRpump",
+  "meta": {
+    "address": "9baGGPuKCZNMP8iKPgkvGjt4j67U6gkSmzwPgETRpump",
+    "name": "Artex",
+    "symbol": "ARTEX",
+    "imageUrl": "https://assets.geckoterminal.com/0trp3kyqii1oamf5f4rudbh8gqr6"
+  },
+  "pools": [
+    {
+      "address": "9SZuDTbUhyJUowUg8nexmMMYVDPVHx5rYSjJ2aakpdkq",
+      "dex": "pumpswap",
+      "name": "ARTEX / SOL",
+      "reserveUsd": 4038.057,
+      "baseTokenAddress": "9baGGPuKCZNMP8iKPgkvGjt4j67U6gkSmzwPgETRpump",
+      "createdAt": "2026-10-22T07:49:14Z"
+    },
+    {
+      "address": "DftS3rit3J44PNxnk5EnpQ3Rg7S9bcj2boH8Ev3pATAu",
+      "dex": "pump-fun",
+      "name": "ARTEXCAT / ARTEX",
+      "reserveUsd": 696.6992,
+      "baseTokenAddress": "tuweo8umzFWNc94U4Q58ZCJq9K7LsdF6jhn4MwPpump",
+      "createdAt": "2026-11-20T11:47:09Z"
+    },
+    {
+      "address": "7tPtsTLWebZanSXTvHRhtHxEH5QU86526zem2ChFD7Tj",
+      "dex": "pump-fun",
+      "name": "ACAT / ARTEX",
+      "reserveUsd": 655.1793,
+      "baseTokenAddress": "BvFCdx1onRuvsbFc1e9s1TZBySWownMjFa4ZwpmLpump",
+      "createdAt": "2026-10-22T07:41:24Z"
+    },
+    {
+      "address": "4QCUHpUCGAGUDKaFS7Reo6oe4STSfKoWAzt8AGbQ4MH4",
+      "dex": "pump-fun",
+      "name": "MoneroChan / ARTEX",
+      "reserveUsd": 3.06403679820367e-12,
+      "baseTokenAddress": "3KCDjdtecGP5MpCGX3YcPU1QyTXdVou4n1HC4D1Bpump",
+      "createdAt": "2026-10-22T07:42:27Z"
+    },
+    {
+      "address": "4fbseQJGJy5nqrKmeh3hvvZksMBTGJ2F1mHjiAQwgpTh",
+      "dex": "pump-fun",
+      "name": "ARTEX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9baGGPuKCZNMP8iKPgkvGjt4j67U6gkSmzwPgETRpump",
+      "createdAt": "2026-10-22T07:35:35Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

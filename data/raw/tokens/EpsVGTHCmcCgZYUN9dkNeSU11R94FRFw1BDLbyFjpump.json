@@ -1,0 +1,46 @@
+{
+  "address": "EpsVGTHCmcCgZYUN9dkNeSU11R94FRFw1BDLbyFjpump",
+  "kind": "token",
+  "mint": "EpsVGTHCmcCgZYUN9dkNeSU11R94FRFw1BDLbyFjpump",
+  "meta": {
+    "address": "EpsVGTHCmcCgZYUN9dkNeSU11R94FRFw1BDLbyFjpump",
+    "name": "The Nietzschean Dog",
+    "symbol": "Ghost",
+    "imageUrl": "https://assets.geckoterminal.com/ijflbr0aqh4s4dye0kwk1xi2ubit"
+  },
+  "pools": [
+    {
+      "address": "FGE3juq8EbCbHvsp1h695AQ27ULdzfsh55ip4e39mW3K",
+      "dex": "pump-fun",
+      "name": "Ghost / SOL",
+      "reserveUsd": 6163.61179046834,
+      "baseTokenAddress": "EpsVGTHCmcCgZYUN9dkNeSU11R94FRFw1BDLbyFjpump",
+      "createdAt": "2026-11-20T10:20:57Z"
+    },
+    {
+      "address": "32MCSsuVneWh4Yw3U3iFpdsfsJnMnQaRaXN5GPcHpUXX",
+      "dex": "pump-fun",
+      "name": "Ghosty / Ghost",
+      "reserveUsd": 1330.8263,
+      "baseTokenAddress": "6cyxVmzyCYmp4zEySWyNRHh4sLxq76Af8FjUrErUpump",
+      "createdAt": "2026-11-20T10:31:48Z"
+    },
+    {
+      "address": "6GMGGXm3fMq4eWzCrJuxjLA1UsFj4LoUkPFhtWmeyFxp",
+      "dex": "pumpswap",
+      "name": "Ghost / SOL",
+      "reserveUsd": 1213.2583,
+      "baseTokenAddress": "EpsVGTHCmcCgZYUN9dkNeSU11R94FRFw1BDLbyFjpump",
+      "createdAt": "2026-11-20T10:39:36Z"
+    },
+    {
+      "address": "F8igUoXiSAZQeZJy7GEtY9YrAB8ySgKpWwKtaGCgKCKM",
+      "dex": "meteora-damm-v2",
+      "name": "Ghost / SOL",
+      "reserveUsd": 9.2495792643782e-7,
+      "baseTokenAddress": "EpsVGTHCmcCgZYUN9dkNeSU11R94FRFw1BDLbyFjpump",
+      "createdAt": "2026-11-20T10:25:49Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

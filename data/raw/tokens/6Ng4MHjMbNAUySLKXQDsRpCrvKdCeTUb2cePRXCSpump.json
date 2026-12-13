@@ -1,0 +1,38 @@
+{
+  "address": "6Ng4MHjMbNAUySLKXQDsRpCrvKdCeTUb2cePRXCSpump",
+  "kind": "token",
+  "mint": "6Ng4MHjMbNAUySLKXQDsRpCrvKdCeTUb2cePRXCSpump",
+  "meta": {
+    "address": "6Ng4MHjMbNAUySLKXQDsRpCrvKdCeTUb2cePRXCSpump",
+    "name": "Alouatta matogrossensis",
+    "symbol": "Alouatta",
+    "imageUrl": "https://assets.geckoterminal.com/v8frja74g6sz3y0sgxpzbnxjp37x"
+  },
+  "pools": [
+    {
+      "address": "AdT4QnEHVTkM9BLMGwWAdmdSHr5mCpgzPcSYL6V9QqoX",
+      "dex": "pump-fun",
+      "name": "Alouatta / SOL",
+      "reserveUsd": 5792.57667234534,
+      "baseTokenAddress": "6Ng4MHjMbNAUySLKXQDsRpCrvKdCeTUb2cePRXCSpump",
+      "createdAt": "2026-11-02T18:25:49Z"
+    },
+    {
+      "address": "T9KiG9nNKmeeyVkaUZgsjL6GAFwXMsUEMcKiBkdW7r3",
+      "dex": "pumpswap",
+      "name": "Alouatta / SOL",
+      "reserveUsd": 1244.0633,
+      "baseTokenAddress": "6Ng4MHjMbNAUySLKXQDsRpCrvKdCeTUb2cePRXCSpump",
+      "createdAt": "2026-11-20T12:36:18Z"
+    },
+    {
+      "address": "EuiuFh7ysp699QtxxbxauJtEhtp33Cy6sYiPs3b3akNX",
+      "dex": "meteora-damm-v2",
+      "name": "Alouatta / SOL",
+      "reserveUsd": 6.42835491547002e-7,
+      "baseTokenAddress": "6Ng4MHjMbNAUySLKXQDsRpCrvKdCeTUb2cePRXCSpump",
+      "createdAt": "2026-11-20T12:36:53Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

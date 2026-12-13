@@ -1,0 +1,46 @@
+{
+  "address": "7NyaU75Q9nP9WXmnigi6m3M7AzaS2hXLsJCKkuyKpump",
+  "kind": "token",
+  "mint": "7NyaU75Q9nP9WXmnigi6m3M7AzaS2hXLsJCKkuyKpump",
+  "meta": {
+    "address": "7NyaU75Q9nP9WXmnigi6m3M7AzaS2hXLsJCKkuyKpump",
+    "name": "GTA6 Streamoor",
+    "symbol": "Streamoor",
+    "imageUrl": "https://assets.geckoterminal.com/kf3pmcy014ysl2q0whopato33j16"
+  },
+  "pools": [
+    {
+      "address": "BZox1nhj8dYtsP8yjQL71ip7VbQaPUx33Gcgu1KRjYN1",
+      "dex": "pumpswap",
+      "name": "Streamoor / SOL",
+      "reserveUsd": 1471.099,
+      "baseTokenAddress": "7NyaU75Q9nP9WXmnigi6m3M7AzaS2hXLsJCKkuyKpump",
+      "createdAt": "2026-11-18T22:17:55Z"
+    },
+    {
+      "address": "DADTkmaVvsTJ4iNooUDAnayNtFktZS6MkNExToqzodyt",
+      "dex": "pump-fun",
+      "name": "Gamoor / Streamoor",
+      "reserveUsd": 101.0886,
+      "baseTokenAddress": "3TdeZWSg5iDtjuAo85AceQJHpA8Kc1xuqmArUfUZpump",
+      "createdAt": "2026-11-18T22:33:33Z"
+    },
+    {
+      "address": "CDG9rtFGoPV4RuVMRFRjcEKMh1Ro8nFSvAq39zNHMQZo",
+      "dex": "meteora-damm-v2",
+      "name": "Streamoor / SOL",
+      "reserveUsd": 0.00000205368173009925,
+      "baseTokenAddress": "7NyaU75Q9nP9WXmnigi6m3M7AzaS2hXLsJCKkuyKpump",
+      "createdAt": "2026-11-18T22:12:40Z"
+    },
+    {
+      "address": "7pyu99ihv6yCfvXkbVh1Wp8dizD64xwHvWLitSHqnAVV",
+      "dex": "pump-fun",
+      "name": "Streamoor / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7NyaU75Q9nP9WXmnigi6m3M7AzaS2hXLsJCKkuyKpump",
+      "createdAt": "2026-11-18T22:12:22Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

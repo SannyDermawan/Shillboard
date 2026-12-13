@@ -1,0 +1,30 @@
+{
+  "address": "7ziGWVJFg6tAViBrPNhd7Z8DYLWYDJ3DYQqYryHApump",
+  "kind": "token",
+  "mint": "7ziGWVJFg6tAViBrPNhd7Z8DYLWYDJ3DYQqYryHApump",
+  "meta": {
+    "address": "7ziGWVJFg6tAViBrPNhd7Z8DYLWYDJ3DYQqYryHApump",
+    "name": "brokr",
+    "symbol": "brokr",
+    "imageUrl": "https://assets.geckoterminal.com/nwsxrkly9ezy47ac8i0g98dgh5fm"
+  },
+  "pools": [
+    {
+      "address": "8k86fGDnq2ALV2VgdfJQQw2UNr8KRxYN8qxwErytXykM",
+      "dex": "pumpswap",
+      "name": "brokr / SOL",
+      "reserveUsd": 1671.2102,
+      "baseTokenAddress": "7ziGWVJFg6tAViBrPNhd7Z8DYLWYDJ3DYQqYryHApump",
+      "createdAt": "2026-11-23T21:17:30Z"
+    },
+    {
+      "address": "BGxp7TSZG3fDEjE1L8yhTmhDECQvsY5KFfk5oCY7zDxL",
+      "dex": "pump-fun",
+      "name": "brokr / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7ziGWVJFg6tAViBrPNhd7Z8DYLWYDJ3DYQqYryHApump",
+      "createdAt": "2026-11-23T21:16:49Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

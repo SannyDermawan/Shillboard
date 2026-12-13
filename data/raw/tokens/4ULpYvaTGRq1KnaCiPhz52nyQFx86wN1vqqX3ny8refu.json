@@ -1,0 +1,38 @@
+{
+  "address": "4ULpYvaTGRq1KnaCiPhz52nyQFx86wN1vqqX3ny8refu",
+  "kind": "token",
+  "mint": "4ULpYvaTGRq1KnaCiPhz52nyQFx86wN1vqqX3ny8refu",
+  "meta": {
+    "address": "4ULpYvaTGRq1KnaCiPhz52nyQFx86wN1vqqX3ny8refu",
+    "name": "Refugium",
+    "symbol": "REFU",
+    "imageUrl": "https://assets.geckoterminal.com/9220ksz9yw3xozc49fj218u99ynh"
+  },
+  "pools": [
+    {
+      "address": "6S5Gz32QqcSzU9pDLFhrKodEfxeiBKmCmz57WF4CtBVC",
+      "dex": "pumpswap",
+      "name": "REFU / SOL",
+      "reserveUsd": 1885.0514,
+      "baseTokenAddress": "4ULpYvaTGRq1KnaCiPhz52nyQFx86wN1vqqX3ny8refu",
+      "createdAt": "2026-11-17T16:45:56Z"
+    },
+    {
+      "address": "4rxyQ2MKPzQbwJ2MFz1WwYJ9rA4FhPub8Qk9LxctgYWs",
+      "dex": "meteora",
+      "name": "REFU / SOL",
+      "reserveUsd": 225.8858,
+      "baseTokenAddress": "4ULpYvaTGRq1KnaCiPhz52nyQFx86wN1vqqX3ny8refu",
+      "createdAt": "2026-11-17T16:53:22Z"
+    },
+    {
+      "address": "9BobT2Nnwpa5YLdoYgjsESowoEgbthAwZuwBSTkfbK7k",
+      "dex": "pump-fun",
+      "name": "REFU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4ULpYvaTGRq1KnaCiPhz52nyQFx86wN1vqqX3ny8refu",
+      "createdAt": "2026-11-17T16:45:56Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

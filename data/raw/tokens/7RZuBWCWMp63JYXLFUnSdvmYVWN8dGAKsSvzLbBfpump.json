@@ -1,0 +1,46 @@
+{
+  "address": "7RZuBWCWMp63JYXLFUnSdvmYVWN8dGAKsSvzLbBfpump",
+  "kind": "token",
+  "mint": "7RZuBWCWMp63JYXLFUnSdvmYVWN8dGAKsSvzLbBfpump",
+  "meta": {
+    "address": "7RZuBWCWMp63JYXLFUnSdvmYVWN8dGAKsSvzLbBfpump",
+    "name": "Kentucky Fried Cat",
+    "symbol": "KFC",
+    "imageUrl": "https://assets.geckoterminal.com/c5pde5pxbvmhq4mjhyp2yvyc0ipv"
+  },
+  "pools": [
+    {
+      "address": "7Vq3y87gDiAeyazvi3SjoA3tQ9KoFJrDvgw54fTSEWvh",
+      "dex": "pumpswap",
+      "name": "KFC / SOL",
+      "reserveUsd": 1333.8546,
+      "baseTokenAddress": "7RZuBWCWMp63JYXLFUnSdvmYVWN8dGAKsSvzLbBfpump",
+      "createdAt": "2026-11-19T17:22:24Z"
+    },
+    {
+      "address": "B4uxGeRQvh1HQe8WxwbT6pn8QtT12Rg9cCcH1csNdcBa",
+      "dex": "meteora-damm-v2",
+      "name": "KFC / SOL",
+      "reserveUsd": 0.00000250456087639938,
+      "baseTokenAddress": "7RZuBWCWMp63JYXLFUnSdvmYVWN8dGAKsSvzLbBfpump",
+      "createdAt": "2026-11-19T17:23:31Z"
+    },
+    {
+      "address": "8LjGrkKHy8XJ9VeUaYmTmiydDiFGxti79zVsN9CeSz1m",
+      "dex": "meteora-damm-v2",
+      "name": "GREENDILDO / KFC",
+      "reserveUsd": 4.34189440813243e-9,
+      "baseTokenAddress": "DiCKhrU3jpUXk1UvxtPGTCZTx91Pfy1H4UALXY8diLdo",
+      "createdAt": "2026-11-19T18:19:40Z"
+    },
+    {
+      "address": "75Wa8JxJTEMNzJwLiSFPdCcJfEnewBNhW7AWLcAVm8cr",
+      "dex": "pump-fun",
+      "name": "KFC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7RZuBWCWMp63JYXLFUnSdvmYVWN8dGAKsSvzLbBfpump",
+      "createdAt": "2026-11-19T17:22:24Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

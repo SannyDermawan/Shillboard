@@ -1,0 +1,38 @@
+{
+  "address": "Ak8pAMMeiqbu3tyE2MU33o8W2RfhLk1hXYsscnFkpump",
+  "kind": "token",
+  "mint": "Ak8pAMMeiqbu3tyE2MU33o8W2RfhLk1hXYsscnFkpump",
+  "meta": {
+    "address": "Ak8pAMMeiqbu3tyE2MU33o8W2RfhLk1hXYsscnFkpump",
+    "name": "most valuable currency",
+    "symbol": "time",
+    "imageUrl": "https://assets.geckoterminal.com/7zi0tiosepq7u9vsous0e1nk5fzh"
+  },
+  "pools": [
+    {
+      "address": "B58EAnKrNBEdY5vcuzzsvE9xUmb5xfw75zkGitih7x2o",
+      "dex": "pumpswap",
+      "name": "time / SOL",
+      "reserveUsd": 1864.9642,
+      "baseTokenAddress": "Ak8pAMMeiqbu3tyE2MU33o8W2RfhLk1hXYsscnFkpump",
+      "createdAt": "2026-11-21T23:54:19Z"
+    },
+    {
+      "address": "DxUZ5Z1xtEFFiedW7SRHYpvLSzTaZUQr12aWQqsHjbut",
+      "dex": "meteora-damm-v2",
+      "name": "time / SOL",
+      "reserveUsd": 4.91592650576604e-7,
+      "baseTokenAddress": "Ak8pAMMeiqbu3tyE2MU33o8W2RfhLk1hXYsscnFkpump",
+      "createdAt": "2026-11-22T00:28:38Z"
+    },
+    {
+      "address": "538b6sMBzJMJfB1CVFKHayWTFY9zKGgbPT3F83YJ9Aqx",
+      "dex": "pump-fun",
+      "name": "time / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Ak8pAMMeiqbu3tyE2MU33o8W2RfhLk1hXYsscnFkpump",
+      "createdAt": "2026-11-21T23:54:19Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

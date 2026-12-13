@@ -1,0 +1,38 @@
+{
+  "address": "HXW15JT4tbibJKS1LWhNovx4mhRjroPwur4ZeFeFpump",
+  "kind": "token",
+  "mint": "HXW15JT4tbibJKS1LWhNovx4mhRjroPwur4ZeFeFpump",
+  "meta": {
+    "address": "HXW15JT4tbibJKS1LWhNovx4mhRjroPwur4ZeFeFpump",
+    "name": "aura",
+    "symbol": "aura",
+    "imageUrl": "https://assets.geckoterminal.com/f30k9d264b4u24ui5spcop3u4a1w"
+  },
+  "pools": [
+    {
+      "address": "FnZY6mUQB431J8jEK7QWL65tuBvnZJdUCgbxpAEn4Wdz",
+      "dex": "pumpswap",
+      "name": "aura / SOL",
+      "reserveUsd": 1569.1133,
+      "baseTokenAddress": "HXW15JT4tbibJKS1LWhNovx4mhRjroPwur4ZeFeFpump",
+      "createdAt": "2026-11-14T18:04:42Z"
+    },
+    {
+      "address": "891AEZygZdfoHWUryRq9nHeLtKwo44xwbxKbwqv3Y96p",
+      "dex": "meteora-damm-v2",
+      "name": "aura / SOL",
+      "reserveUsd": 7.18309661979015e-7,
+      "baseTokenAddress": "HXW15JT4tbibJKS1LWhNovx4mhRjroPwur4ZeFeFpump",
+      "createdAt": "2026-11-14T18:06:01Z"
+    },
+    {
+      "address": "4iuuRu3ygxXQd5MiqK1M5PFmv6TYvD6FGg3PfALnzCQm",
+      "dex": "pump-fun",
+      "name": "aura / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HXW15JT4tbibJKS1LWhNovx4mhRjroPwur4ZeFeFpump",
+      "createdAt": "2026-11-14T18:04:42Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

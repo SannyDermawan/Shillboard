@@ -1,0 +1,46 @@
+{
+  "address": "8CuPLa1GMedPBFcMJy7bkvjuywCkqjtHofHimjXFpump",
+  "kind": "token",
+  "mint": "8CuPLa1GMedPBFcMJy7bkvjuywCkqjtHofHimjXFpump",
+  "meta": {
+    "address": "8CuPLa1GMedPBFcMJy7bkvjuywCkqjtHofHimjXFpump",
+    "name": "The Everglades Foundation",
+    "symbol": "Everglades",
+    "imageUrl": "https://assets.geckoterminal.com/xpt8819p9itsjo3shwrv7k8z8vsm"
+  },
+  "pools": [
+    {
+      "address": "CUVwBiCUecmS76gavf8rBc3AGgrtTLSzQFw9AojoGfoM",
+      "dex": "pumpswap",
+      "name": "Everglades / SOL",
+      "reserveUsd": 1491.4782,
+      "baseTokenAddress": "8CuPLa1GMedPBFcMJy7bkvjuywCkqjtHofHimjXFpump",
+      "createdAt": "2026-11-19T03:18:27Z"
+    },
+    {
+      "address": "DbcXZR6CxpA4ASXorXNp7BTPbpsTgYHkEknxBDPHjfmB",
+      "dex": "pump-fun",
+      "name": "SKUNKAPE / Everglades",
+      "reserveUsd": 83.7545,
+      "baseTokenAddress": "8ycq4JExnxfmzHopAa1N15WfSChzcuaMt3LJyDUVpump",
+      "createdAt": "2026-11-19T03:43:22Z"
+    },
+    {
+      "address": "1Szik245BnnKDzwpNdrWK2ihiW4nxSrDXPecDoHHqf7",
+      "dex": "meteora-damm-v2",
+      "name": "Everglades / SOL",
+      "reserveUsd": 0.00000172141031291782,
+      "baseTokenAddress": "8CuPLa1GMedPBFcMJy7bkvjuywCkqjtHofHimjXFpump",
+      "createdAt": "2026-11-19T02:49:57Z"
+    },
+    {
+      "address": "6CsEobv6Yhg2V8P4zwNiJdov62oFijEMKKMA1ggzmoum",
+      "dex": "pump-fun",
+      "name": "Everglades / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8CuPLa1GMedPBFcMJy7bkvjuywCkqjtHofHimjXFpump",
+      "createdAt": "2026-11-19T02:49:34Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

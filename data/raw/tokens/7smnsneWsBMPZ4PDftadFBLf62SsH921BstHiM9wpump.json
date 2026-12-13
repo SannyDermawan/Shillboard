@@ -1,0 +1,30 @@
+{
+  "address": "7smnsneWsBMPZ4PDftadFBLf62SsH921BstHiM9wpump",
+  "kind": "token",
+  "mint": "7smnsneWsBMPZ4PDftadFBLf62SsH921BstHiM9wpump",
+  "meta": {
+    "address": "7smnsneWsBMPZ4PDftadFBLf62SsH921BstHiM9wpump",
+    "name": "GTA 6 kid",
+    "symbol": "GTAKID",
+    "imageUrl": "https://assets.geckoterminal.com/ennyz5y00z2fxu9etef76rizv2h7"
+  },
+  "pools": [
+    {
+      "address": "674YZoeaG3eFJSs7dwZmfEdpP5FRQhRAdcZ4ARgUUw5F",
+      "dex": "pumpswap",
+      "name": "GTAKID / SOL",
+      "reserveUsd": 1495.7046,
+      "baseTokenAddress": "7smnsneWsBMPZ4PDftadFBLf62SsH921BstHiM9wpump",
+      "createdAt": "2026-11-18T15:37:22Z"
+    },
+    {
+      "address": "AZHiMPgZXH4Cx2xUq9Db1DyJe8wt1t18XM8wzu9unQkW",
+      "dex": "pump-fun",
+      "name": "GTAKID / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7smnsneWsBMPZ4PDftadFBLf62SsH921BstHiM9wpump",
+      "createdAt": "2026-11-18T15:37:22Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

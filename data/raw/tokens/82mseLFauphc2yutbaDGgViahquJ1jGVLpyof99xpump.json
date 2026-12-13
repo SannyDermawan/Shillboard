@@ -1,0 +1,38 @@
+{
+  "address": "82mseLFauphc2yutbaDGgViahquJ1jGVLpyof99xpump",
+  "kind": "token",
+  "mint": "82mseLFauphc2yutbaDGgViahquJ1jGVLpyof99xpump",
+  "meta": {
+    "address": "82mseLFauphc2yutbaDGgViahquJ1jGVLpyof99xpump",
+    "name": "OnlyStreets",
+    "symbol": "STREETS",
+    "imageUrl": "https://assets.geckoterminal.com/trestghvl8rrn9habhhbvxsfuw3c"
+  },
+  "pools": [
+    {
+      "address": "6qCGSihSVm4aHn4i7F2fbgUYDPnqdRBHiXVsfNQXWArL",
+      "dex": "pumpswap",
+      "name": "STREETS / SOL",
+      "reserveUsd": 1327.9071,
+      "baseTokenAddress": "82mseLFauphc2yutbaDGgViahquJ1jGVLpyof99xpump",
+      "createdAt": "2026-11-22T00:27:31Z"
+    },
+    {
+      "address": "44gb7AxjpT8o9S4XsVcGLCZbA1e1qJhcQ2L2Avrwezmr",
+      "dex": "meteora-damm-v2",
+      "name": "STREETS / SOL",
+      "reserveUsd": 2.46816283016589,
+      "baseTokenAddress": "82mseLFauphc2yutbaDGgViahquJ1jGVLpyof99xpump",
+      "createdAt": "2026-11-22T00:28:13Z"
+    },
+    {
+      "address": "F6ZjYmb1qwmwDPGgkzCiyqW3dJB4awE1pMzwPVAFTs6C",
+      "dex": "pump-fun",
+      "name": "STREETS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "82mseLFauphc2yutbaDGgViahquJ1jGVLpyof99xpump",
+      "createdAt": "2026-11-22T00:27:31Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

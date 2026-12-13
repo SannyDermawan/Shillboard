@@ -1,0 +1,30 @@
+{
+  "address": "EheeaN7KyoAsVd2V8jds8Z2z8TM6pYuAGRSYa7tDpump",
+  "kind": "token",
+  "mint": "EheeaN7KyoAsVd2V8jds8Z2z8TM6pYuAGRSYa7tDpump",
+  "meta": {
+    "address": "EheeaN7KyoAsVd2V8jds8Z2z8TM6pYuAGRSYa7tDpump",
+    "name": "Monty's Law",
+    "symbol": "Monty",
+    "imageUrl": "https://assets.geckoterminal.com/9eu2p494wemm9ahwzqi5rby70ev6"
+  },
+  "pools": [
+    {
+      "address": "G6jtCDQyfz42QrVm9T4xPrRgqVPeYA1UxR7YF4QiU2Rw",
+      "dex": "pumpswap",
+      "name": "Monty / SOL",
+      "reserveUsd": 1270.2946,
+      "baseTokenAddress": "EheeaN7KyoAsVd2V8jds8Z2z8TM6pYuAGRSYa7tDpump",
+      "createdAt": "2026-11-16T14:30:04Z"
+    },
+    {
+      "address": "JAGozm9DFunvYjxQorsNsxctqJzAabeZ9VnShkqtw38X",
+      "dex": "pump-fun",
+      "name": "Monty / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EheeaN7KyoAsVd2V8jds8Z2z8TM6pYuAGRSYa7tDpump",
+      "createdAt": "2026-11-16T14:28:16Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

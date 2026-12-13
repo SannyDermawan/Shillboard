@@ -1,0 +1,38 @@
+{
+  "address": "GyrDd2ktGRK5Cf13T5AUSJNLBLphDVXXvt7vxWVJpump",
+  "kind": "token",
+  "mint": "GyrDd2ktGRK5Cf13T5AUSJNLBLphDVXXvt7vxWVJpump",
+  "meta": {
+    "address": "GyrDd2ktGRK5Cf13T5AUSJNLBLphDVXXvt7vxWVJpump",
+    "name": "Wasted City",
+    "symbol": "WASTED",
+    "imageUrl": "https://assets.geckoterminal.com/3yexnoppz56fe3emqprr4ivtca2z"
+  },
+  "pools": [
+    {
+      "address": "JAn2ZdvXyEGKRSrKksknYTfsSYxMX32DryQuCCrZYv55",
+      "dex": "pumpswap",
+      "name": "WASTED / SOL",
+      "reserveUsd": 1320.8065,
+      "baseTokenAddress": "GyrDd2ktGRK5Cf13T5AUSJNLBLphDVXXvt7vxWVJpump",
+      "createdAt": "2026-11-16T22:10:07Z"
+    },
+    {
+      "address": "EyWauQRvg184tPSVT4zLskNTqj2LiexxS4kRAexZegJA",
+      "dex": "meteora-damm-v2",
+      "name": "WASTED / SOL",
+      "reserveUsd": 5.04950501544633e-7,
+      "baseTokenAddress": "GyrDd2ktGRK5Cf13T5AUSJNLBLphDVXXvt7vxWVJpump",
+      "createdAt": "2026-11-16T22:12:14Z"
+    },
+    {
+      "address": "5qPVbD26n4R6xz4ASvvRcGNwpiurpzGg3B99A7B8xW4H",
+      "dex": "pump-fun",
+      "name": "WASTED / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GyrDd2ktGRK5Cf13T5AUSJNLBLphDVXXvt7vxWVJpump",
+      "createdAt": "2026-11-16T22:10:07Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

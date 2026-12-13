@@ -1,0 +1,38 @@
+{
+  "address": "CLXMtWj5ydkU2hJDjHMNC8t281xTdZ7gddK31C2fpump",
+  "kind": "token",
+  "mint": "CLXMtWj5ydkU2hJDjHMNC8t281xTdZ7gddK31C2fpump",
+  "meta": {
+    "address": "CLXMtWj5ydkU2hJDjHMNC8t281xTdZ7gddK31C2fpump",
+    "name": "ANTHROPIC ANT",
+    "symbol": "ANT",
+    "imageUrl": "https://assets.geckoterminal.com/8ez6eyd7wobmz8pljpi5apsoav6u"
+  },
+  "pools": [
+    {
+      "address": "9bZ8ew6uswV1ASfEa67saMKJjJKB9bDkxVfEq7nhRE3o",
+      "dex": "pumpswap",
+      "name": "ANT / SOL",
+      "reserveUsd": 1465.0512,
+      "baseTokenAddress": "CLXMtWj5ydkU2hJDjHMNC8t281xTdZ7gddK31C2fpump",
+      "createdAt": "2026-11-19T14:46:04Z"
+    },
+    {
+      "address": "J93agsVdkSLCviLqkFzHV3aueyaJn1MQPrrsQLmicgqd",
+      "dex": "meteora-damm-v2",
+      "name": "ANT / SOL",
+      "reserveUsd": 0.3467,
+      "baseTokenAddress": "CLXMtWj5ydkU2hJDjHMNC8t281xTdZ7gddK31C2fpump",
+      "createdAt": "2026-11-19T14:44:52Z"
+    },
+    {
+      "address": "51nJAcwVTAnbGddWCioq5676ZGkygThvB37G6AwLwhG4",
+      "dex": "pump-fun",
+      "name": "ANT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CLXMtWj5ydkU2hJDjHMNC8t281xTdZ7gddK31C2fpump",
+      "createdAt": "2026-11-19T14:43:36Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

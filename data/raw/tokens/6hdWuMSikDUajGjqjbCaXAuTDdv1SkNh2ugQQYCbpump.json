@@ -1,0 +1,38 @@
+{
+  "address": "6hdWuMSikDUajGjqjbCaXAuTDdv1SkNh2ugQQYCbpump",
+  "kind": "token",
+  "mint": "6hdWuMSikDUajGjqjbCaXAuTDdv1SkNh2ugQQYCbpump",
+  "meta": {
+    "address": "6hdWuMSikDUajGjqjbCaXAuTDdv1SkNh2ugQQYCbpump",
+    "name": "DacityCoin",
+    "symbol": "ADCTY",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "A1FFEB9YvMFZRBkMuEidtwjG5fbZNYkSzM1n6Kr9araY",
+      "dex": "pump-fun",
+      "name": "ADCTY / SOL",
+      "reserveUsd": 6176.7668,
+      "baseTokenAddress": "6hdWuMSikDUajGjqjbCaXAuTDdv1SkNh2ugQQYCbpump",
+      "createdAt": "2026-11-16T20:18:42Z"
+    },
+    {
+      "address": "BEobbZFT3oWHQiqNLfQwJawkngwwuK69chjrZjBoXerR",
+      "dex": "pumpswap",
+      "name": "ADCTY / SOL",
+      "reserveUsd": 1364.0672,
+      "baseTokenAddress": "6hdWuMSikDUajGjqjbCaXAuTDdv1SkNh2ugQQYCbpump",
+      "createdAt": "2026-11-16T20:20:57Z"
+    },
+    {
+      "address": "2c5GGZqhihKRr2kLZ4GpypAaSuMcmLY8AeKPC2Ugxiod",
+      "dex": "meteora-damm-v2",
+      "name": "ADCTY / SOL",
+      "reserveUsd": 2.17323045405251e-7,
+      "baseTokenAddress": "6hdWuMSikDUajGjqjbCaXAuTDdv1SkNh2ugQQYCbpump",
+      "createdAt": "2026-11-16T20:21:43Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

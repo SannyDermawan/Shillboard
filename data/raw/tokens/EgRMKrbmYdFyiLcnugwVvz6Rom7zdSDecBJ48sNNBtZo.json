@@ -1,0 +1,38 @@
+{
+  "address": "EgRMKrbmYdFyiLcnugwVvz6Rom7zdSDecBJ48sNNBtZo",
+  "kind": "token",
+  "mint": "EgRMKrbmYdFyiLcnugwVvz6Rom7zdSDecBJ48sNNBtZo",
+  "meta": {
+    "address": "EgRMKrbmYdFyiLcnugwVvz6Rom7zdSDecBJ48sNNBtZo",
+    "name": "Hiyori",
+    "symbol": "ヒヨリ",
+    "imageUrl": "https://assets.geckoterminal.com/uxgcbntp60wf8fhgn80g7bh32xjd"
+  },
+  "pools": [
+    {
+      "address": "383ksLtjWaFpDSQeou1cD7aCKdTMh8DetgQ4sKYZvwZM",
+      "dex": "meteora-damm-v2",
+      "name": "ヒヨリ / SOL",
+      "reserveUsd": 0.0115,
+      "baseTokenAddress": "EgRMKrbmYdFyiLcnugwVvz6Rom7zdSDecBJ48sNNBtZo",
+      "createdAt": "2026-12-13T12:16:45Z"
+    },
+    {
+      "address": "5T52onuZ9cBrqcSnPvB3CoKWFnw87tSBJiJKg4CVge9D",
+      "dex": "pumpswap",
+      "name": "ヒヨリ / SOL",
+      "reserveUsd": 0.00142893049961335,
+      "baseTokenAddress": "EgRMKrbmYdFyiLcnugwVvz6Rom7zdSDecBJ48sNNBtZo",
+      "createdAt": "2026-12-13T12:16:45Z"
+    },
+    {
+      "address": "2mAAvVbLEeC4SiSC6f59Pg7cnX44aDEk9wJNim23ntGq",
+      "dex": "meteora-dbc",
+      "name": "ヒヨリ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EgRMKrbmYdFyiLcnugwVvz6Rom7zdSDecBJ48sNNBtZo",
+      "createdAt": "2026-12-13T12:16:45Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

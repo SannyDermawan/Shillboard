@@ -1,0 +1,46 @@
+{
+  "address": "4mE8dPH1RTqQBT5EPim5Ubt2v2wXZ9zgEDDWmL1o1EYu",
+  "kind": "token",
+  "mint": "4mE8dPH1RTqQBT5EPim5Ubt2v2wXZ9zgEDDWmL1o1EYu",
+  "meta": {
+    "address": "4mE8dPH1RTqQBT5EPim5Ubt2v2wXZ9zgEDDWmL1o1EYu",
+    "name": "Solana Beauty Salon",
+    "symbol": "SBS",
+    "imageUrl": "https://assets.geckoterminal.com/ty7sb82pbo75w4t2cqr3yiqs8138"
+  },
+  "pools": [
+    {
+      "address": "AszTn7GufCoDMJNFkCqGarc2BB6QniUP9hzy4j2pkkL2",
+      "dex": "raydium",
+      "name": "TTWO / SBS",
+      "reserveUsd": 6658.3358,
+      "baseTokenAddress": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "createdAt": "2026-11-20T23:48:59Z"
+    },
+    {
+      "address": "BX4mBRiPpjNtNKL4wJVS8T4ytqDQDXHha4cJ9saUj52K",
+      "dex": "stonkfun",
+      "name": "SBS / TTWO",
+      "reserveUsd": 64.6042689632134,
+      "baseTokenAddress": "4mE8dPH1RTqQBT5EPim5Ubt2v2wXZ9zgEDDWmL1o1EYu",
+      "createdAt": "2026-11-20T23:14:46Z"
+    },
+    {
+      "address": "9vKUBSHWYYP7j5MHqEZimgSKpWdrg3KtLFtJ5aP9NLTB",
+      "dex": "meteora",
+      "name": "SBS / SOL",
+      "reserveUsd": 19.116,
+      "baseTokenAddress": "4mE8dPH1RTqQBT5EPim5Ubt2v2wXZ9zgEDDWmL1o1EYu",
+      "createdAt": "2026-11-21T00:17:32Z"
+    },
+    {
+      "address": "6NTPemJpxDah4CkwG9WRTCppbXxz5fyihGzZSeBgPfxY",
+      "dex": "meteora-damm-v2",
+      "name": "SBS / SOL",
+      "reserveUsd": 7.12760596041522e-8,
+      "baseTokenAddress": "4mE8dPH1RTqQBT5EPim5Ubt2v2wXZ9zgEDDWmL1o1EYu",
+      "createdAt": "2026-11-20T23:55:38Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

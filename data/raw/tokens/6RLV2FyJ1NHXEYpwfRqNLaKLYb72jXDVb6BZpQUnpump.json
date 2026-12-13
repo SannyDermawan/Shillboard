@@ -1,0 +1,30 @@
+{
+  "address": "6RLV2FyJ1NHXEYpwfRqNLaKLYb72jXDVb6BZpQUnpump",
+  "kind": "token",
+  "mint": "6RLV2FyJ1NHXEYpwfRqNLaKLYb72jXDVb6BZpQUnpump",
+  "meta": {
+    "address": "6RLV2FyJ1NHXEYpwfRqNLaKLYb72jXDVb6BZpQUnpump",
+    "name": "Elon Jensen Friend",
+    "symbol": "Friend",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "D5EuMB1H3n5qJsC58QF56LY3NH9pa2pk7mytnbiH5RyW",
+      "dex": "pumpswap",
+      "name": "Friend / SOL",
+      "reserveUsd": 1212.7468,
+      "baseTokenAddress": "6RLV2FyJ1NHXEYpwfRqNLaKLYb72jXDVb6BZpQUnpump",
+      "createdAt": "2026-11-23T23:59:26Z"
+    },
+    {
+      "address": "BX4R7MwCu5ru6KRF1qNAPVA1uqzWTTCbH2YHEq2GNYex",
+      "dex": "pump-fun",
+      "name": "Friend / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6RLV2FyJ1NHXEYpwfRqNLaKLYb72jXDVb6BZpQUnpump",
+      "createdAt": "2026-11-23T23:58:28Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

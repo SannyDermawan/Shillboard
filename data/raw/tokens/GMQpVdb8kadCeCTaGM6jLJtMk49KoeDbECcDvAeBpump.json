@@ -1,0 +1,30 @@
+{
+  "address": "GMQpVdb8kadCeCTaGM6jLJtMk49KoeDbECcDvAeBpump",
+  "kind": "token",
+  "mint": "GMQpVdb8kadCeCTaGM6jLJtMk49KoeDbECcDvAeBpump",
+  "meta": {
+    "address": "GMQpVdb8kadCeCTaGM6jLJtMk49KoeDbECcDvAeBpump",
+    "name": "Solana Saviour",
+    "symbol": "BONK",
+    "imageUrl": "https://assets.geckoterminal.com/0qlrn6k6g5ju9dgf4j56k90c87px"
+  },
+  "pools": [
+    {
+      "address": "8TdaGHvraMrNs5f47VZzpgm4r8TfiksdubTf1nKD4KaE",
+      "dex": "pumpswap",
+      "name": "BONK / SOL",
+      "reserveUsd": 1447.2126,
+      "baseTokenAddress": "GMQpVdb8kadCeCTaGM6jLJtMk49KoeDbECcDvAeBpump",
+      "createdAt": "2026-11-17T21:34:53Z"
+    },
+    {
+      "address": "32SCdSDMqdmv2Xf9wkrtt6A6zPZKx9rACzgXLxpkmUiC",
+      "dex": "pump-fun",
+      "name": "BONK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GMQpVdb8kadCeCTaGM6jLJtMk49KoeDbECcDvAeBpump",
+      "createdAt": "2026-11-17T21:33:01Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

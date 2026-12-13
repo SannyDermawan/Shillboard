@@ -1,0 +1,30 @@
+{
+  "address": "9DH6sGTvTnwyXYQi5eY4Ls6mLPwyD9hKW2UC4oQTpump",
+  "kind": "token",
+  "mint": "9DH6sGTvTnwyXYQi5eY4Ls6mLPwyD9hKW2UC4oQTpump",
+  "meta": {
+    "address": "9DH6sGTvTnwyXYQi5eY4Ls6mLPwyD9hKW2UC4oQTpump",
+    "name": "SSB WRLD",
+    "symbol": "SSB",
+    "imageUrl": "https://assets.geckoterminal.com/w7irv7zhivub90yn1xjxhbtstsfy"
+  },
+  "pools": [
+    {
+      "address": "CrGzzyxFnFYkCHhPHjchxNT7H9C7qASmwk6FL6vRgANS",
+      "dex": "pumpswap",
+      "name": "SSB / SOL",
+      "reserveUsd": 6339.0613,
+      "baseTokenAddress": "9DH6sGTvTnwyXYQi5eY4Ls6mLPwyD9hKW2UC4oQTpump",
+      "createdAt": "2026-11-17T16:22:31Z"
+    },
+    {
+      "address": "WSSjizxC1eLqGJhL6zGFz3WFTr71b4QDTAyfcVTiKAm",
+      "dex": "pump-fun",
+      "name": "SSB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9DH6sGTvTnwyXYQi5eY4Ls6mLPwyD9hKW2UC4oQTpump",
+      "createdAt": "2026-11-17T16:22:30Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

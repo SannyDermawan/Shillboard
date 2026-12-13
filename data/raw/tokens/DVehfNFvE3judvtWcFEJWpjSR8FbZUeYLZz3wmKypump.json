@@ -1,0 +1,30 @@
+{
+  "address": "DVehfNFvE3judvtWcFEJWpjSR8FbZUeYLZz3wmKypump",
+  "kind": "token",
+  "mint": "DVehfNFvE3judvtWcFEJWpjSR8FbZUeYLZz3wmKypump",
+  "meta": {
+    "address": "DVehfNFvE3judvtWcFEJWpjSR8FbZUeYLZz3wmKypump",
+    "name": "Grand Trump Auto",
+    "symbol": "GTA",
+    "imageUrl": "https://assets.geckoterminal.com/o4w69t0ctj59b9oz5czd8205trye"
+  },
+  "pools": [
+    {
+      "address": "4Nmq748nWcNgA42h26TagsCuA5iihdSzWEi8mpUu4bUw",
+      "dex": "pumpswap",
+      "name": "GTA / SOL",
+      "reserveUsd": 1381.7585,
+      "baseTokenAddress": "DVehfNFvE3judvtWcFEJWpjSR8FbZUeYLZz3wmKypump",
+      "createdAt": "2026-11-17T22:12:04Z"
+    },
+    {
+      "address": "AVH87iP8K5Zou6CLvEMJFncXMeMSmWirLV7PeTYo71vE",
+      "dex": "pump-fun",
+      "name": "GTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DVehfNFvE3judvtWcFEJWpjSR8FbZUeYLZz3wmKypump",
+      "createdAt": "2026-11-17T22:12:04Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

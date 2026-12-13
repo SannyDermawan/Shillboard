@@ -1,0 +1,38 @@
+{
+  "address": "BEivETeJfF2tLkuTc5dNMcpMH6vGGcwtZchw1J3vpump",
+  "kind": "token",
+  "mint": "BEivETeJfF2tLkuTc5dNMcpMH6vGGcwtZchw1J3vpump",
+  "meta": {
+    "address": "BEivETeJfF2tLkuTc5dNMcpMH6vGGcwtZchw1J3vpump",
+    "name": "Maya The Samoyed",
+    "symbol": "MAYA",
+    "imageUrl": "https://assets.geckoterminal.com/b6yu5vgts8nt90k48w4aavtlq6sr"
+  },
+  "pools": [
+    {
+      "address": "HybW8zaVEhdFbqJPtixsam6rUM6ohqLJJ1TJsosJC8vb",
+      "dex": "pumpswap",
+      "name": "MAYA / SOL",
+      "reserveUsd": 1389.2596,
+      "baseTokenAddress": "BEivETeJfF2tLkuTc5dNMcpMH6vGGcwtZchw1J3vpump",
+      "createdAt": "2026-11-16T17:45:15Z"
+    },
+    {
+      "address": "77YarBfTYdfhzXWtfgHFuDmaq3pyaMVhwAj6kZvWyjwr",
+      "dex": "meteora-damm-v2",
+      "name": "MAYA / SOL",
+      "reserveUsd": 5.6958826716373e-7,
+      "baseTokenAddress": "BEivETeJfF2tLkuTc5dNMcpMH6vGGcwtZchw1J3vpump",
+      "createdAt": "2026-11-16T17:50:37Z"
+    },
+    {
+      "address": "4jKpBuLmHyiskwkkxTGQyKYUN8MUAs2xpjch1TufRmjS",
+      "dex": "pump-fun",
+      "name": "MAYA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BEivETeJfF2tLkuTc5dNMcpMH6vGGcwtZchw1J3vpump",
+      "createdAt": "2026-11-16T17:45:15Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,30 @@
+{
+  "address": "GHWEB3FsfqDbNBt9QxVU7kXkUh1cX7kFk5NVDkgApump",
+  "kind": "token",
+  "mint": "GHWEB3FsfqDbNBt9QxVU7kXkUh1cX7kFk5NVDkgApump",
+  "meta": {
+    "address": "GHWEB3FsfqDbNBt9QxVU7kXkUh1cX7kFk5NVDkgApump",
+    "name": "SUPER CLAUDIA INU",
+    "symbol": "SCINU",
+    "imageUrl": "https://assets.geckoterminal.com/59ahoirt9vsh7m96rq2kn6cs294o"
+  },
+  "pools": [
+    {
+      "address": "BNF7yZbhFMsq7KSxNmKeqWEfWQY9qHkQ8xUdEwmbnkJh",
+      "dex": "pump-fun",
+      "name": "SCINU / SOL",
+      "reserveUsd": 2599.97195699178,
+      "baseTokenAddress": "GHWEB3FsfqDbNBt9QxVU7kXkUh1cX7kFk5NVDkgApump",
+      "createdAt": "2026-11-23T15:46:10Z"
+    },
+    {
+      "address": "71rFpnfDq3bpbyCQt2jTkawTLwk2xaBCuWXoAS9S2pft",
+      "dex": "pumpswap",
+      "name": "SCINU / SOL",
+      "reserveUsd": 2173.0758,
+      "baseTokenAddress": "GHWEB3FsfqDbNBt9QxVU7kXkUh1cX7kFk5NVDkgApump",
+      "createdAt": "2026-11-23T18:09:40Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

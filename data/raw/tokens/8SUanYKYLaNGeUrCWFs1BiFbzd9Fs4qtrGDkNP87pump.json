@@ -1,0 +1,62 @@
+{
+  "address": "8SUanYKYLaNGeUrCWFs1BiFbzd9Fs4qtrGDkNP87pump",
+  "kind": "token",
+  "mint": "8SUanYKYLaNGeUrCWFs1BiFbzd9Fs4qtrGDkNP87pump",
+  "meta": {
+    "address": "8SUanYKYLaNGeUrCWFs1BiFbzd9Fs4qtrGDkNP87pump",
+    "name": "Horse Inu",
+    "symbol": "HI",
+    "imageUrl": "https://assets.geckoterminal.com/o2elsch48rzg1sgqybjhpk2285wx"
+  },
+  "pools": [
+    {
+      "address": "8bgeGHQCP81wnJgFjBeTc1dFZE1zVcyc723Sy1z8y4Hw",
+      "dex": "pump-fun",
+      "name": "HI / SOL",
+      "reserveUsd": 5983.3563,
+      "baseTokenAddress": "8SUanYKYLaNGeUrCWFs1BiFbzd9Fs4qtrGDkNP87pump",
+      "createdAt": "2026-11-14T15:06:55Z"
+    },
+    {
+      "address": "FDREkPvgSYsRw6AzLkoHSBgwc6idjVPugDFBDnfwWSHW",
+      "dex": "pumpswap",
+      "name": "HI / SOL",
+      "reserveUsd": 1608.279,
+      "baseTokenAddress": "8SUanYKYLaNGeUrCWFs1BiFbzd9Fs4qtrGDkNP87pump",
+      "createdAt": "2026-11-14T15:10:15Z"
+    },
+    {
+      "address": "J4T9hVdSQsoVB5UHPgvdABsD8H5ko4NPay1oLvkrp5W3",
+      "dex": "meteora-damm-v2",
+      "name": "HI / SOL",
+      "reserveUsd": 0.6255,
+      "baseTokenAddress": "8SUanYKYLaNGeUrCWFs1BiFbzd9Fs4qtrGDkNP87pump",
+      "createdAt": "2026-11-14T15:12:12Z"
+    },
+    {
+      "address": "GBLR4gHvNB9bqo5FdJdyvgsjVbChnxm5pZ6eBvGwkpGm",
+      "dex": "meteora-damm-v2",
+      "name": "HI / USDT",
+      "reserveUsd": 0.0000149731357918274,
+      "baseTokenAddress": "8SUanYKYLaNGeUrCWFs1BiFbzd9Fs4qtrGDkNP87pump",
+      "createdAt": "2026-11-14T15:51:13Z"
+    },
+    {
+      "address": "3zXRVcnzFHsgE4c1LHa6hzHdrZ8SMpyYRdbnay3ZiNBD",
+      "dex": "meteora-damm-v2",
+      "name": "HI / USDT",
+      "reserveUsd": 0.0000130419665628538,
+      "baseTokenAddress": "8SUanYKYLaNGeUrCWFs1BiFbzd9Fs4qtrGDkNP87pump",
+      "createdAt": "2026-11-14T15:51:40Z"
+    },
+    {
+      "address": "FuE4x5coqrcpKTLMBrQLvdU6iknixcqWjLhJdgkiRZy2",
+      "dex": "meteora-damm-v2",
+      "name": "HI / SOL",
+      "reserveUsd": 0.00000109086425232036,
+      "baseTokenAddress": "8SUanYKYLaNGeUrCWFs1BiFbzd9Fs4qtrGDkNP87pump",
+      "createdAt": "2026-11-14T15:51:40Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

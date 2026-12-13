@@ -1,0 +1,30 @@
+{
+  "address": "F132W6T48Coh3yw6LW6buw6TWnnJ6bNADbRA3x41pump",
+  "kind": "token",
+  "mint": "F132W6T48Coh3yw6LW6buw6TWnnJ6bNADbRA3x41pump",
+  "meta": {
+    "address": "F132W6T48Coh3yw6LW6buw6TWnnJ6bNADbRA3x41pump",
+    "name": "solmoney",
+    "symbol": "solmoney",
+    "imageUrl": "https://assets.geckoterminal.com/m96ow7ap2vwwifu8l91v0ybusgt6"
+  },
+  "pools": [
+    {
+      "address": "FtV352415FZghQvEwDXQ3nhGFjFi5MD1NLdfzyfV29FR",
+      "dex": "pumpswap",
+      "name": "solmoney / SOL",
+      "reserveUsd": 1384.4215,
+      "baseTokenAddress": "F132W6T48Coh3yw6LW6buw6TWnnJ6bNADbRA3x41pump",
+      "createdAt": "2026-11-17T14:08:41Z"
+    },
+    {
+      "address": "ExC3kNBKUiBk3jHuPF8r6EZ31sLP9JCKrwGPhb4eJcyG",
+      "dex": "pump-fun",
+      "name": "solmoney / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F132W6T48Coh3yw6LW6buw6TWnnJ6bNADbRA3x41pump",
+      "createdAt": "2026-11-17T14:07:21Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

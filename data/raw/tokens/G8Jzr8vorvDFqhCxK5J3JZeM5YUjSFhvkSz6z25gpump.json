@@ -1,0 +1,38 @@
+{
+  "address": "G8Jzr8vorvDFqhCxK5J3JZeM5YUjSFhvkSz6z25gpump",
+  "kind": "token",
+  "mint": "G8Jzr8vorvDFqhCxK5J3JZeM5YUjSFhvkSz6z25gpump",
+  "meta": {
+    "address": "G8Jzr8vorvDFqhCxK5J3JZeM5YUjSFhvkSz6z25gpump",
+    "name": "Pure Terminal",
+    "symbol": "Pure",
+    "imageUrl": "https://assets.geckoterminal.com/30jt4vh5wcm4mdmypf8zsm6ruco5"
+  },
+  "pools": [
+    {
+      "address": "CyG1pqhsPdzUFjwPGEn1WKzjXkQeR3ofCny1GkcCjy3F",
+      "dex": "pumpswap",
+      "name": "Pure / SOL",
+      "reserveUsd": 1451.5349,
+      "baseTokenAddress": "G8Jzr8vorvDFqhCxK5J3JZeM5YUjSFhvkSz6z25gpump",
+      "createdAt": "2026-11-21T15:15:50Z"
+    },
+    {
+      "address": "61STFk2KLM2fvA4EGYtoYEQTPhtRrPeiPdNKSLCj4oAL",
+      "dex": "meteora-damm-v2",
+      "name": "Pure / SOL",
+      "reserveUsd": 2.10658232283253e-7,
+      "baseTokenAddress": "G8Jzr8vorvDFqhCxK5J3JZeM5YUjSFhvkSz6z25gpump",
+      "createdAt": "2026-11-21T15:19:49Z"
+    },
+    {
+      "address": "FBZMjjvtq6xyqvoK34W8cJ6YVTpXE3M8gunYfd4ASDE9",
+      "dex": "pump-fun",
+      "name": "Pure / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G8Jzr8vorvDFqhCxK5J3JZeM5YUjSFhvkSz6z25gpump",
+      "createdAt": "2026-11-21T15:13:40Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

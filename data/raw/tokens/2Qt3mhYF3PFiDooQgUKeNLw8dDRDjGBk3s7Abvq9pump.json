@@ -1,0 +1,30 @@
+{
+  "address": "2Qt3mhYF3PFiDooQgUKeNLw8dDRDjGBk3s7Abvq9pump",
+  "kind": "token",
+  "mint": "2Qt3mhYF3PFiDooQgUKeNLw8dDRDjGBk3s7Abvq9pump",
+  "meta": {
+    "address": "2Qt3mhYF3PFiDooQgUKeNLw8dDRDjGBk3s7Abvq9pump",
+    "name": "Futacoin",
+    "symbol": "FUTA",
+    "imageUrl": "https://assets.geckoterminal.com/qwfd2x5xdbdyjozyoorte1fgqlb9"
+  },
+  "pools": [
+    {
+      "address": "FYFJQ6yeuVz11bXabQpbtvTNW2wXaEfSfu43rD8ZZFEG",
+      "dex": "pumpswap",
+      "name": "FUTA / SOL",
+      "reserveUsd": 1512.62,
+      "baseTokenAddress": "2Qt3mhYF3PFiDooQgUKeNLw8dDRDjGBk3s7Abvq9pump",
+      "createdAt": "2026-11-17T15:37:00Z"
+    },
+    {
+      "address": "6HK4MmeABmC5LobDJyTnSaX42wCehnQdDam6BHDP2x7s",
+      "dex": "pump-fun",
+      "name": "FUTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2Qt3mhYF3PFiDooQgUKeNLw8dDRDjGBk3s7Abvq9pump",
+      "createdAt": "2026-11-17T11:06:45Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

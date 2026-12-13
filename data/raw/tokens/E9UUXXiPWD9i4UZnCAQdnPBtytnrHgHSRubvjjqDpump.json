@@ -1,0 +1,38 @@
+{
+  "address": "E9UUXXiPWD9i4UZnCAQdnPBtytnrHgHSRubvjjqDpump",
+  "kind": "token",
+  "mint": "E9UUXXiPWD9i4UZnCAQdnPBtytnrHgHSRubvjjqDpump",
+  "meta": {
+    "address": "E9UUXXiPWD9i4UZnCAQdnPBtytnrHgHSRubvjjqDpump",
+    "name": "GTA Anonymous Cat",
+    "symbol": "ZGTA",
+    "imageUrl": "https://assets.geckoterminal.com/ckot5m23ich5gzdwzrdt38y50qdh"
+  },
+  "pools": [
+    {
+      "address": "21HU8VJKWar1te2F6tTzeUnSFZksBkyCJ5We4MEWjCjL",
+      "dex": "pumpswap",
+      "name": "ZGTA / SOL",
+      "reserveUsd": 1854.5731,
+      "baseTokenAddress": "E9UUXXiPWD9i4UZnCAQdnPBtytnrHgHSRubvjjqDpump",
+      "createdAt": "2026-11-19T15:52:08Z"
+    },
+    {
+      "address": "3xRSjqMhMKP2TWHpTNh4s1bTz7aUbVs5Fr1U3hcTAXxv",
+      "dex": "meteora-damm-v2",
+      "name": "ZGTA / SOL",
+      "reserveUsd": 2.74042946733029e-7,
+      "baseTokenAddress": "E9UUXXiPWD9i4UZnCAQdnPBtytnrHgHSRubvjjqDpump",
+      "createdAt": "2026-11-19T15:51:55Z"
+    },
+    {
+      "address": "5qZftdaQsiE9uiBGJgdfLsF56CQVNkc9penSiQxbe2gg",
+      "dex": "pump-fun",
+      "name": "ZGTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E9UUXXiPWD9i4UZnCAQdnPBtytnrHgHSRubvjjqDpump",
+      "createdAt": "2026-11-19T15:51:21Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

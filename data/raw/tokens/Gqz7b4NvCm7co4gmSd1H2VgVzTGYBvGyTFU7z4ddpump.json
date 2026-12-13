@@ -1,0 +1,38 @@
+{
+  "address": "Gqz7b4NvCm7co4gmSd1H2VgVzTGYBvGyTFU7z4ddpump",
+  "kind": "token",
+  "mint": "Gqz7b4NvCm7co4gmSd1H2VgVzTGYBvGyTFU7z4ddpump",
+  "meta": {
+    "address": "Gqz7b4NvCm7co4gmSd1H2VgVzTGYBvGyTFU7z4ddpump",
+    "name": "Justice for Rion",
+    "symbol": "リオン",
+    "imageUrl": "https://assets.geckoterminal.com/zwmkkj8rgmtzfefqp8itm7oibk54"
+  },
+  "pools": [
+    {
+      "address": "5tzjZyJvdhyWxnqzWSpydjFf6vcXaBgfZxZvtMZfnEeV",
+      "dex": "pump-fun",
+      "name": "リオン / SOL",
+      "reserveUsd": 5678.15778860079,
+      "baseTokenAddress": "Gqz7b4NvCm7co4gmSd1H2VgVzTGYBvGyTFU7z4ddpump",
+      "createdAt": "2026-11-18T15:12:25Z"
+    },
+    {
+      "address": "Gu9G1nnitpg6Hjtvp35BUu2AFA5u1YWJxfdxk58L4fMj",
+      "dex": "pumpswap",
+      "name": "リオン / SOL",
+      "reserveUsd": 1156.8687,
+      "baseTokenAddress": "Gqz7b4NvCm7co4gmSd1H2VgVzTGYBvGyTFU7z4ddpump",
+      "createdAt": "2026-11-21T08:55:46Z"
+    },
+    {
+      "address": "2iKtK2vAeqoXabbjLUU4tWaxNsWhbpbo4YrcMJTjvZU2",
+      "dex": "pump-fun",
+      "name": "SL / リオン",
+      "reserveUsd": 778.8819,
+      "baseTokenAddress": "KfpXphS1pKgfRrzH7QKtrkk8SzjEaXr6tcFbtmJpump",
+      "createdAt": "2026-11-21T08:57:44Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

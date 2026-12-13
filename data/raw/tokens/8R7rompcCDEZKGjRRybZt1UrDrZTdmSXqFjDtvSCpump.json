@@ -1,0 +1,38 @@
+{
+  "address": "8R7rompcCDEZKGjRRybZt1UrDrZTdmSXqFjDtvSCpump",
+  "kind": "token",
+  "mint": "8R7rompcCDEZKGjRRybZt1UrDrZTdmSXqFjDtvSCpump",
+  "meta": {
+    "address": "8R7rompcCDEZKGjRRybZt1UrDrZTdmSXqFjDtvSCpump",
+    "name": "C@T",
+    "symbol": "C@T",
+    "imageUrl": "https://assets.geckoterminal.com/evzisjmb3i49nh8ioi2thon970po"
+  },
+  "pools": [
+    {
+      "address": "HaSJoaUuhC7RcyHXrPDPShdkzVTwPVm3GkrD2F6LY7s5",
+      "dex": "pumpswap",
+      "name": "C@T / SOL",
+      "reserveUsd": 1394.3084,
+      "baseTokenAddress": "8R7rompcCDEZKGjRRybZt1UrDrZTdmSXqFjDtvSCpump",
+      "createdAt": "2026-11-21T23:58:28Z"
+    },
+    {
+      "address": "6bBmmfPR6hzWLrVV5wTfBVMbqeVF6jaMUQNbvDkoCSyj",
+      "dex": "meteora-damm-v2",
+      "name": "C@T / SOL",
+      "reserveUsd": 6.32031843319544e-7,
+      "baseTokenAddress": "8R7rompcCDEZKGjRRybZt1UrDrZTdmSXqFjDtvSCpump",
+      "createdAt": "2026-11-22T00:31:05Z"
+    },
+    {
+      "address": "8SMMCMz3x3idHe812SMaXqZdLinaV3uSYDhCJewWcL1U",
+      "dex": "pump-fun",
+      "name": "C@T / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8R7rompcCDEZKGjRRybZt1UrDrZTdmSXqFjDtvSCpump",
+      "createdAt": "2026-11-21T23:58:28Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

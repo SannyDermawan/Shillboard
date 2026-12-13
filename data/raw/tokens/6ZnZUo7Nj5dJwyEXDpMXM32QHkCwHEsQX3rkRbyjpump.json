@@ -1,0 +1,54 @@
+{
+  "address": "6ZnZUo7Nj5dJwyEXDpMXM32QHkCwHEsQX3rkRbyjpump",
+  "kind": "token",
+  "mint": "6ZnZUo7Nj5dJwyEXDpMXM32QHkCwHEsQX3rkRbyjpump",
+  "meta": {
+    "address": "6ZnZUo7Nj5dJwyEXDpMXM32QHkCwHEsQX3rkRbyjpump",
+    "name": "Charlie Brown",
+    "symbol": "Charlie",
+    "imageUrl": "https://assets.geckoterminal.com/x66ba5uxeokroy6dedtuui70hp1h"
+  },
+  "pools": [
+    {
+      "address": "9ECx9RJ9Qe4odJqs5bkEym73iL5ECW8ZGPEC2Pr4GSWF",
+      "dex": "meteora",
+      "name": "Charlie / SOL",
+      "reserveUsd": 50.9186,
+      "baseTokenAddress": "6ZnZUo7Nj5dJwyEXDpMXM32QHkCwHEsQX3rkRbyjpump",
+      "createdAt": "2026-11-14T15:24:28Z"
+    },
+    {
+      "address": "6JJE7zb7wYb7f4Py5AnY44eMfncokRF8VDXqrUTuQSL7",
+      "dex": "meteora-damm-v2",
+      "name": "Charlie / USDC",
+      "reserveUsd": 0.00001301347637,
+      "baseTokenAddress": "6ZnZUo7Nj5dJwyEXDpMXM32QHkCwHEsQX3rkRbyjpump",
+      "createdAt": "2026-11-14T15:27:05Z"
+    },
+    {
+      "address": "BiqQBmuUcxBcJzGqD9qF3fPUwFWvuVTTasSAowfNkJoQ",
+      "dex": "meteora-damm-v2",
+      "name": "Charlie / SOL",
+      "reserveUsd": 0.000001164407241,
+      "baseTokenAddress": "6ZnZUo7Nj5dJwyEXDpMXM32QHkCwHEsQX3rkRbyjpump",
+      "createdAt": "2026-11-14T15:26:00Z"
+    },
+    {
+      "address": "4N82L7sSUvjU2FzwQ9FVgPcMiAipnwpQzBUmmZiaB3E7",
+      "dex": "meteora-damm-v2",
+      "name": "Charlie / SOL",
+      "reserveUsd": 8.6092778998238e-7,
+      "baseTokenAddress": "6ZnZUo7Nj5dJwyEXDpMXM32QHkCwHEsQX3rkRbyjpump",
+      "createdAt": "2026-11-14T15:19:53Z"
+    },
+    {
+      "address": "4mtMnHov3o9uN5H6bvBW46tup7ymobAHccgSHx1GjrbZ",
+      "dex": "pump-fun",
+      "name": "Charlie / Snoopy",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6ZnZUo7Nj5dJwyEXDpMXM32QHkCwHEsQX3rkRbyjpump",
+      "createdAt": "2026-11-14T15:04:41Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

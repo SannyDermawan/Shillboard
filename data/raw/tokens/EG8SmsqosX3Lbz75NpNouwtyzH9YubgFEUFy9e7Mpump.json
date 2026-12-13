@@ -1,0 +1,30 @@
+{
+  "address": "EG8SmsqosX3Lbz75NpNouwtyzH9YubgFEUFy9e7Mpump",
+  "kind": "token",
+  "mint": "EG8SmsqosX3Lbz75NpNouwtyzH9YubgFEUFy9e7Mpump",
+  "meta": {
+    "address": "EG8SmsqosX3Lbz75NpNouwtyzH9YubgFEUFy9e7Mpump",
+    "name": "Meridian",
+    "symbol": "MERD",
+    "imageUrl": "https://assets.geckoterminal.com/f7congvka3m9mx7udi7t17082trv"
+  },
+  "pools": [
+    {
+      "address": "9D1ucM78jWqMYukY9qu12ffqvNFGnKZ2BWAjJTF6To6R",
+      "dex": "pumpswap",
+      "name": "MERD / SOL",
+      "reserveUsd": 1385.2968,
+      "baseTokenAddress": "EG8SmsqosX3Lbz75NpNouwtyzH9YubgFEUFy9e7Mpump",
+      "createdAt": "2026-12-13T05:41:20Z"
+    },
+    {
+      "address": "EH2dWDWncDByF2fN1K2ZbFxrdCjMUZhPNom7b98CWUwQ",
+      "dex": "pump-fun",
+      "name": "MERD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EG8SmsqosX3Lbz75NpNouwtyzH9YubgFEUFy9e7Mpump",
+      "createdAt": "2026-12-13T04:36:04Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

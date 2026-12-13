@@ -1,0 +1,38 @@
+{
+  "address": "FzoAgxLPmeS7LajnoAQ1uPPu4vZ7t8VXWJr73AGNpump",
+  "kind": "token",
+  "mint": "FzoAgxLPmeS7LajnoAQ1uPPu4vZ7t8VXWJr73AGNpump",
+  "meta": {
+    "address": "FzoAgxLPmeS7LajnoAQ1uPPu4vZ7t8VXWJr73AGNpump",
+    "name": "Tailcoin",
+    "symbol": "TAIL",
+    "imageUrl": "https://assets.geckoterminal.com/8kasx8750y7lgpknxqim9qvkvzvz"
+  },
+  "pools": [
+    {
+      "address": "F4P6e3vGi78tPrQmd5u61fkJCSfgkksDtqU78WzbNSsn",
+      "dex": "pump-fun",
+      "name": "TAIL / SOL",
+      "reserveUsd": 6083.13924087406,
+      "baseTokenAddress": "FzoAgxLPmeS7LajnoAQ1uPPu4vZ7t8VXWJr73AGNpump",
+      "createdAt": "2026-11-23T04:14:21Z"
+    },
+    {
+      "address": "GrApX4aRHss2nBbQJrDcC6TGeFFRzPJRhKXy7RJCZSQx",
+      "dex": "pumpswap",
+      "name": "TAIL / SOL",
+      "reserveUsd": 1253.2334,
+      "baseTokenAddress": "FzoAgxLPmeS7LajnoAQ1uPPu4vZ7t8VXWJr73AGNpump",
+      "createdAt": "2026-11-23T04:25:19Z"
+    },
+    {
+      "address": "A9a5DDQaFeFeZtrFpBQvPZnLevcrkiYGYHinLzWbkuE7",
+      "dex": "pump-fun",
+      "name": "tailinu / TAIL",
+      "reserveUsd": 579.425,
+      "baseTokenAddress": "FYL1i4gKjYcfB2xARo8ReitgKupSQv9KtJsVss1kpump",
+      "createdAt": "2026-11-23T04:27:28Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

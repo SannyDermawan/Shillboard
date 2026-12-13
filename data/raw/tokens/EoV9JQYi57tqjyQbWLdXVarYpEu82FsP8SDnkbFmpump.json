@@ -1,0 +1,38 @@
+{
+  "address": "EoV9JQYi57tqjyQbWLdXVarYpEu82FsP8SDnkbFmpump",
+  "kind": "token",
+  "mint": "EoV9JQYi57tqjyQbWLdXVarYpEu82FsP8SDnkbFmpump",
+  "meta": {
+    "address": "EoV9JQYi57tqjyQbWLdXVarYpEu82FsP8SDnkbFmpump",
+    "name": "BUST",
+    "symbol": "Bust",
+    "imageUrl": "https://assets.geckoterminal.com/29v3gdezllkgg9d5wlf227ujpby1"
+  },
+  "pools": [
+    {
+      "address": "D5h6WTFDDSQVGW7xrQ9gENxA6VuV2QSDDwasVdwdvJqV",
+      "dex": "pump-fun",
+      "name": "Bust / PUMP",
+      "reserveUsd": 9172.89378779407,
+      "baseTokenAddress": "EoV9JQYi57tqjyQbWLdXVarYpEu82FsP8SDnkbFmpump",
+      "createdAt": "2026-11-20T21:27:58Z"
+    },
+    {
+      "address": "DxuspRkbwT81ib46q2M5A9YUMo1J1Dnymu6tbMhvHjW9",
+      "dex": "pumpswap",
+      "name": "Bust / PUMP",
+      "reserveUsd": 3794.3032,
+      "baseTokenAddress": "EoV9JQYi57tqjyQbWLdXVarYpEu82FsP8SDnkbFmpump",
+      "createdAt": "2026-11-20T22:36:06Z"
+    },
+    {
+      "address": "8cfStHFU1MngAJ4jh3ty4oeoe5E3WD5BBddQCnkSj57Q",
+      "dex": "meteora-damm-v2",
+      "name": "Bust / SOL",
+      "reserveUsd": 1.67117067771865,
+      "baseTokenAddress": "EoV9JQYi57tqjyQbWLdXVarYpEu82FsP8SDnkbFmpump",
+      "createdAt": "2026-11-20T21:31:50Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,30 @@
+{
+  "address": "ANNzAQ2ADnquKGoKMsMt3ByLASo93pFnA23D8KW7pump",
+  "kind": "token",
+  "mint": "ANNzAQ2ADnquKGoKMsMt3ByLASo93pFnA23D8KW7pump",
+  "meta": {
+    "address": "ANNzAQ2ADnquKGoKMsMt3ByLASo93pFnA23D8KW7pump",
+    "name": "Jason Velvet Voltage",
+    "symbol": "JVOLT",
+    "imageUrl": "https://assets.geckoterminal.com/vakk2zgkdx6fd1v6qdir4qu6pjio"
+  },
+  "pools": [
+    {
+      "address": "5vFQQm98tuKBiaRAH7y9ecy9GSmBogMH8zpNtbjsMAuJ",
+      "dex": "pumpswap",
+      "name": "JVOLT / SOL",
+      "reserveUsd": 1364.9331,
+      "baseTokenAddress": "ANNzAQ2ADnquKGoKMsMt3ByLASo93pFnA23D8KW7pump",
+      "createdAt": "2026-11-17T13:35:29Z"
+    },
+    {
+      "address": "7Sk1ZWLiEhtR5eENVfn4C6z7KMFxDHJJC9teyMt8h6T8",
+      "dex": "pump-fun",
+      "name": "JVOLT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ANNzAQ2ADnquKGoKMsMt3ByLASo93pFnA23D8KW7pump",
+      "createdAt": "2026-11-17T13:35:29Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

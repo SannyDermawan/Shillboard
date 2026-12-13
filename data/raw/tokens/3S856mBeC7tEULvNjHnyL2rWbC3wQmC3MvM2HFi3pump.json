@@ -1,0 +1,46 @@
+{
+  "address": "3S856mBeC7tEULvNjHnyL2rWbC3wQmC3MvM2HFi3pump",
+  "kind": "token",
+  "mint": "3S856mBeC7tEULvNjHnyL2rWbC3wQmC3MvM2HFi3pump",
+  "meta": {
+    "address": "3S856mBeC7tEULvNjHnyL2rWbC3wQmC3MvM2HFi3pump",
+    "name": "The Bananaut",
+    "symbol": "Bananaut",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FGReeotQEUgdA3Aqe4Xe6EjMUZA5u15mhSJW87s6C5zy",
+      "dex": "pump-fun",
+      "name": "Bananaut / SOL",
+      "reserveUsd": 5997.31157290878,
+      "baseTokenAddress": "3S856mBeC7tEULvNjHnyL2rWbC3wQmC3MvM2HFi3pump",
+      "createdAt": "2026-11-21T14:44:39Z"
+    },
+    {
+      "address": "BkTyjgBVR2hv26UfocWddPcvZTyZdUTC5GDTxT3VFFvX",
+      "dex": "pumpswap",
+      "name": "Bananaut / SOL",
+      "reserveUsd": 1314.1698,
+      "baseTokenAddress": "3S856mBeC7tEULvNjHnyL2rWbC3wQmC3MvM2HFi3pump",
+      "createdAt": "2026-11-21T14:47:25Z"
+    },
+    {
+      "address": "GkuaBuzWfEA3QoW2YkwfhC18vpbxsegfAU7eTa6msJ8Z",
+      "dex": "pump-fun",
+      "name": "APENAUT / Bananaut",
+      "reserveUsd": 36.7946,
+      "baseTokenAddress": "5FW3jspM3CFA7PWgASgkvybrYVYwbw88p3w7RGqdpump",
+      "createdAt": "2026-11-21T14:49:54Z"
+    },
+    {
+      "address": "8xJKLyRjM7FHKTXkwVYFSh6mxHrJ8AnyjXyhfQrTmLu4",
+      "dex": "meteora-damm-v2",
+      "name": "Bananaut / SOL",
+      "reserveUsd": 0.488259560942475,
+      "baseTokenAddress": "3S856mBeC7tEULvNjHnyL2rWbC3wQmC3MvM2HFi3pump",
+      "createdAt": "2026-11-21T14:47:25Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

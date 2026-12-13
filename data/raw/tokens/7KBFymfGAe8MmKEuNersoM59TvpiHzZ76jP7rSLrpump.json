@@ -1,0 +1,30 @@
+{
+  "address": "7KBFymfGAe8MmKEuNersoM59TvpiHzZ76jP7rSLrpump",
+  "kind": "token",
+  "mint": "7KBFymfGAe8MmKEuNersoM59TvpiHzZ76jP7rSLrpump",
+  "meta": {
+    "address": "7KBFymfGAe8MmKEuNersoM59TvpiHzZ76jP7rSLrpump",
+    "name": "Grand Trench Agency",
+    "symbol": "GTA",
+    "imageUrl": "https://assets.geckoterminal.com/t89ldf00xxgg9xz5m7vhi8sfy2b4"
+  },
+  "pools": [
+    {
+      "address": "GQHhvHAKQmRmZm8bHK9kscfn93Xa7CBMoWh4duPZs2a",
+      "dex": "pumpswap",
+      "name": "GTA / SOL",
+      "reserveUsd": 1376.8213,
+      "baseTokenAddress": "7KBFymfGAe8MmKEuNersoM59TvpiHzZ76jP7rSLrpump",
+      "createdAt": "2026-11-18T02:42:53Z"
+    },
+    {
+      "address": "ECWn5e4WU5RbZdvzDuMHQJNj8VrxpNFeYyubP8gwXagg",
+      "dex": "pump-fun",
+      "name": "GTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7KBFymfGAe8MmKEuNersoM59TvpiHzZ76jP7rSLrpump",
+      "createdAt": "2026-11-18T02:42:53Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

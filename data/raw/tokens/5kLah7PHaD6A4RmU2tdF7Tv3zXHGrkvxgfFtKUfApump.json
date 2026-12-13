@@ -1,0 +1,38 @@
+{
+  "address": "5kLah7PHaD6A4RmU2tdF7Tv3zXHGrkvxgfFtKUfApump",
+  "kind": "token",
+  "mint": "5kLah7PHaD6A4RmU2tdF7Tv3zXHGrkvxgfFtKUfApump",
+  "meta": {
+    "address": "5kLah7PHaD6A4RmU2tdF7Tv3zXHGrkvxgfFtKUfApump",
+    "name": "MONKE",
+    "symbol": "MONKE",
+    "imageUrl": "https://assets.geckoterminal.com/xpvv68l2a4ktiw78weyijcxza456"
+  },
+  "pools": [
+    {
+      "address": "BNctDVR7KfPeECzHRL3Zc2iXYfmJFEqnTsumBq6Hi3dM",
+      "dex": "pumpswap",
+      "name": "MONKE / SOL",
+      "reserveUsd": 1651.8664,
+      "baseTokenAddress": "5kLah7PHaD6A4RmU2tdF7Tv3zXHGrkvxgfFtKUfApump",
+      "createdAt": "2026-11-20T22:25:59Z"
+    },
+    {
+      "address": "2KHugg2UdB5pKxAfyLi2BusWQoczTq9qyUGHyk8aDGjg",
+      "dex": "meteora-damm-v2",
+      "name": "MONKE / SOL",
+      "reserveUsd": 0.21993944712763,
+      "baseTokenAddress": "5kLah7PHaD6A4RmU2tdF7Tv3zXHGrkvxgfFtKUfApump",
+      "createdAt": "2026-11-20T22:27:34Z"
+    },
+    {
+      "address": "7yKdUxvTzEsBN1DrT6VQGj7QB7wc5U6o3mvNhKCjceji",
+      "dex": "pump-fun",
+      "name": "MONKE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5kLah7PHaD6A4RmU2tdF7Tv3zXHGrkvxgfFtKUfApump",
+      "createdAt": "2026-11-20T22:25:59Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

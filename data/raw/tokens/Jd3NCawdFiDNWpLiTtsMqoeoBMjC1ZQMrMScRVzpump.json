@@ -1,0 +1,38 @@
+{
+  "address": "Jd3NCawdFiDNWpLiTtsMqoeoBMjC1ZQMrMScRVzpump",
+  "kind": "token",
+  "mint": "Jd3NCawdFiDNWpLiTtsMqoeoBMjC1ZQMrMScRVzpump",
+  "meta": {
+    "address": "Jd3NCawdFiDNWpLiTtsMqoeoBMjC1ZQMrMScRVzpump",
+    "name": "NO HUMAN",
+    "symbol": "NOHR",
+    "imageUrl": "https://assets.geckoterminal.com/f89pu8omd7ecw86xxaol6sratup8"
+  },
+  "pools": [
+    {
+      "address": "FBqXu5ezPbBv4vKTFD83QPerYGcotcvqzrtAbSXHQs2m",
+      "dex": "pumpswap",
+      "name": "NOHR / SOL",
+      "reserveUsd": 1710.7586,
+      "baseTokenAddress": "Jd3NCawdFiDNWpLiTtsMqoeoBMjC1ZQMrMScRVzpump",
+      "createdAt": "2026-11-21T15:20:17Z"
+    },
+    {
+      "address": "7Z1v7Qc2FkHuyDN5vwNJo5Ltz7xaEoh15uQmf69Qvb8f",
+      "dex": "meteora-damm-v2",
+      "name": "NOHR / SOL",
+      "reserveUsd": 2.14140662437721e-7,
+      "baseTokenAddress": "Jd3NCawdFiDNWpLiTtsMqoeoBMjC1ZQMrMScRVzpump",
+      "createdAt": "2026-11-21T15:26:39Z"
+    },
+    {
+      "address": "A3BwvSKfrvr5cTw9uJE8UWrdyjG8t5xgbD3Knxu6Ws7o",
+      "dex": "pump-fun",
+      "name": "NOHR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Jd3NCawdFiDNWpLiTtsMqoeoBMjC1ZQMrMScRVzpump",
+      "createdAt": "2026-11-21T15:20:16Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

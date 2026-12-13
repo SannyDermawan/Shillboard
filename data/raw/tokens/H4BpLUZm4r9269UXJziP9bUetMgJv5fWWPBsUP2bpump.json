@@ -1,0 +1,70 @@
+{
+  "address": "H4BpLUZm4r9269UXJziP9bUetMgJv5fWWPBsUP2bpump",
+  "kind": "token",
+  "mint": "H4BpLUZm4r9269UXJziP9bUetMgJv5fWWPBsUP2bpump",
+  "meta": {
+    "address": "H4BpLUZm4r9269UXJziP9bUetMgJv5fWWPBsUP2bpump",
+    "name": "Apocrycoin",
+    "symbol": "APCY",
+    "imageUrl": "https://assets.geckoterminal.com/ebzkl742jzq8kospgj59ibfnkbe8"
+  },
+  "pools": [
+    {
+      "address": "DHA4utrfsGL5XwPmXMLHWJ1uccPmsAe7zF1SJEFxbzHm",
+      "dex": "pump-fun",
+      "name": "APCY / TTWO",
+      "reserveUsd": 8677.9753,
+      "baseTokenAddress": "H4BpLUZm4r9269UXJziP9bUetMgJv5fWWPBsUP2bpump",
+      "createdAt": "2026-11-18T17:01:05Z"
+    },
+    {
+      "address": "3v3mZtt6j3kGmkaAwhYYfo5p86eVgCrtmUgqnw4oesrd",
+      "dex": "pumpswap",
+      "name": "APCY / TTWO",
+      "reserveUsd": 4793.6845,
+      "baseTokenAddress": "H4BpLUZm4r9269UXJziP9bUetMgJv5fWWPBsUP2bpump",
+      "createdAt": "2026-11-18T17:27:55Z"
+    },
+    {
+      "address": "HwAnhMKSMVWBetE29Vn6QSbonfMbc7j5GJdBhpQdzYXZ",
+      "dex": "pump-fun",
+      "name": "APOLITH / APCY",
+      "reserveUsd": 1367.8885,
+      "baseTokenAddress": "D5KFZaYSVo1uSXvdbqzZvmtxakPQfMZq5Y6ESaxRpump",
+      "createdAt": "2026-11-18T18:07:21Z"
+    },
+    {
+      "address": "Gxg5DPWLpxbQRN6gH45T8bEBzEPbf4aBiUAYyoSSzVYy",
+      "dex": "meteora",
+      "name": "APCY / SOL",
+      "reserveUsd": 242.6858,
+      "baseTokenAddress": "H4BpLUZm4r9269UXJziP9bUetMgJv5fWWPBsUP2bpump",
+      "createdAt": "2026-11-18T17:42:22Z"
+    },
+    {
+      "address": "CocyQFNhy5BaSruivRoo5jQ1wefbE8w8486QxrV8kRbW",
+      "dex": "meteora",
+      "name": "APCY / SOL",
+      "reserveUsd": 68.3469,
+      "baseTokenAddress": "H4BpLUZm4r9269UXJziP9bUetMgJv5fWWPBsUP2bpump",
+      "createdAt": "2026-11-18T17:53:54Z"
+    },
+    {
+      "address": "4fa5CE1Q1HLA8d8uEuXqfUnGRzY75FXrPSpQ7fDzJe1M",
+      "dex": "meteora-damm-v2",
+      "name": "APCY / SOL",
+      "reserveUsd": 2.54640439971785,
+      "baseTokenAddress": "H4BpLUZm4r9269UXJziP9bUetMgJv5fWWPBsUP2bpump",
+      "createdAt": "2026-11-18T17:29:18Z"
+    },
+    {
+      "address": "AScrLQNhMa8N2V4QX81S3wHR35j1LWGEsg75kq5yZYpQ",
+      "dex": "meteora-damm-v2",
+      "name": "APCY / SOL",
+      "reserveUsd": 7.40874899250635e-8,
+      "baseTokenAddress": "H4BpLUZm4r9269UXJziP9bUetMgJv5fWWPBsUP2bpump",
+      "createdAt": "2026-11-18T17:29:55Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

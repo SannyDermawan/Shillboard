@@ -1,0 +1,30 @@
+{
+  "address": "3r4W5qYSR5imcZtzodv89b1qmWTNWZiM1RDBECVPmSeh",
+  "kind": "token",
+  "mint": "3r4W5qYSR5imcZtzodv89b1qmWTNWZiM1RDBECVPmSeh",
+  "meta": {
+    "address": "3r4W5qYSR5imcZtzodv89b1qmWTNWZiM1RDBECVPmSeh",
+    "name": "DogeFart",
+    "symbol": "DogeFart",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "8wsrEeMekes3VbnLM34YVGtu1ajm3TEXdAfNQ3N6zmmG",
+      "dex": "meteora-dbc",
+      "name": "DogeFart / SOL",
+      "reserveUsd": 22.5792657124473,
+      "baseTokenAddress": "3r4W5qYSR5imcZtzodv89b1qmWTNWZiM1RDBECVPmSeh",
+      "createdAt": "2026-11-24T12:06:10Z"
+    },
+    {
+      "address": "Ddyay1rQdPwu4htbwnZHq2xMtU2mUXUJSGMh9LEWaMu6",
+      "dex": "meteora-damm-v2",
+      "name": "DogeFart / SOL",
+      "reserveUsd": 4.4689,
+      "baseTokenAddress": "3r4W5qYSR5imcZtzodv89b1qmWTNWZiM1RDBECVPmSeh",
+      "createdAt": "2026-11-24T12:17:33Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

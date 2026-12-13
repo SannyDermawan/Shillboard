@@ -1,0 +1,38 @@
+{
+  "address": "44gNPkTVKwfNf2fPBdwiPZrVVXLVYTkmBk5VdBzrpump",
+  "kind": "token",
+  "mint": "44gNPkTVKwfNf2fPBdwiPZrVVXLVYTkmBk5VdBzrpump",
+  "meta": {
+    "address": "44gNPkTVKwfNf2fPBdwiPZrVVXLVYTkmBk5VdBzrpump",
+    "name": "Bufo",
+    "symbol": "BUFO",
+    "imageUrl": "https://assets.geckoterminal.com/89vfoox52vpfrbs9my2jduyhjg2y"
+  },
+  "pools": [
+    {
+      "address": "Dj6XYFoZp6Ycf9tNvdyUXakSfPa2LPvCT6c1xaUCBvTh",
+      "dex": "pumpswap",
+      "name": "BUFO / SOL",
+      "reserveUsd": 1484.5076,
+      "baseTokenAddress": "44gNPkTVKwfNf2fPBdwiPZrVVXLVYTkmBk5VdBzrpump",
+      "createdAt": "2026-11-18T03:43:11Z"
+    },
+    {
+      "address": "C5xtBdKXGMwWQ3xorNLxDfy2RuHG49JVKQTe3VtHdgkT",
+      "dex": "meteora-damm-v2",
+      "name": "BUFO / SOL",
+      "reserveUsd": 0.00000112232497487786,
+      "baseTokenAddress": "44gNPkTVKwfNf2fPBdwiPZrVVXLVYTkmBk5VdBzrpump",
+      "createdAt": "2026-11-18T03:47:13Z"
+    },
+    {
+      "address": "3Gvi6BDUhNEa47dqh9fbUy6Vqn4zn6QMQ1Gba7YUxk7m",
+      "dex": "pump-fun",
+      "name": "BUFO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "44gNPkTVKwfNf2fPBdwiPZrVVXLVYTkmBk5VdBzrpump",
+      "createdAt": "2026-11-18T03:11:04Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

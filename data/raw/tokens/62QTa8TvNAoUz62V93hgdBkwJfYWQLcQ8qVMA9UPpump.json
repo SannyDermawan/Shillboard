@@ -1,0 +1,30 @@
+{
+  "address": "62QTa8TvNAoUz62V93hgdBkwJfYWQLcQ8qVMA9UPpump",
+  "kind": "token",
+  "mint": "62QTa8TvNAoUz62V93hgdBkwJfYWQLcQ8qVMA9UPpump",
+  "meta": {
+    "address": "62QTa8TvNAoUz62V93hgdBkwJfYWQLcQ8qVMA9UPpump",
+    "name": "PONK",
+    "symbol": "PONK",
+    "imageUrl": "https://assets.geckoterminal.com/5zfldo9ibie7qaxq9gmxak8fwa9h"
+  },
+  "pools": [
+    {
+      "address": "DVEpnLhWBKKtSGAKU6AvyLhAjHTjG5Xx6Bofj6N3Bh4W",
+      "dex": "pumpswap",
+      "name": "PONK / SOL",
+      "reserveUsd": 1454.5426,
+      "baseTokenAddress": "62QTa8TvNAoUz62V93hgdBkwJfYWQLcQ8qVMA9UPpump",
+      "createdAt": "2026-11-23T21:44:43Z"
+    },
+    {
+      "address": "C2fzQ8e2NiixQdLEJRf6CYPv6s8tGsVwfDE61w5Wtuyq",
+      "dex": "pump-fun",
+      "name": "PONK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "62QTa8TvNAoUz62V93hgdBkwJfYWQLcQ8qVMA9UPpump",
+      "createdAt": "2026-11-23T21:44:43Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

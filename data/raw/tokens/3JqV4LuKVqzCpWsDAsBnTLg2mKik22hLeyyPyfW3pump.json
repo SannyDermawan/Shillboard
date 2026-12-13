@@ -1,0 +1,38 @@
+{
+  "address": "3JqV4LuKVqzCpWsDAsBnTLg2mKik22hLeyyPyfW3pump",
+  "kind": "token",
+  "mint": "3JqV4LuKVqzCpWsDAsBnTLg2mKik22hLeyyPyfW3pump",
+  "meta": {
+    "address": "3JqV4LuKVqzCpWsDAsBnTLg2mKik22hLeyyPyfW3pump",
+    "name": "Mandy",
+    "symbol": "MANDY",
+    "imageUrl": "https://assets.geckoterminal.com/rmupa16zf6b8k871tedgnnzmlt0g"
+  },
+  "pools": [
+    {
+      "address": "APpjgBUCzfonQEQkMbXB6Qmzvc9CohGgNwEAXCstDq2L",
+      "dex": "pumpswap",
+      "name": "MANDY / SOL",
+      "reserveUsd": 1377.6984,
+      "baseTokenAddress": "3JqV4LuKVqzCpWsDAsBnTLg2mKik22hLeyyPyfW3pump",
+      "createdAt": "2026-11-22T01:31:08Z"
+    },
+    {
+      "address": "J7oHnyHwWuwZWR787MqsJwnznmufx84x4SjGM1bi8iKT",
+      "dex": "meteora-damm-v2",
+      "name": "MANDY / SOL",
+      "reserveUsd": 9.62302708554006e-7,
+      "baseTokenAddress": "3JqV4LuKVqzCpWsDAsBnTLg2mKik22hLeyyPyfW3pump",
+      "createdAt": "2026-11-22T01:35:40Z"
+    },
+    {
+      "address": "HRfRs9LC42dkBrKe8svfYY3RRakSTb28kfRQgupBesqL",
+      "dex": "pump-fun",
+      "name": "MANDY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3JqV4LuKVqzCpWsDAsBnTLg2mKik22hLeyyPyfW3pump",
+      "createdAt": "2026-11-22T01:31:08Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

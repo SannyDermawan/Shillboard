@@ -1,0 +1,38 @@
+{
+  "address": "Dd5ogiVHk8wCmuGYQR5bUinuRUY6sncx29PGfP7X4Nik",
+  "kind": "token",
+  "mint": "Dd5ogiVHk8wCmuGYQR5bUinuRUY6sncx29PGfP7X4Nik",
+  "meta": {
+    "address": "Dd5ogiVHk8wCmuGYQR5bUinuRUY6sncx29PGfP7X4Nik",
+    "name": "Gregory McCarthy",
+    "symbol": "GREGORY",
+    "imageUrl": "https://assets.geckoterminal.com/81jvneqvwbu8d2xc92ljc0duvq1x"
+  },
+  "pools": [
+    {
+      "address": "E8B5C4vtPSqxrCL1jo9TJ8cZWjdY3H7QqftwceFCT6Wq",
+      "dex": "meteora-damm-v2",
+      "name": "GREGORY / SOL",
+      "reserveUsd": 0.0522,
+      "baseTokenAddress": "Dd5ogiVHk8wCmuGYQR5bUinuRUY6sncx29PGfP7X4Nik",
+      "createdAt": "2026-11-14T19:52:25Z"
+    },
+    {
+      "address": "CpURdJsB89etHDqX3iim3Ab1BsbzHBR7n6TsJrQfHptL",
+      "dex": "pumpswap",
+      "name": "GREGORY / SOL",
+      "reserveUsd": 0.00000285426327868989,
+      "baseTokenAddress": "Dd5ogiVHk8wCmuGYQR5bUinuRUY6sncx29PGfP7X4Nik",
+      "createdAt": "2026-11-14T19:52:38Z"
+    },
+    {
+      "address": "97cyXQoap3oDoiLBuVnFpzZpSMbVeGsPRd3fjNgih356",
+      "dex": "meteora-dbc",
+      "name": "GREGORY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Dd5ogiVHk8wCmuGYQR5bUinuRUY6sncx29PGfP7X4Nik",
+      "createdAt": "2026-11-14T19:52:25Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

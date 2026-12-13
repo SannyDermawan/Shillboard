@@ -1,0 +1,30 @@
+{
+  "address": "BAGZ7E6nBCiYWp8fknBkjo4kBXL6o2PBk3jyVCSTeSKn",
+  "kind": "token",
+  "mint": "BAGZ7E6nBCiYWp8fknBkjo4kBXL6o2PBk3jyVCSTeSKn",
+  "meta": {
+    "address": "BAGZ7E6nBCiYWp8fknBkjo4kBXL6o2PBk3jyVCSTeSKn",
+    "name": "404coin",
+    "symbol": "404",
+    "imageUrl": "https://assets.geckoterminal.com/nugk0r6kp7h6uktlo1b5pcvjvrkx"
+  },
+  "pools": [
+    {
+      "address": "SDjGkVLSBNTFX4saAMQ8kBZN8daZyeYrXhKUmEJh2Lm",
+      "dex": "pumpswap",
+      "name": "404 / SOL",
+      "reserveUsd": 1371.1146,
+      "baseTokenAddress": "BAGZ7E6nBCiYWp8fknBkjo4kBXL6o2PBk3jyVCSTeSKn",
+      "createdAt": "2026-11-17T18:07:29Z"
+    },
+    {
+      "address": "EvE1tKDdiN5ziKvDLZ5MGLevLdssCSPLVwGBZp29GAWm",
+      "dex": "pump-fun",
+      "name": "404 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BAGZ7E6nBCiYWp8fknBkjo4kBXL6o2PBk3jyVCSTeSKn",
+      "createdAt": "2026-11-17T18:02:11Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

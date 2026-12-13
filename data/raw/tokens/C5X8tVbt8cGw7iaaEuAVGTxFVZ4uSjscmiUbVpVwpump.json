@@ -1,0 +1,30 @@
+{
+  "address": "C5X8tVbt8cGw7iaaEuAVGTxFVZ4uSjscmiUbVpVwpump",
+  "kind": "token",
+  "mint": "C5X8tVbt8cGw7iaaEuAVGTxFVZ4uSjscmiUbVpVwpump",
+  "meta": {
+    "address": "C5X8tVbt8cGw7iaaEuAVGTxFVZ4uSjscmiUbVpVwpump",
+    "name": "Cyber Dacity Coin",
+    "symbol": "CYBERDACITY",
+    "imageUrl": "https://assets.geckoterminal.com/ayz8klw8fuwcj4wm7qnckf9pdk8l"
+  },
+  "pools": [
+    {
+      "address": "9iqd6n93rWEvk8KmWWw2fPBonSvfpkGHvDgpchVzSGXk",
+      "dex": "pumpswap",
+      "name": "CYBERDACITY / SOL",
+      "reserveUsd": 1617.2146,
+      "baseTokenAddress": "C5X8tVbt8cGw7iaaEuAVGTxFVZ4uSjscmiUbVpVwpump",
+      "createdAt": "2026-11-15T23:29:54Z"
+    },
+    {
+      "address": "7E2gNghBvzyNJBCSc2YCpFYsPDAonqpv2e7vPTNGAjyH",
+      "dex": "pump-fun",
+      "name": "CYBERDACITY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "C5X8tVbt8cGw7iaaEuAVGTxFVZ4uSjscmiUbVpVwpump",
+      "createdAt": "2026-11-15T23:29:54Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

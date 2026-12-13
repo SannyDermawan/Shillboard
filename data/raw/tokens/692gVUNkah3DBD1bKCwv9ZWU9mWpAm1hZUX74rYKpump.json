@@ -1,0 +1,38 @@
+{
+  "address": "692gVUNkah3DBD1bKCwv9ZWU9mWpAm1hZUX74rYKpump",
+  "kind": "token",
+  "mint": "692gVUNkah3DBD1bKCwv9ZWU9mWpAm1hZUX74rYKpump",
+  "meta": {
+    "address": "692gVUNkah3DBD1bKCwv9ZWU9mWpAm1hZUX74rYKpump",
+    "name": "Chihuahuacoin",
+    "symbol": "CHIHUAHUA",
+    "imageUrl": "https://assets.geckoterminal.com/ng86myyejss8oimhabwicsiudjuw"
+  },
+  "pools": [
+    {
+      "address": "Bm92msxAnLqGpbivHyohtmRKK1Us3aGgdb8kTtbyXbug",
+      "dex": "pumpswap",
+      "name": "CHIHUAHUA / SOL",
+      "reserveUsd": 1369.0518,
+      "baseTokenAddress": "692gVUNkah3DBD1bKCwv9ZWU9mWpAm1hZUX74rYKpump",
+      "createdAt": "2026-11-21T21:54:38Z"
+    },
+    {
+      "address": "6WH6H2Cg8XeeJtVTqfn7ZqBdjsnmDyzrMQtMZsfL9urF",
+      "dex": "meteora-damm-v2",
+      "name": "CHIHUAHUA / SOL",
+      "reserveUsd": 0.252477706072712,
+      "baseTokenAddress": "692gVUNkah3DBD1bKCwv9ZWU9mWpAm1hZUX74rYKpump",
+      "createdAt": "2026-11-21T21:56:10Z"
+    },
+    {
+      "address": "CnpURA1yjWC2AfpsfKFFxbAk56VKZFS5Q4UDhG7EB7nr",
+      "dex": "pump-fun",
+      "name": "CHIHUAHUA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "692gVUNkah3DBD1bKCwv9ZWU9mWpAm1hZUX74rYKpump",
+      "createdAt": "2026-11-21T21:53:36Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

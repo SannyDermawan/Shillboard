@@ -1,0 +1,30 @@
+{
+  "address": "8CnvwZJLRpQazvn6LszkzmXJxkmMY2bTQ4Q3NN4fpump",
+  "kind": "token",
+  "mint": "8CnvwZJLRpQazvn6LszkzmXJxkmMY2bTQ4Q3NN4fpump",
+  "meta": {
+    "address": "8CnvwZJLRpQazvn6LszkzmXJxkmMY2bTQ4Q3NN4fpump",
+    "name": "Grand Theft Alleycat",
+    "symbol": "GTA",
+    "imageUrl": "https://assets.geckoterminal.com/tmtiu7hqjplnh3fbywds8gaflld1"
+  },
+  "pools": [
+    {
+      "address": "F7QoyXnwPTn1tB3wHYzizPw3gj6qEeU1orJBN9sXaewe",
+      "dex": "pumpswap",
+      "name": "GTA / SOL",
+      "reserveUsd": 1264.359,
+      "baseTokenAddress": "8CnvwZJLRpQazvn6LszkzmXJxkmMY2bTQ4Q3NN4fpump",
+      "createdAt": "2026-11-19T05:32:54Z"
+    },
+    {
+      "address": "bVZpRCF9kEZMoP1qsera6vSGrf3ZXCUpJVhc6EyFhfM",
+      "dex": "pump-fun",
+      "name": "GTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8CnvwZJLRpQazvn6LszkzmXJxkmMY2bTQ4Q3NN4fpump",
+      "createdAt": "2026-11-19T05:32:54Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

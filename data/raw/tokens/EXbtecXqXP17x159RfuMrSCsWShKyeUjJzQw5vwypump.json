@@ -1,0 +1,30 @@
+{
+  "address": "EXbtecXqXP17x159RfuMrSCsWShKyeUjJzQw5vwypump",
+  "kind": "token",
+  "mint": "EXbtecXqXP17x159RfuMrSCsWShKyeUjJzQw5vwypump",
+  "meta": {
+    "address": "EXbtecXqXP17x159RfuMrSCsWShKyeUjJzQw5vwypump",
+    "name": "DacityCoin",
+    "symbol": "DCTY",
+    "imageUrl": "https://assets.geckoterminal.com/uhnuvn2fpcwnfywf0ddbtsmviiku"
+  },
+  "pools": [
+    {
+      "address": "B4TrHjnfadzKYc6kCa4cFHqpZVVYyCYbu2Zr7LLAUshX",
+      "dex": "pump-fun",
+      "name": "DCTY / SOL",
+      "reserveUsd": 5226.80765798782,
+      "baseTokenAddress": "EXbtecXqXP17x159RfuMrSCsWShKyeUjJzQw5vwypump",
+      "createdAt": "2026-11-22T02:50:43Z"
+    },
+    {
+      "address": "5zYHtQwS3u6nYDCyxEiFkuZK9HHUnW9mQPVKUoqjrK6Y",
+      "dex": "pumpswap",
+      "name": "DCTY / SOL",
+      "reserveUsd": 1421.9337,
+      "baseTokenAddress": "EXbtecXqXP17x159RfuMrSCsWShKyeUjJzQw5vwypump",
+      "createdAt": "2026-11-22T02:58:28Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

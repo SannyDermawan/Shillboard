@@ -1,0 +1,38 @@
+{
+  "address": "CJ34Jt6WTdkUzbHmjbEWsfiVS7uGBAurF8ZG18hSkXmt",
+  "kind": "token",
+  "mint": "CJ34Jt6WTdkUzbHmjbEWsfiVS7uGBAurF8ZG18hSkXmt",
+  "meta": {
+    "address": "CJ34Jt6WTdkUzbHmjbEWsfiVS7uGBAurF8ZG18hSkXmt",
+    "name": "ZOLANA",
+    "symbol": "ZOL",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "F6FqJqMBi11pNZHNH4GctbY5Awyg8muCb6yhVJoftLLQ",
+      "dex": "pumpswap",
+      "name": "ZOL / SOL",
+      "reserveUsd": 0.125888688429838,
+      "baseTokenAddress": "CJ34Jt6WTdkUzbHmjbEWsfiVS7uGBAurF8ZG18hSkXmt",
+      "createdAt": "2026-11-22T22:49:07Z"
+    },
+    {
+      "address": "EXCvVFULtnHDGMP7GjQpJaSCKGMSnqHGSdPEZoqrN1So",
+      "dex": "meteora-damm-v2",
+      "name": "ZOL / SOL",
+      "reserveUsd": 0.0769,
+      "baseTokenAddress": "CJ34Jt6WTdkUzbHmjbEWsfiVS7uGBAurF8ZG18hSkXmt",
+      "createdAt": "2026-11-22T22:49:07Z"
+    },
+    {
+      "address": "37SEux5qabBVzLMR2e7MhZ28raEtsP9pzKm2nW8nstQY",
+      "dex": "meteora-dbc",
+      "name": "ZOL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CJ34Jt6WTdkUzbHmjbEWsfiVS7uGBAurF8ZG18hSkXmt",
+      "createdAt": "2026-11-22T22:49:07Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

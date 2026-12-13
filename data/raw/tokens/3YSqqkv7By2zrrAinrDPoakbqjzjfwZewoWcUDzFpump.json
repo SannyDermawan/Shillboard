@@ -1,0 +1,46 @@
+{
+  "address": "3YSqqkv7By2zrrAinrDPoakbqjzjfwZewoWcUDzFpump",
+  "kind": "token",
+  "mint": "3YSqqkv7By2zrrAinrDPoakbqjzjfwZewoWcUDzFpump",
+  "meta": {
+    "address": "3YSqqkv7By2zrrAinrDPoakbqjzjfwZewoWcUDzFpump",
+    "name": "Helia Peppercats",
+    "symbol": "HELIA",
+    "imageUrl": "https://assets.geckoterminal.com/u60nqak32f8qdc8ur0x0w52t6mdv"
+  },
+  "pools": [
+    {
+      "address": "6zwqubvd8A9vgHigBdXVeq3wbMsAgvhcgC2XgeLSVTtA",
+      "dex": "pump-fun",
+      "name": "HELIA / SOL",
+      "reserveUsd": 5204.26040027126,
+      "baseTokenAddress": "3YSqqkv7By2zrrAinrDPoakbqjzjfwZewoWcUDzFpump",
+      "createdAt": "2026-11-23T22:11:29Z"
+    },
+    {
+      "address": "E6gnikfnaJqfhWfbEtgJpgkXc13Jpks5NZ4nQeJJDXaW",
+      "dex": "pumpswap",
+      "name": "HELIA / SOL",
+      "reserveUsd": 1786.815,
+      "baseTokenAddress": "3YSqqkv7By2zrrAinrDPoakbqjzjfwZewoWcUDzFpump",
+      "createdAt": "2026-11-24T15:12:40Z"
+    },
+    {
+      "address": "ERH2dJuXM2aMJBv5G7aSFHcDYWJXvDpRHokCUG6SDHL9",
+      "dex": "pump-fun",
+      "name": "paperdogs / HELIA",
+      "reserveUsd": 709.2648,
+      "baseTokenAddress": "5PsBT17S6HNenaxDoqRwvrUVmSpbShdXd6zvj4izpump",
+      "createdAt": "2026-11-24T15:21:51Z"
+    },
+    {
+      "address": "EWZK335uYXDQUTeYKRLWe8yT4LkZEDfCz4U9SwVvrwVE",
+      "dex": "meteora-damm-v2",
+      "name": "CSR / HELIA",
+      "reserveUsd": 2.4393,
+      "baseTokenAddress": "9xzmB67zWX8PJiGpQFbWuNBXTqyPpu2qV3mxQfhqUREV",
+      "createdAt": "2026-11-24T21:19:04Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

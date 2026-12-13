@@ -1,0 +1,38 @@
+{
+  "address": "F6tKmax3uQA4MMqzcE2HYEyu379QjCvVSPm9woyspump",
+  "kind": "token",
+  "mint": "F6tKmax3uQA4MMqzcE2HYEyu379QjCvVSPm9woyspump",
+  "meta": {
+    "address": "F6tKmax3uQA4MMqzcE2HYEyu379QjCvVSPm9woyspump",
+    "name": "GTA Cool Dog",
+    "symbol": "LOOSY",
+    "imageUrl": "https://assets.geckoterminal.com/9yvu62ls12pvhk35765a1q7m45mi"
+  },
+  "pools": [
+    {
+      "address": "FQBYVV9CcfX9xKSEEeXMz2LyqLQNPLFysf9piPcjwT3t",
+      "dex": "pumpswap",
+      "name": "LOOSY / SOL",
+      "reserveUsd": 1327.8774,
+      "baseTokenAddress": "F6tKmax3uQA4MMqzcE2HYEyu379QjCvVSPm9woyspump",
+      "createdAt": "2026-11-19T23:32:14Z"
+    },
+    {
+      "address": "GLWBJC7kKftpxJe7XXozGhuDRXkXoTvUhDVk2qiUg5Sc",
+      "dex": "meteora-damm-v2",
+      "name": "LOOSY / SOL",
+      "reserveUsd": 9.51479599059748e-7,
+      "baseTokenAddress": "F6tKmax3uQA4MMqzcE2HYEyu379QjCvVSPm9woyspump",
+      "createdAt": "2026-11-19T23:33:38Z"
+    },
+    {
+      "address": "AZHk6RWfpL2y8GvDDjrS1A4mGUuZqoV5CVCsDuuCCGne",
+      "dex": "pump-fun",
+      "name": "LOOSY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F6tKmax3uQA4MMqzcE2HYEyu379QjCvVSPm9woyspump",
+      "createdAt": "2026-11-19T23:32:14Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

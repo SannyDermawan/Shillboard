@@ -1,0 +1,38 @@
+{
+  "address": "wKMvAVG9XwZz2XgV6vqXZudx8sjHtmfgLBoCA4Epump",
+  "kind": "token",
+  "mint": "wKMvAVG9XwZz2XgV6vqXZudx8sjHtmfgLBoCA4Epump",
+  "meta": {
+    "address": "wKMvAVG9XwZz2XgV6vqXZudx8sjHtmfgLBoCA4Epump",
+    "name": "MEVS",
+    "symbol": "MEVS",
+    "imageUrl": "https://assets.geckoterminal.com/cq1kn3cf29ny5j52t9l42gd2g3h9"
+  },
+  "pools": [
+    {
+      "address": "Bzt23TYRE9dBqMpZ1k4bqyjDM97fbrPkeD2LBZ4XzKFo",
+      "dex": "pumpswap",
+      "name": "MEVS / SOL",
+      "reserveUsd": 1370.1932,
+      "baseTokenAddress": "wKMvAVG9XwZz2XgV6vqXZudx8sjHtmfgLBoCA4Epump",
+      "createdAt": "2026-11-19T14:46:40Z"
+    },
+    {
+      "address": "CxSfMC5MvhFGVdQxkYXLRxcevoyQYp9WfazaYVUc4ofc",
+      "dex": "meteora-damm-v2",
+      "name": "MEVS / SOL",
+      "reserveUsd": 0.00000110403367263477,
+      "baseTokenAddress": "wKMvAVG9XwZz2XgV6vqXZudx8sjHtmfgLBoCA4Epump",
+      "createdAt": "2026-11-19T14:49:52Z"
+    },
+    {
+      "address": "9RGrMyL1XAPoJnBDe3imE56SmZ7pceBhJBLLbBAQxGWk",
+      "dex": "pump-fun",
+      "name": "MEVS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "wKMvAVG9XwZz2XgV6vqXZudx8sjHtmfgLBoCA4Epump",
+      "createdAt": "2026-11-19T14:46:39Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

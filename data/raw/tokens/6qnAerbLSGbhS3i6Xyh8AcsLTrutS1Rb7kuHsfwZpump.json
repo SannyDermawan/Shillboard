@@ -1,0 +1,30 @@
+{
+  "address": "6qnAerbLSGbhS3i6Xyh8AcsLTrutS1Rb7kuHsfwZpump",
+  "kind": "token",
+  "mint": "6qnAerbLSGbhS3i6Xyh8AcsLTrutS1Rb7kuHsfwZpump",
+  "meta": {
+    "address": "6qnAerbLSGbhS3i6Xyh8AcsLTrutS1Rb7kuHsfwZpump",
+    "name": "Dacity Coin",
+    "symbol": "ADCY",
+    "imageUrl": "https://assets.geckoterminal.com/kk9tshz3nxw9xi173oz7yilwtuue"
+  },
+  "pools": [
+    {
+      "address": "6v5QXNyfFcbADVVrAQ1HtmCKDRKEUboBeEkFEy5c7CFh",
+      "dex": "meteora",
+      "name": "ADCY / SOL",
+      "reserveUsd": 81.8409,
+      "baseTokenAddress": "6qnAerbLSGbhS3i6Xyh8AcsLTrutS1Rb7kuHsfwZpump",
+      "createdAt": "2026-11-02T18:37:07Z"
+    },
+    {
+      "address": "9bX6C4xjBVsp2hwG9jumt6xg6gXPhSpcU9zzhbqfwMfq",
+      "dex": "pump-fun",
+      "name": "ADCY / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6qnAerbLSGbhS3i6Xyh8AcsLTrutS1Rb7kuHsfwZpump",
+      "createdAt": "2026-10-24T16:10:22Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

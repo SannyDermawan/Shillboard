@@ -1,0 +1,46 @@
+{
+  "address": "4hFU5ir5r9aimDdAZwFusXAEudNsyYG4Y2CHWJBppump",
+  "kind": "token",
+  "mint": "4hFU5ir5r9aimDdAZwFusXAEudNsyYG4Y2CHWJBppump",
+  "meta": {
+    "address": "4hFU5ir5r9aimDdAZwFusXAEudNsyYG4Y2CHWJBppump",
+    "name": "Bobo",
+    "symbol": "Bobo",
+    "imageUrl": "https://assets.geckoterminal.com/dpxgqwl6q6apcdmumibxvi7cscv5"
+  },
+  "pools": [
+    {
+      "address": "EjyFPCZ3kshf4CksLU5t7AuRLteJLVSdRCcK1N1drcUB",
+      "dex": "pump-fun",
+      "name": "Bobo / SOL",
+      "reserveUsd": 6016.46961588857,
+      "baseTokenAddress": "4hFU5ir5r9aimDdAZwFusXAEudNsyYG4Y2CHWJBppump",
+      "createdAt": "2026-11-20T14:25:35Z"
+    },
+    {
+      "address": "5tXbNXX6AGKMFcRuM7SErcjT8TorL3wRpbh5nM7Mrtrm",
+      "dex": "pump-fun",
+      "name": "DoGo / Bobo",
+      "reserveUsd": 1577.39,
+      "baseTokenAddress": "2qZGA5xVzoi9D5gtEkx5wo9W2MiZszQa52We1wv4pump",
+      "createdAt": "2026-11-20T14:37:29Z"
+    },
+    {
+      "address": "r65E6jtjgipJcGF52DcA2NaRhJgusYdzsB6njuUXeeA",
+      "dex": "pumpswap",
+      "name": "Bobo / SOL",
+      "reserveUsd": 1532.6582,
+      "baseTokenAddress": "4hFU5ir5r9aimDdAZwFusXAEudNsyYG4Y2CHWJBppump",
+      "createdAt": "2026-11-20T14:43:29Z"
+    },
+    {
+      "address": "E86EF7TfKoW5dqewWBP3PeWM6xAjgHA2TFFTYVZGjnYv",
+      "dex": "meteora-damm-v2",
+      "name": "Bobo / SOL",
+      "reserveUsd": 1.03938778162602,
+      "baseTokenAddress": "4hFU5ir5r9aimDdAZwFusXAEudNsyYG4Y2CHWJBppump",
+      "createdAt": "2026-11-20T14:26:04Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,30 @@
+{
+  "address": "DBrxJiZDTNDHAoXYCR7kygbLnaPYKysYtvdMPukHpump",
+  "kind": "token",
+  "mint": "DBrxJiZDTNDHAoXYCR7kygbLnaPYKysYtvdMPukHpump",
+  "meta": {
+    "address": "DBrxJiZDTNDHAoXYCR7kygbLnaPYKysYtvdMPukHpump",
+    "name": "Speedrun to 100M Before GTAVI",
+    "symbol": "100M",
+    "imageUrl": "https://assets.geckoterminal.com/ly6fikc66iy969bchn2lylb5rr88"
+  },
+  "pools": [
+    {
+      "address": "D7xdMVvQaEEgZVufQY1t5iP8aRxqz88sBL7rop5pQu6C",
+      "dex": "meteora-damm-v2",
+      "name": "100M / SOL",
+      "reserveUsd": 2.86460053176527e-7,
+      "baseTokenAddress": "DBrxJiZDTNDHAoXYCR7kygbLnaPYKysYtvdMPukHpump",
+      "createdAt": "2026-11-16T17:31:27Z"
+    },
+    {
+      "address": "AVJan4TyTERbwZnPD5pxfnXjbNhLUk1cq68beADSsYdt",
+      "dex": "pump-fun",
+      "name": "100M / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DBrxJiZDTNDHAoXYCR7kygbLnaPYKysYtvdMPukHpump",
+      "createdAt": "2026-11-16T17:03:26Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

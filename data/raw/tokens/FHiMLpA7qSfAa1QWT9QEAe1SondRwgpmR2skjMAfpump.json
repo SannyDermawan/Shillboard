@@ -1,0 +1,38 @@
+{
+  "address": "FHiMLpA7qSfAa1QWT9QEAe1SondRwgpmR2skjMAfpump",
+  "kind": "token",
+  "mint": "FHiMLpA7qSfAa1QWT9QEAe1SondRwgpmR2skjMAfpump",
+  "meta": {
+    "address": "FHiMLpA7qSfAa1QWT9QEAe1SondRwgpmR2skjMAfpump",
+    "name": "Loafing",
+    "symbol": "Loafing",
+    "imageUrl": "https://assets.geckoterminal.com/77twcjkcwe4vq9lj5adpqw8j0mm3"
+  },
+  "pools": [
+    {
+      "address": "ohqra8RX4vS1edS8jAcvKokFwy9Awz947bKAvMPjdDt",
+      "dex": "pump-fun",
+      "name": "Loafing / SOL",
+      "reserveUsd": 5321.65340584356,
+      "baseTokenAddress": "FHiMLpA7qSfAa1QWT9QEAe1SondRwgpmR2skjMAfpump",
+      "createdAt": "2026-11-22T04:32:10Z"
+    },
+    {
+      "address": "DxXQxVSomBpYXTiFTPnxaDB6ZKvqpHRygq2pUdetdYpM",
+      "dex": "pumpswap",
+      "name": "Loafing / SOL",
+      "reserveUsd": 1317.1377,
+      "baseTokenAddress": "FHiMLpA7qSfAa1QWT9QEAe1SondRwgpmR2skjMAfpump",
+      "createdAt": "2026-11-23T09:41:11Z"
+    },
+    {
+      "address": "7ScqWQjN9SM3ZTUfHGFq8kB6f4xhRAgjEJ83dG3kmgXa",
+      "dex": "pump-fun",
+      "name": "LOAFINU / Loafing",
+      "reserveUsd": 704.3374,
+      "baseTokenAddress": "C9ybhfYu5yej6JWd5CeiwEp6fcGj8arQsbeVaL2Ypump",
+      "createdAt": "2026-11-23T09:44:44Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

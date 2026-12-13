@@ -1,0 +1,38 @@
+{
+  "address": "C8S48SdQPgTrxh7Ghf67mfb74y8msUjTtotpTT4Mpump",
+  "kind": "token",
+  "mint": "C8S48SdQPgTrxh7Ghf67mfb74y8msUjTtotpTT4Mpump",
+  "meta": {
+    "address": "C8S48SdQPgTrxh7Ghf67mfb74y8msUjTtotpTT4Mpump",
+    "name": "FINGERSCOIN",
+    "symbol": "FINGERS",
+    "imageUrl": "https://assets.geckoterminal.com/00vy0mnbtl7y5babivnqe0i4tyxz"
+  },
+  "pools": [
+    {
+      "address": "HwuJjjjzSfB54rpdLvzLKrhexMNXLqi8VsKxHmmEZxUL",
+      "dex": "pumpswap",
+      "name": "FINGERS / SOL",
+      "reserveUsd": 1268.2244,
+      "baseTokenAddress": "C8S48SdQPgTrxh7Ghf67mfb74y8msUjTtotpTT4Mpump",
+      "createdAt": "2026-11-21T03:18:53Z"
+    },
+    {
+      "address": "5zUSb3TMxHmTnHcTF2PPhkFFCih6VfXJc2cePCfMJwBB",
+      "dex": "meteora-damm-v2",
+      "name": "FINGERS / SOL",
+      "reserveUsd": 1.98472503211204e-7,
+      "baseTokenAddress": "C8S48SdQPgTrxh7Ghf67mfb74y8msUjTtotpTT4Mpump",
+      "createdAt": "2026-11-21T03:32:36Z"
+    },
+    {
+      "address": "CpCyGJmor2AMLjGcMAReF3GxRwc2VrBVVjwAvFiMZbyS",
+      "dex": "pump-fun",
+      "name": "FINGERS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "C8S48SdQPgTrxh7Ghf67mfb74y8msUjTtotpTT4Mpump",
+      "createdAt": "2026-11-21T03:18:53Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,30 @@
+{
+  "address": "F3pzZZC6HfuCTSUBre9MiKRhgSPFE4LP4fTUxiUNpump",
+  "kind": "token",
+  "mint": "F3pzZZC6HfuCTSUBre9MiKRhgSPFE4LP4fTUxiUNpump",
+  "meta": {
+    "address": "F3pzZZC6HfuCTSUBre9MiKRhgSPFE4LP4fTUxiUNpump",
+    "name": "Coingecko Mascot",
+    "symbol": "Rex",
+    "imageUrl": "https://assets.geckoterminal.com/ohntu18pw2cry8wyv1vqnmxl1krv"
+  },
+  "pools": [
+    {
+      "address": "BGd4jkH84e3d4XxvcajC4DF2SnXawwieNFUT7YsZPPo1",
+      "dex": "pumpswap",
+      "name": "Rex / SOL",
+      "reserveUsd": 1347.2239,
+      "baseTokenAddress": "F3pzZZC6HfuCTSUBre9MiKRhgSPFE4LP4fTUxiUNpump",
+      "createdAt": "2026-11-17T15:10:16Z"
+    },
+    {
+      "address": "FV6N3XMmgoz16WNijqxgNgVHe97YqjESV8QZ1s5nF9iK",
+      "dex": "pump-fun",
+      "name": "Rex / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F3pzZZC6HfuCTSUBre9MiKRhgSPFE4LP4fTUxiUNpump",
+      "createdAt": "2026-11-17T15:10:16Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

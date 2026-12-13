@@ -1,0 +1,46 @@
+{
+  "address": "97Fz7Ki7GzBDLCz4LV69CTCyw4VqZV7GwL6dS9zsBtcJ",
+  "kind": "token",
+  "mint": "97Fz7Ki7GzBDLCz4LV69CTCyw4VqZV7GwL6dS9zsBtcJ",
+  "meta": {
+    "address": "97Fz7Ki7GzBDLCz4LV69CTCyw4VqZV7GwL6dS9zsBtcJ",
+    "name": "Fiona the Hippo",
+    "symbol": "FIONA",
+    "imageUrl": "https://assets.geckoterminal.com/l64ukqlu49zzxn3igooqs2h0ldw8"
+  },
+  "pools": [
+    {
+      "address": "F9Q7e3Ha4fZvwKMRUWoaWgokzZe8dpBk9k7P259q3K5i",
+      "dex": "pumpswap",
+      "name": "FIONA / SOL",
+      "reserveUsd": 1289.6725,
+      "baseTokenAddress": "97Fz7Ki7GzBDLCz4LV69CTCyw4VqZV7GwL6dS9zsBtcJ",
+      "createdAt": "2026-11-19T21:11:51Z"
+    },
+    {
+      "address": "9zKjFpbq5eyQPpzHh4JYPymSMAxYdaRJfx8qDLRJKP7b",
+      "dex": "meteora-damm-v2",
+      "name": "FIONA / SOL",
+      "reserveUsd": 0.00000324641724677584,
+      "baseTokenAddress": "97Fz7Ki7GzBDLCz4LV69CTCyw4VqZV7GwL6dS9zsBtcJ",
+      "createdAt": "2026-11-19T21:12:39Z"
+    },
+    {
+      "address": "H45uBewHfA2dix6nQPHbkwcVQsfYkbgwQLx2Aj6mf94B",
+      "dex": "meteora-damm-v2",
+      "name": "FIONA / SOL",
+      "reserveUsd": 2.19564837506752e-7,
+      "baseTokenAddress": "97Fz7Ki7GzBDLCz4LV69CTCyw4VqZV7GwL6dS9zsBtcJ",
+      "createdAt": "2026-11-19T21:08:59Z"
+    },
+    {
+      "address": "EvKPzLqmsaZHkpCqZW1kmAvfL4ZQ47Ps29SnUAxyittr",
+      "dex": "pump-fun",
+      "name": "FIONA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "97Fz7Ki7GzBDLCz4LV69CTCyw4VqZV7GwL6dS9zsBtcJ",
+      "createdAt": "2026-11-19T21:08:15Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

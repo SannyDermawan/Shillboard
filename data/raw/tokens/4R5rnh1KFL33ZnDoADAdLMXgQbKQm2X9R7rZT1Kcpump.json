@@ -1,0 +1,46 @@
+{
+  "address": "4R5rnh1KFL33ZnDoADAdLMXgQbKQm2X9R7rZT1Kcpump",
+  "kind": "token",
+  "mint": "4R5rnh1KFL33ZnDoADAdLMXgQbKQm2X9R7rZT1Kcpump",
+  "meta": {
+    "address": "4R5rnh1KFL33ZnDoADAdLMXgQbKQm2X9R7rZT1Kcpump",
+    "name": "GTS1",
+    "symbol": "GTS1",
+    "imageUrl": "https://assets.geckoterminal.com/5j92qe2kkxy74iolaykarve1ctdu"
+  },
+  "pools": [
+    {
+      "address": "5vFUZqrA93xYuWAmNY3yF8d6SWyTRpZtvsoiryzMbGqS",
+      "dex": "pump-fun",
+      "name": "GTS1 / SOL",
+      "reserveUsd": 4670.4192387423,
+      "baseTokenAddress": "4R5rnh1KFL33ZnDoADAdLMXgQbKQm2X9R7rZT1Kcpump",
+      "createdAt": "2026-11-24T01:49:56Z"
+    },
+    {
+      "address": "3uNuSbUumGAY5NFrdyJ2ZgThC5pEA15nMo9dcsAAdBUS",
+      "dex": "pumpswap",
+      "name": "GTS1 / SOL",
+      "reserveUsd": 1633.2599,
+      "baseTokenAddress": "4R5rnh1KFL33ZnDoADAdLMXgQbKQm2X9R7rZT1Kcpump",
+      "createdAt": "2026-11-24T01:51:25Z"
+    },
+    {
+      "address": "FjyNrzSUVwEaVDL19FkmPjVSNSNw382B5wr6oUpDSko3",
+      "dex": "pump-fun",
+      "name": "GTS1 INU / GTS1",
+      "reserveUsd": 450.1134,
+      "baseTokenAddress": "E9jrqarHTAwgBbpSGmJ9hvPFtqVhC8g5bhzsrwm4pump",
+      "createdAt": "2026-11-24T03:12:12Z"
+    },
+    {
+      "address": "GXujD4f4f9ShQzq3DS7NuJwcZ2aRCrpn6vucw2mdvFcz",
+      "dex": "pump-fun",
+      "name": "GTS1 CAT / GTS1",
+      "reserveUsd": 448.4193,
+      "baseTokenAddress": "A5mTq4xXW7drqcEpAKnqekaKyi99GmJ7JrEUrNFRpump",
+      "createdAt": "2026-11-24T03:10:30Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

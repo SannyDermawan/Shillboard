@@ -1,0 +1,30 @@
+{
+  "address": "GEppMmnXswv1cqJBMUU2t8QkB2FCRrQUQb1v7K3xpump",
+  "kind": "token",
+  "mint": "GEppMmnXswv1cqJBMUU2t8QkB2FCRrQUQb1v7K3xpump",
+  "meta": {
+    "address": "GEppMmnXswv1cqJBMUU2t8QkB2FCRrQUQb1v7K3xpump",
+    "name": "Prometheus",
+    "symbol": "PROMETHEUS",
+    "imageUrl": "https://assets.geckoterminal.com/2ejgk0o6fz87ffphslmxjdvtyc67"
+  },
+  "pools": [
+    {
+      "address": "HNNwP1CXFv8RwdVWyKD9GA36CqVJk8w3381hovLotJY5",
+      "dex": "meteora-damm-v2",
+      "name": "PROMETHEUS / SOL",
+      "reserveUsd": 0.00000194777415494656,
+      "baseTokenAddress": "GEppMmnXswv1cqJBMUU2t8QkB2FCRrQUQb1v7K3xpump",
+      "createdAt": "2026-11-14T19:01:19Z"
+    },
+    {
+      "address": "FJEuU4isiD9rHihMy7vUEe5WJFqTd5PVHEUSG6CgXXhK",
+      "dex": "pump-fun",
+      "name": "PROMETHEUS / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GEppMmnXswv1cqJBMUU2t8QkB2FCRrQUQb1v7K3xpump",
+      "createdAt": "2026-11-14T18:46:20Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

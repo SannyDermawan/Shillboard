@@ -1,0 +1,46 @@
+{
+  "address": "DqXTrWoBec32YxvV1XrHXBantktZe1RFAiNHBozbpump",
+  "kind": "token",
+  "mint": "DqXTrWoBec32YxvV1XrHXBantktZe1RFAiNHBozbpump",
+  "meta": {
+    "address": "DqXTrWoBec32YxvV1XrHXBantktZe1RFAiNHBozbpump",
+    "name": "coral-walrus-12-2734",
+    "symbol": "CORAL",
+    "imageUrl": "https://assets.geckoterminal.com/krny7esqazve75ypeqof92zgimzt"
+  },
+  "pools": [
+    {
+      "address": "2AtofruUyspwS9o3yNSUXfJLnSCNFUeM6AWnKFsDKEmw",
+      "dex": "pumpswap",
+      "name": "CORAL / SOL",
+      "reserveUsd": 1684.1396,
+      "baseTokenAddress": "DqXTrWoBec32YxvV1XrHXBantktZe1RFAiNHBozbpump",
+      "createdAt": "2026-11-23T17:56:31Z"
+    },
+    {
+      "address": "Ct2DJ1wL6YXmXZj4SkKeevbabKz5fsN3Jo9hzzC8fp8P",
+      "dex": "pump-fun",
+      "name": "CMC / CORAL",
+      "reserveUsd": 882.0856,
+      "baseTokenAddress": "9nukHX3TBiiEeTaLCnx4Rm53UDbXmTx7pT1FpVfnpump",
+      "createdAt": "2026-11-23T18:21:53Z"
+    },
+    {
+      "address": "FUVyjDBGFE2q4HLM7wXJxHv9AhUqJNGuB2xwoqVwHxmq",
+      "dex": "pump-fun",
+      "name": "cat / CORAL",
+      "reserveUsd": 210.6399,
+      "baseTokenAddress": "3McVBz5z2LWJs4x2YFDwWTfeGGZPUiR1EbXoLQDrpump",
+      "createdAt": "2026-11-23T18:04:19Z"
+    },
+    {
+      "address": "98mGihwVFidAaKCaPQZCyv63AxHkAw5pztuA5W37ag2E",
+      "dex": "pump-fun",
+      "name": "CORAL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DqXTrWoBec32YxvV1XrHXBantktZe1RFAiNHBozbpump",
+      "createdAt": "2026-11-23T17:55:36Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

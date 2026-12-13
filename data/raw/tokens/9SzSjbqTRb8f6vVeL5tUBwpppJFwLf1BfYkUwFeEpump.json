@@ -1,0 +1,30 @@
+{
+  "address": "9SzSjbqTRb8f6vVeL5tUBwpppJFwLf1BfYkUwFeEpump",
+  "kind": "token",
+  "mint": "9SzSjbqTRb8f6vVeL5tUBwpppJFwLf1BfYkUwFeEpump",
+  "meta": {
+    "address": "9SzSjbqTRb8f6vVeL5tUBwpppJFwLf1BfYkUwFeEpump",
+    "name": "Summit Pro",
+    "symbol": "SUMMITPRO",
+    "imageUrl": "https://assets.geckoterminal.com/n3qmx8flt2bm9c4ed1be6d866g08"
+  },
+  "pools": [
+    {
+      "address": "EWor3uB6J2tBWNbfosjWQgfz4tfVTm7qfMAoaL8pAKY9",
+      "dex": "pumpswap",
+      "name": "SUMMITPRO / SOL",
+      "reserveUsd": 1377.2575,
+      "baseTokenAddress": "9SzSjbqTRb8f6vVeL5tUBwpppJFwLf1BfYkUwFeEpump",
+      "createdAt": "2026-11-24T03:42:16Z"
+    },
+    {
+      "address": "7J7yS89cFQMRx1XWy5nNvQiGsSzJcE33ZcL4jfv1joXF",
+      "dex": "pump-fun",
+      "name": "SUMMITPRO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9SzSjbqTRb8f6vVeL5tUBwpppJFwLf1BfYkUwFeEpump",
+      "createdAt": "2026-11-23T04:52:51Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

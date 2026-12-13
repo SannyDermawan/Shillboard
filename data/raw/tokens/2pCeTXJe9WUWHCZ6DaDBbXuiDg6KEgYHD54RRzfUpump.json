@@ -1,0 +1,54 @@
+{
+  "address": "2pCeTXJe9WUWHCZ6DaDBbXuiDg6KEgYHD54RRzfUpump",
+  "kind": "token",
+  "mint": "2pCeTXJe9WUWHCZ6DaDBbXuiDg6KEgYHD54RRzfUpump",
+  "meta": {
+    "address": "2pCeTXJe9WUWHCZ6DaDBbXuiDg6KEgYHD54RRzfUpump",
+    "name": "Official Jensen Huang",
+    "symbol": "HUANG",
+    "imageUrl": "https://assets.geckoterminal.com/57cm074b6mqtu3ojwdaj1r07oh4t"
+  },
+  "pools": [
+    {
+      "address": "Bz7ary9PV4Ki888pUj1N7qpiVjLMmzfbUkWAb1hCM8YU",
+      "dex": "pumpswap",
+      "name": "HUANG / SOL",
+      "reserveUsd": 1276.5275,
+      "baseTokenAddress": "2pCeTXJe9WUWHCZ6DaDBbXuiDg6KEgYHD54RRzfUpump",
+      "createdAt": "2026-11-23T17:41:53Z"
+    },
+    {
+      "address": "6V1c7Pc1f7VVp6SeDfbA7vAhUdw84LstU9VDeT4vvec8",
+      "dex": "pump-fun",
+      "name": "HUANG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2pCeTXJe9WUWHCZ6DaDBbXuiDg6KEgYHD54RRzfUpump",
+      "createdAt": "2026-11-23T17:41:53Z"
+    },
+    {
+      "address": "AkAKj6xk6Bg8HzEe5S4FXwZLjHzjyNuW5CCETRxS6Yq7",
+      "dex": "pump-fun",
+      "name": "Chip / HUANG",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J2k6ixX6ReknaGamMGPHEu22NmouejDhTyD18NCNpump",
+      "createdAt": "2026-11-23T18:02:38Z"
+    },
+    {
+      "address": "8aC4L8D82K5bU3aMtNpBRJgFTMBKP71WvtZYd7xrqpN7",
+      "dex": "pump-fun",
+      "name": "SNP6900 / HUANG",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5tj12F8hUxitgTyELPB28rAoqV5G5rB1zFEMdRdTpump",
+      "createdAt": "2026-11-23T18:02:17Z"
+    },
+    {
+      "address": "FMuQxNnVetQHMqDAuR2UheSoPvAMnfVdrG5TvL33SfsZ",
+      "dex": "pump-fun",
+      "name": "NVDA / HUANG",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Hk45BaBhmSvHt9vmLKtyU6EVYA8r2NVBvGBpb5A7pump",
+      "createdAt": "2026-11-23T18:05:50Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

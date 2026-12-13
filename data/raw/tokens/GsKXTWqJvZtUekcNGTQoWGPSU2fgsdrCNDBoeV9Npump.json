@@ -1,0 +1,38 @@
+{
+  "address": "GsKXTWqJvZtUekcNGTQoWGPSU2fgsdrCNDBoeV9Npump",
+  "kind": "token",
+  "mint": "GsKXTWqJvZtUekcNGTQoWGPSU2fgsdrCNDBoeV9Npump",
+  "meta": {
+    "address": "GsKXTWqJvZtUekcNGTQoWGPSU2fgsdrCNDBoeV9Npump",
+    "name": "drillcat",
+    "symbol": "drill",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "Hugu3yxxrCrc6XzKdFKFRUJM8jyftk5iSH8FQLbsLfLb",
+      "dex": "pump-fun",
+      "name": "drill / SOL",
+      "reserveUsd": 5880.20322813187,
+      "baseTokenAddress": "GsKXTWqJvZtUekcNGTQoWGPSU2fgsdrCNDBoeV9Npump",
+      "createdAt": "2026-11-21T13:17:52Z"
+    },
+    {
+      "address": "9Upc6n6bXP3e9ZiSefMtkwcRJA4PmqMvrpMwQcpBVYkk",
+      "dex": "pumpswap",
+      "name": "drill / SOL",
+      "reserveUsd": 1505.0036,
+      "baseTokenAddress": "GsKXTWqJvZtUekcNGTQoWGPSU2fgsdrCNDBoeV9Npump",
+      "createdAt": "2026-11-21T13:21:38Z"
+    },
+    {
+      "address": "8PoeWxTcu6QF5VF6h9H11Y9x2cLWo1TAKGAWfwusjCNf",
+      "dex": "meteora-damm-v2",
+      "name": "drill / SOL",
+      "reserveUsd": 4.93067664463258e-7,
+      "baseTokenAddress": "GsKXTWqJvZtUekcNGTQoWGPSU2fgsdrCNDBoeV9Npump",
+      "createdAt": "2026-11-21T13:22:14Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

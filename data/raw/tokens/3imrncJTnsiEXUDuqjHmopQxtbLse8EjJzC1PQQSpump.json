@@ -1,0 +1,46 @@
+{
+  "address": "3imrncJTnsiEXUDuqjHmopQxtbLse8EjJzC1PQQSpump",
+  "kind": "token",
+  "mint": "3imrncJTnsiEXUDuqjHmopQxtbLse8EjJzC1PQQSpump",
+  "meta": {
+    "address": "3imrncJTnsiEXUDuqjHmopQxtbLse8EjJzC1PQQSpump",
+    "name": "CTO",
+    "symbol": "CTO",
+    "imageUrl": "https://assets.geckoterminal.com/qbcpzucdaey3c09sddrrdc0cbb4h"
+  },
+  "pools": [
+    {
+      "address": "HBgvUgZXm3BvkGmrezHXcjibSwC7nkE7BoYzM8haFnKt",
+      "dex": "pump-fun",
+      "name": "CTO / SOL",
+      "reserveUsd": 4922.05195066368,
+      "baseTokenAddress": "3imrncJTnsiEXUDuqjHmopQxtbLse8EjJzC1PQQSpump",
+      "createdAt": "2026-11-24T18:05:02Z"
+    },
+    {
+      "address": "AHZuzo3EzVv62r7HB8okLEXNrtNbCB3s2uZZaC4qAFxc",
+      "dex": "pumpswap",
+      "name": "CTO / SOL",
+      "reserveUsd": 1421.1113,
+      "baseTokenAddress": "3imrncJTnsiEXUDuqjHmopQxtbLse8EjJzC1PQQSpump",
+      "createdAt": "2026-11-24T18:38:54Z"
+    },
+    {
+      "address": "61nGhogEnnX8dHAnGRi9na34TMZYTV5cziDfyXbLFQEq",
+      "dex": "pump-fun",
+      "name": "CTOC / CTO",
+      "reserveUsd": 984.53,
+      "baseTokenAddress": "7HFrhS8rLnXmQCqRAPxfT25redyyJqYTUhRte8mHpump",
+      "createdAt": "2026-11-24T18:10:43Z"
+    },
+    {
+      "address": "ALUNB3k1QfPKKgABF1tHjLuo5vMmFxZuyFHEi9TTgxqK",
+      "dex": "pump-fun",
+      "name": "CTO CAT / CTO",
+      "reserveUsd": 950.599,
+      "baseTokenAddress": "7SpW5481kpjBSj3gHAZawQCeNLY2RLFNHdEh6xTcpump",
+      "createdAt": "2026-11-24T18:12:20Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

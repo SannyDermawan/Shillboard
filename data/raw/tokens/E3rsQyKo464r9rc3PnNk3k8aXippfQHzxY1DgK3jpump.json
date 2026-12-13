@@ -1,0 +1,38 @@
+{
+  "address": "E3rsQyKo464r9rc3PnNk3k8aXippfQHzxY1DgK3jpump",
+  "kind": "token",
+  "mint": "E3rsQyKo464r9rc3PnNk3k8aXippfQHzxY1DgK3jpump",
+  "meta": {
+    "address": "E3rsQyKo464r9rc3PnNk3k8aXippfQHzxY1DgK3jpump",
+    "name": "Heist",
+    "symbol": "HEIST",
+    "imageUrl": "https://assets.geckoterminal.com/35dk3uvhat3qnio0ayx6itpay1m8"
+  },
+  "pools": [
+    {
+      "address": "6sByAGZqq2BZro7M3DRkHPzqqKrecjgrnyHChr8Lc8NU",
+      "dex": "orca",
+      "name": "HEIST / SOL",
+      "reserveUsd": 145.9799,
+      "baseTokenAddress": "E3rsQyKo464r9rc3PnNk3k8aXippfQHzxY1DgK3jpump",
+      "createdAt": "2026-11-18T05:55:58Z"
+    },
+    {
+      "address": "HiAK3FQCVdYQ6miYHDXR28xHyyHRbnnk7YDDccwFMshC",
+      "dex": "meteora-damm-v2",
+      "name": "HEIST / SOL",
+      "reserveUsd": 4.48436793987852e-7,
+      "baseTokenAddress": "E3rsQyKo464r9rc3PnNk3k8aXippfQHzxY1DgK3jpump",
+      "createdAt": "2026-11-18T03:13:19Z"
+    },
+    {
+      "address": "DcDhUCBRskGeSnREeoCv5PzVgPs5w6obdqVva4mri4ip",
+      "dex": "pump-fun",
+      "name": "HEIST / WASTED",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E3rsQyKo464r9rc3PnNk3k8aXippfQHzxY1DgK3jpump",
+      "createdAt": "2026-11-18T02:49:33Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

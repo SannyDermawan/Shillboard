@@ -1,0 +1,30 @@
+{
+  "address": "HqzgEmkz4KDZxPbfp8ceQEZcoA5FzdX5FxdTkqAApump",
+  "kind": "token",
+  "mint": "HqzgEmkz4KDZxPbfp8ceQEZcoA5FzdX5FxdTkqAApump",
+  "meta": {
+    "address": "HqzgEmkz4KDZxPbfp8ceQEZcoA5FzdX5FxdTkqAApump",
+    "name": "Jensen Effect",
+    "symbol": "JENSEN",
+    "imageUrl": "https://assets.geckoterminal.com/6gs6g59p3ka8w609ieavscugpnuw"
+  },
+  "pools": [
+    {
+      "address": "H7Jvid1FvXoFSkrAQYabUFyceHnei7r3tK2Ao6xJ29Ua",
+      "dex": "pump-fun",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 6136.66919314383,
+      "baseTokenAddress": "HqzgEmkz4KDZxPbfp8ceQEZcoA5FzdX5FxdTkqAApump",
+      "createdAt": "2026-11-23T15:31:05Z"
+    },
+    {
+      "address": "Azjtd5fvzCGAXAcgjDED6CgapA4WNWfBSR6oAU4dkf77",
+      "dex": "pumpswap",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 1530.1611,
+      "baseTokenAddress": "HqzgEmkz4KDZxPbfp8ceQEZcoA5FzdX5FxdTkqAApump",
+      "createdAt": "2026-11-23T15:32:34Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

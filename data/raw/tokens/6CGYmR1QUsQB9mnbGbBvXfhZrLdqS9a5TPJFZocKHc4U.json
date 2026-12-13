@@ -1,0 +1,30 @@
+{
+  "address": "6CGYmR1QUsQB9mnbGbBvXfhZrLdqS9a5TPJFZocKHc4U",
+  "kind": "token",
+  "mint": "6CGYmR1QUsQB9mnbGbBvXfhZrLdqS9a5TPJFZocKHc4U",
+  "meta": {
+    "address": "6CGYmR1QUsQB9mnbGbBvXfhZrLdqS9a5TPJFZocKHc4U",
+    "name": "Launch Zero",
+    "symbol": "ZERO",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "7bU4eK5E5eTX1ebpb83fmmF17WiYZrbhFZqJ2YL7d5Yh",
+      "dex": "meteora-dbc",
+      "name": "ZERO / SOL",
+      "reserveUsd": 24.5566051810921,
+      "baseTokenAddress": "6CGYmR1QUsQB9mnbGbBvXfhZrLdqS9a5TPJFZocKHc4U",
+      "createdAt": "2026-11-22T23:26:01Z"
+    },
+    {
+      "address": "DmrEVC6jn7qsKiHfxybvd3GiLRDgXeg2yak3zDJ6m2m8",
+      "dex": "meteora-damm-v2",
+      "name": "ZERO / SOL",
+      "reserveUsd": 4.8649,
+      "baseTokenAddress": "6CGYmR1QUsQB9mnbGbBvXfhZrLdqS9a5TPJFZocKHc4U",
+      "createdAt": "2026-11-22T23:38:52Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

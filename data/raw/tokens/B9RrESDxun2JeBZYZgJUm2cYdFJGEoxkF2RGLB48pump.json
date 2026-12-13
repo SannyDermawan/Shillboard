@@ -1,0 +1,30 @@
+{
+  "address": "B9RrESDxun2JeBZYZgJUm2cYdFJGEoxkF2RGLB48pump",
+  "kind": "token",
+  "mint": "B9RrESDxun2JeBZYZgJUm2cYdFJGEoxkF2RGLB48pump",
+  "meta": {
+    "address": "B9RrESDxun2JeBZYZgJUm2cYdFJGEoxkF2RGLB48pump",
+    "name": "NVDA Bra Inu",
+    "symbol": "NBI",
+    "imageUrl": "https://assets.geckoterminal.com/3wub0zv9t1vscq85kjcdyu98k0sz"
+  },
+  "pools": [
+    {
+      "address": "E1qCQ9nszJsKSnuSBWB7hsM5caVka9zET84kKVp2H31L",
+      "dex": "pumpswap",
+      "name": "NBI / SOL",
+      "reserveUsd": 1182.9773,
+      "baseTokenAddress": "B9RrESDxun2JeBZYZgJUm2cYdFJGEoxkF2RGLB48pump",
+      "createdAt": "2026-11-23T17:19:23Z"
+    },
+    {
+      "address": "ESzBMBcWnNtAKkyhGeAwwQ1MSd2SBKsiJwCR2bWv4yZM",
+      "dex": "pump-fun",
+      "name": "NBI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B9RrESDxun2JeBZYZgJUm2cYdFJGEoxkF2RGLB48pump",
+      "createdAt": "2026-11-23T17:19:23Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

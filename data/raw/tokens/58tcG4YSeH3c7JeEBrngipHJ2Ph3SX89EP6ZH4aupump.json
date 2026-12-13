@@ -1,0 +1,30 @@
+{
+  "address": "58tcG4YSeH3c7JeEBrngipHJ2Ph3SX89EP6ZH4aupump",
+  "kind": "token",
+  "mint": "58tcG4YSeH3c7JeEBrngipHJ2Ph3SX89EP6ZH4aupump",
+  "meta": {
+    "address": "58tcG4YSeH3c7JeEBrngipHJ2Ph3SX89EP6ZH4aupump",
+    "name": "ViceCat",
+    "symbol": "ViceCat",
+    "imageUrl": "https://assets.geckoterminal.com/s2lufi9adf1b4uydqvm39910iiz6"
+  },
+  "pools": [
+    {
+      "address": "5RQ4MKktyDZ1UdUPpLLHKsMtTJnwVTBH2bVsCH8oHnCx",
+      "dex": "pumpswap",
+      "name": "ViceCat / SOL",
+      "reserveUsd": 1324.8394,
+      "baseTokenAddress": "58tcG4YSeH3c7JeEBrngipHJ2Ph3SX89EP6ZH4aupump",
+      "createdAt": "2026-11-17T19:44:51Z"
+    },
+    {
+      "address": "AUbmFZzf1QhLecmoGSGwSvRp3qjs9CZP3eWcF6AZTxmH",
+      "dex": "pump-fun",
+      "name": "ViceCat / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "58tcG4YSeH3c7JeEBrngipHJ2Ph3SX89EP6ZH4aupump",
+      "createdAt": "2026-11-17T19:44:51Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

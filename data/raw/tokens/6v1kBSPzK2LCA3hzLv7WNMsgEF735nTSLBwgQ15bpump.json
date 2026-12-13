@@ -1,0 +1,38 @@
+{
+  "address": "6v1kBSPzK2LCA3hzLv7WNMsgEF735nTSLBwgQ15bpump",
+  "kind": "token",
+  "mint": "6v1kBSPzK2LCA3hzLv7WNMsgEF735nTSLBwgQ15bpump",
+  "meta": {
+    "address": "6v1kBSPzK2LCA3hzLv7WNMsgEF735nTSLBwgQ15bpump",
+    "name": "team gayvengers",
+    "symbol": "GAYVENGERS",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "3Qx6U9hik3yU1WiduJdRxgqY4nJtJc12zAeyRmYARS13",
+      "dex": "pump-fun",
+      "name": "GAYVENGERS / SOL",
+      "reserveUsd": 5771.69064361715,
+      "baseTokenAddress": "6v1kBSPzK2LCA3hzLv7WNMsgEF735nTSLBwgQ15bpump",
+      "createdAt": "2026-11-20T15:00:50Z"
+    },
+    {
+      "address": "5VVruFP14HhaYbazR4c2RAVS6UrTLQ6cN81P5BMX8hZu",
+      "dex": "pumpswap",
+      "name": "GAYVENGERS / SOL",
+      "reserveUsd": 1349.6261,
+      "baseTokenAddress": "6v1kBSPzK2LCA3hzLv7WNMsgEF735nTSLBwgQ15bpump",
+      "createdAt": "2026-11-20T15:08:47Z"
+    },
+    {
+      "address": "12h2mhdWd4n634KNVCPxUrGX9FNrsM4ntmE8mUT53Hr4",
+      "dex": "meteora-damm-v2",
+      "name": "GAYVENGERS / SOL",
+      "reserveUsd": 0.457593938533866,
+      "baseTokenAddress": "6v1kBSPzK2LCA3hzLv7WNMsgEF735nTSLBwgQ15bpump",
+      "createdAt": "2026-11-20T15:05:03Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

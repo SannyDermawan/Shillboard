@@ -1,0 +1,30 @@
+{
+  "address": "AGH3yuV6bMNX1axz7uwMEmLsFsVRT4z8sHBwRLNppump",
+  "kind": "token",
+  "mint": "AGH3yuV6bMNX1axz7uwMEmLsFsVRT4z8sHBwRLNppump",
+  "meta": {
+    "address": "AGH3yuV6bMNX1axz7uwMEmLsFsVRT4z8sHBwRLNppump",
+    "name": "Busted Lucia",
+    "symbol": "LUCIA",
+    "imageUrl": "https://assets.geckoterminal.com/nlukjz2as2usier05fxp07v60i3h"
+  },
+  "pools": [
+    {
+      "address": "ChGvoodthxqmic3Cfx8xLrDwtFFqydgstZGEbadUxmpK",
+      "dex": "pumpswap",
+      "name": "LUCIA / SOL",
+      "reserveUsd": 1283.4577,
+      "baseTokenAddress": "AGH3yuV6bMNX1axz7uwMEmLsFsVRT4z8sHBwRLNppump",
+      "createdAt": "2026-11-19T00:01:09Z"
+    },
+    {
+      "address": "BdxB91ZrcnFNXjg2f1KgLNzhxK7PDvtqyBtjCo7YnpTm",
+      "dex": "meteora-damm-v2",
+      "name": "LUCIA / SOL",
+      "reserveUsd": 0.00000109703705381605,
+      "baseTokenAddress": "AGH3yuV6bMNX1axz7uwMEmLsFsVRT4z8sHBwRLNppump",
+      "createdAt": "2026-11-19T00:03:02Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

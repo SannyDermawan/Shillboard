@@ -1,0 +1,30 @@
+{
+  "address": "7f1CChtZmHRKR7szob9hburFPg37gr99KW4d3QAopump",
+  "kind": "token",
+  "mint": "7f1CChtZmHRKR7szob9hburFPg37gr99KW4d3QAopump",
+  "meta": {
+    "address": "7f1CChtZmHRKR7szob9hburFPg37gr99KW4d3QAopump",
+    "name": "USDinu",
+    "symbol": "USDinu",
+    "imageUrl": "https://assets.geckoterminal.com/8haan8l9g59hb6ayhv4wdm6vpr9u"
+  },
+  "pools": [
+    {
+      "address": "2opDNHxrHG675XjBaTDYd95xMdhWnWs1dSrogTxjtSNG",
+      "dex": "pump-fun",
+      "name": "USDinu / USDC",
+      "reserveUsd": 4159.6947,
+      "baseTokenAddress": "7f1CChtZmHRKR7szob9hburFPg37gr99KW4d3QAopump",
+      "createdAt": "2026-11-20T17:53:41Z"
+    },
+    {
+      "address": "8cxc65kdjaxdyoW3mSh43hYEVnfyR1TFyKeeZfDMwpYU",
+      "dex": "meteora-damm-v2",
+      "name": "USDinu / SOL",
+      "reserveUsd": 1.48868796725456,
+      "baseTokenAddress": "7f1CChtZmHRKR7szob9hburFPg37gr99KW4d3QAopump",
+      "createdAt": "2026-11-20T17:55:03Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,54 @@
+{
+  "address": "DD23R2DJFKxUCB2CUvogviVhHA7D9RTsjbrFKWBzpump",
+  "kind": "token",
+  "mint": "DD23R2DJFKxUCB2CUvogviVhHA7D9RTsjbrFKWBzpump",
+  "meta": {
+    "address": "DD23R2DJFKxUCB2CUvogviVhHA7D9RTsjbrFKWBzpump",
+    "name": "The Black Bull",
+    "symbol": "ANSEM",
+    "imageUrl": "https://assets.geckoterminal.com/j9dyog35eic3es3bcuvwekfgwrtc"
+  },
+  "pools": [
+    {
+      "address": "DvGuk8anKso7mKxfUun6oGKZP8VW84hLPUTn56mhinUX",
+      "dex": "pumpswap",
+      "name": "ANSEM / SOL",
+      "reserveUsd": 7584.9869,
+      "baseTokenAddress": "DD23R2DJFKxUCB2CUvogviVhHA7D9RTsjbrFKWBzpump",
+      "createdAt": "2026-11-24T09:14:16Z"
+    },
+    {
+      "address": "E8ndUV2HdzUDW9dgrsF6XCSYnUVnqLhoiAi2PhuVuDzW",
+      "dex": "pump-fun",
+      "name": "SHIT / ANSEM",
+      "reserveUsd": 1217.1674,
+      "baseTokenAddress": "CQ5kboSC5opGeYxca4AAiyvuW7LApHXXM5934mUtpump",
+      "createdAt": "2026-11-24T09:30:49Z"
+    },
+    {
+      "address": "A2F2Nb7TVv6xwLPRmLFDrGoR3eJhKUshaVyYftoRraYa",
+      "dex": "pump-fun",
+      "name": "MENSA / ANSEM",
+      "reserveUsd": 1202.5425,
+      "baseTokenAddress": "H8ihgQ1bk26o4RPjYshRLQ4txvnRgrQf1wfeuxiCpump",
+      "createdAt": "2026-11-24T09:21:35Z"
+    },
+    {
+      "address": "DmGsbU9yJ992PLRffFzAHgv7zKtSZvvgZCe9jNki9ZGT",
+      "dex": "pump-fun",
+      "name": "manlet / ANSEM",
+      "reserveUsd": 1097.1738,
+      "baseTokenAddress": "CnHeCPKbVYZLQEg67KbGBNSjdiA8ZEbESodPfsetpump",
+      "createdAt": "2026-11-25T02:46:37Z"
+    },
+    {
+      "address": "2BaZgMRHdDDCqAgik7soNWEiKXWEVBDwLcya7hSVHgQ7",
+      "dex": "pump-fun",
+      "name": "ANSEM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DD23R2DJFKxUCB2CUvogviVhHA7D9RTsjbrFKWBzpump",
+      "createdAt": "2026-11-24T09:14:16Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

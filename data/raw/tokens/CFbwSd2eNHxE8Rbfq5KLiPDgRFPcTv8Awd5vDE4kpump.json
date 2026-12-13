@@ -1,0 +1,30 @@
+{
+  "address": "CFbwSd2eNHxE8Rbfq5KLiPDgRFPcTv8Awd5vDE4kpump",
+  "kind": "token",
+  "mint": "CFbwSd2eNHxE8Rbfq5KLiPDgRFPcTv8Awd5vDE4kpump",
+  "meta": {
+    "address": "CFbwSd2eNHxE8Rbfq5KLiPDgRFPcTv8Awd5vDE4kpump",
+    "name": "Heartbeat",
+    "symbol": "BEAT",
+    "imageUrl": "https://assets.geckoterminal.com/lj9hcil10afwpos2ybvr4t3os335"
+  },
+  "pools": [
+    {
+      "address": "EzNeyo2mwvbbRPhT8yxWmX8RqfnUCYvdPFnXKhZ4LjRA",
+      "dex": "pumpswap",
+      "name": "BEAT / SOL",
+      "reserveUsd": 1145.429,
+      "baseTokenAddress": "CFbwSd2eNHxE8Rbfq5KLiPDgRFPcTv8Awd5vDE4kpump",
+      "createdAt": "2026-12-13T03:42:06Z"
+    },
+    {
+      "address": "Fibk1SVBf5mD2xeSFgnYhFyjkrQSnzaFAeqUQvM78p3F",
+      "dex": "pump-fun",
+      "name": "BEAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CFbwSd2eNHxE8Rbfq5KLiPDgRFPcTv8Awd5vDE4kpump",
+      "createdAt": "2026-12-13T03:40:18Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,38 @@
+{
+  "address": "GaNJeASYBM9k3TvEeUC2Pdyu1TjcpzTmPpoom92fpump",
+  "kind": "token",
+  "mint": "GaNJeASYBM9k3TvEeUC2Pdyu1TjcpzTmPpoom92fpump",
+  "meta": {
+    "address": "GaNJeASYBM9k3TvEeUC2Pdyu1TjcpzTmPpoom92fpump",
+    "name": "The Green Bull",
+    "symbol": "JENSEN",
+    "imageUrl": "https://assets.geckoterminal.com/8k076o25l4hgdxfxlqpmsqy8qtz5"
+  },
+  "pools": [
+    {
+      "address": "63JsgQRGNT4SSUhDAdhZfKvE8oaeJGqWYxjMfj5sYhyP",
+      "dex": "pumpswap",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 1392.9639,
+      "baseTokenAddress": "GaNJeASYBM9k3TvEeUC2Pdyu1TjcpzTmPpoom92fpump",
+      "createdAt": "2026-11-24T00:06:27Z"
+    },
+    {
+      "address": "ACetJEQjDo7Ud1vCrKXpZcydcDcTmBqsLmT6EkYvwwVa",
+      "dex": "pump-fun",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GaNJeASYBM9k3TvEeUC2Pdyu1TjcpzTmPpoom92fpump",
+      "createdAt": "2026-11-24T00:06:27Z"
+    },
+    {
+      "address": "HhnfCX2KLbQHRT3ytyTvSJ1FuhAQ3PEVJ57LViH2K2JV",
+      "dex": "pump-fun",
+      "name": "LOVE / JENSEN",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AvAciENWvxvKDfGrCR9WXpD16MtLeZJR9PpCPHezpump",
+      "createdAt": "2026-11-24T00:32:52Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,30 @@
+{
+  "address": "4b3ypv8i8vKUfCfETpbbPSLtvvW39eQVt5M41PxCpump",
+  "kind": "token",
+  "mint": "4b3ypv8i8vKUfCfETpbbPSLtvvW39eQVt5M41PxCpump",
+  "meta": {
+    "address": "4b3ypv8i8vKUfCfETpbbPSLtvvW39eQVt5M41PxCpump",
+    "name": "Auda Markets",
+    "symbol": "AMS",
+    "imageUrl": "https://assets.geckoterminal.com/g5hn6gr1u2i15v3ru0jy1m5xbjwg"
+  },
+  "pools": [
+    {
+      "address": "A5at6zN3PXCh3Nb8695c1Jmbms67kyUbBZMeSGMca47y",
+      "dex": "meteora-damm-v2",
+      "name": "AMS / SOL",
+      "reserveUsd": 2.82684866363683e-7,
+      "baseTokenAddress": "4b3ypv8i8vKUfCfETpbbPSLtvvW39eQVt5M41PxCpump",
+      "createdAt": "2026-11-15T01:32:10Z"
+    },
+    {
+      "address": "41huCior193fMY6CGhHi5PpbomepC3cZqzxZCvASyjS2",
+      "dex": "pump-fun",
+      "name": "AMS / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4b3ypv8i8vKUfCfETpbbPSLtvvW39eQVt5M41PxCpump",
+      "createdAt": "2026-11-15T00:12:15Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

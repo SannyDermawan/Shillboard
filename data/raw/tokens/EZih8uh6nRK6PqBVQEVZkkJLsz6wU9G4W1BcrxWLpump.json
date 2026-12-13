@@ -1,0 +1,46 @@
+{
+  "address": "EZih8uh6nRK6PqBVQEVZkkJLsz6wU9G4W1BcrxWLpump",
+  "kind": "token",
+  "mint": "EZih8uh6nRK6PqBVQEVZkkJLsz6wU9G4W1BcrxWLpump",
+  "meta": {
+    "address": "EZih8uh6nRK6PqBVQEVZkkJLsz6wU9G4W1BcrxWLpump",
+    "name": "GTA VI",
+    "symbol": "GTAVI",
+    "imageUrl": "https://assets.geckoterminal.com/uv5ccnzgziuvateofuhegzyx9en0"
+  },
+  "pools": [
+    {
+      "address": "5Y6xJcTEJ3mTshhMDpyWVJV8DmKdEpGzZx6BhkKN2yFV",
+      "dex": "pump-fun",
+      "name": "GTAVI / SOL",
+      "reserveUsd": 5698.68524554573,
+      "baseTokenAddress": "EZih8uh6nRK6PqBVQEVZkkJLsz6wU9G4W1BcrxWLpump",
+      "createdAt": "2026-11-21T08:06:02Z"
+    },
+    {
+      "address": "7hGqL7S3qbiot2bsGQgFcpcoi3DYboJm5VrEbqixFaDU",
+      "dex": "pumpswap",
+      "name": "GTAVI / SOL",
+      "reserveUsd": 1683.4069,
+      "baseTokenAddress": "EZih8uh6nRK6PqBVQEVZkkJLsz6wU9G4W1BcrxWLpump",
+      "createdAt": "2026-11-21T08:21:56Z"
+    },
+    {
+      "address": "9y4wmrFcWZd9spaoCQyeTWwigAcmZJnRdx98UYqgDFqS",
+      "dex": "pump-fun",
+      "name": "GTAFLIX / GTAVI",
+      "reserveUsd": 451.69,
+      "baseTokenAddress": "9kixR15DxALgEut5rvZfZXaBxQeQST5ymqyMEzZEpump",
+      "createdAt": "2026-11-21T08:15:23Z"
+    },
+    {
+      "address": "4maK8Xbzm6pNhGdrsXKDoW7fhkoUWnqM22KCNwa8FwtT",
+      "dex": "meteora-damm-v2",
+      "name": "GTAVI / SOL",
+      "reserveUsd": 1.36367335596806e-7,
+      "baseTokenAddress": "EZih8uh6nRK6PqBVQEVZkkJLsz6wU9G4W1BcrxWLpump",
+      "createdAt": "2026-11-21T08:13:13Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,38 @@
+{
+  "address": "Fz2mPmkdJGj7eBmUvYcuNLVBXsGNtGUBuSkxbQ7Lpump",
+  "kind": "token",
+  "mint": "Fz2mPmkdJGj7eBmUvYcuNLVBXsGNtGUBuSkxbQ7Lpump",
+  "meta": {
+    "address": "Fz2mPmkdJGj7eBmUvYcuNLVBXsGNtGUBuSkxbQ7Lpump",
+    "name": "Pepe City VI",
+    "symbol": "PCVI",
+    "imageUrl": "https://assets.geckoterminal.com/ucmn9mnxbkurs90vnmgfmtfvs7er"
+  },
+  "pools": [
+    {
+      "address": "4AyGqcNNASdiebQ8nVMQyxrnGxcNbX2KCwn78CKzEdp9",
+      "dex": "pumpswap",
+      "name": "PCVI / SOL",
+      "reserveUsd": 1482.0733,
+      "baseTokenAddress": "Fz2mPmkdJGj7eBmUvYcuNLVBXsGNtGUBuSkxbQ7Lpump",
+      "createdAt": "2026-11-19T20:04:35Z"
+    },
+    {
+      "address": "FMcreDhDBUdzCaT4EWMw39mEwPusvpjgxsXVvgKwRmGp",
+      "dex": "meteora-damm-v2",
+      "name": "PCVI / SOL",
+      "reserveUsd": 0.00000115715729884217,
+      "baseTokenAddress": "Fz2mPmkdJGj7eBmUvYcuNLVBXsGNtGUBuSkxbQ7Lpump",
+      "createdAt": "2026-11-19T20:06:20Z"
+    },
+    {
+      "address": "8zMexjahSt94Mge3DFHmoV2wwuRK8f3pzCCLzbWUCrXf",
+      "dex": "pump-fun",
+      "name": "PCVI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Fz2mPmkdJGj7eBmUvYcuNLVBXsGNtGUBuSkxbQ7Lpump",
+      "createdAt": "2026-11-19T20:04:35Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

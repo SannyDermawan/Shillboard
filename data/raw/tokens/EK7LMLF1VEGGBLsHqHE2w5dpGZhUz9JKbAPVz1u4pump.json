@@ -1,0 +1,38 @@
+{
+  "address": "EK7LMLF1VEGGBLsHqHE2w5dpGZhUz9JKbAPVz1u4pump",
+  "kind": "token",
+  "mint": "EK7LMLF1VEGGBLsHqHE2w5dpGZhUz9JKbAPVz1u4pump",
+  "meta": {
+    "address": "EK7LMLF1VEGGBLsHqHE2w5dpGZhUz9JKbAPVz1u4pump",
+    "name": "Buy The Cat",
+    "symbol": "BTC",
+    "imageUrl": "https://assets.geckoterminal.com/u003avh85o59obseh8dv4z919280"
+  },
+  "pools": [
+    {
+      "address": "D9Xzb1X4LZqsUyzPvgRsvgX4aK7A2YsKky59N5SU3Cu7",
+      "dex": "pumpswap",
+      "name": "BTC / SOL",
+      "reserveUsd": 1408.1767,
+      "baseTokenAddress": "EK7LMLF1VEGGBLsHqHE2w5dpGZhUz9JKbAPVz1u4pump",
+      "createdAt": "2026-11-20T18:01:35Z"
+    },
+    {
+      "address": "6qDVAdkx7546v36jnUyG5QuqxpTr8VT1pkSQLXbRvxLr",
+      "dex": "meteora-damm-v2",
+      "name": "BTC / SOL",
+      "reserveUsd": 1.92190455645683,
+      "baseTokenAddress": "EK7LMLF1VEGGBLsHqHE2w5dpGZhUz9JKbAPVz1u4pump",
+      "createdAt": "2026-11-20T18:04:21Z"
+    },
+    {
+      "address": "HhsrqVrmD8Hg7MjvzxppAUtpf7UteKcfkLqCk9xRtHdr",
+      "dex": "pump-fun",
+      "name": "BTC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EK7LMLF1VEGGBLsHqHE2w5dpGZhUz9JKbAPVz1u4pump",
+      "createdAt": "2026-11-20T18:01:35Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

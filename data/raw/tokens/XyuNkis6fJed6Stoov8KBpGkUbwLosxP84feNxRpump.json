@@ -1,0 +1,30 @@
+{
+  "address": "XyuNkis6fJed6Stoov8KBpGkUbwLosxP84feNxRpump",
+  "kind": "token",
+  "mint": "XyuNkis6fJed6Stoov8KBpGkUbwLosxP84feNxRpump",
+  "meta": {
+    "address": "XyuNkis6fJed6Stoov8KBpGkUbwLosxP84feNxRpump",
+    "name": "CLOCKED OUT",
+    "symbol": "CLOCKED",
+    "imageUrl": "https://assets.geckoterminal.com/wrunjhkfymvo5t8tuj2l6kx06ysh"
+  },
+  "pools": [
+    {
+      "address": "6mZq17t2jWgz9ozfQ9iTR5toxXHuXjCZUWqBqiRMZN4t",
+      "dex": "pumpswap",
+      "name": "CLOCKED / SOL",
+      "reserveUsd": 1349.5631,
+      "baseTokenAddress": "XyuNkis6fJed6Stoov8KBpGkUbwLosxP84feNxRpump",
+      "createdAt": "2026-11-14T08:28:21Z"
+    },
+    {
+      "address": "GcDiWVzWmuqvCsTujsBHuQXWSnDXeRquPkvoX3qS55eX",
+      "dex": "pump-fun",
+      "name": "CLOCKED / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "XyuNkis6fJed6Stoov8KBpGkUbwLosxP84feNxRpump",
+      "createdAt": "2026-11-14T08:28:21Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

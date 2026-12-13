@@ -1,0 +1,38 @@
+{
+  "address": "CagVQv95QCSkmL8z6nWBxnhWkBSiQLXS1srcwMYrpump",
+  "kind": "token",
+  "mint": "CagVQv95QCSkmL8z6nWBxnhWkBSiQLXS1srcwMYrpump",
+  "meta": {
+    "address": "CagVQv95QCSkmL8z6nWBxnhWkBSiQLXS1srcwMYrpump",
+    "name": "Apple AI Agent",
+    "symbol": "iAgent",
+    "imageUrl": "https://assets.geckoterminal.com/498kiada0k2rh7iiulg30c782pdb"
+  },
+  "pools": [
+    {
+      "address": "B2bLbHScAAesHyfWLBP1KA1QeFxPxX3eekwcrNprUZXi",
+      "dex": "pumpswap",
+      "name": "iAgent / SOL",
+      "reserveUsd": 1411.164,
+      "baseTokenAddress": "CagVQv95QCSkmL8z6nWBxnhWkBSiQLXS1srcwMYrpump",
+      "createdAt": "2026-11-20T00:49:22Z"
+    },
+    {
+      "address": "783SBvdGWRBGV7my9fUSRX2ME96dnaUyjXfXQRm81MBd",
+      "dex": "meteora-damm-v2",
+      "name": "iAgent / SOL",
+      "reserveUsd": 0.252890949945036,
+      "baseTokenAddress": "CagVQv95QCSkmL8z6nWBxnhWkBSiQLXS1srcwMYrpump",
+      "createdAt": "2026-11-20T00:49:59Z"
+    },
+    {
+      "address": "GVXaABqSFw9RDZk7kJRmuPFSGzNVNCfmadfniKvoiG4",
+      "dex": "pump-fun",
+      "name": "iAgent / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CagVQv95QCSkmL8z6nWBxnhWkBSiQLXS1srcwMYrpump",
+      "createdAt": "2026-11-20T00:49:22Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

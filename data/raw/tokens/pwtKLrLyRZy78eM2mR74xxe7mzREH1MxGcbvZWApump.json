@@ -1,0 +1,38 @@
+{
+  "address": "pwtKLrLyRZy78eM2mR74xxe7mzREH1MxGcbvZWApump",
+  "kind": "token",
+  "mint": "pwtKLrLyRZy78eM2mR74xxe7mzREH1MxGcbvZWApump",
+  "meta": {
+    "address": "pwtKLrLyRZy78eM2mR74xxe7mzREH1MxGcbvZWApump",
+    "name": "Just 4 Fun",
+    "symbol": "J4F",
+    "imageUrl": "https://assets.geckoterminal.com/kqx40y8qydvkhnevgweqtnr5dzrl"
+  },
+  "pools": [
+    {
+      "address": "3cF46GcuA3woyK3kRQ7Kwg1vRWdHpBQbfRntxyzk5F3J",
+      "dex": "pumpswap",
+      "name": "J4F / SOL",
+      "reserveUsd": 1400.8522,
+      "baseTokenAddress": "pwtKLrLyRZy78eM2mR74xxe7mzREH1MxGcbvZWApump",
+      "createdAt": "2026-11-19T16:11:15Z"
+    },
+    {
+      "address": "GjMyoCzttJ5VoXJcbj2DyGSMtLK1omwwdmKaehQPuHE1",
+      "dex": "meteora-damm-v2",
+      "name": "J4F / SOL",
+      "reserveUsd": 6.63385494988333e-7,
+      "baseTokenAddress": "pwtKLrLyRZy78eM2mR74xxe7mzREH1MxGcbvZWApump",
+      "createdAt": "2026-11-19T16:12:28Z"
+    },
+    {
+      "address": "4LjQ8GF5QHDeJq3uz345d5rQG6u8iTjyEVmjbs4ogBKG",
+      "dex": "pump-fun",
+      "name": "J4F / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "pwtKLrLyRZy78eM2mR74xxe7mzREH1MxGcbvZWApump",
+      "createdAt": "2026-11-19T16:11:15Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

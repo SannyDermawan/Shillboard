@@ -1,0 +1,62 @@
+{
+  "address": "2KRbMf4itijwsTHb5dQtiBpfptyNmhpVzmpdj4qqN2yx",
+  "kind": "token",
+  "mint": "2KRbMf4itijwsTHb5dQtiBpfptyNmhpVzmpdj4qqN2yx",
+  "meta": {
+    "address": "2KRbMf4itijwsTHb5dQtiBpfptyNmhpVzmpdj4qqN2yx",
+    "name": "BANDANA CAT",
+    "symbol": "BANDANA",
+    "imageUrl": "https://assets.geckoterminal.com/q1tr36j5bcw7ewfeekmkwn8roxqy"
+  },
+  "pools": [
+    {
+      "address": "Fi1SEETAL1cKYUfCHZDowLxZnjPBZ7sv7hboiUrWGUHt",
+      "dex": "raydium",
+      "name": "hSOL / BANDANA",
+      "reserveUsd": 7426.8355,
+      "baseTokenAddress": "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+      "createdAt": "2026-11-20T22:30:59Z"
+    },
+    {
+      "address": "jgf5GLSbJCa9udZi967rhtkEVZ5TwtneeL9oD2R1mff",
+      "dex": "meteora",
+      "name": "BANDANA / SOL",
+      "reserveUsd": 107.9214,
+      "baseTokenAddress": "2KRbMf4itijwsTHb5dQtiBpfptyNmhpVzmpdj4qqN2yx",
+      "createdAt": "2026-11-20T23:20:42Z"
+    },
+    {
+      "address": "3STzRGWwZHaEovwdBpKjmwaodD2CF5ToyZGUnXyRh5FL",
+      "dex": "orca",
+      "name": "BANDANA / SOL",
+      "reserveUsd": 80.5417,
+      "baseTokenAddress": "2KRbMf4itijwsTHb5dQtiBpfptyNmhpVzmpdj4qqN2yx",
+      "createdAt": "2026-11-20T23:30:55Z"
+    },
+    {
+      "address": "8f1THTYiEFtEhZBcuBt4t1SDM45deHMskzhxzW8c1WG3",
+      "dex": "raydium-launchlab",
+      "name": "BANDANA / hSOL",
+      "reserveUsd": 57.0680305369947,
+      "baseTokenAddress": "2KRbMf4itijwsTHb5dQtiBpfptyNmhpVzmpdj4qqN2yx",
+      "createdAt": "2026-11-20T22:13:21Z"
+    },
+    {
+      "address": "GNZzUQ84amMp8f2bcUxD2SKbc45LuVCXX19Gz1uqNit2",
+      "dex": "meteora-damm-v2",
+      "name": "BANDANA / SOL",
+      "reserveUsd": 3.6559,
+      "baseTokenAddress": "2KRbMf4itijwsTHb5dQtiBpfptyNmhpVzmpdj4qqN2yx",
+      "createdAt": "2026-11-20T22:31:25Z"
+    },
+    {
+      "address": "GviAnscRVe5RqW1iYWMgVDWcWp6k9UC3DaFtdbAQFNfq",
+      "dex": "meteora-damm-v2",
+      "name": "BANDANA / SOL",
+      "reserveUsd": 1.46156702365725,
+      "baseTokenAddress": "2KRbMf4itijwsTHb5dQtiBpfptyNmhpVzmpdj4qqN2yx",
+      "createdAt": "2026-11-20T23:34:13Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

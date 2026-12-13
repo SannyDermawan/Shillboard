@@ -1,0 +1,30 @@
+{
+  "address": "4GGiCw2FkwjWdJyGzQLiwrrGAtaPtqwTmatnHfHkpump",
+  "kind": "token",
+  "mint": "4GGiCw2FkwjWdJyGzQLiwrrGAtaPtqwTmatnHfHkpump",
+  "meta": {
+    "address": "4GGiCw2FkwjWdJyGzQLiwrrGAtaPtqwTmatnHfHkpump",
+    "name": "Life After Binance",
+    "symbol": "KIM",
+    "imageUrl": "https://assets.geckoterminal.com/c1ds2vnihhpk68f7wg1hb7nen04w"
+  },
+  "pools": [
+    {
+      "address": "7UdjJ3cJ9Ty932wi7apvaZrgmtvFC1CnQXoxwenStD2x",
+      "dex": "pumpswap",
+      "name": "KIM / SOL",
+      "reserveUsd": 1615.8929,
+      "baseTokenAddress": "4GGiCw2FkwjWdJyGzQLiwrrGAtaPtqwTmatnHfHkpump",
+      "createdAt": "2026-11-17T14:58:35Z"
+    },
+    {
+      "address": "12ihUQDGJGHgbLLRakm2YKjECJWo5zxyCcZSNmaDn2NN",
+      "dex": "pump-fun",
+      "name": "KIM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4GGiCw2FkwjWdJyGzQLiwrrGAtaPtqwTmatnHfHkpump",
+      "createdAt": "2026-11-17T14:58:35Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

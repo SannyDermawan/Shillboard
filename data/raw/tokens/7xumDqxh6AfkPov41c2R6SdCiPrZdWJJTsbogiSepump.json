@@ -1,0 +1,54 @@
+{
+  "address": "7xumDqxh6AfkPov41c2R6SdCiPrZdWJJTsbogiSepump",
+  "kind": "token",
+  "mint": "7xumDqxh6AfkPov41c2R6SdCiPrZdWJJTsbogiSepump",
+  "meta": {
+    "address": "7xumDqxh6AfkPov41c2R6SdCiPrZdWJJTsbogiSepump",
+    "name": "MACCA &amp; FRIENDS",
+    "symbol": "MF",
+    "imageUrl": "https://assets.geckoterminal.com/wpqr6hjqg26w5z35al656ucnmdgc"
+  },
+  "pools": [
+    {
+      "address": "EiZGRoHTdqiSJuwDrsFSaxxfFGHJRwm8eVnSiuQ49dXQ",
+      "dex": "pump-fun",
+      "name": "MF / SOL",
+      "reserveUsd": 5794.50977601407,
+      "baseTokenAddress": "7xumDqxh6AfkPov41c2R6SdCiPrZdWJJTsbogiSepump",
+      "createdAt": "2026-11-20T01:43:34Z"
+    },
+    {
+      "address": "EcvZDFg1kG8pwRNz5hxYPGuBTDcgWWYxdu9YHfThMCPU",
+      "dex": "pumpswap",
+      "name": "MF / SOL",
+      "reserveUsd": 1394.9215,
+      "baseTokenAddress": "7xumDqxh6AfkPov41c2R6SdCiPrZdWJJTsbogiSepump",
+      "createdAt": "2026-11-20T02:00:15Z"
+    },
+    {
+      "address": "AiTrUpgn9hhL61DRcuSyv4N3zbJcnpZNaNxnkp4LFFbc",
+      "dex": "pump-fun",
+      "name": "GATOR / MF",
+      "reserveUsd": 964.6414,
+      "baseTokenAddress": "FHPJXpWxBgzcBUoDb735qKdiChsCGzionoTHTEncpump",
+      "createdAt": "2026-11-20T05:23:15Z"
+    },
+    {
+      "address": "4uzHqwnFDNR3vsoERFar98KDLhuNFKhdYwr4LonUqXXG",
+      "dex": "orca",
+      "name": "MF / SOL",
+      "reserveUsd": 53.2668,
+      "baseTokenAddress": "7xumDqxh6AfkPov41c2R6SdCiPrZdWJJTsbogiSepump",
+      "createdAt": "2026-11-20T06:19:31Z"
+    },
+    {
+      "address": "3oYCnAyLnQZkTFg2RuBTSPDH6oBGeqeRUSLVNqNCumf8",
+      "dex": "meteora-damm-v2",
+      "name": "MF / SOL",
+      "reserveUsd": 7.28764068569459e-8,
+      "baseTokenAddress": "7xumDqxh6AfkPov41c2R6SdCiPrZdWJJTsbogiSepump",
+      "createdAt": "2026-11-20T01:44:34Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

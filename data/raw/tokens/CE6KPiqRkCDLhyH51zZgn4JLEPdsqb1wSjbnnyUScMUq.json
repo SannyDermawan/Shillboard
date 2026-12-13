@@ -1,0 +1,38 @@
+{
+  "address": "CE6KPiqRkCDLhyH51zZgn4JLEPdsqb1wSjbnnyUScMUq",
+  "kind": "token",
+  "mint": "CE6KPiqRkCDLhyH51zZgn4JLEPdsqb1wSjbnnyUScMUq",
+  "meta": {
+    "address": "CE6KPiqRkCDLhyH51zZgn4JLEPdsqb1wSjbnnyUScMUq",
+    "name": "Nyajira",
+    "symbol": "ニャジラ",
+    "imageUrl": "https://assets.geckoterminal.com/vtdn0xjm3hs74hlciac40at0spzo"
+  },
+  "pools": [
+    {
+      "address": "C2WBKedDBAqCFCW3EsXiNVFDUYi9L9QEKfW3NuCFg9zo",
+      "dex": "meteora-damm-v2",
+      "name": "ニャジラ / SOL",
+      "reserveUsd": 0.0965,
+      "baseTokenAddress": "CE6KPiqRkCDLhyH51zZgn4JLEPdsqb1wSjbnnyUScMUq",
+      "createdAt": "2026-11-15T01:51:43Z"
+    },
+    {
+      "address": "Hi6RTu9MMAkqM7J2XhYqQs364vgGG5xc9dt8RWcMJxfi",
+      "dex": "pumpswap",
+      "name": "ニャジラ / SOL",
+      "reserveUsd": 0.00000131515735507427,
+      "baseTokenAddress": "CE6KPiqRkCDLhyH51zZgn4JLEPdsqb1wSjbnnyUScMUq",
+      "createdAt": "2026-11-15T01:52:00Z"
+    },
+    {
+      "address": "4bxRGoNGWaRubEHWW8ZBfVTsXHUwTzHDUiQbPp3EX8q3",
+      "dex": "meteora-dbc",
+      "name": "ニャジラ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CE6KPiqRkCDLhyH51zZgn4JLEPdsqb1wSjbnnyUScMUq",
+      "createdAt": "2026-11-15T01:51:43Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

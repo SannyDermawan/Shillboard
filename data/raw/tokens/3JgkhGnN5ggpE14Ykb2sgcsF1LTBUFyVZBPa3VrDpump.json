@@ -1,0 +1,38 @@
+{
+  "address": "3JgkhGnN5ggpE14Ykb2sgcsF1LTBUFyVZBPa3VrDpump",
+  "kind": "token",
+  "mint": "3JgkhGnN5ggpE14Ykb2sgcsF1LTBUFyVZBPa3VrDpump",
+  "meta": {
+    "address": "3JgkhGnN5ggpE14Ykb2sgcsF1LTBUFyVZBPa3VrDpump",
+    "name": "Math Is Over",
+    "symbol": "MATHISOVER",
+    "imageUrl": "https://assets.geckoterminal.com/nrwtx9b4oy2s9bjdv5da4a6nwwvj"
+  },
+  "pools": [
+    {
+      "address": "FYF7DZzBphnko2YVwrFAPQ1Hdko3zcWh9QJACw7eYvVh",
+      "dex": "pumpswap",
+      "name": "MATHISOVER / SOL",
+      "reserveUsd": 1216.7141,
+      "baseTokenAddress": "3JgkhGnN5ggpE14Ykb2sgcsF1LTBUFyVZBPa3VrDpump",
+      "createdAt": "2026-11-20T17:08:38Z"
+    },
+    {
+      "address": "5FaS4dbvZpuEpUXGLgU19z1VWTrBsLUu4LU1xvye5L88",
+      "dex": "meteora-damm-v2",
+      "name": "MATHISOVER / SOL",
+      "reserveUsd": 6.97314529225321e-8,
+      "baseTokenAddress": "3JgkhGnN5ggpE14Ykb2sgcsF1LTBUFyVZBPa3VrDpump",
+      "createdAt": "2026-11-20T17:11:47Z"
+    },
+    {
+      "address": "6aKwMCTqcz4N2B3P7UT5cjgqpMJ87EfDn3oEvnsHYur9",
+      "dex": "pump-fun",
+      "name": "MATHISOVER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3JgkhGnN5ggpE14Ykb2sgcsF1LTBUFyVZBPa3VrDpump",
+      "createdAt": "2026-11-20T17:08:38Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

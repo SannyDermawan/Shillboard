@@ -1,0 +1,46 @@
+{
+  "address": "DKUM8qywmi8X9RYK2wUgnTw8QKjh1nYDThZR1GXPpump",
+  "kind": "token",
+  "mint": "DKUM8qywmi8X9RYK2wUgnTw8QKjh1nYDThZR1GXPpump",
+  "meta": {
+    "address": "DKUM8qywmi8X9RYK2wUgnTw8QKjh1nYDThZR1GXPpump",
+    "name": "Trump Accounts",
+    "symbol": "TA",
+    "imageUrl": "https://assets.geckoterminal.com/khpzp5x1yxl0663xgij475b76m7o"
+  },
+  "pools": [
+    {
+      "address": "HqZ5tiRf8SaE7mJCzo13wC7qHwmqeKgQNhfd53wjuUcH",
+      "dex": "pump-fun",
+      "name": "TA / SOL",
+      "reserveUsd": 5707.71043130192,
+      "baseTokenAddress": "DKUM8qywmi8X9RYK2wUgnTw8QKjh1nYDThZR1GXPpump",
+      "createdAt": "2026-11-21T19:26:29Z"
+    },
+    {
+      "address": "5cN9QpWHj4U2gM9jwcJvPCdqF9m8dVCNdepwXasZL3Qv",
+      "dex": "pumpswap",
+      "name": "TA / SOL",
+      "reserveUsd": 2354.3456,
+      "baseTokenAddress": "DKUM8qywmi8X9RYK2wUgnTw8QKjh1nYDThZR1GXPpump",
+      "createdAt": "2026-11-21T19:28:52Z"
+    },
+    {
+      "address": "3Pxd2X2ecsnyXC7rwaqrajrWE9he4oQeJsSkw7Pj8wyu",
+      "dex": "pump-fun",
+      "name": "BA / TA",
+      "reserveUsd": 1065.6374,
+      "baseTokenAddress": "33VAZ51gpDthVRzaWYEXqJnhkwEcnVYtrxLHRbM2pump",
+      "createdAt": "2026-11-21T20:00:45Z"
+    },
+    {
+      "address": "3ZcFAveQTcTD9zuD6KuVMzk23fxfypeAFKvMeu2GpU7E",
+      "dex": "pump-fun",
+      "name": "TAF / TA",
+      "reserveUsd": 233.772,
+      "baseTokenAddress": "FcuffZ5DYtpF9fqCMT4R9BbjiYTW48UA6k1zJdytpump",
+      "createdAt": "2026-11-21T19:31:39Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

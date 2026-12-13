@@ -1,0 +1,46 @@
+{
+  "address": "8GPEiDkbouaBrPYmWXoxkLR2mqVcYMCyX3smajTUpump",
+  "kind": "token",
+  "mint": "8GPEiDkbouaBrPYmWXoxkLR2mqVcYMCyX3smajTUpump",
+  "meta": {
+    "address": "8GPEiDkbouaBrPYmWXoxkLR2mqVcYMCyX3smajTUpump",
+    "name": "George Floyd: The Musical",
+    "symbol": "GEORGE",
+    "imageUrl": "https://assets.geckoterminal.com/49y50bg2ef1pw3c0wuifygolz341"
+  },
+  "pools": [
+    {
+      "address": "8urTw8qTLXwCitdr7itit43RPBCGTxPYK5moFQpEPLZE",
+      "dex": "pump-fun",
+      "name": "GEORGE / SOL",
+      "reserveUsd": 5829.09699268917,
+      "baseTokenAddress": "8GPEiDkbouaBrPYmWXoxkLR2mqVcYMCyX3smajTUpump",
+      "createdAt": "2026-11-22T23:27:27Z"
+    },
+    {
+      "address": "FXozMaaxfUC9diuMHKNS7YvhnW5kB1GfSqk11KQtibML",
+      "dex": "pumpswap",
+      "name": "GEORGE / SOL",
+      "reserveUsd": 1624.3176,
+      "baseTokenAddress": "8GPEiDkbouaBrPYmWXoxkLR2mqVcYMCyX3smajTUpump",
+      "createdAt": "2026-11-22T23:28:57Z"
+    },
+    {
+      "address": "Eq3YpkC5mi569tA4BvyGrWZRZKPjx82bhaioCB5HYnC4",
+      "dex": "meteora-damm-v2",
+      "name": "GEORGE / USDC",
+      "reserveUsd": 0.00000500518692028168,
+      "baseTokenAddress": "8GPEiDkbouaBrPYmWXoxkLR2mqVcYMCyX3smajTUpump",
+      "createdAt": "2026-11-22T23:28:14Z"
+    },
+    {
+      "address": "CVLyYedBiBLZAehFZBx72EwPTCHQxGGPhcyeSkStZWJj",
+      "dex": "meteora-damm-v2",
+      "name": "GEORGE / SOL",
+      "reserveUsd": 4.32954063213956e-7,
+      "baseTokenAddress": "8GPEiDkbouaBrPYmWXoxkLR2mqVcYMCyX3smajTUpump",
+      "createdAt": "2026-11-22T23:28:09Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

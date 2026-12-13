@@ -1,0 +1,38 @@
+{
+  "address": "HTUH6enBqULchdGphWJv1e8eLJvJYpTHL26qwpPXpump",
+  "kind": "token",
+  "mint": "HTUH6enBqULchdGphWJv1e8eLJvJYpTHL26qwpPXpump",
+  "meta": {
+    "address": "HTUH6enBqULchdGphWJv1e8eLJvJYpTHL26qwpPXpump",
+    "name": "Bellacoin",
+    "symbol": "Bella",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "GuPhG8yMtvQcscQb39vYLE9tvEYMQawrPDzTxtbE5Php",
+      "dex": "pumpswap",
+      "name": "Bella / SOL",
+      "reserveUsd": 1590.4211,
+      "baseTokenAddress": "HTUH6enBqULchdGphWJv1e8eLJvJYpTHL26qwpPXpump",
+      "createdAt": "2026-11-14T13:43:09Z"
+    },
+    {
+      "address": "7MrHuNR7o67cckrZDQ1BgWrWz8NeQuTMChXYe3urpT4j",
+      "dex": "meteora-damm-v2",
+      "name": "Bella / SOL",
+      "reserveUsd": 2.22520428322679e-7,
+      "baseTokenAddress": "HTUH6enBqULchdGphWJv1e8eLJvJYpTHL26qwpPXpump",
+      "createdAt": "2026-11-14T13:46:47Z"
+    },
+    {
+      "address": "8SDbS5Gr9okcDyGWMcfgay5jpuUwGi2NrV3SECpmu3vA",
+      "dex": "pump-fun",
+      "name": "Bella / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HTUH6enBqULchdGphWJv1e8eLJvJYpTHL26qwpPXpump",
+      "createdAt": "2026-11-14T13:41:34Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

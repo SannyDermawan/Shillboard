@@ -1,0 +1,38 @@
+{
+  "address": "4npJ3avxnGhCzKbWQpLrQXAHsjWzKr4JqBsbu5Fspump",
+  "kind": "token",
+  "mint": "4npJ3avxnGhCzKbWQpLrQXAHsjWzKr4JqBsbu5Fspump",
+  "meta": {
+    "address": "4npJ3avxnGhCzKbWQpLrQXAHsjWzKr4JqBsbu5Fspump",
+    "name": "cateball",
+    "symbol": "cateball",
+    "imageUrl": "https://assets.geckoterminal.com/mcdtb2jbopq701kkdunlragtro8x"
+  },
+  "pools": [
+    {
+      "address": "EkEXwkZqweA8rbv31KwjbYzSE3SoSgez1VrYkvu6uY2w",
+      "dex": "pumpswap",
+      "name": "cateball / SOL",
+      "reserveUsd": 1697.3359,
+      "baseTokenAddress": "4npJ3avxnGhCzKbWQpLrQXAHsjWzKr4JqBsbu5Fspump",
+      "createdAt": "2026-11-22T09:06:49Z"
+    },
+    {
+      "address": "Bh3Cstwb4yTiuomfAKC4Lfzdcx5zot2DqrBDN4uDoswS",
+      "dex": "meteora-damm-v2",
+      "name": "cateball / SOL",
+      "reserveUsd": 7.43300229634994e-8,
+      "baseTokenAddress": "4npJ3avxnGhCzKbWQpLrQXAHsjWzKr4JqBsbu5Fspump",
+      "createdAt": "2026-11-22T09:18:17Z"
+    },
+    {
+      "address": "FwDaKnxMaJo8S4Q9yvF7iCPMCjgxQhUQAzHQgCBvJJzM",
+      "dex": "pump-fun",
+      "name": "cateball / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4npJ3avxnGhCzKbWQpLrQXAHsjWzKr4JqBsbu5Fspump",
+      "createdAt": "2026-11-22T09:06:49Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

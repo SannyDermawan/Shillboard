@@ -1,0 +1,46 @@
+{
+  "address": "CJsKL1cL5pCVxjQdkKhtiXn2AfCMBeVsnsN8R9PaXFx2",
+  "kind": "token",
+  "mint": "CJsKL1cL5pCVxjQdkKhtiXn2AfCMBeVsnsN8R9PaXFx2",
+  "meta": {
+    "address": "CJsKL1cL5pCVxjQdkKhtiXn2AfCMBeVsnsN8R9PaXFx2",
+    "name": "Chinese Inu",
+    "symbol": "狗",
+    "imageUrl": "https://assets.geckoterminal.com/w528lzzebwvu1k8c3o2q7kna1qwf"
+  },
+  "pools": [
+    {
+      "address": "J3jbPhnjdTj8Gbx1GGh7oBVGLi1FNgYtFvaSYThSDCeG",
+      "dex": "pump-fun",
+      "name": "狗 / SOL",
+      "reserveUsd": 5637.68046325866,
+      "baseTokenAddress": "CJsKL1cL5pCVxjQdkKhtiXn2AfCMBeVsnsN8R9PaXFx2",
+      "createdAt": "2026-11-20T11:07:24Z"
+    },
+    {
+      "address": "CqwTe7am5ZdyJyRYnxiNenJX4ZRambAWEtWJy2LAoZ8L",
+      "dex": "pumpswap",
+      "name": "狗 / SOL",
+      "reserveUsd": 1351.7089,
+      "baseTokenAddress": "CJsKL1cL5pCVxjQdkKhtiXn2AfCMBeVsnsN8R9PaXFx2",
+      "createdAt": "2026-11-20T15:28:50Z"
+    },
+    {
+      "address": "Tn2rakrDQMGRDU5ichdmTmfKqNdqG8kn8ao8cVmez8J",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / 狗",
+      "reserveUsd": 17.006095420959,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-11-20T15:32:46Z"
+    },
+    {
+      "address": "XMyqi7TjhtW8zMESivMbyjg7TDn9jZybWBhCkLHPbo6",
+      "dex": "meteora-damm-v2",
+      "name": "狗 / SOL",
+      "reserveUsd": 0.398159041001457,
+      "baseTokenAddress": "CJsKL1cL5pCVxjQdkKhtiXn2AfCMBeVsnsN8R9PaXFx2",
+      "createdAt": "2026-11-20T15:34:54Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

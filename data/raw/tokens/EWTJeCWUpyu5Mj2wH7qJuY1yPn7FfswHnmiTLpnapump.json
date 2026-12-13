@@ -1,0 +1,30 @@
+{
+  "address": "EWTJeCWUpyu5Mj2wH7qJuY1yPn7FfswHnmiTLpnapump",
+  "kind": "token",
+  "mint": "EWTJeCWUpyu5Mj2wH7qJuY1yPn7FfswHnmiTLpnapump",
+  "meta": {
+    "address": "EWTJeCWUpyu5Mj2wH7qJuY1yPn7FfswHnmiTLpnapump",
+    "name": "Zipper Overload Lady",
+    "symbol": "ZOL",
+    "imageUrl": "https://assets.geckoterminal.com/ueaq143i13ywsvhpuq7lk0id0tb5"
+  },
+  "pools": [
+    {
+      "address": "BrSaj2iHGuM19tc4RAn73xDUUvfZZ12Ve1CuEhg6c1kU",
+      "dex": "pumpswap",
+      "name": "ZOL / SOL",
+      "reserveUsd": 1374.0106,
+      "baseTokenAddress": "EWTJeCWUpyu5Mj2wH7qJuY1yPn7FfswHnmiTLpnapump",
+      "createdAt": "2026-11-22T23:27:37Z"
+    },
+    {
+      "address": "ELy6vtgZCk7kAiBZhmVw1FEsa5W4jgUkcgwWJ4BpJDgs",
+      "dex": "meteora-damm-v2",
+      "name": "ZOL / SOL",
+      "reserveUsd": 0.00000115476597608328,
+      "baseTokenAddress": "EWTJeCWUpyu5Mj2wH7qJuY1yPn7FfswHnmiTLpnapump",
+      "createdAt": "2026-11-22T23:34:39Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

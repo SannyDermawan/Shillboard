@@ -1,0 +1,30 @@
+{
+  "address": "8MkPonw1EsCVyPjdVF31BnTBFzPHHMZdrvZwk6aipump",
+  "kind": "token",
+  "mint": "8MkPonw1EsCVyPjdVF31BnTBFzPHHMZdrvZwk6aipump",
+  "meta": {
+    "address": "8MkPonw1EsCVyPjdVF31BnTBFzPHHMZdrvZwk6aipump",
+    "name": "Human SuperIntelligence",
+    "symbol": "Mentat",
+    "imageUrl": "https://assets.geckoterminal.com/2lbtnjmt733pu0ww6mm9gt6xjnzw"
+  },
+  "pools": [
+    {
+      "address": "BLgBYQ6VskNUvGD5A7nhhWt2hkDha98bnfd22yki1Eqj",
+      "dex": "meteora-damm-v2",
+      "name": "Mentat / SOL",
+      "reserveUsd": 2.15667446876732e-7,
+      "baseTokenAddress": "8MkPonw1EsCVyPjdVF31BnTBFzPHHMZdrvZwk6aipump",
+      "createdAt": "2026-11-15T08:22:32Z"
+    },
+    {
+      "address": "GynmBoL7GCHrbaDzzReETBf39Ca7DaSEVCHoPAuhjUeU",
+      "dex": "pump-fun",
+      "name": "Mentat / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8MkPonw1EsCVyPjdVF31BnTBFzPHHMZdrvZwk6aipump",
+      "createdAt": "2026-11-15T08:18:54Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

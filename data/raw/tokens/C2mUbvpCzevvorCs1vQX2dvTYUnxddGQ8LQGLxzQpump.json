@@ -1,0 +1,30 @@
+{
+  "address": "C2mUbvpCzevvorCs1vQX2dvTYUnxddGQ8LQGLxzQpump",
+  "kind": "token",
+  "mint": "C2mUbvpCzevvorCs1vQX2dvTYUnxddGQ8LQGLxzQpump",
+  "meta": {
+    "address": "C2mUbvpCzevvorCs1vQX2dvTYUnxddGQ8LQGLxzQpump",
+    "name": "Meatball the Raccoon",
+    "symbol": "Meatball",
+    "imageUrl": "https://assets.geckoterminal.com/q952zy9mob2wqdlc0izb0lfdpm26"
+  },
+  "pools": [
+    {
+      "address": "H3GhmxEfXgcCU8TJVFhsyKEdRwN7SgrrfjGtV5QSUrhX",
+      "dex": "pumpswap",
+      "name": "Meatball / SOL",
+      "reserveUsd": 2963.5961,
+      "baseTokenAddress": "C2mUbvpCzevvorCs1vQX2dvTYUnxddGQ8LQGLxzQpump",
+      "createdAt": "2026-12-13T07:07:58Z"
+    },
+    {
+      "address": "GDZZp86k6Y87bi2wtpQ4B8TBiAJw26KLfqEmipe6AwMH",
+      "dex": "pump-fun",
+      "name": "Meatball / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "C2mUbvpCzevvorCs1vQX2dvTYUnxddGQ8LQGLxzQpump",
+      "createdAt": "2026-12-12T23:31:57Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

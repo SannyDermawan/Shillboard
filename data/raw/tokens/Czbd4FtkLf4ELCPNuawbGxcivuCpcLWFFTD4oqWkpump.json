@@ -1,0 +1,30 @@
+{
+  "address": "Czbd4FtkLf4ELCPNuawbGxcivuCpcLWFFTD4oqWkpump",
+  "kind": "token",
+  "mint": "Czbd4FtkLf4ELCPNuawbGxcivuCpcLWFFTD4oqWkpump",
+  "meta": {
+    "address": "Czbd4FtkLf4ELCPNuawbGxcivuCpcLWFFTD4oqWkpump",
+    "name": "Torque Exchange",
+    "symbol": "TORQUE",
+    "imageUrl": "https://assets.geckoterminal.com/wg1r83p530fwdjmz9vq54lcpsae8"
+  },
+  "pools": [
+    {
+      "address": "9qm9wpiUfU7PFrG1ijKZzsvuEkVarpxhuJXfmaURPnTp",
+      "dex": "pump-fun",
+      "name": "TORQUE / SOL",
+      "reserveUsd": 5984.40645557087,
+      "baseTokenAddress": "Czbd4FtkLf4ELCPNuawbGxcivuCpcLWFFTD4oqWkpump",
+      "createdAt": "2026-11-23T13:25:39Z"
+    },
+    {
+      "address": "HZaQNcRsVRvNUD2k94gGzUsufkjtyyQRohmYKb7odDJJ",
+      "dex": "pumpswap",
+      "name": "TORQUE / SOL",
+      "reserveUsd": 1527.1274,
+      "baseTokenAddress": "Czbd4FtkLf4ELCPNuawbGxcivuCpcLWFFTD4oqWkpump",
+      "createdAt": "2026-11-23T21:22:56Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

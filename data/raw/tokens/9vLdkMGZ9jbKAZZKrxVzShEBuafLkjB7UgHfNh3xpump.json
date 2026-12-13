@@ -1,0 +1,30 @@
+{
+  "address": "9vLdkMGZ9jbKAZZKrxVzShEBuafLkjB7UgHfNh3xpump",
+  "kind": "token",
+  "mint": "9vLdkMGZ9jbKAZZKrxVzShEBuafLkjB7UgHfNh3xpump",
+  "meta": {
+    "address": "9vLdkMGZ9jbKAZZKrxVzShEBuafLkjB7UgHfNh3xpump",
+    "name": "Jensen the White",
+    "symbol": "JENSEN",
+    "imageUrl": "https://assets.geckoterminal.com/erw5oz0jv5dzz37pdn8jarx14612"
+  },
+  "pools": [
+    {
+      "address": "Q4DLFRDAdzVFVSeGr6ynim9UZjVn814gN56yJo8LdJ9",
+      "dex": "pumpswap",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 1874.3564,
+      "baseTokenAddress": "9vLdkMGZ9jbKAZZKrxVzShEBuafLkjB7UgHfNh3xpump",
+      "createdAt": "2026-11-24T01:31:54Z"
+    },
+    {
+      "address": "AaVMLAEh7rHVdeUNLW5pidcmwV8XbnLuyp7BYCNU3RAP",
+      "dex": "pump-fun",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9vLdkMGZ9jbKAZZKrxVzShEBuafLkjB7UgHfNh3xpump",
+      "createdAt": "2026-11-24T01:31:54Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,30 @@
+{
+  "address": "5rs5LAzp2NyEYym1BQkbFN2qG2AZEu7XxGCmhezKpump",
+  "kind": "token",
+  "mint": "5rs5LAzp2NyEYym1BQkbFN2qG2AZEu7XxGCmhezKpump",
+  "meta": {
+    "address": "5rs5LAzp2NyEYym1BQkbFN2qG2AZEu7XxGCmhezKpump",
+    "name": "AudaCity",
+    "symbol": "AudaCity",
+    "imageUrl": "https://assets.geckoterminal.com/08evd4lwzbacd96dsrqax8lopiz7"
+  },
+  "pools": [
+    {
+      "address": "5JaHrbcyJG5JXiHtPYXKntDyJ5LUDXduNpVBwkTejftR",
+      "dex": "meteora-damm-v2",
+      "name": "AudaCity / SOL",
+      "reserveUsd": 3.8417,
+      "baseTokenAddress": "5rs5LAzp2NyEYym1BQkbFN2qG2AZEu7XxGCmhezKpump",
+      "createdAt": "2026-11-18T12:52:41Z"
+    },
+    {
+      "address": "6iKF1pMKDaWQSS2axAS3xQQXmxUffHhHQQEesBEfvYqA",
+      "dex": "pump-fun",
+      "name": "AudaCity / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5rs5LAzp2NyEYym1BQkbFN2qG2AZEu7XxGCmhezKpump",
+      "createdAt": "2026-11-18T12:45:08Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

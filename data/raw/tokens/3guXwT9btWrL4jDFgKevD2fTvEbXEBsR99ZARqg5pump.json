@@ -1,0 +1,38 @@
+{
+  "address": "3guXwT9btWrL4jDFgKevD2fTvEbXEBsR99ZARqg5pump",
+  "kind": "token",
+  "mint": "3guXwT9btWrL4jDFgKevD2fTvEbXEBsR99ZARqg5pump",
+  "meta": {
+    "address": "3guXwT9btWrL4jDFgKevD2fTvEbXEBsR99ZARqg5pump",
+    "name": "DatittyCoin",
+    "symbol": "DATITTY",
+    "imageUrl": "https://assets.geckoterminal.com/iuxkbhv43t4hzl34a98dhou919el"
+  },
+  "pools": [
+    {
+      "address": "HGVCu6EqjNiifWdgLnNcXjRcbVHerfzNbssrS6igZSTq",
+      "dex": "pumpswap",
+      "name": "DATITTY / SOL",
+      "reserveUsd": 1464.3418,
+      "baseTokenAddress": "3guXwT9btWrL4jDFgKevD2fTvEbXEBsR99ZARqg5pump",
+      "createdAt": "2026-11-19T18:23:46Z"
+    },
+    {
+      "address": "Ftn5x5KNzR3KoR9en8F9cHA2z5eGC8n1aFccm1qaXdER",
+      "dex": "meteora-damm-v2",
+      "name": "DATITTY / SOL",
+      "reserveUsd": 0.00000218898248729866,
+      "baseTokenAddress": "3guXwT9btWrL4jDFgKevD2fTvEbXEBsR99ZARqg5pump",
+      "createdAt": "2026-11-19T18:29:51Z"
+    },
+    {
+      "address": "4R8UV6Psm6f7i7n76ZWtNWoKjGi63UmntikqxAvifxQp",
+      "dex": "pump-fun",
+      "name": "DATITTY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3guXwT9btWrL4jDFgKevD2fTvEbXEBsR99ZARqg5pump",
+      "createdAt": "2026-11-19T18:23:46Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

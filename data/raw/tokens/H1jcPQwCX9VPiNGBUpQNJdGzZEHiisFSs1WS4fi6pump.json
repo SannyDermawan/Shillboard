@@ -1,0 +1,54 @@
+{
+  "address": "H1jcPQwCX9VPiNGBUpQNJdGzZEHiisFSs1WS4fi6pump",
+  "kind": "token",
+  "mint": "H1jcPQwCX9VPiNGBUpQNJdGzZEHiisFSs1WS4fi6pump",
+  "meta": {
+    "address": "H1jcPQwCX9VPiNGBUpQNJdGzZEHiisFSs1WS4fi6pump",
+    "name": "VINTEL",
+    "symbol": "VINTEL",
+    "imageUrl": "https://assets.geckoterminal.com/ym4d91mdctzhxqmmk6sisu6p5kay"
+  },
+  "pools": [
+    {
+      "address": "GeKj4iFs4gXksKBvzppGNdCDj2uouDzLJkudNuiAjC41",
+      "dex": "pumpswap",
+      "name": "VINTEL / SOL",
+      "reserveUsd": 1308.7716,
+      "baseTokenAddress": "H1jcPQwCX9VPiNGBUpQNJdGzZEHiisFSs1WS4fi6pump",
+      "createdAt": "2026-11-19T21:53:15Z"
+    },
+    {
+      "address": "BK4Zwq1thaz4KFfD9NpxEsH6aorXGCb3WR9FzmRnB9kk",
+      "dex": "pump-fun",
+      "name": "VCAT / VINTEL",
+      "reserveUsd": 625.3706,
+      "baseTokenAddress": "DniyiA1vRuSc2NJ9SvrEkfjrRcyG2otxiC2MAedWpump",
+      "createdAt": "2026-11-19T21:56:02Z"
+    },
+    {
+      "address": "Dc1nX3ndar5EdL4QA2TLYwiuKg7mW8RpeSRKseP6FPCK",
+      "dex": "pump-fun",
+      "name": "VINU / VINTEL",
+      "reserveUsd": 599.3164,
+      "baseTokenAddress": "FSoms3nhePS9BaGM4ASb2MqkPfpzs3zdgVWdkfa4pump",
+      "createdAt": "2026-11-19T21:56:37Z"
+    },
+    {
+      "address": "AXdTRW9kP61j7NiCtbjKSfBidELggyXExqNLLgQQDQM5",
+      "dex": "meteora-damm-v2",
+      "name": "VINTEL / SOL",
+      "reserveUsd": 2.2066754877833e-7,
+      "baseTokenAddress": "H1jcPQwCX9VPiNGBUpQNJdGzZEHiisFSs1WS4fi6pump",
+      "createdAt": "2026-11-19T21:37:38Z"
+    },
+    {
+      "address": "8grpJpiJ5URrTz4eER4zf8Jcbh5aY7jUBtjdo312JAT7",
+      "dex": "pump-fun",
+      "name": "VINTEL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "H1jcPQwCX9VPiNGBUpQNJdGzZEHiisFSs1WS4fi6pump",
+      "createdAt": "2026-11-19T21:25:46Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

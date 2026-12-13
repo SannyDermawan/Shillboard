@@ -1,0 +1,38 @@
+{
+  "address": "8Wj18dstju6wghWDEsRdRzRmPTz8fD5Z5QwyfHjzpump",
+  "kind": "token",
+  "mint": "8Wj18dstju6wghWDEsRdRzRmPTz8fD5Z5QwyfHjzpump",
+  "meta": {
+    "address": "8Wj18dstju6wghWDEsRdRzRmPTz8fD5Z5QwyfHjzpump",
+    "name": "1 share can change your life",
+    "symbol": "Share",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "58MxKupMVF93WAw6oQmcrcvL3cDP9wFrY8e2gCkHGHKU",
+      "dex": "pump-fun",
+      "name": "Share / SOL",
+      "reserveUsd": 5960.4600134387,
+      "baseTokenAddress": "8Wj18dstju6wghWDEsRdRzRmPTz8fD5Z5QwyfHjzpump",
+      "createdAt": "2026-11-21T14:08:09Z"
+    },
+    {
+      "address": "FmWz9G9z16KVQuVtUpzw8R1f7gy9rihcrWZ8WpJyTBR2",
+      "dex": "pumpswap",
+      "name": "Share / SOL",
+      "reserveUsd": 1543.8142,
+      "baseTokenAddress": "8Wj18dstju6wghWDEsRdRzRmPTz8fD5Z5QwyfHjzpump",
+      "createdAt": "2026-11-21T14:10:51Z"
+    },
+    {
+      "address": "Bsd93E1yqrkkgT2A6DgJ1ddQJ5AdeddxYY9UPDxcz7pq",
+      "dex": "meteora-damm-v2",
+      "name": "Share / SOL",
+      "reserveUsd": 0.994965266544872,
+      "baseTokenAddress": "8Wj18dstju6wghWDEsRdRzRmPTz8fD5Z5QwyfHjzpump",
+      "createdAt": "2026-11-21T14:09:19Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

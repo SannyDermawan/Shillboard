@@ -1,0 +1,38 @@
+{
+  "address": "782n9KG7gnKXzvMGmVZmNHrEArGCFtBveGJrN6D5pump",
+  "kind": "token",
+  "mint": "782n9KG7gnKXzvMGmVZmNHrEArGCFtBveGJrN6D5pump",
+  "meta": {
+    "address": "782n9KG7gnKXzvMGmVZmNHrEArGCFtBveGJrN6D5pump",
+    "name": "Official Grand Theft Auto VI",
+    "symbol": "GTAVI",
+    "imageUrl": "https://assets.geckoterminal.com/u8324ujhu10z8w8ypwmhnehkajm8"
+  },
+  "pools": [
+    {
+      "address": "HaAvZY1PQTD9ZeZjAbxLomEqrk7D9ndzMjqY63QjXdMd",
+      "dex": "pump-fun",
+      "name": "GTAVI / SOL",
+      "reserveUsd": 3394.2621417666,
+      "baseTokenAddress": "782n9KG7gnKXzvMGmVZmNHrEArGCFtBveGJrN6D5pump",
+      "createdAt": "2026-11-21T16:54:25Z"
+    },
+    {
+      "address": "4UZ3BrjAmCGDqsUNpzPTNe1MMJbDhCwF1VgCKheLf9LW",
+      "dex": "pumpswap",
+      "name": "GTAVI / SOL",
+      "reserveUsd": 1411.2065,
+      "baseTokenAddress": "782n9KG7gnKXzvMGmVZmNHrEArGCFtBveGJrN6D5pump",
+      "createdAt": "2026-11-21T17:01:36Z"
+    },
+    {
+      "address": "BgTctrtpdrxE998JYamt56iPESFrWEYyf3PYL7UeeJaY",
+      "dex": "meteora-damm-v2",
+      "name": "GTAVI / SOL",
+      "reserveUsd": 2.11312937113372e-7,
+      "baseTokenAddress": "782n9KG7gnKXzvMGmVZmNHrEArGCFtBveGJrN6D5pump",
+      "createdAt": "2026-11-21T17:30:04Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,30 @@
+{
+  "address": "7kZHe8JwpXp5kWsrdhjgEweA48FxybBfbuGGgmNspump",
+  "kind": "token",
+  "mint": "7kZHe8JwpXp5kWsrdhjgEweA48FxybBfbuGGgmNspump",
+  "meta": {
+    "address": "7kZHe8JwpXp5kWsrdhjgEweA48FxybBfbuGGgmNspump",
+    "name": "Lastbook",
+    "symbol": "Lastbook",
+    "imageUrl": "https://assets.geckoterminal.com/q8mik0ykdv5u7477elxw0m2ry4bu"
+  },
+  "pools": [
+    {
+      "address": "ADaKqeUFUPFCNEgcNfwis4yWPxhjeyFeeWHmfUaaPEPT",
+      "dex": "pumpswap",
+      "name": "Lastbook / SOL",
+      "reserveUsd": 1402.7928,
+      "baseTokenAddress": "7kZHe8JwpXp5kWsrdhjgEweA48FxybBfbuGGgmNspump",
+      "createdAt": "2026-11-18T14:26:54Z"
+    },
+    {
+      "address": "6gEvTntGtBpt9AzXtCyczUW77pfshmo4VRC9P3TT5y4B",
+      "dex": "pump-fun",
+      "name": "Lastbook / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7kZHe8JwpXp5kWsrdhjgEweA48FxybBfbuGGgmNspump",
+      "createdAt": "2026-11-18T14:22:23Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

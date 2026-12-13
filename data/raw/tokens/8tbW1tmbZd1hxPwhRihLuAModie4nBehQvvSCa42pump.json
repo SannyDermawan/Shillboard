@@ -1,0 +1,30 @@
+{
+  "address": "8tbW1tmbZd1hxPwhRihLuAModie4nBehQvvSCa42pump",
+  "kind": "token",
+  "mint": "8tbW1tmbZd1hxPwhRihLuAModie4nBehQvvSCa42pump",
+  "meta": {
+    "address": "8tbW1tmbZd1hxPwhRihLuAModie4nBehQvvSCa42pump",
+    "name": "mode",
+    "symbol": "mode",
+    "imageUrl": "https://assets.geckoterminal.com/et3oej4ekqrm6ut29fafrb9cmuyp"
+  },
+  "pools": [
+    {
+      "address": "EWv4rcZVqCjknSxyF6AEaLk5FDq5piKxnxSPXG3PT9Sf",
+      "dex": "pumpswap",
+      "name": "mode / SOL",
+      "reserveUsd": 1442.0686,
+      "baseTokenAddress": "8tbW1tmbZd1hxPwhRihLuAModie4nBehQvvSCa42pump",
+      "createdAt": "2026-11-17T17:57:43Z"
+    },
+    {
+      "address": "GFcFJUbwCU7C8UhAYwiPAj6W3wjMN3HETivZBaMjY8Sk",
+      "dex": "pump-fun",
+      "name": "mode / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8tbW1tmbZd1hxPwhRihLuAModie4nBehQvvSCa42pump",
+      "createdAt": "2026-11-17T17:53:40Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

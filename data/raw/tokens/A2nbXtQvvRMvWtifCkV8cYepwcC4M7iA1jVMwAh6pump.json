@@ -1,0 +1,30 @@
+{
+  "address": "A2nbXtQvvRMvWtifCkV8cYepwcC4M7iA1jVMwAh6pump",
+  "kind": "token",
+  "mint": "A2nbXtQvvRMvWtifCkV8cYepwcC4M7iA1jVMwAh6pump",
+  "meta": {
+    "address": "A2nbXtQvvRMvWtifCkV8cYepwcC4M7iA1jVMwAh6pump",
+    "name": "Race 'n' Vice",
+    "symbol": "RNV",
+    "imageUrl": "https://assets.geckoterminal.com/8iwpl3m2ap1zhckkurm67laxukpp"
+  },
+  "pools": [
+    {
+      "address": "8BLEvy91wddyUCYwp3kcDbj9Y6Cy8HQoKcAeAFpojdBo",
+      "dex": "pumpswap",
+      "name": "RNV / SOL",
+      "reserveUsd": 1431.6874,
+      "baseTokenAddress": "A2nbXtQvvRMvWtifCkV8cYepwcC4M7iA1jVMwAh6pump",
+      "createdAt": "2026-11-23T11:50:22Z"
+    },
+    {
+      "address": "57qHrK5qGXTjTWAkfecSxhNQbLEovTbZygyX3kZj48uU",
+      "dex": "pump-fun",
+      "name": "RNV / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "A2nbXtQvvRMvWtifCkV8cYepwcC4M7iA1jVMwAh6pump",
+      "createdAt": "2026-11-19T18:05:32Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

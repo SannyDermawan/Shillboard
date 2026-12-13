@@ -1,0 +1,38 @@
+{
+  "address": "HQxxnRffZX94X2oZH3c7ogMSfbgYyx4HmfJgTvjgpump",
+  "kind": "token",
+  "mint": "HQxxnRffZX94X2oZH3c7ogMSfbgYyx4HmfJgTvjgpump",
+  "meta": {
+    "address": "HQxxnRffZX94X2oZH3c7ogMSfbgYyx4HmfJgTvjgpump",
+    "name": "Jwensen",
+    "symbol": "JWENSEN",
+    "imageUrl": "https://assets.geckoterminal.com/1funmi6gcljbqjt076vu68ivre0z"
+  },
+  "pools": [
+    {
+      "address": "GrgfJS2yfxWijD2BaUssLWvZkE767sSguZFKqbfGC2rF",
+      "dex": "pumpswap",
+      "name": "JWENSEN / SOL",
+      "reserveUsd": 1408.4227,
+      "baseTokenAddress": "HQxxnRffZX94X2oZH3c7ogMSfbgYyx4HmfJgTvjgpump",
+      "createdAt": "2026-11-14T17:42:01Z"
+    },
+    {
+      "address": "2iLvEPsLwx47WcJhVBv5taQy6Y6EzJqQ4VVQVqBnSEma",
+      "dex": "meteora-damm-v2",
+      "name": "JWENSEN / SOL",
+      "reserveUsd": 1.44867977875361e-7,
+      "baseTokenAddress": "HQxxnRffZX94X2oZH3c7ogMSfbgYyx4HmfJgTvjgpump",
+      "createdAt": "2026-11-14T17:48:10Z"
+    },
+    {
+      "address": "nHndPGbitCEpqc4H4gpkouPgXUZYbWH5hwo5SHGuMFi",
+      "dex": "pump-fun",
+      "name": "JWENSEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HQxxnRffZX94X2oZH3c7ogMSfbgYyx4HmfJgTvjgpump",
+      "createdAt": "2026-11-14T17:40:39Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

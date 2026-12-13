@@ -1,0 +1,38 @@
+{
+  "address": "6ksdErB8mMc5YAH2qqazN9ciXzhKMQg7kCgovF9xawCA",
+  "kind": "token",
+  "mint": "6ksdErB8mMc5YAH2qqazN9ciXzhKMQg7kCgovF9xawCA",
+  "meta": {
+    "address": "6ksdErB8mMc5YAH2qqazN9ciXzhKMQg7kCgovF9xawCA",
+    "name": "Scamcoin",
+    "symbol": "SCAM",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "Geb2JRJxCZN9kEWTEhsvfDWvhisGbLJmq246WxEdPWXf",
+      "dex": "meteora-damm-v2",
+      "name": "SCAM / SOL",
+      "reserveUsd": 0.0142,
+      "baseTokenAddress": "6ksdErB8mMc5YAH2qqazN9ciXzhKMQg7kCgovF9xawCA",
+      "createdAt": "2026-11-24T10:21:05Z"
+    },
+    {
+      "address": "AM7Gh5BNGfqx36UnykXhYjnVrniWa6reUijXxrmm1MUL",
+      "dex": "pumpswap",
+      "name": "SCAM / SOL",
+      "reserveUsd": 5.94424263001032e-7,
+      "baseTokenAddress": "6ksdErB8mMc5YAH2qqazN9ciXzhKMQg7kCgovF9xawCA",
+      "createdAt": "2026-11-24T10:21:05Z"
+    },
+    {
+      "address": "FSv7SsVXVE6jxTsqrd9yVVdy6NYt85fAEakxDV2HQhZH",
+      "dex": "meteora-dbc",
+      "name": "SCAM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6ksdErB8mMc5YAH2qqazN9ciXzhKMQg7kCgovF9xawCA",
+      "createdAt": "2026-11-24T10:21:05Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

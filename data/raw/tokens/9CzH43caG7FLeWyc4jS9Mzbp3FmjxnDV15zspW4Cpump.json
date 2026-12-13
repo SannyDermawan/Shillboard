@@ -1,0 +1,38 @@
+{
+  "address": "9CzH43caG7FLeWyc4jS9Mzbp3FmjxnDV15zspW4Cpump",
+  "kind": "token",
+  "mint": "9CzH43caG7FLeWyc4jS9Mzbp3FmjxnDV15zspW4Cpump",
+  "meta": {
+    "address": "9CzH43caG7FLeWyc4jS9Mzbp3FmjxnDV15zspW4Cpump",
+    "name": "Claudia Inu",
+    "symbol": "CI",
+    "imageUrl": "https://assets.geckoterminal.com/xsnkgy2y6c5td2jyxj5gi4gxxf9d"
+  },
+  "pools": [
+    {
+      "address": "E54u1516dtuTPVc24ATxpigb66aGczXnwcD2jACLqkG4",
+      "dex": "pumpswap",
+      "name": "CI / SOL",
+      "reserveUsd": 1344.2756,
+      "baseTokenAddress": "9CzH43caG7FLeWyc4jS9Mzbp3FmjxnDV15zspW4Cpump",
+      "createdAt": "2026-11-21T20:39:40Z"
+    },
+    {
+      "address": "96XkCnzhYvbrSS35HNDZN5dxR6KmK6Y8cU9MVLsBAh4K",
+      "dex": "meteora-damm-v2",
+      "name": "CI / SOL",
+      "reserveUsd": 8.44661911469328e-7,
+      "baseTokenAddress": "9CzH43caG7FLeWyc4jS9Mzbp3FmjxnDV15zspW4Cpump",
+      "createdAt": "2026-11-21T20:50:02Z"
+    },
+    {
+      "address": "zhdDwksHc7VkNAgEdA57WQYnP4ACgYn4LadH9Rkrfgf",
+      "dex": "pump-fun",
+      "name": "CI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9CzH43caG7FLeWyc4jS9Mzbp3FmjxnDV15zspW4Cpump",
+      "createdAt": "2026-11-21T20:39:40Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

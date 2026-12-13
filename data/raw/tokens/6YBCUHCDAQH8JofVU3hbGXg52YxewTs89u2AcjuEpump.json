@@ -1,0 +1,38 @@
+{
+  "address": "6YBCUHCDAQH8JofVU3hbGXg52YxewTs89u2AcjuEpump",
+  "kind": "token",
+  "mint": "6YBCUHCDAQH8JofVU3hbGXg52YxewTs89u2AcjuEpump",
+  "meta": {
+    "address": "6YBCUHCDAQH8JofVU3hbGXg52YxewTs89u2AcjuEpump",
+    "name": "Mabel",
+    "symbol": "Mabel",
+    "imageUrl": "https://assets.geckoterminal.com/99yuxafifiols33029e33aoxlf2z"
+  },
+  "pools": [
+    {
+      "address": "BaFg7PNkfuG2AvaNVMzR3YyKDVWSjXFJPn8jgPDApSDy",
+      "dex": "pumpswap",
+      "name": "Mabel / SOL",
+      "reserveUsd": 1677.5475,
+      "baseTokenAddress": "6YBCUHCDAQH8JofVU3hbGXg52YxewTs89u2AcjuEpump",
+      "createdAt": "2026-11-19T01:52:25Z"
+    },
+    {
+      "address": "7JEjt2Bjye5YD1NPbPPAkMyUm7rSZUZ7P1XwUsHsGS4W",
+      "dex": "meteora-damm-v2",
+      "name": "Mabel / SOL",
+      "reserveUsd": 5.12465624055434e-7,
+      "baseTokenAddress": "6YBCUHCDAQH8JofVU3hbGXg52YxewTs89u2AcjuEpump",
+      "createdAt": "2026-11-19T00:36:56Z"
+    },
+    {
+      "address": "BVaupYM6TjnaxVWVrVHjsaVK6fFnBPkqtWDD9dVwPUpG",
+      "dex": "pump-fun",
+      "name": "Mabel / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6YBCUHCDAQH8JofVU3hbGXg52YxewTs89u2AcjuEpump",
+      "createdAt": "2026-11-19T00:34:41Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

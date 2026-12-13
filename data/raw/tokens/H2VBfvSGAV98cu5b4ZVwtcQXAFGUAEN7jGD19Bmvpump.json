@@ -1,0 +1,38 @@
+{
+  "address": "H2VBfvSGAV98cu5b4ZVwtcQXAFGUAEN7jGD19Bmvpump",
+  "kind": "token",
+  "mint": "H2VBfvSGAV98cu5b4ZVwtcQXAFGUAEN7jGD19Bmvpump",
+  "meta": {
+    "address": "H2VBfvSGAV98cu5b4ZVwtcQXAFGUAEN7jGD19Bmvpump",
+    "name": "Chomel The Hippo",
+    "symbol": "CHOMEL",
+    "imageUrl": "https://assets.geckoterminal.com/0skz646hsi6wmz32sj2fqkjf7kjc"
+  },
+  "pools": [
+    {
+      "address": "GBzFZjWKgEDEViosdH57EZDytvihcGE9hc1hqzUrpMui",
+      "dex": "pumpswap",
+      "name": "CHOMEL / SOL",
+      "reserveUsd": 1386.6779,
+      "baseTokenAddress": "H2VBfvSGAV98cu5b4ZVwtcQXAFGUAEN7jGD19Bmvpump",
+      "createdAt": "2026-11-19T22:36:25Z"
+    },
+    {
+      "address": "HGGRQDjzR2Z6DXjujAuCXqgwzB3YkmJXARhp89vpcivF",
+      "dex": "meteora-damm-v2",
+      "name": "CHOMEL / SOL",
+      "reserveUsd": 0.00000109691256696856,
+      "baseTokenAddress": "H2VBfvSGAV98cu5b4ZVwtcQXAFGUAEN7jGD19Bmvpump",
+      "createdAt": "2026-11-19T22:36:38Z"
+    },
+    {
+      "address": "EGTf9LoHNhG3Z5NKCEwd4Yq38YcWcVeSAb6jaaXN7rvy",
+      "dex": "pump-fun",
+      "name": "CHOMEL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "H2VBfvSGAV98cu5b4ZVwtcQXAFGUAEN7jGD19Bmvpump",
+      "createdAt": "2026-11-19T22:35:43Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

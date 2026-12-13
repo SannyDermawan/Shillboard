@@ -1,0 +1,38 @@
+{
+  "address": "AdXjXfumPSSKk7PrfgDHcAsPvuxnKv7Zo9WZEWKbiDkh",
+  "kind": "token",
+  "mint": "AdXjXfumPSSKk7PrfgDHcAsPvuxnKv7Zo9WZEWKbiDkh",
+  "meta": {
+    "address": "AdXjXfumPSSKk7PrfgDHcAsPvuxnKv7Zo9WZEWKbiDkh",
+    "name": "WOFL",
+    "symbol": "WOFL",
+    "imageUrl": "https://assets.geckoterminal.com/8s7rrtyim1sgktzjmn2qivb1z6vg"
+  },
+  "pools": [
+    {
+      "address": "2ua19i3DXD7R3pfQMd9LKx5sn32Fp3RrwauSuSkLxj1s",
+      "dex": "pump-fun",
+      "name": "WOFL / SOL",
+      "reserveUsd": 6050.67197954857,
+      "baseTokenAddress": "AdXjXfumPSSKk7PrfgDHcAsPvuxnKv7Zo9WZEWKbiDkh",
+      "createdAt": "2026-11-23T22:05:05Z"
+    },
+    {
+      "address": "FrYm82tuH55y3PwxMYG3vgWYvznUopaLpYGgwgB147Tw",
+      "dex": "pumpswap",
+      "name": "WOFL / SOL",
+      "reserveUsd": 1320.4981,
+      "baseTokenAddress": "AdXjXfumPSSKk7PrfgDHcAsPvuxnKv7Zo9WZEWKbiDkh",
+      "createdAt": "2026-11-23T22:14:40Z"
+    },
+    {
+      "address": "B55bFzqgGt3r9AdYLq6ZbpaDhhrWRVjRdX4JqJpMVx2G",
+      "dex": "meteora-damm-v2",
+      "name": "WOFL / SOL",
+      "reserveUsd": 3.63134851003748e-7,
+      "baseTokenAddress": "AdXjXfumPSSKk7PrfgDHcAsPvuxnKv7Zo9WZEWKbiDkh",
+      "createdAt": "2026-11-23T23:07:23Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

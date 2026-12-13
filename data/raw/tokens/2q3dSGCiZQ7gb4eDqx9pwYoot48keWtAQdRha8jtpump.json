@@ -1,0 +1,38 @@
+{
+  "address": "2q3dSGCiZQ7gb4eDqx9pwYoot48keWtAQdRha8jtpump",
+  "kind": "token",
+  "mint": "2q3dSGCiZQ7gb4eDqx9pwYoot48keWtAQdRha8jtpump",
+  "meta": {
+    "address": "2q3dSGCiZQ7gb4eDqx9pwYoot48keWtAQdRha8jtpump",
+    "name": "Verafy",
+    "symbol": "Verafy",
+    "imageUrl": "https://assets.geckoterminal.com/3cbzyfbpxbjb9bkhrl1uy3is8y38"
+  },
+  "pools": [
+    {
+      "address": "79sWJTtdac5x4Z7pusEQsqPYrB4cra2keTTcJatxJzpD",
+      "dex": "pumpswap",
+      "name": "Verafy / SOL",
+      "reserveUsd": 2133.1245,
+      "baseTokenAddress": "2q3dSGCiZQ7gb4eDqx9pwYoot48keWtAQdRha8jtpump",
+      "createdAt": "2026-11-15T15:50:42Z"
+    },
+    {
+      "address": "C2E1eQwCgtZa2jkvvxvAkE8TvTtDV3aUgMLWq5yz2u5a",
+      "dex": "meteora-damm-v2",
+      "name": "Verafy / SOL",
+      "reserveUsd": 7.13245380096336e-8,
+      "baseTokenAddress": "2q3dSGCiZQ7gb4eDqx9pwYoot48keWtAQdRha8jtpump",
+      "createdAt": "2026-11-15T15:50:42Z"
+    },
+    {
+      "address": "2ToAJ6kRpvaGpYhqpsEC1xJUsm81vfiNLYch2xCs1gbN",
+      "dex": "pump-fun",
+      "name": "Verafy / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2q3dSGCiZQ7gb4eDqx9pwYoot48keWtAQdRha8jtpump",
+      "createdAt": "2026-11-15T15:49:24Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

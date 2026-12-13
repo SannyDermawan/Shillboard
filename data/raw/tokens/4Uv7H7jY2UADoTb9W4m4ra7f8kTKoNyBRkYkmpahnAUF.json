@@ -1,0 +1,30 @@
+{
+  "address": "4Uv7H7jY2UADoTb9W4m4ra7f8kTKoNyBRkYkmpahnAUF",
+  "kind": "token",
+  "mint": "4Uv7H7jY2UADoTb9W4m4ra7f8kTKoNyBRkYkmpahnAUF",
+  "meta": {
+    "address": "4Uv7H7jY2UADoTb9W4m4ra7f8kTKoNyBRkYkmpahnAUF",
+    "name": "greg",
+    "symbol": "greg",
+    "imageUrl": "https://assets.geckoterminal.com/zc6exa242jyh7erjoy5fzqros65f"
+  },
+  "pools": [
+    {
+      "address": "8ooKvZhpsFbqXXCXmRRfqTsxTwqSx5jHtPV4yhfYfim8",
+      "dex": "meteora-damm-v2",
+      "name": "greg / SOL",
+      "reserveUsd": 2196.4322,
+      "baseTokenAddress": "4Uv7H7jY2UADoTb9W4m4ra7f8kTKoNyBRkYkmpahnAUF",
+      "createdAt": "2026-11-23T23:11:01Z"
+    },
+    {
+      "address": "7qZ52x4FKRLx5Z84pxxA7thapkvnw8fCpNLtQ6JfMkTR",
+      "dex": "meteora-dbc",
+      "name": "greg / SOL",
+      "reserveUsd": 20.8475229923222,
+      "baseTokenAddress": "4Uv7H7jY2UADoTb9W4m4ra7f8kTKoNyBRkYkmpahnAUF",
+      "createdAt": "2026-11-23T23:05:59Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,38 @@
+{
+  "address": "FqoQjofN7Z1bToqHaoU88GXWTwAJgZhUhjcsi2VVpump",
+  "kind": "token",
+  "mint": "FqoQjofN7Z1bToqHaoU88GXWTwAJgZhUhjcsi2VVpump",
+  "meta": {
+    "address": "FqoQjofN7Z1bToqHaoU88GXWTwAJgZhUhjcsi2VVpump",
+    "name": "Luno Monkey",
+    "symbol": "LUNO",
+    "imageUrl": "https://assets.geckoterminal.com/pylfw7y3l0b03lszom1f9sfbiut8"
+  },
+  "pools": [
+    {
+      "address": "3e2ugHGeZ7NBWYBzRBeFryhoPB7HLiaYwQLDKwrjsHyP",
+      "dex": "pumpswap",
+      "name": "LUNO / SOL",
+      "reserveUsd": 1945.7319,
+      "baseTokenAddress": "FqoQjofN7Z1bToqHaoU88GXWTwAJgZhUhjcsi2VVpump",
+      "createdAt": "2026-11-17T20:12:17Z"
+    },
+    {
+      "address": "GBxwenAxzhVBuZ9PmDbrPXdak96kvcTWJT5HFfH86qC7",
+      "dex": "meteora-damm-v2",
+      "name": "LUNO / SOL",
+      "reserveUsd": 2.95252510610679e-7,
+      "baseTokenAddress": "FqoQjofN7Z1bToqHaoU88GXWTwAJgZhUhjcsi2VVpump",
+      "createdAt": "2026-11-17T20:13:28Z"
+    },
+    {
+      "address": "ADJ5Gmerji2UEvFZu9PXKMnEmJa7cF35RK13Fe5pHup7",
+      "dex": "pump-fun",
+      "name": "LUNO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FqoQjofN7Z1bToqHaoU88GXWTwAJgZhUhjcsi2VVpump",
+      "createdAt": "2026-11-17T20:12:17Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

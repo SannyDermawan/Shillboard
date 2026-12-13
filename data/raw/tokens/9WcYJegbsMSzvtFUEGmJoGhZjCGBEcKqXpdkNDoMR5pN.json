@@ -1,0 +1,38 @@
+{
+  "address": "9WcYJegbsMSzvtFUEGmJoGhZjCGBEcKqXpdkNDoMR5pN",
+  "kind": "token",
+  "mint": "9WcYJegbsMSzvtFUEGmJoGhZjCGBEcKqXpdkNDoMR5pN",
+  "meta": {
+    "address": "9WcYJegbsMSzvtFUEGmJoGhZjCGBEcKqXpdkNDoMR5pN",
+    "name": "Ryan Air",
+    "symbol": "RYANAIR",
+    "imageUrl": "https://assets.geckoterminal.com/iuabio887b41k60nj0qkj37s0gut"
+  },
+  "pools": [
+    {
+      "address": "GZCBkU3x2kr6SHik1MLMTqJT2yYrPnbMqYmgSwVvVC9n",
+      "dex": "pump-fun",
+      "name": "Blunt / RYANAIR",
+      "reserveUsd": 1650.8363,
+      "baseTokenAddress": "9EgTYyXB16eN33sDhuKAfexyZHgBd4itVkEjdDP3pump",
+      "createdAt": "2026-11-17T10:32:59Z"
+    },
+    {
+      "address": "E4ZfcVzcJewadq6VsstE1d5CwUUvvwUm18KC8AkV1frs",
+      "dex": "pumpswap",
+      "name": "RYANAIR / SOL",
+      "reserveUsd": 1317.9047,
+      "baseTokenAddress": "9WcYJegbsMSzvtFUEGmJoGhZjCGBEcKqXpdkNDoMR5pN",
+      "createdAt": "2026-11-17T11:10:47Z"
+    },
+    {
+      "address": "Fk8QBSxEv5TujCjX46v771tDdJg4apAu6jDuoD8FYbVa",
+      "dex": "pump-fun",
+      "name": "RYANAIR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9WcYJegbsMSzvtFUEGmJoGhZjCGBEcKqXpdkNDoMR5pN",
+      "createdAt": "2026-11-17T10:09:59Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

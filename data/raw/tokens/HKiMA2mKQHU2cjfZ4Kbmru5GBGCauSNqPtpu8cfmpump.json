@@ -1,0 +1,46 @@
+{
+  "address": "HKiMA2mKQHU2cjfZ4Kbmru5GBGCauSNqPtpu8cfmpump",
+  "kind": "token",
+  "mint": "HKiMA2mKQHU2cjfZ4Kbmru5GBGCauSNqPtpu8cfmpump",
+  "meta": {
+    "address": "HKiMA2mKQHU2cjfZ4Kbmru5GBGCauSNqPtpu8cfmpump",
+    "name": "Jensen Is Back",
+    "symbol": "JENSEN",
+    "imageUrl": "https://assets.geckoterminal.com/7grqptewlmv2579q3fkliqfglqz8"
+  },
+  "pools": [
+    {
+      "address": "DqpqkbBQr3wMTy5rYjoq3NZrrZWbh7H9x2GJ7oSN9mHH",
+      "dex": "pumpswap",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 1624.6549,
+      "baseTokenAddress": "HKiMA2mKQHU2cjfZ4Kbmru5GBGCauSNqPtpu8cfmpump",
+      "createdAt": "2026-11-23T17:49:11Z"
+    },
+    {
+      "address": "BZaP9FQLsAesSqkYaVaRczPJYiYWgDZvwo25MkCKCNkL",
+      "dex": "raydium-clmm",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 66.5376,
+      "baseTokenAddress": "HKiMA2mKQHU2cjfZ4Kbmru5GBGCauSNqPtpu8cfmpump",
+      "createdAt": "2026-11-23T20:11:19Z"
+    },
+    {
+      "address": "wj6MFCuTcWZygcE17YEc9VRrRMPNt3rfTUi2LbUk1Ao",
+      "dex": "pump-fun",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HKiMA2mKQHU2cjfZ4Kbmru5GBGCauSNqPtpu8cfmpump",
+      "createdAt": "2026-11-23T17:49:11Z"
+    },
+    {
+      "address": "C2hr5nYu5DL7eEBnafZqM15GosqCQoZqW34SaAqMh62z",
+      "dex": "pump-fun",
+      "name": "JENSEN / JENSEN",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5bmch5jrz96wVMCcpgUXJb43Mi8zBixqyN91gFPTpump",
+      "createdAt": "2026-11-23T18:01:43Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

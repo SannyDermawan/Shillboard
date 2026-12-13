@@ -1,0 +1,30 @@
+{
+  "address": "2TngN4B7XaoGSKsYvttq5bFAdM4Z4xCSnuyRwGiFpump",
+  "kind": "token",
+  "mint": "2TngN4B7XaoGSKsYvttq5bFAdM4Z4xCSnuyRwGiFpump",
+  "meta": {
+    "address": "2TngN4B7XaoGSKsYvttq5bFAdM4Z4xCSnuyRwGiFpump",
+    "name": "PunaniCoin",
+    "symbol": "PUNANI",
+    "imageUrl": "https://assets.geckoterminal.com/be4fpe22q5bwwpewxvw6q1ezqjj2"
+  },
+  "pools": [
+    {
+      "address": "CnZHS2nmRnKWTPwK9okdUSCipbrDDGHpMnpnMNpD4hWA",
+      "dex": "pumpswap",
+      "name": "PUNANI / SOL",
+      "reserveUsd": 1474.5306,
+      "baseTokenAddress": "2TngN4B7XaoGSKsYvttq5bFAdM4Z4xCSnuyRwGiFpump",
+      "createdAt": "2026-11-21T04:26:25Z"
+    },
+    {
+      "address": "8cDzEmxoB7nfVMuxCpkwVi9VmVAJJfBwrRk8g2wnDK7t",
+      "dex": "pump-fun",
+      "name": "PUNANI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2TngN4B7XaoGSKsYvttq5bFAdM4Z4xCSnuyRwGiFpump",
+      "createdAt": "2026-11-21T04:26:25Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

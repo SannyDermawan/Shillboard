@@ -1,0 +1,46 @@
+{
+  "address": "AkyDhL7rCGyGWzdTTo5CFyfnyhKnrwd1t9PZMsRbpump",
+  "kind": "token",
+  "mint": "AkyDhL7rCGyGWzdTTo5CFyfnyhKnrwd1t9PZMsRbpump",
+  "meta": {
+    "address": "AkyDhL7rCGyGWzdTTo5CFyfnyhKnrwd1t9PZMsRbpump",
+    "name": "にくまる",
+    "symbol": "Nikumaru",
+    "imageUrl": "https://assets.geckoterminal.com/4t69eqdv36myzn696wswhlysjju6"
+  },
+  "pools": [
+    {
+      "address": "5wEYQjytNQMwwDJXcsqqS4JbBoCytkYXiAyAS5KMj9Py",
+      "dex": "pump-fun",
+      "name": "Nikumaru / SOL",
+      "reserveUsd": 5926.84280433498,
+      "baseTokenAddress": "AkyDhL7rCGyGWzdTTo5CFyfnyhKnrwd1t9PZMsRbpump",
+      "createdAt": "2026-11-23T05:17:28Z"
+    },
+    {
+      "address": "9xF7WdHseuzxGm5eiTzw7WwJvZgD4zwec4yKSkbiREwk",
+      "dex": "pumpswap",
+      "name": "Nikumaru / SOL",
+      "reserveUsd": 1631.7496,
+      "baseTokenAddress": "AkyDhL7rCGyGWzdTTo5CFyfnyhKnrwd1t9PZMsRbpump",
+      "createdAt": "2026-11-23T05:25:22Z"
+    },
+    {
+      "address": "6BYtJn7F2rZzqfnEy1NReesG9pvAQ9nwRqpkKsxcbjuf",
+      "dex": "pump-fun",
+      "name": "FIONA / Nikumaru",
+      "reserveUsd": 144.9473,
+      "baseTokenAddress": "3osKxNAJXTVMa6gLtqqbhyNpLpFReEiGhDjBpbuNpump",
+      "createdAt": "2026-11-23T05:22:44Z"
+    },
+    {
+      "address": "Fnq6Z3MRhB7CwAbJb8dEFziCBGiU3S86Gfj78P78KnQE",
+      "dex": "meteora-damm-v2",
+      "name": "Nikumaru / SOL",
+      "reserveUsd": 6.476469047e-7,
+      "baseTokenAddress": "AkyDhL7rCGyGWzdTTo5CFyfnyhKnrwd1t9PZMsRbpump",
+      "createdAt": "2026-11-23T05:29:10Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

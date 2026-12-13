@@ -1,0 +1,30 @@
+{
+  "address": "Fyov15DSLn97LyExdNQE7hQhCzorXdakqR5YrQLZpump",
+  "kind": "token",
+  "mint": "Fyov15DSLn97LyExdNQE7hQhCzorXdakqR5YrQLZpump",
+  "meta": {
+    "address": "Fyov15DSLn97LyExdNQE7hQhCzorXdakqR5YrQLZpump",
+    "name": "DRAKE",
+    "symbol": "DRAKE",
+    "imageUrl": "https://assets.geckoterminal.com/0hnjl883pq9ejihvc3h981ep1ax1"
+  },
+  "pools": [
+    {
+      "address": "FS1RDmHTGMyZbE4Dko3FXdZpF4PcULNPxfS8uLdvDRnP",
+      "dex": "pumpswap",
+      "name": "DRAKE / SOL",
+      "reserveUsd": 1924.2539,
+      "baseTokenAddress": "Fyov15DSLn97LyExdNQE7hQhCzorXdakqR5YrQLZpump",
+      "createdAt": "2026-11-17T19:10:05Z"
+    },
+    {
+      "address": "8v4cPLkMQ5XcM9v456TCQdjaE1u2jfogB3JxS3GvWKde",
+      "dex": "pump-fun",
+      "name": "DRAKE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Fyov15DSLn97LyExdNQE7hQhCzorXdakqR5YrQLZpump",
+      "createdAt": "2026-11-17T19:10:05Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

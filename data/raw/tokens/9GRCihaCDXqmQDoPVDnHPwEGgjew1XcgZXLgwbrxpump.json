@@ -1,0 +1,38 @@
+{
+  "address": "9GRCihaCDXqmQDoPVDnHPwEGgjew1XcgZXLgwbrxpump",
+  "kind": "token",
+  "mint": "9GRCihaCDXqmQDoPVDnHPwEGgjew1XcgZXLgwbrxpump",
+  "meta": {
+    "address": "9GRCihaCDXqmQDoPVDnHPwEGgjew1XcgZXLgwbrxpump",
+    "name": "Trump Put",
+    "symbol": "PUT",
+    "imageUrl": "https://assets.geckoterminal.com/0blxvwa20v6axwvs542b6541ffdr"
+  },
+  "pools": [
+    {
+      "address": "2RiVDcuKeom8BwYkW43FETr6HdpNhrvjs5iJY9wvKcPw",
+      "dex": "pump-fun",
+      "name": "PUT / SOL",
+      "reserveUsd": 5778.14430836085,
+      "baseTokenAddress": "9GRCihaCDXqmQDoPVDnHPwEGgjew1XcgZXLgwbrxpump",
+      "createdAt": "2026-11-20T19:49:15Z"
+    },
+    {
+      "address": "6oWsqCv63y7Dn8HnpnEtQcATKcmcVz3muHU94NcxM9eT",
+      "dex": "pumpswap",
+      "name": "PUT / SOL",
+      "reserveUsd": 1426.2067,
+      "baseTokenAddress": "9GRCihaCDXqmQDoPVDnHPwEGgjew1XcgZXLgwbrxpump",
+      "createdAt": "2026-11-20T19:51:26Z"
+    },
+    {
+      "address": "DkF9WE6e8PayvxiiWjsUhYtD71sDdTamkjw1iBkpZj7h",
+      "dex": "meteora-damm-v2",
+      "name": "PUT / SOL",
+      "reserveUsd": 5.47701918162379e-7,
+      "baseTokenAddress": "9GRCihaCDXqmQDoPVDnHPwEGgjew1XcgZXLgwbrxpump",
+      "createdAt": "2026-11-20T19:52:18Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,38 @@
+{
+  "address": "93j86ui7BpdhqUeiSSZRbtfaH9zM2yAedRZDEjZ4pump",
+  "kind": "token",
+  "mint": "93j86ui7BpdhqUeiSSZRbtfaH9zM2yAedRZDEjZ4pump",
+  "meta": {
+    "address": "93j86ui7BpdhqUeiSSZRbtfaH9zM2yAedRZDEjZ4pump",
+    "name": "Bigfoot",
+    "symbol": "Bigfoot",
+    "imageUrl": "https://assets.geckoterminal.com/e57dw8qpa42i0efly3l0uzpnluxq"
+  },
+  "pools": [
+    {
+      "address": "AeSf8pZ8aLeRBY6Ha2W1ukLtnQ4RdHvp7wQwpU2YvAjj",
+      "dex": "pump-fun",
+      "name": "Bigfoot / SOL",
+      "reserveUsd": 5561.96179047493,
+      "baseTokenAddress": "93j86ui7BpdhqUeiSSZRbtfaH9zM2yAedRZDEjZ4pump",
+      "createdAt": "2026-11-21T13:46:13Z"
+    },
+    {
+      "address": "3MtCWS88CDVLhd6jvSVadSSVh8yXjm3qgmEaxUKepVkj",
+      "dex": "pumpswap",
+      "name": "Bigfoot / SOL",
+      "reserveUsd": 1574.2239,
+      "baseTokenAddress": "93j86ui7BpdhqUeiSSZRbtfaH9zM2yAedRZDEjZ4pump",
+      "createdAt": "2026-11-21T13:47:41Z"
+    },
+    {
+      "address": "3srrUE4KcnsepEDDc8bZHigqmjj16pvSTDvqMSBMH9Hx",
+      "dex": "meteora-damm-v2",
+      "name": "Bigfoot / SOL",
+      "reserveUsd": 0.605909513489477,
+      "baseTokenAddress": "93j86ui7BpdhqUeiSSZRbtfaH9zM2yAedRZDEjZ4pump",
+      "createdAt": "2026-11-21T13:48:28Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,30 @@
+{
+  "address": "GnLNH5ZNRdtonRYui8e329132cYn8syaLhWF6kkKpump",
+  "kind": "token",
+  "mint": "GnLNH5ZNRdtonRYui8e329132cYn8syaLhWF6kkKpump",
+  "meta": {
+    "address": "GnLNH5ZNRdtonRYui8e329132cYn8syaLhWF6kkKpump",
+    "name": "The Solana Mascot",
+    "symbol": "BELLA",
+    "imageUrl": "https://assets.geckoterminal.com/jsn5wzd68ff3ggdy7yrm00obz78h"
+  },
+  "pools": [
+    {
+      "address": "81srdkLh94jsZ16HwUHRypKAFRmx7jJbmHmG6KCQa1LS",
+      "dex": "pumpswap",
+      "name": "BELLA / SOL",
+      "reserveUsd": 1171.0038,
+      "baseTokenAddress": "GnLNH5ZNRdtonRYui8e329132cYn8syaLhWF6kkKpump",
+      "createdAt": "2026-11-17T22:32:11Z"
+    },
+    {
+      "address": "2jkJxpSe5ZSe2cpf7HodSkau6wa12dSNPPgPgH7wdyak",
+      "dex": "pump-fun",
+      "name": "BELLA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GnLNH5ZNRdtonRYui8e329132cYn8syaLhWF6kkKpump",
+      "createdAt": "2026-11-17T22:29:59Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

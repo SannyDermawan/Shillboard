@@ -1,0 +1,38 @@
+{
+  "address": "BEpcGvcyhFdz6n8GjNnx5bfvvMh2RBtJ7SZQWsaxUTGm",
+  "kind": "token",
+  "mint": "BEpcGvcyhFdz6n8GjNnx5bfvvMh2RBtJ7SZQWsaxUTGm",
+  "meta": {
+    "address": "BEpcGvcyhFdz6n8GjNnx5bfvvMh2RBtJ7SZQWsaxUTGm",
+    "name": "GTA6吉祥物",
+    "symbol": "麦加",
+    "imageUrl": "https://assets.geckoterminal.com/nzp96loy2t7pn90idbi3suc789jr"
+  },
+  "pools": [
+    {
+      "address": "EWktH51gm6MoAjyeMaRUsXsX4Fi7GC83uqW3RTm8Ajes",
+      "dex": "meteora-damm-v2",
+      "name": "麦加 / SOL",
+      "reserveUsd": 0.0289,
+      "baseTokenAddress": "BEpcGvcyhFdz6n8GjNnx5bfvvMh2RBtJ7SZQWsaxUTGm",
+      "createdAt": "2026-11-16T15:29:01Z"
+    },
+    {
+      "address": "Dik3iZT2tTdVGyPBLDaXfXadYeZDqmYtyaCkzp3WKtiF",
+      "dex": "pumpswap",
+      "name": "麦加 / SOL",
+      "reserveUsd": 0.0074,
+      "baseTokenAddress": "BEpcGvcyhFdz6n8GjNnx5bfvvMh2RBtJ7SZQWsaxUTGm",
+      "createdAt": "2026-11-16T15:29:10Z"
+    },
+    {
+      "address": "HsQvc1x1V9aEG29JZgtuYYbjzuknCnciXmLsKFeyidSj",
+      "dex": "meteora-dbc",
+      "name": "麦加 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BEpcGvcyhFdz6n8GjNnx5bfvvMh2RBtJ7SZQWsaxUTGm",
+      "createdAt": "2026-11-16T15:29:01Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,38 @@
+{
+  "address": "tN9Zicb4nVKwBwzis9WSbNf25z7ZxmjXRpah3tKpump",
+  "kind": "token",
+  "mint": "tN9Zicb4nVKwBwzis9WSbNf25z7ZxmjXRpah3tKpump",
+  "meta": {
+    "address": "tN9Zicb4nVKwBwzis9WSbNf25z7ZxmjXRpah3tKpump",
+    "name": "Kant",
+    "symbol": "KANT",
+    "imageUrl": "https://assets.geckoterminal.com/1zjuwwucgweb5bisi5uq80e2y930"
+  },
+  "pools": [
+    {
+      "address": "5doBv78EF5x3JHdU1evb3rXttcsNxf138DR7NLusxUtM",
+      "dex": "pumpswap",
+      "name": "KANT / SOL",
+      "reserveUsd": 1316.7755,
+      "baseTokenAddress": "tN9Zicb4nVKwBwzis9WSbNf25z7ZxmjXRpah3tKpump",
+      "createdAt": "2026-11-16T23:20:42Z"
+    },
+    {
+      "address": "2fBXBYVoMBKNithke2EHAKksJiDxZFCi94b5Emtk2bJB",
+      "dex": "meteora",
+      "name": "KANT / SOL",
+      "reserveUsd": 400.9537,
+      "baseTokenAddress": "tN9Zicb4nVKwBwzis9WSbNf25z7ZxmjXRpah3tKpump",
+      "createdAt": "2026-11-18T18:20:02Z"
+    },
+    {
+      "address": "4eur3SmMhmUhhPGWAhW8gkX1J29sn9aW54ByGXwppuLG",
+      "dex": "pump-fun",
+      "name": "KANT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "tN9Zicb4nVKwBwzis9WSbNf25z7ZxmjXRpah3tKpump",
+      "createdAt": "2026-11-16T23:17:25Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

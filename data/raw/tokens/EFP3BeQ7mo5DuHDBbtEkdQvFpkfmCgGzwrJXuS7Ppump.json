@@ -1,0 +1,30 @@
+{
+  "address": "EFP3BeQ7mo5DuHDBbtEkdQvFpkfmCgGzwrJXuS7Ppump",
+  "kind": "token",
+  "mint": "EFP3BeQ7mo5DuHDBbtEkdQvFpkfmCgGzwrJXuS7Ppump",
+  "meta": {
+    "address": "EFP3BeQ7mo5DuHDBbtEkdQvFpkfmCgGzwrJXuS7Ppump",
+    "name": "Raise The Jacket",
+    "symbol": "Jacket",
+    "imageUrl": "https://assets.geckoterminal.com/t2qd4m4vgjrcpeug066d2j8w8fwp"
+  },
+  "pools": [
+    {
+      "address": "CBfEsWdeU9ojpFrQNq2bX8gzkqheQtMM7WUHpjzPqNku",
+      "dex": "pumpswap",
+      "name": "Jacket / SOL",
+      "reserveUsd": 1421.6926,
+      "baseTokenAddress": "EFP3BeQ7mo5DuHDBbtEkdQvFpkfmCgGzwrJXuS7Ppump",
+      "createdAt": "2026-11-23T20:07:57Z"
+    },
+    {
+      "address": "67bhokzX6SaPazorKNJjE9J8ZZkudjhyUHYtGYGjirQB",
+      "dex": "pump-fun",
+      "name": "Jacket / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EFP3BeQ7mo5DuHDBbtEkdQvFpkfmCgGzwrJXuS7Ppump",
+      "createdAt": "2026-11-23T20:06:57Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,38 @@
+{
+  "address": "9Bg8sX2bnMM4KwaXAeEtqpYQAkv2vmqFD7wzJ6eopump",
+  "kind": "token",
+  "mint": "9Bg8sX2bnMM4KwaXAeEtqpYQAkv2vmqFD7wzJ6eopump",
+  "meta": {
+    "address": "9Bg8sX2bnMM4KwaXAeEtqpYQAkv2vmqFD7wzJ6eopump",
+    "name": "GrokChan",
+    "symbol": "GrokChan",
+    "imageUrl": "https://assets.geckoterminal.com/jp5gkfssfljcyxe0vb9z6k67setw"
+  },
+  "pools": [
+    {
+      "address": "7mQbX3hmh4fmNfcZog29qDGfnVa1t6n3vKXFkxsinNK2",
+      "dex": "pumpswap",
+      "name": "GrokChan / SOL",
+      "reserveUsd": 1449.7621,
+      "baseTokenAddress": "9Bg8sX2bnMM4KwaXAeEtqpYQAkv2vmqFD7wzJ6eopump",
+      "createdAt": "2026-11-17T23:17:03Z"
+    },
+    {
+      "address": "A3Yd6Li2K3RXXyxSwnKdRPdYhBWRUsuqawh7jmWa7xko",
+      "dex": "meteora-damm-v2",
+      "name": "GrokChan / SOL",
+      "reserveUsd": 0.00000119555436420402,
+      "baseTokenAddress": "9Bg8sX2bnMM4KwaXAeEtqpYQAkv2vmqFD7wzJ6eopump",
+      "createdAt": "2026-11-17T23:37:01Z"
+    },
+    {
+      "address": "H5maSgwNhDdta3o4MHXpewkiRJwEGj7cRobd2ZU6wrLp",
+      "dex": "pump-fun",
+      "name": "GrokChan / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9Bg8sX2bnMM4KwaXAeEtqpYQAkv2vmqFD7wzJ6eopump",
+      "createdAt": "2026-11-17T23:14:31Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

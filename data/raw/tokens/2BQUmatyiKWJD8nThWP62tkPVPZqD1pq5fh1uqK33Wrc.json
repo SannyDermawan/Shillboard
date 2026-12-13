@@ -1,0 +1,70 @@
+{
+  "address": "2BQUmatyiKWJD8nThWP62tkPVPZqD1pq5fh1uqK33Wrc",
+  "kind": "token",
+  "mint": "2BQUmatyiKWJD8nThWP62tkPVPZqD1pq5fh1uqK33Wrc",
+  "meta": {
+    "address": "2BQUmatyiKWJD8nThWP62tkPVPZqD1pq5fh1uqK33Wrc",
+    "name": "The Riemann Hypothesis",
+    "symbol": "RIEMANN",
+    "imageUrl": "https://assets.geckoterminal.com/0urpd2af9zldaeqajzpukya2irl6"
+  },
+  "pools": [
+    {
+      "address": "7QR1V3w3Pm28KAK4wdHANbpYFnJHtMkhjGxcX7EGo5Ce",
+      "dex": "pump-fun",
+      "name": "RIEMANN / SOL",
+      "reserveUsd": 5915.84774495891,
+      "baseTokenAddress": "2BQUmatyiKWJD8nThWP62tkPVPZqD1pq5fh1uqK33Wrc",
+      "createdAt": "2026-11-20T15:00:03Z"
+    },
+    {
+      "address": "BwEBTAR8b1AFtWbkA51dJCf3aCt5ZxJuHY3FB9DRGTW1",
+      "dex": "pumpswap",
+      "name": "RIEMANN / SOL",
+      "reserveUsd": 1745.1144,
+      "baseTokenAddress": "2BQUmatyiKWJD8nThWP62tkPVPZqD1pq5fh1uqK33Wrc",
+      "createdAt": "2026-11-20T15:05:38Z"
+    },
+    {
+      "address": "3xmi1GskpNAm31Dg7jcw3NpNFxxXTpncKyJghbATTmZr",
+      "dex": "pump-fun",
+      "name": "BERNHARD / RIEMANN",
+      "reserveUsd": 704.898,
+      "baseTokenAddress": "2J1HrojPpspjqpXVqFa8fbg7mg9kuVoefMpK9c6Mpump",
+      "createdAt": "2026-11-20T15:06:42Z"
+    },
+    {
+      "address": "Bo7QHQtCc1omC9py18pB8gTw3ifNMxbcsGx9gSrujnNu",
+      "dex": "pump-fun",
+      "name": "PICKLE / RIEMANN",
+      "reserveUsd": 118.6148,
+      "baseTokenAddress": "4sHKqpUckviRtvDwGPaaEJNhgUkcKjuYcMR41QqQCthT",
+      "createdAt": "2026-11-20T15:21:17Z"
+    },
+    {
+      "address": "EWhE8bSgdA7j5tF5Cpe1HmS68cZgRwCAnSnmAJDEi5pZ",
+      "dex": "orca",
+      "name": "RIEMANN / SOL",
+      "reserveUsd": 55.141,
+      "baseTokenAddress": "2BQUmatyiKWJD8nThWP62tkPVPZqD1pq5fh1uqK33Wrc",
+      "createdAt": "2026-11-21T14:26:00Z"
+    },
+    {
+      "address": "FzJ1obBpChVRFKgMv3Z5teBmQ9dPqGL1h391BNiAVXmf",
+      "dex": "meteora-damm-v2",
+      "name": "RIEMANN / SOL",
+      "reserveUsd": 0.751830534979521,
+      "baseTokenAddress": "2BQUmatyiKWJD8nThWP62tkPVPZqD1pq5fh1uqK33Wrc",
+      "createdAt": "2026-11-20T15:01:25Z"
+    },
+    {
+      "address": "2oyX6drDKcK54UgpekGdFR6n5FkC5Vu8EJocSqRayKZ2",
+      "dex": "meteora-damm-v2",
+      "name": "RIEMANN / LPPP",
+      "reserveUsd": 2.36107011466139e-11,
+      "baseTokenAddress": "2BQUmatyiKWJD8nThWP62tkPVPZqD1pq5fh1uqK33Wrc",
+      "createdAt": "2026-11-20T15:40:16Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

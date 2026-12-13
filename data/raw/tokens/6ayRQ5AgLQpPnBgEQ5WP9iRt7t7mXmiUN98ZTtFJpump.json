@@ -1,0 +1,38 @@
+{
+  "address": "6ayRQ5AgLQpPnBgEQ5WP9iRt7t7mXmiUN98ZTtFJpump",
+  "kind": "token",
+  "mint": "6ayRQ5AgLQpPnBgEQ5WP9iRt7t7mXmiUN98ZTtFJpump",
+  "meta": {
+    "address": "6ayRQ5AgLQpPnBgEQ5WP9iRt7t7mXmiUN98ZTtFJpump",
+    "name": "Cat Mario",
+    "symbol": "CATMARIO",
+    "imageUrl": "https://assets.geckoterminal.com/tyd99t05eryd2bkzlvk4s6b3jim5"
+  },
+  "pools": [
+    {
+      "address": "DNkjsEwUJSwfqdfUCzatpJ8r6w4MJMBqDeo22YNx2SB5",
+      "dex": "pumpswap",
+      "name": "CATMARIO / SOL",
+      "reserveUsd": 1489.6847,
+      "baseTokenAddress": "6ayRQ5AgLQpPnBgEQ5WP9iRt7t7mXmiUN98ZTtFJpump",
+      "createdAt": "2026-11-19T19:00:49Z"
+    },
+    {
+      "address": "2VvE9tuM9yTAVA8SXL7qc3fnjzv8EC71ELNf6MHDCr31",
+      "dex": "meteora-damm-v2",
+      "name": "CATMARIO / SOL",
+      "reserveUsd": 0.00000116987147935022,
+      "baseTokenAddress": "6ayRQ5AgLQpPnBgEQ5WP9iRt7t7mXmiUN98ZTtFJpump",
+      "createdAt": "2026-11-19T19:31:26Z"
+    },
+    {
+      "address": "Em6EMUMRS24gmCe2xtXMBrcSLYDHioK3AARhBXBUWemk",
+      "dex": "pump-fun",
+      "name": "CATMARIO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6ayRQ5AgLQpPnBgEQ5WP9iRt7t7mXmiUN98ZTtFJpump",
+      "createdAt": "2026-11-19T19:00:49Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

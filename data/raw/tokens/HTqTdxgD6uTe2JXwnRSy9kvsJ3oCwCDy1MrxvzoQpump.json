@@ -1,0 +1,30 @@
+{
+  "address": "HTqTdxgD6uTe2JXwnRSy9kvsJ3oCwCDy1MrxvzoQpump",
+  "kind": "token",
+  "mint": "HTqTdxgD6uTe2JXwnRSy9kvsJ3oCwCDy1MrxvzoQpump",
+  "meta": {
+    "address": "HTqTdxgD6uTe2JXwnRSy9kvsJ3oCwCDy1MrxvzoQpump",
+    "name": "Grand Theft Auto VI",
+    "symbol": "GTA6",
+    "imageUrl": "https://assets.geckoterminal.com/ap3i9ftxpz8aw00qjte2dknm7hcn"
+  },
+  "pools": [
+    {
+      "address": "8LdZPdLmnU7crX8pBa8N27jMXXaSLHXzDe1Rp5DWiBMm",
+      "dex": "meteora-damm-v2",
+      "name": "GTA6 / SOL",
+      "reserveUsd": 2.89715873918108e-7,
+      "baseTokenAddress": "HTqTdxgD6uTe2JXwnRSy9kvsJ3oCwCDy1MrxvzoQpump",
+      "createdAt": "2026-11-15T21:46:05Z"
+    },
+    {
+      "address": "7eH441CDk9VKx7bxnKqojTan6eptbm3H48STjEJ5TS9m",
+      "dex": "pump-fun",
+      "name": "GTA6 / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HTqTdxgD6uTe2JXwnRSy9kvsJ3oCwCDy1MrxvzoQpump",
+      "createdAt": "2026-11-15T21:33:10Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

@@ -1,0 +1,38 @@
+{
+  "address": "82u71wqQSa4NmD1UTTDwKyh5EUm3xe9pMp4UZXhFpump",
+  "kind": "token",
+  "mint": "82u71wqQSa4NmD1UTTDwKyh5EUm3xe9pMp4UZXhFpump",
+  "meta": {
+    "address": "82u71wqQSa4NmD1UTTDwKyh5EUm3xe9pMp4UZXhFpump",
+    "name": "Dacity Inu",
+    "symbol": "DAINU",
+    "imageUrl": "https://assets.geckoterminal.com/hm5pm0bktjql1fzs37dl888f60we"
+  },
+  "pools": [
+    {
+      "address": "3qNtWA3x9yRiDqLUZ7fLA1oFqeQ3wPthegCrGVkfcarU",
+      "dex": "pumpswap",
+      "name": "DAINU / SOL",
+      "reserveUsd": 1430.3568,
+      "baseTokenAddress": "82u71wqQSa4NmD1UTTDwKyh5EUm3xe9pMp4UZXhFpump",
+      "createdAt": "2026-11-19T20:41:38Z"
+    },
+    {
+      "address": "9T4SK8pwDcnByfFDWUM7NAmSica4bPdM2oXELDgSGo2L",
+      "dex": "meteora-damm-v2",
+      "name": "DAINU / SOL",
+      "reserveUsd": 5.93808373870162e-7,
+      "baseTokenAddress": "82u71wqQSa4NmD1UTTDwKyh5EUm3xe9pMp4UZXhFpump",
+      "createdAt": "2026-11-19T20:43:20Z"
+    },
+    {
+      "address": "BGno6VKM15dYD56Ukvr53yq9BpqPZGXCHWrzkG3ZqAFq",
+      "dex": "pump-fun",
+      "name": "DAINU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "82u71wqQSa4NmD1UTTDwKyh5EUm3xe9pMp4UZXhFpump",
+      "createdAt": "2026-11-19T20:41:38Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

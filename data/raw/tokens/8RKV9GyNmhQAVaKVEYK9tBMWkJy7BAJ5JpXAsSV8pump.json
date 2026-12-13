@@ -1,0 +1,54 @@
+{
+  "address": "8RKV9GyNmhQAVaKVEYK9tBMWkJy7BAJ5JpXAsSV8pump",
+  "kind": "token",
+  "mint": "8RKV9GyNmhQAVaKVEYK9tBMWkJy7BAJ5JpXAsSV8pump",
+  "meta": {
+    "address": "8RKV9GyNmhQAVaKVEYK9tBMWkJy7BAJ5JpXAsSV8pump",
+    "name": "FoolCoin",
+    "symbol": "FoolCoin",
+    "imageUrl": "https://assets.geckoterminal.com/jor10ukxbj5e3udz1sj9ncsq6zdk"
+  },
+  "pools": [
+    {
+      "address": "2Y1KGfnTuCVcj25ezDM39Z8LVc9HB1wDormxaAPV1GZU",
+      "dex": "pump-fun",
+      "name": "FoolCoin / SOL",
+      "reserveUsd": 5752.498462293,
+      "baseTokenAddress": "8RKV9GyNmhQAVaKVEYK9tBMWkJy7BAJ5JpXAsSV8pump",
+      "createdAt": "2026-11-24T07:47:23Z"
+    },
+    {
+      "address": "55W4D2FTCJkH7Z1iRfRxDXWr25eommcaa2m1XCYpnsHZ",
+      "dex": "pumpswap",
+      "name": "FoolCoin / SOL",
+      "reserveUsd": 2279.8955,
+      "baseTokenAddress": "8RKV9GyNmhQAVaKVEYK9tBMWkJy7BAJ5JpXAsSV8pump",
+      "createdAt": "2026-11-24T08:06:19Z"
+    },
+    {
+      "address": "Eu16gjNmkoEFcZwa3SBpdzQSYPsgNxDUvHRscuvoF4Jf",
+      "dex": "pump-fun",
+      "name": "XBT / FoolCoin",
+      "reserveUsd": 336.1159,
+      "baseTokenAddress": "3vBhDqQbfbuSCRUC4ehFkrkX9mcxb8KGSapuRbsdpump",
+      "createdAt": "2026-11-24T08:43:03Z"
+    },
+    {
+      "address": "8NnwHtcoQpsStdDhec4WZqZvHLhATj449JUnh4DUVcR2",
+      "dex": "pump-fun",
+      "name": "SATOSHI / FoolCoin",
+      "reserveUsd": 281.873,
+      "baseTokenAddress": "FDJK4TvLf6SDwj3XjdChmB5XG6KukLQifSzKa1Scpump",
+      "createdAt": "2026-11-24T08:43:51Z"
+    },
+    {
+      "address": "8E5Bmo9ospDaBbk2CoK3oySMEZ3RMcxLxQUdpT6fLMmG",
+      "dex": "pump-fun",
+      "name": "SI / FoolCoin",
+      "reserveUsd": 180.2351,
+      "baseTokenAddress": "DKKSwgLES6oHbzmhXWNdGeGab7rFEagWyEe2WEfbpump",
+      "createdAt": "2026-11-24T08:43:26Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

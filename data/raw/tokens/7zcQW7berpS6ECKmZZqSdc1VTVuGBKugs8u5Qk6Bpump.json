@@ -1,0 +1,30 @@
+{
+  "address": "7zcQW7berpS6ECKmZZqSdc1VTVuGBKugs8u5Qk6Bpump",
+  "kind": "token",
+  "mint": "7zcQW7berpS6ECKmZZqSdc1VTVuGBKugs8u5Qk6Bpump",
+  "meta": {
+    "address": "7zcQW7berpS6ECKmZZqSdc1VTVuGBKugs8u5Qk6Bpump",
+    "name": "Generation Memestock",
+    "symbol": "GenM",
+    "imageUrl": "https://assets.geckoterminal.com/1gc50uoctoba9lhy1s16miq6494r"
+  },
+  "pools": [
+    {
+      "address": "DD3rvKNo9eJ2FjtFCHucpzrZ5jBdrYSH75Y48N5CEhoy",
+      "dex": "pumpswap",
+      "name": "GenM / SOL",
+      "reserveUsd": 1672.2083,
+      "baseTokenAddress": "7zcQW7berpS6ECKmZZqSdc1VTVuGBKugs8u5Qk6Bpump",
+      "createdAt": "2026-11-18T01:51:37Z"
+    },
+    {
+      "address": "37b7rodw6RPs1UtrAyBt8uTDXEEmn93A3WLBEC3BY8xF",
+      "dex": "pump-fun",
+      "name": "GenM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7zcQW7berpS6ECKmZZqSdc1VTVuGBKugs8u5Qk6Bpump",
+      "createdAt": "2026-11-18T01:50:36Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

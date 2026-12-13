@@ -1,0 +1,46 @@
+{
+  "address": "EULWnfX3hvnuod8wARSVFPyU1VnJxTB8YBaJFDvrpump",
+  "kind": "token",
+  "mint": "EULWnfX3hvnuod8wARSVFPyU1VnJxTB8YBaJFDvrpump",
+  "meta": {
+    "address": "EULWnfX3hvnuod8wARSVFPyU1VnJxTB8YBaJFDvrpump",
+    "name": "Mischio",
+    "symbol": "Mischio",
+    "imageUrl": "https://assets.geckoterminal.com/i0jv01pb1cbcevo3s3soijkouuuj"
+  },
+  "pools": [
+    {
+      "address": "HNxxPXp7KimW4K8WHwj3gJC9dG8i8E3GCFnj1xN5R4cd",
+      "dex": "pumpswap",
+      "name": "Mischio / SOL",
+      "reserveUsd": 1475.972,
+      "baseTokenAddress": "EULWnfX3hvnuod8wARSVFPyU1VnJxTB8YBaJFDvrpump",
+      "createdAt": "2026-11-17T03:55:17Z"
+    },
+    {
+      "address": "HcPpyYjNr5UnL7g2cTkj6aNj2BWXNiWMVHadkp9wnwEX",
+      "dex": "pump-fun",
+      "name": "MICULPRIT / Mischio",
+      "reserveUsd": 164.3792,
+      "baseTokenAddress": "B71J92YtFaaC9KGQuGaS5LTxPiCFyQ8raMZK9Fihpump",
+      "createdAt": "2026-11-09T01:50:07Z"
+    },
+    {
+      "address": "EbHLe5w8rB9Snykm4oNQNVo6NPH1j5YvLLGqWPmzjXZL",
+      "dex": "pump-fun",
+      "name": "MISCHICAT / Mischio",
+      "reserveUsd": 156.1647,
+      "baseTokenAddress": "GASWoTjY3DTTTw9Jk3bjoion5HGV3xVePnbdCUrppump",
+      "createdAt": "2026-11-09T01:46:45Z"
+    },
+    {
+      "address": "3WZA4918mH1fxLNoAaR9kX4uNxcWrP82ywmx57JUv4DV",
+      "dex": "pump-fun",
+      "name": "Mischio / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EULWnfX3hvnuod8wARSVFPyU1VnJxTB8YBaJFDvrpump",
+      "createdAt": "2026-11-09T01:39:43Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

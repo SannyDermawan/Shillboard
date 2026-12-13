@@ -1,0 +1,38 @@
+{
+  "address": "BFzEwy2Y8m5f8yhfeC62fBsnCgX9dU4qKbWMAkEGpump",
+  "kind": "token",
+  "mint": "BFzEwy2Y8m5f8yhfeC62fBsnCgX9dU4qKbWMAkEGpump",
+  "meta": {
+    "address": "BFzEwy2Y8m5f8yhfeC62fBsnCgX9dU4qKbWMAkEGpump",
+    "name": "Mocha The Langur",
+    "symbol": "モカ",
+    "imageUrl": "https://assets.geckoterminal.com/zq54jie6jdu4r2rtjz4pet26zej4"
+  },
+  "pools": [
+    {
+      "address": "ArNq5AW9J6HJmNUbPCSkyvBHvzhiZfmKx8KjFsTg2JSo",
+      "dex": "pump-fun",
+      "name": "モカ / SOL",
+      "reserveUsd": 5951.3987078574,
+      "baseTokenAddress": "BFzEwy2Y8m5f8yhfeC62fBsnCgX9dU4qKbWMAkEGpump",
+      "createdAt": "2026-11-21T16:25:40Z"
+    },
+    {
+      "address": "BvGiG8KuNY76b5XJQf4pUwX3AXegYc7DJzkas9pKtDMd",
+      "dex": "pumpswap",
+      "name": "モカ / SOL",
+      "reserveUsd": 1442.3538,
+      "baseTokenAddress": "BFzEwy2Y8m5f8yhfeC62fBsnCgX9dU4qKbWMAkEGpump",
+      "createdAt": "2026-11-21T16:26:40Z"
+    },
+    {
+      "address": "5pKeU3tBjRNisPBHGC5HtDTVLuLexYjoL32jcNNs6DSi",
+      "dex": "pump-fun",
+      "name": "SL / モカ",
+      "reserveUsd": 764.6032,
+      "baseTokenAddress": "3ACLmHcTDnVvRKV8DxdCf41GQmS1GcCuDC9oBDeXpump",
+      "createdAt": "2026-11-21T16:30:24Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}

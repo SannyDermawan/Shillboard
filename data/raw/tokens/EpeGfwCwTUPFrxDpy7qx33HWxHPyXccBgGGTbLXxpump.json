@@ -1,0 +1,38 @@
+{
+  "address": "EpeGfwCwTUPFrxDpy7qx33HWxHPyXccBgGGTbLXxpump",
+  "kind": "token",
+  "mint": "EpeGfwCwTUPFrxDpy7qx33HWxHPyXccBgGGTbLXxpump",
+  "meta": {
+    "address": "EpeGfwCwTUPFrxDpy7qx33HWxHPyXccBgGGTbLXxpump",
+    "name": "Bonked Dog",
+    "symbol": "DIESEL",
+    "imageUrl": "https://assets.geckoterminal.com/ilhbgphomd62tdypcdtd8gu8hf3m"
+  },
+  "pools": [
+    {
+      "address": "F5azS2QdWqk2LRNYLHi3LadcrnuWhJhNXLKVjFrXNcLj",
+      "dex": "pump-fun",
+      "name": "DIESEL / SOL",
+      "reserveUsd": 6042.53530155504,
+      "baseTokenAddress": "EpeGfwCwTUPFrxDpy7qx33HWxHPyXccBgGGTbLXxpump",
+      "createdAt": "2026-11-20T14:12:22Z"
+    },
+    {
+      "address": "7M51x1iWq61S2jmLsXh1AnCzPZd1MqTX6znf6kwkgSx5",
+      "dex": "pumpswap",
+      "name": "DIESEL / SOL",
+      "reserveUsd": 1570.5214,
+      "baseTokenAddress": "EpeGfwCwTUPFrxDpy7qx33HWxHPyXccBgGGTbLXxpump",
+      "createdAt": "2026-11-20T14:14:57Z"
+    },
+    {
+      "address": "7XkAF7Nzwa1YKUoMQ4HKaA12kToLN82oKHFgLcRFvyHk",
+      "dex": "meteora-damm-v2",
+      "name": "DIESEL / SOL",
+      "reserveUsd": 4.82768147897926e-7,
+      "baseTokenAddress": "EpeGfwCwTUPFrxDpy7qx33HWxHPyXccBgGGTbLXxpump",
+      "createdAt": "2026-11-20T14:13:08Z"
+    }
+  ],
+  "checkedAt": 1797172275
+}
