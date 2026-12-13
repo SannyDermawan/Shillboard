@@ -27,6 +27,7 @@
     <a href="https://vitest.dev/"><img alt="Vitest, 32 tests" src="https://img.shields.io/badge/Vitest_32_tests-6E9F18?style=for-the-badge&logo=vitest&logoColor=white"></a>
     <a href=".github/workflows/"><img alt="Refreshed twice a day" src="https://img.shields.io/badge/Refreshed_twice_a_day-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"></a>
     <a href="data/public/audit.json"><img alt="Audit 20 of 20 match" src="https://img.shields.io/badge/Audit-20%2F20_match-22C55E?style=for-the-badge"></a>
+    <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/License-MIT-F2F2F2?style=for-the-badge"></a>
   </p>
 </div>
 
@@ -350,6 +351,10 @@ Next:
 - Alerts when a followed caller posts, with the caller's grade attached.
 - A Telegram bot that answers "what grade does this channel have?".
 - Mainnet anchoring of each snapshot.
+
+## License
+
+Shillboard is released under the [MIT License](LICENSE). The data it publishes comes from public Telegram posts and CoinGecko on-chain prices, and describes past calls only.
 
 ---
 
