@@ -13,6 +13,8 @@
     &nbsp;|&nbsp;
     <a href="https://sannydermawan.github.io/Shillboard/verify"><strong>Verify</strong></a>
     &nbsp;|&nbsp;
+    <a href="https://sannydermawan.github.io/Shillboard/faq"><strong>FAQ</strong></a>
+    &nbsp;|&nbsp;
     <a href="https://sannydermawan.github.io/Shillboard/api-docs"><strong>API</strong></a>
     &nbsp;|&nbsp;
     <a href="data/public/audit.json"><strong>Audit</strong></a>
@@ -21,27 +23,27 @@
   </p>
   <p>
     <a href="https://www.coingecko.com/en/api"><img alt="CoinGecko on-chain API" src="https://img.shields.io/badge/CoinGecko_On--chain_API-8DC63F?style=for-the-badge&logoColor=111111"></a>
-    <a href="https://explorer.solana.com/?cluster=devnet"><img alt="Solana devnet" src="https://img.shields.io/badge/Solana_Devnet-000000?style=for-the-badge&logo=solana&logoColor=14F195"></a>
+    <a href="https://solscan.io/tx/3wHKgBvMGvspAXee25hrEGFaBMS6W36uDd5Swa3naKEnpKutca1WUNnAHptcDgEpkmLJkeETHmQ6B9AffFU2S6Xn?cluster=devnet"><img alt="Solana devnet memo published" src="https://img.shields.io/badge/Solana_Devnet_memo-published-000000?style=for-the-badge&logo=solana&logoColor=white"></a>
     <a href="https://nextjs.org/"><img alt="Next.js 16" src="https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"></a>
     <a href="https://www.typescriptlang.org/"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"></a>
-    <a href="https://vitest.dev/"><img alt="Vitest, 32 tests" src="https://img.shields.io/badge/Vitest_32_tests-6E9F18?style=for-the-badge&logo=vitest&logoColor=white"></a>
+    <a href="https://vitest.dev/"><img alt="Vitest, 61 tests" src="https://img.shields.io/badge/Vitest_61_tests-6E9F18?style=for-the-badge&logo=vitest&logoColor=white"></a>
     <a href=".github/workflows/"><img alt="Refreshed twice a day" src="https://img.shields.io/badge/Refreshed_twice_a_day-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"></a>
     <a href="data/public/audit.json"><img alt="Audit 20 of 20 match" src="https://img.shields.io/badge/Audit-20%2F20_match-22C55E?style=for-the-badge"></a>
     <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/License-MIT-F2F2F2?style=for-the-badge"></a>
   </p>
 </div>
 
-<img src="docs/readme/landing.png" alt="Shillboard landing page: a wall of real calls, each stamped with its caller's grade, behind the headline Every caller gets a grade" width="100%">
+<img src="docs/readme/landing.png" alt="Shillboard landing page: a wall of real calls, each stamped with its caller's grade, behind the headline Every caller gets a grade. The navbar reads Leaderboard, Check a channel, Compare, How it works, Verify, FAQ" width="100%">
 
 <img src="docs/readme/hero.gif" alt="Animated hero: columns of real public calls scroll past, each stamped with the caller's A to F grade" width="100%">
 
 | Real data | Checked twice | Tamper-evident |
 |---|---|---|
-| **2,161 calls** from **37** public Solana call channels, **1,980** priced with CoinGecko on-chain minute candles, dead tokens included | An [independent audit](data/public/audit.json) re-fetches 20 random calls with no cache: **20 of 20 match**. Plus [32 tests](#tests) for the parser, the scoring and the Solana code | Every leaderboard is hashed into a Merkle root and written to a **Solana devnet memo**. The [Verify page](https://sannydermawan.github.io/Shillboard/verify) recomputes it in your browser |
+| **2,208 calls** from **38** public Solana call channels, **2,021** priced with CoinGecko on-chain minute candles, dead tokens included | An [independent audit](data/public/audit.json) re-fetches 20 random calls with no cache: **20 of 20 match**. Plus [61 tests](#tests) for the parser, the scoring and the Solana code | Every leaderboard is hashed into a Merkle root and written to a **Solana devnet memo** ([latest transaction](https://solscan.io/tx/3wHKgBvMGvspAXee25hrEGFaBMS6W36uDd5Swa3naKEnpKutca1WUNnAHptcDgEpkmLJkeETHmQ6B9AffFU2S6Xn?cluster=devnet)). The [Verify page](https://sannydermawan.github.io/Shillboard/verify) recomputes it in your browser and shows **✓ Match** |
 
 Public Telegram "call" channels post token addresses all day, and tens of thousands of people buy what they post. Nobody keeps score: the winners get screenshotted, the losers get deleted, and the tokens that died disappear. **Shillboard keeps the score.** It reads only public channels, prices every call at fixed checkpoints from the token's own pool, and turns each caller's last 30 days into one grade with the three numbers behind it.
 
-**Data status.** The pipeline runs in GitHub Actions at **01:17 and 13:17 UTC**, commits the new data and redeploys the site. The current dataset covers 45 days of history, 1,524 distinct tokens and **19 graded callers** (a grade needs at least 20 scored calls in 30 days). Across every scored call, the **median 24-hour return is −58.2%** and **74% of called tokens were dead by day 7**.
+**Data status.** The pipeline runs in GitHub Actions at **01:17 and 13:17 UTC**, commits the new data and redeploys the site. The current dataset covers 45 days of history, 1,565 distinct tokens and **20 graded callers** (a grade needs at least 20 scored calls in 30 days). Across every scored call, the **median 24-hour return is −60.0%** and **74% of called tokens were dead by day 7**.
 
 **Deployment record:**
 
@@ -51,10 +53,11 @@ Public Telegram "call" channels post token addresses all day, and tens of thousa
 | Data refresh | [`pipeline.yml`](.github/workflows/pipeline.yml) twice a day, then [`audit.yml`](.github/workflows/audit.yml) and [`pages.yml`](.github/workflows/pages.yml) |
 | Market data | CoinGecko on-chain API (server-side only, cached), with the keyless GeckoTerminal API as fallback |
 | Methodology version | `1.0.0`, see [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) |
-| Latest snapshot root | `b11716aa3819a1e0d65208cdd37e38aaabb2a62014a8a7eb8480baa9fad6ac5b` (19 leaves) |
+| Latest snapshot root | `c486ed74ac98cefdd90d9465fa0e5d69375945223c34b8a3b9599e9bbeaebe00` (20 leaves, 13 Dec 2026 07:35 UTC) |
+| Latest memo transaction | [`3wHKgBvM…U2S6Xn`](https://solscan.io/tx/3wHKgBvMGvspAXee25hrEGFaBMS6W36uDd5Swa3naKEnpKutca1WUNnAHptcDgEpkmLJkeETHmQ6B9AffFU2S6Xn?cluster=devnet), devnet slot 532,547,191, status finalized |
 | Snapshot network | Solana **devnet**, Memo program |
-| Snapshot signer | [`2MXCCjs7C9oRJz9cKZb9GsgM9ncUWaDW6HdJtjLtYzyx`](https://explorer.solana.com/address/2MXCCjs7C9oRJz9cKZb9GsgM9ncUWaDW6HdJtjLtYzyx?cluster=devnet), a throwaway devnet key that lives only in the Actions cache |
-| Audit | 20 random calls re-fetched from GeckoTerminal with no cache, tolerance 0.5% on entry price and 1 point on the 24h return: **20 / 20 match** |
+| Snapshot signer | [`2MXCCjs7C9oRJz9cKZb9GsgM9ncUWaDW6HdJtjLtYzyx`](https://solscan.io/account/2MXCCjs7C9oRJz9cKZb9GsgM9ncUWaDW6HdJtjLtYzyx?cluster=devnet), a throwaway devnet key that lives only in the Actions cache |
+| Audit | 20 random calls re-fetched from GeckoTerminal with no cache, tolerance 0.5% on entry price and 1 point on the 24h return: **20 / 20 match** (seed `20261213`) |
 | Public API | Static JSON with open CORS: `/api/v1/leaderboard`, `/callers/{channel}`, `/calls/{slug}`, `/snapshot`, `/meta` |
 | Hackathon | Long Tail (CoinGecko × Superteam), Analytics, Data & Media track |
 
@@ -98,41 +101,46 @@ Shillboard was built from scratch during the Long Tail hackathon (build window 1
 
 ## 60-second tour
 
-1. **Look up a caller.** Type a channel name on the landing page or press <kbd>/</kbd> anywhere. Trending callers show their median 24h return and grade.
-2. **Read the leaderboard.** Every tracked channel, ranked by score over 30 days, with grade filters, a 7D/30D switch and sortable columns.
-3. **Open a report card.** The grade and the metrics behind it, win rates, median 1h/24h/7d returns, calls per week, call activity by day and by hour, the most-called tokens (repeat shills), best and worst calls by 24h, 7d and peak, what happened on-chain after the calls, and every call in a sortable, filterable table.
-4. **Open a call.** The original public message, the price chart around the post with the 1h, 24h and 7d checkpoints, entry price, peak, liquidity, outcome, and the buying before vs. after the post from CoinGecko trades.
-5. **Compare.** Put up to four callers side by side at `/compare?c=a,b,c`; the best value in each row is marked and the link can be shared.
-6. **Check a channel.** Paste any public t.me link on `/check`. A bot reads the channel, scores it and replies on a GitHub issue with the grade, usually within an hour. Submitted channels are listed as community-submitted, apart from the curated ranking.
-7. **Verify.** Recompute the Merkle root in your browser and see the proof for any caller.
+The navbar follows the order a first-time visitor needs: **Leaderboard, Check a channel, Compare, How it works, Verify, FAQ**. The API reference sits in the footer.
+
+1. **Start on the landing page.** A wall of real calls, each stamped with its caller's grade. Right below it, a "New here? Get it in 30 seconds" strip lights up four steps that cover the whole product, one at a time, each a link. Press <kbd>/</kbd> anywhere to search a caller.
+2. **Read the leaderboard.** The top three stand on a podium with gold, silver and bronze crowns. Below it, one clean table: rank, grade seal, the day-after move, the share of calls up after 7 days, the share that died and the last 20 calls as a sparkline. Filter by grade, switch 7D/30D, sort any column. Channels without enough calls sit below a divider and show how far they are from a grade.
+3. **Read a grade at a glance.** Each grade is a ring seal: the letter in the grade's colour and a ring that fills with the score out of 100. A ring that is nearly full is a strong B; a thin ring is a weak one.
+4. **Open a report card.** The grade seal and the three numbers behind it, a plain-words summary, win rates, median 1h/24h/7d returns, calls per week, activity by day and hour, the most-called tokens, best and worst calls, what happened on-chain after the calls, and every call in a sortable table.
+5. **Open a call.** The original public message, the price chart around the post with the 1h, 24h and 7d checkpoints, entry price, peak, liquidity, outcome, and the market reaction around the post from CoinGecko's Analyst endpoints: USD bought before vs. after, buying wallets and the holder change.
+6. **Compare.** Put up to four callers side by side at `/compare?c=a,b,c`; the best value in each row is marked and the link can be shared.
+7. **Check a channel.** Paste any public t.me link on `/check`. A bot reads the channel, scores it and replies on a GitHub issue with the grade. Submitted channels are listed as community-submitted, apart from the curated ranking.
+8. **Verify.** Press Recompute: your browser rebuilds the Merkle root from the published grades and shows **✓ Match** against the root written to Solana devnet.
+9. **Still unsure? Read the FAQ.** Short answers in plain words for people who have never traded a memecoin, with a search box and a glossary.
 
 | Leaderboard | Caller report card |
 |---|---|
-| <img src="docs/readme/leaderboard.png" alt="Leaderboard of public Solana call channels ranked by 30-day score" width="100%"> | <img src="docs/readme/caller.png" alt="Caller report card with a B grade and the three metrics behind it" width="100%"> |
-| Ranked by score over 30 days. Callers with fewer than 20 scored calls are listed without a grade. | The grade, the three metrics behind it and how the caller compares with the median caller. |
+| <img src="docs/readme/leaderboard.png" alt="Leaderboard with the top three on a podium under gold, silver and bronze crowns, and a table of ring grade seals below" width="100%"> | <img src="docs/readme/caller.png" alt="Caller report card with a B grade seal and the three metrics behind it" width="100%"> |
+| The podium crowns the top three. Every row shows a ring seal whose fill is the score out of 100. | The grade, the three numbers behind it and how the caller compares with the median caller. |
 
 | Call detail | Verify on Solana |
 |---|---|
-| <img src="docs/readme/call.png" alt="Call detail page with the price chart and the 1h, 24h and 7d checkpoints" width="100%"> | <img src="docs/readme/verify.png" alt="Verify page that recomputes the Merkle root in the browser" width="100%"> |
-| Entry price from the first 1-minute candle after the post, exact prices at each checkpoint, and the buying before vs. after the post from CoinGecko trades. | The root is rebuilt from the published leaderboard and compared with the snapshot. |
+| <img src="docs/readme/call.png" alt="Call detail page with the price chart and the 1h, 24h and 7d checkpoints" width="100%"> | <img src="docs/readme/verify.png" alt="Verify page showing the published root, the root computed in the browser and a Match" width="100%"> |
+| Entry price from the first 1-minute candle after the post, exact prices at each checkpoint, and the market reaction around the post. | The root is rebuilt from the published grades in your browser and matches the one in the devnet memo. |
 
 | Compare callers | Check a channel |
 |---|---|
-| <img src="docs/readme/compare.png" alt="Compare page with three callers side by side and the best value in each row marked" width="100%"> | <img src="docs/readme/check.png" alt="Check a channel page with a Telegram link typed in" width="100%"> |
+| <img src="docs/readme/compare.png" alt="Compare page with three callers side by side and the best value in each row marked" width="100%"> | <img src="docs/readme/check.png" alt="Check a channel page with a Telegram link field and the four steps of a check" width="100%"> |
 | Grades, returns, survival and on-chain reaction side by side, with a shareable link. | Ask for any public channel to be graded; a bot replies on GitHub. |
 
-| Methodology |
-|---|
-| <img src="docs/readme/methodology.png" alt="Methodology page with a live grade calculator" width="100%"> |
-| Every rule in plain words, with a live grade calculator. |
+| How it works | FAQ |
+|---|---|
+| <img src="docs/readme/methodology.png" alt="How it works page with every rule in plain words" width="100%"> | <img src="docs/readme/faq.png" alt="FAQ page with topics, a search box and short answers" width="100%"> |
+| Every rule in plain words, with a live grade calculator. | Short answers for first-time visitors, grouped by topic and searchable. |
 
 ### Proof
 
 | Check | Result |
 |---|---|
-| Independent audit, 20 random calls, GeckoTerminal public API, no cache | [**20 / 20 match**](data/public/audit.json) (seed `20261212`) |
-| Merkle root of the current leaderboard | `b11716aa…6ac5b`, computed by [`src/lib/merkle.ts`](src/lib/merkle.ts) and again by `/verify` in the browser |
-| Solana devnet memo | Published automatically after each refresh once the signer holds devnet SOL. The transaction is then linked from `/verify` and [`data/public/snapshot.json`](data/public/snapshot.json) |
+| Independent audit, 20 random calls, GeckoTerminal public API, no cache | [**20 / 20 match**](data/public/audit.json) (seed `20261213`, run 13 Dec 2026 07:44 UTC) |
+| Merkle root of the current leaderboard | `c486ed74…eabe00`, computed by [`src/lib/merkle.ts`](src/lib/merkle.ts) and again by `/verify` in the browser |
+| Solana devnet memo | **Published.** [Transaction `3wHKgBvM…U2S6Xn`](https://solscan.io/tx/3wHKgBvMGvspAXee25hrEGFaBMS6W36uDd5Swa3naKEnpKutca1WUNnAHptcDgEpkmLJkeETHmQ6B9AffFU2S6Xn?cluster=devnet) at slot 532,547,191, finalized. A new memo is written after each refresh and linked from `/verify` and [`data/public/snapshot.json`](data/public/snapshot.json) |
+| Browser recompute on `/verify` | **✓ Match**: the root rebuilt from the published grades equals the root in the memo |
 
 All Solana activity uses devnet and a throwaway key. No mainnet transaction is ever sent.
 
@@ -209,7 +217,7 @@ Every call page lists the exact requests behind its numbers under "Data sources"
 
 1. **The calls are Solana tokens.** Addresses are validated as base58 32-byte public keys and resolved through Solana pools on CoinGecko on-chain.
 2. **Every leaderboard is anchored on Solana devnet.** After each refresh, each graded caller becomes one line (`shillboard/v1|channel|grade|score|calls|median24h|%up7d|%died`). The lines are hashed into a SHA-256 Merkle tree ([`src/lib/merkle.ts`](src/lib/merkle.ts)) and the root is written in a **Memo program** transaction ([`scripts/publish-snapshot.ts`](scripts/publish-snapshot.ts)). The transaction is built by hand and signed with Node's ed25519 ([`scripts/lib/solana.ts`](scripts/lib/solana.ts)), and the RPC client refuses any URL that is not devnet.
-3. **Anyone can check it.** `/verify` recomputes the root in the browser, shows a Merkle proof for any caller and links the transaction on Solana Explorer.
+3. **Anyone can check it.** `/verify` recomputes the root in the browser, shows a Merkle proof for any caller and links the transaction on Solana Explorer. The latest memo is [on Solscan](https://solscan.io/tx/3wHKgBvMGvspAXee25hrEGFaBMS6W36uDd5Swa3naKEnpKutca1WUNnAHptcDgEpkmLJkeETHmQ6B9AffFU2S6Xn?cluster=devnet).
 
 ---
 
@@ -255,9 +263,9 @@ Every call page lists the exact requests behind its numbers under "Data sources"
 ## Testing guide for judges
 
 1. Open the [live app](https://sannydermawan.github.io/Shillboard) and search for a channel, or open the [leaderboard](https://sannydermawan.github.io/Shillboard/leaderboard).
-2. Open any graded caller and check that the three numbers on the report card produce the grade, using the calculator on `/methodology`.
+2. Open any graded caller (the ring around the letter is the score out of 100) and check that the three numbers on the report card produce the grade, using the calculator on `/methodology`.
 3. Open any call and compare its entry price and 24h price with the pool on [GeckoTerminal](https://www.geckoterminal.com), using the pool link on the page.
-4. Open `/verify`: the page rebuilds the Merkle root from the published leaderboard in your browser and compares it with the snapshot.
+4. Open `/verify` and press Recompute: the page rebuilds the Merkle root from the published leaderboard in your browser and shows ✓ Match against the snapshot. Open the [memo transaction](https://solscan.io/tx/3wHKgBvMGvspAXee25hrEGFaBMS6W36uDd5Swa3naKEnpKutca1WUNnAHptcDgEpkmLJkeETHmQ6B9AffFU2S6Xn?cluster=devnet) to see the same root on Solana devnet.
 5. Read [`data/public/audit.json`](data/public/audit.json) for the 20-call outside check, or run it yourself with `npx tsx scripts/audit.ts`.
 
 ## Privacy, fairness and safety
@@ -308,7 +316,7 @@ npm run pipeline              # refresh the data (reads Telegram and CoinGecko; 
 ### Tests
 
 ```bash
-npm test                      # 32 tests: scoring, Telegram parser, pipeline end to end, Solana memo and Merkle
+npm test                      # 61 tests: scoring, Telegram parser, pipeline end to end, Solana memo and Merkle
 npx tsc --noEmit              # type check
 STATIC_EXPORT=1 npm run build # the same static build GitHub Pages serves
 ```
@@ -327,7 +335,7 @@ STATIC_EXPORT=1 npm run build # the same static build GitHub Pages serves
 ├── src/
 │   ├── lib/scoring/         detect.ts, returns.ts, grade.ts, constants.ts and their tests
 │   ├── lib/merkle.ts        SHA-256 Merkle tree shared by the pipeline and /verify
-│   ├── app/                 Pages: landing, leaderboard, caller, call, methodology, audit, verify, api-docs, api/v1
+│   ├── app/                 Pages: landing, leaderboard, caller, call, compare, check, methodology, faq, audit, verify, pro, api-docs, api/v1
 │   └── components/          UI components
 ├── data/
 │   ├── channels.json        Tracked public channels (see docs/CHANNELS.md)
@@ -367,13 +375,15 @@ Grades stay free for everyone. That is what makes them useful and what makes the
 
 Done during the hackathon:
 
-- Call detection from public channel pages, with deduplication and a curated list of 37 Solana call channels.
+- Call detection from public channel pages, with deduplication and a curated list of 38 Solana call channels, Indonesian ones included.
 - Pricing at fixed checkpoints from CoinGecko on-chain minute candles, the "died" test and the A to F grade.
 - Leaderboard, caller report cards, call pages, methodology with a live calculator, audit and verify pages.
 - Twice-daily refresh in GitHub Actions, the 20-call outside audit and the Merkle snapshot on Solana devnet.
 - A free static JSON API.
 - Richer report cards, the Compare page and Check a channel (community submissions answered by a bot on GitHub).
 - Trade flow around each call and holder change after it, from CoinGecko's Analyst endpoints.
+- The first snapshot memo published on Solana devnet, with a browser recompute that matches it.
+- A redesigned leaderboard (crowned podium, ring grade seals), the split-flap logo, a 30-second tour on the landing page and an FAQ in plain words.
 
 Next:
 
