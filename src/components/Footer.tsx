@@ -11,6 +11,7 @@ const COLUMNS: { title: string; links: [string, string][] }[] = [
     links: [
       ["Leaderboard", "/leaderboard"],
       ["Methodology", "/methodology"],
+      ["FAQ", "/faq"],
       ["Data audit", "/audit"],
       ["Verify on Solana", "/verify"],
     ],
