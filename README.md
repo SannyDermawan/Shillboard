@@ -372,10 +372,12 @@ Done during the hackathon:
 - Leaderboard, caller report cards, call pages, methodology with a live calculator, audit and verify pages.
 - Twice-daily refresh in GitHub Actions, the 20-call outside audit and the Merkle snapshot on Solana devnet.
 - A free static JSON API.
+- Richer report cards, the Compare page and Check a channel (community submissions answered by a bot on GitHub).
+- Trade flow around each call and holder change after it, from CoinGecko's Analyst endpoints.
 
 Next:
 
-- More channels, suggested by users and reviewed before they are added.
+- Review community-submitted channels and promote the good ones to the curated board.
 - Alerts when a followed caller posts, with the caller's grade attached.
 - A Telegram bot that answers "what grade does this channel have?".
 - Mainnet anchoring of each snapshot.
