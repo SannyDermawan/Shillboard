@@ -17,7 +17,7 @@ const NAV = [
 export function Logo() {
   return (
     <Link href="/" className="group inline-flex items-center gap-2" aria-label="Shillboard home">
-      <Mark size={24} className="text-fg transition-transform duration-300 ease-out group-hover:-rotate-6" />
+      <Mark size={28} />
       <span className="text-[17px] font-bold tracking-[-0.045em] text-fg">Shillboard</span>
     </Link>
   );
