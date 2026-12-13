@@ -114,7 +114,7 @@ Shillboard was built from scratch during the Long Tail hackathon (build window 1
 | Call detail | Verify on Solana |
 |---|---|
 | <img src="docs/readme/call.png" alt="Call detail page with the price chart and the 1h, 24h and 7d checkpoints" width="100%"> | <img src="docs/readme/verify.png" alt="Verify page that recomputes the Merkle root in the browser" width="100%"> |
-| Entry price from the first 1-minute candle after the post, and exact prices at each checkpoint. | The root is rebuilt from the published leaderboard and compared with the snapshot. |
+| Entry price from the first 1-minute candle after the post, exact prices at each checkpoint, and the buying before vs. after the post from CoinGecko trades. | The root is rebuilt from the published leaderboard and compared with the snapshot. |
 
 | Compare callers | Check a channel |
 |---|---|
