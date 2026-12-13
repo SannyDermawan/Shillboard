@@ -1,0 +1,30 @@
+{
+  "address": "8wUpXbthW6siLYFGSf9kcARMP2HokNJJepZb3tK5pump",
+  "kind": "token",
+  "mint": "8wUpXbthW6siLYFGSf9kcARMP2HokNJJepZb3tK5pump",
+  "meta": {
+    "address": "8wUpXbthW6siLYFGSf9kcARMP2HokNJJepZb3tK5pump",
+    "name": "Apocrycoin",
+    "symbol": "APCY",
+    "imageUrl": "https://assets.geckoterminal.com/ymbjm52ixhl0mn918aje5y1779xh"
+  },
+  "pools": [
+    {
+      "address": "3AsnFkM76ZFUta8QHdeTb5xcGMGtR7u7Awv5jUn2NsWv",
+      "dex": "pumpswap",
+      "name": "APCY / SOL",
+      "reserveUsd": 1781.7374,
+      "baseTokenAddress": "8wUpXbthW6siLYFGSf9kcARMP2HokNJJepZb3tK5pump",
+      "createdAt": "2026-12-12T19:30:21Z"
+    },
+    {
+      "address": "HL8eWgghKCeRTT66vtScDXnKcvx18YdbaFVoGX6pQeRC",
+      "dex": "pump-fun",
+      "name": "APCY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8wUpXbthW6siLYFGSf9kcARMP2HokNJJepZb3tK5pump",
+      "createdAt": "2026-12-12T19:29:34Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,30 @@
+{
+  "address": "K2G3dBx7yaYgTHsXVUrxN8zhF6mrnbpMiBna5m3pump",
+  "kind": "token",
+  "mint": "K2G3dBx7yaYgTHsXVUrxN8zhF6mrnbpMiBna5m3pump",
+  "meta": {
+    "address": "K2G3dBx7yaYgTHsXVUrxN8zhF6mrnbpMiBna5m3pump",
+    "name": "PROJECT VIDA",
+    "symbol": "VIDA",
+    "imageUrl": "https://assets.geckoterminal.com/n7gjrittypc2p23oxrs4w3inq3g3"
+  },
+  "pools": [
+    {
+      "address": "Ck2VjmcRWRJ3Gkz3xr4QZGkGCgWJ15TvLKt62QXPEEwY",
+      "dex": "pumpswap",
+      "name": "VIDA / SOL",
+      "reserveUsd": 1209.9595,
+      "baseTokenAddress": "K2G3dBx7yaYgTHsXVUrxN8zhF6mrnbpMiBna5m3pump",
+      "createdAt": "2026-12-02T06:38:52Z"
+    },
+    {
+      "address": "DwVFyKSQqGrq861AkQutExnd6Yep7a6dGCwfDEWUc45Q",
+      "dex": "pump-fun",
+      "name": "VIDA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "K2G3dBx7yaYgTHsXVUrxN8zhF6mrnbpMiBna5m3pump",
+      "createdAt": "2026-12-02T06:38:52Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

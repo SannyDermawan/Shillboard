@@ -1,0 +1,46 @@
+{
+  "address": "D5mRKnEnrp6uuC1rCZUfYWNfQsAJcXq5yzLMNDRPpump",
+  "kind": "token",
+  "mint": "D5mRKnEnrp6uuC1rCZUfYWNfQsAJcXq5yzLMNDRPpump",
+  "meta": {
+    "address": "D5mRKnEnrp6uuC1rCZUfYWNfQsAJcXq5yzLMNDRPpump",
+    "name": "Xiao Bai",
+    "symbol": "小白",
+    "imageUrl": "https://assets.geckoterminal.com/ny1iz2dy4thuaeolzwqrhc7s14ui"
+  },
+  "pools": [
+    {
+      "address": "AopQZquXzFD9P1xqeu7iDoyXNeNvuaQixnqwiQpwKCYt",
+      "dex": "pumpswap",
+      "name": "小白 / SOL",
+      "reserveUsd": 1574.9326,
+      "baseTokenAddress": "D5mRKnEnrp6uuC1rCZUfYWNfQsAJcXq5yzLMNDRPpump",
+      "createdAt": "2026-11-30T00:09:21Z"
+    },
+    {
+      "address": "7wMukuqJL8gFGxZGa4EwJ8EpjDt6GGaKPCkvfwFnh9dY",
+      "dex": "pump-fun",
+      "name": "ALB / 小白",
+      "reserveUsd": 885.5206,
+      "baseTokenAddress": "UsgXxXosj7RnQkoLB8RyXZsP6yKtwPwQYcKJMuPpump",
+      "createdAt": "2026-11-30T00:11:11Z"
+    },
+    {
+      "address": "A6NrNZ5ou65gWbiCUnekr2tgtBnaeexfVwBFhvehwkfB",
+      "dex": "meteora-damm-v2",
+      "name": "小白 / SOL",
+      "reserveUsd": 0.00000389180373068438,
+      "baseTokenAddress": "D5mRKnEnrp6uuC1rCZUfYWNfQsAJcXq5yzLMNDRPpump",
+      "createdAt": "2026-11-30T00:16:54Z"
+    },
+    {
+      "address": "61rtK38UFb7bV9r3X1aXvdJBvrxKKLNKhZGM4aEikmZU",
+      "dex": "pump-fun",
+      "name": "小白 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "D5mRKnEnrp6uuC1rCZUfYWNfQsAJcXq5yzLMNDRPpump",
+      "createdAt": "2026-11-30T00:04:34Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

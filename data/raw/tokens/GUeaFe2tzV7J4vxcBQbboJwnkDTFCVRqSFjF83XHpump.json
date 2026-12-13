@@ -1,0 +1,30 @@
+{
+  "address": "GUeaFe2tzV7J4vxcBQbboJwnkDTFCVRqSFjF83XHpump",
+  "kind": "token",
+  "mint": "GUeaFe2tzV7J4vxcBQbboJwnkDTFCVRqSFjF83XHpump",
+  "meta": {
+    "address": "GUeaFe2tzV7J4vxcBQbboJwnkDTFCVRqSFjF83XHpump",
+    "name": "Hope",
+    "symbol": "Hope",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "5CxatjXWN7bArF2kWcspbph9mpfr1CtfNqkfQC7XZ8MY",
+      "dex": "pumpswap",
+      "name": "Hope / SOL",
+      "reserveUsd": 1441.483,
+      "baseTokenAddress": "GUeaFe2tzV7J4vxcBQbboJwnkDTFCVRqSFjF83XHpump",
+      "createdAt": "2026-11-24T23:12:30Z"
+    },
+    {
+      "address": "A9iEtu15gXXojsKAghdmFxMUKDa4119kXtrB1LdYbbVn",
+      "dex": "pump-fun",
+      "name": "Hope / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GUeaFe2tzV7J4vxcBQbboJwnkDTFCVRqSFjF83XHpump",
+      "createdAt": "2026-11-24T23:11:11Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

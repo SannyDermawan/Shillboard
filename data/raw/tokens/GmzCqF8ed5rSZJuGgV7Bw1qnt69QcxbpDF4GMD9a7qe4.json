@@ -1,0 +1,38 @@
+{
+  "address": "GmzCqF8ed5rSZJuGgV7Bw1qnt69QcxbpDF4GMD9a7qe4",
+  "kind": "token",
+  "mint": "GmzCqF8ed5rSZJuGgV7Bw1qnt69QcxbpDF4GMD9a7qe4",
+  "meta": {
+    "address": "GmzCqF8ed5rSZJuGgV7Bw1qnt69QcxbpDF4GMD9a7qe4",
+    "name": "Ulua",
+    "symbol": "ULUA",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "Cng5bYB4fCb8PamBSQkDqVidwe32YnMaMZhZ6ctSiR21",
+      "dex": "pumpswap",
+      "name": "ULUA / SOL",
+      "reserveUsd": 0.0463402091713561,
+      "baseTokenAddress": "GmzCqF8ed5rSZJuGgV7Bw1qnt69QcxbpDF4GMD9a7qe4",
+      "createdAt": "2026-11-29T20:11:32Z"
+    },
+    {
+      "address": "GPkMUvpiDsDRXi7N4bgWdMmibzYAH2BFtu7ooWRUG9L6",
+      "dex": "meteora-damm-v2",
+      "name": "ULUA / SOL",
+      "reserveUsd": 0.0368,
+      "baseTokenAddress": "GmzCqF8ed5rSZJuGgV7Bw1qnt69QcxbpDF4GMD9a7qe4",
+      "createdAt": "2026-11-29T20:11:32Z"
+    },
+    {
+      "address": "8sMnuXW1rsgGVrFYToaRPX1nS3uSmt4FGaARd81JB73N",
+      "dex": "meteora-dbc",
+      "name": "ULUA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GmzCqF8ed5rSZJuGgV7Bw1qnt69QcxbpDF4GMD9a7qe4",
+      "createdAt": "2026-11-29T20:11:32Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

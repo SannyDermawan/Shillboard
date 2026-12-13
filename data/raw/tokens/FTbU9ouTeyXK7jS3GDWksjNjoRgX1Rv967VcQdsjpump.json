@@ -1,0 +1,38 @@
+{
+  "address": "FTbU9ouTeyXK7jS3GDWksjNjoRgX1Rv967VcQdsjpump",
+  "kind": "token",
+  "mint": "FTbU9ouTeyXK7jS3GDWksjNjoRgX1Rv967VcQdsjpump",
+  "meta": {
+    "address": "FTbU9ouTeyXK7jS3GDWksjNjoRgX1Rv967VcQdsjpump",
+    "name": "Derp Cat",
+    "symbol": "DERP",
+    "imageUrl": "https://assets.geckoterminal.com/r9o97imxj4dscexrx9q3h0brv74l"
+  },
+  "pools": [
+    {
+      "address": "EKYkiMT9h1NU4NyYRxoTy5NbT4frVaR6hAyZ588zGiLS",
+      "dex": "pumpswap",
+      "name": "DERP / SOL",
+      "reserveUsd": 1437.1622,
+      "baseTokenAddress": "FTbU9ouTeyXK7jS3GDWksjNjoRgX1Rv967VcQdsjpump",
+      "createdAt": "2026-11-30T20:14:54Z"
+    },
+    {
+      "address": "J923xnjePKjo6TigM3geqNbAJjoY5xEuye29P1MRoMNE",
+      "dex": "hadron",
+      "name": "DERP / USDC",
+      "reserveUsd": 37.584,
+      "baseTokenAddress": "FTbU9ouTeyXK7jS3GDWksjNjoRgX1Rv967VcQdsjpump",
+      "createdAt": "2026-11-30T20:55:43Z"
+    },
+    {
+      "address": "6J8aKUF4fgbJMP3KTfnCNLr3sSndGTJ1cuQydbwDTWgi",
+      "dex": "pump-fun",
+      "name": "DERP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FTbU9ouTeyXK7jS3GDWksjNjoRgX1Rv967VcQdsjpump",
+      "createdAt": "2026-11-30T20:14:54Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

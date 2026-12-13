@@ -1,0 +1,30 @@
+{
+  "address": "B9msBh7ASEf1U6b4kyGtoDP7cEQPs1b8snq3fg7spump",
+  "kind": "token",
+  "mint": "B9msBh7ASEf1U6b4kyGtoDP7cEQPs1b8snq3fg7spump",
+  "meta": {
+    "address": "B9msBh7ASEf1U6b4kyGtoDP7cEQPs1b8snq3fg7spump",
+    "name": "Cloudflare Down",
+    "symbol": "CLOUDFLARE",
+    "imageUrl": "https://assets.geckoterminal.com/1plmz5bip9tp6s1mwj40jbte7vzl"
+  },
+  "pools": [
+    {
+      "address": "9qkMMYg1ALyLwhgVc6Yx7AzXaZu53WY1i9rtM7egeLgL",
+      "dex": "pumpswap",
+      "name": "CLOUDFLARE / SOL",
+      "reserveUsd": 1203.7327,
+      "baseTokenAddress": "B9msBh7ASEf1U6b4kyGtoDP7cEQPs1b8snq3fg7spump",
+      "createdAt": "2026-12-12T19:05:52Z"
+    },
+    {
+      "address": "7PSdv1GkaSYuYMmvFhUhNfzQUxWfEBFMEepgobQVtQzt",
+      "dex": "pump-fun",
+      "name": "CLOUDFLARE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B9msBh7ASEf1U6b4kyGtoDP7cEQPs1b8snq3fg7spump",
+      "createdAt": "2026-12-12T19:03:45Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

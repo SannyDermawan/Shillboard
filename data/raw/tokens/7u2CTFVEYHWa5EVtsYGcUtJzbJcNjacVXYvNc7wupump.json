@@ -1,0 +1,54 @@
+{
+  "address": "7u2CTFVEYHWa5EVtsYGcUtJzbJcNjacVXYvNc7wupump",
+  "kind": "token",
+  "mint": "7u2CTFVEYHWa5EVtsYGcUtJzbJcNjacVXYvNc7wupump",
+  "meta": {
+    "address": "7u2CTFVEYHWa5EVtsYGcUtJzbJcNjacVXYvNc7wupump",
+    "name": "Beni",
+    "symbol": "BENI",
+    "imageUrl": "https://assets.geckoterminal.com/3a3e5qea2263oe9e142mazrjdmwa"
+  },
+  "pools": [
+    {
+      "address": "6EqA9RUoeWXvZcYaNBdkqTLMUZdGZMYFJsFBtyeT6Lvt",
+      "dex": "pumpswap",
+      "name": "BENI / SOL",
+      "reserveUsd": 1254.5992,
+      "baseTokenAddress": "7u2CTFVEYHWa5EVtsYGcUtJzbJcNjacVXYvNc7wupump",
+      "createdAt": "2026-11-30T17:51:33Z"
+    },
+    {
+      "address": "Hq4WcP5v2t5ZPzGmGnBpBr5efP5zVEh5NAsQoVYwdtqC",
+      "dex": "pump-fun",
+      "name": "BENIHUANG / BENI",
+      "reserveUsd": 1087.1873,
+      "baseTokenAddress": "6HJya4NuU4PFjmhTHRA7XLjpywdWAmo18HoPAqj6pump",
+      "createdAt": "2026-11-30T17:57:42Z"
+    },
+    {
+      "address": "8iHkgRG41PBKpgijnHmzqZkmpwHahnahCLSVt4DctYmo",
+      "dex": "pump-fun",
+      "name": "JENSEN / BENI",
+      "reserveUsd": 1077.8843,
+      "baseTokenAddress": "2nwejH7dMScnJPqDQCF29xu9sSmQpFCozLYYBdEGpump",
+      "createdAt": "2026-11-30T18:00:26Z"
+    },
+    {
+      "address": "Foeo3WNFbtP8jUnyh5LEZMuSjZGeg2zrvnqwKgei5usv",
+      "dex": "pump-fun",
+      "name": "BI / BENI",
+      "reserveUsd": 303.0467,
+      "baseTokenAddress": "ABPHetuhgQLdJKJkYbMDpM4Zn67rHExMNPAR3ecipump",
+      "createdAt": "2026-11-30T18:03:12Z"
+    },
+    {
+      "address": "7VMnamaihw6iRJUgNK4vmPE6Ln9nQnhbRBjeJKD7baxQ",
+      "dex": "pump-fun",
+      "name": "BENI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7u2CTFVEYHWa5EVtsYGcUtJzbJcNjacVXYvNc7wupump",
+      "createdAt": "2026-11-30T17:51:01Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,30 @@
+{
+  "address": "FofZKxGv2bhNkzsaP6BWz4tv9FztPCcWaspZdSWBpump",
+  "kind": "token",
+  "mint": "FofZKxGv2bhNkzsaP6BWz4tv9FztPCcWaspZdSWBpump",
+  "meta": {
+    "address": "FofZKxGv2bhNkzsaP6BWz4tv9FztPCcWaspZdSWBpump",
+    "name": "RIP Warren Buffett",
+    "symbol": "BUFFETT",
+    "imageUrl": "https://assets.geckoterminal.com/9n492harvgii8i8jj6mmbmmnuw4v"
+  },
+  "pools": [
+    {
+      "address": "5YTBAvZm1y6LEnnMZLazGRivvWPgs2R1Mo6ipjAaTftq",
+      "dex": "pumpswap",
+      "name": "BUFFETT / SOL",
+      "reserveUsd": 1274.8408,
+      "baseTokenAddress": "FofZKxGv2bhNkzsaP6BWz4tv9FztPCcWaspZdSWBpump",
+      "createdAt": "2026-12-02T00:03:46Z"
+    },
+    {
+      "address": "CeCQLF7fSvkCSd8SkFJPQGLSsjomagw13FD3p4weoCCP",
+      "dex": "pump-fun",
+      "name": "BUFFETT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FofZKxGv2bhNkzsaP6BWz4tv9FztPCcWaspZdSWBpump",
+      "createdAt": "2026-12-02T00:03:46Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,30 @@
+{
+  "address": "4XQBx2V5SQK5LPhYGwDEgM5LCFBiGgA1H1aU68eRpump",
+  "kind": "token",
+  "mint": "4XQBx2V5SQK5LPhYGwDEgM5LCFBiGgA1H1aU68eRpump",
+  "meta": {
+    "address": "4XQBx2V5SQK5LPhYGwDEgM5LCFBiGgA1H1aU68eRpump",
+    "name": "peanooh",
+    "symbol": "peanooh",
+    "imageUrl": "https://assets.geckoterminal.com/rw7nb3n6pn7k3uo1s3wi5lnpy7us"
+  },
+  "pools": [
+    {
+      "address": "6Feoar95je52JFbVdpLNqqXbqAb87GBPX4WAMWAg3QEQ",
+      "dex": "pumpswap",
+      "name": "peanooh / SOL",
+      "reserveUsd": 1685.4936,
+      "baseTokenAddress": "4XQBx2V5SQK5LPhYGwDEgM5LCFBiGgA1H1aU68eRpump",
+      "createdAt": "2026-11-29T03:23:32Z"
+    },
+    {
+      "address": "6qUmHRFu8cHPi8PWMQCCEft97EBALee5YC1ff2DFEN2L",
+      "dex": "pump-fun",
+      "name": "peanooh / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4XQBx2V5SQK5LPhYGwDEgM5LCFBiGgA1H1aU68eRpump",
+      "createdAt": "2026-11-29T03:06:38Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

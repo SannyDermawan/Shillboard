@@ -1,0 +1,38 @@
+{
+  "address": "GhQEF5Mnp6gzCMUwRKUdur2NHTybKseBU5faq38LA7wE",
+  "kind": "token",
+  "mint": "GhQEF5Mnp6gzCMUwRKUdur2NHTybKseBU5faq38LA7wE",
+  "meta": {
+    "address": "GhQEF5Mnp6gzCMUwRKUdur2NHTybKseBU5faq38LA7wE",
+    "name": "Broccoli",
+    "symbol": "BROCCOLI",
+    "imageUrl": "https://assets.geckoterminal.com/53wb90n1mba3u2fytpluc6d5je79"
+  },
+  "pools": [
+    {
+      "address": "BDb38sq3u9qvbqXCVc4mwtNCvnkFgbtjaWCb6fM8maoW",
+      "dex": "meteora-damm-v2",
+      "name": "BROCCOLI / SOL",
+      "reserveUsd": 0.0145,
+      "baseTokenAddress": "GhQEF5Mnp6gzCMUwRKUdur2NHTybKseBU5faq38LA7wE",
+      "createdAt": "2026-11-27T19:01:11Z"
+    },
+    {
+      "address": "CkqN74uJhJuf7eQPJWFii1zR7UBY9MxNuyk4rPj6tDvJ",
+      "dex": "pumpswap",
+      "name": "BROCCOLI / SOL",
+      "reserveUsd": 0.0000111610770442532,
+      "baseTokenAddress": "GhQEF5Mnp6gzCMUwRKUdur2NHTybKseBU5faq38LA7wE",
+      "createdAt": "2026-11-27T19:01:22Z"
+    },
+    {
+      "address": "F5W7PV4auJeU4FiUVcun2iogF3bFTZCtBcPMY6FTnfpm",
+      "dex": "meteora-dbc",
+      "name": "BROCCOLI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GhQEF5Mnp6gzCMUwRKUdur2NHTybKseBU5faq38LA7wE",
+      "createdAt": "2026-11-27T19:01:11Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

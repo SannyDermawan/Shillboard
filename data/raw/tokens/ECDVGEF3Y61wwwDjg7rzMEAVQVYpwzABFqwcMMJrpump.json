@@ -1,0 +1,30 @@
+{
+  "address": "ECDVGEF3Y61wwwDjg7rzMEAVQVYpwzABFqwcMMJrpump",
+  "kind": "token",
+  "mint": "ECDVGEF3Y61wwwDjg7rzMEAVQVYpwzABFqwcMMJrpump",
+  "meta": {
+    "address": "ECDVGEF3Y61wwwDjg7rzMEAVQVYpwzABFqwcMMJrpump",
+    "name": "Planimal",
+    "symbol": "PLANIMAL",
+    "imageUrl": "https://assets.geckoterminal.com/tp624piw6r6l1tlbyf48vrm2cmj7"
+  },
+  "pools": [
+    {
+      "address": "CjaGT7FDvrCPJvEEdhcmMEMDGQMnA7GUecZzLW37A3pd",
+      "dex": "pumpswap",
+      "name": "PLANIMAL / SOL",
+      "reserveUsd": 1200.3633,
+      "baseTokenAddress": "ECDVGEF3Y61wwwDjg7rzMEAVQVYpwzABFqwcMMJrpump",
+      "createdAt": "2026-11-28T14:20:50Z"
+    },
+    {
+      "address": "9rdgNPknr2tRJQAn3rTi94obweMbBE4hGzuxEPuQq5XN",
+      "dex": "pump-fun",
+      "name": "PLANIMAL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ECDVGEF3Y61wwwDjg7rzMEAVQVYpwzABFqwcMMJrpump",
+      "createdAt": "2026-11-28T14:12:15Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,30 @@
+{
+  "address": "6F2FyeyphDn62TFkXXpisUCohotPArgiM1kVXsPNpump",
+  "kind": "token",
+  "mint": "6F2FyeyphDn62TFkXXpisUCohotPArgiM1kVXsPNpump",
+  "meta": {
+    "address": "6F2FyeyphDn62TFkXXpisUCohotPArgiM1kVXsPNpump",
+    "name": "Grok Claudia",
+    "symbol": "GRAUDIA",
+    "imageUrl": "https://assets.geckoterminal.com/j3r50lolbavy06qutaopmvntcpct"
+  },
+  "pools": [
+    {
+      "address": "67bjjwXcDx5qDe9EG7hXCjLb8L58QNYxeVxJ4qfDqdgm",
+      "dex": "pumpswap",
+      "name": "GRAUDIA / SOL",
+      "reserveUsd": 1425.0057,
+      "baseTokenAddress": "6F2FyeyphDn62TFkXXpisUCohotPArgiM1kVXsPNpump",
+      "createdAt": "2026-11-25T17:38:21Z"
+    },
+    {
+      "address": "AZ1L1taJmSevUBwkHikW9EyxzjN5xJnwX74XxxNME4Y9",
+      "dex": "pump-fun",
+      "name": "GRAUDIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6F2FyeyphDn62TFkXXpisUCohotPArgiM1kVXsPNpump",
+      "createdAt": "2026-11-25T17:38:21Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

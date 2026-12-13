@@ -1,0 +1,30 @@
+{
+  "address": "F2h2yaWQzb9eFP4RAzrDmsQVNL9eDSLgfDSiLfuupump",
+  "kind": "token",
+  "mint": "F2h2yaWQzb9eFP4RAzrDmsQVNL9eDSLgfDSiLfuupump",
+  "meta": {
+    "address": "F2h2yaWQzb9eFP4RAzrDmsQVNL9eDSLgfDSiLfuupump",
+    "name": "Bitcoin Penguin",
+    "symbol": "BITPENGU",
+    "imageUrl": "https://assets.geckoterminal.com/l80jk48hz80nomvp6dyhrclk1vcc"
+  },
+  "pools": [
+    {
+      "address": "2j5aM4uQovrh8aoVgE7G5bZXvDFj5LoXFs1DNz8eMDXk",
+      "dex": "pumpswap",
+      "name": "BITPENGU / SOL",
+      "reserveUsd": 41696.0156,
+      "baseTokenAddress": "F2h2yaWQzb9eFP4RAzrDmsQVNL9eDSLgfDSiLfuupump",
+      "createdAt": "2026-12-13T02:51:12Z"
+    },
+    {
+      "address": "Cq5dUUqs8HPben3haspNiQXiRyKRPcHJrZhPfeaWj1kE",
+      "dex": "pump-fun",
+      "name": "BITPENGU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F2h2yaWQzb9eFP4RAzrDmsQVNL9eDSLgfDSiLfuupump",
+      "createdAt": "2026-12-13T02:51:12Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

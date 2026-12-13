@@ -1,0 +1,38 @@
+{
+  "address": "8sAxwsNzhRj6LF5npy1HtPir94TzSgP1QaczUmGcpump",
+  "kind": "token",
+  "mint": "8sAxwsNzhRj6LF5npy1HtPir94TzSgP1QaczUmGcpump",
+  "meta": {
+    "address": "8sAxwsNzhRj6LF5npy1HtPir94TzSgP1QaczUmGcpump",
+    "name": "Meme Card",
+    "symbol": "MEMECARD",
+    "imageUrl": "https://assets.geckoterminal.com/m3ps4u5hoi5vs6aepeuzqeevvj8g"
+  },
+  "pools": [
+    {
+      "address": "D4jQFsqhW5a1D8HmtSG1Q6giaAYpwthnqroigoQZyQbW",
+      "dex": "pumpswap",
+      "name": "MEMECARD / SOL",
+      "reserveUsd": 1566.3288,
+      "baseTokenAddress": "8sAxwsNzhRj6LF5npy1HtPir94TzSgP1QaczUmGcpump",
+      "createdAt": "2026-11-27T17:21:28Z"
+    },
+    {
+      "address": "2hzJXcNEqVBaYeXbCEL3KaGQxsMpG7D21HBHqzbkHjV8",
+      "dex": "meteora",
+      "name": "MEMECARD / SOL",
+      "reserveUsd": 354.6544,
+      "baseTokenAddress": "8sAxwsNzhRj6LF5npy1HtPir94TzSgP1QaczUmGcpump",
+      "createdAt": "2026-11-27T20:17:32Z"
+    },
+    {
+      "address": "BFh1NgE4mhJZbzhBWXB24SDe8A8NKR4Cin4B82rrTBev",
+      "dex": "pump-fun",
+      "name": "MEMECARD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8sAxwsNzhRj6LF5npy1HtPir94TzSgP1QaczUmGcpump",
+      "createdAt": "2026-11-27T17:21:28Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

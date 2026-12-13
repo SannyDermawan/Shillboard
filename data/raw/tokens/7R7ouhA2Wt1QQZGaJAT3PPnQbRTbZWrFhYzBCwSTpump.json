@@ -1,0 +1,30 @@
+{
+  "address": "7R7ouhA2Wt1QQZGaJAT3PPnQbRTbZWrFhYzBCwSTpump",
+  "kind": "token",
+  "mint": "7R7ouhA2Wt1QQZGaJAT3PPnQbRTbZWrFhYzBCwSTpump",
+  "meta": {
+    "address": "7R7ouhA2Wt1QQZGaJAT3PPnQbRTbZWrFhYzBCwSTpump",
+    "name": "A Nigga Stealing Everyones Money",
+    "symbol": "ANSEM",
+    "imageUrl": "https://assets.geckoterminal.com/oyqnghtiklgvb20qiafo02yr9j1d"
+  },
+  "pools": [
+    {
+      "address": "8meVmYjzV9UrckWKAnAwTVbgt4yF96G3sRuniza4V2v3",
+      "dex": "pumpswap",
+      "name": "ANSEM / SOL",
+      "reserveUsd": 1260.7285,
+      "baseTokenAddress": "7R7ouhA2Wt1QQZGaJAT3PPnQbRTbZWrFhYzBCwSTpump",
+      "createdAt": "2026-11-24T19:18:39Z"
+    },
+    {
+      "address": "CuRxQwjZpPFy7B2QczndoTMKP3qycY1iZuDuSRa3BSt",
+      "dex": "pump-fun",
+      "name": "ANSEM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7R7ouhA2Wt1QQZGaJAT3PPnQbRTbZWrFhYzBCwSTpump",
+      "createdAt": "2026-11-24T19:06:21Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

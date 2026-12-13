@@ -1,0 +1,30 @@
+{
+  "address": "9x9znBPtVx1PTNXo1vcFCNqhPu1dYxi2R76ezd27pump",
+  "kind": "token",
+  "mint": "9x9znBPtVx1PTNXo1vcFCNqhPu1dYxi2R76ezd27pump",
+  "meta": {
+    "address": "9x9znBPtVx1PTNXo1vcFCNqhPu1dYxi2R76ezd27pump",
+    "name": "meemcoin",
+    "symbol": "م",
+    "imageUrl": "https://assets.geckoterminal.com/eymlvirxa08isqxezgyw9ejisfei"
+  },
+  "pools": [
+    {
+      "address": "BvZBqD3AND6q4CTD3fMsamraeL7Hai2w6S2iUv8KTroT",
+      "dex": "pumpswap",
+      "name": "م / SOL",
+      "reserveUsd": 1489.6699,
+      "baseTokenAddress": "9x9znBPtVx1PTNXo1vcFCNqhPu1dYxi2R76ezd27pump",
+      "createdAt": "2026-12-01T00:18:19Z"
+    },
+    {
+      "address": "GQYaHHVxbiLzxD9h8RpQ8rpxX36jDpdWbQiid8x8Nv9o",
+      "dex": "pump-fun",
+      "name": "م / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9x9znBPtVx1PTNXo1vcFCNqhPu1dYxi2R76ezd27pump",
+      "createdAt": "2026-12-01T00:15:14Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

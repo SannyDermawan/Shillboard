@@ -1,0 +1,46 @@
+{
+  "address": "9JeNYUpKjJ5cGWq6RySLyTFAQB21HqiecpXrDoXEpump",
+  "kind": "token",
+  "mint": "9JeNYUpKjJ5cGWq6RySLyTFAQB21HqiecpXrDoXEpump",
+  "meta": {
+    "address": "9JeNYUpKjJ5cGWq6RySLyTFAQB21HqiecpXrDoXEpump",
+    "name": "The Alpha",
+    "symbol": "WOLF21",
+    "imageUrl": "https://assets.geckoterminal.com/tp81miugtx7ixrgyu2msz0oa1fx1"
+  },
+  "pools": [
+    {
+      "address": "6oEGBXSU1eXGdQBi9o6impdXYSdNtwK5gj6dh3tGejTe",
+      "dex": "pumpswap",
+      "name": "WOLF21 / SOL",
+      "reserveUsd": 1907.4554,
+      "baseTokenAddress": "9JeNYUpKjJ5cGWq6RySLyTFAQB21HqiecpXrDoXEpump",
+      "createdAt": "2026-11-29T10:51:22Z"
+    },
+    {
+      "address": "Cgeb572wtfoWCSgFmfFfN6ZJZUWeUf4jWssedKy8oaEv",
+      "dex": "pump-fun",
+      "name": "WOLF12 / WOLF21",
+      "reserveUsd": 1020.3392,
+      "baseTokenAddress": "ARznxeVZENCV7e4wjUhRdQXy1eiWU3nEURkiRtBwpump",
+      "createdAt": "2026-11-29T14:08:38Z"
+    },
+    {
+      "address": "G1pbkk3VR9ee2u5gE5nCdZo3uqAGvCjWwtaWaFEH6Ma4",
+      "dex": "pump-fun",
+      "name": "SI / WOLF21",
+      "reserveUsd": 620.9142,
+      "baseTokenAddress": "3JK6dn44ZjHWME3MrFWja3MWTCKohj5KMGQgeKvnpump",
+      "createdAt": "2026-11-29T14:36:06Z"
+    },
+    {
+      "address": "CKYByN23hvZB7jNeLqEM4EJkoMQ44pG72zmnGDg8RB9a",
+      "dex": "pump-fun",
+      "name": "WOLF21 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9JeNYUpKjJ5cGWq6RySLyTFAQB21HqiecpXrDoXEpump",
+      "createdAt": "2026-11-28T15:19:20Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

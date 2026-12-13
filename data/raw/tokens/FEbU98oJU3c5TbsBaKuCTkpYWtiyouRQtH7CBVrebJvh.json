@@ -1,0 +1,38 @@
+{
+  "address": "FEbU98oJU3c5TbsBaKuCTkpYWtiyouRQtH7CBVrebJvh",
+  "kind": "token",
+  "mint": "FEbU98oJU3c5TbsBaKuCTkpYWtiyouRQtH7CBVrebJvh",
+  "meta": {
+    "address": "FEbU98oJU3c5TbsBaKuCTkpYWtiyouRQtH7CBVrebJvh",
+    "name": "神经蛙",
+    "symbol": "Froggie",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "9AMCqMGnrjTjjgLHAbRek8rH17gYMJMofEs4UxWQ3M9Q",
+      "dex": "meteora-damm-v2",
+      "name": "Froggie / SOL",
+      "reserveUsd": 0.0258,
+      "baseTokenAddress": "FEbU98oJU3c5TbsBaKuCTkpYWtiyouRQtH7CBVrebJvh",
+      "createdAt": "2026-12-01T07:01:41Z"
+    },
+    {
+      "address": "HziRKwAkuvnycL3zwxuK1jHvFcgATBEzwtt4M63d1esU",
+      "dex": "pumpswap",
+      "name": "Froggie / SOL",
+      "reserveUsd": 5.74799485846075e-7,
+      "baseTokenAddress": "FEbU98oJU3c5TbsBaKuCTkpYWtiyouRQtH7CBVrebJvh",
+      "createdAt": "2026-12-01T07:01:48Z"
+    },
+    {
+      "address": "6sXFakcgmFNy6KJMHGbWMbstPZ5aDr4UaG12DTJj4TfM",
+      "dex": "meteora-dbc",
+      "name": "Froggie / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FEbU98oJU3c5TbsBaKuCTkpYWtiyouRQtH7CBVrebJvh",
+      "createdAt": "2026-12-01T07:01:41Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

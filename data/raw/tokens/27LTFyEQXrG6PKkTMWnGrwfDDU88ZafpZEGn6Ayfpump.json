@@ -1,0 +1,38 @@
+{
+  "address": "27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump",
+  "kind": "token",
+  "mint": "27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump",
+  "meta": {
+    "address": "27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump",
+    "name": "Larpinu",
+    "symbol": "Larpinu",
+    "imageUrl": "https://assets.geckoterminal.com/q3wymrc3dt65mu2as7201ghkefe3"
+  },
+  "pools": [
+    {
+      "address": "ARourvhapcBVPBwkjexSNGUGBVrf2wETfqbinEUd3b6K",
+      "dex": "pumpswap",
+      "name": "Larpinu / SOL",
+      "reserveUsd": 1456.5773,
+      "baseTokenAddress": "27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump",
+      "createdAt": "2026-11-30T23:03:28Z"
+    },
+    {
+      "address": "9ZPxCCjQ2FJpMvTntt3SJ37hPQm9BTDeeVbvKGfAQNFU",
+      "dex": "meteora-damm-v2",
+      "name": "Larpinu / SOL",
+      "reserveUsd": 5.89668394824638e-7,
+      "baseTokenAddress": "27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump",
+      "createdAt": "2026-12-01T02:29:20Z"
+    },
+    {
+      "address": "F9ivYt6SteaRMBqUjYqJZ1DeXScyMffrT95TpeY1XpuW",
+      "dex": "pump-fun",
+      "name": "Larpinu / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump",
+      "createdAt": "2026-11-30T23:02:47Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

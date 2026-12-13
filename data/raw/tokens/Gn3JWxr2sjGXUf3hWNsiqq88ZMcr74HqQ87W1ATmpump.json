@@ -1,0 +1,30 @@
+{
+  "address": "Gn3JWxr2sjGXUf3hWNsiqq88ZMcr74HqQ87W1ATmpump",
+  "kind": "token",
+  "mint": "Gn3JWxr2sjGXUf3hWNsiqq88ZMcr74HqQ87W1ATmpump",
+  "meta": {
+    "address": "Gn3JWxr2sjGXUf3hWNsiqq88ZMcr74HqQ87W1ATmpump",
+    "name": "We Are So Back",
+    "symbol": "Jensen",
+    "imageUrl": "https://assets.geckoterminal.com/kaavw46arg1r1s7mrxtsroayut4q"
+  },
+  "pools": [
+    {
+      "address": "E539Z8KeSGc4w6X8B5yjJ69zUdo6mpPDk5p1gJdA6ZT5",
+      "dex": "pumpswap",
+      "name": "Jensen / SOL",
+      "reserveUsd": 1395.9712,
+      "baseTokenAddress": "Gn3JWxr2sjGXUf3hWNsiqq88ZMcr74HqQ87W1ATmpump",
+      "createdAt": "2026-11-24T19:16:22Z"
+    },
+    {
+      "address": "7FCF35iGjSbsCr45H7SJ63oVuk7EDbZJWAqj17cfojcb",
+      "dex": "pump-fun",
+      "name": "Jensen / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Gn3JWxr2sjGXUf3hWNsiqq88ZMcr74HqQ87W1ATmpump",
+      "createdAt": "2026-11-24T19:14:40Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

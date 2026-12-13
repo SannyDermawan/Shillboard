@@ -1,0 +1,30 @@
+{
+  "address": "FJDXKFoHkavtucWz4XFXreC8WgyX5SZa6Ftj579apump",
+  "kind": "token",
+  "mint": "FJDXKFoHkavtucWz4XFXreC8WgyX5SZa6Ftj579apump",
+  "meta": {
+    "address": "FJDXKFoHkavtucWz4XFXreC8WgyX5SZa6Ftj579apump",
+    "name": "The Odyssean Cat",
+    "symbol": "Zeus",
+    "imageUrl": "https://assets.geckoterminal.com/dns23vn32e723zs4e3m0b1sw64qj"
+  },
+  "pools": [
+    {
+      "address": "Ei7PU9rdHz73XNtsagSu8T7BcCcCXG5EbVAxH6352GGG",
+      "dex": "pumpswap",
+      "name": "Zeus / SOL",
+      "reserveUsd": 1426.4015,
+      "baseTokenAddress": "FJDXKFoHkavtucWz4XFXreC8WgyX5SZa6Ftj579apump",
+      "createdAt": "2026-11-25T00:32:31Z"
+    },
+    {
+      "address": "BkB2GY12oAqxsgmi9beQhct47FX53DMUBYvXcEC75D6f",
+      "dex": "pump-fun",
+      "name": "Zeus / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FJDXKFoHkavtucWz4XFXreC8WgyX5SZa6Ftj579apump",
+      "createdAt": "2026-11-25T00:31:16Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

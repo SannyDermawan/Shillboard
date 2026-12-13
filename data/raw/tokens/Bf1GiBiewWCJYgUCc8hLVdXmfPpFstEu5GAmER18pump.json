@@ -1,0 +1,30 @@
+{
+  "address": "Bf1GiBiewWCJYgUCc8hLVdXmfPpFstEu5GAmER18pump",
+  "kind": "token",
+  "mint": "Bf1GiBiewWCJYgUCc8hLVdXmfPpFstEu5GAmER18pump",
+  "meta": {
+    "address": "Bf1GiBiewWCJYgUCc8hLVdXmfPpFstEu5GAmER18pump",
+    "name": "Slitheen",
+    "symbol": "SLITHEEN",
+    "imageUrl": "https://assets.geckoterminal.com/d7sij0qxjshjdamn3s3gr9n04464"
+  },
+  "pools": [
+    {
+      "address": "4HzfGoUjjWG8epbaQthgPkD8Gp7ew1hUjfQx4ZZzfQrZ",
+      "dex": "pumpswap",
+      "name": "SLITHEEN / SOL",
+      "reserveUsd": 1351.2005,
+      "baseTokenAddress": "Bf1GiBiewWCJYgUCc8hLVdXmfPpFstEu5GAmER18pump",
+      "createdAt": "2026-11-25T03:43:14Z"
+    },
+    {
+      "address": "7njs9dvTWS6Poy2oofuM12eSGrmjkYvd3vEoDQXD7kpx",
+      "dex": "pump-fun",
+      "name": "SLITHEEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Bf1GiBiewWCJYgUCc8hLVdXmfPpFstEu5GAmER18pump",
+      "createdAt": "2026-11-25T03:40:56Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

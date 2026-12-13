@@ -1,0 +1,38 @@
+{
+  "address": "3eXrJvjGUdDbyKUPfyzJ3opHNznPo8Vt9c4MdBV6xetL",
+  "kind": "token",
+  "mint": "3eXrJvjGUdDbyKUPfyzJ3opHNznPo8Vt9c4MdBV6xetL",
+  "meta": {
+    "address": "3eXrJvjGUdDbyKUPfyzJ3opHNznPo8Vt9c4MdBV6xetL",
+    "name": "KarenBench",
+    "symbol": "KarenBench",
+    "imageUrl": "https://assets.geckoterminal.com/wqmqbto9jbh0yifhrgauwlezl3ew"
+  },
+  "pools": [
+    {
+      "address": "14rnZ6gso9NM2icfio5dYnPBqbfhvR2aBkz5GLz6cCsK",
+      "dex": "meteora-damm-v2",
+      "name": "KarenBench / SOL",
+      "reserveUsd": 3.9692,
+      "baseTokenAddress": "3eXrJvjGUdDbyKUPfyzJ3opHNznPo8Vt9c4MdBV6xetL",
+      "createdAt": "2026-11-28T21:46:09Z"
+    },
+    {
+      "address": "CGJ4pM1fEAooK3xuKfjCKnMhMUJzLjZEcPMAZoteaM1B",
+      "dex": "pumpswap",
+      "name": "KarenBench / SOL",
+      "reserveUsd": 0.0000159479191756918,
+      "baseTokenAddress": "3eXrJvjGUdDbyKUPfyzJ3opHNznPo8Vt9c4MdBV6xetL",
+      "createdAt": "2026-11-28T21:46:19Z"
+    },
+    {
+      "address": "5bK4zeYkFG6776pt8YTqbokL3Wco6nDUokWNRq8N7LPw",
+      "dex": "meteora-dbc",
+      "name": "KarenBench / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3eXrJvjGUdDbyKUPfyzJ3opHNznPo8Vt9c4MdBV6xetL",
+      "createdAt": "2026-11-28T21:46:09Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

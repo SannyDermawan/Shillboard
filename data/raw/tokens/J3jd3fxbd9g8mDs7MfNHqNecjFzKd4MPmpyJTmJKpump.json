@@ -1,0 +1,54 @@
+{
+  "address": "J3jd3fxbd9g8mDs7MfNHqNecjFzKd4MPmpyJTmJKpump",
+  "kind": "token",
+  "mint": "J3jd3fxbd9g8mDs7MfNHqNecjFzKd4MPmpyJTmJKpump",
+  "meta": {
+    "address": "J3jd3fxbd9g8mDs7MfNHqNecjFzKd4MPmpyJTmJKpump",
+    "name": "Swordcat",
+    "symbol": "SWORDCAT",
+    "imageUrl": "https://assets.geckoterminal.com/gjiowrak2uq97kv08u726ritirqd"
+  },
+  "pools": [
+    {
+      "address": "6QzqoyLM9qWGKWfA8BY9uTVvSJwC1mMrSmXmmBXQZe9D",
+      "dex": "pump-fun",
+      "name": "ppp / SWORDCAT",
+      "reserveUsd": 8314.2678,
+      "baseTokenAddress": "DUwQHhfWyPdjPU8fiuzg6uW7iCiUjyD2BdTjEy5fpump",
+      "createdAt": "2026-12-01T18:50:50Z"
+    },
+    {
+      "address": "EFj5KodUswqr2MyuvVdb69UmGmNDQAoaMS9qhDbr9quU",
+      "dex": "pump-fun",
+      "name": "sword / SWORDCAT",
+      "reserveUsd": 1516.0347,
+      "baseTokenAddress": "32avFZuqLb6bv6JegrbjsdYSjfEv9e6QraRoCGiwpump",
+      "createdAt": "2026-12-01T19:38:24Z"
+    },
+    {
+      "address": "t2SofCiU9V84RwBNsuS3TRjbWRh3TpzcQD8DX14gBE3",
+      "dex": "pumpswap",
+      "name": "SWORDCAT / SOL",
+      "reserveUsd": 1415.8722,
+      "baseTokenAddress": "J3jd3fxbd9g8mDs7MfNHqNecjFzKd4MPmpyJTmJKpump",
+      "createdAt": "2026-12-01T18:35:03Z"
+    },
+    {
+      "address": "9j3D4D1UgruU3t6JMS8h4HHfS1ck8xDxqMZ9jg44wnKP",
+      "dex": "orca",
+      "name": "SWORDCAT / SOL",
+      "reserveUsd": 74.1851,
+      "baseTokenAddress": "J3jd3fxbd9g8mDs7MfNHqNecjFzKd4MPmpyJTmJKpump",
+      "createdAt": "2026-12-01T19:29:47Z"
+    },
+    {
+      "address": "Gj1CKarTJoH8x1SyzZoswTHfQVosGsgH3AN9e7ELXxKx",
+      "dex": "pump-fun",
+      "name": "SWORDCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J3jd3fxbd9g8mDs7MfNHqNecjFzKd4MPmpyJTmJKpump",
+      "createdAt": "2026-12-01T18:34:28Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

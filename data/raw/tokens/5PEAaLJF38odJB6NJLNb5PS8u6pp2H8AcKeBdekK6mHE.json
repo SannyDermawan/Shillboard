@@ -1,0 +1,62 @@
+{
+  "address": "5PEAaLJF38odJB6NJLNb5PS8u6pp2H8AcKeBdekK6mHE",
+  "kind": "token",
+  "mint": "5PEAaLJF38odJB6NJLNb5PS8u6pp2H8AcKeBdekK6mHE",
+  "meta": {
+    "address": "5PEAaLJF38odJB6NJLNb5PS8u6pp2H8AcKeBdekK6mHE",
+    "name": "Sigma",
+    "symbol": "Sigma",
+    "imageUrl": "https://assets.geckoterminal.com/7nitfxctabr0h8ogp9qsth6hb691"
+  },
+  "pools": [
+    {
+      "address": "5jWi3adZ4ZVZ9cyh64BTxqyvytCg2boLuyLX7kMDKwkq",
+      "dex": "pumpswap",
+      "name": "Sigma / SOL",
+      "reserveUsd": 1398.1914,
+      "baseTokenAddress": "5PEAaLJF38odJB6NJLNb5PS8u6pp2H8AcKeBdekK6mHE",
+      "createdAt": "2026-11-29T23:07:44Z"
+    },
+    {
+      "address": "7ay2QsDDHNi69AQkLjCsr7BNLpyrW97n33jzY6LhKaCt",
+      "dex": "pump-fun",
+      "name": "BETA / Sigma",
+      "reserveUsd": 50.4243,
+      "baseTokenAddress": "AtPuBrHgk6uB6tzFmiDvNX1CwsgqcqhqRVeFzvgspump",
+      "createdAt": "2026-11-29T23:26:34Z"
+    },
+    {
+      "address": "44jM2Gw3wvaVwiGmzWDnaAQCNn9epAcsW1FBkNdL2iDG",
+      "dex": "pump-fun",
+      "name": "AURA / Sigma",
+      "reserveUsd": 42.0287,
+      "baseTokenAddress": "FfHesD7mjS1krgbepYMBQCjnKPMqyfiEV5T4UT3bpump",
+      "createdAt": "2026-11-29T23:21:13Z"
+    },
+    {
+      "address": "GxsCKvDxiVwxz6JwNKGzfuzCs28DntjVbedGvd9paLCf",
+      "dex": "meteora-dlmm-pro",
+      "name": "Sigma / SOL",
+      "reserveUsd": 0.9721,
+      "baseTokenAddress": "5PEAaLJF38odJB6NJLNb5PS8u6pp2H8AcKeBdekK6mHE",
+      "createdAt": "2026-11-29T23:27:39Z"
+    },
+    {
+      "address": "2GdU2zWRT9uVvs6AxnAD9HGBvpNiExcwv2jiwk1HRKGG",
+      "dex": "meteora-damm-v2",
+      "name": "Sigma / SOL",
+      "reserveUsd": 0.00000107362558592325,
+      "baseTokenAddress": "5PEAaLJF38odJB6NJLNb5PS8u6pp2H8AcKeBdekK6mHE",
+      "createdAt": "2026-11-29T23:08:14Z"
+    },
+    {
+      "address": "A99BMt3pVk7hHXXjp7Pw35Qgpsg6588YTcY7Hs4cSEwM",
+      "dex": "pump-fun",
+      "name": "Sigma / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5PEAaLJF38odJB6NJLNb5PS8u6pp2H8AcKeBdekK6mHE",
+      "createdAt": "2026-11-29T22:59:05Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

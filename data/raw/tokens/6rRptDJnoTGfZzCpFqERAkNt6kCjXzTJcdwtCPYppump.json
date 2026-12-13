@@ -1,0 +1,46 @@
+{
+  "address": "6rRptDJnoTGfZzCpFqERAkNt6kCjXzTJcdwtCPYppump",
+  "kind": "token",
+  "mint": "6rRptDJnoTGfZzCpFqERAkNt6kCjXzTJcdwtCPYppump",
+  "meta": {
+    "address": "6rRptDJnoTGfZzCpFqERAkNt6kCjXzTJcdwtCPYppump",
+    "name": "Sex Inu",
+    "symbol": "SI",
+    "imageUrl": "https://assets.geckoterminal.com/xiywzdozgy6fbxk8h1h33ek6elil"
+  },
+  "pools": [
+    {
+      "address": "6vCpw8ZR34Me8oRnjPB91nqWbgpy1Yxm8L16m9cvwSV1",
+      "dex": "pumpswap",
+      "name": "SI / NVDAx",
+      "reserveUsd": 2241.5185,
+      "baseTokenAddress": "6rRptDJnoTGfZzCpFqERAkNt6kCjXzTJcdwtCPYppump",
+      "createdAt": "2026-11-26T19:35:54Z"
+    },
+    {
+      "address": "5anV18fn63roYywPeoK8UgdUKSmCft7sCtKbw8Verjyx",
+      "dex": "pump-fun",
+      "name": "lumi / SI",
+      "reserveUsd": 321.945,
+      "baseTokenAddress": "9yeyr4gEQf5KHDmcPZ3ydstezDiWfF4AG8zaxqH6pump",
+      "createdAt": "2026-11-26T19:37:00Z"
+    },
+    {
+      "address": "GhLdUuyzcJ5sb7pC1Uj38ZGAZ3zRpo71Xwt5mpKjL7RH",
+      "dex": "meteora-damm-v2",
+      "name": "SI / SOL",
+      "reserveUsd": 6.41730840106801e-7,
+      "baseTokenAddress": "6rRptDJnoTGfZzCpFqERAkNt6kCjXzTJcdwtCPYppump",
+      "createdAt": "2026-11-26T19:36:01Z"
+    },
+    {
+      "address": "vLQGPPfDBeoiZ9bVDEX3SV2DdNH442ifjSG355uFnUT",
+      "dex": "pump-fun",
+      "name": "SI / NVDAx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6rRptDJnoTGfZzCpFqERAkNt6kCjXzTJcdwtCPYppump",
+      "createdAt": "2026-11-26T19:31:31Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

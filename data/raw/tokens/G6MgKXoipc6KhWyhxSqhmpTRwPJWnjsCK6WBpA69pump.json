@@ -1,0 +1,46 @@
+{
+  "address": "G6MgKXoipc6KhWyhxSqhmpTRwPJWnjsCK6WBpA69pump",
+  "kind": "token",
+  "mint": "G6MgKXoipc6KhWyhxSqhmpTRwPJWnjsCK6WBpA69pump",
+  "meta": {
+    "address": "G6MgKXoipc6KhWyhxSqhmpTRwPJWnjsCK6WBpA69pump",
+    "name": "winter arc",
+    "symbol": "WINTER",
+    "imageUrl": "https://assets.geckoterminal.com/4xchnyq38jeiufcxn74rjyejhahr"
+  },
+  "pools": [
+    {
+      "address": "6pXRgyjnVE4ZzrkEus5QGyFutraxoFrTDYk1SfKNDUPv",
+      "dex": "pumpswap",
+      "name": "WINTER / SOL",
+      "reserveUsd": 1261.1173,
+      "baseTokenAddress": "G6MgKXoipc6KhWyhxSqhmpTRwPJWnjsCK6WBpA69pump",
+      "createdAt": "2026-11-26T14:23:08Z"
+    },
+    {
+      "address": "AbbuPYcw3iRBZcxMrZYvqvp5pzJpQ9etwoD15NWh4ZmH",
+      "dex": "meteora",
+      "name": "WINTER / SOL",
+      "reserveUsd": 422.3844,
+      "baseTokenAddress": "G6MgKXoipc6KhWyhxSqhmpTRwPJWnjsCK6WBpA69pump",
+      "createdAt": "2026-11-26T14:24:33Z"
+    },
+    {
+      "address": "6twKam3L7x9bNNSgnCQDteVRtUDk63HoCX6qjCRJmxSW",
+      "dex": "meteora-damm-v2",
+      "name": "WINTER / SOL",
+      "reserveUsd": 9.90127674915508e-7,
+      "baseTokenAddress": "G6MgKXoipc6KhWyhxSqhmpTRwPJWnjsCK6WBpA69pump",
+      "createdAt": "2026-11-26T14:25:32Z"
+    },
+    {
+      "address": "GncAo4yW5eSg3Ywi87wXTMbaoLoysAk4b2uNMbLAGNwk",
+      "dex": "pump-fun",
+      "name": "WINTER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G6MgKXoipc6KhWyhxSqhmpTRwPJWnjsCK6WBpA69pump",
+      "createdAt": "2026-11-26T14:21:57Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

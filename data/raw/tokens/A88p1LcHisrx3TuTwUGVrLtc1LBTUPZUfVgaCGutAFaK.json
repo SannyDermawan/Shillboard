@@ -1,0 +1,38 @@
+{
+  "address": "A88p1LcHisrx3TuTwUGVrLtc1LBTUPZUfVgaCGutAFaK",
+  "kind": "token",
+  "mint": "A88p1LcHisrx3TuTwUGVrLtc1LBTUPZUfVgaCGutAFaK",
+  "meta": {
+    "address": "A88p1LcHisrx3TuTwUGVrLtc1LBTUPZUfVgaCGutAFaK",
+    "name": "HeyOS",
+    "symbol": "HEYOS",
+    "imageUrl": "https://assets.geckoterminal.com/47ynltaznauwocu6k50sle1ug98z"
+  },
+  "pools": [
+    {
+      "address": "2MMS4SQLHeE6AYEbxJqjnFb6G9cz924wreGC8i6Y76Bm",
+      "dex": "pumpswap",
+      "name": "HEYOS / SOL",
+      "reserveUsd": 1180.1665,
+      "baseTokenAddress": "A88p1LcHisrx3TuTwUGVrLtc1LBTUPZUfVgaCGutAFaK",
+      "createdAt": "2026-11-25T16:45:08Z"
+    },
+    {
+      "address": "2JxzfbtmySFNY1QME9MYKGpWkurw5XegEFMMDcNohHcZ",
+      "dex": "meteora-damm-v2",
+      "name": "HEYOS / SOL",
+      "reserveUsd": 4.7973723866377e-7,
+      "baseTokenAddress": "A88p1LcHisrx3TuTwUGVrLtc1LBTUPZUfVgaCGutAFaK",
+      "createdAt": "2026-11-25T16:41:48Z"
+    },
+    {
+      "address": "2GwYqCikCH5P7HL8rYDirYMGsEHJS9Gtyz7FsjN8AAqq",
+      "dex": "pump-fun",
+      "name": "HEYOS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "A88p1LcHisrx3TuTwUGVrLtc1LBTUPZUfVgaCGutAFaK",
+      "createdAt": "2026-11-25T13:51:23Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

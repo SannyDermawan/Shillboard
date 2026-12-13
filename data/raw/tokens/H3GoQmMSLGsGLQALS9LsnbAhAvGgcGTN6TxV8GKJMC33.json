@@ -1,0 +1,30 @@
+{
+  "address": "H3GoQmMSLGsGLQALS9LsnbAhAvGgcGTN6TxV8GKJMC33",
+  "kind": "token",
+  "mint": "H3GoQmMSLGsGLQALS9LsnbAhAvGgcGTN6TxV8GKJMC33",
+  "meta": {
+    "address": "H3GoQmMSLGsGLQALS9LsnbAhAvGgcGTN6TxV8GKJMC33",
+    "name": "Rocket Raccoon",
+    "symbol": "ROCKET",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "7wvN1xKBLt1js78wuw7SWrPmSMwfxk8JvsmvFy2PwWwA",
+      "dex": "meteora-damm-v2",
+      "name": "ROCKET / SOL",
+      "reserveUsd": 3.4101,
+      "baseTokenAddress": "H3GoQmMSLGsGLQALS9LsnbAhAvGgcGTN6TxV8GKJMC33",
+      "createdAt": "2026-11-30T15:15:53Z"
+    },
+    {
+      "address": "F3VzKF61zZdG14skJ34H9Dbb6Znj7NbE71NEMEFGaGun",
+      "dex": "meteora-dbc",
+      "name": "ROCKET / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "H3GoQmMSLGsGLQALS9LsnbAhAvGgcGTN6TxV8GKJMC33",
+      "createdAt": "2026-11-30T15:04:30Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

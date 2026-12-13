@@ -1,0 +1,38 @@
+{
+  "address": "6gVckzCi6Yjcwv76DyGUjrs8VMhdpKigBHStX62ZiBEH",
+  "kind": "token",
+  "mint": "6gVckzCi6Yjcwv76DyGUjrs8VMhdpKigBHStX62ZiBEH",
+  "meta": {
+    "address": "6gVckzCi6Yjcwv76DyGUjrs8VMhdpKigBHStX62ZiBEH",
+    "name": "Sol Bro",
+    "symbol": "SOLBRO",
+    "imageUrl": "https://assets.geckoterminal.com/1l964pciwdrvzxaq8r525xc4eqt3"
+  },
+  "pools": [
+    {
+      "address": "8WdeyyiqcrAgEwTXFUsUasV1tuTsHx9hcPqwSMy678NM",
+      "dex": "meteora-damm-v2",
+      "name": "SOLBRO / SOL",
+      "reserveUsd": 0.0513,
+      "baseTokenAddress": "6gVckzCi6Yjcwv76DyGUjrs8VMhdpKigBHStX62ZiBEH",
+      "createdAt": "2026-11-29T21:06:34Z"
+    },
+    {
+      "address": "3vXggNyRAhpbKWHQ67jiwdCVMQDZjpQiB3cfbiR4LhrZ",
+      "dex": "pumpswap",
+      "name": "SOLBRO / SOL",
+      "reserveUsd": 0.0461950835886785,
+      "baseTokenAddress": "6gVckzCi6Yjcwv76DyGUjrs8VMhdpKigBHStX62ZiBEH",
+      "createdAt": "2026-11-29T21:06:53Z"
+    },
+    {
+      "address": "2wTwGvxBWmNmLFkMXJxQjSAXi9fSAZbuMg5fX36tsGvv",
+      "dex": "meteora-dbc",
+      "name": "SOLBRO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6gVckzCi6Yjcwv76DyGUjrs8VMhdpKigBHStX62ZiBEH",
+      "createdAt": "2026-11-29T21:06:34Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

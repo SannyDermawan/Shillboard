@@ -1,0 +1,30 @@
+{
+  "address": "GKjD7BLr2uW6A1fYH96etGaSMwFq8fBCdso6j2pkpump",
+  "kind": "token",
+  "mint": "GKjD7BLr2uW6A1fYH96etGaSMwFq8fBCdso6j2pkpump",
+  "meta": {
+    "address": "GKjD7BLr2uW6A1fYH96etGaSMwFq8fBCdso6j2pkpump",
+    "name": "Code Red⁠",
+    "symbol": "RED",
+    "imageUrl": "https://assets.geckoterminal.com/97u183j1s0z018gumlzo7lsdylls"
+  },
+  "pools": [
+    {
+      "address": "FPQzHctwt1vXSJ7inSYtMHwZh4qQeKxRESaYVbQ79ruU",
+      "dex": "pumpswap",
+      "name": "RED / SOL",
+      "reserveUsd": 1472.2119,
+      "baseTokenAddress": "GKjD7BLr2uW6A1fYH96etGaSMwFq8fBCdso6j2pkpump",
+      "createdAt": "2026-11-24T17:30:14Z"
+    },
+    {
+      "address": "46eqeEX322hB3ArE9pXLzbitvhye63LXaoLE7244bgGR",
+      "dex": "pump-fun",
+      "name": "RED / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GKjD7BLr2uW6A1fYH96etGaSMwFq8fBCdso6j2pkpump",
+      "createdAt": "2026-11-24T17:28:32Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,30 @@
+{
+  "address": "APmirEVL5wkbYVZ88TDdr9cwJ6WfRCWuzm4wQWyzpump",
+  "kind": "token",
+  "mint": "APmirEVL5wkbYVZ88TDdr9cwJ6WfRCWuzm4wQWyzpump",
+  "meta": {
+    "address": "APmirEVL5wkbYVZ88TDdr9cwJ6WfRCWuzm4wQWyzpump",
+    "name": "BTCBalls",
+    "symbol": "BTCBALLS",
+    "imageUrl": "https://assets.geckoterminal.com/rmszyps4rheijmlkkqpoqk76eha8"
+  },
+  "pools": [
+    {
+      "address": "HaZ1AyKU3RoKaqQ8G5qHucE1M4Xb3ZCeU2WMWWYG4cvg",
+      "dex": "pumpswap",
+      "name": "BTCBALLS / SOL",
+      "reserveUsd": 1450.5289,
+      "baseTokenAddress": "APmirEVL5wkbYVZ88TDdr9cwJ6WfRCWuzm4wQWyzpump",
+      "createdAt": "2026-11-28T03:20:21Z"
+    },
+    {
+      "address": "EZYtvKL7uW2ssC1zwVFEgKLEWvTJY3WvaTq5zrRgFZUr",
+      "dex": "pump-fun",
+      "name": "BTCBALLS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "APmirEVL5wkbYVZ88TDdr9cwJ6WfRCWuzm4wQWyzpump",
+      "createdAt": "2026-11-28T03:20:21Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

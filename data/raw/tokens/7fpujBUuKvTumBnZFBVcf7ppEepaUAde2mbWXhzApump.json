@@ -1,0 +1,38 @@
+{
+  "address": "7fpujBUuKvTumBnZFBVcf7ppEepaUAde2mbWXhzApump",
+  "kind": "token",
+  "mint": "7fpujBUuKvTumBnZFBVcf7ppEepaUAde2mbWXhzApump",
+  "meta": {
+    "address": "7fpujBUuKvTumBnZFBVcf7ppEepaUAde2mbWXhzApump",
+    "name": "Forever Laura",
+    "symbol": "LAURA",
+    "imageUrl": "https://assets.geckoterminal.com/8ix30arderxu9iqwid79km8jt893"
+  },
+  "pools": [
+    {
+      "address": "GLAPp3siaYpoHSuQmseDhRr6qevJUcC5M3mx6jMr2fMe",
+      "dex": "pumpswap",
+      "name": "LAURA / SOL",
+      "reserveUsd": 1350.4219,
+      "baseTokenAddress": "7fpujBUuKvTumBnZFBVcf7ppEepaUAde2mbWXhzApump",
+      "createdAt": "2026-12-02T04:37:04Z"
+    },
+    {
+      "address": "zmp3poH1c7g1T1Z3fkrpAg4SuEn8NccyBww3cD9ijgM",
+      "dex": "pump-fun",
+      "name": "ppp / LAURA",
+      "reserveUsd": 1052.9146,
+      "baseTokenAddress": "B2Eoun4Kq72weusjxuV1L6e61pAveJtBG2RmehEtpump",
+      "createdAt": "2026-12-02T06:47:15Z"
+    },
+    {
+      "address": "ATvxL6h314pchUwHsnxaFfSAidM6jki5VGn5jfh6a2r8",
+      "dex": "pump-fun",
+      "name": "LAURA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7fpujBUuKvTumBnZFBVcf7ppEepaUAde2mbWXhzApump",
+      "createdAt": "2026-12-02T04:20:17Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

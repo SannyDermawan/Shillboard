@@ -1,0 +1,30 @@
+{
+  "address": "4m7aMhBsPEDQJux59WK4s9pCDubyNqamaFGGFtwBpump",
+  "kind": "token",
+  "mint": "4m7aMhBsPEDQJux59WK4s9pCDubyNqamaFGGFtwBpump",
+  "meta": {
+    "address": "4m7aMhBsPEDQJux59WK4s9pCDubyNqamaFGGFtwBpump",
+    "name": "Exponential Inu",
+    "symbol": "eiˣ",
+    "imageUrl": "https://assets.geckoterminal.com/qolafr0u7jitvp61u4103e48wp9r"
+  },
+  "pools": [
+    {
+      "address": "9yYrfKGoV5QWc2PNotkdkzrVjGoDaDLMC61p44sFE3UR",
+      "dex": "pumpswap",
+      "name": "eiˣ / SOL",
+      "reserveUsd": 1324.6158,
+      "baseTokenAddress": "4m7aMhBsPEDQJux59WK4s9pCDubyNqamaFGGFtwBpump",
+      "createdAt": "2026-11-28T01:42:34Z"
+    },
+    {
+      "address": "6L6v7j2x19DtD4Foq9sEVn7qWLWEtai5spZGLgu2GgEi",
+      "dex": "pump-fun",
+      "name": "eiˣ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4m7aMhBsPEDQJux59WK4s9pCDubyNqamaFGGFtwBpump",
+      "createdAt": "2026-11-28T01:41:58Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

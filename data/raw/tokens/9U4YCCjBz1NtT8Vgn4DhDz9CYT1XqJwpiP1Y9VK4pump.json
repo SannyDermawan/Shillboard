@@ -1,0 +1,30 @@
+{
+  "address": "9U4YCCjBz1NtT8Vgn4DhDz9CYT1XqJwpiP1Y9VK4pump",
+  "kind": "token",
+  "mint": "9U4YCCjBz1NtT8Vgn4DhDz9CYT1XqJwpiP1Y9VK4pump",
+  "meta": {
+    "address": "9U4YCCjBz1NtT8Vgn4DhDz9CYT1XqJwpiP1Y9VK4pump",
+    "name": "Official Nick Coin",
+    "symbol": "NICK",
+    "imageUrl": "https://assets.geckoterminal.com/lyq4a6g1b59b0zfrvl4kov9ouene"
+  },
+  "pools": [
+    {
+      "address": "8VNvrxTMF53JusHi71QkJgAdoSnjMH5EedJDyG8FKJPM",
+      "dex": "pumpswap",
+      "name": "NICK / SOL",
+      "reserveUsd": 1221.065,
+      "baseTokenAddress": "9U4YCCjBz1NtT8Vgn4DhDz9CYT1XqJwpiP1Y9VK4pump",
+      "createdAt": "2026-12-01T18:39:16Z"
+    },
+    {
+      "address": "EnCkQ6pKKCtqAo2RoSrecGACD88jEVDrDKjEBVrw7iWf",
+      "dex": "pump-fun",
+      "name": "NICK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9U4YCCjBz1NtT8Vgn4DhDz9CYT1XqJwpiP1Y9VK4pump",
+      "createdAt": "2026-12-01T18:39:16Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

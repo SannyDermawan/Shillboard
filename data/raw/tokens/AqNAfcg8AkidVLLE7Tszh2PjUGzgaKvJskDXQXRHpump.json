@@ -1,0 +1,38 @@
+{
+  "address": "AqNAfcg8AkidVLLE7Tszh2PjUGzgaKvJskDXQXRHpump",
+  "kind": "token",
+  "mint": "AqNAfcg8AkidVLLE7Tszh2PjUGzgaKvJskDXQXRHpump",
+  "meta": {
+    "address": "AqNAfcg8AkidVLLE7Tszh2PjUGzgaKvJskDXQXRHpump",
+    "name": "The Slap Cat",
+    "symbol": "Slapcat",
+    "imageUrl": "https://assets.geckoterminal.com/bnz27zxf6ecowzjzxysaylk4yctq"
+  },
+  "pools": [
+    {
+      "address": "BDiH7KhiHnAcqr8iVF6SDZpxkfiC1vwged7CjJ5JvQ22",
+      "dex": "pumpswap",
+      "name": "Slapcat / SOL",
+      "reserveUsd": 1192.5231,
+      "baseTokenAddress": "AqNAfcg8AkidVLLE7Tszh2PjUGzgaKvJskDXQXRHpump",
+      "createdAt": "2026-11-26T00:46:03Z"
+    },
+    {
+      "address": "iU5VTfqUUyJKxSf62wwKTCW7XGK3YimzENWpVaiAxc4",
+      "dex": "meteora-damm-v2",
+      "name": "Slapcat / SOL",
+      "reserveUsd": 7.82194545012496e-7,
+      "baseTokenAddress": "AqNAfcg8AkidVLLE7Tszh2PjUGzgaKvJskDXQXRHpump",
+      "createdAt": "2026-11-26T00:42:02Z"
+    },
+    {
+      "address": "ETVKxhzsbagHG9VybWR6dwwyz2J3LEjyF3xp2tch713o",
+      "dex": "pump-fun",
+      "name": "Slapcat / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AqNAfcg8AkidVLLE7Tszh2PjUGzgaKvJskDXQXRHpump",
+      "createdAt": "2026-11-26T00:15:49Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

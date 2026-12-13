@@ -1,0 +1,38 @@
+{
+  "address": "EVASJxNTfg5P8qrj3crg11pQNDva6fqzfHavZ9NLpump",
+  "kind": "token",
+  "mint": "EVASJxNTfg5P8qrj3crg11pQNDva6fqzfHavZ9NLpump",
+  "meta": {
+    "address": "EVASJxNTfg5P8qrj3crg11pQNDva6fqzfHavZ9NLpump",
+    "name": "Holder Record Egg",
+    "symbol": "Egg",
+    "imageUrl": "https://assets.geckoterminal.com/8919xg8wv0oyxypza1cdpd2lk87n"
+  },
+  "pools": [
+    {
+      "address": "HnHVVFDcYWypzhJnRKHssd7bi5nPHiDgLMY71eLVRfqj",
+      "dex": "pumpswap",
+      "name": "Egg / SOL",
+      "reserveUsd": 1297.5755,
+      "baseTokenAddress": "EVASJxNTfg5P8qrj3crg11pQNDva6fqzfHavZ9NLpump",
+      "createdAt": "2026-11-27T16:22:06Z"
+    },
+    {
+      "address": "GeXXx7khprJqQBt5t6n9JudPyWxwFn77yeLmV9uW1JER",
+      "dex": "meteora-damm-v2",
+      "name": "Egg / Cupsey",
+      "reserveUsd": 1.42870059000241e-8,
+      "baseTokenAddress": "EVASJxNTfg5P8qrj3crg11pQNDva6fqzfHavZ9NLpump",
+      "createdAt": "2026-11-27T18:21:24Z"
+    },
+    {
+      "address": "CYY66jcn6eztn62QRExncnX2VDVgDyEVqcBpQ3yDDLE4",
+      "dex": "pump-fun",
+      "name": "Egg / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EVASJxNTfg5P8qrj3crg11pQNDva6fqzfHavZ9NLpump",
+      "createdAt": "2026-11-27T14:58:03Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

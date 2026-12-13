@@ -1,0 +1,30 @@
+{
+  "address": "3RAM1QBUducAwX96aecvVsqid3VUKeLWUet8BbP2pump",
+  "kind": "token",
+  "mint": "3RAM1QBUducAwX96aecvVsqid3VUKeLWUet8BbP2pump",
+  "meta": {
+    "address": "3RAM1QBUducAwX96aecvVsqid3VUKeLWUet8BbP2pump",
+    "name": "clanka",
+    "symbol": "clanka",
+    "imageUrl": "https://assets.geckoterminal.com/xj7t1y6eg0a7w8uglj73t0qy65rw"
+  },
+  "pools": [
+    {
+      "address": "8U3Lis1tL3iRnJHrkFGMWWaJ2NxHqaiQUikhmhrbj2Gf",
+      "dex": "pump-fun",
+      "name": "clanka / SOL",
+      "reserveUsd": 6165.706,
+      "baseTokenAddress": "3RAM1QBUducAwX96aecvVsqid3VUKeLWUet8BbP2pump",
+      "createdAt": "2026-11-30T03:01:39Z"
+    },
+    {
+      "address": "8eMjnsFN6vuUETEks7am5d9RF1xvCtaMtFKNHNF41EFj",
+      "dex": "pumpswap",
+      "name": "clanka / SOL",
+      "reserveUsd": 1168.5588,
+      "baseTokenAddress": "3RAM1QBUducAwX96aecvVsqid3VUKeLWUet8BbP2pump",
+      "createdAt": "2026-11-30T03:40:27Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,30 @@
+{
+  "address": "GtxKZsGSp22N16kePXXdXLuKoEdLQs5zE1PPtYkPpump",
+  "kind": "token",
+  "mint": "GtxKZsGSp22N16kePXXdXLuKoEdLQs5zE1PPtYkPpump",
+  "meta": {
+    "address": "GtxKZsGSp22N16kePXXdXLuKoEdLQs5zE1PPtYkPpump",
+    "name": "Prilius",
+    "symbol": "PRILIUS",
+    "imageUrl": "https://assets.geckoterminal.com/n51l0wfvwmhz913jn80mgsa97pdz"
+  },
+  "pools": [
+    {
+      "address": "gnfxpQusPGRGcLsox2jEKCP6unv4fA4c7XYk9fdB7uK",
+      "dex": "pumpswap",
+      "name": "PRILIUS / SOL",
+      "reserveUsd": 1227.4563,
+      "baseTokenAddress": "GtxKZsGSp22N16kePXXdXLuKoEdLQs5zE1PPtYkPpump",
+      "createdAt": "2026-11-29T12:26:25Z"
+    },
+    {
+      "address": "GRZGR3xkmcDacpQezZhnQuGkYxCFHh38QqrKEARiHqCQ",
+      "dex": "pump-fun",
+      "name": "PRILIUS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GtxKZsGSp22N16kePXXdXLuKoEdLQs5zE1PPtYkPpump",
+      "createdAt": "2026-11-29T12:25:14Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

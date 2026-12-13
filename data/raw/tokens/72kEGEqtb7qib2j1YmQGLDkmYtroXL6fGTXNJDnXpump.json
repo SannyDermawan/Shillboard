@@ -1,0 +1,38 @@
+{
+  "address": "72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump",
+  "kind": "token",
+  "mint": "72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump",
+  "meta": {
+    "address": "72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump",
+    "name": "woren boofet",
+    "symbol": "boofet",
+    "imageUrl": "https://assets.geckoterminal.com/rpuasybauqt0ezz7m75u47j0jiwh"
+  },
+  "pools": [
+    {
+      "address": "EXhKvzoAVmyWeWC6zXL5877kuhJqT4u2xPmq1jaYYZUZ",
+      "dex": "pumpswap",
+      "name": "boofet / PUMP",
+      "reserveUsd": 1845.1185,
+      "baseTokenAddress": "72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump",
+      "createdAt": "2026-12-02T04:12:36Z"
+    },
+    {
+      "address": "F8V19tASC3yE49mr6JRDtEf27iWpHP37vQt2TjE24KBv",
+      "dex": "meteora-damm-v2",
+      "name": "boofet / SOL",
+      "reserveUsd": 2.1816448119762e-7,
+      "baseTokenAddress": "72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump",
+      "createdAt": "2026-12-02T04:16:27Z"
+    },
+    {
+      "address": "V27wP2GqE5FnaqwA1wVTvXuPR8vJHrKRFxri5cHbqGF",
+      "dex": "pump-fun",
+      "name": "boofet / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump",
+      "createdAt": "2026-12-02T00:58:52Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

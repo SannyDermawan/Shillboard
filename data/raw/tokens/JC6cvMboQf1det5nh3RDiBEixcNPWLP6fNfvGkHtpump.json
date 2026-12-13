@@ -1,0 +1,30 @@
+{
+  "address": "JC6cvMboQf1det5nh3RDiBEixcNPWLP6fNfvGkHtpump",
+  "kind": "token",
+  "mint": "JC6cvMboQf1det5nh3RDiBEixcNPWLP6fNfvGkHtpump",
+  "meta": {
+    "address": "JC6cvMboQf1det5nh3RDiBEixcNPWLP6fNfvGkHtpump",
+    "name": "Windows Cult",
+    "symbol": "WINCULT",
+    "imageUrl": "https://assets.geckoterminal.com/iwtvu8p1qhty3x9oga8a6mvyn8se"
+  },
+  "pools": [
+    {
+      "address": "FfeY74LEkWmfKpR69vLtuXTdy39w3tQTkNmv9XshWWHo",
+      "dex": "pumpswap",
+      "name": "WINCULT / SOL",
+      "reserveUsd": 1893.8966,
+      "baseTokenAddress": "JC6cvMboQf1det5nh3RDiBEixcNPWLP6fNfvGkHtpump",
+      "createdAt": "2026-11-27T22:37:41Z"
+    },
+    {
+      "address": "Fxr9hf1bRPWosSkn2FfzMKHSqSyg1WGEtmBUXSCyHCv9",
+      "dex": "pump-fun",
+      "name": "WINCULT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "JC6cvMboQf1det5nh3RDiBEixcNPWLP6fNfvGkHtpump",
+      "createdAt": "2026-11-27T00:22:33Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

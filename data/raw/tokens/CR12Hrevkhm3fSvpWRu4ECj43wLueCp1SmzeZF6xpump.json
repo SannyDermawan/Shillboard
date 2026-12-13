@@ -1,0 +1,46 @@
+{
+  "address": "CR12Hrevkhm3fSvpWRu4ECj43wLueCp1SmzeZF6xpump",
+  "kind": "token",
+  "mint": "CR12Hrevkhm3fSvpWRu4ECj43wLueCp1SmzeZF6xpump",
+  "meta": {
+    "address": "CR12Hrevkhm3fSvpWRu4ECj43wLueCp1SmzeZF6xpump",
+    "name": "Charity",
+    "symbol": "CHARITY",
+    "imageUrl": "https://assets.geckoterminal.com/282hly8r97fr62o8lnmm6v8bc54p"
+  },
+  "pools": [
+    {
+      "address": "7CE1NUb3Kp7mrxN8ZLZz3Jmkm4GA8yMkp4ZmEHC7dozQ",
+      "dex": "pumpswap",
+      "name": "CHARITY / SOL",
+      "reserveUsd": 1305.8694,
+      "baseTokenAddress": "CR12Hrevkhm3fSvpWRu4ECj43wLueCp1SmzeZF6xpump",
+      "createdAt": "2026-12-02T15:09:12Z"
+    },
+    {
+      "address": "5bnnTiVf2yQZx187znEr7cM1LAhbVETJ6G5gvEZwSVfu",
+      "dex": "pump-fun",
+      "name": "CCAT / CHARITY",
+      "reserveUsd": 169.8284,
+      "baseTokenAddress": "GSjJzKDchZ1Ke6s3CtGNwmmdFqGHoM6NiK6EEJTZpump",
+      "createdAt": "2026-12-02T14:29:32Z"
+    },
+    {
+      "address": "Aij9GXZy5pbzyePUJgXixpHP95D3FXtr7HArRnqDUByV",
+      "dex": "pump-fun",
+      "name": "CI / CHARITY",
+      "reserveUsd": 30.8322,
+      "baseTokenAddress": "93K5HeTyLWynm5E7C7PDVvFERR8q33HQPNohimuwpump",
+      "createdAt": "2026-12-02T15:12:45Z"
+    },
+    {
+      "address": "8scGXcVAZ7eyYemkAN2U9s6JoTYqyEQJBqYFouHvZnrh",
+      "dex": "pump-fun",
+      "name": "CHARITY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CR12Hrevkhm3fSvpWRu4ECj43wLueCp1SmzeZF6xpump",
+      "createdAt": "2026-12-02T14:24:24Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,38 @@
+{
+  "address": "Do6FpyBnsimbxhE8ZRkwHknMvV8M3pkiLnqMSJxy95cA",
+  "kind": "token",
+  "mint": "Do6FpyBnsimbxhE8ZRkwHknMvV8M3pkiLnqMSJxy95cA",
+  "meta": {
+    "address": "Do6FpyBnsimbxhE8ZRkwHknMvV8M3pkiLnqMSJxy95cA",
+    "name": "Emma AI",
+    "symbol": "EMMA",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "DeGurQUQFKry2sK7Zpnkd3XZRxpwkKLGXwNcjcmJ5xw7",
+      "dex": "pumpswap",
+      "name": "EMMA / SOL",
+      "reserveUsd": 0.0463467156752131,
+      "baseTokenAddress": "Do6FpyBnsimbxhE8ZRkwHknMvV8M3pkiLnqMSJxy95cA",
+      "createdAt": "2026-11-29T03:41:18Z"
+    },
+    {
+      "address": "AoEhq5N7AbgQwGkVys8RazzRgZJN5p9DSFzWWJUaSxbR",
+      "dex": "meteora-damm-v2",
+      "name": "EMMA / SOL",
+      "reserveUsd": 0.0368,
+      "baseTokenAddress": "Do6FpyBnsimbxhE8ZRkwHknMvV8M3pkiLnqMSJxy95cA",
+      "createdAt": "2026-11-29T03:41:18Z"
+    },
+    {
+      "address": "DM7kXrHVcLYV1C41QjdK5cxbfPNddptH5qYyhTdBt4de",
+      "dex": "meteora-dbc",
+      "name": "EMMA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Do6FpyBnsimbxhE8ZRkwHknMvV8M3pkiLnqMSJxy95cA",
+      "createdAt": "2026-11-29T03:41:18Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

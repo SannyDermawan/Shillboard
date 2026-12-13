@@ -1,0 +1,38 @@
+{
+  "address": "CC1uvrWkFdju8NuUrS7x3bKVzu5Cjy6Kt6nyB6Pbpump",
+  "kind": "token",
+  "mint": "CC1uvrWkFdju8NuUrS7x3bKVzu5Cjy6Kt6nyB6Pbpump",
+  "meta": {
+    "address": "CC1uvrWkFdju8NuUrS7x3bKVzu5Cjy6Kt6nyB6Pbpump",
+    "name": "Duo",
+    "symbol": "DUO",
+    "imageUrl": "https://assets.geckoterminal.com/nulk2peo7bvvx5ztuauay1m4vc7j"
+  },
+  "pools": [
+    {
+      "address": "G1MVsLrSJwYju7Wb53oUephKuLtm54rkkaaLSaWNY2nP",
+      "dex": "pump-fun",
+      "name": "test3 / DUO",
+      "reserveUsd": 1403.3981,
+      "baseTokenAddress": "3LSBmkX2H31nC3QMs2fXhnRV4LW6W3bEZ4kPF3xUpump",
+      "createdAt": "2026-11-26T16:28:42Z"
+    },
+    {
+      "address": "EK9TgqoD4bk2cmtmLXppyqVHmX1wnDZyQhycywikQc76",
+      "dex": "pumpswap",
+      "name": "DUO / SOL",
+      "reserveUsd": 1385.9675,
+      "baseTokenAddress": "CC1uvrWkFdju8NuUrS7x3bKVzu5Cjy6Kt6nyB6Pbpump",
+      "createdAt": "2026-11-26T15:12:33Z"
+    },
+    {
+      "address": "AansdREAHqLMshcayf7uePqi2PMLz2aCXMPrqjkF6t7F",
+      "dex": "pump-fun",
+      "name": "DUO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CC1uvrWkFdju8NuUrS7x3bKVzu5Cjy6Kt6nyB6Pbpump",
+      "createdAt": "2026-11-26T14:49:18Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

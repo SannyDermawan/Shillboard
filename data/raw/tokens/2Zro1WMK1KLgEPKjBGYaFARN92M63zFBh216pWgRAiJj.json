@@ -1,0 +1,38 @@
+{
+  "address": "2Zro1WMK1KLgEPKjBGYaFARN92M63zFBh216pWgRAiJj",
+  "kind": "token",
+  "mint": "2Zro1WMK1KLgEPKjBGYaFARN92M63zFBh216pWgRAiJj",
+  "meta": {
+    "address": "2Zro1WMK1KLgEPKjBGYaFARN92M63zFBh216pWgRAiJj",
+    "name": "Wikipedia Coin",
+    "symbol": "WIKI",
+    "imageUrl": "https://assets.geckoterminal.com/52d0d0p237i4l6scnbil69h4h5o6"
+  },
+  "pools": [
+    {
+      "address": "GR6JGwtoARVNSxapxqbSxpyZJUrBP18f39SZEBu4boz7",
+      "dex": "meteora-damm-v2",
+      "name": "WIKI / SOL",
+      "reserveUsd": 0.3614,
+      "baseTokenAddress": "2Zro1WMK1KLgEPKjBGYaFARN92M63zFBh216pWgRAiJj",
+      "createdAt": "2026-11-25T01:03:59Z"
+    },
+    {
+      "address": "4yBnvwZ5jhcv4BVE623f9pvMMYHcZawCovhaUCj67Yds",
+      "dex": "pumpswap",
+      "name": "WIKI / SOL",
+      "reserveUsd": 0.0460345899573346,
+      "baseTokenAddress": "2Zro1WMK1KLgEPKjBGYaFARN92M63zFBh216pWgRAiJj",
+      "createdAt": "2026-11-25T01:04:17Z"
+    },
+    {
+      "address": "95yorg95jFK1CMLQMqDATwEAVgbZyXRSt6Q8uFANPPuc",
+      "dex": "meteora-dbc",
+      "name": "WIKI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2Zro1WMK1KLgEPKjBGYaFARN92M63zFBh216pWgRAiJj",
+      "createdAt": "2026-11-25T01:03:59Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

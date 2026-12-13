@@ -1,0 +1,38 @@
+{
+  "address": "4JPHmxPA2TLzNadLCwCqbDxmkW4hzKEpwtCZurnrZpGE",
+  "kind": "token",
+  "mint": "4JPHmxPA2TLzNadLCwCqbDxmkW4hzKEpwtCZurnrZpGE",
+  "meta": {
+    "address": "4JPHmxPA2TLzNadLCwCqbDxmkW4hzKEpwtCZurnrZpGE",
+    "name": "Sukicoin",
+    "symbol": "Suki",
+    "imageUrl": "https://assets.geckoterminal.com/ceyffrd1u3f5csalkcgt7j6u01qz"
+  },
+  "pools": [
+    {
+      "address": "6Q6acRP7WG5NscvGJFKc4CAKTeuf1DgoLrj2JrZMWgYs",
+      "dex": "pumpswap",
+      "name": "Suki / SOL",
+      "reserveUsd": 19904.1529,
+      "baseTokenAddress": "4JPHmxPA2TLzNadLCwCqbDxmkW4hzKEpwtCZurnrZpGE",
+      "createdAt": "2026-11-27T10:26:50Z"
+    },
+    {
+      "address": "3cCyaaSGNUZcEJJJpe3vatwkxrc8NT3gSUNM7G3HnhYK",
+      "dex": "meteora-damm-v2",
+      "name": "Suki / SOL",
+      "reserveUsd": 1.4307,
+      "baseTokenAddress": "4JPHmxPA2TLzNadLCwCqbDxmkW4hzKEpwtCZurnrZpGE",
+      "createdAt": "2026-11-27T10:26:40Z"
+    },
+    {
+      "address": "7eGDmnPWo7HfiKoWgdWN2rEGka7x7LWDsY5KUq2MhJpH",
+      "dex": "meteora-dbc",
+      "name": "Suki / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4JPHmxPA2TLzNadLCwCqbDxmkW4hzKEpwtCZurnrZpGE",
+      "createdAt": "2026-11-27T10:26:40Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

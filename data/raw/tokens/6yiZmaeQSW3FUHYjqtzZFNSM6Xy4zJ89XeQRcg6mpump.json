@@ -1,0 +1,30 @@
+{
+  "address": "6yiZmaeQSW3FUHYjqtzZFNSM6Xy4zJ89XeQRcg6mpump",
+  "kind": "token",
+  "mint": "6yiZmaeQSW3FUHYjqtzZFNSM6Xy4zJ89XeQRcg6mpump",
+  "meta": {
+    "address": "6yiZmaeQSW3FUHYjqtzZFNSM6Xy4zJ89XeQRcg6mpump",
+    "name": "Timmy the Cat",
+    "symbol": "TIMMY",
+    "imageUrl": "https://assets.geckoterminal.com/9pew1tpqtllb57jqno0l0ojz9rcl"
+  },
+  "pools": [
+    {
+      "address": "EyTWiJV6Hpv7z8dR4Eg9XGycw5mEbFb2MSXXFNKRUyew",
+      "dex": "pumpswap",
+      "name": "TIMMY / SOL",
+      "reserveUsd": 1502.2369,
+      "baseTokenAddress": "6yiZmaeQSW3FUHYjqtzZFNSM6Xy4zJ89XeQRcg6mpump",
+      "createdAt": "2026-11-28T17:10:35Z"
+    },
+    {
+      "address": "A2JUQsTvtxfT9LVz4aLFYFxJSPAp2afcDKPxazjJky9L",
+      "dex": "pump-fun",
+      "name": "TIMMY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6yiZmaeQSW3FUHYjqtzZFNSM6Xy4zJ89XeQRcg6mpump",
+      "createdAt": "2026-11-28T17:10:35Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

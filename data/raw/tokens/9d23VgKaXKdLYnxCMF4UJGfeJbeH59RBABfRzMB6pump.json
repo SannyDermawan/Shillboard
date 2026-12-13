@@ -1,0 +1,38 @@
+{
+  "address": "9d23VgKaXKdLYnxCMF4UJGfeJbeH59RBABfRzMB6pump",
+  "kind": "token",
+  "mint": "9d23VgKaXKdLYnxCMF4UJGfeJbeH59RBABfRzMB6pump",
+  "meta": {
+    "address": "9d23VgKaXKdLYnxCMF4UJGfeJbeH59RBABfRzMB6pump",
+    "name": "Toly Terminal",
+    "symbol": "TTerminal",
+    "imageUrl": "https://assets.geckoterminal.com/rwpuypkx8dhf5nomlbgk2y7v8dey"
+  },
+  "pools": [
+    {
+      "address": "22S2kLya8jeAhPwEGdEsW4hPU8M4sStr4WWaa8zCbsxD",
+      "dex": "pumpswap",
+      "name": "TTerminal / SOL",
+      "reserveUsd": 1425.88,
+      "baseTokenAddress": "9d23VgKaXKdLYnxCMF4UJGfeJbeH59RBABfRzMB6pump",
+      "createdAt": "2026-12-01T12:06:46Z"
+    },
+    {
+      "address": "8FMP3sMfBAz7rwDqCQ1fMA44twXHZDjuXBa13TF7BBi1",
+      "dex": "meteora-damm-v2",
+      "name": "TTerminal / SOL",
+      "reserveUsd": 2.93296478298866e-7,
+      "baseTokenAddress": "9d23VgKaXKdLYnxCMF4UJGfeJbeH59RBABfRzMB6pump",
+      "createdAt": "2026-12-01T12:15:21Z"
+    },
+    {
+      "address": "Adt5mFAjKbfKEyowZrSi8VkDhE7gnL9qJjWny9jowBmC",
+      "dex": "pump-fun",
+      "name": "TTerminal / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9d23VgKaXKdLYnxCMF4UJGfeJbeH59RBABfRzMB6pump",
+      "createdAt": "2026-12-01T12:05:23Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

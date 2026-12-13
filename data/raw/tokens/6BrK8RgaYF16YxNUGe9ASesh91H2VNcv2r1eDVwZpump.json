@@ -1,0 +1,30 @@
+{
+  "address": "6BrK8RgaYF16YxNUGe9ASesh91H2VNcv2r1eDVwZpump",
+  "kind": "token",
+  "mint": "6BrK8RgaYF16YxNUGe9ASesh91H2VNcv2r1eDVwZpump",
+  "meta": {
+    "address": "6BrK8RgaYF16YxNUGe9ASesh91H2VNcv2r1eDVwZpump",
+    "name": "MoneyDog",
+    "symbol": "MDOG",
+    "imageUrl": "https://assets.geckoterminal.com/s5gj1g3wqt183jzoj9n94o045po7"
+  },
+  "pools": [
+    {
+      "address": "7SB4DiAEYeiJb5iCsv5mCrVATcUBTd7kFFv6rCsvjRn2",
+      "dex": "pumpswap",
+      "name": "MDOG / SOL",
+      "reserveUsd": 1820.8126,
+      "baseTokenAddress": "6BrK8RgaYF16YxNUGe9ASesh91H2VNcv2r1eDVwZpump",
+      "createdAt": "2026-11-25T16:18:47Z"
+    },
+    {
+      "address": "59qE3ggZa6hBP2f3UL792StvEbq8DoQJovRK6DpdTbAe",
+      "dex": "pump-fun",
+      "name": "MDOG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6BrK8RgaYF16YxNUGe9ASesh91H2VNcv2r1eDVwZpump",
+      "createdAt": "2026-11-25T16:15:41Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

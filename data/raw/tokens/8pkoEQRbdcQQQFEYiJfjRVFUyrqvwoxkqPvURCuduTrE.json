@@ -1,0 +1,38 @@
+{
+  "address": "8pkoEQRbdcQQQFEYiJfjRVFUyrqvwoxkqPvURCuduTrE",
+  "kind": "token",
+  "mint": "8pkoEQRbdcQQQFEYiJfjRVFUyrqvwoxkqPvURCuduTrE",
+  "meta": {
+    "address": "8pkoEQRbdcQQQFEYiJfjRVFUyrqvwoxkqPvURCuduTrE",
+    "name": "FugooCoin",
+    "symbol": "FUGOOCOIN",
+    "imageUrl": "https://assets.geckoterminal.com/9389hk8acop3uknyh7qih55xxic6"
+  },
+  "pools": [
+    {
+      "address": "7D3huVi3M6eyK2WU9T6oD2ysdSbeTGG255JhPZuC6qk6",
+      "dex": "pumpswap",
+      "name": "FUGOOCOIN / SOL",
+      "reserveUsd": 27688.6932,
+      "baseTokenAddress": "8pkoEQRbdcQQQFEYiJfjRVFUyrqvwoxkqPvURCuduTrE",
+      "createdAt": "2026-12-01T14:45:36Z"
+    },
+    {
+      "address": "GEJwp3bixJzDFii787aBsH5YvGdKkpZL2BAM1hx1UN16",
+      "dex": "meteora-damm-v2",
+      "name": "FUGOOCOIN / SOL",
+      "reserveUsd": 5.02131190933761e-7,
+      "baseTokenAddress": "8pkoEQRbdcQQQFEYiJfjRVFUyrqvwoxkqPvURCuduTrE",
+      "createdAt": "2026-12-01T14:45:36Z"
+    },
+    {
+      "address": "Bn3HBYwxLguvEQujE7kVefwFbQbm9FWg56YhTtz4N6N9",
+      "dex": "meteora-dbc",
+      "name": "FUGOOCOIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8pkoEQRbdcQQQFEYiJfjRVFUyrqvwoxkqPvURCuduTrE",
+      "createdAt": "2026-12-01T14:45:36Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,38 @@
+{
+  "address": "ZP4J8fNk7FC3iDUPAWd8TX6q8CkVVuSeJgnHCvpPSae",
+  "kind": "token",
+  "mint": "ZP4J8fNk7FC3iDUPAWd8TX6q8CkVVuSeJgnHCvpPSae",
+  "meta": {
+    "address": "ZP4J8fNk7FC3iDUPAWd8TX6q8CkVVuSeJgnHCvpPSae",
+    "name": "Sae",
+    "symbol": "Sae",
+    "imageUrl": "https://assets.geckoterminal.com/ce7069td9ung8b8m2at49nm9h9wn"
+  },
+  "pools": [
+    {
+      "address": "G9kJUXwGxx6vySCK4fGJmRhFcSYrVZErvP2Grw3ZGze9",
+      "dex": "pumpswap",
+      "name": "Sae / SOL",
+      "reserveUsd": 1504.9475,
+      "baseTokenAddress": "ZP4J8fNk7FC3iDUPAWd8TX6q8CkVVuSeJgnHCvpPSae",
+      "createdAt": "2026-11-26T07:41:45Z"
+    },
+    {
+      "address": "7thYe2WReHZAkrCyQSuwpyHSV3ertf3c8qeSb1HM92YR",
+      "dex": "pump-fun",
+      "name": "GIWA / Sae",
+      "reserveUsd": 820.7773,
+      "baseTokenAddress": "HYkeU5xVEcRuqA9JyNUtoNMbByFayTWJSN1ZRRsDpump",
+      "createdAt": "2026-11-26T07:56:07Z"
+    },
+    {
+      "address": "3Wfra4GJZLdjfyBJ8E9ri8hHviKaPss4oLLxVPL4V993",
+      "dex": "pump-fun",
+      "name": "Sae / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ZP4J8fNk7FC3iDUPAWd8TX6q8CkVVuSeJgnHCvpPSae",
+      "createdAt": "2026-11-26T06:55:47Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

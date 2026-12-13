@@ -1,0 +1,38 @@
+{
+  "address": "XTMEYjjrSzanNvMigYU8T5ZzHCrF7wZcTekyefpsoLo",
+  "kind": "token",
+  "mint": "XTMEYjjrSzanNvMigYU8T5ZzHCrF7wZcTekyefpsoLo",
+  "meta": {
+    "address": "XTMEYjjrSzanNvMigYU8T5ZzHCrF7wZcTekyefpsoLo",
+    "name": "Solana zer0",
+    "symbol": "SOL0",
+    "imageUrl": "https://assets.geckoterminal.com/w6m1v60zhc1nti2pypd720x41qmv"
+  },
+  "pools": [
+    {
+      "address": "9n3oR4nrWYhjJfPSAfcYDuutTsarYnDr1LJrB5ijobT9",
+      "dex": "pumpswap",
+      "name": "SOL0 / SOL",
+      "reserveUsd": 1263.1497,
+      "baseTokenAddress": "XTMEYjjrSzanNvMigYU8T5ZzHCrF7wZcTekyefpsoLo",
+      "createdAt": "2026-11-28T20:18:45Z"
+    },
+    {
+      "address": "5ViW3YpjHLGZouYup5jKiRuJkNQpAmrPV7UFhNRAaL9k",
+      "dex": "pump-fun",
+      "name": "SOL0 / SOL0",
+      "reserveUsd": 59.1377,
+      "baseTokenAddress": "DeEWkfuLB1YWx3QaHbDACsnogeSuhYXW3ffSJaMtpump",
+      "createdAt": "2026-11-28T20:19:37Z"
+    },
+    {
+      "address": "DdbbyJs1otN18wPS6yRpauvMPmcF5vXXQTDBCRv65T7M",
+      "dex": "pump-fun",
+      "name": "SOL0 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "XTMEYjjrSzanNvMigYU8T5ZzHCrF7wZcTekyefpsoLo",
+      "createdAt": "2026-11-28T20:18:27Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

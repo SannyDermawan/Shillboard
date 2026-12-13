@@ -1,0 +1,30 @@
+{
+  "address": "CiUDzvaP3BpLLmwi9osJghv3bWPj1nHgj8RGcrG9pump",
+  "kind": "token",
+  "mint": "CiUDzvaP3BpLLmwi9osJghv3bWPj1nHgj8RGcrG9pump",
+  "meta": {
+    "address": "CiUDzvaP3BpLLmwi9osJghv3bWPj1nHgj8RGcrG9pump",
+    "name": "Artificial Super Insemination",
+    "symbol": "ASI",
+    "imageUrl": "https://assets.geckoterminal.com/c7nf36b9r5x60djjl6ft02ka9b2f"
+  },
+  "pools": [
+    {
+      "address": "5csfhF9J5Cmr2pq7vP72RZveiomwYVx1beSz1C3BJJ3g",
+      "dex": "pumpswap",
+      "name": "ASI / SOL",
+      "reserveUsd": 1213.335,
+      "baseTokenAddress": "CiUDzvaP3BpLLmwi9osJghv3bWPj1nHgj8RGcrG9pump",
+      "createdAt": "2026-11-29T00:04:28Z"
+    },
+    {
+      "address": "51V1D6aoUDNWD4tyKutokzKbeGDhJ6WkmiyYqczwAKV9",
+      "dex": "pump-fun",
+      "name": "ASI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CiUDzvaP3BpLLmwi9osJghv3bWPj1nHgj8RGcrG9pump",
+      "createdAt": "2026-11-29T00:03:11Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

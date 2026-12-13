@@ -1,0 +1,54 @@
+{
+  "address": "EB8AoYDjq8FeAYGWWxeoeBCH4R4vq3ZHE2TY2BEQpump",
+  "kind": "token",
+  "mint": "EB8AoYDjq8FeAYGWWxeoeBCH4R4vq3ZHE2TY2BEQpump",
+  "meta": {
+    "address": "EB8AoYDjq8FeAYGWWxeoeBCH4R4vq3ZHE2TY2BEQpump",
+    "name": "Joe",
+    "symbol": "Joe",
+    "imageUrl": "https://assets.geckoterminal.com/326uxpxmzb8bui42wo2jdnr3iwz2"
+  },
+  "pools": [
+    {
+      "address": "FPGU3mPhE243mRB9Q7t45oUh94V8vhAGyxasqnroYKN",
+      "dex": "pumpswap",
+      "name": "Joe / SOL",
+      "reserveUsd": 1633.6002,
+      "baseTokenAddress": "EB8AoYDjq8FeAYGWWxeoeBCH4R4vq3ZHE2TY2BEQpump",
+      "createdAt": "2026-11-29T12:44:01Z"
+    },
+    {
+      "address": "BLrtTMgLHfjaFMoGzvns6VpVNqT4x2Ldun1PF3ypqEcJ",
+      "dex": "meteora",
+      "name": "Joe / SOL",
+      "reserveUsd": 275.0117,
+      "baseTokenAddress": "EB8AoYDjq8FeAYGWWxeoeBCH4R4vq3ZHE2TY2BEQpump",
+      "createdAt": "2026-11-29T13:45:18Z"
+    },
+    {
+      "address": "9K3eB1rTk2Ut3qDQSbnH8m8sbYDsr6ARo7hHJW6gT32",
+      "dex": "pump-fun",
+      "name": "test / Joe",
+      "reserveUsd": 37.8629,
+      "baseTokenAddress": "6LqZ66o58DKeqSZHwSBonxmkdjHoFVJvP29myxGopump",
+      "createdAt": "2026-11-29T12:59:55Z"
+    },
+    {
+      "address": "5mbmXdghncUjuD9HdKbi5Pm2hsAcoVzSQHCR28FjfcHN",
+      "dex": "orca",
+      "name": "AU / Joe",
+      "reserveUsd": 16.2234,
+      "baseTokenAddress": "M4GsCVqGF7F7smRNoLmMczdm36YBrzh2pBUYoe1pump",
+      "createdAt": "2026-11-29T14:15:23Z"
+    },
+    {
+      "address": "738aw91Y5VUozWCWLBDP1Lgq1AZZAzaxzJHjzhG6LYsF",
+      "dex": "pump-fun",
+      "name": "Joe / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EB8AoYDjq8FeAYGWWxeoeBCH4R4vq3ZHE2TY2BEQpump",
+      "createdAt": "2026-11-29T12:41:26Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

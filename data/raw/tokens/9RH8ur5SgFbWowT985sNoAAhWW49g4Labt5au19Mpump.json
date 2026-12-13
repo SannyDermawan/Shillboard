@@ -1,0 +1,38 @@
+{
+  "address": "9RH8ur5SgFbWowT985sNoAAhWW49g4Labt5au19Mpump",
+  "kind": "token",
+  "mint": "9RH8ur5SgFbWowT985sNoAAhWW49g4Labt5au19Mpump",
+  "meta": {
+    "address": "9RH8ur5SgFbWowT985sNoAAhWW49g4Labt5au19Mpump",
+    "name": "Moon",
+    "symbol": "Moon",
+    "imageUrl": "https://assets.geckoterminal.com/fmtjwtucc381t28atl68o1g3q1s3"
+  },
+  "pools": [
+    {
+      "address": "3BDm6A1i77GSubTaNVDfsTo2rxGPiftoiAGPdd7AKn92",
+      "dex": "pumpswap",
+      "name": "Moon / SOL",
+      "reserveUsd": 1444.7648,
+      "baseTokenAddress": "9RH8ur5SgFbWowT985sNoAAhWW49g4Labt5au19Mpump",
+      "createdAt": "2026-12-02T14:15:30Z"
+    },
+    {
+      "address": "3BZaU63qd4BBbfYayjzJ5ooE7RM1dhr3mYxafBUU4dWA",
+      "dex": "pump-fun",
+      "name": "MCAT / Moon",
+      "reserveUsd": 764.7286,
+      "baseTokenAddress": "7DEGpHsgpZKkvunKyefWChQFqZ6c2ZeeV1PpfnA3pump",
+      "createdAt": "2026-12-02T14:17:41Z"
+    },
+    {
+      "address": "DS6t1y8mPQCTmHovGrVSGaRon57X3MjnZiiSNvyQH8Ta",
+      "dex": "pump-fun",
+      "name": "Moon / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9RH8ur5SgFbWowT985sNoAAhWW49g4Labt5au19Mpump",
+      "createdAt": "2026-12-02T14:11:58Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,38 @@
+{
+  "address": "FVRnDCWuYDABm6uLpDvCP1kxtC2jxUWKCc6vdQAWpump",
+  "kind": "token",
+  "mint": "FVRnDCWuYDABm6uLpDvCP1kxtC2jxUWKCc6vdQAWpump",
+  "meta": {
+    "address": "FVRnDCWuYDABm6uLpDvCP1kxtC2jxUWKCc6vdQAWpump",
+    "name": "ZeroSumEnjoyer",
+    "symbol": "SOLACE",
+    "imageUrl": "https://assets.geckoterminal.com/owwtoeqo7arrm8cicdia0ceczjgs"
+  },
+  "pools": [
+    {
+      "address": "9bhV3xrYVsn1BUJQJ3FSXPWX4ikJTDXZQvx5SRjW4pAo",
+      "dex": "pumpswap",
+      "name": "SOLACE / SOL",
+      "reserveUsd": 7203.7108,
+      "baseTokenAddress": "FVRnDCWuYDABm6uLpDvCP1kxtC2jxUWKCc6vdQAWpump",
+      "createdAt": "2026-11-26T00:14:54Z"
+    },
+    {
+      "address": "7VzWxCFXcuQKX3Mz8um8sfzk2EjCgT3t4LR3tDP7hL9a",
+      "dex": "pump-fun",
+      "name": "RASMR / SOLACE",
+      "reserveUsd": 459.2867,
+      "baseTokenAddress": "EGowLnQxiTxE1eB9a61fi3kZFiipfaiQXr7mS3wRpump",
+      "createdAt": "2026-11-26T00:27:18Z"
+    },
+    {
+      "address": "GavuKaQgJ32EgWNuRnMBtJBSZ2zbRA4eA7FHgmr3C2sj",
+      "dex": "pump-fun",
+      "name": "SOLACE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FVRnDCWuYDABm6uLpDvCP1kxtC2jxUWKCc6vdQAWpump",
+      "createdAt": "2026-11-26T00:14:54Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

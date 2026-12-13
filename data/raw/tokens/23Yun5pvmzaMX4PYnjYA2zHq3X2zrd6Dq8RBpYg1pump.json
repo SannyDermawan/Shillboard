@@ -1,0 +1,54 @@
+{
+  "address": "23Yun5pvmzaMX4PYnjYA2zHq3X2zrd6Dq8RBpYg1pump",
+  "kind": "token",
+  "mint": "23Yun5pvmzaMX4PYnjYA2zHq3X2zrd6Dq8RBpYg1pump",
+  "meta": {
+    "address": "23Yun5pvmzaMX4PYnjYA2zHq3X2zrd6Dq8RBpYg1pump",
+    "name": "Waterball",
+    "symbol": "WATERBALL",
+    "imageUrl": "https://assets.geckoterminal.com/9drq1kalw4mh0tgwjf5v0yd0vptf"
+  },
+  "pools": [
+    {
+      "address": "G57yHjWx8xxQvo7kdMweMWjFDyW36CdCGUYKUsSqU8sD",
+      "dex": "pumpswap",
+      "name": "WATERBALL / SOL",
+      "reserveUsd": 1499.7622,
+      "baseTokenAddress": "23Yun5pvmzaMX4PYnjYA2zHq3X2zrd6Dq8RBpYg1pump",
+      "createdAt": "2026-11-26T21:08:59Z"
+    },
+    {
+      "address": "4Cm7V9DZZ4nCMHckXxPpFHFx1RVFu3QG6p9ZLWdNDiP2",
+      "dex": "meteora-damm-v2",
+      "name": "WATERBALL / USDT",
+      "reserveUsd": 0.000014975149640237,
+      "baseTokenAddress": "23Yun5pvmzaMX4PYnjYA2zHq3X2zrd6Dq8RBpYg1pump",
+      "createdAt": "2026-11-26T21:04:23Z"
+    },
+    {
+      "address": "CYYevS3sJakZTASF2gAi154nnnn7G5vS6gcTaLbg9jWr",
+      "dex": "meteora-damm-v2",
+      "name": "WATERBALL / USDC",
+      "reserveUsd": 0.0000140153880945245,
+      "baseTokenAddress": "23Yun5pvmzaMX4PYnjYA2zHq3X2zrd6Dq8RBpYg1pump",
+      "createdAt": "2026-11-26T21:05:15Z"
+    },
+    {
+      "address": "S9Lrzq9BagLxcfRirsXj7WpjFGT89G9TfqKk1CpjKyq",
+      "dex": "meteora-damm-v2",
+      "name": "WATERBALL / SOL",
+      "reserveUsd": 8.54987305168966e-7,
+      "baseTokenAddress": "23Yun5pvmzaMX4PYnjYA2zHq3X2zrd6Dq8RBpYg1pump",
+      "createdAt": "2026-11-26T21:03:28Z"
+    },
+    {
+      "address": "37GtqKgmxGer1VdJcfu98tC4eo4f59UY6Pr5TBVnqoaq",
+      "dex": "pump-fun",
+      "name": "WATERBALL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "23Yun5pvmzaMX4PYnjYA2zHq3X2zrd6Dq8RBpYg1pump",
+      "createdAt": "2026-11-26T20:58:08Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,30 @@
+{
+  "address": "6Vhj7eqjibYbTRjpoXeYvFKGiSNsmR5ojN5cZ6sGpump",
+  "kind": "token",
+  "mint": "6Vhj7eqjibYbTRjpoXeYvFKGiSNsmR5ojN5cZ6sGpump",
+  "meta": {
+    "address": "6Vhj7eqjibYbTRjpoXeYvFKGiSNsmR5ojN5cZ6sGpump",
+    "name": "The Solana Bulls",
+    "symbol": "BULLS",
+    "imageUrl": "https://assets.geckoterminal.com/9nmpmltf8jyobqy0988w6ic3gkj5"
+  },
+  "pools": [
+    {
+      "address": "me54m5C5BKgjhwMkbQwuuaWjaAsMxLn7EAK6LfVsfT4",
+      "dex": "pump-fun",
+      "name": "BULLS / SOL",
+      "reserveUsd": 4667.16520260003,
+      "baseTokenAddress": "6Vhj7eqjibYbTRjpoXeYvFKGiSNsmR5ojN5cZ6sGpump",
+      "createdAt": "2026-11-24T19:07:35Z"
+    },
+    {
+      "address": "CW4FpLrzUjoaeuCYNzaGsjEEUB57ZdYxZJacWykTU98u",
+      "dex": "pumpswap",
+      "name": "BULLS / SOL",
+      "reserveUsd": 1227.9747,
+      "baseTokenAddress": "6Vhj7eqjibYbTRjpoXeYvFKGiSNsmR5ojN5cZ6sGpump",
+      "createdAt": "2026-11-24T19:09:40Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

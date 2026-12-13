@@ -1,0 +1,54 @@
+{
+  "address": "QKZVRmVfD4YhsumtPx8nvGjD3Wj5CEQLfEFmzojpump",
+  "kind": "token",
+  "mint": "QKZVRmVfD4YhsumtPx8nvGjD3Wj5CEQLfEFmzojpump",
+  "meta": {
+    "address": "QKZVRmVfD4YhsumtPx8nvGjD3Wj5CEQLfEFmzojpump",
+    "name": "BUILDING",
+    "symbol": "4M",
+    "imageUrl": "https://assets.geckoterminal.com/yu6umz35im1ocvlx4rr5lrf50ooo"
+  },
+  "pools": [
+    {
+      "address": "SYEk4wgQHwegPBW75wDsvKXD3vDsGfsx7LyRTEUw3bM",
+      "dex": "pumpswap",
+      "name": "4M / SOL",
+      "reserveUsd": 1508.4488,
+      "baseTokenAddress": "QKZVRmVfD4YhsumtPx8nvGjD3Wj5CEQLfEFmzojpump",
+      "createdAt": "2026-12-02T14:47:53Z"
+    },
+    {
+      "address": "4MTr15CqxmFKE8SuDCQpjoywA6VCYyrxbBAQ843b1TTL",
+      "dex": "meteora-damm-v2",
+      "name": "4M / USDC",
+      "reserveUsd": 0.00000400389899600673,
+      "baseTokenAddress": "QKZVRmVfD4YhsumtPx8nvGjD3Wj5CEQLfEFmzojpump",
+      "createdAt": "2026-12-02T15:28:25Z"
+    },
+    {
+      "address": "Bz7je6WYHgAcCyXqYBE7NNhLmtqwMF72kyaqdCP9b4yD",
+      "dex": "meteora-damm-v2",
+      "name": "4M / USDT",
+      "reserveUsd": 0.00000400358813209728,
+      "baseTokenAddress": "QKZVRmVfD4YhsumtPx8nvGjD3Wj5CEQLfEFmzojpump",
+      "createdAt": "2026-12-02T15:28:25Z"
+    },
+    {
+      "address": "5T6cVrSHrCcQf797yyZ6E17wZs5hg9MokxPR2CaQaXTZ",
+      "dex": "meteora-damm-v2",
+      "name": "4M / SOL",
+      "reserveUsd": 7.23980585106769e-7,
+      "baseTokenAddress": "QKZVRmVfD4YhsumtPx8nvGjD3Wj5CEQLfEFmzojpump",
+      "createdAt": "2026-12-02T14:51:07Z"
+    },
+    {
+      "address": "33tFUWC2W2r14NA4gJzdTSzfSdkapXi6KoSRp1q9j1od",
+      "dex": "pump-fun",
+      "name": "4M / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "QKZVRmVfD4YhsumtPx8nvGjD3Wj5CEQLfEFmzojpump",
+      "createdAt": "2026-12-02T14:46:05Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

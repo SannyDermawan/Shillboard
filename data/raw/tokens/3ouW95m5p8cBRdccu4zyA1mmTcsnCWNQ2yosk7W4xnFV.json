@@ -1,0 +1,38 @@
+{
+  "address": "3ouW95m5p8cBRdccu4zyA1mmTcsnCWNQ2yosk7W4xnFV",
+  "kind": "token",
+  "mint": "3ouW95m5p8cBRdccu4zyA1mmTcsnCWNQ2yosk7W4xnFV",
+  "meta": {
+    "address": "3ouW95m5p8cBRdccu4zyA1mmTcsnCWNQ2yosk7W4xnFV",
+    "name": "人生就像滚雪球最重要的是发现很湿的雪和很长的坡",
+    "symbol": "雪球",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "CvDaan5U8yc9uGxDY7xNEBsYnCXESDVDhNvG3G5FrFuK",
+      "dex": "meteora-damm-v2",
+      "name": "雪球 / SOL",
+      "reserveUsd": 0.0201,
+      "baseTokenAddress": "3ouW95m5p8cBRdccu4zyA1mmTcsnCWNQ2yosk7W4xnFV",
+      "createdAt": "2026-12-02T05:46:01Z"
+    },
+    {
+      "address": "7M5keZwLdedYJM9aubqRYQNBKq5KVHkr2QVpVVxvPpuw",
+      "dex": "pumpswap",
+      "name": "雪球 / SOL",
+      "reserveUsd": 0.0067,
+      "baseTokenAddress": "3ouW95m5p8cBRdccu4zyA1mmTcsnCWNQ2yosk7W4xnFV",
+      "createdAt": "2026-12-02T05:46:01Z"
+    },
+    {
+      "address": "BgtnFBFLdnsM8eKNzBAcsQyBvQHvUD2Gie7au5LgzRnE",
+      "dex": "meteora-dbc",
+      "name": "雪球 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3ouW95m5p8cBRdccu4zyA1mmTcsnCWNQ2yosk7W4xnFV",
+      "createdAt": "2026-12-02T05:46:01Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

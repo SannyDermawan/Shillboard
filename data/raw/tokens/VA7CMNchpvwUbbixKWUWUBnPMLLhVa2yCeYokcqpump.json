@@ -1,0 +1,38 @@
+{
+  "address": "VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump",
+  "kind": "token",
+  "mint": "VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump",
+  "meta": {
+    "address": "VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump",
+    "name": "Pump Life",
+    "symbol": "PUMPLIFE",
+    "imageUrl": "https://assets.geckoterminal.com/jp65m3xmo8h4wpmlowgjfkkbdk6e"
+  },
+  "pools": [
+    {
+      "address": "DBxeQqFoQdYNmmCQNsh42evMegVryaq4hMwGM7JT1zbE",
+      "dex": "pumpswap",
+      "name": "PUMPLIFE / PUMP",
+      "reserveUsd": 2410.0732,
+      "baseTokenAddress": "VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump",
+      "createdAt": "2026-11-30T08:35:24Z"
+    },
+    {
+      "address": "3ZxWokdhrzU2k2gCNCHHhLh9xrjbLuD84EDPNWm42zeY",
+      "dex": "pump-fun",
+      "name": "Alon / PUMPLIFE",
+      "reserveUsd": 99.1622,
+      "baseTokenAddress": "BmifCTWF84oQAwXyiW4xn9nJTHr34KhJJohQVM97pump",
+      "createdAt": "2026-11-30T08:13:00Z"
+    },
+    {
+      "address": "n6NpYnCRR3Wq8BJjSLG7M6oa8xhgH2RN5DvwQLMXAgK",
+      "dex": "pump-fun",
+      "name": "PUMPLIFE / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump",
+      "createdAt": "2026-11-30T07:28:23Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

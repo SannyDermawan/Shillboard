@@ -1,0 +1,38 @@
+{
+  "address": "91mhcHvPXZDGrsaA6jtyTw8yFkKwVGxFxcb3BYfsBsLe",
+  "kind": "token",
+  "mint": "91mhcHvPXZDGrsaA6jtyTw8yFkKwVGxFxcb3BYfsBsLe",
+  "meta": {
+    "address": "91mhcHvPXZDGrsaA6jtyTw8yFkKwVGxFxcb3BYfsBsLe",
+    "name": "nelson",
+    "symbol": "nelson",
+    "imageUrl": "https://assets.geckoterminal.com/d7h3ppq6xv6kq5f3mxpe8fxtczn0"
+  },
+  "pools": [
+    {
+      "address": "32RUFuSCccRHPVPSwr46FyjyLJGAL2chnRgvydYjMKjF",
+      "dex": "meteora-damm-v2",
+      "name": "nelson / SOL",
+      "reserveUsd": 1.2572,
+      "baseTokenAddress": "91mhcHvPXZDGrsaA6jtyTw8yFkKwVGxFxcb3BYfsBsLe",
+      "createdAt": "2026-11-28T20:41:14Z"
+    },
+    {
+      "address": "BUWYkEJgYi95BQWqprw1csHD1GhhyBodoSDMdaLCKSyx",
+      "dex": "pumpswap",
+      "name": "nelson / SOL",
+      "reserveUsd": 0.0142,
+      "baseTokenAddress": "91mhcHvPXZDGrsaA6jtyTw8yFkKwVGxFxcb3BYfsBsLe",
+      "createdAt": "2026-11-28T20:41:20Z"
+    },
+    {
+      "address": "96w4oaomK9cfT9GKEQfwq2X6HHmb48jgNck1GvvMaaDf",
+      "dex": "meteora-dbc",
+      "name": "nelson / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "91mhcHvPXZDGrsaA6jtyTw8yFkKwVGxFxcb3BYfsBsLe",
+      "createdAt": "2026-11-28T20:41:14Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,38 @@
+{
+  "address": "BV3B87Qp1xg4qV6haTtXxLUmMEoCjrQDjZN8u1Vfpump",
+  "kind": "token",
+  "mint": "BV3B87Qp1xg4qV6haTtXxLUmMEoCjrQDjZN8u1Vfpump",
+  "meta": {
+    "address": "BV3B87Qp1xg4qV6haTtXxLUmMEoCjrQDjZN8u1Vfpump",
+    "name": "grokia",
+    "symbol": "GROKIA",
+    "imageUrl": "https://assets.geckoterminal.com/wdwop7zipbv9xbdcv6sj10rnxu3c"
+  },
+  "pools": [
+    {
+      "address": "J7AVyeAzEo9j65n1bd5tDpp8sy3UFQs23U6pC3d1k1Zz",
+      "dex": "pumpswap",
+      "name": "GROKIA / SOL",
+      "reserveUsd": 1332.1966,
+      "baseTokenAddress": "BV3B87Qp1xg4qV6haTtXxLUmMEoCjrQDjZN8u1Vfpump",
+      "createdAt": "2026-12-01T23:34:12Z"
+    },
+    {
+      "address": "3iNHkkSLHk9yK6pyxFb7p7a9sfEtd8kQCQDxsCrJBUTC",
+      "dex": "meteora-damm-v2",
+      "name": "GROKIA / SOL",
+      "reserveUsd": 9.43162328582249e-7,
+      "baseTokenAddress": "BV3B87Qp1xg4qV6haTtXxLUmMEoCjrQDjZN8u1Vfpump",
+      "createdAt": "2026-12-01T23:35:45Z"
+    },
+    {
+      "address": "D3xS4LCgfXqKU7evcZjLGdAs7o5PUbeXJzVCLwX9YRW7",
+      "dex": "pump-fun",
+      "name": "GROKIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BV3B87Qp1xg4qV6haTtXxLUmMEoCjrQDjZN8u1Vfpump",
+      "createdAt": "2026-12-01T23:32:57Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

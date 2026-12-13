@@ -1,0 +1,30 @@
+{
+  "address": "6HS1aeSk7osT5B1CzLp1HTRTAweFr5wurfMHS4vppump",
+  "kind": "token",
+  "mint": "6HS1aeSk7osT5B1CzLp1HTRTAweFr5wurfMHS4vppump",
+  "meta": {
+    "address": "6HS1aeSk7osT5B1CzLp1HTRTAweFr5wurfMHS4vppump",
+    "name": "Grodia",
+    "symbol": "Grodia",
+    "imageUrl": "https://assets.geckoterminal.com/x2qnbxt2jzy0n6deuuniz77rb7yt"
+  },
+  "pools": [
+    {
+      "address": "7wNXypS79Whx7vX8NCrkdhQAFiYVbQZbBuqrRdKMRbve",
+      "dex": "pumpswap",
+      "name": "Grodia / SOL",
+      "reserveUsd": 1458.3914,
+      "baseTokenAddress": "6HS1aeSk7osT5B1CzLp1HTRTAweFr5wurfMHS4vppump",
+      "createdAt": "2026-11-25T22:26:54Z"
+    },
+    {
+      "address": "4idh5Wq3XmGfaNSn75VwKuCVdRnfKb1MPuoeeDxTQ2jb",
+      "dex": "pump-fun",
+      "name": "Grodia / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6HS1aeSk7osT5B1CzLp1HTRTAweFr5wurfMHS4vppump",
+      "createdAt": "2026-11-25T22:26:54Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

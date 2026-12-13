@@ -1,0 +1,30 @@
+{
+  "address": "ACysJD3AESqsKq1SMqyHjC1pM78WZPUxqaED1b3Fpump",
+  "kind": "token",
+  "mint": "ACysJD3AESqsKq1SMqyHjC1pM78WZPUxqaED1b3Fpump",
+  "meta": {
+    "address": "ACysJD3AESqsKq1SMqyHjC1pM78WZPUxqaED1b3Fpump",
+    "name": "Nietzschean Penguin",
+    "symbol": "PENGUIN",
+    "imageUrl": "https://assets.geckoterminal.com/zzad6o5jj9nahtx62pa6eclk70e0"
+  },
+  "pools": [
+    {
+      "address": "Gpbh2pTgQvJsx6JCcYYgyb7mgWvFSc8o8g6xjivx6kMq",
+      "dex": "pumpswap",
+      "name": "PENGUIN / SOL",
+      "reserveUsd": 1538.9185,
+      "baseTokenAddress": "ACysJD3AESqsKq1SMqyHjC1pM78WZPUxqaED1b3Fpump",
+      "createdAt": "2026-11-25T03:12:44Z"
+    },
+    {
+      "address": "CjwCsY83zjWkdfhAjuNu9Hb68viLb9rtS7RpCkwL6BWM",
+      "dex": "pump-fun",
+      "name": "PENGUIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ACysJD3AESqsKq1SMqyHjC1pM78WZPUxqaED1b3Fpump",
+      "createdAt": "2026-11-25T03:11:46Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

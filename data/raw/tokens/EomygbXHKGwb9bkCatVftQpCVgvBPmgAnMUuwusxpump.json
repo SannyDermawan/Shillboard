@@ -1,0 +1,38 @@
+{
+  "address": "EomygbXHKGwb9bkCatVftQpCVgvBPmgAnMUuwusxpump",
+  "kind": "token",
+  "mint": "EomygbXHKGwb9bkCatVftQpCVgvBPmgAnMUuwusxpump",
+  "meta": {
+    "address": "EomygbXHKGwb9bkCatVftQpCVgvBPmgAnMUuwusxpump",
+    "name": "LUMINARE",
+    "symbol": "LUMINARE",
+    "imageUrl": "https://assets.geckoterminal.com/cwqr43o8aao3h6cbz5ck2i8bb90y"
+  },
+  "pools": [
+    {
+      "address": "o59pTR3REsimY7wBEYLgh1MJxSi11VcSCTBG8GVevpN",
+      "dex": "pumpswap",
+      "name": "LUMINARE / SOL",
+      "reserveUsd": 1373.1982,
+      "baseTokenAddress": "EomygbXHKGwb9bkCatVftQpCVgvBPmgAnMUuwusxpump",
+      "createdAt": "2026-11-27T03:40:15Z"
+    },
+    {
+      "address": "46hjB41wasjjXwKKuaeu9oqfNcMjdTaL7Mi5FcCg77oN",
+      "dex": "meteora-damm-v2",
+      "name": "LUMINARE / SOL",
+      "reserveUsd": 0.00000131904737721626,
+      "baseTokenAddress": "EomygbXHKGwb9bkCatVftQpCVgvBPmgAnMUuwusxpump",
+      "createdAt": "2026-11-27T03:47:32Z"
+    },
+    {
+      "address": "89F8EW5NYAWepBRz1gTM3HW5krbqc4FdKYEswKc39JsL",
+      "dex": "pump-fun",
+      "name": "LUMINARE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EomygbXHKGwb9bkCatVftQpCVgvBPmgAnMUuwusxpump",
+      "createdAt": "2026-11-27T03:37:46Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

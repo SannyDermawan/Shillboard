@@ -1,0 +1,30 @@
+{
+  "address": "4uz3gpfujKKwfGEDdjcTszeSXR1ySyd8XFn89jj2pump",
+  "kind": "token",
+  "mint": "4uz3gpfujKKwfGEDdjcTszeSXR1ySyd8XFn89jj2pump",
+  "meta": {
+    "address": "4uz3gpfujKKwfGEDdjcTszeSXR1ySyd8XFn89jj2pump",
+    "name": "Catyo",
+    "symbol": "Catyo",
+    "imageUrl": "https://assets.geckoterminal.com/tf6do88p7m1wimuko11yusj0xd9r"
+  },
+  "pools": [
+    {
+      "address": "HJSAvVA5qsc6msQQa7SLed5mmGKQy3KgvgxvJ135oJdZ",
+      "dex": "pumpswap",
+      "name": "Catyo / SOL",
+      "reserveUsd": 1136.3973,
+      "baseTokenAddress": "4uz3gpfujKKwfGEDdjcTszeSXR1ySyd8XFn89jj2pump",
+      "createdAt": "2026-11-29T06:54:44Z"
+    },
+    {
+      "address": "6T67vxTpGwqUe6dzaCAqD5Xsw1XJrXhryKjQYHU2qhL8",
+      "dex": "pump-fun",
+      "name": "Catyo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4uz3gpfujKKwfGEDdjcTszeSXR1ySyd8XFn89jj2pump",
+      "createdAt": "2026-11-29T06:39:10Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

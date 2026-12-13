@@ -1,0 +1,30 @@
+{
+  "address": "5t9bbEq4S1kwwC4XLcaJLKPYsCgr9K97ZTYPf3Hnpump",
+  "kind": "token",
+  "mint": "5t9bbEq4S1kwwC4XLcaJLKPYsCgr9K97ZTYPf3Hnpump",
+  "meta": {
+    "address": "5t9bbEq4S1kwwC4XLcaJLKPYsCgr9K97ZTYPf3Hnpump",
+    "name": "Dogcoin",
+    "symbol": "DOG",
+    "imageUrl": "https://assets.geckoterminal.com/jn0s4fxa442kynkje0da16ynzk0w"
+  },
+  "pools": [
+    {
+      "address": "CHsujqKubWpaXmZi2s26J2ksUeZ1SVseQXG4WxS1tTNM",
+      "dex": "pumpswap",
+      "name": "DOG / SOL",
+      "reserveUsd": 1267.0772,
+      "baseTokenAddress": "5t9bbEq4S1kwwC4XLcaJLKPYsCgr9K97ZTYPf3Hnpump",
+      "createdAt": "2026-11-30T19:23:25Z"
+    },
+    {
+      "address": "HPP6s53bW22E8hRy2jrARWFdrDgt5y3aZaXrQGjFunaW",
+      "dex": "pump-fun",
+      "name": "DOG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5t9bbEq4S1kwwC4XLcaJLKPYsCgr9K97ZTYPf3Hnpump",
+      "createdAt": "2026-11-30T19:23:25Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

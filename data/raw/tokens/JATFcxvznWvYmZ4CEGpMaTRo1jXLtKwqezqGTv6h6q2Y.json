@@ -1,0 +1,46 @@
+{
+  "address": "JATFcxvznWvYmZ4CEGpMaTRo1jXLtKwqezqGTv6h6q2Y",
+  "kind": "token",
+  "mint": "JATFcxvznWvYmZ4CEGpMaTRo1jXLtKwqezqGTv6h6q2Y",
+  "meta": {
+    "address": "JATFcxvznWvYmZ4CEGpMaTRo1jXLtKwqezqGTv6h6q2Y",
+    "name": "CrimeCat",
+    "symbol": "CRIMECAT",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "6ACcMc7TwsutiXbjjC7KPHp2YSUy8BfJK9XGBe2FiLt4",
+      "dex": "meteora-damm-v2",
+      "name": "CRIMECAT / SOL",
+      "reserveUsd": 6.0487,
+      "baseTokenAddress": "JATFcxvznWvYmZ4CEGpMaTRo1jXLtKwqezqGTv6h6q2Y",
+      "createdAt": "2026-12-07T18:30:39Z"
+    },
+    {
+      "address": "D2TVWJTvwsZwvesLUKsz9n2wqHBdhmrr12FG8hdwYLji",
+      "dex": "meteora-damm-v2",
+      "name": "CRIMECAT / SOL",
+      "reserveUsd": 0.7674,
+      "baseTokenAddress": "JATFcxvznWvYmZ4CEGpMaTRo1jXLtKwqezqGTv6h6q2Y",
+      "createdAt": "2026-11-23T00:17:53Z"
+    },
+    {
+      "address": "4N4gsvi3aUWNLHjLAniDinhbus9F8ZMRTHMA7tgmnMkS",
+      "dex": "pumpswap",
+      "name": "CRIMECAT / SOL",
+      "reserveUsd": 0.007,
+      "baseTokenAddress": "JATFcxvznWvYmZ4CEGpMaTRo1jXLtKwqezqGTv6h6q2Y",
+      "createdAt": "2026-11-23T00:17:53Z"
+    },
+    {
+      "address": "HkG8zDb1W2mF8XBoZdYxej5mbp76YvEV5c4872BMutgf",
+      "dex": "meteora-dbc",
+      "name": "CRIMECAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "JATFcxvznWvYmZ4CEGpMaTRo1jXLtKwqezqGTv6h6q2Y",
+      "createdAt": "2026-11-23T00:17:53Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

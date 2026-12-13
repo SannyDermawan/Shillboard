@@ -1,0 +1,38 @@
+{
+  "address": "9M5ApHrEu3qKrkjbCQr4cxpLrVtqhFzQ9hKz4Tk4pump",
+  "kind": "token",
+  "mint": "9M5ApHrEu3qKrkjbCQr4cxpLrVtqhFzQ9hKz4Tk4pump",
+  "meta": {
+    "address": "9M5ApHrEu3qKrkjbCQr4cxpLrVtqhFzQ9hKz4Tk4pump",
+    "name": "Housecoin",
+    "symbol": "House",
+    "imageUrl": "https://assets.geckoterminal.com/nj7o7zftpilanvx9aahyz4ifmhge"
+  },
+  "pools": [
+    {
+      "address": "6tXPp6rLKrcPcNyu5P22hmbQSBQgQXacsneMYrcvpm8u",
+      "dex": "pumpswap",
+      "name": "House / SOL",
+      "reserveUsd": 1230.2595,
+      "baseTokenAddress": "9M5ApHrEu3qKrkjbCQr4cxpLrVtqhFzQ9hKz4Tk4pump",
+      "createdAt": "2026-11-24T23:51:52Z"
+    },
+    {
+      "address": "9Hd4XFtNRxuPFADPWZ2gD2Q3JvRFNyNUPcLYiWCFtRjF",
+      "dex": "pump-fun",
+      "name": "HCOIN2 / House",
+      "reserveUsd": 819.2741,
+      "baseTokenAddress": "B4KXDkze4JuZKt2xjy59T8ZvYD9v7Ps4Mo9mn62Gpump",
+      "createdAt": "2026-11-24T23:53:53Z"
+    },
+    {
+      "address": "3MTYEwhDNtkVdtpgLaaCBaABLEsvyeUymyKsntBLdFG8",
+      "dex": "pump-fun",
+      "name": "House / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9M5ApHrEu3qKrkjbCQr4cxpLrVtqhFzQ9hKz4Tk4pump",
+      "createdAt": "2026-11-24T23:46:13Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

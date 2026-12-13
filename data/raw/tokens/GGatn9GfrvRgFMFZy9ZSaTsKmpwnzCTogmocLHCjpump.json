@@ -1,0 +1,30 @@
+{
+  "address": "GGatn9GfrvRgFMFZy9ZSaTsKmpwnzCTogmocLHCjpump",
+  "kind": "token",
+  "mint": "GGatn9GfrvRgFMFZy9ZSaTsKmpwnzCTogmocLHCjpump",
+  "meta": {
+    "address": "GGatn9GfrvRgFMFZy9ZSaTsKmpwnzCTogmocLHCjpump",
+    "name": "Frogger",
+    "symbol": "Frogger",
+    "imageUrl": "https://assets.geckoterminal.com/7dvnjj202hvrfyxqsednpso4ttc8"
+  },
+  "pools": [
+    {
+      "address": "FbrErC88G2wZJpPN5Auwt6CciVm1isANrSJ5FJkd9tvG",
+      "dex": "pumpswap",
+      "name": "Frogger / SOL",
+      "reserveUsd": 1457.4839,
+      "baseTokenAddress": "GGatn9GfrvRgFMFZy9ZSaTsKmpwnzCTogmocLHCjpump",
+      "createdAt": "2026-11-28T04:19:05Z"
+    },
+    {
+      "address": "EWGhTdiQC9GZdY1gUc8sFUQ4hrC7cfkXvw94r25pyaiN",
+      "dex": "pump-fun",
+      "name": "Frogger / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GGatn9GfrvRgFMFZy9ZSaTsKmpwnzCTogmocLHCjpump",
+      "createdAt": "2026-11-28T04:15:57Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

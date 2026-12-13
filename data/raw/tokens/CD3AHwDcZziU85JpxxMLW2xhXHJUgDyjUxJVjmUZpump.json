@@ -1,0 +1,38 @@
+{
+  "address": "CD3AHwDcZziU85JpxxMLW2xhXHJUgDyjUxJVjmUZpump",
+  "kind": "token",
+  "mint": "CD3AHwDcZziU85JpxxMLW2xhXHJUgDyjUxJVjmUZpump",
+  "meta": {
+    "address": "CD3AHwDcZziU85JpxxMLW2xhXHJUgDyjUxJVjmUZpump",
+    "name": "PEDAL FIN",
+    "symbol": "PEDALFIN",
+    "imageUrl": "https://assets.geckoterminal.com/972ttwp0feh60e8567vr2342pnru"
+  },
+  "pools": [
+    {
+      "address": "7dbsPDW1NJyi6oxm5dLrNQQTsE5mDUoa6TrDvfFLSoJh",
+      "dex": "pumpswap",
+      "name": "PEDALFIN / SOL",
+      "reserveUsd": 1563.7962,
+      "baseTokenAddress": "CD3AHwDcZziU85JpxxMLW2xhXHJUgDyjUxJVjmUZpump",
+      "createdAt": "2026-11-26T18:13:16Z"
+    },
+    {
+      "address": "64UMJkahTEanahhhSNKqyju29bYuy9peed4RE7DBV6eC",
+      "dex": "meteora-damm-v2",
+      "name": "PEDALFIN / SOL",
+      "reserveUsd": 3.56629598161927e-7,
+      "baseTokenAddress": "CD3AHwDcZziU85JpxxMLW2xhXHJUgDyjUxJVjmUZpump",
+      "createdAt": "2026-11-26T18:16:28Z"
+    },
+    {
+      "address": "De9h3nUcssSFrf5NA6qu4oDMCRVxB9iSRByfJMwqPu66",
+      "dex": "pump-fun",
+      "name": "PEDALFIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CD3AHwDcZziU85JpxxMLW2xhXHJUgDyjUxJVjmUZpump",
+      "createdAt": "2026-11-25T20:00:03Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

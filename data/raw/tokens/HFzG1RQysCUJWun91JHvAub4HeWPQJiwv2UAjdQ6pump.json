@@ -1,0 +1,30 @@
+{
+  "address": "HFzG1RQysCUJWun91JHvAub4HeWPQJiwv2UAjdQ6pump",
+  "kind": "token",
+  "mint": "HFzG1RQysCUJWun91JHvAub4HeWPQJiwv2UAjdQ6pump",
+  "meta": {
+    "address": "HFzG1RQysCUJWun91JHvAub4HeWPQJiwv2UAjdQ6pump",
+    "name": "Pumpfun Cat Mascot",
+    "symbol": "PUMPCAT",
+    "imageUrl": "https://assets.geckoterminal.com/xd0rjis39l86tc3eznx2bn71chei"
+  },
+  "pools": [
+    {
+      "address": "EZ3xu18ZM54dyGFeEZfRMvtdkcbmzBfrUxDKjsVUpNvo",
+      "dex": "pumpswap",
+      "name": "PUMPCAT / SOL",
+      "reserveUsd": 1292.385,
+      "baseTokenAddress": "HFzG1RQysCUJWun91JHvAub4HeWPQJiwv2UAjdQ6pump",
+      "createdAt": "2026-11-30T20:20:33Z"
+    },
+    {
+      "address": "CjoquAY8kgfp8Gwknsy3nFRHmxSqtb1wFMCYNWKxFdip",
+      "dex": "pump-fun",
+      "name": "PUMPCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HFzG1RQysCUJWun91JHvAub4HeWPQJiwv2UAjdQ6pump",
+      "createdAt": "2026-11-30T20:20:33Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

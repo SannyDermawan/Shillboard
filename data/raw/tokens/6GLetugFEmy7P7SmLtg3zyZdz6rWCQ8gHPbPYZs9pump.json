@@ -1,0 +1,30 @@
+{
+  "address": "6GLetugFEmy7P7SmLtg3zyZdz6rWCQ8gHPbPYZs9pump",
+  "kind": "token",
+  "mint": "6GLetugFEmy7P7SmLtg3zyZdz6rWCQ8gHPbPYZs9pump",
+  "meta": {
+    "address": "6GLetugFEmy7P7SmLtg3zyZdz6rWCQ8gHPbPYZs9pump",
+    "name": "The White Bull",
+    "symbol": "Slingoor",
+    "imageUrl": "https://assets.geckoterminal.com/259l7e3c649aw1wc0vi86g6dc9pg"
+  },
+  "pools": [
+    {
+      "address": "5SHTJbPazCRW2iw9tMd3ZSYxpc6qsuFoR6kfqrRBqtQo",
+      "dex": "pumpswap",
+      "name": "Slingoor / SOL",
+      "reserveUsd": 1499.2464,
+      "baseTokenAddress": "6GLetugFEmy7P7SmLtg3zyZdz6rWCQ8gHPbPYZs9pump",
+      "createdAt": "2026-11-24T18:10:37Z"
+    },
+    {
+      "address": "4mXi721CXDN5kAkEkT2kqoRvxWe78siCtmGcAaCSCRFv",
+      "dex": "pump-fun",
+      "name": "Slingoor / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6GLetugFEmy7P7SmLtg3zyZdz6rWCQ8gHPbPYZs9pump",
+      "createdAt": "2026-11-24T18:10:37Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

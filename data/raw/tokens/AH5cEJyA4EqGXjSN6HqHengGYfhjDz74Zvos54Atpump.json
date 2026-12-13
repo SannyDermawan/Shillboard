@@ -1,0 +1,30 @@
+{
+  "address": "AH5cEJyA4EqGXjSN6HqHengGYfhjDz74Zvos54Atpump",
+  "kind": "token",
+  "mint": "AH5cEJyA4EqGXjSN6HqHengGYfhjDz74Zvos54Atpump",
+  "meta": {
+    "address": "AH5cEJyA4EqGXjSN6HqHengGYfhjDz74Zvos54Atpump",
+    "name": "It's Fucking Over.",
+    "symbol": "IFO",
+    "imageUrl": "https://assets.geckoterminal.com/1xr3wv9czxtsafjpqsg2cjfelnxh"
+  },
+  "pools": [
+    {
+      "address": "2hv9eYVcoiiNdCSuZm3tTKYuZSPdtXaCkaSwbRJUdvtE",
+      "dex": "pumpswap",
+      "name": "IFO / SOL",
+      "reserveUsd": 1415.9261,
+      "baseTokenAddress": "AH5cEJyA4EqGXjSN6HqHengGYfhjDz74Zvos54Atpump",
+      "createdAt": "2026-12-02T00:15:30Z"
+    },
+    {
+      "address": "FQUxqsBQ43kW8CHjNMgGyf51tSZw6r8nYWq23XDsZUWf",
+      "dex": "pump-fun",
+      "name": "IFO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AH5cEJyA4EqGXjSN6HqHengGYfhjDz74Zvos54Atpump",
+      "createdAt": "2026-12-02T00:14:10Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

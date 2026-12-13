@@ -1,0 +1,38 @@
+{
+  "address": "3zLTMPcDHsWVWjpmJCpNrQmtCdnxG6doRX8XHqWTqHyP",
+  "kind": "token",
+  "mint": "3zLTMPcDHsWVWjpmJCpNrQmtCdnxG6doRX8XHqWTqHyP",
+  "meta": {
+    "address": "3zLTMPcDHsWVWjpmJCpNrQmtCdnxG6doRX8XHqWTqHyP",
+    "name": "PumpMas",
+    "symbol": "PumpMas",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "6LrvRd1qPnPSbTioxMUubgb8RZcBr6c3fmRmH5wTvbUo",
+      "dex": "meteora-damm-v2",
+      "name": "PumpMas / SOL",
+      "reserveUsd": 0.0447,
+      "baseTokenAddress": "3zLTMPcDHsWVWjpmJCpNrQmtCdnxG6doRX8XHqWTqHyP",
+      "createdAt": "2026-12-01T22:01:10Z"
+    },
+    {
+      "address": "9qY4y1YLiuzbZ8at5ZAfp8VaMkAALr1HohiR32Zut3vt",
+      "dex": "pumpswap",
+      "name": "PumpMas / SOL",
+      "reserveUsd": 0.0141,
+      "baseTokenAddress": "3zLTMPcDHsWVWjpmJCpNrQmtCdnxG6doRX8XHqWTqHyP",
+      "createdAt": "2026-12-01T22:01:17Z"
+    },
+    {
+      "address": "Asd2R1aVsDw5jvub4tXGwKfDVVaYknQ9XSjLRSWnoV1m",
+      "dex": "meteora-dbc",
+      "name": "PumpMas / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3zLTMPcDHsWVWjpmJCpNrQmtCdnxG6doRX8XHqWTqHyP",
+      "createdAt": "2026-12-01T22:01:10Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

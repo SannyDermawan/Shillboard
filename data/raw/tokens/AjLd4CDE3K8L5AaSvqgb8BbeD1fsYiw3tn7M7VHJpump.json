@@ -1,0 +1,30 @@
+{
+  "address": "AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump",
+  "kind": "token",
+  "mint": "AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump",
+  "meta": {
+    "address": "AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump",
+    "name": "Porncoin",
+    "symbol": "PNC",
+    "imageUrl": "https://assets.geckoterminal.com/us4lwdrviz2s01x17el7j5icqyyp"
+  },
+  "pools": [
+    {
+      "address": "AUVTvTGwTaYhe3n1LQWvRRMCk2KyWh2UmEjHcTaxQc2G",
+      "dex": "pumpswap",
+      "name": "PNC / SOL",
+      "reserveUsd": 1468.7436,
+      "baseTokenAddress": "AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump",
+      "createdAt": "2026-11-30T01:15:37Z"
+    },
+    {
+      "address": "HrHiQ4BKDVcmbtCeT9ofoue1orQgsGtSecaTgoEiJVY8",
+      "dex": "pump-fun",
+      "name": "PNC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump",
+      "createdAt": "2026-11-30T01:08:13Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

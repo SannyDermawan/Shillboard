@@ -1,0 +1,38 @@
+{
+  "address": "3ViK7xpPengLM7T9uWYwUZbnZ3h4g6m5MccjrthZpump",
+  "kind": "token",
+  "mint": "3ViK7xpPengLM7T9uWYwUZbnZ3h4g6m5MccjrthZpump",
+  "meta": {
+    "address": "3ViK7xpPengLM7T9uWYwUZbnZ3h4g6m5MccjrthZpump",
+    "name": "Stephanie Universe",
+    "symbol": "STEPHANIE",
+    "imageUrl": "https://assets.geckoterminal.com/d56kmj8eqxtg16hik0cw4mq73yz2"
+  },
+  "pools": [
+    {
+      "address": "GoPFJgZf7MWnHgVExHjrneuZst5LZ1sQd9MPDxgP5Rxb",
+      "dex": "pumpswap",
+      "name": "STEPHANIE / SOL",
+      "reserveUsd": 1542.781,
+      "baseTokenAddress": "3ViK7xpPengLM7T9uWYwUZbnZ3h4g6m5MccjrthZpump",
+      "createdAt": "2026-11-25T20:48:07Z"
+    },
+    {
+      "address": "Gq2zTe3tGsybAGsJcNkytVWJxbbp3nWk6JB1kJiEpqBi",
+      "dex": "meteora-damm-v2",
+      "name": "STEPHANIE / CSR",
+      "reserveUsd": 1.4257,
+      "baseTokenAddress": "3ViK7xpPengLM7T9uWYwUZbnZ3h4g6m5MccjrthZpump",
+      "createdAt": "2026-11-25T21:11:39Z"
+    },
+    {
+      "address": "GHe7GMVW3ngemD62a4eCsHnhSvBm4Cyxz5jRhoSyejgh",
+      "dex": "pump-fun",
+      "name": "STEPHANIE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3ViK7xpPengLM7T9uWYwUZbnZ3h4g6m5MccjrthZpump",
+      "createdAt": "2026-11-25T20:47:10Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

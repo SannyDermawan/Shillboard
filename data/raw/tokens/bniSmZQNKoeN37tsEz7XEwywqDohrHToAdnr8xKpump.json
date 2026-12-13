@@ -1,0 +1,30 @@
+{
+  "address": "bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump",
+  "kind": "token",
+  "mint": "bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump",
+  "meta": {
+    "address": "bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump",
+    "name": "Ani is Back",
+    "symbol": "AIB",
+    "imageUrl": "https://assets.geckoterminal.com/80ud4ur4ha39ozduyxhezju2rl7w"
+  },
+  "pools": [
+    {
+      "address": "8Yix5Z85c5dqjmYBuTZ2yZ8K4ZYFpqdHfifeC4qdjcwY",
+      "dex": "pumpswap",
+      "name": "AIB / SOL",
+      "reserveUsd": 1177.7212,
+      "baseTokenAddress": "bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump",
+      "createdAt": "2026-11-30T04:56:52Z"
+    },
+    {
+      "address": "7x1MX4gH5V83xtXj1EoQHMUvq9ZxLHWxx8NksFVt4NJF",
+      "dex": "pump-fun",
+      "name": "AIB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump",
+      "createdAt": "2026-11-30T04:56:52Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

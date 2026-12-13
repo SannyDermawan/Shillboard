@@ -1,0 +1,46 @@
+{
+  "address": "5EVR9wKxsRH3KGLtJLDZupBXLdTUXNY3EXTuxQK1pump",
+  "kind": "token",
+  "mint": "5EVR9wKxsRH3KGLtJLDZupBXLdTUXNY3EXTuxQK1pump",
+  "meta": {
+    "address": "5EVR9wKxsRH3KGLtJLDZupBXLdTUXNY3EXTuxQK1pump",
+    "name": "hedgehog",
+    "symbol": "HOG",
+    "imageUrl": "https://assets.geckoterminal.com/lk8hiq2va4e09xk4de4h55cqpgfu"
+  },
+  "pools": [
+    {
+      "address": "8RM927kRdH7HxSrQcxPcXRZUUSDT37QfC7eJp4hpKicD",
+      "dex": "pumpswap",
+      "name": "HOG / SOL",
+      "reserveUsd": 2263.1013,
+      "baseTokenAddress": "5EVR9wKxsRH3KGLtJLDZupBXLdTUXNY3EXTuxQK1pump",
+      "createdAt": "2026-11-28T21:18:07Z"
+    },
+    {
+      "address": "2jjS8NMAEBHVpZqhkbSmip23ezx585EtPZgdhNjPdLTp",
+      "dex": "pump-fun",
+      "name": "gehedgeh / HOG",
+      "reserveUsd": 401.3484,
+      "baseTokenAddress": "FTAe3cYq2LW9rhfzV3Gm2iTnH18tfDCJmKG1MgnQpump",
+      "createdAt": "2026-11-28T21:28:03Z"
+    },
+    {
+      "address": "GiqP4XBUFYG9gTcj2nkrGtEknUPRUkzCjrVioFcVNFkC",
+      "dex": "meteora-damm-v2",
+      "name": "HOG / SOL",
+      "reserveUsd": 9.4724,
+      "baseTokenAddress": "5EVR9wKxsRH3KGLtJLDZupBXLdTUXNY3EXTuxQK1pump",
+      "createdAt": "2026-11-28T21:18:56Z"
+    },
+    {
+      "address": "8MzrqtLUQrJAbNjUMrAXfUTBXMM1iWxHBLHFTdQVBSHi",
+      "dex": "pump-fun",
+      "name": "HOG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5EVR9wKxsRH3KGLtJLDZupBXLdTUXNY3EXTuxQK1pump",
+      "createdAt": "2026-11-28T21:18:01Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,38 @@
+{
+  "address": "83QdpHvmtQCeNz1gFXNTZq6XVgiHPUfbcpMmbDgcBEfw",
+  "kind": "token",
+  "mint": "83QdpHvmtQCeNz1gFXNTZq6XVgiHPUfbcpMmbDgcBEfw",
+  "meta": {
+    "address": "83QdpHvmtQCeNz1gFXNTZq6XVgiHPUfbcpMmbDgcBEfw",
+    "name": "Bibi",
+    "symbol": "Bibi",
+    "imageUrl": "https://assets.geckoterminal.com/s4ubv44ahirw9iekfogj5v4d5z4w"
+  },
+  "pools": [
+    {
+      "address": "HCyHMsgF6oCk2BBqxEBDdoQiQsPyhvjYAbf8hppow64E",
+      "dex": "meteora-damm-v2",
+      "name": "Bibi / SOL",
+      "reserveUsd": 0.0189,
+      "baseTokenAddress": "83QdpHvmtQCeNz1gFXNTZq6XVgiHPUfbcpMmbDgcBEfw",
+      "createdAt": "2026-12-01T11:54:36Z"
+    },
+    {
+      "address": "4WS4vPYkrohwpftUJUdraZKg1VdYQngiyL1hD2nG9YK4",
+      "dex": "pumpswap",
+      "name": "Bibi / SOL",
+      "reserveUsd": 0.000144242404149168,
+      "baseTokenAddress": "83QdpHvmtQCeNz1gFXNTZq6XVgiHPUfbcpMmbDgcBEfw",
+      "createdAt": "2026-12-01T11:54:42Z"
+    },
+    {
+      "address": "DJbPbzptTSMD77JeK7oEepjYH1t66ip3JvsZ1d8JRrJ7",
+      "dex": "meteora-dbc",
+      "name": "Bibi / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "83QdpHvmtQCeNz1gFXNTZq6XVgiHPUfbcpMmbDgcBEfw",
+      "createdAt": "2026-12-01T11:54:36Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

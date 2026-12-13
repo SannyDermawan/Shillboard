@@ -1,0 +1,30 @@
+{
+  "address": "8N6WF11pLUUeUu8b1HbnDJHTzyL4bbr8YRdPS6Znpump",
+  "kind": "token",
+  "mint": "8N6WF11pLUUeUu8b1HbnDJHTzyL4bbr8YRdPS6Znpump",
+  "meta": {
+    "address": "8N6WF11pLUUeUu8b1HbnDJHTzyL4bbr8YRdPS6Znpump",
+    "name": "PRISMEICE",
+    "symbol": "PRISMEICE",
+    "imageUrl": "https://assets.geckoterminal.com/r9krpz33a64fn1mupyju3h14770s"
+  },
+  "pools": [
+    {
+      "address": "6ZXqJN9JCZxb7hnWYxijDs72jEnspsEUbo7BkL2K4jEb",
+      "dex": "pumpswap",
+      "name": "PRISMEICE / SOL",
+      "reserveUsd": 1751.4411,
+      "baseTokenAddress": "8N6WF11pLUUeUu8b1HbnDJHTzyL4bbr8YRdPS6Znpump",
+      "createdAt": "2026-11-28T03:22:02Z"
+    },
+    {
+      "address": "GXBYrT8jDpyUSTdc6y3AQns1eDU956CCSVdQhoUhKQQR",
+      "dex": "pump-fun",
+      "name": "PRISMEICE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8N6WF11pLUUeUu8b1HbnDJHTzyL4bbr8YRdPS6Znpump",
+      "createdAt": "2026-11-28T03:06:41Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

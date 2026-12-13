@@ -1,0 +1,30 @@
+{
+  "address": "WZVWLfThgm14NN8HRDoyiEeXVvdUDMzGMHUS3VLpump",
+  "kind": "token",
+  "mint": "WZVWLfThgm14NN8HRDoyiEeXVvdUDMzGMHUS3VLpump",
+  "meta": {
+    "address": "WZVWLfThgm14NN8HRDoyiEeXVvdUDMzGMHUS3VLpump",
+    "name": "FINGART",
+    "symbol": "FINGART",
+    "imageUrl": "https://assets.geckoterminal.com/b5xbw7mqtikhb8benx5pxnue88vq"
+  },
+  "pools": [
+    {
+      "address": "D7yg57fPBWJYzMiJQYe4kMizuoZ8SeSVTbqMMcsxu9Pu",
+      "dex": "pumpswap",
+      "name": "FINGART / SOL",
+      "reserveUsd": 1481.9911,
+      "baseTokenAddress": "WZVWLfThgm14NN8HRDoyiEeXVvdUDMzGMHUS3VLpump",
+      "createdAt": "2026-11-28T06:09:47Z"
+    },
+    {
+      "address": "5ZKjixJHkhu9BgcjbuR938chs4pKwRQ8scDBAMWbEQKd",
+      "dex": "pump-fun",
+      "name": "FINGART / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "WZVWLfThgm14NN8HRDoyiEeXVvdUDMzGMHUS3VLpump",
+      "createdAt": "2026-11-28T05:12:08Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

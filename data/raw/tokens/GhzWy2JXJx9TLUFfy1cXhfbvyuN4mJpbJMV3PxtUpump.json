@@ -1,0 +1,30 @@
+{
+  "address": "GhzWy2JXJx9TLUFfy1cXhfbvyuN4mJpbJMV3PxtUpump",
+  "kind": "token",
+  "mint": "GhzWy2JXJx9TLUFfy1cXhfbvyuN4mJpbJMV3PxtUpump",
+  "meta": {
+    "address": "GhzWy2JXJx9TLUFfy1cXhfbvyuN4mJpbJMV3PxtUpump",
+    "name": "bobby",
+    "symbol": "bobby",
+    "imageUrl": "https://assets.geckoterminal.com/e614v8js9hs5d6kwv8l36irxbb44"
+  },
+  "pools": [
+    {
+      "address": "J9jSgWKEX6mygmcYiPWZNKDDUzRwtBZqoubURUUimdqH",
+      "dex": "pumpswap",
+      "name": "bobby / SOL",
+      "reserveUsd": 1377.4918,
+      "baseTokenAddress": "GhzWy2JXJx9TLUFfy1cXhfbvyuN4mJpbJMV3PxtUpump",
+      "createdAt": "2026-11-25T00:34:12Z"
+    },
+    {
+      "address": "G8rWmtfZTo9TDuZhfEe6Sf6rq6tNh8rEZStijhHqng39",
+      "dex": "pump-fun",
+      "name": "bobby / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GhzWy2JXJx9TLUFfy1cXhfbvyuN4mJpbJMV3PxtUpump",
+      "createdAt": "2026-11-25T00:32:19Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,30 @@
+{
+  "address": "C8CZZnPJzPaWhB82EmpKMZc5PEqNnQ46n43j5Fj9pump",
+  "kind": "token",
+  "mint": "C8CZZnPJzPaWhB82EmpKMZc5PEqNnQ46n43j5Fj9pump",
+  "meta": {
+    "address": "C8CZZnPJzPaWhB82EmpKMZc5PEqNnQ46n43j5Fj9pump",
+    "name": "Justice for Gemma",
+    "symbol": "Gemma",
+    "imageUrl": "https://assets.geckoterminal.com/vt77lkpievenm25pxrks7xoadog5"
+  },
+  "pools": [
+    {
+      "address": "BQ5eSt5VPCfLesD8JL7Hvj4Qcw67C24MHDXK2pRzGkMg",
+      "dex": "pumpswap",
+      "name": "Gemma / SOL",
+      "reserveUsd": 4220.0949,
+      "baseTokenAddress": "C8CZZnPJzPaWhB82EmpKMZc5PEqNnQ46n43j5Fj9pump",
+      "createdAt": "2026-11-26T23:03:35Z"
+    },
+    {
+      "address": "6QoKwV3Za4HEgstEj6JEM2nA7Ziejg8kdZ5qWJ2LPUvW",
+      "dex": "pump-fun",
+      "name": "Gemma / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "C8CZZnPJzPaWhB82EmpKMZc5PEqNnQ46n43j5Fj9pump",
+      "createdAt": "2026-11-26T22:52:26Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

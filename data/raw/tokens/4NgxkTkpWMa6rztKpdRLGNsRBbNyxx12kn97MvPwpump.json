@@ -1,0 +1,30 @@
+{
+  "address": "4NgxkTkpWMa6rztKpdRLGNsRBbNyxx12kn97MvPwpump",
+  "kind": "token",
+  "mint": "4NgxkTkpWMa6rztKpdRLGNsRBbNyxx12kn97MvPwpump",
+  "meta": {
+    "address": "4NgxkTkpWMa6rztKpdRLGNsRBbNyxx12kn97MvPwpump",
+    "name": "Elon Boca",
+    "symbol": "ELBOCA",
+    "imageUrl": "https://assets.geckoterminal.com/1m4jcjc7pyzen1xyiuqdk9t8f7m5"
+  },
+  "pools": [
+    {
+      "address": "EsE6R8gxsyy2wzqh25uusdW2BKjwCrEk7AGmiergtEHm",
+      "dex": "pumpswap",
+      "name": "ELBOCA / SOL",
+      "reserveUsd": 1193.4559,
+      "baseTokenAddress": "4NgxkTkpWMa6rztKpdRLGNsRBbNyxx12kn97MvPwpump",
+      "createdAt": "2026-11-30T23:39:37Z"
+    },
+    {
+      "address": "FLd3kC2JT42LmynZQ5r6d36sUgoCrHeMbWFkJgkc9UnW",
+      "dex": "pump-fun",
+      "name": "ELBOCA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4NgxkTkpWMa6rztKpdRLGNsRBbNyxx12kn97MvPwpump",
+      "createdAt": "2026-11-30T23:03:57Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,30 @@
+{
+  "address": "D6e8HVrF9VaHy3ucNK5762aWL3grCMc1gtpRmrtSpump",
+  "kind": "token",
+  "mint": "D6e8HVrF9VaHy3ucNK5762aWL3grCMc1gtpRmrtSpump",
+  "meta": {
+    "address": "D6e8HVrF9VaHy3ucNK5762aWL3grCMc1gtpRmrtSpump",
+    "name": "Half Price Max",
+    "symbol": "HALFA",
+    "imageUrl": "https://assets.geckoterminal.com/ob3f4zoih6v0a3dolm0qmt4i76az"
+  },
+  "pools": [
+    {
+      "address": "3XxnLJzsDX9miPBNxqp4qSPQzZLrQnHUXPCrax4sEpVX",
+      "dex": "pumpswap",
+      "name": "HALFA / SOL",
+      "reserveUsd": 1316.3148,
+      "baseTokenAddress": "D6e8HVrF9VaHy3ucNK5762aWL3grCMc1gtpRmrtSpump",
+      "createdAt": "2026-11-27T22:08:20Z"
+    },
+    {
+      "address": "BCKkDEiRivJSdmLPAQfMYkmjFgYvbziSpKhWKyF5epHo",
+      "dex": "pump-fun",
+      "name": "HALFA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "D6e8HVrF9VaHy3ucNK5762aWL3grCMc1gtpRmrtSpump",
+      "createdAt": "2026-11-23T21:53:22Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

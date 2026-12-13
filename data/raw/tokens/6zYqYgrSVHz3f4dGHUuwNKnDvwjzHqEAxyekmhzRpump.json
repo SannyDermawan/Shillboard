@@ -1,0 +1,30 @@
+{
+  "address": "6zYqYgrSVHz3f4dGHUuwNKnDvwjzHqEAxyekmhzRpump",
+  "kind": "token",
+  "mint": "6zYqYgrSVHz3f4dGHUuwNKnDvwjzHqEAxyekmhzRpump",
+  "meta": {
+    "address": "6zYqYgrSVHz3f4dGHUuwNKnDvwjzHqEAxyekmhzRpump",
+    "name": "Broccoli",
+    "symbol": "BROCCOLI",
+    "imageUrl": "https://assets.geckoterminal.com/d9j03hx9nphrm4livg6ue1uf1lbm"
+  },
+  "pools": [
+    {
+      "address": "9hJQJi6Q1zVRDqW4vNN1oycU2WvFCbWmtaHrERLrEdN3",
+      "dex": "pumpswap",
+      "name": "BROCCOLI / SOL",
+      "reserveUsd": 1385.8198,
+      "baseTokenAddress": "6zYqYgrSVHz3f4dGHUuwNKnDvwjzHqEAxyekmhzRpump",
+      "createdAt": "2026-11-28T08:49:50Z"
+    },
+    {
+      "address": "8sa76mQekT9qrdJD8WdY5fYZXFZMNas6he1psQXS65Gh",
+      "dex": "pump-fun",
+      "name": "BROCCOLI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6zYqYgrSVHz3f4dGHUuwNKnDvwjzHqEAxyekmhzRpump",
+      "createdAt": "2026-11-28T08:49:50Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

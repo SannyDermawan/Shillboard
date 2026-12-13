@@ -1,0 +1,38 @@
+{
+  "address": "86DioThoxsxwNdMtamYL645jgidj8nYRgHX5BE7Kpump",
+  "kind": "token",
+  "mint": "86DioThoxsxwNdMtamYL645jgidj8nYRgHX5BE7Kpump",
+  "meta": {
+    "address": "86DioThoxsxwNdMtamYL645jgidj8nYRgHX5BE7Kpump",
+    "name": "Doggocoin",
+    "symbol": "DOGGO",
+    "imageUrl": "https://assets.geckoterminal.com/36ommibroo48tvc5j1agx7dz0b1t"
+  },
+  "pools": [
+    {
+      "address": "Cu74zd4wPeo3yMR2hWUzSuia6aBgHxXBAZCh43vwrtWN",
+      "dex": "pumpswap",
+      "name": "DOGGO / SOL",
+      "reserveUsd": 1282.5968,
+      "baseTokenAddress": "86DioThoxsxwNdMtamYL645jgidj8nYRgHX5BE7Kpump",
+      "createdAt": "2026-11-29T21:06:43Z"
+    },
+    {
+      "address": "DymFamczzhQrbMNPJFwiZY2QAnfcuLj1d6bjFLLMd9CZ",
+      "dex": "pump-fun",
+      "name": "SOLDOG / DOGGO",
+      "reserveUsd": 578.2401,
+      "baseTokenAddress": "5EPakyHEgwrgHjvkBEf4Dq45dxsY7Nq65tznZYEFpump",
+      "createdAt": "2026-11-29T21:16:54Z"
+    },
+    {
+      "address": "EeNcVhqeenvKrgvbmqzcfpUKDzHSUp5zEYRHpHZBZDqp",
+      "dex": "pump-fun",
+      "name": "DOGGO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "86DioThoxsxwNdMtamYL645jgidj8nYRgHX5BE7Kpump",
+      "createdAt": "2026-11-29T20:52:07Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

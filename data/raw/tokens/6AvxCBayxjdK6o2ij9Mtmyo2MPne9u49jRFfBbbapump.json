@@ -1,0 +1,30 @@
+{
+  "address": "6AvxCBayxjdK6o2ij9Mtmyo2MPne9u49jRFfBbbapump",
+  "kind": "token",
+  "mint": "6AvxCBayxjdK6o2ij9Mtmyo2MPne9u49jRFfBbbapump",
+  "meta": {
+    "address": "6AvxCBayxjdK6o2ij9Mtmyo2MPne9u49jRFfBbbapump",
+    "name": "Buffettpad",
+    "symbol": "BUFFETTPAD",
+    "imageUrl": "https://assets.geckoterminal.com/vhj32zolrbomwiumz43sdu3ofi9w"
+  },
+  "pools": [
+    {
+      "address": "GGbmMCsVgLdGJBJPgmBnTJqabXbmo7tnhY6NqGPdP6Lg",
+      "dex": "pumpswap",
+      "name": "BUFFETTPAD / SOL",
+      "reserveUsd": 1236.1261,
+      "baseTokenAddress": "6AvxCBayxjdK6o2ij9Mtmyo2MPne9u49jRFfBbbapump",
+      "createdAt": "2026-12-02T02:02:11Z"
+    },
+    {
+      "address": "6xVTzChB8b7LaEXSo5L5koSYfr3XL1nriijqdfmnDnsz",
+      "dex": "pump-fun",
+      "name": "BUFFETTPAD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6AvxCBayxjdK6o2ij9Mtmyo2MPne9u49jRFfBbbapump",
+      "createdAt": "2026-12-02T01:53:28Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

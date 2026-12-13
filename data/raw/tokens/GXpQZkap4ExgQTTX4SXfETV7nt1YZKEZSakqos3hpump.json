@@ -1,0 +1,38 @@
+{
+  "address": "GXpQZkap4ExgQTTX4SXfETV7nt1YZKEZSakqos3hpump",
+  "kind": "token",
+  "mint": "GXpQZkap4ExgQTTX4SXfETV7nt1YZKEZSakqos3hpump",
+  "meta": {
+    "address": "GXpQZkap4ExgQTTX4SXfETV7nt1YZKEZSakqos3hpump",
+    "name": "Tworbit",
+    "symbol": "TWORBIT",
+    "imageUrl": "https://assets.geckoterminal.com/bsdoeu84h49dc47nm2hulz9vg3qc"
+  },
+  "pools": [
+    {
+      "address": "4hHnR5sXJs5QpETmEBNtrroq7fZ3FsP517e9sGQ1XvLe",
+      "dex": "pumpswap",
+      "name": "TWORBIT / SOL",
+      "reserveUsd": 1538.697,
+      "baseTokenAddress": "GXpQZkap4ExgQTTX4SXfETV7nt1YZKEZSakqos3hpump",
+      "createdAt": "2026-11-27T13:14:40Z"
+    },
+    {
+      "address": "3QbszwupKw6sEUZc7Kx2xiiJt2sNLA44d3mjoiNg3vbB",
+      "dex": "meteora-damm-v2",
+      "name": "TWORBIT / SOL",
+      "reserveUsd": 7.84344884e-8,
+      "baseTokenAddress": "GXpQZkap4ExgQTTX4SXfETV7nt1YZKEZSakqos3hpump",
+      "createdAt": "2026-11-27T13:18:33Z"
+    },
+    {
+      "address": "Bz4UseCYdgem6ntm2whgs98Q6pTXAXBQ5vjFhwQL7Cuq",
+      "dex": "pump-fun",
+      "name": "TWORBIT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GXpQZkap4ExgQTTX4SXfETV7nt1YZKEZSakqos3hpump",
+      "createdAt": "2026-11-27T13:14:40Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

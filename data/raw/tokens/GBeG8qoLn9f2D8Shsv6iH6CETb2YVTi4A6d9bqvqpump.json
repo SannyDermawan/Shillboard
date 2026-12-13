@@ -1,0 +1,30 @@
+{
+  "address": "GBeG8qoLn9f2D8Shsv6iH6CETb2YVTi4A6d9bqvqpump",
+  "kind": "token",
+  "mint": "GBeG8qoLn9f2D8Shsv6iH6CETb2YVTi4A6d9bqvqpump",
+  "meta": {
+    "address": "GBeG8qoLn9f2D8Shsv6iH6CETb2YVTi4A6d9bqvqpump",
+    "name": "Coal Inu",
+    "symbol": "CI",
+    "imageUrl": "https://assets.geckoterminal.com/fwtaw53t0mzpcr0tbeny5ru8lqu1"
+  },
+  "pools": [
+    {
+      "address": "3ih1RkUBvS7sifBsGbhqW1HCfEbHNunviykXZuKzRVbM",
+      "dex": "pumpswap",
+      "name": "CI / SOL",
+      "reserveUsd": 1200.128,
+      "baseTokenAddress": "GBeG8qoLn9f2D8Shsv6iH6CETb2YVTi4A6d9bqvqpump",
+      "createdAt": "2026-11-25T08:06:40Z"
+    },
+    {
+      "address": "3ejuVPSB6xkv1wx4roRqdyKa5LRjpbZCoX4xC6jTW56b",
+      "dex": "pump-fun",
+      "name": "CI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GBeG8qoLn9f2D8Shsv6iH6CETb2YVTi4A6d9bqvqpump",
+      "createdAt": "2026-11-25T07:57:38Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

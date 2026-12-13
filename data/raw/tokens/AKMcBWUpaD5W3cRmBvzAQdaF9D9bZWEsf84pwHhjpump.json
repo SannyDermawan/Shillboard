@@ -1,0 +1,38 @@
+{
+  "address": "AKMcBWUpaD5W3cRmBvzAQdaF9D9bZWEsf84pwHhjpump",
+  "kind": "token",
+  "mint": "AKMcBWUpaD5W3cRmBvzAQdaF9D9bZWEsf84pwHhjpump",
+  "meta": {
+    "address": "AKMcBWUpaD5W3cRmBvzAQdaF9D9bZWEsf84pwHhjpump",
+    "name": "Viral coin",
+    "symbol": "VIRAL",
+    "imageUrl": "https://assets.geckoterminal.com/ap8rj4awb5kvouhf2r9x2omnriu2"
+  },
+  "pools": [
+    {
+      "address": "4TJa4Ks5BitDp2ENMgy2aMA2rVewvRGybw1PCeXNMndg",
+      "dex": "pumpswap",
+      "name": "VIRAL / SOL",
+      "reserveUsd": 1405.4535,
+      "baseTokenAddress": "AKMcBWUpaD5W3cRmBvzAQdaF9D9bZWEsf84pwHhjpump",
+      "createdAt": "2026-11-30T19:07:43Z"
+    },
+    {
+      "address": "2VHftXZXuBjXQzzsMNHdhczuwsPAuJWbLY5y42mfhAVb",
+      "dex": "meteora-damm-v2",
+      "name": "VIRAL / SOL",
+      "reserveUsd": 4.26336887450739e-7,
+      "baseTokenAddress": "AKMcBWUpaD5W3cRmBvzAQdaF9D9bZWEsf84pwHhjpump",
+      "createdAt": "2026-11-30T19:09:58Z"
+    },
+    {
+      "address": "5Jh7K5B6DpRi1t75VUWZMZYTtNgvvxuZ4WFxriqV2MR1",
+      "dex": "pump-fun",
+      "name": "VIRAL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AKMcBWUpaD5W3cRmBvzAQdaF9D9bZWEsf84pwHhjpump",
+      "createdAt": "2026-11-30T19:07:35Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

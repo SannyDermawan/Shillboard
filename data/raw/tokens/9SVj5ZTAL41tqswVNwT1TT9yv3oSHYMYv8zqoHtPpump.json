@@ -1,0 +1,30 @@
+{
+  "address": "9SVj5ZTAL41tqswVNwT1TT9yv3oSHYMYv8zqoHtPpump",
+  "kind": "token",
+  "mint": "9SVj5ZTAL41tqswVNwT1TT9yv3oSHYMYv8zqoHtPpump",
+  "meta": {
+    "address": "9SVj5ZTAL41tqswVNwT1TT9yv3oSHYMYv8zqoHtPpump",
+    "name": "Zolana Inu",
+    "symbol": "ZINU",
+    "imageUrl": "https://assets.geckoterminal.com/ts00tgczkqlpu4z8ybee9y5q88d1"
+  },
+  "pools": [
+    {
+      "address": "6d47hQ1mg8F1eJzp64VAcbvTZHeTpffWmSEhPVMLSFgj",
+      "dex": "pumpswap",
+      "name": "ZINU / SOL",
+      "reserveUsd": 1248.8281,
+      "baseTokenAddress": "9SVj5ZTAL41tqswVNwT1TT9yv3oSHYMYv8zqoHtPpump",
+      "createdAt": "2026-11-26T20:53:01Z"
+    },
+    {
+      "address": "DCdpsuArbLHGaZnyXYiMvzzL6GjVrsTZSmvX7t4fD79q",
+      "dex": "pump-fun",
+      "name": "ZINU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9SVj5ZTAL41tqswVNwT1TT9yv3oSHYMYv8zqoHtPpump",
+      "createdAt": "2026-11-26T20:53:01Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

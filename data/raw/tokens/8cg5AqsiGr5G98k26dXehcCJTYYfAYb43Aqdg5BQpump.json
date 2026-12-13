@@ -1,0 +1,46 @@
+{
+  "address": "8cg5AqsiGr5G98k26dXehcCJTYYfAYb43Aqdg5BQpump",
+  "kind": "token",
+  "mint": "8cg5AqsiGr5G98k26dXehcCJTYYfAYb43Aqdg5BQpump",
+  "meta": {
+    "address": "8cg5AqsiGr5G98k26dXehcCJTYYfAYb43Aqdg5BQpump",
+    "name": "Code Red",
+    "symbol": "Red",
+    "imageUrl": "https://assets.geckoterminal.com/7h9nl9j7xr2zngzggmmdcxsbwmak"
+  },
+  "pools": [
+    {
+      "address": "4NY7hSTCWKT9VxamTZ4Mfnr1tez276b4J8msr121DDYa",
+      "dex": "pumpswap",
+      "name": "Red / SOL",
+      "reserveUsd": 2317.4388,
+      "baseTokenAddress": "8cg5AqsiGr5G98k26dXehcCJTYYfAYb43Aqdg5BQpump",
+      "createdAt": "2026-11-24T20:19:23Z"
+    },
+    {
+      "address": "A2d5XrxfmBizquCustzkEoiYgiwrfLQNzgTKzwc7NPWJ",
+      "dex": "pump-fun",
+      "name": "GREEN / Red",
+      "reserveUsd": 570.8057,
+      "baseTokenAddress": "Fpoc2hn8ak31zA3EaS4r2ZoLvjoKhnuMfoPwXXQgpump",
+      "createdAt": "2026-12-03T18:58:19Z"
+    },
+    {
+      "address": "FWyjxMJEpg53hpU6piEvEbapEEWQgeA1B2yvaJWjPzY",
+      "dex": "pump-fun",
+      "name": "REDINU / Red",
+      "reserveUsd": 515.4676,
+      "baseTokenAddress": "u4c6pW958uTM4pjCHwePzFtdxz3L69RL3uTW8dEwPEc",
+      "createdAt": "2026-12-03T18:51:41Z"
+    },
+    {
+      "address": "EWEdGcQczwA2Dx322u3tH2BcP8p52pSwBorA3hooGEMT",
+      "dex": "pump-fun",
+      "name": "Red / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8cg5AqsiGr5G98k26dXehcCJTYYfAYb43Aqdg5BQpump",
+      "createdAt": "2026-11-24T20:01:47Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

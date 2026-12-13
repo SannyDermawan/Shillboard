@@ -1,0 +1,30 @@
+{
+  "address": "6kjh7QAodpgz8DNZ7si46XW4ebuyPxkFzrQSTgoNpump",
+  "kind": "token",
+  "mint": "6kjh7QAodpgz8DNZ7si46XW4ebuyPxkFzrQSTgoNpump",
+  "meta": {
+    "address": "6kjh7QAodpgz8DNZ7si46XW4ebuyPxkFzrQSTgoNpump",
+    "name": "Xiao Bai",
+    "symbol": "小白",
+    "imageUrl": "https://assets.geckoterminal.com/0d517ber6pn27qiwuhvpadfmc6o1"
+  },
+  "pools": [
+    {
+      "address": "61k9rnLTzv8xUhg5f5jMfEQELQbF3BFxkHGXjxQ6oGWe",
+      "dex": "pumpswap",
+      "name": "小白 / SOL",
+      "reserveUsd": 2433.854,
+      "baseTokenAddress": "6kjh7QAodpgz8DNZ7si46XW4ebuyPxkFzrQSTgoNpump",
+      "createdAt": "2026-11-30T00:53:39Z"
+    },
+    {
+      "address": "47BNUdU99tCncJ2AqeKotRFuTPHNwPaRCxsroNaYTtNW",
+      "dex": "pump-fun",
+      "name": "小白 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6kjh7QAodpgz8DNZ7si46XW4ebuyPxkFzrQSTgoNpump",
+      "createdAt": "2026-09-18T06:35:38Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,30 @@
+{
+  "address": "FujpWWWfe1FfBMrQQ9fWuJQC3MkigLK2SXQwpeNPpump",
+  "kind": "token",
+  "mint": "FujpWWWfe1FfBMrQQ9fWuJQC3MkigLK2SXQwpeNPpump",
+  "meta": {
+    "address": "FujpWWWfe1FfBMrQQ9fWuJQC3MkigLK2SXQwpeNPpump",
+    "name": "Trailer Cat",
+    "symbol": "Trailer",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "6kvrMXH9vd1JnMRjHxsVdotgsbLpptteked8JK9ivq4j",
+      "dex": "pumpswap",
+      "name": "Trailer / SOL",
+      "reserveUsd": 1466.3151,
+      "baseTokenAddress": "FujpWWWfe1FfBMrQQ9fWuJQC3MkigLK2SXQwpeNPpump",
+      "createdAt": "2026-11-27T21:03:01Z"
+    },
+    {
+      "address": "CgGKb7J1FoxszQWvuEhHvbEYd5vSLtsbdp7SCQZt1Usv",
+      "dex": "pump-fun",
+      "name": "Trailer / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FujpWWWfe1FfBMrQQ9fWuJQC3MkigLK2SXQwpeNPpump",
+      "createdAt": "2026-11-27T21:02:00Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

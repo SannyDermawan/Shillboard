@@ -1,0 +1,38 @@
+{
+  "address": "GNXEHT7TWkk9S8eX9migZW37DCCB8QujHLDqYdbqpump",
+  "kind": "token",
+  "mint": "GNXEHT7TWkk9S8eX9migZW37DCCB8QujHLDqYdbqpump",
+  "meta": {
+    "address": "GNXEHT7TWkk9S8eX9migZW37DCCB8QujHLDqYdbqpump",
+    "name": "lean",
+    "symbol": "lean",
+    "imageUrl": "https://assets.geckoterminal.com/913ry3ysssqth4skji7q5i47wxhv"
+  },
+  "pools": [
+    {
+      "address": "GNRQJRMFkGjyeEHqpTMk9Rov7BsTHCQERBnHLRi6UqBM",
+      "dex": "pumpswap",
+      "name": "lean / SOL",
+      "reserveUsd": 1383.2167,
+      "baseTokenAddress": "GNXEHT7TWkk9S8eX9migZW37DCCB8QujHLDqYdbqpump",
+      "createdAt": "2026-11-29T21:42:16Z"
+    },
+    {
+      "address": "9MKZAQ2TZfBTSv3si2h5b2WvBsegkYxFKZyaaBHredex",
+      "dex": "pump-fun",
+      "name": "Weird / lean",
+      "reserveUsd": 19.9193,
+      "baseTokenAddress": "A924xZNXYYuJTMBoRDjS8gboW7PXu93eqHuNwrdMpump",
+      "createdAt": "2026-11-29T21:55:01Z"
+    },
+    {
+      "address": "73dqJzWBSTzqakZFoF8ZxfZjL3jGVqmyo2rmu15uHjgJ",
+      "dex": "pump-fun",
+      "name": "lean / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GNXEHT7TWkk9S8eX9migZW37DCCB8QujHLDqYdbqpump",
+      "createdAt": "2026-11-29T21:41:15Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

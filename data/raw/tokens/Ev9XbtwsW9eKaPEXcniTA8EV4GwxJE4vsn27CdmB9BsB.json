@@ -1,0 +1,38 @@
+{
+  "address": "Ev9XbtwsW9eKaPEXcniTA8EV4GwxJE4vsn27CdmB9BsB",
+  "kind": "token",
+  "mint": "Ev9XbtwsW9eKaPEXcniTA8EV4GwxJE4vsn27CdmB9BsB",
+  "meta": {
+    "address": "Ev9XbtwsW9eKaPEXcniTA8EV4GwxJE4vsn27CdmB9BsB",
+    "name": "Plant Inu",
+    "symbol": "PI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "8LwViR7MCA7EasnLnhyyrhYRnwHuMnzpDXdWC6BVY4AV",
+      "dex": "meteora-damm-v2",
+      "name": "PI / SOL",
+      "reserveUsd": 1.5719,
+      "baseTokenAddress": "Ev9XbtwsW9eKaPEXcniTA8EV4GwxJE4vsn27CdmB9BsB",
+      "createdAt": "2026-11-28T14:16:43Z"
+    },
+    {
+      "address": "4wwD9BmhiUrNmcK3pX5gcUmkA3gk9jqsQkqd14kjDMEY",
+      "dex": "pumpswap",
+      "name": "PI / SOL",
+      "reserveUsd": 0.0025815850619494,
+      "baseTokenAddress": "Ev9XbtwsW9eKaPEXcniTA8EV4GwxJE4vsn27CdmB9BsB",
+      "createdAt": "2026-11-28T14:17:00Z"
+    },
+    {
+      "address": "GoLgRn29NbRfGj6S5Q5PwtYu2vYTTegquW69KMvXLYmB",
+      "dex": "meteora-dbc",
+      "name": "PI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Ev9XbtwsW9eKaPEXcniTA8EV4GwxJE4vsn27CdmB9BsB",
+      "createdAt": "2026-11-28T14:16:43Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

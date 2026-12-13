@@ -1,0 +1,30 @@
+{
+  "address": "WNmLVrsBydXwHBNR3km1K2HrVfE1wJvrsG5BEmrpump",
+  "kind": "token",
+  "mint": "WNmLVrsBydXwHBNR3km1K2HrVfE1wJvrsG5BEmrpump",
+  "meta": {
+    "address": "WNmLVrsBydXwHBNR3km1K2HrVfE1wJvrsG5BEmrpump",
+    "name": "One Sniff Cat",
+    "symbol": "SNIFFCAT",
+    "imageUrl": "https://assets.geckoterminal.com/qa10npwdgw6kovgjd3fcmyby5d8i"
+  },
+  "pools": [
+    {
+      "address": "8zeu49eAHy5ipkr27GZkVeJcx1nbWqxEBS3sx3VjXh4M",
+      "dex": "pumpswap",
+      "name": "SNIFFCAT / SOL",
+      "reserveUsd": 8176.826,
+      "baseTokenAddress": "WNmLVrsBydXwHBNR3km1K2HrVfE1wJvrsG5BEmrpump",
+      "createdAt": "2026-12-12T16:12:00Z"
+    },
+    {
+      "address": "GMtx7SpGVj8tGcuuQjEwnJHjZknBcWQbYDQQcxTpCEXn",
+      "dex": "pump-fun",
+      "name": "SNIFFCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "WNmLVrsBydXwHBNR3km1K2HrVfE1wJvrsG5BEmrpump",
+      "createdAt": "2026-12-12T16:07:45Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

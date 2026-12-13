@@ -1,0 +1,38 @@
+{
+  "address": "22PnCVbUpKgFx9SjhUDYhwRRD7efvp8S4gwsCdPGpump",
+  "kind": "token",
+  "mint": "22PnCVbUpKgFx9SjhUDYhwRRD7efvp8S4gwsCdPGpump",
+  "meta": {
+    "address": "22PnCVbUpKgFx9SjhUDYhwRRD7efvp8S4gwsCdPGpump",
+    "name": "Retarded Slop Ape",
+    "symbol": "RSA",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "5w6bwvNeaQG7vio5ce42WajHoaGDLExAEJT7X2xwQyVi",
+      "dex": "pumpswap",
+      "name": "RSA / SOL",
+      "reserveUsd": 1390.2656,
+      "baseTokenAddress": "22PnCVbUpKgFx9SjhUDYhwRRD7efvp8S4gwsCdPGpump",
+      "createdAt": "2026-11-29T23:12:09Z"
+    },
+    {
+      "address": "Dq1hxXY6pXA8zNXKYAPAs8aKHZcLgTSF6x6gxhR5M3cw",
+      "dex": "meteora-damm-v2",
+      "name": "RSA / SOL",
+      "reserveUsd": 6.44140287687554e-7,
+      "baseTokenAddress": "22PnCVbUpKgFx9SjhUDYhwRRD7efvp8S4gwsCdPGpump",
+      "createdAt": "2026-11-29T23:15:29Z"
+    },
+    {
+      "address": "CqfzHae5ZnPF8U99gixSBCs4xPgq3Aj5U2B43twfTWSi",
+      "dex": "pump-fun",
+      "name": "RSA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "22PnCVbUpKgFx9SjhUDYhwRRD7efvp8S4gwsCdPGpump",
+      "createdAt": "2026-11-29T23:11:09Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

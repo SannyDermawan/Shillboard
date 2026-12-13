@@ -1,0 +1,30 @@
+{
+  "address": "CKgMoC3s8rP2BuXLQTLTkjtseMB2oQN6rdMcXQjHTJhG",
+  "kind": "token",
+  "mint": "CKgMoC3s8rP2BuXLQTLTkjtseMB2oQN6rdMcXQjHTJhG",
+  "meta": {
+    "address": "CKgMoC3s8rP2BuXLQTLTkjtseMB2oQN6rdMcXQjHTJhG",
+    "name": "Copycats",
+    "symbol": "CCATS",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "EdE7neuqJRgv7zuhVDJVxF5NTA9ZB5fzZYzZuUTYSr7T",
+      "dex": "meteora-damm-v2",
+      "name": "CCATS / SOL",
+      "reserveUsd": 3.066,
+      "baseTokenAddress": "CKgMoC3s8rP2BuXLQTLTkjtseMB2oQN6rdMcXQjHTJhG",
+      "createdAt": "2026-11-26T13:26:34Z"
+    },
+    {
+      "address": "BoSWdViDaKkcFwPMnzzMZP5J51VdYK2QYUaj8xE5eAz6",
+      "dex": "meteora-dbc",
+      "name": "CCATS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CKgMoC3s8rP2BuXLQTLTkjtseMB2oQN6rdMcXQjHTJhG",
+      "createdAt": "2026-11-26T13:16:28Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

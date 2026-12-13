@@ -1,0 +1,30 @@
+{
+  "address": "AisoMAxA9ej4idBsBXW2NcREaCp72Y8T4DTxQSZnpump",
+  "kind": "token",
+  "mint": "AisoMAxA9ej4idBsBXW2NcREaCp72Y8T4DTxQSZnpump",
+  "meta": {
+    "address": "AisoMAxA9ej4idBsBXW2NcREaCp72Y8T4DTxQSZnpump",
+    "name": "Pumpfun Dog Mascot",
+    "symbol": "Alon",
+    "imageUrl": "https://assets.geckoterminal.com/niedidockikzxwx26qzka6mqs8is"
+  },
+  "pools": [
+    {
+      "address": "bg8tnRp1QPY7GMqNbJH8Ucw6xGbFbwojmQiMwy62nUr",
+      "dex": "pumpswap",
+      "name": "Alon / SOL",
+      "reserveUsd": 1191.3836,
+      "baseTokenAddress": "AisoMAxA9ej4idBsBXW2NcREaCp72Y8T4DTxQSZnpump",
+      "createdAt": "2026-11-30T18:22:41Z"
+    },
+    {
+      "address": "ELtpHngBnhnct3dJUF1ENqcQby2WJZ21QZQrjoV7NbgM",
+      "dex": "pump-fun",
+      "name": "Alon / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AisoMAxA9ej4idBsBXW2NcREaCp72Y8T4DTxQSZnpump",
+      "createdAt": "2026-11-30T18:20:33Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

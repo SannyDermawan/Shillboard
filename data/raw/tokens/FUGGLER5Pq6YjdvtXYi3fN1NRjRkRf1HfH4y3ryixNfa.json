@@ -1,0 +1,30 @@
+{
+  "address": "FUGGLER5Pq6YjdvtXYi3fN1NRjRkRf1HfH4y3ryixNfa",
+  "kind": "token",
+  "mint": "FUGGLER5Pq6YjdvtXYi3fN1NRjRkRf1HfH4y3ryixNfa",
+  "meta": {
+    "address": "FUGGLER5Pq6YjdvtXYi3fN1NRjRkRf1HfH4y3ryixNfa",
+    "name": "FUGGLER",
+    "symbol": "FUGGLER",
+    "imageUrl": "https://assets.geckoterminal.com/5x3ngdlmo0tz3t1xag4ragwrgmcp"
+  },
+  "pools": [
+    {
+      "address": "7wNXdr7QSwhaFNJxA8VBXmAJ1yA1EUdSKGSnQ5Juerhp",
+      "dex": "pumpswap",
+      "name": "FUGGLER / SOL",
+      "reserveUsd": 3476.5148,
+      "baseTokenAddress": "FUGGLER5Pq6YjdvtXYi3fN1NRjRkRf1HfH4y3ryixNfa",
+      "createdAt": "2026-11-30T21:34:35Z"
+    },
+    {
+      "address": "GFDxzDCKKBm2YCUXiKmhygUBuzuqjENafjbMo2evCLEq",
+      "dex": "pump-fun",
+      "name": "FUGGLER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FUGGLER5Pq6YjdvtXYi3fN1NRjRkRf1HfH4y3ryixNfa",
+      "createdAt": "2026-11-30T21:34:34Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

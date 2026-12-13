@@ -1,0 +1,30 @@
+{
+  "address": "7bQL4aLYyFXPLXXngC8xmxLx6keZVfyfQcP3diU1pump",
+  "kind": "token",
+  "mint": "7bQL4aLYyFXPLXXngC8xmxLx6keZVfyfQcP3diU1pump",
+  "meta": {
+    "address": "7bQL4aLYyFXPLXXngC8xmxLx6keZVfyfQcP3diU1pump",
+    "name": "Wish",
+    "symbol": "WISH",
+    "imageUrl": "https://assets.geckoterminal.com/v2o6ckw64iipnf0oaujwf58upooc"
+  },
+  "pools": [
+    {
+      "address": "C7Ar3vwX1auHtogG9DzAXev36H1AedPXmqpTFfGmGHkz",
+      "dex": "pumpswap",
+      "name": "WISH / SOL",
+      "reserveUsd": 1194.426,
+      "baseTokenAddress": "7bQL4aLYyFXPLXXngC8xmxLx6keZVfyfQcP3diU1pump",
+      "createdAt": "2026-11-24T21:22:06Z"
+    },
+    {
+      "address": "AnduLL6ftNVh1D53mdDYw9FKd74L8mPMYVj2Yy767a9y",
+      "dex": "pump-fun",
+      "name": "WISH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7bQL4aLYyFXPLXXngC8xmxLx6keZVfyfQcP3diU1pump",
+      "createdAt": "2026-11-24T21:06:38Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

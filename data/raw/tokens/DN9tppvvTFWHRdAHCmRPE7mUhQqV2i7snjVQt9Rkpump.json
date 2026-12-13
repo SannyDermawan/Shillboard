@@ -1,0 +1,30 @@
+{
+  "address": "DN9tppvvTFWHRdAHCmRPE7mUhQqV2i7snjVQt9Rkpump",
+  "kind": "token",
+  "mint": "DN9tppvvTFWHRdAHCmRPE7mUhQqV2i7snjVQt9Rkpump",
+  "meta": {
+    "address": "DN9tppvvTFWHRdAHCmRPE7mUhQqV2i7snjVQt9Rkpump",
+    "name": "Le Elon Coin",
+    "symbol": "ELON",
+    "imageUrl": "https://assets.geckoterminal.com/fjvvp4jwj5yegl14e08equ9ddipf"
+  },
+  "pools": [
+    {
+      "address": "E7nuQuXFobVQgocENp6ndHuYS7YNMfSsuRRDPwnCoRnT",
+      "dex": "meteora-damm-v2",
+      "name": "ELON / SOL",
+      "reserveUsd": 0.00000134001086728239,
+      "baseTokenAddress": "DN9tppvvTFWHRdAHCmRPE7mUhQqV2i7snjVQt9Rkpump",
+      "createdAt": "2026-11-28T19:43:06Z"
+    },
+    {
+      "address": "3ztLsvMGHGyBWx3Nyy8AWFBDdHfu2MEBQrzCP15q5vg2",
+      "dex": "pump-fun",
+      "name": "ELON / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DN9tppvvTFWHRdAHCmRPE7mUhQqV2i7snjVQt9Rkpump",
+      "createdAt": "2026-11-28T19:25:52Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

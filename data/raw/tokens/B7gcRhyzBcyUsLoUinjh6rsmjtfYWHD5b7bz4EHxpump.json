@@ -1,0 +1,38 @@
+{
+  "address": "B7gcRhyzBcyUsLoUinjh6rsmjtfYWHD5b7bz4EHxpump",
+  "kind": "token",
+  "mint": "B7gcRhyzBcyUsLoUinjh6rsmjtfYWHD5b7bz4EHxpump",
+  "meta": {
+    "address": "B7gcRhyzBcyUsLoUinjh6rsmjtfYWHD5b7bz4EHxpump",
+    "name": "Cell",
+    "symbol": "CELL",
+    "imageUrl": "https://assets.geckoterminal.com/jklmbn2oj6py0iqhoj7gvsl0pgy8"
+  },
+  "pools": [
+    {
+      "address": "5R6gwLLpSJbk2d2pwEyaYkkP2a6rYMmz8pXipE3unA1G",
+      "dex": "pumpswap",
+      "name": "CELL / SOL",
+      "reserveUsd": 1330.399,
+      "baseTokenAddress": "B7gcRhyzBcyUsLoUinjh6rsmjtfYWHD5b7bz4EHxpump",
+      "createdAt": "2026-11-27T18:21:25Z"
+    },
+    {
+      "address": "F7QZkGjVyoXc1wuqrsu2YCyJepWLfwHXdxNPXQdBmQUv",
+      "dex": "pump-fun",
+      "name": "ParaCom / CELL",
+      "reserveUsd": 276.8972,
+      "baseTokenAddress": "78SdQFnnm39KRr9o5FgqdZLXL67p1vYhe9ETPDhxpump",
+      "createdAt": "2026-11-27T18:28:47Z"
+    },
+    {
+      "address": "GywYHzrpfup21BN2g1RnW31ezubJWthBPPmkLgaB3WPn",
+      "dex": "pump-fun",
+      "name": "CELL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B7gcRhyzBcyUsLoUinjh6rsmjtfYWHD5b7bz4EHxpump",
+      "createdAt": "2026-11-27T17:57:43Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

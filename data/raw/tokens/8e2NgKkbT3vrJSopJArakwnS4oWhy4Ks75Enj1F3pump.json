@@ -1,0 +1,30 @@
+{
+  "address": "8e2NgKkbT3vrJSopJArakwnS4oWhy4Ks75Enj1F3pump",
+  "kind": "token",
+  "mint": "8e2NgKkbT3vrJSopJArakwnS4oWhy4Ks75Enj1F3pump",
+  "meta": {
+    "address": "8e2NgKkbT3vrJSopJArakwnS4oWhy4Ks75Enj1F3pump",
+    "name": "Polymarket Mascot",
+    "symbol": "Paulie",
+    "imageUrl": "https://assets.geckoterminal.com/9ed9xue0cz2t9kx3nt6vv21cacm8"
+  },
+  "pools": [
+    {
+      "address": "HArvnMby6wDxrtMJbfjXx3tgA4bb7ZmfHWtLBFTkHBhc",
+      "dex": "pumpswap",
+      "name": "Paulie / SOL",
+      "reserveUsd": 1696.3029,
+      "baseTokenAddress": "8e2NgKkbT3vrJSopJArakwnS4oWhy4Ks75Enj1F3pump",
+      "createdAt": "2026-11-25T20:13:24Z"
+    },
+    {
+      "address": "DQ2RskUAif4Zh7o6Vf8A6bSAKqxcXC3Db2uMZaMXPUbT",
+      "dex": "pump-fun",
+      "name": "Paulie / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8e2NgKkbT3vrJSopJArakwnS4oWhy4Ks75Enj1F3pump",
+      "createdAt": "2026-11-25T20:06:04Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

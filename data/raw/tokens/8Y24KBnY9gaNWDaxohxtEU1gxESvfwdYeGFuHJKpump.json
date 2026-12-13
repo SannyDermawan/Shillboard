@@ -1,0 +1,38 @@
+{
+  "address": "8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump",
+  "kind": "token",
+  "mint": "8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump",
+  "meta": {
+    "address": "8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump",
+    "name": "Useless Shitty Dollar 1",
+    "symbol": "USD1",
+    "imageUrl": "https://assets.geckoterminal.com/qwvsg4j6ywfn2rmq2y0ginhhl2jy"
+  },
+  "pools": [
+    {
+      "address": "B8EpbHovFiAxp7Gvsyuv4GjMYzj51KqP49sGLAYxnmKQ",
+      "dex": "pumpswap",
+      "name": "USD1 / SOL",
+      "reserveUsd": 1636.3689,
+      "baseTokenAddress": "8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump",
+      "createdAt": "2026-11-28T07:26:19Z"
+    },
+    {
+      "address": "2ET9a7o3sfH37C8ofHiDcLweYKfNjomPj2s1dMezx3a9",
+      "dex": "pump-fun",
+      "name": "USD1 / USD1",
+      "reserveUsd": 38.0861,
+      "baseTokenAddress": "6RxmZE9uDHYnSXkHg6y6pGSs5X1LRLFtvXh4nEDxpump",
+      "createdAt": "2026-11-28T07:26:32Z"
+    },
+    {
+      "address": "E5xDimT8TyY8hQtUda9ukrLEHZw4rRsZaocArcriAdta",
+      "dex": "pump-fun",
+      "name": "USD1 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump",
+      "createdAt": "2026-11-28T07:25:30Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

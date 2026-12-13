@@ -1,0 +1,30 @@
+{
+  "address": "HnbAKrRF9SM4QNb5o7nGJNcpjdkTyCR2M6pWgjiqpump",
+  "kind": "token",
+  "mint": "HnbAKrRF9SM4QNb5o7nGJNcpjdkTyCR2M6pWgjiqpump",
+  "meta": {
+    "address": "HnbAKrRF9SM4QNb5o7nGJNcpjdkTyCR2M6pWgjiqpump",
+    "name": "시묘",
+    "symbol": "Simyo",
+    "imageUrl": "https://assets.geckoterminal.com/u4ikdswboampbhu4znz6kpommqk7"
+  },
+  "pools": [
+    {
+      "address": "AATvU12PxBwaGoXh1E3eVoWxb8P57Nyo4hLGami1nTAs",
+      "dex": "pumpswap",
+      "name": "Simyo / SOL",
+      "reserveUsd": 1634.532,
+      "baseTokenAddress": "HnbAKrRF9SM4QNb5o7nGJNcpjdkTyCR2M6pWgjiqpump",
+      "createdAt": "2026-11-26T14:44:04Z"
+    },
+    {
+      "address": "52ppHFwRbq5wbp4bkgV8Hq8U6XyV4qgdQ5qJU18M43jV",
+      "dex": "pump-fun",
+      "name": "Simyo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HnbAKrRF9SM4QNb5o7nGJNcpjdkTyCR2M6pWgjiqpump",
+      "createdAt": "2026-11-26T14:43:03Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

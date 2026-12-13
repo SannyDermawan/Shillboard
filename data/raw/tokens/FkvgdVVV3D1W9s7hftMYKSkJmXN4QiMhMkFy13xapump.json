@@ -1,0 +1,46 @@
+{
+  "address": "FkvgdVVV3D1W9s7hftMYKSkJmXN4QiMhMkFy13xapump",
+  "kind": "token",
+  "mint": "FkvgdVVV3D1W9s7hftMYKSkJmXN4QiMhMkFy13xapump",
+  "meta": {
+    "address": "FkvgdVVV3D1W9s7hftMYKSkJmXN4QiMhMkFy13xapump",
+    "name": "buy and retire",
+    "symbol": "RETIRE",
+    "imageUrl": "https://assets.geckoterminal.com/9sqo6qmbse3bibscnyxppvxdneph"
+  },
+  "pools": [
+    {
+      "address": "GYpgLPMWGirMaa7ZVM3xdg1QrDBJ2yRazzC2DJ196ykE",
+      "dex": "pumpswap",
+      "name": "RETIRE / SOL",
+      "reserveUsd": 1428.2188,
+      "baseTokenAddress": "FkvgdVVV3D1W9s7hftMYKSkJmXN4QiMhMkFy13xapump",
+      "createdAt": "2026-11-25T20:05:03Z"
+    },
+    {
+      "address": "HMzVG8HHXQFx39D23T8Ri6R19RZwHwx7miEsZxPK1GME",
+      "dex": "pump-fun",
+      "name": "RETIRING / RETIRE",
+      "reserveUsd": 242.3073,
+      "baseTokenAddress": "5wvcw7zqkbP2SnRNpXyNckMSNJSiqGfXfhw7J2KQ1Bvc",
+      "createdAt": "2026-11-25T20:23:24Z"
+    },
+    {
+      "address": "274atqiR8dhi5GWMTxg7p6u2qTqU6F5DkKhV5j23xoPo",
+      "dex": "pump-fun",
+      "name": "QUIT / RETIRE",
+      "reserveUsd": 187.3256,
+      "baseTokenAddress": "5mwXthQqbMm1ci6VrWYsTv3gCG7Dicjzd74HSzrPpump",
+      "createdAt": "2026-11-25T20:08:35Z"
+    },
+    {
+      "address": "ASq5WZJpU9eVWUQXXCCYCefMKiPFxhobWZvm3JqUMtU3",
+      "dex": "pump-fun",
+      "name": "RETIRE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FkvgdVVV3D1W9s7hftMYKSkJmXN4QiMhMkFy13xapump",
+      "createdAt": "2026-11-25T19:49:46Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

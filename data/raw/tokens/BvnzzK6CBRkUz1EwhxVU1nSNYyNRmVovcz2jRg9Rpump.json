@@ -1,0 +1,30 @@
+{
+  "address": "BvnzzK6CBRkUz1EwhxVU1nSNYyNRmVovcz2jRg9Rpump",
+  "kind": "token",
+  "mint": "BvnzzK6CBRkUz1EwhxVU1nSNYyNRmVovcz2jRg9Rpump",
+  "meta": {
+    "address": "BvnzzK6CBRkUz1EwhxVU1nSNYyNRmVovcz2jRg9Rpump",
+    "name": "Memes Into Money",
+    "symbol": "MIM",
+    "imageUrl": "https://assets.geckoterminal.com/vt4koh2ev0ly8n7g6jexi56ne0jr"
+  },
+  "pools": [
+    {
+      "address": "CXqfm3MKHHv3a1XiYZZZQ9QRLWf3Chm7KvohoQ4mQtq4",
+      "dex": "pumpswap",
+      "name": "MIM / SOL",
+      "reserveUsd": 1521.0735,
+      "baseTokenAddress": "BvnzzK6CBRkUz1EwhxVU1nSNYyNRmVovcz2jRg9Rpump",
+      "createdAt": "2026-11-25T17:40:40Z"
+    },
+    {
+      "address": "B3V7cUi3abxicf66a5Bm8H1yDyTJL1Wy5wLQoqZg1VJ1",
+      "dex": "pump-fun",
+      "name": "MIM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BvnzzK6CBRkUz1EwhxVU1nSNYyNRmVovcz2jRg9Rpump",
+      "createdAt": "2026-11-25T17:40:40Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

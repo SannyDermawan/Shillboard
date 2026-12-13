@@ -1,0 +1,30 @@
+{
+  "address": "B6nNZshi9ATgkCT8eBNL6BU21C8x1BAG1SZhXnwZpump",
+  "kind": "token",
+  "mint": "B6nNZshi9ATgkCT8eBNL6BU21C8x1BAG1SZhXnwZpump",
+  "meta": {
+    "address": "B6nNZshi9ATgkCT8eBNL6BU21C8x1BAG1SZhXnwZpump",
+    "name": "Caiolo–Ferroni–Hoster",
+    "symbol": "Caiolo",
+    "imageUrl": "https://assets.geckoterminal.com/r1lsls5hbgb22wocii0qx7puhkfl"
+  },
+  "pools": [
+    {
+      "address": "9uazLrmusVgjGt9y38EGwWao9eANuntkKzueCPGjrS6Y",
+      "dex": "pumpswap",
+      "name": "Caiolo / SOL",
+      "reserveUsd": 1503.3556,
+      "baseTokenAddress": "B6nNZshi9ATgkCT8eBNL6BU21C8x1BAG1SZhXnwZpump",
+      "createdAt": "2026-11-25T02:23:53Z"
+    },
+    {
+      "address": "FWDjffXS5kbnGbUvEwSCknjHFgGWqozttRHBLyLEjkw2",
+      "dex": "pump-fun",
+      "name": "Caiolo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B6nNZshi9ATgkCT8eBNL6BU21C8x1BAG1SZhXnwZpump",
+      "createdAt": "2026-11-25T02:23:53Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

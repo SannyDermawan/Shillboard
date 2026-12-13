@@ -1,0 +1,30 @@
+{
+  "address": "6HKKe3gRf7dhNxTbtfHrqp8T7JfWBXyCYYxVVkzcpump",
+  "kind": "token",
+  "mint": "6HKKe3gRf7dhNxTbtfHrqp8T7JfWBXyCYYxVVkzcpump",
+  "meta": {
+    "address": "6HKKe3gRf7dhNxTbtfHrqp8T7JfWBXyCYYxVVkzcpump",
+    "name": "SNGGLE",
+    "symbol": "SNGGLE",
+    "imageUrl": "https://assets.geckoterminal.com/4wftvyuy3h45mbmv3cpfc1ebw1ml"
+  },
+  "pools": [
+    {
+      "address": "8RaRYUTKwqCKi1wUgFVG5QnPnifFQxjEEqYmtbjg86bm",
+      "dex": "pumpswap",
+      "name": "SNGGLE / SOL",
+      "reserveUsd": 1216.3431,
+      "baseTokenAddress": "6HKKe3gRf7dhNxTbtfHrqp8T7JfWBXyCYYxVVkzcpump",
+      "createdAt": "2026-11-30T23:57:34Z"
+    },
+    {
+      "address": "BSesp7EmmrueRaBoHKXzXbnRnEeghjrj3VxMz4TZKEKD",
+      "dex": "pump-fun",
+      "name": "SNGGLE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6HKKe3gRf7dhNxTbtfHrqp8T7JfWBXyCYYxVVkzcpump",
+      "createdAt": "2026-11-30T23:57:09Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

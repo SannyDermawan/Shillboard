@@ -1,0 +1,30 @@
+{
+  "address": "E1mqGuTTGAETs81qxsMfoniL7qaWKiLX1KtXuewwpump",
+  "kind": "token",
+  "mint": "E1mqGuTTGAETs81qxsMfoniL7qaWKiLX1KtXuewwpump",
+  "meta": {
+    "address": "E1mqGuTTGAETs81qxsMfoniL7qaWKiLX1KtXuewwpump",
+    "name": "AirCoin",
+    "symbol": "Air",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "BweG2njDZtoAFwygytP3R989z4wAvvKrVYMbNrEeWNfZ",
+      "dex": "pumpswap",
+      "name": "Air / SOL",
+      "reserveUsd": 1169.949,
+      "baseTokenAddress": "E1mqGuTTGAETs81qxsMfoniL7qaWKiLX1KtXuewwpump",
+      "createdAt": "2026-11-29T16:55:13Z"
+    },
+    {
+      "address": "3WpGsZQRaz38eupWk7X3ihkeeZuZYPhFhRLBjLiCNn5K",
+      "dex": "pump-fun",
+      "name": "Air / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E1mqGuTTGAETs81qxsMfoniL7qaWKiLX1KtXuewwpump",
+      "createdAt": "2026-11-29T16:53:58Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

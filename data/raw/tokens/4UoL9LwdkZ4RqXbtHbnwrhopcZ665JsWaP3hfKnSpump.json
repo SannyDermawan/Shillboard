@@ -1,0 +1,30 @@
+{
+  "address": "4UoL9LwdkZ4RqXbtHbnwrhopcZ665JsWaP3hfKnSpump",
+  "kind": "token",
+  "mint": "4UoL9LwdkZ4RqXbtHbnwrhopcZ665JsWaP3hfKnSpump",
+  "meta": {
+    "address": "4UoL9LwdkZ4RqXbtHbnwrhopcZ665JsWaP3hfKnSpump",
+    "name": "Slotbound",
+    "symbol": "Slotbound",
+    "imageUrl": "https://assets.geckoterminal.com/ow5vgofzktp7if7kp3u5dr6yban7"
+  },
+  "pools": [
+    {
+      "address": "72nsfKgsWQjPdQTkdLCChsmas9BaGHeAcvNW966QHiKZ",
+      "dex": "pumpswap",
+      "name": "Slotbound / SOL",
+      "reserveUsd": 1454.2701,
+      "baseTokenAddress": "4UoL9LwdkZ4RqXbtHbnwrhopcZ665JsWaP3hfKnSpump",
+      "createdAt": "2026-11-25T10:21:27Z"
+    },
+    {
+      "address": "G6AkqmS9E2ZKjj28WZVAuMzJcZNWpdmFfdyYWqstsVuR",
+      "dex": "pump-fun",
+      "name": "Slotbound / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4UoL9LwdkZ4RqXbtHbnwrhopcZ665JsWaP3hfKnSpump",
+      "createdAt": "2026-11-25T10:20:48Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

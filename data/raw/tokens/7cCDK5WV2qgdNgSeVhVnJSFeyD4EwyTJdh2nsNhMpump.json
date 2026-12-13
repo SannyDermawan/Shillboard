@@ -1,0 +1,30 @@
+{
+  "address": "7cCDK5WV2qgdNgSeVhVnJSFeyD4EwyTJdh2nsNhMpump",
+  "kind": "token",
+  "mint": "7cCDK5WV2qgdNgSeVhVnJSFeyD4EwyTJdh2nsNhMpump",
+  "meta": {
+    "address": "7cCDK5WV2qgdNgSeVhVnJSFeyD4EwyTJdh2nsNhMpump",
+    "name": "AICOIN",
+    "symbol": "AICOIN",
+    "imageUrl": "https://assets.geckoterminal.com/192cuf35eweab4m2aot1ldam4v8k"
+  },
+  "pools": [
+    {
+      "address": "CgN5pDVdNLsCRdbL7RLr8u5cQmFqmPLR4GRgkNXckhep",
+      "dex": "pumpswap",
+      "name": "AICOIN / SOL",
+      "reserveUsd": 1381.851,
+      "baseTokenAddress": "7cCDK5WV2qgdNgSeVhVnJSFeyD4EwyTJdh2nsNhMpump",
+      "createdAt": "2026-12-02T15:36:22Z"
+    },
+    {
+      "address": "xaZsa6xsioXjimVySTGWH2FwYpgkpQ12Qf6TR9ynQdg",
+      "dex": "pump-fun",
+      "name": "AICOIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7cCDK5WV2qgdNgSeVhVnJSFeyD4EwyTJdh2nsNhMpump",
+      "createdAt": "2026-12-02T15:35:50Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

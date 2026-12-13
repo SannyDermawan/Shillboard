@@ -1,0 +1,30 @@
+{
+  "address": "DMFzUvtfEmE697ZfEDqAXErd9MrBDEs66V5WiRvApump",
+  "kind": "token",
+  "mint": "DMFzUvtfEmE697ZfEDqAXErd9MrBDEs66V5WiRvApump",
+  "meta": {
+    "address": "DMFzUvtfEmE697ZfEDqAXErd9MrBDEs66V5WiRvApump",
+    "name": "DongCoin",
+    "symbol": "DongCoin",
+    "imageUrl": "https://assets.geckoterminal.com/co3466vuialv1nkeearngzla0and"
+  },
+  "pools": [
+    {
+      "address": "8AP6mz83wVWZC31hAQ7mxm7eB7wNE2wEnYYEmztzLti4",
+      "dex": "pumpswap",
+      "name": "DongCoin / SOL",
+      "reserveUsd": 1373.7478,
+      "baseTokenAddress": "DMFzUvtfEmE697ZfEDqAXErd9MrBDEs66V5WiRvApump",
+      "createdAt": "2026-11-25T01:26:45Z"
+    },
+    {
+      "address": "Cfdxht1cvxZfASkiHWSr54x5spUY68hENaDHRv8rRgNZ",
+      "dex": "pump-fun",
+      "name": "DongCoin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DMFzUvtfEmE697ZfEDqAXErd9MrBDEs66V5WiRvApump",
+      "createdAt": "2026-11-25T01:26:45Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

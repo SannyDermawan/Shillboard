@@ -1,0 +1,30 @@
+{
+  "address": "AUuqgkd7faeXdkt4gWQ8iUrP7RmE5XeGiaJrPZn9pump",
+  "kind": "token",
+  "mint": "AUuqgkd7faeXdkt4gWQ8iUrP7RmE5XeGiaJrPZn9pump",
+  "meta": {
+    "address": "AUuqgkd7faeXdkt4gWQ8iUrP7RmE5XeGiaJrPZn9pump",
+    "name": "ELON FOUNDATION HOUSE",
+    "symbol": "EHOUSE",
+    "imageUrl": "https://assets.geckoterminal.com/78edkz33ciazx0eyqdk0pnr14tkm"
+  },
+  "pools": [
+    {
+      "address": "FaZ9RfZph3fMiqEahWycgu9dAcRvKofgGLZ7MGVxRhVr",
+      "dex": "pumpswap",
+      "name": "EHOUSE / SOL",
+      "reserveUsd": 1427.6488,
+      "baseTokenAddress": "AUuqgkd7faeXdkt4gWQ8iUrP7RmE5XeGiaJrPZn9pump",
+      "createdAt": "2026-11-24T18:54:38Z"
+    },
+    {
+      "address": "FDcHLVw9Y3pmKsb3SK9W6ZeqT7xPGu3aTJDkUeXjb2Br",
+      "dex": "pump-fun",
+      "name": "EHOUSE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AUuqgkd7faeXdkt4gWQ8iUrP7RmE5XeGiaJrPZn9pump",
+      "createdAt": "2026-11-24T18:52:51Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

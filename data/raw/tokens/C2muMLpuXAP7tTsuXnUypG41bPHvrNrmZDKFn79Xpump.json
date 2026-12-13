@@ -1,0 +1,30 @@
+{
+  "address": "C2muMLpuXAP7tTsuXnUypG41bPHvrNrmZDKFn79Xpump",
+  "kind": "token",
+  "mint": "C2muMLpuXAP7tTsuXnUypG41bPHvrNrmZDKFn79Xpump",
+  "meta": {
+    "address": "C2muMLpuXAP7tTsuXnUypG41bPHvrNrmZDKFn79Xpump",
+    "name": "Trumpmas",
+    "symbol": "TRUMPMAS",
+    "imageUrl": "https://assets.geckoterminal.com/24r0j38nwpajucp482shq9oiqp2l"
+  },
+  "pools": [
+    {
+      "address": "3HhjPttun3Wr1DzHUKtwk6bPyniisjYf57vBXGAHay59",
+      "dex": "pumpswap",
+      "name": "TRUMPMAS / SOL",
+      "reserveUsd": 36494.8411,
+      "baseTokenAddress": "C2muMLpuXAP7tTsuXnUypG41bPHvrNrmZDKFn79Xpump",
+      "createdAt": "2026-12-13T01:23:07Z"
+    },
+    {
+      "address": "8DgtRYJa8BkuNtKYkVb9tYhZTE1qESZruddi2jUUZmtf",
+      "dex": "pump-fun",
+      "name": "TRUMPMAS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "C2muMLpuXAP7tTsuXnUypG41bPHvrNrmZDKFn79Xpump",
+      "createdAt": "2026-12-13T01:23:07Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

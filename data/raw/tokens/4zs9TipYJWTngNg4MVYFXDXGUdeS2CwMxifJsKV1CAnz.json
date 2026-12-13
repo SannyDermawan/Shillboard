@@ -1,0 +1,38 @@
+{
+  "address": "4zs9TipYJWTngNg4MVYFXDXGUdeS2CwMxifJsKV1CAnz",
+  "kind": "token",
+  "mint": "4zs9TipYJWTngNg4MVYFXDXGUdeS2CwMxifJsKV1CAnz",
+  "meta": {
+    "address": "4zs9TipYJWTngNg4MVYFXDXGUdeS2CwMxifJsKV1CAnz",
+    "name": "りくくん",
+    "symbol": "RIKU",
+    "imageUrl": "https://assets.geckoterminal.com/pl3ik5h59om70eojvtgzsburru5s"
+  },
+  "pools": [
+    {
+      "address": "9EL7sZ7QQTjZTgsrWWKXgdCqK7AGScP7n1fNVAE86tow",
+      "dex": "meteora-damm-v2",
+      "name": "RIKU / SOL",
+      "reserveUsd": 0.3887,
+      "baseTokenAddress": "4zs9TipYJWTngNg4MVYFXDXGUdeS2CwMxifJsKV1CAnz",
+      "createdAt": "2026-11-30T11:21:15Z"
+    },
+    {
+      "address": "Fu15ZJsW5ouAiwqsUvV1ng7qmXVSihvCkaLEEVVzHmTE",
+      "dex": "pumpswap",
+      "name": "RIKU / SOL",
+      "reserveUsd": 0.0072,
+      "baseTokenAddress": "4zs9TipYJWTngNg4MVYFXDXGUdeS2CwMxifJsKV1CAnz",
+      "createdAt": "2026-11-30T11:21:25Z"
+    },
+    {
+      "address": "GcyNn5KoGK9vqYGoLrBYdST8PYqN4w3tQwmxazDkV2nW",
+      "dex": "meteora-dbc",
+      "name": "RIKU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4zs9TipYJWTngNg4MVYFXDXGUdeS2CwMxifJsKV1CAnz",
+      "createdAt": "2026-11-30T11:21:15Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

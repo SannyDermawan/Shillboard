@@ -1,0 +1,38 @@
+{
+  "address": "BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump",
+  "kind": "token",
+  "mint": "BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump",
+  "meta": {
+    "address": "BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump",
+    "name": "HERTZLINE",
+    "symbol": "HERTZLINE",
+    "imageUrl": "https://assets.geckoterminal.com/vdbrvj0s8zcua9catvmd6faxigqn"
+  },
+  "pools": [
+    {
+      "address": "G4oTYKTnRUTyigDSqSzZGqeUJXj9vh9bkbTpyZGE6oQE",
+      "dex": "pumpswap",
+      "name": "HERTZLINE / SOL",
+      "reserveUsd": 3032.2978,
+      "baseTokenAddress": "BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump",
+      "createdAt": "2026-12-12T17:34:39Z"
+    },
+    {
+      "address": "2Va8Dzaik4odojzTxFp5a9HGJBeNsPNumzJqocb1PMqR",
+      "dex": "pump-fun",
+      "name": "LIQ / HERTZLINE",
+      "reserveUsd": 456.8624,
+      "baseTokenAddress": "9LQjq28RjYAweJ5CsjnGfs76jiCYcmqa288zQq6hpump",
+      "createdAt": "2026-12-12T17:40:25Z"
+    },
+    {
+      "address": "BvgThir2LbLSo4Us89vu3DUNa8S8vGahan2dF64jwyYy",
+      "dex": "pump-fun",
+      "name": "HERTZLINE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump",
+      "createdAt": "2026-12-12T17:13:38Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

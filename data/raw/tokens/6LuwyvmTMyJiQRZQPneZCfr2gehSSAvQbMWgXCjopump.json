@@ -1,0 +1,30 @@
+{
+  "address": "6LuwyvmTMyJiQRZQPneZCfr2gehSSAvQbMWgXCjopump",
+  "kind": "token",
+  "mint": "6LuwyvmTMyJiQRZQPneZCfr2gehSSAvQbMWgXCjopump",
+  "meta": {
+    "address": "6LuwyvmTMyJiQRZQPneZCfr2gehSSAvQbMWgXCjopump",
+    "name": "Manlet",
+    "symbol": "Manlet",
+    "imageUrl": "https://assets.geckoterminal.com/bxckg959tc38gc87dw4n33ueo3qk"
+  },
+  "pools": [
+    {
+      "address": "6eDmdCRUfAmPwz8XZDecV5AbTXSKkYrz751eWfyAtyh5",
+      "dex": "meteora-damm-v2",
+      "name": "Manlet / SOL",
+      "reserveUsd": 7.0838320690631e-7,
+      "baseTokenAddress": "6LuwyvmTMyJiQRZQPneZCfr2gehSSAvQbMWgXCjopump",
+      "createdAt": "2026-11-25T03:13:27Z"
+    },
+    {
+      "address": "DPuL3QZte4b1eXXtGuWGP5Q8XSDWuMKjPSrFkQsW5uxv",
+      "dex": "pump-fun",
+      "name": "Manlet / ANSEM",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6LuwyvmTMyJiQRZQPneZCfr2gehSSAvQbMWgXCjopump",
+      "createdAt": "2026-11-25T02:58:08Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

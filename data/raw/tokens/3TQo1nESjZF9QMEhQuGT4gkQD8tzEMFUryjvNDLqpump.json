@@ -1,0 +1,30 @@
+{
+  "address": "3TQo1nESjZF9QMEhQuGT4gkQD8tzEMFUryjvNDLqpump",
+  "kind": "token",
+  "mint": "3TQo1nESjZF9QMEhQuGT4gkQD8tzEMFUryjvNDLqpump",
+  "meta": {
+    "address": "3TQo1nESjZF9QMEhQuGT4gkQD8tzEMFUryjvNDLqpump",
+    "name": "Christian AI",
+    "symbol": "CI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "A5iyG4cdDUc1H6CfczpBT2GxEdSqEZCuTyWbproLXwt3",
+      "dex": "pumpswap",
+      "name": "CI / SOL",
+      "reserveUsd": 1178.9826,
+      "baseTokenAddress": "3TQo1nESjZF9QMEhQuGT4gkQD8tzEMFUryjvNDLqpump",
+      "createdAt": "2026-11-28T00:13:40Z"
+    },
+    {
+      "address": "GDo5BgfyNBMXksCaEoPRPKMQDHEwtoYFG5oh5ocMEYT4",
+      "dex": "pump-fun",
+      "name": "CI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3TQo1nESjZF9QMEhQuGT4gkQD8tzEMFUryjvNDLqpump",
+      "createdAt": "2026-11-28T00:11:18Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

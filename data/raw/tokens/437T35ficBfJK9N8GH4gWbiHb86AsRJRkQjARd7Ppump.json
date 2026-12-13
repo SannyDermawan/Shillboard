@@ -1,0 +1,30 @@
+{
+  "address": "437T35ficBfJK9N8GH4gWbiHb86AsRJRkQjARd7Ppump",
+  "kind": "token",
+  "mint": "437T35ficBfJK9N8GH4gWbiHb86AsRJRkQjARd7Ppump",
+  "meta": {
+    "address": "437T35ficBfJK9N8GH4gWbiHb86AsRJRkQjARd7Ppump",
+    "name": "4CHAN",
+    "symbol": "4CHAN",
+    "imageUrl": "https://assets.geckoterminal.com/kwqau8g0w61cb6cs1h5uj5ode1a2"
+  },
+  "pools": [
+    {
+      "address": "33QPvkvid4v8ZoiXVaRukVoU5hEiAHnwGy632wgnzEFi",
+      "dex": "pumpswap",
+      "name": "4CHAN / SOL",
+      "reserveUsd": 1527.5717,
+      "baseTokenAddress": "437T35ficBfJK9N8GH4gWbiHb86AsRJRkQjARd7Ppump",
+      "createdAt": "2026-11-25T17:54:26Z"
+    },
+    {
+      "address": "2LiebShsSonBJQei6jVCkBQPw7L9h4sP5nbg7tavrHcD",
+      "dex": "pump-fun",
+      "name": "4CHAN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "437T35ficBfJK9N8GH4gWbiHb86AsRJRkQjARd7Ppump",
+      "createdAt": "2026-11-25T17:54:26Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

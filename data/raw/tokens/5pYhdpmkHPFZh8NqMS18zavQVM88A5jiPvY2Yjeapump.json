@@ -1,0 +1,30 @@
+{
+  "address": "5pYhdpmkHPFZh8NqMS18zavQVM88A5jiPvY2Yjeapump",
+  "kind": "token",
+  "mint": "5pYhdpmkHPFZh8NqMS18zavQVM88A5jiPvY2Yjeapump",
+  "meta": {
+    "address": "5pYhdpmkHPFZh8NqMS18zavQVM88A5jiPvY2Yjeapump",
+    "name": "BUFDAQ",
+    "symbol": "BUFDAQ",
+    "imageUrl": "https://assets.geckoterminal.com/v7r29ivq3s9ghp3svfkhiunj9uj3"
+  },
+  "pools": [
+    {
+      "address": "3Ae7QuUHFe8dSZdJdi95unYHMd7xYhG4Pmayk8VGC2wu",
+      "dex": "pumpswap",
+      "name": "BUFDAQ / SOL",
+      "reserveUsd": 1315.0948,
+      "baseTokenAddress": "5pYhdpmkHPFZh8NqMS18zavQVM88A5jiPvY2Yjeapump",
+      "createdAt": "2026-12-02T13:27:31Z"
+    },
+    {
+      "address": "5zGH8w8QJBMgbnnxPdr9k4AyepdtuyePFPSzS9wGsf24",
+      "dex": "pump-fun",
+      "name": "BUFDAQ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5pYhdpmkHPFZh8NqMS18zavQVM88A5jiPvY2Yjeapump",
+      "createdAt": "2026-12-02T12:58:16Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

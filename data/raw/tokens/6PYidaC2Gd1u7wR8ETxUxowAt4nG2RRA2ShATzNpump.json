@@ -1,0 +1,30 @@
+{
+  "address": "6PYidaC2Gd1u7wR8ETxUxowAt4nG2RRA2ShATzNpump",
+  "kind": "token",
+  "mint": "6PYidaC2Gd1u7wR8ETxUxowAt4nG2RRA2ShATzNpump",
+  "meta": {
+    "address": "6PYidaC2Gd1u7wR8ETxUxowAt4nG2RRA2ShATzNpump",
+    "name": "mas",
+    "symbol": "mas",
+    "imageUrl": "https://assets.geckoterminal.com/qhcc4ioql593k913ftkv6gvunj1s"
+  },
+  "pools": [
+    {
+      "address": "5zpu4NGdfdJa43sHGfF85bURJKSEJDFJVd4hGL5Eyp3n",
+      "dex": "pumpswap",
+      "name": "mas / SOL",
+      "reserveUsd": 1482.869,
+      "baseTokenAddress": "6PYidaC2Gd1u7wR8ETxUxowAt4nG2RRA2ShATzNpump",
+      "createdAt": "2026-11-29T15:26:15Z"
+    },
+    {
+      "address": "7rwvuVUuoAybWMZdaDBGpLwucotTAVRwngc6ejC6RyyJ",
+      "dex": "pump-fun",
+      "name": "mas / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6PYidaC2Gd1u7wR8ETxUxowAt4nG2RRA2ShATzNpump",
+      "createdAt": "2026-11-29T15:20:16Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

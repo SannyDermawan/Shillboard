@@ -1,0 +1,38 @@
+{
+  "address": "EKUTiGQ9GLTok3fd23dukG1597P79QpEXcPcYsyV5o8p",
+  "kind": "token",
+  "mint": "EKUTiGQ9GLTok3fd23dukG1597P79QpEXcPcYsyV5o8p",
+  "meta": {
+    "address": "EKUTiGQ9GLTok3fd23dukG1597P79QpEXcPcYsyV5o8p",
+    "name": "4CHAN",
+    "symbol": "4CHAN",
+    "imageUrl": "https://assets.geckoterminal.com/00b6bx1qmcfdukpt77t0hrh2cl85"
+  },
+  "pools": [
+    {
+      "address": "BQ7VPY5vB7C4H3F2wz7uSMZhKvS8fLeEdcyXHempgfgw",
+      "dex": "meteora-damm-v2",
+      "name": "4CHAN / SOL",
+      "reserveUsd": 0.0213,
+      "baseTokenAddress": "EKUTiGQ9GLTok3fd23dukG1597P79QpEXcPcYsyV5o8p",
+      "createdAt": "2026-11-24T22:01:54Z"
+    },
+    {
+      "address": "3vdFfH5HsgHowibjrZVY2jhnRevWDBrQZfFTnFqEHNSf",
+      "dex": "pumpswap",
+      "name": "4CHAN / SOL",
+      "reserveUsd": 0.000119762407451231,
+      "baseTokenAddress": "EKUTiGQ9GLTok3fd23dukG1597P79QpEXcPcYsyV5o8p",
+      "createdAt": "2026-11-24T22:02:14Z"
+    },
+    {
+      "address": "8KDpyGozQGJN2xhUTYxxSHzZeAqvBZMT889LVvUUEqMq",
+      "dex": "meteora-dbc",
+      "name": "4CHAN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EKUTiGQ9GLTok3fd23dukG1597P79QpEXcPcYsyV5o8p",
+      "createdAt": "2026-11-24T22:01:54Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

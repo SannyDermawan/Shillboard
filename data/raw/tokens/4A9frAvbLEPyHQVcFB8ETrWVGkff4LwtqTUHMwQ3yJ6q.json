@@ -1,0 +1,38 @@
+{
+  "address": "4A9frAvbLEPyHQVcFB8ETrWVGkff4LwtqTUHMwQ3yJ6q",
+  "kind": "token",
+  "mint": "4A9frAvbLEPyHQVcFB8ETrWVGkff4LwtqTUHMwQ3yJ6q",
+  "meta": {
+    "address": "4A9frAvbLEPyHQVcFB8ETrWVGkff4LwtqTUHMwQ3yJ6q",
+    "name": "Social Trading",
+    "symbol": "ST",
+    "imageUrl": "https://assets.geckoterminal.com/0f382ynku2wn943hjn9nte44blr6"
+  },
+  "pools": [
+    {
+      "address": "97Jiis2ZSimvTQFKryQBUSvhKbpbhuZGV8E1n3YQ4ehM",
+      "dex": "meteora-damm-v2",
+      "name": "ST / SOL",
+      "reserveUsd": 0.1071,
+      "baseTokenAddress": "4A9frAvbLEPyHQVcFB8ETrWVGkff4LwtqTUHMwQ3yJ6q",
+      "createdAt": "2026-12-01T01:21:30Z"
+    },
+    {
+      "address": "3GTH9TGB7Cn1veKTPKh1A3uNwV7XfH9oqWoRFQtbiEsz",
+      "dex": "pumpswap",
+      "name": "ST / SOL",
+      "reserveUsd": 0.00000167285454677388,
+      "baseTokenAddress": "4A9frAvbLEPyHQVcFB8ETrWVGkff4LwtqTUHMwQ3yJ6q",
+      "createdAt": "2026-12-01T01:21:50Z"
+    },
+    {
+      "address": "CcyMCu2Tykp3DdGHXBBb3fNtfYC2Xow8Me9wDptUpVrc",
+      "dex": "meteora-dbc",
+      "name": "ST / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4A9frAvbLEPyHQVcFB8ETrWVGkff4LwtqTUHMwQ3yJ6q",
+      "createdAt": "2026-12-01T01:21:30Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

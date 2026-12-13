@@ -1,0 +1,30 @@
+{
+  "address": "6ppi7LfHkAhHkQwS3kT1zjCsGYQyK4uvpp3pE6Xmpump",
+  "kind": "token",
+  "mint": "6ppi7LfHkAhHkQwS3kT1zjCsGYQyK4uvpp3pE6Xmpump",
+  "meta": {
+    "address": "6ppi7LfHkAhHkQwS3kT1zjCsGYQyK4uvpp3pE6Xmpump",
+    "name": "What The Crab",
+    "symbol": "CRAB",
+    "imageUrl": "https://assets.geckoterminal.com/nay647z63aqygjr0h794xbr0dmyo"
+  },
+  "pools": [
+    {
+      "address": "7vYuLuBL6YTuoGfViNcMwxJjqUDTNNb6XdTWd9W6U1XV",
+      "dex": "pumpswap",
+      "name": "CRAB / SOL",
+      "reserveUsd": 1381.5257,
+      "baseTokenAddress": "6ppi7LfHkAhHkQwS3kT1zjCsGYQyK4uvpp3pE6Xmpump",
+      "createdAt": "2026-11-26T15:27:41Z"
+    },
+    {
+      "address": "7a9EXZ1TAqB6oEsyRZCp46eEJNwSrVYuAwasaHiZ3f5u",
+      "dex": "pump-fun",
+      "name": "CRAB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6ppi7LfHkAhHkQwS3kT1zjCsGYQyK4uvpp3pE6Xmpump",
+      "createdAt": "2026-11-26T14:29:14Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

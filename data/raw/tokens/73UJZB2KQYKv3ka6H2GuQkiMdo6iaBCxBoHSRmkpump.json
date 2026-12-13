@@ -1,0 +1,30 @@
+{
+  "address": "73UJZB2KQYKv3ka6H2GuQkiMdo6iaBCxBoHSRmkpump",
+  "kind": "token",
+  "mint": "73UJZB2KQYKv3ka6H2GuQkiMdo6iaBCxBoHSRmkpump",
+  "meta": {
+    "address": "73UJZB2KQYKv3ka6H2GuQkiMdo6iaBCxBoHSRmkpump",
+    "name": "Grinchmas",
+    "symbol": "GRINCHMAS",
+    "imageUrl": "https://assets.geckoterminal.com/rzlpidr5ig9omaa1x3aiu9tsubag"
+  },
+  "pools": [
+    {
+      "address": "HPBxfBnuN1XAqrfHvQaEqT9DoMmSU1sSRAsFQAPxGfSk",
+      "dex": "pumpswap",
+      "name": "GRINCHMAS / SOL",
+      "reserveUsd": 1117.7186,
+      "baseTokenAddress": "73UJZB2KQYKv3ka6H2GuQkiMdo6iaBCxBoHSRmkpump",
+      "createdAt": "2026-12-01T07:36:39Z"
+    },
+    {
+      "address": "5ZhNB9q626CivJULDqLfGYpi6s7EkCVseSfJsxEF9s65",
+      "dex": "pump-fun",
+      "name": "GRINCHMAS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "73UJZB2KQYKv3ka6H2GuQkiMdo6iaBCxBoHSRmkpump",
+      "createdAt": "2026-12-01T07:35:04Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

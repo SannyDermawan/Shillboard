@@ -1,0 +1,30 @@
+{
+  "address": "5zT7z5qKLwwwSMyP4HRLpKb7yUAC7cHEFRXPSVH3pump",
+  "kind": "token",
+  "mint": "5zT7z5qKLwwwSMyP4HRLpKb7yUAC7cHEFRXPSVH3pump",
+  "meta": {
+    "address": "5zT7z5qKLwwwSMyP4HRLpKb7yUAC7cHEFRXPSVH3pump",
+    "name": "Jimmy Wif Hat",
+    "symbol": "JWIF",
+    "imageUrl": "https://assets.geckoterminal.com/i4k4mxm88bmm7x7xqspnh7ghxrid"
+  },
+  "pools": [
+    {
+      "address": "H52Ek6oArLBX6u3MHvyv8QdKK72BvpzqXsr145WAbFCM",
+      "dex": "pumpswap",
+      "name": "JWIF / SOL",
+      "reserveUsd": 1406.0776,
+      "baseTokenAddress": "5zT7z5qKLwwwSMyP4HRLpKb7yUAC7cHEFRXPSVH3pump",
+      "createdAt": "2026-11-25T18:31:44Z"
+    },
+    {
+      "address": "FfbQ1hRHJgsxzgz649i69ePwVdMVrp3Sj6Q5vshbKQeX",
+      "dex": "pump-fun",
+      "name": "JWIF / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5zT7z5qKLwwwSMyP4HRLpKb7yUAC7cHEFRXPSVH3pump",
+      "createdAt": "2026-11-25T18:31:44Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

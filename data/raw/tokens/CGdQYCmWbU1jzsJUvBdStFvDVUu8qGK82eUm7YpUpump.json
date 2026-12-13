@@ -1,0 +1,38 @@
+{
+  "address": "CGdQYCmWbU1jzsJUvBdStFvDVUu8qGK82eUm7YpUpump",
+  "kind": "token",
+  "mint": "CGdQYCmWbU1jzsJUvBdStFvDVUu8qGK82eUm7YpUpump",
+  "meta": {
+    "address": "CGdQYCmWbU1jzsJUvBdStFvDVUu8qGK82eUm7YpUpump",
+    "name": "りくくん",
+    "symbol": "RIKU",
+    "imageUrl": "https://assets.geckoterminal.com/2ifkmavhwso8sgn7aamwf4z0g1tr"
+  },
+  "pools": [
+    {
+      "address": "3cFX3A1DKeHiFxCS6iqc2CJ5jPKEvjtF1TDFS3d5EDRp",
+      "dex": "pumpswap",
+      "name": "RIKU / SOL",
+      "reserveUsd": 1264.9367,
+      "baseTokenAddress": "CGdQYCmWbU1jzsJUvBdStFvDVUu8qGK82eUm7YpUpump",
+      "createdAt": "2026-11-30T10:32:26Z"
+    },
+    {
+      "address": "9kGhJjSXJ8u7jRCvgHiwoFh9akZTHwtNvYQAziAc1RzV",
+      "dex": "pump-fun",
+      "name": "BABYRIKU / RIKU",
+      "reserveUsd": 198.3699,
+      "baseTokenAddress": "3jPSiBbasxPRaDnk4ThSA2fZhXWBSqPz1Wje6sxipump",
+      "createdAt": "2026-11-30T10:27:38Z"
+    },
+    {
+      "address": "5tUjPE7s6CV6gFHGjzFJKxWCHvosjf3Mqm587RB8GZV8",
+      "dex": "pump-fun",
+      "name": "RIKU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CGdQYCmWbU1jzsJUvBdStFvDVUu8qGK82eUm7YpUpump",
+      "createdAt": "2026-11-30T09:47:11Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

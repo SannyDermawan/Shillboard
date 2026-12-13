@@ -1,0 +1,38 @@
+{
+  "address": "Foo8XcjAy5paYkUi17MXmNd2A1X3qKTRUfswMLKidGbS",
+  "kind": "token",
+  "mint": "Foo8XcjAy5paYkUi17MXmNd2A1X3qKTRUfswMLKidGbS",
+  "meta": {
+    "address": "Foo8XcjAy5paYkUi17MXmNd2A1X3qKTRUfswMLKidGbS",
+    "name": "Gooncoin",
+    "symbol": "Goon",
+    "imageUrl": "https://assets.geckoterminal.com/p1idr3wnc1c0tojodmeo4czxwqi6"
+  },
+  "pools": [
+    {
+      "address": "6VyMTL3vG2RmAxzRKBYGhuYdYoWamYY6udFhgvkn2aww",
+      "dex": "meteora-damm-v2",
+      "name": "Goon / SOL",
+      "reserveUsd": 0.0141,
+      "baseTokenAddress": "Foo8XcjAy5paYkUi17MXmNd2A1X3qKTRUfswMLKidGbS",
+      "createdAt": "2026-11-26T21:26:02Z"
+    },
+    {
+      "address": "GQmfpwpVXvncfopbnXYKApfJqeCEkCNf8ja67eArTNWp",
+      "dex": "pumpswap",
+      "name": "Goon / SOL",
+      "reserveUsd": 0.0000681836610998081,
+      "baseTokenAddress": "Foo8XcjAy5paYkUi17MXmNd2A1X3qKTRUfswMLKidGbS",
+      "createdAt": "2026-11-26T21:26:15Z"
+    },
+    {
+      "address": "5f6W2sp9pFSnaw4kZJRsDXwJshM5bBMRXstEo7AbQUa4",
+      "dex": "meteora-dbc",
+      "name": "Goon / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Foo8XcjAy5paYkUi17MXmNd2A1X3qKTRUfswMLKidGbS",
+      "createdAt": "2026-11-26T21:26:02Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,30 @@
+{
+  "address": "3eFujQ14Y22z75h2wBcZjuAdprw6mLTiLi5ZNHNhpump",
+  "kind": "token",
+  "mint": "3eFujQ14Y22z75h2wBcZjuAdprw6mLTiLi5ZNHNhpump",
+  "meta": {
+    "address": "3eFujQ14Y22z75h2wBcZjuAdprw6mLTiLi5ZNHNhpump",
+    "name": "viral",
+    "symbol": "viral",
+    "imageUrl": "https://assets.geckoterminal.com/ernhv9j7458xcshm3jrnyuwemnaj"
+  },
+  "pools": [
+    {
+      "address": "BTqDKfSPdB1TMwUGZSZK2kbsbFt26LWo4zT2aPCJYGaZ",
+      "dex": "pumpswap",
+      "name": "viral / SOL",
+      "reserveUsd": 1760.5623,
+      "baseTokenAddress": "3eFujQ14Y22z75h2wBcZjuAdprw6mLTiLi5ZNHNhpump",
+      "createdAt": "2026-11-24T22:33:12Z"
+    },
+    {
+      "address": "2BGqGUjG8Z4Kw2vsGpFP9FNxeMzDXACNkpVzP6ByxHEq",
+      "dex": "pump-fun",
+      "name": "viral / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3eFujQ14Y22z75h2wBcZjuAdprw6mLTiLi5ZNHNhpump",
+      "createdAt": "2026-11-24T22:31:08Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

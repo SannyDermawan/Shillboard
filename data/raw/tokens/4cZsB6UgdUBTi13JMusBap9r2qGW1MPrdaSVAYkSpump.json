@@ -1,0 +1,46 @@
+{
+  "address": "4cZsB6UgdUBTi13JMusBap9r2qGW1MPrdaSVAYkSpump",
+  "kind": "token",
+  "mint": "4cZsB6UgdUBTi13JMusBap9r2qGW1MPrdaSVAYkSpump",
+  "meta": {
+    "address": "4cZsB6UgdUBTi13JMusBap9r2qGW1MPrdaSVAYkSpump",
+    "name": "The Pumpfun Bull",
+    "symbol": "HPD",
+    "imageUrl": "https://assets.geckoterminal.com/439xsyrlutghj7mkti8rro7otgbx"
+  },
+  "pools": [
+    {
+      "address": "5HQ3K2ShHyEJdjEstnD2Q8jGFo5TRQg1k56bWPBqXsQ1",
+      "dex": "pumpswap",
+      "name": "HPD / SOL",
+      "reserveUsd": 1203.7705,
+      "baseTokenAddress": "4cZsB6UgdUBTi13JMusBap9r2qGW1MPrdaSVAYkSpump",
+      "createdAt": "2026-11-28T09:30:11Z"
+    },
+    {
+      "address": "AK5BnH2JUS73kVoYYoryVhWMnriSW7zfcnVkrueDLA1e",
+      "dex": "pump-fun",
+      "name": "HI / HPD",
+      "reserveUsd": 344.1342,
+      "baseTokenAddress": "9FQ9Qpk7kh7S3qxaDC66QW8R47jxq98Y5tmWEJ8wpump",
+      "createdAt": "2026-11-28T09:29:29Z"
+    },
+    {
+      "address": "tbnv2B8AXAzjSMcZgdQqwvrt5Ast5qNq3AHxUbJxvno",
+      "dex": "pump-fun",
+      "name": "MFR / HPD",
+      "reserveUsd": 175.1754,
+      "baseTokenAddress": "FVUGQARrwMRJgzrZunwb9zmvxPGqPLeT9bz8vpVNpump",
+      "createdAt": "2026-11-28T09:54:40Z"
+    },
+    {
+      "address": "3EYYAh5Ke72A1ELSVJ3HCmRAH42DRVmGx9AM65dz4Lmu",
+      "dex": "pump-fun",
+      "name": "HPD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4cZsB6UgdUBTi13JMusBap9r2qGW1MPrdaSVAYkSpump",
+      "createdAt": "2026-11-28T09:04:07Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,46 @@
+{
+  "address": "6nqv6ZFBPFUSt3k4iEkPvfXpJsBmA1pSaVm55fLGULP",
+  "kind": "token",
+  "mint": "6nqv6ZFBPFUSt3k4iEkPvfXpJsBmA1pSaVm55fLGULP",
+  "meta": {
+    "address": "6nqv6ZFBPFUSt3k4iEkPvfXpJsBmA1pSaVm55fLGULP",
+    "name": "Gulp",
+    "symbol": "GULP",
+    "imageUrl": "https://assets.geckoterminal.com/w72kf1hy1kixj5xt9wm077ovkexm"
+  },
+  "pools": [
+    {
+      "address": "BbcZZ8rLrVuGuptoyXa2pot9nZ6WeuUgqz16HMTRX5uk",
+      "dex": "pumpswap",
+      "name": "GULP / SOL",
+      "reserveUsd": 2763.3407,
+      "baseTokenAddress": "6nqv6ZFBPFUSt3k4iEkPvfXpJsBmA1pSaVm55fLGULP",
+      "createdAt": "2026-12-12T18:22:52Z"
+    },
+    {
+      "address": "ERQ7zTgfcoRcuTYCeRYyGbqvDARUUNboBiKjPRsR1tgP",
+      "dex": "pump-fun",
+      "name": "BIG / GULP",
+      "reserveUsd": 514.9567,
+      "baseTokenAddress": "9FaXH2WozjrviszzdiimhVC7fxhC7fuoTwQK7Yppump",
+      "createdAt": "2026-12-12T20:28:52Z"
+    },
+    {
+      "address": "GfJoon3Byq187eJQXmD1FV9KY5TppXXJsPGqCsLGMwnt",
+      "dex": "pump-fun",
+      "name": "MrGulp / GULP",
+      "reserveUsd": 455.8091,
+      "baseTokenAddress": "EDh1ckFu4wcXChnMZLtQ24QkmPtyCmf83gfudZuapump",
+      "createdAt": "2026-12-12T18:47:43Z"
+    },
+    {
+      "address": "DBjJx7qzL9QYU4aE4JYJVKkCVHTyU1AUXHoNuqeXBC3H",
+      "dex": "pump-fun",
+      "name": "GULP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6nqv6ZFBPFUSt3k4iEkPvfXpJsBmA1pSaVm55fLGULP",
+      "createdAt": "2026-12-12T18:21:01Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

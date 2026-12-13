@@ -1,0 +1,30 @@
+{
+  "address": "AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump",
+  "kind": "token",
+  "mint": "AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump",
+  "meta": {
+    "address": "AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump",
+    "name": "MoonWojak",
+    "symbol": "MoonJak",
+    "imageUrl": "https://assets.geckoterminal.com/sjcf5c7txn7dw9a4hwjl8cgvjzcv"
+  },
+  "pools": [
+    {
+      "address": "6KTVw2wrWxHpm4DGiG29uzJSXfHVRSR4GTaitMNKX6zU",
+      "dex": "pumpswap",
+      "name": "MoonJak / SOL",
+      "reserveUsd": 1254.0388,
+      "baseTokenAddress": "AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump",
+      "createdAt": "2026-11-30T00:04:17Z"
+    },
+    {
+      "address": "5CtuJjCtPaGtSZXidsjztwfHWPoE9w9kwznN2BFPTerU",
+      "dex": "pump-fun",
+      "name": "MoonJak / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump",
+      "createdAt": "2026-11-30T00:04:17Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,38 @@
+{
+  "address": "CuQUeUa6YbSSK52PTaL8eok8c1hrG6qyuyJyovmapump",
+  "kind": "token",
+  "mint": "CuQUeUa6YbSSK52PTaL8eok8c1hrG6qyuyJyovmapump",
+  "meta": {
+    "address": "CuQUeUa6YbSSK52PTaL8eok8c1hrG6qyuyJyovmapump",
+    "name": "Lemon Pig",
+    "symbol": "LEMON",
+    "imageUrl": "https://assets.geckoterminal.com/g3r82rt0epz3xkq5eifp6qrw01jr"
+  },
+  "pools": [
+    {
+      "address": "EHGD26qTNAxFudHaM5bALnmMwL4nQPEzDHoWDhvgN2ei",
+      "dex": "pumpswap",
+      "name": "LEMON / SOL",
+      "reserveUsd": 1561.6914,
+      "baseTokenAddress": "CuQUeUa6YbSSK52PTaL8eok8c1hrG6qyuyJyovmapump",
+      "createdAt": "2026-11-25T15:28:39Z"
+    },
+    {
+      "address": "8AGeZTbqCZFE3onc2xrTXbnKWgQroKWp4iTus8sNBovs",
+      "dex": "meteora-damm-v2",
+      "name": "LEMON / SOL",
+      "reserveUsd": 4.67090830203929e-7,
+      "baseTokenAddress": "CuQUeUa6YbSSK52PTaL8eok8c1hrG6qyuyJyovmapump",
+      "createdAt": "2026-11-25T15:30:59Z"
+    },
+    {
+      "address": "CeUieMWVYQH6R7cD2UwR9w8szFFj27g7zs13baznXNv3",
+      "dex": "pump-fun",
+      "name": "LEMON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CuQUeUa6YbSSK52PTaL8eok8c1hrG6qyuyJyovmapump",
+      "createdAt": "2026-11-25T15:28:39Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

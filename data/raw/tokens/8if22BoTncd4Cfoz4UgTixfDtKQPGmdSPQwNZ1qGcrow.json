@@ -1,0 +1,30 @@
+{
+  "address": "8if22BoTncd4Cfoz4UgTixfDtKQPGmdSPQwNZ1qGcrow",
+  "kind": "token",
+  "mint": "8if22BoTncd4Cfoz4UgTixfDtKQPGmdSPQwNZ1qGcrow",
+  "meta": {
+    "address": "8if22BoTncd4Cfoz4UgTixfDtKQPGmdSPQwNZ1qGcrow",
+    "name": "Project Rudolph",
+    "symbol": "PR",
+    "imageUrl": "https://assets.geckoterminal.com/7rtgmmzylowm4q70jmsj9h0t45h4"
+  },
+  "pools": [
+    {
+      "address": "5SSghi3trFVZFHG1pysGHQLwssYMbH65Q3X8MyGnM1Aw",
+      "dex": "pumpswap",
+      "name": "PR / SOL",
+      "reserveUsd": 2591.049,
+      "baseTokenAddress": "8if22BoTncd4Cfoz4UgTixfDtKQPGmdSPQwNZ1qGcrow",
+      "createdAt": "2026-12-01T15:00:08Z"
+    },
+    {
+      "address": "AG9QpSimvpMrSXompPYwnK3rmfXJvJsZk6xxFEgX4Ev9",
+      "dex": "pump-fun",
+      "name": "PR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8if22BoTncd4Cfoz4UgTixfDtKQPGmdSPQwNZ1qGcrow",
+      "createdAt": "2026-12-01T15:00:05Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

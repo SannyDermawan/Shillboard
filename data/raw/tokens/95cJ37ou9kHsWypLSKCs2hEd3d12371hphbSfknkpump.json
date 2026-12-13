@@ -1,0 +1,30 @@
+{
+  "address": "95cJ37ou9kHsWypLSKCs2hEd3d12371hphbSfknkpump",
+  "kind": "token",
+  "mint": "95cJ37ou9kHsWypLSKCs2hEd3d12371hphbSfknkpump",
+  "meta": {
+    "address": "95cJ37ou9kHsWypLSKCs2hEd3d12371hphbSfknkpump",
+    "name": "Doomer",
+    "symbol": "DOOMER",
+    "imageUrl": "https://assets.geckoterminal.com/a0ar3moco22lm7844zt2vzan1k11"
+  },
+  "pools": [
+    {
+      "address": "4XESzjE2g4sDPgCWacPyy1kvY4kgRHfhTtJEWnpSAJtx",
+      "dex": "pump-fun",
+      "name": "DOOMER / SOL",
+      "reserveUsd": 6128.0569,
+      "baseTokenAddress": "95cJ37ou9kHsWypLSKCs2hEd3d12371hphbSfknkpump",
+      "createdAt": "2026-11-29T00:37:01Z"
+    },
+    {
+      "address": "GYGMb9hJ1yJFdC4MhA9W9Jh9BXEiG7UUTVeuTX5Xdd4i",
+      "dex": "pumpswap",
+      "name": "DOOMER / SOL",
+      "reserveUsd": 1575.6449,
+      "baseTokenAddress": "95cJ37ou9kHsWypLSKCs2hEd3d12371hphbSfknkpump",
+      "createdAt": "2026-11-29T00:38:21Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

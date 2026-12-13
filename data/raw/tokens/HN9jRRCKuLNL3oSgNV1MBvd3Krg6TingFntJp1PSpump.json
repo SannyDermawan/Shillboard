@@ -1,0 +1,38 @@
+{
+  "address": "HN9jRRCKuLNL3oSgNV1MBvd3Krg6TingFntJp1PSpump",
+  "kind": "token",
+  "mint": "HN9jRRCKuLNL3oSgNV1MBvd3Krg6TingFntJp1PSpump",
+  "meta": {
+    "address": "HN9jRRCKuLNL3oSgNV1MBvd3Krg6TingFntJp1PSpump",
+    "name": "SpaceTruck",
+    "symbol": "STRUCK",
+    "imageUrl": "https://assets.geckoterminal.com/ksk8zhq0yozyhv9hvf6xhg3xf8i6"
+  },
+  "pools": [
+    {
+      "address": "8NASHzpZXrkxLcTcV5NfoLC1Wpy3Rz2nKdjWTmeuZHDz",
+      "dex": "pumpswap",
+      "name": "STRUCK / SOL",
+      "reserveUsd": 1335.4676,
+      "baseTokenAddress": "HN9jRRCKuLNL3oSgNV1MBvd3Krg6TingFntJp1PSpump",
+      "createdAt": "2026-11-26T10:10:44Z"
+    },
+    {
+      "address": "TSnxVYBpyeg23d6qcwQgwkiqtpZQCbiUVWFsUMDDfux",
+      "dex": "hadron",
+      "name": "STRUCK / SOL",
+      "reserveUsd": 2.2047,
+      "baseTokenAddress": "HN9jRRCKuLNL3oSgNV1MBvd3Krg6TingFntJp1PSpump",
+      "createdAt": "2026-11-26T10:15:34Z"
+    },
+    {
+      "address": "FFoRdY9rcZhrHUQSSgT2FYNqpDqkVPHi8Xb4PowijTyB",
+      "dex": "pump-fun",
+      "name": "STRUCK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HN9jRRCKuLNL3oSgNV1MBvd3Krg6TingFntJp1PSpump",
+      "createdAt": "2026-11-25T22:46:27Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

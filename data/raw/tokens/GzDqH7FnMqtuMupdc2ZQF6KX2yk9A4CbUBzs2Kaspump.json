@@ -1,0 +1,30 @@
+{
+  "address": "GzDqH7FnMqtuMupdc2ZQF6KX2yk9A4CbUBzs2Kaspump",
+  "kind": "token",
+  "mint": "GzDqH7FnMqtuMupdc2ZQF6KX2yk9A4CbUBzs2Kaspump",
+  "meta": {
+    "address": "GzDqH7FnMqtuMupdc2ZQF6KX2yk9A4CbUBzs2Kaspump",
+    "name": "PumpBull",
+    "symbol": "PumpBull",
+    "imageUrl": "https://assets.geckoterminal.com/dwu6ep2q9qmebqxzac0py2rsic0v"
+  },
+  "pools": [
+    {
+      "address": "BB45Lnha2ybmeNf6XoDZmVtQHbhAFCg1vWW5FAZyFmY1",
+      "dex": "pumpswap",
+      "name": "PumpBull / SOL",
+      "reserveUsd": 1377.2389,
+      "baseTokenAddress": "GzDqH7FnMqtuMupdc2ZQF6KX2yk9A4CbUBzs2Kaspump",
+      "createdAt": "2026-11-24T18:52:18Z"
+    },
+    {
+      "address": "C7UmX8HZQwhc1cQSdQ7BpFhFGvJSBnz7pXx4ADPXN8vw",
+      "dex": "pump-fun",
+      "name": "PumpBull / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GzDqH7FnMqtuMupdc2ZQF6KX2yk9A4CbUBzs2Kaspump",
+      "createdAt": "2026-11-24T18:52:18Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

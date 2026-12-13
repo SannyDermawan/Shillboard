@@ -1,0 +1,30 @@
+{
+  "address": "DjuT1PQYpRfngF1pLaKZ9AzNPM35QW4BynfZ775Rpump",
+  "kind": "token",
+  "mint": "DjuT1PQYpRfngF1pLaKZ9AzNPM35QW4BynfZ775Rpump",
+  "meta": {
+    "address": "DjuT1PQYpRfngF1pLaKZ9AzNPM35QW4BynfZ775Rpump",
+    "name": "Zcat",
+    "symbol": "ZCAT",
+    "imageUrl": "https://assets.geckoterminal.com/e7eadritxqewhgdo3c56b1kx69cj"
+  },
+  "pools": [
+    {
+      "address": "J9pqBrQgHGrZ5EHNQWS7GikD3kQDUeUgHPtDRCZCjou7",
+      "dex": "pumpswap",
+      "name": "ZCAT / SOL",
+      "reserveUsd": 1136.9041,
+      "baseTokenAddress": "DjuT1PQYpRfngF1pLaKZ9AzNPM35QW4BynfZ775Rpump",
+      "createdAt": "2026-11-28T20:17:18Z"
+    },
+    {
+      "address": "HyciWAbJBmSheYpmsP1WmaXvDMk6zCBWwJ7hk2S4sLEi",
+      "dex": "pump-fun",
+      "name": "ZCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DjuT1PQYpRfngF1pLaKZ9AzNPM35QW4BynfZ775Rpump",
+      "createdAt": "2026-11-28T20:17:13Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

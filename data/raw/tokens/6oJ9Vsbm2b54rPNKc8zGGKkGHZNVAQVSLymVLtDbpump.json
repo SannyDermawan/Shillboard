@@ -1,0 +1,30 @@
+{
+  "address": "6oJ9Vsbm2b54rPNKc8zGGKkGHZNVAQVSLymVLtDbpump",
+  "kind": "token",
+  "mint": "6oJ9Vsbm2b54rPNKc8zGGKkGHZNVAQVSLymVLtDbpump",
+  "meta": {
+    "address": "6oJ9Vsbm2b54rPNKc8zGGKkGHZNVAQVSLymVLtDbpump",
+    "name": "Liquidation",
+    "symbol": "BADEND",
+    "imageUrl": "https://assets.geckoterminal.com/769fneaez2czx3uyimihit15t6z6"
+  },
+  "pools": [
+    {
+      "address": "6sNP8xzLob1newFSnUNnKAnLXa1jF6wD3STajVCYVbP5",
+      "dex": "pumpswap",
+      "name": "BADEND / SOL",
+      "reserveUsd": 1288.641,
+      "baseTokenAddress": "6oJ9Vsbm2b54rPNKc8zGGKkGHZNVAQVSLymVLtDbpump",
+      "createdAt": "2026-11-29T13:43:55Z"
+    },
+    {
+      "address": "DPEHW5BDHtLU35dyCMgBfkTF8htuW4cDmE6xapZS1Q6C",
+      "dex": "pump-fun",
+      "name": "BADEND / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6oJ9Vsbm2b54rPNKc8zGGKkGHZNVAQVSLymVLtDbpump",
+      "createdAt": "2026-11-27T17:23:44Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

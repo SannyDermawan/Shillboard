@@ -1,0 +1,38 @@
+{
+  "address": "D7Ekj9NwZGysgkfNc29akGrkLCnZ7APsaTWKDZcarR68",
+  "kind": "token",
+  "mint": "D7Ekj9NwZGysgkfNc29akGrkLCnZ7APsaTWKDZcarR68",
+  "meta": {
+    "address": "D7Ekj9NwZGysgkfNc29akGrkLCnZ7APsaTWKDZcarR68",
+    "name": "Artificial Gooner intelligence",
+    "symbol": "AGI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FR98dkvUv41wBB4UwniiaLeoVxYYMwF1sefELr52EMee",
+      "dex": "pumpswap",
+      "name": "AGI / SOL",
+      "reserveUsd": 0.046087778006282,
+      "baseTokenAddress": "D7Ekj9NwZGysgkfNc29akGrkLCnZ7APsaTWKDZcarR68",
+      "createdAt": "2026-11-26T01:05:57Z"
+    },
+    {
+      "address": "54TztTZ9az7FVJgfDwtHdLPgjRwAtb3YLxiuDggnM7Sb",
+      "dex": "meteora-damm-v2",
+      "name": "AGI / SOL",
+      "reserveUsd": 0.0147,
+      "baseTokenAddress": "D7Ekj9NwZGysgkfNc29akGrkLCnZ7APsaTWKDZcarR68",
+      "createdAt": "2026-11-26T01:05:57Z"
+    },
+    {
+      "address": "2kAxELkgjx2SWWx4DGChEKsh3VxTMWxSmxx7tVuqojs3",
+      "dex": "meteora-dbc",
+      "name": "AGI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "D7Ekj9NwZGysgkfNc29akGrkLCnZ7APsaTWKDZcarR68",
+      "createdAt": "2026-11-26T01:05:57Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

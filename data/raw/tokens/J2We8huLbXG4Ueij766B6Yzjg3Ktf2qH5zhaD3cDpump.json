@@ -1,0 +1,38 @@
+{
+  "address": "J2We8huLbXG4Ueij766B6Yzjg3Ktf2qH5zhaD3cDpump",
+  "kind": "token",
+  "mint": "J2We8huLbXG4Ueij766B6Yzjg3Ktf2qH5zhaD3cDpump",
+  "meta": {
+    "address": "J2We8huLbXG4Ueij766B6Yzjg3Ktf2qH5zhaD3cDpump",
+    "name": "Solana Capybara",
+    "symbol": "SOLCAP",
+    "imageUrl": "https://assets.geckoterminal.com/53m1x3svnotpz5glry9eb3eb46nv"
+  },
+  "pools": [
+    {
+      "address": "Cb4m8v1vCc8qFH27VnxHSbPLWAxaVnimGbn7vyxZ1oFK",
+      "dex": "pump-fun",
+      "name": "SOLCAP / SOL",
+      "reserveUsd": 5994.9784,
+      "baseTokenAddress": "J2We8huLbXG4Ueij766B6Yzjg3Ktf2qH5zhaD3cDpump",
+      "createdAt": "2026-11-27T03:05:33Z"
+    },
+    {
+      "address": "AV2ZW7KM2KcRpT2Urqp4F2nFMgAuJAFrv7k3k7CfDLPC",
+      "dex": "pumpswap",
+      "name": "SOLCAP / SOL",
+      "reserveUsd": 1617.4989,
+      "baseTokenAddress": "J2We8huLbXG4Ueij766B6Yzjg3Ktf2qH5zhaD3cDpump",
+      "createdAt": "2026-11-27T03:07:04Z"
+    },
+    {
+      "address": "6YUy9GVXwHstcWUqJ9W4hFLUw6xNAzyzoE8XU2eZ3NGV",
+      "dex": "meteora-damm-v2",
+      "name": "SOLCAP / SOL",
+      "reserveUsd": 9.5262495277599e-7,
+      "baseTokenAddress": "J2We8huLbXG4Ueij766B6Yzjg3Ktf2qH5zhaD3cDpump",
+      "createdAt": "2026-11-27T03:06:42Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

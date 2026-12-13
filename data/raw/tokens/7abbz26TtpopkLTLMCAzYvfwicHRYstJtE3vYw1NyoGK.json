@@ -1,0 +1,38 @@
+{
+  "address": "7abbz26TtpopkLTLMCAzYvfwicHRYstJtE3vYw1NyoGK",
+  "kind": "token",
+  "mint": "7abbz26TtpopkLTLMCAzYvfwicHRYstJtE3vYw1NyoGK",
+  "meta": {
+    "address": "7abbz26TtpopkLTLMCAzYvfwicHRYstJtE3vYw1NyoGK",
+    "name": "Basket",
+    "symbol": "BASKET",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "E8xmLDP1wW54kznrcPmkCqzY54z9AUPhQLSenFtn2H7P",
+      "dex": "pumpswap",
+      "name": "BASKET / SOL",
+      "reserveUsd": 0.125482908664909,
+      "baseTokenAddress": "7abbz26TtpopkLTLMCAzYvfwicHRYstJtE3vYw1NyoGK",
+      "createdAt": "2026-11-25T04:44:41Z"
+    },
+    {
+      "address": "8EVyPoemYBafgXtcsKid88bmk15AmUv18pamMz7mN95E",
+      "dex": "meteora-damm-v2",
+      "name": "BASKET / SOL",
+      "reserveUsd": 0.0992,
+      "baseTokenAddress": "7abbz26TtpopkLTLMCAzYvfwicHRYstJtE3vYw1NyoGK",
+      "createdAt": "2026-11-25T04:44:41Z"
+    },
+    {
+      "address": "95gLXJZYs4JNZnSp7DpaeVDXhXYcj53zHciZ57XgLK96",
+      "dex": "meteora-dbc",
+      "name": "BASKET / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7abbz26TtpopkLTLMCAzYvfwicHRYstJtE3vYw1NyoGK",
+      "createdAt": "2026-11-25T04:44:41Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,30 @@
+{
+  "address": "9RZwJZpHE4QJMgJdCpNQTjkWSVJ9D6WAmqhoNyEopump",
+  "kind": "token",
+  "mint": "9RZwJZpHE4QJMgJdCpNQTjkWSVJ9D6WAmqhoNyEopump",
+  "meta": {
+    "address": "9RZwJZpHE4QJMgJdCpNQTjkWSVJ9D6WAmqhoNyEopump",
+    "name": "คุณยายแน็ต",
+    "symbol": "NAT",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "7o3zWiMQvVBJwSuAGJXvZAPHb41yuyAYQdqFDhQUKX2s",
+      "dex": "pumpswap",
+      "name": "NAT / SOL",
+      "reserveUsd": 1373.6278,
+      "baseTokenAddress": "9RZwJZpHE4QJMgJdCpNQTjkWSVJ9D6WAmqhoNyEopump",
+      "createdAt": "2026-11-30T16:26:00Z"
+    },
+    {
+      "address": "3ZxouUE8tKH7NyU5LnXTpKqEDS9eLvzT1TDm4VKB1L4w",
+      "dex": "pump-fun",
+      "name": "NAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9RZwJZpHE4QJMgJdCpNQTjkWSVJ9D6WAmqhoNyEopump",
+      "createdAt": "2026-11-30T16:23:51Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

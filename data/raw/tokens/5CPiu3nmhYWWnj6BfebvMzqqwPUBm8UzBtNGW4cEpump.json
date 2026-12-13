@@ -1,0 +1,30 @@
+{
+  "address": "5CPiu3nmhYWWnj6BfebvMzqqwPUBm8UzBtNGW4cEpump",
+  "kind": "token",
+  "mint": "5CPiu3nmhYWWnj6BfebvMzqqwPUBm8UzBtNGW4cEpump",
+  "meta": {
+    "address": "5CPiu3nmhYWWnj6BfebvMzqqwPUBm8UzBtNGW4cEpump",
+    "name": "Pumpcat",
+    "symbol": "Pumpcat",
+    "imageUrl": "https://assets.geckoterminal.com/0ozuth0ub86o1vzjad2ivmm2rz4m"
+  },
+  "pools": [
+    {
+      "address": "4j4q8fC5Y3iazhQRZJMti95jEuQk38yX397q2DePxwnf",
+      "dex": "pumpswap",
+      "name": "Pumpcat / SOL",
+      "reserveUsd": 1333.9179,
+      "baseTokenAddress": "5CPiu3nmhYWWnj6BfebvMzqqwPUBm8UzBtNGW4cEpump",
+      "createdAt": "2026-11-26T00:02:51Z"
+    },
+    {
+      "address": "GjkH4UPdepA3W8JauqP5CJzZ3ACs3HzTrqqfcD2jV1iU",
+      "dex": "pump-fun",
+      "name": "Pumpcat / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5CPiu3nmhYWWnj6BfebvMzqqwPUBm8UzBtNGW4cEpump",
+      "createdAt": "2026-11-26T00:02:51Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

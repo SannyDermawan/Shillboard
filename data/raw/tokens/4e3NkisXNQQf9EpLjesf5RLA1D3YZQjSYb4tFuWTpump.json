@@ -1,0 +1,46 @@
+{
+  "address": "4e3NkisXNQQf9EpLjesf5RLA1D3YZQjSYb4tFuWTpump",
+  "kind": "token",
+  "mint": "4e3NkisXNQQf9EpLjesf5RLA1D3YZQjSYb4tFuWTpump",
+  "meta": {
+    "address": "4e3NkisXNQQf9EpLjesf5RLA1D3YZQjSYb4tFuWTpump",
+    "name": "Sullycoin",
+    "symbol": "SULLY",
+    "imageUrl": "https://assets.geckoterminal.com/73kuk0iyurgz3mb62i2pr1s136bb"
+  },
+  "pools": [
+    {
+      "address": "MyviivBAv59sdBJuAdxnaHqW7qJzd57XNpizVsDadgV",
+      "dex": "pumpswap",
+      "name": "SULLY / SOL",
+      "reserveUsd": 1291.4914,
+      "baseTokenAddress": "4e3NkisXNQQf9EpLjesf5RLA1D3YZQjSYb4tFuWTpump",
+      "createdAt": "2026-11-29T04:52:18Z"
+    },
+    {
+      "address": "8san9intCsEqB39YzQBspYHSccdWhTxZCicwvAZanR8U",
+      "dex": "pump-fun",
+      "name": "BABYSULLY / SULLY",
+      "reserveUsd": 76.4569,
+      "baseTokenAddress": "GXFk1NSY3ocD26twYmfwBzz4zBBMK63qGpDZaSpypump",
+      "createdAt": "2026-11-29T04:54:34Z"
+    },
+    {
+      "address": "5ntHLQboxSa8mVJnzBGxGCBymL87vAhz6SCZSv4wAdcp",
+      "dex": "meteora-damm-v2",
+      "name": "SULLY / SOL",
+      "reserveUsd": 0.0000103097565,
+      "baseTokenAddress": "4e3NkisXNQQf9EpLjesf5RLA1D3YZQjSYb4tFuWTpump",
+      "createdAt": "2026-11-29T05:00:51Z"
+    },
+    {
+      "address": "Bf3S1ARBJB5RissT5oPRQFvNinBLvVGxt9gKAqSKvZbv",
+      "dex": "pump-fun",
+      "name": "SULLY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4e3NkisXNQQf9EpLjesf5RLA1D3YZQjSYb4tFuWTpump",
+      "createdAt": "2026-11-29T04:40:29Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,38 @@
+{
+  "address": "9tERTsZZj19ZHAqg7URtfkfPdaCiVeR4JkuPVoHrpump",
+  "kind": "token",
+  "mint": "9tERTsZZj19ZHAqg7URtfkfPdaCiVeR4JkuPVoHrpump",
+  "meta": {
+    "address": "9tERTsZZj19ZHAqg7URtfkfPdaCiVeR4JkuPVoHrpump",
+    "name": "Jimmy Santa",
+    "symbol": "JANTA",
+    "imageUrl": "https://assets.geckoterminal.com/dj3zr3vrthcdpedvchqo0t94l29h"
+  },
+  "pools": [
+    {
+      "address": "95L7TkTogxA2bTwPoYdSBAcGJiw98jiFva4Ltv2cRAP9",
+      "dex": "pumpswap",
+      "name": "JANTA / SOL",
+      "reserveUsd": 1444.6435,
+      "baseTokenAddress": "9tERTsZZj19ZHAqg7URtfkfPdaCiVeR4JkuPVoHrpump",
+      "createdAt": "2026-11-26T17:19:37Z"
+    },
+    {
+      "address": "Fy9avKryDDxKXhSQSfsewYSoVQGEpzgS2iFjxxeVJ41B",
+      "dex": "meteora-damm-v2",
+      "name": "JANTA / SOL",
+      "reserveUsd": 7.14091685246244e-8,
+      "baseTokenAddress": "9tERTsZZj19ZHAqg7URtfkfPdaCiVeR4JkuPVoHrpump",
+      "createdAt": "2026-11-26T17:35:22Z"
+    },
+    {
+      "address": "E84QtxQRMzKKbCJkZJXoUXyDrSUScajUioau4L1EeXG5",
+      "dex": "pump-fun",
+      "name": "JANTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9tERTsZZj19ZHAqg7URtfkfPdaCiVeR4JkuPVoHrpump",
+      "createdAt": "2026-11-26T17:19:37Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

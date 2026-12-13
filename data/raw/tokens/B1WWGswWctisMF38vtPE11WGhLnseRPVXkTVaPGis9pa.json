@@ -1,0 +1,38 @@
+{
+  "address": "B1WWGswWctisMF38vtPE11WGhLnseRPVXkTVaPGis9pa",
+  "kind": "token",
+  "mint": "B1WWGswWctisMF38vtPE11WGhLnseRPVXkTVaPGis9pa",
+  "meta": {
+    "address": "B1WWGswWctisMF38vtPE11WGhLnseRPVXkTVaPGis9pa",
+    "name": "RedCoin",
+    "symbol": "REDCOIN",
+    "imageUrl": "https://assets.geckoterminal.com/d2glgg7lb6zpsueokcnm5rw5phpt"
+  },
+  "pools": [
+    {
+      "address": "9qLn7Gc5Yyhzr4tM33JdsPnAJrezoVCJgPZv1fecoop7",
+      "dex": "meteora-damm-v2",
+      "name": "REDCOIN / SOL",
+      "reserveUsd": 8.72045925556854e-7,
+      "baseTokenAddress": "B1WWGswWctisMF38vtPE11WGhLnseRPVXkTVaPGis9pa",
+      "createdAt": "2026-11-30T13:26:48Z"
+    },
+    {
+      "address": "6Hh3zuv1KgYMGE3K8jPr8NSYnL8McetSe2UCxzyRFSpq",
+      "dex": "pumpswap",
+      "name": "REDCOIN / SOL",
+      "reserveUsd": 6.89635187915814e-7,
+      "baseTokenAddress": "B1WWGswWctisMF38vtPE11WGhLnseRPVXkTVaPGis9pa",
+      "createdAt": "2026-11-30T13:26:48Z"
+    },
+    {
+      "address": "G9iGMMT2AsAoFANfKFtsfmyuHmYUEJ5D85T74VQ1e2JK",
+      "dex": "meteora-dbc",
+      "name": "REDCOIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B1WWGswWctisMF38vtPE11WGhLnseRPVXkTVaPGis9pa",
+      "createdAt": "2026-11-30T13:26:48Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

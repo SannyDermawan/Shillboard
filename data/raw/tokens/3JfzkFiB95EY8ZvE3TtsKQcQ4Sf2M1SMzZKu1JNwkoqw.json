@@ -1,0 +1,30 @@
+{
+  "address": "3JfzkFiB95EY8ZvE3TtsKQcQ4Sf2M1SMzZKu1JNwkoqw",
+  "kind": "token",
+  "mint": "3JfzkFiB95EY8ZvE3TtsKQcQ4Sf2M1SMzZKu1JNwkoqw",
+  "meta": {
+    "address": "3JfzkFiB95EY8ZvE3TtsKQcQ4Sf2M1SMzZKu1JNwkoqw",
+    "name": "ハチワレ",
+    "symbol": "Hachiware",
+    "imageUrl": "https://assets.geckoterminal.com/0oqffb67tb2per5yzewlps2zoztu"
+  },
+  "pools": [
+    {
+      "address": "7aJonGED7JPgev49Ff4cm7fskWjEuBWpK4rQjFR9y6xK",
+      "dex": "pumpswap",
+      "name": "Hachiware / SOL",
+      "reserveUsd": 1271.6758,
+      "baseTokenAddress": "3JfzkFiB95EY8ZvE3TtsKQcQ4Sf2M1SMzZKu1JNwkoqw",
+      "createdAt": "2026-11-28T11:46:07Z"
+    },
+    {
+      "address": "3bteNBxS6eiSM171FccaQzwX1abThQUFS9eZbnfjuD2C",
+      "dex": "pump-fun",
+      "name": "Hachiware / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3JfzkFiB95EY8ZvE3TtsKQcQ4Sf2M1SMzZKu1JNwkoqw",
+      "createdAt": "2026-11-28T11:32:14Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

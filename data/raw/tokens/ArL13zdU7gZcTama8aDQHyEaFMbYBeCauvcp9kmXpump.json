@@ -1,0 +1,30 @@
+{
+  "address": "ArL13zdU7gZcTama8aDQHyEaFMbYBeCauvcp9kmXpump",
+  "kind": "token",
+  "mint": "ArL13zdU7gZcTama8aDQHyEaFMbYBeCauvcp9kmXpump",
+  "meta": {
+    "address": "ArL13zdU7gZcTama8aDQHyEaFMbYBeCauvcp9kmXpump",
+    "name": "Hoe Hoe Hoe",
+    "symbol": "HOE",
+    "imageUrl": "https://assets.geckoterminal.com/n6z5l2hvaymcjeih5hcgl082cqv3"
+  },
+  "pools": [
+    {
+      "address": "759bfYgtQ5snRqa4ma9uQQSwoRGsmNn47JCnraz2s5Lp",
+      "dex": "pumpswap",
+      "name": "HOE / SOL",
+      "reserveUsd": 1133.5614,
+      "baseTokenAddress": "ArL13zdU7gZcTama8aDQHyEaFMbYBeCauvcp9kmXpump",
+      "createdAt": "2026-12-01T21:26:22Z"
+    },
+    {
+      "address": "8H4SJPNxJVaRBbPQm7pmaBAF52tu3MVKoVMNzuWopTBK",
+      "dex": "pump-fun",
+      "name": "HOE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ArL13zdU7gZcTama8aDQHyEaFMbYBeCauvcp9kmXpump",
+      "createdAt": "2026-12-01T21:26:22Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

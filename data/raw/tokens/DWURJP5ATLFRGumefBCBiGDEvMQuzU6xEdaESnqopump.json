@@ -1,0 +1,30 @@
+{
+  "address": "DWURJP5ATLFRGumefBCBiGDEvMQuzU6xEdaESnqopump",
+  "kind": "token",
+  "mint": "DWURJP5ATLFRGumefBCBiGDEvMQuzU6xEdaESnqopump",
+  "meta": {
+    "address": "DWURJP5ATLFRGumefBCBiGDEvMQuzU6xEdaESnqopump",
+    "name": "Beat Pepe",
+    "symbol": "BEPE",
+    "imageUrl": "https://assets.geckoterminal.com/ywunhaf4lqlrmiyyeakuwryrr8qm"
+  },
+  "pools": [
+    {
+      "address": "AicRYAKeHjwCWUW2ihrSZkpafqoQ83AhBGLwXzw7NzYY",
+      "dex": "pumpswap",
+      "name": "BEPE / SOL",
+      "reserveUsd": 43739.4268,
+      "baseTokenAddress": "DWURJP5ATLFRGumefBCBiGDEvMQuzU6xEdaESnqopump",
+      "createdAt": "2026-12-13T00:11:39Z"
+    },
+    {
+      "address": "hgmbUy9Bs5H1RHoRruZpZGbw2ZoRVJqyz5PzPKaYazX",
+      "dex": "pump-fun",
+      "name": "BEPE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DWURJP5ATLFRGumefBCBiGDEvMQuzU6xEdaESnqopump",
+      "createdAt": "2026-12-13T00:11:39Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

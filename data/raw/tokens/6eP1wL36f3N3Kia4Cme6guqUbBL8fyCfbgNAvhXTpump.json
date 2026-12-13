@@ -1,0 +1,30 @@
+{
+  "address": "6eP1wL36f3N3Kia4Cme6guqUbBL8fyCfbgNAvhXTpump",
+  "kind": "token",
+  "mint": "6eP1wL36f3N3Kia4Cme6guqUbBL8fyCfbgNAvhXTpump",
+  "meta": {
+    "address": "6eP1wL36f3N3Kia4Cme6guqUbBL8fyCfbgNAvhXTpump",
+    "name": "Fug",
+    "symbol": "Fug",
+    "imageUrl": "https://assets.geckoterminal.com/sejm47386s0t1qocka3jwryaan43"
+  },
+  "pools": [
+    {
+      "address": "2TPaAJ58aXaMGZT6vTeYzWigT7GZpB2XJPEf9cCDdLqh",
+      "dex": "pumpswap",
+      "name": "Fug / SOL",
+      "reserveUsd": 1221.2349,
+      "baseTokenAddress": "6eP1wL36f3N3Kia4Cme6guqUbBL8fyCfbgNAvhXTpump",
+      "createdAt": "2026-11-29T13:05:36Z"
+    },
+    {
+      "address": "CheiXyVnd1Hb7GP8Rz2Bvb6WQgwnqewGe6ewPCkQZb6G",
+      "dex": "pump-fun",
+      "name": "Fug / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6eP1wL36f3N3Kia4Cme6guqUbBL8fyCfbgNAvhXTpump",
+      "createdAt": "2026-11-29T12:51:02Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

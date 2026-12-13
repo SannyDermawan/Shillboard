@@ -1,0 +1,30 @@
+{
+  "address": "XCQEkMhKGQqFi4ar6ZABMw8GAezHdcj8axgJunfpump",
+  "kind": "token",
+  "mint": "XCQEkMhKGQqFi4ar6ZABMw8GAezHdcj8axgJunfpump",
+  "meta": {
+    "address": "XCQEkMhKGQqFi4ar6ZABMw8GAezHdcj8axgJunfpump",
+    "name": "Pickle Bier Jr",
+    "symbol": "PBJ",
+    "imageUrl": "https://assets.geckoterminal.com/2omqyp3b8oycfcwgi5lo6kqmbd4f"
+  },
+  "pools": [
+    {
+      "address": "HbsxKfGSn1ehndLb6qEzpnXN7sJkdBDotizrXLS2u8Ne",
+      "dex": "pumpswap",
+      "name": "PBJ / SOL",
+      "reserveUsd": 1386.8875,
+      "baseTokenAddress": "XCQEkMhKGQqFi4ar6ZABMw8GAezHdcj8axgJunfpump",
+      "createdAt": "2026-11-28T23:46:31Z"
+    },
+    {
+      "address": "Dng6vAwCPA9npgwsqnprJb7Ce6HRWRuuppPqW7oc5QFM",
+      "dex": "pump-fun",
+      "name": "PBJ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "XCQEkMhKGQqFi4ar6ZABMw8GAezHdcj8axgJunfpump",
+      "createdAt": "2026-11-28T23:45:29Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

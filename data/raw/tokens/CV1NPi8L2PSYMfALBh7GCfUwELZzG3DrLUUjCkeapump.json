@@ -1,0 +1,46 @@
+{
+  "address": "CV1NPi8L2PSYMfALBh7GCfUwELZzG3DrLUUjCkeapump",
+  "kind": "token",
+  "mint": "CV1NPi8L2PSYMfALBh7GCfUwELZzG3DrLUUjCkeapump",
+  "meta": {
+    "address": "CV1NPi8L2PSYMfALBh7GCfUwELZzG3DrLUUjCkeapump",
+    "name": "Memecoin",
+    "symbol": "Meme",
+    "imageUrl": "https://assets.geckoterminal.com/oqhbhj3p9veorr7cot7hwhkl1uh9"
+  },
+  "pools": [
+    {
+      "address": "ApPde7tsMs1ZzRW4HwQ1RwYPDEua1WZHqjjp4NY6ESVa",
+      "dex": "pumpswap",
+      "name": "Meme / SOL",
+      "reserveUsd": 1536.174,
+      "baseTokenAddress": "CV1NPi8L2PSYMfALBh7GCfUwELZzG3DrLUUjCkeapump",
+      "createdAt": "2026-11-27T15:56:25Z"
+    },
+    {
+      "address": "AckbFgmc5ywmgJ69PvdkBx8T1JXh8pbZTiG35FzEH87L",
+      "dex": "meteora",
+      "name": "Meme / SOL",
+      "reserveUsd": 289.0679,
+      "baseTokenAddress": "CV1NPi8L2PSYMfALBh7GCfUwELZzG3DrLUUjCkeapump",
+      "createdAt": "2026-11-27T16:34:20Z"
+    },
+    {
+      "address": "Go7i5Y3BmFS3VakB61weyjDGGn5etVU9tK6hWCxrrj7m",
+      "dex": "orca",
+      "name": "Meme / USDC",
+      "reserveUsd": 111.2159,
+      "baseTokenAddress": "CV1NPi8L2PSYMfALBh7GCfUwELZzG3DrLUUjCkeapump",
+      "createdAt": "2026-11-27T16:54:49Z"
+    },
+    {
+      "address": "7WYr3v45FzAjcYntU9UCXAAVc7h88efq1tNRm9351aBa",
+      "dex": "pump-fun",
+      "name": "Meme / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CV1NPi8L2PSYMfALBh7GCfUwELZzG3DrLUUjCkeapump",
+      "createdAt": "2026-11-27T15:56:25Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

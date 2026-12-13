@@ -1,0 +1,30 @@
+{
+  "address": "31GfcV6vxUeUPx4CkrZkXd8WcCAodhyNes3CKHrppump",
+  "kind": "token",
+  "mint": "31GfcV6vxUeUPx4CkrZkXd8WcCAodhyNes3CKHrppump",
+  "meta": {
+    "address": "31GfcV6vxUeUPx4CkrZkXd8WcCAodhyNes3CKHrppump",
+    "name": "Caiolo Conjecture",
+    "symbol": "Caiolo",
+    "imageUrl": "https://assets.geckoterminal.com/vfwp6sop4p7nmir0jj5yiys6ymbu"
+  },
+  "pools": [
+    {
+      "address": "3THRNU1qzHGa8jGGQwB1NijMHa7d6CDUMu7bVRkPXV4z",
+      "dex": "pumpswap",
+      "name": "Caiolo / SOL",
+      "reserveUsd": 1682.6966,
+      "baseTokenAddress": "31GfcV6vxUeUPx4CkrZkXd8WcCAodhyNes3CKHrppump",
+      "createdAt": "2026-11-26T01:18:47Z"
+    },
+    {
+      "address": "AmDW8a3evDYb5qvyN5uEr7BGEp7NHuZGTBPcne8GNywD",
+      "dex": "pump-fun",
+      "name": "Caiolo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "31GfcV6vxUeUPx4CkrZkXd8WcCAodhyNes3CKHrppump",
+      "createdAt": "2026-11-24T21:53:52Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

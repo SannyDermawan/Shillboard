@@ -1,0 +1,38 @@
+{
+  "address": "2u2qqfRjb382otdzeZSFWbaAHrXcjgxCGT6QQzMSXBnM",
+  "kind": "token",
+  "mint": "2u2qqfRjb382otdzeZSFWbaAHrXcjgxCGT6QQzMSXBnM",
+  "meta": {
+    "address": "2u2qqfRjb382otdzeZSFWbaAHrXcjgxCGT6QQzMSXBnM",
+    "name": "Know Your Memepad",
+    "symbol": "KYM",
+    "imageUrl": "https://assets.geckoterminal.com/myid5lkrguqsk8cpwdd7sp5smbfg"
+  },
+  "pools": [
+    {
+      "address": "H9Mq1bEdDXTqsnGAyTp3nm1X8SWbPedzAJkYVPFso2FS",
+      "dex": "meteora-damm-v2",
+      "name": "KYM / SOL",
+      "reserveUsd": 0.0798,
+      "baseTokenAddress": "2u2qqfRjb382otdzeZSFWbaAHrXcjgxCGT6QQzMSXBnM",
+      "createdAt": "2026-11-25T14:00:51Z"
+    },
+    {
+      "address": "BPgHiETi7RVx1ojx6L7QjFpLdmdHFTeMRYkh9DqGiTeK",
+      "dex": "pumpswap",
+      "name": "KYM / SOL",
+      "reserveUsd": 0.0073,
+      "baseTokenAddress": "2u2qqfRjb382otdzeZSFWbaAHrXcjgxCGT6QQzMSXBnM",
+      "createdAt": "2026-11-25T14:01:04Z"
+    },
+    {
+      "address": "HTuJ1yBAeusSbkbxAo41Px1McxoJTGJAA2RpCsF7Qywg",
+      "dex": "meteora-dbc",
+      "name": "KYM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2u2qqfRjb382otdzeZSFWbaAHrXcjgxCGT6QQzMSXBnM",
+      "createdAt": "2026-11-25T14:00:51Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

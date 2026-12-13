@@ -1,0 +1,38 @@
+{
+  "address": "HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump",
+  "kind": "token",
+  "mint": "HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump",
+  "meta": {
+    "address": "HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump",
+    "name": "Echo dog",
+    "symbol": "Echo",
+    "imageUrl": "https://assets.geckoterminal.com/5xjqvatkk6kpvzsvrbjrx2l6p5e0"
+  },
+  "pools": [
+    {
+      "address": "HMzme82pcfzWdRka5VYzVU8MJLP69PV289vhrKxYvQ5T",
+      "dex": "pumpswap",
+      "name": "Echo / TSLAx",
+      "reserveUsd": 2043.2233,
+      "baseTokenAddress": "HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump",
+      "createdAt": "2026-11-30T21:20:44Z"
+    },
+    {
+      "address": "F9DcvaaEAQ9wTW1N9aXZLyFSS5XRuLPLC3ExAPdaRpSm",
+      "dex": "meteora-damm-v2",
+      "name": "Echo / SOL",
+      "reserveUsd": 9.51628958162131e-7,
+      "baseTokenAddress": "HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump",
+      "createdAt": "2026-11-30T21:22:23Z"
+    },
+    {
+      "address": "GFjHWAhKvt2Arw4wuqDu9EnBRZxUi8SeDhkcDJeSRjTS",
+      "dex": "pump-fun",
+      "name": "Echo / TSLAx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump",
+      "createdAt": "2026-11-30T20:48:04Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,38 @@
+{
+  "address": "6fZGmytn9TRPUwMYAxehRNpbo7AFDsKGT7dsGBpupump",
+  "kind": "token",
+  "mint": "6fZGmytn9TRPUwMYAxehRNpbo7AFDsKGT7dsGBpupump",
+  "meta": {
+    "address": "6fZGmytn9TRPUwMYAxehRNpbo7AFDsKGT7dsGBpupump",
+    "name": "Jellykit",
+    "symbol": "JELLYKIT",
+    "imageUrl": "https://assets.geckoterminal.com/a3elquggzjrc31f3k0sbxfthkntp"
+  },
+  "pools": [
+    {
+      "address": "C6u5MnRpSTvjT8egxd8YsmCjzEfTYWohNJMWjNzKw7f",
+      "dex": "pumpswap",
+      "name": "JELLYKIT / SOL",
+      "reserveUsd": 1318.7371,
+      "baseTokenAddress": "6fZGmytn9TRPUwMYAxehRNpbo7AFDsKGT7dsGBpupump",
+      "createdAt": "2026-12-02T10:40:16Z"
+    },
+    {
+      "address": "DAkkqxbcypChmukDspLrZ7sE8cdZQkPnW8Sd7wFjnwC7",
+      "dex": "pump-fun",
+      "name": "25Esv6wS927iohZm8aSjDsG6smXYSPcqDpG3DP4Ppump / JELLYKIT",
+      "reserveUsd": 137.2842,
+      "baseTokenAddress": "25Esv6wS927iohZm8aSjDsG6smXYSPcqDpG3DP4Ppump",
+      "createdAt": "2026-12-02T10:47:56Z"
+    },
+    {
+      "address": "5o3jFxrQspW2hCex795wN1rA8aABaSLDdTd7YbTT7qqz",
+      "dex": "pump-fun",
+      "name": "JELLYKIT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6fZGmytn9TRPUwMYAxehRNpbo7AFDsKGT7dsGBpupump",
+      "createdAt": "2026-11-30T17:08:13Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

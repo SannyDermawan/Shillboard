@@ -1,0 +1,30 @@
+{
+  "address": "BFFxXi7xD9uhf7fKujN8kJzsmDouP4Y91z1nsPcapump",
+  "kind": "token",
+  "mint": "BFFxXi7xD9uhf7fKujN8kJzsmDouP4Y91z1nsPcapump",
+  "meta": {
+    "address": "BFFxXi7xD9uhf7fKujN8kJzsmDouP4Y91z1nsPcapump",
+    "name": "Bitcoin Trench Cat",
+    "symbol": "BTCAT",
+    "imageUrl": "https://assets.geckoterminal.com/afwz24v24320v1jnsqa0144tc3px"
+  },
+  "pools": [
+    {
+      "address": "9ouvdCjhRpPkN7YKVmdaC5egNghWHmUG3qEZRmFGKEg",
+      "dex": "pumpswap",
+      "name": "BTCAT / SOL",
+      "reserveUsd": 1343.3916,
+      "baseTokenAddress": "BFFxXi7xD9uhf7fKujN8kJzsmDouP4Y91z1nsPcapump",
+      "createdAt": "2026-11-27T19:55:51Z"
+    },
+    {
+      "address": "HxJ1ZVGjZ4Kveq52EoCv6XkGTGmY8XXJKLe1YXDmcdZh",
+      "dex": "pump-fun",
+      "name": "BTCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BFFxXi7xD9uhf7fKujN8kJzsmDouP4Y91z1nsPcapump",
+      "createdAt": "2026-11-27T19:55:51Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

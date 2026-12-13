@@ -1,0 +1,46 @@
+{
+  "address": "CErq2oGNSJWVovVMjx8k1wuL6qR75q1teSxJNqrCpump",
+  "kind": "token",
+  "mint": "CErq2oGNSJWVovVMjx8k1wuL6qR75q1teSxJNqrCpump",
+  "meta": {
+    "address": "CErq2oGNSJWVovVMjx8k1wuL6qR75q1teSxJNqrCpump",
+    "name": "Jazz Dogs",
+    "symbol": "JAZZ",
+    "imageUrl": "https://assets.geckoterminal.com/gr4yspyedspn8ubwhpe4368ajosb"
+  },
+  "pools": [
+    {
+      "address": "HDLiFdoKsAKYiEbRnivJkfVm8yW6kDUeQCBBX4kXh8uU",
+      "dex": "pumpswap",
+      "name": "JAZZ / SOL",
+      "reserveUsd": 1399.6258,
+      "baseTokenAddress": "CErq2oGNSJWVovVMjx8k1wuL6qR75q1teSxJNqrCpump",
+      "createdAt": "2026-11-26T18:00:39Z"
+    },
+    {
+      "address": "HSZhFwzHdVEpqLWUnRa2LePhJtZXbJWUodTt8KLWb8bw",
+      "dex": "pump-fun",
+      "name": "ichan / JAZZ",
+      "reserveUsd": 516.9928,
+      "baseTokenAddress": "AcbLyx9AAjZcCxx2K9eA58863VYNb4UVPEuMAMMXpump",
+      "createdAt": "2026-11-26T18:09:58Z"
+    },
+    {
+      "address": "9qNLq31zh8Eqt5DMj3SS7EhjzbPRopt1ig9i6553AWkj",
+      "dex": "meteora-damm-v2",
+      "name": "JAZZ / SOL",
+      "reserveUsd": 7.13897721319423e-8,
+      "baseTokenAddress": "CErq2oGNSJWVovVMjx8k1wuL6qR75q1teSxJNqrCpump",
+      "createdAt": "2026-11-26T18:06:03Z"
+    },
+    {
+      "address": "y54DHwzTLrEzPiXsmCqvQATXQTYRtekXuR7Ka8jSEw5",
+      "dex": "pump-fun",
+      "name": "JAZZ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CErq2oGNSJWVovVMjx8k1wuL6qR75q1teSxJNqrCpump",
+      "createdAt": "2026-11-26T18:00:03Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

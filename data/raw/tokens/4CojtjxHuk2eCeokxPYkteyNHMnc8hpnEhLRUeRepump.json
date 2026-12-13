@@ -1,0 +1,30 @@
+{
+  "address": "4CojtjxHuk2eCeokxPYkteyNHMnc8hpnEhLRUeRepump",
+  "kind": "token",
+  "mint": "4CojtjxHuk2eCeokxPYkteyNHMnc8hpnEhLRUeRepump",
+  "meta": {
+    "address": "4CojtjxHuk2eCeokxPYkteyNHMnc8hpnEhLRUeRepump",
+    "name": "Safemoon Inu",
+    "symbol": "SI",
+    "imageUrl": "https://assets.geckoterminal.com/i2q77wi01gs0ojfuuzrjra27sy8e"
+  },
+  "pools": [
+    {
+      "address": "6VsYnUr37k95qqwbiAvXMp89XFXxm5Z2voyqRPPkfVjn",
+      "dex": "pumpswap",
+      "name": "SI / SOL",
+      "reserveUsd": 2841.0902,
+      "baseTokenAddress": "4CojtjxHuk2eCeokxPYkteyNHMnc8hpnEhLRUeRepump",
+      "createdAt": "2026-12-02T12:33:53Z"
+    },
+    {
+      "address": "AtKPRuS4msmCu4TgVnoALKCp1SQTMkAWLb1sJiW74ga5",
+      "dex": "pump-fun",
+      "name": "SI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4CojtjxHuk2eCeokxPYkteyNHMnc8hpnEhLRUeRepump",
+      "createdAt": "2026-12-02T11:26:07Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

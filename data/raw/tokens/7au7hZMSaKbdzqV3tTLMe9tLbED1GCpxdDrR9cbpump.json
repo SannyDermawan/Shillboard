@@ -1,0 +1,38 @@
+{
+  "address": "7au7hZMSaKbdzqV3tTLMe9tLbED1GCpxdDrR9cbpump",
+  "kind": "token",
+  "mint": "7au7hZMSaKbdzqV3tTLMe9tLbED1GCpxdDrR9cbpump",
+  "meta": {
+    "address": "7au7hZMSaKbdzqV3tTLMe9tLbED1GCpxdDrR9cbpump",
+    "name": "VolumeBall",
+    "symbol": "VolumeBall",
+    "imageUrl": "https://assets.geckoterminal.com/h1vbcxxty3ojna7751qofpvg24w7"
+  },
+  "pools": [
+    {
+      "address": "AbsfxVSA8biEwax4aE1gaewbt19inHCwneMVsAjXctJQ",
+      "dex": "pumpswap",
+      "name": "VolumeBall / SOL",
+      "reserveUsd": 1514.2977,
+      "baseTokenAddress": "7au7hZMSaKbdzqV3tTLMe9tLbED1GCpxdDrR9cbpump",
+      "createdAt": "2026-11-27T19:16:38Z"
+    },
+    {
+      "address": "B6LzMtBumkhcUz4shHRaJQL8daG9swctB6bFqb5RY6pA",
+      "dex": "pump-fun",
+      "name": "SendDoll / VolumeBall",
+      "reserveUsd": 281.4666,
+      "baseTokenAddress": "6ezVzEuW6XrDcEKBXS5bivUyfbqnF2Xk9kfJCPjDpump",
+      "createdAt": "2026-11-27T19:25:12Z"
+    },
+    {
+      "address": "5S5wRmt16Sjx29zGvZjDSrcjJwk887JaP62hEU61dwdf",
+      "dex": "pump-fun",
+      "name": "VolumeBall / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7au7hZMSaKbdzqV3tTLMe9tLbED1GCpxdDrR9cbpump",
+      "createdAt": "2026-11-27T19:01:25Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

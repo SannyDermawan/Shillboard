@@ -1,0 +1,38 @@
+{
+  "address": "ExpdNM5YykDnGTmyxCH5B3s7mdWi1cEreDvK6ic8pump",
+  "kind": "token",
+  "mint": "ExpdNM5YykDnGTmyxCH5B3s7mdWi1cEreDvK6ic8pump",
+  "meta": {
+    "address": "ExpdNM5YykDnGTmyxCH5B3s7mdWi1cEreDvK6ic8pump",
+    "name": "Choking Cat",
+    "symbol": "ChokingCat",
+    "imageUrl": "https://assets.geckoterminal.com/833ws5hx5irgf8iucysssgz947rx"
+  },
+  "pools": [
+    {
+      "address": "9Wjy7e5wtrNbtcregNHt9o8J8JMQUwzssKZmdg7FHdET",
+      "dex": "pumpswap",
+      "name": "ChokingCat / SOL",
+      "reserveUsd": 1289.7439,
+      "baseTokenAddress": "ExpdNM5YykDnGTmyxCH5B3s7mdWi1cEreDvK6ic8pump",
+      "createdAt": "2026-11-27T12:21:02Z"
+    },
+    {
+      "address": "69544ki9GCKbDKAZnPaRZdz26bcoGy8gdrMV3nAcWamA",
+      "dex": "meteora-damm-v2",
+      "name": "ChokingCat / SOL",
+      "reserveUsd": 8.05663458263286e-7,
+      "baseTokenAddress": "ExpdNM5YykDnGTmyxCH5B3s7mdWi1cEreDvK6ic8pump",
+      "createdAt": "2026-11-27T12:26:00Z"
+    },
+    {
+      "address": "3hXWSoxxsFbcctcJWsQGVxeuipaHms8QQgwBAEspg4tU",
+      "dex": "pump-fun",
+      "name": "ChokingCat / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ExpdNM5YykDnGTmyxCH5B3s7mdWi1cEreDvK6ic8pump",
+      "createdAt": "2026-11-27T12:18:05Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

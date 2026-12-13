@@ -1,0 +1,38 @@
+{
+  "address": "7eaPrRzR1i3akX7a7jodh7eSgYSfcC3xnzqWd9hNpump",
+  "kind": "token",
+  "mint": "7eaPrRzR1i3akX7a7jodh7eSgYSfcC3xnzqWd9hNpump",
+  "meta": {
+    "address": "7eaPrRzR1i3akX7a7jodh7eSgYSfcC3xnzqWd9hNpump",
+    "name": "trilly",
+    "symbol": "trilly",
+    "imageUrl": "https://assets.geckoterminal.com/tjrm5mz9amwbj40gjejp9wq9iswy"
+  },
+  "pools": [
+    {
+      "address": "H2o391orMNcbc8dVQ6E5wBHzWCTvFaxyJbRY4MwZbSEg",
+      "dex": "pumpswap",
+      "name": "trilly / SOL",
+      "reserveUsd": 1159.9297,
+      "baseTokenAddress": "7eaPrRzR1i3akX7a7jodh7eSgYSfcC3xnzqWd9hNpump",
+      "createdAt": "2026-11-24T23:05:51Z"
+    },
+    {
+      "address": "Ea2WudZzWAGorHooUUjvGUWk4yjxUoM5qqRh88fi56rE",
+      "dex": "meteora-damm-v2",
+      "name": "CSR / trilly",
+      "reserveUsd": 4.5265,
+      "baseTokenAddress": "9xzmB67zWX8PJiGpQFbWuNBXTqyPpu2qV3mxQfhqUREV",
+      "createdAt": "2026-11-24T23:17:28Z"
+    },
+    {
+      "address": "A6bYERjfymt6D1NN2ddy5CnsjXGEdToVzWaZADthwyYZ",
+      "dex": "pump-fun",
+      "name": "trilly / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7eaPrRzR1i3akX7a7jodh7eSgYSfcC3xnzqWd9hNpump",
+      "createdAt": "2026-11-24T23:01:55Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

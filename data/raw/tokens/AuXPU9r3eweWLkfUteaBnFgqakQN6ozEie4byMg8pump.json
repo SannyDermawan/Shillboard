@@ -1,0 +1,30 @@
+{
+  "address": "AuXPU9r3eweWLkfUteaBnFgqakQN6ozEie4byMg8pump",
+  "kind": "token",
+  "mint": "AuXPU9r3eweWLkfUteaBnFgqakQN6ozEie4byMg8pump",
+  "meta": {
+    "address": "AuXPU9r3eweWLkfUteaBnFgqakQN6ozEie4byMg8pump",
+    "name": "NVIDIA Newsroom",
+    "symbol": "NVIDIA",
+    "imageUrl": "https://assets.geckoterminal.com/86gzf4m1ror0h2rcp79m69jtyc02"
+  },
+  "pools": [
+    {
+      "address": "6wHwiKw8QSQA4QjAiwHEdAPBEwRj3kadKbAy6tg5jGeS",
+      "dex": "pumpswap",
+      "name": "NVIDIA / SOL",
+      "reserveUsd": 1442.4693,
+      "baseTokenAddress": "AuXPU9r3eweWLkfUteaBnFgqakQN6ozEie4byMg8pump",
+      "createdAt": "2026-11-27T19:13:14Z"
+    },
+    {
+      "address": "LUFzbypXfWzXWecKu5eYUEBjukg1tDX5CxWcu1dFdSB",
+      "dex": "pump-fun",
+      "name": "NVIDIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AuXPU9r3eweWLkfUteaBnFgqakQN6ozEie4byMg8pump",
+      "createdAt": "2026-11-27T18:59:32Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

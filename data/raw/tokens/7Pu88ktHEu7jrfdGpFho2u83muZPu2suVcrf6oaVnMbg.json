@@ -1,0 +1,38 @@
+{
+  "address": "7Pu88ktHEu7jrfdGpFho2u83muZPu2suVcrf6oaVnMbg",
+  "kind": "token",
+  "mint": "7Pu88ktHEu7jrfdGpFho2u83muZPu2suVcrf6oaVnMbg",
+  "meta": {
+    "address": "7Pu88ktHEu7jrfdGpFho2u83muZPu2suVcrf6oaVnMbg",
+    "name": "Four Cats",
+    "symbol": "4Cats",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "6GuBkkX6cfBz6JTkuZxJTThcjtyvQszen4fJMxS1NyBu",
+      "dex": "meteora-damm-v2",
+      "name": "4Cats / SOL",
+      "reserveUsd": 0.0647,
+      "baseTokenAddress": "7Pu88ktHEu7jrfdGpFho2u83muZPu2suVcrf6oaVnMbg",
+      "createdAt": "2026-11-27T14:26:03Z"
+    },
+    {
+      "address": "69ZXtjJkpChwUmGoPqxuC1bW9vsySmvCkR6GgDf1BWiT",
+      "dex": "pumpswap",
+      "name": "4Cats / SOL",
+      "reserveUsd": 0.0072,
+      "baseTokenAddress": "7Pu88ktHEu7jrfdGpFho2u83muZPu2suVcrf6oaVnMbg",
+      "createdAt": "2026-11-27T14:26:09Z"
+    },
+    {
+      "address": "25Nctp957bmJSqYLHWuC5Gruiq5xj8LMha8bYHSJa7TT",
+      "dex": "meteora-dbc",
+      "name": "4Cats / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7Pu88ktHEu7jrfdGpFho2u83muZPu2suVcrf6oaVnMbg",
+      "createdAt": "2026-11-27T14:26:03Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

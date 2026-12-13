@@ -1,0 +1,30 @@
+{
+  "address": "2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump",
+  "kind": "token",
+  "mint": "2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump",
+  "meta": {
+    "address": "2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump",
+    "name": "Mogyear",
+    "symbol": "MOGYEAR",
+    "imageUrl": "https://assets.geckoterminal.com/lnagu1g3r21d0jezvw0w7002hjrb"
+  },
+  "pools": [
+    {
+      "address": "6rjVb5Y4AjzFWiyyG2d9ZJy9kiJug18rdmL99NavWDLv",
+      "dex": "pumpswap",
+      "name": "MOGYEAR / SOL",
+      "reserveUsd": 1389.1531,
+      "baseTokenAddress": "2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump",
+      "createdAt": "2026-12-01T10:48:01Z"
+    },
+    {
+      "address": "BxMp7vjoWwzpj85cxmgay7VDkWuTDKjVpYoi7bEyUYh1",
+      "dex": "pump-fun",
+      "name": "MOGYEAR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump",
+      "createdAt": "2026-12-01T10:03:39Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

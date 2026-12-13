@@ -1,0 +1,30 @@
+{
+  "address": "86n2iwjeB7imrrYQsjH4gtXoqAxQ1kmmsxSy9W2ypump",
+  "kind": "token",
+  "mint": "86n2iwjeB7imrrYQsjH4gtXoqAxQ1kmmsxSy9W2ypump",
+  "meta": {
+    "address": "86n2iwjeB7imrrYQsjH4gtXoqAxQ1kmmsxSy9W2ypump",
+    "name": "Ada",
+    "symbol": "ADA",
+    "imageUrl": "https://assets.geckoterminal.com/6i3231k95bnn57iqykrpwaaru9im"
+  },
+  "pools": [
+    {
+      "address": "oRrGyga7Tjoq5inaNsjBRh41Sjka1gRv6T8HzRQnLBJ",
+      "dex": "pumpswap",
+      "name": "ADA / SOL",
+      "reserveUsd": 1244.5432,
+      "baseTokenAddress": "86n2iwjeB7imrrYQsjH4gtXoqAxQ1kmmsxSy9W2ypump",
+      "createdAt": "2026-12-01T18:52:23Z"
+    },
+    {
+      "address": "EURBCa48mEYZowxqXVoVCag31NtpyhDRZsYGSgQt44tq",
+      "dex": "pump-fun",
+      "name": "ADA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "86n2iwjeB7imrrYQsjH4gtXoqAxQ1kmmsxSy9W2ypump",
+      "createdAt": "2026-12-01T18:51:58Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

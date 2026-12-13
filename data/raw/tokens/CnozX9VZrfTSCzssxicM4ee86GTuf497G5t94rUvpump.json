@@ -1,0 +1,30 @@
+{
+  "address": "CnozX9VZrfTSCzssxicM4ee86GTuf497G5t94rUvpump",
+  "kind": "token",
+  "mint": "CnozX9VZrfTSCzssxicM4ee86GTuf497G5t94rUvpump",
+  "meta": {
+    "address": "CnozX9VZrfTSCzssxicM4ee86GTuf497G5t94rUvpump",
+    "name": "skinpuss",
+    "symbol": "SKINPUSS",
+    "imageUrl": "https://assets.geckoterminal.com/v04du62kfhn1r90t8qkxkyxnhfbc"
+  },
+  "pools": [
+    {
+      "address": "2MjbuKsWAoDnxVPNFMEnAZjizTff9T8h6Y5QPySmMns4",
+      "dex": "pumpswap",
+      "name": "SKINPUSS / SOL",
+      "reserveUsd": 1469.3356,
+      "baseTokenAddress": "CnozX9VZrfTSCzssxicM4ee86GTuf497G5t94rUvpump",
+      "createdAt": "2026-11-26T01:05:46Z"
+    },
+    {
+      "address": "4GrTq2cGGpQw3ngJBpUFxoKDpYet3vfNJ5BJEZqggru9",
+      "dex": "pump-fun",
+      "name": "SKINPUSS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CnozX9VZrfTSCzssxicM4ee86GTuf497G5t94rUvpump",
+      "createdAt": "2026-11-26T01:05:46Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

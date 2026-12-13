@@ -1,0 +1,38 @@
+{
+  "address": "DQXbyAyXBk7rpjmDhpEXDgeLcZdewfnQ8kwQbR3fJDuJ",
+  "kind": "token",
+  "mint": "DQXbyAyXBk7rpjmDhpEXDgeLcZdewfnQ8kwQbR3fJDuJ",
+  "meta": {
+    "address": "DQXbyAyXBk7rpjmDhpEXDgeLcZdewfnQ8kwQbR3fJDuJ",
+    "name": "Binance Super CZ",
+    "symbol": "BSC",
+    "imageUrl": "https://assets.geckoterminal.com/4ohb95tdykin8tcnkqet80ynr211"
+  },
+  "pools": [
+    {
+      "address": "3XuPX5J4yxn8GqCEfizpEQ6TstdBPidCioAUu782mEhS",
+      "dex": "meteora-damm-v2",
+      "name": "BSC / SOL",
+      "reserveUsd": 0.0629,
+      "baseTokenAddress": "DQXbyAyXBk7rpjmDhpEXDgeLcZdewfnQ8kwQbR3fJDuJ",
+      "createdAt": "2026-11-27T08:51:09Z"
+    },
+    {
+      "address": "6zj4GrHnkiPagD49dhiHLf9b39VgGzMu3cN3N2A8j7tN",
+      "dex": "pumpswap",
+      "name": "BSC / SOL",
+      "reserveUsd": 0.014,
+      "baseTokenAddress": "DQXbyAyXBk7rpjmDhpEXDgeLcZdewfnQ8kwQbR3fJDuJ",
+      "createdAt": "2026-11-27T08:51:21Z"
+    },
+    {
+      "address": "7FRHBLTtY1QRSuHHBS1PxVeXp7gzTWLnevoVMEFNpnqZ",
+      "dex": "meteora-dbc",
+      "name": "BSC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DQXbyAyXBk7rpjmDhpEXDgeLcZdewfnQ8kwQbR3fJDuJ",
+      "createdAt": "2026-11-27T08:51:09Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

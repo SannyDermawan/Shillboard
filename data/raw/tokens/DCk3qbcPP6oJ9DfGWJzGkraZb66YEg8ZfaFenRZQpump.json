@@ -1,0 +1,30 @@
+{
+  "address": "DCk3qbcPP6oJ9DfGWJzGkraZb66YEg8ZfaFenRZQpump",
+  "kind": "token",
+  "mint": "DCk3qbcPP6oJ9DfGWJzGkraZb66YEg8ZfaFenRZQpump",
+  "meta": {
+    "address": "DCk3qbcPP6oJ9DfGWJzGkraZb66YEg8ZfaFenRZQpump",
+    "name": "Shadowfax",
+    "symbol": "SHADOWFAX",
+    "imageUrl": "https://assets.geckoterminal.com/har9tjyss11wb6tehxrippjsm6rm"
+  },
+  "pools": [
+    {
+      "address": "9hWoKSA4PAdx3YfPETyHrMc5dTG8EnUHiUwWZnDUB4C4",
+      "dex": "pumpswap",
+      "name": "SHADOWFAX / SOL",
+      "reserveUsd": 2086.1752,
+      "baseTokenAddress": "DCk3qbcPP6oJ9DfGWJzGkraZb66YEg8ZfaFenRZQpump",
+      "createdAt": "2026-11-29T13:47:32Z"
+    },
+    {
+      "address": "2L9HjSjvNYty8B5ubHtfoqLGwQgnVYmLwTRXjbh3VSta",
+      "dex": "pump-fun",
+      "name": "SHADOWFAX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DCk3qbcPP6oJ9DfGWJzGkraZb66YEg8ZfaFenRZQpump",
+      "createdAt": "2025-09-18T09:46:28Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

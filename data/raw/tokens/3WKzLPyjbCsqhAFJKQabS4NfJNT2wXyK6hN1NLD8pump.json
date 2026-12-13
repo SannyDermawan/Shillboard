@@ -1,0 +1,38 @@
+{
+  "address": "3WKzLPyjbCsqhAFJKQabS4NfJNT2wXyK6hN1NLD8pump",
+  "kind": "token",
+  "mint": "3WKzLPyjbCsqhAFJKQabS4NfJNT2wXyK6hN1NLD8pump",
+  "meta": {
+    "address": "3WKzLPyjbCsqhAFJKQabS4NfJNT2wXyK6hN1NLD8pump",
+    "name": "Neko",
+    "symbol": "猫",
+    "imageUrl": "https://assets.geckoterminal.com/xvbitwpfx04ng7wohwvgips2bzpb"
+  },
+  "pools": [
+    {
+      "address": "4C4Zbmj3zzmwfV3tbJnGP5WcFJaq3fxdSFKndRJsCckD",
+      "dex": "pumpswap",
+      "name": "猫 / SOL",
+      "reserveUsd": 1475.0197,
+      "baseTokenAddress": "3WKzLPyjbCsqhAFJKQabS4NfJNT2wXyK6hN1NLD8pump",
+      "createdAt": "2026-11-25T17:33:26Z"
+    },
+    {
+      "address": "KMtoLRmFFqvHfRG4UkGn86pGcVJZoZ9JzEnuriC69Bi",
+      "dex": "pump-fun",
+      "name": "Cat / 猫",
+      "reserveUsd": 97.2618,
+      "baseTokenAddress": "5z5bPgZZ4eua2vUFC9zbrwr16PbpWQcGrgtjs64Vpump",
+      "createdAt": "2026-11-25T17:32:48Z"
+    },
+    {
+      "address": "9stTM87brLmgTv39MpyAU4arfEme7NKcTiduZQmkMckD",
+      "dex": "pump-fun",
+      "name": "猫 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3WKzLPyjbCsqhAFJKQabS4NfJNT2wXyK6hN1NLD8pump",
+      "createdAt": "2026-11-25T17:30:53Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

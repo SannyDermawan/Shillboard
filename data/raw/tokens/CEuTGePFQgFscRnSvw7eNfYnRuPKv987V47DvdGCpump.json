@@ -1,0 +1,30 @@
+{
+  "address": "CEuTGePFQgFscRnSvw7eNfYnRuPKv987V47DvdGCpump",
+  "kind": "token",
+  "mint": "CEuTGePFQgFscRnSvw7eNfYnRuPKv987V47DvdGCpump",
+  "meta": {
+    "address": "CEuTGePFQgFscRnSvw7eNfYnRuPKv987V47DvdGCpump",
+    "name": "Singularity Inu",
+    "symbol": "SI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "9ygfB3bN9oV9pNLChjfMA22xfGRsss2Hg1gVQqEYwnQE",
+      "dex": "pumpswap",
+      "name": "SI / SOL",
+      "reserveUsd": 1263.0608,
+      "baseTokenAddress": "CEuTGePFQgFscRnSvw7eNfYnRuPKv987V47DvdGCpump",
+      "createdAt": "2026-11-29T15:30:40Z"
+    },
+    {
+      "address": "ANYUEsYT88ywidmuuxQk96d4aDjPthNomHxPPwuNHY7Z",
+      "dex": "pump-fun",
+      "name": "SI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CEuTGePFQgFscRnSvw7eNfYnRuPKv987V47DvdGCpump",
+      "createdAt": "2026-11-29T15:28:49Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

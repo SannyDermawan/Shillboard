@@ -1,0 +1,38 @@
+{
+  "address": "4oZqAT8xgFviPyU6jygJc4gzN2SPy1SBJC1W7UdDpump",
+  "kind": "token",
+  "mint": "4oZqAT8xgFviPyU6jygJc4gzN2SPy1SBJC1W7UdDpump",
+  "meta": {
+    "address": "4oZqAT8xgFviPyU6jygJc4gzN2SPy1SBJC1W7UdDpump",
+    "name": "Vigil Bounties",
+    "symbol": "VIGIL",
+    "imageUrl": "https://assets.geckoterminal.com/7ch17vdcange3ayvw0haj66zy9et"
+  },
+  "pools": [
+    {
+      "address": "HB12cZ66behSjmqZJXhXMYRKitLg7mvsHx5SEhF3pwKq",
+      "dex": "pumpswap",
+      "name": "VIGIL / SOL",
+      "reserveUsd": 1402.736,
+      "baseTokenAddress": "4oZqAT8xgFviPyU6jygJc4gzN2SPy1SBJC1W7UdDpump",
+      "createdAt": "2026-11-26T01:00:11Z"
+    },
+    {
+      "address": "5PZoXgbNvCMX8cVJrKwG89cfR7Cp7q82psoQBETDD2V4",
+      "dex": "meteora-damm-v2",
+      "name": "VIGIL / SOL",
+      "reserveUsd": 6.41189304370039e-7,
+      "baseTokenAddress": "4oZqAT8xgFviPyU6jygJc4gzN2SPy1SBJC1W7UdDpump",
+      "createdAt": "2026-11-26T00:59:34Z"
+    },
+    {
+      "address": "Bmv1NhYagVMeXFBuERRTjMKDGe3YBjJfv57Z4ANTSgvY",
+      "dex": "pump-fun",
+      "name": "VIGIL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4oZqAT8xgFviPyU6jygJc4gzN2SPy1SBJC1W7UdDpump",
+      "createdAt": "2026-11-26T00:42:39Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

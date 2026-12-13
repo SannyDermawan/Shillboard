@@ -1,0 +1,38 @@
+{
+  "address": "DNy1DWLJt12PHNw1nZrMxPqeUBxsDwPcxjbAgfhN82Cc",
+  "kind": "token",
+  "mint": "DNy1DWLJt12PHNw1nZrMxPqeUBxsDwPcxjbAgfhN82Cc",
+  "meta": {
+    "address": "DNy1DWLJt12PHNw1nZrMxPqeUBxsDwPcxjbAgfhN82Cc",
+    "name": "XRP Comma",
+    "symbol": "XRPCOMMA",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "3ao7BQJC48fwVsYUJ5j6sH9Qkg4wvtmqzggrT3YjDWBo",
+      "dex": "meteora-damm-v2",
+      "name": "XRPCOMMA / SOL",
+      "reserveUsd": 0.0737,
+      "baseTokenAddress": "DNy1DWLJt12PHNw1nZrMxPqeUBxsDwPcxjbAgfhN82Cc",
+      "createdAt": "2026-11-29T10:56:01Z"
+    },
+    {
+      "address": "574UYWW1DqQqNMhUH9qJ29UBzCw8wMBRQgrAq7rPGAgt",
+      "dex": "pumpswap",
+      "name": "XRPCOMMA / SOL",
+      "reserveUsd": 0.0267647872267243,
+      "baseTokenAddress": "DNy1DWLJt12PHNw1nZrMxPqeUBxsDwPcxjbAgfhN82Cc",
+      "createdAt": "2026-11-29T10:56:01Z"
+    },
+    {
+      "address": "6TtXDVsFFXNrEjLpCzhS366VAigwam6Vke3Y9h1rF3X",
+      "dex": "meteora-dbc",
+      "name": "XRPCOMMA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DNy1DWLJt12PHNw1nZrMxPqeUBxsDwPcxjbAgfhN82Cc",
+      "createdAt": "2026-11-29T10:56:01Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

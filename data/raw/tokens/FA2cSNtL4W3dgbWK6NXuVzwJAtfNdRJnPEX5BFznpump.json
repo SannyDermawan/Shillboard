@@ -1,0 +1,46 @@
+{
+  "address": "FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump",
+  "kind": "token",
+  "mint": "FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump",
+  "meta": {
+    "address": "FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump",
+    "name": "Digital Inu",
+    "symbol": "DI",
+    "imageUrl": "https://assets.geckoterminal.com/uo8bet3ntg49teif4eqmwsfps85d"
+  },
+  "pools": [
+    {
+      "address": "GK1yYxR8fUBKyHKVp8nLZaqKYQtKqTPrNYUo3QVnakzt",
+      "dex": "pumpswap",
+      "name": "DI / SOL",
+      "reserveUsd": 1366.5874,
+      "baseTokenAddress": "FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump",
+      "createdAt": "2026-12-01T19:20:59Z"
+    },
+    {
+      "address": "CQjqL5HgsSYKe3WFxocXPaNe1vdKnG176VdWrp7d2Pcw",
+      "dex": "pump-fun",
+      "name": "ppp / DI",
+      "reserveUsd": 5.6555,
+      "baseTokenAddress": "EqCnQX6rs9Rbx9gEVZ29G1QnsteR15vBhyyNkNwtpump",
+      "createdAt": "2026-12-01T19:32:29Z"
+    },
+    {
+      "address": "8N5ujKMVHP5pqbs2cHX81dmxKTR7b3KQi2yhyJo6BDju",
+      "dex": "pump-fun",
+      "name": "DI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump",
+      "createdAt": "2026-12-01T19:10:15Z"
+    },
+    {
+      "address": "2wpTPeAZug6uEmDT3aQA7NoRMGCA2GnB8XpjArWj5YvV",
+      "dex": "pump-fun",
+      "name": "GSHIB / DI",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2NEuneZ28f37piB8FHc46kgho8MHFR7h6rjxm9dDPKts",
+      "createdAt": "2026-12-01T19:32:57Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

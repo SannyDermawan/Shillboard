@@ -1,0 +1,30 @@
+{
+  "address": "7F5Xamqc5eGTfJZE9EyMiPA5QSNziWua6zL1M1kTpump",
+  "kind": "token",
+  "mint": "7F5Xamqc5eGTfJZE9EyMiPA5QSNziWua6zL1M1kTpump",
+  "meta": {
+    "address": "7F5Xamqc5eGTfJZE9EyMiPA5QSNziWua6zL1M1kTpump",
+    "name": "crema.click",
+    "symbol": "Crema",
+    "imageUrl": "https://assets.geckoterminal.com/qbf1mv583p36ov00nhsnmnjkfytr"
+  },
+  "pools": [
+    {
+      "address": "4QB2k1HZuWvTKWdQwCLBRjgwMCDvHXQ1quq1zpoAHQij",
+      "dex": "pumpswap",
+      "name": "Crema / SOL",
+      "reserveUsd": 1367.7874,
+      "baseTokenAddress": "7F5Xamqc5eGTfJZE9EyMiPA5QSNziWua6zL1M1kTpump",
+      "createdAt": "2026-11-28T01:18:44Z"
+    },
+    {
+      "address": "BiX4fgGNnaUw5Fxb6HHefzK6ueE8Pwetdg99kuGVynA5",
+      "dex": "pump-fun",
+      "name": "Crema / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7F5Xamqc5eGTfJZE9EyMiPA5QSNziWua6zL1M1kTpump",
+      "createdAt": "2026-11-28T01:15:04Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

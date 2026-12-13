@@ -1,0 +1,30 @@
+{
+  "address": "7Ttmp4xBtErMzxpR6AhuzJjDf7u3YGJtWm5ibPsqpump",
+  "kind": "token",
+  "mint": "7Ttmp4xBtErMzxpR6AhuzJjDf7u3YGJtWm5ibPsqpump",
+  "meta": {
+    "address": "7Ttmp4xBtErMzxpR6AhuzJjDf7u3YGJtWm5ibPsqpump",
+    "name": "hold and retire",
+    "symbol": "530A",
+    "imageUrl": "https://assets.geckoterminal.com/kcf3wtsa5829td6peyu7qtdrp96q"
+  },
+  "pools": [
+    {
+      "address": "DUYwPd4JwwgXyGkAYSwDHNAeZsKM9xiteESiHwYPW8sS",
+      "dex": "pumpswap",
+      "name": "530A / SOL",
+      "reserveUsd": 1753.899,
+      "baseTokenAddress": "7Ttmp4xBtErMzxpR6AhuzJjDf7u3YGJtWm5ibPsqpump",
+      "createdAt": "2026-11-27T01:51:18Z"
+    },
+    {
+      "address": "6B7rSgDx96JhxNDwpYjJ1qxYaqgVHDHViLgsPttB3EzA",
+      "dex": "pump-fun",
+      "name": "530A / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7Ttmp4xBtErMzxpR6AhuzJjDf7u3YGJtWm5ibPsqpump",
+      "createdAt": "2026-11-27T01:46:20Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,30 @@
+{
+  "address": "9jMjnZYkePU1ttzFWM1KH7HtJFtBrdw9Qjp1Wm26pump",
+  "kind": "token",
+  "mint": "9jMjnZYkePU1ttzFWM1KH7HtJFtBrdw9Qjp1Wm26pump",
+  "meta": {
+    "address": "9jMjnZYkePU1ttzFWM1KH7HtJFtBrdw9Qjp1Wm26pump",
+    "name": "lucia",
+    "symbol": "lucia",
+    "imageUrl": "https://assets.geckoterminal.com/azd5z58oqrl8zqa7158fmlp5e5ib"
+  },
+  "pools": [
+    {
+      "address": "CtjRKoheKp6Ccbu7EKaP2E2rFwqVKu87UACctuH2Z7Ce",
+      "dex": "pumpswap",
+      "name": "lucia / SOL",
+      "reserveUsd": 1355.0543,
+      "baseTokenAddress": "9jMjnZYkePU1ttzFWM1KH7HtJFtBrdw9Qjp1Wm26pump",
+      "createdAt": "2026-12-01T19:19:02Z"
+    },
+    {
+      "address": "Dpiq8Fp1dMQJrWEE3QMCo2yDNbSrrfQHFs1CiuGqp8LB",
+      "dex": "pump-fun",
+      "name": "lucia / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9jMjnZYkePU1ttzFWM1KH7HtJFtBrdw9Qjp1Wm26pump",
+      "createdAt": "2026-12-01T19:16:51Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

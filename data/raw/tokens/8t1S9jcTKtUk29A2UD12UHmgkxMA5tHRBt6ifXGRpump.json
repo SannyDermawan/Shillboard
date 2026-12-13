@@ -1,0 +1,30 @@
+{
+  "address": "8t1S9jcTKtUk29A2UD12UHmgkxMA5tHRBt6ifXGRpump",
+  "kind": "token",
+  "mint": "8t1S9jcTKtUk29A2UD12UHmgkxMA5tHRBt6ifXGRpump",
+  "meta": {
+    "address": "8t1S9jcTKtUk29A2UD12UHmgkxMA5tHRBt6ifXGRpump",
+    "name": "Retarded Slop Ape",
+    "symbol": "RSA",
+    "imageUrl": "https://assets.geckoterminal.com/q9iyaoenohk19t12xfpt6azg2oqz"
+  },
+  "pools": [
+    {
+      "address": "4MQSmXnxDuGXHdDVhTAwBYvxroQJT19HZRWAXuZWroFz",
+      "dex": "pumpswap",
+      "name": "RSA / SOL",
+      "reserveUsd": 1414.042,
+      "baseTokenAddress": "8t1S9jcTKtUk29A2UD12UHmgkxMA5tHRBt6ifXGRpump",
+      "createdAt": "2026-11-29T21:21:38Z"
+    },
+    {
+      "address": "bfkQweq9yBUfCfJxQX2LKv87gSyd9y8eJqvwnuD3uxH",
+      "dex": "pump-fun",
+      "name": "RSA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8t1S9jcTKtUk29A2UD12UHmgkxMA5tHRBt6ifXGRpump",
+      "createdAt": "2026-11-29T21:20:38Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

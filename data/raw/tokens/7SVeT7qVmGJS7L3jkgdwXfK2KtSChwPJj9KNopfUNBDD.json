@@ -1,0 +1,38 @@
+{
+  "address": "7SVeT7qVmGJS7L3jkgdwXfK2KtSChwPJj9KNopfUNBDD",
+  "kind": "token",
+  "mint": "7SVeT7qVmGJS7L3jkgdwXfK2KtSChwPJj9KNopfUNBDD",
+  "meta": {
+    "address": "7SVeT7qVmGJS7L3jkgdwXfK2KtSChwPJj9KNopfUNBDD",
+    "name": "noesis",
+    "symbol": "jack",
+    "imageUrl": "https://assets.geckoterminal.com/elmtczgxcwfndckf1t72apm399cn"
+  },
+  "pools": [
+    {
+      "address": "8k5ms9fMYzYkU7R7iGeCCuFAxsb1Ge14rLBrKkPwt4mP",
+      "dex": "meteora-damm-v2",
+      "name": "jack / SOL",
+      "reserveUsd": 0.0423,
+      "baseTokenAddress": "7SVeT7qVmGJS7L3jkgdwXfK2KtSChwPJj9KNopfUNBDD",
+      "createdAt": "2026-12-01T04:31:05Z"
+    },
+    {
+      "address": "FRQ1Xym1EV4HXACjP1aRcsZf5udZ8FwUFuZk9s3qSthD",
+      "dex": "pumpswap",
+      "name": "jack / SOL",
+      "reserveUsd": 6.09753177026113e-7,
+      "baseTokenAddress": "7SVeT7qVmGJS7L3jkgdwXfK2KtSChwPJj9KNopfUNBDD",
+      "createdAt": "2026-12-01T04:31:22Z"
+    },
+    {
+      "address": "Mr1Z2G76QJXVkdsE3Ch7zCJaVDwSzS39LCvsgXyuv7U",
+      "dex": "meteora-dbc",
+      "name": "jack / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7SVeT7qVmGJS7L3jkgdwXfK2KtSChwPJj9KNopfUNBDD",
+      "createdAt": "2026-12-01T04:31:05Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

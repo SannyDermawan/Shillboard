@@ -1,0 +1,30 @@
+{
+  "address": "4U1ZcA8a8p5BKW8e4FsQnvd9TjvnWJgb4s58gGAApump",
+  "kind": "token",
+  "mint": "4U1ZcA8a8p5BKW8e4FsQnvd9TjvnWJgb4s58gGAApump",
+  "meta": {
+    "address": "4U1ZcA8a8p5BKW8e4FsQnvd9TjvnWJgb4s58gGAApump",
+    "name": "Sir Bassalot",
+    "symbol": "BASS",
+    "imageUrl": "https://assets.geckoterminal.com/pkpuo68dlb3nfcxvt93vvqngsh8u"
+  },
+  "pools": [
+    {
+      "address": "E3LgYsS9FySrGJKQeLJNW9MbbemmRzRNfAqY25cAarzi",
+      "dex": "pumpswap",
+      "name": "BASS / SOL",
+      "reserveUsd": 1295.4734,
+      "baseTokenAddress": "4U1ZcA8a8p5BKW8e4FsQnvd9TjvnWJgb4s58gGAApump",
+      "createdAt": "2026-11-26T18:59:22Z"
+    },
+    {
+      "address": "HVFPz3M983uLNRqumtLGwjarA53SDvGyZayprSNrsnvf",
+      "dex": "pump-fun",
+      "name": "BASS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4U1ZcA8a8p5BKW8e4FsQnvd9TjvnWJgb4s58gGAApump",
+      "createdAt": "2026-11-26T13:16:08Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,30 @@
+{
+  "address": "8izurVrUuD3Xko2GmwqwSWodhHpTQjPYHGGyFQowpump",
+  "kind": "token",
+  "mint": "8izurVrUuD3Xko2GmwqwSWodhHpTQjPYHGGyFQowpump",
+  "meta": {
+    "address": "8izurVrUuD3Xko2GmwqwSWodhHpTQjPYHGGyFQowpump",
+    "name": "The Goybeam",
+    "symbol": "GOYBEAM",
+    "imageUrl": "https://assets.geckoterminal.com/domckxxgtfbm3n11hhnrq2z9hl8u"
+  },
+  "pools": [
+    {
+      "address": "B15R7AcBdmkawqESc6i1569TuSRf8pW2NXR7wS86FduQ",
+      "dex": "pumpswap",
+      "name": "GOYBEAM / PLTRx",
+      "reserveUsd": 2855.3376,
+      "baseTokenAddress": "8izurVrUuD3Xko2GmwqwSWodhHpTQjPYHGGyFQowpump",
+      "createdAt": "2026-11-24T21:51:52Z"
+    },
+    {
+      "address": "77AQVsPYwn7acuXPZxFAkrXkH86ZL2BpV6KFoQtiJJQh",
+      "dex": "pump-fun",
+      "name": "GOYBEAM / PLTRx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8izurVrUuD3Xko2GmwqwSWodhHpTQjPYHGGyFQowpump",
+      "createdAt": "2026-11-24T20:54:04Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

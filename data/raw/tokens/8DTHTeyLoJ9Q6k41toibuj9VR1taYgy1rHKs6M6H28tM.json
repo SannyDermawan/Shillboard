@@ -1,0 +1,38 @@
+{
+  "address": "8DTHTeyLoJ9Q6k41toibuj9VR1taYgy1rHKs6M6H28tM",
+  "kind": "token",
+  "mint": "8DTHTeyLoJ9Q6k41toibuj9VR1taYgy1rHKs6M6H28tM",
+  "meta": {
+    "address": "8DTHTeyLoJ9Q6k41toibuj9VR1taYgy1rHKs6M6H28tM",
+    "name": "Floor",
+    "symbol": "Floor",
+    "imageUrl": "https://assets.geckoterminal.com/q55j0d9q22oevxzg1mshp4bpy3e9"
+  },
+  "pools": [
+    {
+      "address": "7RwBhg5GTZGuuEksnyBykxbLWnrgj76f7gSSedrTkCFn",
+      "dex": "pumpswap",
+      "name": "Floor / SOL",
+      "reserveUsd": 17932.1072,
+      "baseTokenAddress": "8DTHTeyLoJ9Q6k41toibuj9VR1taYgy1rHKs6M6H28tM",
+      "createdAt": "2026-12-13T02:33:55Z"
+    },
+    {
+      "address": "EfRd6ezc2BeXdbheMkgby1ZhL7zeijJ5kmnz23Dx54iJ",
+      "dex": "pump-fun",
+      "name": "3 / Floor",
+      "reserveUsd": 1034.0415,
+      "baseTokenAddress": "GStmsDnz6VvCBWqqW3aS1VmiYwK2vTbmk752Dnqxpump",
+      "createdAt": "2026-12-13T03:25:26Z"
+    },
+    {
+      "address": "DaTWetGiAQSBDUzFzuSwmup1Ds88P7g52Yz2CC6n8RJ1",
+      "dex": "pump-fun",
+      "name": "Floor / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8DTHTeyLoJ9Q6k41toibuj9VR1taYgy1rHKs6M6H28tM",
+      "createdAt": "2026-12-13T02:30:05Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

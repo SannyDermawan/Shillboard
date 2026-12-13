@@ -1,0 +1,46 @@
+{
+  "address": "skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump",
+  "kind": "token",
+  "mint": "skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump",
+  "meta": {
+    "address": "skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump",
+    "name": "Counter-Strike 1.6",
+    "symbol": "CS",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "5UuJs6SmBqDAhQ1ETb8WHFHbUx2ZNsPBqt8BgVMFMiJG",
+      "dex": "pumpswap",
+      "name": "CS / SOL",
+      "reserveUsd": 1311.8415,
+      "baseTokenAddress": "skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump",
+      "createdAt": "2026-11-30T21:42:23Z"
+    },
+    {
+      "address": "373U9xcCSh89ovuQW2BcwQEkFiw3sm6SFTumfdhsSndW",
+      "dex": "orca",
+      "name": "CS / SOL",
+      "reserveUsd": 124.6448,
+      "baseTokenAddress": "skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump",
+      "createdAt": "2026-12-01T12:04:34Z"
+    },
+    {
+      "address": "3k6ZwJb9cJ4BokEoixBiA7cPZbLyCK8M95zUdvzhxZrR",
+      "dex": "pump-fun",
+      "name": "CS / CS",
+      "reserveUsd": 3.3786,
+      "baseTokenAddress": "CmZwMdNJDW4NwKe2XS3NChuufhyXDHAJ9Ucj8jZkpump",
+      "createdAt": "2026-12-01T12:46:33Z"
+    },
+    {
+      "address": "DGM9Ef8saLxd8eFbP8FJ7vQ2um7J6akCrUyhtvX6idNA",
+      "dex": "pump-fun",
+      "name": "CS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump",
+      "createdAt": "2026-11-30T21:26:07Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

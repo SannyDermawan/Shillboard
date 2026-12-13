@@ -1,0 +1,30 @@
+{
+  "address": "CQpb2WSz3GiS3geRyxukRrE1DyxxV8XBFwCaWuNwpump",
+  "kind": "token",
+  "mint": "CQpb2WSz3GiS3geRyxukRrE1DyxxV8XBFwCaWuNwpump",
+  "meta": {
+    "address": "CQpb2WSz3GiS3geRyxukRrE1DyxxV8XBFwCaWuNwpump",
+    "name": "ZK6900",
+    "symbol": "ZK6900",
+    "imageUrl": "https://assets.geckoterminal.com/6o2f45n1t3dq7rjgmpaof2ffdypo"
+  },
+  "pools": [
+    {
+      "address": "7F7mubD7vJm3feqNsrRYczLJiobMVYX6v5VZzM9nXcMY",
+      "dex": "pumpswap",
+      "name": "ZK6900 / SOL",
+      "reserveUsd": 1560.2153,
+      "baseTokenAddress": "CQpb2WSz3GiS3geRyxukRrE1DyxxV8XBFwCaWuNwpump",
+      "createdAt": "2026-11-28T18:07:40Z"
+    },
+    {
+      "address": "Ds5JCDygiotb8sRoqGGVAJ6Zc66tkRZo5TXeLxFwpk8o",
+      "dex": "pump-fun",
+      "name": "ZK6900 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CQpb2WSz3GiS3geRyxukRrE1DyxxV8XBFwCaWuNwpump",
+      "createdAt": "2026-11-28T17:58:30Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

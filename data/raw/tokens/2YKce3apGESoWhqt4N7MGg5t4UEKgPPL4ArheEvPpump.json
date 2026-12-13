@@ -1,0 +1,30 @@
+{
+  "address": "2YKce3apGESoWhqt4N7MGg5t4UEKgPPL4ArheEvPpump",
+  "kind": "token",
+  "mint": "2YKce3apGESoWhqt4N7MGg5t4UEKgPPL4ArheEvPpump",
+  "meta": {
+    "address": "2YKce3apGESoWhqt4N7MGg5t4UEKgPPL4ArheEvPpump",
+    "name": "Santia",
+    "symbol": "SANTIA",
+    "imageUrl": "https://assets.geckoterminal.com/kovhr2ydvcpnaagaczr2okfnxixr"
+  },
+  "pools": [
+    {
+      "address": "2Yf3a2J5VmUA9eJQ3TxwvEide1oTsDHUEkhc1KMCuXCL",
+      "dex": "pumpswap",
+      "name": "SANTIA / SOL",
+      "reserveUsd": 1567.5352,
+      "baseTokenAddress": "2YKce3apGESoWhqt4N7MGg5t4UEKgPPL4ArheEvPpump",
+      "createdAt": "2026-11-24T17:45:28Z"
+    },
+    {
+      "address": "6uDTvmrGKXrwHqEPD5dKo5yfyBCQB9ZNuRdGQ2tAAfJP",
+      "dex": "pump-fun",
+      "name": "SANTIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2YKce3apGESoWhqt4N7MGg5t4UEKgPPL4ArheEvPpump",
+      "createdAt": "2026-11-24T17:45:28Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,38 @@
+{
+  "address": "5xZQMwEfEvYgMj5oqwK3vHx9xC3GfEzRtqwV3qBKGaiU",
+  "kind": "token",
+  "mint": "5xZQMwEfEvYgMj5oqwK3vHx9xC3GfEzRtqwV3qBKGaiU",
+  "meta": {
+    "address": "5xZQMwEfEvYgMj5oqwK3vHx9xC3GfEzRtqwV3qBKGaiU",
+    "name": "Delia",
+    "symbol": "DELIA",
+    "imageUrl": "https://assets.geckoterminal.com/tfbii5tiy5554cqa1cqjvifrpl5d"
+  },
+  "pools": [
+    {
+      "address": "HjCrvYkzU8RMkFw4pKKQ1fJk9TcFK5CGuWZNdmYcDm9e",
+      "dex": "meteora-damm-v2",
+      "name": "DELIA / SOL",
+      "reserveUsd": 0.1961,
+      "baseTokenAddress": "5xZQMwEfEvYgMj5oqwK3vHx9xC3GfEzRtqwV3qBKGaiU",
+      "createdAt": "2026-11-30T16:10:59Z"
+    },
+    {
+      "address": "BPmVvksPDAgUmrvgS47VdeaPqCLMSE3SNGXRtUDt4btY",
+      "dex": "pumpswap",
+      "name": "DELIA / SOL",
+      "reserveUsd": 0.0072,
+      "baseTokenAddress": "5xZQMwEfEvYgMj5oqwK3vHx9xC3GfEzRtqwV3qBKGaiU",
+      "createdAt": "2026-11-30T16:11:12Z"
+    },
+    {
+      "address": "6vttzdwGFUo72pu7wHtnbhiYPskUo2QfynLdYcsZ7Jiq",
+      "dex": "meteora-dbc",
+      "name": "DELIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5xZQMwEfEvYgMj5oqwK3vHx9xC3GfEzRtqwV3qBKGaiU",
+      "createdAt": "2026-11-30T16:10:59Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,30 @@
+{
+  "address": "FNbW2igj9iRAFoSHUNKk8kXgUP7FbiVBEPfn2qQApump",
+  "kind": "token",
+  "mint": "FNbW2igj9iRAFoSHUNKk8kXgUP7FbiVBEPfn2qQApump",
+  "meta": {
+    "address": "FNbW2igj9iRAFoSHUNKk8kXgUP7FbiVBEPfn2qQApump",
+    "name": "Nemu",
+    "symbol": "NEMU",
+    "imageUrl": "https://assets.geckoterminal.com/4q3odlx0eqmztdw0z7mvrtbg4g52"
+  },
+  "pools": [
+    {
+      "address": "312EiQkRg8aDBvVaMyBpKunmRGn16xg4roaJpbGbmY1h",
+      "dex": "pumpswap",
+      "name": "NEMU / SOL",
+      "reserveUsd": 1430.145,
+      "baseTokenAddress": "FNbW2igj9iRAFoSHUNKk8kXgUP7FbiVBEPfn2qQApump",
+      "createdAt": "2026-11-29T12:22:50Z"
+    },
+    {
+      "address": "8PTBhPzELRwgaR827kPDPpU1o95ML5Pb7SefnruGmTEv",
+      "dex": "pump-fun",
+      "name": "NEMU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FNbW2igj9iRAFoSHUNKk8kXgUP7FbiVBEPfn2qQApump",
+      "createdAt": "2026-11-29T12:20:29Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

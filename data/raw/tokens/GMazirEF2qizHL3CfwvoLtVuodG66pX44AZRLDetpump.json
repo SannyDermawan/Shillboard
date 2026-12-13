@@ -1,0 +1,30 @@
+{
+  "address": "GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump",
+  "kind": "token",
+  "mint": "GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump",
+  "meta": {
+    "address": "GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump",
+    "name": "alidade",
+    "symbol": "alidade",
+    "imageUrl": "https://assets.geckoterminal.com/rmxm0brh21zz919dw9rxzfkcvkrq"
+  },
+  "pools": [
+    {
+      "address": "rgZfWsvscwcREio3oBjpWsvuCdUKYn3NxSqdVBG2ezS",
+      "dex": "pumpswap",
+      "name": "alidade / SOL",
+      "reserveUsd": 1611.1788,
+      "baseTokenAddress": "GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump",
+      "createdAt": "2026-11-28T23:54:41Z"
+    },
+    {
+      "address": "APHgG1gZLcYrKvRZ8BUkbLrhYbiXfyswf5Sroepna5Jx",
+      "dex": "pump-fun",
+      "name": "alidade / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump",
+      "createdAt": "2026-11-28T23:00:27Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

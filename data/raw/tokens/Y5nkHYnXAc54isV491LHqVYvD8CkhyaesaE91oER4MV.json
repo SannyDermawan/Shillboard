@@ -1,0 +1,38 @@
+{
+  "address": "Y5nkHYnXAc54isV491LHqVYvD8CkhyaesaE91oER4MV",
+  "kind": "token",
+  "mint": "Y5nkHYnXAc54isV491LHqVYvD8CkhyaesaE91oER4MV",
+  "meta": {
+    "address": "Y5nkHYnXAc54isV491LHqVYvD8CkhyaesaE91oER4MV",
+    "name": "coin",
+    "symbol": "coin",
+    "imageUrl": "https://assets.geckoterminal.com/ir8bnndqzkukarbrnpe8tnp1vokt"
+  },
+  "pools": [
+    {
+      "address": "5pr43FUEA8Xqa5taishcpxBQ2xnURDByF7FGdEVD5qMX",
+      "dex": "meteora-damm-v2",
+      "name": "coin / SOL",
+      "reserveUsd": 0.1903,
+      "baseTokenAddress": "Y5nkHYnXAc54isV491LHqVYvD8CkhyaesaE91oER4MV",
+      "createdAt": "2026-11-26T03:40:56Z"
+    },
+    {
+      "address": "HnyUa8CRQ1n1mjXdmwZPCDPCfSbyYrCpvb9femPv6k2h",
+      "dex": "pumpswap",
+      "name": "coin / SOL",
+      "reserveUsd": 0.0072,
+      "baseTokenAddress": "Y5nkHYnXAc54isV491LHqVYvD8CkhyaesaE91oER4MV",
+      "createdAt": "2026-11-26T03:41:03Z"
+    },
+    {
+      "address": "2PAPmXN5jsAnQQQWnxcipVTo6nrncvqVgcYmeFdSdiCx",
+      "dex": "meteora-dbc",
+      "name": "coin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Y5nkHYnXAc54isV491LHqVYvD8CkhyaesaE91oER4MV",
+      "createdAt": "2026-11-26T03:40:56Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

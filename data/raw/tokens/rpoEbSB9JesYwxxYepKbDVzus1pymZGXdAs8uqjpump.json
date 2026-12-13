@@ -1,0 +1,30 @@
+{
+  "address": "rpoEbSB9JesYwxxYepKbDVzus1pymZGXdAs8uqjpump",
+  "kind": "token",
+  "mint": "rpoEbSB9JesYwxxYepKbDVzus1pymZGXdAs8uqjpump",
+  "meta": {
+    "address": "rpoEbSB9JesYwxxYepKbDVzus1pymZGXdAs8uqjpump",
+    "name": "HUSSPAD",
+    "symbol": "HUSSPAD",
+    "imageUrl": "https://assets.geckoterminal.com/dwn4lx1m3ni5g0n5zz1sqkz3711i"
+  },
+  "pools": [
+    {
+      "address": "DstosUg1MhpA6F4VTEwr3Xoy1VFP85xCstQ5ZwuEf6Xx",
+      "dex": "pumpswap",
+      "name": "HUSSPAD / SOL",
+      "reserveUsd": 1305.3884,
+      "baseTokenAddress": "rpoEbSB9JesYwxxYepKbDVzus1pymZGXdAs8uqjpump",
+      "createdAt": "2026-11-25T19:58:41Z"
+    },
+    {
+      "address": "GqR69cK8L2Wxw3s7XAH9tcME99Fw4FyuPfANzwzZTeiz",
+      "dex": "pump-fun",
+      "name": "HUSSPAD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "rpoEbSB9JesYwxxYepKbDVzus1pymZGXdAs8uqjpump",
+      "createdAt": "2026-11-25T18:17:07Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

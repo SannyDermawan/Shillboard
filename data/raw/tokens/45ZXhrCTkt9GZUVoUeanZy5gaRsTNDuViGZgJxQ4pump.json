@@ -1,0 +1,38 @@
+{
+  "address": "45ZXhrCTkt9GZUVoUeanZy5gaRsTNDuViGZgJxQ4pump",
+  "kind": "token",
+  "mint": "45ZXhrCTkt9GZUVoUeanZy5gaRsTNDuViGZgJxQ4pump",
+  "meta": {
+    "address": "45ZXhrCTkt9GZUVoUeanZy5gaRsTNDuViGZgJxQ4pump",
+    "name": "BloxPay",
+    "symbol": "BLOXPAY",
+    "imageUrl": "https://assets.geckoterminal.com/odmw0ux7tg5krit8kmrza2kl2g3e"
+  },
+  "pools": [
+    {
+      "address": "7pkMwTiiDfKWagYUZjpbCzQEJvqM1Yxm3veJBoHDSHaJ",
+      "dex": "pumpswap",
+      "name": "BLOXPAY / SOL",
+      "reserveUsd": 1605.5789,
+      "baseTokenAddress": "45ZXhrCTkt9GZUVoUeanZy5gaRsTNDuViGZgJxQ4pump",
+      "createdAt": "2026-12-12T19:15:46Z"
+    },
+    {
+      "address": "52JLpP43NhP7DptMroTXtCvaqRs1WiWNtY68hbeNQkVA",
+      "dex": "pump-fun",
+      "name": "Rolana / BLOXPAY",
+      "reserveUsd": 1141.7843,
+      "baseTokenAddress": "C7R6Cf1EC2MP9UDoSy5mjnuAEMLHw2ML6PdG8WSHEe7S",
+      "createdAt": "2026-12-12T19:19:03Z"
+    },
+    {
+      "address": "6mtVpBq7rf89UYHrdW48w7Xyxm8rkFJF9KKSaW7Fk31W",
+      "dex": "pump-fun",
+      "name": "BLOXPAY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "45ZXhrCTkt9GZUVoUeanZy5gaRsTNDuViGZgJxQ4pump",
+      "createdAt": "2026-12-12T19:14:30Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

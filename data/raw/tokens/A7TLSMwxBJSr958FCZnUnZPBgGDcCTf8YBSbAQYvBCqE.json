@@ -1,0 +1,30 @@
+{
+  "address": "A7TLSMwxBJSr958FCZnUnZPBgGDcCTf8YBSbAQYvBCqE",
+  "kind": "token",
+  "mint": "A7TLSMwxBJSr958FCZnUnZPBgGDcCTf8YBSbAQYvBCqE",
+  "meta": {
+    "address": "A7TLSMwxBJSr958FCZnUnZPBgGDcCTf8YBSbAQYvBCqE",
+    "name": "rabbicoin",
+    "symbol": "RABBI",
+    "imageUrl": "https://assets.geckoterminal.com/87lge9fj5z8ist6gtzaor64dcyze"
+  },
+  "pools": [
+    {
+      "address": "5BkmsHLwnEgkhSPMkcisBXR9mcmXz2aoCBFc6vsm7hhR",
+      "dex": "pump-fun",
+      "name": "RABBI / WBTC",
+      "reserveUsd": 3284.9293,
+      "baseTokenAddress": "A7TLSMwxBJSr958FCZnUnZPBgGDcCTf8YBSbAQYvBCqE",
+      "createdAt": "2026-12-11T17:19:46Z"
+    },
+    {
+      "address": "6wipGrogigqVq5dG2HX5sGSSqabaWQ3tdwiPaH2CYEcz",
+      "dex": "meteora-damm-v2",
+      "name": "RABBI / SOL",
+      "reserveUsd": 1.12571984371142e-7,
+      "baseTokenAddress": "A7TLSMwxBJSr958FCZnUnZPBgGDcCTf8YBSbAQYvBCqE",
+      "createdAt": "2026-12-11T17:29:29Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

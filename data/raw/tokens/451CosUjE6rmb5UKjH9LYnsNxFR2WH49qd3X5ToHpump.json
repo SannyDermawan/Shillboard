@@ -1,0 +1,30 @@
+{
+  "address": "451CosUjE6rmb5UKjH9LYnsNxFR2WH49qd3X5ToHpump",
+  "kind": "token",
+  "mint": "451CosUjE6rmb5UKjH9LYnsNxFR2WH49qd3X5ToHpump",
+  "meta": {
+    "address": "451CosUjE6rmb5UKjH9LYnsNxFR2WH49qd3X5ToHpump",
+    "name": "Cygnus",
+    "symbol": "Cygnus",
+    "imageUrl": "https://assets.geckoterminal.com/r8bnkc0eu7jnb4trjcgcosdm01em"
+  },
+  "pools": [
+    {
+      "address": "9vfjhpoLEUvV4u1pMNgn6J9ntZEWtfXkdAjFQhccczmg",
+      "dex": "pumpswap",
+      "name": "Cygnus / SOL",
+      "reserveUsd": 1248.6171,
+      "baseTokenAddress": "451CosUjE6rmb5UKjH9LYnsNxFR2WH49qd3X5ToHpump",
+      "createdAt": "2026-11-29T11:36:23Z"
+    },
+    {
+      "address": "9TNfScCqRPoE2NSMbGRpiGVdhxSZsGft5YGSfT3ULQw4",
+      "dex": "pump-fun",
+      "name": "Cygnus / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "451CosUjE6rmb5UKjH9LYnsNxFR2WH49qd3X5ToHpump",
+      "createdAt": "2026-11-29T11:36:23Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

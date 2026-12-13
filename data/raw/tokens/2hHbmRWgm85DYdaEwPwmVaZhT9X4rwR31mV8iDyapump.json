@@ -1,0 +1,30 @@
+{
+  "address": "2hHbmRWgm85DYdaEwPwmVaZhT9X4rwR31mV8iDyapump",
+  "kind": "token",
+  "mint": "2hHbmRWgm85DYdaEwPwmVaZhT9X4rwR31mV8iDyapump",
+  "meta": {
+    "address": "2hHbmRWgm85DYdaEwPwmVaZhT9X4rwR31mV8iDyapump",
+    "name": "Harry Bōlz",
+    "symbol": "Bōlz",
+    "imageUrl": "https://assets.geckoterminal.com/p9sq56rnpv2skohv4xnamd60xdu8"
+  },
+  "pools": [
+    {
+      "address": "DdQqTiuAdrN9juY7tBBee9E6Bk7McEJukahVcvPV86N8",
+      "dex": "pumpswap",
+      "name": "Bōlz / SOL",
+      "reserveUsd": 1211.3857,
+      "baseTokenAddress": "2hHbmRWgm85DYdaEwPwmVaZhT9X4rwR31mV8iDyapump",
+      "createdAt": "2026-11-29T18:05:50Z"
+    },
+    {
+      "address": "A7pxFMnzVG57a5rjbbGBhERMg76V2mDSJtHQwQe5No28",
+      "dex": "pump-fun",
+      "name": "Bōlz / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2hHbmRWgm85DYdaEwPwmVaZhT9X4rwR31mV8iDyapump",
+      "createdAt": "2026-11-29T18:04:41Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

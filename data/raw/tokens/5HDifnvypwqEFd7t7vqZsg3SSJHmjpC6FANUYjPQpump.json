@@ -1,0 +1,38 @@
+{
+  "address": "5HDifnvypwqEFd7t7vqZsg3SSJHmjpC6FANUYjPQpump",
+  "kind": "token",
+  "mint": "5HDifnvypwqEFd7t7vqZsg3SSJHmjpC6FANUYjPQpump",
+  "meta": {
+    "address": "5HDifnvypwqEFd7t7vqZsg3SSJHmjpC6FANUYjPQpump",
+    "name": "Nothing Burger",
+    "symbol": "NOTHING",
+    "imageUrl": "https://assets.geckoterminal.com/8gqs0svuixsabqbt98aiteuipivx"
+  },
+  "pools": [
+    {
+      "address": "HXfsC1oqhBsz9acGBQUXM31hH3svAJgMYhULRm3xLZwV",
+      "dex": "pumpswap",
+      "name": "NOTHING / SOL",
+      "reserveUsd": 2272.4533,
+      "baseTokenAddress": "5HDifnvypwqEFd7t7vqZsg3SSJHmjpC6FANUYjPQpump",
+      "createdAt": "2026-11-30T23:07:48Z"
+    },
+    {
+      "address": "71QcWg7hdxogDGkTxFoTXEqD9CeWWhq3Dfx3x1VC7sST",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / NOTHING",
+      "reserveUsd": 6.43619723542978e-11,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-11-30T23:08:24Z"
+    },
+    {
+      "address": "57PQv2Kc5kRx1Ttgxi2mNuqmjKXyw8Yd5oNezY4eJoR1",
+      "dex": "pump-fun",
+      "name": "NOTHING / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5HDifnvypwqEFd7t7vqZsg3SSJHmjpC6FANUYjPQpump",
+      "createdAt": "2026-11-30T23:05:56Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

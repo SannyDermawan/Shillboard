@@ -1,0 +1,46 @@
+{
+  "address": "Gs1SpSnaVLMSHWGCwxF9y5PTPKHJn2FiZPVTMgASpump",
+  "kind": "token",
+  "mint": "Gs1SpSnaVLMSHWGCwxF9y5PTPKHJn2FiZPVTMgASpump",
+  "meta": {
+    "address": "Gs1SpSnaVLMSHWGCwxF9y5PTPKHJn2FiZPVTMgASpump",
+    "name": "Infinite Llama",
+    "symbol": "ILLAMA",
+    "imageUrl": "https://assets.geckoterminal.com/am7suxv1fk0qk6o5nz7qakdg1ouu"
+  },
+  "pools": [
+    {
+      "address": "3snu41cMYtwd9ewz2HTqGgpfSkWageA69ogf5ersWoeo",
+      "dex": "pumpswap",
+      "name": "ILLAMA / SOL",
+      "reserveUsd": 1187.8785,
+      "baseTokenAddress": "Gs1SpSnaVLMSHWGCwxF9y5PTPKHJn2FiZPVTMgASpump",
+      "createdAt": "2026-11-30T18:49:13Z"
+    },
+    {
+      "address": "C2KQHnR6HzXHwe9jad6vm91Ez8DbL57KBNFk58mDSAnq",
+      "dex": "meteora-dlmm-pro",
+      "name": "ILLAMA / SOL",
+      "reserveUsd": 0.6535,
+      "baseTokenAddress": "Gs1SpSnaVLMSHWGCwxF9y5PTPKHJn2FiZPVTMgASpump",
+      "createdAt": "2026-11-30T18:59:18Z"
+    },
+    {
+      "address": "HkiN2GDedrXvx1kenWAtRfqPSAY857TiVxvb6pbh98Yi",
+      "dex": "meteora-damm-v2",
+      "name": "ILLAMA / SOL",
+      "reserveUsd": 4.97130657981203e-7,
+      "baseTokenAddress": "Gs1SpSnaVLMSHWGCwxF9y5PTPKHJn2FiZPVTMgASpump",
+      "createdAt": "2026-11-30T18:51:05Z"
+    },
+    {
+      "address": "4yuoadFLXTN6mdAZN9kr517hFp5u4WoYRMyHxhCmHjtQ",
+      "dex": "pump-fun",
+      "name": "ILLAMA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Gs1SpSnaVLMSHWGCwxF9y5PTPKHJn2FiZPVTMgASpump",
+      "createdAt": "2026-11-30T18:49:13Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

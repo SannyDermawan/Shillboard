@@ -1,0 +1,38 @@
+{
+  "address": "6sYMs51EGegwx1W4WY3y295iTZKkG5H7YoSFCLabpump",
+  "kind": "token",
+  "mint": "6sYMs51EGegwx1W4WY3y295iTZKkG5H7YoSFCLabpump",
+  "meta": {
+    "address": "6sYMs51EGegwx1W4WY3y295iTZKkG5H7YoSFCLabpump",
+    "name": "UndoCat",
+    "symbol": "UndoCat",
+    "imageUrl": "https://assets.geckoterminal.com/kxzzga5v15absjr5late33fwv20e"
+  },
+  "pools": [
+    {
+      "address": "AT7qJmcsZHegm48PmenqEuwoPDgbcXhKGGU3zA4hac6C",
+      "dex": "pumpswap",
+      "name": "UndoCat / SOL",
+      "reserveUsd": 1505.8237,
+      "baseTokenAddress": "6sYMs51EGegwx1W4WY3y295iTZKkG5H7YoSFCLabpump",
+      "createdAt": "2026-11-29T00:35:14Z"
+    },
+    {
+      "address": "7qNb3CpmzJW7g1ainbbHvETtWDqApp7DYPrkL3gVoXvn",
+      "dex": "meteora-damm-v2",
+      "name": "UndoCat / SOL",
+      "reserveUsd": 1.01401223936222e-7,
+      "baseTokenAddress": "6sYMs51EGegwx1W4WY3y295iTZKkG5H7YoSFCLabpump",
+      "createdAt": "2026-11-29T00:39:03Z"
+    },
+    {
+      "address": "3K3qD856EMmCFfm7B15PqzAC2H6wojHcvv33QxamWav3",
+      "dex": "pump-fun",
+      "name": "UndoCat / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6sYMs51EGegwx1W4WY3y295iTZKkG5H7YoSFCLabpump",
+      "createdAt": "2026-11-29T00:34:23Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

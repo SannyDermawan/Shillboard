@@ -1,0 +1,30 @@
+{
+  "address": "9cZ36xyCcAo1SwDmTS7dNAkXt5J799cQsf3Tu6xEpump",
+  "kind": "token",
+  "mint": "9cZ36xyCcAo1SwDmTS7dNAkXt5J799cQsf3Tu6xEpump",
+  "meta": {
+    "address": "9cZ36xyCcAo1SwDmTS7dNAkXt5J799cQsf3Tu6xEpump",
+    "name": "Ultimate Hard Man",
+    "symbol": "Pete",
+    "imageUrl": "https://assets.geckoterminal.com/5ukje1w2ioy91xopk06bixuk6bls"
+  },
+  "pools": [
+    {
+      "address": "G7hAttpyMuC9nMtuok92cc4z7WjWKsp1fFjNQenmYYph",
+      "dex": "pumpswap",
+      "name": "Pete / SOL",
+      "reserveUsd": 1591.3384,
+      "baseTokenAddress": "9cZ36xyCcAo1SwDmTS7dNAkXt5J799cQsf3Tu6xEpump",
+      "createdAt": "2026-11-28T01:27:03Z"
+    },
+    {
+      "address": "AAphu23NUZrLwvY2ATmWV2CbsVXZetwUBhPMQe966SiU",
+      "dex": "pump-fun",
+      "name": "Pete / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9cZ36xyCcAo1SwDmTS7dNAkXt5J799cQsf3Tu6xEpump",
+      "createdAt": "2026-11-28T01:25:06Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,38 @@
+{
+  "address": "E4KkMBqEpJbiD8bpifZu2JXKaLorMSHYFzMZY1fmpump",
+  "kind": "token",
+  "mint": "E4KkMBqEpJbiD8bpifZu2JXKaLorMSHYFzMZY1fmpump",
+  "meta": {
+    "address": "E4KkMBqEpJbiD8bpifZu2JXKaLorMSHYFzMZY1fmpump",
+    "name": "JustAnotherSheep",
+    "symbol": "BAAAH",
+    "imageUrl": "https://assets.geckoterminal.com/49p5ysguzsa7ag0uzne86a9ylshf"
+  },
+  "pools": [
+    {
+      "address": "AJxtKchi8NMNvwzVkd79zqJqTdS6DbynLSVoXC7RumHo",
+      "dex": "pumpswap",
+      "name": "BAAAH / SOL",
+      "reserveUsd": 7450.6066,
+      "baseTokenAddress": "E4KkMBqEpJbiD8bpifZu2JXKaLorMSHYFzMZY1fmpump",
+      "createdAt": "2026-11-23T00:29:15Z"
+    },
+    {
+      "address": "C1suifrwdaV8JQh5fs3oqzMyB9wsf9SjTbJsg7vTP7Gf",
+      "dex": "pump-fun",
+      "name": "BAAAH / SOL",
+      "reserveUsd": 5917.1081,
+      "baseTokenAddress": "E4KkMBqEpJbiD8bpifZu2JXKaLorMSHYFzMZY1fmpump",
+      "createdAt": "2026-11-22T10:33:53Z"
+    },
+    {
+      "address": "351ntmQeYJPeBXJj9Jd2LMyVsBfHVR6enNPtJWEqKuEf",
+      "dex": "meteora-damm-v2",
+      "name": "APX / BAAAH",
+      "reserveUsd": 5.25570937550698e-10,
+      "baseTokenAddress": "APXPh4dnab9K9yDbpzn8WuRdecAurEgiK8eSboYYtSb6",
+      "createdAt": "2026-12-02T22:41:25Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,38 @@
+{
+  "address": "9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump",
+  "kind": "token",
+  "mint": "9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump",
+  "meta": {
+    "address": "9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump",
+    "name": "Jiew",
+    "symbol": "ดุบ่",
+    "imageUrl": "https://assets.geckoterminal.com/672hh6mz1remam8va8nxb4k35kla"
+  },
+  "pools": [
+    {
+      "address": "BCXrDd8zRJv1qvghrFjBenLStU6yy6H7tNjEwFqoUgKw",
+      "dex": "pumpswap",
+      "name": "ดุบ่ / SOL",
+      "reserveUsd": 1925.8615,
+      "baseTokenAddress": "9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump",
+      "createdAt": "2026-12-02T12:43:50Z"
+    },
+    {
+      "address": "DW1wMePsDGgtn5psp7m6UPtPQtqu6bgeQ4znfLLvUeB6",
+      "dex": "pump-fun",
+      "name": "RabbiHip / ดุบ่",
+      "reserveUsd": 29.0131,
+      "baseTokenAddress": "HBjbWC7r5RxZ3bgJVtAApaGRqpYSy2j6eqFjfC5tpump",
+      "createdAt": "2026-12-02T12:57:21Z"
+    },
+    {
+      "address": "GCM2wP3aRycGZs684wcMAXyZjgePqevQ2bdCfcyZhyVt",
+      "dex": "pump-fun",
+      "name": "ดุบ่ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump",
+      "createdAt": "2026-12-02T12:40:05Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

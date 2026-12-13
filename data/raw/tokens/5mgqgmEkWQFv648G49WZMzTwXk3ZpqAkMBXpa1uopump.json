@@ -1,0 +1,38 @@
+{
+  "address": "5mgqgmEkWQFv648G49WZMzTwXk3ZpqAkMBXpa1uopump",
+  "kind": "token",
+  "mint": "5mgqgmEkWQFv648G49WZMzTwXk3ZpqAkMBXpa1uopump",
+  "meta": {
+    "address": "5mgqgmEkWQFv648G49WZMzTwXk3ZpqAkMBXpa1uopump",
+    "name": "Elons dog",
+    "symbol": "Loki",
+    "imageUrl": "https://assets.geckoterminal.com/blahau27fdbo19sep9uw94ukz3vb"
+  },
+  "pools": [
+    {
+      "address": "GvLtfwiY6KFu7sEUiEJKXTq24B1NYUpNUqpq5BDTvBSi",
+      "dex": "pumpswap",
+      "name": "Loki / SOL",
+      "reserveUsd": 1765.6731,
+      "baseTokenAddress": "5mgqgmEkWQFv648G49WZMzTwXk3ZpqAkMBXpa1uopump",
+      "createdAt": "2026-11-25T22:42:14Z"
+    },
+    {
+      "address": "2X5gYLv3fYyNqhQHkNBrVmiptpxuBWxHWSgdpAefcx3m",
+      "dex": "meteora",
+      "name": "Loki / SOL",
+      "reserveUsd": 74.5212,
+      "baseTokenAddress": "5mgqgmEkWQFv648G49WZMzTwXk3ZpqAkMBXpa1uopump",
+      "createdAt": "2026-11-25T22:49:06Z"
+    },
+    {
+      "address": "Ab5H2gkcdsY6nohR1zPWAHeR2UZcPdzdD7YcDGWYVtNo",
+      "dex": "pump-fun",
+      "name": "Loki / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5mgqgmEkWQFv648G49WZMzTwXk3ZpqAkMBXpa1uopump",
+      "createdAt": "2026-11-25T22:38:44Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

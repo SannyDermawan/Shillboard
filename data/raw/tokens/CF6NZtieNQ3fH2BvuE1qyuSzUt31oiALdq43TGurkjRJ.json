@@ -1,0 +1,38 @@
+{
+  "address": "CF6NZtieNQ3fH2BvuE1qyuSzUt31oiALdq43TGurkjRJ",
+  "kind": "token",
+  "mint": "CF6NZtieNQ3fH2BvuE1qyuSzUt31oiALdq43TGurkjRJ",
+  "meta": {
+    "address": "CF6NZtieNQ3fH2BvuE1qyuSzUt31oiALdq43TGurkjRJ",
+    "name": "Kitt",
+    "symbol": "KITT",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "E5648ycc4hwesQiWeREYqU9dy94x4cJ8WbFbCdqqayrB",
+      "dex": "meteora-damm-v2",
+      "name": "KITT / SOL",
+      "reserveUsd": 0.0144,
+      "baseTokenAddress": "CF6NZtieNQ3fH2BvuE1qyuSzUt31oiALdq43TGurkjRJ",
+      "createdAt": "2026-11-27T17:05:27Z"
+    },
+    {
+      "address": "7aMjctw2NMcfHe3y9DpdT2T68zLK3qqZqi4K7ppZSZw",
+      "dex": "pumpswap",
+      "name": "KITT / SOL",
+      "reserveUsd": 0.0072,
+      "baseTokenAddress": "CF6NZtieNQ3fH2BvuE1qyuSzUt31oiALdq43TGurkjRJ",
+      "createdAt": "2026-11-27T17:05:40Z"
+    },
+    {
+      "address": "EWdEcnbeQALqF1WUyzfRY7qEpFFK8fzQYBqJCGXSgpBX",
+      "dex": "meteora-dbc",
+      "name": "KITT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CF6NZtieNQ3fH2BvuE1qyuSzUt31oiALdq43TGurkjRJ",
+      "createdAt": "2026-11-27T17:05:27Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

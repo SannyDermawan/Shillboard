@@ -1,0 +1,62 @@
+{
+  "address": "9SXgSTDZ9HiPJYzqXE43tbZPAQdzhDgu2h2YN7Mo9Ye7",
+  "kind": "token",
+  "mint": "9SXgSTDZ9HiPJYzqXE43tbZPAQdzhDgu2h2YN7Mo9Ye7",
+  "meta": {
+    "address": "9SXgSTDZ9HiPJYzqXE43tbZPAQdzhDgu2h2YN7Mo9Ye7",
+    "name": "KuroCoin",
+    "symbol": "Kuro",
+    "imageUrl": "https://assets.geckoterminal.com/c9oxx3ytk0xme85l7nrnta1x4qmk"
+  },
+  "pools": [
+    {
+      "address": "J7B1LjBvNV1nxZJDjdtuuqpaYe1CBot6vKx9bJ9MKbC2",
+      "dex": "pumpswap",
+      "name": "Kuro / SPCX",
+      "reserveUsd": 4535.9238,
+      "baseTokenAddress": "9SXgSTDZ9HiPJYzqXE43tbZPAQdzhDgu2h2YN7Mo9Ye7",
+      "createdAt": "2026-11-26T17:15:24Z"
+    },
+    {
+      "address": "J4YyLWrf5CVnvPC86WLbxxxUmZ7KzPtwFNBBDvt7asgh",
+      "dex": "meteora",
+      "name": "Kuro / SOL",
+      "reserveUsd": 273.0668,
+      "baseTokenAddress": "9SXgSTDZ9HiPJYzqXE43tbZPAQdzhDgu2h2YN7Mo9Ye7",
+      "createdAt": "2026-11-26T17:24:22Z"
+    },
+    {
+      "address": "3mT3jxSJgUVZJtYLTFvowbqREmrCMbdj8Cgxx74LNfhV",
+      "dex": "meteora-damm-v2",
+      "name": "Kuro / SOL",
+      "reserveUsd": 14.4372,
+      "baseTokenAddress": "9SXgSTDZ9HiPJYzqXE43tbZPAQdzhDgu2h2YN7Mo9Ye7",
+      "createdAt": "2026-11-26T17:34:21Z"
+    },
+    {
+      "address": "4uSaRvPjvt84441sTiknfohhURMXFjTKZ3zAVdbPeNry",
+      "dex": "meteora-dlmm-pro",
+      "name": "Kuro / SOL",
+      "reserveUsd": 3.9978,
+      "baseTokenAddress": "9SXgSTDZ9HiPJYzqXE43tbZPAQdzhDgu2h2YN7Mo9Ye7",
+      "createdAt": "2026-11-26T17:18:00Z"
+    },
+    {
+      "address": "71EN3kehyjrMXSjRTog63ktqh5UL1BM4pyLfBF2W7Zgt",
+      "dex": "pump-fun",
+      "name": "Kuro / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9SXgSTDZ9HiPJYzqXE43tbZPAQdzhDgu2h2YN7Mo9Ye7",
+      "createdAt": "2026-11-26T16:53:24Z"
+    },
+    {
+      "address": "6iUa4R156qozunxszvopF7LMujZmK6SP6QrXLeSYAJ2X",
+      "dex": "pump-fun",
+      "name": "Kitturo / Kuro",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AUs31FKtanYVeHpf14rNJQ5EHnHQSSChN82wczQ5pump",
+      "createdAt": "2026-11-26T17:28:05Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

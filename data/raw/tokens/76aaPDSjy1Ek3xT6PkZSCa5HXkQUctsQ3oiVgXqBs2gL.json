@@ -1,0 +1,38 @@
+{
+  "address": "76aaPDSjy1Ek3xT6PkZSCa5HXkQUctsQ3oiVgXqBs2gL",
+  "kind": "token",
+  "mint": "76aaPDSjy1Ek3xT6PkZSCa5HXkQUctsQ3oiVgXqBs2gL",
+  "meta": {
+    "address": "76aaPDSjy1Ek3xT6PkZSCa5HXkQUctsQ3oiVgXqBs2gL",
+    "name": "Official Zelenskyy Coin",
+    "symbol": "ZELENSKYY",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "27FMRsLdGPDAy5Ko2w3iSHpnPJXe4QWBjqDk28AyjWPY",
+      "dex": "pumpswap",
+      "name": "ZELENSKYY / SOL",
+      "reserveUsd": 27791.8513,
+      "baseTokenAddress": "76aaPDSjy1Ek3xT6PkZSCa5HXkQUctsQ3oiVgXqBs2gL",
+      "createdAt": "2026-11-25T10:31:40Z"
+    },
+    {
+      "address": "5JedipPkpsfQh38TqzbCGW719fhG4qMT2yM1ZKMrJJJX",
+      "dex": "meteora-damm-v2",
+      "name": "ZELENSKYY / SOL",
+      "reserveUsd": 0.0588,
+      "baseTokenAddress": "76aaPDSjy1Ek3xT6PkZSCa5HXkQUctsQ3oiVgXqBs2gL",
+      "createdAt": "2026-11-25T10:31:40Z"
+    },
+    {
+      "address": "D1obncBhPidAUBK22mv4dHfPxHjgfPVaZQcGEXzk2SBK",
+      "dex": "meteora-dbc",
+      "name": "ZELENSKYY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "76aaPDSjy1Ek3xT6PkZSCa5HXkQUctsQ3oiVgXqBs2gL",
+      "createdAt": "2026-11-25T10:31:40Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

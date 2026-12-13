@@ -1,0 +1,30 @@
+{
+  "address": "Ejbu9xDBN3XuDiLj9A61sctiVzYocF3TpKojiBPvpump",
+  "kind": "token",
+  "mint": "Ejbu9xDBN3XuDiLj9A61sctiVzYocF3TpKojiBPvpump",
+  "meta": {
+    "address": "Ejbu9xDBN3XuDiLj9A61sctiVzYocF3TpKojiBPvpump",
+    "name": "Sukicoin",
+    "symbol": "Suki",
+    "imageUrl": "https://assets.geckoterminal.com/ycbtejddjg9shakf5q4fmihv90s2"
+  },
+  "pools": [
+    {
+      "address": "AMzHmAsr7Mrwhkgh8kbZGSz4cxRGGSt64uBe8Kxjg21T",
+      "dex": "pumpswap",
+      "name": "Suki / SOL",
+      "reserveUsd": 1247.4868,
+      "baseTokenAddress": "Ejbu9xDBN3XuDiLj9A61sctiVzYocF3TpKojiBPvpump",
+      "createdAt": "2026-11-27T10:00:49Z"
+    },
+    {
+      "address": "Bc6qH8aAdS9Fp9aNLxLFGAFyPbaRhwt6FZiA2btmqVKB",
+      "dex": "pump-fun",
+      "name": "Suki / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Ejbu9xDBN3XuDiLj9A61sctiVzYocF3TpKojiBPvpump",
+      "createdAt": "2026-11-27T09:28:34Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

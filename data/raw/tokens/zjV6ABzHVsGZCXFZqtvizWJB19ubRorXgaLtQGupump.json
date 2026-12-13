@@ -1,0 +1,30 @@
+{
+  "address": "zjV6ABzHVsGZCXFZqtvizWJB19ubRorXgaLtQGupump",
+  "kind": "token",
+  "mint": "zjV6ABzHVsGZCXFZqtvizWJB19ubRorXgaLtQGupump",
+  "meta": {
+    "address": "zjV6ABzHVsGZCXFZqtvizWJB19ubRorXgaLtQGupump",
+    "name": "Emberfall",
+    "symbol": "EMBER",
+    "imageUrl": "https://assets.geckoterminal.com/kteuenbhsr6biy6xt1uyiheh4yi8"
+  },
+  "pools": [
+    {
+      "address": "A7bM2H8yyCkUqfaijFWTdyavWHpdaHQsSFE4pVkrffR9",
+      "dex": "pumpswap",
+      "name": "EMBER / SOL",
+      "reserveUsd": 1574.3054,
+      "baseTokenAddress": "zjV6ABzHVsGZCXFZqtvizWJB19ubRorXgaLtQGupump",
+      "createdAt": "2026-12-02T08:15:53Z"
+    },
+    {
+      "address": "A9VJgB3jd9ikTva2HXkySayJj89qrXR6pqQubm7ErUFa",
+      "dex": "pump-fun",
+      "name": "EMBER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "zjV6ABzHVsGZCXFZqtvizWJB19ubRorXgaLtQGupump",
+      "createdAt": "2026-12-02T07:51:18Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

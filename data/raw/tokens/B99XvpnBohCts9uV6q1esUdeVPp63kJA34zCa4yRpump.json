@@ -1,0 +1,30 @@
+{
+  "address": "B99XvpnBohCts9uV6q1esUdeVPp63kJA34zCa4yRpump",
+  "kind": "token",
+  "mint": "B99XvpnBohCts9uV6q1esUdeVPp63kJA34zCa4yRpump",
+  "meta": {
+    "address": "B99XvpnBohCts9uV6q1esUdeVPp63kJA34zCa4yRpump",
+    "name": "allin",
+    "symbol": "ALLIN",
+    "imageUrl": "https://assets.geckoterminal.com/j8d0h1ipwo3wyg5iw5pn6sg850p2"
+  },
+  "pools": [
+    {
+      "address": "GiiDTnuCVKkPtFMUeWTArmGmwUgXV5juhNTBCxYHixSz",
+      "dex": "pumpswap",
+      "name": "ALLIN / SOL",
+      "reserveUsd": 1257.0526,
+      "baseTokenAddress": "B99XvpnBohCts9uV6q1esUdeVPp63kJA34zCa4yRpump",
+      "createdAt": "2026-11-30T19:13:44Z"
+    },
+    {
+      "address": "Bqcben9cMLGDMGr79ukRoqeokT3u8xQsWEcMuGRczYye",
+      "dex": "pump-fun",
+      "name": "ALLIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B99XvpnBohCts9uV6q1esUdeVPp63kJA34zCa4yRpump",
+      "createdAt": "2026-11-30T19:11:32Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

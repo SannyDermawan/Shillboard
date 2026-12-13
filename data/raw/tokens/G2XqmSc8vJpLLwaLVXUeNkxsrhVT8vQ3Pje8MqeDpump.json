@@ -1,0 +1,30 @@
+{
+  "address": "G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump",
+  "kind": "token",
+  "mint": "G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump",
+  "meta": {
+    "address": "G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump",
+    "name": "SpaceXCoin",
+    "symbol": "SpaceXCoin",
+    "imageUrl": "https://assets.geckoterminal.com/12hehq7dvtm9mrocj5t5nee3mz09"
+  },
+  "pools": [
+    {
+      "address": "HxFLNNDVSZZwtjhWCf94JU4LxnMNDXimXgoSyoRPvpsv",
+      "dex": "pumpswap",
+      "name": "SpaceXCoin / SOL",
+      "reserveUsd": 1616.0598,
+      "baseTokenAddress": "G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump",
+      "createdAt": "2026-11-27T02:24:24Z"
+    },
+    {
+      "address": "B3g4aPJ2LraUhCMYTvA4kh1BDUVcYwsx5usRTVVMy1wb",
+      "dex": "pump-fun",
+      "name": "SpaceXCoin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump",
+      "createdAt": "2026-11-27T02:24:24Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

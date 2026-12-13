@@ -1,0 +1,30 @@
+{
+  "address": "3WHLxgCY7uvkiHMtDPKFhuMAk2nuG3vFLfTL2cHFpump",
+  "kind": "token",
+  "mint": "3WHLxgCY7uvkiHMtDPKFhuMAk2nuG3vFLfTL2cHFpump",
+  "meta": {
+    "address": "3WHLxgCY7uvkiHMtDPKFhuMAk2nuG3vFLfTL2cHFpump",
+    "name": "The Everything Bot",
+    "symbol": "Grok",
+    "imageUrl": "https://assets.geckoterminal.com/uvavdeouqiahcjazzwtwwv0gpbcw"
+  },
+  "pools": [
+    {
+      "address": "3AidggMc3ahRh2TAsCaUBjVHJaWcXSfPSZjMmMtnjfi7",
+      "dex": "pumpswap",
+      "name": "Grok / SOL",
+      "reserveUsd": 1362.2215,
+      "baseTokenAddress": "3WHLxgCY7uvkiHMtDPKFhuMAk2nuG3vFLfTL2cHFpump",
+      "createdAt": "2026-11-27T22:17:24Z"
+    },
+    {
+      "address": "4mn1r3BJ3tdZ5X898rJgc1EbUu5QZr2nosJtwidGktr3",
+      "dex": "pump-fun",
+      "name": "Grok / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3WHLxgCY7uvkiHMtDPKFhuMAk2nuG3vFLfTL2cHFpump",
+      "createdAt": "2026-11-27T22:16:25Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

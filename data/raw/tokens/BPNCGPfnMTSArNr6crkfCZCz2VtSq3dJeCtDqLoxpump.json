@@ -1,0 +1,30 @@
+{
+  "address": "BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump",
+  "kind": "token",
+  "mint": "BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump",
+  "meta": {
+    "address": "BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump",
+    "name": "Xora Agent",
+    "symbol": "XORA",
+    "imageUrl": "https://assets.geckoterminal.com/3hzzus2n9r4fesyk0d44ngyuky8t"
+  },
+  "pools": [
+    {
+      "address": "4dtWNYN7uvfBBvUs5LUDtoHyHMAQc9nZKUmBS64GyVju",
+      "dex": "pumpswap",
+      "name": "XORA / SOL",
+      "reserveUsd": 1578.2441,
+      "baseTokenAddress": "BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump",
+      "createdAt": "2026-11-30T22:52:06Z"
+    },
+    {
+      "address": "AQ5U6TvpwVD1yKvbZr1YVpHrZXdBq7vPX2xLYVWMixq2",
+      "dex": "pump-fun",
+      "name": "XORA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump",
+      "createdAt": "2026-11-30T22:47:15Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,38 @@
+{
+  "address": "8DDM5ioUMwH8VgyHoNQzHjDUoHodXRgnZkSJtvSapump",
+  "kind": "token",
+  "mint": "8DDM5ioUMwH8VgyHoNQzHjDUoHodXRgnZkSJtvSapump",
+  "meta": {
+    "address": "8DDM5ioUMwH8VgyHoNQzHjDUoHodXRgnZkSJtvSapump",
+    "name": "Gabriel The Donkey",
+    "symbol": "Gabriel",
+    "imageUrl": "https://assets.geckoterminal.com/fpp9rpyva225ivhtuc6my3d1ozro"
+  },
+  "pools": [
+    {
+      "address": "5z46tQ3eyAzKTXvw8U6ik7NsMguCAy7jxAB5xrJxdhm9",
+      "dex": "pump-fun",
+      "name": "Gabriel / SOL",
+      "reserveUsd": 5361.01592877602,
+      "baseTokenAddress": "8DDM5ioUMwH8VgyHoNQzHjDUoHodXRgnZkSJtvSapump",
+      "createdAt": "2026-11-23T10:18:19Z"
+    },
+    {
+      "address": "6dA48bj1c72Um7vUojGykghG5t2KTZokkWKskkSVbnyt",
+      "dex": "pumpswap",
+      "name": "Gabriel / SOL",
+      "reserveUsd": 4026.8384,
+      "baseTokenAddress": "8DDM5ioUMwH8VgyHoNQzHjDUoHodXRgnZkSJtvSapump",
+      "createdAt": "2026-11-24T18:38:45Z"
+    },
+    {
+      "address": "3f1SNWT65sqDWkVAMmpC3SJo9qArsqf5ADsoM1NHhD9k",
+      "dex": "pump-fun",
+      "name": "ARNIE-JOHN / Gabriel",
+      "reserveUsd": 945.4857,
+      "baseTokenAddress": "65mPy8sqNur8E1E4Gw7AsvDWJoQ88GEoWt3rxwFgpump",
+      "createdAt": "2026-11-24T19:19:05Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

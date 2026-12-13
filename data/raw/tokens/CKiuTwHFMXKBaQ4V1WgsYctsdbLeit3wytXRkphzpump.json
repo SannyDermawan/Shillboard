@@ -1,0 +1,30 @@
+{
+  "address": "CKiuTwHFMXKBaQ4V1WgsYctsdbLeit3wytXRkphzpump",
+  "kind": "token",
+  "mint": "CKiuTwHFMXKBaQ4V1WgsYctsdbLeit3wytXRkphzpump",
+  "meta": {
+    "address": "CKiuTwHFMXKBaQ4V1WgsYctsdbLeit3wytXRkphzpump",
+    "name": "PopCatBall",
+    "symbol": "POPBALL",
+    "imageUrl": "https://assets.geckoterminal.com/k35g84bz41682r08yibme2hrw20h"
+  },
+  "pools": [
+    {
+      "address": "BbwJQnFkqqVQXRGBZTemyK28xMkb46hzsqDUDSUrf7n4",
+      "dex": "pumpswap",
+      "name": "POPBALL / SOL",
+      "reserveUsd": 1486.2749,
+      "baseTokenAddress": "CKiuTwHFMXKBaQ4V1WgsYctsdbLeit3wytXRkphzpump",
+      "createdAt": "2026-11-26T23:21:51Z"
+    },
+    {
+      "address": "5yKnBzGrsdYp2ZGq7XZAezAKoKPJRMHXXkeTDZxDoGcs",
+      "dex": "pump-fun",
+      "name": "POPBALL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CKiuTwHFMXKBaQ4V1WgsYctsdbLeit3wytXRkphzpump",
+      "createdAt": "2026-11-26T23:21:51Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

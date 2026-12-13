@@ -1,0 +1,38 @@
+{
+  "address": "4an4F8Wdi1tXUCFarrhcQvZY4MCVvixcRhT4pANusbha",
+  "kind": "token",
+  "mint": "4an4F8Wdi1tXUCFarrhcQvZY4MCVvixcRhT4pANusbha",
+  "meta": {
+    "address": "4an4F8Wdi1tXUCFarrhcQvZY4MCVvixcRhT4pANusbha",
+    "name": "boingcat",
+    "symbol": "boing",
+    "imageUrl": "https://assets.geckoterminal.com/080d60qmypk8xr3pqrvfg3a68q63"
+  },
+  "pools": [
+    {
+      "address": "Hv6weLhW5Yw4Uxcbmqn11n29itWHJpMSpggjhUAfWFtg",
+      "dex": "pumpswap",
+      "name": "boing / SOL",
+      "reserveUsd": 1277.1292,
+      "baseTokenAddress": "4an4F8Wdi1tXUCFarrhcQvZY4MCVvixcRhT4pANusbha",
+      "createdAt": "2026-11-27T18:08:29Z"
+    },
+    {
+      "address": "FekPipC2BFc3WzBZHGzq7hVTZviknBumNJMhDs8or2Dc",
+      "dex": "meteora-damm-v2",
+      "name": "boing / SOL",
+      "reserveUsd": 4.37373034977855e-7,
+      "baseTokenAddress": "4an4F8Wdi1tXUCFarrhcQvZY4MCVvixcRhT4pANusbha",
+      "createdAt": "2026-11-27T12:54:30Z"
+    },
+    {
+      "address": "HyurF63FPo8tntxQ91e2pSmTMUY7eeunkmTQe7RQ9xyi",
+      "dex": "pump-fun",
+      "name": "boing / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4an4F8Wdi1tXUCFarrhcQvZY4MCVvixcRhT4pANusbha",
+      "createdAt": "2026-11-27T12:45:57Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

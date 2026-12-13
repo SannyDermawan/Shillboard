@@ -1,0 +1,30 @@
+{
+  "address": "816BuXnCFQqt6KXbBTcFgHWD29Ckpaqt8HMKSN4Vpump",
+  "kind": "token",
+  "mint": "816BuXnCFQqt6KXbBTcFgHWD29Ckpaqt8HMKSN4Vpump",
+  "meta": {
+    "address": "816BuXnCFQqt6KXbBTcFgHWD29Ckpaqt8HMKSN4Vpump",
+    "name": "Mars the Pygmy Hippo",
+    "symbol": "MARS",
+    "imageUrl": "https://assets.geckoterminal.com/9a7rx2j7dy4pw02g3qd9gw4soxpz"
+  },
+  "pools": [
+    {
+      "address": "Bv86sCUTEKWpg6vHpaEArpbd6vosPPBwtoZdne7NUtf9",
+      "dex": "pumpswap",
+      "name": "MARS / SOL",
+      "reserveUsd": 1562.0217,
+      "baseTokenAddress": "816BuXnCFQqt6KXbBTcFgHWD29Ckpaqt8HMKSN4Vpump",
+      "createdAt": "2026-11-24T23:05:54Z"
+    },
+    {
+      "address": "GcvTvWimvhntFrqTb8UPWfFLah8XvzkYHsJyEyfbQbf1",
+      "dex": "pump-fun",
+      "name": "MARS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "816BuXnCFQqt6KXbBTcFgHWD29Ckpaqt8HMKSN4Vpump",
+      "createdAt": "2026-11-24T23:05:54Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

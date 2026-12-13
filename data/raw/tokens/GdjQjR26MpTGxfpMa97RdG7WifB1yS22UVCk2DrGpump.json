@@ -1,0 +1,30 @@
+{
+  "address": "GdjQjR26MpTGxfpMa97RdG7WifB1yS22UVCk2DrGpump",
+  "kind": "token",
+  "mint": "GdjQjR26MpTGxfpMa97RdG7WifB1yS22UVCk2DrGpump",
+  "meta": {
+    "address": "GdjQjR26MpTGxfpMa97RdG7WifB1yS22UVCk2DrGpump",
+    "name": "The GOAT Buffett",
+    "symbol": "GOAT",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "7VjUBG56b6SdcnCVEmgC7qieNCiCou1wKNaSLK8XTqHq",
+      "dex": "pumpswap",
+      "name": "GOAT / SOL",
+      "reserveUsd": 1254.3147,
+      "baseTokenAddress": "GdjQjR26MpTGxfpMa97RdG7WifB1yS22UVCk2DrGpump",
+      "createdAt": "2026-12-01T23:29:36Z"
+    },
+    {
+      "address": "7mN8e1JyyDfz82oRZ74JdT8VjmfbUhq2AhGThFR4h62X",
+      "dex": "pump-fun",
+      "name": "GOAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GdjQjR26MpTGxfpMa97RdG7WifB1yS22UVCk2DrGpump",
+      "createdAt": "2026-12-01T23:26:37Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

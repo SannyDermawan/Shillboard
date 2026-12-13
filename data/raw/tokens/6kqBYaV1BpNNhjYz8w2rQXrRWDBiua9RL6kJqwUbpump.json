@@ -1,0 +1,38 @@
+{
+  "address": "6kqBYaV1BpNNhjYz8w2rQXrRWDBiua9RL6kJqwUbpump",
+  "kind": "token",
+  "mint": "6kqBYaV1BpNNhjYz8w2rQXrRWDBiua9RL6kJqwUbpump",
+  "meta": {
+    "address": "6kqBYaV1BpNNhjYz8w2rQXrRWDBiua9RL6kJqwUbpump",
+    "name": "Commodities",
+    "symbol": "CMDTY",
+    "imageUrl": "https://assets.geckoterminal.com/kqfydfbbmt65kj32566oheo1i1so"
+  },
+  "pools": [
+    {
+      "address": "A7VFF2SkWdoCfsBDoAboL69WviAHuv3wCvXUA2HtV7eY",
+      "dex": "pumpswap",
+      "name": "CMDTY / SOL",
+      "reserveUsd": 1386.8518,
+      "baseTokenAddress": "6kqBYaV1BpNNhjYz8w2rQXrRWDBiua9RL6kJqwUbpump",
+      "createdAt": "2026-11-27T19:58:39Z"
+    },
+    {
+      "address": "GNmrVq1jEwmEuvNywHrhbUXh37QqVzHkuTCGCBD96LYv",
+      "dex": "pump-fun",
+      "name": "water / CMDTY",
+      "reserveUsd": 65.6564,
+      "baseTokenAddress": "4qB2ro7LvYKGQWhvcxjXEP5wF68Bb6hGJb5tajkTpump",
+      "createdAt": "2026-11-27T20:04:16Z"
+    },
+    {
+      "address": "BThNwiaG6LtEZZnPnEXtC1vyFkVEmSfe3yiWgfyDH3pr",
+      "dex": "pump-fun",
+      "name": "CMDTY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6kqBYaV1BpNNhjYz8w2rQXrRWDBiua9RL6kJqwUbpump",
+      "createdAt": "2026-11-27T19:57:38Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

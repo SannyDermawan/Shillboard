@@ -1,0 +1,30 @@
+{
+  "address": "Chxj52UDqQfZBq54bdXs8pKTFMfpbnK2noHa43vBpump",
+  "kind": "token",
+  "mint": "Chxj52UDqQfZBq54bdXs8pKTFMfpbnK2noHa43vBpump",
+  "meta": {
+    "address": "Chxj52UDqQfZBq54bdXs8pKTFMfpbnK2noHa43vBpump",
+    "name": "Moo Han",
+    "symbol": "Moohan",
+    "imageUrl": "https://assets.geckoterminal.com/xs3sipsd35hdxgaoae5x39bax25p"
+  },
+  "pools": [
+    {
+      "address": "9u2vc8sfZ83RvMg1NoNpapTYSRYbx8QP3Bc1upJQQg7V",
+      "dex": "pumpswap",
+      "name": "Moohan / SOL",
+      "reserveUsd": 1319.9637,
+      "baseTokenAddress": "Chxj52UDqQfZBq54bdXs8pKTFMfpbnK2noHa43vBpump",
+      "createdAt": "2026-12-02T09:22:57Z"
+    },
+    {
+      "address": "ENz7WbeP2FN5Ca7wcfaWCrtpA2FTpJ3BTtaYjqZFqzVZ",
+      "dex": "pump-fun",
+      "name": "Moohan / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Chxj52UDqQfZBq54bdXs8pKTFMfpbnK2noHa43vBpump",
+      "createdAt": "2026-12-02T09:17:19Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

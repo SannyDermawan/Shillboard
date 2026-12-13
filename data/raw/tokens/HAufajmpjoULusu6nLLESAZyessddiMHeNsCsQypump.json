@@ -1,0 +1,30 @@
+{
+  "address": "HAufajmpjoULusu6nLLESAZyessddiMHeNsCsQypump",
+  "kind": "token",
+  "mint": "HAufajmpjoULusu6nLLESAZyessddiMHeNsCsQypump",
+  "meta": {
+    "address": "HAufajmpjoULusu6nLLESAZyessddiMHeNsCsQypump",
+    "name": "BREAKING",
+    "symbol": "CNN",
+    "imageUrl": "https://assets.geckoterminal.com/loaaqzp2t2dekwi992yi6pmtqo1b"
+  },
+  "pools": [
+    {
+      "address": "9xuTpeCJx4sae2Ppk8Fgf1thjf3Gr28L1qqdK5Fx466p",
+      "dex": "pumpswap",
+      "name": "CNN / SOL",
+      "reserveUsd": 1415.1036,
+      "baseTokenAddress": "HAufajmpjoULusu6nLLESAZyessddiMHeNsCsQypump",
+      "createdAt": "2026-11-30T01:14:29Z"
+    },
+    {
+      "address": "7m8ehRJy66UE7bX4nSQJR3JMB4Gz4T4bavghp5Jt7BA6",
+      "dex": "pump-fun",
+      "name": "CNN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HAufajmpjoULusu6nLLESAZyessddiMHeNsCsQypump",
+      "createdAt": "2026-11-30T01:12:18Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

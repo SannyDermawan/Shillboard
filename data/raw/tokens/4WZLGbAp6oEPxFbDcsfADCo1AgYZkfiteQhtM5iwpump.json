@@ -1,0 +1,30 @@
+{
+  "address": "4WZLGbAp6oEPxFbDcsfADCo1AgYZkfiteQhtM5iwpump",
+  "kind": "token",
+  "mint": "4WZLGbAp6oEPxFbDcsfADCo1AgYZkfiteQhtM5iwpump",
+  "meta": {
+    "address": "4WZLGbAp6oEPxFbDcsfADCo1AgYZkfiteQhtM5iwpump",
+    "name": "Viking Cat",
+    "symbol": "VICAT",
+    "imageUrl": "https://assets.geckoterminal.com/wmefw6ovomvuydz55qw7u8he1v5s"
+  },
+  "pools": [
+    {
+      "address": "GiKis2Ckjx75qbWeTKqHoFU489ukDEjAtNuDq3FTKcuj",
+      "dex": "pumpswap",
+      "name": "VICAT / SOL",
+      "reserveUsd": 1641.507,
+      "baseTokenAddress": "4WZLGbAp6oEPxFbDcsfADCo1AgYZkfiteQhtM5iwpump",
+      "createdAt": "2026-11-27T18:07:46Z"
+    },
+    {
+      "address": "9yFjfA7cNpsC7so3BBaSrPAtfqbPbxn6E19TpB6PC2dh",
+      "dex": "pump-fun",
+      "name": "VICAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4WZLGbAp6oEPxFbDcsfADCo1AgYZkfiteQhtM5iwpump",
+      "createdAt": "2026-11-27T18:07:46Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,54 @@
+{
+  "address": "ALZ5qeUraPC7pCdBp2XEu31k9sPXYp5PAimp3HD7pump",
+  "kind": "token",
+  "mint": "ALZ5qeUraPC7pCdBp2XEu31k9sPXYp5PAimp3HD7pump",
+  "meta": {
+    "address": "ALZ5qeUraPC7pCdBp2XEu31k9sPXYp5PAimp3HD7pump",
+    "name": "Tiger Loaf",
+    "symbol": "TLOAF",
+    "imageUrl": "https://assets.geckoterminal.com/00k476j36ybflniaho5e1hcvmzgq"
+  },
+  "pools": [
+    {
+      "address": "C1UVxbS53CBGD5dFDUksqWLpKsgRb9jURwqHkq9DiEJ",
+      "dex": "pumpswap",
+      "name": "TLOAF / SOL",
+      "reserveUsd": 1710.3733,
+      "baseTokenAddress": "ALZ5qeUraPC7pCdBp2XEu31k9sPXYp5PAimp3HD7pump",
+      "createdAt": "2026-12-01T12:18:33Z"
+    },
+    {
+      "address": "57qNsiSDyu1sBzRB944xpx2pCWbvtQdeoqUn7AABv1xP",
+      "dex": "pump-fun",
+      "name": "TICKER / TLOAF",
+      "reserveUsd": 278.0068,
+      "baseTokenAddress": "Tt35YP8YJ71wGZtHkSaU9gSgUJpCKCK8ChBEJa74XBz",
+      "createdAt": "2026-12-03T21:43:28Z"
+    },
+    {
+      "address": "7NBYawKTaUHr7BwekRsMXHZCCugQSWPCfnw7qjqSQ5WH",
+      "dex": "meteora",
+      "name": "TLOAF / SOL",
+      "reserveUsd": 20.3252,
+      "baseTokenAddress": "ALZ5qeUraPC7pCdBp2XEu31k9sPXYp5PAimp3HD7pump",
+      "createdAt": "2026-12-01T12:54:54Z"
+    },
+    {
+      "address": "BMMHbVEkbxVCWgd65unD9cjB1QqjH4wrVkCDKBFXUszW",
+      "dex": "meteora-damm-v2",
+      "name": "TLOAF / SOL",
+      "reserveUsd": 0.2725,
+      "baseTokenAddress": "ALZ5qeUraPC7pCdBp2XEu31k9sPXYp5PAimp3HD7pump",
+      "createdAt": "2026-12-01T12:16:02Z"
+    },
+    {
+      "address": "Dyz1qJ4XaR6tEQQ8gFEdnhk39gT4BLTTx22kuHYdtUdb",
+      "dex": "pump-fun",
+      "name": "TLOAF / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ALZ5qeUraPC7pCdBp2XEu31k9sPXYp5PAimp3HD7pump",
+      "createdAt": "2026-12-01T12:13:46Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

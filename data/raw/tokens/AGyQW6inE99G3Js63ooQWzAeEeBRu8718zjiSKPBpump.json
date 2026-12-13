@@ -1,0 +1,30 @@
+{
+  "address": "AGyQW6inE99G3Js63ooQWzAeEeBRu8718zjiSKPBpump",
+  "kind": "token",
+  "mint": "AGyQW6inE99G3Js63ooQWzAeEeBRu8718zjiSKPBpump",
+  "meta": {
+    "address": "AGyQW6inE99G3Js63ooQWzAeEeBRu8718zjiSKPBpump",
+    "name": "Pompom Bao",
+    "symbol": "POMBAO",
+    "imageUrl": "https://assets.geckoterminal.com/d64me8ojzlfdpgyv22bzp4rel3dq"
+  },
+  "pools": [
+    {
+      "address": "6Awo3PKfjD5oTmybarXXxGkQnsRH2qrLhB3CdiUhx666",
+      "dex": "pumpswap",
+      "name": "POMBAO / SOL",
+      "reserveUsd": 1360.4795,
+      "baseTokenAddress": "AGyQW6inE99G3Js63ooQWzAeEeBRu8718zjiSKPBpump",
+      "createdAt": "2026-11-25T20:23:52Z"
+    },
+    {
+      "address": "DpKGLYAJdxZY3Qqnrw4bRpyCjWtEYmgb5KWUAG1aFZwY",
+      "dex": "pump-fun",
+      "name": "POMBAO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AGyQW6inE99G3Js63ooQWzAeEeBRu8718zjiSKPBpump",
+      "createdAt": "2026-11-25T20:23:52Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

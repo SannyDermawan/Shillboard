@@ -1,0 +1,54 @@
+{
+  "address": "9MWfHurW6VpUAyabrH3epWjGVd55MkDNpgfwguVhpump",
+  "kind": "token",
+  "mint": "9MWfHurW6VpUAyabrH3epWjGVd55MkDNpgfwguVhpump",
+  "meta": {
+    "address": "9MWfHurW6VpUAyabrH3epWjGVd55MkDNpgfwguVhpump",
+    "name": "Ted",
+    "symbol": "TED",
+    "imageUrl": "https://assets.geckoterminal.com/uitqhtzb6bmhgkl5dtw7soqbuvby"
+  },
+  "pools": [
+    {
+      "address": "4NhxxLfRzJdDQ8HtjkiZxeEo629L6yPETKvUQJwdvVNX",
+      "dex": "pumpswap",
+      "name": "TED / SOL",
+      "reserveUsd": 4101.5171,
+      "baseTokenAddress": "9MWfHurW6VpUAyabrH3epWjGVd55MkDNpgfwguVhpump",
+      "createdAt": "2026-11-24T19:01:03Z"
+    },
+    {
+      "address": "CQLfJCTLCYJxmr7NFMxUf5FzCRrC16SEnxANyzWyGtTo",
+      "dex": "pump-fun",
+      "name": "JOHN / TED",
+      "reserveUsd": 538.0942,
+      "baseTokenAddress": "CVKgAz4kyRPs9coHnyGuQr8FrShohfcuUa8bxk4PEvd5",
+      "createdAt": "2026-11-24T19:05:59Z"
+    },
+    {
+      "address": "8gw8ZA6saeNgbW2KrWBhqdpNQEMvUc9JmYkVKYDziHZS",
+      "dex": "pump-fun",
+      "name": "JOHN / TED",
+      "reserveUsd": 213.455,
+      "baseTokenAddress": "BiNmEMcojJyhxWpW4meYxsnLaqmprEGviEHJbwFK8iUo",
+      "createdAt": "2026-11-24T19:06:19Z"
+    },
+    {
+      "address": "2k5VCsCsgFrtHqrWFJxWzEvemAAcFNXut7ECQPQqRZPc",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / TED",
+      "reserveUsd": 9.68761591603977e-11,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-11-24T19:30:28Z"
+    },
+    {
+      "address": "68Wa6h2d5G3anwuhVJ6FVU2rCp42N2gusu2BVUfeKJDn",
+      "dex": "pump-fun",
+      "name": "TED / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9MWfHurW6VpUAyabrH3epWjGVd55MkDNpgfwguVhpump",
+      "createdAt": "2026-11-24T18:32:21Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,30 @@
+{
+  "address": "GvFe42SwT9cuTWoeo7hfYfZNiHNRR4RHWvXoTvpQHBaq",
+  "kind": "token",
+  "mint": "GvFe42SwT9cuTWoeo7hfYfZNiHNRR4RHWvXoTvpQHBaq",
+  "meta": {
+    "address": "GvFe42SwT9cuTWoeo7hfYfZNiHNRR4RHWvXoTvpQHBaq",
+    "name": "RUGNALD",
+    "symbol": "RUGNALD",
+    "imageUrl": "https://assets.geckoterminal.com/l6le0r1lcai3vhs61ydhglof83zc"
+  },
+  "pools": [
+    {
+      "address": "GpScoNRijhA8KVtR3QTKawM7PR23KYXAWCLzrZ2mbgQ8",
+      "dex": "pumpswap",
+      "name": "RUGNALD / SOL",
+      "reserveUsd": 1554.1877,
+      "baseTokenAddress": "GvFe42SwT9cuTWoeo7hfYfZNiHNRR4RHWvXoTvpQHBaq",
+      "createdAt": "2026-12-01T17:58:16Z"
+    },
+    {
+      "address": "4QUTZostSMAxKAAuZTqUSr3KKjVG1EVrWuXLUnjfcf9d",
+      "dex": "pump-fun",
+      "name": "RUGNALD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GvFe42SwT9cuTWoeo7hfYfZNiHNRR4RHWvXoTvpQHBaq",
+      "createdAt": "2026-12-01T17:56:31Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

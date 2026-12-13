@@ -1,0 +1,30 @@
+{
+  "address": "CLxrgvfFs3gr9BQhTAfGxZDsiHfVUQTDEahfiZdLpump",
+  "kind": "token",
+  "mint": "CLxrgvfFs3gr9BQhTAfGxZDsiHfVUQTDEahfiZdLpump",
+  "meta": {
+    "address": "CLxrgvfFs3gr9BQhTAfGxZDsiHfVUQTDEahfiZdLpump",
+    "name": "ChristmASS",
+    "symbol": "ChristmASS",
+    "imageUrl": "https://assets.geckoterminal.com/11v6wwyhhlgf30vbjus0dnj5zh31"
+  },
+  "pools": [
+    {
+      "address": "EEczLmKqsnyPUZ5FRTAiTFpDNAtn4XBTFbaSnY111Tfo",
+      "dex": "pumpswap",
+      "name": "ChristmASS / SOL",
+      "reserveUsd": 1536.0754,
+      "baseTokenAddress": "CLxrgvfFs3gr9BQhTAfGxZDsiHfVUQTDEahfiZdLpump",
+      "createdAt": "2026-11-25T00:11:46Z"
+    },
+    {
+      "address": "4MkaYFqaxAFNLMirg9wAXXSYuafT5CTeh1W1CSXPvNkV",
+      "dex": "pump-fun",
+      "name": "ChristmASS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CLxrgvfFs3gr9BQhTAfGxZDsiHfVUQTDEahfiZdLpump",
+      "createdAt": "2026-11-25T00:11:46Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

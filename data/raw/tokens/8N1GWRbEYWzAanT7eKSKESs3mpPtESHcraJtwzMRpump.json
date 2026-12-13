@@ -1,0 +1,30 @@
+{
+  "address": "8N1GWRbEYWzAanT7eKSKESs3mpPtESHcraJtwzMRpump",
+  "kind": "token",
+  "mint": "8N1GWRbEYWzAanT7eKSKESs3mpPtESHcraJtwzMRpump",
+  "meta": {
+    "address": "8N1GWRbEYWzAanT7eKSKESs3mpPtESHcraJtwzMRpump",
+    "name": "The Happiest Tortoise",
+    "symbol": "PONGPONG",
+    "imageUrl": "https://assets.geckoterminal.com/pqp972znax5devgvp9zkjcsbjrew"
+  },
+  "pools": [
+    {
+      "address": "2hfiTriJ6tarCD2KBJqHL8HKrFSaM5wMVo1GQWsMWFEj",
+      "dex": "pumpswap",
+      "name": "PONGPONG / SOL",
+      "reserveUsd": 1201.5791,
+      "baseTokenAddress": "8N1GWRbEYWzAanT7eKSKESs3mpPtESHcraJtwzMRpump",
+      "createdAt": "2026-11-28T22:56:08Z"
+    },
+    {
+      "address": "BsiVcnAMXzpLqbM3GiEcyGU2Jw4fMq9uV7kd9PN2T6qw",
+      "dex": "pump-fun",
+      "name": "PONGPONG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8N1GWRbEYWzAanT7eKSKESs3mpPtESHcraJtwzMRpump",
+      "createdAt": "2026-11-28T22:55:29Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

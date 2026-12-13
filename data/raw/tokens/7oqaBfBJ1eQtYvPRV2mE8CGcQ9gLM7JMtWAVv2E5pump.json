@@ -1,0 +1,30 @@
+{
+  "address": "7oqaBfBJ1eQtYvPRV2mE8CGcQ9gLM7JMtWAVv2E5pump",
+  "kind": "token",
+  "mint": "7oqaBfBJ1eQtYvPRV2mE8CGcQ9gLM7JMtWAVv2E5pump",
+  "meta": {
+    "address": "7oqaBfBJ1eQtYvPRV2mE8CGcQ9gLM7JMtWAVv2E5pump",
+    "name": "The Fold",
+    "symbol": "FOLD",
+    "imageUrl": "https://assets.geckoterminal.com/iqc9hzl22vpbta9dgw03280i2brf"
+  },
+  "pools": [
+    {
+      "address": "E33rQik1mdrkL39J83MeejwHNB6qmJ57JkW9YXXXvpbH",
+      "dex": "pumpswap",
+      "name": "FOLD / SOL",
+      "reserveUsd": 1473.7312,
+      "baseTokenAddress": "7oqaBfBJ1eQtYvPRV2mE8CGcQ9gLM7JMtWAVv2E5pump",
+      "createdAt": "2026-12-01T07:35:13Z"
+    },
+    {
+      "address": "D1SyRzwnsNqsDLmgLAg4KMgSXMdohqhbW8UvkCExVuAf",
+      "dex": "pump-fun",
+      "name": "FOLD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7oqaBfBJ1eQtYvPRV2mE8CGcQ9gLM7JMtWAVv2E5pump",
+      "createdAt": "2026-12-01T07:34:46Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

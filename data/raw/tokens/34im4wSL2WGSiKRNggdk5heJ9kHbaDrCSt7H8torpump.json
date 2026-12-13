@@ -1,0 +1,30 @@
+{
+  "address": "34im4wSL2WGSiKRNggdk5heJ9kHbaDrCSt7H8torpump",
+  "kind": "token",
+  "mint": "34im4wSL2WGSiKRNggdk5heJ9kHbaDrCSt7H8torpump",
+  "meta": {
+    "address": "34im4wSL2WGSiKRNggdk5heJ9kHbaDrCSt7H8torpump",
+    "name": "hearing things",
+    "symbol": "things",
+    "imageUrl": "https://assets.geckoterminal.com/63rfyyygc9k40a9ny3cnnoflv4sf"
+  },
+  "pools": [
+    {
+      "address": "CZBSnMtmkCWron8gy3tkdTmLcHnEorgv23V9HnVpzzoU",
+      "dex": "pumpswap",
+      "name": "things / SOL",
+      "reserveUsd": 1334.4276,
+      "baseTokenAddress": "34im4wSL2WGSiKRNggdk5heJ9kHbaDrCSt7H8torpump",
+      "createdAt": "2026-11-29T15:10:57Z"
+    },
+    {
+      "address": "25rTKToKhvX4TvhQe8ix9LgXehaNXK35GXE7Eybo3tyT",
+      "dex": "pump-fun",
+      "name": "things / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "34im4wSL2WGSiKRNggdk5heJ9kHbaDrCSt7H8torpump",
+      "createdAt": "2026-11-29T15:09:05Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

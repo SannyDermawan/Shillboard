@@ -1,0 +1,46 @@
+{
+  "address": "2X5bmuDhLLgSXVcrsRonVZc4QHTVkiT1g836a3R6TJjw",
+  "kind": "token",
+  "mint": "2X5bmuDhLLgSXVcrsRonVZc4QHTVkiT1g836a3R6TJjw",
+  "meta": {
+    "address": "2X5bmuDhLLgSXVcrsRonVZc4QHTVkiT1g836a3R6TJjw",
+    "name": "Bel-0",
+    "symbol": "BEL-0",
+    "imageUrl": "https://assets.geckoterminal.com/ujqxcgz1uqfb71dzmvjjrug81gzs"
+  },
+  "pools": [
+    {
+      "address": "2GMw5Xbgd9XkPBecc5L3yJxydGjsS6LraRr4hzaTxw7a",
+      "dex": "pumpswap",
+      "name": "BEL-0 / SOL",
+      "reserveUsd": 1483.4437,
+      "baseTokenAddress": "2X5bmuDhLLgSXVcrsRonVZc4QHTVkiT1g836a3R6TJjw",
+      "createdAt": "2026-12-02T11:46:59Z"
+    },
+    {
+      "address": "H4eQ9jZ3JvDELj5h5pRwZR7jH3sGPwteg1LLtEnDah2w",
+      "dex": "pump-fun",
+      "name": "Bel-0 / BEL-0",
+      "reserveUsd": 836.9457,
+      "baseTokenAddress": "EkVAQHQ5EXTtkrteC5LJA4nUkd2R5ai6AunbVaUvpump",
+      "createdAt": "2026-12-02T11:47:10Z"
+    },
+    {
+      "address": "8wsjRyc8bmujp12kiko5eR8Jqzoo6GeD1cboRgqNc2W5",
+      "dex": "pump-fun",
+      "name": "B-0CAT / BEL-0",
+      "reserveUsd": 766.6815,
+      "baseTokenAddress": "4pdBH5LzQpmLAxeYkYAGZMUU9nBDLMxgwA3qUQvgpump",
+      "createdAt": "2026-12-02T11:50:32Z"
+    },
+    {
+      "address": "4xpKy2u42zMPq6Xapin7V97GwC3pFVnahdJDha7rnc2H",
+      "dex": "pump-fun",
+      "name": "BEL-0 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2X5bmuDhLLgSXVcrsRonVZc4QHTVkiT1g836a3R6TJjw",
+      "createdAt": "2026-12-02T11:45:09Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

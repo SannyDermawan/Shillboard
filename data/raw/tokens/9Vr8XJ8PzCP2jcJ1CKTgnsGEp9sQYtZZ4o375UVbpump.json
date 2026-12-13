@@ -1,0 +1,38 @@
+{
+  "address": "9Vr8XJ8PzCP2jcJ1CKTgnsGEp9sQYtZZ4o375UVbpump",
+  "kind": "token",
+  "mint": "9Vr8XJ8PzCP2jcJ1CKTgnsGEp9sQYtZZ4o375UVbpump",
+  "meta": {
+    "address": "9Vr8XJ8PzCP2jcJ1CKTgnsGEp9sQYtZZ4o375UVbpump",
+    "name": "Hilbert Hilbert Hilbert Sahur",
+    "symbol": "TripleH",
+    "imageUrl": "https://assets.geckoterminal.com/bg96fn7ifh7bjuv4yawjfl37jf2n"
+  },
+  "pools": [
+    {
+      "address": "8ULqBKmUWQRDbU5Qjj8EZ9fDajBW3RC4tU4cBudySypP",
+      "dex": "pumpswap",
+      "name": "TripleH / SOL",
+      "reserveUsd": 1196.1216,
+      "baseTokenAddress": "9Vr8XJ8PzCP2jcJ1CKTgnsGEp9sQYtZZ4o375UVbpump",
+      "createdAt": "2026-11-27T21:11:46Z"
+    },
+    {
+      "address": "3E1K9WBYCikwQao7mVYD1GgZ3PbvFBZVPAmd9jimYdix",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / TripleH",
+      "reserveUsd": 6.94016655504293e-11,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-11-27T21:13:44Z"
+    },
+    {
+      "address": "Cp6fPPMJKVStnaU2Jp39GKTtiWGcVjypPbsirJxAKkuE",
+      "dex": "pump-fun",
+      "name": "TripleH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9Vr8XJ8PzCP2jcJ1CKTgnsGEp9sQYtZZ4o375UVbpump",
+      "createdAt": "2026-11-27T21:10:27Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

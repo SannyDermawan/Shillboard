@@ -1,0 +1,30 @@
+{
+  "address": "H2iscCQ4RiZ5ufu3UTBS2VDrVqbNY8gN7eVSSASBpump",
+  "kind": "token",
+  "mint": "H2iscCQ4RiZ5ufu3UTBS2VDrVqbNY8gN7eVSSASBpump",
+  "meta": {
+    "address": "H2iscCQ4RiZ5ufu3UTBS2VDrVqbNY8gN7eVSSASBpump",
+    "name": "ポムポムプリン",
+    "symbol": "Pompompurin",
+    "imageUrl": "https://assets.geckoterminal.com/6b48tukxxo9cisd9yubq02ue48ee"
+  },
+  "pools": [
+    {
+      "address": "F1oTWvNF5HVy3BrLo2q9djpAATid8KXSpoKSr9MuLWkM",
+      "dex": "pumpswap",
+      "name": "Pompompurin / SOL",
+      "reserveUsd": 1562.3529,
+      "baseTokenAddress": "H2iscCQ4RiZ5ufu3UTBS2VDrVqbNY8gN7eVSSASBpump",
+      "createdAt": "2026-11-25T20:19:02Z"
+    },
+    {
+      "address": "E7359HkD9cqwhSqTC94LTfZjBULHXtSoSTUKTDmsss41",
+      "dex": "pump-fun",
+      "name": "Pompompurin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "H2iscCQ4RiZ5ufu3UTBS2VDrVqbNY8gN7eVSSASBpump",
+      "createdAt": "2026-11-25T20:19:02Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

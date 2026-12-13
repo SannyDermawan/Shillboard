@@ -1,0 +1,38 @@
+{
+  "address": "9aAbeZvaHYvLfnSBDfcAkMpcY2PfvW3jwLzDrdFbtbDE",
+  "kind": "token",
+  "mint": "9aAbeZvaHYvLfnSBDfcAkMpcY2PfvW3jwLzDrdFbtbDE",
+  "meta": {
+    "address": "9aAbeZvaHYvLfnSBDfcAkMpcY2PfvW3jwLzDrdFbtbDE",
+    "name": "Ket",
+    "symbol": "KET",
+    "imageUrl": "https://assets.geckoterminal.com/agb47q2ajjrjoa9oxwi49u0zpkeo"
+  },
+  "pools": [
+    {
+      "address": "CNQkLsVwSTwi4pWQRs6SY61wAyXRWWNXdHT9N943GkTp",
+      "dex": "pumpswap",
+      "name": "KET / SOL",
+      "reserveUsd": 1675.275,
+      "baseTokenAddress": "9aAbeZvaHYvLfnSBDfcAkMpcY2PfvW3jwLzDrdFbtbDE",
+      "createdAt": "2026-12-12T17:06:51Z"
+    },
+    {
+      "address": "6uSDdKQU2kNFAzmX9dxABJftYjkdtSm2uc1RGWtAKW1w",
+      "dex": "pump-fun",
+      "name": "fent / KET",
+      "reserveUsd": 88.9314,
+      "baseTokenAddress": "3WZsxTEXpDNMumQwA5xLyrrrQFPtuv23urmcti8xpump",
+      "createdAt": "2026-12-12T17:00:52Z"
+    },
+    {
+      "address": "84f7fxW92149zwmTrHdt2yhTnTcbF3yQNg797auJWEhB",
+      "dex": "pump-fun",
+      "name": "KET / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9aAbeZvaHYvLfnSBDfcAkMpcY2PfvW3jwLzDrdFbtbDE",
+      "createdAt": "2026-12-12T16:47:53Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

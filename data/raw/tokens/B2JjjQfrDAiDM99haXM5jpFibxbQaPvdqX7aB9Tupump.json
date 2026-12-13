@@ -1,0 +1,30 @@
+{
+  "address": "B2JjjQfrDAiDM99haXM5jpFibxbQaPvdqX7aB9Tupump",
+  "kind": "token",
+  "mint": "B2JjjQfrDAiDM99haXM5jpFibxbQaPvdqX7aB9Tupump",
+  "meta": {
+    "address": "B2JjjQfrDAiDM99haXM5jpFibxbQaPvdqX7aB9Tupump",
+    "name": "Family Friendly Coin",
+    "symbol": "FF",
+    "imageUrl": "https://assets.geckoterminal.com/d2eind8t7ww3z4xkd4mq935yx7fs"
+  },
+  "pools": [
+    {
+      "address": "5oPVzTStDHEffCi5yG1HMPJgG8zbKJjNRPLy5CckNrCw",
+      "dex": "pumpswap",
+      "name": "FF / SOL",
+      "reserveUsd": 1446.286,
+      "baseTokenAddress": "B2JjjQfrDAiDM99haXM5jpFibxbQaPvdqX7aB9Tupump",
+      "createdAt": "2026-11-26T23:52:48Z"
+    },
+    {
+      "address": "DA3Z6fXetsFXVJU5kfNQveNCjNDjM5zj9rxnL1B5SrYN",
+      "dex": "pump-fun",
+      "name": "FF / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B2JjjQfrDAiDM99haXM5jpFibxbQaPvdqX7aB9Tupump",
+      "createdAt": "2026-11-26T23:49:14Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

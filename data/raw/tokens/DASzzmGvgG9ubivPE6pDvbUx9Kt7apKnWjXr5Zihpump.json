@@ -1,0 +1,30 @@
+{
+  "address": "DASzzmGvgG9ubivPE6pDvbUx9Kt7apKnWjXr5Zihpump",
+  "kind": "token",
+  "mint": "DASzzmGvgG9ubivPE6pDvbUx9Kt7apKnWjXr5Zihpump",
+  "meta": {
+    "address": "DASzzmGvgG9ubivPE6pDvbUx9Kt7apKnWjXr5Zihpump",
+    "name": "HOLD BTC ACT",
+    "symbol": "HOLD",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "HzpLxk4LfZ2sdj313JRAHuyYVJCp2vw2psKQsaCtxR4p",
+      "dex": "pumpswap",
+      "name": "HOLD / SOL",
+      "reserveUsd": 1313.1121,
+      "baseTokenAddress": "DASzzmGvgG9ubivPE6pDvbUx9Kt7apKnWjXr5Zihpump",
+      "createdAt": "2026-12-12T16:33:18Z"
+    },
+    {
+      "address": "5Rc1LAkwF9Jivkwr2r43PEEsyLHQKJNeH8xB4FZRtH9g",
+      "dex": "pump-fun",
+      "name": "HOLD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DASzzmGvgG9ubivPE6pDvbUx9Kt7apKnWjXr5Zihpump",
+      "createdAt": "2026-12-12T16:27:03Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

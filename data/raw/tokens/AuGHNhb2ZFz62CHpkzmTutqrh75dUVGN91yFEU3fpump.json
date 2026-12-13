@@ -1,0 +1,30 @@
+{
+  "address": "AuGHNhb2ZFz62CHpkzmTutqrh75dUVGN91yFEU3fpump",
+  "kind": "token",
+  "mint": "AuGHNhb2ZFz62CHpkzmTutqrh75dUVGN91yFEU3fpump",
+  "meta": {
+    "address": "AuGHNhb2ZFz62CHpkzmTutqrh75dUVGN91yFEU3fpump",
+    "name": "Thanksgiving",
+    "symbol": "THANKS",
+    "imageUrl": "https://assets.geckoterminal.com/p2h2bl4jj5djzgeq5us5wl9kb59r"
+  },
+  "pools": [
+    {
+      "address": "Gp3FhARgFerrJXtsUjDmckQnDhXUKBBMeKLe9XgFvv8b",
+      "dex": "pumpswap",
+      "name": "THANKS / SOL",
+      "reserveUsd": 1378.981,
+      "baseTokenAddress": "AuGHNhb2ZFz62CHpkzmTutqrh75dUVGN91yFEU3fpump",
+      "createdAt": "2026-11-26T00:08:17Z"
+    },
+    {
+      "address": "31iE2V8u19tvL2jwNdMVh9ucX1UDgCC3EVmtghauvXWs",
+      "dex": "pump-fun",
+      "name": "THANKS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AuGHNhb2ZFz62CHpkzmTutqrh75dUVGN91yFEU3fpump",
+      "createdAt": "2026-11-25T23:49:51Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

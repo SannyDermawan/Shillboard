@@ -1,0 +1,38 @@
+{
+  "address": "H4Sewz1gkyFZPMVgfsq7k7akpSExNjwYBUbAvwPHpump",
+  "kind": "token",
+  "mint": "H4Sewz1gkyFZPMVgfsq7k7akpSExNjwYBUbAvwPHpump",
+  "meta": {
+    "address": "H4Sewz1gkyFZPMVgfsq7k7akpSExNjwYBUbAvwPHpump",
+    "name": "Anticipate",
+    "symbol": "Anticipate",
+    "imageUrl": "https://assets.geckoterminal.com/ci0cx0bc4uzj4cfrruzp5u837237"
+  },
+  "pools": [
+    {
+      "address": "9CiKhK2is4Qct6fvhsz8YVcPsHT5dtxKCjUhUq7FCZfx",
+      "dex": "pumpswap",
+      "name": "Anticipate / SOL",
+      "reserveUsd": 4680.1952,
+      "baseTokenAddress": "H4Sewz1gkyFZPMVgfsq7k7akpSExNjwYBUbAvwPHpump",
+      "createdAt": "2026-12-13T01:22:31Z"
+    },
+    {
+      "address": "GBMnmR2Z7irNf39eTQaLqdEqoBXFNPJvKX9riV5XrTeC",
+      "dex": "meteora-damm-v2",
+      "name": "PEPE / Anticipate",
+      "reserveUsd": 3.6579,
+      "baseTokenAddress": "21Dt6Ne2tQ8wQ5j6G2zahtF1tskJqRmtSaaSwXjyBJVz",
+      "createdAt": "2026-12-13T02:28:02Z"
+    },
+    {
+      "address": "8J7BeTpXFUB8zc1jdx5UtaRMkVZ3crvActzfHkT2i3Ln",
+      "dex": "pump-fun",
+      "name": "Anticipate / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "H4Sewz1gkyFZPMVgfsq7k7akpSExNjwYBUbAvwPHpump",
+      "createdAt": "2026-12-13T01:18:54Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

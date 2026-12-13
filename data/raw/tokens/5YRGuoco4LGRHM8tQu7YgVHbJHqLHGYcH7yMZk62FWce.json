@@ -1,0 +1,38 @@
+{
+  "address": "5YRGuoco4LGRHM8tQu7YgVHbJHqLHGYcH7yMZk62FWce",
+  "kind": "token",
+  "mint": "5YRGuoco4LGRHM8tQu7YgVHbJHqLHGYcH7yMZk62FWce",
+  "meta": {
+    "address": "5YRGuoco4LGRHM8tQu7YgVHbJHqLHGYcH7yMZk62FWce",
+    "name": "Justice For Kota",
+    "symbol": "KOTA",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "781byc2iPUmgsg6J3sgBmBNbJGFaD4GfF2ZhfVnTAesK",
+      "dex": "pumpswap",
+      "name": "KOTA / SOL",
+      "reserveUsd": 0.0462334939925596,
+      "baseTokenAddress": "5YRGuoco4LGRHM8tQu7YgVHbJHqLHGYcH7yMZk62FWce",
+      "createdAt": "2026-12-01T15:29:39Z"
+    },
+    {
+      "address": "8NVDcuqPmV44dYdFRXatBsopz58FuNTYjo1sipCUNQzd",
+      "dex": "meteora-damm-v2",
+      "name": "KOTA / SOL",
+      "reserveUsd": 0.0205,
+      "baseTokenAddress": "5YRGuoco4LGRHM8tQu7YgVHbJHqLHGYcH7yMZk62FWce",
+      "createdAt": "2026-12-01T15:29:39Z"
+    },
+    {
+      "address": "9G7WX8cDXyW6VAVeTs1KqAtcdKyneEbSUKJmNmy4BjeC",
+      "dex": "meteora-dbc",
+      "name": "KOTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5YRGuoco4LGRHM8tQu7YgVHbJHqLHGYcH7yMZk62FWce",
+      "createdAt": "2026-12-01T15:29:39Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

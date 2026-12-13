@@ -1,0 +1,38 @@
+{
+  "address": "3gmFG4sFDJErDV8pacFrL2uUPXeGJTYLjfRy4hFypump",
+  "kind": "token",
+  "mint": "3gmFG4sFDJErDV8pacFrL2uUPXeGJTYLjfRy4hFypump",
+  "meta": {
+    "address": "3gmFG4sFDJErDV8pacFrL2uUPXeGJTYLjfRy4hFypump",
+    "name": "Norfeather",
+    "symbol": "NORFEATH",
+    "imageUrl": "https://assets.geckoterminal.com/vpngti1ukv9zod14ime5lgwv0g33"
+  },
+  "pools": [
+    {
+      "address": "FUzScAtZzSt9rzMtt2pCDLPpJ1ikYC5LgDNjYtfWyqdj",
+      "dex": "pumpswap",
+      "name": "NORFEATH / SOL",
+      "reserveUsd": 1582.5653,
+      "baseTokenAddress": "3gmFG4sFDJErDV8pacFrL2uUPXeGJTYLjfRy4hFypump",
+      "createdAt": "2026-11-25T21:05:41Z"
+    },
+    {
+      "address": "AKuSukxtsZM6jggPtPj6a2jRDQ3YVsxuSQ1ySMHkZj6U",
+      "dex": "meteora-damm-v2",
+      "name": "NORFEATH / SOL",
+      "reserveUsd": 7.24633055483199e-8,
+      "baseTokenAddress": "3gmFG4sFDJErDV8pacFrL2uUPXeGJTYLjfRy4hFypump",
+      "createdAt": "2026-11-25T21:11:01Z"
+    },
+    {
+      "address": "3Gb9cKAcb3G9prDC1uTeZx6DRoTRRv975uHQFvQdixHL",
+      "dex": "pump-fun",
+      "name": "NORFEATH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3gmFG4sFDJErDV8pacFrL2uUPXeGJTYLjfRy4hFypump",
+      "createdAt": "2026-11-25T21:05:41Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,38 @@
+{
+  "address": "EM7tuLa8krV9dtqHB3TZ5Le97sTx699wUi5hVWjjpump",
+  "kind": "token",
+  "mint": "EM7tuLa8krV9dtqHB3TZ5Le97sTx699wUi5hVWjjpump",
+  "meta": {
+    "address": "EM7tuLa8krV9dtqHB3TZ5Le97sTx699wUi5hVWjjpump",
+    "name": "怒ワレ",
+    "symbol": "OKOWARE",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "8SJq7dyqAWW6xUiDQyk9g61qDtzygPbkm6Xu38NqEaMe",
+      "dex": "meteora-damm-v2",
+      "name": "OKOWARE / SOL",
+      "reserveUsd": 0.0639,
+      "baseTokenAddress": "EM7tuLa8krV9dtqHB3TZ5Le97sTx699wUi5hVWjjpump",
+      "createdAt": "2026-11-28T11:44:31Z"
+    },
+    {
+      "address": "49YUjLdUtFc57RVfPDjMbjAex9h7t7HCD2Wq2G7HXyrf",
+      "dex": "pumpswap",
+      "name": "OKOWARE / SOL",
+      "reserveUsd": 0.000183091576272351,
+      "baseTokenAddress": "EM7tuLa8krV9dtqHB3TZ5Le97sTx699wUi5hVWjjpump",
+      "createdAt": "2026-11-28T11:44:41Z"
+    },
+    {
+      "address": "C6zXiBJakUuVgq3vF19zmBDRk8oa651x5XUJDjhcAZxV",
+      "dex": "meteora-dbc",
+      "name": "OKOWARE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EM7tuLa8krV9dtqHB3TZ5Le97sTx699wUi5hVWjjpump",
+      "createdAt": "2026-11-28T11:44:31Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,30 @@
+{
+  "address": "8DaBd347DDDXPjvziX4A4n6Nycb7oooBEfrSxLK5pump",
+  "kind": "token",
+  "mint": "8DaBd347DDDXPjvziX4A4n6Nycb7oooBEfrSxLK5pump",
+  "meta": {
+    "address": "8DaBd347DDDXPjvziX4A4n6Nycb7oooBEfrSxLK5pump",
+    "name": "Dominus Ani Companion",
+    "symbol": "Dominus",
+    "imageUrl": "https://assets.geckoterminal.com/oaqyax9tqiyeybm0nopn3s1zjd3i"
+  },
+  "pools": [
+    {
+      "address": "5HJgkN1mic2ka2nmy3kGB8vXwocGBbozEj7To4FPrtZH",
+      "dex": "pumpswap",
+      "name": "Dominus / SOL",
+      "reserveUsd": 1240.1207,
+      "baseTokenAddress": "8DaBd347DDDXPjvziX4A4n6Nycb7oooBEfrSxLK5pump",
+      "createdAt": "2026-11-29T15:45:49Z"
+    },
+    {
+      "address": "GSLsCXPsgYhJx3kZwELatRKmZ94RNcT7Dm7p9qNEAjk2",
+      "dex": "pump-fun",
+      "name": "Dominus / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8DaBd347DDDXPjvziX4A4n6Nycb7oooBEfrSxLK5pump",
+      "createdAt": "2026-11-29T15:44:36Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

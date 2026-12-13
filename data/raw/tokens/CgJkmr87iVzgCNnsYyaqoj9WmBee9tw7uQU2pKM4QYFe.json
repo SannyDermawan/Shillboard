@@ -1,0 +1,30 @@
+{
+  "address": "CgJkmr87iVzgCNnsYyaqoj9WmBee9tw7uQU2pKM4QYFe",
+  "kind": "token",
+  "mint": "CgJkmr87iVzgCNnsYyaqoj9WmBee9tw7uQU2pKM4QYFe",
+  "meta": {
+    "address": "CgJkmr87iVzgCNnsYyaqoj9WmBee9tw7uQU2pKM4QYFe",
+    "name": "Pillman",
+    "symbol": "PILLMAN",
+    "imageUrl": "https://assets.geckoterminal.com/u5166161fylp3kzg0iw83ggszxjy"
+  },
+  "pools": [
+    {
+      "address": "GwTgySuy2ioZiQB2buQz1Xu1YvmQAeKp4h4jmCFh7QsT",
+      "dex": "pump-fun",
+      "name": "PILLMAN / PUMP",
+      "reserveUsd": 2238.3308,
+      "baseTokenAddress": "CgJkmr87iVzgCNnsYyaqoj9WmBee9tw7uQU2pKM4QYFe",
+      "createdAt": "2026-11-26T18:07:19Z"
+    },
+    {
+      "address": "2EAopC898HRFseAiSKQ6kEAGB235kcfw1WSfZJoHyGJq",
+      "dex": "meteora-damm-v2",
+      "name": "PILLMAN / SOL",
+      "reserveUsd": 1.42675506782595e-7,
+      "baseTokenAddress": "CgJkmr87iVzgCNnsYyaqoj9WmBee9tw7uQU2pKM4QYFe",
+      "createdAt": "2026-11-26T18:16:28Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

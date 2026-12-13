@@ -1,0 +1,30 @@
+{
+  "address": "Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump",
+  "kind": "token",
+  "mint": "Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump",
+  "meta": {
+    "address": "Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump",
+    "name": "Cat Take Over",
+    "symbol": "CTO",
+    "imageUrl": "https://assets.geckoterminal.com/qev9dnjawugsqt73cpj10azghabu"
+  },
+  "pools": [
+    {
+      "address": "EcSzRCeF4cJHHrPGTm5Y9q6dwwXZGJ8zaTh5pRRhBmeN",
+      "dex": "pumpswap",
+      "name": "CTO / SOL",
+      "reserveUsd": 18532.2266,
+      "baseTokenAddress": "Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump",
+      "createdAt": "2026-12-13T02:59:30Z"
+    },
+    {
+      "address": "F61ee93MvFzyPQYfcgtPAuueCKpcAf8VmJ7hc6MyMys",
+      "dex": "pump-fun",
+      "name": "CTO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump",
+      "createdAt": "2026-12-13T02:59:30Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

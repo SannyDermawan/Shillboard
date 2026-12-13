@@ -1,0 +1,38 @@
+{
+  "address": "9Bb9DwPonPmA7iWLAvruGRoFCyinjPRE9HopnE2Zpump",
+  "kind": "token",
+  "mint": "9Bb9DwPonPmA7iWLAvruGRoFCyinjPRE9HopnE2Zpump",
+  "meta": {
+    "address": "9Bb9DwPonPmA7iWLAvruGRoFCyinjPRE9HopnE2Zpump",
+    "name": "Pumpgasm",
+    "symbol": "PUMPGASM",
+    "imageUrl": "https://assets.geckoterminal.com/ysm1vbuya94m585dinojqk3ilfvg"
+  },
+  "pools": [
+    {
+      "address": "GiaDDk3GvjJVmfpoxViFfxenACULaDw5najdzKVMChzZ",
+      "dex": "pumpswap",
+      "name": "PUMPGASM / SOL",
+      "reserveUsd": 1381.5264,
+      "baseTokenAddress": "9Bb9DwPonPmA7iWLAvruGRoFCyinjPRE9HopnE2Zpump",
+      "createdAt": "2026-11-30T11:18:10Z"
+    },
+    {
+      "address": "4KdNC8AkZRb3rAPHv7bLffSD3YoT4RE2u3wS89T87mAt",
+      "dex": "meteora-dlmm-pro",
+      "name": "PUMPGASM / SOL",
+      "reserveUsd": 0.2103,
+      "baseTokenAddress": "9Bb9DwPonPmA7iWLAvruGRoFCyinjPRE9HopnE2Zpump",
+      "createdAt": "2026-11-30T11:20:34Z"
+    },
+    {
+      "address": "8sAYVX46A7uWEqm8XK1CJEFajPb51eLVqSdwNyxrSq8j",
+      "dex": "pump-fun",
+      "name": "PUMPGASM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9Bb9DwPonPmA7iWLAvruGRoFCyinjPRE9HopnE2Zpump",
+      "createdAt": "2026-11-30T11:16:00Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

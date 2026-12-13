@@ -1,0 +1,30 @@
+{
+  "address": "Be1PhoSeBzJguBvGvQpJhGN986VsqnLYBHBvk33Dpump",
+  "kind": "token",
+  "mint": "Be1PhoSeBzJguBvGvQpJhGN986VsqnLYBHBvk33Dpump",
+  "meta": {
+    "address": "Be1PhoSeBzJguBvGvQpJhGN986VsqnLYBHBvk33Dpump",
+    "name": "Solman",
+    "symbol": "SOLMAN",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "6e4Brz3Nyk9Qs9TVjVdWS62U2nmuSwuinDBCicPkHRAZ",
+      "dex": "pumpswap",
+      "name": "SOLMAN / SOL",
+      "reserveUsd": 1525.9415,
+      "baseTokenAddress": "Be1PhoSeBzJguBvGvQpJhGN986VsqnLYBHBvk33Dpump",
+      "createdAt": "2026-11-28T22:33:11Z"
+    },
+    {
+      "address": "3AfKaoFLg1D2yKujreBGQdZzshSebcWzAAhF34X9iHRT",
+      "dex": "pump-fun",
+      "name": "SOLMAN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Be1PhoSeBzJguBvGvQpJhGN986VsqnLYBHBvk33Dpump",
+      "createdAt": "2026-11-28T22:31:55Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

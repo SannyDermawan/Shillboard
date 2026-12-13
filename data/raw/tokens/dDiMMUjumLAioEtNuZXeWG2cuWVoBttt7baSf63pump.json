@@ -1,0 +1,30 @@
+{
+  "address": "dDiMMUjumLAioEtNuZXeWG2cuWVoBttt7baSf63pump",
+  "kind": "token",
+  "mint": "dDiMMUjumLAioEtNuZXeWG2cuWVoBttt7baSf63pump",
+  "meta": {
+    "address": "dDiMMUjumLAioEtNuZXeWG2cuWVoBttt7baSf63pump",
+    "name": "Tribe",
+    "symbol": "Tribe",
+    "imageUrl": "https://assets.geckoterminal.com/odfdowlzx68o2y52oe75mwyud30y"
+  },
+  "pools": [
+    {
+      "address": "9eWDPDpSPVGDWDBVYKVFNcz12VaYBxhp6ojUKuw9t2uS",
+      "dex": "pumpswap",
+      "name": "Tribe / SOL",
+      "reserveUsd": 1359.108,
+      "baseTokenAddress": "dDiMMUjumLAioEtNuZXeWG2cuWVoBttt7baSf63pump",
+      "createdAt": "2026-11-29T13:02:44Z"
+    },
+    {
+      "address": "EAsSpdnpjm4b3FmwxMLvbwTLTz51hHctgJJLC6bntYPt",
+      "dex": "pump-fun",
+      "name": "Tribe / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "dDiMMUjumLAioEtNuZXeWG2cuWVoBttt7baSf63pump",
+      "createdAt": "2026-11-29T13:02:44Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

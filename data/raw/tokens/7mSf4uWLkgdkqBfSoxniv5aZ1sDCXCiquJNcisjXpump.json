@@ -1,0 +1,38 @@
+{
+  "address": "7mSf4uWLkgdkqBfSoxniv5aZ1sDCXCiquJNcisjXpump",
+  "kind": "token",
+  "mint": "7mSf4uWLkgdkqBfSoxniv5aZ1sDCXCiquJNcisjXpump",
+  "meta": {
+    "address": "7mSf4uWLkgdkqBfSoxniv5aZ1sDCXCiquJNcisjXpump",
+    "name": "Fug It",
+    "symbol": "Fug",
+    "imageUrl": "https://assets.geckoterminal.com/au4f4jad3mdvqdal18wjeat0c6p7"
+  },
+  "pools": [
+    {
+      "address": "2d13zKUjs5QruUL2AMysfvGKpLAAqwUyGtLrRJynEF4k",
+      "dex": "pumpswap",
+      "name": "Fug / SOL",
+      "reserveUsd": 1286.2619,
+      "baseTokenAddress": "7mSf4uWLkgdkqBfSoxniv5aZ1sDCXCiquJNcisjXpump",
+      "createdAt": "2026-11-27T19:03:20Z"
+    },
+    {
+      "address": "DNkSUgSezqfor3GW1EVzU3zwmLH7RgehjUuFBgeKp6y1",
+      "dex": "pump-fun",
+      "name": "FUG / Fug",
+      "reserveUsd": 475.1872,
+      "baseTokenAddress": "8M6gL5jnCyJLe9ZW8Jknw2RL2YmdqbegkdTetkrtCDco",
+      "createdAt": "2026-11-27T17:37:13Z"
+    },
+    {
+      "address": "B1SdWC2f1yau1MRAMYT3hBA5i8YJdmMEa5AdaoqSqVHG",
+      "dex": "pump-fun",
+      "name": "Fug / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7mSf4uWLkgdkqBfSoxniv5aZ1sDCXCiquJNcisjXpump",
+      "createdAt": "2026-11-27T16:56:25Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

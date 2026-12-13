@@ -1,0 +1,30 @@
+{
+  "address": "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump",
+  "kind": "token",
+  "mint": "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump",
+  "meta": {
+    "address": "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump",
+    "name": "CatBoy",
+    "symbol": "CatBoy",
+    "imageUrl": "https://assets.geckoterminal.com/czg2ps9hso2gzwxwkgx6vxaa30ac"
+  },
+  "pools": [
+    {
+      "address": "EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b",
+      "dex": "pumpswap",
+      "name": "CatBoy / SOL",
+      "reserveUsd": 1509.313,
+      "baseTokenAddress": "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump",
+      "createdAt": "2026-12-02T00:18:02Z"
+    },
+    {
+      "address": "ErYrK8vS6FnVEAywW9jHksidfFhzs59tBKf2cjoCPfcY",
+      "dex": "pump-fun",
+      "name": "CatBoy / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump",
+      "createdAt": "2026-12-02T00:18:02Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,38 @@
+{
+  "address": "8qZ9myz5injN8GcY6ymrtzTvLpoaTe5sWwZQkPsmpump",
+  "kind": "token",
+  "mint": "8qZ9myz5injN8GcY6ymrtzTvLpoaTe5sWwZQkPsmpump",
+  "meta": {
+    "address": "8qZ9myz5injN8GcY6ymrtzTvLpoaTe5sWwZQkPsmpump",
+    "name": "The Greedy Cat",
+    "symbol": "HAKIMI",
+    "imageUrl": "https://assets.geckoterminal.com/hiet24vltmlbicsigvrwi7gd0wc8"
+  },
+  "pools": [
+    {
+      "address": "AYXQAMYVEr8qrkdQ1xgK1F36S8LBQZtRfKpWmnkkE4Tx",
+      "dex": "pumpswap",
+      "name": "HAKIMI / SOL",
+      "reserveUsd": 1320.7251,
+      "baseTokenAddress": "8qZ9myz5injN8GcY6ymrtzTvLpoaTe5sWwZQkPsmpump",
+      "createdAt": "2026-11-29T09:43:04Z"
+    },
+    {
+      "address": "DdeNtghEpAkJYyuJTpW6Mqy7X4HxUnCq5vQGWX5euSzA",
+      "dex": "pump-fun",
+      "name": "Hakimi / HAKIMI",
+      "reserveUsd": 1113.2156,
+      "baseTokenAddress": "27sAdg3zZN4R2Sa8fVdbW1SrJsdUUMCkJ3abt8Vvpump",
+      "createdAt": "2026-11-29T10:13:22Z"
+    },
+    {
+      "address": "FawuVHwZJPzZmhTKCVWvdShCqMJiSFiYQvoakvuZuxVk",
+      "dex": "pump-fun",
+      "name": "HAKIMI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8qZ9myz5injN8GcY6ymrtzTvLpoaTe5sWwZQkPsmpump",
+      "createdAt": "2026-11-29T09:41:21Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

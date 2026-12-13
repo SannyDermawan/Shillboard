@@ -1,0 +1,30 @@
+{
+  "address": "8MkZ4FQzZ3ZzVKsZUxA88JzYgenreiJMdRhnhco3pump",
+  "kind": "token",
+  "mint": "8MkZ4FQzZ3ZzVKsZUxA88JzYgenreiJMdRhnhco3pump",
+  "meta": {
+    "address": "8MkZ4FQzZ3ZzVKsZUxA88JzYgenreiJMdRhnhco3pump",
+    "name": "Groktimus",
+    "symbol": "GROKTIMUS",
+    "imageUrl": "https://assets.geckoterminal.com/5vnytdb2spib6i67fkcsye9v5u36"
+  },
+  "pools": [
+    {
+      "address": "7HfyzEgGViQQK3pVqit2xWmgUK22XMbhQGqeBPXZCAwU",
+      "dex": "pumpswap",
+      "name": "GROKTIMUS / SOL",
+      "reserveUsd": 1338.758,
+      "baseTokenAddress": "8MkZ4FQzZ3ZzVKsZUxA88JzYgenreiJMdRhnhco3pump",
+      "createdAt": "2026-11-29T22:11:59Z"
+    },
+    {
+      "address": "Ha8Z2cno6QmLy3uR4r4rkf4q8TaK7bGY9Av4GUJCJQtq",
+      "dex": "pump-fun",
+      "name": "GROKTIMUS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8MkZ4FQzZ3ZzVKsZUxA88JzYgenreiJMdRhnhco3pump",
+      "createdAt": "2026-11-29T22:11:59Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

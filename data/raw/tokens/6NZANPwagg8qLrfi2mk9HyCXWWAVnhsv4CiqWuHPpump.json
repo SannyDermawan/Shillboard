@@ -1,0 +1,46 @@
+{
+  "address": "6NZANPwagg8qLrfi2mk9HyCXWWAVnhsv4CiqWuHPpump",
+  "kind": "token",
+  "mint": "6NZANPwagg8qLrfi2mk9HyCXWWAVnhsv4CiqWuHPpump",
+  "meta": {
+    "address": "6NZANPwagg8qLrfi2mk9HyCXWWAVnhsv4CiqWuHPpump",
+    "name": "Dawkoins",
+    "symbol": "DAW",
+    "imageUrl": "https://assets.geckoterminal.com/wv9f2nio2rsvfgc94ok6k3yq3e1p"
+  },
+  "pools": [
+    {
+      "address": "CFH3cvcVtoc6dbR4DXfd4i397vS7voVoFeKbJrgiGigH",
+      "dex": "pump-fun",
+      "name": "DAW / SOL",
+      "reserveUsd": 6059.4536,
+      "baseTokenAddress": "6NZANPwagg8qLrfi2mk9HyCXWWAVnhsv4CiqWuHPpump",
+      "createdAt": "2026-11-28T02:06:14Z"
+    },
+    {
+      "address": "ChQLeEvjAj14L7vkesqjXvELdPYiLFK3tYnFoTBHdye7",
+      "dex": "pumpswap",
+      "name": "DAW / SOL",
+      "reserveUsd": 2200.1471,
+      "baseTokenAddress": "6NZANPwagg8qLrfi2mk9HyCXWWAVnhsv4CiqWuHPpump",
+      "createdAt": "2026-11-28T02:10:11Z"
+    },
+    {
+      "address": "EYCThEdCwWwHmceRVGpma9qs9RoKze9fioMo1z9o4gbb",
+      "dex": "pump-fun",
+      "name": "BD / DAW",
+      "reserveUsd": 792.3651,
+      "baseTokenAddress": "GpNu8MH49SyKhdQQrcKVxMyUf1Jy5F68uuBc7cV8pump",
+      "createdAt": "2026-11-28T03:51:12Z"
+    },
+    {
+      "address": "34wi3dNvDuXgQrz9wvaBoKcAGodLXvDsqamdpxAUehb5",
+      "dex": "pump-fun",
+      "name": "DKINU / DAW",
+      "reserveUsd": 514.8617,
+      "baseTokenAddress": "F7uWRSFyHsDaQY9XbfdsQbpa6enxEnPJay4mstvcpump",
+      "createdAt": "2026-11-28T02:18:25Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

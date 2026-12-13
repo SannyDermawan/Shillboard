@@ -1,0 +1,38 @@
+{
+  "address": "7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump",
+  "kind": "token",
+  "mint": "7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump",
+  "meta": {
+    "address": "7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump",
+    "name": "xoxa",
+    "symbol": "xoxa",
+    "imageUrl": "https://assets.geckoterminal.com/rm15ppfqnwu6zux42wk4vigty1yw"
+  },
+  "pools": [
+    {
+      "address": "ENygsnVptoiWtJvzcm8GpBwQqNgDtQjEVVr16VzsXdKV",
+      "dex": "pumpswap",
+      "name": "xoxa / SOL",
+      "reserveUsd": 1325.7756,
+      "baseTokenAddress": "7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump",
+      "createdAt": "2026-12-01T06:16:00Z"
+    },
+    {
+      "address": "91EcSyJuZoMMxa5uhP4Be9VqVwAPrcu6btQ1yyLfB1VQ",
+      "dex": "meteora-damm-v2",
+      "name": "xoxa / SOL",
+      "reserveUsd": 6.81662555879751e-8,
+      "baseTokenAddress": "7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump",
+      "createdAt": "2026-11-21T05:35:04Z"
+    },
+    {
+      "address": "FvMGykirvSnLrHLunPADzF7mZxSDRxssh5U7Dviur4ht",
+      "dex": "pump-fun",
+      "name": "xoxa / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump",
+      "createdAt": "2026-11-21T05:00:09Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

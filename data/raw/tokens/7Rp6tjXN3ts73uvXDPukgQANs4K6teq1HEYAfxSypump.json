@@ -1,0 +1,38 @@
+{
+  "address": "7Rp6tjXN3ts73uvXDPukgQANs4K6teq1HEYAfxSypump",
+  "kind": "token",
+  "mint": "7Rp6tjXN3ts73uvXDPukgQANs4K6teq1HEYAfxSypump",
+  "meta": {
+    "address": "7Rp6tjXN3ts73uvXDPukgQANs4K6teq1HEYAfxSypump",
+    "name": "cleudia",
+    "symbol": "cleudia",
+    "imageUrl": "https://assets.geckoterminal.com/feierhlydhve639mnjr66z759ht9"
+  },
+  "pools": [
+    {
+      "address": "3Z67n11eCp4Y68HKxV3NENrpb9rFMMGzpX5hjCSyvaTZ",
+      "dex": "pumpswap",
+      "name": "cleudia / SOL",
+      "reserveUsd": 1244.5454,
+      "baseTokenAddress": "7Rp6tjXN3ts73uvXDPukgQANs4K6teq1HEYAfxSypump",
+      "createdAt": "2026-12-01T21:38:38Z"
+    },
+    {
+      "address": "67vskAk1YiXnxfPtvvnAWnaESV5vppxJ9mjtT453wAg6",
+      "dex": "meteora-damm-v2",
+      "name": "cleudia / SOL",
+      "reserveUsd": 7.16246347298101e-7,
+      "baseTokenAddress": "7Rp6tjXN3ts73uvXDPukgQANs4K6teq1HEYAfxSypump",
+      "createdAt": "2026-12-01T22:35:21Z"
+    },
+    {
+      "address": "GrfSrsyuxVjZGxvazSYSaFyVpUkapVVHhwriHJEc39zW",
+      "dex": "pump-fun",
+      "name": "cleudia / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7Rp6tjXN3ts73uvXDPukgQANs4K6teq1HEYAfxSypump",
+      "createdAt": "2026-12-01T21:38:38Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,38 @@
+{
+  "address": "cg3HaDWhAKFfj9aq79TWUBgmxfs4G7byQ7feaxnpump",
+  "kind": "token",
+  "mint": "cg3HaDWhAKFfj9aq79TWUBgmxfs4G7byQ7feaxnpump",
+  "meta": {
+    "address": "cg3HaDWhAKFfj9aq79TWUBgmxfs4G7byQ7feaxnpump",
+    "name": "DragonCoin",
+    "symbol": "Dragon",
+    "imageUrl": "https://assets.geckoterminal.com/f69m72x9knr0rzwj92k9psl5w0gm"
+  },
+  "pools": [
+    {
+      "address": "879qepJpggEfQi8PdAmr5XmNchpbnEJU54QghDiKKryk",
+      "dex": "pumpswap",
+      "name": "Dragon / SOL",
+      "reserveUsd": 1705.9097,
+      "baseTokenAddress": "cg3HaDWhAKFfj9aq79TWUBgmxfs4G7byQ7feaxnpump",
+      "createdAt": "2026-11-27T03:21:59Z"
+    },
+    {
+      "address": "F7wk8FPoKrV4dHohHo6wX2C2qLXrePXYhHvcTFSpVYtn",
+      "dex": "meteora-damm-v2",
+      "name": "Dragon / SOL",
+      "reserveUsd": 0.00000124559134234213,
+      "baseTokenAddress": "cg3HaDWhAKFfj9aq79TWUBgmxfs4G7byQ7feaxnpump",
+      "createdAt": "2026-11-27T03:28:48Z"
+    },
+    {
+      "address": "6pHMjidtNSvD2T5mu3DBzKvMcA4UfJ3dSB9gxPSC35pS",
+      "dex": "pump-fun",
+      "name": "Dragon / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "cg3HaDWhAKFfj9aq79TWUBgmxfs4G7byQ7feaxnpump",
+      "createdAt": "2026-11-27T03:21:44Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,38 @@
+{
+  "address": "4awZunfX7qashEgtwNJDvaXtpDLHQBJdtFDmxsD5pump",
+  "kind": "token",
+  "mint": "4awZunfX7qashEgtwNJDvaXtpDLHQBJdtFDmxsD5pump",
+  "meta": {
+    "address": "4awZunfX7qashEgtwNJDvaXtpDLHQBJdtFDmxsD5pump",
+    "name": "Van Gogh Pikachu",
+    "symbol": "VGP",
+    "imageUrl": "https://assets.geckoterminal.com/zegv5ozf9t7npk8tcl18x3hfjcu8"
+  },
+  "pools": [
+    {
+      "address": "GQ1PBosLC6U882ybxGZcfRNjnsFWLJXprafwPfb7dsoj",
+      "dex": "pump-fun",
+      "name": "VGP / SOL",
+      "reserveUsd": 6100.0416,
+      "baseTokenAddress": "4awZunfX7qashEgtwNJDvaXtpDLHQBJdtFDmxsD5pump",
+      "createdAt": "2026-11-28T22:08:39Z"
+    },
+    {
+      "address": "2HWUTxRqPTBRbFZ2ZuSWJf5dJpREa2ex1ZRubkAga8Xc",
+      "dex": "pumpswap",
+      "name": "VGP / SOL",
+      "reserveUsd": 1405.0755,
+      "baseTokenAddress": "4awZunfX7qashEgtwNJDvaXtpDLHQBJdtFDmxsD5pump",
+      "createdAt": "2026-11-28T22:09:22Z"
+    },
+    {
+      "address": "BRw36xvM26gUK6yp139sNtpauMx7qgxRM2HwDsVsJyFo",
+      "dex": "meteora-damm-v2",
+      "name": "VGP / SOL",
+      "reserveUsd": 4.94960289911327e-7,
+      "baseTokenAddress": "4awZunfX7qashEgtwNJDvaXtpDLHQBJdtFDmxsD5pump",
+      "createdAt": "2026-11-28T22:11:55Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

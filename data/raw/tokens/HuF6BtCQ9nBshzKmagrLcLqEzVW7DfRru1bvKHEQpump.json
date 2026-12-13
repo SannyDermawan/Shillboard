@@ -1,0 +1,38 @@
+{
+  "address": "HuF6BtCQ9nBshzKmagrLcLqEzVW7DfRru1bvKHEQpump",
+  "kind": "token",
+  "mint": "HuF6BtCQ9nBshzKmagrLcLqEzVW7DfRru1bvKHEQpump",
+  "meta": {
+    "address": "HuF6BtCQ9nBshzKmagrLcLqEzVW7DfRru1bvKHEQpump",
+    "name": "Giftmas",
+    "symbol": "GIFTMAS",
+    "imageUrl": "https://assets.geckoterminal.com/qg55689pdsr1g5nqphlovcuhbmgp"
+  },
+  "pools": [
+    {
+      "address": "4htYrtgR1RtBKKiVwH4bdgDVA79HTm8VtrQAQaNRSL5i",
+      "dex": "pumpswap",
+      "name": "GIFTMAS / SOL",
+      "reserveUsd": 1402.8068,
+      "baseTokenAddress": "HuF6BtCQ9nBshzKmagrLcLqEzVW7DfRru1bvKHEQpump",
+      "createdAt": "2026-12-01T17:02:25Z"
+    },
+    {
+      "address": "9AkBbEdVLpveYV2ELsrQ3TPV5qgTURLTrPYGrvynox5j",
+      "dex": "meteora-damm-v2",
+      "name": "GIFTMAS / SOL",
+      "reserveUsd": 0.00000110715694699242,
+      "baseTokenAddress": "HuF6BtCQ9nBshzKmagrLcLqEzVW7DfRru1bvKHEQpump",
+      "createdAt": "2026-12-01T17:02:57Z"
+    },
+    {
+      "address": "AUW2prSwQ4MsEE6wj1SvBcirFamgMwDRqjCn73UAc5by",
+      "dex": "pump-fun",
+      "name": "GIFTMAS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HuF6BtCQ9nBshzKmagrLcLqEzVW7DfRru1bvKHEQpump",
+      "createdAt": "2026-12-01T17:02:22Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

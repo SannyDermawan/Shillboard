@@ -1,0 +1,30 @@
+{
+  "address": "8ixLXGPxYTQMn8R1M3MXP2WgC2im7UpFkESekLampump",
+  "kind": "token",
+  "mint": "8ixLXGPxYTQMn8R1M3MXP2WgC2im7UpFkESekLampump",
+  "meta": {
+    "address": "8ixLXGPxYTQMn8R1M3MXP2WgC2im7UpFkESekLampump",
+    "name": "Pumpcember",
+    "symbol": "PUMPCEMBER",
+    "imageUrl": "https://assets.geckoterminal.com/8fcmogs4mm2gun2n16z4l7sq2crf"
+  },
+  "pools": [
+    {
+      "address": "3qhkBoc2fT59wbLmuErFyqMhUAUutUTsDLQ4r4kadwG3",
+      "dex": "pumpswap",
+      "name": "PUMPCEMBER / SOL",
+      "reserveUsd": 1196.61,
+      "baseTokenAddress": "8ixLXGPxYTQMn8R1M3MXP2WgC2im7UpFkESekLampump",
+      "createdAt": "2026-12-01T22:55:51Z"
+    },
+    {
+      "address": "EDrphNTbG4sjDgYT2XiVJAJ8ApAvvcK3U74NXT2mAL1X",
+      "dex": "pump-fun",
+      "name": "PUMPCEMBER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8ixLXGPxYTQMn8R1M3MXP2WgC2im7UpFkESekLampump",
+      "createdAt": "2026-12-01T22:54:44Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

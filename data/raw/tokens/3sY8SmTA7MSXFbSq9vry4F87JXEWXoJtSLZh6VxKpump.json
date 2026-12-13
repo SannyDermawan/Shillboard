@@ -1,0 +1,30 @@
+{
+  "address": "3sY8SmTA7MSXFbSq9vry4F87JXEWXoJtSLZh6VxKpump",
+  "kind": "token",
+  "mint": "3sY8SmTA7MSXFbSq9vry4F87JXEWXoJtSLZh6VxKpump",
+  "meta": {
+    "address": "3sY8SmTA7MSXFbSq9vry4F87JXEWXoJtSLZh6VxKpump",
+    "name": "dogwifcap",
+    "symbol": "wif",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "7yYVKSZ3miE9qNqZ678KcYaotpMQKghZGP9sVE6Qtm4p",
+      "dex": "pumpswap",
+      "name": "wif / SOL",
+      "reserveUsd": 1474.4607,
+      "baseTokenAddress": "3sY8SmTA7MSXFbSq9vry4F87JXEWXoJtSLZh6VxKpump",
+      "createdAt": "2026-11-25T18:18:31Z"
+    },
+    {
+      "address": "HPJW257AUJzBuk5rTnQJNr8MQ5PjGrbh4mzZJhdqMfL5",
+      "dex": "pump-fun",
+      "name": "wif / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3sY8SmTA7MSXFbSq9vry4F87JXEWXoJtSLZh6VxKpump",
+      "createdAt": "2026-11-25T18:08:39Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

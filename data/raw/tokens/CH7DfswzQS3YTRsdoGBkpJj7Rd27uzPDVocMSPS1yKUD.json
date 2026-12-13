@@ -1,0 +1,38 @@
+{
+  "address": "CH7DfswzQS3YTRsdoGBkpJj7Rd27uzPDVocMSPS1yKUD",
+  "kind": "token",
+  "mint": "CH7DfswzQS3YTRsdoGBkpJj7Rd27uzPDVocMSPS1yKUD",
+  "meta": {
+    "address": "CH7DfswzQS3YTRsdoGBkpJj7Rd27uzPDVocMSPS1yKUD",
+    "name": "Cephalon",
+    "symbol": "Cephalon",
+    "imageUrl": "https://assets.geckoterminal.com/atybp4ebk4kyvthpu29juozopndi"
+  },
+  "pools": [
+    {
+      "address": "GcYiWdgWrDnm2hRJQ2ZLARDqQSF4ivKf57GPkitymjQH",
+      "dex": "pumpswap",
+      "name": "Cephalon / SOL",
+      "reserveUsd": 1362.0354,
+      "baseTokenAddress": "CH7DfswzQS3YTRsdoGBkpJj7Rd27uzPDVocMSPS1yKUD",
+      "createdAt": "2026-12-12T21:04:45Z"
+    },
+    {
+      "address": "ECFAMHUYB36hK6F26QeG5eY4BjihQ75dRpSAofHfQvRZ",
+      "dex": "meteora-damm-v2",
+      "name": "Cephalon / SOL",
+      "reserveUsd": 1.040960853e-7,
+      "baseTokenAddress": "CH7DfswzQS3YTRsdoGBkpJj7Rd27uzPDVocMSPS1yKUD",
+      "createdAt": "2026-12-12T21:16:15Z"
+    },
+    {
+      "address": "2u8PR9wwuehVimDS7WgG2fm5REiFyYf4c7Ujeg4D2wAJ",
+      "dex": "pump-fun",
+      "name": "Cephalon / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CH7DfswzQS3YTRsdoGBkpJj7Rd27uzPDVocMSPS1yKUD",
+      "createdAt": "2026-12-12T20:41:32Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

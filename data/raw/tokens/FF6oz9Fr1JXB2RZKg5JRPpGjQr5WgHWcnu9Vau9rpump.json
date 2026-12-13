@@ -1,0 +1,30 @@
+{
+  "address": "FF6oz9Fr1JXB2RZKg5JRPpGjQr5WgHWcnu9Vau9rpump",
+  "kind": "token",
+  "mint": "FF6oz9Fr1JXB2RZKg5JRPpGjQr5WgHWcnu9Vau9rpump",
+  "meta": {
+    "address": "FF6oz9Fr1JXB2RZKg5JRPpGjQr5WgHWcnu9Vau9rpump",
+    "name": "Basket",
+    "symbol": "BASKET",
+    "imageUrl": "https://assets.geckoterminal.com/q737cmvwihdf8ljkxkh4n3vbn5qq"
+  },
+  "pools": [
+    {
+      "address": "6zGvzhksX7LS14MbCkMUSJctsXUmCFsUyibEMHhxRWXf",
+      "dex": "pumpswap",
+      "name": "BASKET / SOL",
+      "reserveUsd": 1140.2055,
+      "baseTokenAddress": "FF6oz9Fr1JXB2RZKg5JRPpGjQr5WgHWcnu9Vau9rpump",
+      "createdAt": "2026-11-27T06:52:09Z"
+    },
+    {
+      "address": "8yfFxZnH2VhSxhzUcWmegELvyHV53tYypdpoSRGMFFvk",
+      "dex": "pump-fun",
+      "name": "BASKET / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FF6oz9Fr1JXB2RZKg5JRPpGjQr5WgHWcnu9Vau9rpump",
+      "createdAt": "2026-11-27T06:20:23Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

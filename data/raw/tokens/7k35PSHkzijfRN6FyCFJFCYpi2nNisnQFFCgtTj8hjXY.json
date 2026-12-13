@@ -1,0 +1,38 @@
+{
+  "address": "7k35PSHkzijfRN6FyCFJFCYpi2nNisnQFFCgtTj8hjXY",
+  "kind": "token",
+  "mint": "7k35PSHkzijfRN6FyCFJFCYpi2nNisnQFFCgtTj8hjXY",
+  "meta": {
+    "address": "7k35PSHkzijfRN6FyCFJFCYpi2nNisnQFFCgtTj8hjXY",
+    "name": "SAI",
+    "symbol": "nSAI",
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/102180454/large/Ticker_nSAI_Graphic.jpeg?1795703548"
+  },
+  "pools": [
+    {
+      "address": "68dWzorvjdtqaYsnxKqDSkoNyH3nfRH6ShcVdVKKBD4D",
+      "dex": "pumpswap",
+      "name": "nSAI / SOL",
+      "reserveUsd": 46976.8569,
+      "baseTokenAddress": "7k35PSHkzijfRN6FyCFJFCYpi2nNisnQFFCgtTj8hjXY",
+      "createdAt": "2026-11-25T14:09:53Z"
+    },
+    {
+      "address": "2M7yWTp3vRy6RuDHe9hbm2cpXpZ2Y6CJryM7QJVZPw3s",
+      "dex": "pump-fun",
+      "name": "NCAT / nSAI",
+      "reserveUsd": 1765.7266,
+      "baseTokenAddress": "G7Zf7kPbr7qVb4rvev2FYEz9jEWP8uGiNu9ve7i3pump",
+      "createdAt": "2026-11-25T16:14:18Z"
+    },
+    {
+      "address": "6uUNQJzTQKaJTvcRvPZeHBicdEMg8DBmjbaeJFnmjqQt",
+      "dex": "pump-fun",
+      "name": "nSAI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7k35PSHkzijfRN6FyCFJFCYpi2nNisnQFFCgtTj8hjXY",
+      "createdAt": "2026-11-25T14:09:53Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

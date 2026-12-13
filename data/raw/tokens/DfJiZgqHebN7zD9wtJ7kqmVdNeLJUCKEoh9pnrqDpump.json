@@ -1,0 +1,30 @@
+{
+  "address": "DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump",
+  "kind": "token",
+  "mint": "DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump",
+  "meta": {
+    "address": "DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump",
+    "name": "MoonDoge",
+    "symbol": "MoonDoge",
+    "imageUrl": "https://assets.geckoterminal.com/val9n8mmbuzpwwbhr0h7ytojfngn"
+  },
+  "pools": [
+    {
+      "address": "HoobuWJpmD5bLsMT48K81Zg8USYRmnaREbbKqaPua4kU",
+      "dex": "pumpswap",
+      "name": "MoonDoge / SOL",
+      "reserveUsd": 1410.7939,
+      "baseTokenAddress": "DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump",
+      "createdAt": "2026-11-29T00:26:10Z"
+    },
+    {
+      "address": "GyyXdppj6eifZ39momLU3HFvJZaAXKGFFk7pKnBGMht8",
+      "dex": "pump-fun",
+      "name": "MoonDoge / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump",
+      "createdAt": "2026-11-29T00:26:10Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

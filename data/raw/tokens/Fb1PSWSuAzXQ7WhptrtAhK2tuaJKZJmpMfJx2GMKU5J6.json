@@ -1,0 +1,30 @@
+{
+  "address": "Fb1PSWSuAzXQ7WhptrtAhK2tuaJKZJmpMfJx2GMKU5J6",
+  "kind": "token",
+  "mint": "Fb1PSWSuAzXQ7WhptrtAhK2tuaJKZJmpMfJx2GMKU5J6",
+  "meta": {
+    "address": "Fb1PSWSuAzXQ7WhptrtAhK2tuaJKZJmpMfJx2GMKU5J6",
+    "name": "miu",
+    "symbol": "miu",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "F9HG6xm6Na4shFPmri9pd3MTXcEfKjQVc1dMwxuFx79D",
+      "dex": "pumpswap",
+      "name": "miu / SOL",
+      "reserveUsd": 2299.4649,
+      "baseTokenAddress": "Fb1PSWSuAzXQ7WhptrtAhK2tuaJKZJmpMfJx2GMKU5J6",
+      "createdAt": "2026-12-01T15:49:05Z"
+    },
+    {
+      "address": "7nmwqDptaHP4XKrJzyVcD27eHgX5zEDaVuuFVVkWq1xY",
+      "dex": "pump-fun",
+      "name": "miu / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Fb1PSWSuAzXQ7WhptrtAhK2tuaJKZJmpMfJx2GMKU5J6",
+      "createdAt": "2026-07-07T14:47:43Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

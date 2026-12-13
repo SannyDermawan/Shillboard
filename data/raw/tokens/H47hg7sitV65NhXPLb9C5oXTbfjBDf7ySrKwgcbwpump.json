@@ -1,0 +1,30 @@
+{
+  "address": "H47hg7sitV65NhXPLb9C5oXTbfjBDf7ySrKwgcbwpump",
+  "kind": "token",
+  "mint": "H47hg7sitV65NhXPLb9C5oXTbfjBDf7ySrKwgcbwpump",
+  "meta": {
+    "address": "H47hg7sitV65NhXPLb9C5oXTbfjBDf7ySrKwgcbwpump",
+    "name": "Hodl",
+    "symbol": "HODL",
+    "imageUrl": "https://assets.geckoterminal.com/8dupgl30387e6au8wx4ynnlb5z50"
+  },
+  "pools": [
+    {
+      "address": "7S7MnfxJCGGuWT9VAHAWuxQCbvigcbzTpfqUbBCtMCAQ",
+      "dex": "pumpswap",
+      "name": "HODL / SOL",
+      "reserveUsd": 1272.9476,
+      "baseTokenAddress": "H47hg7sitV65NhXPLb9C5oXTbfjBDf7ySrKwgcbwpump",
+      "createdAt": "2026-11-30T19:55:30Z"
+    },
+    {
+      "address": "BLJF5f5jUbgAYjfAcwgKvzTseS9KWwtcsme1m34eYGj7",
+      "dex": "pump-fun",
+      "name": "HODL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "H47hg7sitV65NhXPLb9C5oXTbfjBDf7ySrKwgcbwpump",
+      "createdAt": "2026-11-30T19:54:29Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

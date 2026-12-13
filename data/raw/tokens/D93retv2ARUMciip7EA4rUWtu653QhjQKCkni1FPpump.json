@@ -1,0 +1,38 @@
+{
+  "address": "D93retv2ARUMciip7EA4rUWtu653QhjQKCkni1FPpump",
+  "kind": "token",
+  "mint": "D93retv2ARUMciip7EA4rUWtu653QhjQKCkni1FPpump",
+  "meta": {
+    "address": "D93retv2ARUMciip7EA4rUWtu653QhjQKCkni1FPpump",
+    "name": "Grand Theft Attention",
+    "symbol": "ATTN",
+    "imageUrl": "https://assets.geckoterminal.com/lk8on51nxyxz4fbz23a2yqgx8nhp"
+  },
+  "pools": [
+    {
+      "address": "B7A8H5SPobzuftaiAgGRLQ5iwUKmgY3K7uVBgyKtDu7E",
+      "dex": "pumpswap",
+      "name": "ATTN / SOL",
+      "reserveUsd": 1281.7074,
+      "baseTokenAddress": "D93retv2ARUMciip7EA4rUWtu653QhjQKCkni1FPpump",
+      "createdAt": "2026-11-28T16:38:28Z"
+    },
+    {
+      "address": "7t6jaH49CLZ23jGzMX5paiEJiuBw3GW2BjCBVCDH5eu6",
+      "dex": "meteora-damm-v2",
+      "name": "ATTN / SOL",
+      "reserveUsd": 7.06096211773018e-7,
+      "baseTokenAddress": "D93retv2ARUMciip7EA4rUWtu653QhjQKCkni1FPpump",
+      "createdAt": "2026-11-28T16:40:16Z"
+    },
+    {
+      "address": "GPLrRHLHDfsBRBrA9JuJV74jPPfVAP4grL3caxVwSUKE",
+      "dex": "pump-fun",
+      "name": "ATTN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "D93retv2ARUMciip7EA4rUWtu653QhjQKCkni1FPpump",
+      "createdAt": "2026-11-28T16:38:03Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

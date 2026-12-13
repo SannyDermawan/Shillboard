@@ -1,0 +1,30 @@
+{
+  "address": "DeACAbp2GMzapB6Z2K8qdkTZupmNbKc6EZx9bnbCpump",
+  "kind": "token",
+  "mint": "DeACAbp2GMzapB6Z2K8qdkTZupmNbKc6EZx9bnbCpump",
+  "meta": {
+    "address": "DeACAbp2GMzapB6Z2K8qdkTZupmNbKc6EZx9bnbCpump",
+    "name": "Money Coin",
+    "symbol": "MONEY",
+    "imageUrl": "https://assets.geckoterminal.com/557sx4bohy7zjr4ygj1k7zqsiqwp"
+  },
+  "pools": [
+    {
+      "address": "CcHPiGNPbwf65NFSL3D8H4M4RWdPrZh8LpcATynurXQg",
+      "dex": "pumpswap",
+      "name": "MONEY / SOL",
+      "reserveUsd": 1461.2925,
+      "baseTokenAddress": "DeACAbp2GMzapB6Z2K8qdkTZupmNbKc6EZx9bnbCpump",
+      "createdAt": "2026-11-25T23:48:06Z"
+    },
+    {
+      "address": "B6sA9fnmtAUYDUz5bJtkjtQ4bU931qZa13KfHmcqrbqN",
+      "dex": "pump-fun",
+      "name": "MONEY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DeACAbp2GMzapB6Z2K8qdkTZupmNbKc6EZx9bnbCpump",
+      "createdAt": "2026-11-25T23:48:06Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

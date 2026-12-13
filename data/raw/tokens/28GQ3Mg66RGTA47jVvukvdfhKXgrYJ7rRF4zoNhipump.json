@@ -1,0 +1,30 @@
+{
+  "address": "28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump",
+  "kind": "token",
+  "mint": "28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump",
+  "meta": {
+    "address": "28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump",
+    "name": "fsjal",
+    "symbol": "fsjal",
+    "imageUrl": "https://assets.geckoterminal.com/8fzpx21vqam6kdvtjfosi3i9h9oh"
+  },
+  "pools": [
+    {
+      "address": "asnKPHxzDVbiadkFFqCcfTU8h7ztvrno93AnLnPA3JY",
+      "dex": "pumpswap",
+      "name": "fsjal / SOL",
+      "reserveUsd": 1843.6343,
+      "baseTokenAddress": "28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump",
+      "createdAt": "2026-11-28T01:54:52Z"
+    },
+    {
+      "address": "43p4jrHUxy8zn32GcwxbaEE3U8RDwgiQZxeGUAhdBMXd",
+      "dex": "pump-fun",
+      "name": "fsjal / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump",
+      "createdAt": "2026-11-28T01:32:26Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

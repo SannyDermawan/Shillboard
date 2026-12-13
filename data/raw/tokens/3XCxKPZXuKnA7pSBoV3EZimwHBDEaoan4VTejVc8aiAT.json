@@ -1,0 +1,38 @@
+{
+  "address": "3XCxKPZXuKnA7pSBoV3EZimwHBDEaoan4VTejVc8aiAT",
+  "kind": "token",
+  "mint": "3XCxKPZXuKnA7pSBoV3EZimwHBDEaoan4VTejVc8aiAT",
+  "meta": {
+    "address": "3XCxKPZXuKnA7pSBoV3EZimwHBDEaoan4VTejVc8aiAT",
+    "name": "fill",
+    "symbol": "FILL",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FiAoTEz99zRcYnr22TzwgR7jnscBmqkXpAUetQA1JBp6",
+      "dex": "pumpswap",
+      "name": "FILL / SOL",
+      "reserveUsd": 0.0934166832191003,
+      "baseTokenAddress": "3XCxKPZXuKnA7pSBoV3EZimwHBDEaoan4VTejVc8aiAT",
+      "createdAt": "2026-11-28T16:11:14Z"
+    },
+    {
+      "address": "52AHbcJpaPZYMWZ3CjepndPRXR9z8VF3XetFutJSXGpf",
+      "dex": "meteora-damm-v2",
+      "name": "FILL / SOL",
+      "reserveUsd": 0.0217,
+      "baseTokenAddress": "3XCxKPZXuKnA7pSBoV3EZimwHBDEaoan4VTejVc8aiAT",
+      "createdAt": "2026-11-28T16:11:14Z"
+    },
+    {
+      "address": "6GPTMW44adWVW7v6ywmG4pvJou6bMqidhBQasmFSfYCW",
+      "dex": "meteora-dbc",
+      "name": "FILL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3XCxKPZXuKnA7pSBoV3EZimwHBDEaoan4VTejVc8aiAT",
+      "createdAt": "2026-11-28T16:11:14Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

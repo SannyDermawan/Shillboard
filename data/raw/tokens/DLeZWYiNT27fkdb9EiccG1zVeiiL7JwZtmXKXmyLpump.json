@@ -1,0 +1,30 @@
+{
+  "address": "DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump",
+  "kind": "token",
+  "mint": "DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump",
+  "meta": {
+    "address": "DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump",
+    "name": "Infinite Llama",
+    "symbol": "ILLAMA",
+    "imageUrl": "https://assets.geckoterminal.com/umnweozx6nxpefad97m2bctd3i37"
+  },
+  "pools": [
+    {
+      "address": "7Y99jdLePEcZHggkou757nhv1KGU4VYzfKqrKkGgtw7c",
+      "dex": "pumpswap",
+      "name": "ILLAMA / SOL",
+      "reserveUsd": 1143.3203,
+      "baseTokenAddress": "DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump",
+      "createdAt": "2026-11-30T22:14:06Z"
+    },
+    {
+      "address": "HoYdtTvJKoKv5UYBXp1GwDWq4QyoMsE72foezWzJSuWE",
+      "dex": "pump-fun",
+      "name": "ILLAMA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump",
+      "createdAt": "2026-11-30T22:14:06Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

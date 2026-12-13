@@ -1,0 +1,38 @@
+{
+  "address": "HexQqfeNGvLX4KmUmHY7u5RarzBvkPWxBqKj8ZAPpump",
+  "kind": "token",
+  "mint": "HexQqfeNGvLX4KmUmHY7u5RarzBvkPWxBqKj8ZAPpump",
+  "meta": {
+    "address": "HexQqfeNGvLX4KmUmHY7u5RarzBvkPWxBqKj8ZAPpump",
+    "name": "Reservoir",
+    "symbol": "Reservoir",
+    "imageUrl": "https://assets.geckoterminal.com/odyfo6btkxlcp6lu0mhyxi521cno"
+  },
+  "pools": [
+    {
+      "address": "BLzEvZ4keXmnuj3rRHTwy6foMeCB24V7vF6YPvXzSQLf",
+      "dex": "pump-fun",
+      "name": "Reservoir / SOL",
+      "reserveUsd": 4888.4681,
+      "baseTokenAddress": "HexQqfeNGvLX4KmUmHY7u5RarzBvkPWxBqKj8ZAPpump",
+      "createdAt": "2026-12-12T19:21:17Z"
+    },
+    {
+      "address": "xt732y7sPV4o3hJtdf7qZmh2gZGngDvXsKoJUkmtLhh",
+      "dex": "pumpswap",
+      "name": "Reservoir / SOL",
+      "reserveUsd": 1592.9096,
+      "baseTokenAddress": "HexQqfeNGvLX4KmUmHY7u5RarzBvkPWxBqKj8ZAPpump",
+      "createdAt": "2026-12-12T19:33:53Z"
+    },
+    {
+      "address": "FCrALeVx2gHMP9QFm6ZTAXKz8S9HxZbBWuk6LMN3EiAr",
+      "dex": "pump-fun",
+      "name": "ResCat / Reservoir",
+      "reserveUsd": 350.5362,
+      "baseTokenAddress": "92EETZ3gviTUx2zu22XoGi2MG9LrMZgReH71rgtmpump",
+      "createdAt": "2026-12-12T19:30:37Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

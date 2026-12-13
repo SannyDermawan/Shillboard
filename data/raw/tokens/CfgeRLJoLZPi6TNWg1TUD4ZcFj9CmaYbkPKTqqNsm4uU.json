@@ -1,0 +1,38 @@
+{
+  "address": "CfgeRLJoLZPi6TNWg1TUD4ZcFj9CmaYbkPKTqqNsm4uU",
+  "kind": "token",
+  "mint": "CfgeRLJoLZPi6TNWg1TUD4ZcFj9CmaYbkPKTqqNsm4uU",
+  "meta": {
+    "address": "CfgeRLJoLZPi6TNWg1TUD4ZcFj9CmaYbkPKTqqNsm4uU",
+    "name": "Soyjak",
+    "symbol": "SOYJAK",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "7eHErFU6Xq6VicHGBAnbBuCqH8JMAdpMwxRDRpQwztdZ",
+      "dex": "meteora-damm-v2",
+      "name": "SOYJAK / SOL",
+      "reserveUsd": 0.0367,
+      "baseTokenAddress": "CfgeRLJoLZPi6TNWg1TUD4ZcFj9CmaYbkPKTqqNsm4uU",
+      "createdAt": "2026-11-29T12:09:48Z"
+    },
+    {
+      "address": "8Mh3Vs25n1Q9kehK2iEcBV4CcVKJ2YrhkNGGL6oK2HVM",
+      "dex": "pumpswap",
+      "name": "SOYJAK / SOL",
+      "reserveUsd": 5.65790952284183e-7,
+      "baseTokenAddress": "CfgeRLJoLZPi6TNWg1TUD4ZcFj9CmaYbkPKTqqNsm4uU",
+      "createdAt": "2026-11-29T12:09:48Z"
+    },
+    {
+      "address": "B5xGVjuL9jhJfuqm1qxpcQJRKM1Lrs3EkPeXEeAZNfie",
+      "dex": "meteora-dbc",
+      "name": "SOYJAK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CfgeRLJoLZPi6TNWg1TUD4ZcFj9CmaYbkPKTqqNsm4uU",
+      "createdAt": "2026-11-29T12:09:48Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

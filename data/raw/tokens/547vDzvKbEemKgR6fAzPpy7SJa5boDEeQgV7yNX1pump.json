@@ -1,0 +1,30 @@
+{
+  "address": "547vDzvKbEemKgR6fAzPpy7SJa5boDEeQgV7yNX1pump",
+  "kind": "token",
+  "mint": "547vDzvKbEemKgR6fAzPpy7SJa5boDEeQgV7yNX1pump",
+  "meta": {
+    "address": "547vDzvKbEemKgR6fAzPpy7SJa5boDEeQgV7yNX1pump",
+    "name": "Freaky Naiwa",
+    "symbol": "NAIWA",
+    "imageUrl": "https://assets.geckoterminal.com/1ug8srnkqei6q56mvkya06oksrpn"
+  },
+  "pools": [
+    {
+      "address": "GzP6yJHaYkCZ6s1oJvvKPzT9WFp7zEoDvtXdeU2ibxHn",
+      "dex": "pumpswap",
+      "name": "NAIWA / SOL",
+      "reserveUsd": 1339.1949,
+      "baseTokenAddress": "547vDzvKbEemKgR6fAzPpy7SJa5boDEeQgV7yNX1pump",
+      "createdAt": "2026-12-02T05:59:10Z"
+    },
+    {
+      "address": "9YJrxAwCFqD7cHkbXWKK6GPFLZeZpCJ8UFpmytKfgbhe",
+      "dex": "pump-fun",
+      "name": "NAIWA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "547vDzvKbEemKgR6fAzPpy7SJa5boDEeQgV7yNX1pump",
+      "createdAt": "2026-12-01T22:40:43Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

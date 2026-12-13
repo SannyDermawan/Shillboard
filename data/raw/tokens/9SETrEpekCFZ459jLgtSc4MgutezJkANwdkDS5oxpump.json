@@ -1,0 +1,30 @@
+{
+  "address": "9SETrEpekCFZ459jLgtSc4MgutezJkANwdkDS5oxpump",
+  "kind": "token",
+  "mint": "9SETrEpekCFZ459jLgtSc4MgutezJkANwdkDS5oxpump",
+  "meta": {
+    "address": "9SETrEpekCFZ459jLgtSc4MgutezJkANwdkDS5oxpump",
+    "name": "SOTONG",
+    "symbol": "SOTONG",
+    "imageUrl": "https://assets.geckoterminal.com/y2zgawtq2dr0blfwqu6uywe22tbk"
+  },
+  "pools": [
+    {
+      "address": "6AVPESHBdEFmwtNraUmmpjw5aJQ5kTbcbUj8hhJgH68d",
+      "dex": "pumpswap",
+      "name": "SOTONG / SOL",
+      "reserveUsd": 1354.817,
+      "baseTokenAddress": "9SETrEpekCFZ459jLgtSc4MgutezJkANwdkDS5oxpump",
+      "createdAt": "2026-11-26T03:55:35Z"
+    },
+    {
+      "address": "EVr8UHcszCtqw4gwCRNP9k8RDNS5hBV4G6Vx6c8GrvQc",
+      "dex": "pump-fun",
+      "name": "SOTONG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9SETrEpekCFZ459jLgtSc4MgutezJkANwdkDS5oxpump",
+      "createdAt": "2026-11-26T03:53:53Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

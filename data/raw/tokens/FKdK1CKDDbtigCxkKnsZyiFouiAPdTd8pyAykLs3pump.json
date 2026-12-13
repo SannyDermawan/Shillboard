@@ -1,0 +1,38 @@
+{
+  "address": "FKdK1CKDDbtigCxkKnsZyiFouiAPdTd8pyAykLs3pump",
+  "kind": "token",
+  "mint": "FKdK1CKDDbtigCxkKnsZyiFouiAPdTd8pyAykLs3pump",
+  "meta": {
+    "address": "FKdK1CKDDbtigCxkKnsZyiFouiAPdTd8pyAykLs3pump",
+    "name": "wienercoin",
+    "symbol": "wiener",
+    "imageUrl": "https://assets.geckoterminal.com/2aibgcetkez9hopu675gy1qti8sw"
+  },
+  "pools": [
+    {
+      "address": "6iXXD11CbWtKsSYqbScmXSS21XkoXv37LAixHxfRZiWw",
+      "dex": "pumpswap",
+      "name": "wiener / SOL",
+      "reserveUsd": 1486.8902,
+      "baseTokenAddress": "FKdK1CKDDbtigCxkKnsZyiFouiAPdTd8pyAykLs3pump",
+      "createdAt": "2026-11-26T16:22:36Z"
+    },
+    {
+      "address": "93wHNtqTHFZknQksEphhwhcuZqsPsXNPByCwZWJErgWP",
+      "dex": "meteora-damm-v2",
+      "name": "wiener / SOL",
+      "reserveUsd": 1.41752659141694e-7,
+      "baseTokenAddress": "FKdK1CKDDbtigCxkKnsZyiFouiAPdTd8pyAykLs3pump",
+      "createdAt": "2026-11-26T16:30:29Z"
+    },
+    {
+      "address": "FRF6D71uu8y83VN7Rqsz5znTuyPNty8oL9LbF1Pk2oKT",
+      "dex": "pump-fun",
+      "name": "wiener / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FKdK1CKDDbtigCxkKnsZyiFouiAPdTd8pyAykLs3pump",
+      "createdAt": "2026-11-26T16:17:50Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

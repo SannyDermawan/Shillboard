@@ -1,0 +1,38 @@
+{
+  "address": "DdtXXxpWtbft2iVrFNdbnhsSQrXstfCs29KbwCPoUndC",
+  "kind": "token",
+  "mint": "DdtXXxpWtbft2iVrFNdbnhsSQrXstfCs29KbwCPoUndC",
+  "meta": {
+    "address": "DdtXXxpWtbft2iVrFNdbnhsSQrXstfCs29KbwCPoUndC",
+    "name": "Beach House",
+    "symbol": "BEACHHOUSE",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "3Gc9SFoXJSFhivWrL6ipBKJKZyHWAUcaDFqSKdYQbski",
+      "dex": "pumpswap",
+      "name": "BEACHHOUSE / SOL",
+      "reserveUsd": 0.0460638290861466,
+      "baseTokenAddress": "DdtXXxpWtbft2iVrFNdbnhsSQrXstfCs29KbwCPoUndC",
+      "createdAt": "2026-11-29T19:41:18Z"
+    },
+    {
+      "address": "J7X7mR9981Q6KZhFzTQKSwuGRG64YAR1XTHFLCzw4ekZ",
+      "dex": "meteora-damm-v2",
+      "name": "BEACHHOUSE / SOL",
+      "reserveUsd": 0.0147,
+      "baseTokenAddress": "DdtXXxpWtbft2iVrFNdbnhsSQrXstfCs29KbwCPoUndC",
+      "createdAt": "2026-11-29T19:41:18Z"
+    },
+    {
+      "address": "Af42Lz7hWvMFkmzs185tfSTcH4qMT5FRNXYaMHqXTLoT",
+      "dex": "meteora-dbc",
+      "name": "BEACHHOUSE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DdtXXxpWtbft2iVrFNdbnhsSQrXstfCs29KbwCPoUndC",
+      "createdAt": "2026-11-29T19:41:18Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

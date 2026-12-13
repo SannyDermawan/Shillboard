@@ -1,0 +1,30 @@
+{
+  "address": "7j1a6959WYMBwUNVV64NtzwAKfKU8hXC5auJdFHbpump",
+  "kind": "token",
+  "mint": "7j1a6959WYMBwUNVV64NtzwAKfKU8hXC5auJdFHbpump",
+  "meta": {
+    "address": "7j1a6959WYMBwUNVV64NtzwAKfKU8hXC5auJdFHbpump",
+    "name": "revinu",
+    "symbol": "REVINU",
+    "imageUrl": "https://assets.geckoterminal.com/7as5bjxofzl7r3u3cjla058tfxkq"
+  },
+  "pools": [
+    {
+      "address": "DcnJPfdLG7J845QEkg4kuUDFDczmGoHNahFmWAMzAkXK",
+      "dex": "pumpswap",
+      "name": "REVINU / SOL",
+      "reserveUsd": 1470.1158,
+      "baseTokenAddress": "7j1a6959WYMBwUNVV64NtzwAKfKU8hXC5auJdFHbpump",
+      "createdAt": "2026-11-27T16:15:08Z"
+    },
+    {
+      "address": "FHLaUXr4YkhAcQzaJK3vRxn7FXJJktAh4WypS5KfTvHK",
+      "dex": "pump-fun",
+      "name": "REVINU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7j1a6959WYMBwUNVV64NtzwAKfKU8hXC5auJdFHbpump",
+      "createdAt": "2026-11-27T16:15:08Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

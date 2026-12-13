@@ -1,0 +1,38 @@
+{
+  "address": "8HqAP4U14dKWimo54Sf1wojsbxYzjwxRAXAhARB7wVxj",
+  "kind": "token",
+  "mint": "8HqAP4U14dKWimo54Sf1wojsbxYzjwxRAXAhARB7wVxj",
+  "meta": {
+    "address": "8HqAP4U14dKWimo54Sf1wojsbxYzjwxRAXAhARB7wVxj",
+    "name": "JaoJiu",
+    "symbol": "JAOJIU",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "7gnTtiAa4Ptqh5LJu19YJ564Nnit3uZPq817ZT3RJxBE",
+      "dex": "pumpswap",
+      "name": "JAOJIU / SOL",
+      "reserveUsd": 0.0788267086506774,
+      "baseTokenAddress": "8HqAP4U14dKWimo54Sf1wojsbxYzjwxRAXAhARB7wVxj",
+      "createdAt": "2026-11-25T07:36:55Z"
+    },
+    {
+      "address": "ADrVCx6DmzVey8XGrydt9uwTkdpxh6uiQdt3qdizSug7",
+      "dex": "meteora-damm-v2",
+      "name": "JAOJIU / SOL",
+      "reserveUsd": 0.0074,
+      "baseTokenAddress": "8HqAP4U14dKWimo54Sf1wojsbxYzjwxRAXAhARB7wVxj",
+      "createdAt": "2026-11-25T07:36:55Z"
+    },
+    {
+      "address": "CQKrucjUxGbNohRgaK5CS1Fxhw5mxyLSbAgAYEkVG5vU",
+      "dex": "meteora-dbc",
+      "name": "JAOJIU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8HqAP4U14dKWimo54Sf1wojsbxYzjwxRAXAhARB7wVxj",
+      "createdAt": "2026-11-25T07:36:55Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

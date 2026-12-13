@@ -1,0 +1,70 @@
+{
+  "address": "C3bLavQqGbbkg3nQrdLNdur1hXL2KMJmHh7W4WThpump",
+  "kind": "token",
+  "mint": "C3bLavQqGbbkg3nQrdLNdur1hXL2KMJmHh7W4WThpump",
+  "meta": {
+    "address": "C3bLavQqGbbkg3nQrdLNdur1hXL2KMJmHh7W4WThpump",
+    "name": "United States Dog Coin",
+    "symbol": "USDC",
+    "imageUrl": "https://assets.geckoterminal.com/o5a1m94buav2vvs6qf96yzib148d"
+  },
+  "pools": [
+    {
+      "address": "BJjBE4pYuTSCKMyFqtCz2Tw2XcTs3GaM49NipUkuuLXe",
+      "dex": "pump-fun",
+      "name": "PUMP / USDC",
+      "reserveUsd": 4639.4271,
+      "baseTokenAddress": "B4NK1ALwbRxEvUZq17x1JZ6B72LAPFEj8ZRH2UwTpump",
+      "createdAt": "2026-11-29T04:56:36Z"
+    },
+    {
+      "address": "Huyn7wmLY6Lht5432GjBvTYbh7pzFo6kXeaZdxVv1tKv",
+      "dex": "pumpswap",
+      "name": "USDC / SOL",
+      "reserveUsd": 1422.8051,
+      "baseTokenAddress": "C3bLavQqGbbkg3nQrdLNdur1hXL2KMJmHh7W4WThpump",
+      "createdAt": "2026-11-29T05:03:40Z"
+    },
+    {
+      "address": "2T5TBufMnFGgRm44FKzDr2uZEhZb1NsqkoXMED78Xh6G",
+      "dex": "pump-fun",
+      "name": "USDC / USDC",
+      "reserveUsd": 687.0336,
+      "baseTokenAddress": "BhKv7arETaoKX8KHQHzWSPccKu5cJkq4Ff6ND2PTpump",
+      "createdAt": "2026-11-29T05:16:24Z"
+    },
+    {
+      "address": "AacrUGas2dF4A6oSntipSKEk74M99QBusJbufqaXAbJz",
+      "dex": "pump-fun",
+      "name": "USDC / USDC",
+      "reserveUsd": 90.3312,
+      "baseTokenAddress": "HaTjXUFJeLzy35PRiBAdA36J4vwVj2qrYq7ZJrskpump",
+      "createdAt": "2026-11-29T05:10:32Z"
+    },
+    {
+      "address": "E9BGmXyKXgq5zqckiYczaNzmW6VrJWUok8mGf1d7hMVd",
+      "dex": "pump-fun",
+      "name": "USDCR / USDC",
+      "reserveUsd": 43.0905,
+      "baseTokenAddress": "6QbQ86s6vqmJhqapLBkVCcHsvvHTQf21MuGheG9xpump",
+      "createdAt": "2026-11-29T05:25:16Z"
+    },
+    {
+      "address": "271Vkd5bhGAMp2qpU6FKZmhDU7mCZod25Wrctyorc4Bw",
+      "dex": "meteora-damm-v2",
+      "name": "USDC / SOL",
+      "reserveUsd": 8.7254,
+      "baseTokenAddress": "C3bLavQqGbbkg3nQrdLNdur1hXL2KMJmHh7W4WThpump",
+      "createdAt": "2026-11-29T05:25:49Z"
+    },
+    {
+      "address": "Ffcar8KZEXPCvU1wD6x1tejHkYVW8f4wN9rSZ2XMVLEt",
+      "dex": "pump-fun",
+      "name": "USDC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "C3bLavQqGbbkg3nQrdLNdur1hXL2KMJmHh7W4WThpump",
+      "createdAt": "2026-11-29T04:53:02Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

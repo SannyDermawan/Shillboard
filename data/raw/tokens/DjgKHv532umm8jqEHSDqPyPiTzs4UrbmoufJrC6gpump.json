@@ -1,0 +1,38 @@
+{
+  "address": "DjgKHv532umm8jqEHSDqPyPiTzs4UrbmoufJrC6gpump",
+  "kind": "token",
+  "mint": "DjgKHv532umm8jqEHSDqPyPiTzs4UrbmoufJrC6gpump",
+  "meta": {
+    "address": "DjgKHv532umm8jqEHSDqPyPiTzs4UrbmoufJrC6gpump",
+    "name": "Mouth",
+    "symbol": "MOUTH",
+    "imageUrl": "https://assets.geckoterminal.com/x5j9otfdes5q5b8hnxft2ezrz5gw"
+  },
+  "pools": [
+    {
+      "address": "GTfjaCWkJNqtGjis4fTJm31vdizbazsh4EbPknLc4Amz",
+      "dex": "pumpswap",
+      "name": "MOUTH / SOL",
+      "reserveUsd": 1228.1944,
+      "baseTokenAddress": "DjgKHv532umm8jqEHSDqPyPiTzs4UrbmoufJrC6gpump",
+      "createdAt": "2026-12-12T18:57:06Z"
+    },
+    {
+      "address": "DxasBipKG3JAAFor1TjfsB2dpNN82RDWKk7St8cYjVvN",
+      "dex": "pump-fun",
+      "name": "MCAT / MOUTH",
+      "reserveUsd": 561.467,
+      "baseTokenAddress": "GAeoJUTTj1wY93p81ZQEvJ7PiD35d1RxZQkfMC1Gpump",
+      "createdAt": "2026-12-12T19:01:54Z"
+    },
+    {
+      "address": "DbUyzzrXWDkYFyZUy3EviUnNL4mjC1Dyr82mvEKernn4",
+      "dex": "pump-fun",
+      "name": "MOUTH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DjgKHv532umm8jqEHSDqPyPiTzs4UrbmoufJrC6gpump",
+      "createdAt": "2026-12-12T18:50:39Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,30 @@
+{
+  "address": "9kgauePNk7Dk3ZprM84hfAu7fifdWkcJPMZn9iLGpump",
+  "kind": "token",
+  "mint": "9kgauePNk7Dk3ZprM84hfAu7fifdWkcJPMZn9iLGpump",
+  "meta": {
+    "address": "9kgauePNk7Dk3ZprM84hfAu7fifdWkcJPMZn9iLGpump",
+    "name": "OpenFile",
+    "symbol": "OpenFile",
+    "imageUrl": "https://assets.geckoterminal.com/iaww9hori13lfhey72z1kt3ul6jn"
+  },
+  "pools": [
+    {
+      "address": "7sUaT8jcQSKYtyHzFjc5xcu5vCWc1Tznf3YaFPdkjtw2",
+      "dex": "pumpswap",
+      "name": "OpenFile / SOL",
+      "reserveUsd": 1267.7,
+      "baseTokenAddress": "9kgauePNk7Dk3ZprM84hfAu7fifdWkcJPMZn9iLGpump",
+      "createdAt": "2026-12-02T13:51:03Z"
+    },
+    {
+      "address": "EKYGBbndUYc2jPhAaJUCjcSy1t47D8bxb4UQEQr3Ctj3",
+      "dex": "pump-fun",
+      "name": "OpenFile / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9kgauePNk7Dk3ZprM84hfAu7fifdWkcJPMZn9iLGpump",
+      "createdAt": "2026-12-02T13:38:25Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

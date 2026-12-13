@@ -1,0 +1,30 @@
+{
+  "address": "3LwwdJPDbsms6ofFunz942kNKDSqF3owpo38igprpump",
+  "kind": "token",
+  "mint": "3LwwdJPDbsms6ofFunz942kNKDSqF3owpo38igprpump",
+  "meta": {
+    "address": "3LwwdJPDbsms6ofFunz942kNKDSqF3owpo38igprpump",
+    "name": "The Black Bull",
+    "symbol": "ANSEM",
+    "imageUrl": "https://assets.geckoterminal.com/vxjznzz9b40j6a8fi0veaie2ikv7"
+  },
+  "pools": [
+    {
+      "address": "EDGf7ZstbtTCZUyigrFSee8F8sMmFyUzE6uLFJHE4tRj",
+      "dex": "pumpswap",
+      "name": "ANSEM / SOL",
+      "reserveUsd": 1399.2387,
+      "baseTokenAddress": "3LwwdJPDbsms6ofFunz942kNKDSqF3owpo38igprpump",
+      "createdAt": "2026-11-25T10:58:20Z"
+    },
+    {
+      "address": "CXbZJ64o8EvSGXnxnmgBNwxeCUFtRQQUeAGGy7sjHRNy",
+      "dex": "pump-fun",
+      "name": "ANSEM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3LwwdJPDbsms6ofFunz942kNKDSqF3owpo38igprpump",
+      "createdAt": "2026-11-25T10:54:43Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

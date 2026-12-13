@@ -1,0 +1,38 @@
+{
+  "address": "5nEcemgJ8Dn9iiCed8wjHoKGw82UNA3tCWZT98YsbnCU",
+  "kind": "token",
+  "mint": "5nEcemgJ8Dn9iiCed8wjHoKGw82UNA3tCWZT98YsbnCU",
+  "meta": {
+    "address": "5nEcemgJ8Dn9iiCed8wjHoKGw82UNA3tCWZT98YsbnCU",
+    "name": "Gremlin",
+    "symbol": "GREMLIN",
+    "imageUrl": "https://assets.geckoterminal.com/f3uff5l01ghitypttzybqhgm28rd"
+  },
+  "pools": [
+    {
+      "address": "FwFT23jD4pT7GNFYjVN6jNozRQNBQoB2yEbN44UPByA5",
+      "dex": "pumpswap",
+      "name": "GREMLIN / SOL",
+      "reserveUsd": 1456.9455,
+      "baseTokenAddress": "5nEcemgJ8Dn9iiCed8wjHoKGw82UNA3tCWZT98YsbnCU",
+      "createdAt": "2026-12-02T09:35:37Z"
+    },
+    {
+      "address": "5aXunUubddbo9xP5bLnfp3B95reMSHDWSYutft4AUPKM",
+      "dex": "pump-fun",
+      "name": "FCN / GREMLIN",
+      "reserveUsd": 297.062,
+      "baseTokenAddress": "9e9zy4K2UY64ud7PgfL1YeaMV9Gr7MNT9FkMW7ospump",
+      "createdAt": "2026-12-11T08:27:59Z"
+    },
+    {
+      "address": "6kvvRRsaDBfWVShVj47KLWFLmPSjuxgUMcRRkzKWyap5",
+      "dex": "pump-fun",
+      "name": "GREMLIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5nEcemgJ8Dn9iiCed8wjHoKGw82UNA3tCWZT98YsbnCU",
+      "createdAt": "2026-12-02T08:41:25Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

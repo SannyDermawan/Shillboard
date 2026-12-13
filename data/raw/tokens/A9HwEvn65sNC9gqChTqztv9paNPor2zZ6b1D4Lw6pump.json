@@ -1,0 +1,30 @@
+{
+  "address": "A9HwEvn65sNC9gqChTqztv9paNPor2zZ6b1D4Lw6pump",
+  "kind": "token",
+  "mint": "A9HwEvn65sNC9gqChTqztv9paNPor2zZ6b1D4Lw6pump",
+  "meta": {
+    "address": "A9HwEvn65sNC9gqChTqztv9paNPor2zZ6b1D4Lw6pump",
+    "name": "xia",
+    "symbol": "xia",
+    "imageUrl": "https://assets.geckoterminal.com/3pk1vuz529c265s6opbqp5bfnrq9"
+  },
+  "pools": [
+    {
+      "address": "2xszwZ1h6sKV3Tfickh44RVfab6YdXezqa7DiuVeahNw",
+      "dex": "pumpswap",
+      "name": "xia / SOL",
+      "reserveUsd": 1177.3095,
+      "baseTokenAddress": "A9HwEvn65sNC9gqChTqztv9paNPor2zZ6b1D4Lw6pump",
+      "createdAt": "2026-12-02T04:54:51Z"
+    },
+    {
+      "address": "GddYL13mCjckzamgzNEY5ctw3mUjdZJQTudqF6QWQDmt",
+      "dex": "pump-fun",
+      "name": "xia / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "A9HwEvn65sNC9gqChTqztv9paNPor2zZ6b1D4Lw6pump",
+      "createdAt": "2026-12-02T04:53:38Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,38 @@
+{
+  "address": "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump",
+  "kind": "token",
+  "mint": "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump",
+  "meta": {
+    "address": "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump",
+    "name": "Meme Guys",
+    "symbol": "MemeGuys",
+    "imageUrl": "https://assets.geckoterminal.com/7n8f8qwoqcdw9o8tdkdfyv1ugiwt"
+  },
+  "pools": [
+    {
+      "address": "9XC2RS9CDpFxJn7g528bC7RR6Nhe6n5VoW4ZejWzhuii",
+      "dex": "pumpswap",
+      "name": "MemeGuys / SOL",
+      "reserveUsd": 1490.8684,
+      "baseTokenAddress": "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump",
+      "createdAt": "2026-11-29T03:32:29Z"
+    },
+    {
+      "address": "4YCfWxou8oF5qecrj7XsZaLnQbK9XncviBvkXvq9uU8n",
+      "dex": "meteora",
+      "name": "MemeGuys / SOL",
+      "reserveUsd": 52.786,
+      "baseTokenAddress": "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump",
+      "createdAt": "2026-11-29T04:04:18Z"
+    },
+    {
+      "address": "afLCUCrGf93NfgDo3WLSX2o5P8xH1PWLtsBA7fb8UiX",
+      "dex": "pump-fun",
+      "name": "MemeGuys / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump",
+      "createdAt": "2026-11-29T03:32:29Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

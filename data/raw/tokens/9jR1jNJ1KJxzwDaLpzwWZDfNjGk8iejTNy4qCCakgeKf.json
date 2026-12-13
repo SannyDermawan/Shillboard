@@ -1,0 +1,38 @@
+{
+  "address": "9jR1jNJ1KJxzwDaLpzwWZDfNjGk8iejTNy4qCCakgeKf",
+  "kind": "token",
+  "mint": "9jR1jNJ1KJxzwDaLpzwWZDfNjGk8iejTNy4qCCakgeKf",
+  "meta": {
+    "address": "9jR1jNJ1KJxzwDaLpzwWZDfNjGk8iejTNy4qCCakgeKf",
+    "name": "Digital Inu",
+    "symbol": "DI",
+    "imageUrl": "https://assets.geckoterminal.com/t02luxtjoqqktgyd8t4yhmhlg769"
+  },
+  "pools": [
+    {
+      "address": "G4EjRDPoHRrKcCpUNRhwogDk6suKjhWZcoejdLkrxawP",
+      "dex": "meteora-damm-v2",
+      "name": "DI / SOL",
+      "reserveUsd": 0.032,
+      "baseTokenAddress": "9jR1jNJ1KJxzwDaLpzwWZDfNjGk8iejTNy4qCCakgeKf",
+      "createdAt": "2026-12-01T19:36:16Z"
+    },
+    {
+      "address": "CorkfmK1R7Gtvg7uFXhStjYHYQX4yWeDizq5a8i7tNyU",
+      "dex": "pumpswap",
+      "name": "DI / SOL",
+      "reserveUsd": 0.0135,
+      "baseTokenAddress": "9jR1jNJ1KJxzwDaLpzwWZDfNjGk8iejTNy4qCCakgeKf",
+      "createdAt": "2026-12-01T19:36:27Z"
+    },
+    {
+      "address": "HQXNEVJ6o8Fvji2cSmFjH1wFpjE1iYF1FVxsxNcN4D2k",
+      "dex": "meteora-dbc",
+      "name": "DI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9jR1jNJ1KJxzwDaLpzwWZDfNjGk8iejTNy4qCCakgeKf",
+      "createdAt": "2026-12-01T19:36:16Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

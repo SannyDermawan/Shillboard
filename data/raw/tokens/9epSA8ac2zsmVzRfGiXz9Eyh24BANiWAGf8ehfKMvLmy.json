@@ -1,0 +1,38 @@
+{
+  "address": "9epSA8ac2zsmVzRfGiXz9Eyh24BANiWAGf8ehfKMvLmy",
+  "kind": "token",
+  "mint": "9epSA8ac2zsmVzRfGiXz9Eyh24BANiWAGf8ehfKMvLmy",
+  "meta": {
+    "address": "9epSA8ac2zsmVzRfGiXz9Eyh24BANiWAGf8ehfKMvLmy",
+    "name": "Winstoncoin",
+    "symbol": "WINSTON",
+    "imageUrl": "https://assets.geckoterminal.com/lv1tohlhvbbx3dbqy2p1gfjanl50"
+  },
+  "pools": [
+    {
+      "address": "FLFn8wF7ERiteVn4iw6SVzs4jZQ5TxMKLEcAX8CgjLUk",
+      "dex": "meteora-damm-v2",
+      "name": "WINSTON / SOL",
+      "reserveUsd": 0.1298,
+      "baseTokenAddress": "9epSA8ac2zsmVzRfGiXz9Eyh24BANiWAGf8ehfKMvLmy",
+      "createdAt": "2026-11-27T14:53:51Z"
+    },
+    {
+      "address": "BWUwAY877ANDox7bcgLX9gwNtJdqqwn3gVkCVgfA535d",
+      "dex": "pumpswap",
+      "name": "WINSTON / SOL",
+      "reserveUsd": 0.0459632575231683,
+      "baseTokenAddress": "9epSA8ac2zsmVzRfGiXz9Eyh24BANiWAGf8ehfKMvLmy",
+      "createdAt": "2026-11-27T14:54:16Z"
+    },
+    {
+      "address": "5StrUKyUTmTDLm6u1kUcGb7SxP9shk6XpgwyhqqfPfTV",
+      "dex": "meteora-dbc",
+      "name": "WINSTON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9epSA8ac2zsmVzRfGiXz9Eyh24BANiWAGf8ehfKMvLmy",
+      "createdAt": "2026-11-27T14:53:51Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

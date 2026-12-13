@@ -1,0 +1,62 @@
+{
+  "address": "3AYshf6BKsM9HVxbPk6vZ3QyWC5H4zTetAANynLrDmmZ",
+  "kind": "token",
+  "mint": "3AYshf6BKsM9HVxbPk6vZ3QyWC5H4zTetAANynLrDmmZ",
+  "meta": {
+    "address": "3AYshf6BKsM9HVxbPk6vZ3QyWC5H4zTetAANynLrDmmZ",
+    "name": "DIH",
+    "symbol": "DIH",
+    "imageUrl": "https://assets.geckoterminal.com/zqri4edpwweqqbrw3tc5f3jelezr"
+  },
+  "pools": [
+    {
+      "address": "BRDr72T3CiCkT4k6Tta7hfRKAq7dSkM2Wm5TGvn53Gkh",
+      "dex": "pumpswap",
+      "name": "DIH / SOL",
+      "reserveUsd": 1267.9215,
+      "baseTokenAddress": "3AYshf6BKsM9HVxbPk6vZ3QyWC5H4zTetAANynLrDmmZ",
+      "createdAt": "2026-11-27T12:58:53Z"
+    },
+    {
+      "address": "2b7JJAfpJiS6RmCnoVP8eqAex6cGmsyLLbhw8Tc5tBED",
+      "dex": "pump-fun",
+      "name": "PUH / DIH",
+      "reserveUsd": 777.7692,
+      "baseTokenAddress": "6UxapveEk1Ho1RkUG65DN1H2m8oSwsa5Ut3PALbgSE3f",
+      "createdAt": "2026-11-27T13:06:21Z"
+    },
+    {
+      "address": "EGDUzu7cbn3ajtC13ExazVyx8cas8aRHwDU4H8AKoH8p",
+      "dex": "meteora",
+      "name": "DIH / SOL",
+      "reserveUsd": 109.1883,
+      "baseTokenAddress": "3AYshf6BKsM9HVxbPk6vZ3QyWC5H4zTetAANynLrDmmZ",
+      "createdAt": "2026-11-27T13:07:10Z"
+    },
+    {
+      "address": "GS3ghL98fZMhDDkSNNLHTjitkTEg5mFJRKkwqxzav3Fm",
+      "dex": "pump-fun",
+      "name": "PUH / DIH",
+      "reserveUsd": 62.2839,
+      "baseTokenAddress": "BhgvkWz97z5oPsmDfKNrJMVPmwbx2gj37A7pp8DL3p33",
+      "createdAt": "2026-11-27T13:03:23Z"
+    },
+    {
+      "address": "D8vhzGZUZvQ6somGBhxzaoKMJxUJMAUXKoKD3VNhZNj5",
+      "dex": "meteora-damm-v2",
+      "name": "DIH / SOL",
+      "reserveUsd": 7.316284543e-8,
+      "baseTokenAddress": "3AYshf6BKsM9HVxbPk6vZ3QyWC5H4zTetAANynLrDmmZ",
+      "createdAt": "2026-11-27T11:48:09Z"
+    },
+    {
+      "address": "DYBmWoejt9qZ3eGt4o62kvke9bwWGZraUyKmmNioEB9C",
+      "dex": "pump-fun",
+      "name": "DIH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3AYshf6BKsM9HVxbPk6vZ3QyWC5H4zTetAANynLrDmmZ",
+      "createdAt": "2026-11-27T11:27:28Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

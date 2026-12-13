@@ -1,0 +1,38 @@
+{
+  "address": "8jJ58RXNT1cFAesSp2WHweUSJC72dJN22b36zfsXD7MT",
+  "kind": "token",
+  "mint": "8jJ58RXNT1cFAesSp2WHweUSJC72dJN22b36zfsXD7MT",
+  "meta": {
+    "address": "8jJ58RXNT1cFAesSp2WHweUSJC72dJN22b36zfsXD7MT",
+    "name": "1 grain of rice",
+    "symbol": "1GRAINOFRI",
+    "imageUrl": "https://assets.geckoterminal.com/dilckdjcj3m3wbn6e0ssqljwjwvs"
+  },
+  "pools": [
+    {
+      "address": "B7zXdpirTQYRpeS9NHKiqAtjvWN9ihhJxmy9asCBNcou",
+      "dex": "pumpswap",
+      "name": "1GRAINOFRI / SOL",
+      "reserveUsd": 0.0556,
+      "baseTokenAddress": "8jJ58RXNT1cFAesSp2WHweUSJC72dJN22b36zfsXD7MT",
+      "createdAt": "2026-11-27T10:30:02Z"
+    },
+    {
+      "address": "9Z1JEN3MeQkH6Fm4ynoEJNTLbfPBXXXmTAsfF9ss2A1v",
+      "dex": "meteora-damm-v2",
+      "name": "1GRAINOFRI / SOL",
+      "reserveUsd": 5.66452036515396e-7,
+      "baseTokenAddress": "8jJ58RXNT1cFAesSp2WHweUSJC72dJN22b36zfsXD7MT",
+      "createdAt": "2026-11-27T10:30:02Z"
+    },
+    {
+      "address": "CewZ2xgjHxgRDvV65Jp9vHJgMHK975vhBB3oHTxPDhs",
+      "dex": "meteora-dbc",
+      "name": "1GRAINOFRI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8jJ58RXNT1cFAesSp2WHweUSJC72dJN22b36zfsXD7MT",
+      "createdAt": "2026-11-27T10:30:02Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

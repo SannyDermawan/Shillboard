@@ -1,0 +1,38 @@
+{
+  "address": "H6Bi56ZFENLNsGRNHFxLfz6HT6WvXAgYfm8gFbXjPDxa",
+  "kind": "token",
+  "mint": "H6Bi56ZFENLNsGRNHFxLfz6HT6WvXAgYfm8gFbXjPDxa",
+  "meta": {
+    "address": "H6Bi56ZFENLNsGRNHFxLfz6HT6WvXAgYfm8gFbXjPDxa",
+    "name": "拖鞋小咪",
+    "symbol": "拖鞋小咪",
+    "imageUrl": "https://assets.geckoterminal.com/x6ztrr3fhvft29nf7insa96bzgjc"
+  },
+  "pools": [
+    {
+      "address": "FFsq3Tcp3GHEir2wzHNGQheBMM8ct7FXymShg8wRAEVv",
+      "dex": "meteora-damm-v2",
+      "name": "拖鞋小咪 / SOL",
+      "reserveUsd": 0.3652,
+      "baseTokenAddress": "H6Bi56ZFENLNsGRNHFxLfz6HT6WvXAgYfm8gFbXjPDxa",
+      "createdAt": "2026-11-28T08:21:41Z"
+    },
+    {
+      "address": "E3p9k2cdgjPNG9gVu6B7RuMzjdsGF2trhcs5k5FZP1wD",
+      "dex": "pumpswap",
+      "name": "拖鞋小咪 / SOL",
+      "reserveUsd": 0.0072,
+      "baseTokenAddress": "H6Bi56ZFENLNsGRNHFxLfz6HT6WvXAgYfm8gFbXjPDxa",
+      "createdAt": "2026-11-28T08:21:51Z"
+    },
+    {
+      "address": "96TurFrYtnbBWp7T3g5KceZGPnNtFhKerjtRswgy6XvX",
+      "dex": "meteora-dbc",
+      "name": "拖鞋小咪 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "H6Bi56ZFENLNsGRNHFxLfz6HT6WvXAgYfm8gFbXjPDxa",
+      "createdAt": "2026-11-28T08:21:41Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

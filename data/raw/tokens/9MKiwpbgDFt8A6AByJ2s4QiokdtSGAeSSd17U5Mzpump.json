@@ -1,0 +1,54 @@
+{
+  "address": "9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump",
+  "kind": "token",
+  "mint": "9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump",
+  "meta": {
+    "address": "9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump",
+    "name": "ZEN",
+    "symbol": "ZEN",
+    "imageUrl": "https://assets.geckoterminal.com/1bx3ik08op3tvimvf5hej2buhys9"
+  },
+  "pools": [
+    {
+      "address": "BhgCHRbapVDszPzdXkET6ykPBS8pconY8oUrybfbSWRP",
+      "dex": "pumpswap",
+      "name": "ZEN / SOL",
+      "reserveUsd": 1324.6448,
+      "baseTokenAddress": "9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump",
+      "createdAt": "2026-11-29T02:44:33Z"
+    },
+    {
+      "address": "C38BRoobQBcWBgDdumBqiKq7wj3EbCSESkFSPK7miRxS",
+      "dex": "pump-fun",
+      "name": "ZEN / ZEN",
+      "reserveUsd": 886.4177,
+      "baseTokenAddress": "85bChMpiX1mewxFggQP6sSDswtrFi9FLAUgb5qpEpump",
+      "createdAt": "2026-11-29T02:46:10Z"
+    },
+    {
+      "address": "Ev1K8r61zUMPsJU97bdw23etzkT1jQQw3tHqsykeu2su",
+      "dex": "pump-fun",
+      "name": "ZENCAT / ZEN",
+      "reserveUsd": 78.6017,
+      "baseTokenAddress": "J5aL4wcfUrK1bKpDUbH2kZqcdHod3219e6AFBdxGpump",
+      "createdAt": "2026-11-29T02:56:41Z"
+    },
+    {
+      "address": "3U3P3VDMG8Hp42XWFox88XdmkKujW9tJeRULPxsLdmVf",
+      "dex": "orca",
+      "name": "AU / ZEN",
+      "reserveUsd": 8.7135,
+      "baseTokenAddress": "M4GsCVqGF7F7smRNoLmMczdm36YBrzh2pBUYoe1pump",
+      "createdAt": "2026-11-29T09:27:17Z"
+    },
+    {
+      "address": "7U5zqbDyfRNfR4VMRc45c2iQx5cvvFmTk88Hdz57cFFH",
+      "dex": "pump-fun",
+      "name": "ZEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump",
+      "createdAt": "2026-11-29T02:32:55Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,70 @@
+{
+  "address": "Ai8AhTWXzEnfVGTPs7hKJoNkVV2PHp9r9qqAdjoupump",
+  "kind": "token",
+  "mint": "Ai8AhTWXzEnfVGTPs7hKJoNkVV2PHp9r9qqAdjoupump",
+  "meta": {
+    "address": "Ai8AhTWXzEnfVGTPs7hKJoNkVV2PHp9r9qqAdjoupump",
+    "name": "Berkshire Holdaway",
+    "symbol": "HOLD",
+    "imageUrl": "https://assets.geckoterminal.com/5zzjhi43qq7e6zrcd58ywdplc63w"
+  },
+  "pools": [
+    {
+      "address": "GLeCFWGpkFUBbJfYDozaQ8R45CBPhvpGZGvxXazqow85",
+      "dex": "pumpswap",
+      "name": "HOLD / SOL",
+      "reserveUsd": 1908.6323,
+      "baseTokenAddress": "Ai8AhTWXzEnfVGTPs7hKJoNkVV2PHp9r9qqAdjoupump",
+      "createdAt": "2026-12-02T05:53:56Z"
+    },
+    {
+      "address": "52dP4toorxFezgBckgxqFLMesz56CT3aqP3SEvdYAY8z",
+      "dex": "pump-fun",
+      "name": "ppp / HOLD",
+      "reserveUsd": 1252.7609,
+      "baseTokenAddress": "6f4MK8xF4fLKc5GRqD65au4BeiUsrWUAuWqCgQ6bpump",
+      "createdAt": "2026-12-02T06:37:46Z"
+    },
+    {
+      "address": "4itRDV7kP9HZzo2VwXgyRMpZnsTSQ3d455dC2MeHtWib",
+      "dex": "pump-fun",
+      "name": "HODL / HOLD",
+      "reserveUsd": 595.7453,
+      "baseTokenAddress": "7umU6m6TWawZCvzL8wxDKWwnkmkASSiqMFmmdkpypump",
+      "createdAt": "2026-12-02T06:12:03Z"
+    },
+    {
+      "address": "DHeeLjusBfFmjoAqQSa3xqLR53fMWyEPYh8mcTURtjbg",
+      "dex": "pump-fun",
+      "name": "SBUFF / HOLD",
+      "reserveUsd": 583.9176,
+      "baseTokenAddress": "6bnNZhLA1wT1Sb45nmiQV4gx6tMh3KvJJyrLeN8cpump",
+      "createdAt": "2026-12-02T07:16:32Z"
+    },
+    {
+      "address": "9prNmWVGoSG5p4i65NY6tL2rtyHaDD17H5Ub1thJhpET",
+      "dex": "meteora-dlmm-pro",
+      "name": "HOLD / SOL",
+      "reserveUsd": 1.0449,
+      "baseTokenAddress": "Ai8AhTWXzEnfVGTPs7hKJoNkVV2PHp9r9qqAdjoupump",
+      "createdAt": "2026-12-02T06:00:02Z"
+    },
+    {
+      "address": "C5ouFVyXwC4rwjibNfVVsVUkUeKx5Uc1d39A7guxJduz",
+      "dex": "meteora-damm-v2",
+      "name": "HOLD / SOL",
+      "reserveUsd": 0.6006,
+      "baseTokenAddress": "Ai8AhTWXzEnfVGTPs7hKJoNkVV2PHp9r9qqAdjoupump",
+      "createdAt": "2026-12-02T06:24:01Z"
+    },
+    {
+      "address": "C7VrteHB3rDdsbVEmA17C8upTfdUfTMzc3Nsm6SQ2jCX",
+      "dex": "pump-fun",
+      "name": "HOLD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Ai8AhTWXzEnfVGTPs7hKJoNkVV2PHp9r9qqAdjoupump",
+      "createdAt": "2026-12-02T05:37:12Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

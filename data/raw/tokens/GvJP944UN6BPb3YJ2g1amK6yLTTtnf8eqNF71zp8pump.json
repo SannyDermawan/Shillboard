@@ -1,0 +1,46 @@
+{
+  "address": "GvJP944UN6BPb3YJ2g1amK6yLTTtnf8eqNF71zp8pump",
+  "kind": "token",
+  "mint": "GvJP944UN6BPb3YJ2g1amK6yLTTtnf8eqNF71zp8pump",
+  "meta": {
+    "address": "GvJP944UN6BPb3YJ2g1amK6yLTTtnf8eqNF71zp8pump",
+    "name": "RSA-2048",
+    "symbol": "RSA-2048",
+    "imageUrl": "https://assets.geckoterminal.com/sgwh68bok7a239igqpsb29m0f420"
+  },
+  "pools": [
+    {
+      "address": "JXYMUfdffhgkoF1ZotnZzHvs727FZtJu62ybQThN3gF",
+      "dex": "pumpswap",
+      "name": "RSA-2048 / SOL",
+      "reserveUsd": 2094.4543,
+      "baseTokenAddress": "GvJP944UN6BPb3YJ2g1amK6yLTTtnf8eqNF71zp8pump",
+      "createdAt": "2026-11-29T23:52:08Z"
+    },
+    {
+      "address": "5yNnuS8NV35nY56rxbo2T9mumsMCgjQu4v4bUuzqfsGm",
+      "dex": "pump-fun",
+      "name": "RSA / RSA-2048",
+      "reserveUsd": 1027.8812,
+      "baseTokenAddress": "C9nYxs4if3UHyAh5tgJtaKPBk3F5r6Jb7JDEZeveAKjw",
+      "createdAt": "2026-11-30T00:07:44Z"
+    },
+    {
+      "address": "8bw8xpDctKZ5VMZUpPeCpajd2ER8Vy2kTrHjFi8VWV1H",
+      "dex": "pump-fun",
+      "name": "RSA / RSA-2048",
+      "reserveUsd": 586.0915,
+      "baseTokenAddress": "EndptNG9FwJQYtPJsJNHNSgopNBTX6o6s58PXxHZpump",
+      "createdAt": "2026-11-30T00:04:51Z"
+    },
+    {
+      "address": "B5qMC3dBNpi6sDFFBAT7nzgf5XfJ91TAc9oe4woaXeC8",
+      "dex": "pump-fun",
+      "name": "RSA-2048 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GvJP944UN6BPb3YJ2g1amK6yLTTtnf8eqNF71zp8pump",
+      "createdAt": "2026-11-29T21:13:57Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

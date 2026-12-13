@@ -1,0 +1,38 @@
+{
+  "address": "FYGzmJ4PPVeeCE7AxQQGzRGQJwrwRon5q3yWqyahp4VR",
+  "kind": "token",
+  "mint": "FYGzmJ4PPVeeCE7AxQQGzRGQJwrwRon5q3yWqyahp4VR",
+  "meta": {
+    "address": "FYGzmJ4PPVeeCE7AxQQGzRGQJwrwRon5q3yWqyahp4VR",
+    "name": "Binance Super CZ",
+    "symbol": "BSC",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "GyABndQKGoMP5hcSyhy8wL93BzdpnLE1RdRRJE8ebhUB",
+      "dex": "meteora-damm-v2",
+      "name": "BSC / SOL",
+      "reserveUsd": 0.0627,
+      "baseTokenAddress": "FYGzmJ4PPVeeCE7AxQQGzRGQJwrwRon5q3yWqyahp4VR",
+      "createdAt": "2026-11-27T09:10:22Z"
+    },
+    {
+      "address": "2w6egLRxqknaPXRxhdu4kt42D4ioe5uCBmh2Qwhjy56p",
+      "dex": "pumpswap",
+      "name": "BSC / SOL",
+      "reserveUsd": 6.9558813688744e-7,
+      "baseTokenAddress": "FYGzmJ4PPVeeCE7AxQQGzRGQJwrwRon5q3yWqyahp4VR",
+      "createdAt": "2026-11-27T09:11:26Z"
+    },
+    {
+      "address": "FipGzBERHtMa9HtJVn3gQJUQna3NBiqcrtEsAy38tHhe",
+      "dex": "meteora-dbc",
+      "name": "BSC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FYGzmJ4PPVeeCE7AxQQGzRGQJwrwRon5q3yWqyahp4VR",
+      "createdAt": "2026-11-27T09:10:22Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

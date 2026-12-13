@@ -1,0 +1,38 @@
+{
+  "address": "x1TDzbwBqUamGtR5nz7yeWcGGRYw69ovRGAVg28bvM1",
+  "kind": "token",
+  "mint": "x1TDzbwBqUamGtR5nz7yeWcGGRYw69ovRGAVg28bvM1",
+  "meta": {
+    "address": "x1TDzbwBqUamGtR5nz7yeWcGGRYw69ovRGAVg28bvM1",
+    "name": "twerking pill",
+    "symbol": "GYATT",
+    "imageUrl": "https://assets.geckoterminal.com/w1xkz3qrwtrw2mu4wfa9wxf9ae0f"
+  },
+  "pools": [
+    {
+      "address": "CC7hHHLbibWZ4p6ywZykzNA1NU7za9bmbwG2rpB2ZUWX",
+      "dex": "meteora-damm-v2",
+      "name": "GYATT / SOL",
+      "reserveUsd": 0.0258,
+      "baseTokenAddress": "x1TDzbwBqUamGtR5nz7yeWcGGRYw69ovRGAVg28bvM1",
+      "createdAt": "2026-12-02T15:56:38Z"
+    },
+    {
+      "address": "HGWKnPUygFkE7VZ8JBE4juEK9Q82ZTojYCEZsMM518Gi",
+      "dex": "pumpswap",
+      "name": "GYATT / SOL",
+      "reserveUsd": 0.0129,
+      "baseTokenAddress": "x1TDzbwBqUamGtR5nz7yeWcGGRYw69ovRGAVg28bvM1",
+      "createdAt": "2026-12-02T15:56:51Z"
+    },
+    {
+      "address": "BB29MUvioWjwWrLsP2CTcBju9rYk6d53JnjRsWY3uSjs",
+      "dex": "meteora-dbc",
+      "name": "GYATT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "x1TDzbwBqUamGtR5nz7yeWcGGRYw69ovRGAVg28bvM1",
+      "createdAt": "2026-12-02T15:56:38Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

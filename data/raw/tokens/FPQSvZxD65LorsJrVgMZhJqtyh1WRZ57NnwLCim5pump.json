@@ -1,0 +1,38 @@
+{
+  "address": "FPQSvZxD65LorsJrVgMZhJqtyh1WRZ57NnwLCim5pump",
+  "kind": "token",
+  "mint": "FPQSvZxD65LorsJrVgMZhJqtyh1WRZ57NnwLCim5pump",
+  "meta": {
+    "address": "FPQSvZxD65LorsJrVgMZhJqtyh1WRZ57NnwLCim5pump",
+    "name": "みきゃん",
+    "symbol": "Mikyan",
+    "imageUrl": "https://assets.geckoterminal.com/qj4pgr7hxavnbzec2t5s4l06q7bw"
+  },
+  "pools": [
+    {
+      "address": "EtaNYKJnuMjkzXpGzx2n8V1kSHHMziteg879niQkmbf2",
+      "dex": "pumpswap",
+      "name": "Mikyan / SOL",
+      "reserveUsd": 1690.5486,
+      "baseTokenAddress": "FPQSvZxD65LorsJrVgMZhJqtyh1WRZ57NnwLCim5pump",
+      "createdAt": "2026-11-26T12:42:58Z"
+    },
+    {
+      "address": "2RroZKoiEtKB2okhoPZMPq8KmsxTKry3cWwpVkie3A2E",
+      "dex": "pump-fun",
+      "name": "POOK / Mikyan",
+      "reserveUsd": 349.326,
+      "baseTokenAddress": "6cpk94zvwmt8gbeK5PkiEKYumNXukN3UDP5UyKWxpump",
+      "createdAt": "2026-11-26T13:05:57Z"
+    },
+    {
+      "address": "7Hi9Ccjm2rZiuewwn3fkkyrjwnotyenULVPh5W4kAe7j",
+      "dex": "pump-fun",
+      "name": "Mikyan / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FPQSvZxD65LorsJrVgMZhJqtyh1WRZ57NnwLCim5pump",
+      "createdAt": "2026-11-26T12:16:25Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

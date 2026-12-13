@@ -1,0 +1,30 @@
+{
+  "address": "JgL8EfSjVz9BuBiscVMfvGRJLKEAw9BosYNFcPKpump",
+  "kind": "token",
+  "mint": "JgL8EfSjVz9BuBiscVMfvGRJLKEAw9BosYNFcPKpump",
+  "meta": {
+    "address": "JgL8EfSjVz9BuBiscVMfvGRJLKEAw9BosYNFcPKpump",
+    "name": "Cumpute",
+    "symbol": "Cumpute",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "HnXZmn2gRgvrykUAmoEuvd5h2PqXPfqJdN3DPPcsi39g",
+      "dex": "pumpswap",
+      "name": "Cumpute / SOL",
+      "reserveUsd": 1343.7715,
+      "baseTokenAddress": "JgL8EfSjVz9BuBiscVMfvGRJLKEAw9BosYNFcPKpump",
+      "createdAt": "2026-11-25T18:46:04Z"
+    },
+    {
+      "address": "DC3Ev8RECQ5ZfwGJmTDFiAx7bRhjbE1fHeWzqXAbuMGH",
+      "dex": "pump-fun",
+      "name": "Cumpute / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "JgL8EfSjVz9BuBiscVMfvGRJLKEAw9BosYNFcPKpump",
+      "createdAt": "2026-11-25T18:44:04Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

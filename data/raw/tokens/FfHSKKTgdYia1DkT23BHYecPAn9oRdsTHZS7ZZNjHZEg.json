@@ -1,0 +1,38 @@
+{
+  "address": "FfHSKKTgdYia1DkT23BHYecPAn9oRdsTHZS7ZZNjHZEg",
+  "kind": "token",
+  "mint": "FfHSKKTgdYia1DkT23BHYecPAn9oRdsTHZS7ZZNjHZEg",
+  "meta": {
+    "address": "FfHSKKTgdYia1DkT23BHYecPAn9oRdsTHZS7ZZNjHZEg",
+    "name": "咪的拼豆",
+    "symbol": "咪豆",
+    "imageUrl": "https://assets.geckoterminal.com/530oj2ui5rg077ugrywar9kmvaoi"
+  },
+  "pools": [
+    {
+      "address": "3yJPj9xQyo7q8UC8od7Wf6kHxpkp3bKYqEX42ZbbE38X",
+      "dex": "meteora-damm-v2",
+      "name": "咪豆 / SOL",
+      "reserveUsd": 0.0131,
+      "baseTokenAddress": "FfHSKKTgdYia1DkT23BHYecPAn9oRdsTHZS7ZZNjHZEg",
+      "createdAt": "2026-12-02T12:05:19Z"
+    },
+    {
+      "address": "3GTVMG3TTXFAjYKPgPLRnvfe5MA1vzLN5ZNMacp5a6cS",
+      "dex": "pumpswap",
+      "name": "咪豆 / SOL",
+      "reserveUsd": 0.0066,
+      "baseTokenAddress": "FfHSKKTgdYia1DkT23BHYecPAn9oRdsTHZS7ZZNjHZEg",
+      "createdAt": "2026-12-02T12:05:28Z"
+    },
+    {
+      "address": "8x4RpfazB3ejEDx7qBv8jTEHUHTSbTQfB51QQdEyzBuv",
+      "dex": "meteora-dbc",
+      "name": "咪豆 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FfHSKKTgdYia1DkT23BHYecPAn9oRdsTHZS7ZZNjHZEg",
+      "createdAt": "2026-12-02T12:05:19Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

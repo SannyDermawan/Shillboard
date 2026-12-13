@@ -1,0 +1,30 @@
+{
+  "address": "CkH6e3fUVPyhkPeG1FQb3VSDrvD9g9U54Vo8xzHMpump",
+  "kind": "token",
+  "mint": "CkH6e3fUVPyhkPeG1FQb3VSDrvD9g9U54Vo8xzHMpump",
+  "meta": {
+    "address": "CkH6e3fUVPyhkPeG1FQb3VSDrvD9g9U54Vo8xzHMpump",
+    "name": "Taurus",
+    "symbol": "Taurus",
+    "imageUrl": "https://assets.geckoterminal.com/xgxcpb0ijyk4q14af0uxo8unvv9g"
+  },
+  "pools": [
+    {
+      "address": "HcvUkUKPTDbieVCjVUbupUFWWhY6tu7BL8SAkjA9jLUJ",
+      "dex": "pumpswap",
+      "name": "Taurus / SOL",
+      "reserveUsd": 1337.5218,
+      "baseTokenAddress": "CkH6e3fUVPyhkPeG1FQb3VSDrvD9g9U54Vo8xzHMpump",
+      "createdAt": "2026-11-29T12:48:30Z"
+    },
+    {
+      "address": "6vREcDqgKKNzFzz9innrxY8z5gxspBjhAdfEvzjKw6ou",
+      "dex": "pump-fun",
+      "name": "Taurus / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CkH6e3fUVPyhkPeG1FQb3VSDrvD9g9U54Vo8xzHMpump",
+      "createdAt": "2026-11-29T12:48:30Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

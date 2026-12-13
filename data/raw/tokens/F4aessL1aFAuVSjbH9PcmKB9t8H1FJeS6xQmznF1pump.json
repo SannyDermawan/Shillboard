@@ -1,0 +1,30 @@
+{
+  "address": "F4aessL1aFAuVSjbH9PcmKB9t8H1FJeS6xQmznF1pump",
+  "kind": "token",
+  "mint": "F4aessL1aFAuVSjbH9PcmKB9t8H1FJeS6xQmznF1pump",
+  "meta": {
+    "address": "F4aessL1aFAuVSjbH9PcmKB9t8H1FJeS6xQmznF1pump",
+    "name": "BTCButtCoin",
+    "symbol": "BTCButt",
+    "imageUrl": "https://assets.geckoterminal.com/zj5qmz6pboc4gj5bvzn4wujewoht"
+  },
+  "pools": [
+    {
+      "address": "Csb3UFF4D8EwyGWDZHpLBRHGwMrjhhYb8MNi6CVv9wJK",
+      "dex": "pumpswap",
+      "name": "BTCButt / SOL",
+      "reserveUsd": 1167.7635,
+      "baseTokenAddress": "F4aessL1aFAuVSjbH9PcmKB9t8H1FJeS6xQmznF1pump",
+      "createdAt": "2026-11-29T00:34:05Z"
+    },
+    {
+      "address": "GeFWBxj5bDpRS37gPdwoYcaTGoWjpEjuqVLwU7XuuCAa",
+      "dex": "pump-fun",
+      "name": "BTCButt / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F4aessL1aFAuVSjbH9PcmKB9t8H1FJeS6xQmznF1pump",
+      "createdAt": "2026-11-29T00:34:05Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

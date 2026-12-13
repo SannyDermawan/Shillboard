@@ -1,0 +1,30 @@
+{
+  "address": "6GnwAyi9yYhzdqYiJ8NisYLwgmctK5NZ5QWMiKVjpump",
+  "kind": "token",
+  "mint": "6GnwAyi9yYhzdqYiJ8NisYLwgmctK5NZ5QWMiKVjpump",
+  "meta": {
+    "address": "6GnwAyi9yYhzdqYiJ8NisYLwgmctK5NZ5QWMiKVjpump",
+    "name": "Seyong Coin",
+    "symbol": "SEYONG",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "85ZtUeKTv5QqK5sigVnAEPtagjM1ZHQsxN9YQ1WVL9Bp",
+      "dex": "pumpswap",
+      "name": "SEYONG / SOL",
+      "reserveUsd": 1362.0349,
+      "baseTokenAddress": "6GnwAyi9yYhzdqYiJ8NisYLwgmctK5NZ5QWMiKVjpump",
+      "createdAt": "2026-11-24T22:42:03Z"
+    },
+    {
+      "address": "99JmZZJtPSf1iHDA64ENWJAwEewscZieYo2XEDsjfQJJ",
+      "dex": "pump-fun",
+      "name": "SEYONG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6GnwAyi9yYhzdqYiJ8NisYLwgmctK5NZ5QWMiKVjpump",
+      "createdAt": "2026-11-24T22:40:55Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

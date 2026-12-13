@@ -1,0 +1,30 @@
+{
+  "address": "3wrZTXRbMk3pCXmmNDWqkaowSsxGzhTnmhPTSXYApump",
+  "kind": "token",
+  "mint": "3wrZTXRbMk3pCXmmNDWqkaowSsxGzhTnmhPTSXYApump",
+  "meta": {
+    "address": "3wrZTXRbMk3pCXmmNDWqkaowSsxGzhTnmhPTSXYApump",
+    "name": "Gemidia",
+    "symbol": "GEMIDIA",
+    "imageUrl": "https://assets.geckoterminal.com/1iro2ev8jvc0l84w3oglq8c73mra"
+  },
+  "pools": [
+    {
+      "address": "8hoSQxsue5zHpq6qNWwyx5KLD91oSrHVjB9d6DWoUoXp",
+      "dex": "pumpswap",
+      "name": "GEMIDIA / SOL",
+      "reserveUsd": 1089.2236,
+      "baseTokenAddress": "3wrZTXRbMk3pCXmmNDWqkaowSsxGzhTnmhPTSXYApump",
+      "createdAt": "2026-11-25T13:41:16Z"
+    },
+    {
+      "address": "7U4byY5L3QVTmZmqPpmcZRNBwHYwWGTYp1nSJ9pWMnHJ",
+      "dex": "pump-fun",
+      "name": "GEMIDIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3wrZTXRbMk3pCXmmNDWqkaowSsxGzhTnmhPTSXYApump",
+      "createdAt": "2026-11-25T13:41:16Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,46 @@
+{
+  "address": "EU8xckw4bnpFiNREhCtLtzByW8fK7BFATp9Cp8JFMfpQ",
+  "kind": "token",
+  "mint": "EU8xckw4bnpFiNREhCtLtzByW8fK7BFATp9Cp8JFMfpQ",
+  "meta": {
+    "address": "EU8xckw4bnpFiNREhCtLtzByW8fK7BFATp9Cp8JFMfpQ",
+    "name": "Fountain of Wisdom",
+    "symbol": "FOW",
+    "imageUrl": "https://assets.geckoterminal.com/ywsnawwcd1pcnsm4wwot2hrlqfs0"
+  },
+  "pools": [
+    {
+      "address": "8ZFTA1WWAvyDcFUWYqfgn4SyaGeS2HRsni59nhNAUYaN",
+      "dex": "pumpswap",
+      "name": "FOW / SOL",
+      "reserveUsd": 1375.2989,
+      "baseTokenAddress": "EU8xckw4bnpFiNREhCtLtzByW8fK7BFATp9Cp8JFMfpQ",
+      "createdAt": "2026-11-29T07:35:43Z"
+    },
+    {
+      "address": "EQVSYuwQV59G6J1zy5hRBksEyEHzFcjKrLWwDPV8mKHH",
+      "dex": "pump-fun",
+      "name": "FunDog / FOW",
+      "reserveUsd": 674.198,
+      "baseTokenAddress": "5cXuhQER5wNBDdihNsLSmoie4DXd1cgC1gBgRXbGpump",
+      "createdAt": "2026-11-29T07:37:31Z"
+    },
+    {
+      "address": "ngUU1W3croeHegiGcAywpuqkvTo9F8x5RAs4ytyphmD",
+      "dex": "pump-fun",
+      "name": "FOY / FOW",
+      "reserveUsd": 218.9379,
+      "baseTokenAddress": "47MNWATGSqT87jmuDkyYG4J9mzvfaL3UQ5R3EDGKpump",
+      "createdAt": "2026-11-29T07:37:46Z"
+    },
+    {
+      "address": "44romttSUuaeLmtCTwmvMdGEQSsobATKt973VBZEtQfL",
+      "dex": "pump-fun",
+      "name": "FOW / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EU8xckw4bnpFiNREhCtLtzByW8fK7BFATp9Cp8JFMfpQ",
+      "createdAt": "2026-11-29T07:25:43Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

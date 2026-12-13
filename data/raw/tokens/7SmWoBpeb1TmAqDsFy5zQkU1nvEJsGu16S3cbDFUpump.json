@@ -1,0 +1,38 @@
+{
+  "address": "7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump",
+  "kind": "token",
+  "mint": "7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump",
+  "meta": {
+    "address": "7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump",
+    "name": "Winston",
+    "symbol": "Winston",
+    "imageUrl": "https://assets.geckoterminal.com/qgt4l1yu5vnuaoo60jy5wbwn48fh"
+  },
+  "pools": [
+    {
+      "address": "4iUAv4Pkic2HbrCVvPJBaVkirFFYEQE7fdnNzuXAxpP9",
+      "dex": "pumpswap",
+      "name": "Winston / SOL",
+      "reserveUsd": 1297.7437,
+      "baseTokenAddress": "7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump",
+      "createdAt": "2026-11-30T22:53:14Z"
+    },
+    {
+      "address": "68wmiiWqbhSFLY26gpbb2v5HA1oV1jyWsUoXtVXjszN",
+      "dex": "meteora",
+      "name": "Winston / SOL",
+      "reserveUsd": 30.5447,
+      "baseTokenAddress": "7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump",
+      "createdAt": "2026-12-01T01:02:14Z"
+    },
+    {
+      "address": "4jTCTd7eSFtcU2Vr26NVkTSAB2BWe9EdUEcJcBtiAZWV",
+      "dex": "pump-fun",
+      "name": "Winston / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump",
+      "createdAt": "2026-11-30T22:53:14Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

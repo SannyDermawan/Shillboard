@@ -1,0 +1,30 @@
+{
+  "address": "5ZBdUzozdJPAbReBYTsjkDkssrnmPky2Ks4kdKaART5K",
+  "kind": "token",
+  "mint": "5ZBdUzozdJPAbReBYTsjkDkssrnmPky2Ks4kdKaART5K",
+  "meta": {
+    "address": "5ZBdUzozdJPAbReBYTsjkDkssrnmPky2Ks4kdKaART5K",
+    "name": "Universal High Income",
+    "symbol": "UHI",
+    "imageUrl": "https://assets.geckoterminal.com/ufnj3k93aiqscub6syw6vu2l78oo"
+  },
+  "pools": [
+    {
+      "address": "Gn4e563xbSbpwi6fqxewU5zRX1Nfqbq2gvHZipjdEtsX",
+      "dex": "meteora-damm-v2",
+      "name": "UHI / SOL",
+      "reserveUsd": 0.00000176448804651171,
+      "baseTokenAddress": "5ZBdUzozdJPAbReBYTsjkDkssrnmPky2Ks4kdKaART5K",
+      "createdAt": "2026-10-19T07:54:21Z"
+    },
+    {
+      "address": "72XoXzm3yavFL8fADrEiE8Sx4e5xfxFeYB37taZ4E8eH",
+      "dex": "pump-fun",
+      "name": "UHI / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5ZBdUzozdJPAbReBYTsjkDkssrnmPky2Ks4kdKaART5K",
+      "createdAt": "2026-10-19T07:53:18Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

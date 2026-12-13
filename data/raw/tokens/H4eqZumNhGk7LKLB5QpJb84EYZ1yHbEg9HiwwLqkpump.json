@@ -1,0 +1,30 @@
+{
+  "address": "H4eqZumNhGk7LKLB5QpJb84EYZ1yHbEg9HiwwLqkpump",
+  "kind": "token",
+  "mint": "H4eqZumNhGk7LKLB5QpJb84EYZ1yHbEg9HiwwLqkpump",
+  "meta": {
+    "address": "H4eqZumNhGk7LKLB5QpJb84EYZ1yHbEg9HiwwLqkpump",
+    "name": "Only Up",
+    "symbol": "OnlyUp",
+    "imageUrl": "https://assets.geckoterminal.com/rqxz0mo2ttsujcpjhxm0eh4r68xa"
+  },
+  "pools": [
+    {
+      "address": "64VWtSqbAPkE6rxuQyYPTpdhh8YCHmAhAQsjdkgzMrsU",
+      "dex": "pumpswap",
+      "name": "OnlyUp / SOL",
+      "reserveUsd": 1437.1812,
+      "baseTokenAddress": "H4eqZumNhGk7LKLB5QpJb84EYZ1yHbEg9HiwwLqkpump",
+      "createdAt": "2026-11-25T20:05:38Z"
+    },
+    {
+      "address": "52CD1D8C1sM1CA4NXcGFpocv9KiU2hNUAir57ifGKjAt",
+      "dex": "pump-fun",
+      "name": "OnlyUp / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "H4eqZumNhGk7LKLB5QpJb84EYZ1yHbEg9HiwwLqkpump",
+      "createdAt": "2026-11-25T20:05:38Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

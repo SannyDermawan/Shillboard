@@ -1,0 +1,46 @@
+{
+  "address": "BTbP7QckBbsEqnkynYF4BcmAz8CQAnxYsuPHbtXYpump",
+  "kind": "token",
+  "mint": "BTbP7QckBbsEqnkynYF4BcmAz8CQAnxYsuPHbtXYpump",
+  "meta": {
+    "address": "BTbP7QckBbsEqnkynYF4BcmAz8CQAnxYsuPHbtXYpump",
+    "name": "Scrap",
+    "symbol": "SCRAP",
+    "imageUrl": "https://assets.geckoterminal.com/1uczoz1qogq99o4uqehgdm55xpg0"
+  },
+  "pools": [
+    {
+      "address": "BSQuK9gT8FnN5xwnr6sxRkETCc5eVuyUPcxkSGFmq5u",
+      "dex": "pumpswap",
+      "name": "SCRAP / GMEx",
+      "reserveUsd": 12072.5054,
+      "baseTokenAddress": "BTbP7QckBbsEqnkynYF4BcmAz8CQAnxYsuPHbtXYpump",
+      "createdAt": "2026-12-02T03:28:31Z"
+    },
+    {
+      "address": "EhASC9XajnvfQ6SGhiHqqZYQew3K3KYiN8F3TJftXUez",
+      "dex": "meteora-dlmm-pro",
+      "name": "SCRAP / SOL",
+      "reserveUsd": 3.8836,
+      "baseTokenAddress": "BTbP7QckBbsEqnkynYF4BcmAz8CQAnxYsuPHbtXYpump",
+      "createdAt": "2026-12-02T03:29:55Z"
+    },
+    {
+      "address": "6jqsuLtku32S8xEjgcWk3br6Yhr2Dw4hFNCmGkrG4WyJ",
+      "dex": "meteora-damm-v2",
+      "name": "SCRAP / SOL",
+      "reserveUsd": 2.75346728665611e-7,
+      "baseTokenAddress": "BTbP7QckBbsEqnkynYF4BcmAz8CQAnxYsuPHbtXYpump",
+      "createdAt": "2026-12-02T03:29:15Z"
+    },
+    {
+      "address": "CD9TZ6P5u5XhSVDyD5L83aVSwdJ6Aym6t6sHKkBEng7A",
+      "dex": "pump-fun",
+      "name": "SCRAP / GMEx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BTbP7QckBbsEqnkynYF4BcmAz8CQAnxYsuPHbtXYpump",
+      "createdAt": "2026-11-24T21:32:38Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

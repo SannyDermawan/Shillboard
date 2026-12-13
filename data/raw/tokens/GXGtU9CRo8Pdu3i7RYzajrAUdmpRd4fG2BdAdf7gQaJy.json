@@ -1,0 +1,38 @@
+{
+  "address": "GXGtU9CRo8Pdu3i7RYzajrAUdmpRd4fG2BdAdf7gQaJy",
+  "kind": "token",
+  "mint": "GXGtU9CRo8Pdu3i7RYzajrAUdmpRd4fG2BdAdf7gQaJy",
+  "meta": {
+    "address": "GXGtU9CRo8Pdu3i7RYzajrAUdmpRd4fG2BdAdf7gQaJy",
+    "name": "TeslaSpaceX",
+    "symbol": "TeslX",
+    "imageUrl": "https://assets.geckoterminal.com/wt5fpc56qbvdydhm75n3ady1ludj"
+  },
+  "pools": [
+    {
+      "address": "CJfdMYFXaQtzbYjRBQBuMUq1dZ1jin7Vg2Ymf1tChJeS",
+      "dex": "pumpswap",
+      "name": "TeslX / SOL",
+      "reserveUsd": 18452.1108,
+      "baseTokenAddress": "GXGtU9CRo8Pdu3i7RYzajrAUdmpRd4fG2BdAdf7gQaJy",
+      "createdAt": "2026-11-30T13:46:18Z"
+    },
+    {
+      "address": "68M8Z681Vu2Lb88wzDNPmmWXggPUPUb6XXoUXywBJ4mQ",
+      "dex": "meteora-damm-v2",
+      "name": "TeslX / SOL",
+      "reserveUsd": 1.8064,
+      "baseTokenAddress": "GXGtU9CRo8Pdu3i7RYzajrAUdmpRd4fG2BdAdf7gQaJy",
+      "createdAt": "2026-11-30T13:46:07Z"
+    },
+    {
+      "address": "49Y5cAhs8H4vGQcVHCxJLYTDLFf3MoxbJAfttKPU3aDw",
+      "dex": "meteora-dbc",
+      "name": "TeslX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GXGtU9CRo8Pdu3i7RYzajrAUdmpRd4fG2BdAdf7gQaJy",
+      "createdAt": "2026-11-30T13:46:07Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

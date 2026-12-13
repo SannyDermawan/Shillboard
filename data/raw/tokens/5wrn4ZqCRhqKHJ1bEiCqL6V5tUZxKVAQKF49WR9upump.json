@@ -1,0 +1,30 @@
+{
+  "address": "5wrn4ZqCRhqKHJ1bEiCqL6V5tUZxKVAQKF49WR9upump",
+  "kind": "token",
+  "mint": "5wrn4ZqCRhqKHJ1bEiCqL6V5tUZxKVAQKF49WR9upump",
+  "meta": {
+    "address": "5wrn4ZqCRhqKHJ1bEiCqL6V5tUZxKVAQKF49WR9upump",
+    "name": "Blackout Inu",
+    "symbol": "BI",
+    "imageUrl": "https://assets.geckoterminal.com/i3633mlw2jz6w0ygwdv3rg6wlm5c"
+  },
+  "pools": [
+    {
+      "address": "39cnGcj6cRRTTJCo1xMk7eUEgeHvaHBV4rtAgqDWnYeP",
+      "dex": "pumpswap",
+      "name": "BI / SOL",
+      "reserveUsd": 1478.326,
+      "baseTokenAddress": "5wrn4ZqCRhqKHJ1bEiCqL6V5tUZxKVAQKF49WR9upump",
+      "createdAt": "2026-11-28T20:08:43Z"
+    },
+    {
+      "address": "62JayqAYonV1QVH8GKYkHiG7UkJnYRqLcgtj5Wc9L6iE",
+      "dex": "pump-fun",
+      "name": "BI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5wrn4ZqCRhqKHJ1bEiCqL6V5tUZxKVAQKF49WR9upump",
+      "createdAt": "2026-11-28T20:07:24Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

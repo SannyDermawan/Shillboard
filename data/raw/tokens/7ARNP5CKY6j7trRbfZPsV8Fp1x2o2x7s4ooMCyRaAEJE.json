@@ -1,0 +1,38 @@
+{
+  "address": "7ARNP5CKY6j7trRbfZPsV8Fp1x2o2x7s4ooMCyRaAEJE",
+  "kind": "token",
+  "mint": "7ARNP5CKY6j7trRbfZPsV8Fp1x2o2x7s4ooMCyRaAEJE",
+  "meta": {
+    "address": "7ARNP5CKY6j7trRbfZPsV8Fp1x2o2x7s4ooMCyRaAEJE",
+    "name": "winter arc",
+    "symbol": "WINTER",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "WVyUQeLidz9jXui2wTDu1t9LrCwuXbiMwUthWuKDDfS",
+      "dex": "meteora-damm-v2",
+      "name": "WINTER / SOL",
+      "reserveUsd": 0.0648,
+      "baseTokenAddress": "7ARNP5CKY6j7trRbfZPsV8Fp1x2o2x7s4ooMCyRaAEJE",
+      "createdAt": "2026-11-27T16:16:27Z"
+    },
+    {
+      "address": "pLDw2EKg5q9FVUSW1pEb4nUmzUn73t65ppAjtwk2bne",
+      "dex": "pumpswap",
+      "name": "WINTER / SOL",
+      "reserveUsd": 0.0144,
+      "baseTokenAddress": "7ARNP5CKY6j7trRbfZPsV8Fp1x2o2x7s4ooMCyRaAEJE",
+      "createdAt": "2026-11-27T16:16:39Z"
+    },
+    {
+      "address": "5ZeWQGBUS8hwrvVrL4QV8DDy6Gf9zH7N9ME4Gx4rqVg8",
+      "dex": "meteora-dbc",
+      "name": "WINTER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7ARNP5CKY6j7trRbfZPsV8Fp1x2o2x7s4ooMCyRaAEJE",
+      "createdAt": "2026-11-27T16:16:27Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

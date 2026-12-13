@@ -1,0 +1,30 @@
+{
+  "address": "738BVPH6p1h9w1bjSgdBQZtvZefa18AVDBdwSsgjpump",
+  "kind": "token",
+  "mint": "738BVPH6p1h9w1bjSgdBQZtvZefa18AVDBdwSsgjpump",
+  "meta": {
+    "address": "738BVPH6p1h9w1bjSgdBQZtvZefa18AVDBdwSsgjpump",
+    "name": "Chief Executive Cat",
+    "symbol": "CEO",
+    "imageUrl": "https://assets.geckoterminal.com/z4d2h5q78hw5d82z1i52o2cw920w"
+  },
+  "pools": [
+    {
+      "address": "4aEyFaJet4egTxPKEcLJK7HBYyKXQ6bzgDwHC7FGjLAS",
+      "dex": "pumpswap",
+      "name": "CEO / SOL",
+      "reserveUsd": 1401.0208,
+      "baseTokenAddress": "738BVPH6p1h9w1bjSgdBQZtvZefa18AVDBdwSsgjpump",
+      "createdAt": "2026-11-29T18:10:56Z"
+    },
+    {
+      "address": "87WgY5hL3wJPNBviQePcBwHvqov8kKh1Xc6tkqgaMp5Y",
+      "dex": "pump-fun",
+      "name": "CEO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "738BVPH6p1h9w1bjSgdBQZtvZefa18AVDBdwSsgjpump",
+      "createdAt": "2026-11-29T18:09:26Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

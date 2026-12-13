@@ -1,0 +1,30 @@
+{
+  "address": "8vPGjeCgMLikMuBBocdw6KkQzZkx1SVcEqYXFTDapump",
+  "kind": "token",
+  "mint": "8vPGjeCgMLikMuBBocdw6KkQzZkx1SVcEqYXFTDapump",
+  "meta": {
+    "address": "8vPGjeCgMLikMuBBocdw6KkQzZkx1SVcEqYXFTDapump",
+    "name": "HeartBeat Christmas",
+    "symbol": "BEATMAS",
+    "imageUrl": "https://assets.geckoterminal.com/yyemtfelonk6gxfm8rmyfu4hiqhq"
+  },
+  "pools": [
+    {
+      "address": "8CKBLPt1XMFJ4bUY29kpHWiBsnN8VLshwajGUoJrJbi9",
+      "dex": "pumpswap",
+      "name": "BEATMAS / SOL",
+      "reserveUsd": 1180.848,
+      "baseTokenAddress": "8vPGjeCgMLikMuBBocdw6KkQzZkx1SVcEqYXFTDapump",
+      "createdAt": "2026-12-12T23:58:01Z"
+    },
+    {
+      "address": "5Xo8j1jnCNCoWMN1ZRf5wgU8fNpL7VbmZ3LXtFzP9fMd",
+      "dex": "pump-fun",
+      "name": "BEATMAS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8vPGjeCgMLikMuBBocdw6KkQzZkx1SVcEqYXFTDapump",
+      "createdAt": "2026-12-12T23:58:01Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

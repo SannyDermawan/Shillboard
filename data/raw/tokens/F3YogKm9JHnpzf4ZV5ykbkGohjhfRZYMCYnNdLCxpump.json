@@ -1,0 +1,30 @@
+{
+  "address": "F3YogKm9JHnpzf4ZV5ykbkGohjhfRZYMCYnNdLCxpump",
+  "kind": "token",
+  "mint": "F3YogKm9JHnpzf4ZV5ykbkGohjhfRZYMCYnNdLCxpump",
+  "meta": {
+    "address": "F3YogKm9JHnpzf4ZV5ykbkGohjhfRZYMCYnNdLCxpump",
+    "name": "Helihush",
+    "symbol": "HELIHUSH",
+    "imageUrl": "https://assets.geckoterminal.com/oeoh871k5m03uhusnrwmc5etcsil"
+  },
+  "pools": [
+    {
+      "address": "5q2DZuVAMtqtAizoW8G8AzWnbpDZGoQPvx9VW44v5SG4",
+      "dex": "pumpswap",
+      "name": "HELIHUSH / SOL",
+      "reserveUsd": 2179.6793,
+      "baseTokenAddress": "F3YogKm9JHnpzf4ZV5ykbkGohjhfRZYMCYnNdLCxpump",
+      "createdAt": "2026-11-29T11:59:07Z"
+    },
+    {
+      "address": "CDvRzStxt2CgzAdcjFcjUB7gp3NJCByQt6qSnMz4PWWZ",
+      "dex": "pump-fun",
+      "name": "HELIHUSH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F3YogKm9JHnpzf4ZV5ykbkGohjhfRZYMCYnNdLCxpump",
+      "createdAt": "2026-11-29T11:57:59Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

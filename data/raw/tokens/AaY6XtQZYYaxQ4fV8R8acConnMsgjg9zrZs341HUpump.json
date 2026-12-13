@@ -1,0 +1,38 @@
+{
+  "address": "AaY6XtQZYYaxQ4fV8R8acConnMsgjg9zrZs341HUpump",
+  "kind": "token",
+  "mint": "AaY6XtQZYYaxQ4fV8R8acConnMsgjg9zrZs341HUpump",
+  "meta": {
+    "address": "AaY6XtQZYYaxQ4fV8R8acConnMsgjg9zrZs341HUpump",
+    "name": "Kuro Shiba Inu",
+    "symbol": "KURO",
+    "imageUrl": "https://assets.geckoterminal.com/bo570df8zl1amikmazo9oarwzty9"
+  },
+  "pools": [
+    {
+      "address": "Het56zmCrQhetgGR6snda7LdVhnEoeonp3zFpN8NeMzy",
+      "dex": "pumpswap",
+      "name": "KURO / SOL",
+      "reserveUsd": 1453.9041,
+      "baseTokenAddress": "AaY6XtQZYYaxQ4fV8R8acConnMsgjg9zrZs341HUpump",
+      "createdAt": "2026-11-26T16:48:51Z"
+    },
+    {
+      "address": "3gi9um52HGvPpzimzzXPb74oGfA2KpxLEWQ4f7bNCXBi",
+      "dex": "meteora",
+      "name": "KURO / SOL",
+      "reserveUsd": 354.5547,
+      "baseTokenAddress": "AaY6XtQZYYaxQ4fV8R8acConnMsgjg9zrZs341HUpump",
+      "createdAt": "2026-11-26T17:37:29Z"
+    },
+    {
+      "address": "EoBypefUSUtsU1C4gAeXXCR167PR8Z6fy5iaa84eP8Zp",
+      "dex": "pump-fun",
+      "name": "KURO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AaY6XtQZYYaxQ4fV8R8acConnMsgjg9zrZs341HUpump",
+      "createdAt": "2026-11-26T16:48:51Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

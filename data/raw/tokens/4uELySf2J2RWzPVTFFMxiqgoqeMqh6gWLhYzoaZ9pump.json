@@ -1,0 +1,38 @@
+{
+  "address": "4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump",
+  "kind": "token",
+  "mint": "4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump",
+  "meta": {
+    "address": "4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump",
+    "name": "duh cat",
+    "symbol": "duh",
+    "imageUrl": "https://assets.geckoterminal.com/038jzt8sv2btxjni8ncp4hkbg7sr"
+  },
+  "pools": [
+    {
+      "address": "DzNHgAPv4CLqrhGF9JNZewDjNMYY7T4NQgvYswLAmh5z",
+      "dex": "pumpswap",
+      "name": "duh / SOL",
+      "reserveUsd": 2152.5623,
+      "baseTokenAddress": "4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump",
+      "createdAt": "2026-12-01T18:51:38Z"
+    },
+    {
+      "address": "6nxuMxTKbeUYtTdze55e6SLwD8kuShziB8tEfPvEcy2a",
+      "dex": "pump-fun",
+      "name": "ah cat / duh",
+      "reserveUsd": 842.8451,
+      "baseTokenAddress": "DuZ5BpptmAgrkcq49nyo6URLhnvaTLtBa83NnyYnpump",
+      "createdAt": "2026-12-01T19:19:31Z"
+    },
+    {
+      "address": "B9UiRU2kHVDBWnxzAfuS6FTKSnSwBvGTHuMBrRV6XnGV",
+      "dex": "pump-fun",
+      "name": "duh / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump",
+      "createdAt": "2026-12-01T17:34:07Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

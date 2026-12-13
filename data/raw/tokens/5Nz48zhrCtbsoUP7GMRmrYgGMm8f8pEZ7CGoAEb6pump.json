@@ -1,0 +1,30 @@
+{
+  "address": "5Nz48zhrCtbsoUP7GMRmrYgGMm8f8pEZ7CGoAEb6pump",
+  "kind": "token",
+  "mint": "5Nz48zhrCtbsoUP7GMRmrYgGMm8f8pEZ7CGoAEb6pump",
+  "meta": {
+    "address": "5Nz48zhrCtbsoUP7GMRmrYgGMm8f8pEZ7CGoAEb6pump",
+    "name": "Emo Trump",
+    "symbol": "RAWR",
+    "imageUrl": "https://assets.geckoterminal.com/mpzkgg58cofcyxlvelfh85bobamr"
+  },
+  "pools": [
+    {
+      "address": "CV3bd457PgHRWGD748UAn63WtKjbepjANL1qHQeB4bc1",
+      "dex": "pumpswap",
+      "name": "RAWR / SOL",
+      "reserveUsd": 1435.8797,
+      "baseTokenAddress": "5Nz48zhrCtbsoUP7GMRmrYgGMm8f8pEZ7CGoAEb6pump",
+      "createdAt": "2026-12-02T06:33:21Z"
+    },
+    {
+      "address": "Ed2ogtzEgYNghDTGor9cA3EMHYj1hcpWZbYecT1wBHPp",
+      "dex": "pump-fun",
+      "name": "RAWR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5Nz48zhrCtbsoUP7GMRmrYgGMm8f8pEZ7CGoAEb6pump",
+      "createdAt": "2026-12-02T06:15:33Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

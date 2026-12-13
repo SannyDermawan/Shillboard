@@ -1,0 +1,30 @@
+{
+  "address": "2ndz2hhsxDFgU1sQHi8Qjro7KRrTPgen1NJdUtNDpump",
+  "kind": "token",
+  "mint": "2ndz2hhsxDFgU1sQHi8Qjro7KRrTPgen1NJdUtNDpump",
+  "meta": {
+    "address": "2ndz2hhsxDFgU1sQHi8Qjro7KRrTPgen1NJdUtNDpump",
+    "name": "All Meme Days",
+    "symbol": "AMD",
+    "imageUrl": "https://assets.geckoterminal.com/ca9pxo6c51oztgw8j5flc39qjdl9"
+  },
+  "pools": [
+    {
+      "address": "Hw4JF8Lfw2yCF4wZScVB8Zq4beKEEYhY8pyc4br6GvCL",
+      "dex": "pumpswap",
+      "name": "AMD / SOL",
+      "reserveUsd": 1469.0768,
+      "baseTokenAddress": "2ndz2hhsxDFgU1sQHi8Qjro7KRrTPgen1NJdUtNDpump",
+      "createdAt": "2026-11-25T23:17:35Z"
+    },
+    {
+      "address": "9Z8rsL6qLtqLNkeZFsUNCwiS5mQY5iJ62KJTbDGEQPtj",
+      "dex": "pump-fun",
+      "name": "AMD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2ndz2hhsxDFgU1sQHi8Qjro7KRrTPgen1NJdUtNDpump",
+      "createdAt": "2026-11-25T23:17:35Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

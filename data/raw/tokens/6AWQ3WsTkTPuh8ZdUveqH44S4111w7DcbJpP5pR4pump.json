@@ -1,0 +1,38 @@
+{
+  "address": "6AWQ3WsTkTPuh8ZdUveqH44S4111w7DcbJpP5pR4pump",
+  "kind": "token",
+  "mint": "6AWQ3WsTkTPuh8ZdUveqH44S4111w7DcbJpP5pR4pump",
+  "meta": {
+    "address": "6AWQ3WsTkTPuh8ZdUveqH44S4111w7DcbJpP5pR4pump",
+    "name": "BunBun",
+    "symbol": "BunBun",
+    "imageUrl": "https://assets.geckoterminal.com/s4a6f733h13behxfgcqstph2efx1"
+  },
+  "pools": [
+    {
+      "address": "GiW9HmuqFeTTibqHEL4nhPVBCVGTrdJjYfgR7NJZpEvB",
+      "dex": "meteora",
+      "name": "BunBun / SOL",
+      "reserveUsd": 19.524,
+      "baseTokenAddress": "6AWQ3WsTkTPuh8ZdUveqH44S4111w7DcbJpP5pR4pump",
+      "createdAt": "2026-11-26T15:49:02Z"
+    },
+    {
+      "address": "Eq7k7rL6yLdhYyXm6xGUgoHdNUJNsvbzZjXFNKa34rAh",
+      "dex": "meteora-damm-v2",
+      "name": "BunBun / SOL",
+      "reserveUsd": 7.84883003186223e-7,
+      "baseTokenAddress": "6AWQ3WsTkTPuh8ZdUveqH44S4111w7DcbJpP5pR4pump",
+      "createdAt": "2026-11-26T15:44:42Z"
+    },
+    {
+      "address": "EanA3z6rbzZV2kpw3jiCJWPjEzXgWpiu7KAM4SmeF8kw",
+      "dex": "pump-fun",
+      "name": "BunBun / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6AWQ3WsTkTPuh8ZdUveqH44S4111w7DcbJpP5pR4pump",
+      "createdAt": "2026-11-26T15:35:28Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

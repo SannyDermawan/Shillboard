@@ -1,0 +1,38 @@
+{
+  "address": "EQiqKPgXSNwnH1jh8v9EDpiQbMLb4ufXXdhfe2t2pump",
+  "kind": "token",
+  "mint": "EQiqKPgXSNwnH1jh8v9EDpiQbMLb4ufXXdhfe2t2pump",
+  "meta": {
+    "address": "EQiqKPgXSNwnH1jh8v9EDpiQbMLb4ufXXdhfe2t2pump",
+    "name": "KarenBench",
+    "symbol": "KarenBench",
+    "imageUrl": "https://assets.geckoterminal.com/qam7mmgfw7fupsmgs1jghzco25oc"
+  },
+  "pools": [
+    {
+      "address": "FKarqrV3dbA5ri2Zpwda2W1aB2RzqbgvxAtRLFXBjJVT",
+      "dex": "pumpswap",
+      "name": "KarenBench / SOL",
+      "reserveUsd": 1254.2904,
+      "baseTokenAddress": "EQiqKPgXSNwnH1jh8v9EDpiQbMLb4ufXXdhfe2t2pump",
+      "createdAt": "2026-11-28T21:57:09Z"
+    },
+    {
+      "address": "8NQ4NsWq2jzp5bYaDuzsqhySxwS5xzMqm5rkkbxato7Q",
+      "dex": "meteora-damm-v2",
+      "name": "KarenBench / SOL",
+      "reserveUsd": 4.9503547330789e-7,
+      "baseTokenAddress": "EQiqKPgXSNwnH1jh8v9EDpiQbMLb4ufXXdhfe2t2pump",
+      "createdAt": "2026-11-28T21:56:36Z"
+    },
+    {
+      "address": "Dt19bxkQG6G8Qb5JNTjdqf97FN4sfySBQkTRLz7V4Krp",
+      "dex": "pump-fun",
+      "name": "KarenBench / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EQiqKPgXSNwnH1jh8v9EDpiQbMLb4ufXXdhfe2t2pump",
+      "createdAt": "2026-11-28T21:55:03Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

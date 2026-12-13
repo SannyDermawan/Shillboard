@@ -1,0 +1,38 @@
+{
+  "address": "8ySGRCUNLTf1AuFdydYqgJpuLDKfFvrr9BQmwCYkyfcz",
+  "kind": "token",
+  "mint": "8ySGRCUNLTf1AuFdydYqgJpuLDKfFvrr9BQmwCYkyfcz",
+  "meta": {
+    "address": "8ySGRCUNLTf1AuFdydYqgJpuLDKfFvrr9BQmwCYkyfcz",
+    "name": "面具之下人人都是赛伊德",
+    "symbol": "赛伊德",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FY1ZFiewx2ou4hQ21WmFemFmhLGHPacij5XTgf31Fknb",
+      "dex": "meteora-damm-v2",
+      "name": "赛伊德 / SOL",
+      "reserveUsd": 0.05,
+      "baseTokenAddress": "8ySGRCUNLTf1AuFdydYqgJpuLDKfFvrr9BQmwCYkyfcz",
+      "createdAt": "2026-11-28T13:00:06Z"
+    },
+    {
+      "address": "AzhUefCsbTL9Jn4PSyMY3dboMS9D9RgWKiGELqaJXqA",
+      "dex": "pumpswap",
+      "name": "赛伊德 / SOL",
+      "reserveUsd": 0.000416711931255956,
+      "baseTokenAddress": "8ySGRCUNLTf1AuFdydYqgJpuLDKfFvrr9BQmwCYkyfcz",
+      "createdAt": "2026-11-28T13:00:14Z"
+    },
+    {
+      "address": "8tiu77iWFm7fLgabYewzrayS9esNHkqFMmiYJa2zMfCm",
+      "dex": "meteora-dbc",
+      "name": "赛伊德 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8ySGRCUNLTf1AuFdydYqgJpuLDKfFvrr9BQmwCYkyfcz",
+      "createdAt": "2026-11-28T13:00:06Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

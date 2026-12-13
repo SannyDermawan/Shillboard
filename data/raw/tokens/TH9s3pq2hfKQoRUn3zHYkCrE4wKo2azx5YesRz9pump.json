@@ -1,0 +1,38 @@
+{
+  "address": "TH9s3pq2hfKQoRUn3zHYkCrE4wKo2azx5YesRz9pump",
+  "kind": "token",
+  "mint": "TH9s3pq2hfKQoRUn3zHYkCrE4wKo2azx5YesRz9pump",
+  "meta": {
+    "address": "TH9s3pq2hfKQoRUn3zHYkCrE4wKo2azx5YesRz9pump",
+    "name": "USAID",
+    "symbol": "USAID",
+    "imageUrl": "https://assets.geckoterminal.com/ss4xaavpxzqw0k1zs4clz8gtn2kk"
+  },
+  "pools": [
+    {
+      "address": "3L1gzNntWw3wAdXvP6W3UhymuA6Jn31PCNFCguWmcnoJ",
+      "dex": "pumpswap",
+      "name": "USAID / SOL",
+      "reserveUsd": 1294.8214,
+      "baseTokenAddress": "TH9s3pq2hfKQoRUn3zHYkCrE4wKo2azx5YesRz9pump",
+      "createdAt": "2026-11-29T18:35:25Z"
+    },
+    {
+      "address": "BSuo6x47CikMv9m9C2aaD4xF1y58hY6PpEgPzb6YQtEV",
+      "dex": "meteora-damm-v2",
+      "name": "USAID / LPPP",
+      "reserveUsd": 1.43752193721292e-10,
+      "baseTokenAddress": "TH9s3pq2hfKQoRUn3zHYkCrE4wKo2azx5YesRz9pump",
+      "createdAt": "2026-11-29T18:30:07Z"
+    },
+    {
+      "address": "4KyDPikoRboKTM4Pbkc6RmPq8L4FSqjXjAyQSfr4Qomf",
+      "dex": "pump-fun",
+      "name": "USAID / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "TH9s3pq2hfKQoRUn3zHYkCrE4wKo2azx5YesRz9pump",
+      "createdAt": "2026-11-29T18:18:08Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

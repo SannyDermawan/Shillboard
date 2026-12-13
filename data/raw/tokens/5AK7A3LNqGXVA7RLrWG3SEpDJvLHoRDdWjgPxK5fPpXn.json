@@ -1,0 +1,30 @@
+{
+  "address": "5AK7A3LNqGXVA7RLrWG3SEpDJvLHoRDdWjgPxK5fPpXn",
+  "kind": "token",
+  "mint": "5AK7A3LNqGXVA7RLrWG3SEpDJvLHoRDdWjgPxK5fPpXn",
+  "meta": {
+    "address": "5AK7A3LNqGXVA7RLrWG3SEpDJvLHoRDdWjgPxK5fPpXn",
+    "name": "recursivesism",
+    "symbol": "RSI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "2uzzAtRJWQcZuRcpj9NXWsyUGc7CoU4aoZuPChEKcxgv",
+      "dex": "pumpswap",
+      "name": "RSI / SOL",
+      "reserveUsd": 1312.6704,
+      "baseTokenAddress": "5AK7A3LNqGXVA7RLrWG3SEpDJvLHoRDdWjgPxK5fPpXn",
+      "createdAt": "2026-11-29T04:30:07Z"
+    },
+    {
+      "address": "5a65XyParcuX8uamcdxrF2da9aUCAq6n7MgdM6sQsjdc",
+      "dex": "pump-fun",
+      "name": "RSI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5AK7A3LNqGXVA7RLrWG3SEpDJvLHoRDdWjgPxK5fPpXn",
+      "createdAt": "2026-11-29T04:22:52Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

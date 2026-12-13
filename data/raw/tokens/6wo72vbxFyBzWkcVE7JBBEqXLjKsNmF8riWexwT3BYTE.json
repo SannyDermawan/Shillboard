@@ -1,0 +1,62 @@
+{
+  "address": "6wo72vbxFyBzWkcVE7JBBEqXLjKsNmF8riWexwT3BYTE",
+  "kind": "token",
+  "mint": "6wo72vbxFyBzWkcVE7JBBEqXLjKsNmF8riWexwT3BYTE",
+  "meta": {
+    "address": "6wo72vbxFyBzWkcVE7JBBEqXLjKsNmF8riWexwT3BYTE",
+    "name": "ViceByte",
+    "symbol": "VBY",
+    "imageUrl": "https://assets.geckoterminal.com/lyccnspfd59dy1k63x4a8y6e399i"
+  },
+  "pools": [
+    {
+      "address": "ARHG4m6dU6iFsdEwfZSkqtJgRV1HC41Wgb8iV83r9kS3",
+      "dex": "pumpswap",
+      "name": "VBY / TTWO",
+      "reserveUsd": 2857.0522,
+      "baseTokenAddress": "6wo72vbxFyBzWkcVE7JBBEqXLjKsNmF8riWexwT3BYTE",
+      "createdAt": "2026-12-01T19:37:10Z"
+    },
+    {
+      "address": "FSzHjnzWMnSvLqiE2nM7ZQZskZZwxz6Nm4s6QyAu3oYQ",
+      "dex": "meteora",
+      "name": "VBY / SOL",
+      "reserveUsd": 132.5599,
+      "baseTokenAddress": "6wo72vbxFyBzWkcVE7JBBEqXLjKsNmF8riWexwT3BYTE",
+      "createdAt": "2026-12-01T19:43:47Z"
+    },
+    {
+      "address": "HXC4ic6HayZuSNhMuxae3sbmRSEmakxwY4qfmsVyYUBP",
+      "dex": "meteora-damm-v2",
+      "name": "VBY / SOL",
+      "reserveUsd": 1.2059,
+      "baseTokenAddress": "6wo72vbxFyBzWkcVE7JBBEqXLjKsNmF8riWexwT3BYTE",
+      "createdAt": "2026-12-01T19:34:59Z"
+    },
+    {
+      "address": "DHs37QvtNt3qBMFpc9kUMBcK1YkhDYi9G2FhcArUaoep",
+      "dex": "meteora-damm-v2",
+      "name": "VBY / SOL",
+      "reserveUsd": 2.69651559217024e-7,
+      "baseTokenAddress": "6wo72vbxFyBzWkcVE7JBBEqXLjKsNmF8riWexwT3BYTE",
+      "createdAt": "2026-12-01T19:45:56Z"
+    },
+    {
+      "address": "2VKhVWk6d5TT2LWD4ivcf7mrYmbDeVjh4ZCE8bNPMbDL",
+      "dex": "pump-fun",
+      "name": "VBY / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6wo72vbxFyBzWkcVE7JBBEqXLjKsNmF8riWexwT3BYTE",
+      "createdAt": "2026-12-01T19:21:31Z"
+    },
+    {
+      "address": "HuKbAgzr3SVWTEKYLR67ZjcPQ2zzpWbrbzKzVEcnm2dJ",
+      "dex": "pump-fun",
+      "name": "Lucia / VBY",
+      "reserveUsd": 0,
+      "baseTokenAddress": "943YSzGE6M5D6vLy56bqHd5ZxrEMETkzpUJfWfVwpump",
+      "createdAt": "2026-12-01T19:38:16Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

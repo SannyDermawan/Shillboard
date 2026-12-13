@@ -1,0 +1,38 @@
+{
+  "address": "HHFQLS8LFP59Mhwcxoz1deUGHAu3sSQMsTGjQKiSY9rR",
+  "kind": "token",
+  "mint": "HHFQLS8LFP59Mhwcxoz1deUGHAu3sSQMsTGjQKiSY9rR",
+  "meta": {
+    "address": "HHFQLS8LFP59Mhwcxoz1deUGHAu3sSQMsTGjQKiSY9rR",
+    "name": "doland tremp",
+    "symbol": "TREMP",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "AbgtvdGm8nfJknx4DEc7aTBzgFVMGzd5v2MicTHAtuoy",
+      "dex": "meteora-damm-v2",
+      "name": "TREMP / SOL",
+      "reserveUsd": 0.0128,
+      "baseTokenAddress": "HHFQLS8LFP59Mhwcxoz1deUGHAu3sSQMsTGjQKiSY9rR",
+      "createdAt": "2026-12-01T18:49:43Z"
+    },
+    {
+      "address": "9gA8vko5nSvYhBco7vy7BFKcXDNwk2s5QVNX8TYP2hzo",
+      "dex": "pumpswap",
+      "name": "TREMP / SOL",
+      "reserveUsd": 4.64022394937511e-7,
+      "baseTokenAddress": "HHFQLS8LFP59Mhwcxoz1deUGHAu3sSQMsTGjQKiSY9rR",
+      "createdAt": "2026-12-01T18:49:43Z"
+    },
+    {
+      "address": "5hXMuHangsfVg1NKP2KmdgrJD1bwYTDAP7XsnLtPiBcv",
+      "dex": "meteora-dbc",
+      "name": "TREMP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HHFQLS8LFP59Mhwcxoz1deUGHAu3sSQMsTGjQKiSY9rR",
+      "createdAt": "2026-12-01T18:49:43Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,38 @@
+{
+  "address": "AuPon7CveYeRk3E7YdUt9QMGu5hEGkqSxzo9NiZdpump",
+  "kind": "token",
+  "mint": "AuPon7CveYeRk3E7YdUt9QMGu5hEGkqSxzo9NiZdpump",
+  "meta": {
+    "address": "AuPon7CveYeRk3E7YdUt9QMGu5hEGkqSxzo9NiZdpump",
+    "name": "Sisyphus",
+    "symbol": "Sisyphus",
+    "imageUrl": "https://assets.geckoterminal.com/6z9yzyx8c7bnek7su2d21or3i8tv"
+  },
+  "pools": [
+    {
+      "address": "7Anuz4f24P4UH5z7JbXvNxgaRc4ttNdCbJFTSro34Q7j",
+      "dex": "pumpswap",
+      "name": "Sisyphus / SOL",
+      "reserveUsd": 1483.0731,
+      "baseTokenAddress": "AuPon7CveYeRk3E7YdUt9QMGu5hEGkqSxzo9NiZdpump",
+      "createdAt": "2026-11-24T23:27:07Z"
+    },
+    {
+      "address": "79yefPdoQQU3nrRLZfwjorBdiokczArz1k29zqeMh8sj",
+      "dex": "meteora-damm-v2",
+      "name": "CSR / Sisyphus",
+      "reserveUsd": 2.1875,
+      "baseTokenAddress": "9xzmB67zWX8PJiGpQFbWuNBXTqyPpu2qV3mxQfhqUREV",
+      "createdAt": "2026-11-25T02:28:07Z"
+    },
+    {
+      "address": "6vFsQpTeqBPBW4e3Dyb3hnE2PGAuGhNtmJEXv6eCmd5C",
+      "dex": "pump-fun",
+      "name": "Sisyphus / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AuPon7CveYeRk3E7YdUt9QMGu5hEGkqSxzo9NiZdpump",
+      "createdAt": "2026-11-24T16:59:47Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

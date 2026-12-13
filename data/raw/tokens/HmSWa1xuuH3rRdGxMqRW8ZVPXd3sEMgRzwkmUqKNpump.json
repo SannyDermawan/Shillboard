@@ -1,0 +1,38 @@
+{
+  "address": "HmSWa1xuuH3rRdGxMqRW8ZVPXd3sEMgRzwkmUqKNpump",
+  "kind": "token",
+  "mint": "HmSWa1xuuH3rRdGxMqRW8ZVPXd3sEMgRzwkmUqKNpump",
+  "meta": {
+    "address": "HmSWa1xuuH3rRdGxMqRW8ZVPXd3sEMgRzwkmUqKNpump",
+    "name": "Faucet",
+    "symbol": "FAUCET",
+    "imageUrl": "https://assets.geckoterminal.com/776z2fh4ydoypvwq6hu9lap8ud9s"
+  },
+  "pools": [
+    {
+      "address": "81tbXKr3ft6o76GMDh2oTqVfJfyw62JmytfxDJeF16aL",
+      "dex": "pumpswap",
+      "name": "FAUCET / SOL",
+      "reserveUsd": 1419.5153,
+      "baseTokenAddress": "HmSWa1xuuH3rRdGxMqRW8ZVPXd3sEMgRzwkmUqKNpump",
+      "createdAt": "2026-11-29T02:24:53Z"
+    },
+    {
+      "address": "9bP5AevJWoZ2yDgW52gqwB9krjpf9dQrpcGN5d9MwLAw",
+      "dex": "pump-fun",
+      "name": "$GAMBLE / FAUCET",
+      "reserveUsd": 1005.5156,
+      "baseTokenAddress": "BCMoSMLf4U2sxsY9TsiyH7DnyuXBJs6jFDTbCH4gpump",
+      "createdAt": "2026-11-29T02:34:10Z"
+    },
+    {
+      "address": "4UaZJcYDFtd6epacPkX4Hfy8huCG13yAkUo2yQwbRJHz",
+      "dex": "pump-fun",
+      "name": "FAUCET / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HmSWa1xuuH3rRdGxMqRW8ZVPXd3sEMgRzwkmUqKNpump",
+      "createdAt": "2026-11-29T02:23:24Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

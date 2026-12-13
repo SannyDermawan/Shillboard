@@ -1,0 +1,38 @@
+{
+  "address": "H1sLJQasSqQiCQwRwzHuz19mtcxs3fan781cDJRcwFRo",
+  "kind": "token",
+  "mint": "H1sLJQasSqQiCQwRwzHuz19mtcxs3fan781cDJRcwFRo",
+  "meta": {
+    "address": "H1sLJQasSqQiCQwRwzHuz19mtcxs3fan781cDJRcwFRo",
+    "name": "BIBBLOOP",
+    "symbol": "BIBBLOOP",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "8mSi579fbz5dWnkTRgfqugxWtoh42q6Ljw5T32PtQmyE",
+      "dex": "pumpswap",
+      "name": "BIBBLOOP / SOL",
+      "reserveUsd": 0.0539863576457797,
+      "baseTokenAddress": "H1sLJQasSqQiCQwRwzHuz19mtcxs3fan781cDJRcwFRo",
+      "createdAt": "2026-12-02T04:41:47Z"
+    },
+    {
+      "address": "FJm7Tkkshk9eTuJFpYrfTYCA8UBG7zYPN24KhXy8PJwQ",
+      "dex": "meteora-damm-v2",
+      "name": "BIBBLOOP / SOL",
+      "reserveUsd": 0.0283,
+      "baseTokenAddress": "H1sLJQasSqQiCQwRwzHuz19mtcxs3fan781cDJRcwFRo",
+      "createdAt": "2026-12-02T04:41:47Z"
+    },
+    {
+      "address": "6EqmDgohwkxMAReRPmccABbnD8vKEtFJ2yA6VWfARzid",
+      "dex": "meteora-dbc",
+      "name": "BIBBLOOP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "H1sLJQasSqQiCQwRwzHuz19mtcxs3fan781cDJRcwFRo",
+      "createdAt": "2026-12-02T04:41:47Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

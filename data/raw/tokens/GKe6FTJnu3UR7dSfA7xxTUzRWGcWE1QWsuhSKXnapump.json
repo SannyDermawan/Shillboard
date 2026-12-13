@@ -1,0 +1,30 @@
+{
+  "address": "GKe6FTJnu3UR7dSfA7xxTUzRWGcWE1QWsuhSKXnapump",
+  "kind": "token",
+  "mint": "GKe6FTJnu3UR7dSfA7xxTUzRWGcWE1QWsuhSKXnapump",
+  "meta": {
+    "address": "GKe6FTJnu3UR7dSfA7xxTUzRWGcWE1QWsuhSKXnapump",
+    "name": "Gambling Token",
+    "symbol": "GAMBLE",
+    "imageUrl": "https://assets.geckoterminal.com/86tufoa7cmeoz5nu8varryx11oug"
+  },
+  "pools": [
+    {
+      "address": "2xYAANGFHj8b1Wbj3oZ2qpNpaxAGT6SSqvudVjENeKRZ",
+      "dex": "pumpswap",
+      "name": "GAMBLE / SOL",
+      "reserveUsd": 1253.7721,
+      "baseTokenAddress": "GKe6FTJnu3UR7dSfA7xxTUzRWGcWE1QWsuhSKXnapump",
+      "createdAt": "2026-12-02T00:41:07Z"
+    },
+    {
+      "address": "BCKCQVPu2bzYqnj5YGNDSvNfirYNhgnqZHCfML5EoFot",
+      "dex": "pump-fun",
+      "name": "GAMBLE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GKe6FTJnu3UR7dSfA7xxTUzRWGcWE1QWsuhSKXnapump",
+      "createdAt": "2026-12-02T00:40:07Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,30 @@
+{
+  "address": "DNgboHpauGZ5KbSptWSkwQyQLSDCQKdoU3qsk9FTpump",
+  "kind": "token",
+  "mint": "DNgboHpauGZ5KbSptWSkwQyQLSDCQKdoU3qsk9FTpump",
+  "meta": {
+    "address": "DNgboHpauGZ5KbSptWSkwQyQLSDCQKdoU3qsk9FTpump",
+    "name": "Froggies Token",
+    "symbol": "FRGST",
+    "imageUrl": "https://assets.geckoterminal.com/frga2ahov2lsa5qt68vyxdovpa63"
+  },
+  "pools": [
+    {
+      "address": "Ga9QpdL1tr6Rzk2h9jAoYQ8XMjypohU1EJjqEycMewyX",
+      "dex": "pumpswap",
+      "name": "FRGST / SOL",
+      "reserveUsd": 1739.5035,
+      "baseTokenAddress": "DNgboHpauGZ5KbSptWSkwQyQLSDCQKdoU3qsk9FTpump",
+      "createdAt": "2026-11-27T14:03:54Z"
+    },
+    {
+      "address": "7vrSP1bE7t6jBjaCz8efJ6gSm2n7kf2KwgnPJF9PMWzT",
+      "dex": "pump-fun",
+      "name": "FRGST / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DNgboHpauGZ5KbSptWSkwQyQLSDCQKdoU3qsk9FTpump",
+      "createdAt": "2026-11-27T14:03:54Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

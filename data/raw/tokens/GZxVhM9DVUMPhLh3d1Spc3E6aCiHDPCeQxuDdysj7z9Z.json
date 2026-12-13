@@ -1,0 +1,38 @@
+{
+  "address": "GZxVhM9DVUMPhLh3d1Spc3E6aCiHDPCeQxuDdysj7z9Z",
+  "kind": "token",
+  "mint": "GZxVhM9DVUMPhLh3d1Spc3E6aCiHDPCeQxuDdysj7z9Z",
+  "meta": {
+    "address": "GZxVhM9DVUMPhLh3d1Spc3E6aCiHDPCeQxuDdysj7z9Z",
+    "name": "Beni",
+    "symbol": "BENI",
+    "imageUrl": "https://assets.geckoterminal.com/deqsfjnqly16fibfp0a8y5jpgcct"
+  },
+  "pools": [
+    {
+      "address": "AnDszDZ6Ws9zUC4WKSHzohrpCmYJuWX1bRk6tqCyjJhK",
+      "dex": "meteora-damm-v2",
+      "name": "BENI / SOL",
+      "reserveUsd": 0.0576,
+      "baseTokenAddress": "GZxVhM9DVUMPhLh3d1Spc3E6aCiHDPCeQxuDdysj7z9Z",
+      "createdAt": "2026-11-30T17:51:35Z"
+    },
+    {
+      "address": "CYUXg9DNFnQwuSkErzqKBNkeW5fDE5rum8wZzbdcdSmT",
+      "dex": "pumpswap",
+      "name": "BENI / SOL",
+      "reserveUsd": 0.0072,
+      "baseTokenAddress": "GZxVhM9DVUMPhLh3d1Spc3E6aCiHDPCeQxuDdysj7z9Z",
+      "createdAt": "2026-11-30T17:51:49Z"
+    },
+    {
+      "address": "8sucZntgVd9iKP1o4pLLvbpLMiRjcHMoqbYqwxK96eyi",
+      "dex": "meteora-dbc",
+      "name": "BENI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GZxVhM9DVUMPhLh3d1Spc3E6aCiHDPCeQxuDdysj7z9Z",
+      "createdAt": "2026-11-30T17:51:35Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

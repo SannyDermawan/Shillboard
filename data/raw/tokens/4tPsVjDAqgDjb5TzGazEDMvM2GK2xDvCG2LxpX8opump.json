@@ -1,0 +1,30 @@
+{
+  "address": "4tPsVjDAqgDjb5TzGazEDMvM2GK2xDvCG2LxpX8opump",
+  "kind": "token",
+  "mint": "4tPsVjDAqgDjb5TzGazEDMvM2GK2xDvCG2LxpX8opump",
+  "meta": {
+    "address": "4tPsVjDAqgDjb5TzGazEDMvM2GK2xDvCG2LxpX8opump",
+    "name": "VOLALITY",
+    "symbol": "VOLALITY",
+    "imageUrl": "https://assets.geckoterminal.com/9lc8v6ya9h6ysx9tyqgnw3astdy7"
+  },
+  "pools": [
+    {
+      "address": "7bt3ov8SSMXBsB36Uj1BCC1SnkRtavu7w516orx52NwX",
+      "dex": "pumpswap",
+      "name": "VOLALITY / SOL",
+      "reserveUsd": 1531.9347,
+      "baseTokenAddress": "4tPsVjDAqgDjb5TzGazEDMvM2GK2xDvCG2LxpX8opump",
+      "createdAt": "2026-11-27T04:29:26Z"
+    },
+    {
+      "address": "947xddVtxdqjdxDm5o9daRKBUYuMopkvbH7kMtj1qDbx",
+      "dex": "pump-fun",
+      "name": "VOLALITY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4tPsVjDAqgDjb5TzGazEDMvM2GK2xDvCG2LxpX8opump",
+      "createdAt": "2026-11-27T04:17:05Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

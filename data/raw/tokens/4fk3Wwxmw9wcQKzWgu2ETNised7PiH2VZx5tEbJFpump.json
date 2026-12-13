@@ -1,0 +1,54 @@
+{
+  "address": "4fk3Wwxmw9wcQKzWgu2ETNised7PiH2VZx5tEbJFpump",
+  "kind": "token",
+  "mint": "4fk3Wwxmw9wcQKzWgu2ETNised7PiH2VZx5tEbJFpump",
+  "meta": {
+    "address": "4fk3Wwxmw9wcQKzWgu2ETNised7PiH2VZx5tEbJFpump",
+    "name": "DXM",
+    "symbol": "DXM",
+    "imageUrl": "https://assets.geckoterminal.com/6131oasyzarmb23jfm19vrlub4z5"
+  },
+  "pools": [
+    {
+      "address": "FRgBircn9j8BvjFo4fTUydyrQ3BKXZosmVDAZs6FaFHy",
+      "dex": "pumpswap",
+      "name": "DXM / SOL",
+      "reserveUsd": 1279.9584,
+      "baseTokenAddress": "4fk3Wwxmw9wcQKzWgu2ETNised7PiH2VZx5tEbJFpump",
+      "createdAt": "2026-11-25T01:21:52Z"
+    },
+    {
+      "address": "C58zKp7BrSJmJvUXKT3QS39QU5DDgTSWjhb6N5JDPQm2",
+      "dex": "pump-fun",
+      "name": "DINU / DXM",
+      "reserveUsd": 753.384,
+      "baseTokenAddress": "DBqRARn8yd92QSUvnn2SB3629ZS5RBPHpeYHdJzgpump",
+      "createdAt": "2026-11-25T01:25:17Z"
+    },
+    {
+      "address": "3TM1myB1pMptHCUmfiYYLW813MbVB7aHMcFFV8ccqmb4",
+      "dex": "pump-fun",
+      "name": "CXM / DXM",
+      "reserveUsd": 422.8094,
+      "baseTokenAddress": "A9ha353b6hhvHbHFWQPwYRnXez1oyeA3pPFWGoCgpump",
+      "createdAt": "2026-11-25T01:24:29Z"
+    },
+    {
+      "address": "9gyXkRbynvZeJfBWHH9rEYJhCAVLwJf8oxu34gpKB7by",
+      "dex": "pump-fun",
+      "name": "BENADRYL / DXM",
+      "reserveUsd": 157.8425,
+      "baseTokenAddress": "982mv1ccerdDtLjYKtJmGKkGDmRtDVbZEF231h7hpump",
+      "createdAt": "2026-11-25T01:13:53Z"
+    },
+    {
+      "address": "Cbbq2tv7egfovybDJP4eiaHsDgkNtGU5D2uV4ZT4Uiam",
+      "dex": "pump-fun",
+      "name": "DXM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4fk3Wwxmw9wcQKzWgu2ETNised7PiH2VZx5tEbJFpump",
+      "createdAt": "2026-11-23T05:50:19Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

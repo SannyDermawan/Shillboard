@@ -1,0 +1,38 @@
+{
+  "address": "2g6JZp47j44CBgoikRoV7jyHmxNkiCCReZqecjQXzGzV",
+  "kind": "token",
+  "mint": "2g6JZp47j44CBgoikRoV7jyHmxNkiCCReZqecjQXzGzV",
+  "meta": {
+    "address": "2g6JZp47j44CBgoikRoV7jyHmxNkiCCReZqecjQXzGzV",
+    "name": "rageprompt",
+    "symbol": "RAGEPROMPT",
+    "imageUrl": "https://assets.geckoterminal.com/e94xx0hxwmhnzhsue34oeitg8uc3"
+  },
+  "pools": [
+    {
+      "address": "EHStSptwABgPB4eK6SHT48XtpeinWs592S1rBnRnuTg6",
+      "dex": "meteora-damm-v2",
+      "name": "RAGEPROMPT / SOL",
+      "reserveUsd": 0.1095,
+      "baseTokenAddress": "2g6JZp47j44CBgoikRoV7jyHmxNkiCCReZqecjQXzGzV",
+      "createdAt": "2026-12-12T18:35:55Z"
+    },
+    {
+      "address": "2v69XQHJxoUF7CZoAUgtokutQCvfxsnXQH7PxFcSQyJ2",
+      "dex": "pumpswap",
+      "name": "RAGEPROMPT / SOL",
+      "reserveUsd": 0.00187656215794213,
+      "baseTokenAddress": "2g6JZp47j44CBgoikRoV7jyHmxNkiCCReZqecjQXzGzV",
+      "createdAt": "2026-12-12T18:36:04Z"
+    },
+    {
+      "address": "GqpLfYQFdUrj7KUJiRnh4HySc6cJoEn6g3qiaXhJCiqw",
+      "dex": "meteora-dbc",
+      "name": "RAGEPROMPT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2g6JZp47j44CBgoikRoV7jyHmxNkiCCReZqecjQXzGzV",
+      "createdAt": "2026-12-12T18:35:55Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

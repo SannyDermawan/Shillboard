@@ -1,0 +1,30 @@
+{
+  "address": "5RBADXvDkgz22wF9gzS7BMEFNyvCYqbkomXWjy4pump",
+  "kind": "token",
+  "mint": "5RBADXvDkgz22wF9gzS7BMEFNyvCYqbkomXWjy4pump",
+  "meta": {
+    "address": "5RBADXvDkgz22wF9gzS7BMEFNyvCYqbkomXWjy4pump",
+    "name": "World Record X Egg",
+    "symbol": "RECORDEGG",
+    "imageUrl": "https://assets.geckoterminal.com/23ikz3o8kv56p2nlvx6gcaatr2pk"
+  },
+  "pools": [
+    {
+      "address": "DfT3RugNEemHLGYB95SLYeWfAoZzBdoqsGCFjLvW8mNe",
+      "dex": "pumpswap",
+      "name": "RECORDEGG / SOL",
+      "reserveUsd": 1411.7664,
+      "baseTokenAddress": "5RBADXvDkgz22wF9gzS7BMEFNyvCYqbkomXWjy4pump",
+      "createdAt": "2026-11-25T18:01:05Z"
+    },
+    {
+      "address": "HiYNk32ZwurvxB8Z4DdkPuB56PLz5DgYnau1NV5TE9PK",
+      "dex": "pump-fun",
+      "name": "RECORDEGG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5RBADXvDkgz22wF9gzS7BMEFNyvCYqbkomXWjy4pump",
+      "createdAt": "2026-11-25T17:58:54Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,54 @@
+{
+  "address": "Bb38n8AVLMh9amo8qtjLvqE8nPtfs8GEsyzg1pC6pump",
+  "kind": "token",
+  "mint": "Bb38n8AVLMh9amo8qtjLvqE8nPtfs8GEsyzg1pC6pump",
+  "meta": {
+    "address": "Bb38n8AVLMh9amo8qtjLvqE8nPtfs8GEsyzg1pC6pump",
+    "name": "Cateball",
+    "symbol": "Cateball",
+    "imageUrl": "https://assets.geckoterminal.com/rax1fia76qs8xubft3tyq53nrpcr"
+  },
+  "pools": [
+    {
+      "address": "9uYLgmimjb75MzDF3EUzHgxQtdepAQrJZDytgGmABBPB",
+      "dex": "pumpswap",
+      "name": "Cateball / SOL",
+      "reserveUsd": 1501.8732,
+      "baseTokenAddress": "Bb38n8AVLMh9amo8qtjLvqE8nPtfs8GEsyzg1pC6pump",
+      "createdAt": "2026-11-26T21:13:24Z"
+    },
+    {
+      "address": "HkD5jcJVFCDyhhZNxJ4q2uyeFKooabw4M7VXMcYYV7oU",
+      "dex": "meteora-damm-v2",
+      "name": "Cateball / USDC",
+      "reserveUsd": 0.0000330308612516368,
+      "baseTokenAddress": "Bb38n8AVLMh9amo8qtjLvqE8nPtfs8GEsyzg1pC6pump",
+      "createdAt": "2026-11-26T21:14:47Z"
+    },
+    {
+      "address": "79NyAzKJNqv39q45eqMk5kzHsmfb8dDaHMsQmgKT3qwJ",
+      "dex": "meteora-damm-v2",
+      "name": "Cateball / USDT",
+      "reserveUsd": 0.0000290869739075799,
+      "baseTokenAddress": "Bb38n8AVLMh9amo8qtjLvqE8nPtfs8GEsyzg1pC6pump",
+      "createdAt": "2026-11-26T21:14:52Z"
+    },
+    {
+      "address": "2AQGCrcfngZ3R8ov9uv8n6f6LGLUfgxugi1NQfmz2j8J",
+      "dex": "meteora-damm-v2",
+      "name": "Cateball / SOL",
+      "reserveUsd": 0.00000213502661682441,
+      "baseTokenAddress": "Bb38n8AVLMh9amo8qtjLvqE8nPtfs8GEsyzg1pC6pump",
+      "createdAt": "2026-11-26T21:14:42Z"
+    },
+    {
+      "address": "Ao1TbR5iNMMs6MSSEsR5BfmSNjv2KivNCELRhJPYRGC6",
+      "dex": "pump-fun",
+      "name": "Cateball / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Bb38n8AVLMh9amo8qtjLvqE8nPtfs8GEsyzg1pC6pump",
+      "createdAt": "2026-11-26T21:13:24Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

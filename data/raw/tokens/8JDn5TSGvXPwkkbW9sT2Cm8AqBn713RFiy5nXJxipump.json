@@ -1,0 +1,30 @@
+{
+  "address": "8JDn5TSGvXPwkkbW9sT2Cm8AqBn713RFiy5nXJxipump",
+  "kind": "token",
+  "mint": "8JDn5TSGvXPwkkbW9sT2Cm8AqBn713RFiy5nXJxipump",
+  "meta": {
+    "address": "8JDn5TSGvXPwkkbW9sT2Cm8AqBn713RFiy5nXJxipump",
+    "name": "LarpMogSlopMaxx",
+    "symbol": "LMSM",
+    "imageUrl": "https://assets.geckoterminal.com/uq5i4cv2zizc5x02fcxazxx8vfhx"
+  },
+  "pools": [
+    {
+      "address": "9HYB7Sap1opqNMFqCosjx13ZnvMgVEfqcNnqMM5phULp",
+      "dex": "pumpswap",
+      "name": "LMSM / SOL",
+      "reserveUsd": 1656.3283,
+      "baseTokenAddress": "8JDn5TSGvXPwkkbW9sT2Cm8AqBn713RFiy5nXJxipump",
+      "createdAt": "2026-12-01T03:39:56Z"
+    },
+    {
+      "address": "BDvv3cXweMvkWrdeHdSKM1pymRuRhTkDq7mbKsLfS4Qt",
+      "dex": "pump-fun",
+      "name": "LMSM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8JDn5TSGvXPwkkbW9sT2Cm8AqBn713RFiy5nXJxipump",
+      "createdAt": "2026-12-01T03:31:56Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

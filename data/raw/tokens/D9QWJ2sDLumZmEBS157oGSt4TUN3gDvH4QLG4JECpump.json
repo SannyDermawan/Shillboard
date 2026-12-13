@@ -1,0 +1,30 @@
+{
+  "address": "D9QWJ2sDLumZmEBS157oGSt4TUN3gDvH4QLG4JECpump",
+  "kind": "token",
+  "mint": "D9QWJ2sDLumZmEBS157oGSt4TUN3gDvH4QLG4JECpump",
+  "meta": {
+    "address": "D9QWJ2sDLumZmEBS157oGSt4TUN3gDvH4QLG4JECpump",
+    "name": "Neko Intelligence",
+    "symbol": "NI",
+    "imageUrl": "https://assets.geckoterminal.com/e5jpg4lie6s0pdtqeqgpl3xerx3r"
+  },
+  "pools": [
+    {
+      "address": "mLYJbFnpjyr6Yacx4NiQ6kQ5dCb5CZoLAwNVksMFtG8",
+      "dex": "pumpswap",
+      "name": "NI / SOL",
+      "reserveUsd": 2047.9024,
+      "baseTokenAddress": "D9QWJ2sDLumZmEBS157oGSt4TUN3gDvH4QLG4JECpump",
+      "createdAt": "2026-11-25T03:07:28Z"
+    },
+    {
+      "address": "A4LrJfQJvs2B7qL6MPN8mjhzLzh4NtooSycA5rUU7w5S",
+      "dex": "pump-fun",
+      "name": "NI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "D9QWJ2sDLumZmEBS157oGSt4TUN3gDvH4QLG4JECpump",
+      "createdAt": "2026-11-25T03:06:29Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

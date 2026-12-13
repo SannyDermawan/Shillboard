@@ -1,0 +1,30 @@
+{
+  "address": "4uWjoFyvKuyDQ5sst6npnWAbWF9U5pZHfKzFaJ5Upump",
+  "kind": "token",
+  "mint": "4uWjoFyvKuyDQ5sst6npnWAbWF9U5pZHfKzFaJ5Upump",
+  "meta": {
+    "address": "4uWjoFyvKuyDQ5sst6npnWAbWF9U5pZHfKzFaJ5Upump",
+    "name": "Spurdo Spärde",
+    "symbol": "Spurdo",
+    "imageUrl": "https://assets.geckoterminal.com/ycpp99v20fqb76fys9txbj3iz2wv"
+  },
+  "pools": [
+    {
+      "address": "Bv1CdF2ZPNELQXRFWBRRj2g6VimpTVQ2oGA8NHMVtuno",
+      "dex": "pumpswap",
+      "name": "Spurdo / SOL",
+      "reserveUsd": 1195.8434,
+      "baseTokenAddress": "4uWjoFyvKuyDQ5sst6npnWAbWF9U5pZHfKzFaJ5Upump",
+      "createdAt": "2026-11-25T03:26:56Z"
+    },
+    {
+      "address": "fzb43G6vuUQcysVub7vBNgGDuGQYnedzAEGx9KJrCSh",
+      "dex": "pump-fun",
+      "name": "Spurdo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4uWjoFyvKuyDQ5sst6npnWAbWF9U5pZHfKzFaJ5Upump",
+      "createdAt": "2026-11-25T03:10:45Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

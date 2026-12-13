@@ -1,0 +1,30 @@
+{
+  "address": "AjucUKL3i8wh7SvFL9h5cZbWkd3M9JibLkdvRJKppump",
+  "kind": "token",
+  "mint": "AjucUKL3i8wh7SvFL9h5cZbWkd3M9JibLkdvRJKppump",
+  "meta": {
+    "address": "AjucUKL3i8wh7SvFL9h5cZbWkd3M9JibLkdvRJKppump",
+    "name": "Never Broke Again",
+    "symbol": "NBA",
+    "imageUrl": "https://assets.geckoterminal.com/l036uf96leey07hmuud3mqp96ijg"
+  },
+  "pools": [
+    {
+      "address": "SLWhCaQNL6uCVfKcLLygRwgxDbgkNhtQphBwh3UeY2r",
+      "dex": "pumpswap",
+      "name": "NBA / SOL",
+      "reserveUsd": 1367.6415,
+      "baseTokenAddress": "AjucUKL3i8wh7SvFL9h5cZbWkd3M9JibLkdvRJKppump",
+      "createdAt": "2026-11-27T16:30:02Z"
+    },
+    {
+      "address": "CKcFuYxDG8PdfoyZLcbaAUT48cqsc1ZqBjZqcLreh1aA",
+      "dex": "pump-fun",
+      "name": "NBA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AjucUKL3i8wh7SvFL9h5cZbWkd3M9JibLkdvRJKppump",
+      "createdAt": "2026-11-27T16:30:02Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

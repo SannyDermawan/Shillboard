@@ -1,0 +1,30 @@
+{
+  "address": "AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump",
+  "kind": "token",
+  "mint": "AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump",
+  "meta": {
+    "address": "AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump",
+    "name": "X Strategy",
+    "symbol": "XSTR",
+    "imageUrl": "https://assets.geckoterminal.com/0rxl8wsis515zkwr8j8zap18p6sk"
+  },
+  "pools": [
+    {
+      "address": "67xqyk5kPJRin3rZF2YmJ1hbLGv7Nk85wQ8knUJQWn6X",
+      "dex": "pumpswap",
+      "name": "XSTR / SOL",
+      "reserveUsd": 1368.8736,
+      "baseTokenAddress": "AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump",
+      "createdAt": "2026-11-30T11:41:31Z"
+    },
+    {
+      "address": "8UAoUwxoFbXdhMr2ExGkhjJTKAw2sJkKbTDwFZWeBxXf",
+      "dex": "pump-fun",
+      "name": "XSTR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump",
+      "createdAt": "2026-11-30T11:39:05Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

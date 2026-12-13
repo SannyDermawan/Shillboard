@@ -1,0 +1,46 @@
+{
+  "address": "9bZpo1cZa7ufDzJveP9Lk9drxJA9yfF63JngNPDG4eRm",
+  "kind": "token",
+  "mint": "9bZpo1cZa7ufDzJveP9Lk9drxJA9yfF63JngNPDG4eRm",
+  "meta": {
+    "address": "9bZpo1cZa7ufDzJveP9Lk9drxJA9yfF63JngNPDG4eRm",
+    "name": "The Dwarf Goat",
+    "symbol": "MAGGIE",
+    "imageUrl": "https://assets.geckoterminal.com/6piddypivqn6nj2jz5c8tjf5bnnj"
+  },
+  "pools": [
+    {
+      "address": "BHkGwbTFDdGwXbZDo8YPs35Yt3g5vLQK65QDDJjCGNup",
+      "dex": "pumpswap",
+      "name": "MAGGIE / SOL",
+      "reserveUsd": 1386.0543,
+      "baseTokenAddress": "9bZpo1cZa7ufDzJveP9Lk9drxJA9yfF63JngNPDG4eRm",
+      "createdAt": "2026-11-25T20:27:15Z"
+    },
+    {
+      "address": "4JRBVRimaso9M6Tn7op1BSUseMYmoiq7ofS7ibVTLqdJ",
+      "dex": "meteora",
+      "name": "MAGGIE / SOL",
+      "reserveUsd": 0.2162,
+      "baseTokenAddress": "9bZpo1cZa7ufDzJveP9Lk9drxJA9yfF63JngNPDG4eRm",
+      "createdAt": "2026-11-25T20:29:46Z"
+    },
+    {
+      "address": "78oqAGRWRGjQk1VEaunu8WRbtaiqZd9NLBPiebavzHXb",
+      "dex": "meteora-damm-v2",
+      "name": "MAGGIE / SOL",
+      "reserveUsd": 7.79492599344174e-7,
+      "baseTokenAddress": "9bZpo1cZa7ufDzJveP9Lk9drxJA9yfF63JngNPDG4eRm",
+      "createdAt": "2026-11-25T20:27:03Z"
+    },
+    {
+      "address": "3FXMp4FzhSrDgNFWRCuMZ72wbcqpYy1xYaqDaUFDxSVF",
+      "dex": "pump-fun",
+      "name": "MAGGIE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9bZpo1cZa7ufDzJveP9Lk9drxJA9yfF63JngNPDG4eRm",
+      "createdAt": "2026-11-25T20:22:04Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,46 @@
+{
+  "address": "77zVw8p1F8mBXuTyotwP1JJ3FjgYHhySuZ49BKQfpump",
+  "kind": "token",
+  "mint": "77zVw8p1F8mBXuTyotwP1JJ3FjgYHhySuZ49BKQfpump",
+  "meta": {
+    "address": "77zVw8p1F8mBXuTyotwP1JJ3FjgYHhySuZ49BKQfpump",
+    "name": "pepo cult",
+    "symbol": "PEPO",
+    "imageUrl": "https://assets.geckoterminal.com/q8b3j9ese1wzlkb3ysiejhsyysxd"
+  },
+  "pools": [
+    {
+      "address": "GN3bLtBjkz4PZ7FyuvnfpRWtS6DrrBMKMu82V9xohD5T",
+      "dex": "pumpswap",
+      "name": "PEPO / SOL",
+      "reserveUsd": 1315.8235,
+      "baseTokenAddress": "77zVw8p1F8mBXuTyotwP1JJ3FjgYHhySuZ49BKQfpump",
+      "createdAt": "2026-11-30T11:38:33Z"
+    },
+    {
+      "address": "8B3TSRifjbAPcR8euuuYQ5jLX6FW7sYdsLfFqkVPDmfk",
+      "dex": "pump-fun",
+      "name": "pepo / PEPO",
+      "reserveUsd": 455.0558,
+      "baseTokenAddress": "6fYsJ7bVPeDbcC3oFJTs7kesmPc42GxBDENDyYXaLJYv",
+      "createdAt": "2026-11-30T11:44:49Z"
+    },
+    {
+      "address": "AQuj6gPQZGrykQ4hzNRFz9WSvPcnbzm1ipp9AApGHRJM",
+      "dex": "pump-fun",
+      "name": "CULT / PEPO",
+      "reserveUsd": 101.9268,
+      "baseTokenAddress": "8ibfzdu3XJrKhogD4DihqQwsBYEJUhnhq1pLp2Qrpump",
+      "createdAt": "2026-11-30T11:36:02Z"
+    },
+    {
+      "address": "9SecT4BVxC1w6zDgHtDVTJFDS3AZsmgjxF2SEJXMdo2S",
+      "dex": "pump-fun",
+      "name": "PEPO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "77zVw8p1F8mBXuTyotwP1JJ3FjgYHhySuZ49BKQfpump",
+      "createdAt": "2026-11-30T11:16:23Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,62 @@
+{
+  "address": "3WsqUNArNSh5pYt6eTKbQ7uUJDgkPtFEA2XFvdEWpump",
+  "kind": "token",
+  "mint": "3WsqUNArNSh5pYt6eTKbQ7uUJDgkPtFEA2XFvdEWpump",
+  "meta": {
+    "address": "3WsqUNArNSh5pYt6eTKbQ7uUJDgkPtFEA2XFvdEWpump",
+    "name": "Zerocoin",
+    "symbol": "ZERO",
+    "imageUrl": "https://assets.geckoterminal.com/vw4uhlv1w2326ya1ib7ghunaqwe9"
+  },
+  "pools": [
+    {
+      "address": "3tFrHruefaJbj1iAH2ALyye7xe89wzQM8iX32D63bgyz",
+      "dex": "pumpswap",
+      "name": "ZERO / SOL",
+      "reserveUsd": 1292.7708,
+      "baseTokenAddress": "3WsqUNArNSh5pYt6eTKbQ7uUJDgkPtFEA2XFvdEWpump",
+      "createdAt": "2026-11-27T20:39:21Z"
+    },
+    {
+      "address": "DeUQc7Rk4BDTo8q4xV4EeTZ9nZhdcAAVHvbXrH9bMHCv",
+      "dex": "orca",
+      "name": "ZERO / USD1",
+      "reserveUsd": 85.5542,
+      "baseTokenAddress": "3WsqUNArNSh5pYt6eTKbQ7uUJDgkPtFEA2XFvdEWpump",
+      "createdAt": "2026-11-27T22:14:46Z"
+    },
+    {
+      "address": "3kdLvY4zacq4RnPbJv6MnSRhKy4rKYWvapTDQZy1b3qa",
+      "dex": "meteora",
+      "name": "ZERO / SOL",
+      "reserveUsd": 35.6729,
+      "baseTokenAddress": "3WsqUNArNSh5pYt6eTKbQ7uUJDgkPtFEA2XFvdEWpump",
+      "createdAt": "2026-11-28T00:05:43Z"
+    },
+    {
+      "address": "4mnAM25125NUZsQmEq8yiUUbmHsLDSQXbwSDbBXKDSLk",
+      "dex": "orca",
+      "name": "ZERO / TENEX",
+      "reserveUsd": 29.013,
+      "baseTokenAddress": "3WsqUNArNSh5pYt6eTKbQ7uUJDgkPtFEA2XFvdEWpump",
+      "createdAt": "2026-11-28T01:06:09Z"
+    },
+    {
+      "address": "HAvVcuA7EUhbAm6NwYdKnEW8jf1vYfyNSHmyGJTXFec8",
+      "dex": "pump-fun",
+      "name": "ZERO / ZERO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6ddeEkuJq8c3WdoNrQgVC4WbFL9HgM9dnxvjNM8Bpump",
+      "createdAt": "2026-11-27T20:39:44Z"
+    },
+    {
+      "address": "2yqpRgoMjHuebavyKovro2QsJuxzP2feQWyhvKwHckRM",
+      "dex": "pump-fun",
+      "name": "ZERO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3WsqUNArNSh5pYt6eTKbQ7uUJDgkPtFEA2XFvdEWpump",
+      "createdAt": "2026-11-27T20:39:21Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

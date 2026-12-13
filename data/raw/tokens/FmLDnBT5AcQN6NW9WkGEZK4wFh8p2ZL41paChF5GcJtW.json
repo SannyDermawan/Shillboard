@@ -1,0 +1,54 @@
+{
+  "address": "FmLDnBT5AcQN6NW9WkGEZK4wFh8p2ZL41paChF5GcJtW",
+  "kind": "token",
+  "mint": "FmLDnBT5AcQN6NW9WkGEZK4wFh8p2ZL41paChF5GcJtW",
+  "meta": {
+    "address": "FmLDnBT5AcQN6NW9WkGEZK4wFh8p2ZL41paChF5GcJtW",
+    "name": "Machine Money",
+    "symbol": "MM",
+    "imageUrl": "https://assets.geckoterminal.com/0pr4rpdxcyox5ltb51kia6qlo5i0"
+  },
+  "pools": [
+    {
+      "address": "2DWvwZYHnCf4aCsKbXC2PaA92G7zDKe4td7da1tRMR1W",
+      "dex": "pumpswap",
+      "name": "MM / SOL",
+      "reserveUsd": 1311.2254,
+      "baseTokenAddress": "FmLDnBT5AcQN6NW9WkGEZK4wFh8p2ZL41paChF5GcJtW",
+      "createdAt": "2026-11-29T23:20:48Z"
+    },
+    {
+      "address": "3Lc5DPEJ69hibjnhvLAvQ7xsXHFySFsK89XZCCU1HiJK",
+      "dex": "meteora-damm-v2",
+      "name": "MM / USDT",
+      "reserveUsd": 0.0000100407497675633,
+      "baseTokenAddress": "FmLDnBT5AcQN6NW9WkGEZK4wFh8p2ZL41paChF5GcJtW",
+      "createdAt": "2026-11-29T23:23:25Z"
+    },
+    {
+      "address": "Apkcxg5UtEg4JVLkMVMgEnh25oi6nYHfHJGBYdFmaRWB",
+      "dex": "meteora-damm-v2",
+      "name": "MM / USDC",
+      "reserveUsd": 0.00000700852250034016,
+      "baseTokenAddress": "FmLDnBT5AcQN6NW9WkGEZK4wFh8p2ZL41paChF5GcJtW",
+      "createdAt": "2026-11-29T23:23:07Z"
+    },
+    {
+      "address": "Bn6XfHyNwb5hkrNxLukrMumfR6vF5c5eyK7EDz3Bg2qz",
+      "dex": "meteora-damm-v2",
+      "name": "MM / SOL",
+      "reserveUsd": 0.00000100117062003574,
+      "baseTokenAddress": "FmLDnBT5AcQN6NW9WkGEZK4wFh8p2ZL41paChF5GcJtW",
+      "createdAt": "2026-11-29T23:20:14Z"
+    },
+    {
+      "address": "32UWXCP6ydkBUunYMx1PCFnkhYRxyY9KC9UHmprNmmfL",
+      "dex": "pump-fun",
+      "name": "MM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FmLDnBT5AcQN6NW9WkGEZK4wFh8p2ZL41paChF5GcJtW",
+      "createdAt": "2026-11-29T23:17:57Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

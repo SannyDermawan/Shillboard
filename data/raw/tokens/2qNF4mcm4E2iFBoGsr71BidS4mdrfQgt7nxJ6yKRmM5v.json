@@ -1,0 +1,38 @@
+{
+  "address": "2qNF4mcm4E2iFBoGsr71BidS4mdrfQgt7nxJ6yKRmM5v",
+  "kind": "token",
+  "mint": "2qNF4mcm4E2iFBoGsr71BidS4mdrfQgt7nxJ6yKRmM5v",
+  "meta": {
+    "address": "2qNF4mcm4E2iFBoGsr71BidS4mdrfQgt7nxJ6yKRmM5v",
+    "name": "Mojave The Tortoise",
+    "symbol": "MOJAVE",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "BDxEVcx1bid2xVzNDKDBPZ1WFjYxbP5t8ycH7iuDCbN",
+      "dex": "meteora-damm-v2",
+      "name": "MOJAVE / SOL",
+      "reserveUsd": 0.0503,
+      "baseTokenAddress": "2qNF4mcm4E2iFBoGsr71BidS4mdrfQgt7nxJ6yKRmM5v",
+      "createdAt": "2026-11-28T10:12:09Z"
+    },
+    {
+      "address": "J4y1HVy6U2mQdbSUhy5tXvhk3uEfWeYpQKsvs9xb9AaH",
+      "dex": "pumpswap",
+      "name": "MOJAVE / SOL",
+      "reserveUsd": 0.0072,
+      "baseTokenAddress": "2qNF4mcm4E2iFBoGsr71BidS4mdrfQgt7nxJ6yKRmM5v",
+      "createdAt": "2026-11-28T10:12:09Z"
+    },
+    {
+      "address": "7iNQDHC9HuzhytMcBVRiJo43eeZxA2A77ZfVMHvATbkh",
+      "dex": "meteora-dbc",
+      "name": "MOJAVE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2qNF4mcm4E2iFBoGsr71BidS4mdrfQgt7nxJ6yKRmM5v",
+      "createdAt": "2026-11-28T10:12:09Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

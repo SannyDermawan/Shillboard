@@ -1,0 +1,30 @@
+{
+  "address": "FqwiCYEN3eimwFz3SJDLtrXN6aVU5iKjFpufMJG1pump",
+  "kind": "token",
+  "mint": "FqwiCYEN3eimwFz3SJDLtrXN6aVU5iKjFpufMJG1pump",
+  "meta": {
+    "address": "FqwiCYEN3eimwFz3SJDLtrXN6aVU5iKjFpufMJG1pump",
+    "name": "PumpBeat",
+    "symbol": "PUMPBEAT",
+    "imageUrl": "https://assets.geckoterminal.com/m5ljeccg29qbpst4v6cmocnlf3mm"
+  },
+  "pools": [
+    {
+      "address": "65CKR8ATvEsgTzNcwtQFyqWXo1k3nJbQ9k4k6KYHcbJW",
+      "dex": "pumpswap",
+      "name": "PUMPBEAT / SOL",
+      "reserveUsd": 1212.3618,
+      "baseTokenAddress": "FqwiCYEN3eimwFz3SJDLtrXN6aVU5iKjFpufMJG1pump",
+      "createdAt": "2026-12-12T22:22:31Z"
+    },
+    {
+      "address": "CrtmxQaajanz5DALBKy7L1Ba27MEMAPcDbCBwEpBfoGq",
+      "dex": "pump-fun",
+      "name": "PUMPBEAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FqwiCYEN3eimwFz3SJDLtrXN6aVU5iKjFpufMJG1pump",
+      "createdAt": "2026-12-12T22:22:31Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

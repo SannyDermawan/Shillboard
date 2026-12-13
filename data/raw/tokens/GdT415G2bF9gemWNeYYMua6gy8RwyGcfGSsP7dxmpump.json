@@ -1,0 +1,38 @@
+{
+  "address": "GdT415G2bF9gemWNeYYMua6gy8RwyGcfGSsP7dxmpump",
+  "kind": "token",
+  "mint": "GdT415G2bF9gemWNeYYMua6gy8RwyGcfGSsP7dxmpump",
+  "meta": {
+    "address": "GdT415G2bF9gemWNeYYMua6gy8RwyGcfGSsP7dxmpump",
+    "name": "Mateo O Algo",
+    "symbol": "OAlgo",
+    "imageUrl": "https://assets.geckoterminal.com/2y9fipnnoy7jqohoochtqza1dtxm"
+  },
+  "pools": [
+    {
+      "address": "2u7XQjLCWFGD4z7Gotgao4xTgmVKUgKdEcRvw21Bk4w7",
+      "dex": "pump-fun",
+      "name": "OAlgo / SOL",
+      "reserveUsd": 6090.4713,
+      "baseTokenAddress": "GdT415G2bF9gemWNeYYMua6gy8RwyGcfGSsP7dxmpump",
+      "createdAt": "2026-11-25T18:32:44Z"
+    },
+    {
+      "address": "Fs9Ti6uZtH2iN444n384H4ipt8nco43p9VsbDpGW3hVy",
+      "dex": "pumpswap",
+      "name": "OAlgo / SOL",
+      "reserveUsd": 3093.7416,
+      "baseTokenAddress": "GdT415G2bF9gemWNeYYMua6gy8RwyGcfGSsP7dxmpump",
+      "createdAt": "2026-11-25T18:59:50Z"
+    },
+    {
+      "address": "7TKp5eHbPpTc7ys7QeMWfBvSjRfSbQ8h4jvfUUwhhmLN",
+      "dex": "pump-fun",
+      "name": "KEYS / OAlgo",
+      "reserveUsd": 625.5635,
+      "baseTokenAddress": "knfv9bRXrioWHHZDdcCotnLmCAB6CCgNj7YgxRkpump",
+      "createdAt": "2026-11-25T19:33:56Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

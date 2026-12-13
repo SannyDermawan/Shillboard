@@ -1,0 +1,30 @@
+{
+  "address": "647AbjEoCWNpC7cQemhfAFC2hUaXcZBZ9WX61WSJpump",
+  "kind": "token",
+  "mint": "647AbjEoCWNpC7cQemhfAFC2hUaXcZBZ9WX61WSJpump",
+  "meta": {
+    "address": "647AbjEoCWNpC7cQemhfAFC2hUaXcZBZ9WX61WSJpump",
+    "name": "Beatcoin",
+    "symbol": "BTC",
+    "imageUrl": "https://assets.geckoterminal.com/buz1ecqwuilkm9nlg9ia5knw8plf"
+  },
+  "pools": [
+    {
+      "address": "EYnZXx1KbDhng8dMmBjXBzviLhuzkTxMVj8ivekJyCKy",
+      "dex": "pumpswap",
+      "name": "BTC / SOL",
+      "reserveUsd": 36386.5354,
+      "baseTokenAddress": "647AbjEoCWNpC7cQemhfAFC2hUaXcZBZ9WX61WSJpump",
+      "createdAt": "2026-12-13T00:19:06Z"
+    },
+    {
+      "address": "C7eZdPLepeNNL892RDkPudBECXktjK8TLqN4pnREabeU",
+      "dex": "pump-fun",
+      "name": "BTC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "647AbjEoCWNpC7cQemhfAFC2hUaXcZBZ9WX61WSJpump",
+      "createdAt": "2026-12-13T00:19:06Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

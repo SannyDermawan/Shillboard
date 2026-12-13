@@ -1,0 +1,30 @@
+{
+  "address": "2Z8Kz8ciASvfauL5kNqGschWf1BZFp7ELdyrniBvpump",
+  "kind": "token",
+  "mint": "2Z8Kz8ciASvfauL5kNqGschWf1BZFp7ELdyrniBvpump",
+  "meta": {
+    "address": "2Z8Kz8ciASvfauL5kNqGschWf1BZFp7ELdyrniBvpump",
+    "name": "Goldilocks Economy",
+    "symbol": "GOLDILOCKS",
+    "imageUrl": "https://assets.geckoterminal.com/dpaxqlzemm1sr5b9wi27n8ejqapc"
+  },
+  "pools": [
+    {
+      "address": "6GXFshYVWpd7T3XWqpZEDyeUjv1CZ1FvNbCyuzbY8cGy",
+      "dex": "pumpswap",
+      "name": "GOLDILOCKS / SOL",
+      "reserveUsd": 1467.4165,
+      "baseTokenAddress": "2Z8Kz8ciASvfauL5kNqGschWf1BZFp7ELdyrniBvpump",
+      "createdAt": "2026-11-25T15:55:00Z"
+    },
+    {
+      "address": "ErTfjteJEnokF5sMzEfMJu4wfHQEjSjGJBnHhcse6uz1",
+      "dex": "pump-fun",
+      "name": "GOLDILOCKS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2Z8Kz8ciASvfauL5kNqGschWf1BZFp7ELdyrniBvpump",
+      "createdAt": "2026-11-25T15:52:01Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

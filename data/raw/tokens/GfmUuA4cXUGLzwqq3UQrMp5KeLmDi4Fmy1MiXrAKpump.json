@@ -1,0 +1,38 @@
+{
+  "address": "GfmUuA4cXUGLzwqq3UQrMp5KeLmDi4Fmy1MiXrAKpump",
+  "kind": "token",
+  "mint": "GfmUuA4cXUGLzwqq3UQrMp5KeLmDi4Fmy1MiXrAKpump",
+  "meta": {
+    "address": "GfmUuA4cXUGLzwqq3UQrMp5KeLmDi4Fmy1MiXrAKpump",
+    "name": "Butternald",
+    "symbol": "Butternald",
+    "imageUrl": "https://assets.geckoterminal.com/p5udu7emgn1pcaxx7ozmhfb5a94g"
+  },
+  "pools": [
+    {
+      "address": "HFa6j33joPL1QTa8hDUSca3FTHXFFWqoo3UJXwqfk9qt",
+      "dex": "pumpswap",
+      "name": "Butternald / SOL",
+      "reserveUsd": 1378.0649,
+      "baseTokenAddress": "GfmUuA4cXUGLzwqq3UQrMp5KeLmDi4Fmy1MiXrAKpump",
+      "createdAt": "2026-11-25T22:26:20Z"
+    },
+    {
+      "address": "EGQm669as6shANxDSr3254FFL6aoK5JchrdevKttbaeE",
+      "dex": "meteora",
+      "name": "Butternald / SOL",
+      "reserveUsd": 367.3479,
+      "baseTokenAddress": "GfmUuA4cXUGLzwqq3UQrMp5KeLmDi4Fmy1MiXrAKpump",
+      "createdAt": "2026-11-25T22:34:40Z"
+    },
+    {
+      "address": "CS7PtbGTCNBNuAnZ5oiS3AEibx2YgzhEoCuFKwGe9QbQ",
+      "dex": "pump-fun",
+      "name": "Butternald / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GfmUuA4cXUGLzwqq3UQrMp5KeLmDi4Fmy1MiXrAKpump",
+      "createdAt": "2026-11-25T22:25:16Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

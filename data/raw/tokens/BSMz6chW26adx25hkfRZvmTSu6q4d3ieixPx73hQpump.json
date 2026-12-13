@@ -1,0 +1,30 @@
+{
+  "address": "BSMz6chW26adx25hkfRZvmTSu6q4d3ieixPx73hQpump",
+  "kind": "token",
+  "mint": "BSMz6chW26adx25hkfRZvmTSu6q4d3ieixPx73hQpump",
+  "meta": {
+    "address": "BSMz6chW26adx25hkfRZvmTSu6q4d3ieixPx73hQpump",
+    "name": "Irochancoin",
+    "symbol": "Irochan",
+    "imageUrl": "https://assets.geckoterminal.com/ulcgfoom3d4sta9uga47y3dvy43s"
+  },
+  "pools": [
+    {
+      "address": "7aLUjSAmHhHVWob8MmjFevXNna1PJLqA1KESo6nGRS6e",
+      "dex": "pumpswap",
+      "name": "Irochan / SOL",
+      "reserveUsd": 1254.3402,
+      "baseTokenAddress": "BSMz6chW26adx25hkfRZvmTSu6q4d3ieixPx73hQpump",
+      "createdAt": "2026-11-26T14:13:20Z"
+    },
+    {
+      "address": "AkB1afUqyNd71dqzaLt2Wr1kXsL1ffYcovtHFgfbsZwW",
+      "dex": "pump-fun",
+      "name": "Irochan / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BSMz6chW26adx25hkfRZvmTSu6q4d3ieixPx73hQpump",
+      "createdAt": "2026-11-26T14:11:28Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

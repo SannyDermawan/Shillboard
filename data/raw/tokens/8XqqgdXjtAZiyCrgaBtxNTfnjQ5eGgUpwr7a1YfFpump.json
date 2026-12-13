@@ -1,0 +1,54 @@
+{
+  "address": "8XqqgdXjtAZiyCrgaBtxNTfnjQ5eGgUpwr7a1YfFpump",
+  "kind": "token",
+  "mint": "8XqqgdXjtAZiyCrgaBtxNTfnjQ5eGgUpwr7a1YfFpump",
+  "meta": {
+    "address": "8XqqgdXjtAZiyCrgaBtxNTfnjQ5eGgUpwr7a1YfFpump",
+    "name": "Bear In Bear",
+    "symbol": "BIB",
+    "imageUrl": "https://assets.geckoterminal.com/vzy77qmzx7rjizp3ahjbpzvpg38s"
+  },
+  "pools": [
+    {
+      "address": "AVrvpXWUA9revnYaXPTKmH8dE5cmT18zKuLYqyCDu4Gv",
+      "dex": "pumpswap",
+      "name": "BIB / SOL",
+      "reserveUsd": 1182.1326,
+      "baseTokenAddress": "8XqqgdXjtAZiyCrgaBtxNTfnjQ5eGgUpwr7a1YfFpump",
+      "createdAt": "2026-11-30T04:51:27Z"
+    },
+    {
+      "address": "AGJ9YLoLbiKW6eTk7aHpQKfeZDLvmyZ8FUWbFcKuMmWr",
+      "dex": "pump-fun",
+      "name": "BIB / BIB",
+      "reserveUsd": 860.2783,
+      "baseTokenAddress": "HoQvCJJAbzo7gVHpe6tu3Qb4uqtXTWUJB6rR357Lpump",
+      "createdAt": "2026-11-30T04:53:39Z"
+    },
+    {
+      "address": "7kbRZ6GrF9vPjtBYMbrfTwuy7hRJhABLRjnGGj5FHKZ",
+      "dex": "pump-fun",
+      "name": "BIP / BIB",
+      "reserveUsd": 811.1095,
+      "baseTokenAddress": "98Vhbe4fU4VzEPcEp1gKk9awRuFEGcWoYTXunHR5pump",
+      "createdAt": "2026-11-30T04:53:58Z"
+    },
+    {
+      "address": "FPfZRyuDQPFNhsdquca5SAkMT74MHC5sHmtTMEYMaQLs",
+      "dex": "pump-fun",
+      "name": "RICH / BIB",
+      "reserveUsd": 786.6344,
+      "baseTokenAddress": "EQYpwx3gRAnYNr9khhwsvqqD16596zUa2ML51QGdpump",
+      "createdAt": "2026-11-30T04:52:11Z"
+    },
+    {
+      "address": "3uxsxV1VbArVnouM8akc2pcR8LvXqfAysRjYk79bLp4c",
+      "dex": "pump-fun",
+      "name": "BIB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8XqqgdXjtAZiyCrgaBtxNTfnjQ5eGgUpwr7a1YfFpump",
+      "createdAt": "2026-11-30T04:41:32Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

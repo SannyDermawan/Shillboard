@@ -1,0 +1,30 @@
+{
+  "address": "8LX2fFyENqu1R6bmzk461BH3ZPVbmpCpppe1K7Zcpump",
+  "kind": "token",
+  "mint": "8LX2fFyENqu1R6bmzk461BH3ZPVbmpCpppe1K7Zcpump",
+  "meta": {
+    "address": "8LX2fFyENqu1R6bmzk461BH3ZPVbmpCpppe1K7Zcpump",
+    "name": "Togo",
+    "symbol": "TOGO",
+    "imageUrl": "https://assets.geckoterminal.com/3jexrpqv2xf2hebrvrdjpr6fh2aw"
+  },
+  "pools": [
+    {
+      "address": "FHDhCPBK58H1X6ZWmmpqUeFnp2sVEpddN7i8b67vjkxs",
+      "dex": "pumpswap",
+      "name": "TOGO / SOL",
+      "reserveUsd": 1467.7101,
+      "baseTokenAddress": "8LX2fFyENqu1R6bmzk461BH3ZPVbmpCpppe1K7Zcpump",
+      "createdAt": "2026-11-27T18:05:24Z"
+    },
+    {
+      "address": "9n6Gy3ALwGPjwonYmsLgsSqzGBjX9AyT6uLFjVmVW18",
+      "dex": "pump-fun",
+      "name": "TOGO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8LX2fFyENqu1R6bmzk461BH3ZPVbmpCpppe1K7Zcpump",
+      "createdAt": "2026-11-27T18:05:24Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

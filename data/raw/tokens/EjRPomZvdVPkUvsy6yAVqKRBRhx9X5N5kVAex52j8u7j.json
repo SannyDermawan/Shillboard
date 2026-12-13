@@ -1,0 +1,30 @@
+{
+  "address": "EjRPomZvdVPkUvsy6yAVqKRBRhx9X5N5kVAex52j8u7j",
+  "kind": "token",
+  "mint": "EjRPomZvdVPkUvsy6yAVqKRBRhx9X5N5kVAex52j8u7j",
+  "meta": {
+    "address": "EjRPomZvdVPkUvsy6yAVqKRBRhx9X5N5kVAex52j8u7j",
+    "name": "Muse Charm",
+    "symbol": "Charm",
+    "imageUrl": "https://assets.geckoterminal.com/b27xgl1114gf8t3a1kk057pronud"
+  },
+  "pools": [
+    {
+      "address": "VGmkVUb4SUjeL6V7hUM5grDH661xKoCDwxrw3UaMJLo",
+      "dex": "pumpswap",
+      "name": "Charm / METAx",
+      "reserveUsd": 3655.3907,
+      "baseTokenAddress": "EjRPomZvdVPkUvsy6yAVqKRBRhx9X5N5kVAex52j8u7j",
+      "createdAt": "2026-11-28T22:31:28Z"
+    },
+    {
+      "address": "8upKVDeQM61GPZvzrRAejQ4eVs5KFDEves2qDDefhTz4",
+      "dex": "pump-fun",
+      "name": "Charm / METAx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EjRPomZvdVPkUvsy6yAVqKRBRhx9X5N5kVAex52j8u7j",
+      "createdAt": "2026-11-28T20:10:37Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,38 @@
+{
+  "address": "5brMMZ46BWUyFWmkvLowTfvfUG7m6vZ9ZP1PaKkdpump",
+  "kind": "token",
+  "mint": "5brMMZ46BWUyFWmkvLowTfvfUG7m6vZ9ZP1PaKkdpump",
+  "meta": {
+    "address": "5brMMZ46BWUyFWmkvLowTfvfUG7m6vZ9ZP1PaKkdpump",
+    "name": "Epep",
+    "symbol": "EPEP",
+    "imageUrl": "https://assets.geckoterminal.com/7qty4zbwn47t7rwqbr19989dvprl"
+  },
+  "pools": [
+    {
+      "address": "6SFDWzbhTEuDptauvNYvDHyAU2aNcdTjQLEydR9mA5mj",
+      "dex": "pumpswap",
+      "name": "EPEP / SOL",
+      "reserveUsd": 1415.2049,
+      "baseTokenAddress": "5brMMZ46BWUyFWmkvLowTfvfUG7m6vZ9ZP1PaKkdpump",
+      "createdAt": "2026-12-02T13:49:12Z"
+    },
+    {
+      "address": "4uN6kaCQky3oV5kPJSMZ9oFNENwy1Ja8kKhEudmPnUty",
+      "dex": "pump-fun",
+      "name": "pechan / EPEP",
+      "reserveUsd": 89.2938,
+      "baseTokenAddress": "2hSphFJCwwVNhygesRDwFMRXkugtfRndU9pFZUWbpump",
+      "createdAt": "2026-12-02T14:15:15Z"
+    },
+    {
+      "address": "4WpEoxpq4fNXoXKm4155GxotCpHG2GMkssUx5brJ2dme",
+      "dex": "pump-fun",
+      "name": "EPEP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5brMMZ46BWUyFWmkvLowTfvfUG7m6vZ9ZP1PaKkdpump",
+      "createdAt": "2026-12-02T09:35:08Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

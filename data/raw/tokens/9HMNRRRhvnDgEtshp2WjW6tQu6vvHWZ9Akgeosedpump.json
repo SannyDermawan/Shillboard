@@ -1,0 +1,38 @@
+{
+  "address": "9HMNRRRhvnDgEtshp2WjW6tQu6vvHWZ9Akgeosedpump",
+  "kind": "token",
+  "mint": "9HMNRRRhvnDgEtshp2WjW6tQu6vvHWZ9Akgeosedpump",
+  "meta": {
+    "address": "9HMNRRRhvnDgEtshp2WjW6tQu6vvHWZ9Akgeosedpump",
+    "name": "Mona Lisa",
+    "symbol": "Mona Lisa",
+    "imageUrl": "https://assets.geckoterminal.com/76cml8yuus2qfwdddrmnudhtkd32"
+  },
+  "pools": [
+    {
+      "address": "2AxCjhey8iKtJBriw51h4hATgDfvQGrCQN7zyPKSCDwN",
+      "dex": "pumpswap",
+      "name": "Mona Lisa / SOL",
+      "reserveUsd": 1292.8575,
+      "baseTokenAddress": "9HMNRRRhvnDgEtshp2WjW6tQu6vvHWZ9Akgeosedpump",
+      "createdAt": "2026-11-28T14:36:44Z"
+    },
+    {
+      "address": "7QEDm7qUAFsqJee2D2TAxexbf5XfWTefKLMCq2j7BdKK",
+      "dex": "meteora-damm-v2",
+      "name": "Mona Lisa / SOL",
+      "reserveUsd": 0.000001201985002733,
+      "baseTokenAddress": "9HMNRRRhvnDgEtshp2WjW6tQu6vvHWZ9Akgeosedpump",
+      "createdAt": "2026-11-28T14:37:30Z"
+    },
+    {
+      "address": "E16wQCKVtfTQ3xdx7spNJqt71dLzQX2NP2E7geB7wVGZ",
+      "dex": "pump-fun",
+      "name": "Mona Lisa / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9HMNRRRhvnDgEtshp2WjW6tQu6vvHWZ9Akgeosedpump",
+      "createdAt": "2026-11-28T14:36:44Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,38 @@
+{
+  "address": "zY6hG4RLomAKY2AuJi2ziRMeAhc11ufoSseTsmrWCnx",
+  "kind": "token",
+  "mint": "zY6hG4RLomAKY2AuJi2ziRMeAhc11ufoSseTsmrWCnx",
+  "meta": {
+    "address": "zY6hG4RLomAKY2AuJi2ziRMeAhc11ufoSseTsmrWCnx",
+    "name": "Blueberry",
+    "symbol": "Blueberry",
+    "imageUrl": "https://assets.geckoterminal.com/83jm1bxsgl3gl1q61upbgxtkea8n"
+  },
+  "pools": [
+    {
+      "address": "33MnPUrpnjyiih9PdXKSaiHxiFdYG4xNyg9gZ8Jix4gP",
+      "dex": "pumpswap",
+      "name": "Blueberry / SOL",
+      "reserveUsd": 0.013,
+      "baseTokenAddress": "zY6hG4RLomAKY2AuJi2ziRMeAhc11ufoSseTsmrWCnx",
+      "createdAt": "2026-12-02T14:01:18Z"
+    },
+    {
+      "address": "5LvVWtrAJXU7qrk2XeUVSD3ba5t5bichPr51MTWo3QQn",
+      "dex": "meteora-damm-v2",
+      "name": "Blueberry / SOL",
+      "reserveUsd": 0.0065,
+      "baseTokenAddress": "zY6hG4RLomAKY2AuJi2ziRMeAhc11ufoSseTsmrWCnx",
+      "createdAt": "2026-12-02T14:01:09Z"
+    },
+    {
+      "address": "7uaiaD67X4mnZM9JynoG3BWJiqvRfKobLhBxJLHuVReS",
+      "dex": "meteora-dbc",
+      "name": "Blueberry / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "zY6hG4RLomAKY2AuJi2ziRMeAhc11ufoSseTsmrWCnx",
+      "createdAt": "2026-12-02T14:01:09Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,38 @@
+{
+  "address": "GEUULM43QbeFJ7p1Twodufx7bJDWNBibpwbKyETWpump",
+  "kind": "token",
+  "mint": "GEUULM43QbeFJ7p1Twodufx7bJDWNBibpwbKyETWpump",
+  "meta": {
+    "address": "GEUULM43QbeFJ7p1Twodufx7bJDWNBibpwbKyETWpump",
+    "name": "Privacy Inu",
+    "symbol": "PI",
+    "imageUrl": "https://assets.geckoterminal.com/mtouop9c918l3ijlqnd5z4sgv07o"
+  },
+  "pools": [
+    {
+      "address": "FNxKx8si5YZ55uNvXhJiupWR57SBKX8rSQ8kM1RrrnB",
+      "dex": "pumpswap",
+      "name": "PI / SOL",
+      "reserveUsd": 1165.9355,
+      "baseTokenAddress": "GEUULM43QbeFJ7p1Twodufx7bJDWNBibpwbKyETWpump",
+      "createdAt": "2026-11-26T20:09:32Z"
+    },
+    {
+      "address": "HyAhQpmcriQgFC1rFbxmyxRdcKfQbzUGSafQn4bSyTPw",
+      "dex": "meteora-damm-v2",
+      "name": "PI / SOL",
+      "reserveUsd": 1.43051625295003e-7,
+      "baseTokenAddress": "GEUULM43QbeFJ7p1Twodufx7bJDWNBibpwbKyETWpump",
+      "createdAt": "2026-11-26T20:23:16Z"
+    },
+    {
+      "address": "8caWikXvyWE6NgzWj6pvF8cRtTFQ1b11T8mbH3trfaNC",
+      "dex": "pump-fun",
+      "name": "PI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GEUULM43QbeFJ7p1Twodufx7bJDWNBibpwbKyETWpump",
+      "createdAt": "2026-11-26T20:09:32Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

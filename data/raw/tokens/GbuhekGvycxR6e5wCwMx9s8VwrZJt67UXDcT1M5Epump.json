@@ -1,0 +1,30 @@
+{
+  "address": "GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump",
+  "kind": "token",
+  "mint": "GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump",
+  "meta": {
+    "address": "GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump",
+    "name": "PURRPS",
+    "symbol": "PURRPS",
+    "imageUrl": "https://assets.geckoterminal.com/p6dimdzt7jw2v665g7oy0r0dpkbv"
+  },
+  "pools": [
+    {
+      "address": "4NY26M6yaafhu37mA9DMxzfdbeq1UVFti6JCceSVrKtR",
+      "dex": "pumpswap",
+      "name": "PURRPS / SOL",
+      "reserveUsd": 1330.6621,
+      "baseTokenAddress": "GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump",
+      "createdAt": "2026-12-01T18:00:47Z"
+    },
+    {
+      "address": "9fcV5k8g4MhrZAksvm8ggwUJbdCnvNttMxfXV8yHJbSt",
+      "dex": "pump-fun",
+      "name": "PURRPS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump",
+      "createdAt": "2026-12-01T18:00:47Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

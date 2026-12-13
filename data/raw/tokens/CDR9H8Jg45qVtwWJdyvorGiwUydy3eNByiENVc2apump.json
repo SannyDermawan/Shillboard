@@ -1,0 +1,38 @@
+{
+  "address": "CDR9H8Jg45qVtwWJdyvorGiwUydy3eNByiENVc2apump",
+  "kind": "token",
+  "mint": "CDR9H8Jg45qVtwWJdyvorGiwUydy3eNByiENVc2apump",
+  "meta": {
+    "address": "CDR9H8Jg45qVtwWJdyvorGiwUydy3eNByiENVc2apump",
+    "name": "Biscuit",
+    "symbol": "Biscuit",
+    "imageUrl": "https://assets.geckoterminal.com/m45tsfw7t9k6634r19ejb9idek59"
+  },
+  "pools": [
+    {
+      "address": "2q7s4mxikgqYP1nTinHaqJfpAs3zHiK3niTq4rfB4zo5",
+      "dex": "pumpswap",
+      "name": "Biscuit / SOL",
+      "reserveUsd": 1311.5795,
+      "baseTokenAddress": "CDR9H8Jg45qVtwWJdyvorGiwUydy3eNByiENVc2apump",
+      "createdAt": "2026-11-30T15:53:19Z"
+    },
+    {
+      "address": "B7QWEyn2WFP91PBUYeoBSRSqCHFHXEgdwAey7ij3dR8e",
+      "dex": "meteora-damm-v2",
+      "name": "Biscuit / SOL",
+      "reserveUsd": 5.68311105088855e-7,
+      "baseTokenAddress": "CDR9H8Jg45qVtwWJdyvorGiwUydy3eNByiENVc2apump",
+      "createdAt": "2026-11-30T15:59:36Z"
+    },
+    {
+      "address": "uSzLMYP2n1Btw7DupbJVNzdgzJKGxDciwMgF8Fr5WWJ",
+      "dex": "pump-fun",
+      "name": "Biscuit / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CDR9H8Jg45qVtwWJdyvorGiwUydy3eNByiENVc2apump",
+      "createdAt": "2026-11-30T15:51:58Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

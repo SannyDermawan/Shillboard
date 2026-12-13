@@ -1,0 +1,46 @@
+{
+  "address": "J52GVyKvp7gyDnuxeg5N1MQozzYTEGRA3UcfTWhkpump",
+  "kind": "token",
+  "mint": "J52GVyKvp7gyDnuxeg5N1MQozzYTEGRA3UcfTWhkpump",
+  "meta": {
+    "address": "J52GVyKvp7gyDnuxeg5N1MQozzYTEGRA3UcfTWhkpump",
+    "name": "Grokia",
+    "symbol": "GROKIA",
+    "imageUrl": "https://assets.geckoterminal.com/rolmp7ywypw351870geldyovav6l"
+  },
+  "pools": [
+    {
+      "address": "3P9TP3WuosU7YC3K48GoxXpgnVqipQQJyNrZLBZufJkd",
+      "dex": "pumpswap",
+      "name": "GROKIA / SOL",
+      "reserveUsd": 2343.3459,
+      "baseTokenAddress": "J52GVyKvp7gyDnuxeg5N1MQozzYTEGRA3UcfTWhkpump",
+      "createdAt": "2026-12-02T00:10:29Z"
+    },
+    {
+      "address": "FsgnG2Q4H2mx4jpgPSevHXPYzBxS1iPdrrxW12GBNQL3",
+      "dex": "orca",
+      "name": "GROKIA / SOL",
+      "reserveUsd": 70.7776,
+      "baseTokenAddress": "J52GVyKvp7gyDnuxeg5N1MQozzYTEGRA3UcfTWhkpump",
+      "createdAt": "2026-12-02T10:43:16Z"
+    },
+    {
+      "address": "CnAdd4DHefjwXSzwawuDhXKcfcBCpKfeVXX1LABbxMRE",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / GROKIA",
+      "reserveUsd": 4.78515989453332e-9,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-12-02T00:09:07Z"
+    },
+    {
+      "address": "GxiYcvjNZ1jkaGBGxDfmS6syXTsvSDCFSFDD6EEfuYuW",
+      "dex": "pump-fun",
+      "name": "GROKIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J52GVyKvp7gyDnuxeg5N1MQozzYTEGRA3UcfTWhkpump",
+      "createdAt": "2026-12-01T23:43:42Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

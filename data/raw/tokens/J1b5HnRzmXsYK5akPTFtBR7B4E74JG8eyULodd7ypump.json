@@ -1,0 +1,30 @@
+{
+  "address": "J1b5HnRzmXsYK5akPTFtBR7B4E74JG8eyULodd7ypump",
+  "kind": "token",
+  "mint": "J1b5HnRzmXsYK5akPTFtBR7B4E74JG8eyULodd7ypump",
+  "meta": {
+    "address": "J1b5HnRzmXsYK5akPTFtBR7B4E74JG8eyULodd7ypump",
+    "name": "Grinch",
+    "symbol": "Grinch",
+    "imageUrl": "https://assets.geckoterminal.com/58popioo0gs2a4fhkxhlgoafn455"
+  },
+  "pools": [
+    {
+      "address": "3Sj9QAjGktmF3r4cidJrM7kFKBDR5LhnbjzQFK7Q1eC2",
+      "dex": "pumpswap",
+      "name": "Grinch / SOL",
+      "reserveUsd": 1604.876,
+      "baseTokenAddress": "J1b5HnRzmXsYK5akPTFtBR7B4E74JG8eyULodd7ypump",
+      "createdAt": "2026-11-25T22:03:37Z"
+    },
+    {
+      "address": "3SfRARt7g4LSUzR3d73aSvB5zJXaSfMTLNFyBFrdeRka",
+      "dex": "pump-fun",
+      "name": "Grinch / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J1b5HnRzmXsYK5akPTFtBR7B4E74JG8eyULodd7ypump",
+      "createdAt": "2026-11-25T21:50:50Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

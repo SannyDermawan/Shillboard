@@ -1,0 +1,30 @@
+{
+  "address": "9SMvQzDmGMpACAqET5PAmwUtHfBYdQ5a7SPLfQa4pump",
+  "kind": "token",
+  "mint": "9SMvQzDmGMpACAqET5PAmwUtHfBYdQ5a7SPLfQa4pump",
+  "meta": {
+    "address": "9SMvQzDmGMpACAqET5PAmwUtHfBYdQ5a7SPLfQa4pump",
+    "name": "Christmass Inu",
+    "symbol": "CI",
+    "imageUrl": "https://assets.geckoterminal.com/2lbw7p8bamqwl7oq1xh0ck8lvf0h"
+  },
+  "pools": [
+    {
+      "address": "5r3zoVAMnBTXeWhJzkxQVMGdmHBqtR9qAQW5vNgYJYce",
+      "dex": "pumpswap",
+      "name": "CI / SOL",
+      "reserveUsd": 1465.1413,
+      "baseTokenAddress": "9SMvQzDmGMpACAqET5PAmwUtHfBYdQ5a7SPLfQa4pump",
+      "createdAt": "2026-11-27T20:44:09Z"
+    },
+    {
+      "address": "mhXKngTcDiAbRHzGuBf7SZscsKazkidn7jYjH234Uvi",
+      "dex": "pump-fun",
+      "name": "CI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9SMvQzDmGMpACAqET5PAmwUtHfBYdQ5a7SPLfQa4pump",
+      "createdAt": "2026-11-27T20:44:09Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

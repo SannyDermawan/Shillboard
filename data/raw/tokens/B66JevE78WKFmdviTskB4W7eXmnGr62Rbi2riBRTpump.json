@@ -1,0 +1,30 @@
+{
+  "address": "B66JevE78WKFmdviTskB4W7eXmnGr62Rbi2riBRTpump",
+  "kind": "token",
+  "mint": "B66JevE78WKFmdviTskB4W7eXmnGr62Rbi2riBRTpump",
+  "meta": {
+    "address": "B66JevE78WKFmdviTskB4W7eXmnGr62Rbi2riBRTpump",
+    "name": "Fortnite Infinite",
+    "symbol": "INFINITE",
+    "imageUrl": "https://assets.geckoterminal.com/kbhqz15hhnsmftvavhj13l8nmnj5"
+  },
+  "pools": [
+    {
+      "address": "AT1QiVddg6r3c9VEwoVG82miH43XepT3ipdxfHnkSj3X",
+      "dex": "pumpswap",
+      "name": "INFINITE / SOL",
+      "reserveUsd": 1475.3305,
+      "baseTokenAddress": "B66JevE78WKFmdviTskB4W7eXmnGr62Rbi2riBRTpump",
+      "createdAt": "2026-11-30T21:33:36Z"
+    },
+    {
+      "address": "9wU5BkkLtf5kK59N8tGmwyWYhxWdaorDSPD4YFJ4PA5K",
+      "dex": "pump-fun",
+      "name": "INFINITE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B66JevE78WKFmdviTskB4W7eXmnGr62Rbi2riBRTpump",
+      "createdAt": "2026-11-30T21:29:23Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

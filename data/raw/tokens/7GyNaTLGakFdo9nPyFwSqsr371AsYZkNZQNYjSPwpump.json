@@ -1,0 +1,38 @@
+{
+  "address": "7GyNaTLGakFdo9nPyFwSqsr371AsYZkNZQNYjSPwpump",
+  "kind": "token",
+  "mint": "7GyNaTLGakFdo9nPyFwSqsr371AsYZkNZQNYjSPwpump",
+  "meta": {
+    "address": "7GyNaTLGakFdo9nPyFwSqsr371AsYZkNZQNYjSPwpump",
+    "name": "Autonomous Market Maker",
+    "symbol": "AMM",
+    "imageUrl": "https://assets.geckoterminal.com/ow7pu6s7umrc87u1loe32nr6quwd"
+  },
+  "pools": [
+    {
+      "address": "39AbBukqQAt7y5RzipAWdCATf3f3VfFoTMMqyRWmeWep",
+      "dex": "pumpswap",
+      "name": "AMM / SOL",
+      "reserveUsd": 4345.9114,
+      "baseTokenAddress": "7GyNaTLGakFdo9nPyFwSqsr371AsYZkNZQNYjSPwpump",
+      "createdAt": "2026-12-13T03:15:41Z"
+    },
+    {
+      "address": "CBptevmvnz1FpnfLuKnBZ4yvnRY78aE8zMtxABeyMERJ",
+      "dex": "pump-fun",
+      "name": "AMM / AMM",
+      "reserveUsd": 349.2363,
+      "baseTokenAddress": "AkUHvu542V7GJdVVmq3gnyhReHXKoJm4gVPbtbDCpump",
+      "createdAt": "2026-12-13T03:31:12Z"
+    },
+    {
+      "address": "8f6g1xjbgUmoZV6HvEyDj3Ciaj91LvT2c7mrKnT1qxms",
+      "dex": "pump-fun",
+      "name": "AMM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7GyNaTLGakFdo9nPyFwSqsr371AsYZkNZQNYjSPwpump",
+      "createdAt": "2026-12-13T03:11:54Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

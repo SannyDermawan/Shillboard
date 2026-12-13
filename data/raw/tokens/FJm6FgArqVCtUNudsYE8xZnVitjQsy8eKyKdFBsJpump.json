@@ -1,0 +1,30 @@
+{
+  "address": "FJm6FgArqVCtUNudsYE8xZnVitjQsy8eKyKdFBsJpump",
+  "kind": "token",
+  "mint": "FJm6FgArqVCtUNudsYE8xZnVitjQsy8eKyKdFBsJpump",
+  "meta": {
+    "address": "FJm6FgArqVCtUNudsYE8xZnVitjQsy8eKyKdFBsJpump",
+    "name": "Winston",
+    "symbol": "WINSTON",
+    "imageUrl": "https://assets.geckoterminal.com/1uc9ommm5c7bco93e0w6e80amfl0"
+  },
+  "pools": [
+    {
+      "address": "2SYGQHXvmai6ET6d6fCZGQbL7xtirHBEiaQVbYzV15oK",
+      "dex": "meteora-damm-v2",
+      "name": "WINSTON / SOL",
+      "reserveUsd": 0.00000212398086299355,
+      "baseTokenAddress": "FJm6FgArqVCtUNudsYE8xZnVitjQsy8eKyKdFBsJpump",
+      "createdAt": "2026-11-30T20:03:00Z"
+    },
+    {
+      "address": "B2UfXDdDgidvx9zS2M2h2tyLC2ZYuwTr8QVSXagqoCu5",
+      "dex": "pump-fun",
+      "name": "WINSTON / RDDT",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FJm6FgArqVCtUNudsYE8xZnVitjQsy8eKyKdFBsJpump",
+      "createdAt": "2026-11-30T20:01:08Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

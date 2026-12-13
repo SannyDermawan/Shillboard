@@ -1,0 +1,38 @@
+{
+  "address": "3mwQC3AV4rpv6FaG2XTTsmwNFr4XZbxjhJiNic3cpump",
+  "kind": "token",
+  "mint": "3mwQC3AV4rpv6FaG2XTTsmwNFr4XZbxjhJiNic3cpump",
+  "meta": {
+    "address": "3mwQC3AV4rpv6FaG2XTTsmwNFr4XZbxjhJiNic3cpump",
+    "name": "Sticky",
+    "symbol": "STICKY",
+    "imageUrl": "https://assets.geckoterminal.com/qsym6jukp0ysbr33jckb4al6rd1e"
+  },
+  "pools": [
+    {
+      "address": "4ZkayCAEMXE8znc636VpWwgXPmG4j4AJFe9DCdGp6ySF",
+      "dex": "pumpswap",
+      "name": "STICKY / SOL",
+      "reserveUsd": 1193.8615,
+      "baseTokenAddress": "3mwQC3AV4rpv6FaG2XTTsmwNFr4XZbxjhJiNic3cpump",
+      "createdAt": "2026-11-28T20:14:02Z"
+    },
+    {
+      "address": "DHBqEYWvnJJk5MnVKxXAtKGvJ54gYnBw1iEnBs2bTx8p",
+      "dex": "pump-fun",
+      "name": "Cum / STICKY",
+      "reserveUsd": 28.6474,
+      "baseTokenAddress": "BiaHcGACnhpRT5id7YWvHbGhsMwy1CxCyFLZNmypump",
+      "createdAt": "2026-11-28T20:15:36Z"
+    },
+    {
+      "address": "7RBi5B4J8yFcsFaYKmn5Vxjn3hhUoPHTrFTVkuhUvWDd",
+      "dex": "pump-fun",
+      "name": "STICKY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3mwQC3AV4rpv6FaG2XTTsmwNFr4XZbxjhJiNic3cpump",
+      "createdAt": "2026-11-28T20:09:31Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

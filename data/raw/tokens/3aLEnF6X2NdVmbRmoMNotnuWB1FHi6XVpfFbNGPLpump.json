@@ -1,0 +1,30 @@
+{
+  "address": "3aLEnF6X2NdVmbRmoMNotnuWB1FHi6XVpfFbNGPLpump",
+  "kind": "token",
+  "mint": "3aLEnF6X2NdVmbRmoMNotnuWB1FHi6XVpfFbNGPLpump",
+  "meta": {
+    "address": "3aLEnF6X2NdVmbRmoMNotnuWB1FHi6XVpfFbNGPLpump",
+    "name": "Yumi",
+    "symbol": "Yumi",
+    "imageUrl": "https://assets.geckoterminal.com/lm5q9n7q2c38tpclbhmctb87do0g"
+  },
+  "pools": [
+    {
+      "address": "9gkttcfwmv28ZPKfQmkhPPgM2iL9JwvUHTf7Rrkbdi6G",
+      "dex": "pumpswap",
+      "name": "Yumi / SOL",
+      "reserveUsd": 1194.5436,
+      "baseTokenAddress": "3aLEnF6X2NdVmbRmoMNotnuWB1FHi6XVpfFbNGPLpump",
+      "createdAt": "2026-11-30T16:54:39Z"
+    },
+    {
+      "address": "Es6ne9aPdiw7HUoYZ3TkVpLt3W8ahE8xQGkSjPdQCeaE",
+      "dex": "pump-fun",
+      "name": "Yumi / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3aLEnF6X2NdVmbRmoMNotnuWB1FHi6XVpfFbNGPLpump",
+      "createdAt": "2026-11-28T15:50:06Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

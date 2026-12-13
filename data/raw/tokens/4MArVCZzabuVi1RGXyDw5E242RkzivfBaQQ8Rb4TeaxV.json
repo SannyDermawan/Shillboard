@@ -1,0 +1,38 @@
+{
+  "address": "4MArVCZzabuVi1RGXyDw5E242RkzivfBaQQ8Rb4TeaxV",
+  "kind": "token",
+  "mint": "4MArVCZzabuVi1RGXyDw5E242RkzivfBaQQ8Rb4TeaxV",
+  "meta": {
+    "address": "4MArVCZzabuVi1RGXyDw5E242RkzivfBaQQ8Rb4TeaxV",
+    "name": "Pepmas",
+    "symbol": "PEPMAS",
+    "imageUrl": "https://assets.geckoterminal.com/md29k1v3icthp965turhbxrvkskq"
+  },
+  "pools": [
+    {
+      "address": "E5FsvtCrU2edcRRtmBqdaziQNaYRGrkKvJDF3iRogBna",
+      "dex": "pumpswap",
+      "name": "PEPMAS / SOL",
+      "reserveUsd": 0.04984,
+      "baseTokenAddress": "4MArVCZzabuVi1RGXyDw5E242RkzivfBaQQ8Rb4TeaxV",
+      "createdAt": "2026-11-28T21:00:58Z"
+    },
+    {
+      "address": "244dYmeqAnCjKSvryAuunGQtcsEBBEBRqDHfkD57FAJz",
+      "dex": "meteora-damm-v2",
+      "name": "PEPMAS / SOL",
+      "reserveUsd": 0.0426,
+      "baseTokenAddress": "4MArVCZzabuVi1RGXyDw5E242RkzivfBaQQ8Rb4TeaxV",
+      "createdAt": "2026-11-28T21:00:45Z"
+    },
+    {
+      "address": "4u4ESXjGasd7XovorqVeGnbDfVBv5BbjkzAGh9tUtRJo",
+      "dex": "meteora-dbc",
+      "name": "PEPMAS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4MArVCZzabuVi1RGXyDw5E242RkzivfBaQQ8Rb4TeaxV",
+      "createdAt": "2026-11-28T21:00:45Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,38 @@
+{
+  "address": "Bnw5JRPek5JvJhzUiB9yrs2cmzt4bLeFqSRzDzSppump",
+  "kind": "token",
+  "mint": "Bnw5JRPek5JvJhzUiB9yrs2cmzt4bLeFqSRzDzSppump",
+  "meta": {
+    "address": "Bnw5JRPek5JvJhzUiB9yrs2cmzt4bLeFqSRzDzSppump",
+    "name": "Universal High Income",
+    "symbol": "UHI",
+    "imageUrl": "https://assets.geckoterminal.com/m0i3h1sgz2huq17ut2u7tjqxj56n"
+  },
+  "pools": [
+    {
+      "address": "G9XGQAgycGF5QKkjVC4bVtLtAosV4KR2tAymChFWFsTL",
+      "dex": "pumpswap",
+      "name": "UHI / SOL",
+      "reserveUsd": 1216.4181,
+      "baseTokenAddress": "Bnw5JRPek5JvJhzUiB9yrs2cmzt4bLeFqSRzDzSppump",
+      "createdAt": "2026-11-25T23:18:31Z"
+    },
+    {
+      "address": "41uapFfzTaMUfj1L6HGwL4W8qCeMGncy2rWBagsJ98GZ",
+      "dex": "orca",
+      "name": "UHI / SOL",
+      "reserveUsd": 85.0194,
+      "baseTokenAddress": "Bnw5JRPek5JvJhzUiB9yrs2cmzt4bLeFqSRzDzSppump",
+      "createdAt": "2026-11-26T01:11:47Z"
+    },
+    {
+      "address": "2TstBK5y5RisR47WZLtsUEBQZCXRd3gUVFYkKJ75XkGR",
+      "dex": "pump-fun",
+      "name": "UHI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Bnw5JRPek5JvJhzUiB9yrs2cmzt4bLeFqSRzDzSppump",
+      "createdAt": "2026-11-25T23:18:31Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

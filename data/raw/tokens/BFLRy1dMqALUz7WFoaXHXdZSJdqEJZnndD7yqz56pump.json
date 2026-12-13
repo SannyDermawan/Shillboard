@@ -1,0 +1,38 @@
+{
+  "address": "BFLRy1dMqALUz7WFoaXHXdZSJdqEJZnndD7yqz56pump",
+  "kind": "token",
+  "mint": "BFLRy1dMqALUz7WFoaXHXdZSJdqEJZnndD7yqz56pump",
+  "meta": {
+    "address": "BFLRy1dMqALUz7WFoaXHXdZSJdqEJZnndD7yqz56pump",
+    "name": "Cat on Sale",
+    "symbol": "Salecat",
+    "imageUrl": "https://assets.geckoterminal.com/qx13lug4kmd1e107y34lptir8t8d"
+  },
+  "pools": [
+    {
+      "address": "H56AHqebLsQDBKxNfX2dhERkVMCWtxCGdah1eNcCJbR3",
+      "dex": "pumpswap",
+      "name": "Salecat / SOL",
+      "reserveUsd": 1296.5406,
+      "baseTokenAddress": "BFLRy1dMqALUz7WFoaXHXdZSJdqEJZnndD7yqz56pump",
+      "createdAt": "2026-11-27T11:42:03Z"
+    },
+    {
+      "address": "ABZaWiymgQDzS5buMtXPuqediKwnE1UX1Bm8woKp4Xfn",
+      "dex": "meteora-damm-v2",
+      "name": "Salecat / SOL",
+      "reserveUsd": 7.3057169738822e-8,
+      "baseTokenAddress": "BFLRy1dMqALUz7WFoaXHXdZSJdqEJZnndD7yqz56pump",
+      "createdAt": "2026-11-27T11:50:23Z"
+    },
+    {
+      "address": "HBB6WcucmWumYrsUNtjxxhRqsdjpeStPV2dbjUmz6dh5",
+      "dex": "pump-fun",
+      "name": "Salecat / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BFLRy1dMqALUz7WFoaXHXdZSJdqEJZnndD7yqz56pump",
+      "createdAt": "2026-11-27T11:41:06Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

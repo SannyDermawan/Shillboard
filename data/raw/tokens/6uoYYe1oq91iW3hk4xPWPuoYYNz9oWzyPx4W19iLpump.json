@@ -1,0 +1,38 @@
+{
+  "address": "6uoYYe1oq91iW3hk4xPWPuoYYNz9oWzyPx4W19iLpump",
+  "kind": "token",
+  "mint": "6uoYYe1oq91iW3hk4xPWPuoYYNz9oWzyPx4W19iLpump",
+  "meta": {
+    "address": "6uoYYe1oq91iW3hk4xPWPuoYYNz9oWzyPx4W19iLpump",
+    "name": "EOE1.eyJ2IjoxLCJhbGciOiJBMjU2R0N",
+    "symbol": "EOE1",
+    "imageUrl": "https://assets.geckoterminal.com/gb65qzcdovg4s8ckndesnxz4eajv"
+  },
+  "pools": [
+    {
+      "address": "GwzJbsY7nvY2hTBXiAnEogGxhDLLTeb2RontBcAsKSqj",
+      "dex": "pumpswap",
+      "name": "EOE1 / SOL",
+      "reserveUsd": 1279.5057,
+      "baseTokenAddress": "6uoYYe1oq91iW3hk4xPWPuoYYNz9oWzyPx4W19iLpump",
+      "createdAt": "2026-11-29T02:30:23Z"
+    },
+    {
+      "address": "HMsam1FDqC6pqNmKtTG2t518TQGxAQqDBnzsQfKjBrGh",
+      "dex": "pump-fun",
+      "name": "test / EOE1",
+      "reserveUsd": 83.1486,
+      "baseTokenAddress": "HeutSSis1rtrTGQogcUex2FmBxpbWXvBkNS7xaicpump",
+      "createdAt": "2026-11-29T02:30:44Z"
+    },
+    {
+      "address": "4Z3ScTqGFBoDcvhQw5TmTLoVBAJbRUNUiBVRLSkviMsj",
+      "dex": "pump-fun",
+      "name": "EOE1 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6uoYYe1oq91iW3hk4xPWPuoYYNz9oWzyPx4W19iLpump",
+      "createdAt": "2026-11-29T02:20:46Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,30 @@
+{
+  "address": "DKR9X6x3vNykvYwmakEVDuMiFJQn5RqfndpmLVp6pump",
+  "kind": "token",
+  "mint": "DKR9X6x3vNykvYwmakEVDuMiFJQn5RqfndpmLVp6pump",
+  "meta": {
+    "address": "DKR9X6x3vNykvYwmakEVDuMiFJQn5RqfndpmLVp6pump",
+    "name": "MUGFOLD",
+    "symbol": "MUGFOLD",
+    "imageUrl": "https://assets.geckoterminal.com/eowzznh01ppsvgq8kungwtlopb7v"
+  },
+  "pools": [
+    {
+      "address": "82PYTc3VFGvic8HKN3awTVy1KSrThg6AzVXNzuD8hHEW",
+      "dex": "pumpswap",
+      "name": "MUGFOLD / SOL",
+      "reserveUsd": 1681.4489,
+      "baseTokenAddress": "DKR9X6x3vNykvYwmakEVDuMiFJQn5RqfndpmLVp6pump",
+      "createdAt": "2026-12-01T03:54:58Z"
+    },
+    {
+      "address": "3hLvwwBEUjpyqzV6T1RGqShNjs5QUCTT5q7E8Hy1hcva",
+      "dex": "pump-fun",
+      "name": "MUGFOLD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DKR9X6x3vNykvYwmakEVDuMiFJQn5RqfndpmLVp6pump",
+      "createdAt": "2026-11-25T01:57:51Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

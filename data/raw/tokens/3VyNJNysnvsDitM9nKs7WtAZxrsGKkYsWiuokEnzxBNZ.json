@@ -1,0 +1,38 @@
+{
+  "address": "3VyNJNysnvsDitM9nKs7WtAZxrsGKkYsWiuokEnzxBNZ",
+  "kind": "token",
+  "mint": "3VyNJNysnvsDitM9nKs7WtAZxrsGKkYsWiuokEnzxBNZ",
+  "meta": {
+    "address": "3VyNJNysnvsDitM9nKs7WtAZxrsGKkYsWiuokEnzxBNZ",
+    "name": "LarpMogSlopMaxx",
+    "symbol": "LMSM",
+    "imageUrl": "https://assets.geckoterminal.com/ub5aher3g5hmsa1zsagz1py8l42o"
+  },
+  "pools": [
+    {
+      "address": "5EpGAM5s3oHt1wuYQVt3M7Wxawdu4kPeYG3WAm2ChWR9",
+      "dex": "meteora-damm-v2",
+      "name": "LMSM / SOL",
+      "reserveUsd": 0.0213,
+      "baseTokenAddress": "3VyNJNysnvsDitM9nKs7WtAZxrsGKkYsWiuokEnzxBNZ",
+      "createdAt": "2026-12-01T03:05:46Z"
+    },
+    {
+      "address": "B5SqVZoTR7Bcn5QsKHrrJKBoSLaYb4rLrFbb3o4RTFQY",
+      "dex": "pumpswap",
+      "name": "LMSM / SOL",
+      "reserveUsd": 0.0017952741388322,
+      "baseTokenAddress": "3VyNJNysnvsDitM9nKs7WtAZxrsGKkYsWiuokEnzxBNZ",
+      "createdAt": "2026-12-01T03:05:52Z"
+    },
+    {
+      "address": "JDDK8f89NKFjz1vD5XTqUcCV7dN7P56h8ZCjTKKvDjxH",
+      "dex": "meteora-dbc",
+      "name": "LMSM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3VyNJNysnvsDitM9nKs7WtAZxrsGKkYsWiuokEnzxBNZ",
+      "createdAt": "2026-12-01T03:05:46Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

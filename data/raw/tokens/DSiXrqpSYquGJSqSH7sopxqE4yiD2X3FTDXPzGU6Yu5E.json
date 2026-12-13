@@ -1,0 +1,38 @@
+{
+  "address": "DSiXrqpSYquGJSqSH7sopxqE4yiD2X3FTDXPzGU6Yu5E",
+  "kind": "token",
+  "mint": "DSiXrqpSYquGJSqSH7sopxqE4yiD2X3FTDXPzGU6Yu5E",
+  "meta": {
+    "address": "DSiXrqpSYquGJSqSH7sopxqE4yiD2X3FTDXPzGU6Yu5E",
+    "name": "Buffettpad",
+    "symbol": "BUFFETTPAD",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "7HdnBKm15wpvonb2ABmTGzCBaws1enLz98Cy8Hei9RFB",
+      "dex": "pumpswap",
+      "name": "BUFFETTPAD / SOL",
+      "reserveUsd": 0.0462961157447939,
+      "baseTokenAddress": "DSiXrqpSYquGJSqSH7sopxqE4yiD2X3FTDXPzGU6Yu5E",
+      "createdAt": "2026-12-02T02:06:02Z"
+    },
+    {
+      "address": "4C3saVP4wBgutaRx9fe956VinDnGDp5uFMHoyfUHMfnM",
+      "dex": "meteora-damm-v2",
+      "name": "BUFFETTPAD / SOL",
+      "reserveUsd": 0.0341,
+      "baseTokenAddress": "DSiXrqpSYquGJSqSH7sopxqE4yiD2X3FTDXPzGU6Yu5E",
+      "createdAt": "2026-12-02T02:06:02Z"
+    },
+    {
+      "address": "4yGutsk6UnLBw9bwrDYcDhuajqVaxiiWkS119YQmnja6",
+      "dex": "meteora-dbc",
+      "name": "BUFFETTPAD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DSiXrqpSYquGJSqSH7sopxqE4yiD2X3FTDXPzGU6Yu5E",
+      "createdAt": "2026-12-02T02:06:02Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

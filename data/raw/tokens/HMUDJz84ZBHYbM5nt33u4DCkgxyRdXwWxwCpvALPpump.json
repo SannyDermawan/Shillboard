@@ -1,0 +1,30 @@
+{
+  "address": "HMUDJz84ZBHYbM5nt33u4DCkgxyRdXwWxwCpvALPpump",
+  "kind": "token",
+  "mint": "HMUDJz84ZBHYbM5nt33u4DCkgxyRdXwWxwCpvALPpump",
+  "meta": {
+    "address": "HMUDJz84ZBHYbM5nt33u4DCkgxyRdXwWxwCpvALPpump",
+    "name": "GOLDINU",
+    "symbol": "GOLDINU",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "84YiJdDrtaiquHwPEWNUYeDZzWM82kZyHxgcepwZdfpC",
+      "dex": "pumpswap",
+      "name": "GOLDINU / SOL",
+      "reserveUsd": 1462.7295,
+      "baseTokenAddress": "HMUDJz84ZBHYbM5nt33u4DCkgxyRdXwWxwCpvALPpump",
+      "createdAt": "2026-11-25T18:07:57Z"
+    },
+    {
+      "address": "As4H33p3u1ra2hg77pGmSN9scqK3E4cEyrQTHU19yrxv",
+      "dex": "pump-fun",
+      "name": "GOLDINU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HMUDJz84ZBHYbM5nt33u4DCkgxyRdXwWxwCpvALPpump",
+      "createdAt": "2026-11-25T18:03:34Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

@@ -1,0 +1,30 @@
+{
+  "address": "Gngq4r84xEJe5EssETLu9s9dhamSGTAWsmPbq7x2zjrt",
+  "kind": "token",
+  "mint": "Gngq4r84xEJe5EssETLu9s9dhamSGTAWsmPbq7x2zjrt",
+  "meta": {
+    "address": "Gngq4r84xEJe5EssETLu9s9dhamSGTAWsmPbq7x2zjrt",
+    "name": "NUBU",
+    "symbol": "NUBU",
+    "imageUrl": "https://assets.geckoterminal.com/5pa3qeg80zlnq8mm7u6oys32rn15"
+  },
+  "pools": [
+    {
+      "address": "FDpebG7MMVh5yCziPCr96p4DhWVvH7QupV91799eiMbg",
+      "dex": "pumpswap",
+      "name": "NUBU / SOL",
+      "reserveUsd": 1304.313,
+      "baseTokenAddress": "Gngq4r84xEJe5EssETLu9s9dhamSGTAWsmPbq7x2zjrt",
+      "createdAt": "2026-11-26T11:30:18Z"
+    },
+    {
+      "address": "7aW67RxTXMDH3uWn34f6HEqRRN9p9HHvUcBYCokH1fNG",
+      "dex": "pump-fun",
+      "name": "NUBU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Gngq4r84xEJe5EssETLu9s9dhamSGTAWsmPbq7x2zjrt",
+      "createdAt": "2026-11-26T11:17:31Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

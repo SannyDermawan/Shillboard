@@ -1,0 +1,38 @@
+{
+  "address": "V2FzvgXW835YfvMC5af1y4nFLJApje3yNoED6uRpump",
+  "kind": "token",
+  "mint": "V2FzvgXW835YfvMC5af1y4nFLJApje3yNoED6uRpump",
+  "meta": {
+    "address": "V2FzvgXW835YfvMC5af1y4nFLJApje3yNoED6uRpump",
+    "name": "MOG",
+    "symbol": "MOG",
+    "imageUrl": "https://assets.geckoterminal.com/c06yavqflp4zwf0xy9alwfxsg6j5"
+  },
+  "pools": [
+    {
+      "address": "GJjNE3SHZ3DV8Hbb6Q6GYuXVeCh6mKALEsZibonGr7LT",
+      "dex": "pumpswap",
+      "name": "MOG / SOL",
+      "reserveUsd": 1307.7352,
+      "baseTokenAddress": "V2FzvgXW835YfvMC5af1y4nFLJApje3yNoED6uRpump",
+      "createdAt": "2026-11-30T22:58:27Z"
+    },
+    {
+      "address": "71qpBsDty59KoHY6eo6czNcvHLQjZ6NDCGuJX2mTeRu",
+      "dex": "pump-fun",
+      "name": "glizzycav / MOG",
+      "reserveUsd": 39.0584,
+      "baseTokenAddress": "9mHtTjPgKmQnTXWP7RqsE2VvLCckjM9WKhw3EQRFpump",
+      "createdAt": "2026-11-30T23:30:47Z"
+    },
+    {
+      "address": "6pY23vwuviUTKo9ftAdH9nA9KxR2E9nBaJjmGrAun6Aw",
+      "dex": "pump-fun",
+      "name": "MOG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "V2FzvgXW835YfvMC5af1y4nFLJApje3yNoED6uRpump",
+      "createdAt": "2026-11-30T22:32:42Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

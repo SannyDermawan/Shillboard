@@ -1,0 +1,30 @@
+{
+  "address": "2avHZdJR7oryYTenCQm8UnePN1PqroTSAheeT9Xvpump",
+  "kind": "token",
+  "mint": "2avHZdJR7oryYTenCQm8UnePN1PqroTSAheeT9Xvpump",
+  "meta": {
+    "address": "2avHZdJR7oryYTenCQm8UnePN1PqroTSAheeT9Xvpump",
+    "name": "Cybercat",
+    "symbol": "CYBERCAT",
+    "imageUrl": "https://assets.geckoterminal.com/85kea76ko7ca2ahcqdykhv8w01hl"
+  },
+  "pools": [
+    {
+      "address": "71q4TSDe8Wg1USDZKMqUmyz6SfYFH17MvHMFAAgsNETa",
+      "dex": "pumpswap",
+      "name": "CYBERCAT / SOL",
+      "reserveUsd": 1112.8744,
+      "baseTokenAddress": "2avHZdJR7oryYTenCQm8UnePN1PqroTSAheeT9Xvpump",
+      "createdAt": "2026-12-12T21:26:40Z"
+    },
+    {
+      "address": "HXhWkaUzUHyappDqLpaKmxfX1wTB4qPtqjYyHvhvM5zt",
+      "dex": "pump-fun",
+      "name": "CYBERCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2avHZdJR7oryYTenCQm8UnePN1PqroTSAheeT9Xvpump",
+      "createdAt": "2026-12-12T21:24:56Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

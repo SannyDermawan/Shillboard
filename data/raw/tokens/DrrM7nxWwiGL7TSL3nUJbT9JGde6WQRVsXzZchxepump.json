@@ -1,0 +1,30 @@
+{
+  "address": "DrrM7nxWwiGL7TSL3nUJbT9JGde6WQRVsXzZchxepump",
+  "kind": "token",
+  "mint": "DrrM7nxWwiGL7TSL3nUJbT9JGde6WQRVsXzZchxepump",
+  "meta": {
+    "address": "DrrM7nxWwiGL7TSL3nUJbT9JGde6WQRVsXzZchxepump",
+    "name": "Gooning Santa",
+    "symbol": "João",
+    "imageUrl": "https://assets.geckoterminal.com/ywdwgyakqcglqva7ox87wyssj66p"
+  },
+  "pools": [
+    {
+      "address": "7otjkmLQJEmRSYmhqyH7xoyuvUhyqoKUmL3TWwArPDXN",
+      "dex": "pumpswap",
+      "name": "João / SOL",
+      "reserveUsd": 16572.1597,
+      "baseTokenAddress": "DrrM7nxWwiGL7TSL3nUJbT9JGde6WQRVsXzZchxepump",
+      "createdAt": "2026-12-13T03:12:44Z"
+    },
+    {
+      "address": "KjTsymBhXN6gqsSp5UBCFuiTjNNBGZPCgRpnvGymhGZ",
+      "dex": "pump-fun",
+      "name": "João / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DrrM7nxWwiGL7TSL3nUJbT9JGde6WQRVsXzZchxepump",
+      "createdAt": "2026-12-13T03:11:42Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}

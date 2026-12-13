@@ -1,0 +1,30 @@
+{
+  "address": "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump",
+  "kind": "token",
+  "mint": "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump",
+  "meta": {
+    "address": "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump",
+    "name": "Warren Buffet",
+    "symbol": "BUFFET",
+    "imageUrl": "https://assets.geckoterminal.com/3dqaai79g0y1afn63mhjl92kxku6"
+  },
+  "pools": [
+    {
+      "address": "CJrwV2TYzEwNsBB6TUY67pJPHnBUqAmia3tLTeSWzHNW",
+      "dex": "pumpswap",
+      "name": "BUFFET / SOL",
+      "reserveUsd": 1386.099,
+      "baseTokenAddress": "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump",
+      "createdAt": "2026-12-02T02:58:39Z"
+    },
+    {
+      "address": "BCbcfCKP4oB5S6MTLPCXMF9fBFxcMuJJYYW3iDgvtcJP",
+      "dex": "pump-fun",
+      "name": "BUFFET / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump",
+      "createdAt": "2026-12-02T02:58:39Z"
+    }
+  ],
+  "checkedAt": 1797133697
+}
