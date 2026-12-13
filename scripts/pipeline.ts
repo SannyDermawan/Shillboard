@@ -238,12 +238,14 @@ const ENRICH_MAX_FLOWS = Number(process.env.ENRICH_MAX_FLOWS ?? 900);
 const ENRICH_MAX_HOLDERS = Number(process.env.ENRICH_MAX_HOLDERS ?? 900);
 
 /** Analyst-plan extras: trade flow around each call and holder counts per token (newest calls first). */
-async function stepEnrich(calls: Call[], results: Map<string, CallResult>, now: number) {
+async function stepEnrich(calls: Call[], results: Map<string, CallResult>, now: number, onlyChannels?: Set<string>) {
   if (currentPlan() !== "pro") {
     log("enrich: skipped (needs a CoinGecko Analyst or higher plan)");
     return;
   }
+  // A "Check a channel" run only enriches the new channels, so the visitor gets an answer quickly.
   const scored = calls
+    .filter((c) => !onlyChannels || onlyChannels.has(c.channel.toLowerCase()))
     .filter((c) => results.get(c.id)?.status === "scored" && results.get(c.id)?.pool)
     .sort((a, b) => b.ts - a.ts);
   let flows = 0;
@@ -339,7 +341,8 @@ export async function runPipeline(argv: string[] = process.argv.slice(2), now = 
     if (++n % 50 === 0) log(`  scored ${n}/${calls.length} (api calls ${callsMade}, cache hits ${cacheHits})`);
   }
 
-  if (!flag("--skip-market") && !flag("--skip-enrich")) await stepEnrich(calls, results, now);
+  if (!flag("--skip-market") && !flag("--skip-enrich"))
+    await stepEnrich(calls, results, now, flag("--telegram-new") ? new Set(tgTargets.map((c) => c.username.toLowerCase())) : undefined);
 
   await buildPublic({
     now,
