@@ -60,8 +60,8 @@ export function Footer() {
         <div className="grid gap-12 md:grid-cols-[1.4fr_repeat(3,1fr)]">
           <div className="max-w-[340px]">
             <Link href="/" className="group inline-flex items-center gap-2.5" aria-label="Shillboard home">
-              <Mark size={30} className="text-fg" />
-              <span className="text-[17.5px] font-semibold tracking-[-0.035em]">Shillboard</span>
+              <Mark size={24} className="text-fg" />
+              <span className="text-[18px] font-bold tracking-[-0.045em]">Shillboard</span>
             </Link>
             <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-border bg-surface-1 py-1 pr-3 pl-2 text-[12px] text-fg-2">
               <span className="relative flex h-2 w-2">

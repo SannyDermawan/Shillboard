@@ -286,13 +286,4 @@ body {
   .scene-stamp { transform: rotate(-6deg); }
 }
 
-/* Logo: the top flap ticks over once on hover */
-@keyframes flap {
-  0% { transform: scaleY(1); }
-  45% { transform: scaleY(0); }
-  55% { transform: scaleY(0); }
-  100% { transform: scaleY(1); }
-}
-.flap { transform-origin: 16px 16px; }
-.group:hover .flap { animation: flap 0.5s cubic-bezier(0.65, 0, 0.35, 1); }
-@media (prefers-reduced-motion: reduce) { .group:hover .flap { animation: none; } }
+

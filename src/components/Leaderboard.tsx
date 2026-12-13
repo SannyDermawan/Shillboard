@@ -17,7 +17,7 @@ type Period = "30d" | "7d";
 type SortKey = "score" | "median" | "pos7d" | "dead" | "calls";
 
 const MEDAL = ["#E8C76A", "#D4D4D4", "#D9A27A"];
-const PLACE = ["1st", "2nd", "3rd"];
+const PLACE = ["1st place", "2nd place", "3rd place"];
 
 function val(r: CallerRow, k: SortKey, p: Period): number | null {
   if (p === "7d") {
@@ -92,6 +92,44 @@ function Share({ v, tone }: { v: number | null; tone: "good" | "bad" }) {
   );
 }
 
+const CROWN = "M4 18.5h24l2.2-11.6a1 1 0 00-1.6-.95l-6.1 4.7-5.7-8.1a1 1 0 00-1.6 0l-5.7 8.1-6.1-4.7a1 1 0 00-1.6.95L4 18.5zm.4 2.5a1 1 0 00-1 1v1.5a1 1 0 001 1h23.2a1 1 0 001-1V22a1 1 0 00-1-1H4.4z";
+
+/** Crown medallion that sits on the card's top edge: gold, silver or bronze. */
+function Crown({ place }: { place: number }) {
+  const reduce = useReducedMotion();
+  const c = MEDAL[place];
+  const d = place === 0 ? 60 : 50;
+  const w = place === 0 ? 30 : 24;
+  return (
+    <motion.span
+      aria-hidden
+      className="absolute top-0 left-1/2 z-10 flex -translate-x-1/2 items-center justify-center rounded-full"
+      style={{
+        width: d,
+        height: d,
+        top: 28 - d / 2,
+        background: `radial-gradient(circle at 50% 30%, ${c}38, #0d0d0d 70%), #0d0d0d`,
+        border: `1.5px solid ${c}`,
+        boxShadow: `0 0 0 4px #0a0a0a, 0 6px 24px -4px ${c}${place === 0 ? "99" : "59"}`,
+      }}
+      initial={reduce ? false : { scale: 0.4, opacity: 0, y: -10 }}
+      animate={{ scale: 1, opacity: 1, y: 0 }}
+      transition={{ type: "spring", stiffness: 380, damping: 16, delay: 0.25 + place * 0.08 }}
+    >
+      <svg width={w} height={w * 0.84} viewBox="0 0 32 27" aria-hidden>
+        <defs>
+          <linearGradient id={`crown${place}`} x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stopColor="#ffffff" stopOpacity={0.95} />
+            <stop offset="45%" stopColor={c} />
+            <stop offset="100%" stopColor={c} stopOpacity={0.75} />
+          </linearGradient>
+        </defs>
+        <path d={CROWN} fill={`url(#crown${place})`} />
+      </svg>
+    </motion.span>
+  );
+}
+
 function Podium({ rows }: { rows: CallerRow[] }) {
   const reduce = useReducedMotion();
   const top = rows.filter((r) => r.rank && r.rank <= 3).sort((a, b) => (a.rank ?? 9) - (b.rank ?? 9));
@@ -99,7 +137,7 @@ function Podium({ rows }: { rows: CallerRow[] }) {
   // Desktop order: 2nd, 1st, 3rd, with 1st raised like a podium.
   const order = [top[1], top[0], top[2]];
   return (
-    <section aria-label="Top three channels" className="mb-8 grid gap-3 md:grid-cols-3 md:items-end">
+    <section aria-label="Top three channels" className="mb-8 grid gap-4 md:grid-cols-3 md:items-end">
       {order.map((r) => {
         const i = (r.rank ?? 1) - 1;
         const s = r.stats30;
@@ -107,31 +145,34 @@ function Podium({ rows }: { rows: CallerRow[] }) {
         return (
           <motion.div
             key={r.channel}
-            className={i === 0 ? "order-first md:order-none" : ""}
+            className={`relative pt-7 ${i === 0 ? "order-first md:order-none md:mb-7" : ""}`}
             initial={reduce ? { opacity: 0 } : { opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.08 * (i === 0 ? 0 : i + 1), ease: [0.16, 1, 0.3, 1] }}
           >
+            <Crown place={i} />
             <Link
               href={`/caller/${r.channel}`}
-              className={`spot group relative block overflow-hidden rounded-xl border bg-surface-1 p-5 transition-[transform,border-color,background-color] duration-200 ease-out hover:-translate-y-1 hover:bg-surface-2 ${i === 0 ? "border-[#E8C76A40] md:pb-9" : "border-border hover:border-border-strong"}`}
+              className={`spot group relative block overflow-hidden rounded-xl border bg-surface-1 p-5 pt-8 transition-[transform,background-color,box-shadow] duration-200 ease-out hover:-translate-y-1 hover:bg-surface-2 ${i === 0 ? "md:pb-9" : ""}`}
+              style={{
+                borderColor: `${MEDAL[i]}${i === 0 ? "b3" : "80"}`,
+                borderWidth: i === 0 ? 1.5 : 1,
+                boxShadow: `0 0 0 1px ${MEDAL[i]}14, 0 18px 50px -24px ${MEDAL[i]}${i === 0 ? "80" : "4d"}, inset 0 1px 0 ${MEDAL[i]}33`,
+                background: `linear-gradient(180deg, ${MEDAL[i]}${i === 0 ? "17" : "0d"} 0%, transparent 45%), var(--color-surface-1)`,
+              }}
             >
-              <span aria-hidden className="pointer-events-none absolute inset-x-0 top-0 h-px" style={{ background: `linear-gradient(90deg, transparent, ${MEDAL[i]}, transparent)` }} />
               <span
                 aria-hidden
-                className="pointer-events-none absolute -top-28 left-1/2 h-48 w-72 -translate-x-1/2 rounded-full blur-3xl"
-                style={{ background: `${MEDAL[i]}${i === 0 ? "1c" : "0f"}` }}
-              />
+                className="pointer-events-none absolute -right-3 -bottom-10 font-extrabold leading-none tracking-[-0.06em] select-none"
+                style={{ fontSize: 180, color: MEDAL[i], opacity: 0.06 }}
+              >
+                {i + 1}
+              </span>
               <span className="relative flex items-center justify-between">
                 <span
                   className="inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 font-mono text-[11px] font-semibold tracking-[0.06em] uppercase"
                   style={{ color: MEDAL[i], borderColor: `${MEDAL[i]}40`, background: `${MEDAL[i]}10` }}
                 >
-                  {i === 0 && (
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden>
-                      <path d="M7 3h10v2h3v3a4 4 0 01-4 4h-.3A5 5 0 0113 15v2h3v3H8v-3h3v-2a5 5 0 01-2.7-3H8a4 4 0 01-4-4V5h3V3zm0 4H6v1a2 2 0 001 1.7V7zm10 0v2.7A2 2 0 0018 8V7h-1z" />
-                    </svg>
-                  )}
                   {PLACE[i]}
                 </span>
                 <span className="text-[12px] text-fg-3 transition-colors group-hover:text-fg">View report →</span>
