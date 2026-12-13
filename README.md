@@ -133,6 +133,7 @@ All Solana activity uses devnet and a throwaway key. No mainnet transaction is e
 ## How a refresh works
 
 ```mermaid
+%%{init: {"theme": "neutral"}}%%
 sequenceDiagram
     participant GH as GitHub Actions (01:17, 13:17 UTC)
     participant TG as t.me/s (public channels)
