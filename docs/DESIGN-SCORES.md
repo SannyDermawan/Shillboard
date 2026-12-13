@@ -51,3 +51,14 @@ Reference: agenteco.web.id hero at 1440×900 and 390×844 (layout and motion onl
 | Landing hero | 390×844 | Same, one chip, nothing of the next section visible | 95 |
 
 Differences kept on purpose: the background is our own data (90 real 7-day price paths) instead of an illustration, and colors stay neutral with green/red only for data.
+
+## Round 5: simpler hero (Dec 13)
+
+veez found round 4 still busy. Fresh inventory of the agenteco.web.id hero: transparent nav (logo, 4 small links, white pill CTA), a two-line centered headline (~72px desktop, ~34px mobile), one mono uppercase tagline that types and swaps its last word, one white pill CTA, a full-bleed picture, a faint "Scroll" cue at the bottom. Nothing else: no badge, no second link, no stats, no corner captions.
+
+Shillboard now uses the same set: two-line headline, one typing tagline that cycles "1 hour / 24 hours / 7 days", one white pill CTA, Scroll cue. The 90 chart lines and floating chips were removed; the background is a soft top light and a faint grid that fades out.
+
+| Page | Viewport | Score |
+| --- | --- | --- |
+| Landing hero | 1440×900 | 96 |
+| Landing hero | 390×844 | 95 |

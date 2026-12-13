@@ -2,14 +2,12 @@ import Link from "next/link";
 import { Avatar } from "@/components/Avatar";
 import { CountUp } from "@/components/CountUp";
 import { GradeChip } from "@/components/GradeBadge";
-import { LiveDot } from "@/components/LiveDot";
 import { ReportCard } from "@/components/ReportCard";
 import { Reveal } from "@/components/Reveal";
 import { SearchCard } from "@/components/SearchCard";
-import { HeroPaths } from "@/components/HeroPaths";
 import { BlurIn, Typewriter } from "@/components/HeroMotion";
 import { Ticker } from "@/components/Ticker";
-import { getHeroPaths, getLeaderboard, getMeta, getRecentCalls, getSnapshot, type RecentCall } from "@/lib/data";
+import { getLeaderboard, getMeta, getRecentCalls, getSnapshot } from "@/lib/data";
 import { fmtPct, signClass } from "@/lib/format";
 import { gradeKey } from "@/lib/grade-style";
 import type { CallerRow } from "@/lib/public-types";
@@ -42,22 +40,6 @@ function MiniList({ title, rows, tone }: { title: string; rows: CallerRow[]; ton
   );
 }
 
-const CHIP_POS = [
-  "left-[4%] top-[22%] max-md:hidden lg:left-[7%]",
-  "right-[4%] top-[30%] max-sm:hidden lg:right-[7%]",
-  "left-[6%] bottom-[24%] max-md:hidden lg:left-[11%]",
-  "right-[6%] bottom-[20%] max-sm:bottom-[15%] max-sm:left-1/2 max-sm:right-auto max-sm:-translate-x-1/2 lg:right-[12%]",
-];
-
-function pickChips(calls: RecentCall[]): RecentCall[] {
-  const up = calls.filter((c) => !c.dead && (c.r24h ?? 0) > 0);
-  const down = calls.filter((c) => !c.dead && (c.r24h ?? 0) < 0);
-  const dead = calls.filter((c) => c.dead);
-  const out = [up[0], dead[0], down[0], up[1] ?? down[1]].filter((c): c is RecentCall => !!c);
-  for (const c of calls) if (out.length < 4 && !out.includes(c)) out.push(c);
-  return out.slice(0, 4);
-}
-
 export default function Home() {
   const meta = getMeta();
   const { rows } = getLeaderboard();
@@ -75,97 +57,50 @@ export default function Home() {
     grade: gradeKey(r.stats30.grade),
     medianR24h: r.stats30.medianR24h,
   }));
-  const now = meta.generatedAtTs;
-  const paths = getHeroPaths(90);
   const recent = getRecentCalls(24);
-  const chips = pickChips(getRecentCalls(80));
-  const ended = {
-    all: paths.length,
-    up: paths.filter((p) => p.outcome === "up").length,
-    down: paths.filter((p) => p.outcome === "down").length,
-    dead: paths.filter((p) => p.outcome === "dead").length,
-  };
 
   return (
     <>
       <section className="relative isolate -mt-[106px] flex min-h-[100svh] flex-col overflow-hidden md:-mt-[61px]">
         <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
-          <div className="absolute inset-0 bg-[radial-gradient(60%_50%_at_50%_0%,#ffffff12,transparent)]" />
-          <div
-            className="hero-mask absolute inset-x-0 top-[26%] bottom-[5%] sm:top-[20%]"
-          >
-            <div className="h-full w-full [mask-image:linear-gradient(180deg,transparent,#000_22%)]">
-              <HeroPaths paths={paths} />
-            </div>
-          </div>
-          <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-bg to-transparent" />
+          <div className="absolute inset-0 bg-[radial-gradient(70%_55%_at_50%_0%,#ffffff14,transparent_70%)]" />
+          <div className="hero-grid absolute inset-0" />
+          <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-bg to-transparent" />
         </div>
 
-        <div className="flex flex-1 items-center justify-center px-4 pt-[106px] pb-28 text-center sm:px-6 md:pt-[61px]">
+        <div className="flex flex-1 items-center justify-center px-5 pt-[106px] pb-24 text-center md:pt-[61px]">
           <div>
-            <BlurIn className="mb-7 flex justify-center">
-              <LiveDot ts={meta.generatedAtTs} now={now} />
-            </BlurIn>
-            <BlurIn delay={0.08}>
-              <h1 className="mx-auto max-w-[980px] text-[44px] leading-[1.02] text-balance font-medium tracking-[-0.05em] text-fg sm:text-[88px]">
-                Every caller gets a grade.
-                <span className="block text-balance text-fg-3">Dead tokens count too.</span>
+            <BlurIn>
+              <h1 className="mx-auto text-[42px] leading-[1.02] font-semibold tracking-[-0.045em] text-fg sm:text-[76px]">
+                Every caller
+                <br />
+                <span className="text-fg-2">gets a grade.</span>
               </h1>
             </BlurIn>
             <Typewriter
-              text="Past performance of public Solana Telegram calls"
-              delay={0.7}
-              className="mx-auto mt-7 min-h-[1.5em] max-w-[340px] font-mono text-[11.5px] leading-relaxed tracking-[0.22em] text-fg-2 uppercase sm:max-w-none sm:text-[13px]"
+              prefix="Every call checked after "
+              words={["1 hour", "24 hours", "7 days"]}
+              delay={0.6}
+              className="mt-5 min-h-[1.5em] font-mono text-[11px] tracking-[0.16em] text-fg-2 uppercase sm:text-[13px]"
             />
-            <BlurIn delay={0.35} className="mt-9 flex flex-wrap items-center justify-center gap-x-6 gap-y-4">
+            <BlurIn delay={0.3} className="mt-8 flex justify-center">
               <Link
                 href="/leaderboard"
-                className="group inline-flex h-[52px] items-center gap-3 rounded-full bg-fg py-1.5 pr-1.5 pl-6 text-[15px] font-medium text-bg transition-[box-shadow,transform] duration-200 hover:shadow-glow-accent active:scale-[0.97]"
+                className="group inline-flex h-11 items-center gap-2 rounded-full bg-fg px-6 text-[15px] font-medium text-bg transition-[box-shadow,transform] duration-200 hover:shadow-glow-accent active:scale-[0.97]"
               >
                 See the leaderboard
-                <span className="grid h-10 w-10 place-items-center rounded-full bg-bg text-fg transition-transform duration-300 group-hover:-rotate-45">
-                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M3 8h10M9 4l4 4-4 4" /></svg>
-                </span>
-              </Link>
-              <Link href="/methodology" className="group inline-flex items-center gap-1.5 text-[15px] text-fg-2 transition-colors hover:text-fg">
-                How grading works
                 <span className="transition-transform duration-200 group-hover:translate-x-0.5">→</span>
               </Link>
             </BlurIn>
           </div>
         </div>
 
-        {chips.map((c, i) => (
-          <Link
-            key={c.id}
-            href={`/call/${c.slug}`}
-            style={{ animationDelay: `${i * -1.6}s` }}
-            className={`glass float absolute z-10 flex whitespace-nowrap animate-[float-y_6s_ease-in-out_infinite] items-center gap-2.5 rounded-full py-2 pr-4 pl-3 text-[13px] transition-colors hover:border-white/25 ${CHIP_POS[i]}`}
-          >
-            <span className={`h-2 w-2 rounded-full ${c.dead ? "bg-dead" : (c.r24h ?? 0) >= 0 ? "bg-pos shadow-[0_0_10px_#22c55e]" : "bg-neg"}`} />
-            <span className="font-medium text-fg">${c.symbol ?? "?"}</span>
-            <span className="max-w-[120px] truncate text-fg-3">{c.callerTitle}</span>
-            <span className={`num ${c.dead ? "text-dead" : signClass(c.r24h)}`}>{c.dead ? "died" : `${fmtPct(c.r24h)} 24h`}</span>
-          </Link>
-        ))}
-
-        <div className="pointer-events-none absolute inset-x-0 bottom-7 flex items-end justify-between px-6 lg:px-10">
-          <span className="label hidden items-center gap-4 text-fg-3 lg:flex">
-            <span>{ended.all} real calls · 7 days after the post</span>
-            <span className="flex items-center gap-1.5"><span className="h-1.5 w-1.5 rounded-full bg-pos" />up {ended.up}</span>
-            <span className="flex items-center gap-1.5"><span className="h-1.5 w-1.5 rounded-full bg-neg" />down {ended.down}</span>
-            <span className="flex items-center gap-1.5"><span className="h-1.5 w-1.5 rounded-full bg-dead" />died {ended.dead}</span>
+        <a href="#numbers" className="absolute bottom-7 left-1/2 flex -translate-x-1/2 flex-col items-center gap-2.5 text-fg-3 transition-colors hover:text-fg">
+          <span className="font-mono text-[10px] tracking-[0.3em] uppercase">Scroll</span>
+          <span className="relative h-9 w-px overflow-hidden bg-white/10">
+            <span className="scroll-line absolute inset-0 animate-[scroll-line_2.2s_cubic-bezier(0.65,0,0.35,1)_infinite] bg-fg" />
           </span>
-          <a href="#numbers" className="pointer-events-auto absolute left-1/2 flex -translate-x-1/2 flex-col items-center gap-2.5 text-fg-3 transition-colors hover:text-fg">
-            <span className="label tracking-[0.3em]">Scroll</span>
-            <span className="relative h-10 w-px overflow-hidden bg-white/10">
-              <span className="scroll-line absolute inset-0 animate-[scroll-line_2.2s_cubic-bezier(0.65,0,0.35,1)_infinite] bg-fg" />
-            </span>
-          </a>
-          <span className="label hidden items-center gap-2 text-fg-3 lg:flex">
-            <span className="w-6 border-t border-dashed border-fg-2" /> Entry price
-          </span>
-        </div>
+        </a>
       </section>
 
       <section id="numbers" className="mx-auto max-w-[1200px] scroll-mt-24 px-4 pt-8 sm:px-6">

@@ -92,46 +92,6 @@ export interface Signer {
 }
 export const getSigner = () => read<Signer>("signer.json");
 
-/** One real call's 7-day price path, normalised to its entry price, for the landing visual. */
-export interface HeroPath {
-  pts: [number, number][]; // [hours since entry, log10(price / entry)]
-  outcome: "up" | "down" | "dead";
-}
-
-const heroCache = new Map<number, HeroPath[]>();
-/** A deterministic sample of scored calls with finished 7-day windows. Read once at build time. */
-export function getHeroPaths(n = 90): HeroPath[] {
-  const hit = heroCache.get(n);
-  if (hit) return hit;
-  let names: string[] = [];
-  try {
-    names = fs.readdirSync(path.join(DIR, "calls")).filter((f) => f.endsWith(".json")).sort();
-  } catch {
-    return [];
-  }
-  const out: HeroPath[] = [];
-  const step = Math.max(1, Math.floor(names.length / (n * 3)));
-  for (let i = 0; i < names.length && out.length < n; i += step) {
-    const f = read<CallFile>(`calls/${names[i]}`);
-    const c = f?.call;
-    if (!f || !c || c.status !== "scored" || c.r7d == null || !c.p0 || !c.p0Ts) continue;
-    const hours = (f.hour ?? []).filter((h) => h[0] >= c.p0Ts! && h[0] <= c.p0Ts! + 7 * 86400);
-    if (hours.length < 24) continue;
-    const pts: [number, number][] = [[0, 0]];
-    const every = Math.max(1, Math.floor(hours.length / 42));
-    hours.forEach((h, j) => {
-      if (j % every && j !== hours.length - 1) return;
-      const close = h[4];
-      if (!(close > 0)) return;
-      const lr = Math.max(-2, Math.min(1.3, Math.log10(close / c.p0!)));
-      pts.push([+((h[0] - c.p0Ts!) / 3600).toFixed(2), +lr.toFixed(3)]);
-    });
-    out.push({ pts, outcome: c.dead ? "dead" : c.r7d >= 0 ? "up" : "down" });
-  }
-  heroCache.set(n, out);
-  return out;
-}
-
 export interface RecentCall extends PublicCall {
   callerTitle: string;
 }

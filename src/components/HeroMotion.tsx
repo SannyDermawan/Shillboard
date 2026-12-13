@@ -17,27 +17,47 @@ export function BlurIn({ children, delay = 0, className = "" }: { children: Reac
   );
 }
 
-/** Monospace line that types itself out, with a blinking caret. */
-export function Typewriter({ text, delay = 0.6, speed = 34, className = "" }: { text: string; delay?: number; speed?: number; className?: string }) {
+/** Monospace line that types its last word, holds it, erases it and moves to the next. */
+export function Typewriter({ prefix, words, delay = 0.6, className = "" }: { prefix: string; words: string[]; delay?: number; className?: string }) {
   const reduce = useReducedMotion();
-  const [n, setN] = useState(0);
+  const [text, setText] = useState("");
   useEffect(() => {
     if (reduce) return;
-    let i = 0;
     let t: ReturnType<typeof setTimeout>;
-    const tick = () => {
-      i += 1;
-      setN(i);
-      if (i < text.length) t = setTimeout(tick, speed);
+    let shown = "";
+    let w = 0;
+    let deleting = false;
+    const step = () => {
+      const target = prefix + words[w];
+      if (!deleting) {
+        shown = target.slice(0, shown.length + 1);
+        setText(shown);
+        if (shown === target) {
+          deleting = true;
+          t = setTimeout(step, 1700);
+          return;
+        }
+        t = setTimeout(step, 38);
+      } else {
+        shown = shown.slice(0, -1);
+        setText(shown);
+        if (shown.length <= prefix.length) {
+          deleting = false;
+          w = (w + 1) % words.length;
+          t = setTimeout(step, 250);
+          return;
+        }
+        t = setTimeout(step, 22);
+      }
     };
-    t = setTimeout(tick, delay * 1000);
+    t = setTimeout(step, delay * 1000);
     return () => clearTimeout(t);
-  }, [text, delay, speed, reduce]);
-  const shown = reduce ? text : text.slice(0, n);
+  }, [prefix, words, delay, reduce]);
+  const full = prefix + words.join(", ");
   return (
-    <p className={className} aria-label={text}>
-      <span aria-hidden>{shown}</span>
-      <span aria-hidden className="ml-0.5 inline-block h-[1.05em] w-[0.55em] translate-y-[0.15em] animate-[caret_1s_steps(1)_infinite] bg-fg-2" />
+    <p className={className} aria-label={full}>
+      <span aria-hidden>{reduce ? prefix + words[words.length - 1] : text}</span>
+      <span aria-hidden className="ml-0.5 inline-block h-[1.05em] w-[0.5em] translate-y-[0.15em] animate-[caret_1s_steps(1)_infinite] bg-fg-2" />
     </p>
   );
 }
