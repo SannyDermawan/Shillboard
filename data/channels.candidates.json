@@ -765,7 +765,7 @@
     "solanaMintsInLatest20": 0,
     "newestPostDate": "2026-12-09",
     "historyReachableDays": null,
-    "notes": "Indonesian memecoin call channel ('CALL #N · TICKER' with chain, MC, liquidity) but CA hidden behind 'Buka CA' bot buttons (UUID start params) - not parseable from preview; forwards from @analismarketid"
+    "notes": "Indonesian memecoin call channel ('CALL #N · TICKER' with chain, MC, liquidity) but CA hidden behind 'Buka CA' bot buttons (UUID start params) - not parseable from preview; forwards from @analismarketid Re-checked 2026-12-13: still active (calls #37-#39), but every address is behind a micindotidbot ?start=ca_<uuid> button, so it cannot be read without a Telegram account and a bot conversation."
   },
   {
     "username": "Pemburukoinmicing",
@@ -837,7 +837,7 @@
     "solanaMintsInLatest20": 2,
     "newestPostDate": null,
     "historyReachableDays": null,
-    "notes": "tiny pump.fun launch-coordination channel"
+    "notes": "tiny pump.fun launch-coordination channel 2026-12-13: launches its own pump.fun tokens (shared dev wallet), 57 subscribers; not a call channel."
   },
   {
     "username": "winsnip",
@@ -1042,5 +1042,41 @@
     "newestPostDate": "2026-12-12",
     "historyReachableDays": null,
     "notes": "Indonesian, active daily (checked 2026-12-13), but posts are daily crypto news, liquidation data and YouTube links. No token mints in the latest ~20 posts."
+  },
+  {
+    "username": "shitcoinearly",
+    "title": "Shitcoin Trader",
+    "subscribers": 1070,
+    "region": "id",
+    "language": "id",
+    "previewWorks": true,
+    "solanaMintsInLatest20": 10,
+    "newestPostDate": "2026-12-10",
+    "historyReachableDays": null,
+    "notes": "Suggested by veez 2026-12-13. Mixed English/Indonesian; 10 of the latest 20 posts carry Solana mints (8 pump). Qualifies; added to the curated board."
+  },
+  {
+    "username": "solanagemindo",
+    "title": "Crypto luck cuan",
+    "subscribers": 443,
+    "region": "id",
+    "language": "id",
+    "previewWorks": true,
+    "solanaMintsInLatest20": 5,
+    "newestPostDate": "2025-04-09",
+    "historyReachableDays": null,
+    "notes": "Indonesian, Solana calls, but inactive since Apr 2025."
+  },
+  {
+    "username": "Shitcointradergamble",
+    "title": "",
+    "subscribers": null,
+    "region": "id",
+    "language": "id",
+    "previewWorks": false,
+    "solanaMintsInLatest20": 0,
+    "newestPostDate": null,
+    "historyReachableDays": null,
+    "notes": "Linked from @shitcoinearly as its gamble channel, but t.me shows a contact page with no public preview."
   }
 ]

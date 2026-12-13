@@ -78,3 +78,17 @@ Second search (2026-12-13): the Telemetr Indonesia "Cryptocurrencies" catalog (t
 - Several "calls" channels are mostly EVM/BSC/Base/Robinhood-chain now; mixed-chain channels need chain filtering (0x vs base58).
 - Some channels delete posts (gaps in ids; @Doxxedgems keeps only ~3 days).
 - Some cached copies of t.me pages served by fetch services were weeks old; always fetch live.
+
+## Third search (2026-12-13, Indonesian channels from X and the web)
+
+X search needs a signed-in account (it redirects to the login page), and Shillboard has no X account, so X itself could not be searched. Instead: web searches for X posts and t.me pages with Indonesian crypto words (cuan, micin, sinyal, gem, gratis), directories (TGStat, Telemetr), and the channels that Indonesian channels mention or forward.
+
+| Channel | Result |
+|---|---|
+| @shitcoinearly (Shitcoin Trader, 1.07K) | **Added.** Suggested by the team. Newest post 10 Dec, 10 of the latest 20 posts carry Solana mints. Also the live test of Check a channel (issue #2). |
+| @micindotid (MICIN.ID, 17.5K) | Rejected for now. Active Indonesian call channel, but every contract address is hidden behind a Telegram bot button, so the calls cannot be matched to a token without an account. |
+| @solanagemindo (Crypto luck cuan, 443) | Rejected: inactive since April 2025. |
+| @Shitcointradergamble | Rejected: no public preview (contact page). |
+| @micinsquadd (Micin Squad Launch, 57) | Rejected: launches its own tokens; not calls. |
+
+Earlier rounds already rejected the larger Indonesian channels (Kapten Saham Crypto 707, CUKONG inCRYPTO, Duta Crypto Signal, CryptoNesia and others) because they post BTC/futures signals, news or promos with no Solana addresses.
