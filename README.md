@@ -92,7 +92,7 @@ Solana memecoin trading runs on Telegram. Call channels with tens of thousands o
 
 ## Built during the hackathon
 
-Shillboard was built from scratch during the Long Tail hackathon. The first commit is from 12 December 2026, and the full history is in this repo. The design research and each design round's similarity score are in [`docs/DESIGN-RESEARCH.md`](docs/DESIGN-RESEARCH.md) and [`docs/DESIGN-SCORES.md`](docs/DESIGN-SCORES.md).
+Shillboard was built from scratch during the Long Tail hackathon (build window 1 to 15 December 2026). The first commit is from 12 December 2026, and the full history is in this repo. The design research and each design round's similarity score are in [`docs/DESIGN-RESEARCH.md`](docs/DESIGN-RESEARCH.md) and [`docs/DESIGN-SCORES.md`](docs/DESIGN-SCORES.md).
 
 ---
 
@@ -100,9 +100,11 @@ Shillboard was built from scratch during the Long Tail hackathon. The first comm
 
 1. **Look up a caller.** Type a channel name on the landing page or press <kbd>/</kbd> anywhere. Trending callers show their median 24h return and grade.
 2. **Read the leaderboard.** Every tracked channel, ranked by score over 30 days, with grade filters, a 7D/30D switch and sortable columns.
-3. **Open a report card.** The grade, the three metrics behind it, how the caller compares with the median caller, the outcome split, a return histogram, the best and worst calls, and every call in a table.
-4. **Open a call.** The original public message, the price chart around the post with the 1h, 24h and 7d checkpoints, entry price, peak, liquidity and outcome.
-5. **Verify.** Recompute the Merkle root in your browser and see the proof for any caller.
+3. **Open a report card.** The grade and the metrics behind it, win rates, median 1h/24h/7d returns, calls per week, call activity by day and by hour, the most-called tokens (repeat shills), best and worst calls by 24h, 7d and peak, what happened on-chain after the calls, and every call in a sortable, filterable table.
+4. **Open a call.** The original public message, the price chart around the post with the 1h, 24h and 7d checkpoints, entry price, peak, liquidity, outcome, and the buying before vs. after the post from CoinGecko trades.
+5. **Compare.** Put up to four callers side by side at `/compare?c=a,b,c`; the best value in each row is marked and the link can be shared.
+6. **Check a channel.** Paste any public t.me link on `/check`. A bot reads the channel, scores it and replies on a GitHub issue with the grade, usually within an hour. Submitted channels are listed as community-submitted, apart from the curated ranking.
+7. **Verify.** Recompute the Merkle root in your browser and see the proof for any caller.
 
 | Leaderboard | Caller report card |
 |---|---|
@@ -113,6 +115,11 @@ Shillboard was built from scratch during the Long Tail hackathon. The first comm
 |---|---|
 | <img src="docs/readme/call.png" alt="Call detail page with the price chart and the 1h, 24h and 7d checkpoints" width="100%"> | <img src="docs/readme/verify.png" alt="Verify page that recomputes the Merkle root in the browser" width="100%"> |
 | Entry price from the first 1-minute candle after the post, and exact prices at each checkpoint. | The root is rebuilt from the published leaderboard and compared with the snapshot. |
+
+| Compare callers | Check a channel |
+|---|---|
+| <img src="docs/readme/compare.png" alt="Compare page with three callers side by side and the best value in each row marked" width="100%"> | <img src="docs/readme/check.png" alt="Check a channel page with a Telegram link typed in" width="100%"> |
+| Grades, returns, survival and on-chain reaction side by side, with a shareable link. | Ask for any public channel to be graded; a bot replies on GitHub. |
 
 | Methodology |
 |---|
@@ -180,7 +187,7 @@ A ≥ 80 · B ≥ 65 · C ≥ 50 · D ≥ 35 · F below 35        (needs ≥ 20 
 
 Full rules and edge cases: [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) and `/methodology` on the site. The code is in [`src/lib/scoring/`](src/lib/scoring/).
 
-## How CoinGecko API is used
+## How Coingecko API is used
 
 All CoinGecko calls run server-side in the pipeline ([`scripts/lib/coingecko.ts`](scripts/lib/coingecko.ts)); the key never reaches the browser. Responses for closed time windows are cached, so a refresh only asks for what is new. The plan is detected automatically (Pro, then Demo, then the keyless GeckoTerminal API).
 
@@ -191,8 +198,12 @@ All CoinGecko calls run server-side in the pipeline ([`scripts/lib/coingecko.ts`
 | `GET /onchain/networks/solana/pools/{pool}` | Which side of the pool is the called token, and current liquidity |
 | `GET /onchain/networks/solana/pools/{pool}/ohlcv/minute` | Entry price P0 and the exact 1h, 24h and 7d prices (`before_timestamp`, `token=`, `currency=usd`) |
 | `GET /onchain/networks/solana/pools/{pool}/ohlcv/hour` | The 7-day price path, the peak, and 48h volume for the "died" test |
+| `GET /onchain/networks/solana/pools/{pool}/trades/range` (Analyst) | Every trade from 30 minutes before to 30 minutes after a post (`from`, `to`, `token=`, cursor paging, anomalous trades dropped): USD bought and sold and distinct buying wallets on each side of the post |
+| `GET /onchain/networks/solana/tokens/{address}/holders_chart` (Analyst, beta) | Daily holder counts: holders at the time of the call, 7 days later, and today |
 
-Every call page lists the exact requests behind its numbers under "Data sources".
+The two Analyst endpoints answer a question price alone cannot: **did the post move real buyers, or did the buying happen before it?** The call page shows "Market reaction around the post" (bought before vs. after, wallets, holder change), the channel page rolls it up into "What happened on-chain after a call" (median USD bought in the 30 minutes after a post, buy lift, median holder change after 7 days), and the Compare page puts those numbers side by side. Trade windows are closed in the past, so each is fetched once and cached for good; holder charts are refreshed once a day.
+
+Every call page lists the exact requests behind its numbers under "Data sources". Each page that shows these numbers says "Data provided by CoinGecko" with a link to the CoinGecko API, and "On-chain data provided by GeckoTerminal".
 
 ## How Solana is used
 
