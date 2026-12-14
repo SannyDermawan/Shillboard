@@ -1,0 +1,64 @@
+name: Check request
+
+# Started by the website's "Check a channel" box (a Vercel function holding a fine-grained token that
+# can only dispatch this repo's workflows). The run name carries the request id, so the site can find
+# this run and show its progress to the visitor without any database.
+#
+# Safety: the inputs are only read inside JavaScript (actions/github-script) and validated there again,
+# even though the function already validated them. Nothing from the inputs reaches a shell. This
+# workflow uses only the built-in GITHUB_TOKEN and no repository secrets.
+run-name: "Check @${{ inputs.channel }} · ${{ inputs.request_id }} · v:${{ inputs.visitor }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: "Public Telegram username, without @"
+        required: true
+      request_id:
+        description: "10 lowercase letters or digits, made by the site"
+        required: true
+      visitor:
+        description: "Keyed hash of the visitor, for the per-visitor daily limit"
+        required: false
+        default: "0000000000"
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts/check-channel.cjs
+            data/channels.json
+          sparse-checkout-cone-mode: false
+      - name: Accept the channel
+        uses: actions/github-script@v7
+        env:
+          CHANNEL: ${{ inputs.channel }}
+          REQUEST_ID: ${{ inputs.request_id }}
+          VISITOR: ${{ inputs.visitor }}
+        with:
+          script: |
+            const fs = require("fs");
+            const { USERNAME_RE, REQUEST_ID_RE, VISITOR_RE, RESERVED, addCommunityChannel } = require("./scripts/check-channel.cjs");
+            const user = process.env.CHANNEL || "";
+            const id = process.env.REQUEST_ID || "";
+            if (!USERNAME_RE.test(user) || RESERVED.has(user.toLowerCase()) || /bot$/i.test(user)) return core.setFailed("invalid channel");
+            if (!REQUEST_ID_RE.test(id) || !VISITOR_RE.test(process.env.VISITOR || "")) return core.setFailed("invalid request");
+            const curated = JSON.parse(fs.readFileSync("data/channels.json", "utf8"));
+            if (curated.some((c) => c.username.toLowerCase() === user.toLowerCase())) {
+              core.notice(`@${user} is already on the curated board`);
+              return;
+            }
+            const r = await addCommunityChannel(github, context.repo, user, { request: id });
+            core.notice(`@${user}: ${r}`);
+            if (r === "added") {
+              await github.rest.actions.createWorkflowDispatch({ ...context.repo, workflow_id: "pipeline.yml", ref: "main", inputs: { args: "--telegram-new" } });
+            }

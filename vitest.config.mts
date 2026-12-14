@@ -3,5 +3,5 @@ import path from "node:path";
 
 export default defineConfig({
   test: { include: ["src/**/*.test.ts", "scripts/**/*.test.ts"], environment: "node" },
-  resolve: { alias: { "@": path.resolve(import.meta.dirname, "src") } },
+  resolve: { alias: { "@": path.resolve(import.meta.dirname, "src"), "server-only": path.resolve(import.meta.dirname, "src/lib/__tests__/server-only-stub.ts") } },
 });

@@ -9,12 +9,16 @@ export const metadata: Metadata = {
   description: "Ask Shillboard to grade any public Solana Telegram call channel. A bot reads it, prices every call with CoinGecko data and replies with a report.",
 };
 
+const ON_SITE = process.env.NEXT_PUBLIC_CHECK_API === "1";
+
 const STEPS = [
   ["Paste the link", "Any public channel with web preview, like t.me/examplecalls. Private groups and invite links cannot be read."],
-  ["Open the request", "The button opens a GitHub issue with the link filled in. You need a free GitHub account; that keeps spam out without us storing anything about you."],
+  ON_SITE
+    ? ["Press Grade", "No account and no wallet. You get a status page with a live timer and a link you can keep."]
+    : ["Open the request", "The button opens a GitHub issue with the link filled in. You need a free GitHub account; that keeps spam out without us storing anything about you."],
   ["The bot reads the channel", "It reads t.me/s/ slowly (one page every 2 seconds) and finds every Solana token address in the last 45 days of posts."],
   ["Every call is priced", "CoinGecko on-chain data gives the price 1 hour, 24 hours and 7 days later, whether the token died, and the buying around the post."],
-  ["You get a reply", "The issue gets a comment with the grade and a link to the full report, then closes. Usually 15 to 60 minutes."],
+  [ON_SITE ? "You get the grade" : "You get a reply", ON_SITE ? "The grade appears on the status page with a link to the full report. Usually about 15 minutes." : "The issue gets a comment with the grade and a link to the full report, then closes. This page tracks it live with a timer. Usually about 15 minutes."],
 ] as const;
 
 export default function CheckPage() {
@@ -50,8 +54,8 @@ export default function CheckPage() {
 
       <section className="mt-10 grid gap-3 sm:grid-cols-3">
         {[
-          ["How long", "15 to 60 minutes. Longer if a scheduled refresh is already running."],
-          ["Limits", "3 requests per person per day and 20 new channels a day, to keep the data budget fair."],
+          ["How long", "About 15 minutes. Up to an hour if a scheduled refresh of every channel is already running."],
+          ["Limits", "3 channels per visitor a day and 20 new channels a day, to keep the data budget fair."],
           ["Where it shows", "On its own page and in the community-submitted list. It never changes the curated ranking."],
         ].map(([t, d]) => (
           <div key={t} className="rounded-lg border border-border bg-surface-1 p-4">

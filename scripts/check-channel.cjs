@@ -32,4 +32,43 @@ function parseChannel(body) {
   return { ok: true, username: v };
 }
 
-module.exports = { USERNAME_RE, parseChannel, fieldValue };
+const REQUEST_ID_RE = /^[a-z0-9]{10}$/;
+const VISITOR_RE = /^[a-f0-9]{10}$/;
+
+/**
+ * Adds a channel to data/channels.community.json through the contents API, retrying when another
+ * request wrote first. Returns "added" or "exists".
+ */
+async function addCommunityChannel(github, repo, user, extra) {
+  const key = user.toLowerCase();
+  const path = "data/channels.community.json";
+  for (let attempt = 0; ; attempt++) {
+    let sha;
+    let list = [];
+    try {
+      const { data } = await github.rest.repos.getContent({ ...repo, path, ref: "main" });
+      sha = data.sha;
+      list = JSON.parse(Buffer.from(data.content, "base64").toString("utf8"));
+    } catch (e) {
+      if (e.status !== 404) throw e;
+    }
+    if (list.some((c) => c.username.toLowerCase() === key)) return "exists";
+    list.push({ username: user, title: "", subscribers: null, region: "global", language: "unknown", addedAt: new Date().toISOString(), ...extra });
+    try {
+      await github.rest.repos.createOrUpdateFileContents({
+        ...repo,
+        path,
+        branch: "main",
+        sha,
+        message: `community: add @${user}`,
+        content: Buffer.from(JSON.stringify(list, null, 2) + "\n").toString("base64"),
+      });
+      return "added";
+    } catch (e) {
+      if (![409, 422].includes(e.status) || attempt >= 4) throw e;
+      await new Promise((res) => setTimeout(res, 1500 * (attempt + 1)));
+    }
+  }
+}
+
+module.exports = { USERNAME_RE, REQUEST_ID_RE, VISITOR_RE, RESERVED, parseChannel, fieldValue, addCommunityChannel };

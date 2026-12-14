@@ -26,7 +26,7 @@
     <a href="https://solscan.io/tx/3wHKgBvMGvspAXee25hrEGFaBMS6W36uDd5Swa3naKEnpKutca1WUNnAHptcDgEpkmLJkeETHmQ6B9AffFU2S6Xn?cluster=devnet"><img alt="Solana devnet memo published" src="https://img.shields.io/badge/Solana_Devnet_memo-published-000000?style=for-the-badge&logo=solana&logoColor=white"></a>
     <a href="https://nextjs.org/"><img alt="Next.js 16" src="https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"></a>
     <a href="https://www.typescriptlang.org/"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"></a>
-    <a href="https://vitest.dev/"><img alt="Vitest, 61 tests" src="https://img.shields.io/badge/Vitest_61_tests-6E9F18?style=for-the-badge&logo=vitest&logoColor=white"></a>
+    <a href="https://vitest.dev/"><img alt="Vitest, 72 tests" src="https://img.shields.io/badge/Vitest_72_tests-6E9F18?style=for-the-badge&logo=vitest&logoColor=white"></a>
     <a href=".github/workflows/"><img alt="Refreshed twice a day" src="https://img.shields.io/badge/Refreshed_twice_a_day-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"></a>
     <a href="data/public/audit.json"><img alt="Audit 20 of 20 match" src="https://img.shields.io/badge/Audit-20%2F20_match-22C55E?style=for-the-badge"></a>
     <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/License-MIT-F2F2F2?style=for-the-badge"></a>
@@ -39,7 +39,7 @@
 
 | Real data | Checked twice | Tamper-evident |
 |---|---|---|
-| **2,208 calls** from **38** public Solana call channels, **2,021** priced with CoinGecko on-chain minute candles, dead tokens included | An [independent audit](data/public/audit.json) re-fetches 20 random calls with no cache: **20 of 20 match**. Plus [61 tests](#tests) for the parser, the scoring and the Solana code | Every leaderboard is hashed into a Merkle root and written to a **Solana devnet memo** ([latest transaction](https://solscan.io/tx/3wHKgBvMGvspAXee25hrEGFaBMS6W36uDd5Swa3naKEnpKutca1WUNnAHptcDgEpkmLJkeETHmQ6B9AffFU2S6Xn?cluster=devnet)). The [Verify page](https://sannydermawan.github.io/Shillboard/verify) recomputes it in your browser and shows **✓ Match** |
+| **2,208 calls** from **38** public Solana call channels, **2,021** priced with CoinGecko on-chain minute candles, dead tokens included | An [independent audit](data/public/audit.json) re-fetches 20 random calls with no cache: **20 of 20 match**. Plus [72 tests](#tests) for the parser, the scoring and the Solana code | Every leaderboard is hashed into a Merkle root and written to a **Solana devnet memo** ([latest transaction](https://solscan.io/tx/3wHKgBvMGvspAXee25hrEGFaBMS6W36uDd5Swa3naKEnpKutca1WUNnAHptcDgEpkmLJkeETHmQ6B9AffFU2S6Xn?cluster=devnet)). The [Verify page](https://sannydermawan.github.io/Shillboard/verify) recomputes it in your browser and shows **✓ Match** |
 
 Public Telegram "call" channels post token addresses all day, and tens of thousands of people buy what they post. Nobody keeps score: the winners get screenshotted, the losers get deleted, and the tokens that died disappear. **Shillboard keeps the score.** It reads only public channels, prices every call at fixed checkpoints from the token's own pool, and turns each caller's last 30 days into one grade with the three numbers behind it.
 
@@ -109,7 +109,7 @@ The navbar follows the order a first-time visitor needs: **Leaderboard, Check a 
 4. **Open a report card.** The grade seal and the three numbers behind it, a plain-words summary, win rates, median 1h/24h/7d returns, calls per week, activity by day and hour, the most-called tokens, best and worst calls, what happened on-chain after the calls, and every call in a sortable table.
 5. **Open a call.** The original public message, the price chart around the post with the 1h, 24h and 7d checkpoints, entry price, peak, liquidity, outcome, and the market reaction around the post from CoinGecko's Analyst endpoints: USD bought before vs. after, buying wallets and the holder change.
 6. **Compare.** Put up to four callers side by side at `/compare?c=a,b,c`; the best value in each row is marked and the link can be shared.
-7. **Check a channel.** Paste any public t.me link on `/check`. A bot reads the channel, scores it and replies on a GitHub issue with the grade. Submitted channels are listed as community-submitted, apart from the curated ranking.
+7. **Check a channel.** Paste any public t.me link on `/check` and press **Grade this channel**. No sign-in and no wallet. You land on a status page at `/check/<id>` with a live timer (usually about 15 minutes) and four steps: received, in line, reading and pricing, grade ready. Close it whenever you like: the same link, or coming back to `/check`, picks the timer up where it was, because the state comes from the server. Submitted channels are listed as community-submitted, apart from the curated ranking.
 8. **Verify.** Press Recompute: your browser rebuilds the Merkle root from the published grades and shows **✓ Match** against the root written to Solana devnet.
 9. **Still unsure? Read the FAQ.** Short answers in plain words for people who have never traded a memecoin, with a search box and a glossary.
 
@@ -125,7 +125,7 @@ The navbar follows the order a first-time visitor needs: **Leaderboard, Check a 
 
 | Compare callers | Check a channel |
 |---|---|
-| <img src="docs/readme/compare.png" alt="Compare page with three callers side by side and the best value in each row marked" width="100%"> | <img src="docs/readme/check.png" alt="Check a channel page with a Telegram link field and the four steps of a check" width="100%"> |
+| <img src="docs/readme/compare.png" alt="Compare page with three callers side by side and the best value in each row marked" width="100%"> | <img src="docs/readme/check.png" alt="Check a channel page with a Telegram link field, a Grade this channel button and the five steps of a check" width="100%"> |
 | Grades, returns, survival and on-chain reaction side by side, with a shareable link. | Ask for any public channel to be graded; a bot replies on GitHub. |
 
 | How it works | FAQ |
@@ -311,12 +311,30 @@ npm run dev                   # website on http://localhost:3000, using the comm
 npm run pipeline              # refresh the data (reads Telegram and CoinGecko; takes a while)
 ```
 
-`.env.example` documents every variable: `COINGECKO_API_KEY`, `COINGECKO_PLAN`, `BACKFILL_DAYS`, `MAX_CALLS_PER_CHANNEL`, `MAX_TELEGRAM_PAGES`, `SOLANA_KEYPAIR_PATH`, `SOLANA_RPC_URL`. Never commit `.env` or a keypair; both are git-ignored.
+`.env.example` documents every variable: `COINGECKO_API_KEY`, `COINGECKO_PLAN`, `BACKFILL_DAYS`, `MAX_CALLS_PER_CHANNEL`, `MAX_TELEGRAM_PAGES`, `SOLANA_KEYPAIR_PATH`, `SOLANA_RPC_URL`, `SHILLBOARD_GITHUB_TOKEN`, `SHILLBOARD_REPO`. Never commit `.env` or a keypair; both are git-ignored.
+
+### Deploying on Vercel (Check a channel on the site)
+
+The same code builds two ways. `STATIC_EXPORT=1` gives the static site GitHub Pages serves, where Check a channel falls back to a GitHub issue. A normal build on Vercel's free Hobby plan adds two serverless functions, so visitors grade a channel right on the site:
+
+| Route | What it does |
+|---|---|
+| `POST /api/check` | Validates the t.me link, refuses channels already graded, rate-limits (3 channels per visitor a day, 20 new channels a day, one request per 15 s), then starts [`check-request.yml`](.github/workflows/check-request.yml) with `workflow_dispatch`. The visitor is sent as a 10-character HMAC hash, never as an IP address. |
+| `GET /api/check/<id>` | Reads that run, the data pipeline run after it and the leaderboard on `main`, and answers `received`, `queued`, `running`, `publishing`, `done` (with the grade) or `failed`. Cached at the edge for 10 s while running and 5 min once final. |
+
+<img src="docs/readme/check-status.png" alt="Status page of a channel check: a grade C seal with score 58.4 of 100 from 41 calls, graded in 14:12, four finished steps and the outcome of the calls" width="100%">
+
+There is no database and no always-on server: GitHub Actions does the grading and holds the state. Set one environment variable in Vercel:
+
+- `SHILLBOARD_GITHUB_TOKEN`: a fine-grained token limited to this repository, with **Actions: Read and write** and **Contents: Read-only** (Metadata read is added automatically). It never reaches the browser.
+- `SHILLBOARD_REPO` (optional): defaults to `SannyDermawan/Shillboard`.
+
+Without the token the form says checking on the site is not switched on yet and offers the GitHub issue instead.
 
 ### Tests
 
 ```bash
-npm test                      # 61 tests: scoring, Telegram parser, pipeline end to end, Solana memo and Merkle
+npm test                      # 72 tests: scoring, Telegram parser, pipeline end to end, Solana memo and Merkle, Check a channel API
 npx tsc --noEmit              # type check
 STATIC_EXPORT=1 npm run build # the same static build GitHub Pages serves
 ```
@@ -380,7 +398,7 @@ Done during the hackathon:
 - Leaderboard, caller report cards, call pages, methodology with a live calculator, audit and verify pages.
 - Twice-daily refresh in GitHub Actions, the 20-call outside audit and the Merkle snapshot on Solana devnet.
 - A free static JSON API.
-- Richer report cards, the Compare page and Check a channel (community submissions answered by a bot on GitHub).
+- Richer report cards, the Compare page and Check a channel (graded on the site with a live status page, GitHub issue as fallback).
 - Trade flow around each call and holder change after it, from CoinGecko's Analyst endpoints.
 - The first snapshot memo published on Solana devnet, with a browser recompute that matches it.
 - A redesigned leaderboard (crowned podium, ring grade seals), the split-flap logo, a 30-second tour on the landing page and an FAQ in plain words.
