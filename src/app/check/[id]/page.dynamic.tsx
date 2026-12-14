@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Attribution } from "@/components/Attribution";
 import { ApiTracker } from "@/components/CheckTracker";
 import { REQUEST_ID_RE } from "@/lib/check-status";
 
@@ -25,9 +24,8 @@ export default async function CheckStatusPage({ params }: { params: Promise<{ id
         <ApiTracker id={id} />
       </div>
       <p className="mt-8 text-[13px] leading-relaxed text-fg-3">
-        A grade describes how the tokens in public posts moved after they were posted, dead tokens included. Past performance, not financial advice.
+        A grade describes how the tokens in public posts moved after they were posted, dead tokens included.
       </p>
-      <Attribution className="mt-8" />
     </div>
   );
 }

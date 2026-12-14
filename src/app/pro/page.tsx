@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Faq } from "@/components/Faq";
 import { Reveal } from "@/components/Reveal";
 
 export const metadata: Metadata = {
@@ -84,7 +83,7 @@ const PAYERS = [
   {
     title: "Channel owners",
     pays: "Verified channel",
-    why: "A good grade is marketing they cannot fake. The badge proves the account really belongs to them and lets them show a live grade card. The grade itself is the same for everyone.",
+    why: "A good grade is marketing they cannot fake. The badge proves the account really belongs to them and lets them show a live grade card.",
   },
   {
     title: "Trading bots and wallets",
@@ -255,24 +254,6 @@ export default function Pro() {
         >
           Add me to the waitlist ↗
         </a>
-      </section>
-
-      <section className="mx-auto mt-16 max-w-[720px]">
-        <h2 className="mb-5 text-[22px] font-semibold text-fg">Questions</h2>
-        <Faq
-          items={[
-            { q: "Will grades ever be paid?", a: "No. Grades, channel pages, compare and the API stay free. Paid plans add alerts, exports, badges and commercial data access around the same public data." },
-            {
-              q: "Can a channel pay for a better grade?",
-              a: "No. Grades come from fixed code and public prices, and every leaderboard is anchored on Solana so changes would show. The verified badge only proves ownership. See the independence policy on the For channels page.",
-            },
-            {
-              q: "Why would a bot or wallet pay?",
-              a: "Their users already buy tokens straight from Telegram calls. Showing the caller's track record next to the buy button is a cheap safety feature, and our data is already matched to on-chain prices.",
-            },
-            { q: "Is this financial advice?", a: "No. Shillboard describes how past calls performed. It does not recommend any token or caller." },
-          ]}
-        />
       </section>
     </div>
   );

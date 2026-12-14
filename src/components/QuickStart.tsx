@@ -33,9 +33,6 @@ export function QuickStart({ steps }: { steps: QuickStep[] }) {
             <div className="text-[13px] text-fg-2">Four clicks show the whole product. No wallet, no sign-up.</div>
           </div>
         </div>
-        <Link href="/faq" className="text-[13px] text-accent hover:text-accent-hover">
-          Plain-word FAQ →
-        </Link>
       </div>
       <ol className="grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
         {steps.map((s, i) => {

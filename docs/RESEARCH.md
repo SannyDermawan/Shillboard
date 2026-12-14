@@ -74,5 +74,5 @@ Participants get a free Analyst key until 31 December 2026: 500,000 calls, 500 r
 | Demo video ≤ 3 min | **Gap.** Not recorded yet; a shot list is in `docs/STORY.md`. |
 | README sections and `.env.example` | Met. "How Coingecko API is used" and "How Solana is used" are present. |
 | 2 to 4 screenshots | Met (README has more than 4, plus a hero GIF). |
-| Attribution | Met. "Data provided by CoinGecko" and "On-chain data provided by GeckoTerminal" on every data page and in the footer. |
+| Attribution | Met. "Data provided by CoinGecko" and "On-chain data provided by GeckoTerminal" in the footer of every page, with both links. |
 | Submission form | **Gap.** To be filled in by the team before 15 December, 23:59 UTC. |

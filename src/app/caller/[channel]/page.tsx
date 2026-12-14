@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Attribution } from "@/components/Attribution";
 import { Avatar } from "@/components/Avatar";
 import { CallsTable } from "@/components/CallsTable";
 import { ReturnHistogram, Timeline } from "@/components/Charts";
@@ -288,7 +287,6 @@ export default async function CallerPage({ params }: PageProps<"/caller/[channel
       <section className="mt-4">
         <CallsTable calls={calls} />
       </section>
-      <Attribution className="mt-6" />
     </div>
   );
 }

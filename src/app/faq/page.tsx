@@ -5,6 +5,9 @@ import { GlossaryGrid } from "@/components/GlossaryGrid";
 import { FAQ } from "@/lib/faq";
 import { GLOSSARY, type GlossaryKey } from "@/lib/glossary";
 
+/** Terms the questions above already define; listing them again would say the same thing twice. */
+const ANSWERED_ABOVE: GlossaryKey[] = ["call", "caller", "score", "median", "dead"];
+
 export const metadata: Metadata = {
   title: "FAQ",
   description: "Plain answers about Shillboard: what a call is, how the A to F grade is worked out, why dead tokens count, where the data comes from and what the Solana record proves.",
@@ -60,9 +63,9 @@ export default function FaqPage() {
 
           <section id="words" className="mt-16 scroll-mt-24">
             <h2 className="text-[24px] font-semibold tracking-[-0.02em] text-fg">Words you&apos;ll see</h2>
-            <p className="mt-2 text-[15px] text-fg-2">Anywhere on the site, a word with a dotted underline explains itself when you point at it or tap it.</p>
+            <p className="mt-2 text-[15px] text-fg-2">The rest of the words on the site. Anywhere you see a dotted underline, point at the word or tap it.</p>
             <div className="mt-5">
-              <GlossaryGrid keys={Object.keys(GLOSSARY) as GlossaryKey[]} />
+              <GlossaryGrid keys={(Object.keys(GLOSSARY) as GlossaryKey[]).filter((k) => !ANSWERED_ABOVE.includes(k))} />
             </div>
           </section>
         </div>

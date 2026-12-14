@@ -9,9 +9,9 @@ export type ScaleExample = { channel: string; title: string; medianR24h: number 
 
 const ROWS: { g: Grade; range: string; plain: string }[] = [
   { g: "A", range: "80 to 100", plain: "Most calls held up. The typical day-one result beats nearly every other channel, and few tokens died." },
-  { g: "B", range: "65 to 79", plain: "Better than most channels. Still expect plenty of losing calls." },
-  { g: "C", range: "50 to 64", plain: "Mixed. Roughly as many bad calls as good ones." },
-  { g: "D", range: "35 to 49", plain: "Weak. Most calls lost money and many tokens died within a week." },
+  { g: "B", range: "65 to 79", plain: "Still expect plenty of losing calls." },
+  { g: "C", range: "50 to 64", plain: "Roughly as many bad calls as good ones." },
+  { g: "D", range: "35 to 49", plain: "Most calls lost money and many tokens died within a week." },
   { g: "F", range: "0 to 34", plain: "Followers mostly lost money. The bulk of the tokens were dead within a week." },
 ];
 

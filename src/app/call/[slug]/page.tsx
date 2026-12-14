@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AddressPill } from "@/components/AddressPill";
-import { Attribution } from "@/components/Attribution";
 import { Avatar } from "@/components/Avatar";
 import { CallChart } from "@/components/CallChart";
 import { GradeChip } from "@/components/GradeBadge";
@@ -288,7 +287,6 @@ export default async function CallPage({ params }: PageProps<"/call/[slug]">) {
           </details>
         </aside>
       </div>
-      <Attribution className="mt-8" />
     </div>
   );
 }

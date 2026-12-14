@@ -18,11 +18,9 @@ export function ChannelDetailPanels({ d, row }: { d: ChannelDetail; row: CallerR
   return (
     <>
       <p className="label mt-6 text-fg-3">Every tracked call · last 45 days</p>
-      <section className="mt-2 grid grid-cols-2 gap-2 md:grid-cols-3 xl:grid-cols-6">
-        <StatTile label="Win rate 24h" value={fmtPlainPct(d.winRate24h)} sub="calls up after 24h" hint="Share of scored calls whose price was higher 24 hours after the post than at entry." />
-        <StatTile label="Win rate 7d" value={fmtPlainPct(d.winRate7d)} sub="calls up after 7 days" hint="Share of calls whose price was higher 7 days after the post than at entry." />
+      <section className="mt-2 grid grid-cols-2 gap-2 md:grid-cols-4">
         <StatTile label="Median 1h" value={<span className={signClass(d.medianR1h)}>{fmtPct(d.medianR1h)}</span>} sub="1 hour after the post" hint="The typical result one hour after a call. The median is the middle value, so one lucky call can't skew it." />
-        <StatTile label="Median 24h" value={<span className={signClass(d.medianR24h)}>{fmtPct(d.medianR24h)}</span>} sub="all tracked calls" hint="The typical result one day after a call, across every tracked call, not only the scored ones." />
+        <StatTile label="Win rate 24h" value={fmtPlainPct(d.winRate24h)} sub="calls up after 24h" hint="Share of scored calls whose price was higher 24 hours after the post than at entry." />
         <StatTile label="Median 7d" value={<span className={signClass(d.medianR7d)}>{fmtPct(d.medianR7d)}</span>} sub="finished weeks only" hint="The typical result a week after a call. Only calls whose 7 days have passed are included." />
         <StatTile
           label="Calls per week"
@@ -56,7 +54,7 @@ export function ChannelDetailPanels({ d, row }: { d: ChannelDetail; row: CallerR
           {d.flowTotals && d.flowTotals.preBuyUsd > 0 && (
             <p className="mt-4 text-[12px] text-fg-3">
               Across {d.flowTotals.calls} calls, {fmtPlainPct((100 * d.flowTotals.preBuyUsd) / (d.flowTotals.preBuyUsd + d.flowTotals.postBuyUsd))} of the
-              buying in the hour around each post happened before the post went out. Past performance, not financial advice.
+              buying in the hour around each post happened before the post went out.
             </p>
           )}
         </section>

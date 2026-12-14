@@ -3,7 +3,6 @@ import type { Metadata } from "next";
 import { DocToc } from "@/components/DocToc";
 import { GradeBadge } from "@/components/GradeBadge";
 import { GradeCalculator } from "@/components/GradeCalculator";
-import { Attribution } from "@/components/Attribution";
 import { getMeta } from "@/lib/data";
 import { GRADE_STYLE } from "@/lib/grade-style";
 import { METHODOLOGY_VERSION } from "@/lib/scoring/constants";
@@ -153,7 +152,6 @@ Peak 7d = max(high within 7 days) / P0 − 1   (peak, not achievable)`}</Formula
             </li>
           </ul>
           <div className="mt-10">
-            <Attribution />
           </div>
         </article>
       </div>

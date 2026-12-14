@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import Link from "next/link";
-import { Attribution } from "@/components/Attribution";
 import { Leaderboard } from "@/components/Leaderboard";
 import { LiveDot } from "@/components/LiveDot";
 import { getLeaderboard, getMeta } from "@/lib/data";
@@ -51,7 +50,6 @@ export default function LeaderboardPage() {
           </div>
         </section>
       )}
-      <Attribution className="mt-8" />
     </div>
   );
 }

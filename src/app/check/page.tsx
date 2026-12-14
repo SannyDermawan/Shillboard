@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Attribution } from "@/components/Attribution";
 import { CheckChannelForm } from "@/components/CheckChannelForm";
 import { getLeaderboard } from "@/lib/data";
 
@@ -12,13 +11,11 @@ export const metadata: Metadata = {
 const ON_SITE = process.env.NEXT_PUBLIC_CHECK_API === "1";
 
 const STEPS = [
-  ["Paste the link", "Any public channel with web preview, like t.me/examplecalls. Private groups and invite links cannot be read."],
+  ["Paste the link", "Any public channel with a web preview, like t.me/examplecalls. Private groups and invite links can't be read."],
   ON_SITE
-    ? ["Press Grade", "No account and no wallet. You get a status page with a live timer and a link you can keep."]
-    : ["Open the request", "The button opens a GitHub issue with the link filled in. You need a free GitHub account; that keeps spam out without us storing anything about you."],
-  ["The bot reads the channel", "It reads t.me/s/ slowly (one page every 2 seconds) and finds every Solana token address in the last 45 days of posts."],
-  ["Every call is priced", "CoinGecko on-chain data gives the price 1 hour, 24 hours and 7 days later, whether the token died, and the buying around the post."],
-  [ON_SITE ? "You get the grade" : "You get a reply", ON_SITE ? "The grade appears on the status page with a link to the full report. Usually about 15 minutes." : "The issue gets a comment with the grade and a link to the full report, then closes. This page tracks it live with a timer. Usually about 15 minutes."],
+    ? ["We read every post", "Slowly, one page every 2 seconds, through the last 45 days. Every Solana token address becomes a call."]
+    : ["Open the request", "The button opens a GitHub issue with the link filled in. A free GitHub account keeps spam out without us storing anything about you."],
+  ["Every call is priced", "CoinGecko on-chain prices at 1 hour, 24 hours and 7 days, dead tokens included. The grade lands on a page you can keep."],
 ] as const;
 
 export default function CheckPage() {
@@ -40,30 +37,28 @@ export default function CheckPage() {
         <CheckChannelForm known={known} />
       </div>
 
-      <ol className="mt-10 grid gap-3">
+      <ol className="mt-10 grid gap-3 sm:grid-cols-3">
         {STEPS.map(([t, d], i) => (
-          <li key={t} className="flex gap-4 rounded-lg border border-border bg-surface-1 p-4">
-            <span className="num flex size-8 shrink-0 items-center justify-center rounded-full border border-border-strong text-[13px] text-fg">{i + 1}</span>
-            <span>
-              <span className="block font-semibold text-fg">{t}</span>
-              <span className="mt-1 block text-[14px] leading-relaxed text-fg-2">{d}</span>
-            </span>
+          <li key={t} className="rounded-lg border border-border bg-surface-1 p-4">
+            <span className="num flex size-7 items-center justify-center rounded-full border border-border-strong text-[12px] text-fg">{i + 1}</span>
+            <span className="mt-3 block font-semibold text-fg">{t}</span>
+            <span className="mt-1 block text-[14px] leading-relaxed text-fg-2">{d}</span>
           </li>
         ))}
       </ol>
 
-      <section className="mt-10 grid gap-3 sm:grid-cols-3">
+      <dl className="mt-6 grid gap-x-8 gap-y-3 border-t border-border pt-6 text-[14px] sm:grid-cols-3">
         {[
-          ["How long", "About 15 minutes. Up to an hour if a scheduled refresh of every channel is already running."],
-          ["Limits", "3 channels per visitor a day and 20 new channels a day, to keep the data budget fair."],
-          ["Where it shows", "On its own page and in the community-submitted list. It never changes the curated ranking."],
+          ["Slower sometimes", "Up to an hour when the twice-daily refresh of every channel is already running."],
+          ["Shared limit", "20 new channels a day across all visitors, to keep the data budget fair."],
+          ["Where it shows", "On its own page and in the community list. It never changes the curated ranking."],
         ].map(([t, d]) => (
-          <div key={t} className="rounded-lg border border-border bg-surface-1 p-4">
-            <div className="label text-fg-3">{t}</div>
-            <p className="mt-2 text-[14px] leading-relaxed text-fg-2">{d}</p>
+          <div key={t}>
+            <dt className="label text-fg-3">{t}</dt>
+            <dd className="mt-1.5 leading-relaxed text-fg-2">{d}</dd>
           </div>
         ))}
-      </section>
+      </dl>
 
       {community.length > 0 && (
         <section className="mt-10">
@@ -83,13 +78,12 @@ export default function CheckPage() {
 
       <p className="mt-10 text-[13px] leading-relaxed text-fg-3">
         A grade describes how the tokens in public posts moved after they were posted, dead tokens included. It is not a judgement of the people behind a
-        channel. Past performance, not financial advice. Channel owners can ask for corrections or removal on the{" "}
+        channel. Channel owners can ask for corrections or removal on the{" "}
         <Link href="/for-channels" className="underline underline-offset-4 hover:text-fg">
           For channels
         </Link>{" "}
         page.
       </p>
-      <Attribution className="mt-8" />
     </div>
   );
 }

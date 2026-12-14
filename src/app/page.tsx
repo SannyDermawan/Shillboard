@@ -1,7 +1,5 @@
 import Link from "next/link";
-import { Avatar } from "@/components/Avatar";
 import { CountUp } from "@/components/CountUp";
-import { GradeChip } from "@/components/GradeBadge";
 import { ReportCard } from "@/components/ReportCard";
 import { Reveal } from "@/components/Reveal";
 import { SearchCard } from "@/components/SearchCard";
@@ -16,37 +14,9 @@ import { Term } from "@/components/Term";
 import { FAQ, FAQ_TOP_IDS, faqById } from "@/lib/faq";
 import type { Grade } from "@/lib/scoring/types";
 import { getCaller, getLeaderboard, getMeta, getRecentCalls, getSnapshot } from "@/lib/data";
-import { fmtPct, signClass } from "@/lib/format";
+import { signClass } from "@/lib/format";
 import { gradeKey } from "@/lib/grade-style";
 import type { CallerRow } from "@/lib/public-types";
-
-function MiniList({ title, rows, tone }: { title: string; rows: CallerRow[]; tone: "top" | "low" }) {
-  return (
-    <div className="spot rounded-lg border border-border bg-surface-1 p-2">
-      <div className="flex items-center justify-between px-3 pt-2 pb-3">
-        <h3 className="label text-fg-2">{title}</h3>
-        <span className={`h-1.5 w-1.5 rounded-full ${tone === "top" ? "bg-grade-a" : "bg-grade-f"}`} />
-      </div>
-      <ol>
-        {rows.map((r, i) => (
-          <li key={r.channel}>
-            <Link href={`/caller/${r.channel}`} className="group flex items-center gap-3 rounded-md px-3 py-2.5 transition-colors duration-100 hover:bg-surface-2">
-              <span className="num w-4 text-[13px] text-fg-3">{i + 1}</span>
-              <Avatar name={r.title} seed={r.channel} size={28} />
-              <span className="min-w-0 flex-1">
-                <span className="block truncate text-[14px] font-medium text-fg">{r.title}</span>
-                <span className="block font-mono text-[11.5px] text-fg-3">@{r.username}</span>
-              </span>
-              <span className={`num text-[13px] ${signClass(r.stats30.medianR24h)}`}>{fmtPct(r.stats30.medianR24h)}</span>
-              <GradeChip grade={gradeKey(r.stats30.grade)} />
-            </Link>
-          </li>
-        ))}
-        {rows.length === 0 && <li className="px-3 py-6 text-[14px] text-fg-3">Not enough graded callers yet.</li>}
-      </ol>
-    </div>
-  );
-}
 
 /** A varied wall of real calls: graded callers first, one call per channel per round. */
 function sceneItems(calls: ReturnType<typeof getRecentCalls>, gradeOf: Map<string, string | null>): SceneItem[] {
@@ -181,8 +151,8 @@ export default function Home() {
             {[
               { id: "calls", k: <Term k="call" align="start">Calls tracked</Term>, v: <CountUp value={meta.calls} /> },
               { id: "graded", k: <Term k="grade">Callers graded</Term>, v: <><CountUp value={graded.length} /><span className="text-fg-3"> / {meta.channels}</span></> },
-              { id: "dead", k: <Term k="dead">Dead by day 7</Term>, v: <CountUp value={meta.pctDeadAll ?? 0} decimals={0} suffix="%" /> },
-              { id: "median", k: <Term k="median24h" width={280} align="end">Median 24h return</Term>, v: <CountUp value={meta.medianR24hAll ?? 0} decimals={1} suffix="%" signed className={signClass(meta.medianR24hAll)} /> },
+              { id: "dead", k: <Term k="dead">Tokens dead by day 7</Term>, v: <CountUp value={meta.pctDeadAll ?? 0} decimals={0} suffix="%" /> },
+              { id: "median", k: <Term k="median24h" width={280} align="end">Typical tip, a day later</Term>, v: <CountUp value={meta.medianR24hAll ?? 0} decimals={1} suffix="%" signed className={signClass(meta.medianR24hAll)} /> },
             ].map((s, i) => (
               <div key={s.id} className={`spot px-5 py-6 sm:px-6 ${i % 2 ? "border-l" : ""} ${i > 1 ? "border-t sm:border-t-0" : ""} ${i === 2 ? "sm:border-l" : ""} border-border`}>
                 <dt className="label text-fg-3">{s.k}</dt>
@@ -190,13 +160,6 @@ export default function Home() {
               </div>
             ))}
           </dl>
-          <p className="mt-4 text-center text-[14px] text-fg-2">
-            In plain words: across every channel we follow, the typical tip was{" "}
-            <span className={signClass(meta.medianR24hAll)}>
-              {(meta.medianR24hAll ?? 0) < 0 ? "down" : "up"} <span className="num">{Math.abs(meta.medianR24hAll ?? 0).toFixed(0)}%</span>
-            </span> a day later, and{" "}
-            <span className="num text-fg">{(meta.pctDeadAll ?? 0).toFixed(0)}%</span> of the tokens had stopped trading within a week.
-          </p>
         </Reveal>
         <Reveal delay={0.05} className="mt-10">
           <QuickStart
@@ -208,7 +171,7 @@ export default function Home() {
                 href: top ? `/caller/${top.channel}` : "/leaderboard",
                 cta: "See the report",
               },
-              { t: "Check any channel", d: "Paste a public Telegram link. A bot posts its grade in about 15 minutes.", href: "/check", cta: "Check a channel" },
+              { t: "Check any channel", d: "Paste a public Telegram link and get its grade in about 15 minutes.", href: "/check", cta: "Check a channel" },
               { t: "Prove nothing changed", d: "Your browser recomputes all grades and matches them to a public Solana record.", href: "/verify", cta: "Verify on Solana" },
             ]}
           />
@@ -250,15 +213,6 @@ export default function Home() {
             <ReportCard key={r.channel} r={r} delay={0.1 + i * 0.12} />
           ))}
         </div>
-      </section>
-
-      <section className="mx-auto mt-16 grid max-w-[1200px] gap-4 px-4 sm:px-6 md:grid-cols-2">
-        <Reveal>
-          <MiniList title="Highest graded · 30D" rows={graded.slice(0, 5)} tone="top" />
-        </Reveal>
-        <Reveal delay={0.08}>
-          <MiniList title="Lowest graded · 30D" rows={[...graded].reverse().slice(0, 5)} tone="low" />
-        </Reveal>
       </section>
 
       <section id="how" className="mx-auto mt-24 max-w-[1200px] scroll-mt-24 px-4 sm:px-6">
@@ -335,7 +289,7 @@ export default function Home() {
             <p className="label text-fg-3">Before the next call</p>
             <h2 className="mx-auto mt-3 max-w-[640px] text-[30px] leading-[1.1] font-semibold tracking-[-0.035em] sm:text-[44px]">Check the caller first. It takes ten seconds.</h2>
             <p className="mx-auto mt-4 max-w-[520px] text-[15px] text-fg-2">
-              {meta.channels} public channels, every call priced at 1 hour, 24 hours and 7 days. Past performance, not financial advice.
+              Free to use. No wallet, no sign-up, nothing to install.
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
               <Link href="/leaderboard" className="group inline-flex h-11 items-center gap-2 rounded-full bg-fg px-6 text-[15px] font-medium text-bg transition-transform duration-200 active:scale-[0.97]">

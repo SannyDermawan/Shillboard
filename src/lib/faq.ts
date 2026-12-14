@@ -45,13 +45,8 @@ export const FAQ: FaqGroup[] = [
       },
       {
         id: "dead",
-        q: "What is a \"dead\" token?",
-        a: "A token that has basically stopped trading 7 days after the call: under $10K of money in its trading pool, or under $1K traded in the last 48 hours. In practice you usually can't sell it at any sensible price.",
-      },
-      {
-        id: "why-dead",
-        q: "Why do dead tokens count against a channel?",
-        a: "Because followers lost that money. Many trackers quietly drop tokens that disappear, which makes everyone look better than they are. We keep them, so a channel can't hide its worst tips.",
+        q: "What is a \"dead\" token, and why does it count?",
+        a: "A token that has basically stopped trading 7 days after the call: under $10K of money in its trading pool, or under $1K traded in the last 48 hours. You usually can't sell it at any sensible price, so followers lost that money. Many trackers quietly drop these tokens, which makes everyone look better. We keep them, so a channel can't hide its worst tips.",
       },
       {
         id: "no-grade",
@@ -88,7 +83,7 @@ export const FAQ: FaqGroup[] = [
       {
         id: "check",
         q: "How do I check a channel that isn't listed?",
-        a: "Paste its public t.me link on the Check a channel page. It opens a short form on GitHub, and a bot posts the grade in about 15 minutes. Private groups and invite links can't be read.",
+        a: "Paste its public t.me link on the Check a channel page. The grade is ready in about 15 minutes, on a page you can keep. Private groups and invite links can't be read.",
         link: { href: "/check", label: "Check a channel" },
       },
       {
@@ -101,5 +96,5 @@ export const FAQ: FaqGroup[] = [
   },
 ];
 
-export const FAQ_TOP_IDS = ["what", "call", "grade", "dead", "solana", "pay"];
+export const FAQ_TOP_IDS = ["what", "call", "dead", "no-grade", "pay", "advice"];
 export const faqById = (id: string) => FAQ.flatMap((g) => g.items).find((i) => i.id === id);

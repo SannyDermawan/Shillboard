@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import { Attribution } from "@/components/Attribution";
 import { Compare, type CompareRow } from "@/components/Compare";
 import { getCaller, getLeaderboard, getMeta } from "@/lib/data";
 
@@ -48,8 +47,6 @@ export default function ComparePage() {
       <Suspense>
         <Compare rows={slim} now={now} />
       </Suspense>
-      <p className="mt-6 text-[12px] text-fg-3">Past performance, not financial advice. Grades describe measured price outcomes of public posts, not the people behind them.</p>
-      <Attribution className="mt-6" />
     </div>
   );
 }

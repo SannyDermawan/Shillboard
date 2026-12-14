@@ -93,3 +93,17 @@ Feedback from the project owner: the leaderboard read as a plain list, the colou
 - **Table.** One panel with dividers instead of floating cards; arrows next to every return so red and green are never the only cue; bars for "up at 7 days" (green) and "died" (red); a divider row separates channels that are not graded yet, each showing how far it is from 20 calls.
 - **Filter.** The A to F filter shows how many channels have each grade, so it doubles as the grade breakdown.
 - The reading guide was removed; column headers explain themselves on hover.
+
+## Round 7: one explanation per idea (Dec 14)
+
+Every page was read top to bottom for things said twice. A repeat was removed only when the same reader would see the same fact twice on one page; repeats that serve a different page or reader stayed.
+
+| Page | Change | Clarity | Hierarchy | Consistency | Polish | Mobile | Total |
+|---|---|---|---|---|---|---|---|
+| Home | Plain-words line folded into the stat labels; top 5 and bottom 5 lists removed (same channels as Trending callers); FAQ shows questions the page does not already answer | 20 | 19 | 19 | 19 | 19 | **96** |
+| Check a channel | Five stacked steps became three side by side; "15 minutes" and "3 a day" said once | 19 | 19 | 19 | 19 | 20 | **96** |
+| Pro | Questions block removed: all four answers were already on the page or in the footer | 19 | 20 | 19 | 19 | 19 | **96** |
+| FAQ | Two dead-token questions merged; word list skips terms a question above defines | 19 | 19 | 20 | 19 | 19 | **96** |
+| Channel | "Median 24h" and "Win rate 7d" no longer shown twice with two different numbers | 20 | 19 | 19 | 19 | 19 | **96** |
+
+The data attribution and "Past performance, not financial advice" were printed both above the footer and in it on seven pages; they now appear once, in the footer of every page.
