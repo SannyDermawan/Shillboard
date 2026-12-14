@@ -181,7 +181,7 @@ export default function Home() {
             {[
               { id: "calls", k: <Term k="call" align="start">Calls tracked</Term>, v: <CountUp value={meta.calls} /> },
               { id: "graded", k: <Term k="grade">Callers graded</Term>, v: <><CountUp value={graded.length} /><span className="text-fg-3"> / {meta.channels}</span></> },
-              { id: "dead", k: <Term k="dead">Tokens dead by day 7</Term>, v: <CountUp value={meta.pctDeadAll ?? 0} decimals={0} suffix="%" /> },
+              { id: "dead", k: <Term k="dead">Dead by day 7</Term>, v: <CountUp value={meta.pctDeadAll ?? 0} decimals={0} suffix="%" /> },
               { id: "median", k: <Term k="median24h" width={280} align="end">Median 24h return</Term>, v: <CountUp value={meta.medianR24hAll ?? 0} decimals={1} suffix="%" signed className={signClass(meta.medianR24hAll)} /> },
             ].map((s, i) => (
               <div key={s.id} className={`spot px-5 py-6 sm:px-6 ${i % 2 ? "border-l" : ""} ${i > 1 ? "border-t sm:border-t-0" : ""} ${i === 2 ? "sm:border-l" : ""} border-border`}>
@@ -240,7 +240,7 @@ export default function Home() {
               <h2 className="mt-3 text-[30px] leading-[1.1] font-semibold tracking-[-0.035em] sm:text-[40px]">One glance, one verdict</h2>
               <p className="mt-3 max-w-[560px] text-[15px] text-fg-2">Each card sums up a channel&apos;s last 30 days. A strong, a middle and a weak channel, picked from today&apos;s data.</p>
             </div>
-            <Link href="/leaderboard" className="text-[14px] text-accent transition-colors hover:text-accent-hover">
+            <Link href="/leaderboard" className="hidden shrink-0 text-[14px] whitespace-nowrap text-accent transition-colors hover:text-accent-hover sm:inline">
               Full leaderboard →
             </Link>
           </div>

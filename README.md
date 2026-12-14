@@ -26,7 +26,7 @@
     <a href="https://solscan.io/tx/3wHKgBvMGvspAXee25hrEGFaBMS6W36uDd5Swa3naKEnpKutca1WUNnAHptcDgEpkmLJkeETHmQ6B9AffFU2S6Xn?cluster=devnet"><img alt="Solana devnet memo published" src="https://img.shields.io/badge/Solana_Devnet_memo-published-000000?style=for-the-badge&logo=solana&logoColor=white"></a>
     <a href="https://nextjs.org/"><img alt="Next.js 16" src="https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"></a>
     <a href="https://www.typescriptlang.org/"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"></a>
-    <a href="https://vitest.dev/"><img alt="Vitest, 72 tests" src="https://img.shields.io/badge/Vitest_72_tests-6E9F18?style=for-the-badge&logo=vitest&logoColor=white"></a>
+    <a href="https://vitest.dev/"><img alt="Vitest, 74 tests" src="https://img.shields.io/badge/Vitest_74_tests-6E9F18?style=for-the-badge&logo=vitest&logoColor=white"></a>
     <a href=".github/workflows/"><img alt="Refreshed twice a day" src="https://img.shields.io/badge/Refreshed_twice_a_day-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"></a>
     <a href="data/public/audit.json"><img alt="Audit 20 of 20 match" src="https://img.shields.io/badge/Audit-20%2F20_match-22C55E?style=for-the-badge"></a>
     <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/License-MIT-F2F2F2?style=for-the-badge"></a>
@@ -39,7 +39,7 @@
 
 | Real data | Checked twice | Tamper-evident |
 |---|---|---|
-| **2,208 calls** from **38** public Solana call channels, **2,021** priced with CoinGecko on-chain minute candles, dead tokens included | An [independent audit](data/public/audit.json) re-fetches 20 random calls with no cache: **20 of 20 match**. Plus [72 tests](#tests) for the parser, the scoring and the Solana code | Every leaderboard is hashed into a Merkle root and written to a **Solana devnet memo** ([latest transaction](https://solscan.io/tx/3wHKgBvMGvspAXee25hrEGFaBMS6W36uDd5Swa3naKEnpKutca1WUNnAHptcDgEpkmLJkeETHmQ6B9AffFU2S6Xn?cluster=devnet)). The [Verify page](https://sannydermawan.github.io/Shillboard/verify) recomputes it in your browser and shows **✓ Match** |
+| **2,208 calls** from **38** public Solana call channels, **2,021** priced with CoinGecko on-chain minute candles, dead tokens included | An [independent audit](data/public/audit.json) re-fetches 20 random calls with no cache: **20 of 20 match**. Plus [74 tests](#tests) for the parser, the scoring and the Solana code | Every leaderboard is hashed into a Merkle root and written to a **Solana devnet memo** ([latest transaction](https://solscan.io/tx/3wHKgBvMGvspAXee25hrEGFaBMS6W36uDd5Swa3naKEnpKutca1WUNnAHptcDgEpkmLJkeETHmQ6B9AffFU2S6Xn?cluster=devnet)). The [Verify page](https://sannydermawan.github.io/Shillboard/verify) recomputes it in your browser and shows **✓ Match** |
 
 Public Telegram "call" channels post token addresses all day, and tens of thousands of people buy what they post. Nobody keeps score: the winners get screenshotted, the losers get deleted, and the tokens that died disappear. **Shillboard keeps the score.** It reads only public channels, prices every call at fixed checkpoints from the token's own pool, and turns each caller's last 30 days into one grade with the three numbers behind it.
 
@@ -334,7 +334,7 @@ Without the token the form says checking on the site is not switched on yet and 
 ### Tests
 
 ```bash
-npm test                      # 72 tests: scoring, Telegram parser, pipeline end to end, Solana memo and Merkle, Check a channel API
+npm test                      # 74 tests: scoring, Telegram parser, pipeline end to end, Solana memo and Merkle, Check a channel API
 npx tsc --noEmit              # type check
 STATIC_EXPORT=1 npm run build # the same static build GitHub Pages serves
 ```

@@ -75,6 +75,14 @@ body {
   font-size: 15px;
   line-height: 1.55;
 }
+/* Grid and flex-column children may shrink below their content, so long hashes,
+   code and tables scroll inside their card instead of widening the page on phones.
+   In the base layer, so a min-w-* utility on a child still wins. */
+@layer base {
+  .grid > * {
+    min-width: 0;
+  }
+}
 ::selection {
   background: #ffffff33;
 }

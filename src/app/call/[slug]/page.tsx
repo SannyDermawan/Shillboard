@@ -12,7 +12,7 @@ import { Moved, PlainWords } from "@/components/PlainWords";
 import { Term } from "@/components/Term";
 import { TokenImg } from "@/components/TokenImg";
 import { getCall, getCaller, listCallSlugs } from "@/lib/data";
-import { fmtPct, fmtPrice, fmtUsd, signClass, utcDate } from "@/lib/format";
+import { fmtPct, fmtPrice, fmtUsd, maskSignature, signClass, utcDate } from "@/lib/format";
 import { gradeKey } from "@/lib/grade-style";
 
 export const dynamicParams = false;
@@ -130,7 +130,7 @@ export default async function CallPage({ params }: PageProps<"/call/[slug]">) {
             <p className="mt-3 text-[12px] text-fg-3">Excerpt of the public message. The full post is on Telegram.</p>
           </figure>
 
-          {(c.flow || c.holders) && (
+          {(c.flow || (c.holders && (c.holders.atCall !== null || c.holders.after7d !== null))) && (
             <div className="mt-6 rounded-lg border border-border bg-surface-1 p-5">
               <div className="flex flex-wrap items-baseline justify-between gap-2">
                 <h2 className="label text-fg-2">Market reaction around the post</h2>
@@ -267,7 +267,7 @@ export default async function CallPage({ params }: PageProps<"/call/[slug]">) {
               <Avatar name={f.callerTitle} seed={c.channel} size={32} />
               <span className="min-w-0 flex-1">
                 <span className="block truncate text-[14px] font-semibold text-fg">{f.callerTitle}</span>
-                <span className="block text-[12px] text-fg-3">{c.author ? `Signed by ${c.author} · ` : ""}Caller&apos;s 30-day grade</span>
+                <span className="block text-[12px] text-fg-3">{c.author ? `Signed by ${maskSignature(c.author)} · ` : ""}Caller&apos;s 30-day grade</span>
               </span>
               <GradeChip grade={g} />
             </Link>

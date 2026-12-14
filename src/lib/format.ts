@@ -82,3 +82,13 @@ const SLURS = /\b(n[i1]gg(?:a|er|ah|uh)s?|f[a@]gg?(?:ot)?s?|retards?|k[i1]kes?|c
 export function cleanName(s: string | null | undefined): string {
   return (s ?? "").replace(SLURS, (m) => m[0] + "*".repeat(m.length - 1));
 }
+
+/** A post signature with phone numbers and other long digit runs hidden. Signatures are
+ *  free text that admins type, and some carry a contact number. */
+export function maskSignature(name: string): string {
+  return name
+    .replace(/\+?\d[\d\s().-]{5,}\d/g, (m) => (m.replace(/\D/g, "").length >= 6 ? "•••" : m))
+    .replace(/\(\s*•••\s*\)?/g, "")
+    .replace(/\s{2,}/g, " ")
+    .trim();
+}

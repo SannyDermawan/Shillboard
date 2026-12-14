@@ -28,7 +28,7 @@ export function Tip({
   const id = useId();
   return (
     <span
-      className={`relative inline-flex ${className}`}
+      className={`relative ${/(^|\s)hidden(\s|$)/.test(className) ? "" : "inline-flex"} ${className}`}
       aria-describedby={open ? id : undefined}
       onMouseEnter={() => setOpen(true)}
       onMouseLeave={() => setOpen(false)}

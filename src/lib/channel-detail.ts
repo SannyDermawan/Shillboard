@@ -1,3 +1,4 @@
+import { maskSignature } from "./format";
 import type { PublicCall } from "./public-types";
 import { median } from "./scoring/grade";
 
@@ -92,7 +93,7 @@ export function channelDetail(calls: PublicCall[], now: number, days = 45): Chan
 
   const span = calls.length ? Math.max(7 * DAY, now - Math.min(...calls.map((c) => c.ts))) : 0;
   const authors = new Map<string, PublicCall[]>();
-  for (const c of calls) if (c.author) (authors.get(c.author) ?? authors.set(c.author, []).get(c.author)!).push(c);
+  for (const c of calls) if (c.author) { const a = maskSignature(c.author); (authors.get(a) ?? authors.set(a, []).get(a)!).push(c); }
 
   const withFlow = scored.filter((c) => c.flow && c.flow.trades > 0);
   return {

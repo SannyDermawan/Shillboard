@@ -1,3 +1,4 @@
+import { SITE_URL } from "@/lib/site";
 import type { Metadata } from "next";
 import { CodeBlock } from "@/components/CodeBlock";
 import { getLeaderboard, getMeta } from "@/lib/data";
@@ -38,7 +39,7 @@ export default function ApiDocs() {
         2,
       )
     : "{}";
-  const base = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://shillboard.vercel.app").replace(/\/$/, "");
+  const base = SITE_URL;
   return (
     <div className="mx-auto max-w-[1200px] px-4 pt-12 sm:px-6">
       <header className="max-w-[760px]">

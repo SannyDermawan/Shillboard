@@ -1,4 +1,4 @@
-import { cleanName } from "../src/lib/format";
+import { cleanName, maskSignature } from "../src/lib/format";
 import fs from "node:fs";
 import path from "node:path";
 import { merkle } from "../src/lib/merkle";
@@ -85,7 +85,7 @@ export async function buildPublic(opts: {
   const authors = new Map<string, string>();
   for (const info of channels) {
     const st = readJson<ChannelStore | null>(tgFile(info.username), null);
-    for (const msg of st?.messages ?? []) if (msg.author) authors.set(`${slug(info.username)}/${msg.messageId}`, msg.author);
+    for (const msg of st?.messages ?? []) if (msg.author) authors.set(`${slug(info.username)}/${msg.messageId}`, maskSignature(msg.author));
   }
   const holdersCache = new Map<string, [number, number][] | null>();
   const holdersOf = (mint: string) => {

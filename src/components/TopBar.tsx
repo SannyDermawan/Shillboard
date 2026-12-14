@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { motion } from "motion/react";
 import { Mark } from "./Mark";
 
@@ -25,6 +25,13 @@ export function Logo() {
 
 export function TopBar() {
   const path = usePathname();
+  const strip = useRef<HTMLElement>(null);
+  // On phones the section links scroll sideways: bring the current page's link into view.
+  useEffect(() => {
+    const nav = strip.current;
+    const a = nav?.querySelector<HTMLElement>("[data-active]");
+    if (nav && a) nav.scrollLeft = a.offsetLeft - (nav.clientWidth - a.offsetWidth) / 2;
+  }, [path]);
   const router = useRouter();
   const [scrolled, setScrolled] = useState(false);
   useEffect(() => {
@@ -96,9 +103,9 @@ export function TopBar() {
           </Link>
         </div>
       </div>
-      <nav className={`flex gap-1 overflow-x-auto border-t py-1.5 transition-colors duration-300 md:hidden ${float ? "border-white/[0.07] px-2" : clear ? "border-transparent" : "border-border"}`}>
+      <nav ref={strip} className={`flex gap-1 overflow-x-auto border-t py-1.5 pr-8 [mask-image:linear-gradient(to_right,#000_82%,transparent)] [scrollbar-width:none] transition-colors duration-300 md:hidden ${float ? "border-white/[0.07] px-2" : clear ? "border-transparent" : "border-border"}`}>
         {NAV.map((n) => (
-          <Link key={n.href} href={n.href} className={`shrink-0 rounded-full px-3 py-1.5 text-[13px] ${path.startsWith(n.href) ? "bg-surface-2 text-fg" : "text-fg-2"}`}>
+          <Link key={n.href} href={n.href} data-active={path.startsWith(n.href) || undefined} className={`shrink-0 rounded-full px-3 py-1.5 text-[13px] ${path.startsWith(n.href) ? "bg-surface-2 text-fg" : "text-fg-2"}`}>
             {n.label}
           </Link>
         ))}

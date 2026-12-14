@@ -57,21 +57,30 @@ export function Compare({ rows, now }: { rows: CompareRow[]; now: number }) {
   const router = useRouter();
   const path = usePathname();
   const byId = useMemo(() => new Map(rows.map((r) => [r.channel, r])), [rows]);
+  // With no ?c= at all, open on a strong, a middle and a weak graded channel, so the
+  // page shows a comparison at once. An explicit empty ?c= keeps it empty.
+  const defaults = useMemo(() => {
+    const g = rows.filter((r) => r.rank !== null).sort((a, b) => (a.rank ?? 0) - (b.rank ?? 0));
+    if (g.length < 3) return g.map((r) => r.channel);
+    const top = g[0], low = g[g.length - 1];
+    const half = ((top.score ?? 0) + (low.score ?? 0)) / 2;
+    const mid = g.slice(1, -1).reduce((a, b) => (Math.abs((b.score ?? 0) - half) < Math.abs((a.score ?? 0) - half) ? b : a));
+    return [top, mid, low].map((r) => r.channel);
+  }, [rows]);
   const picked = useMemo(
     () =>
-      (params.get("c") ?? "")
+      (params.get("c") ?? defaults.join(","))
         .toLowerCase()
         .split(",")
         .filter((c, i, a) => byId.has(c) && a.indexOf(c) === i)
         .slice(0, MAX),
-    [params, byId],
+    [params, byId, defaults],
   );
   const [q, setQ] = useState("");
   const [copied, setCopied] = useState(false);
 
   const set = (next: string[]) => {
-    const qs = next.length ? `?c=${next.join(",")}` : "";
-    router.replace(`${path}${qs}`, { scroll: false });
+    router.replace(`${path}?c=${next.join(",")}`, { scroll: false });
   };
   const add = (c: string) => picked.length < MAX && !picked.includes(c) && set([...picked, c]);
   const remove = (c: string) => set(picked.filter((x) => x !== c));
