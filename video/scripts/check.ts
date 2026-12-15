@@ -1,5 +1,5 @@
 /** Fails if the finished video breaks one of the rules in docs/video/PRD.md section 2. */
-import { execFileSync } from "node:child_process";
+import { execFileSync, spawnSync } from "node:child_process";
 import path from "node:path";
 import { CAPTIONS, TOTAL } from "../src/timeline";
 import { ffmpeg, ffprobe } from "./ffmpeg";
@@ -28,4 +28,9 @@ const jumps = luma.map((l, i) => (i && Math.abs(l - luma[i - 1]) > 25 ? i : -1))
 const worst = Math.max(0, ...jumps.map((i) => jumps.filter((k) => k >= i && k < i + 30).length));
 ok("no flashing (<= 3 big jumps in any second)", worst <= 3, `worst second: ${worst}, biggest step ${Math.max(...luma.map((l, i) => (i ? Math.abs(l - luma[i - 1]) : 0))).toFixed(1)}/255`);
 ok("no full-screen white frame", Math.max(...luma) < 200, `brightest frame ${Math.max(...luma).toFixed(0)}/255`);
+if (a) {
+  const r = spawnSync(ffmpeg, ["-i", file, "-vn", "-af", "ebur128=peak=true", "-f", "null", "-"], { encoding: "utf8" }).stderr;
+  const lufs = Number(r.match(/I:\s+(-?[\d.]+) LUFS(?![\s\S]*I:\s+-?[\d.]+ LUFS)/)?.[1]), peak = Number(r.match(/Peak:\s+(-?[\d.]+) dBFS/)?.[1]);
+  ok("voice near -16 LUFS, no clipping", Math.abs(lufs + 16) <= 2 && peak < 0, `${lufs} LUFS, peak ${peak} dBFS`);
+}
 process.exit(bad ? 1 : 0);

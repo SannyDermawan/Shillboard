@@ -9,7 +9,8 @@
     "studio": "npm run data && remotion studio",
     "render": "tsx scripts/render.ts",
     "check": "tsx scripts/check.ts",
-    "build:video": "npm run data && npm run record && npm run render && npm run check"
+    "build:video": "npm run data && npm run record && npm run render && npm run check",
+    "voice": "tsx scripts/voice.ts"
   },
   "dependencies": {
     "@ffmpeg-installer/ffmpeg": "^1.1.0",

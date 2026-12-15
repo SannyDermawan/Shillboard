@@ -11,11 +11,11 @@ const run = (cmd: string, args: string[]) => execFileSync(cmd, args, { cwd: dir,
 fs.mkdirSync(out(""), { recursive: true });
 
 run(process.execPath, ["node_modules/tsx/dist/cli.mjs", "scripts/data.ts"]);
-run(process.execPath, ["node_modules/@remotion/cli/remotion-cli.js", "render", "src/Root.tsx", "ShillboardDemo", out("raw.mp4"), "--codec=h264", "--crf=17", "--pixel-format=yuv420p", "--color-space=bt709", "--audio-bitrate=192k", "--log=error", ...(process.env.CHROME ? [`--browser-executable=${process.env.CHROME}`] : [])]);
+run(process.execPath, ["node_modules/@remotion/cli/remotion-cli.js", "render", "src/Root.tsx", "ShillboardDemo", out("raw.mp4"), "--codec=h264", "--crf=17", "--pixel-format=yuv420p", "--color-space=bt709", "--audio-bitrate=320k", "--log=error", ...(process.env.CHROME ? [`--browser-executable=${process.env.CHROME}`] : [])]);
 
 const hasVoice = fs.readdirSync(path.join(dir, "public/voice")).some((f) => f.endsWith(".mp3"));
-// The picture is copied as rendered; with a voice, the mix is brought to -16 LUFS.
-run(ffmpeg, ["-y", "-v", "error", "-i", out("raw.mp4"), "-c:v", "copy", ...(hasVoice ? ["-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "48000", "-c:a", "aac", "-b:a", "192k"] : ["-an"]), "-movflags", "+faststart", out("shillboard-demo.mp4")]);
+// The picture is copied as rendered. Voice clips are already at -16 LUFS (scripts/voice.ts).
+run(ffmpeg, ["-y", "-v", "error", "-i", out("raw.mp4"), "-c:v", "copy", ...(hasVoice ? ["-c:a", "aac", "-b:a", "192k", "-ar", "48000"] : ["-an"]), "-movflags", "+faststart", out("shillboard-demo.mp4")]);
 fs.rmSync(out("raw.mp4"));
 
 const ts = (s: number) => { const ms = Math.round(s * 1000); const p = (n: number, w = 2) => String(n).padStart(w, "0"); return `${p(Math.floor(ms / 3600000))}:${p(Math.floor(ms / 60000) % 60)}:${p(Math.floor(ms / 1000) % 60)},${p(ms % 1000, 3)}`; };

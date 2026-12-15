@@ -13,7 +13,7 @@ Results land in `out/` (not in git): the MP4, an SRT, a thumbnail and six stills
 
 - **Numbers** come from `data/public` when the video is built. Nothing is typed by hand.
 - **The recorder never submits anything.** It blocks every POST request.
-- **Voice** is optional: put `line-01.mp3`, `line-02.mp3`, ... (one per caption in `src/timeline.ts`) in `public/voice/` and render again. Without them the video is captions only.
+- **Voice** is optional: put `line-01.mp3`, `line-02.mp3`, ... (one per caption in `src/timeline.ts`) in `.cache/voice/`, then `npm run voice && npm run render`. Without them the video is captions only.
 - **Music** is optional: `assets/music.mp3`, only a track you have the rights to.
 
 If something is blocked: `SITE_URL=http://localhost:3100` records a local build (`npm run build && npx next start -p 3100` in the repo root), and `CHROME=/path/to/chrome` makes Remotion use that browser.
