@@ -426,7 +426,7 @@ function TrackerView({ view, onCheck, onClear, githubHref }: { view: View; onChe
               )}
             </>
           ) : final ? (
-            phase === "done" ? "Its page on Shillboard goes live a minute or two after the grade." : "Nothing was changed on Shillboard."
+            phase === "done" ? "Its page on Shillboard goes live a minute or two after the check finishes." : "Nothing was changed on Shillboard."
           ) : elapsed > SLOW_MS ? (
             "Over an hour, which is unusual. Leave this open or come back later; the check keeps going."
           ) : slow ? (
