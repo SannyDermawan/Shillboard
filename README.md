@@ -360,7 +360,7 @@ STATIC_EXPORT=1 npm run build # static fallback build (no serverless functions)
 ├── data/
 │   ├── channels.json        Tracked public channels (see docs/CHANNELS.md)
 │   └── public/              Everything the site and the API serve
-└── docs/                    METHODOLOGY.md, CHANNELS.md, STORY.md, design research and scores, README images
+└── docs/                    METHODOLOGY.md, CHANNELS.md, design research and scores, README images
 ```
 
 ---

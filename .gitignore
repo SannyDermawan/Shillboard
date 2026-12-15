@@ -53,10 +53,5 @@ data/cache/
 data/raw/market/
 *.tmp
 
-# demo video: source only, never media or dependencies
-video/out/
-video/recordings/
-video/public/
-video/node_modules/
-video/.cache/
-video/src/generated.json
+# demo video project, kept on the laptop only
+/video/
