@@ -121,7 +121,7 @@ export default async function CallerPage({ params }: PageProps<"/caller/[channel
           <div className="flex items-center gap-4">
             <Avatar name={row.title} seed={row.channel} size={72} />
             <div className="min-w-0">
-              <h1 className="truncate text-[28px] leading-tight font-semibold tracking-[-0.02em] sm:text-[32px]">{row.title}</h1>
+              <h1 className="line-clamp-2 text-[26px] leading-tight break-words font-semibold tracking-[-0.02em] sm:text-[32px]">{row.title}</h1>
               <p className="font-mono text-[13px] text-fg-3">
                 @{row.username}
                 {row.group === "community" && <span className="label ml-2 rounded-full border border-border px-2 py-0.5 text-fg-2">Community-submitted</span>}

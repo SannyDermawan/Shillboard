@@ -161,9 +161,9 @@ export function ChannelDetailPanels({ d, row }: { d: ChannelDetail; row: CallerR
           <p className="mt-1 text-[12px] text-fg-3">From the signature Telegram shows under signed posts. Unsigned posts are not counted.</p>
           <ul className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
             {d.authors.slice(0, 9).map((a) => (
-              <li key={a.name} className="flex items-center justify-between rounded-md border border-border px-3 py-2 text-[13px]">
-                <span className="truncate text-fg">{a.name}</span>
-                <span className="num text-fg-3">
+              <li key={a.name} className="flex items-center justify-between gap-3 rounded-md border border-border px-3 py-2 text-[13px]">
+                <span className="min-w-0 truncate text-fg">{a.name}</span>
+                <span className="num shrink-0 whitespace-nowrap text-fg-3">
                   {a.calls} calls · <span className={signClass(a.medianR24h)}>{fmtPct(a.medianR24h)}</span>
                 </span>
               </li>

@@ -187,7 +187,7 @@ export function Compare({ rows, now }: { rows: CompareRow[]; now: number }) {
                         exit={{ opacity: 0 }}
                         className={`relative p-4 text-left align-top font-normal ${win ? "bg-surface-2" : ""}`}
                       >
-                        {win && <span className="label absolute top-3 right-3 rounded-full bg-fg px-2 py-0.5 text-[10px] text-bg">Best grade</span>}
+                        <span className={`label mb-2 inline-block rounded-full bg-fg px-2 py-0.5 text-[10px] text-bg ${win ? "" : "invisible"}`} aria-hidden={!win}>Best grade</span>
                         <div className="flex items-center gap-3">
                           <GradeBadge grade={gradeKey(c.grade)} score={c.score} size="md" />
                           <div className="min-w-0">

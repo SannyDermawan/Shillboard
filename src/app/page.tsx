@@ -151,8 +151,8 @@ export default function Home() {
             {[
               { id: "calls", k: <Term k="call" align="start">Calls tracked</Term>, v: <CountUp value={meta.calls} /> },
               { id: "graded", k: <Term k="grade">Callers graded</Term>, v: <><CountUp value={graded.length} /><span className="text-fg-3"> / {meta.channels}</span></> },
-              { id: "dead", k: <Term k="dead">Tokens dead by day 7</Term>, v: <CountUp value={meta.pctDeadAll ?? 0} decimals={0} suffix="%" /> },
-              { id: "median", k: <Term k="median24h" width={280} align="end">Typical tip, a day later</Term>, v: <CountUp value={meta.medianR24hAll ?? 0} decimals={1} suffix="%" signed className={signClass(meta.medianR24hAll)} /> },
+              { id: "dead", k: <Term k="dead">Dead within 7 days</Term>, v: <CountUp value={meta.pctDeadAll ?? 0} decimals={0} suffix="%" /> },
+              { id: "median", k: <Term k="median24h" width={280} align="end">Typical tip, day 1</Term>, v: <CountUp value={meta.medianR24hAll ?? 0} decimals={1} suffix="%" signed className={signClass(meta.medianR24hAll)} /> },
             ].map((s, i) => (
               <div key={s.id} className={`spot px-5 py-6 sm:px-6 ${i % 2 ? "border-l" : ""} ${i > 1 ? "border-t sm:border-t-0" : ""} ${i === 2 ? "sm:border-l" : ""} border-border`}>
                 <dt className="label text-fg-3">{s.k}</dt>
