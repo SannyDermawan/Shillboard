@@ -1,0 +1,54 @@
+{
+  "address": "2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH",
+  "kind": "token",
+  "mint": "2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH",
+  "meta": {
+    "address": "2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH",
+    "name": "mETH.markets",
+    "symbol": "METH",
+    "imageUrl": "https://assets.geckoterminal.com/15wci5t4jls2yhqrdtgwffhccr04"
+  },
+  "pools": [
+    {
+      "address": "AkwBEUv6J13ZL11W7ZQu3PhZT1yTz5z2BcVS2aJ8Z412",
+      "dex": "raydium",
+      "name": "METH / WETH",
+      "reserveUsd": 12732.8651,
+      "baseTokenAddress": "2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH",
+      "createdAt": "2026-12-11T20:33:17Z"
+    },
+    {
+      "address": "Ckq9u9cZQq2DivBmVS3wxd8JEy4E2MH7JtMn4NNP2B3Z",
+      "dex": "meteora-damm-v2",
+      "name": "METH / SOL",
+      "reserveUsd": 6.0608,
+      "baseTokenAddress": "2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH",
+      "createdAt": "2026-12-11T21:18:37Z"
+    },
+    {
+      "address": "WkaBQxm3QLjBXdLYdszRLUcer63tK8s79jfJA8nt6rn",
+      "dex": "raydium-clmm",
+      "name": "METH / SOL",
+      "reserveUsd": 6.0243,
+      "baseTokenAddress": "2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH",
+      "createdAt": "2026-12-13T12:33:46Z"
+    },
+    {
+      "address": "AN1STba4E44tFyVsMkZDzYdhVHyvaHnnskgh4QU6uFn4",
+      "dex": "meteora-dlmm-pro",
+      "name": "METH / SOL",
+      "reserveUsd": 2.1149,
+      "baseTokenAddress": "2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH",
+      "createdAt": "2026-12-12T02:19:04Z"
+    },
+    {
+      "address": "B6dc8EQPgAF5hpzpuGF62vdPfY54kAutWGNvK4D1XKpz",
+      "dex": "raydium-launchlab",
+      "name": "METH / WETH",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH",
+      "createdAt": "2026-12-11T20:20:19Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

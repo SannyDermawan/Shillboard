@@ -1,0 +1,30 @@
+{
+  "address": "M2jyYc75sEDH11DirEVuZZRqpRzYX2MWFpn7SwQETCH",
+  "kind": "token",
+  "mint": "M2jyYc75sEDH11DirEVuZZRqpRzYX2MWFpn7SwQETCH",
+  "meta": {
+    "address": "M2jyYc75sEDH11DirEVuZZRqpRzYX2MWFpn7SwQETCH",
+    "name": "MOONCAT",
+    "symbol": "MOONCAT",
+    "imageUrl": "https://assets.geckoterminal.com/y4dg2xw02icanmmaywly95nvpjh3"
+  },
+  "pools": [
+    {
+      "address": "6HeHeMpXMUTLXHFvRAGKvamCVpgg6NxHgR26ooxgPjfZ",
+      "dex": "pumpswap",
+      "name": "MOONCAT / WBTC",
+      "reserveUsd": 3200.2466,
+      "baseTokenAddress": "M2jyYc75sEDH11DirEVuZZRqpRzYX2MWFpn7SwQETCH",
+      "createdAt": "2026-12-11T01:16:02Z"
+    },
+    {
+      "address": "EonnAjk8bDaP4Ev1ZbYwh49K4t59d4Ce75kiJyWALL59",
+      "dex": "pump-fun",
+      "name": "MOONCAT / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "M2jyYc75sEDH11DirEVuZZRqpRzYX2MWFpn7SwQETCH",
+      "createdAt": "2026-12-11T01:03:38Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

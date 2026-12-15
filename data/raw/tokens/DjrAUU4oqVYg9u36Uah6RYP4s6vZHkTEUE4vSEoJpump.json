@@ -1,0 +1,30 @@
+{
+  "address": "DjrAUU4oqVYg9u36Uah6RYP4s6vZHkTEUE4vSEoJpump",
+  "kind": "token",
+  "mint": "DjrAUU4oqVYg9u36Uah6RYP4s6vZHkTEUE4vSEoJpump",
+  "meta": {
+    "address": "DjrAUU4oqVYg9u36Uah6RYP4s6vZHkTEUE4vSEoJpump",
+    "name": "Quantum Whale",
+    "symbol": "OMURA",
+    "imageUrl": "https://assets.geckoterminal.com/kcygxwtcvw8eb3ioyjxpkw965bm7"
+  },
+  "pools": [
+    {
+      "address": "3d1cicSyoBMMjd5Wkgo4FVoB953XeGXF5wMk47DZ9AEP",
+      "dex": "pumpswap",
+      "name": "OMURA / SOL",
+      "reserveUsd": 1308.2013,
+      "baseTokenAddress": "DjrAUU4oqVYg9u36Uah6RYP4s6vZHkTEUE4vSEoJpump",
+      "createdAt": "2026-12-10T05:26:20Z"
+    },
+    {
+      "address": "ECGssyfhcbMfd3U6yfdfkHHK6bfVTfjqiaPpp9pD29xp",
+      "dex": "pump-fun",
+      "name": "OMURA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DjrAUU4oqVYg9u36Uah6RYP4s6vZHkTEUE4vSEoJpump",
+      "createdAt": "2026-12-10T05:19:36Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

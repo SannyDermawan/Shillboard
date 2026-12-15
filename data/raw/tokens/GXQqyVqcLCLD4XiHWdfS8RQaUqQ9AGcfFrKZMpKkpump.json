@@ -1,0 +1,30 @@
+{
+  "address": "GXQqyVqcLCLD4XiHWdfS8RQaUqQ9AGcfFrKZMpKkpump",
+  "kind": "token",
+  "mint": "GXQqyVqcLCLD4XiHWdfS8RQaUqQ9AGcfFrKZMpKkpump",
+  "meta": {
+    "address": "GXQqyVqcLCLD4XiHWdfS8RQaUqQ9AGcfFrKZMpKkpump",
+    "name": "Crypto Inu",
+    "symbol": "CI",
+    "imageUrl": "https://assets.geckoterminal.com/vz51gczdgv39ywbawp4feun895pi"
+  },
+  "pools": [
+    {
+      "address": "6PwwusHvk4A7vpJUATYA4w8hcmWcxDWeDWY2M6akhNuF",
+      "dex": "pumpswap",
+      "name": "CI / SOL",
+      "reserveUsd": 1103.2722,
+      "baseTokenAddress": "GXQqyVqcLCLD4XiHWdfS8RQaUqQ9AGcfFrKZMpKkpump",
+      "createdAt": "2026-12-13T01:30:29Z"
+    },
+    {
+      "address": "J2afHx8UPsHQKW97CvYx1eGpyqnXpr1faMWZtqoheuLU",
+      "dex": "pump-fun",
+      "name": "CI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GXQqyVqcLCLD4XiHWdfS8RQaUqQ9AGcfFrKZMpKkpump",
+      "createdAt": "2026-12-13T01:28:34Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

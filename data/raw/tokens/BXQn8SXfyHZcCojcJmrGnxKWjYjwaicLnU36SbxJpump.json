@@ -1,0 +1,46 @@
+{
+  "address": "BXQn8SXfyHZcCojcJmrGnxKWjYjwaicLnU36SbxJpump",
+  "kind": "token",
+  "mint": "BXQn8SXfyHZcCojcJmrGnxKWjYjwaicLnU36SbxJpump",
+  "meta": {
+    "address": "BXQn8SXfyHZcCojcJmrGnxKWjYjwaicLnU36SbxJpump",
+    "name": "Hepe the Horse",
+    "symbol": "HEPE",
+    "imageUrl": "https://assets.geckoterminal.com/avu57gjgh61kler8sdkhzegv6o3o"
+  },
+  "pools": [
+    {
+      "address": "5DSRMMpTHCkgAjSkh6CR77jwhyd1MRNft45usxVx9ba5",
+      "dex": "pumpswap",
+      "name": "HEPE / SOL",
+      "reserveUsd": 1205.836,
+      "baseTokenAddress": "BXQn8SXfyHZcCojcJmrGnxKWjYjwaicLnU36SbxJpump",
+      "createdAt": "2026-12-12T13:25:28Z"
+    },
+    {
+      "address": "Bpa5kmz8EoUBCpNSfKvPZAJfKRRTWy9gkewhb3y9xEx6",
+      "dex": "pump-fun",
+      "name": "DOPE / HEPE",
+      "reserveUsd": 95.8397,
+      "baseTokenAddress": "AdpHsw36pdsptYYfj4mcMMEvWLTBwfHFk6mYgq8Wpump",
+      "createdAt": "2026-12-12T13:45:35Z"
+    },
+    {
+      "address": "HxgqNmYH2hoFLJHm8U9oLS2BxG1WC6cShnmWRgrdgkVg",
+      "dex": "pump-fun",
+      "name": "Depe / HEPE",
+      "reserveUsd": 29.8271,
+      "baseTokenAddress": "EcFwsjB5nL2PimEtWft7S3BkVSsBau9caZiRgJeJpump",
+      "createdAt": "2026-12-12T13:44:30Z"
+    },
+    {
+      "address": "A6XQmpBMuNQUtghHzpVJZzVUJZGHGhCVhPEW6zwEEiCs",
+      "dex": "pump-fun",
+      "name": "HEPE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BXQn8SXfyHZcCojcJmrGnxKWjYjwaicLnU36SbxJpump",
+      "createdAt": "2026-12-12T13:16:16Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

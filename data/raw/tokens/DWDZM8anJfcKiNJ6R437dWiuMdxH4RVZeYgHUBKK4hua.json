@@ -1,0 +1,30 @@
+{
+  "address": "DWDZM8anJfcKiNJ6R437dWiuMdxH4RVZeYgHUBKK4hua",
+  "kind": "token",
+  "mint": "DWDZM8anJfcKiNJ6R437dWiuMdxH4RVZeYgHUBKK4hua",
+  "meta": {
+    "address": "DWDZM8anJfcKiNJ6R437dWiuMdxH4RVZeYgHUBKK4hua",
+    "name": "Housecoin",
+    "symbol": "Housecoin",
+    "imageUrl": "https://assets.geckoterminal.com/qm1jfuu2v5t6wzy5gaz0zo5usf8y"
+  },
+  "pools": [
+    {
+      "address": "7W3EnbFzNZWZo7geARdQgj8E75HMdzMME3gwApfm6wkt",
+      "dex": "pumpswap",
+      "name": "Housecoin / SOL",
+      "reserveUsd": 1235.818,
+      "baseTokenAddress": "DWDZM8anJfcKiNJ6R437dWiuMdxH4RVZeYgHUBKK4hua",
+      "createdAt": "2026-12-13T17:24:24Z"
+    },
+    {
+      "address": "9EFvpfBvB4Spf7gcdodw8qwMnWA7j8emXH267iCEqTRX",
+      "dex": "pump-fun",
+      "name": "Housecoin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DWDZM8anJfcKiNJ6R437dWiuMdxH4RVZeYgHUBKK4hua",
+      "createdAt": "2026-12-13T17:23:14Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

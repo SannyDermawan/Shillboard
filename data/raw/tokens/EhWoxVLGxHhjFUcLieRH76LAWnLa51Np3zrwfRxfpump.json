@@ -1,0 +1,30 @@
+{
+  "address": "EhWoxVLGxHhjFUcLieRH76LAWnLa51Np3zrwfRxfpump",
+  "kind": "token",
+  "mint": "EhWoxVLGxHhjFUcLieRH76LAWnLa51Np3zrwfRxfpump",
+  "meta": {
+    "address": "EhWoxVLGxHhjFUcLieRH76LAWnLa51Np3zrwfRxfpump",
+    "name": "INUDOGE",
+    "symbol": "犬DOGE",
+    "imageUrl": "https://assets.geckoterminal.com/qq45taqqaltfg6jqr10o19m4htjg"
+  },
+  "pools": [
+    {
+      "address": "CUp2U4A1uAyvXhnYgm2xKCciGcLv8mtWTKoyhxie4Vng",
+      "dex": "pumpswap",
+      "name": "犬DOGE / SOL",
+      "reserveUsd": 1099.5579,
+      "baseTokenAddress": "EhWoxVLGxHhjFUcLieRH76LAWnLa51Np3zrwfRxfpump",
+      "createdAt": "2026-12-12T22:55:59Z"
+    },
+    {
+      "address": "3UCqmQ6P9tLJnGKQvStdzhsn31vyqBBtXELKhSSAn2Qd",
+      "dex": "pump-fun",
+      "name": "犬DOGE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EhWoxVLGxHhjFUcLieRH76LAWnLa51Np3zrwfRxfpump",
+      "createdAt": "2026-12-12T22:53:25Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

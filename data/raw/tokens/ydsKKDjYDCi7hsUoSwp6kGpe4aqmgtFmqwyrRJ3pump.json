@@ -1,0 +1,30 @@
+{
+  "address": "ydsKKDjYDCi7hsUoSwp6kGpe4aqmgtFmqwyrRJ3pump",
+  "kind": "token",
+  "mint": "ydsKKDjYDCi7hsUoSwp6kGpe4aqmgtFmqwyrRJ3pump",
+  "meta": {
+    "address": "ydsKKDjYDCi7hsUoSwp6kGpe4aqmgtFmqwyrRJ3pump",
+    "name": "BRITCOIN",
+    "symbol": "BRITCOIN",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "EqW5REv4fKmaSnjfqWbEtSmEwSjytWGD7YkoMbAJKiMJ",
+      "dex": "pumpswap",
+      "name": "BRITCOIN / SOL",
+      "reserveUsd": 1122.0748,
+      "baseTokenAddress": "ydsKKDjYDCi7hsUoSwp6kGpe4aqmgtFmqwyrRJ3pump",
+      "createdAt": "2026-12-14T16:23:18Z"
+    },
+    {
+      "address": "BmRULSS8BANcaFVf6fTq7hojVXCemkZU4XhoYvp53SD3",
+      "dex": "pump-fun",
+      "name": "BRITCOIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ydsKKDjYDCi7hsUoSwp6kGpe4aqmgtFmqwyrRJ3pump",
+      "createdAt": "2026-12-14T16:19:04Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

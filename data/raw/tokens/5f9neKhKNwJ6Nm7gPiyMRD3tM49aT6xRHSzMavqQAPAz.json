@@ -1,0 +1,30 @@
+{
+  "address": "5f9neKhKNwJ6Nm7gPiyMRD3tM49aT6xRHSzMavqQAPAz",
+  "kind": "token",
+  "mint": "5f9neKhKNwJ6Nm7gPiyMRD3tM49aT6xRHSzMavqQAPAz",
+  "meta": {
+    "address": "5f9neKhKNwJ6Nm7gPiyMRD3tM49aT6xRHSzMavqQAPAz",
+    "name": "Lift",
+    "symbol": "LIFT",
+    "imageUrl": "https://assets.geckoterminal.com/0jjzbo729gubg6vn007wwv1jklgq"
+  },
+  "pools": [
+    {
+      "address": "9Pir1XTBC8VR8rv5ycEK5wAihmtoF9V2zE1RZc4dvLbx",
+      "dex": "raydium",
+      "name": "LIFT / SOL",
+      "reserveUsd": 2072.8714,
+      "baseTokenAddress": "5f9neKhKNwJ6Nm7gPiyMRD3tM49aT6xRHSzMavqQAPAz",
+      "createdAt": "2026-12-12T03:41:25Z"
+    },
+    {
+      "address": "5jYrYnPM4Hqc4aAtsWxX8toGfdnr4Pcx1UC9CE5JrDRC",
+      "dex": "raydium-launchlab",
+      "name": "LIFT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5f9neKhKNwJ6Nm7gPiyMRD3tM49aT6xRHSzMavqQAPAz",
+      "createdAt": "2026-12-12T03:38:28Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

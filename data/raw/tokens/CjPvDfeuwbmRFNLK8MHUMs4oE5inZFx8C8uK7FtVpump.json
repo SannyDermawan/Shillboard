@@ -1,0 +1,30 @@
+{
+  "address": "CjPvDfeuwbmRFNLK8MHUMs4oE5inZFx8C8uK7FtVpump",
+  "kind": "token",
+  "mint": "CjPvDfeuwbmRFNLK8MHUMs4oE5inZFx8C8uK7FtVpump",
+  "meta": {
+    "address": "CjPvDfeuwbmRFNLK8MHUMs4oE5inZFx8C8uK7FtVpump",
+    "name": "MAGNIFICENT INU",
+    "symbol": "MI",
+    "imageUrl": "https://assets.geckoterminal.com/3xnmsps64hkfyfohkrp5wb0zgxob"
+  },
+  "pools": [
+    {
+      "address": "H4jsiXZnkZkVfkSD7G1PJpfrGpq9XxL3JdHiLKaooxQR",
+      "dex": "pumpswap",
+      "name": "MI / SOL",
+      "reserveUsd": 1184.9525,
+      "baseTokenAddress": "CjPvDfeuwbmRFNLK8MHUMs4oE5inZFx8C8uK7FtVpump",
+      "createdAt": "2026-12-14T00:45:18Z"
+    },
+    {
+      "address": "4sy6PEpiQGtgdo4MFooUFueY5C9aun7QoiSD3pDNkNtH",
+      "dex": "pump-fun",
+      "name": "MI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CjPvDfeuwbmRFNLK8MHUMs4oE5inZFx8C8uK7FtVpump",
+      "createdAt": "2026-12-14T00:44:03Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

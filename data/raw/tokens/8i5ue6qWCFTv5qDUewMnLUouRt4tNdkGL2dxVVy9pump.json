@@ -1,0 +1,30 @@
+{
+  "address": "8i5ue6qWCFTv5qDUewMnLUouRt4tNdkGL2dxVVy9pump",
+  "kind": "token",
+  "mint": "8i5ue6qWCFTv5qDUewMnLUouRt4tNdkGL2dxVVy9pump",
+  "meta": {
+    "address": "8i5ue6qWCFTv5qDUewMnLUouRt4tNdkGL2dxVVy9pump",
+    "name": "Tama",
+    "symbol": "Tama",
+    "imageUrl": "https://assets.geckoterminal.com/7mzi0afxembz4zsv1zraj6ubsh1y"
+  },
+  "pools": [
+    {
+      "address": "HXW5SpUfQDp2QCjrqnFmLKb9zz9muGMaQUtufkB3sGTg",
+      "dex": "pumpswap",
+      "name": "Tama / SOL",
+      "reserveUsd": 1104.1975,
+      "baseTokenAddress": "8i5ue6qWCFTv5qDUewMnLUouRt4tNdkGL2dxVVy9pump",
+      "createdAt": "2026-12-14T18:47:47Z"
+    },
+    {
+      "address": "4PDxRKoATTRv9orLYRLTfmegz1695ArdLi5cQ4Atuqqe",
+      "dex": "pump-fun",
+      "name": "Tama / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8i5ue6qWCFTv5qDUewMnLUouRt4tNdkGL2dxVVy9pump",
+      "createdAt": "2026-12-14T18:44:46Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

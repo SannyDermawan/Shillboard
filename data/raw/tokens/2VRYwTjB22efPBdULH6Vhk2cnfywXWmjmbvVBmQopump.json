@@ -1,0 +1,30 @@
+{
+  "address": "2VRYwTjB22efPBdULH6Vhk2cnfywXWmjmbvVBmQopump",
+  "kind": "token",
+  "mint": "2VRYwTjB22efPBdULH6Vhk2cnfywXWmjmbvVBmQopump",
+  "meta": {
+    "address": "2VRYwTjB22efPBdULH6Vhk2cnfywXWmjmbvVBmQopump",
+    "name": "모두아이",
+    "symbol": "Modu-i",
+    "imageUrl": "https://assets.geckoterminal.com/njbm8oiiau7h3mopxa64elwg3yu5"
+  },
+  "pools": [
+    {
+      "address": "6G7WicPU18YeQLk983BvnPEKEdPpMRjyDyJS5yfnEaFT",
+      "dex": "pump-fun",
+      "name": "Modu-i / EWY",
+      "reserveUsd": 2923.9353,
+      "baseTokenAddress": "2VRYwTjB22efPBdULH6Vhk2cnfywXWmjmbvVBmQopump",
+      "createdAt": "2026-12-15T05:27:42Z"
+    },
+    {
+      "address": "3DyqNxBgDMdNgXWUGPTq99x3pgtgT35jEWqHMUHh2oZo",
+      "dex": "meteora-damm-v2",
+      "name": "Modu-i / SOL",
+      "reserveUsd": 1.10208445803158e-7,
+      "baseTokenAddress": "2VRYwTjB22efPBdULH6Vhk2cnfywXWmjmbvVBmQopump",
+      "createdAt": "2026-12-15T05:54:15Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

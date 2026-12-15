@@ -1,0 +1,30 @@
+{
+  "address": "d15BhWQzWV1WKcyxNmo1ybYWcU5W9UTakbr2i1jpump",
+  "kind": "token",
+  "mint": "d15BhWQzWV1WKcyxNmo1ybYWcU5W9UTakbr2i1jpump",
+  "meta": {
+    "address": "d15BhWQzWV1WKcyxNmo1ybYWcU5W9UTakbr2i1jpump",
+    "name": "Mission Impossible Kitten",
+    "symbol": "BATCAT",
+    "imageUrl": "https://assets.geckoterminal.com/uf0wcbzotttgspyqcs986zgm1zc9"
+  },
+  "pools": [
+    {
+      "address": "5i8p827JZom3ssuCuTajDWLGevqSdZBFdEAL1VvpxHCm",
+      "dex": "pumpswap",
+      "name": "BATCAT / SOL",
+      "reserveUsd": 1076.8683,
+      "baseTokenAddress": "d15BhWQzWV1WKcyxNmo1ybYWcU5W9UTakbr2i1jpump",
+      "createdAt": "2026-12-14T14:15:35Z"
+    },
+    {
+      "address": "B5W8fmoLKpi3SjjoUP91xdurFGwJsXqJgF3iUq89NJkm",
+      "dex": "pump-fun",
+      "name": "BATCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "d15BhWQzWV1WKcyxNmo1ybYWcU5W9UTakbr2i1jpump",
+      "createdAt": "2026-12-14T14:07:19Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

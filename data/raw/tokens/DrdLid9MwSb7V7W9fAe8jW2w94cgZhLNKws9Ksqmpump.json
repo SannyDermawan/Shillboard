@@ -1,0 +1,30 @@
+{
+  "address": "DrdLid9MwSb7V7W9fAe8jW2w94cgZhLNKws9Ksqmpump",
+  "kind": "token",
+  "mint": "DrdLid9MwSb7V7W9fAe8jW2w94cgZhLNKws9Ksqmpump",
+  "meta": {
+    "address": "DrdLid9MwSb7V7W9fAe8jW2w94cgZhLNKws9Ksqmpump",
+    "name": "SEXCOIN",
+    "symbol": "SEXCOIN",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "Amkwsh6WpjApuJKcY6ziBja4NihP4Mxp528siLCNkqEg",
+      "dex": "pumpswap",
+      "name": "SEXCOIN / SOL",
+      "reserveUsd": 1090.1502,
+      "baseTokenAddress": "DrdLid9MwSb7V7W9fAe8jW2w94cgZhLNKws9Ksqmpump",
+      "createdAt": "2026-12-13T22:05:45Z"
+    },
+    {
+      "address": "9yqj7YLPbi227cMjfEzgs6ezfddaLujrT8o6wEuEWKNb",
+      "dex": "pump-fun",
+      "name": "SEXCOIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DrdLid9MwSb7V7W9fAe8jW2w94cgZhLNKws9Ksqmpump",
+      "createdAt": "2026-12-13T22:02:25Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

@@ -1,0 +1,38 @@
+{
+  "address": "F77Yh91ZXPxDPph1qXWBqtx9VKF5HnvfFSas1JFFpump",
+  "kind": "token",
+  "mint": "F77Yh91ZXPxDPph1qXWBqtx9VKF5HnvfFSas1JFFpump",
+  "meta": {
+    "address": "F77Yh91ZXPxDPph1qXWBqtx9VKF5HnvfFSas1JFFpump",
+    "name": "gambul",
+    "symbol": "gambul",
+    "imageUrl": "https://assets.geckoterminal.com/qeo3sz80ti4mlcqisboc0gq7f6i0"
+  },
+  "pools": [
+    {
+      "address": "4pWwsrLG8uZ5Zvd7Wkqhoc5y2417xKScf725LH4v7dEQ",
+      "dex": "meteora-dlmm-pro",
+      "name": "gambul / SOL",
+      "reserveUsd": 1.9048,
+      "baseTokenAddress": "F77Yh91ZXPxDPph1qXWBqtx9VKF5HnvfFSas1JFFpump",
+      "createdAt": "2026-12-15T04:40:51Z"
+    },
+    {
+      "address": "A185op496VLaUawn8o3bxGDt9ekxebm5c13XwYwRqzkV",
+      "dex": "meteora-damm-v2",
+      "name": "gambul / SOL",
+      "reserveUsd": 1.65796313754467e-7,
+      "baseTokenAddress": "F77Yh91ZXPxDPph1qXWBqtx9VKF5HnvfFSas1JFFpump",
+      "createdAt": "2026-12-15T04:48:09Z"
+    },
+    {
+      "address": "21drELGc3iuST6ZKUPgNQamxe9osd9dRTdFY9UimbNPY",
+      "dex": "pump-fun",
+      "name": "gambul / DKNG",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F77Yh91ZXPxDPph1qXWBqtx9VKF5HnvfFSas1JFFpump",
+      "createdAt": "2026-12-15T04:32:15Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

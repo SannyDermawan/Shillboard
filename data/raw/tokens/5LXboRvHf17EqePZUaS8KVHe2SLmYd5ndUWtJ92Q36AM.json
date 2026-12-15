@@ -1,0 +1,38 @@
+{
+  "address": "5LXboRvHf17EqePZUaS8KVHe2SLmYd5ndUWtJ92Q36AM",
+  "kind": "token",
+  "mint": "5LXboRvHf17EqePZUaS8KVHe2SLmYd5ndUWtJ92Q36AM",
+  "meta": {
+    "address": "5LXboRvHf17EqePZUaS8KVHe2SLmYd5ndUWtJ92Q36AM",
+    "name": "Bye Bye Bibi",
+    "symbol": "BBB",
+    "imageUrl": "https://assets.geckoterminal.com/3mdix872ens8ddsbxnap7jbasn5w"
+  },
+  "pools": [
+    {
+      "address": "UBBATWvevD4EVtPYWzxNejmjtJfnNyRASUNmWFvBKhV",
+      "dex": "pumpswap",
+      "name": "BBB / SOL",
+      "reserveUsd": 1252.3384,
+      "baseTokenAddress": "5LXboRvHf17EqePZUaS8KVHe2SLmYd5ndUWtJ92Q36AM",
+      "createdAt": "2026-12-10T15:59:05Z"
+    },
+    {
+      "address": "m2Sg2YWFAxM3ekLSZnqEDdPt2on1tDe95ftC6ke2Dj4",
+      "dex": "pump-fun",
+      "name": "Eisenkot / BBB",
+      "reserveUsd": 323.9465,
+      "baseTokenAddress": "BYvubK1tVKSVvs3s7oQiV7M3qwMSvm8xkXb1GWgXpump",
+      "createdAt": "2026-12-10T20:37:32Z"
+    },
+    {
+      "address": "6oNEFr7kuGyDd3edH99h6NHUPnuMaVqxwXMXAvRmGpnK",
+      "dex": "pump-fun",
+      "name": "BBB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5LXboRvHf17EqePZUaS8KVHe2SLmYd5ndUWtJ92Q36AM",
+      "createdAt": "2026-04-28T19:35:07Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

@@ -1,0 +1,46 @@
+{
+  "address": "FRayQEhFzJJTtZ4KCC4XcG18nBAPiAdA1fy55tfqpump",
+  "kind": "token",
+  "mint": "FRayQEhFzJJTtZ4KCC4XcG18nBAPiAdA1fy55tfqpump",
+  "meta": {
+    "address": "FRayQEhFzJJTtZ4KCC4XcG18nBAPiAdA1fy55tfqpump",
+    "name": "Shitcoin",
+    "symbol": "SHT",
+    "imageUrl": "https://assets.geckoterminal.com/ranepr62bi6ccof86halb8vxt3z9"
+  },
+  "pools": [
+    {
+      "address": "Em9Jf3hdBYiQ4rkFkvwV1YSuCgeZNwZ78XkEbQDDFLZy",
+      "dex": "pumpswap",
+      "name": "SHT / SOL",
+      "reserveUsd": 1688.2913,
+      "baseTokenAddress": "FRayQEhFzJJTtZ4KCC4XcG18nBAPiAdA1fy55tfqpump",
+      "createdAt": "2026-12-10T16:28:19Z"
+    },
+    {
+      "address": "3HED2SdhepqVJ1XcER862XaQeNf9zwoxUCBFrtrAD2M8",
+      "dex": "meteora-damm-v2",
+      "name": "SHT / SOL",
+      "reserveUsd": 0.00000100726050461891,
+      "baseTokenAddress": "FRayQEhFzJJTtZ4KCC4XcG18nBAPiAdA1fy55tfqpump",
+      "createdAt": "2026-12-10T16:32:01Z"
+    },
+    {
+      "address": "4jgY3fgauV1e29HxDWa1yJdy9aehohphNGG9ZdLpqC58",
+      "dex": "meteora-damm-v2",
+      "name": "SHT / SOL",
+      "reserveUsd": 5.35003173443499e-7,
+      "baseTokenAddress": "FRayQEhFzJJTtZ4KCC4XcG18nBAPiAdA1fy55tfqpump",
+      "createdAt": "2026-12-10T16:29:52Z"
+    },
+    {
+      "address": "FU4A1a37F685hiC1eDBF3bAVg17jEuQcY1wnoDYRWDw7",
+      "dex": "pump-fun",
+      "name": "SHT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FRayQEhFzJJTtZ4KCC4XcG18nBAPiAdA1fy55tfqpump",
+      "createdAt": "2026-12-10T15:58:51Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

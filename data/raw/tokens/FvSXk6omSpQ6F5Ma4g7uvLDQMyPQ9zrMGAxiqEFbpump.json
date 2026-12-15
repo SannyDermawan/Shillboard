@@ -1,0 +1,30 @@
+{
+  "address": "FvSXk6omSpQ6F5Ma4g7uvLDQMyPQ9zrMGAxiqEFbpump",
+  "kind": "token",
+  "mint": "FvSXk6omSpQ6F5Ma4g7uvLDQMyPQ9zrMGAxiqEFbpump",
+  "meta": {
+    "address": "FvSXk6omSpQ6F5Ma4g7uvLDQMyPQ9zrMGAxiqEFbpump",
+    "name": "SuperFactory",
+    "symbol": "SuperFactory",
+    "imageUrl": "https://assets.geckoterminal.com/1mq8vlp63p8sa5og61xiv0ei40tb"
+  },
+  "pools": [
+    {
+      "address": "GervFUFPZ8jDrRn94ZZVfzm1EnNZoCKD1uxqwUx1G9DV",
+      "dex": "pump-fun",
+      "name": "SuperFactory / RBLX",
+      "reserveUsd": 2688.8318,
+      "baseTokenAddress": "FvSXk6omSpQ6F5Ma4g7uvLDQMyPQ9zrMGAxiqEFbpump",
+      "createdAt": "2026-12-12T05:26:11Z"
+    },
+    {
+      "address": "EofRA1MJpU1HHUUF1cZgfUaCsC6JB7BaWcbJkqwK5BSX",
+      "dex": "meteora-dlmm-pro",
+      "name": "SuperFactory / SOL",
+      "reserveUsd": 1.7524,
+      "baseTokenAddress": "FvSXk6omSpQ6F5Ma4g7uvLDQMyPQ9zrMGAxiqEFbpump",
+      "createdAt": "2026-12-12T05:39:30Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

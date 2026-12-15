@@ -1,0 +1,30 @@
+{
+  "address": "8BmQXy2UcTmMnJFM7pGhM8V79Gn7nrNWkww9fVaQpump",
+  "kind": "token",
+  "mint": "8BmQXy2UcTmMnJFM7pGhM8V79Gn7nrNWkww9fVaQpump",
+  "meta": {
+    "address": "8BmQXy2UcTmMnJFM7pGhM8V79Gn7nrNWkww9fVaQpump",
+    "name": "Post Quantum Solana",
+    "symbol": "PQS",
+    "imageUrl": "https://assets.geckoterminal.com/8nn8i786fj4rbgr1opjk3rwti8mq"
+  },
+  "pools": [
+    {
+      "address": "A79jURdPzCT6gGKj7A94JQTQVg3UVG4o6EYWGbsT2CLf",
+      "dex": "pumpswap",
+      "name": "PQS / SOL",
+      "reserveUsd": 1165.7421,
+      "baseTokenAddress": "8BmQXy2UcTmMnJFM7pGhM8V79Gn7nrNWkww9fVaQpump",
+      "createdAt": "2026-12-12T23:31:07Z"
+    },
+    {
+      "address": "E2mjqimUMK7sq3shK9hiSgvGTtCDbRBcDGDe5GG3vfwY",
+      "dex": "pump-fun",
+      "name": "PQS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8BmQXy2UcTmMnJFM7pGhM8V79Gn7nrNWkww9fVaQpump",
+      "createdAt": "2026-12-12T23:29:11Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

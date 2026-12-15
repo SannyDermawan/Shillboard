@@ -1,0 +1,30 @@
+{
+  "address": "9htTbgtHzi1y3Df6uuF27CDzoMoUk7s7TLWQkNcEpump",
+  "kind": "token",
+  "mint": "9htTbgtHzi1y3Df6uuF27CDzoMoUk7s7TLWQkNcEpump",
+  "meta": {
+    "address": "9htTbgtHzi1y3Df6uuF27CDzoMoUk7s7TLWQkNcEpump",
+    "name": "Packmon",
+    "symbol": "PACKMON",
+    "imageUrl": "https://assets.geckoterminal.com/1tsr1dem48136eod5ipw7m8xw3a1"
+  },
+  "pools": [
+    {
+      "address": "8g2kmhYhZfNrDNxg2aiGZ3ctZBFFnCE4P4eLHTvKQ2Em",
+      "dex": "pumpswap",
+      "name": "PACKMON / SOL",
+      "reserveUsd": 1410.1782,
+      "baseTokenAddress": "9htTbgtHzi1y3Df6uuF27CDzoMoUk7s7TLWQkNcEpump",
+      "createdAt": "2026-12-15T07:20:30Z"
+    },
+    {
+      "address": "FgPcrfpBvoJC7s9BbexCeYkViFkaHcPCrbVYsbALD1Mi",
+      "dex": "pump-fun",
+      "name": "PACKMON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9htTbgtHzi1y3Df6uuF27CDzoMoUk7s7TLWQkNcEpump",
+      "createdAt": "2026-12-15T07:01:40Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

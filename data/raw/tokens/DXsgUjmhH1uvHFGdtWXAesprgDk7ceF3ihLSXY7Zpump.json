@@ -1,0 +1,30 @@
+{
+  "address": "DXsgUjmhH1uvHFGdtWXAesprgDk7ceF3ihLSXY7Zpump",
+  "kind": "token",
+  "mint": "DXsgUjmhH1uvHFGdtWXAesprgDk7ceF3ihLSXY7Zpump",
+  "meta": {
+    "address": "DXsgUjmhH1uvHFGdtWXAesprgDk7ceF3ihLSXY7Zpump",
+    "name": "start calling",
+    "symbol": "calling",
+    "imageUrl": "https://assets.geckoterminal.com/519v3rt8yf1r0h36hp3wkt2nsadj"
+  },
+  "pools": [
+    {
+      "address": "EMaztM4LF6CxsE9jQXoRUFgMhoehhKmRvZEZzpwhP1Xd",
+      "dex": "pumpswap",
+      "name": "calling / SOL",
+      "reserveUsd": 1093.0429,
+      "baseTokenAddress": "DXsgUjmhH1uvHFGdtWXAesprgDk7ceF3ihLSXY7Zpump",
+      "createdAt": "2026-12-14T17:59:21Z"
+    },
+    {
+      "address": "AuQkVRu6jkfAtKfLSwWkvaidisAYv4pDmP5FZtHptEx2",
+      "dex": "pump-fun",
+      "name": "calling / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DXsgUjmhH1uvHFGdtWXAesprgDk7ceF3ihLSXY7Zpump",
+      "createdAt": "2026-12-14T17:54:04Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

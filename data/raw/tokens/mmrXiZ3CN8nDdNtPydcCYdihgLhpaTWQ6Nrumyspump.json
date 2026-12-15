@@ -1,0 +1,38 @@
+{
+  "address": "mmrXiZ3CN8nDdNtPydcCYdihgLhpaTWQ6Nrumyspump",
+  "kind": "token",
+  "mint": "mmrXiZ3CN8nDdNtPydcCYdihgLhpaTWQ6Nrumyspump",
+  "meta": {
+    "address": "mmrXiZ3CN8nDdNtPydcCYdihgLhpaTWQ6Nrumyspump",
+    "name": "Free the Grinch",
+    "symbol": "FREEGRINCH",
+    "imageUrl": "https://assets.geckoterminal.com/n9s0jmlboo8vc70mq17y5by8ijn6"
+  },
+  "pools": [
+    {
+      "address": "7Uxijcer4o4cibxwPEfh56f1YKVS4tf2QpJa9JiQse7r",
+      "dex": "pumpswap",
+      "name": "FREEGRINCH / SOL",
+      "reserveUsd": 1150.1254,
+      "baseTokenAddress": "mmrXiZ3CN8nDdNtPydcCYdihgLhpaTWQ6Nrumyspump",
+      "createdAt": "2026-12-10T12:48:35Z"
+    },
+    {
+      "address": "J1E1hzELKozmLBCW4KkFMaMgrBS672pC8huzojhTPy6t",
+      "dex": "meteora-damm-v2",
+      "name": "FREEGRINCH / SOL",
+      "reserveUsd": 4.82562528734053e-7,
+      "baseTokenAddress": "mmrXiZ3CN8nDdNtPydcCYdihgLhpaTWQ6Nrumyspump",
+      "createdAt": "2026-12-10T12:47:52Z"
+    },
+    {
+      "address": "5EVGRDf32F2DnTf9i1FPuM7JdP1DmFBAU9sphNxLkvqp",
+      "dex": "pump-fun",
+      "name": "FREEGRINCH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "mmrXiZ3CN8nDdNtPydcCYdihgLhpaTWQ6Nrumyspump",
+      "createdAt": "2026-12-10T12:44:37Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

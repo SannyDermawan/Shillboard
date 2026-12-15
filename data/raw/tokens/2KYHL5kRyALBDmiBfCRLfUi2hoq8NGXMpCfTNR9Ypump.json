@@ -1,0 +1,30 @@
+{
+  "address": "2KYHL5kRyALBDmiBfCRLfUi2hoq8NGXMpCfTNR9Ypump",
+  "kind": "token",
+  "mint": "2KYHL5kRyALBDmiBfCRLfUi2hoq8NGXMpCfTNR9Ypump",
+  "meta": {
+    "address": "2KYHL5kRyALBDmiBfCRLfUi2hoq8NGXMpCfTNR9Ypump",
+    "name": "Briefed",
+    "symbol": "BRIEFED",
+    "imageUrl": "https://assets.geckoterminal.com/o1fmqecwrpwes1ws8amp17q29fp6"
+  },
+  "pools": [
+    {
+      "address": "Fx9bS95uJ28fKBDhkMZFcvVrgzaWSiKT13Ufe6RvdheV",
+      "dex": "pumpswap",
+      "name": "BRIEFED / SOL",
+      "reserveUsd": 2069.9466,
+      "baseTokenAddress": "2KYHL5kRyALBDmiBfCRLfUi2hoq8NGXMpCfTNR9Ypump",
+      "createdAt": "2026-12-15T11:46:33Z"
+    },
+    {
+      "address": "4NBqmBaYkMvz31phwUbG8hohC81eZhKLXZywhDxkJXsq",
+      "dex": "pump-fun",
+      "name": "BRIEFED / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2KYHL5kRyALBDmiBfCRLfUi2hoq8NGXMpCfTNR9Ypump",
+      "createdAt": "2026-12-15T10:58:53Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

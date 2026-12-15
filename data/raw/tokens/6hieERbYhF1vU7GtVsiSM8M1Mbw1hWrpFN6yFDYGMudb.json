@@ -1,0 +1,38 @@
+{
+  "address": "6hieERbYhF1vU7GtVsiSM8M1Mbw1hWrpFN6yFDYGMudb",
+  "kind": "token",
+  "mint": "6hieERbYhF1vU7GtVsiSM8M1Mbw1hWrpFN6yFDYGMudb",
+  "meta": {
+    "address": "6hieERbYhF1vU7GtVsiSM8M1Mbw1hWrpFN6yFDYGMudb",
+    "name": "Heartbeat",
+    "symbol": "BEAT",
+    "imageUrl": "https://assets.geckoterminal.com/q07v9fq0nfz3vwmp0v4p5mvtdagj"
+  },
+  "pools": [
+    {
+      "address": "HdMYcRJYsfqZa8Kh4FDgtWXZa9RhvQPmm9WVE7eqig5S",
+      "dex": "pumpswap",
+      "name": "BEAT / SOL",
+      "reserveUsd": 0.1965,
+      "baseTokenAddress": "6hieERbYhF1vU7GtVsiSM8M1Mbw1hWrpFN6yFDYGMudb",
+      "createdAt": "2026-12-12T07:22:49Z"
+    },
+    {
+      "address": "2Ba8VJw1hNJhAWKWrKQAdAFiD5CxbViDd1H7nDr8v4oL",
+      "dex": "meteora-damm-v2",
+      "name": "BEAT / SOL",
+      "reserveUsd": 0.0116,
+      "baseTokenAddress": "6hieERbYhF1vU7GtVsiSM8M1Mbw1hWrpFN6yFDYGMudb",
+      "createdAt": "2026-12-12T07:22:49Z"
+    },
+    {
+      "address": "SZEGiM59qmq6Pa4GRtX4bUc3NzacZiR8vyo35bKcTL2",
+      "dex": "meteora-dbc",
+      "name": "BEAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6hieERbYhF1vU7GtVsiSM8M1Mbw1hWrpFN6yFDYGMudb",
+      "createdAt": "2026-12-12T07:22:49Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

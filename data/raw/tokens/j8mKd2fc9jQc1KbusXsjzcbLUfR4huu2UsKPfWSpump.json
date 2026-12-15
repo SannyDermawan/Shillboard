@@ -1,0 +1,30 @@
+{
+  "address": "j8mKd2fc9jQc1KbusXsjzcbLUfR4huu2UsKPfWSpump",
+  "kind": "token",
+  "mint": "j8mKd2fc9jQc1KbusXsjzcbLUfR4huu2UsKPfWSpump",
+  "meta": {
+    "address": "j8mKd2fc9jQc1KbusXsjzcbLUfR4huu2UsKPfWSpump",
+    "name": "Shower Dump",
+    "symbol": "SHOWERDUMP",
+    "imageUrl": "https://assets.geckoterminal.com/pqk746zu9i1zkpo18jjb4knhvog2"
+  },
+  "pools": [
+    {
+      "address": "ArJzAWjQwmt9NuyKJuYXDUfDU8moTczKXKKbjhLwfwGd",
+      "dex": "pumpswap",
+      "name": "SHOWERDUMP / SOL",
+      "reserveUsd": 1120.1689,
+      "baseTokenAddress": "j8mKd2fc9jQc1KbusXsjzcbLUfR4huu2UsKPfWSpump",
+      "createdAt": "2026-12-13T15:24:48Z"
+    },
+    {
+      "address": "HfTn1aGx9jwM8PMGhQrkAemrNxNMZ8XBwnNkTibsXme4",
+      "dex": "pump-fun",
+      "name": "SHOWERDUMP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "j8mKd2fc9jQc1KbusXsjzcbLUfR4huu2UsKPfWSpump",
+      "createdAt": "2026-12-13T15:13:31Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

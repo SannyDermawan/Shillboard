@@ -1,0 +1,38 @@
+{
+  "address": "31sQrETMVGFSAyDj3KKJJEmMQgrd1KQo67fsgW3Mpump",
+  "kind": "token",
+  "mint": "31sQrETMVGFSAyDj3KKJJEmMQgrd1KQo67fsgW3Mpump",
+  "meta": {
+    "address": "31sQrETMVGFSAyDj3KKJJEmMQgrd1KQo67fsgW3Mpump",
+    "name": "Garlic Coin",
+    "symbol": "GARLIC",
+    "imageUrl": "https://assets.geckoterminal.com/q8ixgmm7bz073j2o8ysxtx4ogv42"
+  },
+  "pools": [
+    {
+      "address": "DVHBgronHUF7oZ5tAiVdDqxxNMoTdhXrQLwEZWzSoF7z",
+      "dex": "pumpswap",
+      "name": "GARLIC / SOL",
+      "reserveUsd": 1120.6844,
+      "baseTokenAddress": "31sQrETMVGFSAyDj3KKJJEmMQgrd1KQo67fsgW3Mpump",
+      "createdAt": "2026-12-10T13:32:14Z"
+    },
+    {
+      "address": "AgL1WJvjxEzYpMco6tzmGQ75moSLdA8ugrv5qKE8pEoj",
+      "dex": "meteora-damm-v2",
+      "name": "GARLIC / SOL",
+      "reserveUsd": 4.72806778207845e-7,
+      "baseTokenAddress": "31sQrETMVGFSAyDj3KKJJEmMQgrd1KQo67fsgW3Mpump",
+      "createdAt": "2026-12-10T13:28:23Z"
+    },
+    {
+      "address": "BkKbS8pdUnMxH28Cidt4dRztemesxitGPCiA6V2U3yC",
+      "dex": "pump-fun",
+      "name": "GARLIC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "31sQrETMVGFSAyDj3KKJJEmMQgrd1KQo67fsgW3Mpump",
+      "createdAt": "2026-12-10T13:24:56Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

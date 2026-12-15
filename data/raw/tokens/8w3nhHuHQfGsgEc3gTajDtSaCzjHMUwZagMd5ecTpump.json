@@ -1,0 +1,30 @@
+{
+  "address": "8w3nhHuHQfGsgEc3gTajDtSaCzjHMUwZagMd5ecTpump",
+  "kind": "token",
+  "mint": "8w3nhHuHQfGsgEc3gTajDtSaCzjHMUwZagMd5ecTpump",
+  "meta": {
+    "address": "8w3nhHuHQfGsgEc3gTajDtSaCzjHMUwZagMd5ecTpump",
+    "name": "DOTAXO",
+    "symbol": "DOTAXO",
+    "imageUrl": "https://assets.geckoterminal.com/lelvx51pnrq2z87ywu6h9n344ur0"
+  },
+  "pools": [
+    {
+      "address": "88oAdWjoNFzezyCBB3pXfj5Zkxrvom9fi74ADn16nCLN",
+      "dex": "pumpswap",
+      "name": "DOTAXO / SOL",
+      "reserveUsd": 1287.0921,
+      "baseTokenAddress": "8w3nhHuHQfGsgEc3gTajDtSaCzjHMUwZagMd5ecTpump",
+      "createdAt": "2026-12-11T04:30:02Z"
+    },
+    {
+      "address": "6rn6ahjasSKaf6G197SgDnvEbmYv9j8PYYpbXLRoG4cQ",
+      "dex": "pump-fun",
+      "name": "DOTAXO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8w3nhHuHQfGsgEc3gTajDtSaCzjHMUwZagMd5ecTpump",
+      "createdAt": "2026-12-11T04:13:04Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

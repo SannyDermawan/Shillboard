@@ -1,0 +1,46 @@
+{
+  "address": "46pcG5L2JPehxB8NAPS8KQ7zfpXMq5D2B2vkMVmvpump",
+  "kind": "token",
+  "mint": "46pcG5L2JPehxB8NAPS8KQ7zfpXMq5D2B2vkMVmvpump",
+  "meta": {
+    "address": "46pcG5L2JPehxB8NAPS8KQ7zfpXMq5D2B2vkMVmvpump",
+    "name": "ballpit",
+    "symbol": "ballpit",
+    "imageUrl": "https://assets.geckoterminal.com/7xemo09ej2gjiirr6rj9rpvhccxx"
+  },
+  "pools": [
+    {
+      "address": "4t1FUGJCv5Va1aEGmWVLZfcpDwy74iLzxNaDbznb7wwm",
+      "dex": "pumpswap",
+      "name": "ballpit / SOL",
+      "reserveUsd": 1179.4884,
+      "baseTokenAddress": "46pcG5L2JPehxB8NAPS8KQ7zfpXMq5D2B2vkMVmvpump",
+      "createdAt": "2026-12-12T23:29:18Z"
+    },
+    {
+      "address": "DF81MuWtziJT2d8v1MSRQEHubkXCKiVq3Z5zW1fyvMPS",
+      "dex": "pump-fun",
+      "name": "CATBALL / ballpit",
+      "reserveUsd": 660.8983,
+      "baseTokenAddress": "3GjufHs8AnUDmxNXit5dtwiAEBLX31noYiwHU8r4mrTz",
+      "createdAt": "2026-12-12T23:31:29Z"
+    },
+    {
+      "address": "7Cd94bxncFngBX2Zdc6KtxewoqvSegs1q1h9T5DCag1R",
+      "dex": "pump-fun",
+      "name": "CATBALL / ballpit",
+      "reserveUsd": 270.5901,
+      "baseTokenAddress": "2jhB4Nt5fXRnGcdYHSs8tPzyVU22R9k1TX2jBUQdLekr",
+      "createdAt": "2026-12-12T23:31:32Z"
+    },
+    {
+      "address": "AttjHYDghVj8WA17R3YjPBhTpMqFk7Xpp45yDPnQqPCt",
+      "dex": "pump-fun",
+      "name": "ballpit / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "46pcG5L2JPehxB8NAPS8KQ7zfpXMq5D2B2vkMVmvpump",
+      "createdAt": "2026-12-12T23:28:06Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

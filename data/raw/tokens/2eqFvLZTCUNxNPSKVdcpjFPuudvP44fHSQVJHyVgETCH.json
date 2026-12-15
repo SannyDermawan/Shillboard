@@ -1,0 +1,174 @@
+{
+  "address": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+  "kind": "token",
+  "mint": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+  "meta": {
+    "address": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+    "name": "Brok",
+    "symbol": "BROK",
+    "imageUrl": "https://assets.geckoterminal.com/1un1p70gbxi7mhjjnc4bl54q19v3"
+  },
+  "pools": [
+    {
+      "address": "APARbQkbrwWGKiihLvJeepgWddVAe9ZFjCt1deXwpZsE",
+      "dex": "meteora",
+      "name": "BROK / SOL",
+      "reserveUsd": 136539.1044,
+      "baseTokenAddress": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+      "createdAt": "2026-12-13T20:31:16Z"
+    },
+    {
+      "address": "2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4",
+      "dex": "pumpswap",
+      "name": "BROK / WBTC",
+      "reserveUsd": 131154.5619,
+      "baseTokenAddress": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+      "createdAt": "2026-12-12T08:11:11Z"
+    },
+    {
+      "address": "GZwPRktWGj43gqYW9XkueXrVLdtKrdmocZqzyPvbywzK",
+      "dex": "meteora-dlmm-pro",
+      "name": "BROK / USDC",
+      "reserveUsd": 7009.9155,
+      "baseTokenAddress": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+      "createdAt": "2026-12-14T01:45:25Z"
+    },
+    {
+      "address": "CzVrDyYaPuJ9LF2TThRFsWsrsVmzuzaEDXG3PJrDyW7i",
+      "dex": "meteora-dlmm-pro",
+      "name": "BROK / SOL",
+      "reserveUsd": 5834.1539,
+      "baseTokenAddress": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+      "createdAt": "2026-12-13T20:39:06Z"
+    },
+    {
+      "address": "6CMgTb9qV9JMEJMvAekvDipk2oNXc38R4Ky9BmwSQJ12",
+      "dex": "pump-fun",
+      "name": "QUEEFCOIN / BROK",
+      "reserveUsd": 4498.5881,
+      "baseTokenAddress": "9eiYvC6jUDNBwjBDG7EeLPMvR2mSfTh87NPrBF12pump",
+      "createdAt": "2026-12-13T20:44:42Z"
+    },
+    {
+      "address": "2Jz7qDADRMXZAwPVZmU7STLhtwqsLs6csu7EmB7yvJ9G",
+      "dex": "pump-fun",
+      "name": "QUEEFCOIN / BROK",
+      "reserveUsd": 2755.4515,
+      "baseTokenAddress": "C3qxGUU2ZwFmc5vGU9whfoMZJp8wzJNhNUDHYD2PGjza",
+      "createdAt": "2026-12-13T21:10:56Z"
+    },
+    {
+      "address": "9Jd2MeYkfJGa7MZgU7LpL68eSCcphbaoWCbgvQgHfBHp",
+      "dex": "pump-fun",
+      "name": "SP / BROK",
+      "reserveUsd": 2260.5085,
+      "baseTokenAddress": "7Px5CGGqvEpGupnPnJJCMUwiN6NF8QhnD4JReK4pump",
+      "createdAt": "2026-12-14T01:33:16Z"
+    },
+    {
+      "address": "E9QgQBfEg6CUeGHLb6YJJHqG4y9bA3gVZj9qCMiJcTJW",
+      "dex": "pump-fun",
+      "name": "QUEEFCOIN / BROK",
+      "reserveUsd": 2117.1828,
+      "baseTokenAddress": "2C9KBGU1JxBjnmsZnMD6NCK7LWqStuQ6YGcXsabYpump",
+      "createdAt": "2026-12-14T01:27:52Z"
+    },
+    {
+      "address": "J8GVMbNNnFjZDgQT2mLyNjRuqztDRbML5PJUsLHvvD4K",
+      "dex": "pump-fun",
+      "name": "WAVE / BROK",
+      "reserveUsd": 2094.3247,
+      "baseTokenAddress": "4aonjaYGbT7fgpUUamWQMasAuLxzupvyCJPFMTfTpump",
+      "createdAt": "2026-12-14T06:01:36Z"
+    },
+    {
+      "address": "G94bpQNhaVo9oBgkMwyg1e7DLV2RpDPizjzyEtM3mUoY",
+      "dex": "pump-fun",
+      "name": "QUEEF / BROK",
+      "reserveUsd": 1962.8015,
+      "baseTokenAddress": "J9PkX67YynDq7j1kW4X6fMgD2qF14N6RoXxTqXAmpump",
+      "createdAt": "2026-12-14T01:29:46Z"
+    },
+    {
+      "address": "56eh973W4xPdm3Z6Ukbx8ZbAzqeqRxq982CVvaQyyTya",
+      "dex": "pump-fun",
+      "name": "BCAT / BROK",
+      "reserveUsd": 1954.8886,
+      "baseTokenAddress": "2DTsHboDsBSuqSeQum6bhcrDUCaTU2KgjkVtkNxRpump",
+      "createdAt": "2026-12-14T03:56:48Z"
+    },
+    {
+      "address": "HAFkqjo7T9wKteqiKzgnPMJGMjHDgEzceQUFzjSbmXMu",
+      "dex": "pump-fun",
+      "name": "QUEEFCOIN / BROK",
+      "reserveUsd": 1940.4157,
+      "baseTokenAddress": "8Zj8QKbTXaSdD8HQiDZJK7isLhBQiBgL5mKEvP57pump",
+      "createdAt": "2026-12-13T20:45:23Z"
+    },
+    {
+      "address": "6FS54LYhjAVmmAfJBLALxvZHhxNUpZe7uWsMczsd9Vec",
+      "dex": "meteora",
+      "name": "BROK / SOL",
+      "reserveUsd": 1551.6446,
+      "baseTokenAddress": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+      "createdAt": "2026-12-13T20:27:02Z"
+    },
+    {
+      "address": "BELdVLGEU33kX2WWz6gD2MSuM42ft43uG4pcQUj2aLAa",
+      "dex": "meteora-dlmm-pro",
+      "name": "BROK / SOL",
+      "reserveUsd": 791.4452,
+      "baseTokenAddress": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+      "createdAt": "2026-12-15T07:21:21Z"
+    },
+    {
+      "address": "7Czj1J8WzNrUwruRniw9DJVYysa9Y51iM7KNtU5vErt5",
+      "dex": "meteora-dlmm-pro",
+      "name": "BROK / SOL",
+      "reserveUsd": 472.1812,
+      "baseTokenAddress": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+      "createdAt": "2026-12-12T08:14:31Z"
+    },
+    {
+      "address": "95qzVcmSjWGUuLq13HsyM1bvbnTYi6DEYZQ7LAJo7GqZ",
+      "dex": "meteora-dlmm-pro",
+      "name": "BROK / SOL",
+      "reserveUsd": 239.0068,
+      "baseTokenAddress": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+      "createdAt": "2026-12-13T21:20:14Z"
+    },
+    {
+      "address": "8sBmRZdNf52ckKrMybKudi9AXa459HzcNSdsb7JhE1co",
+      "dex": "raydium-clmm",
+      "name": "BROK / SOL",
+      "reserveUsd": 83.8505,
+      "baseTokenAddress": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+      "createdAt": "2026-12-13T21:10:47Z"
+    },
+    {
+      "address": "jBwbsxZ6CbMG585A57fCr1mNkFmWbhJcz9YvtKiq3Lq",
+      "dex": "orca",
+      "name": "BROK / SOL",
+      "reserveUsd": 64.6789,
+      "baseTokenAddress": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+      "createdAt": "2026-12-13T23:37:21Z"
+    },
+    {
+      "address": "9qTS4je1HBnscqJhTZfKxU3ViPAKAeR19JVxRCEmZvwW",
+      "dex": "meteora-dlmm-pro",
+      "name": "BROK / USDC",
+      "reserveUsd": 30.1258,
+      "baseTokenAddress": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+      "createdAt": "2026-12-14T22:07:47Z"
+    },
+    {
+      "address": "79G5PZErcNoCgAMVarfasKBcVhdpZCymqJzBwZnkXDaj",
+      "dex": "meteora",
+      "name": "BROK / USDC",
+      "reserveUsd": 5.9841,
+      "baseTokenAddress": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+      "createdAt": "2026-12-15T10:48:58Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

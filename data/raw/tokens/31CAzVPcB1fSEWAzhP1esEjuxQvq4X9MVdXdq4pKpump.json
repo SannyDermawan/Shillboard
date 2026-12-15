@@ -1,0 +1,54 @@
+{
+  "address": "31CAzVPcB1fSEWAzhP1esEjuxQvq4X9MVdXdq4pKpump",
+  "kind": "token",
+  "mint": "31CAzVPcB1fSEWAzhP1esEjuxQvq4X9MVdXdq4pKpump",
+  "meta": {
+    "address": "31CAzVPcB1fSEWAzhP1esEjuxQvq4X9MVdXdq4pKpump",
+    "name": "Etched",
+    "symbol": "ETCH",
+    "imageUrl": "https://assets.geckoterminal.com/j3yh85a0105235dn5m0rimws2n6i"
+  },
+  "pools": [
+    {
+      "address": "ACWVYwuGSKkyqJLQLSQ647mnpAyLMajsdxiL91JwMwT5",
+      "dex": "pump-fun",
+      "name": "ECAT / ETCH",
+      "reserveUsd": 1215.8395,
+      "baseTokenAddress": "2MAM4tzaHY74EUm3zpzoytax7KjbJ9KPNMGkkwf5pump",
+      "createdAt": "2026-12-10T14:44:48Z"
+    },
+    {
+      "address": "FPbDDvxqfT3rDZiL6RXdyvNQSzucktyAJfXCr6oS4KmN",
+      "dex": "pumpswap",
+      "name": "ETCH / SOL",
+      "reserveUsd": 1146.7028,
+      "baseTokenAddress": "31CAzVPcB1fSEWAzhP1esEjuxQvq4X9MVdXdq4pKpump",
+      "createdAt": "2026-12-10T14:46:53Z"
+    },
+    {
+      "address": "7tx9NjSCYS1aEAfn9k3YKHriK2qiWQ4j6ZDwppgpEeSF",
+      "dex": "pump-fun",
+      "name": "ETCHINU / ETCH",
+      "reserveUsd": 572.5318,
+      "baseTokenAddress": "7VG5AnuRoac3wAKF7ekmhJUuipWdMnb2AkMZUsZUpump",
+      "createdAt": "2026-12-10T14:50:40Z"
+    },
+    {
+      "address": "8oSoDiDnyBH13mPZfdvXajRjuzDV2S7KKj4XaWtBP59B",
+      "dex": "meteora-damm-v2",
+      "name": "ETCH / SOL",
+      "reserveUsd": 5.93071742696759e-7,
+      "baseTokenAddress": "31CAzVPcB1fSEWAzhP1esEjuxQvq4X9MVdXdq4pKpump",
+      "createdAt": "2026-12-10T14:42:21Z"
+    },
+    {
+      "address": "9nVsRab3jNjb5utKRj9njPkJJ2GYHN3XY5xuTR5Bfyyb",
+      "dex": "pump-fun",
+      "name": "ETCH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "31CAzVPcB1fSEWAzhP1esEjuxQvq4X9MVdXdq4pKpump",
+      "createdAt": "2026-12-10T14:41:04Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

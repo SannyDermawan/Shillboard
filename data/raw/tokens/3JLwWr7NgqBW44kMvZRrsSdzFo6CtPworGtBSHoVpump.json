@@ -1,0 +1,30 @@
+{
+  "address": "3JLwWr7NgqBW44kMvZRrsSdzFo6CtPworGtBSHoVpump",
+  "kind": "token",
+  "mint": "3JLwWr7NgqBW44kMvZRrsSdzFo6CtPworGtBSHoVpump",
+  "meta": {
+    "address": "3JLwWr7NgqBW44kMvZRrsSdzFo6CtPworGtBSHoVpump",
+    "name": "Sui",
+    "symbol": "スイ",
+    "imageUrl": "https://assets.geckoterminal.com/2i7dezlfb0jrzjgslqtnrhtt81sn"
+  },
+  "pools": [
+    {
+      "address": "7BUWR5J73mMg2y1wVtCdapqjHcJ6VkVEhaCh3coKnvyU",
+      "dex": "pumpswap",
+      "name": "スイ / SOL",
+      "reserveUsd": 1588.4753,
+      "baseTokenAddress": "3JLwWr7NgqBW44kMvZRrsSdzFo6CtPworGtBSHoVpump",
+      "createdAt": "2026-12-15T08:31:44Z"
+    },
+    {
+      "address": "GSCvKRA86X4ahAFSTwQtFfRBos7dANRxVYC1ELnLzeEf",
+      "dex": "pump-fun",
+      "name": "スイ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3JLwWr7NgqBW44kMvZRrsSdzFo6CtPworGtBSHoVpump",
+      "createdAt": "2026-12-15T08:28:45Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

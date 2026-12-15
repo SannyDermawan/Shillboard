@@ -1,0 +1,46 @@
+{
+  "address": "F6DxCAvktqoKKjQaHgs8AWzo8VRyemGq58TqKnZGzNgh",
+  "kind": "token",
+  "mint": "F6DxCAvktqoKKjQaHgs8AWzo8VRyemGq58TqKnZGzNgh",
+  "meta": {
+    "address": "F6DxCAvktqoKKjQaHgs8AWzo8VRyemGq58TqKnZGzNgh",
+    "name": "Snibbu The Crab",
+    "symbol": "SNIBBU",
+    "imageUrl": "https://assets.geckoterminal.com/xyc41u2as6yf69gjjac7t1kg5ofi"
+  },
+  "pools": [
+    {
+      "address": "2iKFoMiWLqEqTHQYa9aX68ReTWRkFwtgDneq4saH8oGQ",
+      "dex": "raydium",
+      "name": "SNIBBU / USDC",
+      "reserveUsd": 14301.7437,
+      "baseTokenAddress": "F6DxCAvktqoKKjQaHgs8AWzo8VRyemGq58TqKnZGzNgh",
+      "createdAt": "2026-12-11T10:56:51Z"
+    },
+    {
+      "address": "1r6iTaHVCZANY4ibj7fxLVViw1xff5HaH8ec93S96qG",
+      "dex": "meteora-damm-v2",
+      "name": "SNIBBU / SOL",
+      "reserveUsd": 5.89294778970699e-7,
+      "baseTokenAddress": "F6DxCAvktqoKKjQaHgs8AWzo8VRyemGq58TqKnZGzNgh",
+      "createdAt": "2026-12-10T19:20:01Z"
+    },
+    {
+      "address": "CgSKBLrCNgKVYyy4p6bSs9NtzA1TF8djN3Y7a7cUheZJ",
+      "dex": "meteora-damm-v2",
+      "name": "SNIBBU / SOL",
+      "reserveUsd": 2.36135769524272e-7,
+      "baseTokenAddress": "F6DxCAvktqoKKjQaHgs8AWzo8VRyemGq58TqKnZGzNgh",
+      "createdAt": "2026-12-10T19:20:07Z"
+    },
+    {
+      "address": "AhLSMCzcUixcGsjXYUCiun2JuWUzHrXhKScZjf1sB5x5",
+      "dex": "raydium-launchlab",
+      "name": "SNIBBU / USDC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F6DxCAvktqoKKjQaHgs8AWzo8VRyemGq58TqKnZGzNgh",
+      "createdAt": "2026-12-10T19:17:13Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

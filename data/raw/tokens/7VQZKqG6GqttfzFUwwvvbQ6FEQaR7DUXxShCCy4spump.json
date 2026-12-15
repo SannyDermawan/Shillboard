@@ -1,0 +1,30 @@
+{
+  "address": "7VQZKqG6GqttfzFUwwvvbQ6FEQaR7DUXxShCCy4spump",
+  "kind": "token",
+  "mint": "7VQZKqG6GqttfzFUwwvvbQ6FEQaR7DUXxShCCy4spump",
+  "meta": {
+    "address": "7VQZKqG6GqttfzFUwwvvbQ6FEQaR7DUXxShCCy4spump",
+    "name": "小神仙",
+    "symbol": "小神仙",
+    "imageUrl": "https://assets.geckoterminal.com/tnp29j9mf051yurvgnbssrpb6r1y"
+  },
+  "pools": [
+    {
+      "address": "GYfRcyb4XSkTKJBnUt4cfJM2CWbd1CUwx8XqL7SojxfR",
+      "dex": "pumpswap",
+      "name": "小神仙 / SOL",
+      "reserveUsd": 1338.4834,
+      "baseTokenAddress": "7VQZKqG6GqttfzFUwwvvbQ6FEQaR7DUXxShCCy4spump",
+      "createdAt": "2026-12-12T00:59:09Z"
+    },
+    {
+      "address": "CtKDr1rdJGeKEKrWyzpVhzUwgqTcK5tJxGkdvH8BDijX",
+      "dex": "pump-fun",
+      "name": "小神仙 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7VQZKqG6GqttfzFUwwvvbQ6FEQaR7DUXxShCCy4spump",
+      "createdAt": "2026-12-12T00:57:46Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

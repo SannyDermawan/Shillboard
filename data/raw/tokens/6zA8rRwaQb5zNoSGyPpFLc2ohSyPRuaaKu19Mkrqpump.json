@@ -1,0 +1,30 @@
+{
+  "address": "6zA8rRwaQb5zNoSGyPpFLc2ohSyPRuaaKu19Mkrqpump",
+  "kind": "token",
+  "mint": "6zA8rRwaQb5zNoSGyPpFLc2ohSyPRuaaKu19Mkrqpump",
+  "meta": {
+    "address": "6zA8rRwaQb5zNoSGyPpFLc2ohSyPRuaaKu19Mkrqpump",
+    "name": "wen",
+    "symbol": "wen",
+    "imageUrl": "https://assets.geckoterminal.com/2p5cj427brm91hydq8psoj7xzrnd"
+  },
+  "pools": [
+    {
+      "address": "7JVq7XEy7jEQYPUWV1qoKbuozcvg32Eo3YbjM5BdYPjR",
+      "dex": "pumpswap",
+      "name": "wen / SOL",
+      "reserveUsd": 1181.9044,
+      "baseTokenAddress": "6zA8rRwaQb5zNoSGyPpFLc2ohSyPRuaaKu19Mkrqpump",
+      "createdAt": "2026-12-15T00:37:14Z"
+    },
+    {
+      "address": "46HgQHVdg7GbrVopqfRqP5YMsB1EAENB5dsyp6hV9dbs",
+      "dex": "pump-fun",
+      "name": "wen / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6zA8rRwaQb5zNoSGyPpFLc2ohSyPRuaaKu19Mkrqpump",
+      "createdAt": "2026-12-15T00:35:34Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

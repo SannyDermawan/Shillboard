@@ -1,0 +1,38 @@
+{
+  "address": "59TtnkSEBXWMLZkMdMnPt45qwyhxescXAm19xSkNpump",
+  "kind": "token",
+  "mint": "59TtnkSEBXWMLZkMdMnPt45qwyhxescXAm19xSkNpump",
+  "meta": {
+    "address": "59TtnkSEBXWMLZkMdMnPt45qwyhxescXAm19xSkNpump",
+    "name": "Just a Quantum Guy",
+    "symbol": "QGUY",
+    "imageUrl": "https://assets.geckoterminal.com/wvbgefel377iu7f5cvlksagesu1a"
+  },
+  "pools": [
+    {
+      "address": "BZ5xEQSxhK9YWyu5pkxL1soKmvh4u1qdRzkzhSqGQpc1",
+      "dex": "pumpswap",
+      "name": "QGUY / SOL",
+      "reserveUsd": 1493.3566,
+      "baseTokenAddress": "59TtnkSEBXWMLZkMdMnPt45qwyhxescXAm19xSkNpump",
+      "createdAt": "2026-12-10T15:36:51Z"
+    },
+    {
+      "address": "FbgXSySARBpssTAvsxmBy8zQ72PciPs37ArgtAg9YZyC",
+      "dex": "meteora-damm-v2",
+      "name": "QGUY / SOL",
+      "reserveUsd": 4.73663509760729e-7,
+      "baseTokenAddress": "59TtnkSEBXWMLZkMdMnPt45qwyhxescXAm19xSkNpump",
+      "createdAt": "2026-12-10T14:36:50Z"
+    },
+    {
+      "address": "C8a8rqNkNPrhpDR1wGDD6on1QUSG1Ndf9YEZAoxN42Hj",
+      "dex": "pump-fun",
+      "name": "QGUY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "59TtnkSEBXWMLZkMdMnPt45qwyhxescXAm19xSkNpump",
+      "createdAt": "2026-12-10T14:26:48Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

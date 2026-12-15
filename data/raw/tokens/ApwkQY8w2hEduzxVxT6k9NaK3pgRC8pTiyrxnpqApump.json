@@ -1,0 +1,54 @@
+{
+  "address": "ApwkQY8w2hEduzxVxT6k9NaK3pgRC8pTiyrxnpqApump",
+  "kind": "token",
+  "mint": "ApwkQY8w2hEduzxVxT6k9NaK3pgRC8pTiyrxnpqApump",
+  "meta": {
+    "address": "ApwkQY8w2hEduzxVxT6k9NaK3pgRC8pTiyrxnpqApump",
+    "name": "Gingerbread House",
+    "symbol": "GBH",
+    "imageUrl": "https://assets.geckoterminal.com/65btncbrissv91muymnv9j3khw58"
+  },
+  "pools": [
+    {
+      "address": "AELXyps2TWjAyQaeRvBNvaS9vUQrwEnhHahrVtT5Woxt",
+      "dex": "pumpswap",
+      "name": "GBH / SOL",
+      "reserveUsd": 1381.7113,
+      "baseTokenAddress": "ApwkQY8w2hEduzxVxT6k9NaK3pgRC8pTiyrxnpqApump",
+      "createdAt": "2026-12-12T18:06:27Z"
+    },
+    {
+      "address": "8Q6FpV8WgDMT1C46TmxfamPdeot7w5SW8mjDbA5e2Ghy",
+      "dex": "pump-fun",
+      "name": "GINGY / GBH",
+      "reserveUsd": 185.8829,
+      "baseTokenAddress": "GQMDC34H89J23em6uZ3PboYqDj6sjTWTpnYotRqwWGbw",
+      "createdAt": "2026-12-12T18:03:10Z"
+    },
+    {
+      "address": "5g3aZC7VNNNNwHtRsnq8SWTn7DzXC1CByXzTsPAXM7Y7",
+      "dex": "pump-fun",
+      "name": "GINGER / GBH",
+      "reserveUsd": 170.4558,
+      "baseTokenAddress": "HuPwAymR2CNjioW1c6NQe8C4h8gk9rufkUJ3XK5Wpump",
+      "createdAt": "2026-12-12T18:03:04Z"
+    },
+    {
+      "address": "6mdC76KysvrbEXUkqDTiDaWZzXw4vEe85dz2Var96iDo",
+      "dex": "pump-fun",
+      "name": "TREE / GBH",
+      "reserveUsd": 157.0389,
+      "baseTokenAddress": "EnacKCVuZTPu6UeukuKnEXpyMEideCVZPD6qrGEypump",
+      "createdAt": "2026-12-12T18:05:39Z"
+    },
+    {
+      "address": "4X7BteKqqPxR24TgJvkntBedHidyuJknBK1Aiuwa9VGQ",
+      "dex": "pump-fun",
+      "name": "GBH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ApwkQY8w2hEduzxVxT6k9NaK3pgRC8pTiyrxnpqApump",
+      "createdAt": "2026-12-12T17:58:54Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

@@ -1,0 +1,30 @@
+{
+  "address": "Fz55586njM3aWzsBYa4k8F3Uzd7r22MM8HbbdCqHpump",
+  "kind": "token",
+  "mint": "Fz55586njM3aWzsBYa4k8F3Uzd7r22MM8HbbdCqHpump",
+  "meta": {
+    "address": "Fz55586njM3aWzsBYa4k8F3Uzd7r22MM8HbbdCqHpump",
+    "name": "Origami Robotics",
+    "symbol": "ORIGAMI",
+    "imageUrl": "https://assets.geckoterminal.com/yp7lihh4xgnykcduyopmkun9enmh"
+  },
+  "pools": [
+    {
+      "address": "8aivTpa8eJwoNM4TQCbeNmSuLSbhRFX3eCVCnvQt2uGc",
+      "dex": "pumpswap",
+      "name": "ORIGAMI / SOL",
+      "reserveUsd": 15703.1626,
+      "baseTokenAddress": "Fz55586njM3aWzsBYa4k8F3Uzd7r22MM8HbbdCqHpump",
+      "createdAt": "2026-12-15T14:29:39Z"
+    },
+    {
+      "address": "4HbQ6hYRU3LP2pdf3epUJ96YvNRXW1B1mi3XHnwbsf4q",
+      "dex": "pump-fun",
+      "name": "ORIGAMI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Fz55586njM3aWzsBYa4k8F3Uzd7r22MM8HbbdCqHpump",
+      "createdAt": "2026-12-15T13:52:42Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

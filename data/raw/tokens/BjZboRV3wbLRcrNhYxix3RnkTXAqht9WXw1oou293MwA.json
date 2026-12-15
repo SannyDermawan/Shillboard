@@ -1,0 +1,30 @@
+{
+  "address": "BjZboRV3wbLRcrNhYxix3RnkTXAqht9WXw1oou293MwA",
+  "kind": "token",
+  "mint": "BjZboRV3wbLRcrNhYxix3RnkTXAqht9WXw1oou293MwA",
+  "meta": {
+    "address": "BjZboRV3wbLRcrNhYxix3RnkTXAqht9WXw1oou293MwA",
+    "name": "Our Phantom Future",
+    "symbol": "Phantom",
+    "imageUrl": "https://assets.geckoterminal.com/wpom9fprbrynsaokf6fakm1xhykd"
+  },
+  "pools": [
+    {
+      "address": "DyLWRRfUJucfaR23ucVpqpNAEcBKJxq3FZA9EM7XhKU4",
+      "dex": "pumpswap",
+      "name": "Phantom / SOL",
+      "reserveUsd": 4846.7224,
+      "baseTokenAddress": "BjZboRV3wbLRcrNhYxix3RnkTXAqht9WXw1oou293MwA",
+      "createdAt": "2026-12-14T21:05:36Z"
+    },
+    {
+      "address": "HK3pHfWerPTEbPfPCgizrYBWfoJ1kx4UaoYjuWyAaFs",
+      "dex": "pump-fun",
+      "name": "Phantom / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BjZboRV3wbLRcrNhYxix3RnkTXAqht9WXw1oou293MwA",
+      "createdAt": "2026-12-14T20:47:11Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

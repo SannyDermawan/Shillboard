@@ -1,0 +1,30 @@
+{
+  "address": "EBPC6eJMeaVo9B4A1NLi3PxDho4NUDQZFzr9iyPpump",
+  "kind": "token",
+  "mint": "EBPC6eJMeaVo9B4A1NLi3PxDho4NUDQZFzr9iyPpump",
+  "meta": {
+    "address": "EBPC6eJMeaVo9B4A1NLi3PxDho4NUDQZFzr9iyPpump",
+    "name": "Grinchlet",
+    "symbol": "GRINCHLET",
+    "imageUrl": "https://assets.geckoterminal.com/6fwe7uqq6cfp4qhdwlra6zhf1j5g"
+  },
+  "pools": [
+    {
+      "address": "2djQPHZcd6JNiY7k5an45vzjGSk21zw28ePs676x7eHs",
+      "dex": "pumpswap",
+      "name": "GRINCHLET / SOL",
+      "reserveUsd": 1067.2049,
+      "baseTokenAddress": "EBPC6eJMeaVo9B4A1NLi3PxDho4NUDQZFzr9iyPpump",
+      "createdAt": "2026-12-13T14:22:38Z"
+    },
+    {
+      "address": "AMWdeMNu4w6qjFZSwXtbxPcVZVRyZ55PumTUhVdRmmsm",
+      "dex": "pump-fun",
+      "name": "GRINCHLET / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EBPC6eJMeaVo9B4A1NLi3PxDho4NUDQZFzr9iyPpump",
+      "createdAt": "2026-12-13T14:17:42Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

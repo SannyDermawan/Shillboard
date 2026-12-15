@@ -1,0 +1,38 @@
+{
+  "address": "DSC5o2PiePnaseb9DWyDLQEBYjvbfF7N9dqHQ25Tpump",
+  "kind": "token",
+  "mint": "DSC5o2PiePnaseb9DWyDLQEBYjvbfF7N9dqHQ25Tpump",
+  "meta": {
+    "address": "DSC5o2PiePnaseb9DWyDLQEBYjvbfF7N9dqHQ25Tpump",
+    "name": "Zero DeFi Coin",
+    "symbol": "ZDC",
+    "imageUrl": "https://assets.geckoterminal.com/z89zzt7okua6pnaefgow2odrt3ez"
+  },
+  "pools": [
+    {
+      "address": "2q2q2qCC8nF93Vc5pHLQgwbS4u4gN6rMunkrWz5GzFuN",
+      "dex": "pumpswap",
+      "name": "ZDC / SOL",
+      "reserveUsd": 1197.9411,
+      "baseTokenAddress": "DSC5o2PiePnaseb9DWyDLQEBYjvbfF7N9dqHQ25Tpump",
+      "createdAt": "2026-12-10T15:02:49Z"
+    },
+    {
+      "address": "CXrVofJKm4kEoNHjhPJrpDKTyeaqa9AmmPyLjHmbtuPb",
+      "dex": "meteora-damm-v2",
+      "name": "ZDC / SOL",
+      "reserveUsd": 8.30228660014635e-7,
+      "baseTokenAddress": "DSC5o2PiePnaseb9DWyDLQEBYjvbfF7N9dqHQ25Tpump",
+      "createdAt": "2026-12-10T15:02:55Z"
+    },
+    {
+      "address": "9fQWrSm5VWURVBX6A1o7QwgMd7F8x5ui2Zg47TfzMMm6",
+      "dex": "pump-fun",
+      "name": "ZDC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DSC5o2PiePnaseb9DWyDLQEBYjvbfF7N9dqHQ25Tpump",
+      "createdAt": "2026-12-10T15:01:54Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

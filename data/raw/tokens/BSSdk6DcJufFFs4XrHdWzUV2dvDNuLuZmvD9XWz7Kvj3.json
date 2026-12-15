@@ -1,0 +1,30 @@
+{
+  "address": "BSSdk6DcJufFFs4XrHdWzUV2dvDNuLuZmvD9XWz7Kvj3",
+  "kind": "token",
+  "mint": "BSSdk6DcJufFFs4XrHdWzUV2dvDNuLuZmvD9XWz7Kvj3",
+  "meta": {
+    "address": "BSSdk6DcJufFFs4XrHdWzUV2dvDNuLuZmvD9XWz7Kvj3",
+    "name": "Messi And Ronaldo",
+    "symbol": "GOATS",
+    "imageUrl": "https://assets.geckoterminal.com/rstrf5bvp4znfy10hpci6k6wrnus"
+  },
+  "pools": [
+    {
+      "address": "7jRJVa6mJCF6NwnVpwyXcFVkbbCsuYCgyy44GHFKmukU",
+      "dex": "pumpswap",
+      "name": "GOATS / SOL",
+      "reserveUsd": 1709.1098,
+      "baseTokenAddress": "BSSdk6DcJufFFs4XrHdWzUV2dvDNuLuZmvD9XWz7Kvj3",
+      "createdAt": "2026-12-15T14:20:01Z"
+    },
+    {
+      "address": "BxUmi1zDaYioTxER5drEFchwGmTPDWJSyTq26JUihGLh",
+      "dex": "pump-fun",
+      "name": "GOATS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BSSdk6DcJufFFs4XrHdWzUV2dvDNuLuZmvD9XWz7Kvj3",
+      "createdAt": "2026-12-15T14:18:27Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

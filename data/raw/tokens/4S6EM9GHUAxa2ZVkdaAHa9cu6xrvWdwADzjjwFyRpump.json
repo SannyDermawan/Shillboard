@@ -1,0 +1,30 @@
+{
+  "address": "4S6EM9GHUAxa2ZVkdaAHa9cu6xrvWdwADzjjwFyRpump",
+  "kind": "token",
+  "mint": "4S6EM9GHUAxa2ZVkdaAHa9cu6xrvWdwADzjjwFyRpump",
+  "meta": {
+    "address": "4S6EM9GHUAxa2ZVkdaAHa9cu6xrvWdwADzjjwFyRpump",
+    "name": "Market Maker",
+    "symbol": "MM",
+    "imageUrl": "https://assets.geckoterminal.com/1jrmy7xr3ldfti2nk18wk85gwmsi"
+  },
+  "pools": [
+    {
+      "address": "6nmJ4gBok1Fbpc9JhoJumCNZcpcnjsQHCMPdBh5jm1A",
+      "dex": "pumpswap",
+      "name": "MM / SOL",
+      "reserveUsd": 1320.2393,
+      "baseTokenAddress": "4S6EM9GHUAxa2ZVkdaAHa9cu6xrvWdwADzjjwFyRpump",
+      "createdAt": "2026-12-11T04:39:41Z"
+    },
+    {
+      "address": "3qNGQVLwnzDw9wJY8MXT5cLHEG25VPApL2LVvRkoExiu",
+      "dex": "pump-fun",
+      "name": "MM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4S6EM9GHUAxa2ZVkdaAHa9cu6xrvWdwADzjjwFyRpump",
+      "createdAt": "2026-12-11T04:10:39Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

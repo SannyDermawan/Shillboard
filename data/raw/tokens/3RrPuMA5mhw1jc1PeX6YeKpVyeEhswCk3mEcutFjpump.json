@@ -1,0 +1,38 @@
+{
+  "address": "3RrPuMA5mhw1jc1PeX6YeKpVyeEhswCk3mEcutFjpump",
+  "kind": "token",
+  "mint": "3RrPuMA5mhw1jc1PeX6YeKpVyeEhswCk3mEcutFjpump",
+  "meta": {
+    "address": "3RrPuMA5mhw1jc1PeX6YeKpVyeEhswCk3mEcutFjpump",
+    "name": "The Wobbling Coin",
+    "symbol": "Wobbling",
+    "imageUrl": "https://assets.geckoterminal.com/b7d1pvf6bo4t9ey880u1hvvn4ufs"
+  },
+  "pools": [
+    {
+      "address": "HqSr1ZqkEE3E7webWQRYM1fd8cvTSgY4TLnpCQ6cxQTV",
+      "dex": "pump-fun",
+      "name": "Wobbling / SOL",
+      "reserveUsd": 4898.4279,
+      "baseTokenAddress": "3RrPuMA5mhw1jc1PeX6YeKpVyeEhswCk3mEcutFjpump",
+      "createdAt": "2026-12-11T14:47:52Z"
+    },
+    {
+      "address": "ECiS3qfj4hzwJDPLmdobqXuHynGf3i9MEpNNGRDYFW8u",
+      "dex": "pumpswap",
+      "name": "Wobbling / SOL",
+      "reserveUsd": 1317.251,
+      "baseTokenAddress": "3RrPuMA5mhw1jc1PeX6YeKpVyeEhswCk3mEcutFjpump",
+      "createdAt": "2026-12-11T14:49:41Z"
+    },
+    {
+      "address": "gnrXafEiq8Munvfh8TeG44m8DM9tk3HSn1sb8Uaf8nx",
+      "dex": "meteora-damm-v2",
+      "name": "Wobbling / SOL",
+      "reserveUsd": 7.97205562403675e-7,
+      "baseTokenAddress": "3RrPuMA5mhw1jc1PeX6YeKpVyeEhswCk3mEcutFjpump",
+      "createdAt": "2026-12-11T14:49:35Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

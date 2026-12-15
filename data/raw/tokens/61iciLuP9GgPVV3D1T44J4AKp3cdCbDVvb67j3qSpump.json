@@ -1,0 +1,30 @@
+{
+  "address": "61iciLuP9GgPVV3D1T44J4AKp3cdCbDVvb67j3qSpump",
+  "kind": "token",
+  "mint": "61iciLuP9GgPVV3D1T44J4AKp3cdCbDVvb67j3qSpump",
+  "meta": {
+    "address": "61iciLuP9GgPVV3D1T44J4AKp3cdCbDVvb67j3qSpump",
+    "name": "The 1%",
+    "symbol": "1%coin",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "GzDrnwuaCbYnovrGDBus7eYrhKTRkhJ32ynSpB24ct4d",
+      "dex": "pumpswap",
+      "name": "1%coin / SOL",
+      "reserveUsd": 1110.6973,
+      "baseTokenAddress": "61iciLuP9GgPVV3D1T44J4AKp3cdCbDVvb67j3qSpump",
+      "createdAt": "2026-12-13T23:04:47Z"
+    },
+    {
+      "address": "HV2KKAxkZGszDC2ekHQpECrkkdVnFEjQS9qpJY5xGERM",
+      "dex": "pump-fun",
+      "name": "1%coin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "61iciLuP9GgPVV3D1T44J4AKp3cdCbDVvb67j3qSpump",
+      "createdAt": "2026-12-13T23:02:04Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

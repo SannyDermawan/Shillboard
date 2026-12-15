@@ -1,0 +1,38 @@
+{
+  "address": "Gq6ytZgLNEhkLtjE1KGxq28Js4P2AkzLG6NUhiexAZRD",
+  "kind": "token",
+  "mint": "Gq6ytZgLNEhkLtjE1KGxq28Js4P2AkzLG6NUhiexAZRD",
+  "meta": {
+    "address": "Gq6ytZgLNEhkLtjE1KGxq28Js4P2AkzLG6NUhiexAZRD",
+    "name": "Dogimus",
+    "symbol": "Dogimus",
+    "imageUrl": "https://assets.geckoterminal.com/4oqbz73963mkmlhe1rshbxx8mltu"
+  },
+  "pools": [
+    {
+      "address": "J9SQuFLPJLkY6CkCyHjmg92mEshNuw9NodSG9W5C8vqU",
+      "dex": "pumpswap",
+      "name": "Dogimus / SOL",
+      "reserveUsd": 11813.9766,
+      "baseTokenAddress": "Gq6ytZgLNEhkLtjE1KGxq28Js4P2AkzLG6NUhiexAZRD",
+      "createdAt": "2026-12-15T13:34:50Z"
+    },
+    {
+      "address": "3D8xMw3BVx7kmANiNxJ22jTgkCy4j53tkJr2YkCTUNwY",
+      "dex": "pump-fun",
+      "name": "CATIMUS / Dogimus",
+      "reserveUsd": 893.0152,
+      "baseTokenAddress": "7mkThmt7M5ooyH5DjpxoS4fNyqAfykCfQH7KEYyFpump",
+      "createdAt": "2026-12-15T13:27:01Z"
+    },
+    {
+      "address": "GEZ1jfZ2wiuyTSdTFD29732X3pzrDiLSZawz6qD3coXG",
+      "dex": "pump-fun",
+      "name": "Dogimus / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Gq6ytZgLNEhkLtjE1KGxq28Js4P2AkzLG6NUhiexAZRD",
+      "createdAt": "2026-12-15T13:23:45Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

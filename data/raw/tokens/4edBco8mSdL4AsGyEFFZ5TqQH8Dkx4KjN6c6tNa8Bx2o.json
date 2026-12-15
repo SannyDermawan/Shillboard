@@ -1,0 +1,38 @@
+{
+  "address": "4edBco8mSdL4AsGyEFFZ5TqQH8Dkx4KjN6c6tNa8Bx2o",
+  "kind": "token",
+  "mint": "4edBco8mSdL4AsGyEFFZ5TqQH8Dkx4KjN6c6tNa8Bx2o",
+  "meta": {
+    "address": "4edBco8mSdL4AsGyEFFZ5TqQH8Dkx4KjN6c6tNa8Bx2o",
+    "name": "Hello World",
+    "symbol": "Hello",
+    "imageUrl": "https://assets.geckoterminal.com/m5z4s8t007atc6pkn3iirfigz7zu"
+  },
+  "pools": [
+    {
+      "address": "CqNCF79d8BSVry5LSe62YK6PmKZmAN9AzmRQQbuG2i3q",
+      "dex": "pumpswap",
+      "name": "Hello / SOL",
+      "reserveUsd": 1101.3695,
+      "baseTokenAddress": "4edBco8mSdL4AsGyEFFZ5TqQH8Dkx4KjN6c6tNa8Bx2o",
+      "createdAt": "2026-12-13T11:57:01Z"
+    },
+    {
+      "address": "4sNYJMPcYoWePaRuFGKYWbqVvGf5x1W78ZnuVWfTUvPk",
+      "dex": "pump-fun",
+      "name": "klown / Hello",
+      "reserveUsd": 64.8749,
+      "baseTokenAddress": "Hzmf58VpG7QVc8vu9udWm7AQLK5rhDsLY8bFMvqLpump",
+      "createdAt": "2026-12-13T12:00:35Z"
+    },
+    {
+      "address": "34mm8wxAq56pQgAeQq1cdaHACWWHKhzaDTRVvkX55oUo",
+      "dex": "pump-fun",
+      "name": "Hello / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4edBco8mSdL4AsGyEFFZ5TqQH8Dkx4KjN6c6tNa8Bx2o",
+      "createdAt": "2026-12-13T11:43:06Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

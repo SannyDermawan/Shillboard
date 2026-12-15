@@ -1,0 +1,30 @@
+{
+  "address": "MjbhuBQPVVvUAgKoscD94y7cLsKNFj9hHZXxNNopump",
+  "kind": "token",
+  "mint": "MjbhuBQPVVvUAgKoscD94y7cLsKNFj9hHZXxNNopump",
+  "meta": {
+    "address": "MjbhuBQPVVvUAgKoscD94y7cLsKNFj9hHZXxNNopump",
+    "name": "Pause Bird",
+    "symbol": "PAUSEBIRD",
+    "imageUrl": "https://assets.geckoterminal.com/yy3e6bld499r2tteo31mnq2fqc0x"
+  },
+  "pools": [
+    {
+      "address": "8CSmMeMSgsMmhWTetdqKX13U7QavXzcA7PJFVMiP9yyR",
+      "dex": "pumpswap",
+      "name": "PAUSEBIRD / SOL",
+      "reserveUsd": 1191.8729,
+      "baseTokenAddress": "MjbhuBQPVVvUAgKoscD94y7cLsKNFj9hHZXxNNopump",
+      "createdAt": "2026-12-12T12:26:16Z"
+    },
+    {
+      "address": "DDeM42bZcRpZX6H1JiDV6HiFpzUXRkuQdY9i2xpfgTPv",
+      "dex": "pump-fun",
+      "name": "PAUSEBIRD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "MjbhuBQPVVvUAgKoscD94y7cLsKNFj9hHZXxNNopump",
+      "createdAt": "2026-12-12T12:19:51Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

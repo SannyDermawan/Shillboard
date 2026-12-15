@@ -1,0 +1,46 @@
+{
+  "address": "E6TPTgpWvi4yFrpKEkPZgPhhKhpSz3BAGAF7GTPTpump",
+  "kind": "token",
+  "mint": "E6TPTgpWvi4yFrpKEkPZgPhhKhpSz3BAGAF7GTPTpump",
+  "meta": {
+    "address": "E6TPTgpWvi4yFrpKEkPZgPhhKhpSz3BAGAF7GTPTpump",
+    "name": "QLink",
+    "symbol": "QLINK",
+    "imageUrl": "https://assets.geckoterminal.com/aa2gd02qg8fim020e0jl9bsdto2g"
+  },
+  "pools": [
+    {
+      "address": "5jq8qzfDzTyv5XDjhVWBvo44cV3JDv4yqdUYV5ncSGv",
+      "dex": "pumpswap",
+      "name": "QLINK / SOL",
+      "reserveUsd": 1216.0649,
+      "baseTokenAddress": "E6TPTgpWvi4yFrpKEkPZgPhhKhpSz3BAGAF7GTPTpump",
+      "createdAt": "2026-12-11T11:23:47Z"
+    },
+    {
+      "address": "262nrpfQg1PPitfR9kZJhd8kHiWJBHu8Nzg8Ep3LmReY",
+      "dex": "pump-fun",
+      "name": "QLINKCAT / QLINK",
+      "reserveUsd": 132.5056,
+      "baseTokenAddress": "FgoBgx96GVwZwUoJUjoXg4VATxxGXauJggdVFS8ipump",
+      "createdAt": "2026-12-11T11:17:40Z"
+    },
+    {
+      "address": "HjifWTnPUL2DhueeCEaiW5LVmWrXvrXKSq2UR6Ny9ZJL",
+      "dex": "meteora-damm-v2",
+      "name": "QLINK / SOL",
+      "reserveUsd": 9.79099271417158e-7,
+      "baseTokenAddress": "E6TPTgpWvi4yFrpKEkPZgPhhKhpSz3BAGAF7GTPTpump",
+      "createdAt": "2026-12-11T11:11:59Z"
+    },
+    {
+      "address": "bZ8vfU7tnxN586eXKGDm2H54GoDnTjAk5Wk2ZCaWy5F",
+      "dex": "pump-fun",
+      "name": "QLINK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E6TPTgpWvi4yFrpKEkPZgPhhKhpSz3BAGAF7GTPTpump",
+      "createdAt": "2026-12-11T11:10:32Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

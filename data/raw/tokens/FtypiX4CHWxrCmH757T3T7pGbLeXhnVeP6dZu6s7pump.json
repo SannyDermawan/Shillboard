@@ -1,0 +1,30 @@
+{
+  "address": "FtypiX4CHWxrCmH757T3T7pGbLeXhnVeP6dZu6s7pump",
+  "kind": "token",
+  "mint": "FtypiX4CHWxrCmH757T3T7pGbLeXhnVeP6dZu6s7pump",
+  "meta": {
+    "address": "FtypiX4CHWxrCmH757T3T7pGbLeXhnVeP6dZu6s7pump",
+    "name": "Peckercoin",
+    "symbol": "Pecker",
+    "imageUrl": "https://assets.geckoterminal.com/oxgoabrz2d0klyxwq6tx1nm9khh6"
+  },
+  "pools": [
+    {
+      "address": "3pbFgjusiQMd23c3fsKCsr7kMqQiKUa5cDrg2M6mtouX",
+      "dex": "pumpswap",
+      "name": "Pecker / SOL",
+      "reserveUsd": 1095.1991,
+      "baseTokenAddress": "FtypiX4CHWxrCmH757T3T7pGbLeXhnVeP6dZu6s7pump",
+      "createdAt": "2026-12-13T16:02:35Z"
+    },
+    {
+      "address": "C8GyPsVf7kPaUgo2YhfhtnML3wTBuFco6eLw7ZBBeGwt",
+      "dex": "pump-fun",
+      "name": "Pecker / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FtypiX4CHWxrCmH757T3T7pGbLeXhnVeP6dZu6s7pump",
+      "createdAt": "2026-12-13T16:00:27Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

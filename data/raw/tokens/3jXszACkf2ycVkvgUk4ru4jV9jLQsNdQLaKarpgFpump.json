@@ -1,0 +1,30 @@
+{
+  "address": "3jXszACkf2ycVkvgUk4ru4jV9jLQsNdQLaKarpgFpump",
+  "kind": "token",
+  "mint": "3jXszACkf2ycVkvgUk4ru4jV9jLQsNdQLaKarpgFpump",
+  "meta": {
+    "address": "3jXszACkf2ycVkvgUk4ru4jV9jLQsNdQLaKarpgFpump",
+    "name": "The Drone Killer",
+    "symbol": "FALCON",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "BFQqchuwoZXXtkYKhaPeUJ5CauB82jvb7CZ5Fdhfz2cT",
+      "dex": "pumpswap",
+      "name": "FALCON / SOL",
+      "reserveUsd": 1148.2254,
+      "baseTokenAddress": "3jXszACkf2ycVkvgUk4ru4jV9jLQsNdQLaKarpgFpump",
+      "createdAt": "2026-12-12T22:16:32Z"
+    },
+    {
+      "address": "HpW8YjCpi4fo3meboR1j3vJwTydVdU1Hs4u19qu3TXcJ",
+      "dex": "pump-fun",
+      "name": "FALCON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3jXszACkf2ycVkvgUk4ru4jV9jLQsNdQLaKarpgFpump",
+      "createdAt": "2026-12-12T22:13:55Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

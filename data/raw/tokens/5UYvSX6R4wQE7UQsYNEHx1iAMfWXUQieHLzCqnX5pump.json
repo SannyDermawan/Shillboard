@@ -1,0 +1,30 @@
+{
+  "address": "5UYvSX6R4wQE7UQsYNEHx1iAMfWXUQieHLzCqnX5pump",
+  "kind": "token",
+  "mint": "5UYvSX6R4wQE7UQsYNEHx1iAMfWXUQieHLzCqnX5pump",
+  "meta": {
+    "address": "5UYvSX6R4wQE7UQsYNEHx1iAMfWXUQieHLzCqnX5pump",
+    "name": "Catecoin",
+    "symbol": "CATE",
+    "imageUrl": "https://assets.geckoterminal.com/kbm2knluimkvjueryvcysv373m2h"
+  },
+  "pools": [
+    {
+      "address": "67J7RcSaz1vM2CY6UkrTkDFadE898dgu11e87HvkRb6J",
+      "dex": "pumpswap",
+      "name": "CATE / SOL",
+      "reserveUsd": 1243.2227,
+      "baseTokenAddress": "5UYvSX6R4wQE7UQsYNEHx1iAMfWXUQieHLzCqnX5pump",
+      "createdAt": "2026-12-13T17:27:27Z"
+    },
+    {
+      "address": "Hnh57FBERwwU7fe2CW4F6bDbE5YuqzaPCd9HbguQMGtN",
+      "dex": "pump-fun",
+      "name": "CATE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5UYvSX6R4wQE7UQsYNEHx1iAMfWXUQieHLzCqnX5pump",
+      "createdAt": "2026-12-13T17:23:48Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

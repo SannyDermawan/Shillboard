@@ -1,0 +1,30 @@
+{
+  "address": "qXzvG2vN2isBDU8HsAPp7w9EUaDJGa3NzFtqHLWpump",
+  "kind": "token",
+  "mint": "qXzvG2vN2isBDU8HsAPp7w9EUaDJGa3NzFtqHLWpump",
+  "meta": {
+    "address": "qXzvG2vN2isBDU8HsAPp7w9EUaDJGa3NzFtqHLWpump",
+    "name": "Catclipse",
+    "symbol": "CATCLIPSE",
+    "imageUrl": "https://assets.geckoterminal.com/0sic1hiwymblsw3mwqn24aldfqvy"
+  },
+  "pools": [
+    {
+      "address": "2X7iuRbsk3JhMbQHomfH2kMzbcDKHwj81swYQA7GrEyb",
+      "dex": "pumpswap",
+      "name": "CATCLIPSE / SOL",
+      "reserveUsd": 1517.3688,
+      "baseTokenAddress": "qXzvG2vN2isBDU8HsAPp7w9EUaDJGa3NzFtqHLWpump",
+      "createdAt": "2026-12-10T18:04:21Z"
+    },
+    {
+      "address": "Cgxf9WnsytqCrPHU7dXtRCfNNhD968sFF1Fcy6PCKTKG",
+      "dex": "pump-fun",
+      "name": "CATCLIPSE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "qXzvG2vN2isBDU8HsAPp7w9EUaDJGa3NzFtqHLWpump",
+      "createdAt": "2026-12-10T17:56:34Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

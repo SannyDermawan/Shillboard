@@ -1,0 +1,38 @@
+{
+  "address": "c5qwYgC2r9kFosdm1vdZmRqFGwcCEXNJNtigc8bpump",
+  "kind": "token",
+  "mint": "c5qwYgC2r9kFosdm1vdZmRqFGwcCEXNJNtigc8bpump",
+  "meta": {
+    "address": "c5qwYgC2r9kFosdm1vdZmRqFGwcCEXNJNtigc8bpump",
+    "name": "I'm the Mess",
+    "symbol": "IMTHEMESS",
+    "imageUrl": "https://assets.geckoterminal.com/aikdqk034z573223vxexukbm82ty"
+  },
+  "pools": [
+    {
+      "address": "ETpZYPRapYeogN4UtsmYfx6hn3bTFXvRCU9hvL99UVwU",
+      "dex": "pumpswap",
+      "name": "IMTHEMESS / SOL",
+      "reserveUsd": 1101.9077,
+      "baseTokenAddress": "c5qwYgC2r9kFosdm1vdZmRqFGwcCEXNJNtigc8bpump",
+      "createdAt": "2026-12-11T17:26:38Z"
+    },
+    {
+      "address": "3hxbdkvhjdSAUw6ELxptUxXE4TXaegA3PiX2TsYwUrZ9",
+      "dex": "meteora-damm-v2",
+      "name": "IMTHEMESS / SOL",
+      "reserveUsd": 5.07093285947643e-7,
+      "baseTokenAddress": "c5qwYgC2r9kFosdm1vdZmRqFGwcCEXNJNtigc8bpump",
+      "createdAt": "2026-12-11T17:25:44Z"
+    },
+    {
+      "address": "FnBF7yXqEeHY5KDb2h1KczXAYnJ7Xsj6QxA5HL46ti4U",
+      "dex": "pump-fun",
+      "name": "IMTHEMESS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "c5qwYgC2r9kFosdm1vdZmRqFGwcCEXNJNtigc8bpump",
+      "createdAt": "2026-12-11T17:19:33Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

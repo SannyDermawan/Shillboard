@@ -1,0 +1,30 @@
+{
+  "address": "2DFNRzgyE6K7U63pBwo7mmdm9bmtmFgMqXh6gmdnpump",
+  "kind": "token",
+  "mint": "2DFNRzgyE6K7U63pBwo7mmdm9bmtmFgMqXh6gmdnpump",
+  "meta": {
+    "address": "2DFNRzgyE6K7U63pBwo7mmdm9bmtmFgMqXh6gmdnpump",
+    "name": "Pumegle",
+    "symbol": "PUMEGLE",
+    "imageUrl": "https://assets.geckoterminal.com/qsr1ebjojotflnwakboebje231eu"
+  },
+  "pools": [
+    {
+      "address": "Cg6r7TYQyyTLyMfHNxS5WPzc6bqyGJXzGJaVrD5Y8Z6N",
+      "dex": "pumpswap",
+      "name": "PUMEGLE / SOL",
+      "reserveUsd": 1184.2949,
+      "baseTokenAddress": "2DFNRzgyE6K7U63pBwo7mmdm9bmtmFgMqXh6gmdnpump",
+      "createdAt": "2026-12-13T13:34:45Z"
+    },
+    {
+      "address": "27kJyaCr6dGEWqHhiprrFP69uMZvCbnBhJ5hU5MsU1hP",
+      "dex": "pump-fun",
+      "name": "PUMEGLE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2DFNRzgyE6K7U63pBwo7mmdm9bmtmFgMqXh6gmdnpump",
+      "createdAt": "2026-12-13T13:07:00Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

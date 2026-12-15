@@ -1,0 +1,30 @@
+{
+  "address": "7TJq6qkiqGzaeq2y3213UMzPWqa8vzBHQpKjVQXJpump",
+  "kind": "token",
+  "mint": "7TJq6qkiqGzaeq2y3213UMzPWqa8vzBHQpKjVQXJpump",
+  "meta": {
+    "address": "7TJq6qkiqGzaeq2y3213UMzPWqa8vzBHQpKjVQXJpump",
+    "name": "I Will Win",
+    "symbol": "Win",
+    "imageUrl": "https://assets.geckoterminal.com/sspxynfnksfq4ly6x07spwvmt4bl"
+  },
+  "pools": [
+    {
+      "address": "iCck5aMEpzSQ8X3nxSHhi8UPSfa9HK8bHsj8qWZz9BY",
+      "dex": "pumpswap",
+      "name": "Win / SOL",
+      "reserveUsd": 1348.7949,
+      "baseTokenAddress": "7TJq6qkiqGzaeq2y3213UMzPWqa8vzBHQpKjVQXJpump",
+      "createdAt": "2026-12-14T02:44:11Z"
+    },
+    {
+      "address": "9uoWBECFK1nCJWJWAWoQqVLCMMzq5XJxVcqww8PQBCAX",
+      "dex": "pump-fun",
+      "name": "Win / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7TJq6qkiqGzaeq2y3213UMzPWqa8vzBHQpKjVQXJpump",
+      "createdAt": "2026-12-14T02:42:13Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

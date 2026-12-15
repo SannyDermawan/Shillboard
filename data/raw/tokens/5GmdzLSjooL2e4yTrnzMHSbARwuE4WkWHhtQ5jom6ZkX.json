@@ -1,0 +1,38 @@
+{
+  "address": "5GmdzLSjooL2e4yTrnzMHSbARwuE4WkWHhtQ5jom6ZkX",
+  "kind": "token",
+  "mint": "5GmdzLSjooL2e4yTrnzMHSbARwuE4WkWHhtQ5jom6ZkX",
+  "meta": {
+    "address": "5GmdzLSjooL2e4yTrnzMHSbARwuE4WkWHhtQ5jom6ZkX",
+    "name": "Heartbeat Cat",
+    "symbol": "HCAT",
+    "imageUrl": "https://assets.geckoterminal.com/aqr85qefzysn766yobmruh7uz82i"
+  },
+  "pools": [
+    {
+      "address": "BZpx1r88z2hoyrF51ZVJ3EVoeCs7oDTdiFpZMKt5begp",
+      "dex": "pump-fun",
+      "name": "HCAT / SOL",
+      "reserveUsd": 4916.0299,
+      "baseTokenAddress": "5GmdzLSjooL2e4yTrnzMHSbARwuE4WkWHhtQ5jom6ZkX",
+      "createdAt": "2026-12-12T05:15:16Z"
+    },
+    {
+      "address": "HMmopVPCWwZ1N9hD91cjS2i37r7YeaUfrrS8B9aZ912P",
+      "dex": "pumpswap",
+      "name": "HCAT / SOL",
+      "reserveUsd": 1996.3109,
+      "baseTokenAddress": "5GmdzLSjooL2e4yTrnzMHSbARwuE4WkWHhtQ5jom6ZkX",
+      "createdAt": "2026-12-12T05:50:46Z"
+    },
+    {
+      "address": "ALdwDhNrWCNiFfwAqTLHCTMKgMabf2vu4dHasuivtuC",
+      "dex": "pump-fun",
+      "name": "HI / HCAT",
+      "reserveUsd": 1223.323,
+      "baseTokenAddress": "9NENjDMvKJ4iciqrn7ru37TCKVRvZtgi7BCRxH72pump",
+      "createdAt": "2026-12-12T05:24:47Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

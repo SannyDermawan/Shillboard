@@ -1,0 +1,38 @@
+{
+  "address": "tJdk7nSHY6rhZ6c8RoT6vtc3ckSWfitzabTBkqupump",
+  "kind": "token",
+  "mint": "tJdk7nSHY6rhZ6c8RoT6vtc3ckSWfitzabTBkqupump",
+  "meta": {
+    "address": "tJdk7nSHY6rhZ6c8RoT6vtc3ckSWfitzabTBkqupump",
+    "name": "stratapulse",
+    "symbol": "strata",
+    "imageUrl": "https://assets.geckoterminal.com/zr8akedz2n7y9tzrd9zivwa5vo6y"
+  },
+  "pools": [
+    {
+      "address": "HBRtVZfxXLwYCT2CHfVBZ48BXk375GnPFa2EzPYHfhrr",
+      "dex": "pumpswap",
+      "name": "strata / SOL",
+      "reserveUsd": 1374.3155,
+      "baseTokenAddress": "tJdk7nSHY6rhZ6c8RoT6vtc3ckSWfitzabTBkqupump",
+      "createdAt": "2026-12-12T22:21:09Z"
+    },
+    {
+      "address": "2qNdm3dc76hYjV5Rc9X7qvAWZvuTFvKAyTkHFZ3wLAVd",
+      "dex": "pump-fun",
+      "name": "strata cat / strata",
+      "reserveUsd": 392.0909,
+      "baseTokenAddress": "CwJLajx8XK6hGgunsHWrEhJsTyNfvzqCA3vkDi6JSh6s",
+      "createdAt": "2026-12-12T22:26:39Z"
+    },
+    {
+      "address": "D3dmXAVfNX7aJS1QPrDyLtKKTKwmKx97rFSXLmmjkj1c",
+      "dex": "pump-fun",
+      "name": "strata / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "tJdk7nSHY6rhZ6c8RoT6vtc3ckSWfitzabTBkqupump",
+      "createdAt": "2026-12-12T21:54:30Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

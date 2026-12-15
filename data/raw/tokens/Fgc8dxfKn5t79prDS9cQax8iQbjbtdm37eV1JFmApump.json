@@ -1,0 +1,30 @@
+{
+  "address": "Fgc8dxfKn5t79prDS9cQax8iQbjbtdm37eV1JFmApump",
+  "kind": "token",
+  "mint": "Fgc8dxfKn5t79prDS9cQax8iQbjbtdm37eV1JFmApump",
+  "meta": {
+    "address": "Fgc8dxfKn5t79prDS9cQax8iQbjbtdm37eV1JFmApump",
+    "name": "Sleep Paralysis Demon",
+    "symbol": "SPD",
+    "imageUrl": "https://assets.geckoterminal.com/jqjjiblc663gvouc578sz3q2aux1"
+  },
+  "pools": [
+    {
+      "address": "2M5iZcF8DKsKNkhjrQakri6wcy5rNHkL9Q9x6CYLtnSe",
+      "dex": "pumpswap",
+      "name": "SPD / SOL",
+      "reserveUsd": 1465.7097,
+      "baseTokenAddress": "Fgc8dxfKn5t79prDS9cQax8iQbjbtdm37eV1JFmApump",
+      "createdAt": "2026-12-13T17:37:49Z"
+    },
+    {
+      "address": "97xK6bTXna7QWavVPBopNLVZt9Eyvd6T8mSmr57DLaWC",
+      "dex": "pump-fun",
+      "name": "SPD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Fgc8dxfKn5t79prDS9cQax8iQbjbtdm37eV1JFmApump",
+      "createdAt": "2026-12-13T17:20:26Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

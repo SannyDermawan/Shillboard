@@ -1,0 +1,30 @@
+{
+  "address": "6t2RsnS2guHt3R45yU1i3YQNyvb1mpoxkdRZwjj2fEgt",
+  "kind": "token",
+  "mint": "6t2RsnS2guHt3R45yU1i3YQNyvb1mpoxkdRZwjj2fEgt",
+  "meta": {
+    "address": "6t2RsnS2guHt3R45yU1i3YQNyvb1mpoxkdRZwjj2fEgt",
+    "name": "Norovirus",
+    "symbol": "NoV",
+    "imageUrl": "https://assets.geckoterminal.com/g2g0lmae77fii0h1dxf3j7bsfe0r"
+  },
+  "pools": [
+    {
+      "address": "2eYvj3KUyC3h6qsjh5yWTBotaJFAjjgP6vqwU4xrGPni",
+      "dex": "pumpswap",
+      "name": "NoV / SOL",
+      "reserveUsd": 2769.5349,
+      "baseTokenAddress": "6t2RsnS2guHt3R45yU1i3YQNyvb1mpoxkdRZwjj2fEgt",
+      "createdAt": "2026-12-13T15:56:03Z"
+    },
+    {
+      "address": "7sSm72k578ZxU5RoNqy64qQE7fiTUU34rwYquirYzWAZ",
+      "dex": "pump-fun",
+      "name": "NoV / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6t2RsnS2guHt3R45yU1i3YQNyvb1mpoxkdRZwjj2fEgt",
+      "createdAt": "2026-12-13T15:39:43Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

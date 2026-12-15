@@ -1,0 +1,30 @@
+{
+  "address": "38XEEUX4MNqPSaZFBDsaLihzuX4wRVLoy4Re3zmQpump",
+  "kind": "token",
+  "mint": "38XEEUX4MNqPSaZFBDsaLihzuX4wRVLoy4Re3zmQpump",
+  "meta": {
+    "address": "38XEEUX4MNqPSaZFBDsaLihzuX4wRVLoy4Re3zmQpump",
+    "name": "Chud Fatigue",
+    "symbol": "FATIGUE",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "98R37h3SZCqoeie4rbEUD54Z9HzzZY8VPJs36QhCYms3",
+      "dex": "pumpswap",
+      "name": "FATIGUE / SOL",
+      "reserveUsd": 1051.7249,
+      "baseTokenAddress": "38XEEUX4MNqPSaZFBDsaLihzuX4wRVLoy4Re3zmQpump",
+      "createdAt": "2026-12-15T01:07:22Z"
+    },
+    {
+      "address": "DcBXKvqHs5FTqqrZjRXqnwX8SdccYKue5owDWQcUUb2u",
+      "dex": "pump-fun",
+      "name": "FATIGUE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "38XEEUX4MNqPSaZFBDsaLihzuX4wRVLoy4Re3zmQpump",
+      "createdAt": "2026-12-15T01:02:27Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

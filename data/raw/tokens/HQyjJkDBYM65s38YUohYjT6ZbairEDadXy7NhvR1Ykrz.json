@@ -1,0 +1,38 @@
+{
+  "address": "HQyjJkDBYM65s38YUohYjT6ZbairEDadXy7NhvR1Ykrz",
+  "kind": "token",
+  "mint": "HQyjJkDBYM65s38YUohYjT6ZbairEDadXy7NhvR1Ykrz",
+  "meta": {
+    "address": "HQyjJkDBYM65s38YUohYjT6ZbairEDadXy7NhvR1Ykrz",
+    "name": "REGULAR HUMANS",
+    "symbol": "HUMANS",
+    "imageUrl": "https://assets.geckoterminal.com/7b4pfo0ud9ameb6nwmwfgilfhv0q"
+  },
+  "pools": [
+    {
+      "address": "CW558Gu9GL75hzQHoMEZ7mzPQEf4EXhCrF1XQVSMQU4Y",
+      "dex": "pumpswap",
+      "name": "HUMANS / SOL",
+      "reserveUsd": 1761.6733,
+      "baseTokenAddress": "HQyjJkDBYM65s38YUohYjT6ZbairEDadXy7NhvR1Ykrz",
+      "createdAt": "2026-12-14T14:09:55Z"
+    },
+    {
+      "address": "Afh2EiR6QHfsWmhURb6yVtuWcywWnZoUSyuN8K2txzox",
+      "dex": "meteora-dlmm-pro",
+      "name": "HUMANS / SOL",
+      "reserveUsd": 0.6752,
+      "baseTokenAddress": "HQyjJkDBYM65s38YUohYjT6ZbairEDadXy7NhvR1Ykrz",
+      "createdAt": "2026-12-14T14:14:22Z"
+    },
+    {
+      "address": "HiDZQCeD9wdUEAkHjqKWtRB8EHC8aSBmdVzpvrJMhgkG",
+      "dex": "pump-fun",
+      "name": "HUMANS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HQyjJkDBYM65s38YUohYjT6ZbairEDadXy7NhvR1Ykrz",
+      "createdAt": "2026-12-14T14:05:06Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

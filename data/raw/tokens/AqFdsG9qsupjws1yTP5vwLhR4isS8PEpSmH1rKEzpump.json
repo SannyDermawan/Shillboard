@@ -1,0 +1,30 @@
+{
+  "address": "AqFdsG9qsupjws1yTP5vwLhR4isS8PEpSmH1rKEzpump",
+  "kind": "token",
+  "mint": "AqFdsG9qsupjws1yTP5vwLhR4isS8PEpSmH1rKEzpump",
+  "meta": {
+    "address": "AqFdsG9qsupjws1yTP5vwLhR4isS8PEpSmH1rKEzpump",
+    "name": "Quality Stock",
+    "symbol": "QUALITY",
+    "imageUrl": "https://assets.geckoterminal.com/ej5wkzjjp034ui9g5y7hbts415oi"
+  },
+  "pools": [
+    {
+      "address": "38pLedvBwEqFJAXqFwatowUGv6BafTt51iZRtXKJQv3X",
+      "dex": "pumpswap",
+      "name": "QUALITY / SOL",
+      "reserveUsd": 1166.6859,
+      "baseTokenAddress": "AqFdsG9qsupjws1yTP5vwLhR4isS8PEpSmH1rKEzpump",
+      "createdAt": "2026-12-14T15:37:45Z"
+    },
+    {
+      "address": "GyfWLctpRXxqJ9JdvT5Cq4tpa2w7wAXT9Z4ieKmtJSJq",
+      "dex": "pump-fun",
+      "name": "QUALITY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AqFdsG9qsupjws1yTP5vwLhR4isS8PEpSmH1rKEzpump",
+      "createdAt": "2026-12-14T15:34:03Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

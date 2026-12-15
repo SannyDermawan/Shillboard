@@ -1,0 +1,30 @@
+{
+  "address": "FsAYCcN6EVbUGykkokPFUwdm22AeKoN833gNbRXypump",
+  "kind": "token",
+  "mint": "FsAYCcN6EVbUGykkokPFUwdm22AeKoN833gNbRXypump",
+  "meta": {
+    "address": "FsAYCcN6EVbUGykkokPFUwdm22AeKoN833gNbRXypump",
+    "name": "Nikecoin",
+    "symbol": "NIKE",
+    "imageUrl": "https://assets.geckoterminal.com/g9pzwzyxxnzkspicehi2glckrir2"
+  },
+  "pools": [
+    {
+      "address": "DjoECAYAXJzvCCXLEW4u2qBXoMLypQjUG3XnVQWg513g",
+      "dex": "pumpswap",
+      "name": "NIKE / SOL",
+      "reserveUsd": 1219.2968,
+      "baseTokenAddress": "FsAYCcN6EVbUGykkokPFUwdm22AeKoN833gNbRXypump",
+      "createdAt": "2026-12-12T23:17:23Z"
+    },
+    {
+      "address": "DWxf32rY6vrwGeP6mA2nnAWAnUgy5dAirABC75KU2sqJ",
+      "dex": "pump-fun",
+      "name": "NIKE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FsAYCcN6EVbUGykkokPFUwdm22AeKoN833gNbRXypump",
+      "createdAt": "2026-12-12T23:14:47Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

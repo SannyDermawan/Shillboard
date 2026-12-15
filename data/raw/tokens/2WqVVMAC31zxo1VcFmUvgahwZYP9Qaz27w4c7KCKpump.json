@@ -1,0 +1,30 @@
+{
+  "address": "2WqVVMAC31zxo1VcFmUvgahwZYP9Qaz27w4c7KCKpump",
+  "kind": "token",
+  "mint": "2WqVVMAC31zxo1VcFmUvgahwZYP9Qaz27w4c7KCKpump",
+  "meta": {
+    "address": "2WqVVMAC31zxo1VcFmUvgahwZYP9Qaz27w4c7KCKpump",
+    "name": "soluna",
+    "symbol": "soluna",
+    "imageUrl": "https://assets.geckoterminal.com/nuh5fp82eu7pjou2d6vtwabv6by2"
+  },
+  "pools": [
+    {
+      "address": "8wT2ewaHJJU9WYAhVr4jnGqTeNcrj4nb5v4PJ6xMeLaS",
+      "dex": "pumpswap",
+      "name": "soluna / SOL",
+      "reserveUsd": 1114.7972,
+      "baseTokenAddress": "2WqVVMAC31zxo1VcFmUvgahwZYP9Qaz27w4c7KCKpump",
+      "createdAt": "2026-12-15T00:12:27Z"
+    },
+    {
+      "address": "5A6hvyj3zixXaQtbaD4KxDTbBZCx5xWjejMwv7oGcxwg",
+      "dex": "pump-fun",
+      "name": "soluna / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2WqVVMAC31zxo1VcFmUvgahwZYP9Qaz27w4c7KCKpump",
+      "createdAt": "2026-12-15T00:10:04Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

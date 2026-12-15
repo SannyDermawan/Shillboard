@@ -1,0 +1,38 @@
+{
+  "address": "C69Trh2PsDqoBdRzwD8aoZ3naLQvPco81YtunqgKpump",
+  "kind": "token",
+  "mint": "C69Trh2PsDqoBdRzwD8aoZ3naLQvPco81YtunqgKpump",
+  "meta": {
+    "address": "C69Trh2PsDqoBdRzwD8aoZ3naLQvPco81YtunqgKpump",
+    "name": "Monolith",
+    "symbol": "MONO",
+    "imageUrl": "https://assets.geckoterminal.com/ng2dxrg3vvu8i2u243hudhg6uxv2"
+  },
+  "pools": [
+    {
+      "address": "71yMnKaocZb81YG63bbn5f82KgGv74PQjWvpbCJf6XGw",
+      "dex": "pumpswap",
+      "name": "MONO / SOL",
+      "reserveUsd": 1310.2293,
+      "baseTokenAddress": "C69Trh2PsDqoBdRzwD8aoZ3naLQvPco81YtunqgKpump",
+      "createdAt": "2026-12-14T12:55:01Z"
+    },
+    {
+      "address": "3jhwBjGtpZYC31N4HuKSTfD7qviocPyHZoohMKoG24Wj",
+      "dex": "meteora-damm-v2",
+      "name": "MONO / LPPP",
+      "reserveUsd": 1.7419,
+      "baseTokenAddress": "C69Trh2PsDqoBdRzwD8aoZ3naLQvPco81YtunqgKpump",
+      "createdAt": "2026-12-14T12:59:39Z"
+    },
+    {
+      "address": "5PTwbiGHJmVWs2yQymyGNAmodFm2QYK6aHJUhdv1XXsY",
+      "dex": "pump-fun",
+      "name": "MONO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "C69Trh2PsDqoBdRzwD8aoZ3naLQvPco81YtunqgKpump",
+      "createdAt": "2026-12-14T12:39:46Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

@@ -1,0 +1,30 @@
+{
+  "address": "5yjWRQmM8FpW8i7eziYpGByaXRprT2TQ8jDNpdP5pump",
+  "kind": "token",
+  "mint": "5yjWRQmM8FpW8i7eziYpGByaXRprT2TQ8jDNpdP5pump",
+  "meta": {
+    "address": "5yjWRQmM8FpW8i7eziYpGByaXRprT2TQ8jDNpdP5pump",
+    "name": "Pigeon Drone",
+    "symbol": "PIGEON",
+    "imageUrl": "https://assets.geckoterminal.com/t20uvkm1q4nhnwkylipnf00mut7m"
+  },
+  "pools": [
+    {
+      "address": "D1gTXDyDucCnMcnVzFpzK5t6fkUGqXRj27DFzm4QPGgd",
+      "dex": "pumpswap",
+      "name": "PIGEON / SOL",
+      "reserveUsd": 1170.427,
+      "baseTokenAddress": "5yjWRQmM8FpW8i7eziYpGByaXRprT2TQ8jDNpdP5pump",
+      "createdAt": "2026-12-12T19:47:10Z"
+    },
+    {
+      "address": "4un5QXqahWB7oosr4CQtteCAe1ahohtnanufCQfbJ6hQ",
+      "dex": "pump-fun",
+      "name": "PIGEON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5yjWRQmM8FpW8i7eziYpGByaXRprT2TQ8jDNpdP5pump",
+      "createdAt": "2026-12-12T19:43:52Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

@@ -1,0 +1,38 @@
+{
+  "address": "iuJUVdwCt9juCwuVpPgbkNrvNKPJqcL7WHEVCn9pump",
+  "kind": "token",
+  "mint": "iuJUVdwCt9juCwuVpPgbkNrvNKPJqcL7WHEVCn9pump",
+  "meta": {
+    "address": "iuJUVdwCt9juCwuVpPgbkNrvNKPJqcL7WHEVCn9pump",
+    "name": "Tesoro",
+    "symbol": "TESORO",
+    "imageUrl": "https://assets.geckoterminal.com/wltg0d7flzqa1a0qhszme47w8bba"
+  },
+  "pools": [
+    {
+      "address": "2w1GKtLbU1ggfVMF7kf6emSpTie7Rzw4XELDexcQYN5g",
+      "dex": "pumpswap",
+      "name": "TESORO / SOL",
+      "reserveUsd": 1166.2649,
+      "baseTokenAddress": "iuJUVdwCt9juCwuVpPgbkNrvNKPJqcL7WHEVCn9pump",
+      "createdAt": "2026-12-10T15:19:00Z"
+    },
+    {
+      "address": "3AHAfQTEphmxJdA4L8gQkXaxu6osr68Q22ut29Sijbpx",
+      "dex": "meteora-damm-v2",
+      "name": "TESORO / SOL",
+      "reserveUsd": 0.0000014232516308938,
+      "baseTokenAddress": "iuJUVdwCt9juCwuVpPgbkNrvNKPJqcL7WHEVCn9pump",
+      "createdAt": "2026-12-10T15:15:43Z"
+    },
+    {
+      "address": "EGLLZHD5HfuXZxYSSVvF9CsaBLohKQsPcbdU5gy4ewW9",
+      "dex": "pump-fun",
+      "name": "TESORO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "iuJUVdwCt9juCwuVpPgbkNrvNKPJqcL7WHEVCn9pump",
+      "createdAt": "2026-12-10T15:11:08Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

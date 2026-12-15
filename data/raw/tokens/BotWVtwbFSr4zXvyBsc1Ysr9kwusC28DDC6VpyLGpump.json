@@ -1,0 +1,30 @@
+{
+  "address": "BotWVtwbFSr4zXvyBsc1Ysr9kwusC28DDC6VpyLGpump",
+  "kind": "token",
+  "mint": "BotWVtwbFSr4zXvyBsc1Ysr9kwusC28DDC6VpyLGpump",
+  "meta": {
+    "address": "BotWVtwbFSr4zXvyBsc1Ysr9kwusC28DDC6VpyLGpump",
+    "name": "The Solana Hoodie",
+    "symbol": "Hoodie",
+    "imageUrl": "https://assets.geckoterminal.com/ikdwb7z2wi2pq6aphm23qkz6yc5x"
+  },
+  "pools": [
+    {
+      "address": "GRFp3B9tcsoTCcThSrVpNZyNtPFZkxLdAxecM1pQjTwP",
+      "dex": "pumpswap",
+      "name": "Hoodie / SOL",
+      "reserveUsd": 1143.8395,
+      "baseTokenAddress": "BotWVtwbFSr4zXvyBsc1Ysr9kwusC28DDC6VpyLGpump",
+      "createdAt": "2026-12-12T20:53:03Z"
+    },
+    {
+      "address": "AG6ZdG4U8Y5sruVefWxSUXGA59sLJVkLDAfQuE6aF2uK",
+      "dex": "pump-fun",
+      "name": "Hoodie / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BotWVtwbFSr4zXvyBsc1Ysr9kwusC28DDC6VpyLGpump",
+      "createdAt": "2026-12-12T20:50:44Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

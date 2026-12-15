@@ -1,0 +1,30 @@
+{
+  "address": "EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump",
+  "kind": "token",
+  "mint": "EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump",
+  "meta": {
+    "address": "EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump",
+    "name": "DOOMSDAY",
+    "symbol": "DOOMSDAY",
+    "imageUrl": "https://assets.geckoterminal.com/iad423f6qtwjjtjb14j95p9u2mmc"
+  },
+  "pools": [
+    {
+      "address": "3oCtgkPhQUxhKB1NBERyxPWF3K3TuWB747XmiDnU3pJH",
+      "dex": "pumpswap",
+      "name": "DOOMSDAY / SOL",
+      "reserveUsd": 1145.9521,
+      "baseTokenAddress": "EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump",
+      "createdAt": "2026-12-12T12:25:30Z"
+    },
+    {
+      "address": "CUcsp6UyXB7ojsNzqoBm7VqQjL3eH5kpZB7RG7HwNDgR",
+      "dex": "pump-fun",
+      "name": "DOOMSDAY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump",
+      "createdAt": "2026-12-12T12:15:31Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

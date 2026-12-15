@@ -1,0 +1,46 @@
+{
+  "address": "7rBnpL5RwqKp1HFMwwMQHQsdmyeKrJVLzaYGqSNypump",
+  "kind": "token",
+  "mint": "7rBnpL5RwqKp1HFMwwMQHQsdmyeKrJVLzaYGqSNypump",
+  "meta": {
+    "address": "7rBnpL5RwqKp1HFMwwMQHQsdmyeKrJVLzaYGqSNypump",
+    "name": "Half and Half",
+    "symbol": "HALF",
+    "imageUrl": "https://assets.geckoterminal.com/enhms4dzawx0xbocq7tf1mlit4lp"
+  },
+  "pools": [
+    {
+      "address": "4AR1Xmy39kLFeSKdA2pEZXDbqJyxv4J44917YNEASNjr",
+      "dex": "pumpswap",
+      "name": "HALF / SOL",
+      "reserveUsd": 18365.7459,
+      "baseTokenAddress": "7rBnpL5RwqKp1HFMwwMQHQsdmyeKrJVLzaYGqSNypump",
+      "createdAt": "2026-12-12T19:09:58Z"
+    },
+    {
+      "address": "9mYTzR8nhpLvhqJz3baewryL7fmAVuWSnR5cvLdeyanM",
+      "dex": "pump-fun",
+      "name": "HalfCat / HALF",
+      "reserveUsd": 804.9058,
+      "baseTokenAddress": "JCJcxHTieTtCc7BASjcnbDpZhrG7jqnULMHdKfypump",
+      "createdAt": "2026-12-15T08:27:52Z"
+    },
+    {
+      "address": "6cex7Jf2gUpvsEkgnmgoWoVn5UWkHkDNkcF1ZXtpKBh2",
+      "dex": "meteora",
+      "name": "HALF / SOL",
+      "reserveUsd": 621.3386,
+      "baseTokenAddress": "7rBnpL5RwqKp1HFMwwMQHQsdmyeKrJVLzaYGqSNypump",
+      "createdAt": "2026-12-15T10:12:34Z"
+    },
+    {
+      "address": "A8pAmy5bUXmav1hJX6WxYKNa12SQGwbW7EUcw4RWnH6b",
+      "dex": "pump-fun",
+      "name": "HALF / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7rBnpL5RwqKp1HFMwwMQHQsdmyeKrJVLzaYGqSNypump",
+      "createdAt": "2026-12-12T18:50:13Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

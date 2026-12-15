@@ -1,0 +1,38 @@
+{
+  "address": "8mZuvnPRQ2P3A47tDwXT2hyR9YrmW9YK52noyMnmpump",
+  "kind": "token",
+  "mint": "8mZuvnPRQ2P3A47tDwXT2hyR9YrmW9YK52noyMnmpump",
+  "meta": {
+    "address": "8mZuvnPRQ2P3A47tDwXT2hyR9YrmW9YK52noyMnmpump",
+    "name": "Crypto Confession",
+    "symbol": "CONFESS",
+    "imageUrl": "https://assets.geckoterminal.com/ga0p5ahlifwzd9balhacqnptpds7"
+  },
+  "pools": [
+    {
+      "address": "Bmh3MLbojna7szmpdtm6NsNjnWfWtTspxyatU4n5ARLk",
+      "dex": "pumpswap",
+      "name": "CONFESS / SOL",
+      "reserveUsd": 1442.8465,
+      "baseTokenAddress": "8mZuvnPRQ2P3A47tDwXT2hyR9YrmW9YK52noyMnmpump",
+      "createdAt": "2026-12-10T11:29:24Z"
+    },
+    {
+      "address": "6xnerXfXh3L4nbGfgebfXjDQmBJZrADTcubC9CUHNNbG",
+      "dex": "meteora-damm-v2",
+      "name": "CONFESS / SOL",
+      "reserveUsd": 8.44735808767983e-7,
+      "baseTokenAddress": "8mZuvnPRQ2P3A47tDwXT2hyR9YrmW9YK52noyMnmpump",
+      "createdAt": "2026-12-10T11:21:17Z"
+    },
+    {
+      "address": "yMnRygTde9tmJYfKGziGRbRSvps2xuq7A9WgnYqZKPq",
+      "dex": "pump-fun",
+      "name": "CONFESS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8mZuvnPRQ2P3A47tDwXT2hyR9YrmW9YK52noyMnmpump",
+      "createdAt": "2026-12-10T11:12:57Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

@@ -1,0 +1,30 @@
+{
+  "address": "nHx2gkYXwGW7gkKQyRqButjdJk3gWd41BovR9rWpump",
+  "kind": "token",
+  "mint": "nHx2gkYXwGW7gkKQyRqButjdJk3gWd41BovR9rWpump",
+  "meta": {
+    "address": "nHx2gkYXwGW7gkKQyRqButjdJk3gWd41BovR9rWpump",
+    "name": "Infinite Pirate Token",
+    "symbol": "IPT",
+    "imageUrl": "https://assets.geckoterminal.com/82lf4kvcaqqbej9xlw14e213srda"
+  },
+  "pools": [
+    {
+      "address": "87ywYLsHbnDXex3eR3XjCPpQVn9aeKYQFmoexDpe8A59",
+      "dex": "pumpswap",
+      "name": "IPT / SOL",
+      "reserveUsd": 1184.2329,
+      "baseTokenAddress": "nHx2gkYXwGW7gkKQyRqButjdJk3gWd41BovR9rWpump",
+      "createdAt": "2026-12-13T16:07:04Z"
+    },
+    {
+      "address": "HZi2heMadKnaGiMhqwdfLuRC4dkjPRYzUaNRrw9QkjEc",
+      "dex": "pump-fun",
+      "name": "IPT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "nHx2gkYXwGW7gkKQyRqButjdJk3gWd41BovR9rWpump",
+      "createdAt": "2026-12-13T16:05:17Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

@@ -1,0 +1,30 @@
+{
+  "address": "G1zHF6XG7GqPyWUChZbJCrdyQt3TXwRHNd5Hxcvqpump",
+  "kind": "token",
+  "mint": "G1zHF6XG7GqPyWUChZbJCrdyQt3TXwRHNd5Hxcvqpump",
+  "meta": {
+    "address": "G1zHF6XG7GqPyWUChZbJCrdyQt3TXwRHNd5Hxcvqpump",
+    "name": "ALICE",
+    "symbol": "ALICE",
+    "imageUrl": "https://assets.geckoterminal.com/pz5q6d8u11pdpw2xurcuxlsstysa"
+  },
+  "pools": [
+    {
+      "address": "HQDCbc9GXARpibvcTEjmCLX7CrGyzPzo4YUvzY533j2H",
+      "dex": "pumpswap",
+      "name": "ALICE / SOL",
+      "reserveUsd": 1590.1068,
+      "baseTokenAddress": "G1zHF6XG7GqPyWUChZbJCrdyQt3TXwRHNd5Hxcvqpump",
+      "createdAt": "2026-12-14T21:13:38Z"
+    },
+    {
+      "address": "J5tZAXi6WcnWe3XDGpY7ZWT5Qbo7Qm2Tcoxqc4fp7PN3",
+      "dex": "pump-fun",
+      "name": "ALICE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G1zHF6XG7GqPyWUChZbJCrdyQt3TXwRHNd5Hxcvqpump",
+      "createdAt": "2026-12-14T21:11:47Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

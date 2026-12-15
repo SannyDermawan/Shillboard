@@ -1,0 +1,38 @@
+{
+  "address": "GdJwTybL6TKMm6vxwEHVipAzbsaQDeTkLER4qmHJpump",
+  "kind": "token",
+  "mint": "GdJwTybL6TKMm6vxwEHVipAzbsaQDeTkLER4qmHJpump",
+  "meta": {
+    "address": "GdJwTybL6TKMm6vxwEHVipAzbsaQDeTkLER4qmHJpump",
+    "name": "Quantum Inu",
+    "symbol": "QI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "D9wqoneu4tGkke1TqZ8V9qHmPhXXautDbshJzXJrnswA",
+      "dex": "pumpswap",
+      "name": "QI / SOL",
+      "reserveUsd": 1136.9775,
+      "baseTokenAddress": "GdJwTybL6TKMm6vxwEHVipAzbsaQDeTkLER4qmHJpump",
+      "createdAt": "2026-12-10T14:52:00Z"
+    },
+    {
+      "address": "23TuBvRmhpcchfDn8nQYo58SRKLME2iqcMBhDuoX4H1a",
+      "dex": "meteora-damm-v2",
+      "name": "QI / SOL",
+      "reserveUsd": 5.92906685228982e-7,
+      "baseTokenAddress": "GdJwTybL6TKMm6vxwEHVipAzbsaQDeTkLER4qmHJpump",
+      "createdAt": "2026-12-10T14:58:15Z"
+    },
+    {
+      "address": "E2jZExkA1JUXMNdHdEWogp3X1iAmPzCNX78kPoEesRq1",
+      "dex": "pump-fun",
+      "name": "QI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GdJwTybL6TKMm6vxwEHVipAzbsaQDeTkLER4qmHJpump",
+      "createdAt": "2026-12-10T14:42:47Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

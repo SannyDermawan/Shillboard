@@ -1,0 +1,30 @@
+{
+  "address": "AFgxHXz2GbfjEpjPkGaGzQsKytUB8sDFHFBwjCRpump",
+  "kind": "token",
+  "mint": "AFgxHXz2GbfjEpjPkGaGzQsKytUB8sDFHFBwjCRpump",
+  "meta": {
+    "address": "AFgxHXz2GbfjEpjPkGaGzQsKytUB8sDFHFBwjCRpump",
+    "name": "CMYK &amp; RGB Cats",
+    "symbol": "CMYKRGB",
+    "imageUrl": "https://assets.geckoterminal.com/310haz4etziel4zttqeo4cegv2gj"
+  },
+  "pools": [
+    {
+      "address": "9h3bhUzrJdLjuwhH1DPbqQdzEfp3n6G9eZXZQ9dZSDuJ",
+      "dex": "pumpswap",
+      "name": "CMYKRGB / SOL",
+      "reserveUsd": 1120.2978,
+      "baseTokenAddress": "AFgxHXz2GbfjEpjPkGaGzQsKytUB8sDFHFBwjCRpump",
+      "createdAt": "2026-12-11T10:47:47Z"
+    },
+    {
+      "address": "2a4Qz8MpgAvpEhhesyxoZZKSebtnQHz47swkAEHXp79P",
+      "dex": "pump-fun",
+      "name": "CMYKRGB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AFgxHXz2GbfjEpjPkGaGzQsKytUB8sDFHFBwjCRpump",
+      "createdAt": "2026-12-11T10:34:15Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

@@ -1,0 +1,46 @@
+{
+  "address": "46ewtZv5Z4UiEWCCRUqwwPvSWyG62T3qJ4fFeFuyFrSB",
+  "kind": "token",
+  "mint": "46ewtZv5Z4UiEWCCRUqwwPvSWyG62T3qJ4fFeFuyFrSB",
+  "meta": {
+    "address": "46ewtZv5Z4UiEWCCRUqwwPvSWyG62T3qJ4fFeFuyFrSB",
+    "name": "Bibicоin",
+    "symbol": "bbCоin",
+    "imageUrl": "https://assets.geckoterminal.com/byju2awo1q9p6g1esnp6v5w47ep8"
+  },
+  "pools": [
+    {
+      "address": "HeUBYZ8NkYHuyodiu4f8mumR9i6YkPNsbFtBGyRoNAp5",
+      "dex": "pumpswap",
+      "name": "bbCоin / SOL",
+      "reserveUsd": 1162.9215,
+      "baseTokenAddress": "46ewtZv5Z4UiEWCCRUqwwPvSWyG62T3qJ4fFeFuyFrSB",
+      "createdAt": "2026-12-10T16:00:28Z"
+    },
+    {
+      "address": "EqqAWKVov72epwveQD5zyqFeynvzNQ3Dwh8mNcnhfD1f",
+      "dex": "pump-fun",
+      "name": "Quantum / bbCоin",
+      "reserveUsd": 679.1393,
+      "baseTokenAddress": "6hmF6Hg1mxdCUQrDBscpyf8ryeSWuW4trEY1J6pVpump",
+      "createdAt": "2026-12-10T16:02:29Z"
+    },
+    {
+      "address": "F9hySgWNbX4yMJAhfv7pYHcJXkM4dZVgPxyNAwWD24YU",
+      "dex": "meteora-damm-v2",
+      "name": "bbCоin / SOL",
+      "reserveUsd": 4.75109715930338e-7,
+      "baseTokenAddress": "46ewtZv5Z4UiEWCCRUqwwPvSWyG62T3qJ4fFeFuyFrSB",
+      "createdAt": "2026-12-10T16:00:18Z"
+    },
+    {
+      "address": "CNt6Wkuq2ZF86yjh2kMgsAaENH4raprm6kgNUGtKcsVc",
+      "dex": "pump-fun",
+      "name": "bbCоin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "46ewtZv5Z4UiEWCCRUqwwPvSWyG62T3qJ4fFeFuyFrSB",
+      "createdAt": "2026-12-10T15:57:39Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

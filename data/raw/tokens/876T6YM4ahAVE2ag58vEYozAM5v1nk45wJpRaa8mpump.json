@@ -1,0 +1,30 @@
+{
+  "address": "876T6YM4ahAVE2ag58vEYozAM5v1nk45wJpRaa8mpump",
+  "kind": "token",
+  "mint": "876T6YM4ahAVE2ag58vEYozAM5v1nk45wJpRaa8mpump",
+  "meta": {
+    "address": "876T6YM4ahAVE2ag58vEYozAM5v1nk45wJpRaa8mpump",
+    "name": "There's More Work To Do",
+    "symbol": "WORK",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FooSrzPBAowaHPmVPdJrGoZvg49FHjk5kMqdhJf2xTB7",
+      "dex": "pumpswap",
+      "name": "WORK / SOL",
+      "reserveUsd": 1098.2013,
+      "baseTokenAddress": "876T6YM4ahAVE2ag58vEYozAM5v1nk45wJpRaa8mpump",
+      "createdAt": "2026-12-12T15:14:23Z"
+    },
+    {
+      "address": "6vQwrSwS9JExotMxp8jLb9trtyhFkTTmXdJsUCpqpZHA",
+      "dex": "pump-fun",
+      "name": "WORK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "876T6YM4ahAVE2ag58vEYozAM5v1nk45wJpRaa8mpump",
+      "createdAt": "2026-12-12T15:11:14Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

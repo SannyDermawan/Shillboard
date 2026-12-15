@@ -1,0 +1,30 @@
+{
+  "address": "7r4bqibjoyejnxguUjFVyGng9MHPnGnLkBHHVTEopump",
+  "kind": "token",
+  "mint": "7r4bqibjoyejnxguUjFVyGng9MHPnGnLkBHHVTEopump",
+  "meta": {
+    "address": "7r4bqibjoyejnxguUjFVyGng9MHPnGnLkBHHVTEopump",
+    "name": "World Callout Record",
+    "symbol": "WCR",
+    "imageUrl": "https://assets.geckoterminal.com/grv4heragfjrkdsy219rrbts33i9"
+  },
+  "pools": [
+    {
+      "address": "BeL2zjVGgCXFVDpHKGG74ndcxBtEV6Z7oGQ5uhbJK6YE",
+      "dex": "pumpswap",
+      "name": "WCR / SOL",
+      "reserveUsd": 1238.0855,
+      "baseTokenAddress": "7r4bqibjoyejnxguUjFVyGng9MHPnGnLkBHHVTEopump",
+      "createdAt": "2026-12-13T03:47:33Z"
+    },
+    {
+      "address": "HbxmW3P2oSkZWVKXe5LUEJRe2M5VH8xq8N1EgCeUhLWg",
+      "dex": "pump-fun",
+      "name": "WCR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7r4bqibjoyejnxguUjFVyGng9MHPnGnLkBHHVTEopump",
+      "createdAt": "2026-12-13T03:31:53Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

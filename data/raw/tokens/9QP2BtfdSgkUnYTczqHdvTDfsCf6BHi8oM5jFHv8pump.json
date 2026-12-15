@@ -1,0 +1,30 @@
+{
+  "address": "9QP2BtfdSgkUnYTczqHdvTDfsCf6BHi8oM5jFHv8pump",
+  "kind": "token",
+  "mint": "9QP2BtfdSgkUnYTczqHdvTDfsCf6BHi8oM5jFHv8pump",
+  "meta": {
+    "address": "9QP2BtfdSgkUnYTczqHdvTDfsCf6BHi8oM5jFHv8pump",
+    "name": "AgiMinds",
+    "symbol": "MINDS",
+    "imageUrl": "https://assets.geckoterminal.com/eru5e4ehxknbjbg8b76nawp85xro"
+  },
+  "pools": [
+    {
+      "address": "dCSHA3XCqHftcEE5NSFGoADYqpDX4XS8otkXp4oahwF",
+      "dex": "pumpswap",
+      "name": "MINDS / SOL",
+      "reserveUsd": 1134.1698,
+      "baseTokenAddress": "9QP2BtfdSgkUnYTczqHdvTDfsCf6BHi8oM5jFHv8pump",
+      "createdAt": "2026-12-15T03:21:01Z"
+    },
+    {
+      "address": "4soGRS6UKUa93Vq3HiDUw42obCh86hm1x6f2WoNjPtUj",
+      "dex": "pump-fun",
+      "name": "MINDS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9QP2BtfdSgkUnYTczqHdvTDfsCf6BHi8oM5jFHv8pump",
+      "createdAt": "2026-12-15T03:00:47Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

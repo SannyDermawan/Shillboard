@@ -1,0 +1,30 @@
+{
+  "address": "FKcivnkz4gntbvugDmvqKGCPNW2xNr4KJ5Rbza8Hpump",
+  "kind": "token",
+  "mint": "FKcivnkz4gntbvugDmvqKGCPNW2xNr4KJ5Rbza8Hpump",
+  "meta": {
+    "address": "FKcivnkz4gntbvugDmvqKGCPNW2xNr4KJ5Rbza8Hpump",
+    "name": "Don Colossus",
+    "symbol": "Colossus",
+    "imageUrl": "https://assets.geckoterminal.com/lwt91wsepxqsalt5rlyw216bnofi"
+  },
+  "pools": [
+    {
+      "address": "S1aq7rjw4NbkGD29bgTjNwmA7AoiMWyZXuvUFp5vPjz",
+      "dex": "pumpswap",
+      "name": "Colossus / SOL",
+      "reserveUsd": 1110.9551,
+      "baseTokenAddress": "FKcivnkz4gntbvugDmvqKGCPNW2xNr4KJ5Rbza8Hpump",
+      "createdAt": "2026-12-14T16:17:56Z"
+    },
+    {
+      "address": "G2vJNCZpLkHdbm7q2aDfm2kbNwV78vEARCx6eTDDVecv",
+      "dex": "pump-fun",
+      "name": "Colossus / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FKcivnkz4gntbvugDmvqKGCPNW2xNr4KJ5Rbza8Hpump",
+      "createdAt": "2026-12-14T16:15:33Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

@@ -1,0 +1,30 @@
+{
+  "address": "5eQCktu499Fh2CXw8NZUUQ82Ktu1h1LwjuNXMgXHpump",
+  "kind": "token",
+  "mint": "5eQCktu499Fh2CXw8NZUUQ82Ktu1h1LwjuNXMgXHpump",
+  "meta": {
+    "address": "5eQCktu499Fh2CXw8NZUUQ82Ktu1h1LwjuNXMgXHpump",
+    "name": "Uni",
+    "symbol": "UNI",
+    "imageUrl": "https://assets.geckoterminal.com/xgfxonv64jr52k9ozg3medb9th5a"
+  },
+  "pools": [
+    {
+      "address": "5gm7St9WhPWD5MUn3aoNtUQEYVMyY8XE7QuaG4UnwMAZ",
+      "dex": "pumpswap",
+      "name": "UNI / SOL",
+      "reserveUsd": 1127.6901,
+      "baseTokenAddress": "5eQCktu499Fh2CXw8NZUUQ82Ktu1h1LwjuNXMgXHpump",
+      "createdAt": "2026-12-12T23:51:34Z"
+    },
+    {
+      "address": "7CtC6S7kkRSoGqGu6WxRqH562QY7eCdD6R2FJCMmykhg",
+      "dex": "pump-fun",
+      "name": "UNI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5eQCktu499Fh2CXw8NZUUQ82Ktu1h1LwjuNXMgXHpump",
+      "createdAt": "2026-12-12T23:49:30Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

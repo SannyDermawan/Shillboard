@@ -1,0 +1,30 @@
+{
+  "address": "gfXPLFAYmo4v3AyAoDyyM2P4GU6GffcyYty1pBPpump",
+  "kind": "token",
+  "mint": "gfXPLFAYmo4v3AyAoDyyM2P4GU6GffcyYty1pBPpump",
+  "meta": {
+    "address": "gfXPLFAYmo4v3AyAoDyyM2P4GU6GffcyYty1pBPpump",
+    "name": "High Value",
+    "symbol": "HIGH",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "4mr9LtHGUakDT2iRJ7GwJajgZzuxFKZgo9FvYzj7SHC2",
+      "dex": "pumpswap",
+      "name": "HIGH / SOL",
+      "reserveUsd": 1100.3062,
+      "baseTokenAddress": "gfXPLFAYmo4v3AyAoDyyM2P4GU6GffcyYty1pBPpump",
+      "createdAt": "2026-12-13T23:21:46Z"
+    },
+    {
+      "address": "Dm9aYjiuZWipcLHVYhe4rMynFdRSYZPyt5FyzNguBpgn",
+      "dex": "pump-fun",
+      "name": "HIGH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "gfXPLFAYmo4v3AyAoDyyM2P4GU6GffcyYty1pBPpump",
+      "createdAt": "2026-12-13T23:18:54Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

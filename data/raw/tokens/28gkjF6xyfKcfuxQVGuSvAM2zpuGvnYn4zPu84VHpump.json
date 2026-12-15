@@ -1,0 +1,38 @@
+{
+  "address": "28gkjF6xyfKcfuxQVGuSvAM2zpuGvnYn4zPu84VHpump",
+  "kind": "token",
+  "mint": "28gkjF6xyfKcfuxQVGuSvAM2zpuGvnYn4zPu84VHpump",
+  "meta": {
+    "address": "28gkjF6xyfKcfuxQVGuSvAM2zpuGvnYn4zPu84VHpump",
+    "name": "GWOAT",
+    "symbol": "GWOAT",
+    "imageUrl": "https://assets.geckoterminal.com/on3cs01e2oa1l4b5sll0g6srpi1e"
+  },
+  "pools": [
+    {
+      "address": "9CXJCZsqvhjs4rqwdtfEnkSHj1Vy4RW2jBBNmVTWEPLW",
+      "dex": "pumpswap",
+      "name": "GWOAT / SOL",
+      "reserveUsd": 1140.5105,
+      "baseTokenAddress": "28gkjF6xyfKcfuxQVGuSvAM2zpuGvnYn4zPu84VHpump",
+      "createdAt": "2026-12-10T23:23:16Z"
+    },
+    {
+      "address": "43ETZuwKLbvUFXqcajexLJE52VvQj8weu3CuvGwfLcrX",
+      "dex": "pump-fun",
+      "name": "GWOAT / GWOAT",
+      "reserveUsd": 46.7556,
+      "baseTokenAddress": "6XJPRPBPsU2gc4Pm74G5n7YNnadAdEgSCxn3fHHhpump",
+      "createdAt": "2026-12-10T23:25:54Z"
+    },
+    {
+      "address": "AheLDJt2tEZgwSy61hC8XsDmKvkCYhPPrC8wfnhwazmF",
+      "dex": "pump-fun",
+      "name": "GWOAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "28gkjF6xyfKcfuxQVGuSvAM2zpuGvnYn4zPu84VHpump",
+      "createdAt": "2026-12-10T23:13:25Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

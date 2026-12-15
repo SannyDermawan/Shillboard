@@ -1,0 +1,54 @@
+{
+  "address": "5dAtf9m4ibT8AExdz3RD1g6wukQz5rPtj9ovFZSzr8kZ",
+  "kind": "token",
+  "mint": "5dAtf9m4ibT8AExdz3RD1g6wukQz5rPtj9ovFZSzr8kZ",
+  "meta": {
+    "address": "5dAtf9m4ibT8AExdz3RD1g6wukQz5rPtj9ovFZSzr8kZ",
+    "name": "Solana Cat",
+    "symbol": "SOLCAT",
+    "imageUrl": "https://assets.geckoterminal.com/a1bwi8enyaoh4q9ry32ww882mple"
+  },
+  "pools": [
+    {
+      "address": "68H4Uf9RsJRGPA1Fz8kgsEdkkGb9yqjosXPBpTg5Vj3u",
+      "dex": "pumpswap",
+      "name": "SOLCAT / SOL",
+      "reserveUsd": 13669.7046,
+      "baseTokenAddress": "5dAtf9m4ibT8AExdz3RD1g6wukQz5rPtj9ovFZSzr8kZ",
+      "createdAt": "2026-12-14T12:31:58Z"
+    },
+    {
+      "address": "EegqeeVLuqpZKpATMPZLyL3gYNXqXTD2qi8pPfp6AzDF",
+      "dex": "pump-fun",
+      "name": "ADA / SOLCAT",
+      "reserveUsd": 1275.5563,
+      "baseTokenAddress": "AT57gng7w72pHczkbqqrZvioQEDfokaWmxJcbNypump",
+      "createdAt": "2026-12-14T20:28:07Z"
+    },
+    {
+      "address": "9KxczvGfbtKZx7hH1buiwXKmLEAxPsZo2WXCnAyKSgKH",
+      "dex": "pump-fun",
+      "name": "DDC / SOLCAT",
+      "reserveUsd": 758.763,
+      "baseTokenAddress": "AcEYz8Tz5XWzXtfb22FKP64GvGmbKqVzp3DdGZmLpump",
+      "createdAt": "2026-12-15T02:36:26Z"
+    },
+    {
+      "address": "8jUgddVBaZuxkJhdY63b33Nwtr4Gpmfe3WajvRL2bv25",
+      "dex": "pump-fun",
+      "name": "SOLDOG / SOLCAT",
+      "reserveUsd": 638.0549,
+      "baseTokenAddress": "6bHvKkPFnEjzSGbuKnnd49HraupRvvKK15eVmjq7pump",
+      "createdAt": "2026-12-14T15:37:35Z"
+    },
+    {
+      "address": "J8s9Zwv5eGvGU2tcmB2Xxbd5JhLLMWAr9DHWEGQAwxhE",
+      "dex": "pump-fun",
+      "name": "SOLCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5dAtf9m4ibT8AExdz3RD1g6wukQz5rPtj9ovFZSzr8kZ",
+      "createdAt": "2026-12-14T04:35:01Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

@@ -1,0 +1,30 @@
+{
+  "address": "Dm71q9sxCEpcaHoYak9jM1BNak7Mxgb759dxSubJpump",
+  "kind": "token",
+  "mint": "Dm71q9sxCEpcaHoYak9jM1BNak7Mxgb759dxSubJpump",
+  "meta": {
+    "address": "Dm71q9sxCEpcaHoYak9jM1BNak7Mxgb759dxSubJpump",
+    "name": "cheddar car",
+    "symbol": "cheddar",
+    "imageUrl": "https://assets.geckoterminal.com/l8uaqqr5qfjon2z5ilpvubgzg1er"
+  },
+  "pools": [
+    {
+      "address": "BXCmGtnLM1p5yp2Xmz8PxnDC6hPkBMj5kE6tCmYU5HL5",
+      "dex": "pumpswap",
+      "name": "cheddar / SOL",
+      "reserveUsd": 1099.7761,
+      "baseTokenAddress": "Dm71q9sxCEpcaHoYak9jM1BNak7Mxgb759dxSubJpump",
+      "createdAt": "2026-12-15T01:37:36Z"
+    },
+    {
+      "address": "ECLvePoML67uEKiQu9BsrBNrW5tgTP8SdXDDgopso7uC",
+      "dex": "pump-fun",
+      "name": "cheddar / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Dm71q9sxCEpcaHoYak9jM1BNak7Mxgb759dxSubJpump",
+      "createdAt": "2026-12-15T01:32:44Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

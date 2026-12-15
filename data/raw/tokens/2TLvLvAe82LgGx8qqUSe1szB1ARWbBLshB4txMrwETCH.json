@@ -1,0 +1,30 @@
+{
+  "address": "2TLvLvAe82LgGx8qqUSe1szB1ARWbBLshB4txMrwETCH",
+  "kind": "token",
+  "mint": "2TLvLvAe82LgGx8qqUSe1szB1ARWbBLshB4txMrwETCH",
+  "meta": {
+    "address": "2TLvLvAe82LgGx8qqUSe1szB1ARWbBLshB4txMrwETCH",
+    "name": "Bitcat",
+    "symbol": "BITCAT",
+    "imageUrl": "https://assets.geckoterminal.com/ygjipr6ni4yucwhj5rlyjfwvrxai"
+  },
+  "pools": [
+    {
+      "address": "DkgGgYzmMA7ZodNeBLdpTZoPkZQUupaSfRyXb21pPK1C",
+      "dex": "pump-fun",
+      "name": "BITCAT / WBTC",
+      "reserveUsd": 3398.7028,
+      "baseTokenAddress": "2TLvLvAe82LgGx8qqUSe1szB1ARWbBLshB4txMrwETCH",
+      "createdAt": "2026-12-15T13:45:34Z"
+    },
+    {
+      "address": "14sg5Qx8QYkYYFreBxCu93MD1TbGsTSg4xjDnmXRSjLN",
+      "dex": "meteora-damm-v2",
+      "name": "BITCAT / SOL",
+      "reserveUsd": 3.384946798e-7,
+      "baseTokenAddress": "2TLvLvAe82LgGx8qqUSe1szB1ARWbBLshB4txMrwETCH",
+      "createdAt": "2026-12-15T13:50:00Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

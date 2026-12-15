@@ -1,0 +1,30 @@
+{
+  "address": "4GvkSfjjoJe4xucw7Tv8cj9QY93vqLtEpuub5Qhfpump",
+  "kind": "token",
+  "mint": "4GvkSfjjoJe4xucw7Tv8cj9QY93vqLtEpuub5Qhfpump",
+  "meta": {
+    "address": "4GvkSfjjoJe4xucw7Tv8cj9QY93vqLtEpuub5Qhfpump",
+    "name": "SCHROQ",
+    "symbol": "SCHROQ",
+    "imageUrl": "https://assets.geckoterminal.com/7rb0ivzcgiqfuik6ece6xoaqautw"
+  },
+  "pools": [
+    {
+      "address": "H9p8a1uWosTeh3KL37d1xpvR6MrR71XpwCT8EagFjH1B",
+      "dex": "pumpswap",
+      "name": "SCHROQ / SOL",
+      "reserveUsd": 1195.9132,
+      "baseTokenAddress": "4GvkSfjjoJe4xucw7Tv8cj9QY93vqLtEpuub5Qhfpump",
+      "createdAt": "2026-12-11T09:41:43Z"
+    },
+    {
+      "address": "EsbdtcMi4eSYipThibL7Qqiqw4P8aNUdMT515fvgJiKv",
+      "dex": "pump-fun",
+      "name": "SCHROQ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4GvkSfjjoJe4xucw7Tv8cj9QY93vqLtEpuub5Qhfpump",
+      "createdAt": "2026-12-11T08:16:43Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

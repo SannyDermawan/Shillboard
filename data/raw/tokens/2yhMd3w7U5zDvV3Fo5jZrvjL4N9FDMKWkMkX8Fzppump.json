@@ -1,0 +1,30 @@
+{
+  "address": "2yhMd3w7U5zDvV3Fo5jZrvjL4N9FDMKWkMkX8Fzppump",
+  "kind": "token",
+  "mint": "2yhMd3w7U5zDvV3Fo5jZrvjL4N9FDMKWkMkX8Fzppump",
+  "meta": {
+    "address": "2yhMd3w7U5zDvV3Fo5jZrvjL4N9FDMKWkMkX8Fzppump",
+    "name": "Self Replicating Inu",
+    "symbol": "SRI",
+    "imageUrl": "https://assets.geckoterminal.com/6bghtbeeq8drlnnji9tn8xewlgt2"
+  },
+  "pools": [
+    {
+      "address": "B7EU3QqJ2hYXBhF5przfhSvDVb9VXuN7xUXNKss8PvAx",
+      "dex": "pumpswap",
+      "name": "SRI / SOL",
+      "reserveUsd": 1207.536,
+      "baseTokenAddress": "2yhMd3w7U5zDvV3Fo5jZrvjL4N9FDMKWkMkX8Fzppump",
+      "createdAt": "2026-12-14T00:27:32Z"
+    },
+    {
+      "address": "Wc3RDfaHc4qAveUGkcsjjK7isz3SzxM2K7ahjAhr7Xn",
+      "dex": "pump-fun",
+      "name": "SRI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2yhMd3w7U5zDvV3Fo5jZrvjL4N9FDMKWkMkX8Fzppump",
+      "createdAt": "2026-12-14T00:25:50Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

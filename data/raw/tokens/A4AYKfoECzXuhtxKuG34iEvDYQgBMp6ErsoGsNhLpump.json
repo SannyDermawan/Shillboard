@@ -1,0 +1,38 @@
+{
+  "address": "A4AYKfoECzXuhtxKuG34iEvDYQgBMp6ErsoGsNhLpump",
+  "kind": "token",
+  "mint": "A4AYKfoECzXuhtxKuG34iEvDYQgBMp6ErsoGsNhLpump",
+  "meta": {
+    "address": "A4AYKfoECzXuhtxKuG34iEvDYQgBMp6ErsoGsNhLpump",
+    "name": "StoryLens",
+    "symbol": "STORYLENS",
+    "imageUrl": "https://assets.geckoterminal.com/qahagqotsczdpr7vpwnuvka1pchy"
+  },
+  "pools": [
+    {
+      "address": "HbFR2HNZ6Qpe1LZ6sUXaX25ut1MsS7wrzTwsVAhBxbF3",
+      "dex": "pumpswap",
+      "name": "STORYLENS / SOL",
+      "reserveUsd": 1235.6027,
+      "baseTokenAddress": "A4AYKfoECzXuhtxKuG34iEvDYQgBMp6ErsoGsNhLpump",
+      "createdAt": "2026-12-12T12:49:34Z"
+    },
+    {
+      "address": "2vg8rYTqXeNM64P8NkGqfZSSfrJjDbwkpZvsoiRuAysB",
+      "dex": "pump-fun",
+      "name": "air / STORYLENS",
+      "reserveUsd": 55.7563,
+      "baseTokenAddress": "G862tf7YW9w1cgRAYetBYAWBg54UBejjNadKr9otpump",
+      "createdAt": "2026-12-12T12:53:34Z"
+    },
+    {
+      "address": "E53C3e2yvRZVFC2B6V4Q9u6yDkqgRnQ187LitHixRy3h",
+      "dex": "pump-fun",
+      "name": "STORYLENS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "A4AYKfoECzXuhtxKuG34iEvDYQgBMp6ErsoGsNhLpump",
+      "createdAt": "2026-12-12T12:48:31Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

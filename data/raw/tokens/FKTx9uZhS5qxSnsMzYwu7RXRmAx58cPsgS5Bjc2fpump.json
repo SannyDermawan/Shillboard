@@ -1,0 +1,38 @@
+{
+  "address": "FKTx9uZhS5qxSnsMzYwu7RXRmAx58cPsgS5Bjc2fpump",
+  "kind": "token",
+  "mint": "FKTx9uZhS5qxSnsMzYwu7RXRmAx58cPsgS5Bjc2fpump",
+  "meta": {
+    "address": "FKTx9uZhS5qxSnsMzYwu7RXRmAx58cPsgS5Bjc2fpump",
+    "name": "Satoshi Coin",
+    "symbol": "STC",
+    "imageUrl": "https://assets.geckoterminal.com/2ajd3sxvcos6f374ctvxnxnrr4rs"
+  },
+  "pools": [
+    {
+      "address": "HkuWuqAYu8UXCpsvRLkebTB56AhERF3Vy8SoQtkBsUKJ",
+      "dex": "pumpswap",
+      "name": "STC / SOL",
+      "reserveUsd": 1743.6536,
+      "baseTokenAddress": "FKTx9uZhS5qxSnsMzYwu7RXRmAx58cPsgS5Bjc2fpump",
+      "createdAt": "2026-12-10T18:30:12Z"
+    },
+    {
+      "address": "5AEZZDV8uc4LFqvWguPVtLGhEdmMjMqodBsmvmD1J2W6",
+      "dex": "pump-fun",
+      "name": "hc / STC",
+      "reserveUsd": 772.9837,
+      "baseTokenAddress": "5SJ6xe95DVb5h8DX5ehjeJDyC26spuUWknHiZYLmpump",
+      "createdAt": "2026-12-10T18:37:57Z"
+    },
+    {
+      "address": "8Q8EWxy3AHD7UXtoHz5hGKx19JkRuRikrkyEAJbGfs7e",
+      "dex": "pump-fun",
+      "name": "STC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FKTx9uZhS5qxSnsMzYwu7RXRmAx58cPsgS5Bjc2fpump",
+      "createdAt": "2026-12-10T18:26:07Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

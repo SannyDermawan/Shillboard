@@ -1,0 +1,38 @@
+{
+  "address": "13zDC4M1x32rGfhY1d4HWvqKw1jDAdofsKonpFLvpump",
+  "kind": "token",
+  "mint": "13zDC4M1x32rGfhY1d4HWvqKw1jDAdofsKonpFLvpump",
+  "meta": {
+    "address": "13zDC4M1x32rGfhY1d4HWvqKw1jDAdofsKonpFLvpump",
+    "name": "Red of Nose",
+    "symbol": "REDOFNOSE",
+    "imageUrl": "https://assets.geckoterminal.com/lu539lsssuqxb0quowqacsy4irn6"
+  },
+  "pools": [
+    {
+      "address": "ASKKSmDFQJL2fbGTnNpf3nNvFMDuVuNxoafxmSiHaewN",
+      "dex": "pumpswap",
+      "name": "REDOFNOSE / SOL",
+      "reserveUsd": 1218.1026,
+      "baseTokenAddress": "13zDC4M1x32rGfhY1d4HWvqKw1jDAdofsKonpFLvpump",
+      "createdAt": "2026-12-11T15:44:29Z"
+    },
+    {
+      "address": "DU9re3zXbgBBUvmMqzNndUk7CMTg3Ypvknfr5sCNGYnS",
+      "dex": "meteora-damm-v2",
+      "name": "REDOFNOSE / SOL",
+      "reserveUsd": 0.00000119797834582901,
+      "baseTokenAddress": "13zDC4M1x32rGfhY1d4HWvqKw1jDAdofsKonpFLvpump",
+      "createdAt": "2026-12-11T15:40:31Z"
+    },
+    {
+      "address": "J7hGMkoVSp7uPSuqna6G3iw2xBNWTw2uXHNh1EyFS6EG",
+      "dex": "pump-fun",
+      "name": "REDOFNOSE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "13zDC4M1x32rGfhY1d4HWvqKw1jDAdofsKonpFLvpump",
+      "createdAt": "2026-12-11T15:34:08Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

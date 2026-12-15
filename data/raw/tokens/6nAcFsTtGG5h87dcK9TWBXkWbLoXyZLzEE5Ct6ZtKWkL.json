@@ -1,0 +1,54 @@
+{
+  "address": "6nAcFsTtGG5h87dcK9TWBXkWbLoXyZLzEE5Ct6ZtKWkL",
+  "kind": "token",
+  "mint": "6nAcFsTtGG5h87dcK9TWBXkWbLoXyZLzEE5Ct6ZtKWkL",
+  "meta": {
+    "address": "6nAcFsTtGG5h87dcK9TWBXkWbLoXyZLzEE5Ct6ZtKWkL",
+    "name": "Anonymous Dog",
+    "symbol": "BDOG",
+    "imageUrl": "https://assets.geckoterminal.com/2x25sma9arvceugl12tm4h9j09al"
+  },
+  "pools": [
+    {
+      "address": "7bjEr3Cmr6bYVkZM3vtGSSQwBBAu24pkrqG9JUodnNN1",
+      "dex": "pumpswap",
+      "name": "BDOG / WBTC",
+      "reserveUsd": 3456.387,
+      "baseTokenAddress": "6nAcFsTtGG5h87dcK9TWBXkWbLoXyZLzEE5Ct6ZtKWkL",
+      "createdAt": "2026-12-14T15:22:36Z"
+    },
+    {
+      "address": "98v72oGf46kBnQhcz1agjXa6u8NLsg11H6FM3gMbVXUo",
+      "dex": "meteora",
+      "name": "BDOG / SOL",
+      "reserveUsd": 153.1871,
+      "baseTokenAddress": "6nAcFsTtGG5h87dcK9TWBXkWbLoXyZLzEE5Ct6ZtKWkL",
+      "createdAt": "2026-12-14T15:24:49Z"
+    },
+    {
+      "address": "6asX1ANnjEdJfdketJh2TiKK6PT3DDVRA59k1fXXimBm",
+      "dex": "meteora-dlmm-pro",
+      "name": "BDOG / SOL",
+      "reserveUsd": 8.1855,
+      "baseTokenAddress": "6nAcFsTtGG5h87dcK9TWBXkWbLoXyZLzEE5Ct6ZtKWkL",
+      "createdAt": "2026-12-14T15:24:17Z"
+    },
+    {
+      "address": "4236ZD2X5FLmX2KJkg2ZhN1U65ZC4bAPfQ7ifALCDoGq",
+      "dex": "meteora-dlmm-pro",
+      "name": "BDOG / SOL",
+      "reserveUsd": 2.031,
+      "baseTokenAddress": "6nAcFsTtGG5h87dcK9TWBXkWbLoXyZLzEE5Ct6ZtKWkL",
+      "createdAt": "2026-12-14T15:25:01Z"
+    },
+    {
+      "address": "5aZZRNJFMK3ncjheWpyH7VKHcdE33vhPbb1DGDoHwYhZ",
+      "dex": "pump-fun",
+      "name": "BDOG / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6nAcFsTtGG5h87dcK9TWBXkWbLoXyZLzEE5Ct6ZtKWkL",
+      "createdAt": "2026-12-14T01:29:40Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

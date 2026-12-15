@@ -1,0 +1,30 @@
+{
+  "address": "BBtWAtcgqmSTmKBeeLS1wqLvoUgf5M7RHtdzQ4T8pump",
+  "kind": "token",
+  "mint": "BBtWAtcgqmSTmKBeeLS1wqLvoUgf5M7RHtdzQ4T8pump",
+  "meta": {
+    "address": "BBtWAtcgqmSTmKBeeLS1wqLvoUgf5M7RHtdzQ4T8pump",
+    "name": "In-Vid-Yaw",
+    "symbol": "INVIDYAW",
+    "imageUrl": "https://assets.geckoterminal.com/8a29qf6765oarllmmkgtdmcylz9w"
+  },
+  "pools": [
+    {
+      "address": "CmTEwqs3pyQHbVJcnp1mTZ1HjJ7PetQk6kevKBEoQ8Bj",
+      "dex": "pumpswap",
+      "name": "INVIDYAW / SOL",
+      "reserveUsd": 1174.1871,
+      "baseTokenAddress": "BBtWAtcgqmSTmKBeeLS1wqLvoUgf5M7RHtdzQ4T8pump",
+      "createdAt": "2026-12-14T23:59:31Z"
+    },
+    {
+      "address": "2VgZ6AUG1Vq9Ux7T8M3Pbde7BbNQSEwVRMxignCy1qbb",
+      "dex": "pump-fun",
+      "name": "INVIDYAW / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BBtWAtcgqmSTmKBeeLS1wqLvoUgf5M7RHtdzQ4T8pump",
+      "createdAt": "2026-12-14T23:57:53Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

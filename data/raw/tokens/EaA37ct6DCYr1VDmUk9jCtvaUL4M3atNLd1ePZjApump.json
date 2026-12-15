@@ -1,0 +1,30 @@
+{
+  "address": "EaA37ct6DCYr1VDmUk9jCtvaUL4M3atNLd1ePZjApump",
+  "kind": "token",
+  "mint": "EaA37ct6DCYr1VDmUk9jCtvaUL4M3atNLd1ePZjApump",
+  "meta": {
+    "address": "EaA37ct6DCYr1VDmUk9jCtvaUL4M3atNLd1ePZjApump",
+    "name": "Homeless",
+    "symbol": "Homeless",
+    "imageUrl": "https://assets.geckoterminal.com/o6kcogwgvjqwwfhx7jb70fp4vsvt"
+  },
+  "pools": [
+    {
+      "address": "4cwxt1EciZd88B9DiVZ6ssKRJq5NbsPYnG81u2NaQ2FM",
+      "dex": "pumpswap",
+      "name": "Homeless / SOL",
+      "reserveUsd": 1095.5932,
+      "baseTokenAddress": "EaA37ct6DCYr1VDmUk9jCtvaUL4M3atNLd1ePZjApump",
+      "createdAt": "2026-12-14T18:50:44Z"
+    },
+    {
+      "address": "6hP2E6eYyQBxJMd8gDC2vQ2wSpKzmqPxdEQvHpzqYioo",
+      "dex": "pump-fun",
+      "name": "Homeless / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EaA37ct6DCYr1VDmUk9jCtvaUL4M3atNLd1ePZjApump",
+      "createdAt": "2026-12-14T18:48:42Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

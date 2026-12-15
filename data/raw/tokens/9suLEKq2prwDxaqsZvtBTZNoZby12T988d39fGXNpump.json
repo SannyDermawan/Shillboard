@@ -1,0 +1,38 @@
+{
+  "address": "9suLEKq2prwDxaqsZvtBTZNoZby12T988d39fGXNpump",
+  "kind": "token",
+  "mint": "9suLEKq2prwDxaqsZvtBTZNoZby12T988d39fGXNpump",
+  "meta": {
+    "address": "9suLEKq2prwDxaqsZvtBTZNoZby12T988d39fGXNpump",
+    "name": "Stop Muslim Hate",
+    "symbol": "SMH",
+    "imageUrl": "https://assets.geckoterminal.com/wjvffqh8wctf7qkvjr3i40va8ugf"
+  },
+  "pools": [
+    {
+      "address": "CbzXiEQ6do71c8VqXaaoxduGZKFw6vsfopVLbshixRrM",
+      "dex": "pumpswap",
+      "name": "SMH / SOL",
+      "reserveUsd": 1113.4469,
+      "baseTokenAddress": "9suLEKq2prwDxaqsZvtBTZNoZby12T988d39fGXNpump",
+      "createdAt": "2026-12-12T01:12:28Z"
+    },
+    {
+      "address": "7HNViKapjmUya6BAZFnG9uyeXZSY9ju2Rz2wbQBu4xe5",
+      "dex": "pump-fun",
+      "name": "MLM / SMH",
+      "reserveUsd": 30.7054,
+      "baseTokenAddress": "5ND3MnTRjNnJkVkd8cXtYkeA4nPQzQfc7VvUGjjmpump",
+      "createdAt": "2026-12-12T01:16:47Z"
+    },
+    {
+      "address": "HHRR9ZStUyrE3XtpPn6fniXEpTv6cgtme66THArkt1yG",
+      "dex": "pump-fun",
+      "name": "SMH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9suLEKq2prwDxaqsZvtBTZNoZby12T988d39fGXNpump",
+      "createdAt": "2026-12-12T01:08:05Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

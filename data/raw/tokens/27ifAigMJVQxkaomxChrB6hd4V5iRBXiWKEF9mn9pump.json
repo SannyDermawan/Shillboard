@@ -1,0 +1,30 @@
+{
+  "address": "27ifAigMJVQxkaomxChrB6hd4V5iRBXiWKEF9mn9pump",
+  "kind": "token",
+  "mint": "27ifAigMJVQxkaomxChrB6hd4V5iRBXiWKEF9mn9pump",
+  "meta": {
+    "address": "27ifAigMJVQxkaomxChrB6hd4V5iRBXiWKEF9mn9pump",
+    "name": "Magic Inu",
+    "symbol": "MI",
+    "imageUrl": "https://assets.geckoterminal.com/quwx65t307g24ppkymw7fu3nwxnt"
+  },
+  "pools": [
+    {
+      "address": "217s7LTJAch5MHLgVHA9krwwjfNvuWsFqmjUyve8u5DB",
+      "dex": "pumpswap",
+      "name": "MI / SOL",
+      "reserveUsd": 1145.6472,
+      "baseTokenAddress": "27ifAigMJVQxkaomxChrB6hd4V5iRBXiWKEF9mn9pump",
+      "createdAt": "2026-12-14T16:50:04Z"
+    },
+    {
+      "address": "5Y69VstZtNwK315g56E4FZDRYaqKocYGuZ3bPYNzSKBV",
+      "dex": "pump-fun",
+      "name": "MI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "27ifAigMJVQxkaomxChrB6hd4V5iRBXiWKEF9mn9pump",
+      "createdAt": "2026-12-14T16:44:06Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

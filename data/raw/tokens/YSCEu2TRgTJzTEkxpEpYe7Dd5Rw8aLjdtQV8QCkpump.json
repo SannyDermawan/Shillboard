@@ -1,0 +1,30 @@
+{
+  "address": "YSCEu2TRgTJzTEkxpEpYe7Dd5Rw8aLjdtQV8QCkpump",
+  "kind": "token",
+  "mint": "YSCEu2TRgTJzTEkxpEpYe7Dd5Rw8aLjdtQV8QCkpump",
+  "meta": {
+    "address": "YSCEu2TRgTJzTEkxpEpYe7Dd5Rw8aLjdtQV8QCkpump",
+    "name": "Mop Wheel Drive",
+    "symbol": "MOPWHEEL",
+    "imageUrl": "https://assets.geckoterminal.com/cxte6uq8y2mjae4rlhyea8fblsmn"
+  },
+  "pools": [
+    {
+      "address": "DiepeJGRCbLm9xjYT83KuLU8duC9y4MnXfaGMRdUPv66",
+      "dex": "pumpswap",
+      "name": "MOPWHEEL / SOL",
+      "reserveUsd": 1128.8039,
+      "baseTokenAddress": "YSCEu2TRgTJzTEkxpEpYe7Dd5Rw8aLjdtQV8QCkpump",
+      "createdAt": "2026-12-12T14:48:04Z"
+    },
+    {
+      "address": "5iyTG3jm9LjGjoPwJSGbjRKrrp4NMV6HindbHScLkgZR",
+      "dex": "pump-fun",
+      "name": "MOPWHEEL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "YSCEu2TRgTJzTEkxpEpYe7Dd5Rw8aLjdtQV8QCkpump",
+      "createdAt": "2026-12-12T14:41:36Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

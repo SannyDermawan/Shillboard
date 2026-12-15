@@ -1,0 +1,30 @@
+{
+  "address": "KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump",
+  "kind": "token",
+  "mint": "KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump",
+  "meta": {
+    "address": "KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump",
+    "name": "EPIC INCOME",
+    "symbol": "UEI",
+    "imageUrl": "https://assets.geckoterminal.com/7m58rzp6hxf20fejnoo49pmp90t9"
+  },
+  "pools": [
+    {
+      "address": "4sK1GzUUZxDi4RYdS3bEZisPiZNwLE43jcGhr8R755UA",
+      "dex": "pumpswap",
+      "name": "UEI / SOL",
+      "reserveUsd": 60150.6018,
+      "baseTokenAddress": "KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump",
+      "createdAt": "2026-12-12T18:21:16Z"
+    },
+    {
+      "address": "9tFeUYHUFcg2SJmg4Y6jrCgXvirtH3HgXk6XaD9nL2oc",
+      "dex": "pump-fun",
+      "name": "UEI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump",
+      "createdAt": "2026-12-12T18:21:16Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

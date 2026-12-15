@@ -1,0 +1,30 @@
+{
+  "address": "3pebKJriZor74R9BvvBDVUR8rFPz9a9jsJ9xETFbpump",
+  "kind": "token",
+  "mint": "3pebKJriZor74R9BvvBDVUR8rFPz9a9jsJ9xETFbpump",
+  "meta": {
+    "address": "3pebKJriZor74R9BvvBDVUR8rFPz9a9jsJ9xETFbpump",
+    "name": "Magnus",
+    "symbol": "Magnus",
+    "imageUrl": "https://assets.geckoterminal.com/54d456qoljxaplq1g19t8egq3lyj"
+  },
+  "pools": [
+    {
+      "address": "3L1k3f4iQhZZe2ZjsnjgcB4ZarfEknEcbu8Xc2zDUssa",
+      "dex": "pumpswap",
+      "name": "Magnus / SOL",
+      "reserveUsd": 1157.6803,
+      "baseTokenAddress": "3pebKJriZor74R9BvvBDVUR8rFPz9a9jsJ9xETFbpump",
+      "createdAt": "2026-12-13T15:06:41Z"
+    },
+    {
+      "address": "3syasLwC6LQH8jvCoN5RghPpTqRzc2AVQQr3yxxY1tte",
+      "dex": "pump-fun",
+      "name": "Magnus / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3pebKJriZor74R9BvvBDVUR8rFPz9a9jsJ9xETFbpump",
+      "createdAt": "2026-12-13T15:04:00Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

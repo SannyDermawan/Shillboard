@@ -1,0 +1,30 @@
+{
+  "address": "4bjKmox3zBCuTdFmeztHnWcZdzbGeYdTnNQhdSt9pump",
+  "kind": "token",
+  "mint": "4bjKmox3zBCuTdFmeztHnWcZdzbGeYdTnNQhdSt9pump",
+  "meta": {
+    "address": "4bjKmox3zBCuTdFmeztHnWcZdzbGeYdTnNQhdSt9pump",
+    "name": "Pedo",
+    "symbol": "Pedo",
+    "imageUrl": "https://assets.geckoterminal.com/ydfk0acspgl7xy5lgskvnxnzvk7d"
+  },
+  "pools": [
+    {
+      "address": "4D5Mhci95Y9m3rzA4LxQ5f4Un7UFEeATwQggzA5mHfjo",
+      "dex": "pumpswap",
+      "name": "Pedo / SOL",
+      "reserveUsd": 1275.1246,
+      "baseTokenAddress": "4bjKmox3zBCuTdFmeztHnWcZdzbGeYdTnNQhdSt9pump",
+      "createdAt": "2026-12-12T03:23:21Z"
+    },
+    {
+      "address": "3njudJDbDSsRt9r7DxAKw6hxx3c4W9RCv86odp4F1VU2",
+      "dex": "pump-fun",
+      "name": "Pedo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4bjKmox3zBCuTdFmeztHnWcZdzbGeYdTnNQhdSt9pump",
+      "createdAt": "2026-12-12T03:21:21Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

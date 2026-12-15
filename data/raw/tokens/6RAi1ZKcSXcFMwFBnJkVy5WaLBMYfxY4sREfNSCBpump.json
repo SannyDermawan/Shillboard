@@ -1,0 +1,30 @@
+{
+  "address": "6RAi1ZKcSXcFMwFBnJkVy5WaLBMYfxY4sREfNSCBpump",
+  "kind": "token",
+  "mint": "6RAi1ZKcSXcFMwFBnJkVy5WaLBMYfxY4sREfNSCBpump",
+  "meta": {
+    "address": "6RAi1ZKcSXcFMwFBnJkVy5WaLBMYfxY4sREfNSCBpump",
+    "name": "Poseidon Inu",
+    "symbol": "SI",
+    "imageUrl": "https://assets.geckoterminal.com/9plvlha88jek1o2cmyk69rorh469"
+  },
+  "pools": [
+    {
+      "address": "6ejBMakVk5ZdCL8P5HTphRDWUnDJ2ZBSbjjFgqVSDG3X",
+      "dex": "pumpswap",
+      "name": "SI / SOL",
+      "reserveUsd": 1408.3745,
+      "baseTokenAddress": "6RAi1ZKcSXcFMwFBnJkVy5WaLBMYfxY4sREfNSCBpump",
+      "createdAt": "2026-12-12T18:14:54Z"
+    },
+    {
+      "address": "FZ89qGgZQLqWiu9BU2KBzBZkTeXnLzYdGC9D22qAsHje",
+      "dex": "pump-fun",
+      "name": "SI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6RAi1ZKcSXcFMwFBnJkVy5WaLBMYfxY4sREfNSCBpump",
+      "createdAt": "2026-12-12T18:12:41Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

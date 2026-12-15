@@ -1,0 +1,30 @@
+{
+  "address": "ryrBb85p5z6aTcp4Ku6f5h1oUUVoLR1waCHBAzEpump",
+  "kind": "token",
+  "mint": "ryrBb85p5z6aTcp4Ku6f5h1oUUVoLR1waCHBAzEpump",
+  "meta": {
+    "address": "ryrBb85p5z6aTcp4Ku6f5h1oUUVoLR1waCHBAzEpump",
+    "name": "TEAM CAT",
+    "symbol": "TCAT",
+    "imageUrl": "https://assets.geckoterminal.com/n7m5twv6dwud2fobul10cnphw5ak"
+  },
+  "pools": [
+    {
+      "address": "37i2A8ov8SdCC3rUfuUKfdeWeNCsop8owawizSWEasMP",
+      "dex": "pumpswap",
+      "name": "TCAT / SOL",
+      "reserveUsd": 1166.8474,
+      "baseTokenAddress": "ryrBb85p5z6aTcp4Ku6f5h1oUUVoLR1waCHBAzEpump",
+      "createdAt": "2026-12-12T22:13:24Z"
+    },
+    {
+      "address": "2HrsV7AapWQcGnBwk3k1ZWJMYMdJ8HgL7wQBA8tiMJNp",
+      "dex": "pump-fun",
+      "name": "TCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ryrBb85p5z6aTcp4Ku6f5h1oUUVoLR1waCHBAzEpump",
+      "createdAt": "2026-12-12T22:09:20Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

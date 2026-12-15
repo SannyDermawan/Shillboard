@@ -1,0 +1,38 @@
+{
+  "address": "hWwEri1sKkiiGz5298y1mgcDpMqxuvEAeSHVrnNpump",
+  "kind": "token",
+  "mint": "hWwEri1sKkiiGz5298y1mgcDpMqxuvEAeSHVrnNpump",
+  "meta": {
+    "address": "hWwEri1sKkiiGz5298y1mgcDpMqxuvEAeSHVrnNpump",
+    "name": "Tangyuan Cat",
+    "symbol": "TANGYUAN",
+    "imageUrl": "https://assets.geckoterminal.com/gqvsnha5olf9fkcb21zw3fpuh3y1"
+  },
+  "pools": [
+    {
+      "address": "4U85boKWDQ6cXTGFgwABpSJ5zQuJY9cvnLJ1YRbN1DVY",
+      "dex": "pumpswap",
+      "name": "TANGYUAN / SOL",
+      "reserveUsd": 1176.4711,
+      "baseTokenAddress": "hWwEri1sKkiiGz5298y1mgcDpMqxuvEAeSHVrnNpump",
+      "createdAt": "2026-12-11T14:28:46Z"
+    },
+    {
+      "address": "E1HxiGaFmCVLWQRr9Unp3fmiFS4zjgbxFa8s66msztMR",
+      "dex": "meteora-damm-v2",
+      "name": "TANGYUAN / SOL",
+      "reserveUsd": 5.72271302691023e-7,
+      "baseTokenAddress": "hWwEri1sKkiiGz5298y1mgcDpMqxuvEAeSHVrnNpump",
+      "createdAt": "2026-12-11T14:17:30Z"
+    },
+    {
+      "address": "8CKPmgLmo8RxNVWPWmooFoakxujgxbMaEk4AU2U1cDq1",
+      "dex": "pump-fun",
+      "name": "TANGYUAN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "hWwEri1sKkiiGz5298y1mgcDpMqxuvEAeSHVrnNpump",
+      "createdAt": "2026-12-11T14:12:15Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

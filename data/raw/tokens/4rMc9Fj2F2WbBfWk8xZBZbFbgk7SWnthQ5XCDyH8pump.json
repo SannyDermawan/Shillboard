@@ -1,0 +1,30 @@
+{
+  "address": "4rMc9Fj2F2WbBfWk8xZBZbFbgk7SWnthQ5XCDyH8pump",
+  "kind": "token",
+  "mint": "4rMc9Fj2F2WbBfWk8xZBZbFbgk7SWnthQ5XCDyH8pump",
+  "meta": {
+    "address": "4rMc9Fj2F2WbBfWk8xZBZbFbgk7SWnthQ5XCDyH8pump",
+    "name": "ChatGPT",
+    "symbol": "CHATGPT",
+    "imageUrl": "https://assets.geckoterminal.com/lusujow1172bsqisfpof302pmu6f"
+  },
+  "pools": [
+    {
+      "address": "8V1smejFXCUgA7iLME5FTHCDRaiKpuqWo6q3NhcfAy1n",
+      "dex": "pumpswap",
+      "name": "CHATGPT / SOL",
+      "reserveUsd": 1584.3434,
+      "baseTokenAddress": "4rMc9Fj2F2WbBfWk8xZBZbFbgk7SWnthQ5XCDyH8pump",
+      "createdAt": "2026-12-10T17:59:06Z"
+    },
+    {
+      "address": "6jHVaSqdBNcGe1Sp5hUWCY8zax4rujUbZugAcNRZuoFZ",
+      "dex": "pump-fun",
+      "name": "CHATGPT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4rMc9Fj2F2WbBfWk8xZBZbFbgk7SWnthQ5XCDyH8pump",
+      "createdAt": "2026-12-10T17:57:01Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

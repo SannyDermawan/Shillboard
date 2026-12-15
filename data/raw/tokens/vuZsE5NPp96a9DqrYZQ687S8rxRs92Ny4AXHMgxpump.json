@@ -1,0 +1,38 @@
+{
+  "address": "vuZsE5NPp96a9DqrYZQ687S8rxRs92Ny4AXHMgxpump",
+  "kind": "token",
+  "mint": "vuZsE5NPp96a9DqrYZQ687S8rxRs92Ny4AXHMgxpump",
+  "meta": {
+    "address": "vuZsE5NPp96a9DqrYZQ687S8rxRs92Ny4AXHMgxpump",
+    "name": "Low Orange Ink",
+    "symbol": "INKLOW",
+    "imageUrl": "https://assets.geckoterminal.com/gbkydcgzdydy64dacu92m16jp3ry"
+  },
+  "pools": [
+    {
+      "address": "8p9LtvfoEjHwgudwpPPA3kiMrJNJtoQeEAgdv9xr2jnW",
+      "dex": "pumpswap",
+      "name": "INKLOW / SOL",
+      "reserveUsd": 1091.037,
+      "baseTokenAddress": "vuZsE5NPp96a9DqrYZQ687S8rxRs92Ny4AXHMgxpump",
+      "createdAt": "2026-12-11T15:09:23Z"
+    },
+    {
+      "address": "AgUSbQVUV6KyhwdRdG7bB6JuGMBgqUxYSAQFhWHjpF3N",
+      "dex": "meteora-damm-v2",
+      "name": "INKLOW / SOL",
+      "reserveUsd": 2.83462845009836e-7,
+      "baseTokenAddress": "vuZsE5NPp96a9DqrYZQ687S8rxRs92Ny4AXHMgxpump",
+      "createdAt": "2026-12-11T15:10:14Z"
+    },
+    {
+      "address": "8dSzfLE2JHG8vX7RtRX9jJ6yD17XkeuNYeJDLHFz78NK",
+      "dex": "pump-fun",
+      "name": "INKLOW / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "vuZsE5NPp96a9DqrYZQ687S8rxRs92Ny4AXHMgxpump",
+      "createdAt": "2026-12-11T15:01:20Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

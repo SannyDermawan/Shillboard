@@ -1,0 +1,30 @@
+{
+  "address": "ArsFU9LZqEjdRd4usvwy5JyHKfriw8APUYoetZ7Epump",
+  "kind": "token",
+  "mint": "ArsFU9LZqEjdRd4usvwy5JyHKfriw8APUYoetZ7Epump",
+  "meta": {
+    "address": "ArsFU9LZqEjdRd4usvwy5JyHKfriw8APUYoetZ7Epump",
+    "name": "Norovirus",
+    "symbol": "Norovirus",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FDYASHQ2rNdCSDjdzNkgRspx1QteqQSKKP9kDfz2fmmq",
+      "dex": "pumpswap",
+      "name": "Norovirus / SOL",
+      "reserveUsd": 1077.8634,
+      "baseTokenAddress": "ArsFU9LZqEjdRd4usvwy5JyHKfriw8APUYoetZ7Epump",
+      "createdAt": "2026-12-13T15:43:20Z"
+    },
+    {
+      "address": "C6i44sMu5sR2BMqQWpBVxympCthzyP8mGLQTy734tonF",
+      "dex": "pump-fun",
+      "name": "Norovirus / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ArsFU9LZqEjdRd4usvwy5JyHKfriw8APUYoetZ7Epump",
+      "createdAt": "2026-12-13T15:39:32Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

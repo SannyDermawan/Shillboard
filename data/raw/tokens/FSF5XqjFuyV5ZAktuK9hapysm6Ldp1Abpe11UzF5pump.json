@@ -1,0 +1,30 @@
+{
+  "address": "FSF5XqjFuyV5ZAktuK9hapysm6Ldp1Abpe11UzF5pump",
+  "kind": "token",
+  "mint": "FSF5XqjFuyV5ZAktuK9hapysm6Ldp1Abpe11UzF5pump",
+  "meta": {
+    "address": "FSF5XqjFuyV5ZAktuK9hapysm6Ldp1Abpe11UzF5pump",
+    "name": "CLAUDIA",
+    "symbol": "CLAUDIA",
+    "imageUrl": "https://assets.geckoterminal.com/fpz7qfz9wfjokhxl3wt3zwnme3pe"
+  },
+  "pools": [
+    {
+      "address": "2i7HYhqXjPgNkudH6CfRVAv5PPnA6jGreY1VD4htE2tu",
+      "dex": "pumpswap",
+      "name": "CLAUDIA / SOL",
+      "reserveUsd": 1094.6268,
+      "baseTokenAddress": "FSF5XqjFuyV5ZAktuK9hapysm6Ldp1Abpe11UzF5pump",
+      "createdAt": "2026-12-14T18:33:59Z"
+    },
+    {
+      "address": "85wyBQeSt3qQxYXQqXeXbDpsbzQ89GXiTUxFSVuuH1qr",
+      "dex": "pump-fun",
+      "name": "CLAUDIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FSF5XqjFuyV5ZAktuK9hapysm6Ldp1Abpe11UzF5pump",
+      "createdAt": "2026-12-14T18:31:37Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

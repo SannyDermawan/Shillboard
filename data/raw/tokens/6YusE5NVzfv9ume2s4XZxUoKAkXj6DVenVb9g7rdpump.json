@@ -1,0 +1,30 @@
+{
+  "address": "6YusE5NVzfv9ume2s4XZxUoKAkXj6DVenVb9g7rdpump",
+  "kind": "token",
+  "mint": "6YusE5NVzfv9ume2s4XZxUoKAkXj6DVenVb9g7rdpump",
+  "meta": {
+    "address": "6YusE5NVzfv9ume2s4XZxUoKAkXj6DVenVb9g7rdpump",
+    "name": "Santa Hat Wif",
+    "symbol": "WIF",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FwxeVnrJWbCLp2dtj9SoXSFvZeyamGj9r2QvxcJazj5e",
+      "dex": "pumpswap",
+      "name": "WIF / SOL",
+      "reserveUsd": 1089.9074,
+      "baseTokenAddress": "6YusE5NVzfv9ume2s4XZxUoKAkXj6DVenVb9g7rdpump",
+      "createdAt": "2026-12-14T17:07:27Z"
+    },
+    {
+      "address": "A78XkGNJ2C6mrMBK4qj4V6FXAD4sD7G6ud2nB96Quzzo",
+      "dex": "pump-fun",
+      "name": "WIF / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6YusE5NVzfv9ume2s4XZxUoKAkXj6DVenVb9g7rdpump",
+      "createdAt": "2026-12-14T17:01:48Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

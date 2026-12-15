@@ -1,0 +1,38 @@
+{
+  "address": "2FtYGw3yNXgbjoXbHbwqVvVbdDjB5KcrBnAD9tMZpump",
+  "kind": "token",
+  "mint": "2FtYGw3yNXgbjoXbHbwqVvVbdDjB5KcrBnAD9tMZpump",
+  "meta": {
+    "address": "2FtYGw3yNXgbjoXbHbwqVvVbdDjB5KcrBnAD9tMZpump",
+    "name": "Zerocoin",
+    "symbol": "ZERO",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "AMSV2gJ1ZecvbUNjGBiSX2JJGroToPWgP89bHoTqYFMj",
+      "dex": "pumpswap",
+      "name": "ZERO / SOL",
+      "reserveUsd": 1077.2642,
+      "baseTokenAddress": "2FtYGw3yNXgbjoXbHbwqVvVbdDjB5KcrBnAD9tMZpump",
+      "createdAt": "2026-12-13T19:29:11Z"
+    },
+    {
+      "address": "FZfbsdXTJiX7sbzs47WR9G61dTv5o5S9VYiexSyTK9LC",
+      "dex": "pump-fun",
+      "name": "ZeroCat / ZERO",
+      "reserveUsd": 16.9192,
+      "baseTokenAddress": "D1WgXiooHHkvg6xxApdYp85PCAMysvQzLFTpdHz9pump",
+      "createdAt": "2026-12-13T19:29:26Z"
+    },
+    {
+      "address": "kLog9yVMMFajBjZaTHibbwPZH76VxtVyDXjs1juB9Lk",
+      "dex": "pump-fun",
+      "name": "ZERO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2FtYGw3yNXgbjoXbHbwqVvVbdDjB5KcrBnAD9tMZpump",
+      "createdAt": "2026-12-13T19:24:09Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

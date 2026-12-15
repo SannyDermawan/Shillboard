@@ -1,0 +1,38 @@
+{
+  "address": "HN8R9GGEMogUwLKN782gqBRmULUnQkuanZk7VxnPn6N9",
+  "kind": "token",
+  "mint": "HN8R9GGEMogUwLKN782gqBRmULUnQkuanZk7VxnPn6N9",
+  "meta": {
+    "address": "HN8R9GGEMogUwLKN782gqBRmULUnQkuanZk7VxnPn6N9",
+    "name": "Banana Cat",
+    "symbol": "NANA",
+    "imageUrl": "https://assets.geckoterminal.com/infzmxsbnv7i0vtnezomdjfcf5a2"
+  },
+  "pools": [
+    {
+      "address": "HohLMRThTzaKZ4JaMcTiuTEdgXTUFubYZkDorGe2MpZR",
+      "dex": "pumpswap",
+      "name": "NANA / SOL",
+      "reserveUsd": 1473.8189,
+      "baseTokenAddress": "HN8R9GGEMogUwLKN782gqBRmULUnQkuanZk7VxnPn6N9",
+      "createdAt": "2026-12-14T23:21:44Z"
+    },
+    {
+      "address": "ChUnU1gt6cqAVvuCmJpwyGrbUtgm87YcdhRnZnrmZfeW",
+      "dex": "pump-fun",
+      "name": "FASR / NANA",
+      "reserveUsd": 191.3093,
+      "baseTokenAddress": "2NEarKzWmb77BePrUfn4qpRpTkCdx5Sqw8SFvL3Jpump",
+      "createdAt": "2026-12-14T23:44:06Z"
+    },
+    {
+      "address": "2n916PQQcAZXYhcDUQK6ze3FYZuqaby3dRJR8xSihp1Z",
+      "dex": "pump-fun",
+      "name": "NANA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HN8R9GGEMogUwLKN782gqBRmULUnQkuanZk7VxnPn6N9",
+      "createdAt": "2026-12-14T22:19:13Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

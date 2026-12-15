@@ -1,0 +1,30 @@
+{
+  "address": "6tr2BwVadYLMJNFhQhcjGrbRqL7BkPxoUqCsgRFppump",
+  "kind": "token",
+  "mint": "6tr2BwVadYLMJNFhQhcjGrbRqL7BkPxoUqCsgRFppump",
+  "meta": {
+    "address": "6tr2BwVadYLMJNFhQhcjGrbRqL7BkPxoUqCsgRFppump",
+    "name": "Status",
+    "symbol": "STATUS",
+    "imageUrl": "https://assets.geckoterminal.com/v5tj55vchlhnqaunjpxzowovjqol"
+  },
+  "pools": [
+    {
+      "address": "5i7NXn6iNBE3oNgkSVeoymtUjTaCwY2gXx5zdMtRuPxs",
+      "dex": "pumpswap",
+      "name": "STATUS / SOL",
+      "reserveUsd": 1184.6559,
+      "baseTokenAddress": "6tr2BwVadYLMJNFhQhcjGrbRqL7BkPxoUqCsgRFppump",
+      "createdAt": "2026-12-11T04:35:13Z"
+    },
+    {
+      "address": "G5cJ1gZQB6rqRFhW3W1j6wg1PeWY76BhSFadjKCnaFSx",
+      "dex": "pump-fun",
+      "name": "STATUS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6tr2BwVadYLMJNFhQhcjGrbRqL7BkPxoUqCsgRFppump",
+      "createdAt": "2026-12-11T04:21:35Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

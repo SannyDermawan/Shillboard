@@ -1,0 +1,30 @@
+{
+  "address": "446z3CwsLMT2VVoaytxLeJM36mUKp5urwU2baYZUpump",
+  "kind": "token",
+  "mint": "446z3CwsLMT2VVoaytxLeJM36mUKp5urwU2baYZUpump",
+  "meta": {
+    "address": "446z3CwsLMT2VVoaytxLeJM36mUKp5urwU2baYZUpump",
+    "name": "The White Owl",
+    "symbol": "QWERTY",
+    "imageUrl": "https://assets.geckoterminal.com/ldeallb90pjr4lcxm70obu8y6m2c"
+  },
+  "pools": [
+    {
+      "address": "26HJ7eHE6XmnJoiMJFB8JQagNyBq5AoEDQX69prM9zxn",
+      "dex": "pumpswap",
+      "name": "QWERTY / SOL",
+      "reserveUsd": 1254.3587,
+      "baseTokenAddress": "446z3CwsLMT2VVoaytxLeJM36mUKp5urwU2baYZUpump",
+      "createdAt": "2026-12-11T22:37:08Z"
+    },
+    {
+      "address": "6bPfGMBbyFEontCB9haqZJZ294zLJgwrY7eMUvQNuHm7",
+      "dex": "pump-fun",
+      "name": "QWERTY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "446z3CwsLMT2VVoaytxLeJM36mUKp5urwU2baYZUpump",
+      "createdAt": "2026-12-11T22:33:32Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

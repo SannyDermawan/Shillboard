@@ -1,0 +1,30 @@
+{
+  "address": "73yqYVQXiWohzDYAiztQPak2ZRVGDDQJgT9B5ctdpump",
+  "kind": "token",
+  "mint": "73yqYVQXiWohzDYAiztQPak2ZRVGDDQJgT9B5ctdpump",
+  "meta": {
+    "address": "73yqYVQXiWohzDYAiztQPak2ZRVGDDQJgT9B5ctdpump",
+    "name": "Eruc Tremp",
+    "symbol": "ERUC",
+    "imageUrl": "https://assets.geckoterminal.com/pjuorzlxry85flslp60cmjd66mt1"
+  },
+  "pools": [
+    {
+      "address": "8s8qZHinMQe5npHLrrDk3V33Fk9L9SACeCMn4DuW1UQB",
+      "dex": "pumpswap",
+      "name": "ERUC / SOL",
+      "reserveUsd": 1252.554,
+      "baseTokenAddress": "73yqYVQXiWohzDYAiztQPak2ZRVGDDQJgT9B5ctdpump",
+      "createdAt": "2026-12-14T19:07:43Z"
+    },
+    {
+      "address": "2wwCXcHQDqy6FNbBZAE8Thea56aPgYFVkq3C5NUCNDJ7",
+      "dex": "pump-fun",
+      "name": "ERUC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "73yqYVQXiWohzDYAiztQPak2ZRVGDDQJgT9B5ctdpump",
+      "createdAt": "2026-12-14T19:05:55Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

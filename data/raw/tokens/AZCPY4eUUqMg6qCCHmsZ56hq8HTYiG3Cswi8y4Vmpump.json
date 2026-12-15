@@ -1,0 +1,30 @@
+{
+  "address": "AZCPY4eUUqMg6qCCHmsZ56hq8HTYiG3Cswi8y4Vmpump",
+  "kind": "token",
+  "mint": "AZCPY4eUUqMg6qCCHmsZ56hq8HTYiG3Cswi8y4Vmpump",
+  "meta": {
+    "address": "AZCPY4eUUqMg6qCCHmsZ56hq8HTYiG3Cswi8y4Vmpump",
+    "name": "RIP Punch",
+    "symbol": "RIP PUNCH",
+    "imageUrl": "https://assets.geckoterminal.com/xgwyevuxewjvc8ayyiptfhcjdfpc"
+  },
+  "pools": [
+    {
+      "address": "5arv35TDkWAXG4Zk3jf83nmhmsehPzKZJGp4zqeqAbFr",
+      "dex": "pumpswap",
+      "name": "RIP PUNCH / SOL",
+      "reserveUsd": 1132.1618,
+      "baseTokenAddress": "AZCPY4eUUqMg6qCCHmsZ56hq8HTYiG3Cswi8y4Vmpump",
+      "createdAt": "2026-12-12T23:54:14Z"
+    },
+    {
+      "address": "5HSY2spNEeMtesjTzJn1CqNyy6CCGHBLTPKkhsMwczJ6",
+      "dex": "pump-fun",
+      "name": "RIP PUNCH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AZCPY4eUUqMg6qCCHmsZ56hq8HTYiG3Cswi8y4Vmpump",
+      "createdAt": "2026-12-12T23:48:06Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

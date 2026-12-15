@@ -1,0 +1,30 @@
+{
+  "address": "BrEKTMBtYST48Ki4XKDygrwgG91iRZnC7baBP9aJpump",
+  "kind": "token",
+  "mint": "BrEKTMBtYST48Ki4XKDygrwgG91iRZnC7baBP9aJpump",
+  "meta": {
+    "address": "BrEKTMBtYST48Ki4XKDygrwgG91iRZnC7baBP9aJpump",
+    "name": "degenerate cat",
+    "symbol": "degen",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "BJdbXKS5vCHe2McFPiq6nLt1vpphVWDvPFqe2zzS8HWk",
+      "dex": "pumpswap",
+      "name": "degen / SOL",
+      "reserveUsd": 1123.1384,
+      "baseTokenAddress": "BrEKTMBtYST48Ki4XKDygrwgG91iRZnC7baBP9aJpump",
+      "createdAt": "2026-12-13T16:27:32Z"
+    },
+    {
+      "address": "DZ2yDcWTdhyGpLvjURTPBgcuuPjgK6VYwqLuPwTjbbiQ",
+      "dex": "pump-fun",
+      "name": "degen / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BrEKTMBtYST48Ki4XKDygrwgG91iRZnC7baBP9aJpump",
+      "createdAt": "2026-12-13T16:19:52Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

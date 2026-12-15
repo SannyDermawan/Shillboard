@@ -1,0 +1,38 @@
+{
+  "address": "5HnWfbLFUoNcY7SZsWyrqTMRgZf9ATNUP1GyonuZpump",
+  "kind": "token",
+  "mint": "5HnWfbLFUoNcY7SZsWyrqTMRgZf9ATNUP1GyonuZpump",
+  "meta": {
+    "address": "5HnWfbLFUoNcY7SZsWyrqTMRgZf9ATNUP1GyonuZpump",
+    "name": "Snowball",
+    "symbol": "SNOWBALL",
+    "imageUrl": "https://assets.geckoterminal.com/h381nq5a2jn17bbiokjinng2oumv"
+  },
+  "pools": [
+    {
+      "address": "EvdD7JgKEBpghPhXQzj9jdJr7VH6Awrmwf3kwVpP11zp",
+      "dex": "pumpswap",
+      "name": "SNOWBALL / SOL",
+      "reserveUsd": 1166.3516,
+      "baseTokenAddress": "5HnWfbLFUoNcY7SZsWyrqTMRgZf9ATNUP1GyonuZpump",
+      "createdAt": "2026-12-12T07:17:19Z"
+    },
+    {
+      "address": "Gbqu5o5KK8yfsCzpBETtP53aozJBsStpTp3emQ63JXWy",
+      "dex": "pump-fun",
+      "name": "HB / SNOWBALL",
+      "reserveUsd": 59.5884,
+      "baseTokenAddress": "FuJg6EDkypmauncfwVMuHeCMeLvzXdnCYAgJvCnipump",
+      "createdAt": "2026-12-12T07:24:49Z"
+    },
+    {
+      "address": "CrjdNdvDbLWTXTcaBYRVLePnJUtZpXxRZmo1BDMYh23x",
+      "dex": "pump-fun",
+      "name": "SNOWBALL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5HnWfbLFUoNcY7SZsWyrqTMRgZf9ATNUP1GyonuZpump",
+      "createdAt": "2026-12-12T07:07:18Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

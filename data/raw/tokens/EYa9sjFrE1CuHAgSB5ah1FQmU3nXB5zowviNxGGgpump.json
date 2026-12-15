@@ -1,0 +1,38 @@
+{
+  "address": "EYa9sjFrE1CuHAgSB5ah1FQmU3nXB5zowviNxGGgpump",
+  "kind": "token",
+  "mint": "EYa9sjFrE1CuHAgSB5ah1FQmU3nXB5zowviNxGGgpump",
+  "meta": {
+    "address": "EYa9sjFrE1CuHAgSB5ah1FQmU3nXB5zowviNxGGgpump",
+    "name": "blinddate",
+    "symbol": "BLINDDATE",
+    "imageUrl": "https://assets.geckoterminal.com/iielyv5ei810edusoh0s1cfbr72b"
+  },
+  "pools": [
+    {
+      "address": "33JtMvg9G3JGsviLUmqMq6vuhGMfvzC7fDq8QvQfn2sU",
+      "dex": "pumpswap",
+      "name": "BLINDDATE / SOL",
+      "reserveUsd": 1849.0955,
+      "baseTokenAddress": "EYa9sjFrE1CuHAgSB5ah1FQmU3nXB5zowviNxGGgpump",
+      "createdAt": "2026-12-13T11:24:43Z"
+    },
+    {
+      "address": "Ew8FsMofHy61iq1rnUdAwvoxgc5NaUfn529SPjw4Gn89",
+      "dex": "pump-fun",
+      "name": "BreakUp / BLINDDATE",
+      "reserveUsd": 50.6107,
+      "baseTokenAddress": "C1gseDCc6JQQ384mmQEnBnfF5Ga4tzeztMmjyHXBpump",
+      "createdAt": "2026-12-13T11:30:31Z"
+    },
+    {
+      "address": "2pydzuZ7TzyJkPkdLG1V82BuZvaMK1mWRUZRykXD3CDX",
+      "dex": "pump-fun",
+      "name": "BLINDDATE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EYa9sjFrE1CuHAgSB5ah1FQmU3nXB5zowviNxGGgpump",
+      "createdAt": "2026-12-13T11:01:58Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

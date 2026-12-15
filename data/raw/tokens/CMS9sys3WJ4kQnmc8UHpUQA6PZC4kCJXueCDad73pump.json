@@ -1,0 +1,46 @@
+{
+  "address": "CMS9sys3WJ4kQnmc8UHpUQA6PZC4kCJXueCDad73pump",
+  "kind": "token",
+  "mint": "CMS9sys3WJ4kQnmc8UHpUQA6PZC4kCJXueCDad73pump",
+  "meta": {
+    "address": "CMS9sys3WJ4kQnmc8UHpUQA6PZC4kCJXueCDad73pump",
+    "name": "Solana",
+    "symbol": "SOL",
+    "imageUrl": "https://assets.geckoterminal.com/jhn0ssuduqdg0npurkec1hgwh6rk"
+  },
+  "pools": [
+    {
+      "address": "2zPbxxXUfJdMPPBPXimpc6M9Ste3KgwVUQhtt8hxtCQX",
+      "dex": "pumpswap",
+      "name": "SOL / SOL",
+      "reserveUsd": 1171.1483,
+      "baseTokenAddress": "CMS9sys3WJ4kQnmc8UHpUQA6PZC4kCJXueCDad73pump",
+      "createdAt": "2026-12-13T17:44:50Z"
+    },
+    {
+      "address": "HyUMsWeCerKmx9zmXyK5rRWuRneUykexSWaihFY5eQvB",
+      "dex": "pump-fun",
+      "name": "BTC / SOL",
+      "reserveUsd": 797.7386,
+      "baseTokenAddress": "9qA4HANpGSxqqUJqKRv4fXxLT4PjhaHFmqamKLXZpump",
+      "createdAt": "2026-12-13T18:18:13Z"
+    },
+    {
+      "address": "312Pp4j4SvNNeEzMbSWtDM2VzRJpm887prkgQyGcYmHb",
+      "dex": "pump-fun",
+      "name": "BTC / SOL",
+      "reserveUsd": 12.7778,
+      "baseTokenAddress": "BY6UovuSzpUDrSZnhuytodeypgAaYfnGxQrLqJEcpump",
+      "createdAt": "2026-12-13T18:21:15Z"
+    },
+    {
+      "address": "85FykG4n95WvZDRb7WtpVdUBmEkmS1XYjr2Bcs6LQhpi",
+      "dex": "pump-fun",
+      "name": "SOL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CMS9sys3WJ4kQnmc8UHpUQA6PZC4kCJXueCDad73pump",
+      "createdAt": "2026-12-13T17:42:19Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

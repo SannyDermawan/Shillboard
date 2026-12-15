@@ -1,0 +1,30 @@
+{
+  "address": "5EYRjJhWLy1XhDZ7WUjjtv7HSmBjgHgNmHNDhiEDpump",
+  "kind": "token",
+  "mint": "5EYRjJhWLy1XhDZ7WUjjtv7HSmBjgHgNmHNDhiEDpump",
+  "meta": {
+    "address": "5EYRjJhWLy1XhDZ7WUjjtv7HSmBjgHgNmHNDhiEDpump",
+    "name": "BALLBIRB",
+    "symbol": "BALLBIRB",
+    "imageUrl": "https://assets.geckoterminal.com/ejm8fxhj06eiwnbnsorxqyz5zgpy"
+  },
+  "pools": [
+    {
+      "address": "AVZKLnAgu9m7MiwgRKmjGhgtiBua1pQF8LY9ASezNdgi",
+      "dex": "pumpswap",
+      "name": "BALLBIRB / SOL",
+      "reserveUsd": 1183.6855,
+      "baseTokenAddress": "5EYRjJhWLy1XhDZ7WUjjtv7HSmBjgHgNmHNDhiEDpump",
+      "createdAt": "2026-12-12T03:59:30Z"
+    },
+    {
+      "address": "2AdecCbAbTPGrusB9Jw6PgHMDcFtR2X6LTQZskABYCnx",
+      "dex": "pump-fun",
+      "name": "BALLBIRB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5EYRjJhWLy1XhDZ7WUjjtv7HSmBjgHgNmHNDhiEDpump",
+      "createdAt": "2026-12-12T03:56:59Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

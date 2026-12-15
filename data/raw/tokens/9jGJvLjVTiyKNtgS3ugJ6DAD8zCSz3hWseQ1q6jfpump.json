@@ -1,0 +1,38 @@
+{
+  "address": "9jGJvLjVTiyKNtgS3ugJ6DAD8zCSz3hWseQ1q6jfpump",
+  "kind": "token",
+  "mint": "9jGJvLjVTiyKNtgS3ugJ6DAD8zCSz3hWseQ1q6jfpump",
+  "meta": {
+    "address": "9jGJvLjVTiyKNtgS3ugJ6DAD8zCSz3hWseQ1q6jfpump",
+    "name": "Punch Cuddle",
+    "symbol": "CUDDLE",
+    "imageUrl": "https://assets.geckoterminal.com/o067otfhv5v4dpbkxa4wpa2dmhud"
+  },
+  "pools": [
+    {
+      "address": "HoTnjieszVDpXXDgcZn4TXwYaMZCk2Pge7rYsdtWXCqU",
+      "dex": "pumpswap",
+      "name": "CUDDLE / SOL",
+      "reserveUsd": 1400.4152,
+      "baseTokenAddress": "9jGJvLjVTiyKNtgS3ugJ6DAD8zCSz3hWseQ1q6jfpump",
+      "createdAt": "2026-12-11T15:24:20Z"
+    },
+    {
+      "address": "Ay7jr2Jr4qfgNc5XEv9BCZYwiqp7TJu2rsNXpqYBSEEE",
+      "dex": "meteora-damm-v2",
+      "name": "CUDDLE / SOL",
+      "reserveUsd": 2.27345002133147e-7,
+      "baseTokenAddress": "9jGJvLjVTiyKNtgS3ugJ6DAD8zCSz3hWseQ1q6jfpump",
+      "createdAt": "2026-12-11T15:22:47Z"
+    },
+    {
+      "address": "GmUQuoHZLpgnczHRtmj1Tb8X42dYBbSDmAF1mrCho3UJ",
+      "dex": "pump-fun",
+      "name": "CUDDLE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9jGJvLjVTiyKNtgS3ugJ6DAD8zCSz3hWseQ1q6jfpump",
+      "createdAt": "2026-12-11T15:21:27Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

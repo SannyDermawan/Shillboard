@@ -1,0 +1,30 @@
+{
+  "address": "HaszZHxZjxgQkyHay7uMSNk4auydRht4saAX82QTpump",
+  "kind": "token",
+  "mint": "HaszZHxZjxgQkyHay7uMSNk4auydRht4saAX82QTpump",
+  "meta": {
+    "address": "HaszZHxZjxgQkyHay7uMSNk4auydRht4saAX82QTpump",
+    "name": "Big Bitcoin Curves",
+    "symbol": "BBC",
+    "imageUrl": "https://assets.geckoterminal.com/9f6pshtlsssvns7wbbl5igxokzdx"
+  },
+  "pools": [
+    {
+      "address": "6DPHepRyPGUTjZvuDDE18bV7taodVcyYwCGWqH2hNq33",
+      "dex": "pump-fun",
+      "name": "BBC / SOL",
+      "reserveUsd": 4752.7209,
+      "baseTokenAddress": "HaszZHxZjxgQkyHay7uMSNk4auydRht4saAX82QTpump",
+      "createdAt": "2026-12-13T16:49:14Z"
+    },
+    {
+      "address": "C6o16Cqvu2zwxYVWrrSRVQhFdG9A6nvVQ5ygsAWQ9oBh",
+      "dex": "pumpswap",
+      "name": "BBC / SOL",
+      "reserveUsd": 1190.7433,
+      "baseTokenAddress": "HaszZHxZjxgQkyHay7uMSNk4auydRht4saAX82QTpump",
+      "createdAt": "2026-12-13T16:51:13Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

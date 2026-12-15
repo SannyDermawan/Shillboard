@@ -1,0 +1,30 @@
+{
+  "address": "AZe5XrrchHbaRAaD3wCsjJkpFyWk5ZWofcyHQgM4SNwH",
+  "kind": "token",
+  "mint": "AZe5XrrchHbaRAaD3wCsjJkpFyWk5ZWofcyHQgM4SNwH",
+  "meta": {
+    "address": "AZe5XrrchHbaRAaD3wCsjJkpFyWk5ZWofcyHQgM4SNwH",
+    "name": "Snowfall Cat",
+    "symbol": "SCAT",
+    "imageUrl": "https://assets.geckoterminal.com/7k831xevmxfw9pdc6e9nqt1bkdqi"
+  },
+  "pools": [
+    {
+      "address": "HbTeLChcU72bsM8XWiDF1Dz98VbqEJozVmo1y2X8b9WX",
+      "dex": "pumpswap",
+      "name": "SCAT / SOL",
+      "reserveUsd": 1622.039,
+      "baseTokenAddress": "AZe5XrrchHbaRAaD3wCsjJkpFyWk5ZWofcyHQgM4SNwH",
+      "createdAt": "2026-12-12T06:01:51Z"
+    },
+    {
+      "address": "41oKfA2kSy2LJRYtoh53mAT2ReJiXUH8Dh1zLgVvt3m5",
+      "dex": "pump-fun",
+      "name": "SCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AZe5XrrchHbaRAaD3wCsjJkpFyWk5ZWofcyHQgM4SNwH",
+      "createdAt": "2026-12-02T20:36:28Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

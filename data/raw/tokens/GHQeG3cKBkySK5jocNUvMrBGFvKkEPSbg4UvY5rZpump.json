@@ -1,0 +1,30 @@
+{
+  "address": "GHQeG3cKBkySK5jocNUvMrBGFvKkEPSbg4UvY5rZpump",
+  "kind": "token",
+  "mint": "GHQeG3cKBkySK5jocNUvMrBGFvKkEPSbg4UvY5rZpump",
+  "meta": {
+    "address": "GHQeG3cKBkySK5jocNUvMrBGFvKkEPSbg4UvY5rZpump",
+    "name": "Trench Accounts",
+    "symbol": "TA",
+    "imageUrl": "https://assets.geckoterminal.com/btpe04vsj2k05ga1kp8crrqeyrb3"
+  },
+  "pools": [
+    {
+      "address": "4BGAGWrXc2i259LSCTvT7ee2f1vyKZpZ3f6NFNAQ2cQe",
+      "dex": "pumpswap",
+      "name": "TA / SOL",
+      "reserveUsd": 1148.233,
+      "baseTokenAddress": "GHQeG3cKBkySK5jocNUvMrBGFvKkEPSbg4UvY5rZpump",
+      "createdAt": "2026-12-11T22:19:29Z"
+    },
+    {
+      "address": "3tFhAgWuEK8jBP5oCm63QzaXBSEFcAkx679gfmcYrXxg",
+      "dex": "pump-fun",
+      "name": "TA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GHQeG3cKBkySK5jocNUvMrBGFvKkEPSbg4UvY5rZpump",
+      "createdAt": "2026-12-11T22:12:20Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

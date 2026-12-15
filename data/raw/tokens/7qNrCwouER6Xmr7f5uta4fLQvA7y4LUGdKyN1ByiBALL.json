@@ -1,0 +1,30 @@
+{
+  "address": "7qNrCwouER6Xmr7f5uta4fLQvA7y4LUGdKyN1ByiBALL",
+  "kind": "token",
+  "mint": "7qNrCwouER6Xmr7f5uta4fLQvA7y4LUGdKyN1ByiBALL",
+  "meta": {
+    "address": "7qNrCwouER6Xmr7f5uta4fLQvA7y4LUGdKyN1ByiBALL",
+    "name": "Volumeball",
+    "symbol": "BALL",
+    "imageUrl": "https://assets.geckoterminal.com/texdtzffqpowegxcr7lhhyj32nf6"
+  },
+  "pools": [
+    {
+      "address": "CXrEwhWqvw2B1v7QxnVgSbFc7UnkfNgQr8jt3kd4PkS7",
+      "dex": "pumpswap",
+      "name": "BALL / SOL",
+      "reserveUsd": 1178.8859,
+      "baseTokenAddress": "7qNrCwouER6Xmr7f5uta4fLQvA7y4LUGdKyN1ByiBALL",
+      "createdAt": "2026-12-12T19:01:46Z"
+    },
+    {
+      "address": "2bS88S7oBfvMi5g5p7xqvsygkNBmyWY7qhyxYnSKULVM",
+      "dex": "pump-fun",
+      "name": "BALL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7qNrCwouER6Xmr7f5uta4fLQvA7y4LUGdKyN1ByiBALL",
+      "createdAt": "2026-12-12T18:58:09Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

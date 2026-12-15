@@ -1,0 +1,30 @@
+{
+  "address": "Bj1DLRV4M4eTtbsquThWZSs3mpmjx81WKJT6kFJGpump",
+  "kind": "token",
+  "mint": "Bj1DLRV4M4eTtbsquThWZSs3mpmjx81WKJT6kFJGpump",
+  "meta": {
+    "address": "Bj1DLRV4M4eTtbsquThWZSs3mpmjx81WKJT6kFJGpump",
+    "name": "Wangcaicoin",
+    "symbol": "WANGCAI",
+    "imageUrl": "https://assets.geckoterminal.com/24vby81gxqbfflm00pnnd8jk9twn"
+  },
+  "pools": [
+    {
+      "address": "J3UpLLxx2JFiUC27QSoESVeR2hS259xAh4gPUncFbGKP",
+      "dex": "pumpswap",
+      "name": "WANGCAI / SOL",
+      "reserveUsd": 1179.7877,
+      "baseTokenAddress": "Bj1DLRV4M4eTtbsquThWZSs3mpmjx81WKJT6kFJGpump",
+      "createdAt": "2026-12-13T17:57:58Z"
+    },
+    {
+      "address": "83aBRJaGM3DdTrbh1NEDGxASd23phTeZj1Q1pP6KZkyH",
+      "dex": "pump-fun",
+      "name": "WANGCAI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Bj1DLRV4M4eTtbsquThWZSs3mpmjx81WKJT6kFJGpump",
+      "createdAt": "2026-12-13T17:56:14Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

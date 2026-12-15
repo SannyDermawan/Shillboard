@@ -1,0 +1,46 @@
+{
+  "address": "BHtYpNyw6Awa6nUwtRNwmurcHxPMCdCUc7nVLvQwpump",
+  "kind": "token",
+  "mint": "BHtYpNyw6Awa6nUwtRNwmurcHxPMCdCUc7nVLvQwpump",
+  "meta": {
+    "address": "BHtYpNyw6Awa6nUwtRNwmurcHxPMCdCUc7nVLvQwpump",
+    "name": "MANK",
+    "symbol": "MANK",
+    "imageUrl": "https://assets.geckoterminal.com/jjudm79qwyx6ib3eehqhjr5mcjxn"
+  },
+  "pools": [
+    {
+      "address": "BRzygc3ULcDHTRz3TaETH1S3UU9pdQiFTjEVvwjZ3z4x",
+      "dex": "pumpswap",
+      "name": "MANK / SOL",
+      "reserveUsd": 1222.3837,
+      "baseTokenAddress": "BHtYpNyw6Awa6nUwtRNwmurcHxPMCdCUc7nVLvQwpump",
+      "createdAt": "2026-12-12T13:48:45Z"
+    },
+    {
+      "address": "4xu9vvf4VSNfeUHmjeQmibUeXj63JMMwSQ4JT653ErKQ",
+      "dex": "pump-fun",
+      "name": "MANK / MANK",
+      "reserveUsd": 1047.436,
+      "baseTokenAddress": "HSdzmay4ZKLWK3z2wx8NUyRkVdeyE8P9ejSAp3GUpump",
+      "createdAt": "2026-12-12T13:49:33Z"
+    },
+    {
+      "address": "4Aku82zddJiFrcRZ4WpfBjyKR5y8jv6enRGfQqMRSxcB",
+      "dex": "pump-fun",
+      "name": "SMANK / MANK",
+      "reserveUsd": 132.8133,
+      "baseTokenAddress": "AVtk1Zd1KabwRE9HsE9Zhv9x5F7ZCCJXyDKbm9rZpump",
+      "createdAt": "2026-12-12T13:50:54Z"
+    },
+    {
+      "address": "7yVi7ngFbHN77Pn2yvBA2d4aZh1L8kGvgqWMdJH3inDu",
+      "dex": "pump-fun",
+      "name": "MANK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BHtYpNyw6Awa6nUwtRNwmurcHxPMCdCUc7nVLvQwpump",
+      "createdAt": "2026-12-12T13:38:16Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

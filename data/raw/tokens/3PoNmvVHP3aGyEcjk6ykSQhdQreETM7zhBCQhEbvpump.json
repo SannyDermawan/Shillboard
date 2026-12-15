@@ -1,0 +1,30 @@
+{
+  "address": "3PoNmvVHP3aGyEcjk6ykSQhdQreETM7zhBCQhEbvpump",
+  "kind": "token",
+  "mint": "3PoNmvVHP3aGyEcjk6ykSQhdQreETM7zhBCQhEbvpump",
+  "meta": {
+    "address": "3PoNmvVHP3aGyEcjk6ykSQhdQreETM7zhBCQhEbvpump",
+    "name": "Justice For Poppy",
+    "symbol": "POPPY",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "CzRGE8vbZZNn5ecqWG2XfL3a5XZ9R1bwv4HmP7AvULhH",
+      "dex": "pumpswap",
+      "name": "POPPY / SOL",
+      "reserveUsd": 1105.7944,
+      "baseTokenAddress": "3PoNmvVHP3aGyEcjk6ykSQhdQreETM7zhBCQhEbvpump",
+      "createdAt": "2026-12-12T21:01:22Z"
+    },
+    {
+      "address": "BtidrmmQew5Tb9sGRVyv8uJ4MTsyCof76kaYk25No2je",
+      "dex": "pump-fun",
+      "name": "POPPY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3PoNmvVHP3aGyEcjk6ykSQhdQreETM7zhBCQhEbvpump",
+      "createdAt": "2026-12-12T20:58:05Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

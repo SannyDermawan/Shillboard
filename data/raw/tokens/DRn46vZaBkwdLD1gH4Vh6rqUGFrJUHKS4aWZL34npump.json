@@ -1,0 +1,30 @@
+{
+  "address": "DRn46vZaBkwdLD1gH4Vh6rqUGFrJUHKS4aWZL34npump",
+  "kind": "token",
+  "mint": "DRn46vZaBkwdLD1gH4Vh6rqUGFrJUHKS4aWZL34npump",
+  "meta": {
+    "address": "DRn46vZaBkwdLD1gH4Vh6rqUGFrJUHKS4aWZL34npump",
+    "name": "Pickles",
+    "symbol": "Pickles",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "3AqZwvvkdb1bvX54EJ6iKdqxMRe5EyX1p9t6WgnxosYB",
+      "dex": "pumpswap",
+      "name": "Pickles / SOL",
+      "reserveUsd": 1171.5758,
+      "baseTokenAddress": "DRn46vZaBkwdLD1gH4Vh6rqUGFrJUHKS4aWZL34npump",
+      "createdAt": "2026-12-13T00:47:23Z"
+    },
+    {
+      "address": "A5qQqzEVxNM2xwgK657vSaoppqt716z33F3Ry8oJXNJR",
+      "dex": "pump-fun",
+      "name": "Pickles / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DRn46vZaBkwdLD1gH4Vh6rqUGFrJUHKS4aWZL34npump",
+      "createdAt": "2026-12-13T00:45:06Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

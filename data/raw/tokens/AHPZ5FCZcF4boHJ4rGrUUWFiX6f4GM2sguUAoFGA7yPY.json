@@ -1,0 +1,30 @@
+{
+  "address": "AHPZ5FCZcF4boHJ4rGrUUWFiX6f4GM2sguUAoFGA7yPY",
+  "kind": "token",
+  "mint": "AHPZ5FCZcF4boHJ4rGrUUWFiX6f4GM2sguUAoFGA7yPY",
+  "meta": {
+    "address": "AHPZ5FCZcF4boHJ4rGrUUWFiX6f4GM2sguUAoFGA7yPY",
+    "name": "Crocothy",
+    "symbol": "Crocothy",
+    "imageUrl": "https://assets.geckoterminal.com/voovh84mxrlqsaauncbcwssvyzqu"
+  },
+  "pools": [
+    {
+      "address": "39CwNiUo2yzYEovVHMn9B9fzVtsAhT2JpdpNRZ9vrpYQ",
+      "dex": "pumpswap",
+      "name": "Crocothy / SOL",
+      "reserveUsd": 1256.8214,
+      "baseTokenAddress": "AHPZ5FCZcF4boHJ4rGrUUWFiX6f4GM2sguUAoFGA7yPY",
+      "createdAt": "2026-12-13T17:36:16Z"
+    },
+    {
+      "address": "55iEqxymCWaxLL4bELe4o9EuhPc2oqLMdAms9fQq9a3d",
+      "dex": "pump-fun",
+      "name": "Crocothy / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AHPZ5FCZcF4boHJ4rGrUUWFiX6f4GM2sguUAoFGA7yPY",
+      "createdAt": "2026-12-13T17:32:44Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

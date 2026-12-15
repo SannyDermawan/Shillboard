@@ -1,0 +1,30 @@
+{
+  "address": "4CSUpGTTu5WtY2F7bhKe8NhYJEzDh9fMNQExRQR5pump",
+  "kind": "token",
+  "mint": "4CSUpGTTu5WtY2F7bhKe8NhYJEzDh9fMNQExRQR5pump",
+  "meta": {
+    "address": "4CSUpGTTu5WtY2F7bhKe8NhYJEzDh9fMNQExRQR5pump",
+    "name": "EIDEN",
+    "symbol": "EIDEN",
+    "imageUrl": "https://assets.geckoterminal.com/b0cvf4r2u97k1hxk0wj7gp13g3i4"
+  },
+  "pools": [
+    {
+      "address": "CaQAPDguhWuTdSKjPVTvQELb8mhY2k6XDQwq3UccwGdW",
+      "dex": "pumpswap",
+      "name": "EIDEN / SOL",
+      "reserveUsd": 1216.7423,
+      "baseTokenAddress": "4CSUpGTTu5WtY2F7bhKe8NhYJEzDh9fMNQExRQR5pump",
+      "createdAt": "2026-12-15T09:43:56Z"
+    },
+    {
+      "address": "7QAJPWxwp1RQdx9HF7PFH4sN87JprufGWCYt9wFDH1CE",
+      "dex": "pump-fun",
+      "name": "EIDEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4CSUpGTTu5WtY2F7bhKe8NhYJEzDh9fMNQExRQR5pump",
+      "createdAt": "2026-12-15T09:38:45Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

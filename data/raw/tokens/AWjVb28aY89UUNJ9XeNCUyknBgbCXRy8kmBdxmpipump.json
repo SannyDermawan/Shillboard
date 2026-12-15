@@ -1,0 +1,30 @@
+{
+  "address": "AWjVb28aY89UUNJ9XeNCUyknBgbCXRy8kmBdxmpipump",
+  "kind": "token",
+  "mint": "AWjVb28aY89UUNJ9XeNCUyknBgbCXRy8kmBdxmpipump",
+  "meta": {
+    "address": "AWjVb28aY89UUNJ9XeNCUyknBgbCXRy8kmBdxmpipump",
+    "name": "Starknet",
+    "symbol": "Starknet",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "6Hmboctt4TWAk59eSucc23r3QfB4ZHSWsCuZEVmdHtRL",
+      "dex": "pumpswap",
+      "name": "Starknet / SOL",
+      "reserveUsd": 1092.9547,
+      "baseTokenAddress": "AWjVb28aY89UUNJ9XeNCUyknBgbCXRy8kmBdxmpipump",
+      "createdAt": "2026-12-12T15:56:19Z"
+    },
+    {
+      "address": "AUYBQh5F6g6t45LrQbd7bQj4AMaAB6oVbCxcZsU9Hhf8",
+      "dex": "pump-fun",
+      "name": "Starknet / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AWjVb28aY89UUNJ9XeNCUyknBgbCXRy8kmBdxmpipump",
+      "createdAt": "2026-12-12T15:05:39Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

@@ -1,0 +1,38 @@
+{
+  "address": "3PpUzxZv2UckxnJS46pz2oBSM7SU6iKqmRSaodfkpump",
+  "kind": "token",
+  "mint": "3PpUzxZv2UckxnJS46pz2oBSM7SU6iKqmRSaodfkpump",
+  "meta": {
+    "address": "3PpUzxZv2UckxnJS46pz2oBSM7SU6iKqmRSaodfkpump",
+    "name": "Bumpfun",
+    "symbol": "Bumpfun",
+    "imageUrl": "https://assets.geckoterminal.com/a7k92xsnwefenexqvyn9g2glwtvx"
+  },
+  "pools": [
+    {
+      "address": "72kFStDyJYhy8WNKKgTCfjRcXEPRF126J2NjN6cStXft",
+      "dex": "pump-fun",
+      "name": "Bumpfun / SOL",
+      "reserveUsd": 3884.2364,
+      "baseTokenAddress": "3PpUzxZv2UckxnJS46pz2oBSM7SU6iKqmRSaodfkpump",
+      "createdAt": "2026-12-11T15:58:06Z"
+    },
+    {
+      "address": "6FXWikvv2xZ44v1KgoqdSYiwggwZaHrZZSAHCmMMMre7",
+      "dex": "pumpswap",
+      "name": "Bumpfun / SOL",
+      "reserveUsd": 1510.6049,
+      "baseTokenAddress": "3PpUzxZv2UckxnJS46pz2oBSM7SU6iKqmRSaodfkpump",
+      "createdAt": "2026-12-11T16:00:40Z"
+    },
+    {
+      "address": "6AQriiVR9Dd1DqYcsihPTSHJxhFrorfGp9HzjrtaajpW",
+      "dex": "meteora-damm-v2",
+      "name": "Bumpfun / SOL",
+      "reserveUsd": 0.00000108470905467986,
+      "baseTokenAddress": "3PpUzxZv2UckxnJS46pz2oBSM7SU6iKqmRSaodfkpump",
+      "createdAt": "2026-12-11T15:59:03Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

@@ -1,0 +1,30 @@
+{
+  "address": "4cUEA7kJ6UXNAZa25y9kjNeM9aaJeL8SranRMqggpump",
+  "kind": "token",
+  "mint": "4cUEA7kJ6UXNAZa25y9kjNeM9aaJeL8SranRMqggpump",
+  "meta": {
+    "address": "4cUEA7kJ6UXNAZa25y9kjNeM9aaJeL8SranRMqggpump",
+    "name": "Make Memes Great Again",
+    "symbol": "MMGA",
+    "imageUrl": "https://assets.geckoterminal.com/xb6gj666jz7lowv0qztpbtlqjbxp"
+  },
+  "pools": [
+    {
+      "address": "7PUWEtmjstLddYJ7DutYf1EerYmHtvBgRb9De5KR38VS",
+      "dex": "pumpswap",
+      "name": "MMGA / SOL",
+      "reserveUsd": 1278.8073,
+      "baseTokenAddress": "4cUEA7kJ6UXNAZa25y9kjNeM9aaJeL8SranRMqggpump",
+      "createdAt": "2026-12-15T00:01:31Z"
+    },
+    {
+      "address": "3AVaJAF8tWYvjkuGS5JufQmRJe27JDJNcwCfj5nMsxf8",
+      "dex": "pump-fun",
+      "name": "MMGA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4cUEA7kJ6UXNAZa25y9kjNeM9aaJeL8SranRMqggpump",
+      "createdAt": "2026-12-14T23:58:54Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

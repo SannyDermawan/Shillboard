@@ -1,0 +1,38 @@
+{
+  "address": "9sUqn2sxDyKj1jtXX8JHLDnwdTw9dsqkFZqtHTyMpump",
+  "kind": "token",
+  "mint": "9sUqn2sxDyKj1jtXX8JHLDnwdTw9dsqkFZqtHTyMpump",
+  "meta": {
+    "address": "9sUqn2sxDyKj1jtXX8JHLDnwdTw9dsqkFZqtHTyMpump",
+    "name": "OpenBook",
+    "symbol": "OpenBook",
+    "imageUrl": "https://assets.geckoterminal.com/bcuhpwfigdjg1j0i2tw2i3npk0xv"
+  },
+  "pools": [
+    {
+      "address": "HgGRPgiTyr695SYFr7jZG3t3KyDYAC4XZ7zPvLvHWbtC",
+      "dex": "pumpswap",
+      "name": "OpenBook / SOL",
+      "reserveUsd": 1169.4686,
+      "baseTokenAddress": "9sUqn2sxDyKj1jtXX8JHLDnwdTw9dsqkFZqtHTyMpump",
+      "createdAt": "2026-12-11T18:10:38Z"
+    },
+    {
+      "address": "DaHDNQi5aQpjZFZzZeRM2jsToUidwb9xXVLGm2hYCRd1",
+      "dex": "meteora-damm-v2",
+      "name": "OpenBook / SOL",
+      "reserveUsd": 3.92826695503445e-7,
+      "baseTokenAddress": "9sUqn2sxDyKj1jtXX8JHLDnwdTw9dsqkFZqtHTyMpump",
+      "createdAt": "2026-12-11T18:12:35Z"
+    },
+    {
+      "address": "439HhzYkMNypjvhhBv8f3VYdYYP845ST3PHMonb68ayF",
+      "dex": "pump-fun",
+      "name": "OpenBook / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9sUqn2sxDyKj1jtXX8JHLDnwdTw9dsqkFZqtHTyMpump",
+      "createdAt": "2026-12-11T18:09:26Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

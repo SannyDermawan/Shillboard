@@ -1,0 +1,30 @@
+{
+  "address": "J1GW9cFxoo1ccr6QHpaAAnrWWZspxAGVzYiBt4htpump",
+  "kind": "token",
+  "mint": "J1GW9cFxoo1ccr6QHpaAAnrWWZspxAGVzYiBt4htpump",
+  "meta": {
+    "address": "J1GW9cFxoo1ccr6QHpaAAnrWWZspxAGVzYiBt4htpump",
+    "name": "this is a runner",
+    "symbol": "RUNNER",
+    "imageUrl": "https://assets.geckoterminal.com/0ilrtphp1ninbn3v6uua0pkn3kup"
+  },
+  "pools": [
+    {
+      "address": "7ZvRZqrjgpLfSoLYrEHfkzBsE9NArgxhKeT5WibZYjg",
+      "dex": "pumpswap",
+      "name": "RUNNER / SOL",
+      "reserveUsd": 1233.0189,
+      "baseTokenAddress": "J1GW9cFxoo1ccr6QHpaAAnrWWZspxAGVzYiBt4htpump",
+      "createdAt": "2026-12-14T11:01:01Z"
+    },
+    {
+      "address": "Hu9dZ4xtfKJ33cbheBbSb2nTcK5XWnqQPVZv3kULsXJ1",
+      "dex": "pump-fun",
+      "name": "RUNNER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J1GW9cFxoo1ccr6QHpaAAnrWWZspxAGVzYiBt4htpump",
+      "createdAt": "2026-12-14T10:59:19Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

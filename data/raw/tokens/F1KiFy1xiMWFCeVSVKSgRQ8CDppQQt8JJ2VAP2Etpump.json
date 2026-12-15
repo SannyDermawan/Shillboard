@@ -1,0 +1,30 @@
+{
+  "address": "F1KiFy1xiMWFCeVSVKSgRQ8CDppQQt8JJ2VAP2Etpump",
+  "kind": "token",
+  "mint": "F1KiFy1xiMWFCeVSVKSgRQ8CDppQQt8JJ2VAP2Etpump",
+  "meta": {
+    "address": "F1KiFy1xiMWFCeVSVKSgRQ8CDppQQt8JJ2VAP2Etpump",
+    "name": "Fuck You Higher",
+    "symbol": "HIGHER",
+    "imageUrl": "https://assets.geckoterminal.com/m5nu5smtodo06hvwnfwkw3uuja4d"
+  },
+  "pools": [
+    {
+      "address": "13ijuvwghDxv9UmBDVn2LLmP6CdqoTyYbuYn5MStzJTz",
+      "dex": "pumpswap",
+      "name": "HIGHER / SOL",
+      "reserveUsd": 1338.2403,
+      "baseTokenAddress": "F1KiFy1xiMWFCeVSVKSgRQ8CDppQQt8JJ2VAP2Etpump",
+      "createdAt": "2026-12-12T13:13:35Z"
+    },
+    {
+      "address": "B626Ny2F2pp6rt3pPbUMAmL3sq6WN95N1EKaMnnqWdjp",
+      "dex": "pump-fun",
+      "name": "HIGHER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F1KiFy1xiMWFCeVSVKSgRQ8CDppQQt8JJ2VAP2Etpump",
+      "createdAt": "2026-12-12T13:12:01Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

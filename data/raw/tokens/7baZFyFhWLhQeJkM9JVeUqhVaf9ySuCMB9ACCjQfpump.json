@@ -1,0 +1,30 @@
+{
+  "address": "7baZFyFhWLhQeJkM9JVeUqhVaf9ySuCMB9ACCjQfpump",
+  "kind": "token",
+  "mint": "7baZFyFhWLhQeJkM9JVeUqhVaf9ySuCMB9ACCjQfpump",
+  "meta": {
+    "address": "7baZFyFhWLhQeJkM9JVeUqhVaf9ySuCMB9ACCjQfpump",
+    "name": "Baby Quantum Cat",
+    "symbol": "BCAT",
+    "imageUrl": "https://assets.geckoterminal.com/0dr9ywg4gkjin99m3y0p4fvbwd30"
+  },
+  "pools": [
+    {
+      "address": "FTpfeNDT1Hp4nsF943FTUtHoJ5p5ANW4TB6tm8ghRoaw",
+      "dex": "pumpswap",
+      "name": "BCAT / SOL",
+      "reserveUsd": 1150.5869,
+      "baseTokenAddress": "7baZFyFhWLhQeJkM9JVeUqhVaf9ySuCMB9ACCjQfpump",
+      "createdAt": "2026-12-11T16:43:27Z"
+    },
+    {
+      "address": "5TUddxet5kLwjZrw2i6F9eazBvHM4mgPwsQUnwXD16NZ",
+      "dex": "pump-fun",
+      "name": "BCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7baZFyFhWLhQeJkM9JVeUqhVaf9ySuCMB9ACCjQfpump",
+      "createdAt": "2026-12-11T15:28:57Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

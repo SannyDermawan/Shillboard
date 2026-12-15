@@ -1,0 +1,30 @@
+{
+  "address": "6YFf9bsb1MKPwrpsGnfuYeT38ccQahFqNTocXLwupump",
+  "kind": "token",
+  "mint": "6YFf9bsb1MKPwrpsGnfuYeT38ccQahFqNTocXLwupump",
+  "meta": {
+    "address": "6YFf9bsb1MKPwrpsGnfuYeT38ccQahFqNTocXLwupump",
+    "name": "Team Dog",
+    "symbol": "DOG",
+    "imageUrl": "https://assets.geckoterminal.com/ouu0z5c598m96t5y4iifurk7io4k"
+  },
+  "pools": [
+    {
+      "address": "DfzQeVgUKUcftE9HoLdtCR9eKjJD1W1V8Z2H2NY6Y3pp",
+      "dex": "pumpswap",
+      "name": "DOG / SOL",
+      "reserveUsd": 1091.282,
+      "baseTokenAddress": "6YFf9bsb1MKPwrpsGnfuYeT38ccQahFqNTocXLwupump",
+      "createdAt": "2026-12-12T22:03:47Z"
+    },
+    {
+      "address": "7YBbTszqLRCS2J1g6F4rs7f1bdqmwv2C8t9Uyp9kBbs7",
+      "dex": "pump-fun",
+      "name": "DOG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6YFf9bsb1MKPwrpsGnfuYeT38ccQahFqNTocXLwupump",
+      "createdAt": "2026-12-12T22:01:42Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

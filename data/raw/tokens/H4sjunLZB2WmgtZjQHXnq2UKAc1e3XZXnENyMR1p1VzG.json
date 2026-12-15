@@ -1,0 +1,62 @@
+{
+  "address": "H4sjunLZB2WmgtZjQHXnq2UKAc1e3XZXnENyMR1p1VzG",
+  "kind": "token",
+  "mint": "H4sjunLZB2WmgtZjQHXnq2UKAc1e3XZXnENyMR1p1VzG",
+  "meta": {
+    "address": "H4sjunLZB2WmgtZjQHXnq2UKAc1e3XZXnENyMR1p1VzG",
+    "name": "TOKEN",
+    "symbol": "TOKEN",
+    "imageUrl": "https://assets.geckoterminal.com/yre5ddvcfw77q0tzhfocopece8zl"
+  },
+  "pools": [
+    {
+      "address": "J5e1bMdxsqGtPHxAoADUbnqiMzy932ruZmt4Lt6dErJt",
+      "dex": "raydium",
+      "name": "FRONTIER / TOKEN",
+      "reserveUsd": 27511.6614,
+      "baseTokenAddress": "58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ",
+      "createdAt": "2026-12-12T20:18:42Z"
+    },
+    {
+      "address": "9v33a8SCNAqf8JT2R28DWZbGXsUYDZv1DJEyhVUnSVmq",
+      "dex": "meteora",
+      "name": "TOKEN / SOL",
+      "reserveUsd": 972.1516,
+      "baseTokenAddress": "H4sjunLZB2WmgtZjQHXnq2UKAc1e3XZXnENyMR1p1VzG",
+      "createdAt": "2026-12-12T20:28:53Z"
+    },
+    {
+      "address": "9Z5WfUm4WqpG7o5zU6KMSWa4jDny43un6Z52kxpYyiEj",
+      "dex": "meteora-dlmm-pro",
+      "name": "TOKEN / SOL",
+      "reserveUsd": 10.837,
+      "baseTokenAddress": "H4sjunLZB2WmgtZjQHXnq2UKAc1e3XZXnENyMR1p1VzG",
+      "createdAt": "2026-12-12T20:26:09Z"
+    },
+    {
+      "address": "3NtXD7jLwniFNAC5hqUhZ33NQYkBT14ygbnrkf9W6Rr7",
+      "dex": "meteora-dlmm-pro",
+      "name": "TOKEN / SOL",
+      "reserveUsd": 0.5991,
+      "baseTokenAddress": "H4sjunLZB2WmgtZjQHXnq2UKAc1e3XZXnENyMR1p1VzG",
+      "createdAt": "2026-12-12T20:23:57Z"
+    },
+    {
+      "address": "dFvzQ2HXxEEffkL1DmfzjkfsFzEu72RgboqPk2RHE1A",
+      "dex": "meteora-damm-v2",
+      "name": "TOKEN / SOL",
+      "reserveUsd": 5.77942891012392e-8,
+      "baseTokenAddress": "H4sjunLZB2WmgtZjQHXnq2UKAc1e3XZXnENyMR1p1VzG",
+      "createdAt": "2026-12-12T20:28:29Z"
+    },
+    {
+      "address": "8nnNkbASXx2tmwAg8RrxUgsdWFR9tQ5jWfoZqQWrosqv",
+      "dex": "raydium-launchlab",
+      "name": "TOKEN / FRONTIER",
+      "reserveUsd": 0,
+      "baseTokenAddress": "H4sjunLZB2WmgtZjQHXnq2UKAc1e3XZXnENyMR1p1VzG",
+      "createdAt": "2026-12-12T20:13:42Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

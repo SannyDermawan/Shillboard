@@ -1,0 +1,38 @@
+{
+  "address": "DsfwMg8AmXE67kX2hnEK1BUyerWsz5zyKJyCeAc26qSq",
+  "kind": "token",
+  "mint": "DsfwMg8AmXE67kX2hnEK1BUyerWsz5zyKJyCeAc26qSq",
+  "meta": {
+    "address": "DsfwMg8AmXE67kX2hnEK1BUyerWsz5zyKJyCeAc26qSq",
+    "name": "apeinpain",
+    "symbol": "PAIN",
+    "imageUrl": "https://assets.geckoterminal.com/urtn7ok6v3s5x84i122ixnm5uou3"
+  },
+  "pools": [
+    {
+      "address": "cdeUk6eLGvRY3LjwQWeZXZGA9yMaapf5FftrW9wduSb",
+      "dex": "pumpswap",
+      "name": "PAIN / SOL",
+      "reserveUsd": 21344.7795,
+      "baseTokenAddress": "DsfwMg8AmXE67kX2hnEK1BUyerWsz5zyKJyCeAc26qSq",
+      "createdAt": "2026-12-11T10:45:49Z"
+    },
+    {
+      "address": "37jFm7egSiAuqGDqEn9c8Mar29LUjPoH6ZDSrA62pVKZ",
+      "dex": "meteora-damm-v2",
+      "name": "PAIN / SOL",
+      "reserveUsd": 0.0289,
+      "baseTokenAddress": "DsfwMg8AmXE67kX2hnEK1BUyerWsz5zyKJyCeAc26qSq",
+      "createdAt": "2026-12-11T10:45:49Z"
+    },
+    {
+      "address": "6cGY1mshHjYV1ov1CuQ4ejHVnWwNVxAp9f4BngNRw6Bz",
+      "dex": "meteora-dbc",
+      "name": "PAIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DsfwMg8AmXE67kX2hnEK1BUyerWsz5zyKJyCeAc26qSq",
+      "createdAt": "2026-12-11T10:45:49Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

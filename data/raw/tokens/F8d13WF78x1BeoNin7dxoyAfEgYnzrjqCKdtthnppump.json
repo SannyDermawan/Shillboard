@@ -1,0 +1,30 @@
+{
+  "address": "F8d13WF78x1BeoNin7dxoyAfEgYnzrjqCKdtthnppump",
+  "kind": "token",
+  "mint": "F8d13WF78x1BeoNin7dxoyAfEgYnzrjqCKdtthnppump",
+  "meta": {
+    "address": "F8d13WF78x1BeoNin7dxoyAfEgYnzrjqCKdtthnppump",
+    "name": "THE MINER",
+    "symbol": "MINER",
+    "imageUrl": "https://assets.geckoterminal.com/ttb56v28szg2dr1o52xcyi48z60i"
+  },
+  "pools": [
+    {
+      "address": "HittxFpdoRwbShKZife5xEPuiGCeBo9NtGFQc8k8kwXu",
+      "dex": "pumpswap",
+      "name": "MINER / SOL",
+      "reserveUsd": 1120.1658,
+      "baseTokenAddress": "F8d13WF78x1BeoNin7dxoyAfEgYnzrjqCKdtthnppump",
+      "createdAt": "2026-12-13T21:24:40Z"
+    },
+    {
+      "address": "2q9QPAzCBES4yiLoaxtLZbVxBr16g6RW19NzYVsWECiy",
+      "dex": "pump-fun",
+      "name": "MINER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F8d13WF78x1BeoNin7dxoyAfEgYnzrjqCKdtthnppump",
+      "createdAt": "2026-12-13T21:24:06Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

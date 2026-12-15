@@ -1,0 +1,38 @@
+{
+  "address": "87AwaoLcBphK7DgUo93K27vUK3xFRCvwardL4MW6pump",
+  "kind": "token",
+  "mint": "87AwaoLcBphK7DgUo93K27vUK3xFRCvwardL4MW6pump",
+  "meta": {
+    "address": "87AwaoLcBphK7DgUo93K27vUK3xFRCvwardL4MW6pump",
+    "name": "HypnoToad",
+    "symbol": "HypnoToad",
+    "imageUrl": "https://assets.geckoterminal.com/coa10mrc232qfwumvm7s2gtiyjaz"
+  },
+  "pools": [
+    {
+      "address": "FUaMW3FiXiU1NGQFExNmqm1wqD1Y7pqL7fUQwYiPeu72",
+      "dex": "pump-fun",
+      "name": "HypnoToad / WBTC",
+      "reserveUsd": 2359.0866,
+      "baseTokenAddress": "87AwaoLcBphK7DgUo93K27vUK3xFRCvwardL4MW6pump",
+      "createdAt": "2026-12-10T10:42:47Z"
+    },
+    {
+      "address": "GXjv33hECvUUQKgivbymLdjn66gDyqweYER251VpLez1",
+      "dex": "meteora-damm-v2",
+      "name": "HypnoToad / SOL",
+      "reserveUsd": 3.01231457440483e-7,
+      "baseTokenAddress": "87AwaoLcBphK7DgUo93K27vUK3xFRCvwardL4MW6pump",
+      "createdAt": "2026-12-10T10:49:59Z"
+    },
+    {
+      "address": "J9eMRg24NLfDmjdN24jwTRSrB4XZWLvfXHt5Fz3XpQzA",
+      "dex": "meteora-damm-v2",
+      "name": "HypnoToad / SOL",
+      "reserveUsd": 5.99892429968416e-8,
+      "baseTokenAddress": "87AwaoLcBphK7DgUo93K27vUK3xFRCvwardL4MW6pump",
+      "createdAt": "2026-12-10T10:47:33Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

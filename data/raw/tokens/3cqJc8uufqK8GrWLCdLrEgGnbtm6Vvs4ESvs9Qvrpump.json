@@ -1,0 +1,46 @@
+{
+  "address": "3cqJc8uufqK8GrWLCdLrEgGnbtm6Vvs4ESvs9Qvrpump",
+  "kind": "token",
+  "mint": "3cqJc8uufqK8GrWLCdLrEgGnbtm6Vvs4ESvs9Qvrpump",
+  "meta": {
+    "address": "3cqJc8uufqK8GrWLCdLrEgGnbtm6Vvs4ESvs9Qvrpump",
+    "name": "jemo",
+    "symbol": "JEMO",
+    "imageUrl": "https://assets.geckoterminal.com/v8iaipu6nbtmki61e738x21qcu7q"
+  },
+  "pools": [
+    {
+      "address": "6Doh4KDxVUrLTDG61ZJoQbEDssk96jk3n9L9R5p29HS8",
+      "dex": "pumpswap",
+      "name": "JEMO / SOL",
+      "reserveUsd": 1409.0517,
+      "baseTokenAddress": "3cqJc8uufqK8GrWLCdLrEgGnbtm6Vvs4ESvs9Qvrpump",
+      "createdAt": "2026-12-13T15:38:27Z"
+    },
+    {
+      "address": "BkH7M8GMBD8XsFXocYSJY9F7Qyb2qVJmbhf1JycMQhEp",
+      "dex": "meteora",
+      "name": "JEMO / SOL",
+      "reserveUsd": 252.6986,
+      "baseTokenAddress": "3cqJc8uufqK8GrWLCdLrEgGnbtm6Vvs4ESvs9Qvrpump",
+      "createdAt": "2026-12-13T15:48:01Z"
+    },
+    {
+      "address": "8vKq6TEftrfX2cCvQRRHerACrXaMJW3h7nhr8nfV1Ru5",
+      "dex": "pump-fun",
+      "name": "JEMBO / JEMO",
+      "reserveUsd": 90.5505,
+      "baseTokenAddress": "6kLQYyUaGHqeAtkNa4xJhEes8KzJ5ARVHXwoNHhfpump",
+      "createdAt": "2026-12-13T15:40:34Z"
+    },
+    {
+      "address": "GM9jqc3dmjkX4h79Nz2GCj68aNJZiQNsPYxya2getE9J",
+      "dex": "pump-fun",
+      "name": "JEMO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3cqJc8uufqK8GrWLCdLrEgGnbtm6Vvs4ESvs9Qvrpump",
+      "createdAt": "2026-12-13T15:28:41Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

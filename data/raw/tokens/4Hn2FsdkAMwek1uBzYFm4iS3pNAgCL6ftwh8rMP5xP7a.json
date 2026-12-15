@@ -1,0 +1,38 @@
+{
+  "address": "4Hn2FsdkAMwek1uBzYFm4iS3pNAgCL6ftwh8rMP5xP7a",
+  "kind": "token",
+  "mint": "4Hn2FsdkAMwek1uBzYFm4iS3pNAgCL6ftwh8rMP5xP7a",
+  "meta": {
+    "address": "4Hn2FsdkAMwek1uBzYFm4iS3pNAgCL6ftwh8rMP5xP7a",
+    "name": "MOONCAT",
+    "symbol": "MOONCAT",
+    "imageUrl": "https://assets.geckoterminal.com/gyy7ke4eqzqe13hafkpbvg8jz82u"
+  },
+  "pools": [
+    {
+      "address": "HBRc3mUPzuUyzXrnEhuzir5z9Ez13vM87eb85cCaQeq6",
+      "dex": "pumpswap",
+      "name": "MOONCAT / WBTC",
+      "reserveUsd": 2501.2894,
+      "baseTokenAddress": "4Hn2FsdkAMwek1uBzYFm4iS3pNAgCL6ftwh8rMP5xP7a",
+      "createdAt": "2026-12-11T05:05:05Z"
+    },
+    {
+      "address": "B3mBU3716Pbs7PRAhPJXtsGcXziZkvKz1bM7jhu2CTrT",
+      "dex": "meteora-damm-v2",
+      "name": "PEPE / MOONCAT",
+      "reserveUsd": 4.45232154677927e-10,
+      "baseTokenAddress": "21Dt6Ne2tQ8wQ5j6G2zahtF1tskJqRmtSaaSwXjyBJVz",
+      "createdAt": "2026-12-11T05:57:30Z"
+    },
+    {
+      "address": "Evd7PBDC1G3FYEox1iaMZEwujJ1a8KnG3JEFCLubYfYX",
+      "dex": "pump-fun",
+      "name": "MOONCAT / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4Hn2FsdkAMwek1uBzYFm4iS3pNAgCL6ftwh8rMP5xP7a",
+      "createdAt": "2026-12-11T03:50:31Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

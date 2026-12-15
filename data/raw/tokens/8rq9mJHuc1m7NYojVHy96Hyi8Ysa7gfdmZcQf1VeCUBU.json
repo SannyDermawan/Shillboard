@@ -1,0 +1,38 @@
+{
+  "address": "8rq9mJHuc1m7NYojVHy96Hyi8Ysa7gfdmZcQf1VeCUBU",
+  "kind": "token",
+  "mint": "8rq9mJHuc1m7NYojVHy96Hyi8Ysa7gfdmZcQf1VeCUBU",
+  "meta": {
+    "address": "8rq9mJHuc1m7NYojVHy96Hyi8Ysa7gfdmZcQf1VeCUBU",
+    "name": "Jesus Coin",
+    "symbol": "Jesus",
+    "imageUrl": "https://assets.geckoterminal.com/3vkb1l1bze8raaznfsq5aks9mcv9"
+  },
+  "pools": [
+    {
+      "address": "3q3PCHtK4e7bo452RJYKobfLtb7pq7gKFVMUQcmZzX6Z",
+      "dex": "pumpswap",
+      "name": "Jesus / SOL",
+      "reserveUsd": 3072.087,
+      "baseTokenAddress": "8rq9mJHuc1m7NYojVHy96Hyi8Ysa7gfdmZcQf1VeCUBU",
+      "createdAt": "2026-12-15T05:49:34Z"
+    },
+    {
+      "address": "6kbp5pK9GawzBKRHo4dbYLXFQ3q2kgq2ArkQnhiYkTmb",
+      "dex": "pump-fun",
+      "name": "Bible / Jesus",
+      "reserveUsd": 837.4347,
+      "baseTokenAddress": "69ozqbAr5J7U6rRyYP31Mi2WoijZ2Mba54Kir6f2pump",
+      "createdAt": "2026-12-15T05:19:14Z"
+    },
+    {
+      "address": "FiF2xUefKPNzNUPY79wDxsTP3AC5TPJP7qEQeL9SNKUg",
+      "dex": "pump-fun",
+      "name": "Jesus / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8rq9mJHuc1m7NYojVHy96Hyi8Ysa7gfdmZcQf1VeCUBU",
+      "createdAt": "2026-12-15T04:52:58Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

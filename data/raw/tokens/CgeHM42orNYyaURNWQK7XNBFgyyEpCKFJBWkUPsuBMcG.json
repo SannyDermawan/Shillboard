@@ -1,0 +1,30 @@
+{
+  "address": "CgeHM42orNYyaURNWQK7XNBFgyyEpCKFJBWkUPsuBMcG",
+  "kind": "token",
+  "mint": "CgeHM42orNYyaURNWQK7XNBFgyyEpCKFJBWkUPsuBMcG",
+  "meta": {
+    "address": "CgeHM42orNYyaURNWQK7XNBFgyyEpCKFJBWkUPsuBMcG",
+    "name": "The Python",
+    "symbol": "MONTY",
+    "imageUrl": "https://assets.geckoterminal.com/1p0040tloesvj2w36chdz1yxcqvo"
+  },
+  "pools": [
+    {
+      "address": "BRBSYN2cVe48Z1iYoRNuVJwg9dieX2A2t7ejz5dhGexU",
+      "dex": "pumpswap",
+      "name": "MONTY / SOL",
+      "reserveUsd": 1394.8659,
+      "baseTokenAddress": "CgeHM42orNYyaURNWQK7XNBFgyyEpCKFJBWkUPsuBMcG",
+      "createdAt": "2026-12-12T20:21:00Z"
+    },
+    {
+      "address": "6JvF8KL5Tb9J8adoNuV9t8jQTpHzoyHQCEqFs2gWa9Y2",
+      "dex": "pump-fun",
+      "name": "MONTY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CgeHM42orNYyaURNWQK7XNBFgyyEpCKFJBWkUPsuBMcG",
+      "createdAt": "2026-12-12T20:17:34Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

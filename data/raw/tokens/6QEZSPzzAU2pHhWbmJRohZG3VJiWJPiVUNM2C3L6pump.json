@@ -1,0 +1,30 @@
+{
+  "address": "6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump",
+  "kind": "token",
+  "mint": "6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump",
+  "meta": {
+    "address": "6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump",
+    "name": "Talking Ezra",
+    "symbol": "ezra",
+    "imageUrl": "https://assets.geckoterminal.com/1jjhvtumwbz26z86x1r9ms7vap6e"
+  },
+  "pools": [
+    {
+      "address": "3aHym7SSsK8dMgV9Ezf78NLMHupkGjiejfidzbwkGLXG",
+      "dex": "pumpswap",
+      "name": "ezra / SOL",
+      "reserveUsd": 1201.8053,
+      "baseTokenAddress": "6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump",
+      "createdAt": "2026-12-12T08:45:53Z"
+    },
+    {
+      "address": "DEVkNcnuw4Vz7oNrSFUy4CmsVhbGwvmUtzJWc9N5sixF",
+      "dex": "pump-fun",
+      "name": "ezra / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump",
+      "createdAt": "2026-12-12T08:19:30Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

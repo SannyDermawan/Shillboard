@@ -1,0 +1,38 @@
+{
+  "address": "3VHo2J32Ut8ckzA6fuvPnMh9yHi37F7agB9i2Zuopump",
+  "kind": "token",
+  "mint": "3VHo2J32Ut8ckzA6fuvPnMh9yHi37F7agB9i2Zuopump",
+  "meta": {
+    "address": "3VHo2J32Ut8ckzA6fuvPnMh9yHi37F7agB9i2Zuopump",
+    "name": "Rune Radar",
+    "symbol": "RADAR",
+    "imageUrl": "https://assets.geckoterminal.com/452ojlv7g3q0h6r4z1jc1cuo3t8d"
+  },
+  "pools": [
+    {
+      "address": "EPSDhPYN295nLyCsg7GVMu49XZDX3BMWGkVP1dbWUwtS",
+      "dex": "pumpswap",
+      "name": "RADAR / SOL",
+      "reserveUsd": 1385.8469,
+      "baseTokenAddress": "3VHo2J32Ut8ckzA6fuvPnMh9yHi37F7agB9i2Zuopump",
+      "createdAt": "2026-12-14T21:19:24Z"
+    },
+    {
+      "address": "8rDi1UxCvcSaB8rw857ufYuxjSDsvEV2oxs12ZUtGFNM",
+      "dex": "meteora-damm-v2",
+      "name": "RADAR / SOL",
+      "reserveUsd": 0.229,
+      "baseTokenAddress": "3VHo2J32Ut8ckzA6fuvPnMh9yHi37F7agB9i2Zuopump",
+      "createdAt": "2026-12-14T21:20:13Z"
+    },
+    {
+      "address": "CJCEvpoqdr5AGyYmQDifnn7ic72kfERgWSJwYhkjpQUN",
+      "dex": "pump-fun",
+      "name": "RADAR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3VHo2J32Ut8ckzA6fuvPnMh9yHi37F7agB9i2Zuopump",
+      "createdAt": "2026-12-14T21:13:58Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

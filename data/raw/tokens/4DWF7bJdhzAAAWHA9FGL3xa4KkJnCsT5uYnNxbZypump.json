@@ -1,0 +1,30 @@
+{
+  "address": "4DWF7bJdhzAAAWHA9FGL3xa4KkJnCsT5uYnNxbZypump",
+  "kind": "token",
+  "mint": "4DWF7bJdhzAAAWHA9FGL3xa4KkJnCsT5uYnNxbZypump",
+  "meta": {
+    "address": "4DWF7bJdhzAAAWHA9FGL3xa4KkJnCsT5uYnNxbZypump",
+    "name": "CooperInu",
+    "symbol": "Cooperinu",
+    "imageUrl": "https://assets.geckoterminal.com/q4z5tjlk0mjwlg60gjvcqstjr4vb"
+  },
+  "pools": [
+    {
+      "address": "28sLh979PshF3MCXefsDr2Fpvf7YH2CueTpdYhMof6h1",
+      "dex": "pumpswap",
+      "name": "Cooperinu / SOL",
+      "reserveUsd": 1517.5982,
+      "baseTokenAddress": "4DWF7bJdhzAAAWHA9FGL3xa4KkJnCsT5uYnNxbZypump",
+      "createdAt": "2026-12-14T19:49:02Z"
+    },
+    {
+      "address": "2x9RzhpbAWMi8go2ic9va3oipuqwyjNRBxqTEmbA4qsr",
+      "dex": "pump-fun",
+      "name": "Cooperinu / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4DWF7bJdhzAAAWHA9FGL3xa4KkJnCsT5uYnNxbZypump",
+      "createdAt": "2026-12-14T19:46:31Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

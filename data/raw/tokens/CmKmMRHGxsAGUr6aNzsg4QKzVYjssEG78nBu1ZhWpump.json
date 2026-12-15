@@ -1,0 +1,38 @@
+{
+  "address": "CmKmMRHGxsAGUr6aNzsg4QKzVYjssEG78nBu1ZhWpump",
+  "kind": "token",
+  "mint": "CmKmMRHGxsAGUr6aNzsg4QKzVYjssEG78nBu1ZhWpump",
+  "meta": {
+    "address": "CmKmMRHGxsAGUr6aNzsg4QKzVYjssEG78nBu1ZhWpump",
+    "name": "Mavuno the Rhino",
+    "symbol": "MAVUNO",
+    "imageUrl": "https://assets.geckoterminal.com/7oqzlrrli48zcyfw54v17fa7pmno"
+  },
+  "pools": [
+    {
+      "address": "7jg15iwuEoZsoDW8dUJnMLRcs2TMiAWs5J3MinEFaLVa",
+      "dex": "pump-fun",
+      "name": "MAVUNO / SOL",
+      "reserveUsd": 4885.2027,
+      "baseTokenAddress": "CmKmMRHGxsAGUr6aNzsg4QKzVYjssEG78nBu1ZhWpump",
+      "createdAt": "2026-12-11T14:07:56Z"
+    },
+    {
+      "address": "8QMpUXja1zGhBjxrhwrpaLBJivM4Jix8QicKue1rJ6vp",
+      "dex": "pumpswap",
+      "name": "MAVUNO / SOL",
+      "reserveUsd": 2545.5981,
+      "baseTokenAddress": "CmKmMRHGxsAGUr6aNzsg4QKzVYjssEG78nBu1ZhWpump",
+      "createdAt": "2026-12-11T14:24:48Z"
+    },
+    {
+      "address": "JD4FSTp4SfSbhETZWFdtVh8Yz5tD1qJpCbF24REFXC1g",
+      "dex": "meteora-damm-v2",
+      "name": "MAVUNO / SOL",
+      "reserveUsd": 5.72401545578914e-7,
+      "baseTokenAddress": "CmKmMRHGxsAGUr6aNzsg4QKzVYjssEG78nBu1ZhWpump",
+      "createdAt": "2026-12-11T14:14:14Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

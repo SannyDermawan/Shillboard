@@ -1,0 +1,30 @@
+{
+  "address": "BXHSeHFLuquhS6ZQcdLHJmZwrG5F7EyGy12UhREXpump",
+  "kind": "token",
+  "mint": "BXHSeHFLuquhS6ZQcdLHJmZwrG5F7EyGy12UhREXpump",
+  "meta": {
+    "address": "BXHSeHFLuquhS6ZQcdLHJmZwrG5F7EyGy12UhREXpump",
+    "name": "Quantum safe",
+    "symbol": "Qsafe",
+    "imageUrl": "https://assets.geckoterminal.com/sp5zykaa2e2pf8o7hmami349cnxx"
+  },
+  "pools": [
+    {
+      "address": "GXQ1AuChSby8qUffFoyfjYF5V6siNhMxFJRHqgEbvrDW",
+      "dex": "pumpswap",
+      "name": "Qsafe / SOL",
+      "reserveUsd": 1213.7546,
+      "baseTokenAddress": "BXHSeHFLuquhS6ZQcdLHJmZwrG5F7EyGy12UhREXpump",
+      "createdAt": "2026-12-12T00:19:54Z"
+    },
+    {
+      "address": "88iBSSEiQnnJjNJDX5ZhMq2J1cpbUkaXWzUUXoeHY4oT",
+      "dex": "pump-fun",
+      "name": "Qsafe / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BXHSeHFLuquhS6ZQcdLHJmZwrG5F7EyGy12UhREXpump",
+      "createdAt": "2026-12-12T00:15:42Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

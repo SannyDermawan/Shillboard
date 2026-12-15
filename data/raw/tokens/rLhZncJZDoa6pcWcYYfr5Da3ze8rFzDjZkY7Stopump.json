@@ -1,0 +1,38 @@
+{
+  "address": "rLhZncJZDoa6pcWcYYfr5Da3ze8rFzDjZkY7Stopump",
+  "kind": "token",
+  "mint": "rLhZncJZDoa6pcWcYYfr5Da3ze8rFzDjZkY7Stopump",
+  "meta": {
+    "address": "rLhZncJZDoa6pcWcYYfr5Da3ze8rFzDjZkY7Stopump",
+    "name": "Beyhive",
+    "symbol": "BEYHIVE",
+    "imageUrl": "https://assets.geckoterminal.com/duigkf9neh0t4l9rizi31o1psn45"
+  },
+  "pools": [
+    {
+      "address": "4sSPQEr8KuNrJYNsizZ22CfB7yVjHCAyCNC3rhBFhJuZ",
+      "dex": "pumpswap",
+      "name": "BEYHIVE / SOL",
+      "reserveUsd": 1067.4866,
+      "baseTokenAddress": "rLhZncJZDoa6pcWcYYfr5Da3ze8rFzDjZkY7Stopump",
+      "createdAt": "2026-12-11T14:26:28Z"
+    },
+    {
+      "address": "FgMLF2XrMnEQ58PFjgW9a9Rdmec2mM2LBgtVqqAsSFR1",
+      "dex": "meteora-damm-v2",
+      "name": "BEYHIVE / SOL",
+      "reserveUsd": 3.97501672632385e-7,
+      "baseTokenAddress": "rLhZncJZDoa6pcWcYYfr5Da3ze8rFzDjZkY7Stopump",
+      "createdAt": "2026-12-11T14:24:10Z"
+    },
+    {
+      "address": "9gGUcg3kD9CB9CdoTG89hnjVTCXhqKDQnCY1JYeUAxEG",
+      "dex": "pump-fun",
+      "name": "BEYHIVE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "rLhZncJZDoa6pcWcYYfr5Da3ze8rFzDjZkY7Stopump",
+      "createdAt": "2026-12-11T14:18:21Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

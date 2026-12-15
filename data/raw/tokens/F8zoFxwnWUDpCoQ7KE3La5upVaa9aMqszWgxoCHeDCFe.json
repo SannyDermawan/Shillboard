@@ -1,0 +1,54 @@
+{
+  "address": "F8zoFxwnWUDpCoQ7KE3La5upVaa9aMqszWgxoCHeDCFe",
+  "kind": "token",
+  "mint": "F8zoFxwnWUDpCoQ7KE3La5upVaa9aMqszWgxoCHeDCFe",
+  "meta": {
+    "address": "F8zoFxwnWUDpCoQ7KE3La5upVaa9aMqszWgxoCHeDCFe",
+    "name": "OpenAI Skydive",
+    "symbol": "Skydive",
+    "imageUrl": "https://assets.geckoterminal.com/jxcbpuj1pm5d4qk5rczc4biyz92h"
+  },
+  "pools": [
+    {
+      "address": "CvPajDmoE7CU78jnUXQnCGADkzvGXBFg8jnUaHMrqTpx",
+      "dex": "pumpswap",
+      "name": "Skydive / OPENAI",
+      "reserveUsd": 4841.6877,
+      "baseTokenAddress": "F8zoFxwnWUDpCoQ7KE3La5upVaa9aMqszWgxoCHeDCFe",
+      "createdAt": "2026-12-14T19:01:00Z"
+    },
+    {
+      "address": "2dVKr5uULgqGPa6VoqAGezrgP59wmKVotHu7gm29RE4p",
+      "dex": "meteora",
+      "name": "Skydive / SOL",
+      "reserveUsd": 312.7428,
+      "baseTokenAddress": "F8zoFxwnWUDpCoQ7KE3La5upVaa9aMqszWgxoCHeDCFe",
+      "createdAt": "2026-12-14T19:04:25Z"
+    },
+    {
+      "address": "4RHAbAqYd73BPHnaxarSqmpEiTkkEog1egPAUFsUzj53",
+      "dex": "meteora-dlmm-pro",
+      "name": "Skydive / SOL",
+      "reserveUsd": 56.5178,
+      "baseTokenAddress": "F8zoFxwnWUDpCoQ7KE3La5upVaa9aMqszWgxoCHeDCFe",
+      "createdAt": "2026-12-14T19:05:03Z"
+    },
+    {
+      "address": "8hG89omidN4oQTSDnYRY87QCGsw2TvsMXX7ad5RRb5mP",
+      "dex": "meteora-damm-v2",
+      "name": "Skydive / SOL",
+      "reserveUsd": 0.8877,
+      "baseTokenAddress": "F8zoFxwnWUDpCoQ7KE3La5upVaa9aMqszWgxoCHeDCFe",
+      "createdAt": "2026-12-14T19:08:48Z"
+    },
+    {
+      "address": "Rxrm5fLYht9mkHhTWGV3sETBcENtLD9z1Aqa1S4QKEU",
+      "dex": "pump-fun",
+      "name": "Skydive / OPENAI",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F8zoFxwnWUDpCoQ7KE3La5upVaa9aMqszWgxoCHeDCFe",
+      "createdAt": "2026-12-14T18:01:50Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

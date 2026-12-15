@@ -1,0 +1,38 @@
+{
+  "address": "GM7s4PENYYLokvoHhzaeCetKvycE8LQKK56iyBPZ7MnM",
+  "kind": "token",
+  "mint": "GM7s4PENYYLokvoHhzaeCetKvycE8LQKK56iyBPZ7MnM",
+  "meta": {
+    "address": "GM7s4PENYYLokvoHhzaeCetKvycE8LQKK56iyBPZ7MnM",
+    "name": "The Unc",
+    "symbol": "Unc",
+    "imageUrl": "https://assets.geckoterminal.com/rpavx66k7p1tr47yqaevw1ovu5jv"
+  },
+  "pools": [
+    {
+      "address": "3unBxmgi3KfKxe4LNyBoLmr2FQoW96iknD4887cMVdZE",
+      "dex": "pumpswap",
+      "name": "Unc / SOL",
+      "reserveUsd": 1213.6412,
+      "baseTokenAddress": "GM7s4PENYYLokvoHhzaeCetKvycE8LQKK56iyBPZ7MnM",
+      "createdAt": "2026-12-10T19:07:35Z"
+    },
+    {
+      "address": "Gj418fsXocyU4cLpFTQPYRYq4jAXnA2rpC25WLo7NqYm",
+      "dex": "pump-fun",
+      "name": "uncmas / Unc",
+      "reserveUsd": 317.2627,
+      "baseTokenAddress": "7SPvUxT4fFg7xFbNra55hQ6H3r4QynYSL9EuSSfapump",
+      "createdAt": "2026-12-10T19:41:50Z"
+    },
+    {
+      "address": "DZHu8K4UjdRH7XkzrUVCckFjHSvdCujwUbTq7LzCzYQZ",
+      "dex": "pump-fun",
+      "name": "Unc / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GM7s4PENYYLokvoHhzaeCetKvycE8LQKK56iyBPZ7MnM",
+      "createdAt": "2026-12-10T19:02:18Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

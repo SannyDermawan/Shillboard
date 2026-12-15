@@ -1,0 +1,38 @@
+{
+  "address": "HKN5zwZX4obmQ2DBX5zwAPdkKcjxDNCxDxhQwhotpump",
+  "kind": "token",
+  "mint": "HKN5zwZX4obmQ2DBX5zwAPdkKcjxDNCxDxhQwhotpump",
+  "meta": {
+    "address": "HKN5zwZX4obmQ2DBX5zwAPdkKcjxDNCxDxhQwhotpump",
+    "name": "Schrödinger's Fart",
+    "symbol": "qFART",
+    "imageUrl": "https://assets.geckoterminal.com/db9116rozvr2obsh2l37s1c3wxoh"
+  },
+  "pools": [
+    {
+      "address": "CAjT2jNhL9VLM41H5B5tPFAbUoAcXEVKynuzsMzrSgYB",
+      "dex": "pumpswap",
+      "name": "qFART / SOL",
+      "reserveUsd": 1140.0415,
+      "baseTokenAddress": "HKN5zwZX4obmQ2DBX5zwAPdkKcjxDNCxDxhQwhotpump",
+      "createdAt": "2026-12-10T02:12:48Z"
+    },
+    {
+      "address": "EY5xjQt2gBwkFadNm8depZxPUNCTdGoQNKjnFvbYMoW6",
+      "dex": "pump-fun",
+      "name": "btcfart / qFART",
+      "reserveUsd": 41.2665,
+      "baseTokenAddress": "8Vvse7GPKU4qCMCfcQsoZJuxnpoErDgbgjjNjA6Cpump",
+      "createdAt": "2026-12-10T02:13:05Z"
+    },
+    {
+      "address": "5QejqniwPzYypRf2KLHSidLf61EQXyjngEAPDznciyL4",
+      "dex": "pump-fun",
+      "name": "qFART / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HKN5zwZX4obmQ2DBX5zwAPdkKcjxDNCxDxhQwhotpump",
+      "createdAt": "2026-12-10T01:54:46Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

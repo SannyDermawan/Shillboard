@@ -1,0 +1,30 @@
+{
+  "address": "DdBpKtQJ1wzQjHQJeD2Zcu7MrEWfHQq3PZubDAbypump",
+  "kind": "token",
+  "mint": "DdBpKtQJ1wzQjHQJeD2Zcu7MrEWfHQq3PZubDAbypump",
+  "meta": {
+    "address": "DdBpKtQJ1wzQjHQJeD2Zcu7MrEWfHQq3PZubDAbypump",
+    "name": "Ordinal Strategy",
+    "symbol": "ORDINAL",
+    "imageUrl": "https://assets.geckoterminal.com/y6q1jo7l6duh9685xdnfhgkj6zln"
+  },
+  "pools": [
+    {
+      "address": "RCaeZE6hgA7FGuguaeWi4B3ewe8KYyKRXwRqynFCATd",
+      "dex": "pumpswap",
+      "name": "ORDINAL / SOL",
+      "reserveUsd": 1573.2822,
+      "baseTokenAddress": "DdBpKtQJ1wzQjHQJeD2Zcu7MrEWfHQq3PZubDAbypump",
+      "createdAt": "2026-12-14T16:43:50Z"
+    },
+    {
+      "address": "4ZbzjofBLGoa2hFet21HE5xEtNRytbm5a8Mq6gB5KYKg",
+      "dex": "pump-fun",
+      "name": "ORDINAL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DdBpKtQJ1wzQjHQJeD2Zcu7MrEWfHQq3PZubDAbypump",
+      "createdAt": "2026-12-14T16:43:05Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

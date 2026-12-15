@@ -1,0 +1,38 @@
+{
+  "address": "4duLjE359JkRvVM5pFBkLfzMSUAtwTmCN6jLCkJ4Four",
+  "kind": "token",
+  "mint": "4duLjE359JkRvVM5pFBkLfzMSUAtwTmCN6jLCkJ4Four",
+  "meta": {
+    "address": "4duLjE359JkRvVM5pFBkLfzMSUAtwTmCN6jLCkJ4Four",
+    "name": "FourStrangers",
+    "symbol": "FOUR",
+    "imageUrl": "https://assets.geckoterminal.com/054e8bn6eq52j0boesz27145k2i9"
+  },
+  "pools": [
+    {
+      "address": "BHxLEhVpZMFFUotjyWLL4G2cMeAVo7vwXDuz9hV2FVGh",
+      "dex": "pumpswap",
+      "name": "FOUR / SOL",
+      "reserveUsd": 9002.055,
+      "baseTokenAddress": "4duLjE359JkRvVM5pFBkLfzMSUAtwTmCN6jLCkJ4Four",
+      "createdAt": "2026-12-15T11:56:17Z"
+    },
+    {
+      "address": "CvnGL49auTi4okCybcFacT2aHs1APBMj3n4w5zfKtXLD",
+      "dex": "pump-fun",
+      "name": "FOUR / FOUR",
+      "reserveUsd": 724.6501,
+      "baseTokenAddress": "2JnSqEpsk3yUQrroCMUfAfYiuLGyrh82j9mF99rJpump",
+      "createdAt": "2026-12-15T13:09:14Z"
+    },
+    {
+      "address": "Cqs2MkroeZwi2o9EdMEFdR1sKYpnGtZ6iCVZM7ET2zRx",
+      "dex": "pump-fun",
+      "name": "FOUR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4duLjE359JkRvVM5pFBkLfzMSUAtwTmCN6jLCkJ4Four",
+      "createdAt": "2026-12-13T21:41:00Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

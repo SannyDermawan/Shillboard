@@ -1,0 +1,30 @@
+{
+  "address": "49Fr4uTKrgBH5Sr6JWbubHWidJFAdVch8DLVoyR5pump",
+  "kind": "token",
+  "mint": "49Fr4uTKrgBH5Sr6JWbubHWidJFAdVch8DLVoyR5pump",
+  "meta": {
+    "address": "49Fr4uTKrgBH5Sr6JWbubHWidJFAdVch8DLVoyR5pump",
+    "name": "Rog",
+    "symbol": "Rog",
+    "imageUrl": "https://assets.geckoterminal.com/2d9b25km601vbra7q7tisksjeu2u"
+  },
+  "pools": [
+    {
+      "address": "C21Qmk8fvLgFyYG3mJhU3XGicHc7RgE1k7jgzXEk5pdF",
+      "dex": "pumpswap",
+      "name": "Rog / SOL",
+      "reserveUsd": 1192.9533,
+      "baseTokenAddress": "49Fr4uTKrgBH5Sr6JWbubHWidJFAdVch8DLVoyR5pump",
+      "createdAt": "2026-12-12T15:54:07Z"
+    },
+    {
+      "address": "461rNeaip6UazUqRHAuyn3NmcjdyU1ZjmPGwqKg9Brpx",
+      "dex": "pump-fun",
+      "name": "Rog / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "49Fr4uTKrgBH5Sr6JWbubHWidJFAdVch8DLVoyR5pump",
+      "createdAt": "2026-12-12T15:48:18Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

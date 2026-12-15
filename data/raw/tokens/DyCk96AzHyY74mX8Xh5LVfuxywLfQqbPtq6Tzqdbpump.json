@@ -1,0 +1,38 @@
+{
+  "address": "DyCk96AzHyY74mX8Xh5LVfuxywLfQqbPtq6Tzqdbpump",
+  "kind": "token",
+  "mint": "DyCk96AzHyY74mX8Xh5LVfuxywLfQqbPtq6Tzqdbpump",
+  "meta": {
+    "address": "DyCk96AzHyY74mX8Xh5LVfuxywLfQqbPtq6Tzqdbpump",
+    "name": "Bokshimi",
+    "symbol": "복심이",
+    "imageUrl": "https://assets.geckoterminal.com/9axjguin44eim0gazjbq3wlvmed7"
+  },
+  "pools": [
+    {
+      "address": "7qySrB2ihM29MH8nPDYyfxzQ8dk1FVYddkK7KWCkdMwX",
+      "dex": "pumpswap",
+      "name": "복심이 / SOL",
+      "reserveUsd": 1910.6632,
+      "baseTokenAddress": "DyCk96AzHyY74mX8Xh5LVfuxywLfQqbPtq6Tzqdbpump",
+      "createdAt": "2026-12-14T17:34:45Z"
+    },
+    {
+      "address": "ecpS6j1kL5hMS5TzaMby7dcHkuE4Zz9R92oKnVHDYb5",
+      "dex": "pump-fun",
+      "name": "Friends / 복심이",
+      "reserveUsd": 645.4623,
+      "baseTokenAddress": "7RpmCq8rdYgeisoN5hKMVvTPSowAmJ22CPFinjLypump",
+      "createdAt": "2026-12-14T17:37:15Z"
+    },
+    {
+      "address": "Fj4xWH1oSUQroywFfdSuGQRE43xjDESrW9gbmaqtBhiA",
+      "dex": "pump-fun",
+      "name": "복심이 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DyCk96AzHyY74mX8Xh5LVfuxywLfQqbPtq6Tzqdbpump",
+      "createdAt": "2026-12-14T17:18:03Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

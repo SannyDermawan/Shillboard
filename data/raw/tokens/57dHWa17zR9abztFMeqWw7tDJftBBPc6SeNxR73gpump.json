@@ -1,0 +1,30 @@
+{
+  "address": "57dHWa17zR9abztFMeqWw7tDJftBBPc6SeNxR73gpump",
+  "kind": "token",
+  "mint": "57dHWa17zR9abztFMeqWw7tDJftBBPc6SeNxR73gpump",
+  "meta": {
+    "address": "57dHWa17zR9abztFMeqWw7tDJftBBPc6SeNxR73gpump",
+    "name": "Trump Tariffless",
+    "symbol": "Tariffless",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "Dk4Up9VyiCBLt2XVE2B3E1u5DZme2KPGVNU8kxSfdSzs",
+      "dex": "pump-fun",
+      "name": "Tariffless / SOL",
+      "reserveUsd": 4755.7919,
+      "baseTokenAddress": "57dHWa17zR9abztFMeqWw7tDJftBBPc6SeNxR73gpump",
+      "createdAt": "2026-12-13T14:57:45Z"
+    },
+    {
+      "address": "GiuoUYhgPkYRK5uVpcfAYVDkN21fA4u1BA9qbEPENGVk",
+      "dex": "pumpswap",
+      "name": "Tariffless / SOL",
+      "reserveUsd": 1077.3646,
+      "baseTokenAddress": "57dHWa17zR9abztFMeqWw7tDJftBBPc6SeNxR73gpump",
+      "createdAt": "2026-12-13T15:00:42Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

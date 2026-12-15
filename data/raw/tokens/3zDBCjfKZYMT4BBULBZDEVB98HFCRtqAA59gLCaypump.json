@@ -1,0 +1,38 @@
+{
+  "address": "3zDBCjfKZYMT4BBULBZDEVB98HFCRtqAA59gLCaypump",
+  "kind": "token",
+  "mint": "3zDBCjfKZYMT4BBULBZDEVB98HFCRtqAA59gLCaypump",
+  "meta": {
+    "address": "3zDBCjfKZYMT4BBULBZDEVB98HFCRtqAA59gLCaypump",
+    "name": "Goatface",
+    "symbol": "GOATFACE",
+    "imageUrl": "https://assets.geckoterminal.com/74wstys4230q85ovx1edcc6a74w9"
+  },
+  "pools": [
+    {
+      "address": "4tkn1Uszz2SHD7GtmTPspkDc884L5zERhVsFYX8GagxX",
+      "dex": "pumpswap",
+      "name": "GOATFACE / SOL",
+      "reserveUsd": 1455.4706,
+      "baseTokenAddress": "3zDBCjfKZYMT4BBULBZDEVB98HFCRtqAA59gLCaypump",
+      "createdAt": "2026-12-12T11:33:03Z"
+    },
+    {
+      "address": "vkb6frKMCt4SDASAgGVQagK7CQY3JME7KQusH9dE4hb",
+      "dex": "pump-fun",
+      "name": "FFACE / GOATFACE",
+      "reserveUsd": 238.8781,
+      "baseTokenAddress": "EZub5pztUvJt9ivHSEz3UNGe9vVbdP6VSnfTp1Wxpump",
+      "createdAt": "2026-12-12T11:42:31Z"
+    },
+    {
+      "address": "AnQfp5VTb15Knqv44wKvK6VXCkaMoSmU9wWu5desX1Jf",
+      "dex": "pump-fun",
+      "name": "GOATFACE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3zDBCjfKZYMT4BBULBZDEVB98HFCRtqAA59gLCaypump",
+      "createdAt": "2026-12-12T11:16:42Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

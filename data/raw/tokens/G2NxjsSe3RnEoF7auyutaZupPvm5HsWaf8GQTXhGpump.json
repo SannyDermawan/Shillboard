@@ -1,0 +1,30 @@
+{
+  "address": "G2NxjsSe3RnEoF7auyutaZupPvm5HsWaf8GQTXhGpump",
+  "kind": "token",
+  "mint": "G2NxjsSe3RnEoF7auyutaZupPvm5HsWaf8GQTXhGpump",
+  "meta": {
+    "address": "G2NxjsSe3RnEoF7auyutaZupPvm5HsWaf8GQTXhGpump",
+    "name": "Too Super Inu",
+    "symbol": "TSI",
+    "imageUrl": "https://assets.geckoterminal.com/ik08hwg7q4y0h703ojob2z2a3867"
+  },
+  "pools": [
+    {
+      "address": "AC8N4TRD6pRLuW1TjV1kUkfVpMCX4FNnosotvnsZgP6n",
+      "dex": "pumpswap",
+      "name": "TSI / SOL",
+      "reserveUsd": 1208.69,
+      "baseTokenAddress": "G2NxjsSe3RnEoF7auyutaZupPvm5HsWaf8GQTXhGpump",
+      "createdAt": "2026-12-13T17:21:56Z"
+    },
+    {
+      "address": "CVTASpf7sAkayPU7cL2bvCfqwJeg26Ai1r7Ns21cWeGp",
+      "dex": "pump-fun",
+      "name": "TSI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G2NxjsSe3RnEoF7auyutaZupPvm5HsWaf8GQTXhGpump",
+      "createdAt": "2026-12-13T17:20:06Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

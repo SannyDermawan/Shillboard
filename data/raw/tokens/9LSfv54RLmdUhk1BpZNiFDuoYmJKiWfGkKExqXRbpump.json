@@ -1,0 +1,30 @@
+{
+  "address": "9LSfv54RLmdUhk1BpZNiFDuoYmJKiWfGkKExqXRbpump",
+  "kind": "token",
+  "mint": "9LSfv54RLmdUhk1BpZNiFDuoYmJKiWfGkKExqXRbpump",
+  "meta": {
+    "address": "9LSfv54RLmdUhk1BpZNiFDuoYmJKiWfGkKExqXRbpump",
+    "name": "Honse",
+    "symbol": "HONSE",
+    "imageUrl": "https://assets.geckoterminal.com/8818tpymvjv05fx7msq47pd980py"
+  },
+  "pools": [
+    {
+      "address": "Dqm6PzwTevvD75uwh537JbMfkMMvCuJcCH9vvTyxDSLc",
+      "dex": "pumpswap",
+      "name": "HONSE / SOL",
+      "reserveUsd": 1162.1582,
+      "baseTokenAddress": "9LSfv54RLmdUhk1BpZNiFDuoYmJKiWfGkKExqXRbpump",
+      "createdAt": "2026-12-13T21:30:20Z"
+    },
+    {
+      "address": "6zEMTfBaKPMi9ksS1PpPBVXBSsbeNU3iqWRf4PnzGZ55",
+      "dex": "pump-fun",
+      "name": "HONSE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9LSfv54RLmdUhk1BpZNiFDuoYmJKiWfGkKExqXRbpump",
+      "createdAt": "2026-12-13T21:28:03Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

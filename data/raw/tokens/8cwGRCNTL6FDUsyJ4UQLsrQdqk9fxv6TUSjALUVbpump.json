@@ -1,0 +1,38 @@
+{
+  "address": "8cwGRCNTL6FDUsyJ4UQLsrQdqk9fxv6TUSjALUVbpump",
+  "kind": "token",
+  "mint": "8cwGRCNTL6FDUsyJ4UQLsrQdqk9fxv6TUSjALUVbpump",
+  "meta": {
+    "address": "8cwGRCNTL6FDUsyJ4UQLsrQdqk9fxv6TUSjALUVbpump",
+    "name": "0xTraction",
+    "symbol": "0xTraction",
+    "imageUrl": "https://assets.geckoterminal.com/xh7zuyj5juq2bnv6t9z7xmwysilo"
+  },
+  "pools": [
+    {
+      "address": "CjJcygE7PMYzJXxD8pdycmDwnxkmPksJFS8GHyDzJ6x9",
+      "dex": "pumpswap",
+      "name": "0xTraction / SOL",
+      "reserveUsd": 1302.1519,
+      "baseTokenAddress": "8cwGRCNTL6FDUsyJ4UQLsrQdqk9fxv6TUSjALUVbpump",
+      "createdAt": "2026-12-10T13:22:33Z"
+    },
+    {
+      "address": "8nmFqUAB8326x5MSfSckU1icaRobW11ewcotQjYrxFRX",
+      "dex": "meteora-damm-v2",
+      "name": "0xTraction / SOL",
+      "reserveUsd": 9.060053734e-7,
+      "baseTokenAddress": "8cwGRCNTL6FDUsyJ4UQLsrQdqk9fxv6TUSjALUVbpump",
+      "createdAt": "2026-12-10T12:55:14Z"
+    },
+    {
+      "address": "2d9QyewXxMqR8FWWuYQFSkg7HWfBgrHhVs76GeQTJE7y",
+      "dex": "pump-fun",
+      "name": "0xTraction / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8cwGRCNTL6FDUsyJ4UQLsrQdqk9fxv6TUSjALUVbpump",
+      "createdAt": "2026-12-10T12:51:51Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

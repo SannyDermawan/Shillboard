@@ -1,0 +1,38 @@
+{
+  "address": "3boZ6pc23JPiVTSyJVMd8zxfiB1xmfCcNDCfWHB9pump",
+  "kind": "token",
+  "mint": "3boZ6pc23JPiVTSyJVMd8zxfiB1xmfCcNDCfWHB9pump",
+  "meta": {
+    "address": "3boZ6pc23JPiVTSyJVMd8zxfiB1xmfCcNDCfWHB9pump",
+    "name": "HODLFI",
+    "symbol": "HODLFI",
+    "imageUrl": "https://assets.geckoterminal.com/86teod02fuytadebjnrhbweb0ojf"
+  },
+  "pools": [
+    {
+      "address": "ETaFDokDHzTr5pqhT22hcXFnmxsSuwZRACn9sGopGC5",
+      "dex": "pumpswap",
+      "name": "HODLFI / SOL",
+      "reserveUsd": 1245.6764,
+      "baseTokenAddress": "3boZ6pc23JPiVTSyJVMd8zxfiB1xmfCcNDCfWHB9pump",
+      "createdAt": "2026-12-13T18:23:30Z"
+    },
+    {
+      "address": "ANeyFK4KT2EEaXwC5nzQfraddzyc5HiRcTgWnxWfQ9kA",
+      "dex": "pump-fun",
+      "name": "HCAT / HODLFI",
+      "reserveUsd": 34.8105,
+      "baseTokenAddress": "BMBwoZujgoekEG6aBurEanYx64uUQBx7YDhbSc8ipump",
+      "createdAt": "2026-12-13T18:23:59Z"
+    },
+    {
+      "address": "BWXtMar9Ebg8WJW6J3VnAQ3YJPJv3mrgfEddYA9NJGAq",
+      "dex": "pump-fun",
+      "name": "HODLFI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3boZ6pc23JPiVTSyJVMd8zxfiB1xmfCcNDCfWHB9pump",
+      "createdAt": "2026-12-13T18:20:59Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

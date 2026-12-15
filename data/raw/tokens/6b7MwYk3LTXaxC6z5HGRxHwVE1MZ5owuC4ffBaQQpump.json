@@ -1,0 +1,30 @@
+{
+  "address": "6b7MwYk3LTXaxC6z5HGRxHwVE1MZ5owuC4ffBaQQpump",
+  "kind": "token",
+  "mint": "6b7MwYk3LTXaxC6z5HGRxHwVE1MZ5owuC4ffBaQQpump",
+  "meta": {
+    "address": "6b7MwYk3LTXaxC6z5HGRxHwVE1MZ5owuC4ffBaQQpump",
+    "name": "Bitdogecoin",
+    "symbol": "Bitdogecoin",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "3XAH5VWkrQDaTdWhD7ghD3UsqKnfQhfh1hnZkDnPFQK5",
+      "dex": "pumpswap",
+      "name": "Bitdogecoin / SOL",
+      "reserveUsd": 1127.9672,
+      "baseTokenAddress": "6b7MwYk3LTXaxC6z5HGRxHwVE1MZ5owuC4ffBaQQpump",
+      "createdAt": "2026-12-13T23:26:26Z"
+    },
+    {
+      "address": "CXd74YAprpWDxnZuLLjjGybmKMbM6UGZKzVdSNZmn1Xh",
+      "dex": "pump-fun",
+      "name": "Bitdogecoin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6b7MwYk3LTXaxC6z5HGRxHwVE1MZ5owuC4ffBaQQpump",
+      "createdAt": "2026-12-13T23:24:21Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

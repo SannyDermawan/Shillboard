@@ -1,0 +1,30 @@
+{
+  "address": "9KUjsx8uCvTTLfFPAAJLJsgNWqj3qWSJ363jgMsTpump",
+  "kind": "token",
+  "mint": "9KUjsx8uCvTTLfFPAAJLJsgNWqj3qWSJ363jgMsTpump",
+  "meta": {
+    "address": "9KUjsx8uCvTTLfFPAAJLJsgNWqj3qWSJ363jgMsTpump",
+    "name": "cryptoshekel",
+    "symbol": "cryptoshekel",
+    "imageUrl": "https://assets.geckoterminal.com/lyi1p9zd65o26k1rh3tdw8lceio8"
+  },
+  "pools": [
+    {
+      "address": "BzX87WzpSMpY2dCxJmAMKaGnFy91wPcdAE4bzGXkALKJ",
+      "dex": "pumpswap",
+      "name": "cryptoshekel / SOL",
+      "reserveUsd": 1319.9809,
+      "baseTokenAddress": "9KUjsx8uCvTTLfFPAAJLJsgNWqj3qWSJ363jgMsTpump",
+      "createdAt": "2026-12-10T21:58:10Z"
+    },
+    {
+      "address": "8Fn1cHJnnuPyCXPUipmuyLGCzySvmBjCp9dvdc6MprnK",
+      "dex": "pump-fun",
+      "name": "cryptoshekel / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9KUjsx8uCvTTLfFPAAJLJsgNWqj3qWSJ363jgMsTpump",
+      "createdAt": "2026-12-10T21:55:49Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

@@ -1,0 +1,30 @@
+{
+  "address": "Fez4C1YAW77DvWrmB3Wzr4zqQWGgiBSWQGnD2gQAETCH",
+  "kind": "token",
+  "mint": "Fez4C1YAW77DvWrmB3Wzr4zqQWGgiBSWQGnD2gQAETCH",
+  "meta": {
+    "address": "Fez4C1YAW77DvWrmB3Wzr4zqQWGgiBSWQGnD2gQAETCH",
+    "name": "RuneX",
+    "symbol": "RUNEX",
+    "imageUrl": "https://assets.geckoterminal.com/5o69ar3axz8y245f08ryiama7hbk"
+  },
+  "pools": [
+    {
+      "address": "2JjQaPuaGSK9sk3nkk6SFiEdwbTjgX64WWDBDYWoZSjg",
+      "dex": "pumpswap",
+      "name": "RUNEX / WBTC",
+      "reserveUsd": 11668.2291,
+      "baseTokenAddress": "Fez4C1YAW77DvWrmB3Wzr4zqQWGgiBSWQGnD2gQAETCH",
+      "createdAt": "2026-12-14T02:01:59Z"
+    },
+    {
+      "address": "DeNj8HXh7YruyUZ2kinxmpPpBXHMBtEKCUcqK8jXhaax",
+      "dex": "pump-fun",
+      "name": "RUNEX / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Fez4C1YAW77DvWrmB3Wzr4zqQWGgiBSWQGnD2gQAETCH",
+      "createdAt": "2026-12-14T00:08:43Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

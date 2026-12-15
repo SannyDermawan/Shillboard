@@ -1,0 +1,30 @@
+{
+  "address": "CnBFHjoQuR538WVz5eeHg9iKCnuSzWcnYwVm2zhvyFza",
+  "kind": "token",
+  "mint": "CnBFHjoQuR538WVz5eeHg9iKCnuSzWcnYwVm2zhvyFza",
+  "meta": {
+    "address": "CnBFHjoQuR538WVz5eeHg9iKCnuSzWcnYwVm2zhvyFza",
+    "name": "Lamport",
+    "symbol": "LAMPORT",
+    "imageUrl": "https://assets.geckoterminal.com/cxxoqg2angcyh6h44fgsiem84zmn"
+  },
+  "pools": [
+    {
+      "address": "FZust4SpgVdCqoZpogXKaYom9auYsWpR2rwZNZUrm1WB",
+      "dex": "raydium",
+      "name": "LAMPORT / SOL",
+      "reserveUsd": 2776.2445,
+      "baseTokenAddress": "CnBFHjoQuR538WVz5eeHg9iKCnuSzWcnYwVm2zhvyFza",
+      "createdAt": "2026-12-10T07:24:26Z"
+    },
+    {
+      "address": "14hPM3FYK8bk5gy2Ay2eiZb4C2GwwqL9eyKCiKfubHLb",
+      "dex": "raydium-launchlab",
+      "name": "LAMPORT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CnBFHjoQuR538WVz5eeHg9iKCnuSzWcnYwVm2zhvyFza",
+      "createdAt": "2026-12-10T07:18:51Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

@@ -1,0 +1,30 @@
+{
+  "address": "CGs9DYomKCS1YevzpmYs2wYRktCqLy5YtKERdgnFiS67",
+  "kind": "token",
+  "mint": "CGs9DYomKCS1YevzpmYs2wYRktCqLy5YtKERdgnFiS67",
+  "meta": {
+    "address": "CGs9DYomKCS1YevzpmYs2wYRktCqLy5YtKERdgnFiS67",
+    "name": "Nixy the Wombat",
+    "symbol": "NIXY",
+    "imageUrl": "https://assets.geckoterminal.com/lutdd9ufmsw5u7jyvxnngcift9fs"
+  },
+  "pools": [
+    {
+      "address": "AnjQSRfMyx9mRv5ECWcAyNBgZSVru2fMwcT5QwnEmwJn",
+      "dex": "pumpswap",
+      "name": "NIXY / SOL",
+      "reserveUsd": 1570.7449,
+      "baseTokenAddress": "CGs9DYomKCS1YevzpmYs2wYRktCqLy5YtKERdgnFiS67",
+      "createdAt": "2026-12-14T14:39:53Z"
+    },
+    {
+      "address": "C8ajSg18K9a9vkk7GR4Dz9WSkJZKFmPdZsC9X8asihLF",
+      "dex": "pump-fun",
+      "name": "NIXY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CGs9DYomKCS1YevzpmYs2wYRktCqLy5YtKERdgnFiS67",
+      "createdAt": "2026-12-14T14:27:10Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

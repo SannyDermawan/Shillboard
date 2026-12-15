@@ -1,0 +1,30 @@
+{
+  "address": "J9zeTTPACNSKqQA5gWkvFs46HJU7Mikuua9UjhTpump",
+  "kind": "token",
+  "mint": "J9zeTTPACNSKqQA5gWkvFs46HJU7Mikuua9UjhTpump",
+  "meta": {
+    "address": "J9zeTTPACNSKqQA5gWkvFs46HJU7Mikuua9UjhTpump",
+    "name": "Nigga We're Back",
+    "symbol": "NWB",
+    "imageUrl": "https://assets.geckoterminal.com/80v9ehu2vkz3lsudg9k6bcfvfgq1"
+  },
+  "pools": [
+    {
+      "address": "EURFNBVhnETaePpVN19rk17z6ZDiAFxJWZ5d6co11qYV",
+      "dex": "pumpswap",
+      "name": "NWB / SOL",
+      "reserveUsd": 1311.6043,
+      "baseTokenAddress": "J9zeTTPACNSKqQA5gWkvFs46HJU7Mikuua9UjhTpump",
+      "createdAt": "2026-12-12T22:58:10Z"
+    },
+    {
+      "address": "CPvFDwReWZzPj1xffehFeweDrKrVNJXH1jwrvCiPgSkM",
+      "dex": "pump-fun",
+      "name": "NWB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J9zeTTPACNSKqQA5gWkvFs46HJU7Mikuua9UjhTpump",
+      "createdAt": "2026-12-12T22:56:54Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

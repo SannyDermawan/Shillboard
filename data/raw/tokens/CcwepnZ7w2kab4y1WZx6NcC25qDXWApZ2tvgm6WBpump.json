@@ -1,0 +1,30 @@
+{
+  "address": "CcwepnZ7w2kab4y1WZx6NcC25qDXWApZ2tvgm6WBpump",
+  "kind": "token",
+  "mint": "CcwepnZ7w2kab4y1WZx6NcC25qDXWApZ2tvgm6WBpump",
+  "meta": {
+    "address": "CcwepnZ7w2kab4y1WZx6NcC25qDXWApZ2tvgm6WBpump",
+    "name": "親方",
+    "symbol": "Oyakata",
+    "imageUrl": "https://assets.geckoterminal.com/zlzri3mceeovwqnpw9uhmhsu5qeo"
+  },
+  "pools": [
+    {
+      "address": "9yxR481SQCwis5AC7C4aygwaaLdKo6a6sTcyyrom3YzK",
+      "dex": "pumpswap",
+      "name": "Oyakata / SOL",
+      "reserveUsd": 1560.6518,
+      "baseTokenAddress": "CcwepnZ7w2kab4y1WZx6NcC25qDXWApZ2tvgm6WBpump",
+      "createdAt": "2026-12-12T10:13:35Z"
+    },
+    {
+      "address": "ARcsghiN3ezAPdxw4d2wtbc8vL8dFKitsu4GG3XSzCyz",
+      "dex": "pump-fun",
+      "name": "Oyakata / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CcwepnZ7w2kab4y1WZx6NcC25qDXWApZ2tvgm6WBpump",
+      "createdAt": "2026-12-12T10:11:41Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

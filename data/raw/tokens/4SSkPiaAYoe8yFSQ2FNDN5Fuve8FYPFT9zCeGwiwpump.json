@@ -1,0 +1,38 @@
+{
+  "address": "4SSkPiaAYoe8yFSQ2FNDN5Fuve8FYPFT9zCeGwiwpump",
+  "kind": "token",
+  "mint": "4SSkPiaAYoe8yFSQ2FNDN5Fuve8FYPFT9zCeGwiwpump",
+  "meta": {
+    "address": "4SSkPiaAYoe8yFSQ2FNDN5Fuve8FYPFT9zCeGwiwpump",
+    "name": "パンチくんの親友",
+    "symbol": "Plushie",
+    "imageUrl": "https://assets.geckoterminal.com/wxdqgkof1l0bgj1ubovqg6docmz6"
+  },
+  "pools": [
+    {
+      "address": "GUuu4ETKmJuMHYPkTyhx2KSnPRBZK1xNx6UeXBewhET9",
+      "dex": "pumpswap",
+      "name": "Plushie / SOL",
+      "reserveUsd": 1497.2862,
+      "baseTokenAddress": "4SSkPiaAYoe8yFSQ2FNDN5Fuve8FYPFT9zCeGwiwpump",
+      "createdAt": "2026-12-11T16:09:01Z"
+    },
+    {
+      "address": "9NjE4FZaRgyfaWYVgTYdgMGp7M6ZZXDb6JEPpyTAkncu",
+      "dex": "meteora-damm-v2",
+      "name": "Plushie / SOL",
+      "reserveUsd": 1.13507299075243e-7,
+      "baseTokenAddress": "4SSkPiaAYoe8yFSQ2FNDN5Fuve8FYPFT9zCeGwiwpump",
+      "createdAt": "2026-12-11T16:07:19Z"
+    },
+    {
+      "address": "BZgZDn8bdEGkS8Rdwnnu164CHFh3h6d7X31qurktXdRd",
+      "dex": "pump-fun",
+      "name": "Plushie / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4SSkPiaAYoe8yFSQ2FNDN5Fuve8FYPFT9zCeGwiwpump",
+      "createdAt": "2026-12-11T16:06:12Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

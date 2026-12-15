@@ -1,0 +1,30 @@
+{
+  "address": "DLwgoCAZVRYUvyqrCK5QoALT7KBvE1xaYFyJ9kqkpump",
+  "kind": "token",
+  "mint": "DLwgoCAZVRYUvyqrCK5QoALT7KBvE1xaYFyJ9kqkpump",
+  "meta": {
+    "address": "DLwgoCAZVRYUvyqrCK5QoALT7KBvE1xaYFyJ9kqkpump",
+    "name": "Egg Fox",
+    "symbol": "EGGFOX",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "67ap2pAockWpxYxPHETXbEEZkCkwMN6NrRgG5FSUKssq",
+      "dex": "pumpswap",
+      "name": "EGGFOX / SOL",
+      "reserveUsd": 1142.6079,
+      "baseTokenAddress": "DLwgoCAZVRYUvyqrCK5QoALT7KBvE1xaYFyJ9kqkpump",
+      "createdAt": "2026-12-15T01:33:29Z"
+    },
+    {
+      "address": "EPLL9SacGAbaakXNnBHBmEmY66RqaAExQSdzNyPpHrcR",
+      "dex": "pump-fun",
+      "name": "EGGFOX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DLwgoCAZVRYUvyqrCK5QoALT7KBvE1xaYFyJ9kqkpump",
+      "createdAt": "2026-12-15T01:31:34Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

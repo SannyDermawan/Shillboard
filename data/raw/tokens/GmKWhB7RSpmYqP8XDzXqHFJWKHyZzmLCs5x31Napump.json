@@ -1,0 +1,30 @@
+{
+  "address": "GmKWhB7RSpmYqP8XDzXqHFJWKHyZzmLCs5x31Napump",
+  "kind": "token",
+  "mint": "GmKWhB7RSpmYqP8XDzXqHFJWKHyZzmLCs5x31Napump",
+  "meta": {
+    "address": "GmKWhB7RSpmYqP8XDzXqHFJWKHyZzmLCs5x31Napump",
+    "name": "One-Horsepower Boardroom",
+    "symbol": "HORSEPOWER",
+    "imageUrl": "https://assets.geckoterminal.com/vx61ruz0ux9akhwdbg3ixdw07r8x"
+  },
+  "pools": [
+    {
+      "address": "B5Je3fFHu798BZQqsRbXv7EK9YjMnX8h9AVuPsXGLRgH",
+      "dex": "pumpswap",
+      "name": "HORSEPOWER / SOL",
+      "reserveUsd": 1378.0447,
+      "baseTokenAddress": "GmKWhB7RSpmYqP8XDzXqHFJWKHyZzmLCs5x31Napump",
+      "createdAt": "2026-12-12T08:13:14Z"
+    },
+    {
+      "address": "J6cvqHV2jcdAgguAy2Pr3JZQt2KvsHeAP8hQ9L1S7UQo",
+      "dex": "pump-fun",
+      "name": "HORSEPOWER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GmKWhB7RSpmYqP8XDzXqHFJWKHyZzmLCs5x31Napump",
+      "createdAt": "2026-12-12T08:04:06Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

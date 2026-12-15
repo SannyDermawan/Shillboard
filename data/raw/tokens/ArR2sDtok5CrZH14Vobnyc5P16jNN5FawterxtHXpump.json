@@ -1,0 +1,30 @@
+{
+  "address": "ArR2sDtok5CrZH14Vobnyc5P16jNN5FawterxtHXpump",
+  "kind": "token",
+  "mint": "ArR2sDtok5CrZH14Vobnyc5P16jNN5FawterxtHXpump",
+  "meta": {
+    "address": "ArR2sDtok5CrZH14Vobnyc5P16jNN5FawterxtHXpump",
+    "name": "gerg ecoin",
+    "symbol": "eee",
+    "imageUrl": "https://assets.geckoterminal.com/m5xkjcwv40koqojmindres2al5i6"
+  },
+  "pools": [
+    {
+      "address": "FPdWebhmV9iiLYmD1xTgPvqFk8ckCxFrst8cRdiVVrgK",
+      "dex": "pumpswap",
+      "name": "eee / SOL",
+      "reserveUsd": 1153.5474,
+      "baseTokenAddress": "ArR2sDtok5CrZH14Vobnyc5P16jNN5FawterxtHXpump",
+      "createdAt": "2026-12-12T21:39:01Z"
+    },
+    {
+      "address": "8Gjxx3nRbzWSCLsJTmVveDeVLqpySTHFS5QojjsBDrAV",
+      "dex": "pump-fun",
+      "name": "eee / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ArR2sDtok5CrZH14Vobnyc5P16jNN5FawterxtHXpump",
+      "createdAt": "2026-12-12T21:36:22Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

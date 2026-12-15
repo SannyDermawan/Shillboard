@@ -1,0 +1,30 @@
+{
+  "address": "4Ped6V2LXtK1sVNcN4fZUwRiEXNzkwTVSPVdM4ZQpump",
+  "kind": "token",
+  "mint": "4Ped6V2LXtK1sVNcN4fZUwRiEXNzkwTVSPVdM4ZQpump",
+  "meta": {
+    "address": "4Ped6V2LXtK1sVNcN4fZUwRiEXNzkwTVSPVdM4ZQpump",
+    "name": "GTA6 Coin",
+    "symbol": "GTA6 Coin",
+    "imageUrl": "https://assets.geckoterminal.com/yao88wjv9640xgygwrsgn117pjtt"
+  },
+  "pools": [
+    {
+      "address": "FzYwZT6nyUBuQCM18Z2XNeSvRewvY7oF2y7ayFZYzzpZ",
+      "dex": "pumpswap",
+      "name": "GTA6 Coin / SOL",
+      "reserveUsd": 1145.8352,
+      "baseTokenAddress": "4Ped6V2LXtK1sVNcN4fZUwRiEXNzkwTVSPVdM4ZQpump",
+      "createdAt": "2026-12-10T22:59:06Z"
+    },
+    {
+      "address": "H1je5KBtxpMKaYzUFtJXpp6yy1pv7rDi8wzKwEHnmvgc",
+      "dex": "pump-fun",
+      "name": "GTA6 Coin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4Ped6V2LXtK1sVNcN4fZUwRiEXNzkwTVSPVdM4ZQpump",
+      "createdAt": "2026-12-10T21:54:27Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

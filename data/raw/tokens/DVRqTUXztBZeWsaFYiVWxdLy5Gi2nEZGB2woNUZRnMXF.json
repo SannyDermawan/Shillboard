@@ -1,0 +1,30 @@
+{
+  "address": "DVRqTUXztBZeWsaFYiVWxdLy5Gi2nEZGB2woNUZRnMXF",
+  "kind": "token",
+  "mint": "DVRqTUXztBZeWsaFYiVWxdLy5Gi2nEZGB2woNUZRnMXF",
+  "meta": {
+    "address": "DVRqTUXztBZeWsaFYiVWxdLy5Gi2nEZGB2woNUZRnMXF",
+    "name": "Mr. Teeny Wallet Experience",
+    "symbol": "TEENY",
+    "imageUrl": "https://assets.geckoterminal.com/3gatqjehkripfz7g62fu7onfs3rl"
+  },
+  "pools": [
+    {
+      "address": "GoPr1ah7kXV9RwTTJK6JFfSMvTqHuzhNmSSqbNe1SBLU",
+      "dex": "pump-fun",
+      "name": "TEENY / SOL",
+      "reserveUsd": 4891.6981,
+      "baseTokenAddress": "DVRqTUXztBZeWsaFYiVWxdLy5Gi2nEZGB2woNUZRnMXF",
+      "createdAt": "2026-12-11T02:33:26Z"
+    },
+    {
+      "address": "CRBZye8P9oAP1tRGP5N87WYvhu96xxpBV2UUMm1kXS87",
+      "dex": "pumpswap",
+      "name": "TEENY / SOL",
+      "reserveUsd": 1167.6923,
+      "baseTokenAddress": "DVRqTUXztBZeWsaFYiVWxdLy5Gi2nEZGB2woNUZRnMXF",
+      "createdAt": "2026-12-11T02:34:34Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

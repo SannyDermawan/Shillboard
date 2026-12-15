@@ -1,0 +1,30 @@
+{
+  "address": "Cpu3s93uXAvYrRffbtRmN4phM4RXauAowQPceJDVpump",
+  "kind": "token",
+  "mint": "Cpu3s93uXAvYrRffbtRmN4phM4RXauAowQPceJDVpump",
+  "meta": {
+    "address": "Cpu3s93uXAvYrRffbtRmN4phM4RXauAowQPceJDVpump",
+    "name": "Flat Eric",
+    "symbol": "Eric",
+    "imageUrl": "https://assets.geckoterminal.com/51vdp1in4o0h310ycqrme1zwpf7e"
+  },
+  "pools": [
+    {
+      "address": "GsANpEJjFKpPo14MuW3Y63eAWzY1ngbTvBzGJs9fBnGr",
+      "dex": "pumpswap",
+      "name": "Eric / SOL",
+      "reserveUsd": 1199.4072,
+      "baseTokenAddress": "Cpu3s93uXAvYrRffbtRmN4phM4RXauAowQPceJDVpump",
+      "createdAt": "2026-12-10T22:58:49Z"
+    },
+    {
+      "address": "H6CybcJ9iu6XR1HNxtjALYwJ4iP84E2Df6jfoLWrNZw4",
+      "dex": "pump-fun",
+      "name": "Eric / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Cpu3s93uXAvYrRffbtRmN4phM4RXauAowQPceJDVpump",
+      "createdAt": "2026-12-10T22:55:26Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

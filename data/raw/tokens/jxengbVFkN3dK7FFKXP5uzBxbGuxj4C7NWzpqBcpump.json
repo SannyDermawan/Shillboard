@@ -1,0 +1,30 @@
+{
+  "address": "jxengbVFkN3dK7FFKXP5uzBxbGuxj4C7NWzpqBcpump",
+  "kind": "token",
+  "mint": "jxengbVFkN3dK7FFKXP5uzBxbGuxj4C7NWzpqBcpump",
+  "meta": {
+    "address": "jxengbVFkN3dK7FFKXP5uzBxbGuxj4C7NWzpqBcpump",
+    "name": "Android Auto",
+    "symbol": "AA",
+    "imageUrl": "https://assets.geckoterminal.com/b63f2rzctdk29vpoa4rww3d0c282"
+  },
+  "pools": [
+    {
+      "address": "8R2hNSMMSY7qW1N4hSrKDqyVCtDtPU4d325pcc87rya3",
+      "dex": "pumpswap",
+      "name": "AA / SOL",
+      "reserveUsd": 1100.9976,
+      "baseTokenAddress": "jxengbVFkN3dK7FFKXP5uzBxbGuxj4C7NWzpqBcpump",
+      "createdAt": "2026-12-14T22:58:11Z"
+    },
+    {
+      "address": "24hCh3sHLLK8JLgK8HBzifL2uyEJ3ALWH77Czv8N7oPL",
+      "dex": "pump-fun",
+      "name": "AA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "jxengbVFkN3dK7FFKXP5uzBxbGuxj4C7NWzpqBcpump",
+      "createdAt": "2026-12-14T22:56:20Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

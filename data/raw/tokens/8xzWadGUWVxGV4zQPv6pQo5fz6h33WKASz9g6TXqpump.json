@@ -1,0 +1,30 @@
+{
+  "address": "8xzWadGUWVxGV4zQPv6pQo5fz6h33WKASz9g6TXqpump",
+  "kind": "token",
+  "mint": "8xzWadGUWVxGV4zQPv6pQo5fz6h33WKASz9g6TXqpump",
+  "meta": {
+    "address": "8xzWadGUWVxGV4zQPv6pQo5fz6h33WKASz9g6TXqpump",
+    "name": "VELOR",
+    "symbol": "VELOR",
+    "imageUrl": "https://assets.geckoterminal.com/i9e0ajfxpqe3s48y36vz6tflhgco"
+  },
+  "pools": [
+    {
+      "address": "681nd9TrX8zixt68GqeV4tLAujQwcC67KXWmVDwxrTTs",
+      "dex": "pumpswap",
+      "name": "VELOR / SOL",
+      "reserveUsd": 1450.9498,
+      "baseTokenAddress": "8xzWadGUWVxGV4zQPv6pQo5fz6h33WKASz9g6TXqpump",
+      "createdAt": "2026-12-12T19:06:37Z"
+    },
+    {
+      "address": "CPWJxGmYNHcdrKp4fxdKNujRZSW3bhCqqJ7tWWnsxaGd",
+      "dex": "pump-fun",
+      "name": "VELOR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8xzWadGUWVxGV4zQPv6pQo5fz6h33WKASz9g6TXqpump",
+      "createdAt": "2026-12-12T19:01:33Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

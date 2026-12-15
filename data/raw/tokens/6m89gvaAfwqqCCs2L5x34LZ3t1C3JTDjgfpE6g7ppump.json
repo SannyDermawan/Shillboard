@@ -1,0 +1,30 @@
+{
+  "address": "6m89gvaAfwqqCCs2L5x34LZ3t1C3JTDjgfpE6g7ppump",
+  "kind": "token",
+  "mint": "6m89gvaAfwqqCCs2L5x34LZ3t1C3JTDjgfpE6g7ppump",
+  "meta": {
+    "address": "6m89gvaAfwqqCCs2L5x34LZ3t1C3JTDjgfpE6g7ppump",
+    "name": "Pausers",
+    "symbol": "Pausers",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "8nRWZ6JmvrVRXLVJCxCdr86ZXHQGF9x4eqS8mrHvSxM8",
+      "dex": "pumpswap",
+      "name": "Pausers / SOL",
+      "reserveUsd": 1105.4016,
+      "baseTokenAddress": "6m89gvaAfwqqCCs2L5x34LZ3t1C3JTDjgfpE6g7ppump",
+      "createdAt": "2026-12-12T20:44:06Z"
+    },
+    {
+      "address": "9omL4gnBWfw2sHDV6yXsKkXQKzMokff1DZ8tqfXWbnuj",
+      "dex": "pump-fun",
+      "name": "Pausers / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6m89gvaAfwqqCCs2L5x34LZ3t1C3JTDjgfpE6g7ppump",
+      "createdAt": "2026-12-12T20:39:54Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

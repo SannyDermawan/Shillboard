@@ -1,0 +1,30 @@
+{
+  "address": "5eQiZSeKbRR7DzK2JxWcs82UBmxeN3iu7tAn3unpump",
+  "kind": "token",
+  "mint": "5eQiZSeKbRR7DzK2JxWcs82UBmxeN3iu7tAn3unpump",
+  "meta": {
+    "address": "5eQiZSeKbRR7DzK2JxWcs82UBmxeN3iu7tAn3unpump",
+    "name": "Saber Guy",
+    "symbol": "SABERGUY",
+    "imageUrl": "https://assets.geckoterminal.com/wujxzdtutzwhhhg3mznv0pvlxcif"
+  },
+  "pools": [
+    {
+      "address": "HtcoZVS1J1gQ6nQuhxaTMY7BgNWGxF4GGn9pD1QwYZaW",
+      "dex": "pumpswap",
+      "name": "SABERGUY / SOL",
+      "reserveUsd": 1093.404,
+      "baseTokenAddress": "5eQiZSeKbRR7DzK2JxWcs82UBmxeN3iu7tAn3unpump",
+      "createdAt": "2026-12-12T13:18:57Z"
+    },
+    {
+      "address": "2qinP3jBZQr4cBAGs8zUtrL6D7xynqU1Pfu3D3wx4VTP",
+      "dex": "pump-fun",
+      "name": "SABERGUY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5eQiZSeKbRR7DzK2JxWcs82UBmxeN3iu7tAn3unpump",
+      "createdAt": "2026-12-12T13:13:13Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

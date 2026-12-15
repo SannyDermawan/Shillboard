@@ -1,0 +1,30 @@
+{
+  "address": "EoJycbQYommkCSDuTC8Jra9H8nxoSnNhujMrNmLpump",
+  "kind": "token",
+  "mint": "EoJycbQYommkCSDuTC8Jra9H8nxoSnNhujMrNmLpump",
+  "meta": {
+    "address": "EoJycbQYommkCSDuTC8Jra9H8nxoSnNhujMrNmLpump",
+    "name": "astro",
+    "symbol": "ASTRO",
+    "imageUrl": "https://assets.geckoterminal.com/4zrlt2j76vh102n31vkubacsqeij"
+  },
+  "pools": [
+    {
+      "address": "8ttK5ZgSBs1y2znp2vnbQBCZ6hvdQDYtxuM7z3ZuUWPT",
+      "dex": "pumpswap",
+      "name": "ASTRO / SOL",
+      "reserveUsd": 1283.7371,
+      "baseTokenAddress": "EoJycbQYommkCSDuTC8Jra9H8nxoSnNhujMrNmLpump",
+      "createdAt": "2026-12-13T19:30:43Z"
+    },
+    {
+      "address": "Bd9pzBGJMPiNUGZZe5GJ14zhLWrmTwd3ZZWr5noNqgre",
+      "dex": "pump-fun",
+      "name": "ASTRO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EoJycbQYommkCSDuTC8Jra9H8nxoSnNhujMrNmLpump",
+      "createdAt": "2026-12-13T19:25:55Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

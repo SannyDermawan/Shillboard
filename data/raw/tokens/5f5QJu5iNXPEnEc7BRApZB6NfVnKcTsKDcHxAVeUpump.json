@@ -1,0 +1,30 @@
+{
+  "address": "5f5QJu5iNXPEnEc7BRApZB6NfVnKcTsKDcHxAVeUpump",
+  "kind": "token",
+  "mint": "5f5QJu5iNXPEnEc7BRApZB6NfVnKcTsKDcHxAVeUpump",
+  "meta": {
+    "address": "5f5QJu5iNXPEnEc7BRApZB6NfVnKcTsKDcHxAVeUpump",
+    "name": "Santa Hat Cult",
+    "symbol": "SANTA",
+    "imageUrl": "https://assets.geckoterminal.com/m2tkhb4uljseorhzu52d1ddcmi1j"
+  },
+  "pools": [
+    {
+      "address": "8N45fohqNDNbbi5ncoDAAHT8gR8Yb5sQTngA2SrP8fMJ",
+      "dex": "pumpswap",
+      "name": "SANTA / SOL",
+      "reserveUsd": 1095.818,
+      "baseTokenAddress": "5f5QJu5iNXPEnEc7BRApZB6NfVnKcTsKDcHxAVeUpump",
+      "createdAt": "2026-12-14T19:46:47Z"
+    },
+    {
+      "address": "BTBxASK8tndmgpbbFdgU2GWok9NW5Wi92KTqYSmGhUY6",
+      "dex": "pump-fun",
+      "name": "SANTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5f5QJu5iNXPEnEc7BRApZB6NfVnKcTsKDcHxAVeUpump",
+      "createdAt": "2026-12-14T18:52:08Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

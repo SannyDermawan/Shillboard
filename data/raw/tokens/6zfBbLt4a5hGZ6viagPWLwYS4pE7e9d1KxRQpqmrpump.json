@@ -1,0 +1,30 @@
+{
+  "address": "6zfBbLt4a5hGZ6viagPWLwYS4pE7e9d1KxRQpqmrpump",
+  "kind": "token",
+  "mint": "6zfBbLt4a5hGZ6viagPWLwYS4pE7e9d1KxRQpqmrpump",
+  "meta": {
+    "address": "6zfBbLt4a5hGZ6viagPWLwYS4pE7e9d1KxRQpqmrpump",
+    "name": "Doomer Inu",
+    "symbol": "DI",
+    "imageUrl": "https://assets.geckoterminal.com/452l3kvnd8dw9valsfrrcp90l9dk"
+  },
+  "pools": [
+    {
+      "address": "8h6uutdm3R6a5vupmzeUES1UAdDcYtNprtBR52hjdPgy",
+      "dex": "pumpswap",
+      "name": "DI / SOL",
+      "reserveUsd": 1152.8655,
+      "baseTokenAddress": "6zfBbLt4a5hGZ6viagPWLwYS4pE7e9d1KxRQpqmrpump",
+      "createdAt": "2026-12-13T22:21:59Z"
+    },
+    {
+      "address": "6t6bC2tmwHsYrd8abAsqEQ1B2A1XtbNQCcW4EffsSPUs",
+      "dex": "pump-fun",
+      "name": "DI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6zfBbLt4a5hGZ6viagPWLwYS4pE7e9d1KxRQpqmrpump",
+      "createdAt": "2026-12-13T22:19:54Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

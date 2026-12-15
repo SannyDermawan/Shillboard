@@ -1,0 +1,30 @@
+{
+  "address": "7xh2su9VC4znwnLSk6KzAocUs9uedVZRU8gJwusJpump",
+  "kind": "token",
+  "mint": "7xh2su9VC4znwnLSk6KzAocUs9uedVZRU8gJwusJpump",
+  "meta": {
+    "address": "7xh2su9VC4znwnLSk6KzAocUs9uedVZRU8gJwusJpump",
+    "name": "Ordisol",
+    "symbol": "ORDISOL",
+    "imageUrl": "https://assets.geckoterminal.com/1vwklpb4jg10xvnjfryt6qcc8qmo"
+  },
+  "pools": [
+    {
+      "address": "5vYb3q67ZguX1b26DZDAvPEtr8QWf5suC1pR7NB3SqB3",
+      "dex": "pump-fun",
+      "name": "ORDISOL / WBTC",
+      "reserveUsd": 9120.7214,
+      "baseTokenAddress": "7xh2su9VC4znwnLSk6KzAocUs9uedVZRU8gJwusJpump",
+      "createdAt": "2026-12-15T14:00:31Z"
+    },
+    {
+      "address": "4a5jSTisvpMmbnDZnuJynKjXJ62QrMo26LHcNC4fZrq8",
+      "dex": "meteora-damm-v2",
+      "name": "ORDISOL / SOL",
+      "reserveUsd": 2.8025,
+      "baseTokenAddress": "7xh2su9VC4znwnLSk6KzAocUs9uedVZRU8gJwusJpump",
+      "createdAt": "2026-12-15T14:53:55Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

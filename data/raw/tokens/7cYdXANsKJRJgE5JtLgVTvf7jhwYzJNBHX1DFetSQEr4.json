@@ -1,0 +1,30 @@
+{
+  "address": "7cYdXANsKJRJgE5JtLgVTvf7jhwYzJNBHX1DFetSQEr4",
+  "kind": "token",
+  "mint": "7cYdXANsKJRJgE5JtLgVTvf7jhwYzJNBHX1DFetSQEr4",
+  "meta": {
+    "address": "7cYdXANsKJRJgE5JtLgVTvf7jhwYzJNBHX1DFetSQEr4",
+    "name": "Nasdaq Equity Tokens",
+    "symbol": "NETs",
+    "imageUrl": "https://assets.geckoterminal.com/0eyvtu5uj2y635pegn2gm811cp4b"
+  },
+  "pools": [
+    {
+      "address": "5MU6WG6T6vXFAZxaf2W8RfVPHB8RtaCsX694j74cXE66",
+      "dex": "pump-fun",
+      "name": "NETs / QQQx",
+      "reserveUsd": 2479.6411,
+      "baseTokenAddress": "7cYdXANsKJRJgE5JtLgVTvf7jhwYzJNBHX1DFetSQEr4",
+      "createdAt": "2026-12-10T14:11:27Z"
+    },
+    {
+      "address": "DbGUZWEY2C7V28A4mTQhQ9dCNXuHK59BNJto4wCD9Nko",
+      "dex": "meteora-damm-v2",
+      "name": "NETs / SOL",
+      "reserveUsd": 2.41411616795668e-7,
+      "baseTokenAddress": "7cYdXANsKJRJgE5JtLgVTvf7jhwYzJNBHX1DFetSQEr4",
+      "createdAt": "2026-12-10T14:15:58Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}

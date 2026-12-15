@@ -1,0 +1,30 @@
+{
+  "address": "Mfp6R9oiV4HEyrw7EueswsHxdi9VCjgPeB1uXkHpump",
+  "kind": "token",
+  "mint": "Mfp6R9oiV4HEyrw7EueswsHxdi9VCjgPeB1uXkHpump",
+  "meta": {
+    "address": "Mfp6R9oiV4HEyrw7EueswsHxdi9VCjgPeB1uXkHpump",
+    "name": "Trump Coin",
+    "symbol": "TRUMP",
+    "imageUrl": "https://assets.geckoterminal.com/3i3dwjv8garzky837v9sl74wblou"
+  },
+  "pools": [
+    {
+      "address": "Au2Yky4Cwavaxk89R6fSRaiGQK5HwCAf5jrnQZfZ8zq1",
+      "dex": "pumpswap",
+      "name": "TRUMP / SOL",
+      "reserveUsd": 1409.7991,
+      "baseTokenAddress": "Mfp6R9oiV4HEyrw7EueswsHxdi9VCjgPeB1uXkHpump",
+      "createdAt": "2026-12-14T05:23:47Z"
+    },
+    {
+      "address": "4pw8A6CwhYvbdf8gtUpD5RUKiomEfFSDpzpKUguSrDFT",
+      "dex": "pump-fun",
+      "name": "TRUMP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Mfp6R9oiV4HEyrw7EueswsHxdi9VCjgPeB1uXkHpump",
+      "createdAt": "2026-12-14T05:18:13Z"
+    }
+  ],
+  "checkedAt": 1797347016
+}
