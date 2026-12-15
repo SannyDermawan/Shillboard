@@ -20,6 +20,7 @@ import { getCaller, getLeaderboard } from "@/lib/data";
 import { fmtCompact, fmtPct, fmtPlainPct, signClass, utcDate } from "@/lib/format";
 import { gradeKey, GRADE_STYLE } from "@/lib/grade-style";
 import { median } from "@/lib/scoring/grade";
+import { MIN_CALLS_FOR_GRADE } from "@/lib/scoring/constants";
 
 export const dynamicParams = false;
 
@@ -31,10 +32,10 @@ export async function generateMetadata({ params }: PageProps<"/caller/[channel]"
   const { channel } = await params;
   const f = getCaller(channel);
   if (!f) return {};
-  const g = f.row.stats30.grade ?? "not graded";
+  const g = f.row.stats30.grade ? `grade ${f.row.stats30.grade}` : "not graded yet";
   return {
-    title: `${f.row.title} (@${f.row.username}): grade ${g}`,
-    description: `${f.row.title} on Telegram: grade ${g} over the last 30 days. Median 24h return ${fmtPct(f.row.stats30.medianR24h)}, ${fmtPlainPct(
+    title: `${f.row.title} (@${f.row.username}): ${g}`,
+    description: `${f.row.title} on Telegram: ${g} over the last 30 days. Median 24h return ${fmtPct(f.row.stats30.medianR24h)}, ${fmtPlainPct(
       f.row.stats30.pctDead,
     )} of called tokens died within 7 days. Every call with its chart.`,
   };
@@ -54,6 +55,7 @@ export default async function CallerPage({ params }: PageProps<"/caller/[channel
   if (!f) notFound();
   const { row, calls } = f;
   const s = row.stats30;
+  const young = !s.grade && s.scoredCalls >= MIN_CALLS_FOR_GRADE && (s.pctPositive7d === null || s.pctDead === null);
   const g = gradeKey(s.grade);
   const all = getLeaderboard().rows.filter((r) => r.stats30.grade);
   const mMed = median(all.map((r) => r.stats30.medianR24h).filter((v): v is number => v !== null));
@@ -110,8 +112,22 @@ export default async function CallerPage({ params }: PageProps<"/caller/[channel
           </>
         ) : (
           <>
-            {row.title} has <span className="num">{s.scoredCalls}</span> finished <Term k="scored">calls</Term> in the last 30 days, and a grade needs 20. So far its typical
-            tip was <Moved v={s.medianR24h} plain /> one day after it was posted. Every call is listed below.
+            {young ? (
+              <>
+                {row.title} has <span className="num">{s.scoredCalls}</span> <Term k="scored">calls</Term> in the last 30 days, but none is a week old yet, so the grade waits for
+                their 7-day results.
+              </>
+            ) : (
+              <>
+                {row.title} has <span className="num">{s.scoredCalls}</span> finished <Term k="scored">calls</Term> in the last 30 days, and a grade needs {MIN_CALLS_FOR_GRADE}.
+              </>
+            )}{" "}
+            {s.medianR24h !== null ? (
+              <>
+                So far its typical tip was <Moved v={s.medianR24h} plain /> one day after it was posted.{" "}
+              </>
+            ) : null}
+            Every call is listed below.
           </>
         )}
       </PlainWords>
@@ -192,7 +208,11 @@ export default async function CallerPage({ params }: PageProps<"/caller/[channel
                     Score <span className="num font-semibold text-fg">{s.score?.toFixed(1)}</span> / 100 · {GRADE_STYLE[g].label.toLowerCase()}
                   </>
                 ) : (
-                  <>Not graded yet: needs 20 scored calls in 30 days with finished 7-day windows. Has {s.scoredCalls}.</>
+                  <>
+                    {young
+                      ? `Not graded yet: its ${s.scoredCalls} calls are all under a week old, and a grade uses 7-day results.`
+                      : `Not graded yet: needs ${MIN_CALLS_FOR_GRADE} scored calls in 30 days with finished 7-day windows. Has ${s.scoredCalls}.`}
+                  </>
                 )}
               </p>
               <div className="mt-4 grid gap-2 sm:grid-cols-3">

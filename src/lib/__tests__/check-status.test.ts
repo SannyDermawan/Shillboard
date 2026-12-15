@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { clock, findIssue, parseResult, phaseOf, type GhComment, type GhIssue } from "../check-status";
+import { clock, findIssue, parseResult, phaseOf, resultFromRow, type GhComment, type GhIssue } from "../check-status";
 
 const T0 = Date.parse("2026-12-13T07:07:00Z");
 const issue = (over: Partial<GhIssue>): GhIssue => ({
@@ -62,5 +62,15 @@ describe("check-a-channel status", () => {
     expect(clock(0)).toBe("0:00");
     expect(clock(19 * 60_000 + 19_000)).toBe("19:19");
     expect(clock(3600_000 + 65_000)).toBe("1:01:05");
+  });
+});
+
+describe("result from a leaderboard row", () => {
+  const base = { username: "x", title: "X", grade: null, score: null, scoredCalls: 150, totalTracked: 150, medianR24h: -50, pctPositive7d: null, pctDead: null, previewDisabled: false };
+  it("says the calls are too new when there are enough but none has a 7-day result", () => {
+    expect(resultFromRow(base as never)).toEqual({ kind: "ungraded", calls: 150, reason: "young" });
+  });
+  it("says there are too few calls below the minimum", () => {
+    expect(resultFromRow({ ...base, scoredCalls: 7 } as never)).toEqual({ kind: "ungraded", calls: 7 });
   });
 });

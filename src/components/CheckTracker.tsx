@@ -3,6 +3,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { GradeBadge } from "@/components/GradeBadge";
+import { MIN_CALLS_FOR_GRADE } from "@/lib/scoring/constants";
 import {
   EXPECTED_MS,
   GH_REPO,
@@ -485,7 +486,9 @@ function Outcome({ user, result }: { user: string | null; result: CheckResult })
   }
   const text =
     result.kind === "ungraded"
-      ? `Read, but ${result.calls ?? "too few"} scored calls in 30 days is not enough for a grade yet. Its page lists the calls, and it gets a grade at 20.`
+      ? result.reason === "young"
+        ? `Read: ${result.calls} calls priced, but none is 7 days old yet, so there is no grade. Its page lists the calls now, and the grade comes once they have a 7-day result.`
+        : `Read, but ${result.calls ?? "too few"} scored calls in 30 days is not enough for a grade yet. Its page lists the calls, and it gets a grade at ${MIN_CALLS_FOR_GRADE}.`
       : result.kind === "unreadable"
         ? "This channel has its public web preview switched off, so its posts cannot be read. Nothing was graded."
         : result.text;

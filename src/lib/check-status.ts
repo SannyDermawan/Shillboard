@@ -3,6 +3,7 @@
  * Pure functions, so they are shared by the tracker and its tests. Everything read from GitHub is
  * treated as plain text: nothing here is rendered as HTML.
  */
+import { MIN_CALLS_FOR_GRADE } from "@/lib/scoring/constants";
 
 export const GH_REPO = "SannyDermawan/Shillboard";
 /** A run for one new channel takes about 15 minutes (our test request took 15 to 19). */
@@ -78,12 +79,15 @@ export function resultFromRow(row: ApiRow): CheckResult {
   if (row.previewDisabled) return { kind: "unreadable" };
   if (row.grade && row.score !== null)
     return { kind: "graded", grade: row.grade, score: row.score, calls: row.scoredCalls, median24h: pct(row.medianR24h, true), up7d: pct(row.pctPositive7d), died: pct(row.pctDead) };
+  // Enough calls but no 7-day result yet: the channel posts so often that every call read is under a week old.
+  if (row.scoredCalls >= MIN_CALLS_FOR_GRADE && (row.pctPositive7d === null || row.pctDead === null))
+    return { kind: "ungraded", calls: row.scoredCalls, reason: "young" };
   return { kind: "ungraded", calls: row.scoredCalls };
 }
 
 export type CheckResult =
   | { kind: "graded"; grade: "A" | "B" | "C" | "D" | "F"; score: number; calls: number; median24h: string | null; up7d: string | null; died: string | null }
-  | { kind: "ungraded"; calls: number | null }
+  | { kind: "ungraded"; calls: number | null; reason?: "young" }
   | { kind: "unreadable" }
   | { kind: "note"; text: string };
 
