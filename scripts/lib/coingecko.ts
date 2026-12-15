@@ -81,7 +81,7 @@ export async function cgGet<T = any>(p: string, params: Record<string, string | 
       continue;
     }
     if (res.status === 404) throw new NotFound(rel);
-    if (res.status === 429 || res.status >= 500) {
+    if (res.status === 408 || res.status === 429 || res.status >= 500) {
       const wait = res.status === 429 ? 15_000 * (attempt + 1) : 3000 * (attempt + 1);
       log(`cg ${res.status} on ${p}; retry in ${wait / 1000}s`);
       await sleep(wait);

@@ -321,7 +321,11 @@ export async function runPipeline(argv: string[] = process.argv.slice(2), now = 
     if (token?.kind === "token") {
       market = flag("--skip-market")
         ? readJson<MarketStore | null>(marketFile(call.id), null)
-        : await fetchMarket(call, (await tokenFor(call.mint, now)) ?? token, now);
+        : await fetchMarket(call, (await tokenFor(call.mint, now)) ?? token, now).catch((e: Error) => {
+            // One slow or failing CoinGecko request must not throw away the whole run: keep what we stored last time.
+            log(`  market fetch failed for ${call.id}, keeping stored data: ${e.message.slice(0, 160)}`);
+            return readJson<MarketStore | null>(marketFile(call.id), null);
+          });
     }
     const r = scoreCall(
       call,
