@@ -1,0 +1,38 @@
+{
+  "address": "3V5qFZzqFr3TivY44nA1DRQxEpgjF3EzYrD99p1Lpump",
+  "kind": "token",
+  "mint": "3V5qFZzqFr3TivY44nA1DRQxEpgjF3EzYrD99p1Lpump",
+  "meta": {
+    "address": "3V5qFZzqFr3TivY44nA1DRQxEpgjF3EzYrD99p1Lpump",
+    "name": "Lumina Desktop",
+    "symbol": "LUMINA",
+    "imageUrl": "https://assets.geckoterminal.com/s7dswzjeejmz9r7rzsb3vc82em4q"
+  },
+  "pools": [
+    {
+      "address": "2qPSRZxUsdwTj3BBonx5zFzCiG83cjrUyunHvW19x1rf",
+      "dex": "pumpswap",
+      "name": "LUMINA / SOL",
+      "reserveUsd": 1424.45,
+      "baseTokenAddress": "3V5qFZzqFr3TivY44nA1DRQxEpgjF3EzYrD99p1Lpump",
+      "createdAt": "2026-11-13T10:10:30Z"
+    },
+    {
+      "address": "36ytgx37ofn3otH6mfVVc5X3SD6TeQ9KsBZBF3ke1Djs",
+      "dex": "pump-fun",
+      "name": "PUNCH / LUMINA",
+      "reserveUsd": 1363.8738,
+      "baseTokenAddress": "3vKmHJyCUfa5G1Q7AMiGw7LeMuBLsBSkkjybp7WApump",
+      "createdAt": "2026-11-13T10:10:55Z"
+    },
+    {
+      "address": "3TEV4jhA2X7uimzqjbFi1VuqiJVz18dEbJC2XEg5ABUz",
+      "dex": "pump-fun",
+      "name": "LUMINA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3V5qFZzqFr3TivY44nA1DRQxEpgjF3EzYrD99p1Lpump",
+      "createdAt": "2026-11-13T10:08:01Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

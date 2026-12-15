@@ -1,0 +1,38 @@
+{
+  "address": "5oXHANkaBFaMeQLFSY4ecFXEufpksjBp6G698Qfpump",
+  "kind": "token",
+  "mint": "5oXHANkaBFaMeQLFSY4ecFXEufpksjBp6G698Qfpump",
+  "meta": {
+    "address": "5oXHANkaBFaMeQLFSY4ecFXEufpksjBp6G698Qfpump",
+    "name": "Cat of Duty",
+    "symbol": "COD",
+    "imageUrl": "https://assets.geckoterminal.com/e0u5pg4bhyfor4g7nkx9cf875t6k"
+  },
+  "pools": [
+    {
+      "address": "6vhAR9TQPMKkWLV9fJWYFkn6fzdnG3F3egQmarXpXv9W",
+      "dex": "pumpswap",
+      "name": "COD / PUMP",
+      "reserveUsd": 1724.2918,
+      "baseTokenAddress": "5oXHANkaBFaMeQLFSY4ecFXEufpksjBp6G698Qfpump",
+      "createdAt": "2026-11-11T08:30:37Z"
+    },
+    {
+      "address": "D8StvnigTfXwWHKG8WX1QA4B4TbNCb93P1hgBb85pk69",
+      "dex": "pump-fun",
+      "name": "BOD / COD",
+      "reserveUsd": 24.3655,
+      "baseTokenAddress": "A9iUhe2AkDmqUd7SBcFnJnFVXNpkKKDYEsKkeNd7pump",
+      "createdAt": "2026-11-11T08:57:13Z"
+    },
+    {
+      "address": "8oE5Z9ijxJu2LB32nqUPWww8MncgkqUQSFmrfeRLykmW",
+      "dex": "pump-fun",
+      "name": "COD / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5oXHANkaBFaMeQLFSY4ecFXEufpksjBp6G698Qfpump",
+      "createdAt": "2026-11-11T07:14:26Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

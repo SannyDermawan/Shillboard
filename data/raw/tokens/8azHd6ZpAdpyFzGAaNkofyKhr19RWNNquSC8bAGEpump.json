@@ -1,0 +1,38 @@
+{
+  "address": "8azHd6ZpAdpyFzGAaNkofyKhr19RWNNquSC8bAGEpump",
+  "kind": "token",
+  "mint": "8azHd6ZpAdpyFzGAaNkofyKhr19RWNNquSC8bAGEpump",
+  "meta": {
+    "address": "8azHd6ZpAdpyFzGAaNkofyKhr19RWNNquSC8bAGEpump",
+    "name": "Zapproof Zeke",
+    "symbol": "ZAPZEKE",
+    "imageUrl": "https://assets.geckoterminal.com/fzereez9h4ytvfihkp0yzph3sm1v"
+  },
+  "pools": [
+    {
+      "address": "2J7svWqX7yYKdXvPJF5PQnjGxN5cghEFLX5SrNTyCxCo",
+      "dex": "pumpswap",
+      "name": "ZAPZEKE / SOL",
+      "reserveUsd": 1536.1134,
+      "baseTokenAddress": "8azHd6ZpAdpyFzGAaNkofyKhr19RWNNquSC8bAGEpump",
+      "createdAt": "2026-11-14T12:23:11Z"
+    },
+    {
+      "address": "4PrJsAgbR6GndJQoZv73mBWN2mCHgPuPkNWcgBLL6CsW",
+      "dex": "meteora-damm-v2",
+      "name": "ZAPZEKE / SOL",
+      "reserveUsd": 2.19880393111729e-7,
+      "baseTokenAddress": "8azHd6ZpAdpyFzGAaNkofyKhr19RWNNquSC8bAGEpump",
+      "createdAt": "2026-11-14T12:27:31Z"
+    },
+    {
+      "address": "2p6YbDn8pDH5bGqYrg98pfkgt5x5sgWDakf8x1BCMizt",
+      "dex": "pump-fun",
+      "name": "ZAPZEKE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8azHd6ZpAdpyFzGAaNkofyKhr19RWNNquSC8bAGEpump",
+      "createdAt": "2026-11-14T12:23:11Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

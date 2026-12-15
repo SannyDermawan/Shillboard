@@ -1,0 +1,46 @@
+{
+  "address": "F22QdNn7VYrtTgYDHEYcqQKVtDH8msh2xs6tnGxepump",
+  "kind": "token",
+  "mint": "F22QdNn7VYrtTgYDHEYcqQKVtDH8msh2xs6tnGxepump",
+  "meta": {
+    "address": "F22QdNn7VYrtTgYDHEYcqQKVtDH8msh2xs6tnGxepump",
+    "name": "Borly",
+    "symbol": "BORLY",
+    "imageUrl": "https://assets.geckoterminal.com/rjf05xwlj3oo4dk7kqfwfcrxleym"
+  },
+  "pools": [
+    {
+      "address": "7XwNpcwT4uPJ2hYuFf4czvmmsvVWs13k1W8iP6y4o5Zq",
+      "dex": "pumpswap",
+      "name": "BORLY / SOL",
+      "reserveUsd": 1412.2077,
+      "baseTokenAddress": "F22QdNn7VYrtTgYDHEYcqQKVtDH8msh2xs6tnGxepump",
+      "createdAt": "2026-11-09T23:36:40Z"
+    },
+    {
+      "address": "3eK8GyymeUzXewFZqNFUYBWCYkjb9byZKoZrrUUn36Rw",
+      "dex": "orca",
+      "name": "BORLY / SOL",
+      "reserveUsd": 45.5164,
+      "baseTokenAddress": "F22QdNn7VYrtTgYDHEYcqQKVtDH8msh2xs6tnGxepump",
+      "createdAt": "2026-11-10T05:30:47Z"
+    },
+    {
+      "address": "B9da6QWDMtJWiyLjQVdHzf1tFByJaY1yXocZHdLQH82K",
+      "dex": "meteora-damm-v2",
+      "name": "BORLY / SOL",
+      "reserveUsd": 9.10806697245878e-8,
+      "baseTokenAddress": "F22QdNn7VYrtTgYDHEYcqQKVtDH8msh2xs6tnGxepump",
+      "createdAt": "2026-11-09T23:37:28Z"
+    },
+    {
+      "address": "BuBXwKC3ip2BUYws5tH3kemS6MmigRpoBGi2iB9WxXPy",
+      "dex": "pump-fun",
+      "name": "BORLY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F22QdNn7VYrtTgYDHEYcqQKVtDH8msh2xs6tnGxepump",
+      "createdAt": "2026-11-09T23:36:40Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

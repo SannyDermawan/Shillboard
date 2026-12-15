@@ -1,0 +1,46 @@
+{
+  "address": "2n9sCcqj1GiHUZ3ZpxvZXLWRkeZp2KQyZQEdGnAbpump",
+  "kind": "token",
+  "mint": "2n9sCcqj1GiHUZ3ZpxvZXLWRkeZp2KQyZQEdGnAbpump",
+  "meta": {
+    "address": "2n9sCcqj1GiHUZ3ZpxvZXLWRkeZp2KQyZQEdGnAbpump",
+    "name": "Echo",
+    "symbol": "ECHO",
+    "imageUrl": "https://assets.geckoterminal.com/2t6r841v4icn2xk3bpyiejikbab4"
+  },
+  "pools": [
+    {
+      "address": "DgSiS3zdKbCTHtXPBY3y2uxzTxiecpr1Y8zHtLMmHQUC",
+      "dex": "pumpswap",
+      "name": "ECHO / SOL",
+      "reserveUsd": 1367.0577,
+      "baseTokenAddress": "2n9sCcqj1GiHUZ3ZpxvZXLWRkeZp2KQyZQEdGnAbpump",
+      "createdAt": "2026-12-14T05:19:52Z"
+    },
+    {
+      "address": "9LTQeL16SsefoDo9RwANYYh4aGDwkaYBeYgVtwfe27Qe",
+      "dex": "pump-fun",
+      "name": "ECAT / ECHO",
+      "reserveUsd": 1229.2963,
+      "baseTokenAddress": "7xiajrMYeu7X3Nn7N3UpAxaNVa3L6NiGurRiwfvEpump",
+      "createdAt": "2026-12-14T05:02:52Z"
+    },
+    {
+      "address": "CbCq6SvZZTeNGWv7UpaYnrxHWtKhb9gzxXyA7fdFU7DB",
+      "dex": "pump-fun",
+      "name": "APE / ECHO",
+      "reserveUsd": 19.9716,
+      "baseTokenAddress": "8xejQ1XvX9T4AdpqAtVZTxzfheZSCY1UZqBKnqYtpump",
+      "createdAt": "2026-12-14T05:30:42Z"
+    },
+    {
+      "address": "DyxpWeLskgUWf4YLGTjYEkjoDxxzVThaKATqMxaMDGD4",
+      "dex": "pump-fun",
+      "name": "ECHO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2n9sCcqj1GiHUZ3ZpxvZXLWRkeZp2KQyZQEdGnAbpump",
+      "createdAt": "2026-12-14T04:58:01Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

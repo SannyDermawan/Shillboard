@@ -1,0 +1,46 @@
+{
+  "address": "4nL4xS4Jg9v5h5PfTHFtLkAfYvLiJt68tBgXFdeLpump",
+  "kind": "token",
+  "mint": "4nL4xS4Jg9v5h5PfTHFtLkAfYvLiJt68tBgXFdeLpump",
+  "meta": {
+    "address": "4nL4xS4Jg9v5h5PfTHFtLkAfYvLiJt68tBgXFdeLpump",
+    "name": "Helmet Inu",
+    "symbol": "HI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "6cvspZwK7C1qp5pkuD1wdvem2LvHUwcSZoP3ehajQcS2",
+      "dex": "pump-fun",
+      "name": "Inu / HI",
+      "reserveUsd": 1329.2435,
+      "baseTokenAddress": "3HyARizNKhUNDmi7PsCZMrD5uqC4n7E1b5TbP5Htpump",
+      "createdAt": "2026-12-14T00:59:46Z"
+    },
+    {
+      "address": "7JdyA32RvqYwkSeMMiM6ypUofm69CWjP53xSaY86PMxL",
+      "dex": "pumpswap",
+      "name": "HI / SOL",
+      "reserveUsd": 1108.1809,
+      "baseTokenAddress": "4nL4xS4Jg9v5h5PfTHFtLkAfYvLiJt68tBgXFdeLpump",
+      "createdAt": "2026-12-14T00:47:26Z"
+    },
+    {
+      "address": "BqKJYkKn3tZToDMoW7YvvayNoV7AwhYQyzMJBJ4wvUj9",
+      "dex": "pump-fun",
+      "name": "inu / HI",
+      "reserveUsd": 992.1773,
+      "baseTokenAddress": "6W5SxUACQJ2dAZtgTvgc41BJzVfgJRtpNnKFwfbKpump",
+      "createdAt": "2026-12-14T00:54:57Z"
+    },
+    {
+      "address": "Cg7jgmxSjpxp7Cej4ZgCpR3dvkLacPyWVaPSUAkncU6d",
+      "dex": "pump-fun",
+      "name": "HI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4nL4xS4Jg9v5h5PfTHFtLkAfYvLiJt68tBgXFdeLpump",
+      "createdAt": "2026-12-14T00:45:38Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

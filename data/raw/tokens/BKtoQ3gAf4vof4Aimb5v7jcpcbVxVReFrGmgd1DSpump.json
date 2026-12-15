@@ -1,0 +1,38 @@
+{
+  "address": "BKtoQ3gAf4vof4Aimb5v7jcpcbVxVReFrGmgd1DSpump",
+  "kind": "token",
+  "mint": "BKtoQ3gAf4vof4Aimb5v7jcpcbVxVReFrGmgd1DSpump",
+  "meta": {
+    "address": "BKtoQ3gAf4vof4Aimb5v7jcpcbVxVReFrGmgd1DSpump",
+    "name": "The Nietzschean Penguin",
+    "symbol": "GUS",
+    "imageUrl": "https://assets.geckoterminal.com/cccuiyhnc7pchznbyc2jfjtj6ffy"
+  },
+  "pools": [
+    {
+      "address": "GW9cCR89jtG5mwmqcBoanRDJRS1epcx1QCNTVXTsBqow",
+      "dex": "pumpswap",
+      "name": "GUS / SOL",
+      "reserveUsd": 1458.5757,
+      "baseTokenAddress": "BKtoQ3gAf4vof4Aimb5v7jcpcbVxVReFrGmgd1DSpump",
+      "createdAt": "2026-11-14T23:22:21Z"
+    },
+    {
+      "address": "78RcU1x6doMNhpGrMYF4Yz2KjUKFfTgh74jbVHs84stR",
+      "dex": "meteora-damm-v2",
+      "name": "GUS / SOL",
+      "reserveUsd": 2.10730453278341e-7,
+      "baseTokenAddress": "BKtoQ3gAf4vof4Aimb5v7jcpcbVxVReFrGmgd1DSpump",
+      "createdAt": "2026-11-14T23:27:52Z"
+    },
+    {
+      "address": "ACcYc2FQJvc2t7WHbtYWuk42U1uhSnpU2ynHZePa9SHB",
+      "dex": "pump-fun",
+      "name": "GUS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BKtoQ3gAf4vof4Aimb5v7jcpcbVxVReFrGmgd1DSpump",
+      "createdAt": "2026-11-14T23:21:34Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

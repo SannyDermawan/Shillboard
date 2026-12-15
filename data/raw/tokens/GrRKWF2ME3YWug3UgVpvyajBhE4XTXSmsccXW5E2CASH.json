@@ -1,0 +1,30 @@
+{
+  "address": "GrRKWF2ME3YWug3UgVpvyajBhE4XTXSmsccXW5E2CASH",
+  "kind": "token",
+  "mint": "GrRKWF2ME3YWug3UgVpvyajBhE4XTXSmsccXW5E2CASH",
+  "meta": {
+    "address": "GrRKWF2ME3YWug3UgVpvyajBhE4XTXSmsccXW5E2CASH",
+    "name": "Cashy Pad",
+    "symbol": "CASHY",
+    "imageUrl": "https://assets.geckoterminal.com/g6naq20wiyv35wc28b1l9uzifdbp"
+  },
+  "pools": [
+    {
+      "address": "7yTbY8eUuP5LReg7WSTiixmemNre4SQT3BCZaoi5rDVM",
+      "dex": "pump-fun",
+      "name": "CASHY / PAID",
+      "reserveUsd": 2268.3114,
+      "baseTokenAddress": "GrRKWF2ME3YWug3UgVpvyajBhE4XTXSmsccXW5E2CASH",
+      "createdAt": "2026-11-12T08:11:36Z"
+    },
+    {
+      "address": "dohufFQmzFqhLXRNgADtKhg13q9sKfLpLiGqxzNdRS9",
+      "dex": "meteora-damm-v2",
+      "name": "CASHY / SOL",
+      "reserveUsd": 0.00000136344431671141,
+      "baseTokenAddress": "GrRKWF2ME3YWug3UgVpvyajBhE4XTXSmsccXW5E2CASH",
+      "createdAt": "2026-11-12T08:19:34Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

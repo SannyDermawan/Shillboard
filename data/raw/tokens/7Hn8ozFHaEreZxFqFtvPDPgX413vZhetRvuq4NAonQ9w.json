@@ -1,0 +1,38 @@
+{
+  "address": "7Hn8ozFHaEreZxFqFtvPDPgX413vZhetRvuq4NAonQ9w",
+  "kind": "token",
+  "mint": "7Hn8ozFHaEreZxFqFtvPDPgX413vZhetRvuq4NAonQ9w",
+  "meta": {
+    "address": "7Hn8ozFHaEreZxFqFtvPDPgX413vZhetRvuq4NAonQ9w",
+    "name": "Lemb the Glow",
+    "symbol": "LEMB",
+    "imageUrl": "https://assets.geckoterminal.com/jo9cp7318n5ml7r6l6k2tohhmz8m"
+  },
+  "pools": [
+    {
+      "address": "8rhGY15eQbGnJ9wnrwvS4N4vB5KQhws4QhA93K948wmi",
+      "dex": "meteora-damm-v2",
+      "name": "LEMB / SOL",
+      "reserveUsd": 0.05,
+      "baseTokenAddress": "7Hn8ozFHaEreZxFqFtvPDPgX413vZhetRvuq4NAonQ9w",
+      "createdAt": "2026-12-13T15:42:12Z"
+    },
+    {
+      "address": "EaZfme7dtV4GhSa3jYSrJXcvSPF3APUpauqDwMJMJFn4",
+      "dex": "pumpswap",
+      "name": "LEMB / SOL",
+      "reserveUsd": 0.00032305039,
+      "baseTokenAddress": "7Hn8ozFHaEreZxFqFtvPDPgX413vZhetRvuq4NAonQ9w",
+      "createdAt": "2026-12-13T15:42:24Z"
+    },
+    {
+      "address": "54Nog8doRitjD5FjP8neiSabc7C1iBTB2zt5u7C8MuP1",
+      "dex": "meteora-dbc",
+      "name": "LEMB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7Hn8ozFHaEreZxFqFtvPDPgX413vZhetRvuq4NAonQ9w",
+      "createdAt": "2026-12-13T15:42:12Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

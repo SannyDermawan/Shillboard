@@ -1,0 +1,38 @@
+{
+  "address": "7x3ujazwvFMvbM3akMVDHGbaXK1aDgzxQ5966seppump",
+  "kind": "token",
+  "mint": "7x3ujazwvFMvbM3akMVDHGbaXK1aDgzxQ5966seppump",
+  "meta": {
+    "address": "7x3ujazwvFMvbM3akMVDHGbaXK1aDgzxQ5966seppump",
+    "name": "ni hao dog",
+    "symbol": "xihao",
+    "imageUrl": "https://assets.geckoterminal.com/3bwckcbj9hgapyv4jz3hf0k563bx"
+  },
+  "pools": [
+    {
+      "address": "EUAUvgtwC49za8dH7wLzB2SCBb24TMiPrVsdE98dK1z2",
+      "dex": "pumpswap",
+      "name": "xihao / SOL",
+      "reserveUsd": 1496.5322,
+      "baseTokenAddress": "7x3ujazwvFMvbM3akMVDHGbaXK1aDgzxQ5966seppump",
+      "createdAt": "2026-11-11T09:50:23Z"
+    },
+    {
+      "address": "ArB2EXxH5pzXbLZErh1uDJtr2FfyMz5Khk7D3daX7Y5a",
+      "dex": "meteora-damm-v2",
+      "name": "xihao / SOL",
+      "reserveUsd": 2.56010876911831e-7,
+      "baseTokenAddress": "7x3ujazwvFMvbM3akMVDHGbaXK1aDgzxQ5966seppump",
+      "createdAt": "2026-11-11T09:40:51Z"
+    },
+    {
+      "address": "DUkRPdjcSb3Sxa1r36hwbJSpwfCPVh5hXgCDGtHxTJmq",
+      "dex": "pump-fun",
+      "name": "xihao / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7x3ujazwvFMvbM3akMVDHGbaXK1aDgzxQ5966seppump",
+      "createdAt": "2026-11-11T09:37:40Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

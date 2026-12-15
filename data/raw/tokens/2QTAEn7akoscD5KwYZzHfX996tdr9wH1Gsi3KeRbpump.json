@@ -1,0 +1,62 @@
+{
+  "address": "2QTAEn7akoscD5KwYZzHfX996tdr9wH1Gsi3KeRbpump",
+  "kind": "token",
+  "mint": "2QTAEn7akoscD5KwYZzHfX996tdr9wH1Gsi3KeRbpump",
+  "meta": {
+    "address": "2QTAEn7akoscD5KwYZzHfX996tdr9wH1Gsi3KeRbpump",
+    "name": "cowcoin",
+    "symbol": "COW",
+    "imageUrl": "https://assets.geckoterminal.com/qhyjol7qcwwxhewh3r6m5arotis3"
+  },
+  "pools": [
+    {
+      "address": "3LprFC6LBGvPv6SnsEfKDjs27NHc4FsnYM2kfgsU4NZD",
+      "dex": "pumpswap",
+      "name": "COW / WBTC",
+      "reserveUsd": 1488.9018,
+      "baseTokenAddress": "2QTAEn7akoscD5KwYZzHfX996tdr9wH1Gsi3KeRbpump",
+      "createdAt": "2026-11-09T03:06:20Z"
+    },
+    {
+      "address": "6YPfuUR5KASvTbwREayBHATQCHRzXgxM8vfSZLD6euUs",
+      "dex": "pump-fun",
+      "name": "milk / COW",
+      "reserveUsd": 730.0462,
+      "baseTokenAddress": "8a7EfbvJR3hF33kRLVCvjVET1FtYFWDzcvzFYERRpump",
+      "createdAt": "2026-11-09T03:21:57Z"
+    },
+    {
+      "address": "DeSoFmxiphHEypa7x56oJvTMtgSLvGt7wtw2sttU69Yp",
+      "dex": "meteora",
+      "name": "COW / SOL",
+      "reserveUsd": 106.1769,
+      "baseTokenAddress": "2QTAEn7akoscD5KwYZzHfX996tdr9wH1Gsi3KeRbpump",
+      "createdAt": "2026-11-09T03:09:15Z"
+    },
+    {
+      "address": "CohNK3F47FjZYLX7TTyRPEPAuX4zbfgDpfa9VzYAFKvU",
+      "dex": "pump-fun",
+      "name": "[invalid] / COW",
+      "reserveUsd": 53.1243,
+      "baseTokenAddress": "6uu19aAptUHy5XVmFdjcUJJNCRuLaAU85p1Rbywfpump",
+      "createdAt": "2026-11-09T03:21:19Z"
+    },
+    {
+      "address": "2TtugwGUmmUCgavQfnU8SQYimtyRZSdNprV3D9BGKYMt",
+      "dex": "meteora-damm-v2",
+      "name": "COW / SOL",
+      "reserveUsd": 5.02965884116134e-7,
+      "baseTokenAddress": "2QTAEn7akoscD5KwYZzHfX996tdr9wH1Gsi3KeRbpump",
+      "createdAt": "2026-11-09T03:05:05Z"
+    },
+    {
+      "address": "HRRaunbe7ohGtQ79rbfbRTp7ZdknjZ9rovnN2QN2nwzx",
+      "dex": "pump-fun",
+      "name": "COW / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2QTAEn7akoscD5KwYZzHfX996tdr9wH1Gsi3KeRbpump",
+      "createdAt": "2026-11-09T03:00:30Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

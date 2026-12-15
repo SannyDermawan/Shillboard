@@ -1,0 +1,38 @@
+{
+  "address": "D15KNuevzhSm4jWQkUWjhovUMd2DwHpiWWRKfcUvpump",
+  "kind": "token",
+  "mint": "D15KNuevzhSm4jWQkUWjhovUMd2DwHpiWWRKfcUvpump",
+  "meta": {
+    "address": "D15KNuevzhSm4jWQkUWjhovUMd2DwHpiWWRKfcUvpump",
+    "name": "Marco Rubio",
+    "symbol": "Rubio",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "8GtmDoBqV2YpAz29o5s5RihfXZ51RbkJ37MCbhAVgDvY",
+      "dex": "pumpswap",
+      "name": "Rubio / SOL",
+      "reserveUsd": 1394.7172,
+      "baseTokenAddress": "D15KNuevzhSm4jWQkUWjhovUMd2DwHpiWWRKfcUvpump",
+      "createdAt": "2026-11-12T15:53:27Z"
+    },
+    {
+      "address": "DrAHvEaZ24bKURsWcybShNDSfPbeJXEGoRX9EPyBiRAp",
+      "dex": "meteora-damm-v2",
+      "name": "Rubio / SOL",
+      "reserveUsd": 2.45255629251179e-7,
+      "baseTokenAddress": "D15KNuevzhSm4jWQkUWjhovUMd2DwHpiWWRKfcUvpump",
+      "createdAt": "2026-11-12T15:57:00Z"
+    },
+    {
+      "address": "6BfvE1GLr3Coxr9Tharxf666s9ZcduQGMi4juBDEhoAH",
+      "dex": "pump-fun",
+      "name": "Rubio / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "D15KNuevzhSm4jWQkUWjhovUMd2DwHpiWWRKfcUvpump",
+      "createdAt": "2026-11-12T15:50:18Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

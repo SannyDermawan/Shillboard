@@ -1,0 +1,38 @@
+{
+  "address": "gFjeLxZAjVLMjXxkeMZWTZDBxY4nPodxeNiaaunpump",
+  "kind": "token",
+  "mint": "gFjeLxZAjVLMjXxkeMZWTZDBxY4nPodxeNiaaunpump",
+  "meta": {
+    "address": "gFjeLxZAjVLMjXxkeMZWTZDBxY4nPodxeNiaaunpump",
+    "name": "Christmax",
+    "symbol": "CHRISTMAX",
+    "imageUrl": "https://assets.geckoterminal.com/ougvw82a1xqbiduez2rz2dwsktmp"
+  },
+  "pools": [
+    {
+      "address": "HA1tR3V4jBdwLwNWM7vGuxDDcG2ghnjPf125NdjC1gNL",
+      "dex": "pumpswap",
+      "name": "CHRISTMAX / SOL",
+      "reserveUsd": 1347.3635,
+      "baseTokenAddress": "gFjeLxZAjVLMjXxkeMZWTZDBxY4nPodxeNiaaunpump",
+      "createdAt": "2026-11-12T00:38:05Z"
+    },
+    {
+      "address": "HY1Bgw8shoyKmziT6PpzxDNUHf4TguNt8fvD8HX5QSy2",
+      "dex": "meteora-damm-v2",
+      "name": "CHRISTMAX / SOL",
+      "reserveUsd": 5.80719781846878e-7,
+      "baseTokenAddress": "gFjeLxZAjVLMjXxkeMZWTZDBxY4nPodxeNiaaunpump",
+      "createdAt": "2026-11-12T00:44:23Z"
+    },
+    {
+      "address": "HngqbhMydaqhE5jnLFnkXmuJcz3LHRFbWzFtptfBgGWC",
+      "dex": "pump-fun",
+      "name": "CHRISTMAX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "gFjeLxZAjVLMjXxkeMZWTZDBxY4nPodxeNiaaunpump",
+      "createdAt": "2026-11-12T00:38:05Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,30 @@
+{
+  "address": "6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump",
+  "kind": "token",
+  "mint": "6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump",
+  "meta": {
+    "address": "6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump",
+    "name": "Snowloop",
+    "symbol": "Snowloop",
+    "imageUrl": "https://assets.geckoterminal.com/bghnvd0xoz6zllxa2o8o0gynxxa0"
+  },
+  "pools": [
+    {
+      "address": "9gVJrN9UtQ5qkqTwXiU5AimGP2v9mgbGoDBNC7d8V3ZX",
+      "dex": "pumpswap",
+      "name": "Snowloop / SOL",
+      "reserveUsd": 1704.7761,
+      "baseTokenAddress": "6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump",
+      "createdAt": "2026-12-14T00:57:06Z"
+    },
+    {
+      "address": "BW2k6iqdFFxfRxZE79RAJgxtRuzcAbPJy7o45u2EgVjB",
+      "dex": "pump-fun",
+      "name": "Snowloop / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump",
+      "createdAt": "2026-12-14T00:57:06Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

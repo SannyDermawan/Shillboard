@@ -1,0 +1,38 @@
+{
+  "address": "562qyMFUgu3asdqN74TAomVn3iH3XbtsvaFxJyfipump",
+  "kind": "token",
+  "mint": "562qyMFUgu3asdqN74TAomVn3iH3XbtsvaFxJyfipump",
+  "meta": {
+    "address": "562qyMFUgu3asdqN74TAomVn3iH3XbtsvaFxJyfipump",
+    "name": "Open Source",
+    "symbol": "opensource",
+    "imageUrl": "https://assets.geckoterminal.com/x8r42c6x1c9sj4leblp77ka4bh3g"
+  },
+  "pools": [
+    {
+      "address": "Ch53x36vYWpA6ckAL1AUJ9Ww5xT7RxoR12DfJMgHhp3j",
+      "dex": "pumpswap",
+      "name": "opensource / SOL",
+      "reserveUsd": 1414.2734,
+      "baseTokenAddress": "562qyMFUgu3asdqN74TAomVn3iH3XbtsvaFxJyfipump",
+      "createdAt": "2026-11-13T19:20:30Z"
+    },
+    {
+      "address": "HgVzhrPwLXFeerLzESrAVVT9yQhCE2DGb7bZ4fsUTqsF",
+      "dex": "meteora-damm-v2",
+      "name": "opensource / SOL",
+      "reserveUsd": 4.81043104208089e-7,
+      "baseTokenAddress": "562qyMFUgu3asdqN74TAomVn3iH3XbtsvaFxJyfipump",
+      "createdAt": "2026-11-13T19:23:17Z"
+    },
+    {
+      "address": "Bang8mLwrrkT7rsLszGSi6xCxYnt2pZQLM23zScuKu6k",
+      "dex": "pump-fun",
+      "name": "opensource / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "562qyMFUgu3asdqN74TAomVn3iH3XbtsvaFxJyfipump",
+      "createdAt": "2026-11-13T19:18:39Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

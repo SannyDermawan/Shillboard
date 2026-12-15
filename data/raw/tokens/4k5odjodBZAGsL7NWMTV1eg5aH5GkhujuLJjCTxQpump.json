@@ -1,0 +1,38 @@
+{
+  "address": "4k5odjodBZAGsL7NWMTV1eg5aH5GkhujuLJjCTxQpump",
+  "kind": "token",
+  "mint": "4k5odjodBZAGsL7NWMTV1eg5aH5GkhujuLJjCTxQpump",
+  "meta": {
+    "address": "4k5odjodBZAGsL7NWMTV1eg5aH5GkhujuLJjCTxQpump",
+    "name": "The Charity Bull",
+    "symbol": "LEAP",
+    "imageUrl": "https://assets.geckoterminal.com/bxbpo7w2mms61xl8aruee7lxgku0"
+  },
+  "pools": [
+    {
+      "address": "GK2poRA2uvfDv7JCiR3tr5jXEA4SgohFbKv2hgrpCiYi",
+      "dex": "pumpswap",
+      "name": "LEAP / SOL",
+      "reserveUsd": 5417.3748,
+      "baseTokenAddress": "4k5odjodBZAGsL7NWMTV1eg5aH5GkhujuLJjCTxQpump",
+      "createdAt": "2026-11-13T04:40:13Z"
+    },
+    {
+      "address": "3LuRJNpTofpH6PJR1XBTR5PUgzV134kFzp6szeCumUNW",
+      "dex": "meteora-damm-v2",
+      "name": "LEAP / SOL",
+      "reserveUsd": 3.15508736892753e-7,
+      "baseTokenAddress": "4k5odjodBZAGsL7NWMTV1eg5aH5GkhujuLJjCTxQpump",
+      "createdAt": "2026-11-13T04:44:48Z"
+    },
+    {
+      "address": "6SCFs8MpdU6vR1jyA2RN1rY4feqVAtCzUavBZsx51zZY",
+      "dex": "pump-fun",
+      "name": "LEAP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4k5odjodBZAGsL7NWMTV1eg5aH5GkhujuLJjCTxQpump",
+      "createdAt": "2026-11-13T04:40:13Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

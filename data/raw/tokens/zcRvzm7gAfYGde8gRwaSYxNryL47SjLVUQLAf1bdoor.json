@@ -10,20 +10,20 @@
   },
   "pools": [
     {
-      "address": "3peugE6Fm4fpaVvrV2KBFN3nvLbCGEhGoUXDDxAHuscR",
-      "dex": "meteora-damm-v2",
-      "name": "SIDOOR / SOL",
-      "reserveUsd": 10318.8329,
-      "baseTokenAddress": "zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor",
-      "createdAt": "2026-11-21T20:46:30Z"
-    },
-    {
       "address": "zetuV8H8VdpnVfAPNNYtEtuVS645wVzZEuiyJNffWF5",
       "dex": "meteora-dbc",
       "name": "SIDECAT / SIDOOR",
       "reserveUsd": 10258.8306,
       "baseTokenAddress": "jFutPGHYUradUUSRjEmhFkesmKTdgNEAV8Uzrgndoor",
       "createdAt": "2026-11-22T22:07:01Z"
+    },
+    {
+      "address": "3peugE6Fm4fpaVvrV2KBFN3nvLbCGEhGoUXDDxAHuscR",
+      "dex": "meteora-damm-v2",
+      "name": "SIDOOR / SOL",
+      "reserveUsd": 8423.5165,
+      "baseTokenAddress": "zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor",
+      "createdAt": "2026-11-21T20:46:30Z"
     },
     {
       "address": "4XSsVPbSUU9BWCySF65hXEnXpxuDPdq8K9b9FdBFrMt8",
@@ -130,6 +130,14 @@
       "createdAt": "2026-11-29T13:52:06Z"
     },
     {
+      "address": "3pBExUaFYvYhEYJUPwog1NdW8b4cbkgjWLXJtyHKKNy1",
+      "dex": "meteora-dbc",
+      "name": "MINIONS / SIDOOR",
+      "reserveUsd": 2028.579,
+      "baseTokenAddress": "3rXcUncb3xXKJBhagRnfsS6dojwCzZ5iSXM2BdmLdoor",
+      "createdAt": "2026-11-29T10:59:41Z"
+    },
+    {
       "address": "2HJLVVtWJh5j3aX29UF6VJkCo6Lg69JB4LAsf3qMMLzb",
       "dex": "meteora-dbc",
       "name": "SIDEKICK / SIDOOR",
@@ -141,34 +149,26 @@
       "address": "68ApMBYFqWsJ6fLwTGqEB7tLWo8hri6D5oKj2nwDTEEz",
       "dex": "meteora-dbc",
       "name": "INSIDOOR / SIDOOR",
-      "reserveUsd": 656.3323,
+      "reserveUsd": 213.1391,
       "baseTokenAddress": "2LB9sWpWT8fKzp6QBYQNzbvM7s5CdMDryZaJHvvRuwVQ",
       "createdAt": "2026-11-22T21:55:44Z"
     },
     {
-      "address": "BL5ykgjdgcgaJSuz2yM97dRPv5pRn5tedrcmvU5eYAbE",
-      "dex": "meteora",
-      "name": "SIDOOR / SOL",
-      "reserveUsd": 102.1401,
-      "baseTokenAddress": "zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor",
-      "createdAt": "2026-11-22T01:44:54Z"
+      "address": "D39w2DSAMCbXf3uWe9VXJnfR9htbEv1WciEbXQp5XewF",
+      "dex": "meteora-dbc",
+      "name": "JUSTADOOR / SIDOOR",
+      "reserveUsd": 141.7407,
+      "baseTokenAddress": "8yk59tCcWQqyrnbvmAErfbKCrzzwgx9eDeSW9jtmyAnH",
+      "createdAt": "2026-11-22T22:34:21Z"
     },
     {
       "address": "3SBEUZHK5F7VXqGoaspC5Jd75dDvCKQJ53t7sQToPXUT",
       "dex": "orca",
       "name": "SIDOOR / SOL",
-      "reserveUsd": 33.9029,
+      "reserveUsd": 26.2868,
       "baseTokenAddress": "zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor",
       "createdAt": "2026-12-03T15:26:31Z"
-    },
-    {
-      "address": "5VT6YvGJ9ayFxjbEyVHyNcqx959zzX6xvJHqefk7sXAT",
-      "dex": "manifest",
-      "name": "SIDOOR / SOL",
-      "reserveUsd": 0,
-      "baseTokenAddress": "zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor",
-      "createdAt": "2026-11-23T07:21:08Z"
     }
   ],
-  "checkedAt": 1797145972
+  "checkedAt": 1797304794
 }

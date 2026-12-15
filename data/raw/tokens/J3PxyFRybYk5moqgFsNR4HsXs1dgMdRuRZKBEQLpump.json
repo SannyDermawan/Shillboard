@@ -1,0 +1,38 @@
+{
+  "address": "J3PxyFRybYk5moqgFsNR4HsXs1dgMdRuRZKBEQLpump",
+  "kind": "token",
+  "mint": "J3PxyFRybYk5moqgFsNR4HsXs1dgMdRuRZKBEQLpump",
+  "meta": {
+    "address": "J3PxyFRybYk5moqgFsNR4HsXs1dgMdRuRZKBEQLpump",
+    "name": "bullpost",
+    "symbol": "bullpost",
+    "imageUrl": "https://assets.geckoterminal.com/h9ysk1urxq4lb8xmirxecow85b2n"
+  },
+  "pools": [
+    {
+      "address": "DJSCJnitQ7w5Ao9wdnqUyHhYBYw1o5Cqc58oFeGxTKE5",
+      "dex": "pumpswap",
+      "name": "bullpost / SOL",
+      "reserveUsd": 1377.7324,
+      "baseTokenAddress": "J3PxyFRybYk5moqgFsNR4HsXs1dgMdRuRZKBEQLpump",
+      "createdAt": "2026-11-11T11:53:33Z"
+    },
+    {
+      "address": "BGvYtzyayumUwQjH48PA1DDuFsrYFF79zLmmyZZgXskP",
+      "dex": "meteora-damm-v2",
+      "name": "bullpost / SOL",
+      "reserveUsd": 3.41442678187728e-7,
+      "baseTokenAddress": "J3PxyFRybYk5moqgFsNR4HsXs1dgMdRuRZKBEQLpump",
+      "createdAt": "2026-11-11T11:56:19Z"
+    },
+    {
+      "address": "38wud7ij4hT6TqFsf4GhXyxLzZadfEpEbs1qgG3bDdnx",
+      "dex": "pump-fun",
+      "name": "bullpost / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J3PxyFRybYk5moqgFsNR4HsXs1dgMdRuRZKBEQLpump",
+      "createdAt": "2026-11-11T11:53:28Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

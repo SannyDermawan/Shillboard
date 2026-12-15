@@ -1,0 +1,38 @@
+{
+  "address": "2hyMwC4c11L32VsJwWznCmvfERBhaz19CFpGQyHMpump",
+  "kind": "token",
+  "mint": "2hyMwC4c11L32VsJwWznCmvfERBhaz19CFpGQyHMpump",
+  "meta": {
+    "address": "2hyMwC4c11L32VsJwWznCmvfERBhaz19CFpGQyHMpump",
+    "name": "ZENTRO",
+    "symbol": "ZEN",
+    "imageUrl": "https://assets.geckoterminal.com/acf3sqv00hlbwo2jf5ls8q6rtmsj"
+  },
+  "pools": [
+    {
+      "address": "CRMvH64oYs2GyLBu2hSwBAHjiiwHhFDhehUL3UMa5YaP",
+      "dex": "pumpswap",
+      "name": "ZEN / SOL",
+      "reserveUsd": 1303.0496,
+      "baseTokenAddress": "2hyMwC4c11L32VsJwWznCmvfERBhaz19CFpGQyHMpump",
+      "createdAt": "2026-11-10T23:59:39Z"
+    },
+    {
+      "address": "HHLJMR34DtvKAvJzHYDBUJvNVyPApAB2ZXkw3vkt9CKL",
+      "dex": "orca",
+      "name": "ZEN / USD1",
+      "reserveUsd": 93.1188,
+      "baseTokenAddress": "2hyMwC4c11L32VsJwWznCmvfERBhaz19CFpGQyHMpump",
+      "createdAt": "2026-11-11T00:28:30Z"
+    },
+    {
+      "address": "9MqQ5pXHJVYX4FZzNKqcRX6sVZp8BgNDWvgJMn5XGnQ7",
+      "dex": "pump-fun",
+      "name": "ZEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2hyMwC4c11L32VsJwWznCmvfERBhaz19CFpGQyHMpump",
+      "createdAt": "2026-11-10T13:08:41Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

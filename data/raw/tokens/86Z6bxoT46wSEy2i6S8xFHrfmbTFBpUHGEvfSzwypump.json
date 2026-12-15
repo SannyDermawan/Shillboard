@@ -1,0 +1,38 @@
+{
+  "address": "86Z6bxoT46wSEy2i6S8xFHrfmbTFBpUHGEvfSzwypump",
+  "kind": "token",
+  "mint": "86Z6bxoT46wSEy2i6S8xFHrfmbTFBpUHGEvfSzwypump",
+  "meta": {
+    "address": "86Z6bxoT46wSEy2i6S8xFHrfmbTFBpUHGEvfSzwypump",
+    "name": "DacityCoin",
+    "symbol": "DC",
+    "imageUrl": "https://assets.geckoterminal.com/um2us7q6oc5b77lbk3jqiqpx53mp"
+  },
+  "pools": [
+    {
+      "address": "HLUW9mkUedEG1bkJQa1ZJytEgFjtA6fGqQkTdT2VC9aq",
+      "dex": "pumpswap",
+      "name": "DC / SOL",
+      "reserveUsd": 1371.6093,
+      "baseTokenAddress": "86Z6bxoT46wSEy2i6S8xFHrfmbTFBpUHGEvfSzwypump",
+      "createdAt": "2026-11-12T17:34:07Z"
+    },
+    {
+      "address": "5he3QLMrc1ecxLetMzuT4jCcKWTwmCwxkhRbKqFxivBx",
+      "dex": "meteora-damm-v2",
+      "name": "DC / SOL",
+      "reserveUsd": 5.6584743534143e-7,
+      "baseTokenAddress": "86Z6bxoT46wSEy2i6S8xFHrfmbTFBpUHGEvfSzwypump",
+      "createdAt": "2026-11-12T17:35:41Z"
+    },
+    {
+      "address": "85yfRin5ZLS8omJ7ftaeNw9gjnk3RtgseT98BQ87hngB",
+      "dex": "pump-fun",
+      "name": "DC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "86Z6bxoT46wSEy2i6S8xFHrfmbTFBpUHGEvfSzwypump",
+      "createdAt": "2026-11-12T17:34:07Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,62 @@
+{
+  "address": "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump",
+  "kind": "token",
+  "mint": "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump",
+  "meta": {
+    "address": "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump",
+    "name": "Pikku",
+    "symbol": "Pikku",
+    "imageUrl": "https://assets.geckoterminal.com/o39jn5ktsrxwdn85yze5581i9v7m"
+  },
+  "pools": [
+    {
+      "address": "7HwiP9EB6URn4t7LXu9KFbKB6KwmM9GxTGaruBJtd5sg",
+      "dex": "pumpswap",
+      "name": "Pikku / SOL",
+      "reserveUsd": 38731.0057,
+      "baseTokenAddress": "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump",
+      "createdAt": "2026-12-07T18:04:10Z"
+    },
+    {
+      "address": "3vTXbYVfF6vknJgCafK4TmrzzCVDtFZ4d5eeVTzFiiN3",
+      "dex": "meteora",
+      "name": "Pikku / SOL",
+      "reserveUsd": 2514.9602,
+      "baseTokenAddress": "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump",
+      "createdAt": "2026-12-14T08:15:57Z"
+    },
+    {
+      "address": "Gjtmt12Ywa15j7vmALaGicjhGDvJf2UDRXRsJJWRCEyj",
+      "dex": "pump-fun",
+      "name": "Pikku / Pikku",
+      "reserveUsd": 1136.722,
+      "baseTokenAddress": "9dK6Kneh7yrMyZD4AHep4ecZY3f8zzNWiwRqU7fpump",
+      "createdAt": "2026-12-14T08:11:22Z"
+    },
+    {
+      "address": "EkVYRk7MZHtY4yY6r6ppQfHEpYVJd3Jp66uqgCqR5LMX",
+      "dex": "pump-fun",
+      "name": "KOTAKO / Pikku",
+      "reserveUsd": 837.0947,
+      "baseTokenAddress": "2aMRVvunMCsBGr2AoC7PAmKo8zeeonqJorfYgz5Cpump",
+      "createdAt": "2026-12-14T09:12:04Z"
+    },
+    {
+      "address": "DV4wmFyXexRiMNLzRLLbSuD3hVgT3uhWGvmmoTk4TydP",
+      "dex": "meteora-dlmm-pro",
+      "name": "Pikku / SOL",
+      "reserveUsd": 213.6573,
+      "baseTokenAddress": "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump",
+      "createdAt": "2026-12-14T08:00:40Z"
+    },
+    {
+      "address": "CWgud1F5TYLT1rngz1GNbgHaNcFP3Tp8aw9WMatMiMUv",
+      "dex": "pump-fun",
+      "name": "Pikku / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump",
+      "createdAt": "2026-12-07T18:02:43Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

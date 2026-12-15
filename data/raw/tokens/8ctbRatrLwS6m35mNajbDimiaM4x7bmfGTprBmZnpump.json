@@ -1,0 +1,38 @@
+{
+  "address": "8ctbRatrLwS6m35mNajbDimiaM4x7bmfGTprBmZnpump",
+  "kind": "token",
+  "mint": "8ctbRatrLwS6m35mNajbDimiaM4x7bmfGTprBmZnpump",
+  "meta": {
+    "address": "8ctbRatrLwS6m35mNajbDimiaM4x7bmfGTprBmZnpump",
+    "name": "Diamond APE",
+    "symbol": "HODLER",
+    "imageUrl": "https://assets.geckoterminal.com/w3vq2cjabwx5a0a7o8cd32a61i9s"
+  },
+  "pools": [
+    {
+      "address": "F5xVU7UaMDJQon15vCzfuMhXgkBNe6xgdgepuViaRtxH",
+      "dex": "meteora",
+      "name": "HODLER / SOL",
+      "reserveUsd": 91.3197,
+      "baseTokenAddress": "8ctbRatrLwS6m35mNajbDimiaM4x7bmfGTprBmZnpump",
+      "createdAt": "2026-11-09T12:18:26Z"
+    },
+    {
+      "address": "Fe9xbr6trynW3ATqrAQqNmZNGD5gcsgZC1mm3BdwqzyL",
+      "dex": "meteora-damm-v2",
+      "name": "HODLER / SOL",
+      "reserveUsd": 7.37563683041057e-7,
+      "baseTokenAddress": "8ctbRatrLwS6m35mNajbDimiaM4x7bmfGTprBmZnpump",
+      "createdAt": "2026-11-09T10:30:27Z"
+    },
+    {
+      "address": "F6kDutCzJyLLjDGtK239Q3gXWKhJpds2Y5wyZY7cCAqQ",
+      "dex": "pump-fun",
+      "name": "HODLER / HODL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8ctbRatrLwS6m35mNajbDimiaM4x7bmfGTprBmZnpump",
+      "createdAt": "2026-11-09T09:38:22Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

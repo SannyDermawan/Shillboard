@@ -10,20 +10,20 @@
   },
   "pools": [
     {
+      "address": "GEc5NcEhDr85aUvjESEvz22jWj6kkMQsgtd6aNJPdDGf",
+      "dex": "pumpswap",
+      "name": "BUTTHOLE / ANTHRP",
+      "reserveUsd": 26822.0559,
+      "baseTokenAddress": "4B8CdHPZ8ng1CtMP2Jk2W8wGAwJ5nJnap1deVsz2pump",
+      "createdAt": "2026-11-15T15:35:40Z"
+    },
+    {
       "address": "Gvg3k41DXRCzoAvgMgPRuurvSNP9wavX45fg1MTwehjH",
       "dex": "pump-fun",
       "name": "Pig / BUTTHOLE",
       "reserveUsd": 26099.806,
       "baseTokenAddress": "GyjgKLm3rPVnTXTAXTcb7NJe9yDJaPiGypTZC8wGpump",
       "createdAt": "2026-11-15T15:30:32Z"
-    },
-    {
-      "address": "GEc5NcEhDr85aUvjESEvz22jWj6kkMQsgtd6aNJPdDGf",
-      "dex": "pumpswap",
-      "name": "BUTTHOLE / ANTHRP",
-      "reserveUsd": 24368.2359,
-      "baseTokenAddress": "4B8CdHPZ8ng1CtMP2Jk2W8wGAwJ5nJnap1deVsz2pump",
-      "createdAt": "2026-11-15T15:35:40Z"
     },
     {
       "address": "4CamFrJg5Xhw3hbnN1JXD69k2uM2xpPtjeGLGf6bPaXL",
@@ -170,5 +170,5 @@
       "createdAt": "2026-11-15T15:38:54Z"
     }
   ],
-  "checkedAt": 1797145972
+  "checkedAt": 1797304794
 }

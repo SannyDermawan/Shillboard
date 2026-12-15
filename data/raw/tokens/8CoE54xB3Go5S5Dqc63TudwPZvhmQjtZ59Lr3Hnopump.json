@@ -1,0 +1,38 @@
+{
+  "address": "8CoE54xB3Go5S5Dqc63TudwPZvhmQjtZ59Lr3Hnopump",
+  "kind": "token",
+  "mint": "8CoE54xB3Go5S5Dqc63TudwPZvhmQjtZ59Lr3Hnopump",
+  "meta": {
+    "address": "8CoE54xB3Go5S5Dqc63TudwPZvhmQjtZ59Lr3Hnopump",
+    "name": "WorldCoin",
+    "symbol": "WorldCoin",
+    "imageUrl": "https://assets.geckoterminal.com/0m4bkfelt3ynn0b2t3fyx4k50uhw"
+  },
+  "pools": [
+    {
+      "address": "4Gpr9HZDGgpELJDTyGVwo1u9S4qEUpm3dLnDYoPyKMcF",
+      "dex": "pumpswap",
+      "name": "WorldCoin / SOL",
+      "reserveUsd": 1353.055,
+      "baseTokenAddress": "8CoE54xB3Go5S5Dqc63TudwPZvhmQjtZ59Lr3Hnopump",
+      "createdAt": "2026-11-11T15:01:14Z"
+    },
+    {
+      "address": "HANv6SLvrxttRL7mJ2UPRnD5i3iTwvLYcD5F8JWvzuJ2",
+      "dex": "meteora-damm-v2",
+      "name": "WorldCoin / SOL",
+      "reserveUsd": 8.53089910470729e-8,
+      "baseTokenAddress": "8CoE54xB3Go5S5Dqc63TudwPZvhmQjtZ59Lr3Hnopump",
+      "createdAt": "2026-11-11T15:01:14Z"
+    },
+    {
+      "address": "3G1BA8sAQv1TB3KJgimfPgQ6rWPwuN7nwKtR8UpCLmCU",
+      "dex": "pump-fun",
+      "name": "WorldCoin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8CoE54xB3Go5S5Dqc63TudwPZvhmQjtZ59Lr3Hnopump",
+      "createdAt": "2026-11-11T14:58:06Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,30 @@
+{
+  "address": "ErZcPNM8Zh2cY6qdvtEagBSg79SLixNdsMewg6mmpump",
+  "kind": "token",
+  "mint": "ErZcPNM8Zh2cY6qdvtEagBSg79SLixNdsMewg6mmpump",
+  "meta": {
+    "address": "ErZcPNM8Zh2cY6qdvtEagBSg79SLixNdsMewg6mmpump",
+    "name": "World War Zero",
+    "symbol": "WWZ",
+    "imageUrl": "https://assets.geckoterminal.com/yoagetc5bgqepoh3cxnwn9j1dfsc"
+  },
+  "pools": [
+    {
+      "address": "F1PJFgGFiKqHyjupo9pF6YuAi8GuNUim7m2DdjPSHJ9B",
+      "dex": "pumpswap",
+      "name": "WWZ / SOL",
+      "reserveUsd": 1411.3056,
+      "baseTokenAddress": "ErZcPNM8Zh2cY6qdvtEagBSg79SLixNdsMewg6mmpump",
+      "createdAt": "2026-11-13T22:36:06Z"
+    },
+    {
+      "address": "GRDd2SHsJTWNw98YAAX9aSo2Wxbjt8Soqk4gEnTouuYy",
+      "dex": "pump-fun",
+      "name": "WWZ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ErZcPNM8Zh2cY6qdvtEagBSg79SLixNdsMewg6mmpump",
+      "createdAt": "2026-11-13T22:35:39Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

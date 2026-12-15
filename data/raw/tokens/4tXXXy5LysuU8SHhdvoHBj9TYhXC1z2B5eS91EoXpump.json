@@ -1,0 +1,54 @@
+{
+  "address": "4tXXXy5LysuU8SHhdvoHBj9TYhXC1z2B5eS91EoXpump",
+  "kind": "token",
+  "mint": "4tXXXy5LysuU8SHhdvoHBj9TYhXC1z2B5eS91EoXpump",
+  "meta": {
+    "address": "4tXXXy5LysuU8SHhdvoHBj9TYhXC1z2B5eS91EoXpump",
+    "name": "Card Coin",
+    "symbol": "CARD",
+    "imageUrl": "https://assets.geckoterminal.com/w7vb1b7dnn6xpwjd3evxcyxc8ztn"
+  },
+  "pools": [
+    {
+      "address": "E5afLEmgFmuFnk6jv38g5G3SoMfR33fJZ3PLu1qhcJgJ",
+      "dex": "pumpswap",
+      "name": "CARD / SOL",
+      "reserveUsd": 1442.737,
+      "baseTokenAddress": "4tXXXy5LysuU8SHhdvoHBj9TYhXC1z2B5eS91EoXpump",
+      "createdAt": "2026-11-14T00:17:11Z"
+    },
+    {
+      "address": "7rQxkbSraDUDxZiwJWfeaPz3GAyjUBEQNFFdtDs4haRo",
+      "dex": "pump-fun",
+      "name": "CCOIN / CARD",
+      "reserveUsd": 361.4074,
+      "baseTokenAddress": "DQ2ZJzG3N16ehC27pv29WKQizRxEJcB1JX8gbmzqpump",
+      "createdAt": "2026-11-14T00:23:21Z"
+    },
+    {
+      "address": "DHmaffq8itkqGCqmfzTznjnsXVQJ4SSLrN2EWS1p3jB8",
+      "dex": "pump-fun",
+      "name": "CHIP / CARD",
+      "reserveUsd": 77.5049,
+      "baseTokenAddress": "DYxXgCaVySnpbRWBMuJZ53TTUbY7YzT5AHaJL1hhpump",
+      "createdAt": "2026-11-14T00:23:52Z"
+    },
+    {
+      "address": "3yfppE1C7YyxDRt7kqPpTLisMbST4y2JBqNtVnyUACTY",
+      "dex": "meteora-damm-v2",
+      "name": "CARD / SOL",
+      "reserveUsd": 3.09789462090857e-7,
+      "baseTokenAddress": "4tXXXy5LysuU8SHhdvoHBj9TYhXC1z2B5eS91EoXpump",
+      "createdAt": "2026-11-14T00:17:11Z"
+    },
+    {
+      "address": "2ZKScS7ADuMrJk5wE484G4UwrfAb9T4Fmfe7mQZQ7C15",
+      "dex": "pump-fun",
+      "name": "CARD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4tXXXy5LysuU8SHhdvoHBj9TYhXC1z2B5eS91EoXpump",
+      "createdAt": "2026-11-14T00:16:33Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

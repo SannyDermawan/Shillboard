@@ -1,0 +1,54 @@
+{
+  "address": "5wdybQXwNk2to6aFbLEubDtQrUt9hRo2J2Suyw7Mpump",
+  "kind": "token",
+  "mint": "5wdybQXwNk2to6aFbLEubDtQrUt9hRo2J2Suyw7Mpump",
+  "meta": {
+    "address": "5wdybQXwNk2to6aFbLEubDtQrUt9hRo2J2Suyw7Mpump",
+    "name": "SOON",
+    "symbol": "SOON",
+    "imageUrl": "https://assets.geckoterminal.com/mjjlv3uov2326vdhwi8w828xe2ab"
+  },
+  "pools": [
+    {
+      "address": "2oRTqiCc7o44x7H6rfLFDBPA9sNCGeQBvRsZ8edbAVDL",
+      "dex": "pumpswap",
+      "name": "SOON / SOL",
+      "reserveUsd": 1801.7283,
+      "baseTokenAddress": "5wdybQXwNk2to6aFbLEubDtQrUt9hRo2J2Suyw7Mpump",
+      "createdAt": "2026-11-13T16:14:38Z"
+    },
+    {
+      "address": "HjaGWUXhwZTLe9T68WcDBvd9HE7jRcW6bYMJdR2c9Gad",
+      "dex": "meteora-damm-v2",
+      "name": "SOON / USDC",
+      "reserveUsd": 0.00000100124439493567,
+      "baseTokenAddress": "5wdybQXwNk2to6aFbLEubDtQrUt9hRo2J2Suyw7Mpump",
+      "createdAt": "2026-11-13T16:15:06Z"
+    },
+    {
+      "address": "BJnwMrXjzhCotcQmdesqCvjxcRzi2ah47hKr6T8EJ3T7",
+      "dex": "meteora-damm-v2",
+      "name": "SOON / USDT",
+      "reserveUsd": 0.00000100034740186003,
+      "baseTokenAddress": "5wdybQXwNk2to6aFbLEubDtQrUt9hRo2J2Suyw7Mpump",
+      "createdAt": "2026-11-13T16:15:06Z"
+    },
+    {
+      "address": "mvHcL8h6Ac4bw89KiLhFvWuBhS6ux2hrdfGUs1fZsv7",
+      "dex": "meteora-damm-v2",
+      "name": "SOON / SOL",
+      "reserveUsd": 1.59824926830422e-7,
+      "baseTokenAddress": "5wdybQXwNk2to6aFbLEubDtQrUt9hRo2J2Suyw7Mpump",
+      "createdAt": "2026-11-13T16:14:38Z"
+    },
+    {
+      "address": "FpLfpsuhCD9q1aoLEC3vX31GotRuQiEwFQA8sRW5gdv1",
+      "dex": "pump-fun",
+      "name": "SOON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5wdybQXwNk2to6aFbLEubDtQrUt9hRo2J2Suyw7Mpump",
+      "createdAt": "2026-11-13T16:12:53Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

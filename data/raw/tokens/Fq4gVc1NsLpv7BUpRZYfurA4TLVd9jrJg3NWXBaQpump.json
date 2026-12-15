@@ -1,0 +1,54 @@
+{
+  "address": "Fq4gVc1NsLpv7BUpRZYfurA4TLVd9jrJg3NWXBaQpump",
+  "kind": "token",
+  "mint": "Fq4gVc1NsLpv7BUpRZYfurA4TLVd9jrJg3NWXBaQpump",
+  "meta": {
+    "address": "Fq4gVc1NsLpv7BUpRZYfurA4TLVd9jrJg3NWXBaQpump",
+    "name": "DCA",
+    "symbol": "DCA",
+    "imageUrl": "https://assets.geckoterminal.com/lcdvt6fu3es9cc3xs8al56lv4i58"
+  },
+  "pools": [
+    {
+      "address": "DWHvfd5PSPND6tEm1GranmRCkJ6jTwyKx4bPxrX8vxvS",
+      "dex": "pumpswap",
+      "name": "DCA / SOL",
+      "reserveUsd": 1232.4486,
+      "baseTokenAddress": "Fq4gVc1NsLpv7BUpRZYfurA4TLVd9jrJg3NWXBaQpump",
+      "createdAt": "2026-11-11T03:05:10Z"
+    },
+    {
+      "address": "iQypAcZ45TPRQwECADhXcRvwCKPDxCqnF7CtxjWFZc4",
+      "dex": "pump-fun",
+      "name": "DCAT / DCA",
+      "reserveUsd": 92.5988,
+      "baseTokenAddress": "FK7NAqC9Kp4u2XXgvLhTyu44q3KSwg7Ppu7jj2qkpump",
+      "createdAt": "2026-11-11T03:09:23Z"
+    },
+    {
+      "address": "Fjw2SyUYGLuwpmeLLmUEww9fnhkywSSBuRCJmqwsixgH",
+      "dex": "pump-fun",
+      "name": "LADY / DCA",
+      "reserveUsd": 30.0667,
+      "baseTokenAddress": "BzQCGP8GVXwvvPUeX9MeYiBJRHMP3P1WYHKQRbS2pump",
+      "createdAt": "2026-11-11T03:05:58Z"
+    },
+    {
+      "address": "3DHMnqVtDNF2SpRJqJgibupoJFSbLYfoXFUYWYuXfkYd",
+      "dex": "meteora-damm-v2",
+      "name": "DCA / SOL",
+      "reserveUsd": 1.67946001770637e-7,
+      "baseTokenAddress": "Fq4gVc1NsLpv7BUpRZYfurA4TLVd9jrJg3NWXBaQpump",
+      "createdAt": "2026-11-11T02:57:46Z"
+    },
+    {
+      "address": "7ao92k2TaD1SySq8eZs4JMzYi2WpRY8Ui5JSwK3jBDtP",
+      "dex": "pump-fun",
+      "name": "DCA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Fq4gVc1NsLpv7BUpRZYfurA4TLVd9jrJg3NWXBaQpump",
+      "createdAt": "2026-11-11T02:42:06Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

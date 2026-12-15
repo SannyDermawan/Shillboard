@@ -1,0 +1,38 @@
+{
+  "address": "FQMJg81Xee3HLkXKXEexmcsr42hDzKmLMb4U8Nempump",
+  "kind": "token",
+  "mint": "FQMJg81Xee3HLkXKXEexmcsr42hDzKmLMb4U8Nempump",
+  "meta": {
+    "address": "FQMJg81Xee3HLkXKXEexmcsr42hDzKmLMb4U8Nempump",
+    "name": "Bluqo",
+    "symbol": "BLUQO",
+    "imageUrl": "https://assets.geckoterminal.com/x2opk3tgi3x0yizlw2spvhx2hrws"
+  },
+  "pools": [
+    {
+      "address": "CLwZNBMdz6jGXd8YYxtBcGSZSnamDiYy8Tkrsbb13V8h",
+      "dex": "pumpswap",
+      "name": "BLUQO / SOL",
+      "reserveUsd": 1580.7578,
+      "baseTokenAddress": "FQMJg81Xee3HLkXKXEexmcsr42hDzKmLMb4U8Nempump",
+      "createdAt": "2026-11-11T03:19:31Z"
+    },
+    {
+      "address": "4v9ZyreG2oz7bCWRUPFWoWjcGXM9ZEZoPozz8AgFxY77",
+      "dex": "meteora-damm-v2",
+      "name": "BLUQO / SOL",
+      "reserveUsd": 3.35682168768168e-7,
+      "baseTokenAddress": "FQMJg81Xee3HLkXKXEexmcsr42hDzKmLMb4U8Nempump",
+      "createdAt": "2026-11-11T03:30:54Z"
+    },
+    {
+      "address": "C66S13PEHxef3p4K6GU8FcnRbp1iCZwSzF1rkAeQfBZf",
+      "dex": "pump-fun",
+      "name": "BLUQO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FQMJg81Xee3HLkXKXEexmcsr42hDzKmLMb4U8Nempump",
+      "createdAt": "2026-11-11T03:14:27Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

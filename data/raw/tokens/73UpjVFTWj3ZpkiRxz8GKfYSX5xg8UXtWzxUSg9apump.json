@@ -1,0 +1,38 @@
+{
+  "address": "73UpjVFTWj3ZpkiRxz8GKfYSX5xg8UXtWzxUSg9apump",
+  "kind": "token",
+  "mint": "73UpjVFTWj3ZpkiRxz8GKfYSX5xg8UXtWzxUSg9apump",
+  "meta": {
+    "address": "73UpjVFTWj3ZpkiRxz8GKfYSX5xg8UXtWzxUSg9apump",
+    "name": "Grand Theft Affair",
+    "symbol": "GTA",
+    "imageUrl": "https://assets.geckoterminal.com/1q6p8wabt3bko775zto6s7hbpntr"
+  },
+  "pools": [
+    {
+      "address": "3KTR4WUFBVekLrcezwG4vgVRqasAgZQXoDCK3EvKD792",
+      "dex": "pumpswap",
+      "name": "GTA / SOL",
+      "reserveUsd": 1405.2932,
+      "baseTokenAddress": "73UpjVFTWj3ZpkiRxz8GKfYSX5xg8UXtWzxUSg9apump",
+      "createdAt": "2026-11-12T17:19:01Z"
+    },
+    {
+      "address": "FUjFvVTKiWnhjEzyhfRKA5oCLSao73aCLXie5jEcFuko",
+      "dex": "meteora-damm-v2",
+      "name": "GTA / SOL",
+      "reserveUsd": 6.46407444222478e-7,
+      "baseTokenAddress": "73UpjVFTWj3ZpkiRxz8GKfYSX5xg8UXtWzxUSg9apump",
+      "createdAt": "2026-11-12T17:27:00Z"
+    },
+    {
+      "address": "8vMrLcHBQtf6wwZZFRwQbfHuLNMR9P1nUxM58htoMxsN",
+      "dex": "pump-fun",
+      "name": "GTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "73UpjVFTWj3ZpkiRxz8GKfYSX5xg8UXtWzxUSg9apump",
+      "createdAt": "2026-11-12T17:19:01Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

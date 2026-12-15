@@ -1,0 +1,30 @@
+{
+  "address": "7A1rAJ57EXuxzmxDxNr6PFhRDE4AghMng3X7kqzYpump",
+  "kind": "token",
+  "mint": "7A1rAJ57EXuxzmxDxNr6PFhRDE4AghMng3X7kqzYpump",
+  "meta": {
+    "address": "7A1rAJ57EXuxzmxDxNr6PFhRDE4AghMng3X7kqzYpump",
+    "name": "the black sheep",
+    "symbol": "shigga",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "8nyKhU13ZB9edfzteNrmRuSWQMSWsZ8UamFqtjunPv2k",
+      "dex": "pump-fun",
+      "name": "shigga / SOL",
+      "reserveUsd": 1815.6094,
+      "baseTokenAddress": "7A1rAJ57EXuxzmxDxNr6PFhRDE4AghMng3X7kqzYpump",
+      "createdAt": "2026-11-09T18:28:45Z"
+    },
+    {
+      "address": "CxdXxGcQJYErVHFxxK46hwe6mBsnABgpXKa85vCptrsh",
+      "dex": "meteora-damm-v2",
+      "name": "shigga / SOL",
+      "reserveUsd": 1.73077269744194e-7,
+      "baseTokenAddress": "7A1rAJ57EXuxzmxDxNr6PFhRDE4AghMng3X7kqzYpump",
+      "createdAt": "2026-11-09T18:33:33Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

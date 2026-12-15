@@ -1,0 +1,38 @@
+{
+  "address": "AtFG76LDeX52EGzDLqFpBGkVcXfbaktr8mUtUgNfpump",
+  "kind": "token",
+  "mint": "AtFG76LDeX52EGzDLqFpBGkVcXfbaktr8mUtUgNfpump",
+  "meta": {
+    "address": "AtFG76LDeX52EGzDLqFpBGkVcXfbaktr8mUtUgNfpump",
+    "name": "Viceification",
+    "symbol": "VICE",
+    "imageUrl": "https://assets.geckoterminal.com/nisoyzslawo369oig2xp70ettw1c"
+  },
+  "pools": [
+    {
+      "address": "H3E4wnEQJU6zQBuzNciFaowxmtgfRd3eCW7c83kLBbtK",
+      "dex": "pumpswap",
+      "name": "VICE / SOL",
+      "reserveUsd": 1469.8048,
+      "baseTokenAddress": "AtFG76LDeX52EGzDLqFpBGkVcXfbaktr8mUtUgNfpump",
+      "createdAt": "2026-11-13T11:39:54Z"
+    },
+    {
+      "address": "38sECGPXwdaCUjeSRSpSNcRb3FAvYEhcVkv3DxfZ4Kvu",
+      "dex": "meteora-damm-v2",
+      "name": "VICE / SOL",
+      "reserveUsd": 8.07570912024535e-8,
+      "baseTokenAddress": "AtFG76LDeX52EGzDLqFpBGkVcXfbaktr8mUtUgNfpump",
+      "createdAt": "2026-11-13T11:42:04Z"
+    },
+    {
+      "address": "BUJfPXiMpqcZdWqYxHH1WTMRpC5ciYm1KSE9GB4qEN5V",
+      "dex": "pump-fun",
+      "name": "VICE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AtFG76LDeX52EGzDLqFpBGkVcXfbaktr8mUtUgNfpump",
+      "createdAt": "2026-11-13T11:39:54Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

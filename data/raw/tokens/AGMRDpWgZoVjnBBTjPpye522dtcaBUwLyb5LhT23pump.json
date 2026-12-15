@@ -1,0 +1,54 @@
+{
+  "address": "AGMRDpWgZoVjnBBTjPpye522dtcaBUwLyb5LhT23pump",
+  "kind": "token",
+  "mint": "AGMRDpWgZoVjnBBTjPpye522dtcaBUwLyb5LhT23pump",
+  "meta": {
+    "address": "AGMRDpWgZoVjnBBTjPpye522dtcaBUwLyb5LhT23pump",
+    "name": "PumpBank",
+    "symbol": "PumpBank",
+    "imageUrl": "https://assets.geckoterminal.com/qfd4mte76o14htrx5zs69d5vyca4"
+  },
+  "pools": [
+    {
+      "address": "H452KqtEqQCtRP95CCdzwRRwNVck8gcagczznEWPvitr",
+      "dex": "pumpswap",
+      "name": "PumpBank / SOL",
+      "reserveUsd": 1580.5711,
+      "baseTokenAddress": "AGMRDpWgZoVjnBBTjPpye522dtcaBUwLyb5LhT23pump",
+      "createdAt": "2026-11-15T07:58:51Z"
+    },
+    {
+      "address": "4CLrLJxwLBrYjSoXmU1T1fLDvSswU6xenAgfTBinhnhU",
+      "dex": "pump-fun",
+      "name": "HPBANK / PumpBank",
+      "reserveUsd": 508.4842,
+      "baseTokenAddress": "3fA25DWxg6dPSFndpVDgZazzz2RESoKRaD8quDpNpump",
+      "createdAt": "2026-11-15T07:52:56Z"
+    },
+    {
+      "address": "7v7mBPkamvPYLArE4jqkbj55zVLTiChEqoVSJBTbX7gy",
+      "dex": "pump-fun",
+      "name": "Pumpinu / PumpBank",
+      "reserveUsd": 187.1794,
+      "baseTokenAddress": "8Jg59sj9KvGuSW9zk9UTLYGFwfExnxR9NAk6ciBVpump",
+      "createdAt": "2026-11-15T07:51:16Z"
+    },
+    {
+      "address": "Cd33PadaMaDg78YbMfjBN4gK1j1QYsyegBJgBqtqZbEf",
+      "dex": "pump-fun",
+      "name": "PBDOG / PumpBank",
+      "reserveUsd": 146.1529,
+      "baseTokenAddress": "3VhxcA4s1HdE2fK1ZpQfDCAwh3pSVjoipuVebruwpump",
+      "createdAt": "2026-11-15T07:49:27Z"
+    },
+    {
+      "address": "J7pFvBGNtN7YHsS7DeZxjbQ7UbXcCYMZueyCKFjqaVcC",
+      "dex": "pump-fun",
+      "name": "PumpBank / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AGMRDpWgZoVjnBBTjPpye522dtcaBUwLyb5LhT23pump",
+      "createdAt": "2026-11-15T07:42:25Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

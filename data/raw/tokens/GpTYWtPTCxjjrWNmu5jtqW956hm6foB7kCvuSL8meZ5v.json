@@ -1,0 +1,38 @@
+{
+  "address": "GpTYWtPTCxjjrWNmu5jtqW956hm6foB7kCvuSL8meZ5v",
+  "kind": "token",
+  "mint": "GpTYWtPTCxjjrWNmu5jtqW956hm6foB7kCvuSL8meZ5v",
+  "meta": {
+    "address": "GpTYWtPTCxjjrWNmu5jtqW956hm6foB7kCvuSL8meZ5v",
+    "name": "Every Tx Triggers A Claim",
+    "symbol": "CLAIM",
+    "imageUrl": "https://assets.geckoterminal.com/bxhijtfrr9antbdbpbhuzzn1okg1"
+  },
+  "pools": [
+    {
+      "address": "5N86WJpLn2SQbdvEzx6gSELbXte5hQchAiBRT6PFWtnH",
+      "dex": "meteora-damm-v2",
+      "name": "CLAIM / SOL",
+      "reserveUsd": 0.0333,
+      "baseTokenAddress": "GpTYWtPTCxjjrWNmu5jtqW956hm6foB7kCvuSL8meZ5v",
+      "createdAt": "2026-12-14T04:57:15Z"
+    },
+    {
+      "address": "4y4n2DP6pHEGH2zr6JPnp7rgJzyo19L3XzA4rcbPfUBe",
+      "dex": "pumpswap",
+      "name": "CLAIM / SOL",
+      "reserveUsd": 0.001345479306,
+      "baseTokenAddress": "GpTYWtPTCxjjrWNmu5jtqW956hm6foB7kCvuSL8meZ5v",
+      "createdAt": "2026-12-14T04:57:15Z"
+    },
+    {
+      "address": "BK6yV6pPbZW5dKTp8vYTEkAsdjVuyeaugwisMkqGj65k",
+      "dex": "meteora-dbc",
+      "name": "CLAIM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GpTYWtPTCxjjrWNmu5jtqW956hm6foB7kCvuSL8meZ5v",
+      "createdAt": "2026-12-14T04:57:15Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

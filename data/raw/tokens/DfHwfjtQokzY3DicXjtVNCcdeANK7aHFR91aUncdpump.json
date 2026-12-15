@@ -1,0 +1,38 @@
+{
+  "address": "DfHwfjtQokzY3DicXjtVNCcdeANK7aHFR91aUncdpump",
+  "kind": "token",
+  "mint": "DfHwfjtQokzY3DicXjtVNCcdeANK7aHFR91aUncdpump",
+  "meta": {
+    "address": "DfHwfjtQokzY3DicXjtVNCcdeANK7aHFR91aUncdpump",
+    "name": "Unidentified Flying Jellyfish",
+    "symbol": "UFJ",
+    "imageUrl": "https://assets.geckoterminal.com/ml2cpzxhwgr3ws3ej3ed196nz69p"
+  },
+  "pools": [
+    {
+      "address": "4GLJGsvLg1T6YJYau7UzUPX7MGzPJzcrk4FWg1T5VDbz",
+      "dex": "pumpswap",
+      "name": "UFJ / SOL",
+      "reserveUsd": 1561.3228,
+      "baseTokenAddress": "DfHwfjtQokzY3DicXjtVNCcdeANK7aHFR91aUncdpump",
+      "createdAt": "2026-11-10T22:39:44Z"
+    },
+    {
+      "address": "5GkLLbE5GG2sGBnPjfRDbhWsdZve8x2wE9zGZkugGn8i",
+      "dex": "meteora-damm-v2",
+      "name": "UFJ / SOL",
+      "reserveUsd": 3.35170726575884e-7,
+      "baseTokenAddress": "DfHwfjtQokzY3DicXjtVNCcdeANK7aHFR91aUncdpump",
+      "createdAt": "2026-11-10T22:41:33Z"
+    },
+    {
+      "address": "BJiCJ4mjLiKyxqRyAoGsdkJ3J92Y22uk9TQsSr5fWTdw",
+      "dex": "pump-fun",
+      "name": "UFJ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DfHwfjtQokzY3DicXjtVNCcdeANK7aHFR91aUncdpump",
+      "createdAt": "2026-11-10T22:39:24Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

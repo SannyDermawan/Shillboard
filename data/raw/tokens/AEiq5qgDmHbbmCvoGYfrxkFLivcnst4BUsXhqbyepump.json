@@ -1,0 +1,38 @@
+{
+  "address": "AEiq5qgDmHbbmCvoGYfrxkFLivcnst4BUsXhqbyepump",
+  "kind": "token",
+  "mint": "AEiq5qgDmHbbmCvoGYfrxkFLivcnst4BUsXhqbyepump",
+  "meta": {
+    "address": "AEiq5qgDmHbbmCvoGYfrxkFLivcnst4BUsXhqbyepump",
+    "name": "Greatest Memecoin Ever",
+    "symbol": "GME",
+    "imageUrl": "https://assets.geckoterminal.com/y6r1rr1zky3i7j236seurmt2x4md"
+  },
+  "pools": [
+    {
+      "address": "3VZn4JsfCsyUCctiNjbWNhSMwHbe4pFE7VLyPdAejsyq",
+      "dex": "pumpswap",
+      "name": "GME / GMEx",
+      "reserveUsd": 2243.1274,
+      "baseTokenAddress": "AEiq5qgDmHbbmCvoGYfrxkFLivcnst4BUsXhqbyepump",
+      "createdAt": "2026-11-13T19:59:28Z"
+    },
+    {
+      "address": "9xEPio57v9kVpJsokCdwMUebFHNBhgtTTa6NQESdKbMq",
+      "dex": "meteora-damm-v2",
+      "name": "GME / SOL",
+      "reserveUsd": 9.47318830651762e-7,
+      "baseTokenAddress": "AEiq5qgDmHbbmCvoGYfrxkFLivcnst4BUsXhqbyepump",
+      "createdAt": "2026-11-13T20:22:47Z"
+    },
+    {
+      "address": "BQ8zhxmAR59M9C7EnPScLvBNppnx12vNPDSWg1nycX7o",
+      "dex": "pump-fun",
+      "name": "GME / GMEx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AEiq5qgDmHbbmCvoGYfrxkFLivcnst4BUsXhqbyepump",
+      "createdAt": "2026-11-03T22:19:10Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

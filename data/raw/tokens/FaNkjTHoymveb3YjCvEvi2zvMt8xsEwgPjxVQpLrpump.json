@@ -1,0 +1,30 @@
+{
+  "address": "FaNkjTHoymveb3YjCvEvi2zvMt8xsEwgPjxVQpLrpump",
+  "kind": "token",
+  "mint": "FaNkjTHoymveb3YjCvEvi2zvMt8xsEwgPjxVQpLrpump",
+  "meta": {
+    "address": "FaNkjTHoymveb3YjCvEvi2zvMt8xsEwgPjxVQpLrpump",
+    "name": "snowball",
+    "symbol": "snowball",
+    "imageUrl": "https://assets.geckoterminal.com/8r0y0scw0q9re1n4c8n8psr0fb1f"
+  },
+  "pools": [
+    {
+      "address": "GguCQgVvj9Ny7eRK6iqDhq74H1oj5nZsFBykSheSYn1L",
+      "dex": "pumpswap",
+      "name": "snowball / SOL",
+      "reserveUsd": 1370.7496,
+      "baseTokenAddress": "FaNkjTHoymveb3YjCvEvi2zvMt8xsEwgPjxVQpLrpump",
+      "createdAt": "2026-12-13T21:27:38Z"
+    },
+    {
+      "address": "DuusysxRtbyVgatbd7mJFZHmJ54fXQpwAYknaJ7Lhe8e",
+      "dex": "pump-fun",
+      "name": "snowball / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FaNkjTHoymveb3YjCvEvi2zvMt8xsEwgPjxVQpLrpump",
+      "createdAt": "2026-12-13T21:22:47Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

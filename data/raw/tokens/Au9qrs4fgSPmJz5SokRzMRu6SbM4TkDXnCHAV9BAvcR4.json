@@ -1,0 +1,46 @@
+{
+  "address": "Au9qrs4fgSPmJz5SokRzMRu6SbM4TkDXnCHAV9BAvcR4",
+  "kind": "token",
+  "mint": "Au9qrs4fgSPmJz5SokRzMRu6SbM4TkDXnCHAV9BAvcR4",
+  "meta": {
+    "address": "Au9qrs4fgSPmJz5SokRzMRu6SbM4TkDXnCHAV9BAvcR4",
+    "name": "Pumpatars",
+    "symbol": "PUMPATARS",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "7gpvb6vbzW2W1hd1su6vn7qBms8WJenP6xwyh2RG952Z",
+      "dex": "pumpswap",
+      "name": "PUMPATARS / SOL",
+      "reserveUsd": 1422.8048,
+      "baseTokenAddress": "Au9qrs4fgSPmJz5SokRzMRu6SbM4TkDXnCHAV9BAvcR4",
+      "createdAt": "2026-11-10T14:24:42Z"
+    },
+    {
+      "address": "F9hmEC6cEkCGx7JJLRHybehYXL5uSKq3bjHZSADo2oFT",
+      "dex": "pump-fun",
+      "name": "DUMPTAR / PUMPATARS",
+      "reserveUsd": 891.0165,
+      "baseTokenAddress": "AcaEzGw3cUJdPYTP2fKqhWXUfHiFEUB4LicTt7uApump",
+      "createdAt": "2026-11-10T14:29:21Z"
+    },
+    {
+      "address": "CM7E57fSA9GvfgpgHN9myBScz9SxWuYLz7vaRuwehNtE",
+      "dex": "meteora-damm-v2",
+      "name": "PUMPATARS / SOL",
+      "reserveUsd": 1.673744307356e-7,
+      "baseTokenAddress": "Au9qrs4fgSPmJz5SokRzMRu6SbM4TkDXnCHAV9BAvcR4",
+      "createdAt": "2026-11-10T14:24:42Z"
+    },
+    {
+      "address": "6piqNDpJPoh6pgaaUCDQEPYGz7QKLCQxUoGkQNvyNSGg",
+      "dex": "pump-fun",
+      "name": "PUMPATARS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Au9qrs4fgSPmJz5SokRzMRu6SbM4TkDXnCHAV9BAvcR4",
+      "createdAt": "2026-11-10T14:07:19Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

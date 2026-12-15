@@ -1,0 +1,38 @@
+{
+  "address": "D1LWAKzbZ7W1ZQjbuJEo7WeCEbgnWfzTVSgYsnn2pump",
+  "kind": "token",
+  "mint": "D1LWAKzbZ7W1ZQjbuJEo7WeCEbgnWfzTVSgYsnn2pump",
+  "meta": {
+    "address": "D1LWAKzbZ7W1ZQjbuJEo7WeCEbgnWfzTVSgYsnn2pump",
+    "name": "Mission Passed",
+    "symbol": "PASSED",
+    "imageUrl": "https://assets.geckoterminal.com/nfg1ubosmnwrzwemzv628511819k"
+  },
+  "pools": [
+    {
+      "address": "29p3bZ2nLbWDBWoo6Mp8M7PTNCR5NAbWeRmwYp7juAb8",
+      "dex": "pumpswap",
+      "name": "PASSED / SOL",
+      "reserveUsd": 1396.6951,
+      "baseTokenAddress": "D1LWAKzbZ7W1ZQjbuJEo7WeCEbgnWfzTVSgYsnn2pump",
+      "createdAt": "2026-11-16T04:24:48Z"
+    },
+    {
+      "address": "2qpNUGNgGqC2w5Mb9D7uf4ajqjehBpSHA6D9JUEGZ212",
+      "dex": "meteora-damm-v2",
+      "name": "PASSED / SOL",
+      "reserveUsd": 4.98824319039626e-7,
+      "baseTokenAddress": "D1LWAKzbZ7W1ZQjbuJEo7WeCEbgnWfzTVSgYsnn2pump",
+      "createdAt": "2026-11-16T04:38:37Z"
+    },
+    {
+      "address": "FbX7y65UqCnTwEUmQAqVKhFggAwqQNn5gLYSzMN6PqNX",
+      "dex": "pump-fun",
+      "name": "PASSED / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "D1LWAKzbZ7W1ZQjbuJEo7WeCEbgnWfzTVSgYsnn2pump",
+      "createdAt": "2026-11-16T04:24:48Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

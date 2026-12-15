@@ -1,0 +1,38 @@
+{
+  "address": "3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump",
+  "kind": "token",
+  "mint": "3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump",
+  "meta": {
+    "address": "3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump",
+    "name": "TWENIGHT",
+    "symbol": "TWENIGHT",
+    "imageUrl": "https://assets.geckoterminal.com/ingwyv77mlygwdq3c3w3b0jxqzt8"
+  },
+  "pools": [
+    {
+      "address": "Euc2qRaj8pkQN1HoBGRbKQfpznLQ9oHujJvewW1WruDp",
+      "dex": "pumpswap",
+      "name": "TWENIGHT / SOL",
+      "reserveUsd": 22694.8623,
+      "baseTokenAddress": "3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump",
+      "createdAt": "2026-12-14T07:00:14Z"
+    },
+    {
+      "address": "FgRo4G3gsgmERtGUfBcRi4BryTrw8LSJUdCXMRfw6nEw",
+      "dex": "pump-fun",
+      "name": "TWENIGHT / SOL",
+      "reserveUsd": 4721.3233,
+      "baseTokenAddress": "3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump",
+      "createdAt": "2026-12-14T06:31:28Z"
+    },
+    {
+      "address": "CM8iaYtxR1ZdW8T2EZYfTR3Bewyx8Sa25p7xXJKLteQd",
+      "dex": "meteora",
+      "name": "TWENIGHT / SOL",
+      "reserveUsd": 20.6763,
+      "baseTokenAddress": "3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump",
+      "createdAt": "2026-12-14T10:31:14Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

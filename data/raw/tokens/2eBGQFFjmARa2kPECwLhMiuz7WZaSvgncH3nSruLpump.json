@@ -1,0 +1,30 @@
+{
+  "address": "2eBGQFFjmARa2kPECwLhMiuz7WZaSvgncH3nSruLpump",
+  "kind": "token",
+  "mint": "2eBGQFFjmARa2kPECwLhMiuz7WZaSvgncH3nSruLpump",
+  "meta": {
+    "address": "2eBGQFFjmARa2kPECwLhMiuz7WZaSvgncH3nSruLpump",
+    "name": "Timsen Huang",
+    "symbol": "Timsen",
+    "imageUrl": "https://assets.geckoterminal.com/eycnavp810qw6d5ecslflqg1dbka"
+  },
+  "pools": [
+    {
+      "address": "AHrhzKnHwBehzpaYPpv89UpUHvKaMSQAwT5cdBuwtNqF",
+      "dex": "pumpswap",
+      "name": "Timsen / SOL",
+      "reserveUsd": 1677.7535,
+      "baseTokenAddress": "2eBGQFFjmARa2kPECwLhMiuz7WZaSvgncH3nSruLpump",
+      "createdAt": "2026-11-13T00:29:21Z"
+    },
+    {
+      "address": "GyEpxFikbj86nNNG7pMQ2xukFvZ3bWgAfBFbNiANhJmQ",
+      "dex": "meteora-damm-v2",
+      "name": "Timsen / SOL",
+      "reserveUsd": 7.97256100263586e-8,
+      "baseTokenAddress": "2eBGQFFjmARa2kPECwLhMiuz7WZaSvgncH3nSruLpump",
+      "createdAt": "2026-11-13T00:37:10Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

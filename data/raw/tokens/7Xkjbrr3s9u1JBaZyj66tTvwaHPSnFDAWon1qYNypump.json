@@ -1,0 +1,38 @@
+{
+  "address": "7Xkjbrr3s9u1JBaZyj66tTvwaHPSnFDAWon1qYNypump",
+  "kind": "token",
+  "mint": "7Xkjbrr3s9u1JBaZyj66tTvwaHPSnFDAWon1qYNypump",
+  "meta": {
+    "address": "7Xkjbrr3s9u1JBaZyj66tTvwaHPSnFDAWon1qYNypump",
+    "name": "AICoin",
+    "symbol": "AICoin",
+    "imageUrl": "https://assets.geckoterminal.com/blng84n4vfkcyuqr1vgdvd8t2ui9"
+  },
+  "pools": [
+    {
+      "address": "H3WbG13D6pKXWC19WHnUDncDnLAcQVT3gUGyuVkoi6h6",
+      "dex": "pumpswap",
+      "name": "AICoin / SOL",
+      "reserveUsd": 1441.923,
+      "baseTokenAddress": "7Xkjbrr3s9u1JBaZyj66tTvwaHPSnFDAWon1qYNypump",
+      "createdAt": "2026-11-15T16:12:51Z"
+    },
+    {
+      "address": "ExfeQJViKhQJTU1wWUxEAmydGwuwUPC9jfesTygzZboB",
+      "dex": "meteora-damm-v2",
+      "name": "AICoin / SOL",
+      "reserveUsd": 0.4238,
+      "baseTokenAddress": "7Xkjbrr3s9u1JBaZyj66tTvwaHPSnFDAWon1qYNypump",
+      "createdAt": "2026-11-15T16:15:41Z"
+    },
+    {
+      "address": "s6kKsDy9NuUvkizEeATNZ7RTTtY3Ztn11dBy1SHScWr",
+      "dex": "pump-fun",
+      "name": "AICoin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7Xkjbrr3s9u1JBaZyj66tTvwaHPSnFDAWon1qYNypump",
+      "createdAt": "2026-11-15T16:12:51Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

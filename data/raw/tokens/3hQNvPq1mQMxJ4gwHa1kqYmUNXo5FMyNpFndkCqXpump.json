@@ -1,0 +1,30 @@
+{
+  "address": "3hQNvPq1mQMxJ4gwHa1kqYmUNXo5FMyNpFndkCqXpump",
+  "kind": "token",
+  "mint": "3hQNvPq1mQMxJ4gwHa1kqYmUNXo5FMyNpFndkCqXpump",
+  "meta": {
+    "address": "3hQNvPq1mQMxJ4gwHa1kqYmUNXo5FMyNpFndkCqXpump",
+    "name": "Adélie Penguin",
+    "symbol": "ADELIE",
+    "imageUrl": "https://assets.geckoterminal.com/3rf7gqim0x19d313gp20nizli236"
+  },
+  "pools": [
+    {
+      "address": "9XHJ61PAoxWouaK93c1rQbjWk7HRHYRvrknQcFVMtFdT",
+      "dex": "pumpswap",
+      "name": "ADELIE / SOL",
+      "reserveUsd": 1192.6857,
+      "baseTokenAddress": "3hQNvPq1mQMxJ4gwHa1kqYmUNXo5FMyNpFndkCqXpump",
+      "createdAt": "2026-12-14T02:51:16Z"
+    },
+    {
+      "address": "85XtzpVjVRRFBj5uWCpKiewjnsVrF6dMZtDhyLsuCT2i",
+      "dex": "pump-fun",
+      "name": "ADELIE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3hQNvPq1mQMxJ4gwHa1kqYmUNXo5FMyNpFndkCqXpump",
+      "createdAt": "2026-12-14T02:51:16Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

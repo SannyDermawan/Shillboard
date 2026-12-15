@@ -1,0 +1,46 @@
+{
+  "address": "6Xfwm5pGCZPMsvbY9PxNdnVwGTkvEYbRQ9v7mSPZpump",
+  "kind": "token",
+  "mint": "6Xfwm5pGCZPMsvbY9PxNdnVwGTkvEYbRQ9v7mSPZpump",
+  "meta": {
+    "address": "6Xfwm5pGCZPMsvbY9PxNdnVwGTkvEYbRQ9v7mSPZpump",
+    "name": "The Glasses Dog",
+    "symbol": "Dog",
+    "imageUrl": "https://assets.geckoterminal.com/5wvvdpsfu3mu2cfavmb2o1qyp5h5"
+  },
+  "pools": [
+    {
+      "address": "CpjNQvoSfFQ4gXqTfdMqLmbpj2BkxuBqARL3gUaA8LbZ",
+      "dex": "pumpswap",
+      "name": "Dog / SOL",
+      "reserveUsd": 1441.1473,
+      "baseTokenAddress": "6Xfwm5pGCZPMsvbY9PxNdnVwGTkvEYbRQ9v7mSPZpump",
+      "createdAt": "2026-11-09T12:20:44Z"
+    },
+    {
+      "address": "CF9msszYg3CQU45yxynZB1LhH2cmjFBepx8YK6y3y2Ud",
+      "dex": "meteora-damm-v2",
+      "name": "Dog / USDC",
+      "reserveUsd": 0.00000300097052023346,
+      "baseTokenAddress": "6Xfwm5pGCZPMsvbY9PxNdnVwGTkvEYbRQ9v7mSPZpump",
+      "createdAt": "2026-11-09T12:22:57Z"
+    },
+    {
+      "address": "8TtF5HSjhBpxRDAuyfdFVJiG4nzrqfwvXNPXF9xUuC8o",
+      "dex": "meteora-damm-v2",
+      "name": "Dog / SOL",
+      "reserveUsd": 2.59375211841986e-7,
+      "baseTokenAddress": "6Xfwm5pGCZPMsvbY9PxNdnVwGTkvEYbRQ9v7mSPZpump",
+      "createdAt": "2026-11-09T12:20:44Z"
+    },
+    {
+      "address": "m7kwaLaoJGeosKVoQ9i3RMLdxXi6DAPRtfQmma23Rs5",
+      "dex": "pump-fun",
+      "name": "Dog / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6Xfwm5pGCZPMsvbY9PxNdnVwGTkvEYbRQ9v7mSPZpump",
+      "createdAt": "2026-11-09T12:15:12Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

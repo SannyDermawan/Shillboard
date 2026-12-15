@@ -1,0 +1,30 @@
+{
+  "address": "ELqVDLQhvnc5GojT6ZKYvSehkpkkhV3GcmtSDGKNpump",
+  "kind": "token",
+  "mint": "ELqVDLQhvnc5GojT6ZKYvSehkpkkhV3GcmtSDGKNpump",
+  "meta": {
+    "address": "ELqVDLQhvnc5GojT6ZKYvSehkpkkhV3GcmtSDGKNpump",
+    "name": "Fu Manchu",
+    "symbol": "FU",
+    "imageUrl": "https://assets.geckoterminal.com/85szscnfw4tccqi2timt958gq1iv"
+  },
+  "pools": [
+    {
+      "address": "C318tNS67dCWeEYbpwyaKaiY94tDvtS33DXQVe3caFAq",
+      "dex": "pump-fun",
+      "name": "FU / mihao",
+      "reserveUsd": 6247.3416,
+      "baseTokenAddress": "ELqVDLQhvnc5GojT6ZKYvSehkpkkhV3GcmtSDGKNpump",
+      "createdAt": "2026-11-13T00:18:12Z"
+    },
+    {
+      "address": "26HxKK2ib4J4UeMqCjLUc3jvZw4qChs1bRuCQ3mpqUBN",
+      "dex": "meteora-damm-v2",
+      "name": "FU / SOL",
+      "reserveUsd": 7.5581287379796e-8,
+      "baseTokenAddress": "ELqVDLQhvnc5GojT6ZKYvSehkpkkhV3GcmtSDGKNpump",
+      "createdAt": "2026-11-13T00:24:36Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

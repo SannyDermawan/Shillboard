@@ -1,0 +1,38 @@
+{
+  "address": "BkYGs8BJzoc7ZgptAiMqAed8KQ31rVTsegBHdPTbpump",
+  "kind": "token",
+  "mint": "BkYGs8BJzoc7ZgptAiMqAed8KQ31rVTsegBHdPTbpump",
+  "meta": {
+    "address": "BkYGs8BJzoc7ZgptAiMqAed8KQ31rVTsegBHdPTbpump",
+    "name": "Jensen x Alice",
+    "symbol": "JensenAlice",
+    "imageUrl": "https://assets.geckoterminal.com/kq54i5mentbc6lbank7t95hjyb1o"
+  },
+  "pools": [
+    {
+      "address": "GTJ5Q3nTLcbXEo6AgAGFEs2eQgkRMViP5ZJ7D4YKSUKG",
+      "dex": "pumpswap",
+      "name": "JensenAlice / SOL",
+      "reserveUsd": 1589.8512,
+      "baseTokenAddress": "BkYGs8BJzoc7ZgptAiMqAed8KQ31rVTsegBHdPTbpump",
+      "createdAt": "2026-11-08T21:19:36Z"
+    },
+    {
+      "address": "7Atp61TraVTAMzd33B99yaigmVAmCKEEfwzcm5AX9NUz",
+      "dex": "meteora-damm-v2",
+      "name": "JensenAlice / SOL",
+      "reserveUsd": 0.00000251909578160408,
+      "baseTokenAddress": "BkYGs8BJzoc7ZgptAiMqAed8KQ31rVTsegBHdPTbpump",
+      "createdAt": "2026-11-08T21:22:17Z"
+    },
+    {
+      "address": "5vDgHmumKh6ECBTzFQEKhUwtiGHWhZE3ic1W43iBcVob",
+      "dex": "pump-fun",
+      "name": "JensenAlice / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BkYGs8BJzoc7ZgptAiMqAed8KQ31rVTsegBHdPTbpump",
+      "createdAt": "2026-11-08T21:19:36Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

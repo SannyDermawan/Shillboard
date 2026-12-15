@@ -1,0 +1,62 @@
+{
+  "address": "2dkjqFNNTJHc67F3u9ZLKieg3qGmQK3Z6RTeg3cPhHDW",
+  "kind": "token",
+  "mint": "2dkjqFNNTJHc67F3u9ZLKieg3qGmQK3Z6RTeg3cPhHDW",
+  "meta": {
+    "address": "2dkjqFNNTJHc67F3u9ZLKieg3qGmQK3Z6RTeg3cPhHDW",
+    "name": "Speed's coin",
+    "symbol": "Speed",
+    "imageUrl": "https://assets.geckoterminal.com/wf4fdwoxostl22aqpzyj8w8gqmpj"
+  },
+  "pools": [
+    {
+      "address": "54EpcUQz7k7RzV9kggG3srbWpxN3HPdkGojg74eESGZY",
+      "dex": "pumpswap",
+      "name": "Speed / SOL",
+      "reserveUsd": 1290.1646,
+      "baseTokenAddress": "2dkjqFNNTJHc67F3u9ZLKieg3qGmQK3Z6RTeg3cPhHDW",
+      "createdAt": "2026-11-13T14:02:46Z"
+    },
+    {
+      "address": "5w81NNvz9z39vZxNvXfvnhXR8iSCwdiryr5izbKEByme",
+      "dex": "pump-fun",
+      "name": "Speed / Speed",
+      "reserveUsd": 596.1229,
+      "baseTokenAddress": "cVgBcbVnjokdr8wHaWEAL8cvxvBfd36YaUPFT1bpump",
+      "createdAt": "2026-11-13T14:07:02Z"
+    },
+    {
+      "address": "FJY1FV2XhUkVZNeX1V2yk7AbZUDZ7uAdTGLFE2J3ri5m",
+      "dex": "meteora-damm-v2",
+      "name": "Speed / SOL",
+      "reserveUsd": 1.0772,
+      "baseTokenAddress": "2dkjqFNNTJHc67F3u9ZLKieg3qGmQK3Z6RTeg3cPhHDW",
+      "createdAt": "2026-11-13T14:03:42Z"
+    },
+    {
+      "address": "GbKk1UtXZAdZoJVjsA922K49zohGcU6QFXFQ4GG1moiq",
+      "dex": "meteora-damm-v2",
+      "name": "Speed / USDC",
+      "reserveUsd": 0.00000500479196326518,
+      "baseTokenAddress": "2dkjqFNNTJHc67F3u9ZLKieg3qGmQK3Z6RTeg3cPhHDW",
+      "createdAt": "2026-11-13T14:07:19Z"
+    },
+    {
+      "address": "5ncup6jiYvmF2JDbaEh5VxUNndUqscpWjv9LzL5pBgGu",
+      "dex": "meteora-damm-v2",
+      "name": "Speed / USDT",
+      "reserveUsd": 0.00000498279146512047,
+      "baseTokenAddress": "2dkjqFNNTJHc67F3u9ZLKieg3qGmQK3Z6RTeg3cPhHDW",
+      "createdAt": "2026-11-13T14:07:21Z"
+    },
+    {
+      "address": "8UW6J2iDk8Bpw6kYWRQaw8K1sdoMsmCa1ynV5ozvJmD4",
+      "dex": "pump-fun",
+      "name": "Speed / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2dkjqFNNTJHc67F3u9ZLKieg3qGmQK3Z6RTeg3cPhHDW",
+      "createdAt": "2026-11-13T14:02:44Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

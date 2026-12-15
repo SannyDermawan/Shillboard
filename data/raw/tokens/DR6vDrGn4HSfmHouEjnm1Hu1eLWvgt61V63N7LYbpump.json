@@ -1,0 +1,38 @@
+{
+  "address": "DR6vDrGn4HSfmHouEjnm1Hu1eLWvgt61V63N7LYbpump",
+  "kind": "token",
+  "mint": "DR6vDrGn4HSfmHouEjnm1Hu1eLWvgt61V63N7LYbpump",
+  "meta": {
+    "address": "DR6vDrGn4HSfmHouEjnm1Hu1eLWvgt61V63N7LYbpump",
+    "name": "Penthouse",
+    "symbol": "Penthouse",
+    "imageUrl": "https://assets.geckoterminal.com/x2yi62wr2dve70w519k5l1s70kvb"
+  },
+  "pools": [
+    {
+      "address": "5AHTne4RjivbQy7mfVdg4ZL6zgDn7jcz4iBGDjYvGZ2",
+      "dex": "pumpswap",
+      "name": "Penthouse / SOL",
+      "reserveUsd": 1582.1583,
+      "baseTokenAddress": "DR6vDrGn4HSfmHouEjnm1Hu1eLWvgt61V63N7LYbpump",
+      "createdAt": "2026-11-11T18:17:28Z"
+    },
+    {
+      "address": "A2EZ4RMY1tmy26spjoDUAmegoQjdWwUzRLXubfyj2ZL8",
+      "dex": "meteora-damm-v2",
+      "name": "Penthouse / SOL",
+      "reserveUsd": 5.08037728375589e-7,
+      "baseTokenAddress": "DR6vDrGn4HSfmHouEjnm1Hu1eLWvgt61V63N7LYbpump",
+      "createdAt": "2026-11-11T18:24:39Z"
+    },
+    {
+      "address": "2zhpkHneGjN2medsq3a6QEX6p8d1GqikQTrLBcDb2bCm",
+      "dex": "pump-fun",
+      "name": "Penthouse / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DR6vDrGn4HSfmHouEjnm1Hu1eLWvgt61V63N7LYbpump",
+      "createdAt": "2026-11-11T18:17:28Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

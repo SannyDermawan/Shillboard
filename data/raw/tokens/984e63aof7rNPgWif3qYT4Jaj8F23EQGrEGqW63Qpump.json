@@ -1,0 +1,30 @@
+{
+  "address": "984e63aof7rNPgWif3qYT4Jaj8F23EQGrEGqW63Qpump",
+  "kind": "token",
+  "mint": "984e63aof7rNPgWif3qYT4Jaj8F23EQGrEGqW63Qpump",
+  "meta": {
+    "address": "984e63aof7rNPgWif3qYT4Jaj8F23EQGrEGqW63Qpump",
+    "name": "Let That Sink In",
+    "symbol": "SINK",
+    "imageUrl": "https://assets.geckoterminal.com/pjos1rzlwpi4icokqfy2mtu7s6hf"
+  },
+  "pools": [
+    {
+      "address": "CoshmKMR9b3cFQZfUJGpDkgxHabZNFdD66omUG6decxp",
+      "dex": "pumpswap",
+      "name": "SINK / SOL",
+      "reserveUsd": 1914.2202,
+      "baseTokenAddress": "984e63aof7rNPgWif3qYT4Jaj8F23EQGrEGqW63Qpump",
+      "createdAt": "2026-11-08T01:47:08Z"
+    },
+    {
+      "address": "DK7GfxzFHF3kT3KRF6D6d7qLBP6azg3zUePNf4HgPsJF",
+      "dex": "meteora-damm-v2",
+      "name": "SINK / SOL",
+      "reserveUsd": 6.24389907710252e-7,
+      "baseTokenAddress": "984e63aof7rNPgWif3qYT4Jaj8F23EQGrEGqW63Qpump",
+      "createdAt": "2026-11-08T01:53:55Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

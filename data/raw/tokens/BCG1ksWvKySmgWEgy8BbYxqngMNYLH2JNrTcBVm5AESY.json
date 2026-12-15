@@ -1,0 +1,38 @@
+{
+  "address": "BCG1ksWvKySmgWEgy8BbYxqngMNYLH2JNrTcBVm5AESY",
+  "kind": "token",
+  "mint": "BCG1ksWvKySmgWEgy8BbYxqngMNYLH2JNrTcBVm5AESY",
+  "meta": {
+    "address": "BCG1ksWvKySmgWEgy8BbYxqngMNYLH2JNrTcBVm5AESY",
+    "name": "GTA IV",
+    "symbol": "GTA4",
+    "imageUrl": "https://assets.geckoterminal.com/ejz8bji4sccg8wtkhh2bntxog5c7"
+  },
+  "pools": [
+    {
+      "address": "GFLwDV18D7q8J1VbXuvPk4RAyEsrKF7fEvzzLpRj66gA",
+      "dex": "raydium",
+      "name": "GTA4 / SOL",
+      "reserveUsd": 8298.9688,
+      "baseTokenAddress": "BCG1ksWvKySmgWEgy8BbYxqngMNYLH2JNrTcBVm5AESY",
+      "createdAt": "2026-11-10T02:26:25Z"
+    },
+    {
+      "address": "4YZCQuE279eAEuq2y6HBbV8mrEZgLcE6KUGzbFvpNji8",
+      "dex": "raydium-launchlab",
+      "name": "GTA4 / SOL",
+      "reserveUsd": 127.7585,
+      "baseTokenAddress": "BCG1ksWvKySmgWEgy8BbYxqngMNYLH2JNrTcBVm5AESY",
+      "createdAt": "2026-11-10T02:18:07Z"
+    },
+    {
+      "address": "CrVRRmyZssTENB7HQ4iTrLjsyVmuNAtS1YikaAsxpRHJ",
+      "dex": "meteora-damm-v2",
+      "name": "GTA4 / SOL",
+      "reserveUsd": 8.62728638388139e-8,
+      "baseTokenAddress": "BCG1ksWvKySmgWEgy8BbYxqngMNYLH2JNrTcBVm5AESY",
+      "createdAt": "2026-11-10T02:31:08Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

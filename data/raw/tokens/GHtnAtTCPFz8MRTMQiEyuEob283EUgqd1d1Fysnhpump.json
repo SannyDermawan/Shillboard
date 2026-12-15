@@ -1,0 +1,38 @@
+{
+  "address": "GHtnAtTCPFz8MRTMQiEyuEob283EUgqd1d1Fysnhpump",
+  "kind": "token",
+  "mint": "GHtnAtTCPFz8MRTMQiEyuEob283EUgqd1d1Fysnhpump",
+  "meta": {
+    "address": "GHtnAtTCPFz8MRTMQiEyuEob283EUgqd1d1Fysnhpump",
+    "name": "Veylfi",
+    "symbol": "VEYL",
+    "imageUrl": "https://assets.geckoterminal.com/ita8gtwhwcglh3ev2aw08iqvv7mj"
+  },
+  "pools": [
+    {
+      "address": "GWwUAoAMBZnLe9PJqEsaXKFzmnufbWuNS9iwLBQFgVJ",
+      "dex": "pumpswap",
+      "name": "VEYL / SOL",
+      "reserveUsd": 1703.2505,
+      "baseTokenAddress": "GHtnAtTCPFz8MRTMQiEyuEob283EUgqd1d1Fysnhpump",
+      "createdAt": "2026-11-11T02:48:32Z"
+    },
+    {
+      "address": "EFhCkUePkw5vNuwj2LBgU5V8eG2ggEazsiUu9xchuD7d",
+      "dex": "meteora-damm-v2",
+      "name": "VEYL / SOL",
+      "reserveUsd": 7.40484378047906e-7,
+      "baseTokenAddress": "GHtnAtTCPFz8MRTMQiEyuEob283EUgqd1d1Fysnhpump",
+      "createdAt": "2026-11-11T03:01:50Z"
+    },
+    {
+      "address": "Gz91QxTyR2QV7gPWkWqnEbBXNs2djqewxWsB2Did55GS",
+      "dex": "pump-fun",
+      "name": "VEYL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GHtnAtTCPFz8MRTMQiEyuEob283EUgqd1d1Fysnhpump",
+      "createdAt": "2026-11-03T12:17:23Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,30 @@
+{
+  "address": "AQMq7HyW7unGhyktDTzFPjiioQt4TsPp7Wo6AYRApump",
+  "kind": "token",
+  "mint": "AQMq7HyW7unGhyktDTzFPjiioQt4TsPp7Wo6AYRApump",
+  "meta": {
+    "address": "AQMq7HyW7unGhyktDTzFPjiioQt4TsPp7Wo6AYRApump",
+    "name": "Bob the Buck",
+    "symbol": "Bob",
+    "imageUrl": "https://assets.geckoterminal.com/dvuvxrchvh83q0ey1ob81cc5a4rb"
+  },
+  "pools": [
+    {
+      "address": "4CnJFfMawointNwwvcuxNXCshzcT8vGwqiqY63zc5r7j",
+      "dex": "pumpswap",
+      "name": "Bob / SOL",
+      "reserveUsd": 1553.3238,
+      "baseTokenAddress": "AQMq7HyW7unGhyktDTzFPjiioQt4TsPp7Wo6AYRApump",
+      "createdAt": "2026-11-15T20:11:35Z"
+    },
+    {
+      "address": "CRTmWEVpYggPTq3Cdw21D2Sy7ziGCn7vyuW6tsVFmvkg",
+      "dex": "pump-fun",
+      "name": "Bob / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AQMq7HyW7unGhyktDTzFPjiioQt4TsPp7Wo6AYRApump",
+      "createdAt": "2026-11-15T18:08:36Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

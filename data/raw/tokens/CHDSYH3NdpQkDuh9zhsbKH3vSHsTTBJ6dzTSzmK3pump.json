@@ -1,0 +1,46 @@
+{
+  "address": "CHDSYH3NdpQkDuh9zhsbKH3vSHsTTBJ6dzTSzmK3pump",
+  "kind": "token",
+  "mint": "CHDSYH3NdpQkDuh9zhsbKH3vSHsTTBJ6dzTSzmK3pump",
+  "meta": {
+    "address": "CHDSYH3NdpQkDuh9zhsbKH3vSHsTTBJ6dzTSzmK3pump",
+    "name": "É Gē",
+    "symbol": "鹅哥",
+    "imageUrl": "https://assets.geckoterminal.com/hu26srxswif0agj7vfegvw0wdwlw"
+  },
+  "pools": [
+    {
+      "address": "E5tfGk1mbQnKB4eCZwWy7JfYfj1vtgwQ87oh2SBRgS9J",
+      "dex": "pump-fun",
+      "name": "鹅哥 / SOL",
+      "reserveUsd": 6795.6939,
+      "baseTokenAddress": "CHDSYH3NdpQkDuh9zhsbKH3vSHsTTBJ6dzTSzmK3pump",
+      "createdAt": "2026-11-11T17:42:46Z"
+    },
+    {
+      "address": "4BmcaJVNrZrrYf4czXJ2BG3ynjtjETPxPrGoe6AgMCbR",
+      "dex": "pumpswap",
+      "name": "鹅哥 / SOL",
+      "reserveUsd": 1426.6939,
+      "baseTokenAddress": "CHDSYH3NdpQkDuh9zhsbKH3vSHsTTBJ6dzTSzmK3pump",
+      "createdAt": "2026-11-11T17:50:00Z"
+    },
+    {
+      "address": "Dzz8p5JEChtTjVpwUC514FXWhkhbQjmnh42Wkyr3XJkb",
+      "dex": "pump-fun",
+      "name": "ÉCat / 鹅哥",
+      "reserveUsd": 51.6265,
+      "baseTokenAddress": "2zNDkLffA16FicUxy81dNDg7PrXHW4x8hpY3cLfxpump",
+      "createdAt": "2026-11-11T17:52:13Z"
+    },
+    {
+      "address": "AtYnXASCYQ9vL5j8gokbxQdfYF4TioMmJodQJyDCAEFB",
+      "dex": "meteora-damm-v2",
+      "name": "鹅哥 / SOL",
+      "reserveUsd": 2.54025246133547e-7,
+      "baseTokenAddress": "CHDSYH3NdpQkDuh9zhsbKH3vSHsTTBJ6dzTSzmK3pump",
+      "createdAt": "2026-11-11T17:44:12Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,46 @@
+{
+  "address": "6iW1zittnaLYrBR1msYsWamRpasPFtuoobPMTqeDpump",
+  "kind": "token",
+  "mint": "6iW1zittnaLYrBR1msYsWamRpasPFtuoobPMTqeDpump",
+  "meta": {
+    "address": "6iW1zittnaLYrBR1msYsWamRpasPFtuoobPMTqeDpump",
+    "name": "The Ennui Penguin",
+    "symbol": "PENGUIN",
+    "imageUrl": "https://assets.geckoterminal.com/5mrn4q21t41f5vflvdww2v0qzrqo"
+  },
+  "pools": [
+    {
+      "address": "3wJLJfcDqTsMsTq9TUg5CfCofkpYiaRiskCkwrmhGFg8",
+      "dex": "pumpswap",
+      "name": "PENGUIN / SOL",
+      "reserveUsd": 1391.1083,
+      "baseTokenAddress": "6iW1zittnaLYrBR1msYsWamRpasPFtuoobPMTqeDpump",
+      "createdAt": "2026-11-15T18:13:34Z"
+    },
+    {
+      "address": "HPsf1NkBjuC4f4ELrk5cvDJADKJ6rYoKTivRZAL4s7gy",
+      "dex": "pump-fun",
+      "name": "CALF / PENGUIN",
+      "reserveUsd": 484.8189,
+      "baseTokenAddress": "3Nwk7WzxXC73L6t4eMdF8N86cfoAE9Y1h6ekfdk8pump",
+      "createdAt": "2026-11-15T18:13:33Z"
+    },
+    {
+      "address": "2rTbAgakePV5GPDvRs7rBejpNuSvLQ2CY37iDmoswTQF",
+      "dex": "meteora-damm-v2",
+      "name": "PENGUIN / SOL",
+      "reserveUsd": 2.15291202685163e-7,
+      "baseTokenAddress": "6iW1zittnaLYrBR1msYsWamRpasPFtuoobPMTqeDpump",
+      "createdAt": "2026-11-15T18:13:34Z"
+    },
+    {
+      "address": "Du3sKyDThbERT7Cdn2zJf2qQLcCd6w5GdYkzGEoR8C1P",
+      "dex": "pump-fun",
+      "name": "PENGUIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6iW1zittnaLYrBR1msYsWamRpasPFtuoobPMTqeDpump",
+      "createdAt": "2026-11-15T18:08:48Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,30 @@
+{
+  "address": "DhAAWVBRXbd71twN9kVAHcFUqf5RbJKgqd8e9m1mpump",
+  "kind": "token",
+  "mint": "DhAAWVBRXbd71twN9kVAHcFUqf5RbJKgqd8e9m1mpump",
+  "meta": {
+    "address": "DhAAWVBRXbd71twN9kVAHcFUqf5RbJKgqd8e9m1mpump",
+    "name": "JELOUS",
+    "symbol": "JELOUS",
+    "imageUrl": "https://assets.geckoterminal.com/z69j9jp02yoow3bn4s00j878xwxp"
+  },
+  "pools": [
+    {
+      "address": "Fa15MgobFxLN1F1AL9WVVCCEBYzqBVvZomvwYK6gbqok",
+      "dex": "pumpswap",
+      "name": "JELOUS / SOL",
+      "reserveUsd": 1586.3237,
+      "baseTokenAddress": "DhAAWVBRXbd71twN9kVAHcFUqf5RbJKgqd8e9m1mpump",
+      "createdAt": "2026-11-07T18:24:19Z"
+    },
+    {
+      "address": "GX8ZBeH76EbXvUjfMxmPD29gSk7F2eM8LDsUEwXiNBPk",
+      "dex": "pump-fun",
+      "name": "JELOUS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DhAAWVBRXbd71twN9kVAHcFUqf5RbJKgqd8e9m1mpump",
+      "createdAt": "2026-11-05T21:08:34Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

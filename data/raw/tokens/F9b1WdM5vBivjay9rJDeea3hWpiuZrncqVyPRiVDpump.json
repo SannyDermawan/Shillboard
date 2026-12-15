@@ -1,0 +1,46 @@
+{
+  "address": "F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump",
+  "kind": "token",
+  "mint": "F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump",
+  "meta": {
+    "address": "F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump",
+    "name": "DAREKATO Official",
+    "symbol": "DRKT",
+    "imageUrl": "https://assets.geckoterminal.com/vo3v6hz120nsaqrsus5yije127ki"
+  },
+  "pools": [
+    {
+      "address": "4YSRkyPsDQzvxxaqGy4z2pVcZ2WMSTyhh2bqkoysRFYj",
+      "dex": "pumpswap",
+      "name": "DRKT / SOL",
+      "reserveUsd": 11458.3137,
+      "baseTokenAddress": "F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump",
+      "createdAt": "2026-12-14T20:19:58Z"
+    },
+    {
+      "address": "2AsEokTw3ci3RbETRMqkCSa3p7hdakdAc4q2tGhWXvrr",
+      "dex": "meteora-dlmm-pro",
+      "name": "DRKT / SOL",
+      "reserveUsd": 16.2059,
+      "baseTokenAddress": "F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump",
+      "createdAt": "2026-12-14T20:35:41Z"
+    },
+    {
+      "address": "6uZM9vwu8hq6ZzSH4Dfm3rQpBHPQGMEEuYvi1whRFaMq",
+      "dex": "meteora-damm-v2",
+      "name": "DRKT / USDC",
+      "reserveUsd": 1.9781,
+      "baseTokenAddress": "F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump",
+      "createdAt": "2026-12-14T20:30:14Z"
+    },
+    {
+      "address": "BoF17c3uatR3LgYxWkyuXgu3Ye1N4thirbpYtu7LAQiG",
+      "dex": "pump-fun",
+      "name": "DRKT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump",
+      "createdAt": "2026-12-14T20:10:43Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,38 @@
+{
+  "address": "JEGkcMuGqV2j8nwPbgALifAHzegFLVbwYMX1TbH3pump",
+  "kind": "token",
+  "mint": "JEGkcMuGqV2j8nwPbgALifAHzegFLVbwYMX1TbH3pump",
+  "meta": {
+    "address": "JEGkcMuGqV2j8nwPbgALifAHzegFLVbwYMX1TbH3pump",
+    "name": "Mi Hao Sem",
+    "symbol": "mihaosem",
+    "imageUrl": "https://assets.geckoterminal.com/0a63a776bmb51lhec8uo4mkuceqp"
+  },
+  "pools": [
+    {
+      "address": "HbqUshHT7Gy7YUNM1TS1x4bH36wDutnn3Y9QVzcyrbKo",
+      "dex": "pumpswap",
+      "name": "mihaosem / SOL",
+      "reserveUsd": 1773.1921,
+      "baseTokenAddress": "JEGkcMuGqV2j8nwPbgALifAHzegFLVbwYMX1TbH3pump",
+      "createdAt": "2026-11-11T21:16:39Z"
+    },
+    {
+      "address": "ELcRP4djj7WpskwUNccSnxm99AK5MHAM2hSnTRsf8zhd",
+      "dex": "meteora-damm-v2",
+      "name": "mihaosem / SOL",
+      "reserveUsd": 8.47177452083326e-8,
+      "baseTokenAddress": "JEGkcMuGqV2j8nwPbgALifAHzegFLVbwYMX1TbH3pump",
+      "createdAt": "2026-11-11T21:12:34Z"
+    },
+    {
+      "address": "9HkhoJkAM7zpFu95e4Kznkr3UxSWt1LoY5Six75kiJX5",
+      "dex": "pump-fun",
+      "name": "mihaosem / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "JEGkcMuGqV2j8nwPbgALifAHzegFLVbwYMX1TbH3pump",
+      "createdAt": "2026-11-11T21:07:57Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

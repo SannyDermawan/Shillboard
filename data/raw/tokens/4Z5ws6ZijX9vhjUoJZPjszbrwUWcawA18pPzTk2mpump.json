@@ -1,0 +1,38 @@
+{
+  "address": "4Z5ws6ZijX9vhjUoJZPjszbrwUWcawA18pPzTk2mpump",
+  "kind": "token",
+  "mint": "4Z5ws6ZijX9vhjUoJZPjszbrwUWcawA18pPzTk2mpump",
+  "meta": {
+    "address": "4Z5ws6ZijX9vhjUoJZPjszbrwUWcawA18pPzTk2mpump",
+    "name": "The Black Bear",
+    "symbol": "Bear",
+    "imageUrl": "https://assets.geckoterminal.com/f2jnwtjm9mdk9e3rywukaahd82g8"
+  },
+  "pools": [
+    {
+      "address": "3wQo67ZPTbjWs7DGotbRjpGU836UHAbAbPoVV9p7NMz9",
+      "dex": "pumpswap",
+      "name": "Bear / SOL",
+      "reserveUsd": 1275.9821,
+      "baseTokenAddress": "4Z5ws6ZijX9vhjUoJZPjszbrwUWcawA18pPzTk2mpump",
+      "createdAt": "2026-11-14T00:36:07Z"
+    },
+    {
+      "address": "7NyorGgtVCePL7c3bCshqRpqoZSnbBHdNdS5tG9DXWxJ",
+      "dex": "meteora-damm-v2",
+      "name": "Bear / SOL",
+      "reserveUsd": 3.02662148617909e-7,
+      "baseTokenAddress": "4Z5ws6ZijX9vhjUoJZPjszbrwUWcawA18pPzTk2mpump",
+      "createdAt": "2026-11-14T00:29:49Z"
+    },
+    {
+      "address": "FjgrGG1z6qWXxg1UNtUqE3fcugmH4yjGR4USKKQm9xb",
+      "dex": "pump-fun",
+      "name": "Bear / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4Z5ws6ZijX9vhjUoJZPjszbrwUWcawA18pPzTk2mpump",
+      "createdAt": "2026-11-14T00:22:21Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

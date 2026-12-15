@@ -1,0 +1,30 @@
+{
+  "address": "CaDGBrSfzWDMeMraf7pmqvoNrMNj8TyuXnvgxN2Wpump",
+  "kind": "token",
+  "mint": "CaDGBrSfzWDMeMraf7pmqvoNrMNj8TyuXnvgxN2Wpump",
+  "meta": {
+    "address": "CaDGBrSfzWDMeMraf7pmqvoNrMNj8TyuXnvgxN2Wpump",
+    "name": "X Pepe",
+    "symbol": "XEPE",
+    "imageUrl": "https://assets.geckoterminal.com/mxheqt2ulkfr58dx6h58qb1y95ym"
+  },
+  "pools": [
+    {
+      "address": "8xbbz3KArdwDnrDZA2iXxGhcvbxZnY85kkAycLR3v4Hk",
+      "dex": "meteora-damm-v2",
+      "name": "XEPE / SOL",
+      "reserveUsd": 9.14643514339241e-7,
+      "baseTokenAddress": "CaDGBrSfzWDMeMraf7pmqvoNrMNj8TyuXnvgxN2Wpump",
+      "createdAt": "2026-11-10T10:58:28Z"
+    },
+    {
+      "address": "7FW2KQsvTWV88mSYc1ecYiNpyUNN5znwdTsBdPmfSCEm",
+      "dex": "pump-fun",
+      "name": "XEPE / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CaDGBrSfzWDMeMraf7pmqvoNrMNj8TyuXnvgxN2Wpump",
+      "createdAt": "2026-11-10T10:29:58Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

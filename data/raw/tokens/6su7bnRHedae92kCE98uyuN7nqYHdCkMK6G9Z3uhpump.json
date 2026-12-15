@@ -1,0 +1,38 @@
+{
+  "address": "6su7bnRHedae92kCE98uyuN7nqYHdCkMK6G9Z3uhpump",
+  "kind": "token",
+  "mint": "6su7bnRHedae92kCE98uyuN7nqYHdCkMK6G9Z3uhpump",
+  "meta": {
+    "address": "6su7bnRHedae92kCE98uyuN7nqYHdCkMK6G9Z3uhpump",
+    "name": "Float Cat",
+    "symbol": "FLOATCAT",
+    "imageUrl": "https://assets.geckoterminal.com/fdl24sqvt7coqq6ftsn3jqxmsqsy"
+  },
+  "pools": [
+    {
+      "address": "GATADHMNcKko2VKCkSsz5W4jPdmRK81JRKXcwdLeyUzG",
+      "dex": "pumpswap",
+      "name": "FLOATCAT / SOL",
+      "reserveUsd": 1336.5083,
+      "baseTokenAddress": "6su7bnRHedae92kCE98uyuN7nqYHdCkMK6G9Z3uhpump",
+      "createdAt": "2026-11-08T02:04:26Z"
+    },
+    {
+      "address": "4TPC6i16z4VUZ712RuSd5Wa7FNZBXUTFmdTviM1zWZy5",
+      "dex": "meteora-damm-v2",
+      "name": "FLOATCAT / SOL",
+      "reserveUsd": 8.91961306980289e-7,
+      "baseTokenAddress": "6su7bnRHedae92kCE98uyuN7nqYHdCkMK6G9Z3uhpump",
+      "createdAt": "2026-11-08T02:16:56Z"
+    },
+    {
+      "address": "AFySg21DpyDZYVzs3FMp7uvyGnSbkNcNTQNpzn5CoQ2p",
+      "dex": "pump-fun",
+      "name": "FLOATCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6su7bnRHedae92kCE98uyuN7nqYHdCkMK6G9Z3uhpump",
+      "createdAt": "2026-11-08T02:04:26Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

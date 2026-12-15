@@ -1,0 +1,38 @@
+{
+  "address": "8mMKCKDpvHXbNsN9Dvp6paJtMU7Sf1SnVsVQY28kpump",
+  "kind": "token",
+  "mint": "8mMKCKDpvHXbNsN9Dvp6paJtMU7Sf1SnVsVQY28kpump",
+  "meta": {
+    "address": "8mMKCKDpvHXbNsN9Dvp6paJtMU7Sf1SnVsVQY28kpump",
+    "name": "Food Cat",
+    "symbol": "Food Cat",
+    "imageUrl": "https://assets.geckoterminal.com/h3sgpgtwsvm3eip3u23tqwz2aatk"
+  },
+  "pools": [
+    {
+      "address": "57feLcghoib6dakDENPoYCpxcrBfPH6QMiQWp9BwnHcQ",
+      "dex": "pumpswap",
+      "name": "Food Cat / SOL",
+      "reserveUsd": 1411.7582,
+      "baseTokenAddress": "8mMKCKDpvHXbNsN9Dvp6paJtMU7Sf1SnVsVQY28kpump",
+      "createdAt": "2026-11-13T00:18:54Z"
+    },
+    {
+      "address": "2ymB6nVK5NsbvtmD3yhN1PtNQzthY4s9oZLVwB97rjiE",
+      "dex": "meteora-damm-v2",
+      "name": "Food Cat / SOL",
+      "reserveUsd": 6.52476998251797e-7,
+      "baseTokenAddress": "8mMKCKDpvHXbNsN9Dvp6paJtMU7Sf1SnVsVQY28kpump",
+      "createdAt": "2026-11-13T00:24:36Z"
+    },
+    {
+      "address": "7k3ybcMPkpykGjQdJDSuhCBN9gdCHUgiS1ESSARAFJd7",
+      "dex": "pump-fun",
+      "name": "Food Cat / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8mMKCKDpvHXbNsN9Dvp6paJtMU7Sf1SnVsVQY28kpump",
+      "createdAt": "2026-11-13T00:18:54Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

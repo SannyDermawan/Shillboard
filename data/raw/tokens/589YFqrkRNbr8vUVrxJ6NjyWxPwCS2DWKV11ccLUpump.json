@@ -1,0 +1,30 @@
+{
+  "address": "589YFqrkRNbr8vUVrxJ6NjyWxPwCS2DWKV11ccLUpump",
+  "kind": "token",
+  "mint": "589YFqrkRNbr8vUVrxJ6NjyWxPwCS2DWKV11ccLUpump",
+  "meta": {
+    "address": "589YFqrkRNbr8vUVrxJ6NjyWxPwCS2DWKV11ccLUpump",
+    "name": "SMART",
+    "symbol": "SMART",
+    "imageUrl": "https://assets.geckoterminal.com/y6j44of8c72s9icp4fb18j4mele6"
+  },
+  "pools": [
+    {
+      "address": "8o75TkPH89AJyvxj2BnGrdu3aSAsAKnxHLUxxM4hQYFG",
+      "dex": "pumpswap",
+      "name": "SMART / NVDAx",
+      "reserveUsd": 2567.0845,
+      "baseTokenAddress": "589YFqrkRNbr8vUVrxJ6NjyWxPwCS2DWKV11ccLUpump",
+      "createdAt": "2026-11-13T22:47:44Z"
+    },
+    {
+      "address": "GpRgegAVWjnfFzFDS4tkp8WGVayBJCkDjS4jDSnYDS2B",
+      "dex": "pump-fun",
+      "name": "SMART / NVDAx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "589YFqrkRNbr8vUVrxJ6NjyWxPwCS2DWKV11ccLUpump",
+      "createdAt": "2026-11-13T21:59:59Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,70 @@
+{
+  "address": "DXJzt7tYxicqDKiyNbqf9dbYRttzCtNFgoKUqSpopump",
+  "kind": "token",
+  "mint": "DXJzt7tYxicqDKiyNbqf9dbYRttzCtNFgoKUqSpopump",
+  "meta": {
+    "address": "DXJzt7tYxicqDKiyNbqf9dbYRttzCtNFgoKUqSpopump",
+    "name": "Everyone Got Liquidated",
+    "symbol": "REKT",
+    "imageUrl": "https://assets.geckoterminal.com/xe699y6xuxpj5ym6o3ha7j3e03e7"
+  },
+  "pools": [
+    {
+      "address": "8KmsB9pnyikMsBPy6xZgx7YweFBa2wv6i1rTptvC8dFF",
+      "dex": "pump-fun",
+      "name": "ExitLiq / REKT",
+      "reserveUsd": 3210.9313,
+      "baseTokenAddress": "dYKhj7b9aVj22hLqhro1r8ecgqUaAjHbeAp8r7zpump",
+      "createdAt": "2026-11-14T11:34:43Z"
+    },
+    {
+      "address": "8Pu2G3XPhMDSwxZM3qjTvHJD6g8QurrtDDJEnbvAPjF6",
+      "dex": "meteora",
+      "name": "REKT / SOL",
+      "reserveUsd": 2894.6714,
+      "baseTokenAddress": "DXJzt7tYxicqDKiyNbqf9dbYRttzCtNFgoKUqSpopump",
+      "createdAt": "2026-11-14T11:37:35Z"
+    },
+    {
+      "address": "EhD8fHy1xDk5GiHpUvBrDWrP2h5PpVMbqfNggP2Hr8zm",
+      "dex": "pumpswap",
+      "name": "REKT / SOL",
+      "reserveUsd": 1478.0504,
+      "baseTokenAddress": "DXJzt7tYxicqDKiyNbqf9dbYRttzCtNFgoKUqSpopump",
+      "createdAt": "2026-11-14T11:16:06Z"
+    },
+    {
+      "address": "315hqEbKyrj68BjGxrRVps3KdpdnT2E6K7aMpsXAG8Ep",
+      "dex": "pump-fun",
+      "name": "Panic / REKT",
+      "reserveUsd": 773.834,
+      "baseTokenAddress": "DZUkmVCm8GmbJPQ9omtaCNDVNxijvFLtrFZ3w2pNpump",
+      "createdAt": "2026-11-14T11:34:37Z"
+    },
+    {
+      "address": "6a84tZtFkhxKPyirRpUx7P3fsN1AndgkriSWpsMf9son",
+      "dex": "pump-fun",
+      "name": "$LAST / REKT",
+      "reserveUsd": 19.9473,
+      "baseTokenAddress": "GdQaytgjQ4DCXw5dtLgXCEjF1Sphj6k7A4EcYWQSpump",
+      "createdAt": "2026-11-14T11:29:23Z"
+    },
+    {
+      "address": "7vaDicznrwPkiVurtW5WsKyNQ8Q8kWN9geJ38r98cMgt",
+      "dex": "meteora-damm-v2",
+      "name": "REKT / SOL",
+      "reserveUsd": 3.00235974032262e-7,
+      "baseTokenAddress": "DXJzt7tYxicqDKiyNbqf9dbYRttzCtNFgoKUqSpopump",
+      "createdAt": "2026-11-14T11:22:58Z"
+    },
+    {
+      "address": "APAjBJgTPJG1mYRdNKqEBCsSfJ8crLU6qdan9jor7fQq",
+      "dex": "pump-fun",
+      "name": "REKT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DXJzt7tYxicqDKiyNbqf9dbYRttzCtNFgoKUqSpopump",
+      "createdAt": "2026-11-14T11:11:46Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

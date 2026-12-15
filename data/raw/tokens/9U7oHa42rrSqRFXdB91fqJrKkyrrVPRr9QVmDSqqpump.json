@@ -1,0 +1,54 @@
+{
+  "address": "9U7oHa42rrSqRFXdB91fqJrKkyrrVPRr9QVmDSqqpump",
+  "kind": "token",
+  "mint": "9U7oHa42rrSqRFXdB91fqJrKkyrrVPRr9QVmDSqqpump",
+  "meta": {
+    "address": "9U7oHa42rrSqRFXdB91fqJrKkyrrVPRr9QVmDSqqpump",
+    "name": "Suncoin",
+    "symbol": "Sun",
+    "imageUrl": "https://assets.geckoterminal.com/memakopifds0q4zidaa47g9t96v8"
+  },
+  "pools": [
+    {
+      "address": "2zzBSHpqCvjrZeJMnt87Fb1NtMjAsnsCUWJSxSdByKxB",
+      "dex": "pumpswap",
+      "name": "Sun / SOL",
+      "reserveUsd": 1405.3935,
+      "baseTokenAddress": "9U7oHa42rrSqRFXdB91fqJrKkyrrVPRr9QVmDSqqpump",
+      "createdAt": "2026-11-10T23:51:13Z"
+    },
+    {
+      "address": "HuD9r9MpgJx4Xt9rf6LhLTbPSq3xVMCM3VAwvGezjgqc",
+      "dex": "meteora-damm-v2",
+      "name": "Sun / USDC",
+      "reserveUsd": 0.00000200094812938795,
+      "baseTokenAddress": "9U7oHa42rrSqRFXdB91fqJrKkyrrVPRr9QVmDSqqpump",
+      "createdAt": "2026-11-10T23:52:19Z"
+    },
+    {
+      "address": "7LoxosrXHr4wVaFgkX8qvRwFUy814ufCaKc8C4FCbj4G",
+      "dex": "meteora-damm-v2",
+      "name": "Sun / USDT",
+      "reserveUsd": 0.00000199037372855476,
+      "baseTokenAddress": "9U7oHa42rrSqRFXdB91fqJrKkyrrVPRr9QVmDSqqpump",
+      "createdAt": "2026-11-10T23:52:19Z"
+    },
+    {
+      "address": "3dGU2kgMz9puhUCZgD3pARZKEFZWpQmHc6549WSS7sis",
+      "dex": "meteora-damm-v2",
+      "name": "Sun / SOL",
+      "reserveUsd": 1.67400417865111e-7,
+      "baseTokenAddress": "9U7oHa42rrSqRFXdB91fqJrKkyrrVPRr9QVmDSqqpump",
+      "createdAt": "2026-11-10T23:52:19Z"
+    },
+    {
+      "address": "Bf2abqR7MRAMAV7TtS4cvSxsLQ2PUT34GKWd5DGwgEhL",
+      "dex": "pump-fun",
+      "name": "Sun / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9U7oHa42rrSqRFXdB91fqJrKkyrrVPRr9QVmDSqqpump",
+      "createdAt": "2026-11-10T23:48:43Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

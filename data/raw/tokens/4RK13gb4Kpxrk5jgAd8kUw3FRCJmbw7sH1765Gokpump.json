@@ -1,0 +1,38 @@
+{
+  "address": "4RK13gb4Kpxrk5jgAd8kUw3FRCJmbw7sH1765Gokpump",
+  "kind": "token",
+  "mint": "4RK13gb4Kpxrk5jgAd8kUw3FRCJmbw7sH1765Gokpump",
+  "meta": {
+    "address": "4RK13gb4Kpxrk5jgAd8kUw3FRCJmbw7sH1765Gokpump",
+    "name": "Max",
+    "symbol": "Max",
+    "imageUrl": "https://assets.geckoterminal.com/xgquhlrt21d503w1fkpw40zlx2hb"
+  },
+  "pools": [
+    {
+      "address": "GjuyXRy7W3KwmHT3wpbiWpkRn3pqtZMBhphDnwhd8K67",
+      "dex": "pumpswap",
+      "name": "Max / SOL",
+      "reserveUsd": 1851.6965,
+      "baseTokenAddress": "4RK13gb4Kpxrk5jgAd8kUw3FRCJmbw7sH1765Gokpump",
+      "createdAt": "2026-11-10T21:58:59Z"
+    },
+    {
+      "address": "69RgxjpfUwYrw3BNBuMhS9bf9GtssKjj2wWkpHmiC6fA",
+      "dex": "meteora-damm-v2",
+      "name": "Max / SOL",
+      "reserveUsd": 5.75974252971586e-7,
+      "baseTokenAddress": "4RK13gb4Kpxrk5jgAd8kUw3FRCJmbw7sH1765Gokpump",
+      "createdAt": "2026-11-10T21:58:59Z"
+    },
+    {
+      "address": "2ZYyuYx9zjUwuvpcAwXhZzbcpkdfzJE4JscEp6BjAU8X",
+      "dex": "pump-fun",
+      "name": "Max / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4RK13gb4Kpxrk5jgAd8kUw3FRCJmbw7sH1765Gokpump",
+      "createdAt": "2026-11-10T21:57:40Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

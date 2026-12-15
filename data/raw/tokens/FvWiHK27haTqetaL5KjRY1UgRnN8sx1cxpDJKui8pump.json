@@ -1,0 +1,38 @@
+{
+  "address": "FvWiHK27haTqetaL5KjRY1UgRnN8sx1cxpDJKui8pump",
+  "kind": "token",
+  "mint": "FvWiHK27haTqetaL5KjRY1UgRnN8sx1cxpDJKui8pump",
+  "meta": {
+    "address": "FvWiHK27haTqetaL5KjRY1UgRnN8sx1cxpDJKui8pump",
+    "name": "Buzzcoin",
+    "symbol": "BUZZ",
+    "imageUrl": "https://assets.geckoterminal.com/2vo8crdhhgwdxhozqkrsk47pacpz"
+  },
+  "pools": [
+    {
+      "address": "A1F6JY9vPh7iE1WiwKeKfor3HyeEQPfdskcdt3r58JLy",
+      "dex": "pumpswap",
+      "name": "BUZZ / SOL",
+      "reserveUsd": 1435.9865,
+      "baseTokenAddress": "FvWiHK27haTqetaL5KjRY1UgRnN8sx1cxpDJKui8pump",
+      "createdAt": "2026-11-11T03:13:35Z"
+    },
+    {
+      "address": "8zsW3KxWGWM7hkmfsSYhGhBzgPdBZf3SNDFVzVGcepLs",
+      "dex": "meteora-damm-v2",
+      "name": "BUZZ / SOL",
+      "reserveUsd": 2.51916055016118e-7,
+      "baseTokenAddress": "FvWiHK27haTqetaL5KjRY1UgRnN8sx1cxpDJKui8pump",
+      "createdAt": "2026-11-11T03:17:02Z"
+    },
+    {
+      "address": "31WzYHJGmELfPmzzXegwdKwLKxgNGoaMSpiWPhtmQPXT",
+      "dex": "pump-fun",
+      "name": "BUZZ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FvWiHK27haTqetaL5KjRY1UgRnN8sx1cxpDJKui8pump",
+      "createdAt": "2026-11-11T03:13:35Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

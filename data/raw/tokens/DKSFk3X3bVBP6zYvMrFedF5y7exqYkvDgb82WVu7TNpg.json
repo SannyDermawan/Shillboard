@@ -1,0 +1,38 @@
+{
+  "address": "DKSFk3X3bVBP6zYvMrFedF5y7exqYkvDgb82WVu7TNpg",
+  "kind": "token",
+  "mint": "DKSFk3X3bVBP6zYvMrFedF5y7exqYkvDgb82WVu7TNpg",
+  "meta": {
+    "address": "DKSFk3X3bVBP6zYvMrFedF5y7exqYkvDgb82WVu7TNpg",
+    "name": "kibble",
+    "symbol": "kibble",
+    "imageUrl": "https://assets.geckoterminal.com/wlumvpqxhsjcyax2nkezib7dofb7"
+  },
+  "pools": [
+    {
+      "address": "7dLaoMxMwSdhm9v52MXKEuFMdngyg6xTpuZ3cXnuEg8f",
+      "dex": "pumpswap",
+      "name": "kibble / SOL",
+      "reserveUsd": 0.08265,
+      "baseTokenAddress": "DKSFk3X3bVBP6zYvMrFedF5y7exqYkvDgb82WVu7TNpg",
+      "createdAt": "2026-11-14T14:58:15Z"
+    },
+    {
+      "address": "8GaCmAWRqQuVtBXJ4WFac9mnWLVYm2QEyuymrZXtS72j",
+      "dex": "meteora-damm-v2",
+      "name": "kibble / SOL",
+      "reserveUsd": 0.0072,
+      "baseTokenAddress": "DKSFk3X3bVBP6zYvMrFedF5y7exqYkvDgb82WVu7TNpg",
+      "createdAt": "2026-11-14T14:58:00Z"
+    },
+    {
+      "address": "DvFHieDokK5Aky1NEAc5iBNKoPiQc4Sj8TFAS3ab5Zxd",
+      "dex": "meteora-dbc",
+      "name": "kibble / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DKSFk3X3bVBP6zYvMrFedF5y7exqYkvDgb82WVu7TNpg",
+      "createdAt": "2026-11-14T14:58:00Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

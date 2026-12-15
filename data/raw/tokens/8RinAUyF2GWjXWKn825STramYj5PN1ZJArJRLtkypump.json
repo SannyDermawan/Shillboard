@@ -1,0 +1,30 @@
+{
+  "address": "8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump",
+  "kind": "token",
+  "mint": "8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump",
+  "meta": {
+    "address": "8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump",
+    "name": "weights.btc",
+    "symbol": "BEIGHTS",
+    "imageUrl": "https://assets.geckoterminal.com/d1nkltrl9vmtker3jwr6t5qdn1oa"
+  },
+  "pools": [
+    {
+      "address": "6g2xFqrfHWJ8rXRG6vDhUey6vSzZryPuLELzZfDc2CHa",
+      "dex": "pumpswap",
+      "name": "BEIGHTS / SOL",
+      "reserveUsd": 72448.8419,
+      "baseTokenAddress": "8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump",
+      "createdAt": "2026-12-14T16:54:52Z"
+    },
+    {
+      "address": "7RxvSqTZB5vNBaw1RRS6rhA66x1h2sViJ7kHgjqPbqwV",
+      "dex": "pump-fun",
+      "name": "BEIGHTS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump",
+      "createdAt": "2026-12-14T16:54:52Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

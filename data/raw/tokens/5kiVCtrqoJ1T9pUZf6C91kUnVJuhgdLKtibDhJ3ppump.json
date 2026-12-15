@@ -1,0 +1,38 @@
+{
+  "address": "5kiVCtrqoJ1T9pUZf6C91kUnVJuhgdLKtibDhJ3ppump",
+  "kind": "token",
+  "mint": "5kiVCtrqoJ1T9pUZf6C91kUnVJuhgdLKtibDhJ3ppump",
+  "meta": {
+    "address": "5kiVCtrqoJ1T9pUZf6C91kUnVJuhgdLKtibDhJ3ppump",
+    "name": "GABOON",
+    "symbol": "GABOON",
+    "imageUrl": "https://assets.geckoterminal.com/3mx2try8b8oyb8l9oxar4k70busf"
+  },
+  "pools": [
+    {
+      "address": "72JetjPxpxLAHGr3dKX9T1twHqWtFr7n75CYjuQs897G",
+      "dex": "pumpswap",
+      "name": "GABOON / SOL",
+      "reserveUsd": 1317.9171,
+      "baseTokenAddress": "5kiVCtrqoJ1T9pUZf6C91kUnVJuhgdLKtibDhJ3ppump",
+      "createdAt": "2026-11-12T03:35:23Z"
+    },
+    {
+      "address": "TtRqGUJ4VQLvcQERdiu1YVWbfanGL62xha1siwKmsR5",
+      "dex": "meteora-damm-v2",
+      "name": "GABOON / SOL",
+      "reserveUsd": 4.14919445352849e-7,
+      "baseTokenAddress": "5kiVCtrqoJ1T9pUZf6C91kUnVJuhgdLKtibDhJ3ppump",
+      "createdAt": "2026-11-12T03:42:12Z"
+    },
+    {
+      "address": "BQNgeovdz9EJqYbLXXWigbbU8YVY4H8dgaSJJfiQepSm",
+      "dex": "pump-fun",
+      "name": "GABOON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5kiVCtrqoJ1T9pUZf6C91kUnVJuhgdLKtibDhJ3ppump",
+      "createdAt": "2026-11-12T03:32:57Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

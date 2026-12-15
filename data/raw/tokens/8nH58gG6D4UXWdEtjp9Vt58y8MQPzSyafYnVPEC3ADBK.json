@@ -1,0 +1,38 @@
+{
+  "address": "8nH58gG6D4UXWdEtjp9Vt58y8MQPzSyafYnVPEC3ADBK",
+  "kind": "token",
+  "mint": "8nH58gG6D4UXWdEtjp9Vt58y8MQPzSyafYnVPEC3ADBK",
+  "meta": {
+    "address": "8nH58gG6D4UXWdEtjp9Vt58y8MQPzSyafYnVPEC3ADBK",
+    "name": "cncbunni",
+    "symbol": "cncbunni",
+    "imageUrl": "https://assets.geckoterminal.com/bj039y011we6jdbfti7vx8up93ta"
+  },
+  "pools": [
+    {
+      "address": "8TSuNbRX1HuZh8XjUx6FfbZBpa4qCssKcCENjqDBJgyz",
+      "dex": "pumpswap",
+      "name": "cncbunni / SOL",
+      "reserveUsd": 10491.8149,
+      "baseTokenAddress": "8nH58gG6D4UXWdEtjp9Vt58y8MQPzSyafYnVPEC3ADBK",
+      "createdAt": "2026-12-09T16:43:53Z"
+    },
+    {
+      "address": "HEytpM2N6DWsnHP4fdD3b5aDXJCzLkwBKkEAnHfYL7Jx",
+      "dex": "pump-fun",
+      "name": "BPD / cncbunni",
+      "reserveUsd": 1414.5102,
+      "baseTokenAddress": "CuYe357iYZK7rKMn3r1C2fALAzeMQwkUkMEnEQXGpump",
+      "createdAt": "2026-12-10T05:50:28Z"
+    },
+    {
+      "address": "4b5yrCLjSX4CFqbdv9Lmerp2iH4kRvQTYQBEt5fq8BjN",
+      "dex": "pump-fun",
+      "name": "cncbunni / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8nH58gG6D4UXWdEtjp9Vt58y8MQPzSyafYnVPEC3ADBK",
+      "createdAt": "2026-12-03T19:15:40Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

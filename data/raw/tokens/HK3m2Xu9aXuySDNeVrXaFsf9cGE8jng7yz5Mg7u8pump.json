@@ -1,0 +1,38 @@
+{
+  "address": "HK3m2Xu9aXuySDNeVrXaFsf9cGE8jng7yz5Mg7u8pump",
+  "kind": "token",
+  "mint": "HK3m2Xu9aXuySDNeVrXaFsf9cGE8jng7yz5Mg7u8pump",
+  "meta": {
+    "address": "HK3m2Xu9aXuySDNeVrXaFsf9cGE8jng7yz5Mg7u8pump",
+    "name": "RoboDog",
+    "symbol": "Rosa",
+    "imageUrl": "https://assets.geckoterminal.com/04g5ls9sdektpzbfmf1rhgmq2hp3"
+  },
+  "pools": [
+    {
+      "address": "7SkzgskGr8SXWrwaTYCz4hnwA29P2BkWWwoKpKYSbnvv",
+      "dex": "pumpswap",
+      "name": "Rosa / SOL",
+      "reserveUsd": 1402.7367,
+      "baseTokenAddress": "HK3m2Xu9aXuySDNeVrXaFsf9cGE8jng7yz5Mg7u8pump",
+      "createdAt": "2026-12-14T16:03:44Z"
+    },
+    {
+      "address": "3JGp242nMA1DWkK4eECXxNiYNCPifBxF1AKVh5UH9JEm",
+      "dex": "pump-fun",
+      "name": "Rosa / Rosa",
+      "reserveUsd": 143.9747,
+      "baseTokenAddress": "C8YUCoSCxe2CQhbf16vWxMXoYS8zYok5zuanGkywJRfh",
+      "createdAt": "2026-12-14T15:39:31Z"
+    },
+    {
+      "address": "2qnm3hN1UdvEDtqeqoz3fHQBoLvjYFtgmxZxLoj7EeXF",
+      "dex": "pump-fun",
+      "name": "Rosa / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HK3m2Xu9aXuySDNeVrXaFsf9cGE8jng7yz5Mg7u8pump",
+      "createdAt": "2026-12-14T13:32:45Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

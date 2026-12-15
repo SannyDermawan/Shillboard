@@ -10,20 +10,20 @@
   },
   "pools": [
     {
-      "address": "F14753vEpp13HCLKq7Jp1rHhMKDnvkJ7sBpT33CdXPKh",
-      "dex": "pumpswap",
-      "name": "BITBUX / WBTC",
-      "reserveUsd": 3421.1461,
-      "baseTokenAddress": "GBToirHgDHpZGa7fhKCvdbWqojAE8YTDjcTH9srEETCH",
-      "createdAt": "2026-12-10T22:18:27Z"
-    },
-    {
       "address": "EvscwhaycYSsKXTUiutFFEPdEGHf5ovkfQXXmtFx8jQp",
       "dex": "pump-fun",
       "name": "BCC / BITBUX",
       "reserveUsd": 3218.423,
       "baseTokenAddress": "5mTCRtxp94Q4A8t15FgtDW3Nu8QxiDPim3N6KRJzpump",
       "createdAt": "2026-12-10T22:41:58Z"
+    },
+    {
+      "address": "F14753vEpp13HCLKq7Jp1rHhMKDnvkJ7sBpT33CdXPKh",
+      "dex": "pumpswap",
+      "name": "BITBUX / WBTC",
+      "reserveUsd": 3058.5686,
+      "baseTokenAddress": "GBToirHgDHpZGa7fhKCvdbWqojAE8YTDjcTH9srEETCH",
+      "createdAt": "2026-12-10T22:18:27Z"
     },
     {
       "address": "MNzpkvpRqYR7z6Pj86QH95TiN87iF4bZpzMNndxMSWx",
@@ -138,37 +138,37 @@
       "createdAt": "2026-12-10T22:59:50Z"
     },
     {
+      "address": "BkxJT9sgzDirqFPXkBVp69iAcHegrXgXLJ5aMdtMVfYr",
+      "dex": "pump-fun",
+      "name": "QBTC / BITBUX",
+      "reserveUsd": 1344.38,
+      "baseTokenAddress": "2a8aioGwpbQxvJpjcqE9xVEjssX859mGW6MyjYcGpump",
+      "createdAt": "2026-12-10T22:58:13Z"
+    },
+    {
+      "address": "2XDBn1Zxou1LAEbaSu1VxoxthYYJ1Su2ftgfKcGyxnMc",
+      "dex": "pump-fun",
+      "name": "Bitoshi / BITBUX",
+      "reserveUsd": 1332.7911,
+      "baseTokenAddress": "FzSZSBEbgfyWkAyTVsNk9nZ4vJswdoxeNs8Yr8iGpump",
+      "createdAt": "2026-12-10T23:20:05Z"
+    },
+    {
+      "address": "85YcMRCCA4wovZTt1GYHz55heBnrbNEYxABtLsyT2h3B",
+      "dex": "pump-fun",
+      "name": "Quantum BTC / BITBUX",
+      "reserveUsd": 1293.9382,
+      "baseTokenAddress": "AJ7SgyoCBBoRG3NRgPWgFtCDoxrEAyumMrdXTpmGpump",
+      "createdAt": "2026-12-10T22:58:41Z"
+    },
+    {
       "address": "AwAvUMLQjVdaZtMhZMMKvfJQqeZUTweCuWkrckUJn2eZ",
       "dex": "pump-fun",
       "name": "TITBUX / BITBUX",
-      "reserveUsd": 110.0745,
+      "reserveUsd": 100.756,
       "baseTokenAddress": "2jbzdJoLpaa7GtAeiwsLbvnqxdMUm4yb4zMY2Avspump",
       "createdAt": "2026-12-10T22:17:58Z"
-    },
-    {
-      "address": "wBfzw8C5PFeNSHfuZfHa6qiAUXy7r2SKhegpJ4myWJ8",
-      "dex": "pump-fun",
-      "name": "Bitcorn / BITBUX",
-      "reserveUsd": 63.2189,
-      "baseTokenAddress": "7ob3nrEdaU1YB7SdYhk1EFNZMiGTK3yJMWPSma24pump",
-      "createdAt": "2026-12-10T23:36:36Z"
-    },
-    {
-      "address": "7rS1wLTsTGX5A8btPDyjnfpS1dwFdtQBP7o68HWAN7Go",
-      "dex": "pump-fun",
-      "name": "pqsb / BITBUX",
-      "reserveUsd": 52.3586,
-      "baseTokenAddress": "CTSWrCy5NEFLhuh1z3rAv9xBgWd6zvGsUf7VvyMrpump",
-      "createdAt": "2026-12-10T22:54:34Z"
-    },
-    {
-      "address": "4xGGnGaKQaTH9B3B87cfZ7UK6BYMx1cKD5YFBu3zHhVa",
-      "dex": "meteora-damm-v2",
-      "name": "BITBUX / SOL",
-      "reserveUsd": 0.8842,
-      "baseTokenAddress": "GBToirHgDHpZGa7fhKCvdbWqojAE8YTDjcTH9srEETCH",
-      "createdAt": "2026-12-10T22:20:12Z"
     }
   ],
-  "checkedAt": 1797145972
+  "checkedAt": 1797304794
 }

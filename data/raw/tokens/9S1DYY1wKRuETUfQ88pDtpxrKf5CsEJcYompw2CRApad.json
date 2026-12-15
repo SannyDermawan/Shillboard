@@ -1,0 +1,38 @@
+{
+  "address": "9S1DYY1wKRuETUfQ88pDtpxrKf5CsEJcYompw2CRApad",
+  "kind": "token",
+  "mint": "9S1DYY1wKRuETUfQ88pDtpxrKf5CsEJcYompw2CRApad",
+  "meta": {
+    "address": "9S1DYY1wKRuETUfQ88pDtpxrKf5CsEJcYompw2CRApad",
+    "name": "meow",
+    "symbol": "MEOW",
+    "imageUrl": "https://assets.geckoterminal.com/kzaor948di02sqy904h19pawiah4"
+  },
+  "pools": [
+    {
+      "address": "3qKCbX8WvRwNDv9UHeziML8Xk9UmcE7ZKSSF2aQeouP1",
+      "dex": "raydium",
+      "name": "MEOW / SOL",
+      "reserveUsd": 5187.3426,
+      "baseTokenAddress": "9S1DYY1wKRuETUfQ88pDtpxrKf5CsEJcYompw2CRApad",
+      "createdAt": "2026-11-10T01:29:47Z"
+    },
+    {
+      "address": "4ekDqdcR9vhFKbMutCL9HkDFjtDfmC9dUmuNZcmQVt3t",
+      "dex": "meteora",
+      "name": "MEOW / SOL",
+      "reserveUsd": 31.087,
+      "baseTokenAddress": "9S1DYY1wKRuETUfQ88pDtpxrKf5CsEJcYompw2CRApad",
+      "createdAt": "2026-11-10T01:58:11Z"
+    },
+    {
+      "address": "5s2q1C1Yjvpv5qZhW8a2PxQv92Aa9VeYwfT1PnmNKZgy",
+      "dex": "raydium-launchlab",
+      "name": "MEOW / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9S1DYY1wKRuETUfQ88pDtpxrKf5CsEJcYompw2CRApad",
+      "createdAt": "2026-11-10T01:10:56Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

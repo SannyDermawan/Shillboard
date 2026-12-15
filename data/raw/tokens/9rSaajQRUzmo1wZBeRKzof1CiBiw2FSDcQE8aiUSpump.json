@@ -1,0 +1,38 @@
+{
+  "address": "9rSaajQRUzmo1wZBeRKzof1CiBiw2FSDcQE8aiUSpump",
+  "kind": "token",
+  "mint": "9rSaajQRUzmo1wZBeRKzof1CiBiw2FSDcQE8aiUSpump",
+  "meta": {
+    "address": "9rSaajQRUzmo1wZBeRKzof1CiBiw2FSDcQE8aiUSpump",
+    "name": "DID",
+    "symbol": "DID",
+    "imageUrl": "https://assets.geckoterminal.com/x4ktao8thytle5np8ijqsjjoac1o"
+  },
+  "pools": [
+    {
+      "address": "C9T2UiNzG1LXFYXfUwCpQT4sEGKAYY61ygA4cVC4pToe",
+      "dex": "pumpswap",
+      "name": "DID / SOL",
+      "reserveUsd": 1347.7006,
+      "baseTokenAddress": "9rSaajQRUzmo1wZBeRKzof1CiBiw2FSDcQE8aiUSpump",
+      "createdAt": "2026-11-12T20:24:21Z"
+    },
+    {
+      "address": "oLKAQ4URAzkvqgavCJRT2CuEa1xXPT3nDP97BTYmV1G",
+      "dex": "meteora-damm-v2",
+      "name": "DID / SOL",
+      "reserveUsd": 5.70744208213468e-7,
+      "baseTokenAddress": "9rSaajQRUzmo1wZBeRKzof1CiBiw2FSDcQE8aiUSpump",
+      "createdAt": "2026-11-12T20:31:00Z"
+    },
+    {
+      "address": "A8ST2k74QCSgF28Eb6BjeRrH1FcMbDhdVkTzh23QSPTq",
+      "dex": "pump-fun",
+      "name": "DID / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9rSaajQRUzmo1wZBeRKzof1CiBiw2FSDcQE8aiUSpump",
+      "createdAt": "2026-11-12T20:24:21Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

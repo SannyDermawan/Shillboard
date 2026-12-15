@@ -1,0 +1,38 @@
+{
+  "address": "FsrG9rszVRS66E2fFVGc4xmmWUpB82m569o86RXMpump",
+  "kind": "token",
+  "mint": "FsrG9rszVRS66E2fFVGc4xmmWUpB82m569o86RXMpump",
+  "meta": {
+    "address": "FsrG9rszVRS66E2fFVGc4xmmWUpB82m569o86RXMpump",
+    "name": "ni hao dog",
+    "symbol": "wanghao",
+    "imageUrl": "https://assets.geckoterminal.com/68mwk52qcvez37svkjt7srmp1ymh"
+  },
+  "pools": [
+    {
+      "address": "Bgh2rfgnQPTCUMZJ5qj689juaU9c9Qyu1kYi4DQQG5ru",
+      "dex": "pumpswap",
+      "name": "wanghao / SOL",
+      "reserveUsd": 1319.2711,
+      "baseTokenAddress": "FsrG9rszVRS66E2fFVGc4xmmWUpB82m569o86RXMpump",
+      "createdAt": "2026-11-11T16:58:48Z"
+    },
+    {
+      "address": "A2PdGG7rjqjpRxJwZiprt2KWjuzCqPMm9Qb5FJ1n689x",
+      "dex": "meteora-damm-v2",
+      "name": "wanghao / SOL",
+      "reserveUsd": 2.5610899481245e-7,
+      "baseTokenAddress": "FsrG9rszVRS66E2fFVGc4xmmWUpB82m569o86RXMpump",
+      "createdAt": "2026-11-11T17:01:03Z"
+    },
+    {
+      "address": "5iSp4aTHLK9ZopZiimvTMgvvHDgzbZRjqiS4Ze3ZxU9a",
+      "dex": "pump-fun",
+      "name": "wanghao / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FsrG9rszVRS66E2fFVGc4xmmWUpB82m569o86RXMpump",
+      "createdAt": "2026-11-11T16:58:48Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

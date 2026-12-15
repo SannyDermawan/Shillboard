@@ -1,0 +1,38 @@
+{
+  "address": "Dbnum5j8Dvchiu3vHehgZQhr9hVpBPBseMWMMNMKpump",
+  "kind": "token",
+  "mint": "Dbnum5j8Dvchiu3vHehgZQhr9hVpBPBseMWMMNMKpump",
+  "meta": {
+    "address": "Dbnum5j8Dvchiu3vHehgZQhr9hVpBPBseMWMMNMKpump",
+    "name": "zuzu",
+    "symbol": "zuzu",
+    "imageUrl": "https://assets.geckoterminal.com/274yx2zzh7x2str0ttf2y4dszz5a"
+  },
+  "pools": [
+    {
+      "address": "EELbSciCRcKNhh1ZbWJvSMngeegPVBU6E92SuKHHucbi",
+      "dex": "pump-fun",
+      "name": "zuzu / PUMP",
+      "reserveUsd": 8981.8078,
+      "baseTokenAddress": "Dbnum5j8Dvchiu3vHehgZQhr9hVpBPBseMWMMNMKpump",
+      "createdAt": "2026-11-09T22:08:33Z"
+    },
+    {
+      "address": "E5WoWZWWkJvcujBNa8uCJ3GptnFAMMLegafGUL3bZ1ZX",
+      "dex": "pumpswap",
+      "name": "zuzu / PUMP",
+      "reserveUsd": 1532.8072,
+      "baseTokenAddress": "Dbnum5j8Dvchiu3vHehgZQhr9hVpBPBseMWMMNMKpump",
+      "createdAt": "2026-11-09T22:22:37Z"
+    },
+    {
+      "address": "8JLY1SPGEzB6WzQbDTLC4Ac98Fk4usQcy314xgq1s5pb",
+      "dex": "meteora-damm-v2",
+      "name": "zuzu / SOL",
+      "reserveUsd": 1.72773787561745e-7,
+      "baseTokenAddress": "Dbnum5j8Dvchiu3vHehgZQhr9hVpBPBseMWMMNMKpump",
+      "createdAt": "2026-11-09T22:19:25Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,38 @@
+{
+  "address": "Dufc9G5eToh8gXXxKDtLCDeBLnhc9MVPLMtEtrV1pump",
+  "kind": "token",
+  "mint": "Dufc9G5eToh8gXXxKDtLCDeBLnhc9MVPLMtEtrV1pump",
+  "meta": {
+    "address": "Dufc9G5eToh8gXXxKDtLCDeBLnhc9MVPLMtEtrV1pump",
+    "name": "Pepetide",
+    "symbol": "Pepetide",
+    "imageUrl": "https://assets.geckoterminal.com/bvn77wscazifz9oey8zmwd56nvif"
+  },
+  "pools": [
+    {
+      "address": "7iNRXbLmze6YBy7iZKMYW93gSkNfL9ruRiAeSkH4FWCb",
+      "dex": "pumpswap",
+      "name": "Pepetide / SOL",
+      "reserveUsd": 1354.3245,
+      "baseTokenAddress": "Dufc9G5eToh8gXXxKDtLCDeBLnhc9MVPLMtEtrV1pump",
+      "createdAt": "2026-11-10T06:42:28Z"
+    },
+    {
+      "address": "ApbnE6SRzBw9rsqcRruNsZCy7FFrdXfyGWVWtwAJMQjB",
+      "dex": "meteora-damm-v2",
+      "name": "Pepetide / SOL",
+      "reserveUsd": 8.48848696303898e-8,
+      "baseTokenAddress": "Dufc9G5eToh8gXXxKDtLCDeBLnhc9MVPLMtEtrV1pump",
+      "createdAt": "2026-11-10T06:57:12Z"
+    },
+    {
+      "address": "ACgnhhNEucbFSwYtBUMyC8bNQZ2bguBZtV9jXb6LonbP",
+      "dex": "pump-fun",
+      "name": "Pepetide / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Dufc9G5eToh8gXXxKDtLCDeBLnhc9MVPLMtEtrV1pump",
+      "createdAt": "2026-11-10T06:37:10Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

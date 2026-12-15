@@ -1,0 +1,46 @@
+{
+  "address": "4Q9b2CGx5HXP36BFMx6uWMrGK4arKChfWg8dzZKYpump",
+  "kind": "token",
+  "mint": "4Q9b2CGx5HXP36BFMx6uWMrGK4arKChfWg8dzZKYpump",
+  "meta": {
+    "address": "4Q9b2CGx5HXP36BFMx6uWMrGK4arKChfWg8dzZKYpump",
+    "name": "十七",
+    "symbol": "Shiqi",
+    "imageUrl": "https://assets.geckoterminal.com/kca3w1qp9qxvitjdx8uk078ju8ub"
+  },
+  "pools": [
+    {
+      "address": "F2ihbdRBqRVzbTw3pkaMF51aScKaAG1MTr9vDbi1TedV",
+      "dex": "pumpswap",
+      "name": "Shiqi / SOL",
+      "reserveUsd": 1369.3781,
+      "baseTokenAddress": "4Q9b2CGx5HXP36BFMx6uWMrGK4arKChfWg8dzZKYpump",
+      "createdAt": "2026-11-12T07:15:20Z"
+    },
+    {
+      "address": "BcSF32FSqcri1SQ7kkW7LqAAv1zH1nHsJHsu5hMYD73x",
+      "dex": "pump-fun",
+      "name": "FLYINGSHI / Shiqi",
+      "reserveUsd": 168.9913,
+      "baseTokenAddress": "C1qmydA1JMtsVTMbVbZuTeoASb5vVxruqYiCzgcbpump",
+      "createdAt": "2026-11-12T07:49:49Z"
+    },
+    {
+      "address": "GLLjLyT5Lv2CTaHL9JUJCJsXAT6y7p4ePWr4GFaDeEoK",
+      "dex": "meteora-damm-v2",
+      "name": "Shiqi / SOL",
+      "reserveUsd": 3.31500681415543e-7,
+      "baseTokenAddress": "4Q9b2CGx5HXP36BFMx6uWMrGK4arKChfWg8dzZKYpump",
+      "createdAt": "2026-11-12T06:40:23Z"
+    },
+    {
+      "address": "HUCGDW2pkEHkvz7pkq4ewv35MbQknEMaSepeCsyQW2gY",
+      "dex": "pump-fun",
+      "name": "Shiqi / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4Q9b2CGx5HXP36BFMx6uWMrGK4arKChfWg8dzZKYpump",
+      "createdAt": "2026-11-12T06:27:45Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

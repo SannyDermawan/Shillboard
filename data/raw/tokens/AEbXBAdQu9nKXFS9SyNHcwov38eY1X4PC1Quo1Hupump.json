@@ -1,0 +1,38 @@
+{
+  "address": "AEbXBAdQu9nKXFS9SyNHcwov38eY1X4PC1Quo1Hupump",
+  "kind": "token",
+  "mint": "AEbXBAdQu9nKXFS9SyNHcwov38eY1X4PC1Quo1Hupump",
+  "meta": {
+    "address": "AEbXBAdQu9nKXFS9SyNHcwov38eY1X4PC1Quo1Hupump",
+    "name": "Mutt",
+    "symbol": "MUTT",
+    "imageUrl": "https://assets.geckoterminal.com/gpeah965dc5oph7xj6s5j3ev35xf"
+  },
+  "pools": [
+    {
+      "address": "2DFTpu7o4fy9a9vKztxfhZrBwUrnJ4YwHtG3g6Zra5sJ",
+      "dex": "pumpswap",
+      "name": "MUTT / SOL",
+      "reserveUsd": 1432.7439,
+      "baseTokenAddress": "AEbXBAdQu9nKXFS9SyNHcwov38eY1X4PC1Quo1Hupump",
+      "createdAt": "2026-11-07T21:22:06Z"
+    },
+    {
+      "address": "656yHKoUT3VMTxHamKggEMQ4M55TCWkeu3tyZKZh3nK2",
+      "dex": "meteora-damm-v2",
+      "name": "MUTT / SOL",
+      "reserveUsd": 8.0643396608795e-7,
+      "baseTokenAddress": "AEbXBAdQu9nKXFS9SyNHcwov38eY1X4PC1Quo1Hupump",
+      "createdAt": "2026-11-07T21:18:19Z"
+    },
+    {
+      "address": "Ee7ZttfKXFGvYroUSbfuZR64mZcJZ9g93QQ48zd746W3",
+      "dex": "pump-fun",
+      "name": "MUTT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AEbXBAdQu9nKXFS9SyNHcwov38eY1X4PC1Quo1Hupump",
+      "createdAt": "2026-11-07T21:14:33Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

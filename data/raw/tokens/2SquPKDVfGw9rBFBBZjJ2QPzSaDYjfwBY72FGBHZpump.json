@@ -1,0 +1,30 @@
+{
+  "address": "2SquPKDVfGw9rBFBBZjJ2QPzSaDYjfwBY72FGBHZpump",
+  "kind": "token",
+  "mint": "2SquPKDVfGw9rBFBBZjJ2QPzSaDYjfwBY72FGBHZpump",
+  "meta": {
+    "address": "2SquPKDVfGw9rBFBBZjJ2QPzSaDYjfwBY72FGBHZpump",
+    "name": "CatDogPigMonkey",
+    "symbol": "MUTTAPE",
+    "imageUrl": "https://assets.geckoterminal.com/1w406msp8ee717kf8rphatzjkvcn"
+  },
+  "pools": [
+    {
+      "address": "4Srofe2xgVd7ji81kwnR8ESvXVWXUpPipo9vTQuxFT4Q",
+      "dex": "pumpswap",
+      "name": "MUTTAPE / SOL",
+      "reserveUsd": 1526.6629,
+      "baseTokenAddress": "2SquPKDVfGw9rBFBBZjJ2QPzSaDYjfwBY72FGBHZpump",
+      "createdAt": "2026-11-07T03:33:47Z"
+    },
+    {
+      "address": "HZ46wgNwKQDEJxbf4mBuc3jUnZFvcCECpPpn1zfZgy5A",
+      "dex": "pump-fun",
+      "name": "MUTTAPE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2SquPKDVfGw9rBFBBZjJ2QPzSaDYjfwBY72FGBHZpump",
+      "createdAt": "2026-11-07T03:33:47Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,30 @@
+{
+  "address": "JBpiSXe4y6mi3whXe31zBpCNXfN3sGwDZdQNDT8spump",
+  "kind": "token",
+  "mint": "JBpiSXe4y6mi3whXe31zBpCNXfN3sGwDZdQNDT8spump",
+  "meta": {
+    "address": "JBpiSXe4y6mi3whXe31zBpCNXfN3sGwDZdQNDT8spump",
+    "name": "SINGE",
+    "symbol": "SINGE",
+    "imageUrl": "https://assets.geckoterminal.com/o7oy97ez6d4z3s4igv6xfl6vcpbz"
+  },
+  "pools": [
+    {
+      "address": "JBhLS5v5AzQBRip2BsrHvZegfWxs2Cd73bNJ5L9PU4fL",
+      "dex": "pumpswap",
+      "name": "SINGE / SOL",
+      "reserveUsd": 1235.9438,
+      "baseTokenAddress": "JBpiSXe4y6mi3whXe31zBpCNXfN3sGwDZdQNDT8spump",
+      "createdAt": "2026-12-13T16:37:21Z"
+    },
+    {
+      "address": "J4GUSWtQwYtbHeQPKQMk2tvpD9FREWULUi5iRMYvxwSM",
+      "dex": "pump-fun",
+      "name": "SINGE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "JBpiSXe4y6mi3whXe31zBpCNXfN3sGwDZdQNDT8spump",
+      "createdAt": "2026-12-13T16:19:10Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

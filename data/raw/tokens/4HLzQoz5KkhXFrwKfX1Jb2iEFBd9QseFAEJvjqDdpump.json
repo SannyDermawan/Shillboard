@@ -1,0 +1,30 @@
+{
+  "address": "4HLzQoz5KkhXFrwKfX1Jb2iEFBd9QseFAEJvjqDdpump",
+  "kind": "token",
+  "mint": "4HLzQoz5KkhXFrwKfX1Jb2iEFBd9QseFAEJvjqDdpump",
+  "meta": {
+    "address": "4HLzQoz5KkhXFrwKfX1Jb2iEFBd9QseFAEJvjqDdpump",
+    "name": "DaKitty",
+    "symbol": "DAKITTY",
+    "imageUrl": "https://assets.geckoterminal.com/1liffy54d7feknc9cozrqasqbl1p"
+  },
+  "pools": [
+    {
+      "address": "EmuspofP6hCAVZxeDujtF6Wk2ZrkUzeJk9bgoam2oH9b",
+      "dex": "pumpswap",
+      "name": "DAKITTY / SOL",
+      "reserveUsd": 1358.5447,
+      "baseTokenAddress": "4HLzQoz5KkhXFrwKfX1Jb2iEFBd9QseFAEJvjqDdpump",
+      "createdAt": "2026-11-10T15:55:37Z"
+    },
+    {
+      "address": "5e7RsipzzAoeLuTSH12aEyUC5cuwQkUdZKkPjw8D7EYn",
+      "dex": "pump-fun",
+      "name": "DAKITTY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4HLzQoz5KkhXFrwKfX1Jb2iEFBd9QseFAEJvjqDdpump",
+      "createdAt": "2026-11-10T15:55:37Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

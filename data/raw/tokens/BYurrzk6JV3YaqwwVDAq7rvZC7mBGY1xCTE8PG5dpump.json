@@ -1,0 +1,46 @@
+{
+  "address": "BYurrzk6JV3YaqwwVDAq7rvZC7mBGY1xCTE8PG5dpump",
+  "kind": "token",
+  "mint": "BYurrzk6JV3YaqwwVDAq7rvZC7mBGY1xCTE8PG5dpump",
+  "meta": {
+    "address": "BYurrzk6JV3YaqwwVDAq7rvZC7mBGY1xCTE8PG5dpump",
+    "name": "ASSCOIN",
+    "symbol": "ASS",
+    "imageUrl": "https://assets.geckoterminal.com/3f2olpn49k3bdgan49uqcucux8b6"
+  },
+  "pools": [
+    {
+      "address": "FbjV8DZFeegVQGSRkBVntwEe8R8Qk3BLJrq1t6NCVD7t",
+      "dex": "pumpswap",
+      "name": "ASS / AAPLx",
+      "reserveUsd": 3018.6555,
+      "baseTokenAddress": "BYurrzk6JV3YaqwwVDAq7rvZC7mBGY1xCTE8PG5dpump",
+      "createdAt": "2026-11-10T07:08:10Z"
+    },
+    {
+      "address": "9dHXpGhMjrxWUzechFsJBKRX3EY7p7haPsDmydqshtNs",
+      "dex": "pump-fun",
+      "name": "TIT / ASS",
+      "reserveUsd": 227.9694,
+      "baseTokenAddress": "J7xZ3ZQ4XL2aev3dynkd47ozJQDA59AJacimn3Wdpump",
+      "createdAt": "2026-11-10T07:10:48Z"
+    },
+    {
+      "address": "9u9LxNsVssc4piNaqHVxawjmUTQ3MbvjKeDGzb3Ujati",
+      "dex": "meteora-damm-v2",
+      "name": "ASS / SOL",
+      "reserveUsd": 5.99938811922521e-7,
+      "baseTokenAddress": "BYurrzk6JV3YaqwwVDAq7rvZC7mBGY1xCTE8PG5dpump",
+      "createdAt": "2026-11-10T07:18:24Z"
+    },
+    {
+      "address": "8HNnUyPvmQg8JzwwT8eToR1whcd7fSa7SWhTwZ6DZf5Q",
+      "dex": "pump-fun",
+      "name": "ASS / AAPLx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BYurrzk6JV3YaqwwVDAq7rvZC7mBGY1xCTE8PG5dpump",
+      "createdAt": "2026-11-10T06:58:03Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

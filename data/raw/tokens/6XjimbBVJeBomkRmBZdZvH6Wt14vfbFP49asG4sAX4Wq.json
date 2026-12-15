@@ -1,0 +1,38 @@
+{
+  "address": "6XjimbBVJeBomkRmBZdZvH6Wt14vfbFP49asG4sAX4Wq",
+  "kind": "token",
+  "mint": "6XjimbBVJeBomkRmBZdZvH6Wt14vfbFP49asG4sAX4Wq",
+  "meta": {
+    "address": "6XjimbBVJeBomkRmBZdZvH6Wt14vfbFP49asG4sAX4Wq",
+    "name": "Basket",
+    "symbol": "BASKET",
+    "imageUrl": "https://assets.geckoterminal.com/i1o2t93i1qoeshs47unje6iq33ma"
+  },
+  "pools": [
+    {
+      "address": "4EDETAHvGEsC1jB55cQdN8hxTaSZ9AdLkyKW1sV4PEZd",
+      "dex": "pumpswap",
+      "name": "BASKET / SOL",
+      "reserveUsd": 24295.071,
+      "baseTokenAddress": "6XjimbBVJeBomkRmBZdZvH6Wt14vfbFP49asG4sAX4Wq",
+      "createdAt": "2026-12-13T18:31:44Z"
+    },
+    {
+      "address": "HFwERRJ7hAPgjDUZYVKn6bUde9EfyoeTh9HxSnXthW4Z",
+      "dex": "meteora-damm-v2",
+      "name": "BASKET / SOL",
+      "reserveUsd": 0.0444,
+      "baseTokenAddress": "6XjimbBVJeBomkRmBZdZvH6Wt14vfbFP49asG4sAX4Wq",
+      "createdAt": "2026-12-13T18:31:44Z"
+    },
+    {
+      "address": "HNzoqo4aGtPSieAGbY4QRHTZ9eLTVVQDgCASWzuG78oy",
+      "dex": "meteora-dbc",
+      "name": "BASKET / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6XjimbBVJeBomkRmBZdZvH6Wt14vfbFP49asG4sAX4Wq",
+      "createdAt": "2026-12-13T18:31:44Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

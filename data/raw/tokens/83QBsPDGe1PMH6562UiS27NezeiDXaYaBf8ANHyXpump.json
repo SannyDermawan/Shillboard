@@ -1,0 +1,46 @@
+{
+  "address": "83QBsPDGe1PMH6562UiS27NezeiDXaYaBf8ANHyXpump",
+  "kind": "token",
+  "mint": "83QBsPDGe1PMH6562UiS27NezeiDXaYaBf8ANHyXpump",
+  "meta": {
+    "address": "83QBsPDGe1PMH6562UiS27NezeiDXaYaBf8ANHyXpump",
+    "name": "Meme Maker General",
+    "symbol": "MMG",
+    "imageUrl": "https://assets.geckoterminal.com/8s1nhv64o3sok3ux86lq154vrxww"
+  },
+  "pools": [
+    {
+      "address": "HSq5an5BCas5ctGS867851RZjWfBXwmmhLdykUFppHEX",
+      "dex": "pumpswap",
+      "name": "MMG / SOL",
+      "reserveUsd": 1269.8446,
+      "baseTokenAddress": "83QBsPDGe1PMH6562UiS27NezeiDXaYaBf8ANHyXpump",
+      "createdAt": "2026-11-12T00:13:47Z"
+    },
+    {
+      "address": "6eYwvq8QSKQJLMkBMVWacgTFGS7UV3oqq59NyMa2Epmx",
+      "dex": "meteora-damm-v2",
+      "name": "MMG / SOL",
+      "reserveUsd": 1.65779994419011e-7,
+      "baseTokenAddress": "83QBsPDGe1PMH6562UiS27NezeiDXaYaBf8ANHyXpump",
+      "createdAt": "2026-11-12T00:20:56Z"
+    },
+    {
+      "address": "J7UcJBHprUgYMBpH784jpsc8nJJhGM7Dc1PBz5Hj3xtf",
+      "dex": "pump-fun",
+      "name": "MMG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "83QBsPDGe1PMH6562UiS27NezeiDXaYaBf8ANHyXpump",
+      "createdAt": "2026-11-12T00:12:43Z"
+    },
+    {
+      "address": "ADgfQNN7z28CPmkvh4NPYuvMmGi4QHE6uwUBzuoWRTzb",
+      "dex": "manifest",
+      "name": "MMG / USDC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "83QBsPDGe1PMH6562UiS27NezeiDXaYaBf8ANHyXpump",
+      "createdAt": "2026-11-12T00:24:17Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

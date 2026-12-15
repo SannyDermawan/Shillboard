@@ -1,0 +1,38 @@
+{
+  "address": "H2SQUiRy8bvAv2yARwajptdLKi9BTYDoWLvu5cbpump",
+  "kind": "token",
+  "mint": "H2SQUiRy8bvAv2yARwajptdLKi9BTYDoWLvu5cbpump",
+  "meta": {
+    "address": "H2SQUiRy8bvAv2yARwajptdLKi9BTYDoWLvu5cbpump",
+    "name": "A Micro Dick",
+    "symbol": "AMD",
+    "imageUrl": "https://assets.geckoterminal.com/w93mqbstbdqgmowbqtypdb95xuto"
+  },
+  "pools": [
+    {
+      "address": "HgQn2RWKzKo93FfnQcag2bg4BGsGuVSes2PQS1JqGcxQ",
+      "dex": "pumpswap",
+      "name": "AMD / SOL",
+      "reserveUsd": 1483.3745,
+      "baseTokenAddress": "H2SQUiRy8bvAv2yARwajptdLKi9BTYDoWLvu5cbpump",
+      "createdAt": "2026-11-13T02:31:31Z"
+    },
+    {
+      "address": "EzKBRmy72HMHFN5367ETkpH9LXD3bcmjUpWRMoQxxgDi",
+      "dex": "meteora-damm-v2",
+      "name": "AMD / SOL",
+      "reserveUsd": 4.73060277854157e-7,
+      "baseTokenAddress": "H2SQUiRy8bvAv2yARwajptdLKi9BTYDoWLvu5cbpump",
+      "createdAt": "2026-11-13T02:43:35Z"
+    },
+    {
+      "address": "CMjWe1upi7hS6gnWiTL5hMNChiHoGJXm6fznYELHJ2Ur",
+      "dex": "pump-fun",
+      "name": "AMD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "H2SQUiRy8bvAv2yARwajptdLKi9BTYDoWLvu5cbpump",
+      "createdAt": "2026-11-13T02:31:31Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

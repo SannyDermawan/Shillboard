@@ -10,13 +10,21 @@
   },
   "pools": [
     {
+      "address": "6PPC85ZXGPgZPrCArcDjMi269YZZufsihdabVQkLaLfN",
+      "dex": "pumpswap",
+      "name": "BALLS / WBTC",
+      "reserveUsd": 7889.0838,
+      "baseTokenAddress": "YQQyhsavZboNEJLgG9SZyLVt2KArwP1H3NTdhTtETCH",
+      "createdAt": "2026-12-13T20:08:03Z"
+    },
+    {
       "address": "ED3PGgFBrLKzoqS8uNRSKmjG7DcDvnqKyUCX8kQHRiV4",
       "dex": "pump-fun",
       "name": "BALLS / WBTC",
-      "reserveUsd": 7662.768,
+      "reserveUsd": 0,
       "baseTokenAddress": "YQQyhsavZboNEJLgG9SZyLVt2KArwP1H3NTdhTtETCH",
       "createdAt": "2026-12-10T01:22:25Z"
     }
   ],
-  "checkedAt": 1797145972
+  "checkedAt": 1797304794
 }

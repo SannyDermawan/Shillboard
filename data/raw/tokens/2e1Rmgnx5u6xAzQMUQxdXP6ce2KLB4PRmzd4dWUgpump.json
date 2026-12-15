@@ -1,0 +1,30 @@
+{
+  "address": "2e1Rmgnx5u6xAzQMUQxdXP6ce2KLB4PRmzd4dWUgpump",
+  "kind": "token",
+  "mint": "2e1Rmgnx5u6xAzQMUQxdXP6ce2KLB4PRmzd4dWUgpump",
+  "meta": {
+    "address": "2e1Rmgnx5u6xAzQMUQxdXP6ce2KLB4PRmzd4dWUgpump",
+    "name": "calldrop.fun",
+    "symbol": "CALLDROP",
+    "imageUrl": "https://assets.geckoterminal.com/43bew8pdsms2ua42b7px0ljb2qq4"
+  },
+  "pools": [
+    {
+      "address": "BinpMVitrNoY9WVp6ZNQKu1fPT8KyxyEQFthHKeFBjMy",
+      "dex": "pumpswap",
+      "name": "CALLDROP / SOL",
+      "reserveUsd": 1406.8365,
+      "baseTokenAddress": "2e1Rmgnx5u6xAzQMUQxdXP6ce2KLB4PRmzd4dWUgpump",
+      "createdAt": "2026-12-13T21:41:31Z"
+    },
+    {
+      "address": "CP23kh7oAEtk3jPAbPNizFo41zpw2sth3tQ3mBaB4hBM",
+      "dex": "pump-fun",
+      "name": "CALLDROP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2e1Rmgnx5u6xAzQMUQxdXP6ce2KLB4PRmzd4dWUgpump",
+      "createdAt": "2026-12-13T21:35:08Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

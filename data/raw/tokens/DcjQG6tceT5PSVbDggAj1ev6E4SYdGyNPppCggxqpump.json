@@ -1,0 +1,54 @@
+{
+  "address": "DcjQG6tceT5PSVbDggAj1ev6E4SYdGyNPppCggxqpump",
+  "kind": "token",
+  "mint": "DcjQG6tceT5PSVbDggAj1ev6E4SYdGyNPppCggxqpump",
+  "meta": {
+    "address": "DcjQG6tceT5PSVbDggAj1ev6E4SYdGyNPppCggxqpump",
+    "name": "descend",
+    "symbol": "descend",
+    "imageUrl": "https://assets.geckoterminal.com/3wc5rux2rx38j7xr4mnr0xilfq4q"
+  },
+  "pools": [
+    {
+      "address": "frHp3MHokg6q3qTuQG1KaBezkZaCYtLfaHHirKpdzPD",
+      "dex": "pumpswap",
+      "name": "descend / SOL",
+      "reserveUsd": 1500.9686,
+      "baseTokenAddress": "DcjQG6tceT5PSVbDggAj1ev6E4SYdGyNPppCggxqpump",
+      "createdAt": "2026-11-13T23:17:29Z"
+    },
+    {
+      "address": "29gDMCi22oZHLoasth7zUkrhTeaXJY7b55zxEyFhMQt9",
+      "dex": "meteora-damm-v2",
+      "name": "descend / USDT",
+      "reserveUsd": 0.00000300635448541918,
+      "baseTokenAddress": "DcjQG6tceT5PSVbDggAj1ev6E4SYdGyNPppCggxqpump",
+      "createdAt": "2026-11-13T23:20:00Z"
+    },
+    {
+      "address": "FJH6s5RKzmXMk3EbYUp15mwDyvJiVyjG77pkSZ7Fs52e",
+      "dex": "meteora-damm-v2",
+      "name": "descend / USDC",
+      "reserveUsd": 0.00000300211630499384,
+      "baseTokenAddress": "DcjQG6tceT5PSVbDggAj1ev6E4SYdGyNPppCggxqpump",
+      "createdAt": "2026-11-13T23:20:00Z"
+    },
+    {
+      "address": "5bknpUkfPQMXjHuWjtDBU5wPKUjEefo1Vx81hwiQCaDe",
+      "dex": "meteora-damm-v2",
+      "name": "descend / SOL",
+      "reserveUsd": 3.92355563621903e-7,
+      "baseTokenAddress": "DcjQG6tceT5PSVbDggAj1ev6E4SYdGyNPppCggxqpump",
+      "createdAt": "2026-11-13T23:20:00Z"
+    },
+    {
+      "address": "7jXEXcrp7EmWrF7e9sZwqghpEYqMupnSywcTAH1g7Rfc",
+      "dex": "pump-fun",
+      "name": "descend / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DcjQG6tceT5PSVbDggAj1ev6E4SYdGyNPppCggxqpump",
+      "createdAt": "2026-11-13T23:17:10Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,30 @@
+{
+  "address": "6GDZDod7AwA1usZNLYcFqfXRjX4k6Uc1SdKLEGYFpump",
+  "kind": "token",
+  "mint": "6GDZDod7AwA1usZNLYcFqfXRjX4k6Uc1SdKLEGYFpump",
+  "meta": {
+    "address": "6GDZDod7AwA1usZNLYcFqfXRjX4k6Uc1SdKLEGYFpump",
+    "name": "Heartbeat Cat",
+    "symbol": "BEATCAT",
+    "imageUrl": "https://assets.geckoterminal.com/hg8v88gskh9t1hbultjukp61wpeq"
+  },
+  "pools": [
+    {
+      "address": "9xFMEEze32x38DzVj49fkhcqkRfpfg9YQ38dN6HWDNMH",
+      "dex": "pumpswap",
+      "name": "BEATCAT / SOL",
+      "reserveUsd": 1096.9831,
+      "baseTokenAddress": "6GDZDod7AwA1usZNLYcFqfXRjX4k6Uc1SdKLEGYFpump",
+      "createdAt": "2026-12-13T17:01:07Z"
+    },
+    {
+      "address": "Dor8snBWhr5H6eVu2xb6dR3MrNQXrdMG5VtQnprDD1HR",
+      "dex": "pump-fun",
+      "name": "BEATCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6GDZDod7AwA1usZNLYcFqfXRjX4k6Uc1SdKLEGYFpump",
+      "createdAt": "2026-12-13T16:43:14Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

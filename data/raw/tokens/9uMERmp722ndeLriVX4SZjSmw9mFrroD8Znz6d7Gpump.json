@@ -1,0 +1,46 @@
+{
+  "address": "9uMERmp722ndeLriVX4SZjSmw9mFrroD8Znz6d7Gpump",
+  "kind": "token",
+  "mint": "9uMERmp722ndeLriVX4SZjSmw9mFrroD8Znz6d7Gpump",
+  "meta": {
+    "address": "9uMERmp722ndeLriVX4SZjSmw9mFrroD8Znz6d7Gpump",
+    "name": "snog",
+    "symbol": "snog",
+    "imageUrl": "https://assets.geckoterminal.com/e3vyjwod9ylqk0amept65xgijlyd"
+  },
+  "pools": [
+    {
+      "address": "HBvswNwjK62MxFvkCoajecRzuiLFNBPLbu1Nz89a5R9T",
+      "dex": "pumpswap",
+      "name": "snog / SOL",
+      "reserveUsd": 1279.7032,
+      "baseTokenAddress": "9uMERmp722ndeLriVX4SZjSmw9mFrroD8Znz6d7Gpump",
+      "createdAt": "2026-11-13T18:53:36Z"
+    },
+    {
+      "address": "6NyyxKoJiNKnLhE8KCfK42iiVhEiWKJSjQ3kr3bhRhg5",
+      "dex": "meteora-damm-v2",
+      "name": "snog / SOL",
+      "reserveUsd": 2.41356451250606e-7,
+      "baseTokenAddress": "9uMERmp722ndeLriVX4SZjSmw9mFrroD8Znz6d7Gpump",
+      "createdAt": "2026-11-13T18:58:00Z"
+    },
+    {
+      "address": "A4rHnDcjXZMeSBx6HSFairznuEWqtdVM6epN2odys2p4",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / snog",
+      "reserveUsd": 1.421826216e-9,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-11-13T18:55:46Z"
+    },
+    {
+      "address": "9zfpi6RiLrrhMuvPhavvRSc6uD2ySwPowQ2p8dhw9xUt",
+      "dex": "pump-fun",
+      "name": "snog / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9uMERmp722ndeLriVX4SZjSmw9mFrroD8Znz6d7Gpump",
+      "createdAt": "2026-11-13T18:52:40Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

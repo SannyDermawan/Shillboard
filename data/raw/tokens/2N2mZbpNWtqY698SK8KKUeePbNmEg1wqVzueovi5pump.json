@@ -1,0 +1,38 @@
+{
+  "address": "2N2mZbpNWtqY698SK8KKUeePbNmEg1wqVzueovi5pump",
+  "kind": "token",
+  "mint": "2N2mZbpNWtqY698SK8KKUeePbNmEg1wqVzueovi5pump",
+  "meta": {
+    "address": "2N2mZbpNWtqY698SK8KKUeePbNmEg1wqVzueovi5pump",
+    "name": "Robo Party Ape",
+    "symbol": "RAPE",
+    "imageUrl": "https://assets.geckoterminal.com/s660w67mi8h700to2yo8mz6m2kwr"
+  },
+  "pools": [
+    {
+      "address": "BjvqzrW1sqEfq8cpUQ1yFw5xiu42MjL6beta4C5UZLeY",
+      "dex": "pumpswap",
+      "name": "RAPE / SOL",
+      "reserveUsd": 1119.1529,
+      "baseTokenAddress": "2N2mZbpNWtqY698SK8KKUeePbNmEg1wqVzueovi5pump",
+      "createdAt": "2026-11-11T18:51:11Z"
+    },
+    {
+      "address": "5f8dN5VdLpcMWVyENT4RqgZThJrVozfftXKsb1f9MnDG",
+      "dex": "meteora-damm-v2",
+      "name": "RAPE / SOL",
+      "reserveUsd": 1.69450059709209e-7,
+      "baseTokenAddress": "2N2mZbpNWtqY698SK8KKUeePbNmEg1wqVzueovi5pump",
+      "createdAt": "2026-11-11T18:52:19Z"
+    },
+    {
+      "address": "EKbK3prDu4wP4jsX7628QvmwJbweYBesK6p5JefSgvSZ",
+      "dex": "pump-fun",
+      "name": "RAPE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2N2mZbpNWtqY698SK8KKUeePbNmEg1wqVzueovi5pump",
+      "createdAt": "2026-11-11T18:47:41Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

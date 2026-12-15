@@ -1,0 +1,38 @@
+{
+  "address": "AUpCMjSdzQX91Sh7LKr2XwtvnZ1TdMwZ4dv49Lczpump",
+  "kind": "token",
+  "mint": "AUpCMjSdzQX91Sh7LKr2XwtvnZ1TdMwZ4dv49Lczpump",
+  "meta": {
+    "address": "AUpCMjSdzQX91Sh7LKr2XwtvnZ1TdMwZ4dv49Lczpump",
+    "name": "Ground Stop",
+    "symbol": "Ground",
+    "imageUrl": "https://assets.geckoterminal.com/5j487n1yf7makrsulkxmzykewoam"
+  },
+  "pools": [
+    {
+      "address": "3wJnBrZPouYVVXSr8qTi541NkcfbD6Yxr2rUphCTu9LL",
+      "dex": "pumpswap",
+      "name": "Ground / BA",
+      "reserveUsd": 2648.3942,
+      "baseTokenAddress": "AUpCMjSdzQX91Sh7LKr2XwtvnZ1TdMwZ4dv49Lczpump",
+      "createdAt": "2026-11-13T21:36:19Z"
+    },
+    {
+      "address": "AFoCgsHwqjdeDuhrJdBEUSzHN6fgFR3GkygkheXfbENF",
+      "dex": "meteora",
+      "name": "Ground / SOL",
+      "reserveUsd": 183.9167,
+      "baseTokenAddress": "AUpCMjSdzQX91Sh7LKr2XwtvnZ1TdMwZ4dv49Lczpump",
+      "createdAt": "2026-11-13T21:36:45Z"
+    },
+    {
+      "address": "Bu8AjuipbR4eEPrzVEH2ybAhDRNV7t265KcSD5NwHeo9",
+      "dex": "pump-fun",
+      "name": "Ground / BA",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AUpCMjSdzQX91Sh7LKr2XwtvnZ1TdMwZ4dv49Lczpump",
+      "createdAt": "2026-11-13T20:57:08Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

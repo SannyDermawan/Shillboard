@@ -1,0 +1,38 @@
+{
+  "address": "3kuCcqdsHxwm9ykGbiar8mhADtint5xfLzsUixEApump",
+  "kind": "token",
+  "mint": "3kuCcqdsHxwm9ykGbiar8mhADtint5xfLzsUixEApump",
+  "meta": {
+    "address": "3kuCcqdsHxwm9ykGbiar8mhADtint5xfLzsUixEApump",
+    "name": "Spacesen Huang",
+    "symbol": "Spacesen",
+    "imageUrl": "https://assets.geckoterminal.com/refismprgfvr5qp14der12fylg1q"
+  },
+  "pools": [
+    {
+      "address": "2Z6FBcnAhKxwM9eC5aSKr6gw2cUqGAZF4fBi65d6ahGe",
+      "dex": "pumpswap",
+      "name": "Spacesen / SOL",
+      "reserveUsd": 1398.6841,
+      "baseTokenAddress": "3kuCcqdsHxwm9ykGbiar8mhADtint5xfLzsUixEApump",
+      "createdAt": "2026-11-12T16:20:05Z"
+    },
+    {
+      "address": "BpLQR3G8CEtSQBnTjcrBbmWzBypf64w1bAVbhcujtZED",
+      "dex": "meteora-damm-v2",
+      "name": "Spacesen / SOL",
+      "reserveUsd": 1.6347623371913e-7,
+      "baseTokenAddress": "3kuCcqdsHxwm9ykGbiar8mhADtint5xfLzsUixEApump",
+      "createdAt": "2026-11-12T16:24:14Z"
+    },
+    {
+      "address": "HDQGSAfpUjo4Ni1kkYjt9vrhr8tpKaYvtG854GbheguR",
+      "dex": "pump-fun",
+      "name": "Spacesen / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3kuCcqdsHxwm9ykGbiar8mhADtint5xfLzsUixEApump",
+      "createdAt": "2026-11-12T16:16:16Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

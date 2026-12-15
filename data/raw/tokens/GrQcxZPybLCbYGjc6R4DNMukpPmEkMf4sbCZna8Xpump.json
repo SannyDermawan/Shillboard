@@ -1,0 +1,30 @@
+{
+  "address": "GrQcxZPybLCbYGjc6R4DNMukpPmEkMf4sbCZna8Xpump",
+  "kind": "token",
+  "mint": "GrQcxZPybLCbYGjc6R4DNMukpPmEkMf4sbCZna8Xpump",
+  "meta": {
+    "address": "GrQcxZPybLCbYGjc6R4DNMukpPmEkMf4sbCZna8Xpump",
+    "name": "keyboard cat",
+    "symbol": "keycat",
+    "imageUrl": "https://assets.geckoterminal.com/p63lovrzzgzeixolm75w7fd6hyvk"
+  },
+  "pools": [
+    {
+      "address": "FJqxUWjsfyrBrAd4huSV4jW61635BznswRwmuZteS4X6",
+      "dex": "pump-fun",
+      "name": "keycat / PUMP",
+      "reserveUsd": 1650.7835,
+      "baseTokenAddress": "GrQcxZPybLCbYGjc6R4DNMukpPmEkMf4sbCZna8Xpump",
+      "createdAt": "2026-11-11T13:40:07Z"
+    },
+    {
+      "address": "8rcg24r7hKxNysfeQS6zmAB5CVAuzAGfapo5DHQSuNvF",
+      "dex": "meteora-damm-v2",
+      "name": "keycat / SOL",
+      "reserveUsd": 8.46835496139511e-8,
+      "baseTokenAddress": "GrQcxZPybLCbYGjc6R4DNMukpPmEkMf4sbCZna8Xpump",
+      "createdAt": "2026-11-11T13:45:51Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

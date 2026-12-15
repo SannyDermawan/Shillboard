@@ -1,0 +1,38 @@
+{
+  "address": "JD1i2iDxqeMQZUUmwzrK5bi8PnjsmjNTKbh97oxFpump",
+  "kind": "token",
+  "mint": "JD1i2iDxqeMQZUUmwzrK5bi8PnjsmjNTKbh97oxFpump",
+  "meta": {
+    "address": "JD1i2iDxqeMQZUUmwzrK5bi8PnjsmjNTKbh97oxFpump",
+    "name": "LIMEKUMA",
+    "symbol": "LIMEKUMA",
+    "imageUrl": "https://assets.geckoterminal.com/22yy1r4tmfm2guk13nauxi28btw5"
+  },
+  "pools": [
+    {
+      "address": "JAhYCk84fnMzZdyB3pZSVt5eAAioSpgNw98JVBVTpb4g",
+      "dex": "pumpswap",
+      "name": "LIMEKUMA / SOL",
+      "reserveUsd": 1242.2241,
+      "baseTokenAddress": "JD1i2iDxqeMQZUUmwzrK5bi8PnjsmjNTKbh97oxFpump",
+      "createdAt": "2026-11-09T04:38:20Z"
+    },
+    {
+      "address": "8ofEm5kRztjfpgNUWqrfGWVGvrEVUuyTVBFk5TZvGbNp",
+      "dex": "meteora-damm-v2",
+      "name": "LIMEKUMA / SOL",
+      "reserveUsd": 0.3737,
+      "baseTokenAddress": "JD1i2iDxqeMQZUUmwzrK5bi8PnjsmjNTKbh97oxFpump",
+      "createdAt": "2026-11-09T03:40:55Z"
+    },
+    {
+      "address": "24GXHtR4ifruzTW1kxWKE5jbhyfEUAnowB4VXKeKxzqU",
+      "dex": "pump-fun",
+      "name": "LIMEKUMA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "JD1i2iDxqeMQZUUmwzrK5bi8PnjsmjNTKbh97oxFpump",
+      "createdAt": "2026-11-09T03:10:04Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

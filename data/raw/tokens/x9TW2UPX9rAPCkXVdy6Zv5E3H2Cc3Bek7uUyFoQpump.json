@@ -1,0 +1,30 @@
+{
+  "address": "x9TW2UPX9rAPCkXVdy6Zv5E3H2Cc3Bek7uUyFoQpump",
+  "kind": "token",
+  "mint": "x9TW2UPX9rAPCkXVdy6Zv5E3H2Cc3Bek7uUyFoQpump",
+  "meta": {
+    "address": "x9TW2UPX9rAPCkXVdy6Zv5E3H2Cc3Bek7uUyFoQpump",
+    "name": "Dessa",
+    "symbol": "DESSA",
+    "imageUrl": "https://assets.geckoterminal.com/5iy02klwxtxea9owdegi6rx29o1n"
+  },
+  "pools": [
+    {
+      "address": "6zqXctp7G39BsmUSZc9bMxvZSouKkivtHeNFQ52tFTBE",
+      "dex": "pumpswap",
+      "name": "DESSA / SOL",
+      "reserveUsd": 1272.6658,
+      "baseTokenAddress": "x9TW2UPX9rAPCkXVdy6Zv5E3H2Cc3Bek7uUyFoQpump",
+      "createdAt": "2026-11-10T15:33:26Z"
+    },
+    {
+      "address": "6q6rkzSoaA14AxAPqRWXPecdh5MhpDtjhwwv4LjgwdKy",
+      "dex": "pump-fun",
+      "name": "DESSA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "x9TW2UPX9rAPCkXVdy6Zv5E3H2Cc3Bek7uUyFoQpump",
+      "createdAt": "2026-11-10T15:33:26Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

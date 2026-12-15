@@ -1,0 +1,38 @@
+{
+  "address": "9xREwDsj71YDUB4pxvDcBxc8TYKihxm6nAHyYvA1pump",
+  "kind": "token",
+  "mint": "9xREwDsj71YDUB4pxvDcBxc8TYKihxm6nAHyYvA1pump",
+  "meta": {
+    "address": "9xREwDsj71YDUB4pxvDcBxc8TYKihxm6nAHyYvA1pump",
+    "name": "Dancing Banana GIF",
+    "symbol": "Banana",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "BeVj3YNL7JEhsEoA7gpF68AGU45fojdd6v1jSetwFqCp",
+      "dex": "pumpswap",
+      "name": "Banana / SOL",
+      "reserveUsd": 1359.5132,
+      "baseTokenAddress": "9xREwDsj71YDUB4pxvDcBxc8TYKihxm6nAHyYvA1pump",
+      "createdAt": "2026-11-11T15:06:36Z"
+    },
+    {
+      "address": "2sy7UUXNvKJRuer5unvkX7W2Yw2D1aBCVj2izWHgZwDL",
+      "dex": "meteora-damm-v2",
+      "name": "Banana / SOL",
+      "reserveUsd": 8.5308864403662e-8,
+      "baseTokenAddress": "9xREwDsj71YDUB4pxvDcBxc8TYKihxm6nAHyYvA1pump",
+      "createdAt": "2026-11-11T15:03:20Z"
+    },
+    {
+      "address": "9FZgXn5XZRceRjdUjU5qXjAzGe3TBXavyRsTpZuHGbBG",
+      "dex": "pump-fun",
+      "name": "Banana / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9xREwDsj71YDUB4pxvDcBxc8TYKihxm6nAHyYvA1pump",
+      "createdAt": "2026-11-11T14:57:02Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

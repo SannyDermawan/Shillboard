@@ -1,0 +1,46 @@
+{
+  "address": "8AAVuQpJcqpvCuutxyBTVvgBEXZJSkZoNv1sExpBpump",
+  "kind": "token",
+  "mint": "8AAVuQpJcqpvCuutxyBTVvgBEXZJSkZoNv1sExpBpump",
+  "meta": {
+    "address": "8AAVuQpJcqpvCuutxyBTVvgBEXZJSkZoNv1sExpBpump",
+    "name": "Shiba Nobunaga",
+    "symbol": "NOBUSHIBA",
+    "imageUrl": "https://assets.geckoterminal.com/l3h8ki8x59uiax51p03wfjxv77iz"
+  },
+  "pools": [
+    {
+      "address": "Dagau7G32pmkjf8ng2372xo2hyGfgenx5Yn7mWMkHfGF",
+      "dex": "pumpswap",
+      "name": "NOBUSHIBA / SOL",
+      "reserveUsd": 1769.0526,
+      "baseTokenAddress": "8AAVuQpJcqpvCuutxyBTVvgBEXZJSkZoNv1sExpBpump",
+      "createdAt": "2026-11-11T01:26:40Z"
+    },
+    {
+      "address": "EhjSykjz8nFRggQRMAxk27EkcLXAwXk9b1DDvCT3sFwG",
+      "dex": "orca",
+      "name": "NOBUSHIBA / SOL",
+      "reserveUsd": 40.6784,
+      "baseTokenAddress": "8AAVuQpJcqpvCuutxyBTVvgBEXZJSkZoNv1sExpBpump",
+      "createdAt": "2026-11-11T03:05:24Z"
+    },
+    {
+      "address": "HdLnRvqwN1RqaAQ3EQwv9k11YAptm2cBoN7yjimcW1Bo",
+      "dex": "meteora-damm-v2",
+      "name": "NOBUSHIBA / SOL",
+      "reserveUsd": 8.40984128881135e-8,
+      "baseTokenAddress": "8AAVuQpJcqpvCuutxyBTVvgBEXZJSkZoNv1sExpBpump",
+      "createdAt": "2026-11-11T01:34:54Z"
+    },
+    {
+      "address": "AR9mdxjPjobn8ufmUdUSk4mNEqQJexf6ZBrXzVzfnTvd",
+      "dex": "pump-fun",
+      "name": "NOBUSHIBA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8AAVuQpJcqpvCuutxyBTVvgBEXZJSkZoNv1sExpBpump",
+      "createdAt": "2026-11-11T01:26:40Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

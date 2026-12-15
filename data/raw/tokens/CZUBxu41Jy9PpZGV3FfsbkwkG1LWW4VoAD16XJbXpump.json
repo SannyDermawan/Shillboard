@@ -1,0 +1,30 @@
+{
+  "address": "CZUBxu41Jy9PpZGV3FfsbkwkG1LWW4VoAD16XJbXpump",
+  "kind": "token",
+  "mint": "CZUBxu41Jy9PpZGV3FfsbkwkG1LWW4VoAD16XJbXpump",
+  "meta": {
+    "address": "CZUBxu41Jy9PpZGV3FfsbkwkG1LWW4VoAD16XJbXpump",
+    "name": "Jerking cat",
+    "symbol": "Jcat",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "4tX235VXPDrwwv7nVVm2hT2Ko23i8McUCbxUnpzUL6Ey",
+      "dex": "pumpswap",
+      "name": "Jcat / SOL",
+      "reserveUsd": 1306.1264,
+      "baseTokenAddress": "CZUBxu41Jy9PpZGV3FfsbkwkG1LWW4VoAD16XJbXpump",
+      "createdAt": "2026-11-07T16:51:55Z"
+    },
+    {
+      "address": "8Sa1nX47pza7dHfcUaAv9DxMTigqgRBor2qMbwyCWx2S",
+      "dex": "pump-fun",
+      "name": "Jcat / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CZUBxu41Jy9PpZGV3FfsbkwkG1LWW4VoAD16XJbXpump",
+      "createdAt": "2026-11-07T16:42:24Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

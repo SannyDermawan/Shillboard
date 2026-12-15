@@ -1,0 +1,54 @@
+{
+  "address": "Ej8JSHqEz3Z3eSLsZJjEv2Hd2c4iEMAENWbDcdQbpump",
+  "kind": "token",
+  "mint": "Ej8JSHqEz3Z3eSLsZJjEv2Hd2c4iEMAENWbDcdQbpump",
+  "meta": {
+    "address": "Ej8JSHqEz3Z3eSLsZJjEv2Hd2c4iEMAENWbDcdQbpump",
+    "name": "PaperInu",
+    "symbol": "PaperInu",
+    "imageUrl": "https://assets.geckoterminal.com/nrj5aoy6ob5lbkgy75qnpp1gjnrv"
+  },
+  "pools": [
+    {
+      "address": "9mYD8zQttRdo9uv2i9cV5jVojmsNvRos4HP3iPEhBPne",
+      "dex": "pumpswap",
+      "name": "PaperInu / SOL",
+      "reserveUsd": 1408.0357,
+      "baseTokenAddress": "Ej8JSHqEz3Z3eSLsZJjEv2Hd2c4iEMAENWbDcdQbpump",
+      "createdAt": "2026-11-13T14:42:38Z"
+    },
+    {
+      "address": "af7wUy9KdyVoWdLsTQV4NkMtfSsYXr3pQJauWXzq2oA",
+      "dex": "meteora-damm-v2",
+      "name": "PaperInu / USDT",
+      "reserveUsd": 0.00000601190426998265,
+      "baseTokenAddress": "Ej8JSHqEz3Z3eSLsZJjEv2Hd2c4iEMAENWbDcdQbpump",
+      "createdAt": "2026-11-13T14:48:02Z"
+    },
+    {
+      "address": "5B9DR64tinvftBrS8375q7K7wTy7Bgpb5emqX4rJoDMC",
+      "dex": "meteora-damm-v2",
+      "name": "PaperInu / USDC",
+      "reserveUsd": 0.00000500312556043413,
+      "baseTokenAddress": "Ej8JSHqEz3Z3eSLsZJjEv2Hd2c4iEMAENWbDcdQbpump",
+      "createdAt": "2026-11-13T14:48:02Z"
+    },
+    {
+      "address": "638bSpeQkbjynK4SgDpfVYM2MtdsKNHmiZtAf9NT1ZkE",
+      "dex": "meteora-damm-v2",
+      "name": "PaperInu / SOL",
+      "reserveUsd": 4.79208424814755e-7,
+      "baseTokenAddress": "Ej8JSHqEz3Z3eSLsZJjEv2Hd2c4iEMAENWbDcdQbpump",
+      "createdAt": "2026-11-13T14:48:02Z"
+    },
+    {
+      "address": "6xk1PR6Aj322P3PcovScoHtWUCy4nKtmRuqXZturDCL7",
+      "dex": "pump-fun",
+      "name": "PaperInu / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Ej8JSHqEz3Z3eSLsZJjEv2Hd2c4iEMAENWbDcdQbpump",
+      "createdAt": "2026-11-13T14:42:38Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

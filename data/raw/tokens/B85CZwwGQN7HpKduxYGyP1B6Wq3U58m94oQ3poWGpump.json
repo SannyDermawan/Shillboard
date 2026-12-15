@@ -1,0 +1,38 @@
+{
+  "address": "B85CZwwGQN7HpKduxYGyP1B6Wq3U58m94oQ3poWGpump",
+  "kind": "token",
+  "mint": "B85CZwwGQN7HpKduxYGyP1B6Wq3U58m94oQ3poWGpump",
+  "meta": {
+    "address": "B85CZwwGQN7HpKduxYGyP1B6Wq3U58m94oQ3poWGpump",
+    "name": "POLISH HERO",
+    "symbol": "HERO",
+    "imageUrl": "https://assets.geckoterminal.com/1f43p892xq40vev69ei89zznjt3l"
+  },
+  "pools": [
+    {
+      "address": "8j25V7JxvLawQcwkboMnMkw8ESMZK2xXGMjqcAZjGoD6",
+      "dex": "pumpswap",
+      "name": "HERO / SOL",
+      "reserveUsd": 1571.8965,
+      "baseTokenAddress": "B85CZwwGQN7HpKduxYGyP1B6Wq3U58m94oQ3poWGpump",
+      "createdAt": "2026-11-07T16:52:44Z"
+    },
+    {
+      "address": "WuzDzy9khDptQezqidj7oAiJ3tLRoPu89WVJMjzVxGK",
+      "dex": "orca",
+      "name": "HERO / SOL",
+      "reserveUsd": 46.6698,
+      "baseTokenAddress": "B85CZwwGQN7HpKduxYGyP1B6Wq3U58m94oQ3poWGpump",
+      "createdAt": "2026-11-07T19:44:07Z"
+    },
+    {
+      "address": "8jUsUNmzmjmjERNcJ8Qt8nYuL13pz8ePScD8qQL3N5m",
+      "dex": "pump-fun",
+      "name": "HERO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B85CZwwGQN7HpKduxYGyP1B6Wq3U58m94oQ3poWGpump",
+      "createdAt": "2026-11-07T16:52:44Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

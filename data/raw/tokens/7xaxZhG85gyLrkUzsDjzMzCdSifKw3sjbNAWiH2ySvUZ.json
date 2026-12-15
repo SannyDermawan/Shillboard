@@ -1,0 +1,30 @@
+{
+  "address": "7xaxZhG85gyLrkUzsDjzMzCdSifKw3sjbNAWiH2ySvUZ",
+  "kind": "token",
+  "mint": "7xaxZhG85gyLrkUzsDjzMzCdSifKw3sjbNAWiH2ySvUZ",
+  "meta": {
+    "address": "7xaxZhG85gyLrkUzsDjzMzCdSifKw3sjbNAWiH2ySvUZ",
+    "name": "Pussycoin",
+    "symbol": "PUSSY",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "5WdpNeoRaAniq6snKSovvp5VWuuHGcUsX7UhfF9jHEb1",
+      "dex": "meteora-damm-v2",
+      "name": "PUSSY / SOL",
+      "reserveUsd": 0.495,
+      "baseTokenAddress": "7xaxZhG85gyLrkUzsDjzMzCdSifKw3sjbNAWiH2ySvUZ",
+      "createdAt": "2026-11-09T10:09:05Z"
+    },
+    {
+      "address": "ACW5rEB4U6am99TmXHfc8r3hJToMDLHtEr9Apdg6GvVr",
+      "dex": "meteora-dbc",
+      "name": "PUSSY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7xaxZhG85gyLrkUzsDjzMzCdSifKw3sjbNAWiH2ySvUZ",
+      "createdAt": "2026-11-09T10:06:57Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

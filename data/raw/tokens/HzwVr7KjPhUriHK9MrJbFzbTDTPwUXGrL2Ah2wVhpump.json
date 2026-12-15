@@ -1,0 +1,38 @@
+{
+  "address": "HzwVr7KjPhUriHK9MrJbFzbTDTPwUXGrL2Ah2wVhpump",
+  "kind": "token",
+  "mint": "HzwVr7KjPhUriHK9MrJbFzbTDTPwUXGrL2Ah2wVhpump",
+  "meta": {
+    "address": "HzwVr7KjPhUriHK9MrJbFzbTDTPwUXGrL2Ah2wVhpump",
+    "name": "Ni Hao Noon",
+    "symbol": "NIHAONOON",
+    "imageUrl": "https://assets.geckoterminal.com/bur0rjlgk2msnxb97jtb3lwuca5h"
+  },
+  "pools": [
+    {
+      "address": "4eCHKrerEh7qgTJFGLLCdZqgDVxNERBeVSKN5JWfLbjT",
+      "dex": "pumpswap",
+      "name": "NIHAONOON / SOL",
+      "reserveUsd": 1642.6536,
+      "baseTokenAddress": "HzwVr7KjPhUriHK9MrJbFzbTDTPwUXGrL2Ah2wVhpump",
+      "createdAt": "2026-11-11T21:39:57Z"
+    },
+    {
+      "address": "6mQgF6nb7tXHugDz2XGUzGtyt1GsUCShrcoj6Zw13VQU",
+      "dex": "meteora-damm-v2",
+      "name": "NIHAONOON / SOL",
+      "reserveUsd": 8.33125958498065e-8,
+      "baseTokenAddress": "HzwVr7KjPhUriHK9MrJbFzbTDTPwUXGrL2Ah2wVhpump",
+      "createdAt": "2026-11-11T21:44:47Z"
+    },
+    {
+      "address": "FW9nb9A7mHh7W32z7qnkLxobgzYvLVHtv58S62FQo3od",
+      "dex": "pump-fun",
+      "name": "NIHAONOON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HzwVr7KjPhUriHK9MrJbFzbTDTPwUXGrL2Ah2wVhpump",
+      "createdAt": "2026-11-11T21:39:57Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,38 @@
+{
+  "address": "BitupP6N7QPhmHQCdJWKsMNMe9bR5YwUb82AFnTTpump",
+  "kind": "token",
+  "mint": "BitupP6N7QPhmHQCdJWKsMNMe9bR5YwUb82AFnTTpump",
+  "meta": {
+    "address": "BitupP6N7QPhmHQCdJWKsMNMe9bR5YwUb82AFnTTpump",
+    "name": "Sweet Onchain Lady",
+    "symbol": "SOL",
+    "imageUrl": "https://assets.geckoterminal.com/9sgz9bdupkartvintooy86l7t4ye"
+  },
+  "pools": [
+    {
+      "address": "8LSw2HNNGKM7T4VqxkHkykE7aRgBfCUcz8FY4ma29PWF",
+      "dex": "pumpswap",
+      "name": "SOL / SOL",
+      "reserveUsd": 1579.5736,
+      "baseTokenAddress": "BitupP6N7QPhmHQCdJWKsMNMe9bR5YwUb82AFnTTpump",
+      "createdAt": "2026-11-10T13:11:30Z"
+    },
+    {
+      "address": "Af1tQzfHranMGhxuF6nrRUN93semiDAW1gCiHqUbWaLx",
+      "dex": "meteora-damm-v2",
+      "name": "SOL / SOL",
+      "reserveUsd": 8.44249654546258e-8,
+      "baseTokenAddress": "BitupP6N7QPhmHQCdJWKsMNMe9bR5YwUb82AFnTTpump",
+      "createdAt": "2026-11-10T13:11:30Z"
+    },
+    {
+      "address": "Fn7QwzHvhnWo9tVB2oG3hLeknbYDVkygkcDL4U637ZeW",
+      "dex": "pump-fun",
+      "name": "SOL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BitupP6N7QPhmHQCdJWKsMNMe9bR5YwUb82AFnTTpump",
+      "createdAt": "2026-11-10T13:07:50Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

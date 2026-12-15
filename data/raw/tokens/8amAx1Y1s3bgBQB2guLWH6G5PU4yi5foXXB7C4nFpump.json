@@ -1,0 +1,38 @@
+{
+  "address": "8amAx1Y1s3bgBQB2guLWH6G5PU4yi5foXXB7C4nFpump",
+  "kind": "token",
+  "mint": "8amAx1Y1s3bgBQB2guLWH6G5PU4yi5foXXB7C4nFpump",
+  "meta": {
+    "address": "8amAx1Y1s3bgBQB2guLWH6G5PU4yi5foXXB7C4nFpump",
+    "name": "ELON",
+    "symbol": "ELON",
+    "imageUrl": "https://assets.geckoterminal.com/2esvc7lmdvla3sf19t47fiyvxblt"
+  },
+  "pools": [
+    {
+      "address": "J7Hm7kCQPanGq8ak6z5WSDajUW8p96wiEKYnbKJKGhfh",
+      "dex": "pumpswap",
+      "name": "ELON / SOL",
+      "reserveUsd": 1886.5523,
+      "baseTokenAddress": "8amAx1Y1s3bgBQB2guLWH6G5PU4yi5foXXB7C4nFpump",
+      "createdAt": "2026-11-12T13:30:18Z"
+    },
+    {
+      "address": "4hnxRHyJpzHDpBSPTNrAgrEfCdmj8FhcY4zxuEduE8bp",
+      "dex": "meteora-damm-v2",
+      "name": "ELON / SOL",
+      "reserveUsd": 2.42879323514795e-7,
+      "baseTokenAddress": "8amAx1Y1s3bgBQB2guLWH6G5PU4yi5foXXB7C4nFpump",
+      "createdAt": "2026-11-12T13:33:12Z"
+    },
+    {
+      "address": "2DZRAo5MFZJSLQXjawDPvNEBStefWgmxTHt3kdG7Y6R4",
+      "dex": "pump-fun",
+      "name": "ELON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8amAx1Y1s3bgBQB2guLWH6G5PU4yi5foXXB7C4nFpump",
+      "createdAt": "2026-11-12T13:28:24Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

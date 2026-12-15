@@ -1,0 +1,46 @@
+{
+  "address": "85gJ7HucRUpPjLZP9KVWEKyB85uBxtwMfqzm9ufNpump",
+  "kind": "token",
+  "mint": "85gJ7HucRUpPjLZP9KVWEKyB85uBxtwMfqzm9ufNpump",
+  "meta": {
+    "address": "85gJ7HucRUpPjLZP9KVWEKyB85uBxtwMfqzm9ufNpump",
+    "name": "vibeshift",
+    "symbol": "vibeshift",
+    "imageUrl": "https://assets.geckoterminal.com/7cslq32023ynalgpofpl71ej1prh"
+  },
+  "pools": [
+    {
+      "address": "55qg12iYgNDeh7xvJYSJACfLa5j8GwDbGsshYN8F3ep5",
+      "dex": "meteora-damm-v2",
+      "name": "vibeshift / SOL",
+      "reserveUsd": 7.4434,
+      "baseTokenAddress": "85gJ7HucRUpPjLZP9KVWEKyB85uBxtwMfqzm9ufNpump",
+      "createdAt": "2026-11-10T23:40:49Z"
+    },
+    {
+      "address": "2ykesWdSXgKaPLnPtvSsbL9872dxi6NYyUWSQVVSfbEz",
+      "dex": "meteora-damm-v2",
+      "name": "vibeshift / USDC",
+      "reserveUsd": 0.00000100062977290224,
+      "baseTokenAddress": "85gJ7HucRUpPjLZP9KVWEKyB85uBxtwMfqzm9ufNpump",
+      "createdAt": "2026-11-10T23:40:49Z"
+    },
+    {
+      "address": "WQhv6jhdpDTioL5z6uvewgFn7kHGYea9S9EXnGnoaE1",
+      "dex": "meteora-damm-v2",
+      "name": "vibeshift / USDT",
+      "reserveUsd": 9.95803188391442e-7,
+      "baseTokenAddress": "85gJ7HucRUpPjLZP9KVWEKyB85uBxtwMfqzm9ufNpump",
+      "createdAt": "2026-11-10T23:40:49Z"
+    },
+    {
+      "address": "HBKbGFLJhdcsfYd3dhyob7CRsjbddBky9iLBs4opHemK",
+      "dex": "pump-fun",
+      "name": "vibeshift / mihao",
+      "reserveUsd": 0,
+      "baseTokenAddress": "85gJ7HucRUpPjLZP9KVWEKyB85uBxtwMfqzm9ufNpump",
+      "createdAt": "2026-11-10T23:35:49Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

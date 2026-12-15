@@ -1,0 +1,38 @@
+{
+  "address": "7NAEa64SNJVa2Fh3aVJ95YEr8WwiA6o9VZ3Wbvarpump",
+  "kind": "token",
+  "mint": "7NAEa64SNJVa2Fh3aVJ95YEr8WwiA6o9VZ3Wbvarpump",
+  "meta": {
+    "address": "7NAEa64SNJVa2Fh3aVJ95YEr8WwiA6o9VZ3Wbvarpump",
+    "name": "TАXICAT",
+    "symbol": "TАXICAT",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "9ztR8AzqhixU295S9rQX1mcwMP5RuFrhYPgDGDHcjKci",
+      "dex": "pumpswap",
+      "name": "TАXICAT / SOL",
+      "reserveUsd": 1423.8742,
+      "baseTokenAddress": "7NAEa64SNJVa2Fh3aVJ95YEr8WwiA6o9VZ3Wbvarpump",
+      "createdAt": "2026-11-11T17:53:35Z"
+    },
+    {
+      "address": "FSZN37gGcqTfZHGyzBhaNtqX9ZMCe1e1TiaZTdK7zA4W",
+      "dex": "meteora-damm-v2",
+      "name": "TАXICAT / SOL",
+      "reserveUsd": 2.53971372111212e-7,
+      "baseTokenAddress": "7NAEa64SNJVa2Fh3aVJ95YEr8WwiA6o9VZ3Wbvarpump",
+      "createdAt": "2026-11-11T17:53:35Z"
+    },
+    {
+      "address": "6wgLrD3n2LTk9eERC8REJtvFnWWhRaNGNoZyDrvug8Qz",
+      "dex": "pump-fun",
+      "name": "TАXICAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7NAEa64SNJVa2Fh3aVJ95YEr8WwiA6o9VZ3Wbvarpump",
+      "createdAt": "2026-11-11T17:49:45Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

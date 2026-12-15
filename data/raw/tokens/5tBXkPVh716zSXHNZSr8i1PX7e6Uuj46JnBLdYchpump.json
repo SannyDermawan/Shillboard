@@ -1,0 +1,30 @@
+{
+  "address": "5tBXkPVh716zSXHNZSr8i1PX7e6Uuj46JnBLdYchpump",
+  "kind": "token",
+  "mint": "5tBXkPVh716zSXHNZSr8i1PX7e6Uuj46JnBLdYchpump",
+  "meta": {
+    "address": "5tBXkPVh716zSXHNZSr8i1PX7e6Uuj46JnBLdYchpump",
+    "name": "GTAVI AudaCity",
+    "symbol": "DACITY",
+    "imageUrl": "https://assets.geckoterminal.com/qxoom0cy3lv5cocsnfkt0vqd6z81"
+  },
+  "pools": [
+    {
+      "address": "89RSdzZ3WNCeBoJfruvi6oMxBDYtNreLFVQcVq1oPhNQ",
+      "dex": "pumpswap",
+      "name": "DACITY / SOL",
+      "reserveUsd": 1564.2862,
+      "baseTokenAddress": "5tBXkPVh716zSXHNZSr8i1PX7e6Uuj46JnBLdYchpump",
+      "createdAt": "2026-11-10T19:03:10Z"
+    },
+    {
+      "address": "HQM4j8MDbCUhCARwDgRvxyVLDxKUuA55UCiGz64NXAUa",
+      "dex": "meteora-damm-v2",
+      "name": "DACITY / SOL",
+      "reserveUsd": 8.59394415215551e-8,
+      "baseTokenAddress": "5tBXkPVh716zSXHNZSr8i1PX7e6Uuj46JnBLdYchpump",
+      "createdAt": "2026-11-10T19:12:32Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

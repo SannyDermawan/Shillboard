@@ -1,0 +1,38 @@
+{
+  "address": "JsLevwVKULmpzNYj4j1tvuTQnEYfCCtaphQivQFpump",
+  "kind": "token",
+  "mint": "JsLevwVKULmpzNYj4j1tvuTQnEYfCCtaphQivQFpump",
+  "meta": {
+    "address": "JsLevwVKULmpzNYj4j1tvuTQnEYfCCtaphQivQFpump",
+    "name": "Chop",
+    "symbol": "CHOP",
+    "imageUrl": "https://assets.geckoterminal.com/nwgzizevpd20k3nukr7bq3b0zyv5"
+  },
+  "pools": [
+    {
+      "address": "422Sb3fLi3EujxqT42hT9TL56AA3XjMTFMcgHB3v72wR",
+      "dex": "pumpswap",
+      "name": "CHOP / SOL",
+      "reserveUsd": 1537.3991,
+      "baseTokenAddress": "JsLevwVKULmpzNYj4j1tvuTQnEYfCCtaphQivQFpump",
+      "createdAt": "2026-11-10T22:54:42Z"
+    },
+    {
+      "address": "7LdoMGy4LNwfi71UdaxRutXu2JFZznbHobbmLKEBamFk",
+      "dex": "meteora-damm-v2",
+      "name": "CHOP / SOL",
+      "reserveUsd": 6.70309303986715e-7,
+      "baseTokenAddress": "JsLevwVKULmpzNYj4j1tvuTQnEYfCCtaphQivQFpump",
+      "createdAt": "2026-11-10T22:53:32Z"
+    },
+    {
+      "address": "9NB2w2WymdoEobjt2MyEvTfMSJdfDfZoP8XncVPnHNBJ",
+      "dex": "pump-fun",
+      "name": "CHOP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "JsLevwVKULmpzNYj4j1tvuTQnEYfCCtaphQivQFpump",
+      "createdAt": "2026-11-10T22:51:31Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

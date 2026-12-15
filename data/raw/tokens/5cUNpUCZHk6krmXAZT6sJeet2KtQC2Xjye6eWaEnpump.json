@@ -1,0 +1,38 @@
+{
+  "address": "5cUNpUCZHk6krmXAZT6sJeet2KtQC2Xjye6eWaEnpump",
+  "kind": "token",
+  "mint": "5cUNpUCZHk6krmXAZT6sJeet2KtQC2Xjye6eWaEnpump",
+  "meta": {
+    "address": "5cUNpUCZHk6krmXAZT6sJeet2KtQC2Xjye6eWaEnpump",
+    "name": "Super Oversized Lactators",
+    "symbol": "SOL",
+    "imageUrl": "https://assets.geckoterminal.com/rgn9j63e8ya1rrb6dzyrybcynfbk"
+  },
+  "pools": [
+    {
+      "address": "8T8orcvP1ZxumamJ7krFgy3VVs85GEhTy3tfPakhu6oK",
+      "dex": "pumpswap",
+      "name": "SOL / SOL",
+      "reserveUsd": 1370.0534,
+      "baseTokenAddress": "5cUNpUCZHk6krmXAZT6sJeet2KtQC2Xjye6eWaEnpump",
+      "createdAt": "2026-11-11T16:09:27Z"
+    },
+    {
+      "address": "CN1eCQkBpbi1d3Au3utMW5dp4rdXA5ox35S7kfQwPQLf",
+      "dex": "meteora-damm-v2",
+      "name": "SOL / SOL",
+      "reserveUsd": 2.43661932926533e-7,
+      "baseTokenAddress": "5cUNpUCZHk6krmXAZT6sJeet2KtQC2Xjye6eWaEnpump",
+      "createdAt": "2026-11-11T16:10:48Z"
+    },
+    {
+      "address": "DAWv3qXohGyQg6NcUYYgBHdtcX9bdux2Ab7QzSMU5Nmc",
+      "dex": "pump-fun",
+      "name": "SOL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5cUNpUCZHk6krmXAZT6sJeet2KtQC2Xjye6eWaEnpump",
+      "createdAt": "2026-11-11T16:07:53Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

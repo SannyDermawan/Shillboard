@@ -1,0 +1,30 @@
+{
+  "address": "4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump",
+  "kind": "token",
+  "mint": "4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump",
+  "meta": {
+    "address": "4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump",
+    "name": "SPCX6900",
+    "symbol": "SPCX6900",
+    "imageUrl": "https://assets.geckoterminal.com/tfxz0m0q3w6fmrdkcl63jne10i2t"
+  },
+  "pools": [
+    {
+      "address": "E3kFRvctHKe88KzPMWdzDZv6F8M4KnWPgrixDqvJRBaC",
+      "dex": "pumpswap",
+      "name": "SPCX6900 / SOL",
+      "reserveUsd": 1340.942,
+      "baseTokenAddress": "4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump",
+      "createdAt": "2026-12-14T07:03:34Z"
+    },
+    {
+      "address": "7qejY115N91uaZogqGx7YCVrPF8gDi9qyiySgVhTCC6U",
+      "dex": "pump-fun",
+      "name": "SPCX6900 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump",
+      "createdAt": "2026-12-14T06:40:48Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,38 @@
+{
+  "address": "G5Ta5Z8wAHnBceZC2sneSq4qBrjtuSahDmUZXNGApump",
+  "kind": "token",
+  "mint": "G5Ta5Z8wAHnBceZC2sneSq4qBrjtuSahDmUZXNGApump",
+  "meta": {
+    "address": "G5Ta5Z8wAHnBceZC2sneSq4qBrjtuSahDmUZXNGApump",
+    "name": "Tim Cook Nvidia",
+    "symbol": "COOK",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "7dP37p7XGiWzktSgS33DqW1jd66BD5bymexepgyRkXNe",
+      "dex": "pumpswap",
+      "name": "COOK / SOL",
+      "reserveUsd": 1361.8308,
+      "baseTokenAddress": "G5Ta5Z8wAHnBceZC2sneSq4qBrjtuSahDmUZXNGApump",
+      "createdAt": "2026-11-12T15:51:42Z"
+    },
+    {
+      "address": "FjoHtn8LwUncMgmPkRw7NMBZvqUzDsz2ihknn4uzg99y",
+      "dex": "meteora-damm-v2",
+      "name": "COOK / SOL",
+      "reserveUsd": 2.45106429000046e-7,
+      "baseTokenAddress": "G5Ta5Z8wAHnBceZC2sneSq4qBrjtuSahDmUZXNGApump",
+      "createdAt": "2026-11-12T15:57:00Z"
+    },
+    {
+      "address": "3P1JLGvAxpaZSiiCvtgXLcVroWKo4PpFjYzaNj5TU1JZ",
+      "dex": "pump-fun",
+      "name": "COOK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G5Ta5Z8wAHnBceZC2sneSq4qBrjtuSahDmUZXNGApump",
+      "createdAt": "2026-11-12T15:48:25Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

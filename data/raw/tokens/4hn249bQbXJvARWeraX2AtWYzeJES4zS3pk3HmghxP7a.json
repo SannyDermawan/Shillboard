@@ -10,20 +10,20 @@
   },
   "pools": [
     {
-      "address": "bq2h1WgzL9gJ2iSiCE8Eyqp4pmVqH7wVY1cP86RnmHA",
-      "dex": "pumpswap",
-      "name": "MOONCAT / WBTC",
-      "reserveUsd": 4106.5484,
-      "baseTokenAddress": "4hn249bQbXJvARWeraX2AtWYzeJES4zS3pk3HmghxP7a",
-      "createdAt": "2026-12-11T02:52:26Z"
-    },
-    {
       "address": "9XXjkTeL8RFh6ySJtJXxszE8XwzvScDmBGjeGiaViDtX",
       "dex": "pump-fun",
       "name": "MOONDOG / MOONCAT",
       "reserveUsd": 3331.7421,
       "baseTokenAddress": "22Y6AKLrWXbNpaYQLt8zZubSEtNszDm2HUSFA4GBpump",
       "createdAt": "2026-12-11T02:58:34Z"
+    },
+    {
+      "address": "bq2h1WgzL9gJ2iSiCE8Eyqp4pmVqH7wVY1cP86RnmHA",
+      "dex": "pumpswap",
+      "name": "MOONCAT / WBTC",
+      "reserveUsd": 3223.9671,
+      "baseTokenAddress": "4hn249bQbXJvARWeraX2AtWYzeJES4zS3pk3HmghxP7a",
+      "createdAt": "2026-12-11T02:52:26Z"
     },
     {
       "address": "Hxa8uZA5s1r8GNx5iERteRLBwkN7baSBC84Dx4mbUR7Q",
@@ -149,7 +149,7 @@
       "address": "382Z5Thv7897wrtbLUMCpvi4TaZd38hjY21ov2LUDZFL",
       "dex": "pump-fun",
       "name": "MOONDOG / MOONCAT",
-      "reserveUsd": 128.3749,
+      "reserveUsd": 126.925,
       "baseTokenAddress": "7erahDEQ1n356GwCZ51m1PnqhdpvhLhhYCxkc8YApump",
       "createdAt": "2026-12-11T02:52:42Z"
     },
@@ -170,5 +170,5 @@
       "createdAt": "2026-12-11T03:05:14Z"
     }
   ],
-  "checkedAt": 1797145972
+  "checkedAt": 1797304794
 }

@@ -1,0 +1,30 @@
+{
+  "address": "3ac2SaJRjvW6S1a6uM9yDAY42pLBfNF7g4mQgkChpump",
+  "kind": "token",
+  "mint": "3ac2SaJRjvW6S1a6uM9yDAY42pLBfNF7g4mQgkChpump",
+  "meta": {
+    "address": "3ac2SaJRjvW6S1a6uM9yDAY42pLBfNF7g4mQgkChpump",
+    "name": "Let There Be Light",
+    "symbol": "LIGHT",
+    "imageUrl": "https://assets.geckoterminal.com/qjd0pup6q9dpyip9rtj758xphpae"
+  },
+  "pools": [
+    {
+      "address": "DX1FgVvhn8pTr4NGMoTo8K4W7XErvcjJUyVL9ppqCU8R",
+      "dex": "pumpswap",
+      "name": "LIGHT / SOL",
+      "reserveUsd": 1228.3093,
+      "baseTokenAddress": "3ac2SaJRjvW6S1a6uM9yDAY42pLBfNF7g4mQgkChpump",
+      "createdAt": "2026-12-14T19:52:22Z"
+    },
+    {
+      "address": "Fkqz1WghBaRVVzt7P9NiTXJoMkzdthJDK99eCNFK9AZ6",
+      "dex": "pump-fun",
+      "name": "LIGHT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3ac2SaJRjvW6S1a6uM9yDAY42pLBfNF7g4mQgkChpump",
+      "createdAt": "2026-12-14T19:50:07Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,38 @@
+{
+  "address": "2s9kHmkeHU3oKwuJYV1VTiBTsZwUWUbMUVtBgoJFpump",
+  "kind": "token",
+  "mint": "2s9kHmkeHU3oKwuJYV1VTiBTsZwUWUbMUVtBgoJFpump",
+  "meta": {
+    "address": "2s9kHmkeHU3oKwuJYV1VTiBTsZwUWUbMUVtBgoJFpump",
+    "name": "Affair Inu",
+    "symbol": "AI",
+    "imageUrl": "https://assets.geckoterminal.com/n0u7790jimnts8b8z0csklep972o"
+  },
+  "pools": [
+    {
+      "address": "Bvm1huQybfg55vJsXjMmmHEcBG8TH3motyg3wfo8riaC",
+      "dex": "pumpswap",
+      "name": "AI / SOL",
+      "reserveUsd": 1466.225,
+      "baseTokenAddress": "2s9kHmkeHU3oKwuJYV1VTiBTsZwUWUbMUVtBgoJFpump",
+      "createdAt": "2026-11-12T21:19:59Z"
+    },
+    {
+      "address": "9fnvTPnjN9NZdv4FMQqKNKbmZpUsRkQaoP4fjC5WfMBN",
+      "dex": "meteora-damm-v2",
+      "name": "AI / SOL",
+      "reserveUsd": 8.16844388693031e-8,
+      "baseTokenAddress": "2s9kHmkeHU3oKwuJYV1VTiBTsZwUWUbMUVtBgoJFpump",
+      "createdAt": "2026-11-12T21:28:56Z"
+    },
+    {
+      "address": "GrN1a5iWaVaEkDZi5yyUhDjt3d9qRNpt99gxNRQfx7D6",
+      "dex": "pump-fun",
+      "name": "AI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2s9kHmkeHU3oKwuJYV1VTiBTsZwUWUbMUVtBgoJFpump",
+      "createdAt": "2026-11-12T21:19:59Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

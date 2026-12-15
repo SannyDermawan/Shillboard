@@ -1,0 +1,38 @@
+{
+  "address": "5eENsWW9JfMzgRSPakQxUyiWo4cK9iQQnGJe6F4xBAGS",
+  "kind": "token",
+  "mint": "5eENsWW9JfMzgRSPakQxUyiWo4cK9iQQnGJe6F4xBAGS",
+  "meta": {
+    "address": "5eENsWW9JfMzgRSPakQxUyiWo4cK9iQQnGJe6F4xBAGS",
+    "name": "BagsApp",
+    "symbol": "BAGSAPP",
+    "imageUrl": "https://assets.geckoterminal.com/fcvpw8n90hx9pedkcd5klto3s5fv"
+  },
+  "pools": [
+    {
+      "address": "Cm1j4v67SBE5Npd9C3rq7cSasViH7apxFiFwCFAhBcPd",
+      "dex": "meteora-damm-v2",
+      "name": "BAGSAPP / SOL",
+      "reserveUsd": 2261.4619,
+      "baseTokenAddress": "5eENsWW9JfMzgRSPakQxUyiWo4cK9iQQnGJe6F4xBAGS",
+      "createdAt": "2026-11-07T13:37:35Z"
+    },
+    {
+      "address": "48EfcX2LLfcryhTqrhVGeu998HMDZZr76DjBKz9zXGKM",
+      "dex": "meteora-damm-v2",
+      "name": "BAGSAPP / SOL",
+      "reserveUsd": 0.00000326127925509619,
+      "baseTokenAddress": "5eENsWW9JfMzgRSPakQxUyiWo4cK9iQQnGJe6F4xBAGS",
+      "createdAt": "2026-11-07T13:57:22Z"
+    },
+    {
+      "address": "BFpJEGnzgZ2LdnRzfx1VAx7vzeTKqchTZHp2c7zmSURH",
+      "dex": "bags-fm",
+      "name": "BAGSAPP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5eENsWW9JfMzgRSPakQxUyiWo4cK9iQQnGJe6F4xBAGS",
+      "createdAt": "2026-11-07T13:26:50Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

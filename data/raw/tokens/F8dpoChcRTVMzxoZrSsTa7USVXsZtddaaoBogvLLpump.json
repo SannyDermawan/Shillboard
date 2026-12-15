@@ -1,0 +1,30 @@
+{
+  "address": "F8dpoChcRTVMzxoZrSsTa7USVXsZtddaaoBogvLLpump",
+  "kind": "token",
+  "mint": "F8dpoChcRTVMzxoZrSsTa7USVXsZtddaaoBogvLLpump",
+  "meta": {
+    "address": "F8dpoChcRTVMzxoZrSsTa7USVXsZtddaaoBogvLLpump",
+    "name": "The Shitcoiners",
+    "symbol": "SHITCOINERS",
+    "imageUrl": "https://assets.geckoterminal.com/zkpx0yd0ypyyozucirdpka0cuxgt"
+  },
+  "pools": [
+    {
+      "address": "854Ag1eShYp9xnoMsr54MuirJZWxFmqHF4bJA69o4Y8L",
+      "dex": "pumpswap",
+      "name": "SHITCOINERS / SOL",
+      "reserveUsd": 1066.2682,
+      "baseTokenAddress": "F8dpoChcRTVMzxoZrSsTa7USVXsZtddaaoBogvLLpump",
+      "createdAt": "2026-12-14T00:08:17Z"
+    },
+    {
+      "address": "98J4dm7ajcTk336Kv2Nsjo96r9Q1eG3v7F91HAjKqyLq",
+      "dex": "pump-fun",
+      "name": "SHITCOINERS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F8dpoChcRTVMzxoZrSsTa7USVXsZtddaaoBogvLLpump",
+      "createdAt": "2026-12-14T00:06:53Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

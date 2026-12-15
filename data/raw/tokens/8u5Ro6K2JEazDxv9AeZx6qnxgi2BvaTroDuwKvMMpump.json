@@ -1,0 +1,38 @@
+{
+  "address": "8u5Ro6K2JEazDxv9AeZx6qnxgi2BvaTroDuwKvMMpump",
+  "kind": "token",
+  "mint": "8u5Ro6K2JEazDxv9AeZx6qnxgi2BvaTroDuwKvMMpump",
+  "meta": {
+    "address": "8u5Ro6K2JEazDxv9AeZx6qnxgi2BvaTroDuwKvMMpump",
+    "name": "Do Only Good Everyday",
+    "symbol": "DOGE",
+    "imageUrl": "https://assets.geckoterminal.com/aeguxc0ie5uno570q0u247xukdsh"
+  },
+  "pools": [
+    {
+      "address": "DBWfMCxZvAHdD3ibL9MMpuG2JgNkH9njQMD8AZdrFzkV",
+      "dex": "pumpswap",
+      "name": "DOGE / SOL",
+      "reserveUsd": 1356.658,
+      "baseTokenAddress": "8u5Ro6K2JEazDxv9AeZx6qnxgi2BvaTroDuwKvMMpump",
+      "createdAt": "2026-11-13T05:48:13Z"
+    },
+    {
+      "address": "3MRaLi5gSDtLE8DisSGuG6kLcnhWScwo5vu63rJUZKFe",
+      "dex": "meteora-damm-v2",
+      "name": "DOGE / SOL",
+      "reserveUsd": 0.00000104590512257021,
+      "baseTokenAddress": "8u5Ro6K2JEazDxv9AeZx6qnxgi2BvaTroDuwKvMMpump",
+      "createdAt": "2026-11-13T05:54:02Z"
+    },
+    {
+      "address": "87PcxfT6ot7tSWqTc4py1xY5KiZ9XvDKGUvfg4ehWeS2",
+      "dex": "pump-fun",
+      "name": "DOGE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8u5Ro6K2JEazDxv9AeZx6qnxgi2BvaTroDuwKvMMpump",
+      "createdAt": "2026-11-13T05:45:26Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

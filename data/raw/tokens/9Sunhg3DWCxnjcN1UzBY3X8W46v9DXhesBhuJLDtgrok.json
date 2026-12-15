@@ -1,0 +1,30 @@
+{
+  "address": "9Sunhg3DWCxnjcN1UzBY3X8W46v9DXhesBhuJLDtgrok",
+  "kind": "token",
+  "mint": "9Sunhg3DWCxnjcN1UzBY3X8W46v9DXhesBhuJLDtgrok",
+  "meta": {
+    "address": "9Sunhg3DWCxnjcN1UzBY3X8W46v9DXhesBhuJLDtgrok",
+    "name": "Grokie.fun",
+    "symbol": "GROKIE",
+    "imageUrl": "https://assets.geckoterminal.com/3pjx4ci4h7eewi1vpkxg2rvaxxmh"
+  },
+  "pools": [
+    {
+      "address": "8Kw8aeQ28o9PqpXYtLJssKAiKQCMJPgheAREJy4ZkCeb",
+      "dex": "pumpswap",
+      "name": "GROKIE / SOL",
+      "reserveUsd": 1643.949,
+      "baseTokenAddress": "9Sunhg3DWCxnjcN1UzBY3X8W46v9DXhesBhuJLDtgrok",
+      "createdAt": "2026-11-12T00:55:41Z"
+    },
+    {
+      "address": "F3U87Cren4QtsYAgubjqW63r3pXNMZeZR9M4wBRnfgye",
+      "dex": "pump-fun",
+      "name": "GROKIE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9Sunhg3DWCxnjcN1UzBY3X8W46v9DXhesBhuJLDtgrok",
+      "createdAt": "2026-11-12T00:55:30Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

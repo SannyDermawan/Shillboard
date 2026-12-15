@@ -1,0 +1,38 @@
+{
+  "address": "GjTxRxE1YUxG1RHYAoZQghCU8oFCau35YjhHXFjVpump",
+  "kind": "token",
+  "mint": "GjTxRxE1YUxG1RHYAoZQghCU8oFCau35YjhHXFjVpump",
+  "meta": {
+    "address": "GjTxRxE1YUxG1RHYAoZQghCU8oFCau35YjhHXFjVpump",
+    "name": "GASCOIN",
+    "symbol": "GASCOIN",
+    "imageUrl": "https://assets.geckoterminal.com/db9yry35cnngturiwk7qt7xee3hu"
+  },
+  "pools": [
+    {
+      "address": "Dga2FwdLNfGux74Vj4nL4eusgCA3n62MmskE9GfwrC7e",
+      "dex": "meteora-damm-v2",
+      "name": "GASCOIN / SOL",
+      "reserveUsd": 10.9845,
+      "baseTokenAddress": "GjTxRxE1YUxG1RHYAoZQghCU8oFCau35YjhHXFjVpump",
+      "createdAt": "2026-11-09T16:33:57Z"
+    },
+    {
+      "address": "AqSSpkgw2Lwdy9SvcWymgfq25f4Jc4rWohQdveoHzXHC",
+      "dex": "meteora-damm-v2",
+      "name": "GASCOIN / SOL",
+      "reserveUsd": 0.00000192416265502973,
+      "baseTokenAddress": "GjTxRxE1YUxG1RHYAoZQghCU8oFCau35YjhHXFjVpump",
+      "createdAt": "2026-11-09T14:02:48Z"
+    },
+    {
+      "address": "DiCFpkTgu2tAyLPzNPgvs79enFYKgDzZUF3CXokd6pUh",
+      "dex": "pump-fun",
+      "name": "GASCOIN / HYPE",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GjTxRxE1YUxG1RHYAoZQghCU8oFCau35YjhHXFjVpump",
+      "createdAt": "2026-11-09T13:55:37Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,38 @@
+{
+  "address": "4AJrKrGwi38FFun3W8jkGTyttRvpTicB6B4zCXg5pump",
+  "kind": "token",
+  "mint": "4AJrKrGwi38FFun3W8jkGTyttRvpTicB6B4zCXg5pump",
+  "meta": {
+    "address": "4AJrKrGwi38FFun3W8jkGTyttRvpTicB6B4zCXg5pump",
+    "name": "Bagwork",
+    "symbol": "BAGWORK",
+    "imageUrl": "https://assets.geckoterminal.com/eby1x0sohk5f6pziczr19zu46344"
+  },
+  "pools": [
+    {
+      "address": "2puEJM6cVH8WUBxuYmKVLVp2vk96w73bNsH6as2CsQUA",
+      "dex": "pumpswap",
+      "name": "BAGWORK / SOL",
+      "reserveUsd": 1625.1717,
+      "baseTokenAddress": "4AJrKrGwi38FFun3W8jkGTyttRvpTicB6B4zCXg5pump",
+      "createdAt": "2026-11-11T17:22:59Z"
+    },
+    {
+      "address": "2VgGubwz6BdMFu3ngSXrqoVqf1qMU5KrdPFxGV9FmwdU",
+      "dex": "meteora-damm-v2",
+      "name": "BAGWORK / SOL",
+      "reserveUsd": 1.70640144116754e-7,
+      "baseTokenAddress": "4AJrKrGwi38FFun3W8jkGTyttRvpTicB6B4zCXg5pump",
+      "createdAt": "2026-11-11T17:17:37Z"
+    },
+    {
+      "address": "34i1xwtCQ65664Vdi7Da3rCypPXn46yqF6dDrqjmmrFp",
+      "dex": "pump-fun",
+      "name": "BAGWORK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4AJrKrGwi38FFun3W8jkGTyttRvpTicB6B4zCXg5pump",
+      "createdAt": "2026-11-11T17:12:14Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

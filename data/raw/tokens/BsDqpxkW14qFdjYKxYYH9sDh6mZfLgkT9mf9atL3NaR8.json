@@ -1,0 +1,38 @@
+{
+  "address": "BsDqpxkW14qFdjYKxYYH9sDh6mZfLgkT9mf9atL3NaR8",
+  "kind": "token",
+  "mint": "BsDqpxkW14qFdjYKxYYH9sDh6mZfLgkT9mf9atL3NaR8",
+  "meta": {
+    "address": "BsDqpxkW14qFdjYKxYYH9sDh6mZfLgkT9mf9atL3NaR8",
+    "name": "snowball",
+    "symbol": "SNOWBALL",
+    "imageUrl": "https://assets.geckoterminal.com/ep2v8uc3v44srhn48wsxp1iftg8w"
+  },
+  "pools": [
+    {
+      "address": "2M8QYhoWxSU3te4P3FpsxteedcQk1ViWqaq5asHB6x8j",
+      "dex": "meteora-damm-v2",
+      "name": "SNOWBALL / SOL",
+      "reserveUsd": 0.3222,
+      "baseTokenAddress": "BsDqpxkW14qFdjYKxYYH9sDh6mZfLgkT9mf9atL3NaR8",
+      "createdAt": "2026-12-14T10:26:28Z"
+    },
+    {
+      "address": "FY2TXRUaQAcCn9nwNEUbmWRv3kkHqgz3moJVygukcJKn",
+      "dex": "pumpswap",
+      "name": "SNOWBALL / SOL",
+      "reserveUsd": 0.000773014722286773,
+      "baseTokenAddress": "BsDqpxkW14qFdjYKxYYH9sDh6mZfLgkT9mf9atL3NaR8",
+      "createdAt": "2026-12-14T10:26:28Z"
+    },
+    {
+      "address": "6jhYvG3pLSNgbrBXJRuUbdoTD7GA8fPuHjCWuQxGASbb",
+      "dex": "meteora-dbc",
+      "name": "SNOWBALL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BsDqpxkW14qFdjYKxYYH9sDh6mZfLgkT9mf9atL3NaR8",
+      "createdAt": "2026-12-14T10:26:28Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

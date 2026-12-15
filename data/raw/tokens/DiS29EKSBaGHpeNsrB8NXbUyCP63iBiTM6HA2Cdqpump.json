@@ -1,0 +1,38 @@
+{
+  "address": "DiS29EKSBaGHpeNsrB8NXbUyCP63iBiTM6HA2Cdqpump",
+  "kind": "token",
+  "mint": "DiS29EKSBaGHpeNsrB8NXbUyCP63iBiTM6HA2Cdqpump",
+  "meta": {
+    "address": "DiS29EKSBaGHpeNsrB8NXbUyCP63iBiTM6HA2Cdqpump",
+    "name": "Hacker Inu",
+    "symbol": "HI",
+    "imageUrl": "https://assets.geckoterminal.com/osqb0kb8o3wfezpc24edxj7tyulh"
+  },
+  "pools": [
+    {
+      "address": "He14oh4wobjtfmBXUBGrgVvXBoGiHd3n3zaGmpRGaEKL",
+      "dex": "pumpswap",
+      "name": "HI / SOL",
+      "reserveUsd": 1847.1036,
+      "baseTokenAddress": "DiS29EKSBaGHpeNsrB8NXbUyCP63iBiTM6HA2Cdqpump",
+      "createdAt": "2026-11-13T22:04:32Z"
+    },
+    {
+      "address": "BvP7VJigZrs2infZCAD8HV5FwHjXoJ4wDo7X3Z2M9Mmm",
+      "dex": "meteora-damm-v2",
+      "name": "HI / SOL",
+      "reserveUsd": 8.3973,
+      "baseTokenAddress": "DiS29EKSBaGHpeNsrB8NXbUyCP63iBiTM6HA2Cdqpump",
+      "createdAt": "2026-11-13T22:04:32Z"
+    },
+    {
+      "address": "BiUSd7jW1Ywv2ZZw92BsEggdnVr6BBdnYxPdBLC3GkYu",
+      "dex": "pump-fun",
+      "name": "HI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DiS29EKSBaGHpeNsrB8NXbUyCP63iBiTM6HA2Cdqpump",
+      "createdAt": "2026-11-13T22:02:46Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

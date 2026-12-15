@@ -1,0 +1,38 @@
+{
+  "address": "GMcBhExTD17vMMwStz9Nz4jCkV3sE3xH8gD2VxtLpump",
+  "kind": "token",
+  "mint": "GMcBhExTD17vMMwStz9Nz4jCkV3sE3xH8gD2VxtLpump",
+  "meta": {
+    "address": "GMcBhExTD17vMMwStz9Nz4jCkV3sE3xH8gD2VxtLpump",
+    "name": "Justice For Daniela Bittner",
+    "symbol": "DANIELA",
+    "imageUrl": "https://assets.geckoterminal.com/3ucz5entvf7h00q0cgkdl2k498xh"
+  },
+  "pools": [
+    {
+      "address": "H8MiwQXc2xuEYfL8jGetJftsRp37nYKYVXZZkRge5vJL",
+      "dex": "pumpswap",
+      "name": "DANIELA / SOL",
+      "reserveUsd": 1515.2226,
+      "baseTokenAddress": "GMcBhExTD17vMMwStz9Nz4jCkV3sE3xH8gD2VxtLpump",
+      "createdAt": "2026-11-11T23:41:26Z"
+    },
+    {
+      "address": "G8Jq64i8cYWw4UzA5Dnmq173cUgLCa4zXuSnFxesHUpj",
+      "dex": "pump-fun",
+      "name": "DC / DANIELA",
+      "reserveUsd": 109.6908,
+      "baseTokenAddress": "5K36gbbceG5szaPwxz7RzbbzB2ZbS1mbVqh6sjnspump",
+      "createdAt": "2026-11-11T17:38:06Z"
+    },
+    {
+      "address": "Gb59TdqvApy93wsWaopqr1uzDb9bMLB74vTkRqFT7NLe",
+      "dex": "pump-fun",
+      "name": "DANIELA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GMcBhExTD17vMMwStz9Nz4jCkV3sE3xH8gD2VxtLpump",
+      "createdAt": "2026-11-11T17:29:08Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

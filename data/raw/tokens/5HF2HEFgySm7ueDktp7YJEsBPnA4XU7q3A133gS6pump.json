@@ -1,0 +1,38 @@
+{
+  "address": "5HF2HEFgySm7ueDktp7YJEsBPnA4XU7q3A133gS6pump",
+  "kind": "token",
+  "mint": "5HF2HEFgySm7ueDktp7YJEsBPnA4XU7q3A133gS6pump",
+  "meta": {
+    "address": "5HF2HEFgySm7ueDktp7YJEsBPnA4XU7q3A133gS6pump",
+    "name": "Jensen Hung",
+    "symbol": "HUNG",
+    "imageUrl": "https://assets.geckoterminal.com/t5pwp452q3rlbgugttsbsuagavmu"
+  },
+  "pools": [
+    {
+      "address": "E2CKdX1E17Dt3fJuYrHrZ9ZdUCytpKDcchURjk5PXfUF",
+      "dex": "pumpswap",
+      "name": "HUNG / SOL",
+      "reserveUsd": 1888.7725,
+      "baseTokenAddress": "5HF2HEFgySm7ueDktp7YJEsBPnA4XU7q3A133gS6pump",
+      "createdAt": "2026-11-11T22:31:18Z"
+    },
+    {
+      "address": "BCJbffx64ozZXrSSkQg37Q1aC3ZKgKuw5XoQXocj5EQ8",
+      "dex": "meteora-damm-v2",
+      "name": "HUNG / SOL",
+      "reserveUsd": 4.98142495594947e-7,
+      "baseTokenAddress": "5HF2HEFgySm7ueDktp7YJEsBPnA4XU7q3A133gS6pump",
+      "createdAt": "2026-11-11T22:32:00Z"
+    },
+    {
+      "address": "BFmakk6m8bf2xpDMkzkjkA9jam5EM9VYi2Ysw9AT6sFe",
+      "dex": "pump-fun",
+      "name": "HUNG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5HF2HEFgySm7ueDktp7YJEsBPnA4XU7q3A133gS6pump",
+      "createdAt": "2026-11-11T22:30:44Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

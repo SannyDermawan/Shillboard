@@ -1,0 +1,46 @@
+{
+  "address": "HWcC2gJyYwoHimSoZBgffKwjGpTG8deCSAonwSkYpump",
+  "kind": "token",
+  "mint": "HWcC2gJyYwoHimSoZBgffKwjGpTG8deCSAonwSkYpump",
+  "meta": {
+    "address": "HWcC2gJyYwoHimSoZBgffKwjGpTG8deCSAonwSkYpump",
+    "name": "memefundme",
+    "symbol": "GIVE",
+    "imageUrl": "https://assets.geckoterminal.com/1y6o9k893rge2ewdhakkd88nbqiq"
+  },
+  "pools": [
+    {
+      "address": "9RgEJ6WUvH7g2GXnq1z7hjMcKJrKFdmq4CCAoJG4SvvT",
+      "dex": "pumpswap",
+      "name": "GIVE / SOL",
+      "reserveUsd": 1424.8472,
+      "baseTokenAddress": "HWcC2gJyYwoHimSoZBgffKwjGpTG8deCSAonwSkYpump",
+      "createdAt": "2026-11-13T17:29:47Z"
+    },
+    {
+      "address": "GVydPt5PEu6yicLvsW5ozEv6HuRtDL6gGAPXu79Dusx5",
+      "dex": "pump-fun",
+      "name": "BlackPepe / GIVE",
+      "reserveUsd": 974.4971,
+      "baseTokenAddress": "2Z4zDZCLcFv8uXCM3HTwTyUYdMyNFkiRCdwMEM1spump",
+      "createdAt": "2026-11-13T17:25:28Z"
+    },
+    {
+      "address": "J3HxFp2zyTvkfgnBBX4gdSPmfFg2mvhC2pXL12w5oce3",
+      "dex": "meteora-damm-v2",
+      "name": "GIVE / SOL",
+      "reserveUsd": 2.402384343457e-7,
+      "baseTokenAddress": "HWcC2gJyYwoHimSoZBgffKwjGpTG8deCSAonwSkYpump",
+      "createdAt": "2026-11-13T17:19:38Z"
+    },
+    {
+      "address": "D15CLKWna4ssG6ffNSXfuiX4y6NHvaLdSXYXqgKDw8Nq",
+      "dex": "pump-fun",
+      "name": "GIVE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HWcC2gJyYwoHimSoZBgffKwjGpTG8deCSAonwSkYpump",
+      "createdAt": "2026-11-13T17:16:15Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

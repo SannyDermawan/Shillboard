@@ -1,0 +1,46 @@
+{
+  "address": "4EB8RZVpnvgjXCvi522JdZnRSWgCkqcVkpHnjctupump",
+  "kind": "token",
+  "mint": "4EB8RZVpnvgjXCvi522JdZnRSWgCkqcVkpHnjctupump",
+  "meta": {
+    "address": "4EB8RZVpnvgjXCvi522JdZnRSWgCkqcVkpHnjctupump",
+    "name": "Fomocoin",
+    "symbol": "Fomo",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "5x6xLd182kuS4VgLwVm6xuGEbpDVvfNYZC93up4BhRKL",
+      "dex": "pumpswap",
+      "name": "Fomo / SOL",
+      "reserveUsd": 1453.4839,
+      "baseTokenAddress": "4EB8RZVpnvgjXCvi522JdZnRSWgCkqcVkpHnjctupump",
+      "createdAt": "2026-11-10T14:41:57Z"
+    },
+    {
+      "address": "FAKNv4iU5qDBXHsEiua3YHrJnEaXGwb1Sz9STK7xyhRR",
+      "dex": "pump-fun",
+      "name": "XCOIN / Fomo",
+      "reserveUsd": 30.7534,
+      "baseTokenAddress": "3Hnh2RpSBSwDJ2ZGUu285Gr2ZdqUH9UdddY1yYwdpump",
+      "createdAt": "2026-11-10T14:45:11Z"
+    },
+    {
+      "address": "EHkLqzMEo9hkyrNwTVQ6bdYYxpzA5J4nCUzg7CfHpBGV",
+      "dex": "meteora-damm-v2",
+      "name": "Fomo / SOL",
+      "reserveUsd": 8.23274141604122e-8,
+      "baseTokenAddress": "4EB8RZVpnvgjXCvi522JdZnRSWgCkqcVkpHnjctupump",
+      "createdAt": "2026-11-10T14:41:57Z"
+    },
+    {
+      "address": "FUeCRWurz2va2vxtsC8rhBChhgg9Q9Ad7fKmzQ61Qe17",
+      "dex": "pump-fun",
+      "name": "Fomo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4EB8RZVpnvgjXCvi522JdZnRSWgCkqcVkpHnjctupump",
+      "createdAt": "2026-11-10T14:37:03Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,38 @@
+{
+  "address": "E9CXuEFQKrmFJ7ZxyiqwFM5DZFqacDnRRspUUDhgpump",
+  "kind": "token",
+  "mint": "E9CXuEFQKrmFJ7ZxyiqwFM5DZFqacDnRRspUUDhgpump",
+  "meta": {
+    "address": "E9CXuEFQKrmFJ7ZxyiqwFM5DZFqacDnRRspUUDhgpump",
+    "name": "TILT",
+    "symbol": "TILT",
+    "imageUrl": "https://assets.geckoterminal.com/3hkj5c2qgyz7p99drtdtqszwmdhp"
+  },
+  "pools": [
+    {
+      "address": "7FchrTwDEtFkBiYFr4JMYGS2xumoHvtPwLAGZ3SGQ5ty",
+      "dex": "pumpswap",
+      "name": "TILT / SOL",
+      "reserveUsd": 1472.3638,
+      "baseTokenAddress": "E9CXuEFQKrmFJ7ZxyiqwFM5DZFqacDnRRspUUDhgpump",
+      "createdAt": "2026-11-14T00:38:23Z"
+    },
+    {
+      "address": "J1J7TXGKo2mVwd89HLEtQthoRz5KjjiDA3uy14hp2JY3",
+      "dex": "meteora-damm-v2",
+      "name": "TILT / SOL",
+      "reserveUsd": 7.56717389333142e-8,
+      "baseTokenAddress": "E9CXuEFQKrmFJ7ZxyiqwFM5DZFqacDnRRspUUDhgpump",
+      "createdAt": "2026-11-14T00:39:40Z"
+    },
+    {
+      "address": "Ct6NVqwELux8Rzvdvtam4Gtfjj48BL1xiRwERGuxvhP9",
+      "dex": "pump-fun",
+      "name": "TILT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E9CXuEFQKrmFJ7ZxyiqwFM5DZFqacDnRRspUUDhgpump",
+      "createdAt": "2026-11-14T00:38:03Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

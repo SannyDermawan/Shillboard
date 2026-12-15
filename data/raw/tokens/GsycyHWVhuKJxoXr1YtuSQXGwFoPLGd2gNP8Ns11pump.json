@@ -1,0 +1,38 @@
+{
+  "address": "GsycyHWVhuKJxoXr1YtuSQXGwFoPLGd2gNP8Ns11pump",
+  "kind": "token",
+  "mint": "GsycyHWVhuKJxoXr1YtuSQXGwFoPLGd2gNP8Ns11pump",
+  "meta": {
+    "address": "GsycyHWVhuKJxoXr1YtuSQXGwFoPLGd2gNP8Ns11pump",
+    "name": "Coin Elon",
+    "symbol": "CELON",
+    "imageUrl": "https://assets.geckoterminal.com/mhq4uupfr7uv3dera1x4wt0gikll"
+  },
+  "pools": [
+    {
+      "address": "A59fnV5srdgojYvaATiLH3fjBeTrwqPkyQWs7s8uZyJS",
+      "dex": "pumpswap",
+      "name": "CELON / SOL",
+      "reserveUsd": 1407.2771,
+      "baseTokenAddress": "GsycyHWVhuKJxoXr1YtuSQXGwFoPLGd2gNP8Ns11pump",
+      "createdAt": "2026-11-11T21:24:47Z"
+    },
+    {
+      "address": "HCukxooqhgQTD6XAD2rcV8yK31gmcxLfjzYCs8c5eENH",
+      "dex": "meteora-damm-v2",
+      "name": "CELON / SOL",
+      "reserveUsd": 4.15220181297313e-7,
+      "baseTokenAddress": "GsycyHWVhuKJxoXr1YtuSQXGwFoPLGd2gNP8Ns11pump",
+      "createdAt": "2026-11-11T21:28:41Z"
+    },
+    {
+      "address": "2FTDoQRSJyViRweTKY7AQAysWwb4GKNd6gKQhx429VkV",
+      "dex": "pump-fun",
+      "name": "CELON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GsycyHWVhuKJxoXr1YtuSQXGwFoPLGd2gNP8Ns11pump",
+      "createdAt": "2026-11-11T21:24:47Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

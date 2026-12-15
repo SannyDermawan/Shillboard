@@ -1,0 +1,38 @@
+{
+  "address": "Tec1zfEna7YMRL1FJRBrK1bCUWHn5j9ryXaC2DMpump",
+  "kind": "token",
+  "mint": "Tec1zfEna7YMRL1FJRBrK1bCUWHn5j9ryXaC2DMpump",
+  "meta": {
+    "address": "Tec1zfEna7YMRL1FJRBrK1bCUWHn5j9ryXaC2DMpump",
+    "name": "No Value Dog Asset",
+    "symbol": "NVDA",
+    "imageUrl": "https://assets.geckoterminal.com/pwa3fapy157vpe026g10tnz7ie7x"
+  },
+  "pools": [
+    {
+      "address": "4QAJRRKwZGTo2wKjvn6fw8thvSCyznXp4vdkk5EvkKVa",
+      "dex": "pumpswap",
+      "name": "NVDA / SOL",
+      "reserveUsd": 1283.0088,
+      "baseTokenAddress": "Tec1zfEna7YMRL1FJRBrK1bCUWHn5j9ryXaC2DMpump",
+      "createdAt": "2026-11-13T21:05:01Z"
+    },
+    {
+      "address": "2jhoCUKrQ43i9CyRSZe3UPHTbi36cRhg9c1msMg8L6Nk",
+      "dex": "meteora-damm-v2",
+      "name": "NVDA / SOL",
+      "reserveUsd": 4.70203054424215e-7,
+      "baseTokenAddress": "Tec1zfEna7YMRL1FJRBrK1bCUWHn5j9ryXaC2DMpump",
+      "createdAt": "2026-11-13T21:05:01Z"
+    },
+    {
+      "address": "EzSV8WHb2T8Gja5o812GLBBFe6BEkcS7vhPJtBeBwf4S",
+      "dex": "pump-fun",
+      "name": "NVDA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Tec1zfEna7YMRL1FJRBrK1bCUWHn5j9ryXaC2DMpump",
+      "createdAt": "2026-11-13T21:02:11Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,38 @@
+{
+  "address": "45yf6UuhLUfkDKrNDUq4WSiLxb1e1NiggpyWjiRKpump",
+  "kind": "token",
+  "mint": "45yf6UuhLUfkDKrNDUq4WSiLxb1e1NiggpyWjiRKpump",
+  "meta": {
+    "address": "45yf6UuhLUfkDKrNDUq4WSiLxb1e1NiggpyWjiRKpump",
+    "name": "Pipe Wrench Pete",
+    "symbol": "WRENCHP",
+    "imageUrl": "https://assets.geckoterminal.com/08qmecajmy21atu4xueeuzr69p19"
+  },
+  "pools": [
+    {
+      "address": "DGehLceDwaa1Q7WRzSr5df9bUDpgt2CsPRXq144sdTtc",
+      "dex": "pumpswap",
+      "name": "WRENCHP / SOL",
+      "reserveUsd": 1463.4553,
+      "baseTokenAddress": "45yf6UuhLUfkDKrNDUq4WSiLxb1e1NiggpyWjiRKpump",
+      "createdAt": "2026-11-13T07:13:52Z"
+    },
+    {
+      "address": "DnTNvCf8sdiYEp2k7bU5tycHD2V4c625y7D2m7DumuZt",
+      "dex": "meteora-damm-v2",
+      "name": "WRENCHP / SOL",
+      "reserveUsd": 4.02120055110698e-7,
+      "baseTokenAddress": "45yf6UuhLUfkDKrNDUq4WSiLxb1e1NiggpyWjiRKpump",
+      "createdAt": "2026-11-13T07:20:05Z"
+    },
+    {
+      "address": "AdEJtstgeHv4yJDYk66iUcehCRUEufMGxqdeLn7fDb3u",
+      "dex": "pump-fun",
+      "name": "WRENCHP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "45yf6UuhLUfkDKrNDUq4WSiLxb1e1NiggpyWjiRKpump",
+      "createdAt": "2026-11-13T07:13:51Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

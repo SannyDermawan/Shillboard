@@ -1,0 +1,30 @@
+{
+  "address": "62MnzU6NVvGrVRLHyqKrwrSnCJsZGHm9bE8aHaB82ray",
+  "kind": "token",
+  "mint": "62MnzU6NVvGrVRLHyqKrwrSnCJsZGHm9bE8aHaB82ray",
+  "meta": {
+    "address": "62MnzU6NVvGrVRLHyqKrwrSnCJsZGHm9bE8aHaB82ray",
+    "name": "Default PFP",
+    "symbol": "DEFAULT",
+    "imageUrl": "https://assets.geckoterminal.com/n134i7g21aqzno9kb8cc0gp9xvq6"
+  },
+  "pools": [
+    {
+      "address": "AyDYhwU7XhgAG5etCQHf6jgsrbkhcHH9WcwB3WirrE7r",
+      "dex": "raydium",
+      "name": "DEFAULT / SOL",
+      "reserveUsd": 2439.6499,
+      "baseTokenAddress": "62MnzU6NVvGrVRLHyqKrwrSnCJsZGHm9bE8aHaB82ray",
+      "createdAt": "2026-11-13T17:06:54Z"
+    },
+    {
+      "address": "AngBjMitFDBtGfNjodHF5omtNFtuW4rGdwXkMyLZjSUK",
+      "dex": "raydium-launchlab",
+      "name": "DEFAULT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "62MnzU6NVvGrVRLHyqKrwrSnCJsZGHm9bE8aHaB82ray",
+      "createdAt": "2026-11-12T22:40:05Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

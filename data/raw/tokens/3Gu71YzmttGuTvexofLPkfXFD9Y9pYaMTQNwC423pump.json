@@ -1,0 +1,38 @@
+{
+  "address": "3Gu71YzmttGuTvexofLPkfXFD9Y9pYaMTQNwC423pump",
+  "kind": "token",
+  "mint": "3Gu71YzmttGuTvexofLPkfXFD9Y9pYaMTQNwC423pump",
+  "meta": {
+    "address": "3Gu71YzmttGuTvexofLPkfXFD9Y9pYaMTQNwC423pump",
+    "name": "Elon 2028",
+    "symbol": "ELON2028",
+    "imageUrl": "https://assets.geckoterminal.com/rvikps0mfhw4ifsskhlxrkmfibpv"
+  },
+  "pools": [
+    {
+      "address": "7Nfucf8LXNreuc9XdbEq4zGnw3VRFF4H9aMDFL1YJcEd",
+      "dex": "pumpswap",
+      "name": "ELON2028 / SOL",
+      "reserveUsd": 1468.7954,
+      "baseTokenAddress": "3Gu71YzmttGuTvexofLPkfXFD9Y9pYaMTQNwC423pump",
+      "createdAt": "2026-11-09T14:49:57Z"
+    },
+    {
+      "address": "BVyR1vUHw9Br9Bd1WiwYPJMDxhc66ytpkRsuAA1j6yJK",
+      "dex": "meteora-damm-v2",
+      "name": "ELON2028 / SOL",
+      "reserveUsd": 2.5180014389953e-7,
+      "baseTokenAddress": "3Gu71YzmttGuTvexofLPkfXFD9Y9pYaMTQNwC423pump",
+      "createdAt": "2026-11-09T14:47:37Z"
+    },
+    {
+      "address": "CzKeqwSDBZiodbA12xPci6PExbGjcNdWcZx7AfdX1fxK",
+      "dex": "pump-fun",
+      "name": "ELON2028 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3Gu71YzmttGuTvexofLPkfXFD9Y9pYaMTQNwC423pump",
+      "createdAt": "2026-11-09T14:41:50Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

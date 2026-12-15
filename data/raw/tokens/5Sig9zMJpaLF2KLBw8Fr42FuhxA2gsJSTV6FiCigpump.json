@@ -1,0 +1,46 @@
+{
+  "address": "5Sig9zMJpaLF2KLBw8Fr42FuhxA2gsJSTV6FiCigpump",
+  "kind": "token",
+  "mint": "5Sig9zMJpaLF2KLBw8Fr42FuhxA2gsJSTV6FiCigpump",
+  "meta": {
+    "address": "5Sig9zMJpaLF2KLBw8Fr42FuhxA2gsJSTV6FiCigpump",
+    "name": "XTC",
+    "symbol": "XTC",
+    "imageUrl": "https://assets.geckoterminal.com/vmuf3gpmw6o4udcz7zvjhqyxjw7a"
+  },
+  "pools": [
+    {
+      "address": "6oHF4kL9exJamNHARF5UQr4bjV5AiYJtRFZrfHVnDzE4",
+      "dex": "pumpswap",
+      "name": "XTC / SOL",
+      "reserveUsd": 1739.2712,
+      "baseTokenAddress": "5Sig9zMJpaLF2KLBw8Fr42FuhxA2gsJSTV6FiCigpump",
+      "createdAt": "2026-12-14T13:07:43Z"
+    },
+    {
+      "address": "5QnvJep7S7d3qfQyGJdaFWH3Rk9vabAEFvcpysQBgoLu",
+      "dex": "meteora-dlmm-pro",
+      "name": "XTC / SOL",
+      "reserveUsd": 5.8464,
+      "baseTokenAddress": "5Sig9zMJpaLF2KLBw8Fr42FuhxA2gsJSTV6FiCigpump",
+      "createdAt": "2026-12-14T13:14:34Z"
+    },
+    {
+      "address": "3nwhjZ3Kc5fxbCwuy87hCBAyHrwkPVyB2fxFRdS4ZTCW",
+      "dex": "meteora-dlmm-pro",
+      "name": "XTC / SOL",
+      "reserveUsd": 1.4769,
+      "baseTokenAddress": "5Sig9zMJpaLF2KLBw8Fr42FuhxA2gsJSTV6FiCigpump",
+      "createdAt": "2026-12-14T13:14:28Z"
+    },
+    {
+      "address": "by41RvxS62vvJiHNFE71yzzYLBpRLL1F4vfjmkGup9w",
+      "dex": "pump-fun",
+      "name": "XTC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5Sig9zMJpaLF2KLBw8Fr42FuhxA2gsJSTV6FiCigpump",
+      "createdAt": "2026-12-14T12:53:30Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -10,14 +10,6 @@
   },
   "pools": [
     {
-      "address": "Em4aMqib8H6dU5gdSPaXok974iF1PV8omzAqeC8u9VzW",
-      "dex": "pumpswap",
-      "name": "ABTC / BTC",
-      "reserveUsd": 28840.0403,
-      "baseTokenAddress": "ERs7y4nMGLFVmHcXyDxiS7iDKpp4jWHz2VUuE2gxpump",
-      "createdAt": "2026-11-04T20:27:32Z"
-    },
-    {
       "address": "HSKoibedgFnEp3LgSjVDFadrUSPA5htPqBcbJ6Scp28R",
       "dex": "pump-fun",
       "name": "NSC / ABTC",
@@ -98,14 +90,6 @@
       "createdAt": "2026-11-04T21:04:02Z"
     },
     {
-      "address": "GkLNDLSSUTUsKP5KPAvjwinp4N2GEzvozN7GiZA3hLoH",
-      "dex": "pump-fun",
-      "name": "MIM / ABTC",
-      "reserveUsd": 2790.4101,
-      "baseTokenAddress": "2Pa7oFsNepBkugoV6Jjouu8yJdhCZzUSgK77xdtupump",
-      "createdAt": "2026-11-04T21:27:32Z"
-    },
-    {
       "address": "EL5SEGGrezw5RNeFTU66gTw6917cYDtsVhLfP47V3QEN",
       "dex": "pump-fun",
       "name": "ASMIN / ABTC",
@@ -146,12 +130,12 @@
       "createdAt": "2026-11-04T20:51:31Z"
     },
     {
-      "address": "6AKxiBrzAtrdvHZeLi1nddXn2HAhsid3jx8Z29je7E8T",
+      "address": "Em4aMqib8H6dU5gdSPaXok974iF1PV8omzAqeC8u9VzW",
       "dex": "pumpswap",
-      "name": "Animefy / ABTC",
-      "reserveUsd": 2332.2385,
-      "baseTokenAddress": "8BQYQuTJ8hHE6chvueBza6g55Ce4TFWU4LKoU3X5pump",
-      "createdAt": "2026-12-04T02:38:24Z"
+      "name": "ABTC / BTC",
+      "reserveUsd": 2139.1327,
+      "baseTokenAddress": "ERs7y4nMGLFVmHcXyDxiS7iDKpp4jWHz2VUuE2gxpump",
+      "createdAt": "2026-11-04T20:27:32Z"
     },
     {
       "address": "GGdNL7UcssMjHxjSzY9JfqcJgbdYkZzCAHX5x4NEZQV9",
@@ -162,6 +146,22 @@
       "createdAt": "2026-11-05T20:18:16Z"
     },
     {
+      "address": "EFrobnZSdKEU2iJ2mPoSE5BW4gr1Tj4hWQ44o12dsuw4",
+      "dex": "pump-fun",
+      "name": "KSOL / ABTC",
+      "reserveUsd": 1966.313,
+      "baseTokenAddress": "FZp7znoJGtTXmGgUhHWMaHFEwjUhCoqKHSimEpWjpump",
+      "createdAt": "2026-11-04T23:33:06Z"
+    },
+    {
+      "address": "FJn4Hf4QxSCjQcr2xsjDCJE4qXYec3tNo4nKnfhkcDx4",
+      "dex": "pump-fun",
+      "name": "ELON / ABTC",
+      "reserveUsd": 1952.9503,
+      "baseTokenAddress": "9zq9KEe4mJPvqRkNZzLFKrhwVqNwob4gCtp4bHxPpump",
+      "createdAt": "2026-11-05T02:55:16Z"
+    },
+    {
       "address": "BqRHHibLP3oqe7sJUgY7CskXjG8ikvbbriP8pxXLvDRB",
       "dex": "pump-fun",
       "name": "AXRP / ABTC",
@@ -170,5 +170,5 @@
       "createdAt": "2026-11-06T11:53:08Z"
     }
   ],
-  "checkedAt": 1797145972
+  "checkedAt": 1797304794
 }

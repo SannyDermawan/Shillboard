@@ -1,0 +1,54 @@
+{
+  "address": "6DN9qkg45N7GWvS46zYvUf6ADDYLc9FWYyWim28ut49X",
+  "kind": "token",
+  "mint": "6DN9qkg45N7GWvS46zYvUf6ADDYLc9FWYyWim28ut49X",
+  "meta": {
+    "address": "6DN9qkg45N7GWvS46zYvUf6ADDYLc9FWYyWim28ut49X",
+    "name": "Cyber World War",
+    "symbol": "CWW",
+    "imageUrl": "https://assets.geckoterminal.com/dk3y3ynikdg1f5jxmxd32akz08hp"
+  },
+  "pools": [
+    {
+      "address": "52cHT4vXaR9BejoGSCrtPCQF1HEZB6ZrXHgbws17n4rc",
+      "dex": "pumpswap",
+      "name": "CWW / SOL",
+      "reserveUsd": 2212.7742,
+      "baseTokenAddress": "6DN9qkg45N7GWvS46zYvUf6ADDYLc9FWYyWim28ut49X",
+      "createdAt": "2026-11-13T21:50:04Z"
+    },
+    {
+      "address": "FoGPvdzn8FmQQBXrHJxgNhrw4zJAPMdqv4mSBQ7T57xg",
+      "dex": "pump-fun",
+      "name": "WWI / CWW",
+      "reserveUsd": 899.7152,
+      "baseTokenAddress": "9Jt8kdj75YLuRb1MECn4s3wEARKZPppV2h6Ch4tJpump",
+      "createdAt": "2026-11-13T23:07:52Z"
+    },
+    {
+      "address": "5UYeeeyF2Hz9TdUcDjJwthqGF9mW4oLgP7BYh7S1enuc",
+      "dex": "meteora-damm-v2",
+      "name": "CWW / SOL",
+      "reserveUsd": 7.87098284120825e-8,
+      "baseTokenAddress": "6DN9qkg45N7GWvS46zYvUf6ADDYLc9FWYyWim28ut49X",
+      "createdAt": "2026-11-13T21:30:32Z"
+    },
+    {
+      "address": "6k67GGnXhG6z13QDyY7eF11vShbDHVt5vfuBvnutWaZE",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / CWW",
+      "reserveUsd": 1.03486329e-9,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-11-13T22:17:26Z"
+    },
+    {
+      "address": "3DwtTEu3taHu7FMmWWdsHQrYqVnTmX6UXZx4y1cZVtRn",
+      "dex": "pump-fun",
+      "name": "CWW / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6DN9qkg45N7GWvS46zYvUf6ADDYLc9FWYyWim28ut49X",
+      "createdAt": "2026-11-13T21:26:47Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,62 @@
+{
+  "address": "Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH",
+  "kind": "token",
+  "mint": "Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH",
+  "meta": {
+    "address": "Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH",
+    "name": "ANONYMOUS DOG",
+    "symbol": "BDOG",
+    "imageUrl": "https://assets.geckoterminal.com/cjiq58xlpvotydpggid99xdei7or"
+  },
+  "pools": [
+    {
+      "address": "37s7buoxFucBkXhBUVAkmQsHbeFWr89prKguytrRnb1B",
+      "dex": "pumpswap",
+      "name": "BDOG / WBTC",
+      "reserveUsd": 31445.5714,
+      "baseTokenAddress": "Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH",
+      "createdAt": "2026-12-14T15:19:17Z"
+    },
+    {
+      "address": "5bQ7SxXw2BvsSomuhmKnNc252AgE9KxRqV4ZdyfEbrw",
+      "dex": "pump-fun",
+      "name": "BDOG / BDOG",
+      "reserveUsd": 962.4209,
+      "baseTokenAddress": "CjZbnooPLTqdoDm34Rr1qhvj596g6a5fccjUYTX6pump",
+      "createdAt": "2026-12-14T17:31:21Z"
+    },
+    {
+      "address": "99CbUDQnc21c1Sgf6pK2CC2sGzDDJLFN5Cz15opFzMNZ",
+      "dex": "meteora-dlmm-pro",
+      "name": "BDOG / SOL",
+      "reserveUsd": 239.2088,
+      "baseTokenAddress": "Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH",
+      "createdAt": "2026-12-14T15:33:32Z"
+    },
+    {
+      "address": "GPRhDhwuTGi8P4dovgNPTKkc6QNWQ56CQ3NqNN14xDAH",
+      "dex": "meteora",
+      "name": "BDOG / SOL",
+      "reserveUsd": 8.3993,
+      "baseTokenAddress": "Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH",
+      "createdAt": "2026-12-14T15:50:31Z"
+    },
+    {
+      "address": "4SQvviTWoxCJGVDJhrKAMmYY8aCazjfyT3gUb6F8HJra",
+      "dex": "meteora-dlmm-pro",
+      "name": "BDOG / SOL",
+      "reserveUsd": 0.2332,
+      "baseTokenAddress": "Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH",
+      "createdAt": "2026-12-14T16:32:05Z"
+    },
+    {
+      "address": "A2QqkBL2tdQpoZ6Mr7Y7anVvPbUJDZLcwWgEJdfjhTEN",
+      "dex": "pump-fun",
+      "name": "BDOG / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH",
+      "createdAt": "2026-12-14T15:12:59Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

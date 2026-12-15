@@ -1,0 +1,30 @@
+{
+  "address": "D7jrV6NuMGVfewJSQSMV36cXY5AzqHnoDeQMWK9Upump",
+  "kind": "token",
+  "mint": "D7jrV6NuMGVfewJSQSMV36cXY5AzqHnoDeQMWK9Upump",
+  "meta": {
+    "address": "D7jrV6NuMGVfewJSQSMV36cXY5AzqHnoDeQMWK9Upump",
+    "name": "Tillycoin",
+    "symbol": "Tilly",
+    "imageUrl": "https://assets.geckoterminal.com/zngenm7ebp6x4vib4ebbg73xniya"
+  },
+  "pools": [
+    {
+      "address": "92G3NBqbhuAbk2of5ckdxSxwzaWJvBTTAKm8nJtnHJuL",
+      "dex": "pumpswap",
+      "name": "Tilly / SOL",
+      "reserveUsd": 5450.934,
+      "baseTokenAddress": "D7jrV6NuMGVfewJSQSMV36cXY5AzqHnoDeQMWK9Upump",
+      "createdAt": "2026-11-11T21:30:10Z"
+    },
+    {
+      "address": "2atsL4suA1SAcBXahDhHPhXJ6pQ9LVYbKjwXyjz3EskL",
+      "dex": "pump-fun",
+      "name": "Tilly / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "D7jrV6NuMGVfewJSQSMV36cXY5AzqHnoDeQMWK9Upump",
+      "createdAt": "2026-11-11T21:30:10Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,38 @@
+{
+  "address": "Ak9BMnHe18UpuzwSPT6mngZ4DXAFmQqu6JT7qUXDpump",
+  "kind": "token",
+  "mint": "Ak9BMnHe18UpuzwSPT6mngZ4DXAFmQqu6JT7qUXDpump",
+  "meta": {
+    "address": "Ak9BMnHe18UpuzwSPT6mngZ4DXAFmQqu6JT7qUXDpump",
+    "name": "DREADCAST",
+    "symbol": "DREAD",
+    "imageUrl": "https://assets.geckoterminal.com/7q8krkri5tqoxiq8zow34jrjcg5f"
+  },
+  "pools": [
+    {
+      "address": "C2WyW6CXujnGoKoJLU1Qa5X2FC5LSVXJvhxZ5FqzkRrV",
+      "dex": "pumpswap",
+      "name": "DREAD / SOL",
+      "reserveUsd": 1173.718,
+      "baseTokenAddress": "Ak9BMnHe18UpuzwSPT6mngZ4DXAFmQqu6JT7qUXDpump",
+      "createdAt": "2026-11-10T14:07:39Z"
+    },
+    {
+      "address": "4qy8FREcG47vLbm1JNRgxwdGVE6aEo73qjoSXzkc9eAA",
+      "dex": "meteora-damm-v2",
+      "name": "DREAD / SOL",
+      "reserveUsd": 4.18141781746901e-7,
+      "baseTokenAddress": "Ak9BMnHe18UpuzwSPT6mngZ4DXAFmQqu6JT7qUXDpump",
+      "createdAt": "2026-11-10T14:02:01Z"
+    },
+    {
+      "address": "F2EunPbQkicaueoS39tJmsWgE5U5LAzK3vnAYtbBGCKF",
+      "dex": "pump-fun",
+      "name": "DREAD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Ak9BMnHe18UpuzwSPT6mngZ4DXAFmQqu6JT7qUXDpump",
+      "createdAt": "2026-11-10T13:53:27Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

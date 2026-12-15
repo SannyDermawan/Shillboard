@@ -1,0 +1,30 @@
+{
+  "address": "5RZrv4NWrHLqgW1UWCiG1uqyqBLRqoVabnxGZZQvpump",
+  "kind": "token",
+  "mint": "5RZrv4NWrHLqgW1UWCiG1uqyqBLRqoVabnxGZZQvpump",
+  "meta": {
+    "address": "5RZrv4NWrHLqgW1UWCiG1uqyqBLRqoVabnxGZZQvpump",
+    "name": "hSOL",
+    "symbol": "hSOL",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "EpE5BsXFH3Po8EMZKSo6zaJ5ziKJPiHiEheJpodgfVLi",
+      "dex": "pumpswap",
+      "name": "hSOL / SOL",
+      "reserveUsd": 1492.461,
+      "baseTokenAddress": "5RZrv4NWrHLqgW1UWCiG1uqyqBLRqoVabnxGZZQvpump",
+      "createdAt": "2026-11-10T23:13:11Z"
+    },
+    {
+      "address": "J6U3wgmrNLiYb4d2UatFyxKPxipRH5Cvuj2zMS8M4nC2",
+      "dex": "pump-fun",
+      "name": "hSOL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5RZrv4NWrHLqgW1UWCiG1uqyqBLRqoVabnxGZZQvpump",
+      "createdAt": "2026-11-10T23:08:37Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

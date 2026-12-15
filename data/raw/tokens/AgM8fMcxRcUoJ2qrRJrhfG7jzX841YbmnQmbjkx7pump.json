@@ -1,0 +1,38 @@
+{
+  "address": "AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump",
+  "kind": "token",
+  "mint": "AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump",
+  "meta": {
+    "address": "AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump",
+    "name": "Astra Backrooms",
+    "symbol": "ASTRA",
+    "imageUrl": "https://assets.geckoterminal.com/4rgxcb1zo6ilx9qlnh4uosmodex1"
+  },
+  "pools": [
+    {
+      "address": "DpUDXHJ1tGm58aCZ2e32whrTwptGX6JjuEUKmwwZS5vT",
+      "dex": "pumpswap",
+      "name": "ASTRA / SOL",
+      "reserveUsd": 2011.3235,
+      "baseTokenAddress": "AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump",
+      "createdAt": "2026-12-14T00:49:00Z"
+    },
+    {
+      "address": "87HtdagUCCtL4zYLoYeSsemjd8DmWAV9rV6spuiSCKKx",
+      "dex": "meteora-dlmm-pro",
+      "name": "ASTRA / SOL",
+      "reserveUsd": 0.6165,
+      "baseTokenAddress": "AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump",
+      "createdAt": "2026-12-14T01:02:17Z"
+    },
+    {
+      "address": "4TapbCqAHSg6xKwaPNWREgwp5GD38cMem9atBgKYiy7R",
+      "dex": "pump-fun",
+      "name": "ASTRA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump",
+      "createdAt": "2026-12-14T00:45:27Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

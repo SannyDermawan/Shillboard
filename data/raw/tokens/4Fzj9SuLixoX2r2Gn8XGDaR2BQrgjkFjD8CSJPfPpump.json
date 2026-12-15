@@ -1,0 +1,70 @@
+{
+  "address": "4Fzj9SuLixoX2r2Gn8XGDaR2BQrgjkFjD8CSJPfPpump",
+  "kind": "token",
+  "mint": "4Fzj9SuLixoX2r2Gn8XGDaR2BQrgjkFjD8CSJPfPpump",
+  "meta": {
+    "address": "4Fzj9SuLixoX2r2Gn8XGDaR2BQrgjkFjD8CSJPfPpump",
+    "name": "XomoPay",
+    "symbol": "XomoPay",
+    "imageUrl": "https://assets.geckoterminal.com/nz7ic9floo2uyj7qeh78y1me3hwf"
+  },
+  "pools": [
+    {
+      "address": "45yxSG6vWduBdZDMMMz91J2GfNS9XXBXaNuxvCRuXdig",
+      "dex": "pump-fun",
+      "name": "Remus / XomoPay",
+      "reserveUsd": 1665.8095,
+      "baseTokenAddress": "3csvbAGqcrJvX85dRiCWNgv2L2xE2jqW76PjzCsopump",
+      "createdAt": "2026-11-12T06:27:59Z"
+    },
+    {
+      "address": "5ZfvCSiqzESG5m8AxACdkWtEUgjrfC27i9Tm4HbZMd4v",
+      "dex": "pumpswap",
+      "name": "XomoPay / SOL",
+      "reserveUsd": 1326.063,
+      "baseTokenAddress": "4Fzj9SuLixoX2r2Gn8XGDaR2BQrgjkFjD8CSJPfPpump",
+      "createdAt": "2026-11-12T06:19:15Z"
+    },
+    {
+      "address": "Gq6EfnFE9dtwqqRaGpehDq43CHWN9nrVhNF1uAtPoeZV",
+      "dex": "pump-fun",
+      "name": "HOE / XomoPay",
+      "reserveUsd": 1269.247,
+      "baseTokenAddress": "8mSNUUBBygqK28PUPZqYjKKk41bHHYGocSvTmi66pump",
+      "createdAt": "2026-11-12T06:36:44Z"
+    },
+    {
+      "address": "Dy2RVgWP3Uj8HNBTZwXVhv23j8bnEUVh9s497HrepVBs",
+      "dex": "pump-fun",
+      "name": "XOMOINU / XomoPay",
+      "reserveUsd": 783.2975,
+      "baseTokenAddress": "9FaK9fUnnQpg1NKW3NBhPvfBG7m3Z4vvCTUVDTN7pump",
+      "createdAt": "2026-11-12T06:21:37Z"
+    },
+    {
+      "address": "DoqKhtNTkcSJnoXaxYP88Qcu553yhwSV8iCNEymQZjoX",
+      "dex": "meteora-damm-v2",
+      "name": "XomoPay / SOL",
+      "reserveUsd": 6.62707088087972e-7,
+      "baseTokenAddress": "4Fzj9SuLixoX2r2Gn8XGDaR2BQrgjkFjD8CSJPfPpump",
+      "createdAt": "2026-11-12T06:33:09Z"
+    },
+    {
+      "address": "5nG6K79afKiM2bdS8YATvbBipwmQ4jBf3EKSgFVVjd6K",
+      "dex": "meteora-damm-v2",
+      "name": "XomoPay / SOL",
+      "reserveUsd": 3.31457749541189e-7,
+      "baseTokenAddress": "4Fzj9SuLixoX2r2Gn8XGDaR2BQrgjkFjD8CSJPfPpump",
+      "createdAt": "2026-11-12T06:19:11Z"
+    },
+    {
+      "address": "EMsMWjwx47LfFfV9WsL3hgdnBpwabKMADynmbGnhcms3",
+      "dex": "pump-fun",
+      "name": "XomoPay / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4Fzj9SuLixoX2r2Gn8XGDaR2BQrgjkFjD8CSJPfPpump",
+      "createdAt": "2026-11-12T06:11:09Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

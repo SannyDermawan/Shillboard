@@ -1,0 +1,38 @@
+{
+  "address": "7nJKEbWKXJBqesd1YR1hfcbzMRsUhPB9k8a2NMd5pump",
+  "kind": "token",
+  "mint": "7nJKEbWKXJBqesd1YR1hfcbzMRsUhPB9k8a2NMd5pump",
+  "meta": {
+    "address": "7nJKEbWKXJBqesd1YR1hfcbzMRsUhPB9k8a2NMd5pump",
+    "name": "Bernie Nihao",
+    "symbol": "BERNIAO",
+    "imageUrl": "https://assets.geckoterminal.com/ekdgz6xi1ktolmx4szintvu2jw9s"
+  },
+  "pools": [
+    {
+      "address": "EpDc5p3osxVEMhSH1JepB39tqVvFLqo22b6DzY9pSf1X",
+      "dex": "pumpswap",
+      "name": "BERNIAO / SOL",
+      "reserveUsd": 1333.1313,
+      "baseTokenAddress": "7nJKEbWKXJBqesd1YR1hfcbzMRsUhPB9k8a2NMd5pump",
+      "createdAt": "2026-11-11T19:26:04Z"
+    },
+    {
+      "address": "38suLFPM6sJBeXaZ871XoKuuqiRCdvjVM6Sf12Wmkiip",
+      "dex": "meteora-damm-v2",
+      "name": "BERNIAO / SOL",
+      "reserveUsd": 5.94432675282416e-7,
+      "baseTokenAddress": "7nJKEbWKXJBqesd1YR1hfcbzMRsUhPB9k8a2NMd5pump",
+      "createdAt": "2026-11-11T19:34:57Z"
+    },
+    {
+      "address": "WXZg6GuZpzNdNbypAHtnwbh7ecXwARABjQqauf9QVc8",
+      "dex": "pump-fun",
+      "name": "BERNIAO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7nJKEbWKXJBqesd1YR1hfcbzMRsUhPB9k8a2NMd5pump",
+      "createdAt": "2026-11-11T19:26:04Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

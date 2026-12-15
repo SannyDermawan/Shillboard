@@ -1,0 +1,38 @@
+{
+  "address": "AsgPcWMGx7pkkYZiWPaxec61ucJGyh6LD7MkAz1apump",
+  "kind": "token",
+  "mint": "AsgPcWMGx7pkkYZiWPaxec61ucJGyh6LD7MkAz1apump",
+  "meta": {
+    "address": "AsgPcWMGx7pkkYZiWPaxec61ucJGyh6LD7MkAz1apump",
+    "name": "Greg",
+    "symbol": "Greg",
+    "imageUrl": "https://assets.geckoterminal.com/u0a5yk3wwx6bwbi3r9t7oosz12pk"
+  },
+  "pools": [
+    {
+      "address": "8n7c24UHamg9hP1fn6DC48K2WyNpuY3iLiqgbo27hCDs",
+      "dex": "pumpswap",
+      "name": "Greg / SOL",
+      "reserveUsd": 1550.13,
+      "baseTokenAddress": "AsgPcWMGx7pkkYZiWPaxec61ucJGyh6LD7MkAz1apump",
+      "createdAt": "2026-11-11T19:33:39Z"
+    },
+    {
+      "address": "xmXJP6i8JgUeBSUaabQ4bMJ4fGXjXPpnR7TfxaebBwQ",
+      "dex": "meteora-damm-v2",
+      "name": "Greg / SOL",
+      "reserveUsd": 3.396765455286e-7,
+      "baseTokenAddress": "AsgPcWMGx7pkkYZiWPaxec61ucJGyh6LD7MkAz1apump",
+      "createdAt": "2026-11-11T19:34:57Z"
+    },
+    {
+      "address": "BSwEmnLdnVm3PMupfiH1tyihNJ7PD5zWxtDL8qmvEPwe",
+      "dex": "pump-fun",
+      "name": "Greg / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AsgPcWMGx7pkkYZiWPaxec61ucJGyh6LD7MkAz1apump",
+      "createdAt": "2026-11-11T19:30:54Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,38 @@
+{
+  "address": "9RZH5NbSW27KewwfAcbhQXixMRUaMc7zNppCRnfUpump",
+  "kind": "token",
+  "mint": "9RZH5NbSW27KewwfAcbhQXixMRUaMc7zNppCRnfUpump",
+  "meta": {
+    "address": "9RZH5NbSW27KewwfAcbhQXixMRUaMc7zNppCRnfUpump",
+    "name": "Jensla at Tesla",
+    "symbol": "JENSLA",
+    "imageUrl": "https://assets.geckoterminal.com/wryspdsq3h720vbo2vcw3ba6ea8x"
+  },
+  "pools": [
+    {
+      "address": "C5EXJ3rZ67GatmDZhDmwt8qcUctaomBwp7HHtbWEPcSH",
+      "dex": "pumpswap",
+      "name": "JENSLA / SOL",
+      "reserveUsd": 1489.7472,
+      "baseTokenAddress": "9RZH5NbSW27KewwfAcbhQXixMRUaMc7zNppCRnfUpump",
+      "createdAt": "2026-11-13T15:30:17Z"
+    },
+    {
+      "address": "G5NQexddEubUCZospreCA6WSYZiicpi1FGGJZH2nbREL",
+      "dex": "orca",
+      "name": "JENSLA / SOL",
+      "reserveUsd": 62.5799,
+      "baseTokenAddress": "9RZH5NbSW27KewwfAcbhQXixMRUaMc7zNppCRnfUpump",
+      "createdAt": "2026-11-14T13:17:44Z"
+    },
+    {
+      "address": "Fi9w96NgWx6ZfRcr48q5nQopUuiCRCBTTtRF5Th6KPzb",
+      "dex": "pump-fun",
+      "name": "JENSLA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9RZH5NbSW27KewwfAcbhQXixMRUaMc7zNppCRnfUpump",
+      "createdAt": "2026-11-13T15:30:17Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,38 @@
+{
+  "address": "3JmVNVLfvSpcoVx5VEUXfejdYrok81GqenpZSqFbpump",
+  "kind": "token",
+  "mint": "3JmVNVLfvSpcoVx5VEUXfejdYrok81GqenpZSqFbpump",
+  "meta": {
+    "address": "3JmVNVLfvSpcoVx5VEUXfejdYrok81GqenpZSqFbpump",
+    "name": "Ansem's Cat",
+    "symbol": "Hobbes",
+    "imageUrl": "https://assets.geckoterminal.com/j5hnbnql3wkpoiwhibcf84r32e19"
+  },
+  "pools": [
+    {
+      "address": "E9dDh6QANfY4zQNvMbVhBnUBVqqkV8mDrFoyFBWdafnC",
+      "dex": "meteora",
+      "name": "Hobbes / SOL",
+      "reserveUsd": 130.575,
+      "baseTokenAddress": "3JmVNVLfvSpcoVx5VEUXfejdYrok81GqenpZSqFbpump",
+      "createdAt": "2026-11-08T15:25:51Z"
+    },
+    {
+      "address": "AkswSeQ1qbeXJYQi9FQwvRMjrnXzoV9mtv4EUAAErFUE",
+      "dex": "meteora-damm-v2",
+      "name": "Hobbes / SOL",
+      "reserveUsd": 4.3300205065356e-7,
+      "baseTokenAddress": "3JmVNVLfvSpcoVx5VEUXfejdYrok81GqenpZSqFbpump",
+      "createdAt": "2026-11-08T15:22:07Z"
+    },
+    {
+      "address": "9bk5AKyiHFCaysrchZfKTnyUehfPcmwyCKaQBsk7AgJX",
+      "dex": "pump-fun",
+      "name": "Hobbes / ANSEM",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3JmVNVLfvSpcoVx5VEUXfejdYrok81GqenpZSqFbpump",
+      "createdAt": "2026-11-08T15:17:47Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

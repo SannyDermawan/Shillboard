@@ -1,0 +1,38 @@
+{
+  "address": "32Zz5kvbdbg4jNvnhJ5kJCqiDLnr8XVWH7Ye93uipump",
+  "kind": "token",
+  "mint": "32Zz5kvbdbg4jNvnhJ5kJCqiDLnr8XVWH7Ye93uipump",
+  "meta": {
+    "address": "32Zz5kvbdbg4jNvnhJ5kJCqiDLnr8XVWH7Ye93uipump",
+    "name": "ZEPHYRON",
+    "symbol": "ZEPHYRON",
+    "imageUrl": "https://assets.geckoterminal.com/4w36ebsoftilqngmixyt05xy4tp3"
+  },
+  "pools": [
+    {
+      "address": "8SvRSPBYozLEosckAmUDU3zKhw27D31UjMtVALJ7hCfa",
+      "dex": "pumpswap",
+      "name": "ZEPHYRON / SOL",
+      "reserveUsd": 1734.3004,
+      "baseTokenAddress": "32Zz5kvbdbg4jNvnhJ5kJCqiDLnr8XVWH7Ye93uipump",
+      "createdAt": "2026-11-13T03:44:45Z"
+    },
+    {
+      "address": "BnBcC1b4CGx6iNzsjisBWcCaMpWcSgiMs8NPUqu9DA4Y",
+      "dex": "meteora-damm-v2",
+      "name": "ZEPHYRON / SOL",
+      "reserveUsd": 8.67430538680788e-7,
+      "baseTokenAddress": "32Zz5kvbdbg4jNvnhJ5kJCqiDLnr8XVWH7Ye93uipump",
+      "createdAt": "2026-11-13T04:00:51Z"
+    },
+    {
+      "address": "CKKFvbeCXQTw5ajDdJxqgryJsPDpDpTPpWq3iZoSeabe",
+      "dex": "pump-fun",
+      "name": "ZEPHYRON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "32Zz5kvbdbg4jNvnhJ5kJCqiDLnr8XVWH7Ye93uipump",
+      "createdAt": "2026-11-13T03:41:30Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

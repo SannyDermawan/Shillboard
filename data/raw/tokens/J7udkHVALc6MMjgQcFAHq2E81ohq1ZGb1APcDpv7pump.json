@@ -1,0 +1,38 @@
+{
+  "address": "J7udkHVALc6MMjgQcFAHq2E81ohq1ZGb1APcDpv7pump",
+  "kind": "token",
+  "mint": "J7udkHVALc6MMjgQcFAHq2E81ohq1ZGb1APcDpv7pump",
+  "meta": {
+    "address": "J7udkHVALc6MMjgQcFAHq2E81ohq1ZGb1APcDpv7pump",
+    "name": "Boris",
+    "symbol": "Boris",
+    "imageUrl": "https://assets.geckoterminal.com/3ertfzrlupamsnmyeptw1zdphz6o"
+  },
+  "pools": [
+    {
+      "address": "29uZNbhEwRgsq3mqt8By8Ks2zqtz1Q189SFGVgDw7ju8",
+      "dex": "pumpswap",
+      "name": "Boris / SOL",
+      "reserveUsd": 1276.1411,
+      "baseTokenAddress": "J7udkHVALc6MMjgQcFAHq2E81ohq1ZGb1APcDpv7pump",
+      "createdAt": "2026-11-11T14:18:30Z"
+    },
+    {
+      "address": "EEjUfQFATvL23c5BJpW5xNk9CC9t2bSaARQ5XnALQ9Fk",
+      "dex": "meteora-damm-v2",
+      "name": "Boris / SOL",
+      "reserveUsd": 1.7066981249477e-7,
+      "baseTokenAddress": "J7udkHVALc6MMjgQcFAHq2E81ohq1ZGb1APcDpv7pump",
+      "createdAt": "2026-11-11T14:23:28Z"
+    },
+    {
+      "address": "AKTi8DJPQ4nxZnUvPpQGHDmSqvEmuECLD9quxsQdpvfC",
+      "dex": "pump-fun",
+      "name": "Boris / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J7udkHVALc6MMjgQcFAHq2E81ohq1ZGb1APcDpv7pump",
+      "createdAt": "2026-11-11T14:18:30Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

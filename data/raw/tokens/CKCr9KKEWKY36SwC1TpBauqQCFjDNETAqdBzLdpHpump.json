@@ -1,0 +1,30 @@
+{
+  "address": "CKCr9KKEWKY36SwC1TpBauqQCFjDNETAqdBzLdpHpump",
+  "kind": "token",
+  "mint": "CKCr9KKEWKY36SwC1TpBauqQCFjDNETAqdBzLdpHpump",
+  "meta": {
+    "address": "CKCr9KKEWKY36SwC1TpBauqQCFjDNETAqdBzLdpHpump",
+    "name": "Mmx-San",
+    "symbol": "Mmx",
+    "imageUrl": "https://assets.geckoterminal.com/dufzc502ad542f547ryzz9awzptj"
+  },
+  "pools": [
+    {
+      "address": "DiwgvGfFCwFwyREBtAeVLKswFmx761oaRewA7nN3Xoir",
+      "dex": "pumpswap",
+      "name": "Mmx / SOL",
+      "reserveUsd": 1383.8517,
+      "baseTokenAddress": "CKCr9KKEWKY36SwC1TpBauqQCFjDNETAqdBzLdpHpump",
+      "createdAt": "2026-12-14T23:56:31Z"
+    },
+    {
+      "address": "4u9eeicBjm2GeLxVjsoEgKzJYyBmBWrzZvSDiKvN9sm3",
+      "dex": "pump-fun",
+      "name": "Mmx / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CKCr9KKEWKY36SwC1TpBauqQCFjDNETAqdBzLdpHpump",
+      "createdAt": "2026-12-14T23:54:47Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

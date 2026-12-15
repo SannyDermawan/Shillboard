@@ -1,0 +1,30 @@
+{
+  "address": "JD7QDLgqgrcQytDikqhNkCSpqYcn2TkYmniRdSr1mG5c",
+  "kind": "token",
+  "mint": "JD7QDLgqgrcQytDikqhNkCSpqYcn2TkYmniRdSr1mG5c",
+  "meta": {
+    "address": "JD7QDLgqgrcQytDikqhNkCSpqYcn2TkYmniRdSr1mG5c",
+    "name": "Memecoin",
+    "symbol": "Meme",
+    "imageUrl": "https://assets.geckoterminal.com/rng4cr1k79zq9phob1hey8n3ieh5"
+  },
+  "pools": [
+    {
+      "address": "8CpzwbcrFuzZGgTE9JUAdRGwk9eiHfHF24ahayG8MvvR",
+      "dex": "pumpswap",
+      "name": "Meme / SOL",
+      "reserveUsd": 1384.2417,
+      "baseTokenAddress": "JD7QDLgqgrcQytDikqhNkCSpqYcn2TkYmniRdSr1mG5c",
+      "createdAt": "2026-12-13T19:49:46Z"
+    },
+    {
+      "address": "7vgLHGnBM29GvaDLCyMYk7amc8B9XG8r8FtB68E3wFy6",
+      "dex": "pump-fun",
+      "name": "Meme / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "JD7QDLgqgrcQytDikqhNkCSpqYcn2TkYmniRdSr1mG5c",
+      "createdAt": "2026-12-13T19:49:15Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

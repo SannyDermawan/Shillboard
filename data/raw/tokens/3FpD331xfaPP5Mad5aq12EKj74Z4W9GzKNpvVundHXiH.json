@@ -1,0 +1,38 @@
+{
+  "address": "3FpD331xfaPP5Mad5aq12EKj74Z4W9GzKNpvVundHXiH",
+  "kind": "token",
+  "mint": "3FpD331xfaPP5Mad5aq12EKj74Z4W9GzKNpvVundHXiH",
+  "meta": {
+    "address": "3FpD331xfaPP5Mad5aq12EKj74Z4W9GzKNpvVundHXiH",
+    "name": "Arcadepad",
+    "symbol": "Arcadepad",
+    "imageUrl": "https://assets.geckoterminal.com/fyjdf24m9pegruna5om3vznxcojn"
+  },
+  "pools": [
+    {
+      "address": "5at6pUVpcURC18DTPWT92nDd1oZdqjKmUpQj18p8wJpy",
+      "dex": "meteora-damm-v2",
+      "name": "Arcadepad / SOL",
+      "reserveUsd": 0.0777,
+      "baseTokenAddress": "3FpD331xfaPP5Mad5aq12EKj74Z4W9GzKNpvVundHXiH",
+      "createdAt": "2026-12-13T16:12:08Z"
+    },
+    {
+      "address": "7Suk6ay8ZBWyDn5csaNMvBn3bKrcMtL5pwoCh41QcwZa",
+      "dex": "pumpswap",
+      "name": "Arcadepad / SOL",
+      "reserveUsd": 0.0444,
+      "baseTokenAddress": "3FpD331xfaPP5Mad5aq12EKj74Z4W9GzKNpvVundHXiH",
+      "createdAt": "2026-12-13T16:12:18Z"
+    },
+    {
+      "address": "BwMbVJAKieTDLx813VeMKwspMcez9AxhHVq36fYHFc5g",
+      "dex": "meteora-dbc",
+      "name": "Arcadepad / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3FpD331xfaPP5Mad5aq12EKj74Z4W9GzKNpvVundHXiH",
+      "createdAt": "2026-12-13T16:12:08Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

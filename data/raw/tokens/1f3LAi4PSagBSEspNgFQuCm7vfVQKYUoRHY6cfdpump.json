@@ -1,0 +1,38 @@
+{
+  "address": "1f3LAi4PSagBSEspNgFQuCm7vfVQKYUoRHY6cfdpump",
+  "kind": "token",
+  "mint": "1f3LAi4PSagBSEspNgFQuCm7vfVQKYUoRHY6cfdpump",
+  "meta": {
+    "address": "1f3LAi4PSagBSEspNgFQuCm7vfVQKYUoRHY6cfdpump",
+    "name": "Cat wif cap",
+    "symbol": "CAP",
+    "imageUrl": "https://assets.geckoterminal.com/wzc6cszu337kj8hm6u0wcajuip09"
+  },
+  "pools": [
+    {
+      "address": "2RKbD51qeyiD1idQtXxxpcEBiEuZv3f8Xq39MUYBuZfd",
+      "dex": "pumpswap",
+      "name": "CAP / SOL",
+      "reserveUsd": 1089.9005,
+      "baseTokenAddress": "1f3LAi4PSagBSEspNgFQuCm7vfVQKYUoRHY6cfdpump",
+      "createdAt": "2026-11-10T18:06:36Z"
+    },
+    {
+      "address": "EVjZFhoZGkhufDqDVd412rFc5MCf8KVomXnG3bhKUDY7",
+      "dex": "meteora-damm-v2",
+      "name": "CAP / SOL",
+      "reserveUsd": 1.65592602206353e-7,
+      "baseTokenAddress": "1f3LAi4PSagBSEspNgFQuCm7vfVQKYUoRHY6cfdpump",
+      "createdAt": "2026-11-10T18:10:46Z"
+    },
+    {
+      "address": "yhwx64vE898gdeiQryv8oKUXGGp1xfkbEGwvb8G5bTa",
+      "dex": "pump-fun",
+      "name": "CAP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "1f3LAi4PSagBSEspNgFQuCm7vfVQKYUoRHY6cfdpump",
+      "createdAt": "2026-11-10T18:03:13Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

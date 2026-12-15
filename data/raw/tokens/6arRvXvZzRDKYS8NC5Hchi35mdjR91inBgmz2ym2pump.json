@@ -1,0 +1,30 @@
+{
+  "address": "6arRvXvZzRDKYS8NC5Hchi35mdjR91inBgmz2ym2pump",
+  "kind": "token",
+  "mint": "6arRvXvZzRDKYS8NC5Hchi35mdjR91inBgmz2ym2pump",
+  "meta": {
+    "address": "6arRvXvZzRDKYS8NC5Hchi35mdjR91inBgmz2ym2pump",
+    "name": "Stable Inu",
+    "symbol": "SI",
+    "imageUrl": "https://assets.geckoterminal.com/u7j6gcxrwyn7s6xbfauz9cohuei6"
+  },
+  "pools": [
+    {
+      "address": "6jMLE9pfxKVbbWj34r5CnQVEEBk4CM7LK2UfnVSm3n82",
+      "dex": "pumpswap",
+      "name": "SI / SOL",
+      "reserveUsd": 1202.9107,
+      "baseTokenAddress": "6arRvXvZzRDKYS8NC5Hchi35mdjR91inBgmz2ym2pump",
+      "createdAt": "2026-12-14T19:27:59Z"
+    },
+    {
+      "address": "9ziCvtWHUoSemRPspcpsssbNcfjpSu3phVFZcMXavhGt",
+      "dex": "pump-fun",
+      "name": "SI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6arRvXvZzRDKYS8NC5Hchi35mdjR91inBgmz2ym2pump",
+      "createdAt": "2026-12-14T19:27:59Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

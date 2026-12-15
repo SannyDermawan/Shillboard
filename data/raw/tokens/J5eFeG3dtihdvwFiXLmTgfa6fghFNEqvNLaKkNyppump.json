@@ -1,0 +1,46 @@
+{
+  "address": "J5eFeG3dtihdvwFiXLmTgfa6fghFNEqvNLaKkNyppump",
+  "kind": "token",
+  "mint": "J5eFeG3dtihdvwFiXLmTgfa6fghFNEqvNLaKkNyppump",
+  "meta": {
+    "address": "J5eFeG3dtihdvwFiXLmTgfa6fghFNEqvNLaKkNyppump",
+    "name": "BIG STEP",
+    "symbol": "STEP",
+    "imageUrl": "https://assets.geckoterminal.com/ix3asdznalcsz0ptmceuyjhyxl3l"
+  },
+  "pools": [
+    {
+      "address": "9jYrLQPr7D8WokgjVY9e3arydkHjAaTnD2xr3j6GycBN",
+      "dex": "pumpswap",
+      "name": "STEP / SOL",
+      "reserveUsd": 1590.4012,
+      "baseTokenAddress": "J5eFeG3dtihdvwFiXLmTgfa6fghFNEqvNLaKkNyppump",
+      "createdAt": "2026-11-13T12:20:36Z"
+    },
+    {
+      "address": "GTSjv8j2KeTvVV7Gqib88M92PZ8gsMqNe8DkSrfH7na8",
+      "dex": "pump-fun",
+      "name": "TINY / STEP",
+      "reserveUsd": 32.1094,
+      "baseTokenAddress": "99pC7fK7vZ4ELcJDuksVCDbb8mmD93mUrbKzQG98pump",
+      "createdAt": "2026-11-13T12:32:27Z"
+    },
+    {
+      "address": "99JEitUVLp3LWQ9EDbhV5aHmDTMV1ev2JQcw8RbJMu58",
+      "dex": "meteora-damm-v2",
+      "name": "STEP / SOL",
+      "reserveUsd": 2.44343894290686e-7,
+      "baseTokenAddress": "J5eFeG3dtihdvwFiXLmTgfa6fghFNEqvNLaKkNyppump",
+      "createdAt": "2026-11-13T12:18:57Z"
+    },
+    {
+      "address": "DqeQYikbLbZ36nVDr6227M5BBZ4Jak2B4nDSn3hSwxR3",
+      "dex": "pump-fun",
+      "name": "STEP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J5eFeG3dtihdvwFiXLmTgfa6fghFNEqvNLaKkNyppump",
+      "createdAt": "2026-11-13T12:14:56Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

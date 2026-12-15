@@ -1,0 +1,46 @@
+{
+  "address": "J8wTCpixaFM3qh9wiUxAySseh8w2dMqsBMXPQB1Hpump",
+  "kind": "token",
+  "mint": "J8wTCpixaFM3qh9wiUxAySseh8w2dMqsBMXPQB1Hpump",
+  "meta": {
+    "address": "J8wTCpixaFM3qh9wiUxAySseh8w2dMqsBMXPQB1Hpump",
+    "name": "Pinche",
+    "symbol": "PINCHE",
+    "imageUrl": "https://assets.geckoterminal.com/apsb0i6qpb4efk01m862ae2yknys"
+  },
+  "pools": [
+    {
+      "address": "9Zg3jEfMLtEYCh6fJNFwXKhVdrGabGjrudbGGEVoMQkN",
+      "dex": "pump-fun",
+      "name": "Niginche / PINCHE",
+      "reserveUsd": 1618.9498,
+      "baseTokenAddress": "FGMpymt6pQcgBSd9dNmCpsvNMSQcE3rgp5FEh1PGpump",
+      "createdAt": "2026-11-11T15:22:00Z"
+    },
+    {
+      "address": "4TVdNs6ZrLuhRVSqkJde25TjknvszAkBFJUzWh3iS1EX",
+      "dex": "pumpswap",
+      "name": "PINCHE / SOL",
+      "reserveUsd": 1313.7561,
+      "baseTokenAddress": "J8wTCpixaFM3qh9wiUxAySseh8w2dMqsBMXPQB1Hpump",
+      "createdAt": "2026-11-11T15:30:06Z"
+    },
+    {
+      "address": "76p3cuzSWWDSwEbmH3Vw5PtGXbj6ZFEpAEUQSSTSCSVW",
+      "dex": "meteora-damm-v2",
+      "name": "PINCHE / SOL",
+      "reserveUsd": 8.52663459316989e-8,
+      "baseTokenAddress": "J8wTCpixaFM3qh9wiUxAySseh8w2dMqsBMXPQB1Hpump",
+      "createdAt": "2026-11-11T15:21:07Z"
+    },
+    {
+      "address": "4ALfxZvLM54bLbaAoSXQc72agiPCdAataxbhHfG14vwR",
+      "dex": "pump-fun",
+      "name": "PINCHE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J8wTCpixaFM3qh9wiUxAySseh8w2dMqsBMXPQB1Hpump",
+      "createdAt": "2026-11-11T14:52:35Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

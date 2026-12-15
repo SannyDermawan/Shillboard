@@ -1,0 +1,38 @@
+{
+  "address": "29GgAaJnMefDg9hDbcYmuvKre9ZUrkAdfqbBxU4Rpump",
+  "kind": "token",
+  "mint": "29GgAaJnMefDg9hDbcYmuvKre9ZUrkAdfqbBxU4Rpump",
+  "meta": {
+    "address": "29GgAaJnMefDg9hDbcYmuvKre9ZUrkAdfqbBxU4Rpump",
+    "name": "Trench",
+    "symbol": "Trench",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "97MM6Lnk6G8ndjqjQ4J3EKt6fYh6rmtCUdT32gxV2x5A",
+      "dex": "pumpswap",
+      "name": "Trench / SOL",
+      "reserveUsd": 1424.2877,
+      "baseTokenAddress": "29GgAaJnMefDg9hDbcYmuvKre9ZUrkAdfqbBxU4Rpump",
+      "createdAt": "2026-11-10T17:23:39Z"
+    },
+    {
+      "address": "7geeH9LyJCQtTbVe1F4TYMNrrdAwM7LddNfuDhHtCYLb",
+      "dex": "meteora-damm-v2",
+      "name": "Trench / SOL",
+      "reserveUsd": 8.27740429683769e-8,
+      "baseTokenAddress": "29GgAaJnMefDg9hDbcYmuvKre9ZUrkAdfqbBxU4Rpump",
+      "createdAt": "2026-11-10T17:25:05Z"
+    },
+    {
+      "address": "Hb8AY39Cg66PAynGS3KtZc5vr6kvR1VFBdAYuL9GpbHy",
+      "dex": "pump-fun",
+      "name": "Trench / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "29GgAaJnMefDg9hDbcYmuvKre9ZUrkAdfqbBxU4Rpump",
+      "createdAt": "2026-11-10T17:21:03Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

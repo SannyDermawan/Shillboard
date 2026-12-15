@@ -10,20 +10,20 @@
   },
   "pools": [
     {
-      "address": "Bsvc6Nu5XGn2bFCmMmaD5DutPCP3mxCTpBzyrKZhr53A",
-      "dex": "pumpswap",
-      "name": "攀豹豹 / SOL",
-      "reserveUsd": 8583.3903,
-      "baseTokenAddress": "6ZbWPYxFf8XyQ6dncrPAef1yz4W9nRF6rX3CYuE7pump",
-      "createdAt": "2026-11-17T15:40:47Z"
-    },
-    {
       "address": "HQprwVK446uxK8MRJCTL8iosKSCNnNoqaPy32ffTTFcw",
       "dex": "pump-fun",
       "name": "LEOCOIN / 攀豹豹",
       "reserveUsd": 7619.1293,
       "baseTokenAddress": "CchE15dsE4LBvdTxkkEmSc4SM1yPJFBeTBnoN2MEpump",
       "createdAt": "2026-11-17T12:38:19Z"
+    },
+    {
+      "address": "Bsvc6Nu5XGn2bFCmMmaD5DutPCP3mxCTpBzyrKZhr53A",
+      "dex": "pumpswap",
+      "name": "攀豹豹 / SOL",
+      "reserveUsd": 7301.1638,
+      "baseTokenAddress": "6ZbWPYxFf8XyQ6dncrPAef1yz4W9nRF6rX3CYuE7pump",
+      "createdAt": "2026-11-17T15:40:47Z"
     },
     {
       "address": "718wp1iJNd2QPgRE1TY5gMqn2FJFmKTQUptZqkhEw4wc",
@@ -170,5 +170,5 @@
       "createdAt": "2026-11-22T17:18:45Z"
     }
   ],
-  "checkedAt": 1797133697
+  "checkedAt": 1797304794
 }

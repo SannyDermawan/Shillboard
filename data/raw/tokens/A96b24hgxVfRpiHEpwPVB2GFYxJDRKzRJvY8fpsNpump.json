@@ -1,0 +1,30 @@
+{
+  "address": "A96b24hgxVfRpiHEpwPVB2GFYxJDRKzRJvY8fpsNpump",
+  "kind": "token",
+  "mint": "A96b24hgxVfRpiHEpwPVB2GFYxJDRKzRJvY8fpsNpump",
+  "meta": {
+    "address": "A96b24hgxVfRpiHEpwPVB2GFYxJDRKzRJvY8fpsNpump",
+    "name": "Do Not Accept",
+    "symbol": "DNA",
+    "imageUrl": "https://assets.geckoterminal.com/0t3ef0yh8sdlds2nl7uknxny4b2n"
+  },
+  "pools": [
+    {
+      "address": "GqPZzpcCi39Szqejjxs1f1VLFEx8YRb8Dix3jH9YNWP6",
+      "dex": "pumpswap",
+      "name": "DNA / SOL",
+      "reserveUsd": 1372.9087,
+      "baseTokenAddress": "A96b24hgxVfRpiHEpwPVB2GFYxJDRKzRJvY8fpsNpump",
+      "createdAt": "2026-11-10T09:11:54Z"
+    },
+    {
+      "address": "GuEXqUth7dZoFm2vfiKGfrpyukp2EECvW5XG6nda1AJe",
+      "dex": "pump-fun",
+      "name": "DNA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "A96b24hgxVfRpiHEpwPVB2GFYxJDRKzRJvY8fpsNpump",
+      "createdAt": "2026-11-10T09:09:10Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

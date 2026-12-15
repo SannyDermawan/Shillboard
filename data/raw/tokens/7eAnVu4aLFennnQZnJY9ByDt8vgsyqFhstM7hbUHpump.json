@@ -1,0 +1,30 @@
+{
+  "address": "7eAnVu4aLFennnQZnJY9ByDt8vgsyqFhstM7hbUHpump",
+  "kind": "token",
+  "mint": "7eAnVu4aLFennnQZnJY9ByDt8vgsyqFhstM7hbUHpump",
+  "meta": {
+    "address": "7eAnVu4aLFennnQZnJY9ByDt8vgsyqFhstM7hbUHpump",
+    "name": "fomocoin",
+    "symbol": "fomo",
+    "imageUrl": "https://assets.geckoterminal.com/d0isipatjuwlpwotyh0zpzjgmu3k"
+  },
+  "pools": [
+    {
+      "address": "HZTjXAUc6GtqMcSLfpk2VsRgjG22ryNxkyhxPBTfczYA",
+      "dex": "pumpswap",
+      "name": "fomo / SOL",
+      "reserveUsd": 1701.4002,
+      "baseTokenAddress": "7eAnVu4aLFennnQZnJY9ByDt8vgsyqFhstM7hbUHpump",
+      "createdAt": "2026-11-14T05:18:11Z"
+    },
+    {
+      "address": "99aeB2vLMmmV7JpeHJvVc5R148dcV1DrJRSmf92d4vew",
+      "dex": "pump-fun",
+      "name": "fomo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7eAnVu4aLFennnQZnJY9ByDt8vgsyqFhstM7hbUHpump",
+      "createdAt": "2026-11-14T05:12:00Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

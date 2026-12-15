@@ -1,0 +1,46 @@
+{
+  "address": "4D9TERjUA4dSSWsmTpJm2FYwnsAJw7ZgMHu1mohWpump",
+  "kind": "token",
+  "mint": "4D9TERjUA4dSSWsmTpJm2FYwnsAJw7ZgMHu1mohWpump",
+  "meta": {
+    "address": "4D9TERjUA4dSSWsmTpJm2FYwnsAJw7ZgMHu1mohWpump",
+    "name": "Don the Con",
+    "symbol": "CON",
+    "imageUrl": "https://assets.geckoterminal.com/q5iyv2wtvo4voc0v1f7df69fgyff"
+  },
+  "pools": [
+    {
+      "address": "BEN2EXNhrycHWjiYtbJh6GiuELdSAxzcQJzo1bbSqGLM",
+      "dex": "pumpswap",
+      "name": "CON / SOL",
+      "reserveUsd": 1144.9819,
+      "baseTokenAddress": "4D9TERjUA4dSSWsmTpJm2FYwnsAJw7ZgMHu1mohWpump",
+      "createdAt": "2026-11-12T16:52:42Z"
+    },
+    {
+      "address": "71mikTepjwmWVARrK9XtyH9ToT6mSXBHfR9iaxCLuN1X",
+      "dex": "pump-fun",
+      "name": "Elon Won / CON",
+      "reserveUsd": 227.9164,
+      "baseTokenAddress": "2yawBVSKmM6MXnUYHuS5Htj3hgbsh6gQDNzDW8EUpump",
+      "createdAt": "2026-11-12T16:53:17Z"
+    },
+    {
+      "address": "D2o2MSCu5ZLBguYvkqwCN3dPNcCvsMpWa6zEeimEuHJA",
+      "dex": "meteora-damm-v2",
+      "name": "CON / SOL",
+      "reserveUsd": 1.6347819916505e-7,
+      "baseTokenAddress": "4D9TERjUA4dSSWsmTpJm2FYwnsAJw7ZgMHu1mohWpump",
+      "createdAt": "2026-11-12T16:46:16Z"
+    },
+    {
+      "address": "7d94SET8WkkcXWR5SY9pWmqPTZkzqMVMbHUAYfQTNngM",
+      "dex": "pump-fun",
+      "name": "CON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4D9TERjUA4dSSWsmTpJm2FYwnsAJw7ZgMHu1mohWpump",
+      "createdAt": "2026-11-12T16:44:21Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

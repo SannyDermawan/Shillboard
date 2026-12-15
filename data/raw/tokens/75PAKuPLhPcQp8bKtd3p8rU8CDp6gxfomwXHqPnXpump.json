@@ -1,0 +1,38 @@
+{
+  "address": "75PAKuPLhPcQp8bKtd3p8rU8CDp6gxfomwXHqPnXpump",
+  "kind": "token",
+  "mint": "75PAKuPLhPcQp8bKtd3p8rU8CDp6gxfomwXHqPnXpump",
+  "meta": {
+    "address": "75PAKuPLhPcQp8bKtd3p8rU8CDp6gxfomwXHqPnXpump",
+    "name": "Elon's Pet",
+    "symbol": "MAX",
+    "imageUrl": "https://assets.geckoterminal.com/pqyhjzi7bfxqdyd8y8fuzhksncgj"
+  },
+  "pools": [
+    {
+      "address": "2j6Zt7h77wXFWHA3NupCXE1xdTqNcxxmraQXJ27HLTL1",
+      "dex": "pumpswap",
+      "name": "MAX / SOL",
+      "reserveUsd": 1338.7467,
+      "baseTokenAddress": "75PAKuPLhPcQp8bKtd3p8rU8CDp6gxfomwXHqPnXpump",
+      "createdAt": "2026-11-11T22:42:08Z"
+    },
+    {
+      "address": "HD9dfzvpqqkDadsxjHwwgxyrUJe7aw3cYbR5qWy4Sf9j",
+      "dex": "meteora-damm-v2",
+      "name": "MAX / SOL",
+      "reserveUsd": 5.01188800284054e-7,
+      "baseTokenAddress": "75PAKuPLhPcQp8bKtd3p8rU8CDp6gxfomwXHqPnXpump",
+      "createdAt": "2026-11-11T22:44:08Z"
+    },
+    {
+      "address": "41HLUhgmHRFkZwDJjnf5EFkSSXAKx9osgNBJJ1EZPkhW",
+      "dex": "pump-fun",
+      "name": "MAX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "75PAKuPLhPcQp8bKtd3p8rU8CDp6gxfomwXHqPnXpump",
+      "createdAt": "2026-11-11T22:42:08Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

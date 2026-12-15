@@ -1,0 +1,38 @@
+{
+  "address": "ECayykqTL75GM1xkbdHSbjx7St9VUSheUkke2j3Zpump",
+  "kind": "token",
+  "mint": "ECayykqTL75GM1xkbdHSbjx7St9VUSheUkke2j3Zpump",
+  "meta": {
+    "address": "ECayykqTL75GM1xkbdHSbjx7St9VUSheUkke2j3Zpump",
+    "name": "forks",
+    "symbol": "FORK",
+    "imageUrl": "https://assets.geckoterminal.com/88y23sojai076372fkym2hzasxu8"
+  },
+  "pools": [
+    {
+      "address": "2F2xNZimiu8MkTvP6w4sscpWJpsqFsQD6qFbHhHRE7tk",
+      "dex": "pumpswap",
+      "name": "FORK / SOL",
+      "reserveUsd": 1413.4552,
+      "baseTokenAddress": "ECayykqTL75GM1xkbdHSbjx7St9VUSheUkke2j3Zpump",
+      "createdAt": "2026-11-10T16:06:33Z"
+    },
+    {
+      "address": "DPjBRQUy7LxEQLSriKkVh2QaKcX2sLRke3n3iupuTPSZ",
+      "dex": "meteora-damm-v2",
+      "name": "FORK / SOL",
+      "reserveUsd": 1.65515287767506e-7,
+      "baseTokenAddress": "ECayykqTL75GM1xkbdHSbjx7St9VUSheUkke2j3Zpump",
+      "createdAt": "2026-11-10T16:09:14Z"
+    },
+    {
+      "address": "ChJPCYFUStwsVcH11s9DANbmyhL3YShkJ73AwBtptWNP",
+      "dex": "pump-fun",
+      "name": "FORK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ECayykqTL75GM1xkbdHSbjx7St9VUSheUkke2j3Zpump",
+      "createdAt": "2026-11-10T16:03:08Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

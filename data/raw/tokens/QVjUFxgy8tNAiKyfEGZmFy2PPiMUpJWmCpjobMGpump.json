@@ -1,0 +1,30 @@
+{
+  "address": "QVjUFxgy8tNAiKyfEGZmFy2PPiMUpJWmCpjobMGpump",
+  "kind": "token",
+  "mint": "QVjUFxgy8tNAiKyfEGZmFy2PPiMUpJWmCpjobMGpump",
+  "meta": {
+    "address": "QVjUFxgy8tNAiKyfEGZmFy2PPiMUpJWmCpjobMGpump",
+    "name": "Quantum Satoshi",
+    "symbol": "QSATOSHI",
+    "imageUrl": "https://assets.geckoterminal.com/t9sm103pkglt9hugnsc60y0mzuhr"
+  },
+  "pools": [
+    {
+      "address": "Qpm52XSzjnt9MAJx3MB97H6XfoeyqxKpE95wtRyNony",
+      "dex": "pumpswap",
+      "name": "QSATOSHI / SOL",
+      "reserveUsd": 1188.8403,
+      "baseTokenAddress": "QVjUFxgy8tNAiKyfEGZmFy2PPiMUpJWmCpjobMGpump",
+      "createdAt": "2026-12-13T22:52:19Z"
+    },
+    {
+      "address": "FuUQUBDmrebRdjKru9NqPUtTnYyugViiXca9yaT9V6B9",
+      "dex": "pump-fun",
+      "name": "QSATOSHI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "QVjUFxgy8tNAiKyfEGZmFy2PPiMUpJWmCpjobMGpump",
+      "createdAt": "2026-12-13T22:52:19Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

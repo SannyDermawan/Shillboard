@@ -1,0 +1,30 @@
+{
+  "address": "7xWZSw8KfLbPRiLiyPPMNboCq81j3oc53DpAYiXfLoat",
+  "kind": "token",
+  "mint": "7xWZSw8KfLbPRiLiyPPMNboCq81j3oc53DpAYiXfLoat",
+  "meta": {
+    "address": "7xWZSw8KfLbPRiLiyPPMNboCq81j3oc53DpAYiXfLoat",
+    "name": "Chud",
+    "symbol": "chud",
+    "imageUrl": "https://assets.geckoterminal.com/hpbq0ce7w3jpaasvrnhd61lvnzgr"
+  },
+  "pools": [
+    {
+      "address": "ESVuYgZBea2AHWS417m3NKD7iwSztV67pN7nyJddV2oK",
+      "dex": "raydium",
+      "name": "chud / SOL",
+      "reserveUsd": 12363.8216,
+      "baseTokenAddress": "7xWZSw8KfLbPRiLiyPPMNboCq81j3oc53DpAYiXfLoat",
+      "createdAt": "2026-11-08T21:02:15Z"
+    },
+    {
+      "address": "2WPH7GZkmaVT4CoGX4PorgmngwWhQvZo4XKdGrcaBxnv",
+      "dex": "raydium-launchlab",
+      "name": "chud / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7xWZSw8KfLbPRiLiyPPMNboCq81j3oc53DpAYiXfLoat",
+      "createdAt": "2026-11-08T03:20:06Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

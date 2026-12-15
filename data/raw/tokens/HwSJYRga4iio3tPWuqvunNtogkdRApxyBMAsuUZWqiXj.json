@@ -1,0 +1,38 @@
+{
+  "address": "HwSJYRga4iio3tPWuqvunNtogkdRApxyBMAsuUZWqiXj",
+  "kind": "token",
+  "mint": "HwSJYRga4iio3tPWuqvunNtogkdRApxyBMAsuUZWqiXj",
+  "meta": {
+    "address": "HwSJYRga4iio3tPWuqvunNtogkdRApxyBMAsuUZWqiXj",
+    "name": "milly",
+    "symbol": "milly",
+    "imageUrl": "https://assets.geckoterminal.com/89wgcyse7a1ltrnpn912046zy9gx"
+  },
+  "pools": [
+    {
+      "address": "HHTHi5hHMXQ6hhaHkibGwZ2uTSxaap5dAS2dTfCqM9UM",
+      "dex": "pumpswap",
+      "name": "milly / SOL",
+      "reserveUsd": 1627.4059,
+      "baseTokenAddress": "HwSJYRga4iio3tPWuqvunNtogkdRApxyBMAsuUZWqiXj",
+      "createdAt": "2026-11-14T02:11:42Z"
+    },
+    {
+      "address": "EmBs6oPvcNH3rG7gksmm7t7diMeUyRVCqRkBse7MWYP",
+      "dex": "meteora-damm-v2",
+      "name": "milly / SOL",
+      "reserveUsd": 2.26763085556343e-7,
+      "baseTokenAddress": "HwSJYRga4iio3tPWuqvunNtogkdRApxyBMAsuUZWqiXj",
+      "createdAt": "2026-11-14T02:10:32Z"
+    },
+    {
+      "address": "FsDU7vToumSLetkoWBfKPvcuvPMxSM3FeaLdV8Zd8qci",
+      "dex": "pump-fun",
+      "name": "milly / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HwSJYRga4iio3tPWuqvunNtogkdRApxyBMAsuUZWqiXj",
+      "createdAt": "2026-11-14T02:07:15Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

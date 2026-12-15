@@ -1,0 +1,38 @@
+{
+  "address": "4gcnAzCrVk42h4Bd1qZEd8NqAMkpHYEZh2ptFFLZpump",
+  "kind": "token",
+  "mint": "4gcnAzCrVk42h4Bd1qZEd8NqAMkpHYEZh2ptFFLZpump",
+  "meta": {
+    "address": "4gcnAzCrVk42h4Bd1qZEd8NqAMkpHYEZh2ptFFLZpump",
+    "name": "Fartcoin",
+    "symbol": "Fartcoin",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "HkSo3gKw7L2uFTLoHobbgnj86gYbX79Rot19MyAfbCWd",
+      "dex": "pumpswap",
+      "name": "Fartcoin / SOL",
+      "reserveUsd": 1090.6425,
+      "baseTokenAddress": "4gcnAzCrVk42h4Bd1qZEd8NqAMkpHYEZh2ptFFLZpump",
+      "createdAt": "2026-11-10T19:24:42Z"
+    },
+    {
+      "address": "DZm18rtPd9sdd4V4rarJZKosE5HApG98y9L4ZYyKe2K4",
+      "dex": "meteora-damm-v2",
+      "name": "Fartcoin / SOL",
+      "reserveUsd": 8.32604160319253e-8,
+      "baseTokenAddress": "4gcnAzCrVk42h4Bd1qZEd8NqAMkpHYEZh2ptFFLZpump",
+      "createdAt": "2026-11-10T19:29:27Z"
+    },
+    {
+      "address": "BoWUw2uMqA64MZzm8HMSxKR9LW7aeiqztmamYGkPLi5m",
+      "dex": "pump-fun",
+      "name": "Fartcoin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4gcnAzCrVk42h4Bd1qZEd8NqAMkpHYEZh2ptFFLZpump",
+      "createdAt": "2026-11-10T19:19:53Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

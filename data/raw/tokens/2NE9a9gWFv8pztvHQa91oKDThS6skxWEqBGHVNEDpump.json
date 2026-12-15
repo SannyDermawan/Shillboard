@@ -1,0 +1,46 @@
+{
+  "address": "2NE9a9gWFv8pztvHQa91oKDThS6skxWEqBGHVNEDpump",
+  "kind": "token",
+  "mint": "2NE9a9gWFv8pztvHQa91oKDThS6skxWEqBGHVNEDpump",
+  "meta": {
+    "address": "2NE9a9gWFv8pztvHQa91oKDThS6skxWEqBGHVNEDpump",
+    "name": "BIG GATO",
+    "symbol": "BGATO",
+    "imageUrl": "https://assets.geckoterminal.com/gvqlib7vu4b34udd77kuk1eon0ap"
+  },
+  "pools": [
+    {
+      "address": "C2AQSBeeNbdmsQ134FG4sKYPWmwysRv4wpk9vQVJ42Dn",
+      "dex": "meteora",
+      "name": "BGATO / SOL",
+      "reserveUsd": 2203.2522,
+      "baseTokenAddress": "2NE9a9gWFv8pztvHQa91oKDThS6skxWEqBGHVNEDpump",
+      "createdAt": "2026-11-08T05:37:19Z"
+    },
+    {
+      "address": "HsY2gDTq97dFwoVAEZgv5KEnQ9651VYzhGsR2FLgVKfm",
+      "dex": "pumpswap",
+      "name": "BGATO / SOL",
+      "reserveUsd": 1497.8732,
+      "baseTokenAddress": "2NE9a9gWFv8pztvHQa91oKDThS6skxWEqBGHVNEDpump",
+      "createdAt": "2026-11-08T05:28:31Z"
+    },
+    {
+      "address": "EVni6cn91BXvBqVsjr6GKbWKTW6yFfm8GMvr2xLdXuy",
+      "dex": "meteora-damm-v2",
+      "name": "BGATO / SOL",
+      "reserveUsd": 0.00000382823032445841,
+      "baseTokenAddress": "2NE9a9gWFv8pztvHQa91oKDThS6skxWEqBGHVNEDpump",
+      "createdAt": "2026-11-08T05:56:33Z"
+    },
+    {
+      "address": "GKc69KCGwZaLsmsU9aqZWX2vFUZQkKx1vJUiVCz8H6uy",
+      "dex": "pump-fun",
+      "name": "BGATO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2NE9a9gWFv8pztvHQa91oKDThS6skxWEqBGHVNEDpump",
+      "createdAt": "2026-11-08T05:16:54Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

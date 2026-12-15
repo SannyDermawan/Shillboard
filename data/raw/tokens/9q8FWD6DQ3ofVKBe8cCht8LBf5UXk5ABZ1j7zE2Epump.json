@@ -1,0 +1,38 @@
+{
+  "address": "9q8FWD6DQ3ofVKBe8cCht8LBf5UXk5ABZ1j7zE2Epump",
+  "kind": "token",
+  "mint": "9q8FWD6DQ3ofVKBe8cCht8LBf5UXk5ABZ1j7zE2Epump",
+  "meta": {
+    "address": "9q8FWD6DQ3ofVKBe8cCht8LBf5UXk5ABZ1j7zE2Epump",
+    "name": "Claude Mail",
+    "symbol": "MAIL",
+    "imageUrl": "https://assets.geckoterminal.com/s0mqaan7qgg6iecz4z5ufjh7szqh"
+  },
+  "pools": [
+    {
+      "address": "HT4LDCMe2GfJEcTUbpWoftU5HzfDCqfy5uvMkZczQk74",
+      "dex": "pumpswap",
+      "name": "MAIL / SOL",
+      "reserveUsd": 1459.9599,
+      "baseTokenAddress": "9q8FWD6DQ3ofVKBe8cCht8LBf5UXk5ABZ1j7zE2Epump",
+      "createdAt": "2026-11-10T20:41:20Z"
+    },
+    {
+      "address": "AD2jg9iemFyBaZbvHe7PjuhwJouVUSNtH84VCu8iUCH",
+      "dex": "meteora-damm-v2",
+      "name": "MAIL / SOL",
+      "reserveUsd": 8.38313317376865e-8,
+      "baseTokenAddress": "9q8FWD6DQ3ofVKBe8cCht8LBf5UXk5ABZ1j7zE2Epump",
+      "createdAt": "2026-11-10T20:43:06Z"
+    },
+    {
+      "address": "BMvvaPQsVhVBPkeDFpGHXorEdtmXGoJPT2bkbEjU6erV",
+      "dex": "pump-fun",
+      "name": "MAIL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9q8FWD6DQ3ofVKBe8cCht8LBf5UXk5ABZ1j7zE2Epump",
+      "createdAt": "2026-11-10T20:37:32Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

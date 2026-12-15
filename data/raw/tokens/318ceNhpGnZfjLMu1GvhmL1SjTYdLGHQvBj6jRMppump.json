@@ -1,0 +1,30 @@
+{
+  "address": "318ceNhpGnZfjLMu1GvhmL1SjTYdLGHQvBj6jRMppump",
+  "kind": "token",
+  "mint": "318ceNhpGnZfjLMu1GvhmL1SjTYdLGHQvBj6jRMppump",
+  "meta": {
+    "address": "318ceNhpGnZfjLMu1GvhmL1SjTYdLGHQvBj6jRMppump",
+    "name": "Financial ASSet",
+    "symbol": "ASSet",
+    "imageUrl": "https://assets.geckoterminal.com/guxvkmuqa3lhrvgnmvmk61g0xji0"
+  },
+  "pools": [
+    {
+      "address": "5DBfCiFi9ecexBaHC4k42SzH6juHmkVf9sinVZ5m1xkc",
+      "dex": "pumpswap",
+      "name": "ASSet / SOL",
+      "reserveUsd": 1103.7554,
+      "baseTokenAddress": "318ceNhpGnZfjLMu1GvhmL1SjTYdLGHQvBj6jRMppump",
+      "createdAt": "2026-12-13T23:04:32Z"
+    },
+    {
+      "address": "8ErX2j5CzNDWdX6SSJqsnhSrjp8wYxiBysTPVpXcDR3E",
+      "dex": "pump-fun",
+      "name": "ASSet / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "318ceNhpGnZfjLMu1GvhmL1SjTYdLGHQvBj6jRMppump",
+      "createdAt": "2026-12-13T23:04:32Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

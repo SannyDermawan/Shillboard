@@ -1,0 +1,30 @@
+{
+  "address": "FC1o25KV5FLSqqacBSex5EJ59wFbcfstwkEDdbRhpump",
+  "kind": "token",
+  "mint": "FC1o25KV5FLSqqacBSex5EJ59wFbcfstwkEDdbRhpump",
+  "meta": {
+    "address": "FC1o25KV5FLSqqacBSex5EJ59wFbcfstwkEDdbRhpump",
+    "name": "Punch the monkey",
+    "symbol": "PUNCH",
+    "imageUrl": "https://assets.geckoterminal.com/z59plcuzua6kohove062k0chip7i"
+  },
+  "pools": [
+    {
+      "address": "2KsSGmQrmXm14hn6BchVhAQNeKnW2NfuHhYaHKowaMTE",
+      "dex": "pumpswap",
+      "name": "PUNCH / SOL",
+      "reserveUsd": 1160.2944,
+      "baseTokenAddress": "FC1o25KV5FLSqqacBSex5EJ59wFbcfstwkEDdbRhpump",
+      "createdAt": "2026-12-14T19:47:20Z"
+    },
+    {
+      "address": "BB6vvL8ugjKexqmPdFpgh9copv3U3k8DnqYoHhbbPneu",
+      "dex": "pump-fun",
+      "name": "PUNCH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FC1o25KV5FLSqqacBSex5EJ59wFbcfstwkEDdbRhpump",
+      "createdAt": "2026-12-14T19:46:33Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,30 @@
+{
+  "address": "EMV2NttnmMj5GVofe5XodThMKWsokfjMCEqiJfKo6DUX",
+  "kind": "token",
+  "mint": "EMV2NttnmMj5GVofe5XodThMKWsokfjMCEqiJfKo6DUX",
+  "meta": {
+    "address": "EMV2NttnmMj5GVofe5XodThMKWsokfjMCEqiJfKo6DUX",
+    "name": "Musks",
+    "symbol": "Musks",
+    "imageUrl": "https://assets.geckoterminal.com/j12njzg8kz4tclc0xnnlh3dx2vx1"
+  },
+  "pools": [
+    {
+      "address": "9oGx9ckp7C2j5XmrgxBznMVFsFzJxMJSUmqqjbHwHijT",
+      "dex": "meteora-damm-v2",
+      "name": "Musks / SOL",
+      "reserveUsd": 1.72552140129781e-7,
+      "baseTokenAddress": "EMV2NttnmMj5GVofe5XodThMKWsokfjMCEqiJfKo6DUX",
+      "createdAt": "2026-11-10T06:57:10Z"
+    },
+    {
+      "address": "FiredDsw8GJxZuwDRspF9xYHdLiTx82mVZKpA1TYistB",
+      "dex": "pump-fun",
+      "name": "Musks / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EMV2NttnmMj5GVofe5XodThMKWsokfjMCEqiJfKo6DUX",
+      "createdAt": "2026-11-10T06:41:40Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

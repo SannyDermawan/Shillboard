@@ -1,0 +1,30 @@
+{
+  "address": "EKfeWFqnFQdLTqy2b99n5s6i1DA3qECs93vNWEJwXUL5",
+  "kind": "token",
+  "mint": "EKfeWFqnFQdLTqy2b99n5s6i1DA3qECs93vNWEJwXUL5",
+  "meta": {
+    "address": "EKfeWFqnFQdLTqy2b99n5s6i1DA3qECs93vNWEJwXUL5",
+    "name": "Justice For Nixy",
+    "symbol": "Nixy",
+    "imageUrl": "https://assets.geckoterminal.com/dnv9ty253zhlqfsno6x4m7lafb6p"
+  },
+  "pools": [
+    {
+      "address": "HhVfSALs3vVSfkwDG9HXPrXfaBifL1ovmj8qqpXBBAjD",
+      "dex": "pumpswap",
+      "name": "Nixy / SOL",
+      "reserveUsd": 2852.6539,
+      "baseTokenAddress": "EKfeWFqnFQdLTqy2b99n5s6i1DA3qECs93vNWEJwXUL5",
+      "createdAt": "2026-12-14T15:27:36Z"
+    },
+    {
+      "address": "HesPKdHoqHky2c9HQHEm78Equ27PLwBynMV9BiJy2jqb",
+      "dex": "pump-fun",
+      "name": "Nixy / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EKfeWFqnFQdLTqy2b99n5s6i1DA3qECs93vNWEJwXUL5",
+      "createdAt": "2026-12-04T15:10:52Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

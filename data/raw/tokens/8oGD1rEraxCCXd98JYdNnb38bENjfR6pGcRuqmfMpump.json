@@ -1,0 +1,30 @@
+{
+  "address": "8oGD1rEraxCCXd98JYdNnb38bENjfR6pGcRuqmfMpump",
+  "kind": "token",
+  "mint": "8oGD1rEraxCCXd98JYdNnb38bENjfR6pGcRuqmfMpump",
+  "meta": {
+    "address": "8oGD1rEraxCCXd98JYdNnb38bENjfR6pGcRuqmfMpump",
+    "name": "Erling Meowland",
+    "symbol": "MEOWLAND",
+    "imageUrl": "https://assets.geckoterminal.com/2plc2nverqik6wdsv040lxgn7ank"
+  },
+  "pools": [
+    {
+      "address": "6GmnD19PMVtPKkrcWsdTPziM6LDZJRXK7aVBo6PVy3x5",
+      "dex": "pumpswap",
+      "name": "MEOWLAND / SOL",
+      "reserveUsd": 1366.6734,
+      "baseTokenAddress": "8oGD1rEraxCCXd98JYdNnb38bENjfR6pGcRuqmfMpump",
+      "createdAt": "2026-11-11T16:17:13Z"
+    },
+    {
+      "address": "5MckcfJGFdGLswfi3JvVhr43da2XGTnAAWFMjiMBaipo",
+      "dex": "pump-fun",
+      "name": "MEOWLAND / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8oGD1rEraxCCXd98JYdNnb38bENjfR6pGcRuqmfMpump",
+      "createdAt": "2026-11-11T16:17:13Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

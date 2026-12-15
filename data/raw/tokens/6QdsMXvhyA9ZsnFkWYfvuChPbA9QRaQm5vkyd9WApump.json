@@ -1,0 +1,54 @@
+{
+  "address": "6QdsMXvhyA9ZsnFkWYfvuChPbA9QRaQm5vkyd9WApump",
+  "kind": "token",
+  "mint": "6QdsMXvhyA9ZsnFkWYfvuChPbA9QRaQm5vkyd9WApump",
+  "meta": {
+    "address": "6QdsMXvhyA9ZsnFkWYfvuChPbA9QRaQm5vkyd9WApump",
+    "name": "All Degens Have Dreams",
+    "symbol": "ADHD",
+    "imageUrl": "https://assets.geckoterminal.com/fs1wpgihny7a0k2rxoa4s72hrozq"
+  },
+  "pools": [
+    {
+      "address": "CCZ8pnGyedEdnRF8yXXVoQHoqSnjgvQjuiZiFUe7KAau",
+      "dex": "pumpswap",
+      "name": "ADHD / SOL",
+      "reserveUsd": 1205.773,
+      "baseTokenAddress": "6QdsMXvhyA9ZsnFkWYfvuChPbA9QRaQm5vkyd9WApump",
+      "createdAt": "2026-11-13T15:49:38Z"
+    },
+    {
+      "address": "23TSSeuZWRUCScBTaMbVBi6x6BVmwZnneu3qU7ripzMJ",
+      "dex": "meteora-damm-v2",
+      "name": "ADHD / USDT",
+      "reserveUsd": 0.00000300639374418011,
+      "baseTokenAddress": "6QdsMXvhyA9ZsnFkWYfvuChPbA9QRaQm5vkyd9WApump",
+      "createdAt": "2026-11-13T15:58:58Z"
+    },
+    {
+      "address": "8bEYTLgTSAzvfT5VSKoeCwVncWPc5aJ3FpPQRVirk7cH",
+      "dex": "meteora-damm-v2",
+      "name": "ADHD / USDC",
+      "reserveUsd": 0.00000300140906806557,
+      "baseTokenAddress": "6QdsMXvhyA9ZsnFkWYfvuChPbA9QRaQm5vkyd9WApump",
+      "createdAt": "2026-11-13T15:58:56Z"
+    },
+    {
+      "address": "GE8gRJsbterh8SBSeZwvtgTbgsjMb8aEyXpDPDqCtLgF",
+      "dex": "meteora-damm-v2",
+      "name": "ADHD / SOL",
+      "reserveUsd": 2.18036620886697e-7,
+      "baseTokenAddress": "6QdsMXvhyA9ZsnFkWYfvuChPbA9QRaQm5vkyd9WApump",
+      "createdAt": "2026-11-13T15:58:35Z"
+    },
+    {
+      "address": "BNcL7uKPn5adMs3QWpSjDDuBqXrf4Bsp3ogwRRcrA1sQ",
+      "dex": "pump-fun",
+      "name": "ADHD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6QdsMXvhyA9ZsnFkWYfvuChPbA9QRaQm5vkyd9WApump",
+      "createdAt": "2026-11-13T15:47:28Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

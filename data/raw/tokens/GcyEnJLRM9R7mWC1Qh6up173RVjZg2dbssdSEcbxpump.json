@@ -1,0 +1,38 @@
+{
+  "address": "GcyEnJLRM9R7mWC1Qh6up173RVjZg2dbssdSEcbxpump",
+  "kind": "token",
+  "mint": "GcyEnJLRM9R7mWC1Qh6up173RVjZg2dbssdSEcbxpump",
+  "meta": {
+    "address": "GcyEnJLRM9R7mWC1Qh6up173RVjZg2dbssdSEcbxpump",
+    "name": "AI Bubble Popper",
+    "symbol": "POPPER",
+    "imageUrl": "https://assets.geckoterminal.com/4zjo7dfmxuksyx4ud5ig86qufsjx"
+  },
+  "pools": [
+    {
+      "address": "G2DkHJeovhocL9WNsbwXkkebqnGXr7PaeEDSDYkJmjA8",
+      "dex": "pumpswap",
+      "name": "POPPER / SOL",
+      "reserveUsd": 1527.0768,
+      "baseTokenAddress": "GcyEnJLRM9R7mWC1Qh6up173RVjZg2dbssdSEcbxpump",
+      "createdAt": "2026-11-12T15:19:05Z"
+    },
+    {
+      "address": "A5ymsqPbSoRrSq8VZccNnCUyhQb9E4Sbzj8TwG3czehS",
+      "dex": "meteora-damm-v2",
+      "name": "POPPER / SOL",
+      "reserveUsd": 8.98790735249069e-7,
+      "baseTokenAddress": "GcyEnJLRM9R7mWC1Qh6up173RVjZg2dbssdSEcbxpump",
+      "createdAt": "2026-11-12T15:24:00Z"
+    },
+    {
+      "address": "42tM8RXDt1Wm25J7GNwjuiPBDXCMGif6M4TPMUBkfZHN",
+      "dex": "pump-fun",
+      "name": "POPPER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GcyEnJLRM9R7mWC1Qh6up173RVjZg2dbssdSEcbxpump",
+      "createdAt": "2026-11-12T15:19:05Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

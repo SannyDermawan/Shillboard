@@ -1,0 +1,46 @@
+{
+  "address": "AsgB9Fn2tS4TdRXv8PJeWismu9s169kgdFz3bAkJpump",
+  "kind": "token",
+  "mint": "AsgB9Fn2tS4TdRXv8PJeWismu9s169kgdFz3bAkJpump",
+  "meta": {
+    "address": "AsgB9Fn2tS4TdRXv8PJeWismu9s169kgdFz3bAkJpump",
+    "name": "internetcapitalcreations",
+    "symbol": "icc",
+    "imageUrl": "https://assets.geckoterminal.com/y5lk1gw2x6xuvtiny0kq7k2mxq5c"
+  },
+  "pools": [
+    {
+      "address": "DMyPCDwGYAHMGDnUphD5TTK5GwxkbvJUwa84iEQj392a",
+      "dex": "pumpswap",
+      "name": "icc / SOL",
+      "reserveUsd": 1469.1787,
+      "baseTokenAddress": "AsgB9Fn2tS4TdRXv8PJeWismu9s169kgdFz3bAkJpump",
+      "createdAt": "2026-11-10T23:19:53Z"
+    },
+    {
+      "address": "5jsK2hnjFkTR2jeGvejcbWuUaa2Xc9Ew3q7k4oKnfFvf",
+      "dex": "pump-fun",
+      "name": "ICCAT / icc",
+      "reserveUsd": 68.6028,
+      "baseTokenAddress": "6kpfPj7kH8AFkEot1gB1BaMxxvGisRDMNS8tp47Ypump",
+      "createdAt": "2026-11-11T00:43:57Z"
+    },
+    {
+      "address": "BCqG6PiBCkLeceB5qJGXwaZX9ytqzVRofBAUfC8dBh2k",
+      "dex": "meteora-damm-v2",
+      "name": "icc / SOL",
+      "reserveUsd": 8.38049354014769e-8,
+      "baseTokenAddress": "AsgB9Fn2tS4TdRXv8PJeWismu9s169kgdFz3bAkJpump",
+      "createdAt": "2026-11-10T22:41:33Z"
+    },
+    {
+      "address": "VhBoJs1QsVG3oeYrYZebuhNfr3PPoRiPrm7jfF5yEcm",
+      "dex": "pump-fun",
+      "name": "icc / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AsgB9Fn2tS4TdRXv8PJeWismu9s169kgdFz3bAkJpump",
+      "createdAt": "2026-11-10T22:40:09Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

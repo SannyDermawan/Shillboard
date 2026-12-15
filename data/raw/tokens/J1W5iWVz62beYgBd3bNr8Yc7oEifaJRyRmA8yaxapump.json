@@ -1,0 +1,46 @@
+{
+  "address": "J1W5iWVz62beYgBd3bNr8Yc7oEifaJRyRmA8yaxapump",
+  "kind": "token",
+  "mint": "J1W5iWVz62beYgBd3bNr8Yc7oEifaJRyRmA8yaxapump",
+  "meta": {
+    "address": "J1W5iWVz62beYgBd3bNr8Yc7oEifaJRyRmA8yaxapump",
+    "name": "eloncoin",
+    "symbol": "elon",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "3RS4EwJ6MdyKdenbPGJcorFPdAgnQGNU9QUswsGRooVD",
+      "dex": "pumpswap",
+      "name": "elon / SOL",
+      "reserveUsd": 1339.1526,
+      "baseTokenAddress": "J1W5iWVz62beYgBd3bNr8Yc7oEifaJRyRmA8yaxapump",
+      "createdAt": "2026-11-10T15:33:14Z"
+    },
+    {
+      "address": "9NNCrT9pqz7vSFpyuiQa3Gnxh9Hg47fCdywsrfvSdriy",
+      "dex": "pump-fun",
+      "name": "BTC / elon",
+      "reserveUsd": 32.7361,
+      "baseTokenAddress": "2a2vc2y4TayYT8z5hvj1SDEs1NfGMu3bQf47snDrpump",
+      "createdAt": "2026-11-10T15:34:49Z"
+    },
+    {
+      "address": "8ayj7zxkTC2NMDy353vaKN2qkoHCnHc2QvwCMcyUQNc",
+      "dex": "meteora-damm-v2",
+      "name": "elon / SOL",
+      "reserveUsd": 2.51768338440993e-7,
+      "baseTokenAddress": "J1W5iWVz62beYgBd3bNr8Yc7oEifaJRyRmA8yaxapump",
+      "createdAt": "2026-11-10T15:31:05Z"
+    },
+    {
+      "address": "CjsApra59PX1RSn3cYfsVKKEkyfHQYXCctNpKHh3Ctxq",
+      "dex": "pump-fun",
+      "name": "elon / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J1W5iWVz62beYgBd3bNr8Yc7oEifaJRyRmA8yaxapump",
+      "createdAt": "2026-11-10T15:26:35Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

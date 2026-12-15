@@ -1,0 +1,38 @@
+{
+  "address": "4TXCFmW6aKoRmjzmKEeyd1iarqymngoxd1sxaPENFKNL",
+  "kind": "token",
+  "mint": "4TXCFmW6aKoRmjzmKEeyd1iarqymngoxd1sxaPENFKNL",
+  "meta": {
+    "address": "4TXCFmW6aKoRmjzmKEeyd1iarqymngoxd1sxaPENFKNL",
+    "name": "Kennel",
+    "symbol": "KNEL",
+    "imageUrl": "https://assets.geckoterminal.com/osbjsyjx3ivwmcbdqu9e406mqhj2"
+  },
+  "pools": [
+    {
+      "address": "CHALbwjQBvbEJcx4JS7dseC5sbqNGPj3ZT5T6aZVvcvG",
+      "dex": "meteora-damm-v2",
+      "name": "KNEL / SOL",
+      "reserveUsd": 7362.0577,
+      "baseTokenAddress": "4TXCFmW6aKoRmjzmKEeyd1iarqymngoxd1sxaPENFKNL",
+      "createdAt": "2026-12-14T04:06:59Z"
+    },
+    {
+      "address": "JBRXPgwQpHykVumqnu6YZLQasm7gXkS9zpc2djL8mysH",
+      "dex": "meteora-damm-v2",
+      "name": "KNEL / SOL",
+      "reserveUsd": 0.00000258728261692858,
+      "baseTokenAddress": "4TXCFmW6aKoRmjzmKEeyd1iarqymngoxd1sxaPENFKNL",
+      "createdAt": "2026-12-14T04:07:34Z"
+    },
+    {
+      "address": "J2pZaoGQTJiKcvKNmc24jb6y77CMr2UxVamNb6ADGj1K",
+      "dex": "meteora-dbc",
+      "name": "KNEL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4TXCFmW6aKoRmjzmKEeyd1iarqymngoxd1sxaPENFKNL",
+      "createdAt": "2026-12-14T03:57:39Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

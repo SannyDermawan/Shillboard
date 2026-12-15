@@ -1,0 +1,30 @@
+{
+  "address": "zHU8ocUYexYxiaKM5Yysf1USZVd2batkN7UPS5tpump",
+  "kind": "token",
+  "mint": "zHU8ocUYexYxiaKM5Yysf1USZVd2batkN7UPS5tpump",
+  "meta": {
+    "address": "zHU8ocUYexYxiaKM5Yysf1USZVd2batkN7UPS5tpump",
+    "name": "Mochipump",
+    "symbol": "MOCHI",
+    "imageUrl": "https://assets.geckoterminal.com/8v5pybh76dtecmwxjxi91d934w9k"
+  },
+  "pools": [
+    {
+      "address": "EYHGaBKcKmj671sGsrRC3zRnfxbL1oCSLhUzHUGDcFrh",
+      "dex": "pumpswap",
+      "name": "MOCHI / SOL",
+      "reserveUsd": 1291.804,
+      "baseTokenAddress": "zHU8ocUYexYxiaKM5Yysf1USZVd2batkN7UPS5tpump",
+      "createdAt": "2026-11-11T07:16:52Z"
+    },
+    {
+      "address": "F6RwDjtrPRVmawEuKPcWKFLWzaHmVg37PgoVdwiWtn55",
+      "dex": "pump-fun",
+      "name": "MOCHI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "zHU8ocUYexYxiaKM5Yysf1USZVd2batkN7UPS5tpump",
+      "createdAt": "2026-11-11T07:16:52Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

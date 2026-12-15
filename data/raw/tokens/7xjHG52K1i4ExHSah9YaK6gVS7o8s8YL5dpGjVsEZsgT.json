@@ -1,0 +1,38 @@
+{
+  "address": "7xjHG52K1i4ExHSah9YaK6gVS7o8s8YL5dpGjVsEZsgT",
+  "kind": "token",
+  "mint": "7xjHG52K1i4ExHSah9YaK6gVS7o8s8YL5dpGjVsEZsgT",
+  "meta": {
+    "address": "7xjHG52K1i4ExHSah9YaK6gVS7o8s8YL5dpGjVsEZsgT",
+    "name": "Despair Kitten",
+    "symbol": "TAGOH",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "GixVNwK3kfEVTB8AfyRzjQ96cV7rgRgEyBeXatispYXX",
+      "dex": "pumpswap",
+      "name": "TAGOH / SOL",
+      "reserveUsd": 0.151289114300735,
+      "baseTokenAddress": "7xjHG52K1i4ExHSah9YaK6gVS7o8s8YL5dpGjVsEZsgT",
+      "createdAt": "2026-11-14T14:59:45Z"
+    },
+    {
+      "address": "5paaZQCpFgfnPV3puEWsCWXUfLF655o7u81fm6aogKBq",
+      "dex": "meteora-damm-v2",
+      "name": "TAGOH / SOL",
+      "reserveUsd": 0.0141,
+      "baseTokenAddress": "7xjHG52K1i4ExHSah9YaK6gVS7o8s8YL5dpGjVsEZsgT",
+      "createdAt": "2026-11-14T14:59:45Z"
+    },
+    {
+      "address": "HS6X7axK4ApqBAMEPCDZtAnKCuUtzjNqoKJtXKYz6XJU",
+      "dex": "meteora-dbc",
+      "name": "TAGOH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7xjHG52K1i4ExHSah9YaK6gVS7o8s8YL5dpGjVsEZsgT",
+      "createdAt": "2026-11-14T14:59:45Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,38 @@
+{
+  "address": "762riG1VJ7pif3yHK5B7xGwQvSwft1xB5Beaeh7Ppump",
+  "kind": "token",
+  "mint": "762riG1VJ7pif3yHK5B7xGwQvSwft1xB5Beaeh7Ppump",
+  "meta": {
+    "address": "762riG1VJ7pif3yHK5B7xGwQvSwft1xB5Beaeh7Ppump",
+    "name": "MUSK 4 INDEX",
+    "symbol": "M4I",
+    "imageUrl": "https://assets.geckoterminal.com/yheodsdfe98fi2izn3m2o13dv874"
+  },
+  "pools": [
+    {
+      "address": "6vjcYwxjrjguLBUWLAGsQJSctuPzrincqCXzLHG2YwNf",
+      "dex": "pumpswap",
+      "name": "M4I / SOL",
+      "reserveUsd": 1336.347,
+      "baseTokenAddress": "762riG1VJ7pif3yHK5B7xGwQvSwft1xB5Beaeh7Ppump",
+      "createdAt": "2026-11-11T15:34:29Z"
+    },
+    {
+      "address": "ADcBKbgd8pBdcQ3B4pDjuSX4LCPx4F127pMxN2eT91YZ",
+      "dex": "meteora-damm-v2",
+      "name": "M4I / SOL",
+      "reserveUsd": 2.55975742896917e-7,
+      "baseTokenAddress": "762riG1VJ7pif3yHK5B7xGwQvSwft1xB5Beaeh7Ppump",
+      "createdAt": "2026-11-11T15:38:53Z"
+    },
+    {
+      "address": "4M2xTfWUWS3nSC8PjVjSs65g3Z7sTtVWaJZdgAqT9z1s",
+      "dex": "pump-fun",
+      "name": "M4I / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "762riG1VJ7pif3yHK5B7xGwQvSwft1xB5Beaeh7Ppump",
+      "createdAt": "2026-11-11T15:31:15Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

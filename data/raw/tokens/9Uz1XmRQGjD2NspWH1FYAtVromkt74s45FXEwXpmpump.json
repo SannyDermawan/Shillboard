@@ -1,0 +1,30 @@
+{
+  "address": "9Uz1XmRQGjD2NspWH1FYAtVromkt74s45FXEwXpmpump",
+  "kind": "token",
+  "mint": "9Uz1XmRQGjD2NspWH1FYAtVromkt74s45FXEwXpmpump",
+  "meta": {
+    "address": "9Uz1XmRQGjD2NspWH1FYAtVromkt74s45FXEwXpmpump",
+    "name": "Catcity Coin",
+    "symbol": "Catcity",
+    "imageUrl": "https://assets.geckoterminal.com/sn2iqurx8lld2um474vkjap108z8"
+  },
+  "pools": [
+    {
+      "address": "5kDtnUkkgNA3TQTnp1TLeP5ajnFgQeYrbiczYuKQTUJg",
+      "dex": "pumpswap",
+      "name": "Catcity / SOL",
+      "reserveUsd": 1527.8916,
+      "baseTokenAddress": "9Uz1XmRQGjD2NspWH1FYAtVromkt74s45FXEwXpmpump",
+      "createdAt": "2026-11-10T18:48:30Z"
+    },
+    {
+      "address": "HEDYnPxwAWkQXJN6jL644CXanppPtVWR775uV7bCnnxB",
+      "dex": "pump-fun",
+      "name": "Catcity / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9Uz1XmRQGjD2NspWH1FYAtVromkt74s45FXEwXpmpump",
+      "createdAt": "2026-11-10T18:48:30Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

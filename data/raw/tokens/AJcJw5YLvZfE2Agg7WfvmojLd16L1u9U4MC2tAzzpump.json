@@ -1,0 +1,38 @@
+{
+  "address": "AJcJw5YLvZfE2Agg7WfvmojLd16L1u9U4MC2tAzzpump",
+  "kind": "token",
+  "mint": "AJcJw5YLvZfE2Agg7WfvmojLd16L1u9U4MC2tAzzpump",
+  "meta": {
+    "address": "AJcJw5YLvZfE2Agg7WfvmojLd16L1u9U4MC2tAzzpump",
+    "name": "Toly Wif Mask",
+    "symbol": "Toly",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "F8fLE6SBerPwfPPMGALND5oKoph8tZwEePoMY2hwPj37",
+      "dex": "pumpswap",
+      "name": "Toly / SOL",
+      "reserveUsd": 1445.9616,
+      "baseTokenAddress": "AJcJw5YLvZfE2Agg7WfvmojLd16L1u9U4MC2tAzzpump",
+      "createdAt": "2026-11-10T22:00:40Z"
+    },
+    {
+      "address": "GxtyA3Zs4VkZmqTvwFWaS9SavF3aDMoKjqV7vYsmzTyz",
+      "dex": "meteora-damm-v2",
+      "name": "Toly / SOL",
+      "reserveUsd": 3.35233536468086e-7,
+      "baseTokenAddress": "AJcJw5YLvZfE2Agg7WfvmojLd16L1u9U4MC2tAzzpump",
+      "createdAt": "2026-11-10T22:00:40Z"
+    },
+    {
+      "address": "BeiJeTKkjjfEYKL3XnWvJPMcHfycQAqh6GPxaENvi7mU",
+      "dex": "pump-fun",
+      "name": "Toly / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AJcJw5YLvZfE2Agg7WfvmojLd16L1u9U4MC2tAzzpump",
+      "createdAt": "2026-11-10T21:56:22Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

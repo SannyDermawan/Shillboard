@@ -1,0 +1,30 @@
+{
+  "address": "AHENhzFLBiY6opbN7XeFNES9CrMK2uQUb2kYZFb7ETCH",
+  "kind": "token",
+  "mint": "AHENhzFLBiY6opbN7XeFNES9CrMK2uQUb2kYZFb7ETCH",
+  "meta": {
+    "address": "AHENhzFLBiY6opbN7XeFNES9CrMK2uQUb2kYZFb7ETCH",
+    "name": "Buy The Cat",
+    "symbol": "BTC",
+    "imageUrl": "https://assets.geckoterminal.com/tmqrkp9w3m3i04wo4w48tlhyr7e6"
+  },
+  "pools": [
+    {
+      "address": "FDxRMwnhJXAsPD78Q776JQFqN5FECmXju7WAh6wogEUq",
+      "dex": "meteora-damm-v2",
+      "name": "BTC / WBTC",
+      "reserveUsd": 3643.9479,
+      "baseTokenAddress": "AHENhzFLBiY6opbN7XeFNES9CrMK2uQUb2kYZFb7ETCH",
+      "createdAt": "2026-12-13T22:00:52Z"
+    },
+    {
+      "address": "AfLDq6A41F3gDrq8EaatCi9GJA29qDTgDf22vNzEAxRR",
+      "dex": "meteora-dbc",
+      "name": "BTC / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AHENhzFLBiY6opbN7XeFNES9CrMK2uQUb2kYZFb7ETCH",
+      "createdAt": "2026-10-13T16:56:44Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

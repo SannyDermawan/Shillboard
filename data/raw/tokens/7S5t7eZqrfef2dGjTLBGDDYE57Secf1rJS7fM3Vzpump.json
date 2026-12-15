@@ -1,0 +1,30 @@
+{
+  "address": "7S5t7eZqrfef2dGjTLBGDDYE57Secf1rJS7fM3Vzpump",
+  "kind": "token",
+  "mint": "7S5t7eZqrfef2dGjTLBGDDYE57Secf1rJS7fM3Vzpump",
+  "meta": {
+    "address": "7S5t7eZqrfef2dGjTLBGDDYE57Secf1rJS7fM3Vzpump",
+    "name": "CoinSide",
+    "symbol": "COINSIDE",
+    "imageUrl": "https://assets.geckoterminal.com/3j5uarr79g7duryuzt465ij50hfz"
+  },
+  "pools": [
+    {
+      "address": "CefUVmSS25KKKTF7vNqxu4nayt6RTa46nKL7CBEb98sH",
+      "dex": "meteora-damm-v2",
+      "name": "COINSIDE / SOL",
+      "reserveUsd": 2.6844308317832e-7,
+      "baseTokenAddress": "7S5t7eZqrfef2dGjTLBGDDYE57Secf1rJS7fM3Vzpump",
+      "createdAt": "2026-11-14T02:40:45Z"
+    },
+    {
+      "address": "2hTeAghtqQLYST1R8wdAMNJDbyf1mKS4nCoGhaieak6N",
+      "dex": "pump-fun",
+      "name": "COINSIDE / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7S5t7eZqrfef2dGjTLBGDDYE57Secf1rJS7fM3Vzpump",
+      "createdAt": "2026-11-14T00:34:06Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

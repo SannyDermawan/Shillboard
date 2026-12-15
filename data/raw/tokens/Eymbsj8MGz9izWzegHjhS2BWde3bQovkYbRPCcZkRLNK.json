@@ -1,0 +1,30 @@
+{
+  "address": "Eymbsj8MGz9izWzegHjhS2BWde3bQovkYbRPCcZkRLNK",
+  "kind": "token",
+  "mint": "Eymbsj8MGz9izWzegHjhS2BWde3bQovkYbRPCcZkRLNK",
+  "meta": {
+    "address": "Eymbsj8MGz9izWzegHjhS2BWde3bQovkYbRPCcZkRLNK",
+    "name": "LinkPaid",
+    "symbol": "LINKPAID",
+    "imageUrl": "https://assets.geckoterminal.com/uy21y08newfk1eik72s9vjetnxor"
+  },
+  "pools": [
+    {
+      "address": "2s8UZqe8egoj96cJjfy6GgrxXJXhJVEuvYDs1kKAfhjk",
+      "dex": "pump-fun",
+      "name": "LINKPAID / PAID",
+      "reserveUsd": 2545.2687,
+      "baseTokenAddress": "Eymbsj8MGz9izWzegHjhS2BWde3bQovkYbRPCcZkRLNK",
+      "createdAt": "2026-11-12T16:13:52Z"
+    },
+    {
+      "address": "2Zc14jt1oMxLS4H6reAGhdXf5FfeBNeXzy2XUHHmFmhY",
+      "dex": "meteora-damm-v2",
+      "name": "LINKPAID / SOL",
+      "reserveUsd": 6.43631849888764e-7,
+      "baseTokenAddress": "Eymbsj8MGz9izWzegHjhS2BWde3bQovkYbRPCcZkRLNK",
+      "createdAt": "2026-11-12T16:25:46Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

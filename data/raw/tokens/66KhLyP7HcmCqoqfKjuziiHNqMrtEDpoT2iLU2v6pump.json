@@ -1,0 +1,30 @@
+{
+  "address": "66KhLyP7HcmCqoqfKjuziiHNqMrtEDpoT2iLU2v6pump",
+  "kind": "token",
+  "mint": "66KhLyP7HcmCqoqfKjuziiHNqMrtEDpoT2iLU2v6pump",
+  "meta": {
+    "address": "66KhLyP7HcmCqoqfKjuziiHNqMrtEDpoT2iLU2v6pump",
+    "name": "Meta Rug Us Again",
+    "symbol": "METADEAD",
+    "imageUrl": "https://assets.geckoterminal.com/404rtleepy1k0slmcvcta1meznzw"
+  },
+  "pools": [
+    {
+      "address": "5qGzr1PW9MAgQ2XdzXZTAzbbwPxJzfvufYZCoJ5aBJTe",
+      "dex": "pumpswap",
+      "name": "METADEAD / SOL",
+      "reserveUsd": 1114.9335,
+      "baseTokenAddress": "66KhLyP7HcmCqoqfKjuziiHNqMrtEDpoT2iLU2v6pump",
+      "createdAt": "2026-12-14T07:21:16Z"
+    },
+    {
+      "address": "2QTghxz15JbSjGZ8d3qYLoAmFi4EdLcFCp5CTHcwso1X",
+      "dex": "pump-fun",
+      "name": "METADEAD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "66KhLyP7HcmCqoqfKjuziiHNqMrtEDpoT2iLU2v6pump",
+      "createdAt": "2026-12-14T07:00:29Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

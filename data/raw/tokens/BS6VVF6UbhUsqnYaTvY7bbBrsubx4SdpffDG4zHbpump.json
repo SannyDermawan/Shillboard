@@ -1,0 +1,38 @@
+{
+  "address": "BS6VVF6UbhUsqnYaTvY7bbBrsubx4SdpffDG4zHbpump",
+  "kind": "token",
+  "mint": "BS6VVF6UbhUsqnYaTvY7bbBrsubx4SdpffDG4zHbpump",
+  "meta": {
+    "address": "BS6VVF6UbhUsqnYaTvY7bbBrsubx4SdpffDG4zHbpump",
+    "name": "X(Twitter）",
+    "symbol": "X",
+    "imageUrl": "https://assets.geckoterminal.com/171ufmwvh7uo2b5qhu70t1qrdkga"
+  },
+  "pools": [
+    {
+      "address": "CoDDSUhGDHXMEa1jksCaH8iFQ2zN8fAefUrzDg7fxALS",
+      "dex": "pumpswap",
+      "name": "X / SOL",
+      "reserveUsd": 1260.435,
+      "baseTokenAddress": "BS6VVF6UbhUsqnYaTvY7bbBrsubx4SdpffDG4zHbpump",
+      "createdAt": "2026-11-11T12:21:53Z"
+    },
+    {
+      "address": "GpJAyFpC6VkKwxVmSXZSGmvXCRzqMcUuZxDHTmDbTRZB",
+      "dex": "meteora-damm-v2",
+      "name": "X / SOL",
+      "reserveUsd": 3.41302323741734e-7,
+      "baseTokenAddress": "BS6VVF6UbhUsqnYaTvY7bbBrsubx4SdpffDG4zHbpump",
+      "createdAt": "2026-11-11T12:39:48Z"
+    },
+    {
+      "address": "6kTGAbf2en7jBHEQhJLdudLjWRxRYsD7AU7aR8fCrLx6",
+      "dex": "pump-fun",
+      "name": "X / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BS6VVF6UbhUsqnYaTvY7bbBrsubx4SdpffDG4zHbpump",
+      "createdAt": "2026-11-11T12:21:53Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

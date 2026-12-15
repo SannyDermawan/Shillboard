@@ -1,0 +1,30 @@
+{
+  "address": "HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump",
+  "kind": "token",
+  "mint": "HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump",
+  "meta": {
+    "address": "HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump",
+    "name": "Cupsey Hunter",
+    "symbol": "HAMX",
+    "imageUrl": "https://assets.geckoterminal.com/z99mi7il04o4o6ghpouu6lmyfs0z"
+  },
+  "pools": [
+    {
+      "address": "92VojepK5yVdkYf6UqFPT1QUEv81PyAMYSzHxSReHT6V",
+      "dex": "pumpswap",
+      "name": "HAMX / SOL",
+      "reserveUsd": 23665.6836,
+      "baseTokenAddress": "HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump",
+      "createdAt": "2026-12-14T23:23:57Z"
+    },
+    {
+      "address": "8R7nQS3HcpgN36dnrkgxzWt2Yi3ZTtpE1w4zqGjW6E9j",
+      "dex": "pump-fun",
+      "name": "HAMX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump",
+      "createdAt": "2026-12-14T23:23:57Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

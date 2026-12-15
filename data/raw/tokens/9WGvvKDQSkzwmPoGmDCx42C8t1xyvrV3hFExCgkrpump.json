@@ -1,0 +1,30 @@
+{
+  "address": "9WGvvKDQSkzwmPoGmDCx42C8t1xyvrV3hFExCgkrpump",
+  "kind": "token",
+  "mint": "9WGvvKDQSkzwmPoGmDCx42C8t1xyvrV3hFExCgkrpump",
+  "meta": {
+    "address": "9WGvvKDQSkzwmPoGmDCx42C8t1xyvrV3hFExCgkrpump",
+    "name": "Anthropic Cat",
+    "symbol": "Brian",
+    "imageUrl": "https://assets.geckoterminal.com/7foc2fjwlm0r88cas5pa5w1efnap"
+  },
+  "pools": [
+    {
+      "address": "EK77SR8rmxsM24rYWRBujcMKkkDeLRSHow3nCXPxNGum",
+      "dex": "pumpswap",
+      "name": "Brian / SOL",
+      "reserveUsd": 1420.9364,
+      "baseTokenAddress": "9WGvvKDQSkzwmPoGmDCx42C8t1xyvrV3hFExCgkrpump",
+      "createdAt": "2026-11-15T20:49:40Z"
+    },
+    {
+      "address": "yXcWFM6bfDWrRA3Xg82mNEgHGzx34bMbJGx1ZKgaVtM",
+      "dex": "pump-fun",
+      "name": "Brian / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9WGvvKDQSkzwmPoGmDCx42C8t1xyvrV3hFExCgkrpump",
+      "createdAt": "2026-11-15T20:49:40Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,38 @@
+{
+  "address": "Anw7pNWsHR4oRT5Mb5fYDghjhBD4wNtJ9xqT8uvopump",
+  "kind": "token",
+  "mint": "Anw7pNWsHR4oRT5Mb5fYDghjhBD4wNtJ9xqT8uvopump",
+  "meta": {
+    "address": "Anw7pNWsHR4oRT5Mb5fYDghjhBD4wNtJ9xqT8uvopump",
+    "name": "Utyan the Telegram Companion",
+    "symbol": "UTYAN",
+    "imageUrl": "https://assets.geckoterminal.com/fxtm9oivq5myoxoo3xzs6t732kj7"
+  },
+  "pools": [
+    {
+      "address": "8mu3TbTvFLuQxMHaW9CogYKXUuvpZLFvqitq8SQtu8Rb",
+      "dex": "pumpswap",
+      "name": "UTYAN / SOL",
+      "reserveUsd": 1387.5689,
+      "baseTokenAddress": "Anw7pNWsHR4oRT5Mb5fYDghjhBD4wNtJ9xqT8uvopump",
+      "createdAt": "2026-11-15T21:21:16Z"
+    },
+    {
+      "address": "FVzfFkyR1g49zbzkNfvKx3Dpv5n8tP5B9JeGkjWLuevd",
+      "dex": "meteora-damm-v2",
+      "name": "UTYAN / SOL",
+      "reserveUsd": 1.44267041534613e-7,
+      "baseTokenAddress": "Anw7pNWsHR4oRT5Mb5fYDghjhBD4wNtJ9xqT8uvopump",
+      "createdAt": "2026-11-15T20:55:39Z"
+    },
+    {
+      "address": "Bm8mCL1Pjbh4kx9mufaAqCrjAm3yg8Keytq4VGzN5bEv",
+      "dex": "pump-fun",
+      "name": "UTYAN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Anw7pNWsHR4oRT5Mb5fYDghjhBD4wNtJ9xqT8uvopump",
+      "createdAt": "2026-11-15T20:36:13Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

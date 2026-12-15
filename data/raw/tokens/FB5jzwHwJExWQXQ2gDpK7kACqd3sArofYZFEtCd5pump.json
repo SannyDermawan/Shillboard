@@ -1,0 +1,54 @@
+{
+  "address": "FB5jzwHwJExWQXQ2gDpK7kACqd3sArofYZFEtCd5pump",
+  "kind": "token",
+  "mint": "FB5jzwHwJExWQXQ2gDpK7kACqd3sArofYZFEtCd5pump",
+  "meta": {
+    "address": "FB5jzwHwJExWQXQ2gDpK7kACqd3sArofYZFEtCd5pump",
+    "name": "Launch",
+    "symbol": "LAUNCH",
+    "imageUrl": "https://assets.geckoterminal.com/ce10r6s5jhmap38s0vdejejjt8a7"
+  },
+  "pools": [
+    {
+      "address": "3sGssWxJqV6mZ8KTtmKpBqbJ42yxXGL5ctsRDRfjB45Q",
+      "dex": "pump-fun",
+      "name": "LCAT / LAUNCH",
+      "reserveUsd": 1742.6985,
+      "baseTokenAddress": "GHCTRSZ6vDoiGiX5VpCTbbaLJbHTq8JvDwKBcdhqpump",
+      "createdAt": "2026-11-07T18:59:56Z"
+    },
+    {
+      "address": "HHRkfCn4egYKxkX1auHM1KdnZmyKsQWFi4fLDUd3YUQy",
+      "dex": "pumpswap",
+      "name": "LAUNCH / SOL",
+      "reserveUsd": 1437.7191,
+      "baseTokenAddress": "FB5jzwHwJExWQXQ2gDpK7kACqd3sArofYZFEtCd5pump",
+      "createdAt": "2026-11-07T19:01:08Z"
+    },
+    {
+      "address": "9ro9aYvXoEgBv7CXyVDAfofqNzcsodJXiX73uekbGJMG",
+      "dex": "pump-fun",
+      "name": "Plaunch / LAUNCH",
+      "reserveUsd": 822.6609,
+      "baseTokenAddress": "GQknEJkWiSCz85vFPWqXSLXEyDR8S17L7Ymb3Shkpump",
+      "createdAt": "2026-11-07T19:13:43Z"
+    },
+    {
+      "address": "8g3huCUDcYejjFkgFdwXNts64ufX9MaXPa4fZUQW4WF7",
+      "dex": "pump-fun",
+      "name": "launchcat / LAUNCH",
+      "reserveUsd": 530.2627,
+      "baseTokenAddress": "DEndAPs6PFNZr6pPjUNQufnu9dXXwDBznXpyPrYHpump",
+      "createdAt": "2026-11-07T19:03:00Z"
+    },
+    {
+      "address": "FqaAZLgW8N27XA8ybEid4XznR1WjLWzCiZJgcjW67hZb",
+      "dex": "pump-fun",
+      "name": "LAUNCH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FB5jzwHwJExWQXQ2gDpK7kACqd3sArofYZFEtCd5pump",
+      "createdAt": "2026-11-07T18:47:38Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

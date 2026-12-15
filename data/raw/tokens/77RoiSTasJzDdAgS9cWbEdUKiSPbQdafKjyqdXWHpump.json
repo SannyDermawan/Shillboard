@@ -1,0 +1,46 @@
+{
+  "address": "77RoiSTasJzDdAgS9cWbEdUKiSPbQdafKjyqdXWHpump",
+  "kind": "token",
+  "mint": "77RoiSTasJzDdAgS9cWbEdUKiSPbQdafKjyqdXWHpump",
+  "meta": {
+    "address": "77RoiSTasJzDdAgS9cWbEdUKiSPbQdafKjyqdXWHpump",
+    "name": "Callout And Thesis",
+    "symbol": "CAT",
+    "imageUrl": "https://assets.geckoterminal.com/9ej7ghl73u8ltqssk4elx0ompavb"
+  },
+  "pools": [
+    {
+      "address": "2poERzSDJ1UyMiTF77K3TFs6GNztR6d5YVq4UjBE28A6",
+      "dex": "pumpswap",
+      "name": "CAT / SOL",
+      "reserveUsd": 1457.0296,
+      "baseTokenAddress": "77RoiSTasJzDdAgS9cWbEdUKiSPbQdafKjyqdXWHpump",
+      "createdAt": "2026-11-13T01:46:22Z"
+    },
+    {
+      "address": "CLAG4L52eV2d3xLdenn8eokGafhSVRzukJ5g1cWzDPRe",
+      "dex": "pump-fun",
+      "name": "INU / CAT",
+      "reserveUsd": 66.6874,
+      "baseTokenAddress": "9yEzJKBvS151G1EYpKtEEtxDJAd6mPJMSNDcuzKipump",
+      "createdAt": "2026-11-13T01:41:37Z"
+    },
+    {
+      "address": "Br3seQNqvRC1LKQf8Y4jtWsdqxSan1zPhZ31MKGnCa6q",
+      "dex": "meteora-damm-v2",
+      "name": "CAT / SOL",
+      "reserveUsd": 1.59607599172523e-7,
+      "baseTokenAddress": "77RoiSTasJzDdAgS9cWbEdUKiSPbQdafKjyqdXWHpump",
+      "createdAt": "2026-11-13T01:43:15Z"
+    },
+    {
+      "address": "7979YxPzmPQYJGMkmJWGDznu5cpBcUtUp6hW7Ww99q7M",
+      "dex": "pump-fun",
+      "name": "CAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "77RoiSTasJzDdAgS9cWbEdUKiSPbQdafKjyqdXWHpump",
+      "createdAt": "2026-11-13T01:33:40Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

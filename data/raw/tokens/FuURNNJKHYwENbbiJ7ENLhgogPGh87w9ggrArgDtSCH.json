@@ -1,0 +1,70 @@
+{
+  "address": "FuURNNJKHYwENbbiJ7ENLhgogPGh87w9ggrArgDtSCH",
+  "kind": "token",
+  "mint": "FuURNNJKHYwENbbiJ7ENLhgogPGh87w9ggrArgDtSCH",
+  "meta": {
+    "address": "FuURNNJKHYwENbbiJ7ENLhgogPGh87w9ggrArgDtSCH",
+    "name": "Solana Cash",
+    "symbol": "SCH",
+    "imageUrl": "https://assets.geckoterminal.com/rru8ztfrikyrf390jgwq3xv1xmdh"
+  },
+  "pools": [
+    {
+      "address": "DtNckbWaxAQ3PgK9HP3yVGmTYjDr8DS1mScjeg3jkFyZ",
+      "dex": "pumpswap",
+      "name": "SCH / SOL",
+      "reserveUsd": 1490.8819,
+      "baseTokenAddress": "FuURNNJKHYwENbbiJ7ENLhgogPGh87w9ggrArgDtSCH",
+      "createdAt": "2026-11-13T23:35:33Z"
+    },
+    {
+      "address": "D4S2kaZZBPoaEANmPW6wXxtrmx7n9Fxe6TpKrMXPFecc",
+      "dex": "pump-fun",
+      "name": "SCHCAT / SCH",
+      "reserveUsd": 619.4057,
+      "baseTokenAddress": "C5SYgaQECRfJ5HuQztoUqN6eGBaMrgSg1Hwttzb7pump",
+      "createdAt": "2026-11-13T23:51:00Z"
+    },
+    {
+      "address": "57PEausCgE7VqDpJ99MtyBP37DkTXe4QLbT64DaXLkvk",
+      "dex": "pump-fun",
+      "name": "SCHINU / SCH",
+      "reserveUsd": 113.9936,
+      "baseTokenAddress": "A3TiPYHvW5Bxi9g3bamrvfmup3n3WqwxP6aBPr4wpump",
+      "createdAt": "2026-11-13T23:52:00Z"
+    },
+    {
+      "address": "B6Mg9puNaC5Ns5SXDvub9gJJkYXcTQEEAo3nee1ACrms",
+      "dex": "meteora-damm-v2",
+      "name": "SCH / USDC",
+      "reserveUsd": 0.00000200150843948022,
+      "baseTokenAddress": "FuURNNJKHYwENbbiJ7ENLhgogPGh87w9ggrArgDtSCH",
+      "createdAt": "2026-11-13T23:33:48Z"
+    },
+    {
+      "address": "3JCQ3XKpU3Byy44XfxdhvyRGvkHrCMvZGh4cxci1KBUa",
+      "dex": "meteora-damm-v2",
+      "name": "SCH / USDT",
+      "reserveUsd": 0.00000100182758451453,
+      "baseTokenAddress": "FuURNNJKHYwENbbiJ7ENLhgogPGh87w9ggrArgDtSCH",
+      "createdAt": "2026-11-13T23:33:48Z"
+    },
+    {
+      "address": "BgiTXontn9FAz5bE78PxLj5QTS862mNdwTX7MHxCcz9S",
+      "dex": "meteora-damm-v2",
+      "name": "SCH / SOL",
+      "reserveUsd": 1.55505443557121e-7,
+      "baseTokenAddress": "FuURNNJKHYwENbbiJ7ENLhgogPGh87w9ggrArgDtSCH",
+      "createdAt": "2026-11-13T23:26:39Z"
+    },
+    {
+      "address": "Cy1gUuQ6SpLEiRYXsSQF4kQ158MZmRUGuGuEutM1Lxv4",
+      "dex": "pump-fun",
+      "name": "SCH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FuURNNJKHYwENbbiJ7ENLhgogPGh87w9ggrArgDtSCH",
+      "createdAt": "2026-11-13T23:23:20Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

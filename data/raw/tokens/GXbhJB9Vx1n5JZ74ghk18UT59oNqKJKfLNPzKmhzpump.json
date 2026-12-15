@@ -1,0 +1,38 @@
+{
+  "address": "GXbhJB9Vx1n5JZ74ghk18UT59oNqKJKfLNPzKmhzpump",
+  "kind": "token",
+  "mint": "GXbhJB9Vx1n5JZ74ghk18UT59oNqKJKfLNPzKmhzpump",
+  "meta": {
+    "address": "GXbhJB9Vx1n5JZ74ghk18UT59oNqKJKfLNPzKmhzpump",
+    "name": "Zelda",
+    "symbol": "ZELDA",
+    "imageUrl": "https://assets.geckoterminal.com/4njzh8p74er7ehxgukxq0kst01oc"
+  },
+  "pools": [
+    {
+      "address": "qMwfqLjZbY73qsjqQpxndngQgeGDpoqBBsYqSG9WBtM",
+      "dex": "pumpswap",
+      "name": "ZELDA / SOL",
+      "reserveUsd": 1484.9821,
+      "baseTokenAddress": "GXbhJB9Vx1n5JZ74ghk18UT59oNqKJKfLNPzKmhzpump",
+      "createdAt": "2026-11-13T19:41:22Z"
+    },
+    {
+      "address": "x21rpKF55a9zboUATfmDV8vfxZGwUa8tY8kdoifN6TE",
+      "dex": "meteora-damm-v2",
+      "name": "ZELDA / SOL",
+      "reserveUsd": 2.38363600949551e-7,
+      "baseTokenAddress": "GXbhJB9Vx1n5JZ74ghk18UT59oNqKJKfLNPzKmhzpump",
+      "createdAt": "2026-11-13T19:41:54Z"
+    },
+    {
+      "address": "81KQaEYqj7BJDUuqjgo51H3KYMkv1L58bMdZTJDEeQHy",
+      "dex": "pump-fun",
+      "name": "ZELDA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GXbhJB9Vx1n5JZ74ghk18UT59oNqKJKfLNPzKmhzpump",
+      "createdAt": "2026-11-13T19:38:30Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

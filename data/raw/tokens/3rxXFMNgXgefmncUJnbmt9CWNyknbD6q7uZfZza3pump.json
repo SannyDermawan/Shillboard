@@ -1,0 +1,46 @@
+{
+  "address": "3rxXFMNgXgefmncUJnbmt9CWNyknbD6q7uZfZza3pump",
+  "kind": "token",
+  "mint": "3rxXFMNgXgefmncUJnbmt9CWNyknbD6q7uZfZza3pump",
+  "meta": {
+    "address": "3rxXFMNgXgefmncUJnbmt9CWNyknbD6q7uZfZza3pump",
+    "name": "Borderless",
+    "symbol": "BORDERLESS",
+    "imageUrl": "https://assets.geckoterminal.com/fpfqazl3nbjl2bmxeacrmzhjni32"
+  },
+  "pools": [
+    {
+      "address": "ByE5kZ55cuZAvoKnEt8BiSnwRjGm8zLZFiFkXRjYXore",
+      "dex": "pumpswap",
+      "name": "BORDERLESS / SOL",
+      "reserveUsd": 1887.3279,
+      "baseTokenAddress": "3rxXFMNgXgefmncUJnbmt9CWNyknbD6q7uZfZza3pump",
+      "createdAt": "2026-11-06T18:18:07Z"
+    },
+    {
+      "address": "4VLhtKy4x5hYaEUXovGT9c4S2PNpNanjoo3nAKWafKU9",
+      "dex": "pump-fun",
+      "name": "BORDERCAT / BORDERLESS",
+      "reserveUsd": 119.1822,
+      "baseTokenAddress": "DSExJMkBz2RvTQQxunu1Dci2D7dN4WK6VUHo9nF9pump",
+      "createdAt": "2026-11-06T17:24:58Z"
+    },
+    {
+      "address": "DdxYRQgJiXqi19x9E5oPqcwTLPZMhim4eKNZBBc573p8",
+      "dex": "orca",
+      "name": "BORDERLESS / USD1",
+      "reserveUsd": 55.6279,
+      "baseTokenAddress": "3rxXFMNgXgefmncUJnbmt9CWNyknbD6q7uZfZza3pump",
+      "createdAt": "2026-11-06T18:36:44Z"
+    },
+    {
+      "address": "CgcHSkwBhYoJeYJDVcM1ouQY9umhDqRQUSi4X2HUJL7a",
+      "dex": "pump-fun",
+      "name": "BORDERLESS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3rxXFMNgXgefmncUJnbmt9CWNyknbD6q7uZfZza3pump",
+      "createdAt": "2026-11-06T17:04:16Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

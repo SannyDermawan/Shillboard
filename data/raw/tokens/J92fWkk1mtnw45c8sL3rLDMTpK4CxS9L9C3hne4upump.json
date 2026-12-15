@@ -1,0 +1,46 @@
+{
+  "address": "J92fWkk1mtnw45c8sL3rLDMTpK4CxS9L9C3hne4upump",
+  "kind": "token",
+  "mint": "J92fWkk1mtnw45c8sL3rLDMTpK4CxS9L9C3hne4upump",
+  "meta": {
+    "address": "J92fWkk1mtnw45c8sL3rLDMTpK4CxS9L9C3hne4upump",
+    "name": "FloatMine",
+    "symbol": "FLOATMINE",
+    "imageUrl": "https://assets.geckoterminal.com/hsjr951h63t5wlbarifkkbo6b6bt"
+  },
+  "pools": [
+    {
+      "address": "9ao6tYK5eavvLYGVLieZGHwR1Yh7SB6xPTU4eXiJxbpV",
+      "dex": "pumpswap",
+      "name": "FLOATMINE / SOL",
+      "reserveUsd": 1436.7306,
+      "baseTokenAddress": "J92fWkk1mtnw45c8sL3rLDMTpK4CxS9L9C3hne4upump",
+      "createdAt": "2026-11-08T15:13:25Z"
+    },
+    {
+      "address": "5gVffhqaGALGNRw7atGPSkvaXqsdZrgReJzX1diPjJki",
+      "dex": "pump-fun",
+      "name": "MINECAT / FLOATMINE",
+      "reserveUsd": 79.3795,
+      "baseTokenAddress": "9JfHbirLaoxiJao9w1VxKCSda5eLjp9xbkAz2iEYpump",
+      "createdAt": "2026-11-08T15:33:53Z"
+    },
+    {
+      "address": "C4x73ZQqUwzxUuexbhuY3MXdYzaBmuKqy353fi68rnn1",
+      "dex": "meteora-damm-v2",
+      "name": "FLOATMINE / SOL",
+      "reserveUsd": 8.89255969260702e-8,
+      "baseTokenAddress": "J92fWkk1mtnw45c8sL3rLDMTpK4CxS9L9C3hne4upump",
+      "createdAt": "2026-11-08T15:12:16Z"
+    },
+    {
+      "address": "D1FSTNPsdMN5nfjFH3ihiPMmy6fvDdF1jKfd23Q1G6kP",
+      "dex": "pump-fun",
+      "name": "FLOATMINE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J92fWkk1mtnw45c8sL3rLDMTpK4CxS9L9C3hne4upump",
+      "createdAt": "2026-11-08T15:02:27Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

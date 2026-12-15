@@ -1,0 +1,38 @@
+{
+  "address": "Cw2yTF3tjFBVe38BD8Zz6o1UEciwbikpwfUEF5Dpump",
+  "kind": "token",
+  "mint": "Cw2yTF3tjFBVe38BD8Zz6o1UEciwbikpwfUEF5Dpump",
+  "meta": {
+    "address": "Cw2yTF3tjFBVe38BD8Zz6o1UEciwbikpwfUEF5Dpump",
+    "name": "Dingus",
+    "symbol": "Dingus",
+    "imageUrl": "https://assets.geckoterminal.com/8mc52vh50ietn0pazps6kbcw974x"
+  },
+  "pools": [
+    {
+      "address": "95W2KEhtUpHMSycDoQm37xooMrXDBrfFiHEuDKeftUVt",
+      "dex": "pumpswap",
+      "name": "Dingus / SOL",
+      "reserveUsd": 1721.0106,
+      "baseTokenAddress": "Cw2yTF3tjFBVe38BD8Zz6o1UEciwbikpwfUEF5Dpump",
+      "createdAt": "2026-11-13T02:31:43Z"
+    },
+    {
+      "address": "AgiDyntX5GTyusY8sDNsvmGUr8BH8x9WWTs7ZZMoRdi6",
+      "dex": "meteora-damm-v2",
+      "name": "Dingus / SOL",
+      "reserveUsd": 3.94220826371511e-7,
+      "baseTokenAddress": "Cw2yTF3tjFBVe38BD8Zz6o1UEciwbikpwfUEF5Dpump",
+      "createdAt": "2026-11-13T02:33:40Z"
+    },
+    {
+      "address": "EmNPJrBEuW6WFvyGLa4L41Xe1CFrKPUbYXnSBMpFcZR9",
+      "dex": "pump-fun",
+      "name": "Dingus / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Cw2yTF3tjFBVe38BD8Zz6o1UEciwbikpwfUEF5Dpump",
+      "createdAt": "2026-11-13T02:31:26Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

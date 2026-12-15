@@ -1,0 +1,54 @@
+{
+  "address": "Gv7RZhha9hqEVV5x9FsQiFuEEs8ffyUwJ8YfGF31pump",
+  "kind": "token",
+  "mint": "Gv7RZhha9hqEVV5x9FsQiFuEEs8ffyUwJ8YfGF31pump",
+  "meta": {
+    "address": "Gv7RZhha9hqEVV5x9FsQiFuEEs8ffyUwJ8YfGF31pump",
+    "name": "Toiletcoin",
+    "symbol": "TOILET",
+    "imageUrl": "https://assets.geckoterminal.com/pdt5e3bsi5cmye7wnba6p7arsqx8"
+  },
+  "pools": [
+    {
+      "address": "3afAJkMnAYcWETutPynZxSbJfaUd4aDF3LjpopmBdfg6",
+      "dex": "pumpswap",
+      "name": "TOILET / SOL",
+      "reserveUsd": 1431.8253,
+      "baseTokenAddress": "Gv7RZhha9hqEVV5x9FsQiFuEEs8ffyUwJ8YfGF31pump",
+      "createdAt": "2026-11-15T01:01:36Z"
+    },
+    {
+      "address": "5yqsXdYJmLeWkA84YcSBDxinJ3oAHYrQVzTtgjLpNSRS",
+      "dex": "meteora-damm-v2",
+      "name": "TOILET / USDC",
+      "reserveUsd": 0.00000200256619459706,
+      "baseTokenAddress": "Gv7RZhha9hqEVV5x9FsQiFuEEs8ffyUwJ8YfGF31pump",
+      "createdAt": "2026-11-15T00:58:58Z"
+    },
+    {
+      "address": "2hgX9FJ3DBuJ2PNoA8zqWtraQF4BARG7i7Aa4pd53YjN",
+      "dex": "meteora-damm-v2",
+      "name": "TOILET / USDT",
+      "reserveUsd": 0.00000199949666764381,
+      "baseTokenAddress": "Gv7RZhha9hqEVV5x9FsQiFuEEs8ffyUwJ8YfGF31pump",
+      "createdAt": "2026-11-15T00:58:58Z"
+    },
+    {
+      "address": "7qXtUCZagXiZG73ZCh2ezVRp73Te3NkUuSnJiE7nvKXP",
+      "dex": "meteora-damm-v2",
+      "name": "TOILET / SOL",
+      "reserveUsd": 2.04575784310852e-7,
+      "baseTokenAddress": "Gv7RZhha9hqEVV5x9FsQiFuEEs8ffyUwJ8YfGF31pump",
+      "createdAt": "2026-11-15T00:58:58Z"
+    },
+    {
+      "address": "CJejr817rT2jAiqwsAt4nDbJY9EuqxWScBb8tNNTa5gf",
+      "dex": "pump-fun",
+      "name": "TOILET / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Gv7RZhha9hqEVV5x9FsQiFuEEs8ffyUwJ8YfGF31pump",
+      "createdAt": "2026-11-15T00:56:53Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

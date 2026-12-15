@@ -1,0 +1,46 @@
+{
+  "address": "H4MwFCiMNRirS4fruLZD6CChtQjxi1x4Ju6kJPkrpump",
+  "kind": "token",
+  "mint": "H4MwFCiMNRirS4fruLZD6CChtQjxi1x4Ju6kJPkrpump",
+  "meta": {
+    "address": "H4MwFCiMNRirS4fruLZD6CChtQjxi1x4Ju6kJPkrpump",
+    "name": "Doge Plush",
+    "symbol": "Plush",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "87NTuWtvRnHiJDbeqPdnmiJefrpFf4e8uNcMMvp8iNmW",
+      "dex": "pumpswap",
+      "name": "Plush / SOL",
+      "reserveUsd": 1409.9052,
+      "baseTokenAddress": "H4MwFCiMNRirS4fruLZD6CChtQjxi1x4Ju6kJPkrpump",
+      "createdAt": "2026-11-09T13:29:48Z"
+    },
+    {
+      "address": "Eb7J7XjD1uG5a7HuWMzqwVgS4msRuux3szan2KoyDktz",
+      "dex": "meteora",
+      "name": "Plush / SOL",
+      "reserveUsd": 38.792,
+      "baseTokenAddress": "H4MwFCiMNRirS4fruLZD6CChtQjxi1x4Ju6kJPkrpump",
+      "createdAt": "2026-11-09T13:44:45Z"
+    },
+    {
+      "address": "CkM3tEPDqTHbn3eF1FAsWZMX5iT7xEU5Xq2uSgFWC9vR",
+      "dex": "meteora-damm-v2",
+      "name": "Plush / SOL",
+      "reserveUsd": 1.74219994744313e-7,
+      "baseTokenAddress": "H4MwFCiMNRirS4fruLZD6CChtQjxi1x4Ju6kJPkrpump",
+      "createdAt": "2026-11-09T13:38:49Z"
+    },
+    {
+      "address": "2izVepRZsySdBeXC7GvbrZbAB35CGkRRVZtZNxtpWRMi",
+      "dex": "pump-fun",
+      "name": "Plush / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "H4MwFCiMNRirS4fruLZD6CChtQjxi1x4Ju6kJPkrpump",
+      "createdAt": "2026-11-09T13:23:16Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

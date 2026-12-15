@@ -1,0 +1,62 @@
+{
+  "address": "3DFVNA39Df2XJEdeSqhaHumRWb3JUDKTTcagEiAvpump",
+  "kind": "token",
+  "mint": "3DFVNA39Df2XJEdeSqhaHumRWb3JUDKTTcagEiAvpump",
+  "meta": {
+    "address": "3DFVNA39Df2XJEdeSqhaHumRWb3JUDKTTcagEiAvpump",
+    "name": "world war zero",
+    "symbol": "WW0",
+    "imageUrl": "https://assets.geckoterminal.com/tbufadvxwdp9d3f0564ryt083lrn"
+  },
+  "pools": [
+    {
+      "address": "HUhKsfBt1Rdm7SJnkJSRYmU1Wc5vNPHrXRbU2GJWDSDa",
+      "dex": "pumpswap",
+      "name": "WW0 / SOL",
+      "reserveUsd": 1421.7404,
+      "baseTokenAddress": "3DFVNA39Df2XJEdeSqhaHumRWb3JUDKTTcagEiAvpump",
+      "createdAt": "2026-11-13T21:31:31Z"
+    },
+    {
+      "address": "4rZJd5mcYcDUZs73B9Fsic9th4V7uBisEkN2KJu59hNJ",
+      "dex": "pump-fun",
+      "name": "WW111 / WW0",
+      "reserveUsd": 918.3576,
+      "baseTokenAddress": "L8DjJqbt5sFRoQKpw1cdBjKDRA9RjQ2UA5y4xCppump",
+      "createdAt": "2026-11-13T21:34:31Z"
+    },
+    {
+      "address": "22QvcqSS5rnF5qospzyNNa6EBRus9jNGWXLPyedKoKRo",
+      "dex": "pump-fun",
+      "name": "CSI / WW0",
+      "reserveUsd": 846.3523,
+      "baseTokenAddress": "4VnM75vjfPvKcAdCECrXqB89iBiYXEdqyz6jxugEpump",
+      "createdAt": "2026-11-13T21:32:49Z"
+    },
+    {
+      "address": "mihm5H5fizHDWuf8oog1w3eqXMF6mJWedZTQsNetteK",
+      "dex": "pump-fun",
+      "name": "coldwar / WW0",
+      "reserveUsd": 765.6468,
+      "baseTokenAddress": "gvgp4DmE4vb4ujoWPFhrzoNEAi41pk2kiMktPjopump",
+      "createdAt": "2026-11-13T21:36:38Z"
+    },
+    {
+      "address": "9ffPQiNRptMHGeTqBVzZ48NfWqQJLgCRytTA5UpfaAdg",
+      "dex": "meteora-damm-v2",
+      "name": "WW0 / SOL",
+      "reserveUsd": 3.13647659460822e-7,
+      "baseTokenAddress": "3DFVNA39Df2XJEdeSqhaHumRWb3JUDKTTcagEiAvpump",
+      "createdAt": "2026-11-13T21:32:39Z"
+    },
+    {
+      "address": "7U8RXQCS4QYS46d39gMAxvnGBJa4aHsQb98sfVPJAChw",
+      "dex": "pump-fun",
+      "name": "WW0 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3DFVNA39Df2XJEdeSqhaHumRWb3JUDKTTcagEiAvpump",
+      "createdAt": "2026-11-13T21:31:14Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

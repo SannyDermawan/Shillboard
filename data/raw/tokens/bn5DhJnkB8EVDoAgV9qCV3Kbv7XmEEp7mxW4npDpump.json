@@ -1,0 +1,46 @@
+{
+  "address": "bn5DhJnkB8EVDoAgV9qCV3Kbv7XmEEp7mxW4npDpump",
+  "kind": "token",
+  "mint": "bn5DhJnkB8EVDoAgV9qCV3Kbv7XmEEp7mxW4npDpump",
+  "meta": {
+    "address": "bn5DhJnkB8EVDoAgV9qCV3Kbv7XmEEp7mxW4npDpump",
+    "name": "GachaZ",
+    "symbol": "GACHAZ",
+    "imageUrl": "https://assets.geckoterminal.com/l1irnc7wi95ufrgwvjkijoo1iicv"
+  },
+  "pools": [
+    {
+      "address": "9Yoka5XDZXcYj1G3XNMEJ1PT4tp2hmiyhCyE26QpFYbi",
+      "dex": "pumpswap",
+      "name": "GACHAZ / SOL",
+      "reserveUsd": 1485.4784,
+      "baseTokenAddress": "bn5DhJnkB8EVDoAgV9qCV3Kbv7XmEEp7mxW4npDpump",
+      "createdAt": "2026-11-11T18:14:49Z"
+    },
+    {
+      "address": "HvdKPLqRzY6dSEKMJ2FcfXZftYnefwGU44jWYN49aUf3",
+      "dex": "orca",
+      "name": "GACHAZ / USD1",
+      "reserveUsd": 19.2706,
+      "baseTokenAddress": "bn5DhJnkB8EVDoAgV9qCV3Kbv7XmEEp7mxW4npDpump",
+      "createdAt": "2026-11-11T18:41:45Z"
+    },
+    {
+      "address": "8Fkr7Zaq6nSZiysXsNTSQbxRtVsxY2onmXSmKg2bjXm7",
+      "dex": "meteora-damm-v2",
+      "name": "GACHAZ / SOL",
+      "reserveUsd": 2.54021873489018e-7,
+      "baseTokenAddress": "bn5DhJnkB8EVDoAgV9qCV3Kbv7XmEEp7mxW4npDpump",
+      "createdAt": "2026-11-11T18:15:39Z"
+    },
+    {
+      "address": "2MczZRzN7iuRv79itFQWzwLn6iAgMnHE3GtToMF7uNuL",
+      "dex": "pump-fun",
+      "name": "GACHAZ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "bn5DhJnkB8EVDoAgV9qCV3Kbv7XmEEp7mxW4npDpump",
+      "createdAt": "2026-11-11T18:14:49Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,54 @@
+{
+  "address": "8xzhtwNSJkwQqQRGbWkKXsm3n3qJqjhg7qvuPvBXpump",
+  "kind": "token",
+  "mint": "8xzhtwNSJkwQqQRGbWkKXsm3n3qJqjhg7qvuPvBXpump",
+  "meta": {
+    "address": "8xzhtwNSJkwQqQRGbWkKXsm3n3qJqjhg7qvuPvBXpump",
+    "name": "ELYSION",
+    "symbol": "ELYSION",
+    "imageUrl": "https://assets.geckoterminal.com/z010y68iyj4cvj2d6p3faxw1h4xz"
+  },
+  "pools": [
+    {
+      "address": "JADZyHwquGSVVcJPPx1bu7C38Az8agtdwRFW4n7QyydV",
+      "dex": "pumpswap",
+      "name": "ELYSION / SOL",
+      "reserveUsd": 1976.8399,
+      "baseTokenAddress": "8xzhtwNSJkwQqQRGbWkKXsm3n3qJqjhg7qvuPvBXpump",
+      "createdAt": "2026-11-10T23:46:38Z"
+    },
+    {
+      "address": "vTbjnPsZjVW32np2rADGhNAjsovAVBaydPWdkXZWk2G",
+      "dex": "meteora-damm-v2",
+      "name": "ELYSION / USDC",
+      "reserveUsd": 0.00000100048483983014,
+      "baseTokenAddress": "8xzhtwNSJkwQqQRGbWkKXsm3n3qJqjhg7qvuPvBXpump",
+      "createdAt": "2026-11-10T23:40:49Z"
+    },
+    {
+      "address": "BpTbJ9dvM13fkP4FhTnPecDdMc1RAyYpnKVhcYHs9EbH",
+      "dex": "meteora-damm-v2",
+      "name": "ELYSION / USDT",
+      "reserveUsd": 9.95711691111812e-7,
+      "baseTokenAddress": "8xzhtwNSJkwQqQRGbWkKXsm3n3qJqjhg7qvuPvBXpump",
+      "createdAt": "2026-11-10T23:40:49Z"
+    },
+    {
+      "address": "3L3nNQfBBv1nmUE7FGsKEyzatQNjWCqqvSD2CByAfgTT",
+      "dex": "meteora-damm-v2",
+      "name": "ELYSION / SOL",
+      "reserveUsd": 8.37635303361586e-8,
+      "baseTokenAddress": "8xzhtwNSJkwQqQRGbWkKXsm3n3qJqjhg7qvuPvBXpump",
+      "createdAt": "2026-11-10T23:40:49Z"
+    },
+    {
+      "address": "Ck4bWcZxk9wqPuJbwaQxPQQugpQw9oD7Zq8KfMrTE3Pt",
+      "dex": "pump-fun",
+      "name": "ELYSION / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8xzhtwNSJkwQqQRGbWkKXsm3n3qJqjhg7qvuPvBXpump",
+      "createdAt": "2026-11-10T23:36:19Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,38 @@
+{
+  "address": "ExJnLySb5ktxBz9AXaVRmxjUTFCxeLuhvdKLkz2xpump",
+  "kind": "token",
+  "mint": "ExJnLySb5ktxBz9AXaVRmxjUTFCxeLuhvdKLkz2xpump",
+  "meta": {
+    "address": "ExJnLySb5ktxBz9AXaVRmxjUTFCxeLuhvdKLkz2xpump",
+    "name": "Dickcoin",
+    "symbol": "Dickcoin",
+    "imageUrl": "https://assets.geckoterminal.com/3j3cvtcwpacb20y4x2y5x5e1u042"
+  },
+  "pools": [
+    {
+      "address": "8eRh7CDEyU2aW8vkhjeWmLgkDYJBMJvZSF3ZfuQ8jC25",
+      "dex": "pumpswap",
+      "name": "Dickcoin / SOL",
+      "reserveUsd": 1401.3668,
+      "baseTokenAddress": "ExJnLySb5ktxBz9AXaVRmxjUTFCxeLuhvdKLkz2xpump",
+      "createdAt": "2026-11-12T15:10:53Z"
+    },
+    {
+      "address": "6vGyZUadC11z1LPYTw4G62ETFipkJ7NaZVJHAaHzYQXF",
+      "dex": "meteora-damm-v2",
+      "name": "Dickcoin / SOL",
+      "reserveUsd": 8.17107487782523e-8,
+      "baseTokenAddress": "ExJnLySb5ktxBz9AXaVRmxjUTFCxeLuhvdKLkz2xpump",
+      "createdAt": "2026-11-12T15:19:19Z"
+    },
+    {
+      "address": "77zca4qbjLP4kCa2tWE1DGuihNuzLPZXJdnKU82MCFqg",
+      "dex": "pump-fun",
+      "name": "Dickcoin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ExJnLySb5ktxBz9AXaVRmxjUTFCxeLuhvdKLkz2xpump",
+      "createdAt": "2026-11-12T15:10:53Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,38 @@
+{
+  "address": "GqJT1Wt65iPZDinwA9r3T7tUrn72Vv412vnUJsCrAtCH",
+  "kind": "token",
+  "mint": "GqJT1Wt65iPZDinwA9r3T7tUrn72Vv412vnUJsCrAtCH",
+  "meta": {
+    "address": "GqJT1Wt65iPZDinwA9r3T7tUrn72Vv412vnUJsCrAtCH",
+    "name": "scratch",
+    "symbol": "scratch",
+    "imageUrl": "https://assets.geckoterminal.com/r0gp49ws7xm9imerjnd593w4oa0f"
+  },
+  "pools": [
+    {
+      "address": "FwgRpiTRMYxJPJJJwxx1Jr4mwNksutnkUp6B7ChoNs29",
+      "dex": "pumpswap",
+      "name": "scratch / SOL",
+      "reserveUsd": 1165.7889,
+      "baseTokenAddress": "GqJT1Wt65iPZDinwA9r3T7tUrn72Vv412vnUJsCrAtCH",
+      "createdAt": "2026-11-10T03:11:52Z"
+    },
+    {
+      "address": "C8j3KoVJTu9susEUVZC4QSsFaAjPzxK48FCHEsVyX7GB",
+      "dex": "meteora-damm-v2",
+      "name": "scratch / SOL",
+      "reserveUsd": 8.63127724030765e-8,
+      "baseTokenAddress": "GqJT1Wt65iPZDinwA9r3T7tUrn72Vv412vnUJsCrAtCH",
+      "createdAt": "2026-11-10T03:06:25Z"
+    },
+    {
+      "address": "3fsNjZ1A9m9ket6d2nJT5zKNzcJqNtX6tntMbAWnQi5Z",
+      "dex": "pump-fun",
+      "name": "scratch / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GqJT1Wt65iPZDinwA9r3T7tUrn72Vv412vnUJsCrAtCH",
+      "createdAt": "2026-11-10T01:11:03Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

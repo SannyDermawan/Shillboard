@@ -1,0 +1,30 @@
+{
+  "address": "D51MH5hXTwr3qBpT2YPdMESAV1eyGZZGZovSoM2npump",
+  "kind": "token",
+  "mint": "D51MH5hXTwr3qBpT2YPdMESAV1eyGZZGZovSoM2npump",
+  "meta": {
+    "address": "D51MH5hXTwr3qBpT2YPdMESAV1eyGZZGZovSoM2npump",
+    "name": "Nelly",
+    "symbol": "Nelly",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "LHmZqGSBAGnRnmNbdvv3aGU9p6DhZmWK2fYL3s2eRZL",
+      "dex": "pump-fun",
+      "name": "Nelly / SOL",
+      "reserveUsd": 1797.4863,
+      "baseTokenAddress": "D51MH5hXTwr3qBpT2YPdMESAV1eyGZZGZovSoM2npump",
+      "createdAt": "2026-11-09T20:33:22Z"
+    },
+    {
+      "address": "Hz7HNYfyEothDVqKDrMw2hFPe6ENuDR5MGnhdPF4soHd",
+      "dex": "meteora-damm-v2",
+      "name": "Nelly / SOL",
+      "reserveUsd": 8.63187868144463e-8,
+      "baseTokenAddress": "D51MH5hXTwr3qBpT2YPdMESAV1eyGZZGZovSoM2npump",
+      "createdAt": "2026-11-09T20:39:15Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

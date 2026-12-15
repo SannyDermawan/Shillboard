@@ -1,0 +1,38 @@
+{
+  "address": "9iypDvJZvy5RRC6gKdKVxNbLZevYViYqcW7jQ9nwpump",
+  "kind": "token",
+  "mint": "9iypDvJZvy5RRC6gKdKVxNbLZevYViYqcW7jQ9nwpump",
+  "meta": {
+    "address": "9iypDvJZvy5RRC6gKdKVxNbLZevYViYqcW7jQ9nwpump",
+    "name": "Grand Theft Aura",
+    "symbol": "GTA",
+    "imageUrl": "https://assets.geckoterminal.com/9fayc66yxl7sj5lxqtb02zn7w6uh"
+  },
+  "pools": [
+    {
+      "address": "EQLp3JKdNcKbzbqJyvaDDqWrPtidQgLe1bZUAS8YBiG3",
+      "dex": "pumpswap",
+      "name": "GTA / SOL",
+      "reserveUsd": 1337.5084,
+      "baseTokenAddress": "9iypDvJZvy5RRC6gKdKVxNbLZevYViYqcW7jQ9nwpump",
+      "createdAt": "2026-11-15T14:34:34Z"
+    },
+    {
+      "address": "8acksxwqhxUdK2ydFqeMjApeJRSh9ifDuzuqULDvameF",
+      "dex": "meteora-damm-v2",
+      "name": "GTA / SOL",
+      "reserveUsd": 4.27317446694152e-7,
+      "baseTokenAddress": "9iypDvJZvy5RRC6gKdKVxNbLZevYViYqcW7jQ9nwpump",
+      "createdAt": "2026-11-15T14:41:45Z"
+    },
+    {
+      "address": "59Du7nCKdWCXPHjcjfdbMq2oK9nKZUu2EU9diiCY1PZU",
+      "dex": "pump-fun",
+      "name": "GTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9iypDvJZvy5RRC6gKdKVxNbLZevYViYqcW7jQ9nwpump",
+      "createdAt": "2026-11-15T14:34:34Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

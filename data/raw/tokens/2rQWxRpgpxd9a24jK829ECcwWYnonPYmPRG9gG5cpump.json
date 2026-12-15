@@ -1,0 +1,38 @@
+{
+  "address": "2rQWxRpgpxd9a24jK829ECcwWYnonPYmPRG9gG5cpump",
+  "kind": "token",
+  "mint": "2rQWxRpgpxd9a24jK829ECcwWYnonPYmPRG9gG5cpump",
+  "meta": {
+    "address": "2rQWxRpgpxd9a24jK829ECcwWYnonPYmPRG9gG5cpump",
+    "name": "Ian Buck",
+    "symbol": "BUCK",
+    "imageUrl": "https://assets.geckoterminal.com/ltk5hwrbtx522avz6kkq18fnhr72"
+  },
+  "pools": [
+    {
+      "address": "62G6PuSCNv2cS4F3fUUuzUHghYj5WqqeEyqbhWReQdFk",
+      "dex": "pumpswap",
+      "name": "BUCK / NVDAx",
+      "reserveUsd": 3617.636,
+      "baseTokenAddress": "2rQWxRpgpxd9a24jK829ECcwWYnonPYmPRG9gG5cpump",
+      "createdAt": "2026-11-12T08:32:15Z"
+    },
+    {
+      "address": "ALvA7Ah1njrGV2pDv5pWy2mRpLB1QzqrHw7KrLgQc5CY",
+      "dex": "pump-fun",
+      "name": "BUG / BUCK",
+      "reserveUsd": 265.8821,
+      "baseTokenAddress": "E5pSQjeLYhsVEo4EUDxQgSmVGKACyrVCJnjf8k6opump",
+      "createdAt": "2026-11-13T16:34:35Z"
+    },
+    {
+      "address": "CM3oVvxLMmYTNiPZmDyj8LZsbopJ6SNS4VUwz6E4Z1Wk",
+      "dex": "pump-fun",
+      "name": "BUCK / NVDAx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2rQWxRpgpxd9a24jK829ECcwWYnonPYmPRG9gG5cpump",
+      "createdAt": "2026-11-11T22:34:28Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

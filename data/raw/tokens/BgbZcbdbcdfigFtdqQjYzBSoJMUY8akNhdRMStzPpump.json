@@ -1,0 +1,30 @@
+{
+  "address": "BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump",
+  "kind": "token",
+  "mint": "BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump",
+  "meta": {
+    "address": "BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump",
+    "name": "AgenC SI-01",
+    "symbol": "SI-01",
+    "imageUrl": "https://assets.geckoterminal.com/5503xnl8ewx2y2si01d1aole8uc8"
+  },
+  "pools": [
+    {
+      "address": "4jZBS3pB4ZcUBtp43cZBP6P1ZF2cdowKK32vEd83mJTf",
+      "dex": "pumpswap",
+      "name": "SI-01 / SOL",
+      "reserveUsd": 1541.1542,
+      "baseTokenAddress": "BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump",
+      "createdAt": "2026-12-13T23:46:37Z"
+    },
+    {
+      "address": "CX1Du32nAcNr6x8WsDFR64GZHnH9i4gzW78gwUH8XEE1",
+      "dex": "pump-fun",
+      "name": "SI-01 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump",
+      "createdAt": "2026-12-13T23:46:37Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

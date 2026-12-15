@@ -1,0 +1,38 @@
+{
+  "address": "61jnJ6E9AwuGNpmQG7kKgo9V5MFvK1N2NpvpkZT5pump",
+  "kind": "token",
+  "mint": "61jnJ6E9AwuGNpmQG7kKgo9V5MFvK1N2NpvpkZT5pump",
+  "meta": {
+    "address": "61jnJ6E9AwuGNpmQG7kKgo9V5MFvK1N2NpvpkZT5pump",
+    "name": "Life's Good Bro",
+    "symbol": "LIFE",
+    "imageUrl": "https://assets.geckoterminal.com/rkj90sja30ykh0eoywwepfdya1w8"
+  },
+  "pools": [
+    {
+      "address": "8fSCYymkAqfJT4r7ZbXcsbci1tHQeqSkBxNx9o6wqCbL",
+      "dex": "pumpswap",
+      "name": "LIFE / SOL",
+      "reserveUsd": 1427.9979,
+      "baseTokenAddress": "61jnJ6E9AwuGNpmQG7kKgo9V5MFvK1N2NpvpkZT5pump",
+      "createdAt": "2026-11-11T19:22:31Z"
+    },
+    {
+      "address": "Bqj1tn7rMshGUTEG1bPrZKB6Xh3QPhHbSyZCdRWofm2N",
+      "dex": "meteora-damm-v2",
+      "name": "LIFE / SOL",
+      "reserveUsd": 8.487593903682e-8,
+      "baseTokenAddress": "61jnJ6E9AwuGNpmQG7kKgo9V5MFvK1N2NpvpkZT5pump",
+      "createdAt": "2026-11-11T19:22:31Z"
+    },
+    {
+      "address": "5wGRgJJTUKNeGp6JXiUp2cMnHfGx8XCmTvfFXSz29a56",
+      "dex": "pump-fun",
+      "name": "LIFE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "61jnJ6E9AwuGNpmQG7kKgo9V5MFvK1N2NpvpkZT5pump",
+      "createdAt": "2026-11-11T19:17:37Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

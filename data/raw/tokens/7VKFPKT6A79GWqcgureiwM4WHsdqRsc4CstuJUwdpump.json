@@ -1,0 +1,30 @@
+{
+  "address": "7VKFPKT6A79GWqcgureiwM4WHsdqRsc4CstuJUwdpump",
+  "kind": "token",
+  "mint": "7VKFPKT6A79GWqcgureiwM4WHsdqRsc4CstuJUwdpump",
+  "meta": {
+    "address": "7VKFPKT6A79GWqcgureiwM4WHsdqRsc4CstuJUwdpump",
+    "name": "Lingo",
+    "symbol": "Lingo",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "3yPdWjXEmNev6im4j58dKxMNyha25PS4bMxSfxkXvgCU",
+      "dex": "pumpswap",
+      "name": "Lingo / SOL",
+      "reserveUsd": 1341.5393,
+      "baseTokenAddress": "7VKFPKT6A79GWqcgureiwM4WHsdqRsc4CstuJUwdpump",
+      "createdAt": "2026-11-07T14:48:45Z"
+    },
+    {
+      "address": "nX54SqHn4H2HjE7hnTUsCPpTvL1QqMTJvgRH2yiBcVv",
+      "dex": "pump-fun",
+      "name": "Lingo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7VKFPKT6A79GWqcgureiwM4WHsdqRsc4CstuJUwdpump",
+      "createdAt": "2026-11-07T14:30:30Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

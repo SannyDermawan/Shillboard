@@ -1,0 +1,38 @@
+{
+  "address": "GExNEg3KSdTuAQJiKmSiA3ZUzwhsgBcV6ae57VFadg5P",
+  "kind": "token",
+  "mint": "GExNEg3KSdTuAQJiKmSiA3ZUzwhsgBcV6ae57VFadg5P",
+  "meta": {
+    "address": "GExNEg3KSdTuAQJiKmSiA3ZUzwhsgBcV6ae57VFadg5P",
+    "name": "Doxxed Cat",
+    "symbol": "DCAT",
+    "imageUrl": "https://assets.geckoterminal.com/c9ft37yuxqoj6wo5u7lpufsl2256"
+  },
+  "pools": [
+    {
+      "address": "Wg6AKw7NG3tXGjZVXbDy5mNpyjqfeDcHVNMESsjWEGo",
+      "dex": "meteora-damm-v2",
+      "name": "DCAT / SOL",
+      "reserveUsd": 51.8161,
+      "baseTokenAddress": "GExNEg3KSdTuAQJiKmSiA3ZUzwhsgBcV6ae57VFadg5P",
+      "createdAt": "2026-12-14T20:39:58Z"
+    },
+    {
+      "address": "HV58MmAwjeZAcgS49SF3qgridb9DEUHw4r5ht3jVXR5s",
+      "dex": "meteora-damm-v2",
+      "name": "DCAT / SOL",
+      "reserveUsd": 0.6375,
+      "baseTokenAddress": "GExNEg3KSdTuAQJiKmSiA3ZUzwhsgBcV6ae57VFadg5P",
+      "createdAt": "2026-12-14T20:39:10Z"
+    },
+    {
+      "address": "9yugmAAZ1kCNsxnE5zVbJ47B9g1aGMfiLKGerF72S1uw",
+      "dex": "pump-fun",
+      "name": "DCAT / ZEC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GExNEg3KSdTuAQJiKmSiA3ZUzwhsgBcV6ae57VFadg5P",
+      "createdAt": "2026-12-14T20:32:36Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

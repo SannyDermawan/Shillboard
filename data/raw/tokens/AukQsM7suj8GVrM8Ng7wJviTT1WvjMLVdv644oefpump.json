@@ -1,0 +1,30 @@
+{
+  "address": "AukQsM7suj8GVrM8Ng7wJviTT1WvjMLVdv644oefpump",
+  "kind": "token",
+  "mint": "AukQsM7suj8GVrM8Ng7wJviTT1WvjMLVdv644oefpump",
+  "meta": {
+    "address": "AukQsM7suj8GVrM8Ng7wJviTT1WvjMLVdv644oefpump",
+    "name": "Super Intelligent Dog",
+    "symbol": "SID",
+    "imageUrl": "https://assets.geckoterminal.com/wiwlc2tk78e6x7fj9787ehjg8xjy"
+  },
+  "pools": [
+    {
+      "address": "2iuHoz7msrHW1vJ2TcGn2mjdnJTd73wx85SPGDdN7AXU",
+      "dex": "pumpswap",
+      "name": "SID / TSLAx",
+      "reserveUsd": 1997.0584,
+      "baseTokenAddress": "AukQsM7suj8GVrM8Ng7wJviTT1WvjMLVdv644oefpump",
+      "createdAt": "2026-11-13T03:21:59Z"
+    },
+    {
+      "address": "BBSJ8dnjqqtrZx1QLmey25d7N6Rj6tN83SLDQ5oiZ9Xg",
+      "dex": "pump-fun",
+      "name": "SID / TSLAx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AukQsM7suj8GVrM8Ng7wJviTT1WvjMLVdv644oefpump",
+      "createdAt": "2026-11-13T02:35:03Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

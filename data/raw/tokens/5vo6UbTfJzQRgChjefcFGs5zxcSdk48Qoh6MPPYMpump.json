@@ -1,0 +1,46 @@
+{
+  "address": "5vo6UbTfJzQRgChjefcFGs5zxcSdk48Qoh6MPPYMpump",
+  "kind": "token",
+  "mint": "5vo6UbTfJzQRgChjefcFGs5zxcSdk48Qoh6MPPYMpump",
+  "meta": {
+    "address": "5vo6UbTfJzQRgChjefcFGs5zxcSdk48Qoh6MPPYMpump",
+    "name": "BYESEN",
+    "symbol": "BYESEN",
+    "imageUrl": "https://assets.geckoterminal.com/lyelr47jh26flrqsd0r9dx8980nm"
+  },
+  "pools": [
+    {
+      "address": "27wVJ53U9wE2kbAdiNR6b9s5qavtac9BnZenYvwdgEmz",
+      "dex": "pumpswap",
+      "name": "BYESEN / SOL",
+      "reserveUsd": 1600.1586,
+      "baseTokenAddress": "5vo6UbTfJzQRgChjefcFGs5zxcSdk48Qoh6MPPYMpump",
+      "createdAt": "2026-11-11T22:29:11Z"
+    },
+    {
+      "address": "HVgrnqAXEBvvgFgZjUSFtoSrEjc8jiMMapXjh5ExkpzE",
+      "dex": "meteora",
+      "name": "BYESEN / SOL",
+      "reserveUsd": 288.0013,
+      "baseTokenAddress": "5vo6UbTfJzQRgChjefcFGs5zxcSdk48Qoh6MPPYMpump",
+      "createdAt": "2026-11-11T22:39:50Z"
+    },
+    {
+      "address": "8PyMUv2mWefzVJkG18BRJjKWDvbCD8tot2ZDP4VdEmqv",
+      "dex": "meteora-damm-v2",
+      "name": "BYESEN / SOL",
+      "reserveUsd": 4.15119575865114e-7,
+      "baseTokenAddress": "5vo6UbTfJzQRgChjefcFGs5zxcSdk48Qoh6MPPYMpump",
+      "createdAt": "2026-11-11T22:29:26Z"
+    },
+    {
+      "address": "3L4VMZSUkSL4E4r6Ax5Yq8Eosp4u1yYryyz4guK1DZm8",
+      "dex": "pump-fun",
+      "name": "BYESEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5vo6UbTfJzQRgChjefcFGs5zxcSdk48Qoh6MPPYMpump",
+      "createdAt": "2026-11-11T22:29:03Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

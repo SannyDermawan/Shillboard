@@ -1,0 +1,38 @@
+{
+  "address": "9e3YiWbk4h9n3gn5UJzkqvkye7UJmx2dmjTzWQgxpump",
+  "kind": "token",
+  "mint": "9e3YiWbk4h9n3gn5UJzkqvkye7UJmx2dmjTzWQgxpump",
+  "meta": {
+    "address": "9e3YiWbk4h9n3gn5UJzkqvkye7UJmx2dmjTzWQgxpump",
+    "name": "Chinchilla Haton",
+    "symbol": "HATON",
+    "imageUrl": "https://assets.geckoterminal.com/utwogyw8bzd88j9h884ccpycrqog"
+  },
+  "pools": [
+    {
+      "address": "Ar9EMbk2hBvjhwruGPnfcJyNwoak7WpkuyhUaQQCQaLk",
+      "dex": "pumpswap",
+      "name": "HATON / SOL",
+      "reserveUsd": 1551.8425,
+      "baseTokenAddress": "9e3YiWbk4h9n3gn5UJzkqvkye7UJmx2dmjTzWQgxpump",
+      "createdAt": "2026-11-11T14:26:23Z"
+    },
+    {
+      "address": "HvU6SMuWWqzuyoU5CcRoC1Ax8yMeVgHHQqkrrGNgph3C",
+      "dex": "meteora-damm-v2",
+      "name": "HATON / SOL",
+      "reserveUsd": 0.5045,
+      "baseTokenAddress": "9e3YiWbk4h9n3gn5UJzkqvkye7UJmx2dmjTzWQgxpump",
+      "createdAt": "2026-11-11T14:27:51Z"
+    },
+    {
+      "address": "GazzgQZRcaMzKHo7M7mmKkSGZUP14jr3qhuwvgMAjato",
+      "dex": "pump-fun",
+      "name": "HATON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9e3YiWbk4h9n3gn5UJzkqvkye7UJmx2dmjTzWQgxpump",
+      "createdAt": "2026-11-11T14:23:32Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

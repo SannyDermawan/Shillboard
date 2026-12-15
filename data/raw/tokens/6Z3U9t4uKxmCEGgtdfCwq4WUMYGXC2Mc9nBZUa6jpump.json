@@ -1,0 +1,30 @@
+{
+  "address": "6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump",
+  "kind": "token",
+  "mint": "6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump",
+  "meta": {
+    "address": "6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump",
+    "name": "はむにぎり",
+    "symbol": "Hamunigiri",
+    "imageUrl": "https://assets.geckoterminal.com/66mkeqowhvtkapwo4eewjusaaopp"
+  },
+  "pools": [
+    {
+      "address": "NAAYyFqRKUdqJqi5XmbyhZhqfKAL1hWueGhpuBTEMmn",
+      "dex": "pumpswap",
+      "name": "Hamunigiri / SOL",
+      "reserveUsd": 1154.9588,
+      "baseTokenAddress": "6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump",
+      "createdAt": "2026-12-14T18:14:11Z"
+    },
+    {
+      "address": "HWkEbCdNEmLJ3T1RWhxCZ6o9HM99DyzfiwiTHyJkH43X",
+      "dex": "pump-fun",
+      "name": "Hamunigiri / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump",
+      "createdAt": "2026-12-14T18:14:11Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

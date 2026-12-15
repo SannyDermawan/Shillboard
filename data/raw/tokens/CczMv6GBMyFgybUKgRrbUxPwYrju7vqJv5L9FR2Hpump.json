@@ -1,0 +1,54 @@
+{
+  "address": "CczMv6GBMyFgybUKgRrbUxPwYrju7vqJv5L9FR2Hpump",
+  "kind": "token",
+  "mint": "CczMv6GBMyFgybUKgRrbUxPwYrju7vqJv5L9FR2Hpump",
+  "meta": {
+    "address": "CczMv6GBMyFgybUKgRrbUxPwYrju7vqJv5L9FR2Hpump",
+    "name": "Real World Asses",
+    "symbol": "RWA",
+    "imageUrl": "https://assets.geckoterminal.com/zxhirx4w33n1kjqjaoemnzgvx6rn"
+  },
+  "pools": [
+    {
+      "address": "99ARZ6Ma16sJXmmPrpjNyLH8d2p8JdKgGZ5RD9E9BZ7a",
+      "dex": "pumpswap",
+      "name": "RWA / SOL",
+      "reserveUsd": 1243.1376,
+      "baseTokenAddress": "CczMv6GBMyFgybUKgRrbUxPwYrju7vqJv5L9FR2Hpump",
+      "createdAt": "2026-11-13T15:17:42Z"
+    },
+    {
+      "address": "4h5Cn8yS5i81YVqJwu7oCbwxSjbinp3C4NjSX8VYWLsu",
+      "dex": "meteora-damm-v2",
+      "name": "RWA / USDC",
+      "reserveUsd": 0.00000600398249319634,
+      "baseTokenAddress": "CczMv6GBMyFgybUKgRrbUxPwYrju7vqJv5L9FR2Hpump",
+      "createdAt": "2026-11-13T15:28:42Z"
+    },
+    {
+      "address": "HVGK9jhaDZHdMfCH9gjSNhi8RXdHTJKfNicyjiZm8jF9",
+      "dex": "meteora-damm-v2",
+      "name": "RWA / USDT",
+      "reserveUsd": 0.00000398409391865246,
+      "baseTokenAddress": "CczMv6GBMyFgybUKgRrbUxPwYrju7vqJv5L9FR2Hpump",
+      "createdAt": "2026-11-13T15:28:42Z"
+    },
+    {
+      "address": "26SMz4Uko7yLFPzLY8rphHbuspziMKrBJzTwGgtEuKUE",
+      "dex": "meteora-damm-v2",
+      "name": "RWA / SOL",
+      "reserveUsd": 3.18633319805243e-7,
+      "baseTokenAddress": "CczMv6GBMyFgybUKgRrbUxPwYrju7vqJv5L9FR2Hpump",
+      "createdAt": "2026-11-13T15:28:42Z"
+    },
+    {
+      "address": "9StwKU5zoQtaGK3FeRLGwLh81wjP7LYM6S4ShLtgHHsT",
+      "dex": "pump-fun",
+      "name": "RWA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CczMv6GBMyFgybUKgRrbUxPwYrju7vqJv5L9FR2Hpump",
+      "createdAt": "2026-11-13T15:17:42Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

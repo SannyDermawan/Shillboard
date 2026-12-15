@@ -1,0 +1,30 @@
+{
+  "address": "Gopf6L9U8wSgwSiiuPBW9KR3ZAk15myumJU7o2Tjpump",
+  "kind": "token",
+  "mint": "Gopf6L9U8wSgwSiiuPBW9KR3ZAk15myumJU7o2Tjpump",
+  "meta": {
+    "address": "Gopf6L9U8wSgwSiiuPBW9KR3ZAk15myumJU7o2Tjpump",
+    "name": "One Coin to Rule Them All",
+    "symbol": "RING",
+    "imageUrl": "https://assets.geckoterminal.com/yu3wos94ionp3vapykzd660wjr5a"
+  },
+  "pools": [
+    {
+      "address": "7ASYpH52iR8oWwDXqyhL2xn5wUN25vp4nxsvHpDhNSB2",
+      "dex": "pumpswap",
+      "name": "RING / SOL",
+      "reserveUsd": 1145.6007,
+      "baseTokenAddress": "Gopf6L9U8wSgwSiiuPBW9KR3ZAk15myumJU7o2Tjpump",
+      "createdAt": "2026-12-14T22:59:17Z"
+    },
+    {
+      "address": "Aqqvta7MqiNorUQCq8abUwTAitdB5wW9ubcWNgs5ALZy",
+      "dex": "pump-fun",
+      "name": "RING / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Gopf6L9U8wSgwSiiuPBW9KR3ZAk15myumJU7o2Tjpump",
+      "createdAt": "2026-12-14T22:58:19Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,38 @@
+{
+  "address": "AY2P2J79jdLWib4yYwMDApCmq9GorZhddDXerca3pump",
+  "kind": "token",
+  "mint": "AY2P2J79jdLWib4yYwMDApCmq9GorZhddDXerca3pump",
+  "meta": {
+    "address": "AY2P2J79jdLWib4yYwMDApCmq9GorZhddDXerca3pump",
+    "name": "GTA Inu",
+    "symbol": "GTAINU",
+    "imageUrl": "https://assets.geckoterminal.com/lkccqf0odkw7ncpo2h40dxcruoor"
+  },
+  "pools": [
+    {
+      "address": "9cgGXyegoYGqF8rf7su6kTwtoQLsnXMnP6bD8U5oHvwF",
+      "dex": "pumpswap",
+      "name": "GTAINU / SOL",
+      "reserveUsd": 1369.5692,
+      "baseTokenAddress": "AY2P2J79jdLWib4yYwMDApCmq9GorZhddDXerca3pump",
+      "createdAt": "2026-11-13T00:37:40Z"
+    },
+    {
+      "address": "FCXVALG9Sz6YU4kwtr5CNSRCokPawQKtJF2Dx6Cb8ntG",
+      "dex": "meteora-damm-v2",
+      "name": "GTAINU / SOL",
+      "reserveUsd": 8.03984518436212e-8,
+      "baseTokenAddress": "AY2P2J79jdLWib4yYwMDApCmq9GorZhddDXerca3pump",
+      "createdAt": "2026-11-13T00:43:51Z"
+    },
+    {
+      "address": "7oF7xJ4MrwFwUBBPNcbeZ1Rz4xXHWmdomwrVqwTqReSi",
+      "dex": "pump-fun",
+      "name": "GTAINU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AY2P2J79jdLWib4yYwMDApCmq9GorZhddDXerca3pump",
+      "createdAt": "2026-11-13T00:37:40Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

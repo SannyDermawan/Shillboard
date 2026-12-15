@@ -1,0 +1,38 @@
+{
+  "address": "6tk4khiwfMmchRQ4CzPc43dvFzsp5c7TY3ZnYqHWpump",
+  "kind": "token",
+  "mint": "6tk4khiwfMmchRQ4CzPc43dvFzsp5c7TY3ZnYqHWpump",
+  "meta": {
+    "address": "6tk4khiwfMmchRQ4CzPc43dvFzsp5c7TY3ZnYqHWpump",
+    "name": "The Holy Trinity",
+    "symbol": "TRINITY",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "Q817jEQz5WLGkjWjTsJYTgc2DkzKjVSELCo4QErbAB2",
+      "dex": "pumpswap",
+      "name": "TRINITY / SOL",
+      "reserveUsd": 1401.2287,
+      "baseTokenAddress": "6tk4khiwfMmchRQ4CzPc43dvFzsp5c7TY3ZnYqHWpump",
+      "createdAt": "2026-11-10T21:42:49Z"
+    },
+    {
+      "address": "3i1oGsvJpPGYGA2zFnLd5jBF7ASsNwYuosHD6vA82ipr",
+      "dex": "meteora-damm-v2",
+      "name": "TRINITY / SOL",
+      "reserveUsd": 6.70456511858532e-7,
+      "baseTokenAddress": "6tk4khiwfMmchRQ4CzPc43dvFzsp5c7TY3ZnYqHWpump",
+      "createdAt": "2026-11-10T21:40:28Z"
+    },
+    {
+      "address": "EVBngcYjQzmnDptUsazV4s7V7pCb2fkkB2UybjLgzPC",
+      "dex": "pump-fun",
+      "name": "TRINITY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6tk4khiwfMmchRQ4CzPc43dvFzsp5c7TY3ZnYqHWpump",
+      "createdAt": "2026-11-10T21:35:49Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

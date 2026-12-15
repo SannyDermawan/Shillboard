@@ -1,0 +1,38 @@
+{
+  "address": "a9zoLRHvqn12KiGxERC298Gr2rS8YQxuMuN9VFMpump",
+  "kind": "token",
+  "mint": "a9zoLRHvqn12KiGxERC298Gr2rS8YQxuMuN9VFMpump",
+  "meta": {
+    "address": "a9zoLRHvqn12KiGxERC298Gr2rS8YQxuMuN9VFMpump",
+    "name": "Fandemonium",
+    "symbol": "FANDEMON",
+    "imageUrl": "https://assets.geckoterminal.com/d17gfx10lzk048whbn6eogptx807"
+  },
+  "pools": [
+    {
+      "address": "A5kzq3M2ZdHWtXJmAvdr1CmvAvG79YFej4X4U88ZKuEg",
+      "dex": "pumpswap",
+      "name": "FANDEMON / SOL",
+      "reserveUsd": 1430.0592,
+      "baseTokenAddress": "a9zoLRHvqn12KiGxERC298Gr2rS8YQxuMuN9VFMpump",
+      "createdAt": "2026-11-12T21:15:46Z"
+    },
+    {
+      "address": "J5kWB5b9wNvodbMB8yjBjdrHzcYgjfB4fXScaVeYg2B6",
+      "dex": "meteora-damm-v2",
+      "name": "FANDEMON / SOL",
+      "reserveUsd": 4.89498960097438e-7,
+      "baseTokenAddress": "a9zoLRHvqn12KiGxERC298Gr2rS8YQxuMuN9VFMpump",
+      "createdAt": "2026-11-12T21:17:56Z"
+    },
+    {
+      "address": "7EhuqbqhRpUVkRGWhRXoKh1JuPsh3gTCccTWMc1pT7GU",
+      "dex": "pump-fun",
+      "name": "FANDEMON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "a9zoLRHvqn12KiGxERC298Gr2rS8YQxuMuN9VFMpump",
+      "createdAt": "2026-11-12T21:15:46Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

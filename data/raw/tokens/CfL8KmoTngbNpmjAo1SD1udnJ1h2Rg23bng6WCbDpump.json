@@ -1,0 +1,30 @@
+{
+  "address": "CfL8KmoTngbNpmjAo1SD1udnJ1h2Rg23bng6WCbDpump",
+  "kind": "token",
+  "mint": "CfL8KmoTngbNpmjAo1SD1udnJ1h2Rg23bng6WCbDpump",
+  "meta": {
+    "address": "CfL8KmoTngbNpmjAo1SD1udnJ1h2Rg23bng6WCbDpump",
+    "name": "farmsem",
+    "symbol": "farmsem",
+    "imageUrl": "https://assets.geckoterminal.com/o1o47akpbn5a2v2j6ceqdz706ic1"
+  },
+  "pools": [
+    {
+      "address": "3ZZwFFsp6ZMamBq3JzVyedqdbxcL4meQxHfhJPhaz27o",
+      "dex": "pumpswap",
+      "name": "farmsem / SOL",
+      "reserveUsd": 1494.3819,
+      "baseTokenAddress": "CfL8KmoTngbNpmjAo1SD1udnJ1h2Rg23bng6WCbDpump",
+      "createdAt": "2026-11-07T12:54:12Z"
+    },
+    {
+      "address": "3VGcLVoxCKtAzGyZzj2k87Umh1FtnHHjiFJ9ybXkevnM",
+      "dex": "pump-fun",
+      "name": "farmsem / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CfL8KmoTngbNpmjAo1SD1udnJ1h2Rg23bng6WCbDpump",
+      "createdAt": "2026-11-07T12:54:12Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

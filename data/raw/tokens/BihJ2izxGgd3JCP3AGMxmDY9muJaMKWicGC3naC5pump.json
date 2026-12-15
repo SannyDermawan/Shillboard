@@ -1,0 +1,30 @@
+{
+  "address": "BihJ2izxGgd3JCP3AGMxmDY9muJaMKWicGC3naC5pump",
+  "kind": "token",
+  "mint": "BihJ2izxGgd3JCP3AGMxmDY9muJaMKWicGC3naC5pump",
+  "meta": {
+    "address": "BihJ2izxGgd3JCP3AGMxmDY9muJaMKWicGC3naC5pump",
+    "name": "Artificial Safety Inu",
+    "symbol": "ASI",
+    "imageUrl": "https://assets.geckoterminal.com/mr0vlczmkze8tocqf5nzrfes9t8g"
+  },
+  "pools": [
+    {
+      "address": "HRo6QsR9NeTcUz7Pen7DTG29csGs1RCPXGLS3WK7PsXD",
+      "dex": "pump-fun",
+      "name": "ASI / SOL",
+      "reserveUsd": 1544.7018,
+      "baseTokenAddress": "BihJ2izxGgd3JCP3AGMxmDY9muJaMKWicGC3naC5pump",
+      "createdAt": "2026-11-11T00:45:57Z"
+    },
+    {
+      "address": "3Z7raP4FQ3haB7dGJoKTwTvqpgKyrUPXCyvP3BbmQn1U",
+      "dex": "meteora-damm-v2",
+      "name": "ASI / SOL",
+      "reserveUsd": 2.47574197548577e-7,
+      "baseTokenAddress": "BihJ2izxGgd3JCP3AGMxmDY9muJaMKWicGC3naC5pump",
+      "createdAt": "2026-11-11T00:49:18Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

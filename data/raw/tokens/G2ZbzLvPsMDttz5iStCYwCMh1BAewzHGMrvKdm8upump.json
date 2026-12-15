@@ -1,0 +1,38 @@
+{
+  "address": "G2ZbzLvPsMDttz5iStCYwCMh1BAewzHGMrvKdm8upump",
+  "kind": "token",
+  "mint": "G2ZbzLvPsMDttz5iStCYwCMh1BAewzHGMrvKdm8upump",
+  "meta": {
+    "address": "G2ZbzLvPsMDttz5iStCYwCMh1BAewzHGMrvKdm8upump",
+    "name": "The Cupsey Files",
+    "symbol": "cupsey",
+    "imageUrl": "https://assets.geckoterminal.com/h326go3u3sw8ao3236e29ewf4cpz"
+  },
+  "pools": [
+    {
+      "address": "6FKarWte9ayzLrsMGWAsSeYF2NYhvtnXSnaZLC8NRmuM",
+      "dex": "pumpswap",
+      "name": "cupsey / SOL",
+      "reserveUsd": 1563.0788,
+      "baseTokenAddress": "G2ZbzLvPsMDttz5iStCYwCMh1BAewzHGMrvKdm8upump",
+      "createdAt": "2026-11-09T16:17:54Z"
+    },
+    {
+      "address": "Etpq9nEoXaQp39gx8rtougMdiYpCMM3JBWPg7omZYoi5",
+      "dex": "meteora-damm-v2",
+      "name": "cupsey / SOL",
+      "reserveUsd": 0.00000193023433984971,
+      "baseTokenAddress": "G2ZbzLvPsMDttz5iStCYwCMh1BAewzHGMrvKdm8upump",
+      "createdAt": "2026-11-09T16:23:42Z"
+    },
+    {
+      "address": "o3g2UsSEK7KsxAEduyGG6HaCNJRjmLEUFP4pJ2jxNGo",
+      "dex": "pump-fun",
+      "name": "cupsey / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G2ZbzLvPsMDttz5iStCYwCMh1BAewzHGMrvKdm8upump",
+      "createdAt": "2026-11-09T16:17:54Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

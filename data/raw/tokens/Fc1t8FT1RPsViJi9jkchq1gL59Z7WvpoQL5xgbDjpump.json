@@ -1,0 +1,30 @@
+{
+  "address": "Fc1t8FT1RPsViJi9jkchq1gL59Z7WvpoQL5xgbDjpump",
+  "kind": "token",
+  "mint": "Fc1t8FT1RPsViJi9jkchq1gL59Z7WvpoQL5xgbDjpump",
+  "meta": {
+    "address": "Fc1t8FT1RPsViJi9jkchq1gL59Z7WvpoQL5xgbDjpump",
+    "name": "Justice For Poppy",
+    "symbol": "POPPY",
+    "imageUrl": "https://assets.geckoterminal.com/tnl8c4w9hzjsali1sl11co7gn1eq"
+  },
+  "pools": [
+    {
+      "address": "GXoQ8hCdCicEfkzGEHE5x8yAf6CWRR8bhzrr99arWeBq",
+      "dex": "pumpswap",
+      "name": "POPPY / SOL",
+      "reserveUsd": 1169.9981,
+      "baseTokenAddress": "Fc1t8FT1RPsViJi9jkchq1gL59Z7WvpoQL5xgbDjpump",
+      "createdAt": "2026-12-14T19:04:52Z"
+    },
+    {
+      "address": "DdvsWwDtoa1EN53Gf7i58zm4pyoYoexLr7RisP3LvFom",
+      "dex": "pump-fun",
+      "name": "POPPY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Fc1t8FT1RPsViJi9jkchq1gL59Z7WvpoQL5xgbDjpump",
+      "createdAt": "2026-12-14T19:02:36Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

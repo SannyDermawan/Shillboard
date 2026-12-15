@@ -1,0 +1,30 @@
+{
+  "address": "Dhk6Z3TnELdycPpJG9WJfhWfssdpe8EXX5P4MNyspump",
+  "kind": "token",
+  "mint": "Dhk6Z3TnELdycPpJG9WJfhWfssdpe8EXX5P4MNyspump",
+  "meta": {
+    "address": "Dhk6Z3TnELdycPpJG9WJfhWfssdpe8EXX5P4MNyspump",
+    "name": "The PumpFun Bull",
+    "symbol": "Clavicuilar",
+    "imageUrl": "https://assets.geckoterminal.com/37ndphdtabs59f6lp7erftypt4x5"
+  },
+  "pools": [
+    {
+      "address": "7ACnfNVkiLwWFgcj6PDYCCgrPvkJZHTG7tWizFgTS4Gy",
+      "dex": "pumpswap",
+      "name": "Clavicuilar / SOL",
+      "reserveUsd": 1102.9524,
+      "baseTokenAddress": "Dhk6Z3TnELdycPpJG9WJfhWfssdpe8EXX5P4MNyspump",
+      "createdAt": "2026-12-13T22:09:53Z"
+    },
+    {
+      "address": "Fc2EZVvSWqcNQj8rPR8toJ6MfgFUBuCh1n59VWkLAEsK",
+      "dex": "pump-fun",
+      "name": "Clavicuilar / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Dhk6Z3TnELdycPpJG9WJfhWfssdpe8EXX5P4MNyspump",
+      "createdAt": "2026-12-13T22:08:06Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

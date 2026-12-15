@@ -1,0 +1,86 @@
+{
+  "address": "3ZHz4gzF2AEzoyRkMe1nCbsCms5H5wg3jcphCP4opump",
+  "kind": "token",
+  "mint": "3ZHz4gzF2AEzoyRkMe1nCbsCms5H5wg3jcphCP4opump",
+  "meta": {
+    "address": "3ZHz4gzF2AEzoyRkMe1nCbsCms5H5wg3jcphCP4opump",
+    "name": "cash",
+    "symbol": "cash",
+    "imageUrl": "https://assets.geckoterminal.com/ic4fnkz3j2n3d0yxgoar8shmf5aw"
+  },
+  "pools": [
+    {
+      "address": "BjfWJ5C4ni6CH28RdMTVEYarJkzuJkbUMtjvxudicvrb",
+      "dex": "pumpswap",
+      "name": "cash / USDC",
+      "reserveUsd": 2990.6708,
+      "baseTokenAddress": "3ZHz4gzF2AEzoyRkMe1nCbsCms5H5wg3jcphCP4opump",
+      "createdAt": "2026-11-13T03:41:29Z"
+    },
+    {
+      "address": "H8SG1kV3CyfQqX4m32setrTPV8WqLZAPZye9UpDTbNSN",
+      "dex": "pump-fun",
+      "name": "cashcat / cash",
+      "reserveUsd": 411.1414,
+      "baseTokenAddress": "FwvLRbbHRGyvjszvsLRw8pyhbjFmRDB3fsQ2Pvqepump",
+      "createdAt": "2026-11-13T03:06:49Z"
+    },
+    {
+      "address": "7WFM4Nd6oqNGfx7ZTkL3hc85x1pgWa6WQHqk2RKMJFY2",
+      "dex": "pump-fun",
+      "name": "USDC / cash",
+      "reserveUsd": 373.8493,
+      "baseTokenAddress": "Fcn445D8PCwqLhpaF3YokhCSLHAHWbezqxJyYmdbpump",
+      "createdAt": "2026-11-13T03:07:28Z"
+    },
+    {
+      "address": "7BtGU8VGMfKTySjQGHVxoPTmmuWSQ2oronUMWUBqzsfU",
+      "dex": "pump-fun",
+      "name": "fiat / cash",
+      "reserveUsd": 256.4003,
+      "baseTokenAddress": "EhEH1xddpgtmJHDwijyBgMbs68C7Pao9mnvmreFfpump",
+      "createdAt": "2026-11-13T03:41:25Z"
+    },
+    {
+      "address": "c1yeXbWFytZyAbT3DPdX7A8LAHhWQQXeRoGnEXVDXWP",
+      "dex": "pump-fun",
+      "name": "peg / cash",
+      "reserveUsd": 176.6895,
+      "baseTokenAddress": "GfFLzYjUMV8jHFbJGoviT9vi29pCKn268T7xvMPFpump",
+      "createdAt": "2026-11-13T03:09:06Z"
+    },
+    {
+      "address": "2CVsQQozqNbpUT6kApfd9FZqVm77ZKTebeechUnTbjrr",
+      "dex": "pump-fun",
+      "name": "CASH / cash",
+      "reserveUsd": 94.2849,
+      "baseTokenAddress": "Cr97WQP6ZLmRsJGt9Hqi7PuZtqmrRezsSRtrjZKwpump",
+      "createdAt": "2026-11-13T03:52:30Z"
+    },
+    {
+      "address": "8g7FMYTczG4rEM7GvuCzqZnSViMYtW19nx3Rx8F75YT4",
+      "dex": "pump-fun",
+      "name": "STABLE / cash",
+      "reserveUsd": 88.542,
+      "baseTokenAddress": "EhSVXVPZpzA2FqYXyTdahaYZxjP7B86V59wsnzfEpump",
+      "createdAt": "2026-11-13T03:47:21Z"
+    },
+    {
+      "address": "H7ijQiz99qraW4tTYkPTbTqQH3r3Sv632p22VkKFKgQ5",
+      "dex": "meteora-damm-v2",
+      "name": "cash / SOL",
+      "reserveUsd": 0.00000260202809271985,
+      "baseTokenAddress": "3ZHz4gzF2AEzoyRkMe1nCbsCms5H5wg3jcphCP4opump",
+      "createdAt": "2026-11-13T03:07:57Z"
+    },
+    {
+      "address": "Exk5pukEr83kz1mqonmXZ1U6sacp2o7D8bBF4tUBMULE",
+      "dex": "pump-fun",
+      "name": "cash / USDC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3ZHz4gzF2AEzoyRkMe1nCbsCms5H5wg3jcphCP4opump",
+      "createdAt": "2026-11-13T03:01:32Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

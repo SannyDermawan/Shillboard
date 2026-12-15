@@ -1,0 +1,38 @@
+{
+  "address": "Gwje9bW8fRgfbSJzMvdAi5WmKnZ9gr8Zv3kct8pApump",
+  "kind": "token",
+  "mint": "Gwje9bW8fRgfbSJzMvdAi5WmKnZ9gr8Zv3kct8pApump",
+  "meta": {
+    "address": "Gwje9bW8fRgfbSJzMvdAi5WmKnZ9gr8Zv3kct8pApump",
+    "name": "BetPlaza",
+    "symbol": "PLAZA",
+    "imageUrl": "https://assets.geckoterminal.com/n8b4frc9fuzkt0jzfgnn903p2vrq"
+  },
+  "pools": [
+    {
+      "address": "8hPnDHmDYPG9uzs9Raou1ugkQXfTMag74P49rXoUiU47",
+      "dex": "pumpswap",
+      "name": "PLAZA / SOL",
+      "reserveUsd": 2057.1009,
+      "baseTokenAddress": "Gwje9bW8fRgfbSJzMvdAi5WmKnZ9gr8Zv3kct8pApump",
+      "createdAt": "2026-11-08T12:42:52Z"
+    },
+    {
+      "address": "FzzZGsJxNjiFBtLrKReRpMumP2zANNfCXNP2MxtSTxHh",
+      "dex": "meteora-damm-v2",
+      "name": "PLAZA / SOL",
+      "reserveUsd": 1.7923519179922e-7,
+      "baseTokenAddress": "Gwje9bW8fRgfbSJzMvdAi5WmKnZ9gr8Zv3kct8pApump",
+      "createdAt": "2026-11-08T12:42:52Z"
+    },
+    {
+      "address": "4uJh48Li1FUx3Luus3U8LwB6kJwh8p8SLSBHfkyTsMVX",
+      "dex": "pump-fun",
+      "name": "PLAZA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Gwje9bW8fRgfbSJzMvdAi5WmKnZ9gr8Zv3kct8pApump",
+      "createdAt": "2026-11-08T12:41:36Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

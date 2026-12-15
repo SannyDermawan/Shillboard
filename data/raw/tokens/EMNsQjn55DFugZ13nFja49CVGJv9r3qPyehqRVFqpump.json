@@ -1,0 +1,38 @@
+{
+  "address": "EMNsQjn55DFugZ13nFja49CVGJv9r3qPyehqRVFqpump",
+  "kind": "token",
+  "mint": "EMNsQjn55DFugZ13nFja49CVGJv9r3qPyehqRVFqpump",
+  "meta": {
+    "address": "EMNsQjn55DFugZ13nFja49CVGJv9r3qPyehqRVFqpump",
+    "name": "Jensen Swan",
+    "symbol": "JENSWAN",
+    "imageUrl": "https://assets.geckoterminal.com/9l0jd9u6q96ao69k6ba1k2qel6r5"
+  },
+  "pools": [
+    {
+      "address": "8yFEDsaximUYi3keEhj9kzW7nKXH3Z82gSJguKWTtgFB",
+      "dex": "pumpswap",
+      "name": "JENSWAN / SOL",
+      "reserveUsd": 1667.6588,
+      "baseTokenAddress": "EMNsQjn55DFugZ13nFja49CVGJv9r3qPyehqRVFqpump",
+      "createdAt": "2026-11-13T03:18:40Z"
+    },
+    {
+      "address": "DW3UKjJzxebEku1bs8buWkPwRY6qZPxg6R7JU2goc7wm",
+      "dex": "meteora-damm-v2",
+      "name": "JENSWAN / SOL",
+      "reserveUsd": 4.72954707456172e-7,
+      "baseTokenAddress": "EMNsQjn55DFugZ13nFja49CVGJv9r3qPyehqRVFqpump",
+      "createdAt": "2026-11-13T03:28:10Z"
+    },
+    {
+      "address": "9PTCTE8R1Xnnwta1ujwitNf87rK2TRZ3XYvVZmkY61Ze",
+      "dex": "pump-fun",
+      "name": "JENSWAN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EMNsQjn55DFugZ13nFja49CVGJv9r3qPyehqRVFqpump",
+      "createdAt": "2026-11-13T03:18:40Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

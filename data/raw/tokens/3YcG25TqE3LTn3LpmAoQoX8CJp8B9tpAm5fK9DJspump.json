@@ -1,0 +1,46 @@
+{
+  "address": "3YcG25TqE3LTn3LpmAoQoX8CJp8B9tpAm5fK9DJspump",
+  "kind": "token",
+  "mint": "3YcG25TqE3LTn3LpmAoQoX8CJp8B9tpAm5fK9DJspump",
+  "meta": {
+    "address": "3YcG25TqE3LTn3LpmAoQoX8CJp8B9tpAm5fK9DJspump",
+    "name": "Baby Ni Hao Cat",
+    "symbol": "BABYMIHAO",
+    "imageUrl": "https://assets.geckoterminal.com/0uvddegrd8mm4hmtp776j3lzpdsg"
+  },
+  "pools": [
+    {
+      "address": "8WoznsCisCS35v6noyGRMSYSMajmHJfMVyxQgkYmn9qT",
+      "dex": "pumpswap",
+      "name": "BABYMIHAO / SOL",
+      "reserveUsd": 1465.5268,
+      "baseTokenAddress": "3YcG25TqE3LTn3LpmAoQoX8CJp8B9tpAm5fK9DJspump",
+      "createdAt": "2026-11-11T20:21:38Z"
+    },
+    {
+      "address": "HQVRgUH4PkHrhkzCB4i18srvAZjt9kFfagjUhexpWcWy",
+      "dex": "pump-fun",
+      "name": "BNHAO / BABYMIHAO",
+      "reserveUsd": 965.7055,
+      "baseTokenAddress": "BHmdgKQKhfWe61UsoqcZpnZJw1kbWBDHEo7usijVpump",
+      "createdAt": "2026-11-11T20:32:06Z"
+    },
+    {
+      "address": "26nE8Kdy2K2595KoDv683QgvXF4nFeuNxKN7KhcjaeN9",
+      "dex": "meteora-damm-v2",
+      "name": "BABYMIHAO / SOL",
+      "reserveUsd": 8.49126652237973e-8,
+      "baseTokenAddress": "3YcG25TqE3LTn3LpmAoQoX8CJp8B9tpAm5fK9DJspump",
+      "createdAt": "2026-11-11T20:02:49Z"
+    },
+    {
+      "address": "6EYhbZTe6M5GG8YZMYipXaDurg8Y349BLyxox5FkGkEd",
+      "dex": "pump-fun",
+      "name": "BABYMIHAO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3YcG25TqE3LTn3LpmAoQoX8CJp8B9tpAm5fK9DJspump",
+      "createdAt": "2026-11-11T19:58:56Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

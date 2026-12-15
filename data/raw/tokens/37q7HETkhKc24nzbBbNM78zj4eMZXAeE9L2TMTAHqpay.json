@@ -1,0 +1,30 @@
+{
+  "address": "37q7HETkhKc24nzbBbNM78zj4eMZXAeE9L2TMTAHqpay",
+  "kind": "token",
+  "mint": "37q7HETkhKc24nzbBbNM78zj4eMZXAeE9L2TMTAHqpay",
+  "meta": {
+    "address": "37q7HETkhKc24nzbBbNM78zj4eMZXAeE9L2TMTAHqpay",
+    "name": "HermesWorld Realms",
+    "symbol": "HermesWorld",
+    "imageUrl": "https://assets.geckoterminal.com/fomtq325co6iym1t9qmcyftnum5k"
+  },
+  "pools": [
+    {
+      "address": "GhiUA1whqmvqHfXVHjaSyfwbtkY3784gQ2zVU3GXsc6H",
+      "dex": "pumpswap",
+      "name": "HermesWorld / SOL",
+      "reserveUsd": 1790.4878,
+      "baseTokenAddress": "37q7HETkhKc24nzbBbNM78zj4eMZXAeE9L2TMTAHqpay",
+      "createdAt": "2026-11-11T21:14:25Z"
+    },
+    {
+      "address": "8suGBwT8vCZdWcLr65rNTgMv6C8j6R4yTU8fgsFTpLjc",
+      "dex": "pump-fun",
+      "name": "HermesWorld / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "37q7HETkhKc24nzbBbNM78zj4eMZXAeE9L2TMTAHqpay",
+      "createdAt": "2026-11-11T02:27:17Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

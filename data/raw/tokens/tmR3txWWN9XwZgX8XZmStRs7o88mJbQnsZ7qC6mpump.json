@@ -1,0 +1,38 @@
+{
+  "address": "tmR3txWWN9XwZgX8XZmStRs7o88mJbQnsZ7qC6mpump",
+  "kind": "token",
+  "mint": "tmR3txWWN9XwZgX8XZmStRs7o88mJbQnsZ7qC6mpump",
+  "meta": {
+    "address": "tmR3txWWN9XwZgX8XZmStRs7o88mJbQnsZ7qC6mpump",
+    "name": "MOGECOIN",
+    "symbol": "MOGE",
+    "imageUrl": "https://assets.geckoterminal.com/l41dtnyy40bjkhufwcj13yknozrv"
+  },
+  "pools": [
+    {
+      "address": "tQ4FGBrod8ZvrZ7cW4XCsXyN3t1NddsAV7CR8gNFCi8",
+      "dex": "pumpswap",
+      "name": "MOGE / SOL",
+      "reserveUsd": 1343.7859,
+      "baseTokenAddress": "tmR3txWWN9XwZgX8XZmStRs7o88mJbQnsZ7qC6mpump",
+      "createdAt": "2026-11-13T04:41:36Z"
+    },
+    {
+      "address": "JBEVau6SD4JiHakg1xW5GCKyQjTacpE58ahqXSVfE7Dj",
+      "dex": "meteora-damm-v2",
+      "name": "MOGE / SOL",
+      "reserveUsd": 0.0000010252190570877,
+      "baseTokenAddress": "tmR3txWWN9XwZgX8XZmStRs7o88mJbQnsZ7qC6mpump",
+      "createdAt": "2026-11-13T04:45:03Z"
+    },
+    {
+      "address": "HLwxa22W9DaHSwbXCLypXa17fRj39RyS9Nh27wR43S6k",
+      "dex": "pump-fun",
+      "name": "MOGE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "tmR3txWWN9XwZgX8XZmStRs7o88mJbQnsZ7qC6mpump",
+      "createdAt": "2026-11-13T04:41:36Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

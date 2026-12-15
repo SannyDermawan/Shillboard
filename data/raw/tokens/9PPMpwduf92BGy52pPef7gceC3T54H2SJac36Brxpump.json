@@ -1,0 +1,38 @@
+{
+  "address": "9PPMpwduf92BGy52pPef7gceC3T54H2SJac36Brxpump",
+  "kind": "token",
+  "mint": "9PPMpwduf92BGy52pPef7gceC3T54H2SJac36Brxpump",
+  "meta": {
+    "address": "9PPMpwduf92BGy52pPef7gceC3T54H2SJac36Brxpump",
+    "name": "Cute Cat Coin",
+    "symbol": ":3",
+    "imageUrl": "https://assets.geckoterminal.com/w89jft51yjoga9fwm8sb1qaxm7ss"
+  },
+  "pools": [
+    {
+      "address": "EsXseJBdPZKr49K57ENpYgCuP7ToqDgdmczF71P4iJsQ",
+      "dex": "pumpswap",
+      "name": ":3 / PUMP",
+      "reserveUsd": 1495.8273,
+      "baseTokenAddress": "9PPMpwduf92BGy52pPef7gceC3T54H2SJac36Brxpump",
+      "createdAt": "2026-11-07T19:03:55Z"
+    },
+    {
+      "address": "EroWYU7ipeTMbaVNUYsYuviCR9fSHwDGb617B7KUsNPv",
+      "dex": "meteora-damm-v2",
+      "name": ":3 / SOL",
+      "reserveUsd": 1.1454,
+      "baseTokenAddress": "9PPMpwduf92BGy52pPef7gceC3T54H2SJac36Brxpump",
+      "createdAt": "2026-11-08T19:55:25Z"
+    },
+    {
+      "address": "6hwznf6J9HKDEFbZKDx2QUmquGKeUMLHZk2qU3ugUEsX",
+      "dex": "pump-fun",
+      "name": ":3 / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9PPMpwduf92BGy52pPef7gceC3T54H2SJac36Brxpump",
+      "createdAt": "2026-11-07T19:03:50Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

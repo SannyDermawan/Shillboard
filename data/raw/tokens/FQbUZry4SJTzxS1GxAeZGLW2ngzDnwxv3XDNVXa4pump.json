@@ -1,0 +1,38 @@
+{
+  "address": "FQbUZry4SJTzxS1GxAeZGLW2ngzDnwxv3XDNVXa4pump",
+  "kind": "token",
+  "mint": "FQbUZry4SJTzxS1GxAeZGLW2ngzDnwxv3XDNVXa4pump",
+  "meta": {
+    "address": "FQbUZry4SJTzxS1GxAeZGLW2ngzDnwxv3XDNVXa4pump",
+    "name": "Thronglets",
+    "symbol": "THRONG",
+    "imageUrl": "https://assets.geckoterminal.com/6raun3gvtmptctza4qbwae2qv9mg"
+  },
+  "pools": [
+    {
+      "address": "5AEoprJ4yDnKYZTBxCXJfKe9pYeV2KcD6nLsw6D7A55K",
+      "dex": "pumpswap",
+      "name": "THRONG / SOL",
+      "reserveUsd": 1627.6486,
+      "baseTokenAddress": "FQbUZry4SJTzxS1GxAeZGLW2ngzDnwxv3XDNVXa4pump",
+      "createdAt": "2026-11-13T00:47:52Z"
+    },
+    {
+      "address": "2KofJUqvdUbcJQCmixhxCWgZYBHMRPmqGcp5gFrFNJ9o",
+      "dex": "pump-fun",
+      "name": "TBANK / THRONG",
+      "reserveUsd": 1027.0814,
+      "baseTokenAddress": "9upzBMUnwWQS5prbziaxRPVRYzEdLkgdNnWkK9Jtpump",
+      "createdAt": "2026-11-13T01:54:37Z"
+    },
+    {
+      "address": "Hpo5eeaZAD72sQXKDJ4U51p1AG3NEgZrZthnqHbZhVix",
+      "dex": "pump-fun",
+      "name": "THRONG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FQbUZry4SJTzxS1GxAeZGLW2ngzDnwxv3XDNVXa4pump",
+      "createdAt": "2026-11-13T00:46:32Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

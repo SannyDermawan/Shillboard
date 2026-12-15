@@ -1,0 +1,38 @@
+{
+  "address": "AU4v5LRuxLGBhbbT9iKBteKLkVCZsVVr4Jh8MgDtpump",
+  "kind": "token",
+  "mint": "AU4v5LRuxLGBhbbT9iKBteKLkVCZsVVr4Jh8MgDtpump",
+  "meta": {
+    "address": "AU4v5LRuxLGBhbbT9iKBteKLkVCZsVVr4Jh8MgDtpump",
+    "name": "memecoin",
+    "symbol": "밈코인",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "J1RrjeXBAo14Vhz6XKsSoUYJPvhuz3eBLTtU75Twivb5",
+      "dex": "pumpswap",
+      "name": "밈코인 / SOL",
+      "reserveUsd": 1574.0127,
+      "baseTokenAddress": "AU4v5LRuxLGBhbbT9iKBteKLkVCZsVVr4Jh8MgDtpump",
+      "createdAt": "2026-11-10T16:37:38Z"
+    },
+    {
+      "address": "28Abc8fzrFtALoMCidKnihEQtqDsFmNssUgrWYfa7VMw",
+      "dex": "meteora-damm-v2",
+      "name": "밈코인 / SOL",
+      "reserveUsd": 7.53309847673885e-7,
+      "baseTokenAddress": "AU4v5LRuxLGBhbbT9iKBteKLkVCZsVVr4Jh8MgDtpump",
+      "createdAt": "2026-11-10T16:41:27Z"
+    },
+    {
+      "address": "8cTUqZGuG5evn4PsHhnpN6dBx78FiXH9x6TgwQsoPGtc",
+      "dex": "pump-fun",
+      "name": "밈코인 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AU4v5LRuxLGBhbbT9iKBteKLkVCZsVVr4Jh8MgDtpump",
+      "createdAt": "2026-11-10T16:31:58Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,30 @@
+{
+  "address": "3BGAHr9UhrfnjwSpsjYzocV31HwfeXDmZJZPHnzhpump",
+  "kind": "token",
+  "mint": "3BGAHr9UhrfnjwSpsjYzocV31HwfeXDmZJZPHnzhpump",
+  "meta": {
+    "address": "3BGAHr9UhrfnjwSpsjYzocV31HwfeXDmZJZPHnzhpump",
+    "name": "BitDog",
+    "symbol": "BitDog",
+    "imageUrl": "https://assets.geckoterminal.com/8e9b6qindo6tnnliah9i6j5opm9w"
+  },
+  "pools": [
+    {
+      "address": "HBh1EAfBU8CzyQsTd1dwL7PskMUAgoHDipBaNtgq1udN",
+      "dex": "pumpswap",
+      "name": "BitDog / SOL",
+      "reserveUsd": 1233.76,
+      "baseTokenAddress": "3BGAHr9UhrfnjwSpsjYzocV31HwfeXDmZJZPHnzhpump",
+      "createdAt": "2026-12-13T23:59:22Z"
+    },
+    {
+      "address": "Be2CwPPLyDD4TANbsPosC5hHdbRXW48ieArY69dDB19n",
+      "dex": "pump-fun",
+      "name": "BitDog / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3BGAHr9UhrfnjwSpsjYzocV31HwfeXDmZJZPHnzhpump",
+      "createdAt": "2026-12-13T23:59:22Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

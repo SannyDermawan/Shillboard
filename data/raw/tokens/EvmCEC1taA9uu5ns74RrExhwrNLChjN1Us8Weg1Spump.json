@@ -1,0 +1,30 @@
+{
+  "address": "EvmCEC1taA9uu5ns74RrExhwrNLChjN1Us8Weg1Spump",
+  "kind": "token",
+  "mint": "EvmCEC1taA9uu5ns74RrExhwrNLChjN1Us8Weg1Spump",
+  "meta": {
+    "address": "EvmCEC1taA9uu5ns74RrExhwrNLChjN1Us8Weg1Spump",
+    "name": "Chirin",
+    "symbol": "CHIRIN",
+    "imageUrl": "https://assets.geckoterminal.com/49rszfk4qjqksywuv92iidt9xgnc"
+  },
+  "pools": [
+    {
+      "address": "DsLJ2FnsYqPpGCTKR548wy7E4gJKErqtGzBCAFNY67eP",
+      "dex": "pumpswap",
+      "name": "CHIRIN / SOL",
+      "reserveUsd": 6225.3554,
+      "baseTokenAddress": "EvmCEC1taA9uu5ns74RrExhwrNLChjN1Us8Weg1Spump",
+      "createdAt": "2026-12-14T07:53:59Z"
+    },
+    {
+      "address": "9gKAgw5Szk5npmgevWaoZ12PcomPY7ae45Px4vjkfhdw",
+      "dex": "pump-fun",
+      "name": "CHIRIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EvmCEC1taA9uu5ns74RrExhwrNLChjN1Us8Weg1Spump",
+      "createdAt": "2026-11-21T15:47:20Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

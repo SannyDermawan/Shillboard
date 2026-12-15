@@ -1,0 +1,30 @@
+{
+  "address": "CnXTC8NutHZq2zaPqYz6bxuLYnq775EnvUBHjRqxpump",
+  "kind": "token",
+  "mint": "CnXTC8NutHZq2zaPqYz6bxuLYnq775EnvUBHjRqxpump",
+  "meta": {
+    "address": "CnXTC8NutHZq2zaPqYz6bxuLYnq775EnvUBHjRqxpump",
+    "name": "Meme Vice City",
+    "symbol": "VICE",
+    "imageUrl": "https://assets.geckoterminal.com/0npu9ounsl3nunr3iicwxz9hhha1"
+  },
+  "pools": [
+    {
+      "address": "AWgg6nicUPs7oP1qq1pHVFAgBh45Sg228pNRsjpRP5He",
+      "dex": "pumpswap",
+      "name": "VICE / SOL",
+      "reserveUsd": 1366.3728,
+      "baseTokenAddress": "CnXTC8NutHZq2zaPqYz6bxuLYnq775EnvUBHjRqxpump",
+      "createdAt": "2026-11-15T20:17:35Z"
+    },
+    {
+      "address": "3JJejebjDDLPyub6DrnovTZNg9pYNwAuP7WkEgq4dwpd",
+      "dex": "pump-fun",
+      "name": "VICE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CnXTC8NutHZq2zaPqYz6bxuLYnq775EnvUBHjRqxpump",
+      "createdAt": "2026-11-15T20:17:35Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

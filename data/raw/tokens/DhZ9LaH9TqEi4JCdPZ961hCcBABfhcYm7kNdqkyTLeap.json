@@ -1,0 +1,38 @@
+{
+  "address": "DhZ9LaH9TqEi4JCdPZ961hCcBABfhcYm7kNdqkyTLeap",
+  "kind": "token",
+  "mint": "DhZ9LaH9TqEi4JCdPZ961hCcBABfhcYm7kNdqkyTLeap",
+  "meta": {
+    "address": "DhZ9LaH9TqEi4JCdPZ961hCcBABfhcYm7kNdqkyTLeap",
+    "name": "Leap",
+    "symbol": "Leap",
+    "imageUrl": "https://assets.geckoterminal.com/a4kt1ya3oo5ds4a6urlrrghcdov1"
+  },
+  "pools": [
+    {
+      "address": "pwNRhBk43m6GMUJaibuqtyNaGeq2F5CXecAN2Aehqyb",
+      "dex": "pumpswap",
+      "name": "Leap / SOL",
+      "reserveUsd": 1438.9103,
+      "baseTokenAddress": "DhZ9LaH9TqEi4JCdPZ961hCcBABfhcYm7kNdqkyTLeap",
+      "createdAt": "2026-11-07T03:00:19Z"
+    },
+    {
+      "address": "DVW4NyafM7rdgW5ZkGnfzQQeEdEy3UGZfs8y5Xw34Mt",
+      "dex": "pump-fun",
+      "name": "leapcat / Leap",
+      "reserveUsd": 97.1111,
+      "baseTokenAddress": "9mFPHH57UVwnW1UPg24RNxxUS3AVGdWVprLXL9QDpump",
+      "createdAt": "2026-11-07T03:00:35Z"
+    },
+    {
+      "address": "3sC1QRNC7hh3GFo58UVKKJ9HnHFwogdCE2jdgJgqr7gr",
+      "dex": "pump-fun",
+      "name": "Leap / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DhZ9LaH9TqEi4JCdPZ961hCcBABfhcYm7kNdqkyTLeap",
+      "createdAt": "2026-11-06T19:56:44Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

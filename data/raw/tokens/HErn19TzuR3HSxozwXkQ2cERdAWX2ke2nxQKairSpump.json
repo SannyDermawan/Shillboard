@@ -1,0 +1,38 @@
+{
+  "address": "HErn19TzuR3HSxozwXkQ2cERdAWX2ke2nxQKairSpump",
+  "kind": "token",
+  "mint": "HErn19TzuR3HSxozwXkQ2cERdAWX2ke2nxQKairSpump",
+  "meta": {
+    "address": "HErn19TzuR3HSxozwXkQ2cERdAWX2ke2nxQKairSpump",
+    "name": "chinese hat cat",
+    "symbol": "CHAT",
+    "imageUrl": "https://assets.geckoterminal.com/hbx9y1nqoj4x9tlbiribrycnk7rg"
+  },
+  "pools": [
+    {
+      "address": "DzT9PA4hugBqioxmxdr18icyKeMzDKyfdpmL4L5qBeTE",
+      "dex": "pumpswap",
+      "name": "CHAT / SOL",
+      "reserveUsd": 1293.2632,
+      "baseTokenAddress": "HErn19TzuR3HSxozwXkQ2cERdAWX2ke2nxQKairSpump",
+      "createdAt": "2026-11-11T20:45:22Z"
+    },
+    {
+      "address": "LkcSgwEeUuak9Xat6d3tqwNB1zJYNPseKZWCpVhs9dg",
+      "dex": "meteora-damm-v2",
+      "name": "CHAT / SOL",
+      "reserveUsd": 0.00000116029156530998,
+      "baseTokenAddress": "HErn19TzuR3HSxozwXkQ2cERdAWX2ke2nxQKairSpump",
+      "createdAt": "2026-11-11T20:48:53Z"
+    },
+    {
+      "address": "7euQ9FxUoKDz9vaWP2c9NRs6iuCLNVShbfRFTXTvP36Q",
+      "dex": "pump-fun",
+      "name": "CHAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HErn19TzuR3HSxozwXkQ2cERdAWX2ke2nxQKairSpump",
+      "createdAt": "2026-11-11T20:45:22Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

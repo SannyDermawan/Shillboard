@@ -1,0 +1,30 @@
+{
+  "address": "G8EnsDa8jDHTpDF7ac77fCjsMbd4i95NZPiYXkfjpump",
+  "kind": "token",
+  "mint": "G8EnsDa8jDHTpDF7ac77fCjsMbd4i95NZPiYXkfjpump",
+  "meta": {
+    "address": "G8EnsDa8jDHTpDF7ac77fCjsMbd4i95NZPiYXkfjpump",
+    "name": "World in a Pocket",
+    "symbol": "WIAP",
+    "imageUrl": "https://assets.geckoterminal.com/hpzdmopjwef3jfmptplhudae8bbq"
+  },
+  "pools": [
+    {
+      "address": "GQbipVnh4XNoa3x79Mgvicma3QhUHgiK2xHYgYysU2H1",
+      "dex": "pumpswap",
+      "name": "WIAP / SOL",
+      "reserveUsd": 3547.2121,
+      "baseTokenAddress": "G8EnsDa8jDHTpDF7ac77fCjsMbd4i95NZPiYXkfjpump",
+      "createdAt": "2026-12-14T12:38:51Z"
+    },
+    {
+      "address": "EtZ9pbT4csSMgY7uUrGWeKf2SGLtXDnFK9daQe6hQ8mk",
+      "dex": "pump-fun",
+      "name": "WIAP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G8EnsDa8jDHTpDF7ac77fCjsMbd4i95NZPiYXkfjpump",
+      "createdAt": "2026-12-14T11:53:34Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

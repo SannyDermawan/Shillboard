@@ -1,0 +1,38 @@
+{
+  "address": "JV2MVUKzs7gzkhqgRFW6jwgYKEhXaURpLrwZNVNpump",
+  "kind": "token",
+  "mint": "JV2MVUKzs7gzkhqgRFW6jwgYKEhXaURpLrwZNVNpump",
+  "meta": {
+    "address": "JV2MVUKzs7gzkhqgRFW6jwgYKEhXaURpLrwZNVNpump",
+    "name": "PUPSTRATEGY",
+    "symbol": "PSTR",
+    "imageUrl": "https://assets.geckoterminal.com/10gg15abqoj93hkfrtzl58j26vxo"
+  },
+  "pools": [
+    {
+      "address": "5BgUuC5PWD4R5JyjpV14oCYzQk9sZwNqy8J4renuRFP6",
+      "dex": "pumpswap",
+      "name": "PSTR / SOL",
+      "reserveUsd": 17504.9228,
+      "baseTokenAddress": "JV2MVUKzs7gzkhqgRFW6jwgYKEhXaURpLrwZNVNpump",
+      "createdAt": "2026-12-14T18:00:41Z"
+    },
+    {
+      "address": "HgEY5DppAvMvnd4NPkWsyDL12BUenDBbUMygm8eqyTns",
+      "dex": "meteora-damm-v2",
+      "name": "PSTR / SOL",
+      "reserveUsd": 0.7106,
+      "baseTokenAddress": "JV2MVUKzs7gzkhqgRFW6jwgYKEhXaURpLrwZNVNpump",
+      "createdAt": "2026-12-14T18:00:32Z"
+    },
+    {
+      "address": "Ah5DVVcZqRUnTjSisMFdSWy87VfEh3rc7ZVhoSk7vYVx",
+      "dex": "meteora-dbc",
+      "name": "PSTR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "JV2MVUKzs7gzkhqgRFW6jwgYKEhXaURpLrwZNVNpump",
+      "createdAt": "2026-12-14T18:00:32Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

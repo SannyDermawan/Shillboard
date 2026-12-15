@@ -1,0 +1,30 @@
+{
+  "address": "CT67RgHXXDpiWUhdcZQ5hJrnBcKeBrbPTDzYeh7Ppump",
+  "kind": "token",
+  "mint": "CT67RgHXXDpiWUhdcZQ5hJrnBcKeBrbPTDzYeh7Ppump",
+  "meta": {
+    "address": "CT67RgHXXDpiWUhdcZQ5hJrnBcKeBrbPTDzYeh7Ppump",
+    "name": "Moon Base",
+    "symbol": "MOONBASE",
+    "imageUrl": "https://assets.geckoterminal.com/fshrtm7m8vv9f2a6i88g6hko5uhc"
+  },
+  "pools": [
+    {
+      "address": "2SNSyNujLwTcW9AnqhG9W37k5ksrM94Gyfb9GEKFJxwS",
+      "dex": "pumpswap",
+      "name": "MOONBASE / SOL",
+      "reserveUsd": 1388.6714,
+      "baseTokenAddress": "CT67RgHXXDpiWUhdcZQ5hJrnBcKeBrbPTDzYeh7Ppump",
+      "createdAt": "2026-11-07T23:11:35Z"
+    },
+    {
+      "address": "GgBaLk7tGhjcHzaR5ERVjW3JWCeSrLatW5waYoq2umsr",
+      "dex": "pump-fun",
+      "name": "MOONBASE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CT67RgHXXDpiWUhdcZQ5hJrnBcKeBrbPTDzYeh7Ppump",
+      "createdAt": "2026-11-07T23:06:20Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

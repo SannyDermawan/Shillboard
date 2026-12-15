@@ -1,0 +1,30 @@
+{
+  "address": "Ary73sgj15mLkebtYr3hHCcu9q3FHt46eYudTwJNpump",
+  "kind": "token",
+  "mint": "Ary73sgj15mLkebtYr3hHCcu9q3FHt46eYudTwJNpump",
+  "meta": {
+    "address": "Ary73sgj15mLkebtYr3hHCcu9q3FHt46eYudTwJNpump",
+    "name": "Hamsey",
+    "symbol": "Hamsey",
+    "imageUrl": "https://assets.geckoterminal.com/hnm0pr617jua3le1cb7jq71ow86v"
+  },
+  "pools": [
+    {
+      "address": "4Xjx3pF8hJQgGajGvowYsGRqKg1cy8mGumChcRvz2FmW",
+      "dex": "pumpswap",
+      "name": "Hamsey / SOL",
+      "reserveUsd": 1260.1911,
+      "baseTokenAddress": "Ary73sgj15mLkebtYr3hHCcu9q3FHt46eYudTwJNpump",
+      "createdAt": "2026-12-14T23:00:18Z"
+    },
+    {
+      "address": "Cpg5FXkyxfNxXgnKXexrG9RkQRSsJsXaM7xgEKvEcGMG",
+      "dex": "pump-fun",
+      "name": "Hamsey / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Ary73sgj15mLkebtYr3hHCcu9q3FHt46eYudTwJNpump",
+      "createdAt": "2026-12-14T23:00:18Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

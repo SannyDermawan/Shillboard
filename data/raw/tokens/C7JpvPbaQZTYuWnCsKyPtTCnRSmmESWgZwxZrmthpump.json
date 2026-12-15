@@ -1,0 +1,38 @@
+{
+  "address": "C7JpvPbaQZTYuWnCsKyPtTCnRSmmESWgZwxZrmthpump",
+  "kind": "token",
+  "mint": "C7JpvPbaQZTYuWnCsKyPtTCnRSmmESWgZwxZrmthpump",
+  "meta": {
+    "address": "C7JpvPbaQZTYuWnCsKyPtTCnRSmmESWgZwxZrmthpump",
+    "name": "Ramen Cat",
+    "symbol": "Bunzo",
+    "imageUrl": "https://assets.geckoterminal.com/gmg0zo0bj66fytjp8xigudwi3bz3"
+  },
+  "pools": [
+    {
+      "address": "AtSKt2TmCiHa4dtjMSvnyq5vdmQ6SKcp1EfY6t2oZwRU",
+      "dex": "pumpswap",
+      "name": "Bunzo / SOL",
+      "reserveUsd": 1357.7394,
+      "baseTokenAddress": "C7JpvPbaQZTYuWnCsKyPtTCnRSmmESWgZwxZrmthpump",
+      "createdAt": "2026-11-10T14:20:30Z"
+    },
+    {
+      "address": "DJRC24SQZfHFRo6cPB9TUSdvZn6P71Cuh1DbW2SSG8qF",
+      "dex": "meteora-damm-v2",
+      "name": "Bunzo / SOL",
+      "reserveUsd": 8.39443347333186e-8,
+      "baseTokenAddress": "C7JpvPbaQZTYuWnCsKyPtTCnRSmmESWgZwxZrmthpump",
+      "createdAt": "2026-11-10T14:28:31Z"
+    },
+    {
+      "address": "9bYwEXX4hr82WSFAXL4z5VWPjpvFy5b4xwQjCgLWQs44",
+      "dex": "pump-fun",
+      "name": "Bunzo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "C7JpvPbaQZTYuWnCsKyPtTCnRSmmESWgZwxZrmthpump",
+      "createdAt": "2026-11-10T14:20:30Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

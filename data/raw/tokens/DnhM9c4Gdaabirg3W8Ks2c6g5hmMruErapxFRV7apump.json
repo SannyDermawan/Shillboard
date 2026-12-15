@@ -1,0 +1,38 @@
+{
+  "address": "DnhM9c4Gdaabirg3W8Ks2c6g5hmMruErapxFRV7apump",
+  "kind": "token",
+  "mint": "DnhM9c4Gdaabirg3W8Ks2c6g5hmMruErapxFRV7apump",
+  "meta": {
+    "address": "DnhM9c4Gdaabirg3W8Ks2c6g5hmMruErapxFRV7apump",
+    "name": "Elon Max",
+    "symbol": "ELONMAX",
+    "imageUrl": "https://assets.geckoterminal.com/gkpwxvn7v3b1ktomnyao6wp4j9ug"
+  },
+  "pools": [
+    {
+      "address": "7s6z8Mk9MsmPDmcSyKwFE9BNLdgmmj81dcLqfQXoYSv5",
+      "dex": "pumpswap",
+      "name": "ELONMAX / SOL",
+      "reserveUsd": 1428.4492,
+      "baseTokenAddress": "DnhM9c4Gdaabirg3W8Ks2c6g5hmMruErapxFRV7apump",
+      "createdAt": "2026-11-12T01:18:09Z"
+    },
+    {
+      "address": "A23kuQFypwKSaZrFg61UpUSiQ6Ls4y4Q8YDPRVmuVjW1",
+      "dex": "meteora-damm-v2",
+      "name": "ELONMAX / SOL",
+      "reserveUsd": 5.01633767152395e-7,
+      "baseTokenAddress": "DnhM9c4Gdaabirg3W8Ks2c6g5hmMruErapxFRV7apump",
+      "createdAt": "2026-11-12T01:24:01Z"
+    },
+    {
+      "address": "FdPkdYfxEZXuWtVAkT71MqjRkrtJgthYiLdcmcXrGqDm",
+      "dex": "pump-fun",
+      "name": "ELONMAX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DnhM9c4Gdaabirg3W8Ks2c6g5hmMruErapxFRV7apump",
+      "createdAt": "2026-11-12T01:18:09Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

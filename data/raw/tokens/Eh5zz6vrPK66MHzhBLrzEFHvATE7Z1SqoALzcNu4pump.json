@@ -1,0 +1,38 @@
+{
+  "address": "Eh5zz6vrPK66MHzhBLrzEFHvATE7Z1SqoALzcNu4pump",
+  "kind": "token",
+  "mint": "Eh5zz6vrPK66MHzhBLrzEFHvATE7Z1SqoALzcNu4pump",
+  "meta": {
+    "address": "Eh5zz6vrPK66MHzhBLrzEFHvATE7Z1SqoALzcNu4pump",
+    "name": "Bitcoin Inu",
+    "symbol": "BITCOINU",
+    "imageUrl": "https://assets.geckoterminal.com/0vx5akgv7fwmnsqn0give4dsyadn"
+  },
+  "pools": [
+    {
+      "address": "Frx1wvBMjqzB7vEjMG1fZ4ZEFMLe9wFC4b6CpXS8fzZv",
+      "dex": "pumpswap",
+      "name": "BITCOINU / SOL",
+      "reserveUsd": 1379.3618,
+      "baseTokenAddress": "Eh5zz6vrPK66MHzhBLrzEFHvATE7Z1SqoALzcNu4pump",
+      "createdAt": "2026-11-12T05:21:48Z"
+    },
+    {
+      "address": "61YV868HuVWTUUQ3J4dfVZgnEdXqPew4dDY4MYjeZqe3",
+      "dex": "meteora-damm-v2",
+      "name": "BITCOINU / SOL",
+      "reserveUsd": 0.00000157537586338492,
+      "baseTokenAddress": "Eh5zz6vrPK66MHzhBLrzEFHvATE7Z1SqoALzcNu4pump",
+      "createdAt": "2026-11-12T05:27:48Z"
+    },
+    {
+      "address": "Fvno8knPNDoZsVnRnVKwZkBHoLvkXzJyi1xqrHX6GgbD",
+      "dex": "pump-fun",
+      "name": "BITCOINU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Eh5zz6vrPK66MHzhBLrzEFHvATE7Z1SqoALzcNu4pump",
+      "createdAt": "2026-11-12T05:21:48Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,38 @@
+{
+  "address": "FHBRQSunWqddao9zKC6AC3q6H3mtFuCXapdbg6Bpump",
+  "kind": "token",
+  "mint": "FHBRQSunWqddao9zKC6AC3q6H3mtFuCXapdbg6Bpump",
+  "meta": {
+    "address": "FHBRQSunWqddao9zKC6AC3q6H3mtFuCXapdbg6Bpump",
+    "name": "north korea coin",
+    "symbol": "NORTHKOREA",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "9qepjPNiFRiYMoHkEgcchVTpBufedHUutRtgntsu47Xo",
+      "dex": "pumpswap",
+      "name": "NORTHKOREA / SOL",
+      "reserveUsd": 1479.7878,
+      "baseTokenAddress": "FHBRQSunWqddao9zKC6AC3q6H3mtFuCXapdbg6Bpump",
+      "createdAt": "2026-11-09T15:07:35Z"
+    },
+    {
+      "address": "AS1CFVDMkZxDY2LBL76CdYThkGrLtLcdfxbieRtgJ68J",
+      "dex": "meteora-damm-v2",
+      "name": "NORTHKOREA / SOL",
+      "reserveUsd": 4.19604799163157e-7,
+      "baseTokenAddress": "FHBRQSunWqddao9zKC6AC3q6H3mtFuCXapdbg6Bpump",
+      "createdAt": "2026-11-09T15:11:11Z"
+    },
+    {
+      "address": "3PPdpSzeGcCWaUxFdMJzGRPDgCzQHi6sDM3CKdd6nv3C",
+      "dex": "pump-fun",
+      "name": "NORTHKOREA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FHBRQSunWqddao9zKC6AC3q6H3mtFuCXapdbg6Bpump",
+      "createdAt": "2026-11-09T15:04:29Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

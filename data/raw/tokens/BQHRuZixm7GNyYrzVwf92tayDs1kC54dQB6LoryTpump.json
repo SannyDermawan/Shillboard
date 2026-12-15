@@ -1,0 +1,30 @@
+{
+  "address": "BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump",
+  "kind": "token",
+  "mint": "BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump",
+  "meta": {
+    "address": "BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump",
+    "name": "Zerging",
+    "symbol": "ZERGING",
+    "imageUrl": "https://assets.geckoterminal.com/v4hnank29p9jg4oivfss8igfspa8"
+  },
+  "pools": [
+    {
+      "address": "7a8gRWdPyVbnjuTRxNaUYyM56NVHaHWU47EGCC2D93P3",
+      "dex": "pumpswap",
+      "name": "ZERGING / SOL",
+      "reserveUsd": 1538.0728,
+      "baseTokenAddress": "BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump",
+      "createdAt": "2026-12-14T12:21:15Z"
+    },
+    {
+      "address": "HX4ak2qd9prqnXALDGCdqJxfZBtBM7LxwzSJYk2Yaej4",
+      "dex": "pump-fun",
+      "name": "ZERGING / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump",
+      "createdAt": "2026-12-14T01:19:27Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

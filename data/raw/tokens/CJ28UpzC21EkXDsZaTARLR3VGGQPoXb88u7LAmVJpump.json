@@ -1,0 +1,54 @@
+{
+  "address": "CJ28UpzC21EkXDsZaTARLR3VGGQPoXb88u7LAmVJpump",
+  "kind": "token",
+  "mint": "CJ28UpzC21EkXDsZaTARLR3VGGQPoXb88u7LAmVJpump",
+  "meta": {
+    "address": "CJ28UpzC21EkXDsZaTARLR3VGGQPoXb88u7LAmVJpump",
+    "name": "Solana Inu",
+    "symbol": "SI",
+    "imageUrl": "https://assets.geckoterminal.com/vso80eklqc5bh50rf4icplhe2kar"
+  },
+  "pools": [
+    {
+      "address": "GApKgCV5HaLgcpYca1EyFbGZHRMPFtKsmN6znG568xki",
+      "dex": "pumpswap",
+      "name": "SI / SOL",
+      "reserveUsd": 1555.8898,
+      "baseTokenAddress": "CJ28UpzC21EkXDsZaTARLR3VGGQPoXb88u7LAmVJpump",
+      "createdAt": "2026-11-13T16:36:29Z"
+    },
+    {
+      "address": "GudyNEbjnMxJ3GS36D7gVYYLtM7xTAjVA4BspKXT6jt9",
+      "dex": "meteora-damm-v2",
+      "name": "SI / USDC",
+      "reserveUsd": 0.00000100144008730744,
+      "baseTokenAddress": "CJ28UpzC21EkXDsZaTARLR3VGGQPoXb88u7LAmVJpump",
+      "createdAt": "2026-11-13T16:42:27Z"
+    },
+    {
+      "address": "6kwT2WPGYiL8B4s78V7uEMVs378A43DjAAxXkANx5mtr",
+      "dex": "meteora-damm-v2",
+      "name": "SI / USDT",
+      "reserveUsd": 0.00000100101428423526,
+      "baseTokenAddress": "CJ28UpzC21EkXDsZaTARLR3VGGQPoXb88u7LAmVJpump",
+      "createdAt": "2026-11-13T16:42:27Z"
+    },
+    {
+      "address": "EmQSf2XyxFbJxXDdYSGej9618XtLdj6MYALHFfYUVZab",
+      "dex": "meteora-damm-v2",
+      "name": "SI / SOL",
+      "reserveUsd": 7.99848529920614e-8,
+      "baseTokenAddress": "CJ28UpzC21EkXDsZaTARLR3VGGQPoXb88u7LAmVJpump",
+      "createdAt": "2026-11-13T16:42:27Z"
+    },
+    {
+      "address": "4PqQVVbaNHZ6QmVjDrtt2Ehq1B1DErB4R5Fx4GeonCR3",
+      "dex": "pump-fun",
+      "name": "SI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CJ28UpzC21EkXDsZaTARLR3VGGQPoXb88u7LAmVJpump",
+      "createdAt": "2026-11-13T16:36:29Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

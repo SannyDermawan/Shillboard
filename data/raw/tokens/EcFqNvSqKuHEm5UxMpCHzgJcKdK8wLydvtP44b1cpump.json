@@ -1,0 +1,54 @@
+{
+  "address": "EcFqNvSqKuHEm5UxMpCHzgJcKdK8wLydvtP44b1cpump",
+  "kind": "token",
+  "mint": "EcFqNvSqKuHEm5UxMpCHzgJcKdK8wLydvtP44b1cpump",
+  "meta": {
+    "address": "EcFqNvSqKuHEm5UxMpCHzgJcKdK8wLydvtP44b1cpump",
+    "name": "Wizardio",
+    "symbol": "WIZARDIO",
+    "imageUrl": "https://assets.geckoterminal.com/wd5bnos3v6q2ey5gbjliieaunwh0"
+  },
+  "pools": [
+    {
+      "address": "4EJUwarzHoZnNzgQ5HCzc2Rf2Yh3Ru5JfGvAJsW31Gwc",
+      "dex": "pumpswap",
+      "name": "WIZARDIO / SOL",
+      "reserveUsd": 1489.4902,
+      "baseTokenAddress": "EcFqNvSqKuHEm5UxMpCHzgJcKdK8wLydvtP44b1cpump",
+      "createdAt": "2026-11-13T14:44:21Z"
+    },
+    {
+      "address": "8GAWYM8WgU9hVYiefgsPKpjgnyJwdD9oznBzuyd2hc5V",
+      "dex": "meteora-damm-v2",
+      "name": "WIZARDIO / USDC",
+      "reserveUsd": 0.00000300209701887492,
+      "baseTokenAddress": "EcFqNvSqKuHEm5UxMpCHzgJcKdK8wLydvtP44b1cpump",
+      "createdAt": "2026-11-13T14:42:48Z"
+    },
+    {
+      "address": "FaXzKydM6kfvjbyBuGPtBHd1azQdNpL7Uose4iuAEn6W",
+      "dex": "meteora-damm-v2",
+      "name": "WIZARDIO / USDT",
+      "reserveUsd": 0.00000298569806267011,
+      "baseTokenAddress": "EcFqNvSqKuHEm5UxMpCHzgJcKdK8wLydvtP44b1cpump",
+      "createdAt": "2026-11-13T14:42:48Z"
+    },
+    {
+      "address": "BZ9MAc6KyqnKR1nJmMgwGgYX69Kf7pH5WmqHGZnXB9SF",
+      "dex": "meteora-damm-v2",
+      "name": "WIZARDIO / SOL",
+      "reserveUsd": 2.36899887962668e-7,
+      "baseTokenAddress": "EcFqNvSqKuHEm5UxMpCHzgJcKdK8wLydvtP44b1cpump",
+      "createdAt": "2026-11-13T14:42:48Z"
+    },
+    {
+      "address": "4nAzvUuN2wEaRsDpDsB7vJyvKeUneNtJDh7w5h4KfqQZ",
+      "dex": "pump-fun",
+      "name": "WIZARDIO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EcFqNvSqKuHEm5UxMpCHzgJcKdK8wLydvtP44b1cpump",
+      "createdAt": "2026-11-13T14:24:59Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

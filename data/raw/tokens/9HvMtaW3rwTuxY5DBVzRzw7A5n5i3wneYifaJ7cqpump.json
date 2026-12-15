@@ -1,0 +1,38 @@
+{
+  "address": "9HvMtaW3rwTuxY5DBVzRzw7A5n5i3wneYifaJ7cqpump",
+  "kind": "token",
+  "mint": "9HvMtaW3rwTuxY5DBVzRzw7A5n5i3wneYifaJ7cqpump",
+  "meta": {
+    "address": "9HvMtaW3rwTuxY5DBVzRzw7A5n5i3wneYifaJ7cqpump",
+    "name": "Ansem is Back",
+    "symbol": "AIB",
+    "imageUrl": "https://assets.geckoterminal.com/wy3mcxsb6xayaumuwreibsqco36m"
+  },
+  "pools": [
+    {
+      "address": "BBxE4fwwZyy3QzNixZCM5DJ3WnGLbzUAEo5QgnP1asNW",
+      "dex": "pumpswap",
+      "name": "AIB / SOL",
+      "reserveUsd": 1297.6753,
+      "baseTokenAddress": "9HvMtaW3rwTuxY5DBVzRzw7A5n5i3wneYifaJ7cqpump",
+      "createdAt": "2026-11-11T16:13:28Z"
+    },
+    {
+      "address": "7QVTbbczbe1RKJiUP14Zo9EJdmNjKhZBYktReomtSRGC",
+      "dex": "meteora-damm-v2",
+      "name": "AIB / SOL",
+      "reserveUsd": 4.26547073723942e-7,
+      "baseTokenAddress": "9HvMtaW3rwTuxY5DBVzRzw7A5n5i3wneYifaJ7cqpump",
+      "createdAt": "2026-11-11T16:18:52Z"
+    },
+    {
+      "address": "gDpPuzvVDh5HPPjquo2a4SyDtwRwjZqaYGPXDAZ2SvG",
+      "dex": "pump-fun",
+      "name": "AIB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9HvMtaW3rwTuxY5DBVzRzw7A5n5i3wneYifaJ7cqpump",
+      "createdAt": "2026-11-11T16:13:28Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

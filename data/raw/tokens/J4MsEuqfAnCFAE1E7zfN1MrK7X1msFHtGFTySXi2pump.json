@@ -1,0 +1,38 @@
+{
+  "address": "J4MsEuqfAnCFAE1E7zfN1MrK7X1msFHtGFTySXi2pump",
+  "kind": "token",
+  "mint": "J4MsEuqfAnCFAE1E7zfN1MrK7X1msFHtGFTySXi2pump",
+  "meta": {
+    "address": "J4MsEuqfAnCFAE1E7zfN1MrK7X1msFHtGFTySXi2pump",
+    "name": "Breadcoin",
+    "symbol": "BC",
+    "imageUrl": "https://assets.geckoterminal.com/nqa3yfm9uxt57wyjdyr57unphmgc"
+  },
+  "pools": [
+    {
+      "address": "29f8jajaehG446y5PqFuiGHi664yAxvLUa9i7xcyh1n3",
+      "dex": "pumpswap",
+      "name": "BC / SOL",
+      "reserveUsd": 1465.6684,
+      "baseTokenAddress": "J4MsEuqfAnCFAE1E7zfN1MrK7X1msFHtGFTySXi2pump",
+      "createdAt": "2026-11-13T23:34:56Z"
+    },
+    {
+      "address": "6bxmbFso7i172uBVDLPvAKy326EFKBjfZvqQgwJJ9mjL",
+      "dex": "pump-fun",
+      "name": "1 / BC",
+      "reserveUsd": 70.1517,
+      "baseTokenAddress": "5vx3fTncpenDL8yF8dQSZ8SUVfgTDE1WYqrUjrHYpump",
+      "createdAt": "2026-11-13T23:35:39Z"
+    },
+    {
+      "address": "gTZA27UYqPNDekRxtgemN9c5KSg8oH2DePMHKS2vcwm",
+      "dex": "pump-fun",
+      "name": "BC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J4MsEuqfAnCFAE1E7zfN1MrK7X1msFHtGFTySXi2pump",
+      "createdAt": "2026-11-13T23:27:47Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

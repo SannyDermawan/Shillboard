@@ -1,0 +1,30 @@
+{
+  "address": "Dc8Hkiai2zA4c4SrE3t253EJszW5eShWJuBafrYipump",
+  "kind": "token",
+  "mint": "Dc8Hkiai2zA4c4SrE3t253EJszW5eShWJuBafrYipump",
+  "meta": {
+    "address": "Dc8Hkiai2zA4c4SrE3t253EJszW5eShWJuBafrYipump",
+    "name": "BROKCAT",
+    "symbol": "BROKCAT",
+    "imageUrl": "https://assets.geckoterminal.com/jcsrrpsasg0k0j02moojueb6q7di"
+  },
+  "pools": [
+    {
+      "address": "Za8VHAwNdgVwdp6HpUnnsKZfweT3Wcb5fzoQvbbWZ7c",
+      "dex": "pumpswap",
+      "name": "BROKCAT / SOL",
+      "reserveUsd": 1164.9342,
+      "baseTokenAddress": "Dc8Hkiai2zA4c4SrE3t253EJszW5eShWJuBafrYipump",
+      "createdAt": "2026-12-14T17:21:41Z"
+    },
+    {
+      "address": "3TxwmnrWMkFTVAuKhvxjy171X7J3QX6a2EKS8ZyPbg82",
+      "dex": "pump-fun",
+      "name": "BROKCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Dc8Hkiai2zA4c4SrE3t253EJszW5eShWJuBafrYipump",
+      "createdAt": "2026-12-14T17:21:41Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

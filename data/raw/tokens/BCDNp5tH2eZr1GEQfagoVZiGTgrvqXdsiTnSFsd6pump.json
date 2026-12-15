@@ -1,0 +1,30 @@
+{
+  "address": "BCDNp5tH2eZr1GEQfagoVZiGTgrvqXdsiTnSFsd6pump",
+  "kind": "token",
+  "mint": "BCDNp5tH2eZr1GEQfagoVZiGTgrvqXdsiTnSFsd6pump",
+  "meta": {
+    "address": "BCDNp5tH2eZr1GEQfagoVZiGTgrvqXdsiTnSFsd6pump",
+    "name": "bulk.fun",
+    "symbol": "bulk",
+    "imageUrl": "https://assets.geckoterminal.com/u9fp4frkp6caw2ci2eup7foy9b9e"
+  },
+  "pools": [
+    {
+      "address": "2nrKDj5PQdAP9ds4rKHGVzQRWvLgGfm8QtoYsrQx8JG8",
+      "dex": "pumpswap",
+      "name": "bulk / SOL",
+      "reserveUsd": 14389.8974,
+      "baseTokenAddress": "BCDNp5tH2eZr1GEQfagoVZiGTgrvqXdsiTnSFsd6pump",
+      "createdAt": "2026-07-19T17:11:10Z"
+    },
+    {
+      "address": "DBYZMy1MN6yPJfJdobU4ohg1MAda4VPpUmWkZ5FaVrKK",
+      "dex": "pump-fun",
+      "name": "bulk / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BCDNp5tH2eZr1GEQfagoVZiGTgrvqXdsiTnSFsd6pump",
+      "createdAt": "2026-07-19T17:11:10Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

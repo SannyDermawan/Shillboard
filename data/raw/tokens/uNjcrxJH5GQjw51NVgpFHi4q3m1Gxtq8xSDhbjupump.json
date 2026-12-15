@@ -1,0 +1,38 @@
+{
+  "address": "uNjcrxJH5GQjw51NVgpFHi4q3m1Gxtq8xSDhbjupump",
+  "kind": "token",
+  "mint": "uNjcrxJH5GQjw51NVgpFHi4q3m1Gxtq8xSDhbjupump",
+  "meta": {
+    "address": "uNjcrxJH5GQjw51NVgpFHi4q3m1Gxtq8xSDhbjupump",
+    "name": "Digital Shekel",
+    "symbol": "Shekel",
+    "imageUrl": "https://assets.geckoterminal.com/2sznac4161vyltxqp34ybcw9a7io"
+  },
+  "pools": [
+    {
+      "address": "EmC6Sbc5FnNJ8WhhNbvUJWALQXg1tsWJ18enf4pyjaKq",
+      "dex": "pumpswap",
+      "name": "Shekel / SOL",
+      "reserveUsd": 1476.4721,
+      "baseTokenAddress": "uNjcrxJH5GQjw51NVgpFHi4q3m1Gxtq8xSDhbjupump",
+      "createdAt": "2026-11-11T18:43:11Z"
+    },
+    {
+      "address": "EhU9Tw3Z5wq6AFQJTvqn5p7v5gR5DzvV5SnHBjhWeNVA",
+      "dex": "meteora-damm-v2",
+      "name": "Shekel / SOL",
+      "reserveUsd": 8.47257690440227e-8,
+      "baseTokenAddress": "uNjcrxJH5GQjw51NVgpFHi4q3m1Gxtq8xSDhbjupump",
+      "createdAt": "2026-11-11T18:46:35Z"
+    },
+    {
+      "address": "9PZHFi7oMjW7QmPHWCCJuSQxVbxsZ5vqbsdA5Ad6xMgy",
+      "dex": "pump-fun",
+      "name": "Shekel / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "uNjcrxJH5GQjw51NVgpFHi4q3m1Gxtq8xSDhbjupump",
+      "createdAt": "2026-11-11T18:40:53Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

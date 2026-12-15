@@ -1,0 +1,38 @@
+{
+  "address": "B22nnGehWjtsccnJVpbtLX9TPi1A1KEKZ8pvNuhqpump",
+  "kind": "token",
+  "mint": "B22nnGehWjtsccnJVpbtLX9TPi1A1KEKZ8pvNuhqpump",
+  "meta": {
+    "address": "B22nnGehWjtsccnJVpbtLX9TPi1A1KEKZ8pvNuhqpump",
+    "name": "TROLL",
+    "symbol": "TROLL",
+    "imageUrl": "https://assets.geckoterminal.com/jey7f78g3abtl8xsdywy7fop7wea"
+  },
+  "pools": [
+    {
+      "address": "4hrvJUgjCfVbi8uBGMaNJ773xUymdP4YPYHVk2zQVbp9",
+      "dex": "pumpswap",
+      "name": "TROLL / SOL",
+      "reserveUsd": 1348.0475,
+      "baseTokenAddress": "B22nnGehWjtsccnJVpbtLX9TPi1A1KEKZ8pvNuhqpump",
+      "createdAt": "2026-11-10T19:29:25Z"
+    },
+    {
+      "address": "D5L54fHSPY5kpBPzDi5VwaVFpUGYFHzTjxLocz1cTCAJ",
+      "dex": "meteora-damm-v2",
+      "name": "TROLL / SOL",
+      "reserveUsd": 8.32602836946381e-8,
+      "baseTokenAddress": "B22nnGehWjtsccnJVpbtLX9TPi1A1KEKZ8pvNuhqpump",
+      "createdAt": "2026-11-10T19:34:14Z"
+    },
+    {
+      "address": "3PWv6jnB1rUDc2HFYm5giSF25ee2iibKjHPoJqKoDEMt",
+      "dex": "pump-fun",
+      "name": "TROLL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B22nnGehWjtsccnJVpbtLX9TPi1A1KEKZ8pvNuhqpump",
+      "createdAt": "2026-11-10T19:29:25Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

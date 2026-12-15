@@ -1,0 +1,30 @@
+{
+  "address": "6H7ySj8tYeWNkaZ6DwMyzMR7ahVMbPDD5LWCK2H3pump",
+  "kind": "token",
+  "mint": "6H7ySj8tYeWNkaZ6DwMyzMR7ahVMbPDD5LWCK2H3pump",
+  "meta": {
+    "address": "6H7ySj8tYeWNkaZ6DwMyzMR7ahVMbPDD5LWCK2H3pump",
+    "name": "Tokenized Inu",
+    "symbol": "TOKENIZED",
+    "imageUrl": "https://assets.geckoterminal.com/7a56jciwdmza7h0yj5jbemt5dxg1"
+  },
+  "pools": [
+    {
+      "address": "GcQDhw9x297atySZV8hWycN3JoVKtyJMEeSqHajcEfvo",
+      "dex": "pump-fun",
+      "name": "TOKENIZED / SOL",
+      "reserveUsd": 1601.0202,
+      "baseTokenAddress": "6H7ySj8tYeWNkaZ6DwMyzMR7ahVMbPDD5LWCK2H3pump",
+      "createdAt": "2026-11-09T12:40:33Z"
+    },
+    {
+      "address": "ASNgVvegcmM9wzXQTFZxkVfwXPn6TVrEdSZM2HPcu98w",
+      "dex": "meteora-damm-v2",
+      "name": "TOKENIZED / SOL",
+      "reserveUsd": 8.69530496742609e-8,
+      "baseTokenAddress": "6H7ySj8tYeWNkaZ6DwMyzMR7ahVMbPDD5LWCK2H3pump",
+      "createdAt": "2026-11-09T12:45:47Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

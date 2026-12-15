@@ -1,0 +1,38 @@
+{
+  "address": "FhBSSgj9ZpKNrYtWrDSGStaiRUaVP1DwfuxfeCE1pump",
+  "kind": "token",
+  "mint": "FhBSSgj9ZpKNrYtWrDSGStaiRUaVP1DwfuxfeCE1pump",
+  "meta": {
+    "address": "FhBSSgj9ZpKNrYtWrDSGStaiRUaVP1DwfuxfeCE1pump",
+    "name": "Fronk",
+    "symbol": "FRONK",
+    "imageUrl": "https://assets.geckoterminal.com/oqrvzd67p4h16xz0sydgi3gb65ca"
+  },
+  "pools": [
+    {
+      "address": "84GPAQCgKkdPx4e6VsBWnn1NUm38FgUikuFRQWp5B7u3",
+      "dex": "pumpswap",
+      "name": "FRONK / SOL",
+      "reserveUsd": 1385.9421,
+      "baseTokenAddress": "FhBSSgj9ZpKNrYtWrDSGStaiRUaVP1DwfuxfeCE1pump",
+      "createdAt": "2026-11-10T18:52:10Z"
+    },
+    {
+      "address": "6uF1SuNLcDdzy3Jp9erF3JxvpMSNHBK3W1F7HPsQxjXr",
+      "dex": "meteora-damm-v2",
+      "name": "FRONK / SOL",
+      "reserveUsd": 3.31198934813999e-7,
+      "baseTokenAddress": "FhBSSgj9ZpKNrYtWrDSGStaiRUaVP1DwfuxfeCE1pump",
+      "createdAt": "2026-11-10T18:52:36Z"
+    },
+    {
+      "address": "GbAQxjUvFKoDt9GF1JgS53gKjoQRzdsF5xWDMHQVeusV",
+      "dex": "pump-fun",
+      "name": "FRONK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FhBSSgj9ZpKNrYtWrDSGStaiRUaVP1DwfuxfeCE1pump",
+      "createdAt": "2026-11-10T18:52:10Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

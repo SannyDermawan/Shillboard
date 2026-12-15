@@ -1,0 +1,38 @@
+{
+  "address": "AG6xb4zZ8VuoSKLFDLXDBwp52XotV3Qq9AbuS47Tpump",
+  "kind": "token",
+  "mint": "AG6xb4zZ8VuoSKLFDLXDBwp52XotV3Qq9AbuS47Tpump",
+  "meta": {
+    "address": "AG6xb4zZ8VuoSKLFDLXDBwp52XotV3Qq9AbuS47Tpump",
+    "name": "LosHamster",
+    "symbol": "LosHamster",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "Bhe9BjDCPLHc1fERJeYbvpxtupn9dWa28GhXPYPRFKm7",
+      "dex": "pump-fun",
+      "name": "LosHamster / SOL",
+      "reserveUsd": 6896.537,
+      "baseTokenAddress": "AG6xb4zZ8VuoSKLFDLXDBwp52XotV3Qq9AbuS47Tpump",
+      "createdAt": "2026-11-10T22:41:22Z"
+    },
+    {
+      "address": "2JKR4YVxGw5ny7KWif14HZZK37EZWmcaUu8adU3LFx47",
+      "dex": "pumpswap",
+      "name": "LosHamster / SOL",
+      "reserveUsd": 1482.1613,
+      "baseTokenAddress": "AG6xb4zZ8VuoSKLFDLXDBwp52XotV3Qq9AbuS47Tpump",
+      "createdAt": "2026-11-10T22:43:21Z"
+    },
+    {
+      "address": "GYpbckjVV4zziVKXdX1duT4yDY9TBCXFvrps96Grp9LW",
+      "dex": "meteora-damm-v2",
+      "name": "LosHamster / SOL",
+      "reserveUsd": 1.67577475835949e-7,
+      "baseTokenAddress": "AG6xb4zZ8VuoSKLFDLXDBwp52XotV3Qq9AbuS47Tpump",
+      "createdAt": "2026-11-10T22:43:21Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,38 @@
+{
+  "address": "3sEhbKChMMY91w17kRxAh6vdzPanjWA4c6jkeakRf3ad",
+  "kind": "token",
+  "mint": "3sEhbKChMMY91w17kRxAh6vdzPanjWA4c6jkeakRf3ad",
+  "meta": {
+    "address": "3sEhbKChMMY91w17kRxAh6vdzPanjWA4c6jkeakRf3ad",
+    "name": "this is a runner",
+    "symbol": "RUNNER",
+    "imageUrl": "https://assets.geckoterminal.com/fifpxd07g9hf0cqvvk4dza2zmsls"
+  },
+  "pools": [
+    {
+      "address": "3n4jDoDzazfcgzNFQPnDABdHD3em2MzjuJFijrwpPfsr",
+      "dex": "pumpswap",
+      "name": "RUNNER / SOL",
+      "reserveUsd": 0.0777,
+      "baseTokenAddress": "3sEhbKChMMY91w17kRxAh6vdzPanjWA4c6jkeakRf3ad",
+      "createdAt": "2026-12-14T11:02:05Z"
+    },
+    {
+      "address": "FdXx7HqVDo3BFL1JZ43Z5s56YdJmrvKa5Uf9Am5Nvy7m",
+      "dex": "meteora-damm-v2",
+      "name": "RUNNER / SOL",
+      "reserveUsd": 0.0111,
+      "baseTokenAddress": "3sEhbKChMMY91w17kRxAh6vdzPanjWA4c6jkeakRf3ad",
+      "createdAt": "2026-12-14T11:02:01Z"
+    },
+    {
+      "address": "5Wt1TYh18ke3XZdHDKyUiFxcx8u6geahtavfez5t2jw",
+      "dex": "meteora-dbc",
+      "name": "RUNNER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3sEhbKChMMY91w17kRxAh6vdzPanjWA4c6jkeakRf3ad",
+      "createdAt": "2026-12-14T11:02:05Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

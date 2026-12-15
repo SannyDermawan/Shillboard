@@ -1,0 +1,30 @@
+{
+  "address": "AQbKpTxf4YLuUdVEMyjUPG6BVM3MKKdmJxFfDkkCpump",
+  "kind": "token",
+  "mint": "AQbKpTxf4YLuUdVEMyjUPG6BVM3MKKdmJxFfDkkCpump",
+  "meta": {
+    "address": "AQbKpTxf4YLuUdVEMyjUPG6BVM3MKKdmJxFfDkkCpump",
+    "name": "community coin",
+    "symbol": "community",
+    "imageUrl": "https://assets.geckoterminal.com/48f0g4nvgz1wkqj5aby7spdqoew9"
+  },
+  "pools": [
+    {
+      "address": "9C6ZyAcEzkn6AgAXSFFBmWi2djcw317GqG6qwxMJj5tm",
+      "dex": "pump-fun",
+      "name": "community / SOL",
+      "reserveUsd": 1614.3563,
+      "baseTokenAddress": "AQbKpTxf4YLuUdVEMyjUPG6BVM3MKKdmJxFfDkkCpump",
+      "createdAt": "2026-11-11T04:26:43Z"
+    },
+    {
+      "address": "49kmTSi38VaS4S1KY7aQd968ua4dFq9AkvUQoGDumxnh",
+      "dex": "meteora-damm-v2",
+      "name": "community / SOL",
+      "reserveUsd": 8.39290580718287e-8,
+      "baseTokenAddress": "AQbKpTxf4YLuUdVEMyjUPG6BVM3MKKdmJxFfDkkCpump",
+      "createdAt": "2026-11-11T04:30:00Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

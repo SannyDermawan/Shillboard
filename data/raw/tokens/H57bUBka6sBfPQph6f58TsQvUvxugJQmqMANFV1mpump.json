@@ -1,0 +1,38 @@
+{
+  "address": "H57bUBka6sBfPQph6f58TsQvUvxugJQmqMANFV1mpump",
+  "kind": "token",
+  "mint": "H57bUBka6sBfPQph6f58TsQvUvxugJQmqMANFV1mpump",
+  "meta": {
+    "address": "H57bUBka6sBfPQph6f58TsQvUvxugJQmqMANFV1mpump",
+    "name": "Max's Brother",
+    "symbol": "Rex",
+    "imageUrl": "https://assets.geckoterminal.com/f87ul4uwxvdhr6izdr7l49uhsurl"
+  },
+  "pools": [
+    {
+      "address": "HR85C1wP8EWmrmvfCXUqyLcBnvsiEprq1NB12ckLF5zh",
+      "dex": "pumpswap",
+      "name": "Rex / SOL",
+      "reserveUsd": 1393.0061,
+      "baseTokenAddress": "H57bUBka6sBfPQph6f58TsQvUvxugJQmqMANFV1mpump",
+      "createdAt": "2026-11-12T00:47:39Z"
+    },
+    {
+      "address": "Frv1LQ23pLkfkXD3DKppt318aGe82JSxXQm7puukreuT",
+      "dex": "meteora-damm-v2",
+      "name": "Rex / SOL",
+      "reserveUsd": 1.687578276e-7,
+      "baseTokenAddress": "H57bUBka6sBfPQph6f58TsQvUvxugJQmqMANFV1mpump",
+      "createdAt": "2026-11-12T00:53:52Z"
+    },
+    {
+      "address": "HWb3tN3Y1oui2Jhg7FgKSCbYmQdqmQs6PFHG22Rbh6yU",
+      "dex": "pump-fun",
+      "name": "Rex / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "H57bUBka6sBfPQph6f58TsQvUvxugJQmqMANFV1mpump",
+      "createdAt": "2026-11-12T00:47:39Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

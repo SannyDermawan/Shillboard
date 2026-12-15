@@ -1,0 +1,46 @@
+{
+  "address": "J2NKLp3D8P5D1jVZMS4iachW2VouG3gdzB2EAKius9ma",
+  "kind": "token",
+  "mint": "J2NKLp3D8P5D1jVZMS4iachW2VouG3gdzB2EAKius9ma",
+  "meta": {
+    "address": "J2NKLp3D8P5D1jVZMS4iachW2VouG3gdzB2EAKius9ma",
+    "name": "Encrypted Inu",
+    "symbol": "EI",
+    "imageUrl": "https://assets.geckoterminal.com/4la1nfpgec5tfj9hly9100fclpk7"
+  },
+  "pools": [
+    {
+      "address": "Fyt8nknjc2ZiUgiem6wg36JZWn9fYbw93K49nD87KHDJ",
+      "dex": "pumpswap",
+      "name": "EI / SOL",
+      "reserveUsd": 1180.2105,
+      "baseTokenAddress": "J2NKLp3D8P5D1jVZMS4iachW2VouG3gdzB2EAKius9ma",
+      "createdAt": "2026-12-14T06:04:42Z"
+    },
+    {
+      "address": "jDJEqsYQs775izV9qwg8SjmFhVHXJQdWuQ7NA4FKzT2",
+      "dex": "pump-fun",
+      "name": "HACKED / EI",
+      "reserveUsd": 642.8159,
+      "baseTokenAddress": "JCLWpExQoEJiqkvCtM87r9RFj7YhhSoM8Unh2GZmpump",
+      "createdAt": "2026-12-14T06:13:07Z"
+    },
+    {
+      "address": "5Dqpte26dxHSbtu4ngzHE4kRkRWMhq4WLpYVikyScRob",
+      "dex": "pump-fun",
+      "name": "QINU / EI",
+      "reserveUsd": 627.457,
+      "baseTokenAddress": "62YvZA559z5S3xfr3D4nDMHdAnRDgnAFy5uoNS2ypump",
+      "createdAt": "2026-12-14T06:09:54Z"
+    },
+    {
+      "address": "ASaVRcPFeNvJDXYM9GAbt1sepACiG2ELVi1Py8222btx",
+      "dex": "pump-fun",
+      "name": "EI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J2NKLp3D8P5D1jVZMS4iachW2VouG3gdzB2EAKius9ma",
+      "createdAt": "2026-12-14T05:57:54Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,62 @@
+{
+  "address": "3meC8jieZdSsB9nrmPdmoFZDXf1822aKaohMqARmpump",
+  "kind": "token",
+  "mint": "3meC8jieZdSsB9nrmPdmoFZDXf1822aKaohMqARmpump",
+  "meta": {
+    "address": "3meC8jieZdSsB9nrmPdmoFZDXf1822aKaohMqARmpump",
+    "name": "XomoPay",
+    "symbol": "XomoPay",
+    "imageUrl": "https://assets.geckoterminal.com/57r275jbssdrgmei82sld62ryhnh"
+  },
+  "pools": [
+    {
+      "address": "7oV39DBi2mkqV8GHmZht49VKX3H2iDHij6FkdPfuT4yi",
+      "dex": "pumpswap",
+      "name": "XomoPay / SOL",
+      "reserveUsd": 1237.8307,
+      "baseTokenAddress": "3meC8jieZdSsB9nrmPdmoFZDXf1822aKaohMqARmpump",
+      "createdAt": "2026-11-12T02:45:10Z"
+    },
+    {
+      "address": "CMCHJc9shUkdxkyymdWRL3XrjF2ztXB4V7yW2rtUQQbg",
+      "dex": "pump-fun",
+      "name": "XOMO INU / XomoPay",
+      "reserveUsd": 260.4724,
+      "baseTokenAddress": "8cwvPxUaZKrCPR5bW7t58GMXwN1jTeCmBeRkp3mkpump",
+      "createdAt": "2026-11-12T02:44:23Z"
+    },
+    {
+      "address": "5v2qG9FNTE8anYxwVS6r6SmFGV3sm68HjG67CeaVcSX2",
+      "dex": "pump-fun",
+      "name": "XOMO CAT / XomoPay",
+      "reserveUsd": 248.4724,
+      "baseTokenAddress": "3J8Tj86PVoxigMGzbPQCZ79BfCppVp11cbUDLiTvpump",
+      "createdAt": "2026-11-12T02:43:04Z"
+    },
+    {
+      "address": "EXtfK37LcanrmwMSy9PRCmgQmMLyL8hUxSa5bdon4Hrt",
+      "dex": "pump-fun",
+      "name": "HOMOPAY / XomoPay",
+      "reserveUsd": 74.8191,
+      "baseTokenAddress": "DuVeALRevj3v3JajkTLxB61JmLQsvyGZsBZTKajXpump",
+      "createdAt": "2026-11-12T02:44:15Z"
+    },
+    {
+      "address": "sxsr6evxxyMbMcW4Tjb47nKJu7qK3uB7kzD3365g5x6",
+      "dex": "meteora-damm-v2",
+      "name": "XomoPay / SOL",
+      "reserveUsd": 4.9801076104092e-7,
+      "baseTokenAddress": "3meC8jieZdSsB9nrmPdmoFZDXf1822aKaohMqARmpump",
+      "createdAt": "2026-11-12T02:40:22Z"
+    },
+    {
+      "address": "GFV1HN9iUogERrrtc5Kg8Sog1TxaSvSKdPCAXfhBAp6s",
+      "dex": "pump-fun",
+      "name": "XomoPay / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3meC8jieZdSsB9nrmPdmoFZDXf1822aKaohMqARmpump",
+      "createdAt": "2026-11-12T02:30:02Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

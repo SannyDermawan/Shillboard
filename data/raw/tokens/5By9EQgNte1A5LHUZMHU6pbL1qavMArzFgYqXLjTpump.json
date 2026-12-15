@@ -10,26 +10,26 @@
   },
   "pools": [
     {
-      "address": "3NdhVskgAV3Kmw71obpx2T99RzdMQk579PNPqAdyg1LU",
-      "dex": "pumpswap",
-      "name": "PRINTER / SOL",
-      "reserveUsd": 7601.6251,
-      "baseTokenAddress": "5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump",
-      "createdAt": "2026-12-13T10:27:35Z"
-    },
-    {
       "address": "3N8WQEu9BESmmgef6bFBK31s4NbCM6jWFqZ15e6rFYQC",
       "dex": "pump-fun",
       "name": "PRINTER / SOL",
-      "reserveUsd": 4894.4817,
+      "reserveUsd": 4728.4588,
       "baseTokenAddress": "5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump",
       "createdAt": "2026-12-13T10:07:46Z"
+    },
+    {
+      "address": "3NdhVskgAV3Kmw71obpx2T99RzdMQk579PNPqAdyg1LU",
+      "dex": "pumpswap",
+      "name": "PRINTER / SOL",
+      "reserveUsd": 2950.1377,
+      "baseTokenAddress": "5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump",
+      "createdAt": "2026-12-13T10:27:35Z"
     },
     {
       "address": "5b4Gxgt6V7nibE8uQRSR6pCbqvQDt2Bce2XUdsP8Crmp",
       "dex": "pump-fun",
       "name": "Cartridge / PRINTER",
-      "reserveUsd": 1317.8384,
+      "reserveUsd": 1273.866,
       "baseTokenAddress": "9wRbXkzypyCZGN2nDGf5ABkypVaSxf6aiN2B64wFpump",
       "createdAt": "2026-12-13T10:33:08Z"
     },
@@ -37,7 +37,7 @@
       "address": "8TnHWp9cTvVLAtNxtfYGdyfbFseXsFVC9iygU5jG5BEw",
       "dex": "pump-fun",
       "name": "MP / PRINTER",
-      "reserveUsd": 1161.3061,
+      "reserveUsd": 1121.9141,
       "baseTokenAddress": "9SYqTnPXE3P6S1o4PQsHPyLL49dDC4FzJk5Np4ZFpump",
       "createdAt": "2026-12-13T10:31:09Z"
     },
@@ -45,7 +45,7 @@
       "address": "6sWYSXLqGoM1qq9HgzJRduqWzi8uKi3cBSbWC2DqNfeF",
       "dex": "pump-fun",
       "name": "SPRINTER / PRINTER",
-      "reserveUsd": 1100.5792,
+      "reserveUsd": 1063.2421,
       "baseTokenAddress": "5GpgWXjxv7MQJc1fmjAwGVeJRZLnrSAAZZup8qYLpump",
       "createdAt": "2026-12-13T11:36:55Z"
     },
@@ -53,7 +53,7 @@
       "address": "DBrWyYd1TV8TJ4QuS85yoBw1kqRwFvRQJjzuG9SJUdju",
       "dex": "pump-fun",
       "name": "SPD / PRINTER",
-      "reserveUsd": 1005.3662,
+      "reserveUsd": 971.8201,
       "baseTokenAddress": "9yweS8BBkPsUEvypB1svGhuLQCt5VqpFNMhBNGChpump",
       "createdAt": "2026-12-13T10:35:37Z"
     },
@@ -61,23 +61,15 @@
       "address": "3b6gRptXir1n1inVrVQveVx8H778Dhq3Z8DLErni51vN",
       "dex": "pump-fun",
       "name": "PSD / PRINTER",
-      "reserveUsd": 952.8042,
+      "reserveUsd": 921.0119,
       "baseTokenAddress": "jtYjkj54PxeMVLfZRGs9UXJaRCSF1AH1EVCQHwDpump",
       "createdAt": "2026-12-13T11:01:12Z"
-    },
-    {
-      "address": "Fe4rsF4TuBo53m9LSyyKQUvwqUDALLc85fudeomVLY7B",
-      "dex": "pump-fun",
-      "name": "TIGER / PRINTER",
-      "reserveUsd": 912.3554,
-      "baseTokenAddress": "AeGZB1DGjURXdpSvRjx9gEnEEXAGbJB3v81vrq76pump",
-      "createdAt": "2026-12-13T10:53:50Z"
     },
     {
       "address": "7KJ9GAWUDnwMhq44z9ZMLCvNCHFLQbraQBvnyV2DkLbn",
       "dex": "pump-fun",
       "name": "DOLLAR / PRINTER",
-      "reserveUsd": 869.1215,
+      "reserveUsd": 840.1214,
       "baseTokenAddress": "99M3dfK1ykmBow1XSvPKggmjDUoy4bY4Bn6eMVaopump",
       "createdAt": "2026-12-13T10:36:50Z"
     },
@@ -85,7 +77,7 @@
       "address": "8AXCk6grJPs6y8rvR7LAekcvWNCxwjwU5ftMU6y1xDou",
       "dex": "pump-fun",
       "name": "MP / PRINTER",
-      "reserveUsd": 812.5197,
+      "reserveUsd": 785.4083,
       "baseTokenAddress": "GvjQkUWS3n2WGLTHzN5tdhubHLJEVRJUntu4Mf155qu1",
       "createdAt": "2026-12-13T10:38:08Z"
     },
@@ -93,39 +85,55 @@
       "address": "BqySsdsCg2opFGiUfAqy6PHsaS1dGzvPRjM6oSZGWBMV",
       "dex": "pump-fun",
       "name": "REVERSE / PRINTER",
-      "reserveUsd": 590.1926,
+      "reserveUsd": 570.4996,
       "baseTokenAddress": "JAvA6bRpd2ZHHi61MGLSu9pjr3DDQuMrxtMM5dMZpump",
       "createdAt": "2026-12-13T10:34:01Z"
-    },
-    {
-      "address": "HUcs9d4kaVNkX5ChBbCTC3P2z18M7sRip2TPXUmCWcva",
-      "dex": "pump-fun",
-      "name": "SMILE / PRINTER",
-      "reserveUsd": 581.5969,
-      "baseTokenAddress": "GYFFAZSS6ZUCCtNH6Hjej8h18ByfTsz29miwr1Cmpump",
-      "createdAt": "2026-12-13T13:06:43Z"
-    },
-    {
-      "address": "4pg8sP9UfmZBbhitpGj2p4u5LmBQgPrNyjY5LaoZFLpE",
-      "dex": "pump-fun",
-      "name": "PS / PRINTER",
-      "reserveUsd": 405.0207,
-      "baseTokenAddress": "2Xt5wvScbg1MhF4miyXSLgfkNgykLm3D5QW9itQfpump",
-      "createdAt": "2026-12-13T10:34:44Z"
     },
     {
       "address": "ERW9bh91sNeBiDhSDRnHLtSMUgK8FNWpbJEScR2f3FNz",
       "dex": "pump-fun",
       "name": "Micpri / PRINTER",
-      "reserveUsd": 394.8697,
+      "reserveUsd": 380.8281,
       "baseTokenAddress": "BXhevsxyxDGThQdXVdmXqFBapasx76hsG7K9vuevpump",
       "createdAt": "2026-12-13T10:32:35Z"
+    },
+    {
+      "address": "SCi1p2M46k3rR8DA8a68sQmMhbXVe3x6BDGNbVFWUKx",
+      "dex": "meteora",
+      "name": "PRINTER / SOL",
+      "reserveUsd": 145.7835,
+      "baseTokenAddress": "5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump",
+      "createdAt": "2026-12-13T10:37:46Z"
+    },
+    {
+      "address": "4pg8sP9UfmZBbhitpGj2p4u5LmBQgPrNyjY5LaoZFLpE",
+      "dex": "pump-fun",
+      "name": "PS / PRINTER",
+      "reserveUsd": 128.4557,
+      "baseTokenAddress": "2Xt5wvScbg1MhF4miyXSLgfkNgykLm3D5QW9itQfpump",
+      "createdAt": "2026-12-13T10:34:44Z"
+    },
+    {
+      "address": "HUcs9d4kaVNkX5ChBbCTC3P2z18M7sRip2TPXUmCWcva",
+      "dex": "pump-fun",
+      "name": "SMILE / PRINTER",
+      "reserveUsd": 115.6614,
+      "baseTokenAddress": "GYFFAZSS6ZUCCtNH6Hjej8h18ByfTsz29miwr1Cmpump",
+      "createdAt": "2026-12-13T13:06:43Z"
+    },
+    {
+      "address": "Fe4rsF4TuBo53m9LSyyKQUvwqUDALLc85fudeomVLY7B",
+      "dex": "pump-fun",
+      "name": "TIGER / PRINTER",
+      "reserveUsd": 78.4096,
+      "baseTokenAddress": "AeGZB1DGjURXdpSvRjx9gEnEEXAGbJB3v81vrq76pump",
+      "createdAt": "2026-12-13T10:53:50Z"
     },
     {
       "address": "2pE2T29xSEy2sJProthgwcuvDfrqpGzrPBzbPcwdEFSj",
       "dex": "pump-fun",
       "name": "PICTURE / PRINTER",
-      "reserveUsd": 302.7894,
+      "reserveUsd": 57.0717,
       "baseTokenAddress": "BcHC1xJuzrV9DMg5pqWSEjZvq7k3d5MwUrKqsTUCpump",
       "createdAt": "2026-12-13T10:48:24Z"
     },
@@ -133,7 +141,7 @@
       "address": "CSFv5pLgHpc3V4MTRMRqJn7i5pn19KsWhPkgrdJ7NKgB",
       "dex": "meteora-dlmm-pro",
       "name": "PRINTER / SOL",
-      "reserveUsd": 273.8589,
+      "reserveUsd": 47.2148,
       "baseTokenAddress": "5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump",
       "createdAt": "2026-12-13T10:39:27Z"
     },
@@ -141,18 +149,10 @@
       "address": "CgDm2SqWQk6PnNaM3enPaYhQFEGCj1iskWddNT9jTZp2",
       "dex": "pump-fun",
       "name": "MP / PRINTER",
-      "reserveUsd": 198.0196,
+      "reserveUsd": 42.5423,
       "baseTokenAddress": "37XAm37b6thN8F2CiSwjZyrL2Qs6epBxzSGK3aMApump",
       "createdAt": "2026-12-13T10:38:03Z"
-    },
-    {
-      "address": "SCi1p2M46k3rR8DA8a68sQmMhbXVe3x6BDGNbVFWUKx",
-      "dex": "meteora",
-      "name": "PRINTER / SOL",
-      "reserveUsd": 151.1638,
-      "baseTokenAddress": "5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump",
-      "createdAt": "2026-12-13T10:37:46Z"
     }
   ],
-  "checkedAt": 1797172275
+  "checkedAt": 1797304794
 }

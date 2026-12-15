@@ -1,0 +1,38 @@
+{
+  "address": "3PRB6WWGzdE19eQea6Wo5gzdXAuE518TrcLws3MRC5ex",
+  "kind": "token",
+  "mint": "3PRB6WWGzdE19eQea6Wo5gzdXAuE518TrcLws3MRC5ex",
+  "meta": {
+    "address": "3PRB6WWGzdE19eQea6Wo5gzdXAuE518TrcLws3MRC5ex",
+    "name": "Alon Coin",
+    "symbol": "ALON",
+    "imageUrl": "https://assets.geckoterminal.com/y19vwy0vpyuwh5qzoy4xby6hinh9"
+  },
+  "pools": [
+    {
+      "address": "EVK6kE9FcRLYezjqpze9zXPmr1QdSDNwX95KQPx39WXr",
+      "dex": "pumpswap",
+      "name": "ALON / PUMP",
+      "reserveUsd": 10246.1506,
+      "baseTokenAddress": "3PRB6WWGzdE19eQea6Wo5gzdXAuE518TrcLws3MRC5ex",
+      "createdAt": "2026-12-14T19:33:55Z"
+    },
+    {
+      "address": "F8YHNhzZwwtDiQgthaboUoK2BCFa3S9THv7KZUEKryQN",
+      "dex": "pump-fun",
+      "name": "ALON / PUMP",
+      "reserveUsd": 9033.5223,
+      "baseTokenAddress": "3PRB6WWGzdE19eQea6Wo5gzdXAuE518TrcLws3MRC5ex",
+      "createdAt": "2026-12-14T19:33:48Z"
+    },
+    {
+      "address": "Bjbfo9mJif745M9grQJCUGtbjEGNehYUkBDj5MeUUGfa",
+      "dex": "meteora-damm-v2",
+      "name": "ALON / SOL",
+      "reserveUsd": 12.2684,
+      "baseTokenAddress": "3PRB6WWGzdE19eQea6Wo5gzdXAuE518TrcLws3MRC5ex",
+      "createdAt": "2026-12-14T19:42:10Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

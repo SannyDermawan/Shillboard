@@ -1,0 +1,38 @@
+{
+  "address": "6MZZGJutbeEny8KB7Lexu3qxSTe7dHe1kQL3RVwCpump",
+  "kind": "token",
+  "mint": "6MZZGJutbeEny8KB7Lexu3qxSTe7dHe1kQL3RVwCpump",
+  "meta": {
+    "address": "6MZZGJutbeEny8KB7Lexu3qxSTe7dHe1kQL3RVwCpump",
+    "name": "Jensen at Terafab",
+    "symbol": "JENFAB",
+    "imageUrl": "https://assets.geckoterminal.com/k4gupdfhad5fy35twvrjsf2y5303"
+  },
+  "pools": [
+    {
+      "address": "ETDdJpMApVbS55gAjQGXpaktLFE2wvinsHwR2F2rguog",
+      "dex": "pumpswap",
+      "name": "JENFAB / SOL",
+      "reserveUsd": 1462.5149,
+      "baseTokenAddress": "6MZZGJutbeEny8KB7Lexu3qxSTe7dHe1kQL3RVwCpump",
+      "createdAt": "2026-11-12T15:07:08Z"
+    },
+    {
+      "address": "BspvpXCRa2P1tk8J2jUgKgaUme5KYMV6ip85k5FpaF8C",
+      "dex": "meteora-damm-v2",
+      "name": "JENFAB / SOL",
+      "reserveUsd": 3.26831588086934e-7,
+      "baseTokenAddress": "6MZZGJutbeEny8KB7Lexu3qxSTe7dHe1kQL3RVwCpump",
+      "createdAt": "2026-11-12T15:19:19Z"
+    },
+    {
+      "address": "CtAHyKrGnscjChz4X93LEhn6vaBnydUd4UcNuJsyfLmg",
+      "dex": "pump-fun",
+      "name": "JENFAB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6MZZGJutbeEny8KB7Lexu3qxSTe7dHe1kQL3RVwCpump",
+      "createdAt": "2026-11-12T15:07:08Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

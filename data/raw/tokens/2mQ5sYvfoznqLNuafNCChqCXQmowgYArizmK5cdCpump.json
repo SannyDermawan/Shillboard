@@ -1,0 +1,30 @@
+{
+  "address": "2mQ5sYvfoznqLNuafNCChqCXQmowgYArizmK5cdCpump",
+  "kind": "token",
+  "mint": "2mQ5sYvfoznqLNuafNCChqCXQmowgYArizmK5cdCpump",
+  "meta": {
+    "address": "2mQ5sYvfoznqLNuafNCChqCXQmowgYArizmK5cdCpump",
+    "name": "The Dreamoor",
+    "symbol": "DREAMOOR",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "27jQ1bVdfpeHeFKGFv45Tdyiqii3ySyhqqFmwid1uHWc",
+      "dex": "pumpswap",
+      "name": "DREAMOOR / SOL",
+      "reserveUsd": 1230.453,
+      "baseTokenAddress": "2mQ5sYvfoznqLNuafNCChqCXQmowgYArizmK5cdCpump",
+      "createdAt": "2026-12-13T21:56:33Z"
+    },
+    {
+      "address": "Ej9x9RsnTpyT3QqRcVsdetvzG1q4cWXi86QwABdrkqS4",
+      "dex": "pump-fun",
+      "name": "DREAMOOR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2mQ5sYvfoznqLNuafNCChqCXQmowgYArizmK5cdCpump",
+      "createdAt": "2026-12-13T21:54:55Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

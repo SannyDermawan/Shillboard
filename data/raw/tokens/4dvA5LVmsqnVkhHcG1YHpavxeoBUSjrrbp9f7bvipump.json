@@ -1,0 +1,30 @@
+{
+  "address": "4dvA5LVmsqnVkhHcG1YHpavxeoBUSjrrbp9f7bvipump",
+  "kind": "token",
+  "mint": "4dvA5LVmsqnVkhHcG1YHpavxeoBUSjrrbp9f7bvipump",
+  "meta": {
+    "address": "4dvA5LVmsqnVkhHcG1YHpavxeoBUSjrrbp9f7bvipump",
+    "name": "Dug The Dugong",
+    "symbol": "DUG",
+    "imageUrl": "https://assets.geckoterminal.com/fubge3p59tmes5s2745bvh339tyd"
+  },
+  "pools": [
+    {
+      "address": "7kmivvZTe6MXbGqWH15tLseBPWjR9VQm4wqrR8mcQcaS",
+      "dex": "pumpswap",
+      "name": "DUG / SOL",
+      "reserveUsd": 4065.595,
+      "baseTokenAddress": "4dvA5LVmsqnVkhHcG1YHpavxeoBUSjrrbp9f7bvipump",
+      "createdAt": "2026-12-13T14:02:23Z"
+    },
+    {
+      "address": "CZpXPiLeP7BFbQWytLNqnq9HMhq5GYS8soUUipV66HeB",
+      "dex": "pump-fun",
+      "name": "DUG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4dvA5LVmsqnVkhHcG1YHpavxeoBUSjrrbp9f7bvipump",
+      "createdAt": "2026-12-13T09:42:44Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

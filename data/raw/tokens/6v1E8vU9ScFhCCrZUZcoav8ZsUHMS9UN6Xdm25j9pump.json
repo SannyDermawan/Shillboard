@@ -1,0 +1,38 @@
+{
+  "address": "6v1E8vU9ScFhCCrZUZcoav8ZsUHMS9UN6Xdm25j9pump",
+  "kind": "token",
+  "mint": "6v1E8vU9ScFhCCrZUZcoav8ZsUHMS9UN6Xdm25j9pump",
+  "meta": {
+    "address": "6v1E8vU9ScFhCCrZUZcoav8ZsUHMS9UN6Xdm25j9pump",
+    "name": "Kutie Coin",
+    "symbol": "KUTIE",
+    "imageUrl": "https://assets.geckoterminal.com/if3u3w0d6knkiedm4wrwgyusx1mw"
+  },
+  "pools": [
+    {
+      "address": "Hihfz9Ef9KJQY4iRCRk6ndAoVP1emCDdcNxfZyR5KBD8",
+      "dex": "pumpswap",
+      "name": "KUTIE / SOL",
+      "reserveUsd": 1422.5867,
+      "baseTokenAddress": "6v1E8vU9ScFhCCrZUZcoav8ZsUHMS9UN6Xdm25j9pump",
+      "createdAt": "2026-11-08T13:42:17Z"
+    },
+    {
+      "address": "HLwUxcXKLyy2qknH9LGggBGkNYTcvCtAYTekqo4LMzwq",
+      "dex": "meteora-damm-v2",
+      "name": "KUTIE / SOL",
+      "reserveUsd": 2.68728614612598e-7,
+      "baseTokenAddress": "6v1E8vU9ScFhCCrZUZcoav8ZsUHMS9UN6Xdm25j9pump",
+      "createdAt": "2026-11-08T13:47:04Z"
+    },
+    {
+      "address": "HXnMY6uVdLD4eYFQ4im97PnNfHmCmQmWuQQbJ8n6KHjy",
+      "dex": "pump-fun",
+      "name": "KUTIE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6v1E8vU9ScFhCCrZUZcoav8ZsUHMS9UN6Xdm25j9pump",
+      "createdAt": "2026-11-08T13:40:00Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

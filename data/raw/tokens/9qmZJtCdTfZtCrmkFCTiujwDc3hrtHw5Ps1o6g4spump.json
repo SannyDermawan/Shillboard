@@ -1,0 +1,38 @@
+{
+  "address": "9qmZJtCdTfZtCrmkFCTiujwDc3hrtHw5Ps1o6g4spump",
+  "kind": "token",
+  "mint": "9qmZJtCdTfZtCrmkFCTiujwDc3hrtHw5Ps1o6g4spump",
+  "meta": {
+    "address": "9qmZJtCdTfZtCrmkFCTiujwDc3hrtHw5Ps1o6g4spump",
+    "name": "The Nurmagomedov Slayer",
+    "symbol": "Saba",
+    "imageUrl": "https://assets.geckoterminal.com/l9anevpkrxs7w9wdf9bfe1mv9jeq"
+  },
+  "pools": [
+    {
+      "address": "8ttfcRZKoxMecH4uFURE64BedMrqVNcoCTeynomQxWCv",
+      "dex": "pumpswap",
+      "name": "Saba / SOL",
+      "reserveUsd": 1345.4036,
+      "baseTokenAddress": "9qmZJtCdTfZtCrmkFCTiujwDc3hrtHw5Ps1o6g4spump",
+      "createdAt": "2026-11-12T12:33:51Z"
+    },
+    {
+      "address": "2JB8vVo73CiSQGWQQRhceXvBju3UnVnDC6jD98fyRRNM",
+      "dex": "meteora-damm-v2",
+      "name": "Saba / SOL",
+      "reserveUsd": 4.89193051700305e-7,
+      "baseTokenAddress": "9qmZJtCdTfZtCrmkFCTiujwDc3hrtHw5Ps1o6g4spump",
+      "createdAt": "2026-11-12T12:35:42Z"
+    },
+    {
+      "address": "A2RxT94QEqHcbu49XxSAsyZNg3rvpHZXcV5J8ogsbWZ9",
+      "dex": "pump-fun",
+      "name": "Saba / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9qmZJtCdTfZtCrmkFCTiujwDc3hrtHw5Ps1o6g4spump",
+      "createdAt": "2026-11-12T12:33:00Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

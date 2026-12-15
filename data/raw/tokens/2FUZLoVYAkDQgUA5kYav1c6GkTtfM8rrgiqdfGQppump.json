@@ -1,0 +1,38 @@
+{
+  "address": "2FUZLoVYAkDQgUA5kYav1c6GkTtfM8rrgiqdfGQppump",
+  "kind": "token",
+  "mint": "2FUZLoVYAkDQgUA5kYav1c6GkTtfM8rrgiqdfGQppump",
+  "meta": {
+    "address": "2FUZLoVYAkDQgUA5kYav1c6GkTtfM8rrgiqdfGQppump",
+    "name": "Midnight City",
+    "symbol": "MIDNIGHT",
+    "imageUrl": "https://assets.geckoterminal.com/5xpgov1ilwydl3al4ipay5e5wzy6"
+  },
+  "pools": [
+    {
+      "address": "DNTZ8CNrU88izCKuLR5Vg1ixygNb5aAtDiehbciXjEZS",
+      "dex": "pumpswap",
+      "name": "MIDNIGHT / SOL",
+      "reserveUsd": 1432.2762,
+      "baseTokenAddress": "2FUZLoVYAkDQgUA5kYav1c6GkTtfM8rrgiqdfGQppump",
+      "createdAt": "2026-11-15T20:45:50Z"
+    },
+    {
+      "address": "5mS8g22hxZdg9L883TYx1m8uCWee82YBUyaf8P4NKeie",
+      "dex": "meteora-damm-v2",
+      "name": "MIDNIGHT / SOL",
+      "reserveUsd": 7.21735865972562e-8,
+      "baseTokenAddress": "2FUZLoVYAkDQgUA5kYav1c6GkTtfM8rrgiqdfGQppump",
+      "createdAt": "2026-11-15T20:45:50Z"
+    },
+    {
+      "address": "7DQEZMHQ15UgqFX8SfsLAzqsrqiRJn1Qf5CR7xY8C2jf",
+      "dex": "pump-fun",
+      "name": "MIDNIGHT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2FUZLoVYAkDQgUA5kYav1c6GkTtfM8rrgiqdfGQppump",
+      "createdAt": "2026-11-15T20:44:15Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

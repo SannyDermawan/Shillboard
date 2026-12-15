@@ -1,0 +1,30 @@
+{
+  "address": "DD3caEgZNKHNfvYZgGfPRVbvMa3Eu6ca52qbb7nvM3HY",
+  "kind": "token",
+  "mint": "DD3caEgZNKHNfvYZgGfPRVbvMa3Eu6ca52qbb7nvM3HY",
+  "meta": {
+    "address": "DD3caEgZNKHNfvYZgGfPRVbvMa3Eu6ca52qbb7nvM3HY",
+    "name": "Tillycoin",
+    "symbol": "Tilly",
+    "imageUrl": "https://assets.geckoterminal.com/fr59cv6zx351zxq893o14vfua5zv"
+  },
+  "pools": [
+    {
+      "address": "7CqoMXubm7zMFngoP8rXdwpzV91R7HxxTEgjWjRBUc4K",
+      "dex": "meteora-damm-v2",
+      "name": "Tilly / SOL",
+      "reserveUsd": 0.0000010064909031552,
+      "baseTokenAddress": "DD3caEgZNKHNfvYZgGfPRVbvMa3Eu6ca52qbb7nvM3HY",
+      "createdAt": "2026-11-10T11:09:00Z"
+    },
+    {
+      "address": "A961ynfxEWFqxBoGKSoXz9oF5s4YRfeJCThjTiUwSzMH",
+      "dex": "pump-fun",
+      "name": "Tilly / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DD3caEgZNKHNfvYZgGfPRVbvMa3Eu6ca52qbb7nvM3HY",
+      "createdAt": "2026-11-10T11:00:32Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

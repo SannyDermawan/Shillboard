@@ -1,0 +1,30 @@
+{
+  "address": "6Td5WHi5wbKGBv1GY3ww5vDaHgd74ecgHx6gAQ9hpump",
+  "kind": "token",
+  "mint": "6Td5WHi5wbKGBv1GY3ww5vDaHgd74ecgHx6gAQ9hpump",
+  "meta": {
+    "address": "6Td5WHi5wbKGBv1GY3ww5vDaHgd74ecgHx6gAQ9hpump",
+    "name": "The Unicorn",
+    "symbol": "Unicorn",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "2raCRXDzW96d14fP4iu9Zgh3zfFDivpq5JWQsrYViwYb",
+      "dex": "pumpswap",
+      "name": "Unicorn / SOL",
+      "reserveUsd": 1172.8635,
+      "baseTokenAddress": "6Td5WHi5wbKGBv1GY3ww5vDaHgd74ecgHx6gAQ9hpump",
+      "createdAt": "2026-11-07T18:07:55Z"
+    },
+    {
+      "address": "DoK4opwP9u4mBnWf6tyCtyUmAgnQFUpAp8aopAhkKGNx",
+      "dex": "pump-fun",
+      "name": "Unicorn / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6Td5WHi5wbKGBv1GY3ww5vDaHgd74ecgHx6gAQ9hpump",
+      "createdAt": "2026-11-07T17:52:14Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

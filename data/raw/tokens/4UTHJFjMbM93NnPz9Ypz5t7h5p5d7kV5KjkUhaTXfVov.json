@@ -1,0 +1,38 @@
+{
+  "address": "4UTHJFjMbM93NnPz9Ypz5t7h5p5d7kV5KjkUhaTXfVov",
+  "kind": "token",
+  "mint": "4UTHJFjMbM93NnPz9Ypz5t7h5p5d7kV5KjkUhaTXfVov",
+  "meta": {
+    "address": "4UTHJFjMbM93NnPz9Ypz5t7h5p5d7kV5KjkUhaTXfVov",
+    "name": "Soyjak",
+    "symbol": "Soyjak",
+    "imageUrl": "https://assets.geckoterminal.com/z0not0jy4ox8y5hi496yul76qzwa"
+  },
+  "pools": [
+    {
+      "address": "HFaM8RcUxJAcjERZHDd8Vtgxce8tcAWvprmk72khPLsF",
+      "dex": "pumpswap",
+      "name": "Soyjak / SOL",
+      "reserveUsd": 0.0888,
+      "baseTokenAddress": "4UTHJFjMbM93NnPz9Ypz5t7h5p5d7kV5KjkUhaTXfVov",
+      "createdAt": "2026-12-14T11:11:48Z"
+    },
+    {
+      "address": "FVXGvhUx5hgZFPQeUF7rxbH3LRm5aZtkfRRZdK2xhCo5",
+      "dex": "meteora-damm-v2",
+      "name": "Soyjak / SOL",
+      "reserveUsd": 0.0111,
+      "baseTokenAddress": "4UTHJFjMbM93NnPz9Ypz5t7h5p5d7kV5KjkUhaTXfVov",
+      "createdAt": "2026-12-14T11:11:48Z"
+    },
+    {
+      "address": "X4toEWMT2AfyiSYy8LHWkgePDY98FCqUY4X9FQNJStG",
+      "dex": "meteora-dbc",
+      "name": "Soyjak / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4UTHJFjMbM93NnPz9Ypz5t7h5p5d7kV5KjkUhaTXfVov",
+      "createdAt": "2026-12-14T11:11:48Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

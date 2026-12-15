@@ -1,0 +1,38 @@
+{
+  "address": "93hTYKGhD43KeW4eQVtpL95WKUZpdEXE2F3XCpNipump",
+  "kind": "token",
+  "mint": "93hTYKGhD43KeW4eQVtpL95WKUZpdEXE2F3XCpNipump",
+  "meta": {
+    "address": "93hTYKGhD43KeW4eQVtpL95WKUZpdEXE2F3XCpNipump",
+    "name": "Human Superinu",
+    "symbol": "HSI",
+    "imageUrl": "https://assets.geckoterminal.com/ypfqfarx07k62jfx59rzjn2dn1gh"
+  },
+  "pools": [
+    {
+      "address": "3ZATqD4z3qNJPgNALWBKeHkzKyJFa96gzAxtpAvXfcfD",
+      "dex": "pumpswap",
+      "name": "HSI / SOL",
+      "reserveUsd": 1417.6831,
+      "baseTokenAddress": "93hTYKGhD43KeW4eQVtpL95WKUZpdEXE2F3XCpNipump",
+      "createdAt": "2026-11-15T13:40:24Z"
+    },
+    {
+      "address": "2bNMQPBv4QVWsQvdgR1hj2h9rJpyampt2Y9eep7YEptL",
+      "dex": "meteora-damm-v2",
+      "name": "HSI / SOL",
+      "reserveUsd": 1.42672633220476e-7,
+      "baseTokenAddress": "93hTYKGhD43KeW4eQVtpL95WKUZpdEXE2F3XCpNipump",
+      "createdAt": "2026-11-15T13:42:41Z"
+    },
+    {
+      "address": "HQdtVWX49eNBsfVEqLRmync7rQ3VERk5Zna7ooQox1cy",
+      "dex": "pump-fun",
+      "name": "HSI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "93hTYKGhD43KeW4eQVtpL95WKUZpdEXE2F3XCpNipump",
+      "createdAt": "2026-11-15T13:40:24Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

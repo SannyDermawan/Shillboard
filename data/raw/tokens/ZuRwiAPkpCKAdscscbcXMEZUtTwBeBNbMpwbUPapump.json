@@ -1,0 +1,38 @@
+{
+  "address": "ZuRwiAPkpCKAdscscbcXMEZUtTwBeBNbMpwbUPapump",
+  "kind": "token",
+  "mint": "ZuRwiAPkpCKAdscscbcXMEZUtTwBeBNbMpwbUPapump",
+  "meta": {
+    "address": "ZuRwiAPkpCKAdscscbcXMEZUtTwBeBNbMpwbUPapump",
+    "name": "Privacy Inu",
+    "symbol": "HINU",
+    "imageUrl": "https://assets.geckoterminal.com/5brbo257pynn25n2iocb9u18p54q"
+  },
+  "pools": [
+    {
+      "address": "6s1XWGuWz7VKkohiMLshFXXqncp99brrY36WTMm4WsSF",
+      "dex": "pumpswap",
+      "name": "HINU / SOL",
+      "reserveUsd": 1294.32,
+      "baseTokenAddress": "ZuRwiAPkpCKAdscscbcXMEZUtTwBeBNbMpwbUPapump",
+      "createdAt": "2026-11-10T15:35:16Z"
+    },
+    {
+      "address": "7HCrKeLdG3azMMd4gjAo4cWitiV8wGxiWoxyLLqWRzeK",
+      "dex": "meteora-damm-v2",
+      "name": "HINU / SOL",
+      "reserveUsd": 4.19642216295946e-7,
+      "baseTokenAddress": "ZuRwiAPkpCKAdscscbcXMEZUtTwBeBNbMpwbUPapump",
+      "createdAt": "2026-11-10T15:37:07Z"
+    },
+    {
+      "address": "8wZx8i299ssdE6kFX2jVxW4qY3Vr6BY5AWvvfG8eXsAn",
+      "dex": "pump-fun",
+      "name": "HINU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ZuRwiAPkpCKAdscscbcXMEZUtTwBeBNbMpwbUPapump",
+      "createdAt": "2026-11-10T15:35:16Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

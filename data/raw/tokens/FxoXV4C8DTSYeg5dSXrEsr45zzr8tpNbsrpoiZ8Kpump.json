@@ -1,0 +1,54 @@
+{
+  "address": "FxoXV4C8DTSYeg5dSXrEsr45zzr8tpNbsrpoiZ8Kpump",
+  "kind": "token",
+  "mint": "FxoXV4C8DTSYeg5dSXrEsr45zzr8tpNbsrpoiZ8Kpump",
+  "meta": {
+    "address": "FxoXV4C8DTSYeg5dSXrEsr45zzr8tpNbsrpoiZ8Kpump",
+    "name": "Futacoin",
+    "symbol": "FUTA",
+    "imageUrl": "https://assets.geckoterminal.com/999wbilsz9c0fpdaywvbfqn3l9fx"
+  },
+  "pools": [
+    {
+      "address": "DFYiWZzQH6cxa61SGzHSmAPk7Akqtj5BpiRxCsLATEBq",
+      "dex": "pumpswap",
+      "name": "FUTA / SOL",
+      "reserveUsd": 1310.1712,
+      "baseTokenAddress": "FxoXV4C8DTSYeg5dSXrEsr45zzr8tpNbsrpoiZ8Kpump",
+      "createdAt": "2026-11-15T05:58:11Z"
+    },
+    {
+      "address": "HcU658F8ZVjzdd1P2SpzDB2jyU93XGyoPWYyxtesh4zm",
+      "dex": "pump-fun",
+      "name": "AnsemCoin / FUTA",
+      "reserveUsd": 495.3512,
+      "baseTokenAddress": "874pifqyNvAG5FHAMrAU3JpFPJUejKfik3X2S4pWpump",
+      "createdAt": "2026-11-15T05:59:53Z"
+    },
+    {
+      "address": "CAx39AvnigTqzuQebvdSo1VprN57pJdVgPbZq9X1BWQE",
+      "dex": "pump-fun",
+      "name": "BABYFUTA / FUTA",
+      "reserveUsd": 37.7138,
+      "baseTokenAddress": "CwBx85Mcz55aBV2UMkNx3ChsdPjuBsuvNwykQxC5pump",
+      "createdAt": "2026-11-15T06:03:57Z"
+    },
+    {
+      "address": "DHQchF8GvqYtZFM6PuEb5DNeo9q9EFbiSnRaCGLS6zeJ",
+      "dex": "meteora-damm-v2",
+      "name": "FUTA / SOL",
+      "reserveUsd": 7.17593689514838e-8,
+      "baseTokenAddress": "FxoXV4C8DTSYeg5dSXrEsr45zzr8tpNbsrpoiZ8Kpump",
+      "createdAt": "2026-11-15T05:57:13Z"
+    },
+    {
+      "address": "8G1YgXBFr6kwq9jebfkP7rMSgbE8r9HV1HfdaKgCDjoZ",
+      "dex": "pump-fun",
+      "name": "FUTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FxoXV4C8DTSYeg5dSXrEsr45zzr8tpNbsrpoiZ8Kpump",
+      "createdAt": "2026-11-15T05:51:22Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

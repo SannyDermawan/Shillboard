@@ -1,0 +1,38 @@
+{
+  "address": "BrAMN5NQdDBvxsRht75gPJoybkBhtxc964tdkuqWpump",
+  "kind": "token",
+  "mint": "BrAMN5NQdDBvxsRht75gPJoybkBhtxc964tdkuqWpump",
+  "meta": {
+    "address": "BrAMN5NQdDBvxsRht75gPJoybkBhtxc964tdkuqWpump",
+    "name": "Index",
+    "symbol": "INDEX",
+    "imageUrl": "https://assets.geckoterminal.com/5y6c3kgdmmd93cgdc4bgldavlkpe"
+  },
+  "pools": [
+    {
+      "address": "2Pu7UrNj32WRYtAJNgZBjXAdUm9Fh6tze7agYJPbZaNa",
+      "dex": "pumpswap",
+      "name": "INDEX / SOL",
+      "reserveUsd": 1644.96,
+      "baseTokenAddress": "BrAMN5NQdDBvxsRht75gPJoybkBhtxc964tdkuqWpump",
+      "createdAt": "2026-11-08T22:24:41Z"
+    },
+    {
+      "address": "7jCFhFSqhS8Vet7NSrDyLvrRVgqXHv3pqLu2BkAJnuh8",
+      "dex": "meteora-damm-v2",
+      "name": "INDEX / SOL",
+      "reserveUsd": 4.32005915958844e-7,
+      "baseTokenAddress": "BrAMN5NQdDBvxsRht75gPJoybkBhtxc964tdkuqWpump",
+      "createdAt": "2026-11-08T22:26:25Z"
+    },
+    {
+      "address": "DCj4UJTTZ8txhXwbDG1yXbgsmfwyLdCfNmKu9PPCzWyY",
+      "dex": "pump-fun",
+      "name": "INDEX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BrAMN5NQdDBvxsRht75gPJoybkBhtxc964tdkuqWpump",
+      "createdAt": "2026-11-08T22:05:46Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

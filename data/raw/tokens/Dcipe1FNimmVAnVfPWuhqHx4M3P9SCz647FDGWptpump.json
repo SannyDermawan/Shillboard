@@ -1,0 +1,38 @@
+{
+  "address": "Dcipe1FNimmVAnVfPWuhqHx4M3P9SCz647FDGWptpump",
+  "kind": "token",
+  "mint": "Dcipe1FNimmVAnVfPWuhqHx4M3P9SCz647FDGWptpump",
+  "meta": {
+    "address": "Dcipe1FNimmVAnVfPWuhqHx4M3P9SCz647FDGWptpump",
+    "name": "Shitcoin",
+    "symbol": "STC",
+    "imageUrl": "https://assets.geckoterminal.com/7hjd4brjybyv8nhbbzcsqxp5ot0h"
+  },
+  "pools": [
+    {
+      "address": "2geEePmyJghuvRsc4JoKbWEYwQjsoLce8adNDg8eiUka",
+      "dex": "pumpswap",
+      "name": "STC / PUMP",
+      "reserveUsd": 1440.2119,
+      "baseTokenAddress": "Dcipe1FNimmVAnVfPWuhqHx4M3P9SCz647FDGWptpump",
+      "createdAt": "2026-11-12T09:48:33Z"
+    },
+    {
+      "address": "7EWA79kkfnHppTd55q2BAaAwst6h4b6v3DuzZCp3LqJ",
+      "dex": "meteora-damm-v2",
+      "name": "STC / SOL",
+      "reserveUsd": 4.95055640448447e-7,
+      "baseTokenAddress": "Dcipe1FNimmVAnVfPWuhqHx4M3P9SCz647FDGWptpump",
+      "createdAt": "2026-11-12T09:46:02Z"
+    },
+    {
+      "address": "CXWEWtQ5R3tCPMyswJbriZSFJw7shiCCusccCs2MvcLD",
+      "dex": "pump-fun",
+      "name": "STC / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Dcipe1FNimmVAnVfPWuhqHx4M3P9SCz647FDGWptpump",
+      "createdAt": "2026-11-12T09:02:43Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

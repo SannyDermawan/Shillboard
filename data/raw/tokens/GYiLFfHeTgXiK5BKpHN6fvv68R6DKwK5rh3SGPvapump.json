@@ -1,0 +1,38 @@
+{
+  "address": "GYiLFfHeTgXiK5BKpHN6fvv68R6DKwK5rh3SGPvapump",
+  "kind": "token",
+  "mint": "GYiLFfHeTgXiK5BKpHN6fvv68R6DKwK5rh3SGPvapump",
+  "meta": {
+    "address": "GYiLFfHeTgXiK5BKpHN6fvv68R6DKwK5rh3SGPvapump",
+    "name": "Chi Cat",
+    "symbol": "CHICAT",
+    "imageUrl": "https://assets.geckoterminal.com/22na3m5mp3cbaxm9wn3lqkxpfoyq"
+  },
+  "pools": [
+    {
+      "address": "FsHRHnkYZFk8kcRheJUPbeL5Mw4HAgY4mCr37DoGprd7",
+      "dex": "pumpswap",
+      "name": "CHICAT / SOL",
+      "reserveUsd": 1337.0386,
+      "baseTokenAddress": "GYiLFfHeTgXiK5BKpHN6fvv68R6DKwK5rh3SGPvapump",
+      "createdAt": "2026-11-11T17:40:32Z"
+    },
+    {
+      "address": "HzuCrXGN9RJLjAvNvqSqcEojwU3pg3VmWNxm8N7WZgfw",
+      "dex": "meteora-damm-v2",
+      "name": "CHICAT / SOL",
+      "reserveUsd": 4.23359159079545e-7,
+      "baseTokenAddress": "GYiLFfHeTgXiK5BKpHN6fvv68R6DKwK5rh3SGPvapump",
+      "createdAt": "2026-11-11T17:44:12Z"
+    },
+    {
+      "address": "2V5gqjBfwdUPm2hQFih8yGeb2LLMHgHwTEKDfYrcsx3j",
+      "dex": "pump-fun",
+      "name": "CHICAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GYiLFfHeTgXiK5BKpHN6fvv68R6DKwK5rh3SGPvapump",
+      "createdAt": "2026-11-11T17:40:32Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

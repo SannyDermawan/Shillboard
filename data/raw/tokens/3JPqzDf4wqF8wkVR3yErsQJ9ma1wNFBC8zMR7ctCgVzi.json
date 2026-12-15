@@ -1,0 +1,30 @@
+{
+  "address": "3JPqzDf4wqF8wkVR3yErsQJ9ma1wNFBC8zMR7ctCgVzi",
+  "kind": "token",
+  "mint": "3JPqzDf4wqF8wkVR3yErsQJ9ma1wNFBC8zMR7ctCgVzi",
+  "meta": {
+    "address": "3JPqzDf4wqF8wkVR3yErsQJ9ma1wNFBC8zMR7ctCgVzi",
+    "name": "Anthropic",
+    "symbol": "ANT",
+    "imageUrl": "https://assets.geckoterminal.com/dfcxgrr6376537etnjzmfvcgk2kp"
+  },
+  "pools": [
+    {
+      "address": "Ce9qsAAo9tiZtoCo4J8a84hc48o1R17ANpUFNZM1BQiC",
+      "dex": "raydium",
+      "name": "ANT / ANTHRP",
+      "reserveUsd": 17468.8296,
+      "baseTokenAddress": "3JPqzDf4wqF8wkVR3yErsQJ9ma1wNFBC8zMR7ctCgVzi",
+      "createdAt": "2026-11-08T23:57:35Z"
+    },
+    {
+      "address": "DW4siaUFTyKfRMna8CFWBCtex13ND77ms8PWi6QwRBp9",
+      "dex": "raydium-launchlab",
+      "name": "ANT / ANTHRP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3JPqzDf4wqF8wkVR3yErsQJ9ma1wNFBC8zMR7ctCgVzi",
+      "createdAt": "2026-10-29T00:32:30Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

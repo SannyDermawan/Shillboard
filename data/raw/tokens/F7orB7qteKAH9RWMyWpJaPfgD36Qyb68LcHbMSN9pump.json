@@ -1,0 +1,46 @@
+{
+  "address": "F7orB7qteKAH9RWMyWpJaPfgD36Qyb68LcHbMSN9pump",
+  "kind": "token",
+  "mint": "F7orB7qteKAH9RWMyWpJaPfgD36Qyb68LcHbMSN9pump",
+  "meta": {
+    "address": "F7orB7qteKAH9RWMyWpJaPfgD36Qyb68LcHbMSN9pump",
+    "name": "Solflare Cat",
+    "symbol": "SCAT",
+    "imageUrl": "https://assets.geckoterminal.com/pp8ojxcvanxy05ncn9c19or491o0"
+  },
+  "pools": [
+    {
+      "address": "EejqPYzndCLJovg2GacdbrmdWzk8MvV1NiiNjJPiaHtA",
+      "dex": "pumpswap",
+      "name": "SCAT / SOL",
+      "reserveUsd": 1413.5522,
+      "baseTokenAddress": "F7orB7qteKAH9RWMyWpJaPfgD36Qyb68LcHbMSN9pump",
+      "createdAt": "2026-11-11T15:28:40Z"
+    },
+    {
+      "address": "FgwsbcMuS6eJXsXy48eSZaP2SekfLZs7P4n1u8hRJ4Cy",
+      "dex": "pump-fun",
+      "name": "SINU / SCAT",
+      "reserveUsd": 252.627,
+      "baseTokenAddress": "CRdDLjYP5mRe5ibQSiaaHUmMuBBqrgMi5SCsQHW5pump",
+      "createdAt": "2026-11-11T15:35:46Z"
+    },
+    {
+      "address": "8nvgGxf1Hr3SvZ6tRdqPbC7x6KSqr7yKY6yN5UGhDApY",
+      "dex": "meteora-damm-v2",
+      "name": "SCAT / SOL",
+      "reserveUsd": 1.70651318672277e-7,
+      "baseTokenAddress": "F7orB7qteKAH9RWMyWpJaPfgD36Qyb68LcHbMSN9pump",
+      "createdAt": "2026-11-11T15:30:00Z"
+    },
+    {
+      "address": "Adn1mHwDrE1es6KANAPyXtFAeuWxqQdnNtJUrpr9cdRd",
+      "dex": "pump-fun",
+      "name": "SCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F7orB7qteKAH9RWMyWpJaPfgD36Qyb68LcHbMSN9pump",
+      "createdAt": "2026-11-11T15:25:50Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

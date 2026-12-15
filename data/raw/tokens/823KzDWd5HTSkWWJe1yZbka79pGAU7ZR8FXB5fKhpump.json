@@ -1,0 +1,30 @@
+{
+  "address": "823KzDWd5HTSkWWJe1yZbka79pGAU7ZR8FXB5fKhpump",
+  "kind": "token",
+  "mint": "823KzDWd5HTSkWWJe1yZbka79pGAU7ZR8FXB5fKhpump",
+  "meta": {
+    "address": "823KzDWd5HTSkWWJe1yZbka79pGAU7ZR8FXB5fKhpump",
+    "name": "ni hao catGpt",
+    "symbol": "HAOGPT",
+    "imageUrl": "https://assets.geckoterminal.com/v5v7egrtd80ycmeuwki2n7rp0t4e"
+  },
+  "pools": [
+    {
+      "address": "8CTvEfpK6fRFCuPLK8qTntfnDbE49J8sVNr7sKV69dJK",
+      "dex": "pumpswap",
+      "name": "HAOGPT / SOL",
+      "reserveUsd": 1363.3315,
+      "baseTokenAddress": "823KzDWd5HTSkWWJe1yZbka79pGAU7ZR8FXB5fKhpump",
+      "createdAt": "2026-11-11T18:03:22Z"
+    },
+    {
+      "address": "9j7zUULg7Z8VC56WJLeUZgYYZ7GGo22VEUoMixkXaRdr",
+      "dex": "pump-fun",
+      "name": "HAOGPT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "823KzDWd5HTSkWWJe1yZbka79pGAU7ZR8FXB5fKhpump",
+      "createdAt": "2026-11-11T18:03:22Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

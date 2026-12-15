@@ -1,0 +1,38 @@
+{
+  "address": "E19KsBsmkqWFL1k7byEF2rxrYn2Rn3bs8EVHKCF2pump",
+  "kind": "token",
+  "mint": "E19KsBsmkqWFL1k7byEF2rxrYn2Rn3bs8EVHKCF2pump",
+  "meta": {
+    "address": "E19KsBsmkqWFL1k7byEF2rxrYn2Rn3bs8EVHKCF2pump",
+    "name": "A Micro Chip",
+    "symbol": "AMC",
+    "imageUrl": "https://assets.geckoterminal.com/z8z1r8p7bmv58tbngojk6ky7kl3s"
+  },
+  "pools": [
+    {
+      "address": "8tC6Zekvd2dtaYCQMdm7WxkNvn7cqbAWi8hFeSi2AdaG",
+      "dex": "pumpswap",
+      "name": "AMC / SOL",
+      "reserveUsd": 1368.2047,
+      "baseTokenAddress": "E19KsBsmkqWFL1k7byEF2rxrYn2Rn3bs8EVHKCF2pump",
+      "createdAt": "2026-11-12T19:29:47Z"
+    },
+    {
+      "address": "5ceK6bvcWSk6vSgc2d2s8vAeoLumK2NWvdnXk6qqcEe3",
+      "dex": "meteora-damm-v2",
+      "name": "AMC / SOL",
+      "reserveUsd": 8.15609282682147e-8,
+      "baseTokenAddress": "E19KsBsmkqWFL1k7byEF2rxrYn2Rn3bs8EVHKCF2pump",
+      "createdAt": "2026-11-12T19:46:39Z"
+    },
+    {
+      "address": "G1N6X2DnFxe1Pt7s35Rux9bTzH8TDJhZQWcEQUr6ma4k",
+      "dex": "pump-fun",
+      "name": "AMC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E19KsBsmkqWFL1k7byEF2rxrYn2Rn3bs8EVHKCF2pump",
+      "createdAt": "2026-11-12T19:29:47Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

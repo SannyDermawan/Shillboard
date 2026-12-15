@@ -1,0 +1,38 @@
+{
+  "address": "ANqwt92NkccPL2TEp7Z3yrtvdXkP3vrTvRgvAFpCpump",
+  "kind": "token",
+  "mint": "ANqwt92NkccPL2TEp7Z3yrtvdXkP3vrTvRgvAFpCpump",
+  "meta": {
+    "address": "ANqwt92NkccPL2TEp7Z3yrtvdXkP3vrTvRgvAFpCpump",
+    "name": "OFFICIAL MINAJ",
+    "symbol": "MINAJ",
+    "imageUrl": "https://assets.geckoterminal.com/xmn29plp0uax6vcdnp6orzkj6tm4"
+  },
+  "pools": [
+    {
+      "address": "27ycfdZfZ8XkkrbFGXbcz4QxscDPpSaFTFCPmgDQmstN",
+      "dex": "pumpswap",
+      "name": "MINAJ / SOL",
+      "reserveUsd": 1376.0534,
+      "baseTokenAddress": "ANqwt92NkccPL2TEp7Z3yrtvdXkP3vrTvRgvAFpCpump",
+      "createdAt": "2026-11-10T03:40:17Z"
+    },
+    {
+      "address": "3pijoTyQkVVmJFPcD4X1STY5KQkTchMd2xYK1t1f4XBY",
+      "dex": "meteora-damm-v2",
+      "name": "MINAJ / SOL",
+      "reserveUsd": 5.03531849572913e-7,
+      "baseTokenAddress": "ANqwt92NkccPL2TEp7Z3yrtvdXkP3vrTvRgvAFpCpump",
+      "createdAt": "2026-11-10T03:42:39Z"
+    },
+    {
+      "address": "9dDoa5DCaqgLCh9ehhkLTCcTJG9b9byVsJksifpkeeQh",
+      "dex": "pump-fun",
+      "name": "MINAJ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ANqwt92NkccPL2TEp7Z3yrtvdXkP3vrTvRgvAFpCpump",
+      "createdAt": "2026-11-10T03:08:04Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

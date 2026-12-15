@@ -1,0 +1,38 @@
+{
+  "address": "73yCT84vz9nZtj44b8fLUsinSqZWc7QZ94r3XN4opump",
+  "kind": "token",
+  "mint": "73yCT84vz9nZtj44b8fLUsinSqZWc7QZ94r3XN4opump",
+  "meta": {
+    "address": "73yCT84vz9nZtj44b8fLUsinSqZWc7QZ94r3XN4opump",
+    "name": "NotAppliedTraditionalEmployment",
+    "symbol": "NATE",
+    "imageUrl": "https://assets.geckoterminal.com/jqv6l8oyg1nnehptscd82pe091kc"
+  },
+  "pools": [
+    {
+      "address": "8opR64qTSJz5SoLDLv8BbwoMWkiCf69TYqNzvmEoYJ3t",
+      "dex": "pumpswap",
+      "name": "NATE / SOL",
+      "reserveUsd": 1368.6496,
+      "baseTokenAddress": "73yCT84vz9nZtj44b8fLUsinSqZWc7QZ94r3XN4opump",
+      "createdAt": "2026-11-10T17:43:51Z"
+    },
+    {
+      "address": "EDZkagRQEL8DFGroHmzaK4yhLLEek9uwvvanjyr8ygix",
+      "dex": "meteora-damm-v2",
+      "name": "NATE / SOL",
+      "reserveUsd": 8.27068217253407e-8,
+      "baseTokenAddress": "73yCT84vz9nZtj44b8fLUsinSqZWc7QZ94r3XN4opump",
+      "createdAt": "2026-11-10T17:46:05Z"
+    },
+    {
+      "address": "7T9nhZqeXwxd3cmTyUC8Ed8qw4yWiuc7UTRzDR2efECE",
+      "dex": "pump-fun",
+      "name": "NATE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "73yCT84vz9nZtj44b8fLUsinSqZWc7QZ94r3XN4opump",
+      "createdAt": "2026-11-10T17:34:33Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

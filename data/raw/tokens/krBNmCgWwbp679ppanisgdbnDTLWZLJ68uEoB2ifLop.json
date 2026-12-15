@@ -1,0 +1,30 @@
+{
+  "address": "krBNmCgWwbp679ppanisgdbnDTLWZLJ68uEoB2ifLop",
+  "kind": "token",
+  "mint": "krBNmCgWwbp679ppanisgdbnDTLWZLJ68uEoB2ifLop",
+  "meta": {
+    "address": "krBNmCgWwbp679ppanisgdbnDTLWZLJ68uEoB2ifLop",
+    "name": "deFLOP Tensor",
+    "symbol": "deFLOP",
+    "imageUrl": "https://assets.geckoterminal.com/rs5xc7lw53g56h99wo3qy6vpn2vt"
+  },
+  "pools": [
+    {
+      "address": "DSHxAhjYnjVbDrKPWSFF8gYbfgVXAMhfNTz6RTVXbVCA",
+      "dex": "raydium",
+      "name": "deFLOP / SOL",
+      "reserveUsd": 5698.6704,
+      "baseTokenAddress": "krBNmCgWwbp679ppanisgdbnDTLWZLJ68uEoB2ifLop",
+      "createdAt": "2026-12-13T13:22:03Z"
+    },
+    {
+      "address": "2VuFjvv3GFEw42vWdhPxAghXkQ9RXzLGbpNdgwTRtfuW",
+      "dex": "raydium-launchlab",
+      "name": "deFLOP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "krBNmCgWwbp679ppanisgdbnDTLWZLJ68uEoB2ifLop",
+      "createdAt": "2026-12-12T17:34:28Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,38 @@
+{
+  "address": "5uygitTuFJeyVv6UkdRHjBGTW6AQos5Hm5Y869yCpump",
+  "kind": "token",
+  "mint": "5uygitTuFJeyVv6UkdRHjBGTW6AQos5Hm5Y869yCpump",
+  "meta": {
+    "address": "5uygitTuFJeyVv6UkdRHjBGTW6AQos5Hm5Y869yCpump",
+    "name": "fartcoin",
+    "symbol": "FART",
+    "imageUrl": "https://assets.geckoterminal.com/ixnb8zsx3v0d45u5pgiajluppwts"
+  },
+  "pools": [
+    {
+      "address": "HsDyrFj39nLX2GPjfge3WUjXL7R4EwYJKQmfQzWNrZne",
+      "dex": "pumpswap",
+      "name": "FART / SOL",
+      "reserveUsd": 1680.0467,
+      "baseTokenAddress": "5uygitTuFJeyVv6UkdRHjBGTW6AQos5Hm5Y869yCpump",
+      "createdAt": "2026-11-11T05:22:20Z"
+    },
+    {
+      "address": "AoUxMU537FHyVLbLueH3Fj9DNa8tNw14oaBM6JBnofuX",
+      "dex": "meteora-damm-v2",
+      "name": "FART / SOL",
+      "reserveUsd": 1.67940663924483e-7,
+      "baseTokenAddress": "5uygitTuFJeyVv6UkdRHjBGTW6AQos5Hm5Y869yCpump",
+      "createdAt": "2026-11-11T05:22:20Z"
+    },
+    {
+      "address": "84g9eU1dAhvx352cdCf3kGZAgtVjFdkxwhZE3bzQwvQe",
+      "dex": "pump-fun",
+      "name": "FART / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5uygitTuFJeyVv6UkdRHjBGTW6AQos5Hm5Y869yCpump",
+      "createdAt": "2026-11-11T05:13:57Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

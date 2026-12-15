@@ -1,0 +1,38 @@
+{
+  "address": "2vV8RHzudprYR7mwoFz6i3HFAsq2bYuWgnM8WDXHkxkk",
+  "kind": "token",
+  "mint": "2vV8RHzudprYR7mwoFz6i3HFAsq2bYuWgnM8WDXHkxkk",
+  "meta": {
+    "address": "2vV8RHzudprYR7mwoFz6i3HFAsq2bYuWgnM8WDXHkxkk",
+    "name": "Bitcoin",
+    "symbol": "BTC",
+    "imageUrl": "https://assets.geckoterminal.com/2nakxudfetkwxtl2d1unl67g9f44"
+  },
+  "pools": [
+    {
+      "address": "BftwiTqhLSiog4gf1gN3CLWfvvDPrWBS8zzEn5Vd6cav",
+      "dex": "meteora-damm-v2",
+      "name": "BTC / WBTC",
+      "reserveUsd": 5079.8224,
+      "baseTokenAddress": "2vV8RHzudprYR7mwoFz6i3HFAsq2bYuWgnM8WDXHkxkk",
+      "createdAt": "2026-12-13T01:13:42Z"
+    },
+    {
+      "address": "5ZsVB8KbUXR1L53utoM8ES2m7MtRcCirzAtEpDr2g3pE",
+      "dex": "meteora-damm-v2",
+      "name": "BTC / SOL",
+      "reserveUsd": 0.00000141466657351696,
+      "baseTokenAddress": "2vV8RHzudprYR7mwoFz6i3HFAsq2bYuWgnM8WDXHkxkk",
+      "createdAt": "2026-12-13T01:14:11Z"
+    },
+    {
+      "address": "DJqzw9VKUPHzNN4iTZGG9z1pNaZwC1646Sve76fD5MJ3",
+      "dex": "meteora-dbc",
+      "name": "BTC / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2vV8RHzudprYR7mwoFz6i3HFAsq2bYuWgnM8WDXHkxkk",
+      "createdAt": "2026-12-13T01:10:43Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

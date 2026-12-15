@@ -1,0 +1,46 @@
+{
+  "address": "A1D74fA9RqeQcxdJNC67pzanVaiySyJPwcTUoyPBpump",
+  "kind": "token",
+  "mint": "A1D74fA9RqeQcxdJNC67pzanVaiySyJPwcTUoyPBpump",
+  "meta": {
+    "address": "A1D74fA9RqeQcxdJNC67pzanVaiySyJPwcTUoyPBpump",
+    "name": "Jensen Huang Coin",
+    "symbol": "JENSEN",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FUsn1YA2gxeEzF27Zzyh11FuezX1qRyswALPP5JR69MK",
+      "dex": "pumpswap",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 1390.6184,
+      "baseTokenAddress": "A1D74fA9RqeQcxdJNC67pzanVaiySyJPwcTUoyPBpump",
+      "createdAt": "2026-11-12T15:27:30Z"
+    },
+    {
+      "address": "7PdSymzJWdC45PB9niSDBrDSGQiXsSptQpsF2SLFqpyJ",
+      "dex": "meteora",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 327.1294,
+      "baseTokenAddress": "A1D74fA9RqeQcxdJNC67pzanVaiySyJPwcTUoyPBpump",
+      "createdAt": "2026-11-12T15:33:17Z"
+    },
+    {
+      "address": "EHa5fBeeRk6QfT3ZbnUhZDcyBkDZHN3qcmt7az3Tofy",
+      "dex": "meteora-damm-v2",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 5.7195001867968e-7,
+      "baseTokenAddress": "A1D74fA9RqeQcxdJNC67pzanVaiySyJPwcTUoyPBpump",
+      "createdAt": "2026-11-12T15:35:57Z"
+    },
+    {
+      "address": "Ej7v5u3Joa1pEeRp6nVNUyzfDahznZf5bVzrnnQBq1gR",
+      "dex": "pump-fun",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "A1D74fA9RqeQcxdJNC67pzanVaiySyJPwcTUoyPBpump",
+      "createdAt": "2026-11-12T15:25:20Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,38 @@
+{
+  "address": "rbzFXtaoyZZmVneVq8R1Ky5LcSHwNLzFHWCcuEkpump",
+  "kind": "token",
+  "mint": "rbzFXtaoyZZmVneVq8R1Ky5LcSHwNLzFHWCcuEkpump",
+  "meta": {
+    "address": "rbzFXtaoyZZmVneVq8R1Ky5LcSHwNLzFHWCcuEkpump",
+    "name": "Twitchcoin",
+    "symbol": "TWITCH",
+    "imageUrl": "https://assets.geckoterminal.com/5wiflieb9v85gg5e0zu48uayj7kk"
+  },
+  "pools": [
+    {
+      "address": "2ivA1w72zgdfUDkpSvM5BBQtKaoDyfXgP78m3yY8vKCK",
+      "dex": "pumpswap",
+      "name": "TWITCH / SOL",
+      "reserveUsd": 1232.2171,
+      "baseTokenAddress": "rbzFXtaoyZZmVneVq8R1Ky5LcSHwNLzFHWCcuEkpump",
+      "createdAt": "2026-12-14T00:20:53Z"
+    },
+    {
+      "address": "FhhzX8jnvbjDGmvnLUAsHsCM5c6m8Y9jsXq18AiLAafQ",
+      "dex": "pump-fun",
+      "name": "OMEGALUL / TWITCH",
+      "reserveUsd": 86.2978,
+      "baseTokenAddress": "7qGCrPCXpSs7M4BPxS5NDqA11oS7VHPBDYhRsfSupump",
+      "createdAt": "2026-12-14T00:23:32Z"
+    },
+    {
+      "address": "AQKssAt8NPiwUgbg9L4U9PY6jECM5nYBWT1q7ztHfpGo",
+      "dex": "pump-fun",
+      "name": "TWITCH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "rbzFXtaoyZZmVneVq8R1Ky5LcSHwNLzFHWCcuEkpump",
+      "createdAt": "2026-12-14T00:08:10Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

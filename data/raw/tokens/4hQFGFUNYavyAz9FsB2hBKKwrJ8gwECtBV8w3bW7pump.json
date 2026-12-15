@@ -1,0 +1,38 @@
+{
+  "address": "4hQFGFUNYavyAz9FsB2hBKKwrJ8gwECtBV8w3bW7pump",
+  "kind": "token",
+  "mint": "4hQFGFUNYavyAz9FsB2hBKKwrJ8gwECtBV8w3bW7pump",
+  "meta": {
+    "address": "4hQFGFUNYavyAz9FsB2hBKKwrJ8gwECtBV8w3bW7pump",
+    "name": "Steve",
+    "symbol": "STEVE",
+    "imageUrl": "https://assets.geckoterminal.com/bvdej57irhn1gi9sy3a2lk1tonfo"
+  },
+  "pools": [
+    {
+      "address": "DcBxXUYnzKHYL2msvw6C4qFEaD6JBEiMuP7jSKVEduTc",
+      "dex": "pumpswap",
+      "name": "STEVE / SOL",
+      "reserveUsd": 1287.1461,
+      "baseTokenAddress": "4hQFGFUNYavyAz9FsB2hBKKwrJ8gwECtBV8w3bW7pump",
+      "createdAt": "2026-11-10T20:15:55Z"
+    },
+    {
+      "address": "92eaAqbZxEYkvud8sBGHNCFj5vVKJ9vmGQZcQ9doRtyF",
+      "dex": "meteora-damm-v2",
+      "name": "STEVE / SOL",
+      "reserveUsd": 1.67763760631438e-7,
+      "baseTokenAddress": "4hQFGFUNYavyAz9FsB2hBKKwrJ8gwECtBV8w3bW7pump",
+      "createdAt": "2026-11-10T20:18:35Z"
+    },
+    {
+      "address": "4zG5MHTRAbiMoCBjuYnBVCy8dwnJX6VPtpYwoa81Yxb9",
+      "dex": "pump-fun",
+      "name": "STEVE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4hQFGFUNYavyAz9FsB2hBKKwrJ8gwECtBV8w3bW7pump",
+      "createdAt": "2026-11-10T20:03:49Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

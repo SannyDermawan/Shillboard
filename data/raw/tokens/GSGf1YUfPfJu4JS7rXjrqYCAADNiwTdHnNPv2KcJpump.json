@@ -1,0 +1,38 @@
+{
+  "address": "GSGf1YUfPfJu4JS7rXjrqYCAADNiwTdHnNPv2KcJpump",
+  "kind": "token",
+  "mint": "GSGf1YUfPfJu4JS7rXjrqYCAADNiwTdHnNPv2KcJpump",
+  "meta": {
+    "address": "GSGf1YUfPfJu4JS7rXjrqYCAADNiwTdHnNPv2KcJpump",
+    "name": "investinu",
+    "symbol": "investinu",
+    "imageUrl": "https://assets.geckoterminal.com/qlp390eu52kkilxf6er7trat74rb"
+  },
+  "pools": [
+    {
+      "address": "2m3Eg6D9Vnor1h28zRUiJRbq4osnBmfuzZFaHUS3QggK",
+      "dex": "pumpswap",
+      "name": "investinu / SOL",
+      "reserveUsd": 1478.1772,
+      "baseTokenAddress": "GSGf1YUfPfJu4JS7rXjrqYCAADNiwTdHnNPv2KcJpump",
+      "createdAt": "2026-11-15T14:19:51Z"
+    },
+    {
+      "address": "DRrCxscBbv9pdYyddXixqGy8bxm9YUY6DKauPMUgiALy",
+      "dex": "meteora-damm-v2",
+      "name": "investinu / SOL",
+      "reserveUsd": 1.42441050791232e-7,
+      "baseTokenAddress": "GSGf1YUfPfJu4JS7rXjrqYCAADNiwTdHnNPv2KcJpump",
+      "createdAt": "2026-11-15T14:22:41Z"
+    },
+    {
+      "address": "g6XwPY9zSt6CvZC95yL7czCd8p91PACjTFJDnc8EBaJ",
+      "dex": "pump-fun",
+      "name": "investinu / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GSGf1YUfPfJu4JS7rXjrqYCAADNiwTdHnNPv2KcJpump",
+      "createdAt": "2026-11-15T14:19:51Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

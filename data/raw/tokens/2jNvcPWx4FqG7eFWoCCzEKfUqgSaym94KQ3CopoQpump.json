@@ -1,0 +1,30 @@
+{
+  "address": "2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump",
+  "kind": "token",
+  "mint": "2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump",
+  "meta": {
+    "address": "2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump",
+    "name": "xQc the Prompter",
+    "symbol": "xQc",
+    "imageUrl": "https://assets.geckoterminal.com/21m0vi294nk0fuc52r0ilzk5lmkl"
+  },
+  "pools": [
+    {
+      "address": "EghdQWB9itqMXqpfui9yQbXGYhwdcrgfYbhVLNv7LEQ2",
+      "dex": "pumpswap",
+      "name": "xQc / SOL",
+      "reserveUsd": 1452.1617,
+      "baseTokenAddress": "2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump",
+      "createdAt": "2026-12-13T19:38:23Z"
+    },
+    {
+      "address": "DaLiVq9rng4EDRTLFtBrzaKLTCpBZy4E8cQr2zNVp2Uf",
+      "dex": "pump-fun",
+      "name": "xQc / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump",
+      "createdAt": "2026-12-13T19:31:02Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

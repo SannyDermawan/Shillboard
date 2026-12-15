@@ -1,0 +1,38 @@
+{
+  "address": "7By4nMjyfbFHsWMqQikpcd4P1MZQMaRFo2Z3L6jZpump",
+  "kind": "token",
+  "mint": "7By4nMjyfbFHsWMqQikpcd4P1MZQMaRFo2Z3L6jZpump",
+  "meta": {
+    "address": "7By4nMjyfbFHsWMqQikpcd4P1MZQMaRFo2Z3L6jZpump",
+    "name": "The Drunk Raccoon",
+    "symbol": "ROCKY",
+    "imageUrl": "https://assets.geckoterminal.com/vhrjzizovmfldh467trykv58md0t"
+  },
+  "pools": [
+    {
+      "address": "AdhXTdd7ZwDgqxE3WPFEqLqECGxEXQNT9BwuApnE4YFi",
+      "dex": "pumpswap",
+      "name": "ROCKY / SOL",
+      "reserveUsd": 1366.8399,
+      "baseTokenAddress": "7By4nMjyfbFHsWMqQikpcd4P1MZQMaRFo2Z3L6jZpump",
+      "createdAt": "2026-11-13T07:27:51Z"
+    },
+    {
+      "address": "BgGXhfHADZSimEac3QRfdvE12nGSAaA1xE4p9xAgjz1r",
+      "dex": "meteora-damm-v2",
+      "name": "ROCKY / SOL",
+      "reserveUsd": 0.00000120610386275384,
+      "baseTokenAddress": "7By4nMjyfbFHsWMqQikpcd4P1MZQMaRFo2Z3L6jZpump",
+      "createdAt": "2026-11-13T07:09:05Z"
+    },
+    {
+      "address": "6oQpt2rAWP26RxRZX2vb1tvjUe4DgWHwqnUC5ynUWkBs",
+      "dex": "pump-fun",
+      "name": "ROCKY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7By4nMjyfbFHsWMqQikpcd4P1MZQMaRFo2Z3L6jZpump",
+      "createdAt": "2026-11-13T06:31:36Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

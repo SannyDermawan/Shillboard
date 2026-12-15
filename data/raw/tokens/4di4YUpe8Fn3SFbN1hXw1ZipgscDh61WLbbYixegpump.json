@@ -1,0 +1,30 @@
+{
+  "address": "4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump",
+  "kind": "token",
+  "mint": "4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump",
+  "meta": {
+    "address": "4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump",
+    "name": "GLOOSH",
+    "symbol": "GLOOSH",
+    "imageUrl": "https://assets.geckoterminal.com/kv2b06r3boyhvh1lbvixhwlh089z"
+  },
+  "pools": [
+    {
+      "address": "J8vs3pjU2GaZyXJJcEcL2rLJAR4vcjeAoht3t1ASwJUp",
+      "dex": "pumpswap",
+      "name": "GLOOSH / SOL",
+      "reserveUsd": 72409.0629,
+      "baseTokenAddress": "4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump",
+      "createdAt": "2026-12-14T04:31:06Z"
+    },
+    {
+      "address": "4nR8PNwjRoiT1NGJ89fTQyR3AguS1i5DX4iu52mpecoP",
+      "dex": "pump-fun",
+      "name": "GLOOSH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump",
+      "createdAt": "2026-12-14T04:27:07Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

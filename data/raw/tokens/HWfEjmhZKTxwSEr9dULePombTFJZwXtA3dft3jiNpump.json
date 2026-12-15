@@ -1,0 +1,46 @@
+{
+  "address": "HWfEjmhZKTxwSEr9dULePombTFJZwXtA3dft3jiNpump",
+  "kind": "token",
+  "mint": "HWfEjmhZKTxwSEr9dULePombTFJZwXtA3dft3jiNpump",
+  "meta": {
+    "address": "HWfEjmhZKTxwSEr9dULePombTFJZwXtA3dft3jiNpump",
+    "name": "PUMPFUN PROTECTION ACT",
+    "symbol": "PPA",
+    "imageUrl": "https://assets.geckoterminal.com/sjvmo4ihralko10peau0ugqkigfy"
+  },
+  "pools": [
+    {
+      "address": "6V4gPE7ecbqfHUcLZrMGiggngrSptHdJ9d4VZsMFTaBW",
+      "dex": "pump-fun",
+      "name": "PPA / SOL",
+      "reserveUsd": 6103.5286,
+      "baseTokenAddress": "HWfEjmhZKTxwSEr9dULePombTFJZwXtA3dft3jiNpump",
+      "createdAt": "2026-11-13T21:01:19Z"
+    },
+    {
+      "address": "GLZTH5R4tBZHaszQqjjnAp3tKR26Wv3tBtabxnASDTt6",
+      "dex": "pumpswap",
+      "name": "PPA / SOL",
+      "reserveUsd": 1560.0695,
+      "baseTokenAddress": "HWfEjmhZKTxwSEr9dULePombTFJZwXtA3dft3jiNpump",
+      "createdAt": "2026-11-13T21:01:51Z"
+    },
+    {
+      "address": "CTerDYug7g5B4AUYSmyhu19Xnen5t2aMaBnBehohkv9T",
+      "dex": "meteora-damm-v2",
+      "name": "PPA / SOL",
+      "reserveUsd": 2.35300812414403e-7,
+      "baseTokenAddress": "HWfEjmhZKTxwSEr9dULePombTFJZwXtA3dft3jiNpump",
+      "createdAt": "2026-11-13T21:01:51Z"
+    },
+    {
+      "address": "C1b5ogASteodZ4JjudJ4io9EVwXy1dfX8r1j5QMixyiK",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / PPA",
+      "reserveUsd": 5.17614766342573e-11,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-11-13T21:14:11Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

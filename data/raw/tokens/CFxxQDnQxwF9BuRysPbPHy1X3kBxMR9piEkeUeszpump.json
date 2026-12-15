@@ -1,0 +1,30 @@
+{
+  "address": "CFxxQDnQxwF9BuRysPbPHy1X3kBxMR9piEkeUeszpump",
+  "kind": "token",
+  "mint": "CFxxQDnQxwF9BuRysPbPHy1X3kBxMR9piEkeUeszpump",
+  "meta": {
+    "address": "CFxxQDnQxwF9BuRysPbPHy1X3kBxMR9piEkeUeszpump",
+    "name": "fomo.gay",
+    "symbol": "homo",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "GAYAVh5Zi1F3MV85TubJ4UbdWtAUf8UdowTvRJoxA2y5",
+      "dex": "pumpswap",
+      "name": "homo / SOL",
+      "reserveUsd": 1451.8488,
+      "baseTokenAddress": "CFxxQDnQxwF9BuRysPbPHy1X3kBxMR9piEkeUeszpump",
+      "createdAt": "2026-11-07T15:11:16Z"
+    },
+    {
+      "address": "Ft7z5urjCbqm4CfDk581SQv7mTjHphre9Fx762aTCASi",
+      "dex": "pump-fun",
+      "name": "homo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CFxxQDnQxwF9BuRysPbPHy1X3kBxMR9piEkeUeszpump",
+      "createdAt": "2026-11-07T15:05:00Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

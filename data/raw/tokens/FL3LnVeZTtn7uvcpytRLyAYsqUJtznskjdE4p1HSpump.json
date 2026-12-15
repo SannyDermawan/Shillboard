@@ -1,0 +1,30 @@
+{
+  "address": "FL3LnVeZTtn7uvcpytRLyAYsqUJtznskjdE4p1HSpump",
+  "kind": "token",
+  "mint": "FL3LnVeZTtn7uvcpytRLyAYsqUJtznskjdE4p1HSpump",
+  "meta": {
+    "address": "FL3LnVeZTtn7uvcpytRLyAYsqUJtznskjdE4p1HSpump",
+    "name": "Useless Market",
+    "symbol": "UM",
+    "imageUrl": "https://assets.geckoterminal.com/q05sxq47o7grv92vqgz97ujxvf3u"
+  },
+  "pools": [
+    {
+      "address": "4ECkS25gto4hChi8eyUfuAftSu12qKdSHpGSqxeHafQk",
+      "dex": "pumpswap",
+      "name": "UM / SOL",
+      "reserveUsd": 1204.0761,
+      "baseTokenAddress": "FL3LnVeZTtn7uvcpytRLyAYsqUJtznskjdE4p1HSpump",
+      "createdAt": "2026-11-14T23:44:33Z"
+    },
+    {
+      "address": "7HnHz5D1ym4nd6NZeo8mPXXBkMrnezpKSCqK9zJ4Magu",
+      "dex": "pump-fun",
+      "name": "UM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FL3LnVeZTtn7uvcpytRLyAYsqUJtznskjdE4p1HSpump",
+      "createdAt": "2026-11-14T23:43:21Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

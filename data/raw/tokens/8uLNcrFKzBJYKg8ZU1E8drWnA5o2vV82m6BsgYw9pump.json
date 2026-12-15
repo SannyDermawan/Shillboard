@@ -1,0 +1,38 @@
+{
+  "address": "8uLNcrFKzBJYKg8ZU1E8drWnA5o2vV82m6BsgYw9pump",
+  "kind": "token",
+  "mint": "8uLNcrFKzBJYKg8ZU1E8drWnA5o2vV82m6BsgYw9pump",
+  "meta": {
+    "address": "8uLNcrFKzBJYKg8ZU1E8drWnA5o2vV82m6BsgYw9pump",
+    "name": "Forkyu",
+    "symbol": "FORKYU",
+    "imageUrl": "https://assets.geckoterminal.com/5pzdi2c8ym48nnml000xxcw7i5vt"
+  },
+  "pools": [
+    {
+      "address": "H7XnTo8MejE7QG1Uf2Sm2YPfZ8kck64S49eXJxGxV6Dq",
+      "dex": "pumpswap",
+      "name": "FORKYU / SOL",
+      "reserveUsd": 2067.0118,
+      "baseTokenAddress": "8uLNcrFKzBJYKg8ZU1E8drWnA5o2vV82m6BsgYw9pump",
+      "createdAt": "2026-11-12T02:10:43Z"
+    },
+    {
+      "address": "F7QLyDVxB9xGEcPMuvEcfNWMUfEKPyMhm1W6sVNHeCT",
+      "dex": "meteora-damm-v2",
+      "name": "FORKYU / SOL",
+      "reserveUsd": 8.36568400966529e-8,
+      "baseTokenAddress": "8uLNcrFKzBJYKg8ZU1E8drWnA5o2vV82m6BsgYw9pump",
+      "createdAt": "2026-11-12T02:25:31Z"
+    },
+    {
+      "address": "B9Dgz6CUDE9CkqFC1kXsy6xMge58HpN34Bhz4vUnnuLq",
+      "dex": "pump-fun",
+      "name": "FORKYU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8uLNcrFKzBJYKg8ZU1E8drWnA5o2vV82m6BsgYw9pump",
+      "createdAt": "2026-11-12T01:56:36Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

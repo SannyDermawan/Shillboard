@@ -1,0 +1,46 @@
+{
+  "address": "FyHakvZH3L4UABSQYK7e9ECEzWV37u7GTkmAbHXspump",
+  "kind": "token",
+  "mint": "FyHakvZH3L4UABSQYK7e9ECEzWV37u7GTkmAbHXspump",
+  "meta": {
+    "address": "FyHakvZH3L4UABSQYK7e9ECEzWV37u7GTkmAbHXspump",
+    "name": "ni hao inu",
+    "symbol": "inuhao",
+    "imageUrl": "https://assets.geckoterminal.com/p3by9ovn28vyq4oxjjnzwnh0n2jr"
+  },
+  "pools": [
+    {
+      "address": "AQFC3QfATJggPQEuQGS65RuAQq5u2Pin6MYjz1eu4s31",
+      "dex": "pumpswap",
+      "name": "inuhao / SOL",
+      "reserveUsd": 2400.6069,
+      "baseTokenAddress": "FyHakvZH3L4UABSQYK7e9ECEzWV37u7GTkmAbHXspump",
+      "createdAt": "2026-11-12T10:16:17Z"
+    },
+    {
+      "address": "FEQuViS9Lc9VJiZbvYiZ697xQ6gwTmY7fGSsRBAb4vge",
+      "dex": "pumpswap",
+      "name": "57651 / inuhao",
+      "reserveUsd": 0.0424,
+      "baseTokenAddress": "57651PAVutNCTppbhuS35BQJzBBM4LqG1PxB9XDDNzS7",
+      "createdAt": "2026-11-14T07:49:36Z"
+    },
+    {
+      "address": "Cmf27hFwhhHYp8HPghcRynPYuVnVTRW1YbHmVe2D6Yfa",
+      "dex": "meteora-damm-v2",
+      "name": "inuhao / SOL",
+      "reserveUsd": 3.51515926782715e-7,
+      "baseTokenAddress": "FyHakvZH3L4UABSQYK7e9ECEzWV37u7GTkmAbHXspump",
+      "createdAt": "2026-11-12T10:22:23Z"
+    },
+    {
+      "address": "jLWfh3tLi4jr7GJEjrj9H7q9w4nizmBok1ZnMH8qomB",
+      "dex": "pump-fun",
+      "name": "inuhao / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FyHakvZH3L4UABSQYK7e9ECEzWV37u7GTkmAbHXspump",
+      "createdAt": "2026-11-12T10:16:17Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

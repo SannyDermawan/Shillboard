@@ -1,0 +1,38 @@
+{
+  "address": "EeTf7Pp9bBGZmy2diaf7UbrTQSthMXB4eJ6zd2zwpump",
+  "kind": "token",
+  "mint": "EeTf7Pp9bBGZmy2diaf7UbrTQSthMXB4eJ6zd2zwpump",
+  "meta": {
+    "address": "EeTf7Pp9bBGZmy2diaf7UbrTQSthMXB4eJ6zd2zwpump",
+    "name": "HEDGE",
+    "symbol": "HEDGE",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "Djg5kqrhxGwS85ZUEmSxoT2bLYACco467KGvixerFMce",
+      "dex": "pumpswap",
+      "name": "HEDGE / SOL",
+      "reserveUsd": 1281.6968,
+      "baseTokenAddress": "EeTf7Pp9bBGZmy2diaf7UbrTQSthMXB4eJ6zd2zwpump",
+      "createdAt": "2026-11-13T22:44:15Z"
+    },
+    {
+      "address": "JCnHS5s1L7C8JNBykSt4zmpYZ2w5SAq5JPTFAYqVge9K",
+      "dex": "meteora-damm-v2",
+      "name": "HEDGE / SOL",
+      "reserveUsd": 3.92026293815269e-7,
+      "baseTokenAddress": "EeTf7Pp9bBGZmy2diaf7UbrTQSthMXB4eJ6zd2zwpump",
+      "createdAt": "2026-11-13T22:51:48Z"
+    },
+    {
+      "address": "4yKkVESzMDuPot2yA8dsP8d1i3HeBiC4GG4qjfM8uhVV",
+      "dex": "pump-fun",
+      "name": "HEDGE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EeTf7Pp9bBGZmy2diaf7UbrTQSthMXB4eJ6zd2zwpump",
+      "createdAt": "2026-11-13T22:42:44Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

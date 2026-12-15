@@ -1,0 +1,38 @@
+{
+  "address": "4wbd2wfXTRBHtyQQLcVgDPpLsBGYcVMrPrNY6XRGxAiP",
+  "kind": "token",
+  "mint": "4wbd2wfXTRBHtyQQLcVgDPpLsBGYcVMrPrNY6XRGxAiP",
+  "meta": {
+    "address": "4wbd2wfXTRBHtyQQLcVgDPpLsBGYcVMrPrNY6XRGxAiP",
+    "name": "Inscribe",
+    "symbol": "Inscribe",
+    "imageUrl": "https://assets.geckoterminal.com/h5m3g1add6g7t3m33mwqtb1nu3pf"
+  },
+  "pools": [
+    {
+      "address": "B5j8HSvgemGTnZ77sQM4rN7tMZ3z9T2RQcR4vCsT4ZdN",
+      "dex": "pumpswap",
+      "name": "Inscribe / SOL",
+      "reserveUsd": 0.0609,
+      "baseTokenAddress": "4wbd2wfXTRBHtyQQLcVgDPpLsBGYcVMrPrNY6XRGxAiP",
+      "createdAt": "2026-12-14T12:27:05Z"
+    },
+    {
+      "address": "9G7dFQqdhyGjxnSGpxBf8f1pvMsUTPwrH1VPJGhQ3YBg",
+      "dex": "meteora-damm-v2",
+      "name": "Inscribe / SOL",
+      "reserveUsd": 0.0111,
+      "baseTokenAddress": "4wbd2wfXTRBHtyQQLcVgDPpLsBGYcVMrPrNY6XRGxAiP",
+      "createdAt": "2026-12-14T12:27:05Z"
+    },
+    {
+      "address": "BrHD7bvWtrT6cCZKquvXU4GfsUEdTDxNCJKzJTatXAQp",
+      "dex": "meteora-dbc",
+      "name": "Inscribe / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4wbd2wfXTRBHtyQQLcVgDPpLsBGYcVMrPrNY6XRGxAiP",
+      "createdAt": "2026-12-14T12:27:05Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

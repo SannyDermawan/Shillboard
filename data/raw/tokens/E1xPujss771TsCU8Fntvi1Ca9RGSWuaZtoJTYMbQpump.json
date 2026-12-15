@@ -1,0 +1,38 @@
+{
+  "address": "E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump",
+  "kind": "token",
+  "mint": "E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump",
+  "meta": {
+    "address": "E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump",
+    "name": "We are all frens",
+    "symbol": "FRENS",
+    "imageUrl": "https://assets.geckoterminal.com/cj52a1j5mcrviydq6rnsbxez0616"
+  },
+  "pools": [
+    {
+      "address": "5MRAuMpQU6CAqyYjGgBya57NhYqadkQCZkzbzoWparYp",
+      "dex": "pumpswap",
+      "name": "FRENS / SOL",
+      "reserveUsd": 49620.8308,
+      "baseTokenAddress": "E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump",
+      "createdAt": "2026-12-15T02:10:05Z"
+    },
+    {
+      "address": "44UTdTJphK98oNhDVVSjRGry8Hh1bEUnHqC5Vtv2y6xC",
+      "dex": "meteora",
+      "name": "FRENS / SOL",
+      "reserveUsd": 28.6448,
+      "baseTokenAddress": "E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump",
+      "createdAt": "2026-12-15T02:51:56Z"
+    },
+    {
+      "address": "BEivTYzm4j1YFrGP6hdBkqRQnDcwM7Q54DZqqEStfcDc",
+      "dex": "pump-fun",
+      "name": "FRENS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump",
+      "createdAt": "2026-12-15T02:10:05Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

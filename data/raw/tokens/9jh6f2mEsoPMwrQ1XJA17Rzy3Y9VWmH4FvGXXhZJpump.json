@@ -1,0 +1,38 @@
+{
+  "address": "9jh6f2mEsoPMwrQ1XJA17Rzy3Y9VWmH4FvGXXhZJpump",
+  "kind": "token",
+  "mint": "9jh6f2mEsoPMwrQ1XJA17Rzy3Y9VWmH4FvGXXhZJpump",
+  "meta": {
+    "address": "9jh6f2mEsoPMwrQ1XJA17Rzy3Y9VWmH4FvGXXhZJpump",
+    "name": "GTA 6  Ballfin",
+    "symbol": "Ballfin",
+    "imageUrl": "https://assets.geckoterminal.com/lnmmzwdb6zn22nqi6ys6z4agwcb2"
+  },
+  "pools": [
+    {
+      "address": "EignCPKyjhEvJzC5KBihkVtcEXBHagBX4dPcy47Tcp87",
+      "dex": "pumpswap",
+      "name": "Ballfin / SOL",
+      "reserveUsd": 1582.991,
+      "baseTokenAddress": "9jh6f2mEsoPMwrQ1XJA17Rzy3Y9VWmH4FvGXXhZJpump",
+      "createdAt": "2026-11-13T20:04:29Z"
+    },
+    {
+      "address": "78cH2YdnTdqLZPntECxqqst7tmLdo7EdTmG3uiDEqQY2",
+      "dex": "meteora-damm-v2",
+      "name": "Ballfin / SOL",
+      "reserveUsd": 3.95164288680415e-7,
+      "baseTokenAddress": "9jh6f2mEsoPMwrQ1XJA17Rzy3Y9VWmH4FvGXXhZJpump",
+      "createdAt": "2026-11-13T20:06:05Z"
+    },
+    {
+      "address": "ELRPorFWu8Vhevn87SspBNpzpsXRQYaLP5rPr9e96oZY",
+      "dex": "pump-fun",
+      "name": "Ballfin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9jh6f2mEsoPMwrQ1XJA17Rzy3Y9VWmH4FvGXXhZJpump",
+      "createdAt": "2026-11-13T20:04:29Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

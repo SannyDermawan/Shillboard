@@ -1,0 +1,30 @@
+{
+  "address": "AitksCRn29wLXgf6AGJbcszX9maZtVg62D1bV4expump",
+  "kind": "token",
+  "mint": "AitksCRn29wLXgf6AGJbcszX9maZtVg62D1bV4expump",
+  "meta": {
+    "address": "AitksCRn29wLXgf6AGJbcszX9maZtVg62D1bV4expump",
+    "name": "Maximus",
+    "symbol": "MAX",
+    "imageUrl": "https://assets.geckoterminal.com/jaol1ur4g4f5rwrui2o0qmhgx6zp"
+  },
+  "pools": [
+    {
+      "address": "8JrY8TSh5bkaR87ytYgNJxipV4Mh5yzABEvJvuNPz6o7",
+      "dex": "pumpswap",
+      "name": "MAX / SOL",
+      "reserveUsd": 1438.7456,
+      "baseTokenAddress": "AitksCRn29wLXgf6AGJbcszX9maZtVg62D1bV4expump",
+      "createdAt": "2026-11-12T02:04:04Z"
+    },
+    {
+      "address": "8nFRT17EwZdd3jdWfvzFnum8ysjFCf8hQfakJ2Hr6DDB",
+      "dex": "pump-fun",
+      "name": "MAX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AitksCRn29wLXgf6AGJbcszX9maZtVg62D1bV4expump",
+      "createdAt": "2026-11-12T02:04:04Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

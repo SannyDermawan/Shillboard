@@ -1,0 +1,38 @@
+{
+  "address": "52TS3puKfM3rsQBTR7K7rcqPRUNSh7XnnPKo3n3Ppump",
+  "kind": "token",
+  "mint": "52TS3puKfM3rsQBTR7K7rcqPRUNSh7XnnPKo3n3Ppump",
+  "meta": {
+    "address": "52TS3puKfM3rsQBTR7K7rcqPRUNSh7XnnPKo3n3Ppump",
+    "name": "pearl computer",
+    "symbol": "PEARL",
+    "imageUrl": "https://assets.geckoterminal.com/ovndyqmkowf6w5d43lekxy1n3043"
+  },
+  "pools": [
+    {
+      "address": "D1zNKgEhfwtV1Vma9fyMQ6A48gu7ioDBLnuQKs8AXpEs",
+      "dex": "pumpswap",
+      "name": "PEARL / SOL",
+      "reserveUsd": 1239.7166,
+      "baseTokenAddress": "52TS3puKfM3rsQBTR7K7rcqPRUNSh7XnnPKo3n3Ppump",
+      "createdAt": "2026-11-10T15:44:39Z"
+    },
+    {
+      "address": "3RSU8BTHJ3grupTu5USbAkU3mD7cskRVsSYWXPxMo61D",
+      "dex": "meteora-damm-v2",
+      "name": "PEARL / SOL",
+      "reserveUsd": 8.20836048909256e-8,
+      "baseTokenAddress": "52TS3puKfM3rsQBTR7K7rcqPRUNSh7XnnPKo3n3Ppump",
+      "createdAt": "2026-11-10T15:48:21Z"
+    },
+    {
+      "address": "G1Z1HoFDdqAubc6nfrm7n7v3dMg6sNzuZNdbnd3jUNzb",
+      "dex": "pump-fun",
+      "name": "PEARL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "52TS3puKfM3rsQBTR7K7rcqPRUNSh7XnnPKo3n3Ppump",
+      "createdAt": "2026-11-10T15:41:02Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

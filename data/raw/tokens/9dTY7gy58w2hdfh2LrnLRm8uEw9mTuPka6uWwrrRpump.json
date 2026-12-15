@@ -1,0 +1,38 @@
+{
+  "address": "9dTY7gy58w2hdfh2LrnLRm8uEw9mTuPka6uWwrrRpump",
+  "kind": "token",
+  "mint": "9dTY7gy58w2hdfh2LrnLRm8uEw9mTuPka6uWwrrRpump",
+  "meta": {
+    "address": "9dTY7gy58w2hdfh2LrnLRm8uEw9mTuPka6uWwrrRpump",
+    "name": "Lode",
+    "symbol": "Lode",
+    "imageUrl": "https://assets.geckoterminal.com/0x9bzuzquz03bgkjauvgnb0rgzst"
+  },
+  "pools": [
+    {
+      "address": "9EUhp9EK2QrNFcRhkXdaS65MuQdcHqTmcAdoA3rGJixq",
+      "dex": "pumpswap",
+      "name": "Lode / SOL",
+      "reserveUsd": 1951.9677,
+      "baseTokenAddress": "9dTY7gy58w2hdfh2LrnLRm8uEw9mTuPka6uWwrrRpump",
+      "createdAt": "2026-11-12T03:40:57Z"
+    },
+    {
+      "address": "FBBGoS469ZW13kxFjAbWww2esVRdxsrPj2HPviKhvbMm",
+      "dex": "meteora-damm-v2",
+      "name": "Lode / SOL",
+      "reserveUsd": 4.97891328300397e-7,
+      "baseTokenAddress": "9dTY7gy58w2hdfh2LrnLRm8uEw9mTuPka6uWwrrRpump",
+      "createdAt": "2026-11-12T03:42:12Z"
+    },
+    {
+      "address": "EFx47tfdV89dp8HCykotr7jQ6JwsRRuLnH7F8XjGyJM8",
+      "dex": "pump-fun",
+      "name": "Lode / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9dTY7gy58w2hdfh2LrnLRm8uEw9mTuPka6uWwrrRpump",
+      "createdAt": "2026-11-12T03:40:48Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

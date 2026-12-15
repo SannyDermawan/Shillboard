@@ -1,0 +1,38 @@
+{
+  "address": "3DjMTYh64TaCR9vxas8X7z8GpaM6ULGncpBHfbXBpump",
+  "kind": "token",
+  "mint": "3DjMTYh64TaCR9vxas8X7z8GpaM6ULGncpBHfbXBpump",
+  "meta": {
+    "address": "3DjMTYh64TaCR9vxas8X7z8GpaM6ULGncpBHfbXBpump",
+    "name": "Vice city",
+    "symbol": "VICECITY",
+    "imageUrl": "https://assets.geckoterminal.com/mhmvr32j9nmh5fc8580fpmq40y1f"
+  },
+  "pools": [
+    {
+      "address": "2rXCdHtAEF4h71jXqREvTdvHYgCv9c7J3jU2SpYivFqt",
+      "dex": "pumpswap",
+      "name": "VICECITY / SOL",
+      "reserveUsd": 1348.36,
+      "baseTokenAddress": "3DjMTYh64TaCR9vxas8X7z8GpaM6ULGncpBHfbXBpump",
+      "createdAt": "2026-11-08T23:45:14Z"
+    },
+    {
+      "address": "9Y4DMGV6KYnb7X1WGaEd4hTFqfLg4igpJgtvs6krQPU1",
+      "dex": "meteora-damm-v2",
+      "name": "VICECITY / SOL",
+      "reserveUsd": 8.72811506850883e-8,
+      "baseTokenAddress": "3DjMTYh64TaCR9vxas8X7z8GpaM6ULGncpBHfbXBpump",
+      "createdAt": "2026-11-08T23:43:50Z"
+    },
+    {
+      "address": "DaS9XfPmb9DtqJst9jwzJF3fbz97YAu1RXCJuVAyUT7q",
+      "dex": "pump-fun",
+      "name": "VICECITY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3DjMTYh64TaCR9vxas8X7z8GpaM6ULGncpBHfbXBpump",
+      "createdAt": "2026-11-08T23:42:36Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

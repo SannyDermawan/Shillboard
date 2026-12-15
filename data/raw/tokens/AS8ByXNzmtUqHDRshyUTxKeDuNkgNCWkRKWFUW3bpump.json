@@ -1,0 +1,54 @@
+{
+  "address": "AS8ByXNzmtUqHDRshyUTxKeDuNkgNCWkRKWFUW3bpump",
+  "kind": "token",
+  "mint": "AS8ByXNzmtUqHDRshyUTxKeDuNkgNCWkRKWFUW3bpump",
+  "meta": {
+    "address": "AS8ByXNzmtUqHDRshyUTxKeDuNkgNCWkRKWFUW3bpump",
+    "name": "The Retarded Cat",
+    "symbol": "MEIMEI",
+    "imageUrl": "https://assets.geckoterminal.com/t6ogb4w69xbitwjv3i7l6194eogq"
+  },
+  "pools": [
+    {
+      "address": "8pN51LVxXFKvaoB3kUBdusrX8uzspVZeLWu7HNBPhGxP",
+      "dex": "pumpswap",
+      "name": "MEIMEI / SOL",
+      "reserveUsd": 1366.0127,
+      "baseTokenAddress": "AS8ByXNzmtUqHDRshyUTxKeDuNkgNCWkRKWFUW3bpump",
+      "createdAt": "2026-11-15T19:35:48Z"
+    },
+    {
+      "address": "3bU9i11Gu4A6ycHSLktJ1jfdmw53wC2PRmYx4pyaMW74",
+      "dex": "meteora-damm-v2",
+      "name": "MEIMEI / USDC",
+      "reserveUsd": 0.0000130141041310072,
+      "baseTokenAddress": "AS8ByXNzmtUqHDRshyUTxKeDuNkgNCWkRKWFUW3bpump",
+      "createdAt": "2026-11-15T19:19:58Z"
+    },
+    {
+      "address": "HfufF2BPmWcwg1bsaW1SPnfoMu8Bf4m9n7oGNhX412vv",
+      "dex": "meteora-damm-v2",
+      "name": "MEIMEI / USDT",
+      "reserveUsd": 0.0000119973656877257,
+      "baseTokenAddress": "AS8ByXNzmtUqHDRshyUTxKeDuNkgNCWkRKWFUW3bpump",
+      "createdAt": "2026-11-15T19:20:03Z"
+    },
+    {
+      "address": "ASoW2UozZfYMN9Mt3xFfjFLAWDYfc7SZGaKdumy6nP19",
+      "dex": "meteora-damm-v2",
+      "name": "MEIMEI / SOL",
+      "reserveUsd": 0.00000122333362955552,
+      "baseTokenAddress": "AS8ByXNzmtUqHDRshyUTxKeDuNkgNCWkRKWFUW3bpump",
+      "createdAt": "2026-11-15T19:19:54Z"
+    },
+    {
+      "address": "7ryfyr1poB6AnHYbY6apRUjE29CnineChLre5wvyqUkQ",
+      "dex": "pump-fun",
+      "name": "MEIMEI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AS8ByXNzmtUqHDRshyUTxKeDuNkgNCWkRKWFUW3bpump",
+      "createdAt": "2026-11-15T19:10:31Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,38 @@
+{
+  "address": "BZ34gaXMWFsttaMfyLTmHjMRWeW6AD24Tk4Qcqq6pump",
+  "kind": "token",
+  "mint": "BZ34gaXMWFsttaMfyLTmHjMRWeW6AD24Tk4Qcqq6pump",
+  "meta": {
+    "address": "BZ34gaXMWFsttaMfyLTmHjMRWeW6AD24Tk4Qcqq6pump",
+    "name": "Rev",
+    "symbol": "REV",
+    "imageUrl": "https://assets.geckoterminal.com/jmjpe089uly9osre5iw8p4pkjn8f"
+  },
+  "pools": [
+    {
+      "address": "9fjQVzmZp8MLW52QMtqhXM9mJC29MSDmyH5DnunrYiQE",
+      "dex": "pumpswap",
+      "name": "REV / SOL",
+      "reserveUsd": 1882.2894,
+      "baseTokenAddress": "BZ34gaXMWFsttaMfyLTmHjMRWeW6AD24Tk4Qcqq6pump",
+      "createdAt": "2026-11-09T14:27:26Z"
+    },
+    {
+      "address": "DZJdZCgUyTpWuNQcpzFYXeSnFoTrm7RyRycS8mpUftZe",
+      "dex": "meteora-damm-v2",
+      "name": "REV / SOL",
+      "reserveUsd": 2.6445,
+      "baseTokenAddress": "BZ34gaXMWFsttaMfyLTmHjMRWeW6AD24Tk4Qcqq6pump",
+      "createdAt": "2026-11-09T14:27:26Z"
+    },
+    {
+      "address": "6wBZXgPbUTsum32ecJqjEtZhcieRdbyPBuSzxQASGmXJ",
+      "dex": "pump-fun",
+      "name": "REV / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BZ34gaXMWFsttaMfyLTmHjMRWeW6AD24Tk4Qcqq6pump",
+      "createdAt": "2026-11-09T14:21:56Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,54 @@
+{
+  "address": "AdLfna5TAhSXVtxd7JMk4PRsZyP8pvpBz5ekmErSpump",
+  "kind": "token",
+  "mint": "AdLfna5TAhSXVtxd7JMk4PRsZyP8pvpBz5ekmErSpump",
+  "meta": {
+    "address": "AdLfna5TAhSXVtxd7JMk4PRsZyP8pvpBz5ekmErSpump",
+    "name": "The Addiction Bird",
+    "symbol": "KIWI",
+    "imageUrl": "https://assets.geckoterminal.com/jml8c6cau115c6u2wkb1idaxgu9n"
+  },
+  "pools": [
+    {
+      "address": "Bt4i5YRRPhmvBEdW6jbfWESyySvnsBJRt45QFrh3s3W",
+      "dex": "pumpswap",
+      "name": "KIWI / SOL",
+      "reserveUsd": 1148.4329,
+      "baseTokenAddress": "AdLfna5TAhSXVtxd7JMk4PRsZyP8pvpBz5ekmErSpump",
+      "createdAt": "2026-11-13T15:34:04Z"
+    },
+    {
+      "address": "5zUik5F1kUkNFfwykVmoAHBseSxc5vwQHokJFMhTJ4ny",
+      "dex": "meteora-damm-v2",
+      "name": "KIWI / USDC",
+      "reserveUsd": 0.00000100078169835891,
+      "baseTokenAddress": "AdLfna5TAhSXVtxd7JMk4PRsZyP8pvpBz5ekmErSpump",
+      "createdAt": "2026-11-13T14:16:32Z"
+    },
+    {
+      "address": "BvZki6Rio5dby8UDXd7ztU4cL8Pk8ZqwZ3eTWVpaoY6C",
+      "dex": "meteora-damm-v2",
+      "name": "KIWI / USDT",
+      "reserveUsd": 0.0000010006609906269,
+      "baseTokenAddress": "AdLfna5TAhSXVtxd7JMk4PRsZyP8pvpBz5ekmErSpump",
+      "createdAt": "2026-11-13T14:16:32Z"
+    },
+    {
+      "address": "GyDZidPo4MnNrZnXhWe9FPDjzgvXyb4847jid8gDQoqA",
+      "dex": "meteora-damm-v2",
+      "name": "KIWI / SOL",
+      "reserveUsd": 7.9129769301527e-8,
+      "baseTokenAddress": "AdLfna5TAhSXVtxd7JMk4PRsZyP8pvpBz5ekmErSpump",
+      "createdAt": "2026-11-13T14:16:32Z"
+    },
+    {
+      "address": "4HQeZz66mFZJDyhaAuonQXzjgaMq5UhuJVDHHNbkeRvb",
+      "dex": "pump-fun",
+      "name": "KIWI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AdLfna5TAhSXVtxd7JMk4PRsZyP8pvpBz5ekmErSpump",
+      "createdAt": "2026-11-13T13:54:39Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

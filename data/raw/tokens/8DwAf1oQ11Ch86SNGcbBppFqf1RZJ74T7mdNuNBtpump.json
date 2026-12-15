@@ -1,0 +1,38 @@
+{
+  "address": "8DwAf1oQ11Ch86SNGcbBppFqf1RZJ74T7mdNuNBtpump",
+  "kind": "token",
+  "mint": "8DwAf1oQ11Ch86SNGcbBppFqf1RZJ74T7mdNuNBtpump",
+  "meta": {
+    "address": "8DwAf1oQ11Ch86SNGcbBppFqf1RZJ74T7mdNuNBtpump",
+    "name": "Vice Identity",
+    "symbol": "VI",
+    "imageUrl": "https://assets.geckoterminal.com/bbf9ti093dfhfq6vdwzda4a1m7xm"
+  },
+  "pools": [
+    {
+      "address": "G8osgHpvmzJZcC81pHEZxh6muHj1Gn3uYm9th2Xe2n2q",
+      "dex": "pumpswap",
+      "name": "VI / SOL",
+      "reserveUsd": 1218.8225,
+      "baseTokenAddress": "8DwAf1oQ11Ch86SNGcbBppFqf1RZJ74T7mdNuNBtpump",
+      "createdAt": "2026-11-11T16:56:38Z"
+    },
+    {
+      "address": "2uuVSmG8x5TaZkZBSkDtV2xz6E9DDULohEt6gNewUFyE",
+      "dex": "pump-fun",
+      "name": "VV / VI",
+      "reserveUsd": 89.9242,
+      "baseTokenAddress": "3kWVuXw1VJPp6Fa7LKVGJ5QvioLoeRRsp6dPz3RGpump",
+      "createdAt": "2026-11-11T16:31:08Z"
+    },
+    {
+      "address": "5PTxiSAMST9nR8uo6skAZoGLPyKgVUbMjgdUSbfcpqxs",
+      "dex": "pump-fun",
+      "name": "VI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8DwAf1oQ11Ch86SNGcbBppFqf1RZJ74T7mdNuNBtpump",
+      "createdAt": "2026-11-11T07:02:15Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

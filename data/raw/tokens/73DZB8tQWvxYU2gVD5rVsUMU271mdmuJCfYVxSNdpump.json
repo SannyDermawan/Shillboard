@@ -1,0 +1,46 @@
+{
+  "address": "73DZB8tQWvxYU2gVD5rVsUMU271mdmuJCfYVxSNdpump",
+  "kind": "token",
+  "mint": "73DZB8tQWvxYU2gVD5rVsUMU271mdmuJCfYVxSNdpump",
+  "meta": {
+    "address": "73DZB8tQWvxYU2gVD5rVsUMU271mdmuJCfYVxSNdpump",
+    "name": "Dogcoin",
+    "symbol": "Dog",
+    "imageUrl": "https://assets.geckoterminal.com/yjnb2cf58rg4fu6om5y2btz7trd6"
+  },
+  "pools": [
+    {
+      "address": "3zEhYAmxLQhfJskz2QgTjweYKfKbxiBJx7MkpfpjFutA",
+      "dex": "pumpswap",
+      "name": "Dog / SOL",
+      "reserveUsd": 1182.718,
+      "baseTokenAddress": "73DZB8tQWvxYU2gVD5rVsUMU271mdmuJCfYVxSNdpump",
+      "createdAt": "2026-11-13T04:26:55Z"
+    },
+    {
+      "address": "6hFmX1iUvRAuRtnrLKpSLW7sYGHfHLamgt3V5ef5hcu9",
+      "dex": "pump-fun",
+      "name": "CATCOIN / Dog",
+      "reserveUsd": 43.19,
+      "baseTokenAddress": "5pkaHLV61kA7tW9TAPGoQTCHHnaFeEamdxpT7JKWpump",
+      "createdAt": "2026-11-13T04:31:07Z"
+    },
+    {
+      "address": "46xCoMfoNgEe8rmgcu3fy59pUH7V5DtgXYDPVhN8LsBL",
+      "dex": "meteora-damm-v2",
+      "name": "Dog / SOL",
+      "reserveUsd": 7.09414131449602e-7,
+      "baseTokenAddress": "73DZB8tQWvxYU2gVD5rVsUMU271mdmuJCfYVxSNdpump",
+      "createdAt": "2026-11-13T04:22:25Z"
+    },
+    {
+      "address": "Hooni4q65NmfWAWuNoxKEfS8VHR3rqFawEbBUjRb6mRR",
+      "dex": "pump-fun",
+      "name": "Dog / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "73DZB8tQWvxYU2gVD5rVsUMU271mdmuJCfYVxSNdpump",
+      "createdAt": "2026-11-13T04:16:15Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

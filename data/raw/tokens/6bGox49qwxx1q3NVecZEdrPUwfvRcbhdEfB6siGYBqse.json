@@ -1,0 +1,38 @@
+{
+  "address": "6bGox49qwxx1q3NVecZEdrPUwfvRcbhdEfB6siGYBqse",
+  "kind": "token",
+  "mint": "6bGox49qwxx1q3NVecZEdrPUwfvRcbhdEfB6siGYBqse",
+  "meta": {
+    "address": "6bGox49qwxx1q3NVecZEdrPUwfvRcbhdEfB6siGYBqse",
+    "name": "Stand With Jensen",
+    "symbol": "SWJ",
+    "imageUrl": "https://assets.geckoterminal.com/ibk69a39gd51p9tdte08gthc9nbz"
+  },
+  "pools": [
+    {
+      "address": "Ss9HKEZKSqUoj1wWjSwrF8dkfDXNZ9aEW1fuu5956Nz",
+      "dex": "pumpswap",
+      "name": "SWJ / SOL",
+      "reserveUsd": 19074.1901,
+      "baseTokenAddress": "6bGox49qwxx1q3NVecZEdrPUwfvRcbhdEfB6siGYBqse",
+      "createdAt": "2026-11-14T14:58:57Z"
+    },
+    {
+      "address": "Hz6Kh1asTJvxBa53uNhm9WLf7es7udwmGNFgzG9RFChH",
+      "dex": "meteora-damm-v2",
+      "name": "SWJ / SOL",
+      "reserveUsd": 0.9502,
+      "baseTokenAddress": "6bGox49qwxx1q3NVecZEdrPUwfvRcbhdEfB6siGYBqse",
+      "createdAt": "2026-11-14T14:58:38Z"
+    },
+    {
+      "address": "6Vww8Lb4bExip3BGB665441cCRsvtfNj9Zd4ntywdzbC",
+      "dex": "meteora-dbc",
+      "name": "SWJ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6bGox49qwxx1q3NVecZEdrPUwfvRcbhdEfB6siGYBqse",
+      "createdAt": "2026-11-14T14:58:38Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

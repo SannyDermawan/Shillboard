@@ -1,0 +1,54 @@
+{
+  "address": "31gZHFr8SYpTUdTieUuiWD4cEcNRd9NaGyRguP76pump",
+  "kind": "token",
+  "mint": "31gZHFr8SYpTUdTieUuiWD4cEcNRd9NaGyRguP76pump",
+  "meta": {
+    "address": "31gZHFr8SYpTUdTieUuiWD4cEcNRd9NaGyRguP76pump",
+    "name": "Speed's Coin",
+    "symbol": "Speed",
+    "imageUrl": "https://assets.geckoterminal.com/76un7f9za9c2vfz75ekcg7t771wh"
+  },
+  "pools": [
+    {
+      "address": "4j6L5Tjbai86ywrR8zCJoae1kniZqRuDAMV1uMhapZzr",
+      "dex": "pumpswap",
+      "name": "Speed / SOL",
+      "reserveUsd": 1407.1922,
+      "baseTokenAddress": "31gZHFr8SYpTUdTieUuiWD4cEcNRd9NaGyRguP76pump",
+      "createdAt": "2026-11-13T14:49:58Z"
+    },
+    {
+      "address": "6m4LXo26ZA99Sb4GWCX4cLK63SXxa1sNegNMpEzkf9xh",
+      "dex": "meteora-damm-v2",
+      "name": "Speed / USDC",
+      "reserveUsd": 0.00000800530670479177,
+      "baseTokenAddress": "31gZHFr8SYpTUdTieUuiWD4cEcNRd9NaGyRguP76pump",
+      "createdAt": "2026-11-13T14:57:18Z"
+    },
+    {
+      "address": "5PPVPnQDxA2hBqWuCU5wWGWan6NDfRWKW8BRi11thVhH",
+      "dex": "meteora-damm-v2",
+      "name": "Speed / USDT",
+      "reserveUsd": 0.00000696967124398933,
+      "baseTokenAddress": "31gZHFr8SYpTUdTieUuiWD4cEcNRd9NaGyRguP76pump",
+      "createdAt": "2026-11-13T14:57:18Z"
+    },
+    {
+      "address": "Cvj2sXAriFLybQS5jkqTycU4HhDaxWd1erT6XACkicHR",
+      "dex": "meteora-damm-v2",
+      "name": "Speed / SOL",
+      "reserveUsd": 6.36553290029364e-7,
+      "baseTokenAddress": "31gZHFr8SYpTUdTieUuiWD4cEcNRd9NaGyRguP76pump",
+      "createdAt": "2026-11-13T14:57:18Z"
+    },
+    {
+      "address": "Epa4x9jJawbgjL1BmS7JA7QhgHTe5ZUaou5ikWdycXp6",
+      "dex": "pump-fun",
+      "name": "Speed / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "31gZHFr8SYpTUdTieUuiWD4cEcNRd9NaGyRguP76pump",
+      "createdAt": "2026-11-13T14:49:58Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

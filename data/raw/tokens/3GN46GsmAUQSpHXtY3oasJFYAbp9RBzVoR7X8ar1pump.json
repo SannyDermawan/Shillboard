@@ -1,0 +1,54 @@
+{
+  "address": "3GN46GsmAUQSpHXtY3oasJFYAbp9RBzVoR7X8ar1pump",
+  "kind": "token",
+  "mint": "3GN46GsmAUQSpHXtY3oasJFYAbp9RBzVoR7X8ar1pump",
+  "meta": {
+    "address": "3GN46GsmAUQSpHXtY3oasJFYAbp9RBzVoR7X8ar1pump",
+    "name": "BEAR",
+    "symbol": "BEAR",
+    "imageUrl": "https://assets.geckoterminal.com/03vbb6rhccl748o7tjtxc7b6eydr"
+  },
+  "pools": [
+    {
+      "address": "4DEtjTot1rhe24ikc6XynjXLu9CZ7EoMGkDBgZiLky6U",
+      "dex": "pumpswap",
+      "name": "BEAR / USDC",
+      "reserveUsd": 2892.9162,
+      "baseTokenAddress": "3GN46GsmAUQSpHXtY3oasJFYAbp9RBzVoR7X8ar1pump",
+      "createdAt": "2026-11-15T17:26:25Z"
+    },
+    {
+      "address": "A3bEDjtgGDRaLfs9WmizEfiWDqVJtpqSysLBx5LoCoac",
+      "dex": "pump-fun",
+      "name": "MAMABEAR / BEAR",
+      "reserveUsd": 1755.7677,
+      "baseTokenAddress": "E6gHpS5aj5nCyegkj6sHRAWxUXrUx3TTikJJrdZCpump",
+      "createdAt": "2026-11-15T17:53:01Z"
+    },
+    {
+      "address": "EHvgPsbZQ3Cii2cZRXC29Y7kMTNXm58z1wjC5EXSKo5x",
+      "dex": "pump-fun",
+      "name": "BEAR / BEAR",
+      "reserveUsd": 66.287,
+      "baseTokenAddress": "CsyBPgRXahg2e7CS6C6dyjxbEb7SFaaJsHMWSHczpump",
+      "createdAt": "2026-11-15T18:53:51Z"
+    },
+    {
+      "address": "NPaqsd5cJNPeSEHKKUye7q3Z9yehaqPTHzUGxNzW4H8",
+      "dex": "meteora-damm-v2",
+      "name": "BEAR / SOL",
+      "reserveUsd": 3.59451937619066e-7,
+      "baseTokenAddress": "3GN46GsmAUQSpHXtY3oasJFYAbp9RBzVoR7X8ar1pump",
+      "createdAt": "2026-11-15T17:28:13Z"
+    },
+    {
+      "address": "5e91cL2w3MbkUCk5rJStZRVdnB3tzqyojKHPVFUxf4xg",
+      "dex": "pump-fun",
+      "name": "BEAR / USDC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3GN46GsmAUQSpHXtY3oasJFYAbp9RBzVoR7X8ar1pump",
+      "createdAt": "2026-11-15T17:26:19Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

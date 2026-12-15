@@ -1,0 +1,38 @@
+{
+  "address": "HVDkBDPQDPukBVCkiCBb2rgajjY7GS6V6mNwZtr4pump",
+  "kind": "token",
+  "mint": "HVDkBDPQDPukBVCkiCBb2rgajjY7GS6V6mNwZtr4pump",
+  "meta": {
+    "address": "HVDkBDPQDPukBVCkiCBb2rgajjY7GS6V6mNwZtr4pump",
+    "name": "UODF",
+    "symbol": "UODF",
+    "imageUrl": "https://assets.geckoterminal.com/itctgysav9lu3hkzaoncp91mjsm1"
+  },
+  "pools": [
+    {
+      "address": "EFdcQLy3uf6R1XWsUmU6oLwPKvW41hRcwojZX5J1B6X",
+      "dex": "pumpswap",
+      "name": "UODF / SOL",
+      "reserveUsd": 1239.9172,
+      "baseTokenAddress": "HVDkBDPQDPukBVCkiCBb2rgajjY7GS6V6mNwZtr4pump",
+      "createdAt": "2026-11-13T03:00:52Z"
+    },
+    {
+      "address": "3PrZieDFGkUcBGr7hsyMMCBFJ8e6vmsi8WoWpcB5Z63Q",
+      "dex": "meteora-damm-v2",
+      "name": "UODF / SOL",
+      "reserveUsd": 0.00000102497947531783,
+      "baseTokenAddress": "HVDkBDPQDPukBVCkiCBb2rgajjY7GS6V6mNwZtr4pump",
+      "createdAt": "2026-11-13T03:01:41Z"
+    },
+    {
+      "address": "J9TSCDz883DzjYSWUi7XvFj2x16YDJF68zCYiSbGcGTn",
+      "dex": "pump-fun",
+      "name": "UODF / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HVDkBDPQDPukBVCkiCBb2rgajjY7GS6V6mNwZtr4pump",
+      "createdAt": "2026-11-13T03:00:52Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,46 @@
+{
+  "address": "2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump",
+  "kind": "token",
+  "mint": "2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump",
+  "meta": {
+    "address": "2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump",
+    "name": "JEPA",
+    "symbol": "JEPA",
+    "imageUrl": "https://assets.geckoterminal.com/snf4sjmppvytjs1uqroa1a51hrqc"
+  },
+  "pools": [
+    {
+      "address": "BxebB8esZK1w8yPLH315D7PrUjv2rqjL1m9S64EDrwDt",
+      "dex": "pumpswap",
+      "name": "JEPA / SOL",
+      "reserveUsd": 13773.5367,
+      "baseTokenAddress": "2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump",
+      "createdAt": "2026-12-14T09:04:16Z"
+    },
+    {
+      "address": "E2SVGMNjkME5vP6ciU6xfq7o2KEVw9ZqAc6vJSyiYCPt",
+      "dex": "pump-fun",
+      "name": "JUNHAN / JEPA",
+      "reserveUsd": 670.8522,
+      "baseTokenAddress": "8NDHjPdrZdQDcTeJTq5hvpvGTqx8tMy7somqxGMSpump",
+      "createdAt": "2026-12-14T09:33:31Z"
+    },
+    {
+      "address": "7CaJGLS9iuaGgj61S8Cg73dQQNvksQohZaZT6NQAFeVf",
+      "dex": "meteora-dlmm-pro",
+      "name": "JEPA / SOL",
+      "reserveUsd": 5.2212,
+      "baseTokenAddress": "2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump",
+      "createdAt": "2026-12-14T09:39:21Z"
+    },
+    {
+      "address": "8rp5L5qxxb3B3AqWLhdmVqZX9hqGeSXRrUf4ZNryxWMS",
+      "dex": "pump-fun",
+      "name": "JEPA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump",
+      "createdAt": "2026-12-14T08:42:22Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

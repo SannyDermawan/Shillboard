@@ -1,0 +1,38 @@
+{
+  "address": "CBsNLPB6xGC6wn5XmaiXNoUvgZ1pefcX71h38jYqpump",
+  "kind": "token",
+  "mint": "CBsNLPB6xGC6wn5XmaiXNoUvgZ1pefcX71h38jYqpump",
+  "meta": {
+    "address": "CBsNLPB6xGC6wn5XmaiXNoUvgZ1pefcX71h38jYqpump",
+    "name": "Hensen Juang",
+    "symbol": "HENSEN",
+    "imageUrl": "https://assets.geckoterminal.com/77hqcdobtrubx1uaaw0fg0k9avry"
+  },
+  "pools": [
+    {
+      "address": "9MRWNQPLH4LqTEWz9rwM8N7Ay7WqdccyJg6BerZyQHnA",
+      "dex": "pumpswap",
+      "name": "HENSEN / SOL",
+      "reserveUsd": 1384.5843,
+      "baseTokenAddress": "CBsNLPB6xGC6wn5XmaiXNoUvgZ1pefcX71h38jYqpump",
+      "createdAt": "2026-11-12T17:47:32Z"
+    },
+    {
+      "address": "78PRPHnfbtfZRVp3hVbfMShZ6EJ4h6QsggX2uC88pTqi",
+      "dex": "pump-fun",
+      "name": "ALL / HENSEN",
+      "reserveUsd": 812.9231,
+      "baseTokenAddress": "FsJJzXBSLJaxJYJ4tuocPNfbBm3Gp9oWs5PCDUe4pump",
+      "createdAt": "2026-11-12T17:52:27Z"
+    },
+    {
+      "address": "2PBH3dnGYV2tWR9VmQWoXshvG6yydj8FdUvgiU9KGQYo",
+      "dex": "pump-fun",
+      "name": "HENSEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CBsNLPB6xGC6wn5XmaiXNoUvgZ1pefcX71h38jYqpump",
+      "createdAt": "2026-11-12T17:45:54Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

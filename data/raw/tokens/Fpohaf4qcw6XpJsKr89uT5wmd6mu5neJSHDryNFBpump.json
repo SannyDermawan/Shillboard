@@ -1,0 +1,38 @@
+{
+  "address": "Fpohaf4qcw6XpJsKr89uT5wmd6mu5neJSHDryNFBpump",
+  "kind": "token",
+  "mint": "Fpohaf4qcw6XpJsKr89uT5wmd6mu5neJSHDryNFBpump",
+  "meta": {
+    "address": "Fpohaf4qcw6XpJsKr89uT5wmd6mu5neJSHDryNFBpump",
+    "name": "inu",
+    "symbol": "INU",
+    "imageUrl": "https://assets.geckoterminal.com/xiz8l65eylekwjot5mxh0c9h52j9"
+  },
+  "pools": [
+    {
+      "address": "7qBpxWvg6QQ1gpXkc4XyodinaDgHB3fLdtQ3qVhViTvd",
+      "dex": "pumpswap",
+      "name": "INU / SOL",
+      "reserveUsd": 1350.0977,
+      "baseTokenAddress": "Fpohaf4qcw6XpJsKr89uT5wmd6mu5neJSHDryNFBpump",
+      "createdAt": "2026-11-13T17:44:13Z"
+    },
+    {
+      "address": "Gh8uE7qWyhZMo3H3Bedo7yCUhvLYKzKU2nnDcJptDhbd",
+      "dex": "meteora-damm-v2",
+      "name": "INU / SOL",
+      "reserveUsd": 8.00643645570402e-8,
+      "baseTokenAddress": "Fpohaf4qcw6XpJsKr89uT5wmd6mu5neJSHDryNFBpump",
+      "createdAt": "2026-11-13T17:44:13Z"
+    },
+    {
+      "address": "J7FEfq9GnQ7Gmohc1tMsVPWpAsyg3GF8BpuJP9m4Wkbu",
+      "dex": "pump-fun",
+      "name": "INU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Fpohaf4qcw6XpJsKr89uT5wmd6mu5neJSHDryNFBpump",
+      "createdAt": "2026-11-13T17:42:00Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

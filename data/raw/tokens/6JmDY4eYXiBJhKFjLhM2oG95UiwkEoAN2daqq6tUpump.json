@@ -1,0 +1,30 @@
+{
+  "address": "6JmDY4eYXiBJhKFjLhM2oG95UiwkEoAN2daqq6tUpump",
+  "kind": "token",
+  "mint": "6JmDY4eYXiBJhKFjLhM2oG95UiwkEoAN2daqq6tUpump",
+  "meta": {
+    "address": "6JmDY4eYXiBJhKFjLhM2oG95UiwkEoAN2daqq6tUpump",
+    "name": "NO PANIC",
+    "symbol": "NOPANIC",
+    "imageUrl": "https://assets.geckoterminal.com/lt4gf3rf0ud6zwjtyo6zuy4lbmt7"
+  },
+  "pools": [
+    {
+      "address": "Hp76jVpE8FDVpm9LfLog5TVyDPeDVzumsd6FHtUmPuRT",
+      "dex": "pumpswap",
+      "name": "NOPANIC / SOL",
+      "reserveUsd": 1587.8361,
+      "baseTokenAddress": "6JmDY4eYXiBJhKFjLhM2oG95UiwkEoAN2daqq6tUpump",
+      "createdAt": "2026-11-07T13:30:01Z"
+    },
+    {
+      "address": "5GJqRv67qc8T5Y3j6fxR3cLwYxMMYRWZwvyrZTe897cZ",
+      "dex": "pump-fun",
+      "name": "NOPANIC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6JmDY4eYXiBJhKFjLhM2oG95UiwkEoAN2daqq6tUpump",
+      "createdAt": "2026-11-07T13:23:47Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

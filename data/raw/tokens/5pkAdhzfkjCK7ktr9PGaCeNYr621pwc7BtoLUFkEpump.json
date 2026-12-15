@@ -1,0 +1,38 @@
+{
+  "address": "5pkAdhzfkjCK7ktr9PGaCeNYr621pwc7BtoLUFkEpump",
+  "kind": "token",
+  "mint": "5pkAdhzfkjCK7ktr9PGaCeNYr621pwc7BtoLUFkEpump",
+  "meta": {
+    "address": "5pkAdhzfkjCK7ktr9PGaCeNYr621pwc7BtoLUFkEpump",
+    "name": "Oraqle",
+    "symbol": "Oraqle",
+    "imageUrl": "https://assets.geckoterminal.com/0b5m6f36o1dn1yrjyjpc0sgw6kcu"
+  },
+  "pools": [
+    {
+      "address": "B5bCv5ufDAqzYA7jfYLz3GbvhihgQqizjz2CByFTguxY",
+      "dex": "pumpswap",
+      "name": "Oraqle / SOL",
+      "reserveUsd": 1523.1703,
+      "baseTokenAddress": "5pkAdhzfkjCK7ktr9PGaCeNYr621pwc7BtoLUFkEpump",
+      "createdAt": "2026-11-11T14:09:19Z"
+    },
+    {
+      "address": "8SqdV1Vo41uV7YhGC8utFSRxcSmyX8cHbjHFzufipLKJ",
+      "dex": "meteora-damm-v2",
+      "name": "Oraqle / SOL",
+      "reserveUsd": 8.38674441563014e-8,
+      "baseTokenAddress": "5pkAdhzfkjCK7ktr9PGaCeNYr621pwc7BtoLUFkEpump",
+      "createdAt": "2026-11-11T07:34:38Z"
+    },
+    {
+      "address": "9zVsGCzQ4xK2bq6aC9vj1cMy46PFkNDGbn738wvWMn1W",
+      "dex": "pump-fun",
+      "name": "Oraqle / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5pkAdhzfkjCK7ktr9PGaCeNYr621pwc7BtoLUFkEpump",
+      "createdAt": "2026-11-11T07:21:57Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

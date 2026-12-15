@@ -1,0 +1,38 @@
+{
+  "address": "BYCNogKA4DjbhBa2LaVWLPyszFDzDsUNSYdLqdNnpump",
+  "kind": "token",
+  "mint": "BYCNogKA4DjbhBa2LaVWLPyszFDzDsUNSYdLqdNnpump",
+  "meta": {
+    "address": "BYCNogKA4DjbhBa2LaVWLPyszFDzDsUNSYdLqdNnpump",
+    "name": "Grand Theft Auto X",
+    "symbol": "GTAX",
+    "imageUrl": "https://assets.geckoterminal.com/f27woy1lh9boz4111iuublawx3un"
+  },
+  "pools": [
+    {
+      "address": "B9N7Gy5VcYStzxu3HpF2GoZEggu2QiGutwYkef7TxZVQ",
+      "dex": "pumpswap",
+      "name": "GTAX / SOL",
+      "reserveUsd": 1340.6757,
+      "baseTokenAddress": "BYCNogKA4DjbhBa2LaVWLPyszFDzDsUNSYdLqdNnpump",
+      "createdAt": "2026-11-10T20:01:50Z"
+    },
+    {
+      "address": "73WP4kCm3hnkhWybAoSsP8kbMF8Vr41GeKHkZgUM8D1N",
+      "dex": "meteora-damm-v2",
+      "name": "GTAX / SOL",
+      "reserveUsd": 5.03285217827753e-7,
+      "baseTokenAddress": "BYCNogKA4DjbhBa2LaVWLPyszFDzDsUNSYdLqdNnpump",
+      "createdAt": "2026-11-10T20:11:02Z"
+    },
+    {
+      "address": "D6tAMJSsF3AXvtoGVR1HgR3RhqXKUjauwS6Vmp2e4Zs9",
+      "dex": "pump-fun",
+      "name": "GTAX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BYCNogKA4DjbhBa2LaVWLPyszFDzDsUNSYdLqdNnpump",
+      "createdAt": "2026-11-10T20:01:50Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

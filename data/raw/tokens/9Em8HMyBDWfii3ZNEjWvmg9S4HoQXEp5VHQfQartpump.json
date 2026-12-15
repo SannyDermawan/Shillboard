@@ -1,0 +1,30 @@
+{
+  "address": "9Em8HMyBDWfii3ZNEjWvmg9S4HoQXEp5VHQfQartpump",
+  "kind": "token",
+  "mint": "9Em8HMyBDWfii3ZNEjWvmg9S4HoQXEp5VHQfQartpump",
+  "meta": {
+    "address": "9Em8HMyBDWfii3ZNEjWvmg9S4HoQXEp5VHQfQartpump",
+    "name": "Ni hao Bull",
+    "symbol": "NIBULL",
+    "imageUrl": "https://assets.geckoterminal.com/tnwhztf8sh3vbb6s5njsnss8dnde"
+  },
+  "pools": [
+    {
+      "address": "A19d2sBLwdvKieQiyYapGnMXDAXj1142pU6prfcfP6Tk",
+      "dex": "pumpswap",
+      "name": "NIBULL / SOL",
+      "reserveUsd": 1292.4251,
+      "baseTokenAddress": "9Em8HMyBDWfii3ZNEjWvmg9S4HoQXEp5VHQfQartpump",
+      "createdAt": "2026-11-15T18:15:25Z"
+    },
+    {
+      "address": "EWfG9ig6dY96bi6GXnZPC6DogzZQDGXxDrZ5HN6RnqpV",
+      "dex": "pump-fun",
+      "name": "NIBULL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9Em8HMyBDWfii3ZNEjWvmg9S4HoQXEp5VHQfQartpump",
+      "createdAt": "2026-11-15T18:15:25Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

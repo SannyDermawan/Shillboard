@@ -1,0 +1,70 @@
+{
+  "address": "BVxLZp89zQUqNL54ZVouABNqdUGgSVF5MZP76NpsXgft",
+  "kind": "token",
+  "mint": "BVxLZp89zQUqNL54ZVouABNqdUGgSVF5MZP76NpsXgft",
+  "meta": {
+    "address": "BVxLZp89zQUqNL54ZVouABNqdUGgSVF5MZP76NpsXgft",
+    "name": "Anime Bitcoin",
+    "symbol": "ABTC",
+    "imageUrl": "https://assets.geckoterminal.com/n4ym17d9ogzmf6dsstdkueoewtgl"
+  },
+  "pools": [
+    {
+      "address": "8cQbe27ygsYP8Jt8RS2n3q48ZFVLEh1KysLSETsCmGzB",
+      "dex": "pumpswap",
+      "name": "ABTC / WBTC",
+      "reserveUsd": 8575.7841,
+      "baseTokenAddress": "BVxLZp89zQUqNL54ZVouABNqdUGgSVF5MZP76NpsXgft",
+      "createdAt": "2026-12-14T18:26:05Z"
+    },
+    {
+      "address": "2VPosKCCnazUDgD8kFZaPTijd5W3A1XP9XWmEi8KPHGy",
+      "dex": "pump-fun",
+      "name": "ASATOSHI / ABTC",
+      "reserveUsd": 1258.8636,
+      "baseTokenAddress": "5ArEAWkCUTJmBvWiLRp9CLQfCp4HLQkxSyuaDbUZpump",
+      "createdAt": "2026-12-14T18:48:06Z"
+    },
+    {
+      "address": "3mMJQxWKH9qfr8VjKBoRYzv9nS2UXBPqRjgtePmAJjeJ",
+      "dex": "pump-fun",
+      "name": "FART / ABTC",
+      "reserveUsd": 1206.4934,
+      "baseTokenAddress": "39DxkwzURvnd9HUo4ocRi6gsbUALrNifZMoXADrgpump",
+      "createdAt": "2026-12-14T18:34:42Z"
+    },
+    {
+      "address": "GkircTTXuimbnTDkq6G424oSuQEqpHeBdfb3k7qGnR7S",
+      "dex": "pump-fun",
+      "name": "AETH / ABTC",
+      "reserveUsd": 478.0251,
+      "baseTokenAddress": "7zchn3NzDyxVs8xXrSkmEbaRs42z659SZuU6jgGmpump",
+      "createdAt": "2026-12-14T18:40:15Z"
+    },
+    {
+      "address": "DWUZeH1XsNEtiDipaFQVT1s23VZu4jVbNVyE5gjWmgqT",
+      "dex": "meteora-dlmm-pro",
+      "name": "ABTC / SOL",
+      "reserveUsd": 7.6415,
+      "baseTokenAddress": "BVxLZp89zQUqNL54ZVouABNqdUGgSVF5MZP76NpsXgft",
+      "createdAt": "2026-12-14T18:38:50Z"
+    },
+    {
+      "address": "GTDJvS2pK3bH2b9ayipVBw6gvkJPsqY6rXcWWtbhXqeN",
+      "dex": "meteora-damm-v2",
+      "name": "ABTC / SOL",
+      "reserveUsd": 5.15179846401185e-7,
+      "baseTokenAddress": "BVxLZp89zQUqNL54ZVouABNqdUGgSVF5MZP76NpsXgft",
+      "createdAt": "2026-12-14T18:32:58Z"
+    },
+    {
+      "address": "9crLya3A9Ha3N5rdhKT5i7LnTVoXc6X5ifQUqHv4qgkv",
+      "dex": "pump-fun",
+      "name": "ABTC / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BVxLZp89zQUqNL54ZVouABNqdUGgSVF5MZP76NpsXgft",
+      "createdAt": "2026-12-14T17:51:34Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

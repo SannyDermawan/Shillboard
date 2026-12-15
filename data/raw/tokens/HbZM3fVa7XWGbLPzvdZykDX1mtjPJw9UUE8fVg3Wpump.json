@@ -1,0 +1,46 @@
+{
+  "address": "HbZM3fVa7XWGbLPzvdZykDX1mtjPJw9UUE8fVg3Wpump",
+  "kind": "token",
+  "mint": "HbZM3fVa7XWGbLPzvdZykDX1mtjPJw9UUE8fVg3Wpump",
+  "meta": {
+    "address": "HbZM3fVa7XWGbLPzvdZykDX1mtjPJw9UUE8fVg3Wpump",
+    "name": "No Value Dog Asset",
+    "symbol": "NVDA",
+    "imageUrl": "https://assets.geckoterminal.com/0xzjat381yevvsjhvd8cd3b3pnkw"
+  },
+  "pools": [
+    {
+      "address": "86rSR66fVQX8K6pqWuPLXjvUNWFXfdyEiA5LzyUpxqS7",
+      "dex": "pumpswap",
+      "name": "NVDA / SOL",
+      "reserveUsd": 1373.9112,
+      "baseTokenAddress": "HbZM3fVa7XWGbLPzvdZykDX1mtjPJw9UUE8fVg3Wpump",
+      "createdAt": "2026-11-10T13:58:27Z"
+    },
+    {
+      "address": "4hJvtwuVungGt7QREyYR3pvqM4XtUJDagFq8pUGmz8Nq",
+      "dex": "pump-fun",
+      "name": "AMD / NVDA",
+      "reserveUsd": 30.2755,
+      "baseTokenAddress": "qnj43YWGywQSxmyhuzJqYfXSRGQJTA5uJjFWa2zpump",
+      "createdAt": "2026-11-10T14:05:14Z"
+    },
+    {
+      "address": "4q7a4Nr3o2jWcrkdp7gN9vW3MrZ6AytH7iNQh4iA4fr8",
+      "dex": "meteora-damm-v2",
+      "name": "NVDA / SOL",
+      "reserveUsd": 8.36301742691511e-8,
+      "baseTokenAddress": "HbZM3fVa7XWGbLPzvdZykDX1mtjPJw9UUE8fVg3Wpump",
+      "createdAt": "2026-11-10T14:02:01Z"
+    },
+    {
+      "address": "AnEGMth3R1RCfkRfbky3uVWc6FxrxvhsS2VBSAeRLLht",
+      "dex": "pump-fun",
+      "name": "NVDA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HbZM3fVa7XWGbLPzvdZykDX1mtjPJw9UUE8fVg3Wpump",
+      "createdAt": "2026-11-10T13:53:05Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

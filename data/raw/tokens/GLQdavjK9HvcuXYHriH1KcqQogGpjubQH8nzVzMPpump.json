@@ -1,0 +1,38 @@
+{
+  "address": "GLQdavjK9HvcuXYHriH1KcqQogGpjubQH8nzVzMPpump",
+  "kind": "token",
+  "mint": "GLQdavjK9HvcuXYHriH1KcqQogGpjubQH8nzVzMPpump",
+  "meta": {
+    "address": "GLQdavjK9HvcuXYHriH1KcqQogGpjubQH8nzVzMPpump",
+    "name": "the eight wonder",
+    "symbol": "WONDER",
+    "imageUrl": "https://assets.geckoterminal.com/l6b6xs9evs10pn580wttpm8bvkze"
+  },
+  "pools": [
+    {
+      "address": "7kXbe1x5Rhmm8EYeRjmtPNKhdNcQ5dURkemEYCmEb7JV",
+      "dex": "pumpswap",
+      "name": "WONDER / SOL",
+      "reserveUsd": 1408.0613,
+      "baseTokenAddress": "GLQdavjK9HvcuXYHriH1KcqQogGpjubQH8nzVzMPpump",
+      "createdAt": "2026-11-11T16:34:43Z"
+    },
+    {
+      "address": "8EBdday6Hh6H8i9tym7pAMmJNxLk2V6JxCuSq5Mn6wBo",
+      "dex": "meteora-damm-v2",
+      "name": "WONDER / SOL",
+      "reserveUsd": 1.62444934495749e-7,
+      "baseTokenAddress": "GLQdavjK9HvcuXYHriH1KcqQogGpjubQH8nzVzMPpump",
+      "createdAt": "2026-11-11T16:37:44Z"
+    },
+    {
+      "address": "J2eWn8U5r1NZEfjvbrFDSC4bPKUccPAtMfANwXTcoUqk",
+      "dex": "pump-fun",
+      "name": "WONDER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GLQdavjK9HvcuXYHriH1KcqQogGpjubQH8nzVzMPpump",
+      "createdAt": "2026-11-11T16:34:43Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

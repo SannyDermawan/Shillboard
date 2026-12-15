@@ -1,0 +1,38 @@
+{
+  "address": "HnNTiEwkmHezJBnvUa3QMZ97uS4jXf67NCXSAV8bpump",
+  "kind": "token",
+  "mint": "HnNTiEwkmHezJBnvUa3QMZ97uS4jXf67NCXSAV8bpump",
+  "meta": {
+    "address": "HnNTiEwkmHezJBnvUa3QMZ97uS4jXf67NCXSAV8bpump",
+    "name": "equity",
+    "symbol": "equity",
+    "imageUrl": "https://assets.geckoterminal.com/lw1mlsudhr6axn6f0fyh4hna3v60"
+  },
+  "pools": [
+    {
+      "address": "5Tqh53ezpWcJfzNcQTEYCNiZVTiyagCaJwH7LBfTUSYP",
+      "dex": "pumpswap",
+      "name": "equity / SOL",
+      "reserveUsd": 1345.3945,
+      "baseTokenAddress": "HnNTiEwkmHezJBnvUa3QMZ97uS4jXf67NCXSAV8bpump",
+      "createdAt": "2026-11-16T05:08:06Z"
+    },
+    {
+      "address": "GQqfYBCxaBSgdoSYfuRUcy9X542V6Tn5AWvdhfYaUhZ7",
+      "dex": "pump-fun",
+      "name": "BELLAVITA / equity",
+      "reserveUsd": 44.3706,
+      "baseTokenAddress": "2NJXfDEZbntLnmrgwpFxYPAAFtEVU9w8PVJMDMXnpump",
+      "createdAt": "2026-11-16T05:13:52Z"
+    },
+    {
+      "address": "FFKbxNhu4PrfmH37HB2qkCSrVpGmUfRJnio5fmfJPRGU",
+      "dex": "pump-fun",
+      "name": "equity / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HnNTiEwkmHezJBnvUa3QMZ97uS4jXf67NCXSAV8bpump",
+      "createdAt": "2026-11-16T05:02:50Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

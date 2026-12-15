@@ -1,0 +1,38 @@
+{
+  "address": "ATLqiQSDCMCBUHjrNX4G5HushJuxDbZSN4QkKVT7pump",
+  "kind": "token",
+  "mint": "ATLqiQSDCMCBUHjrNX4G5HushJuxDbZSN4QkKVT7pump",
+  "meta": {
+    "address": "ATLqiQSDCMCBUHjrNX4G5HushJuxDbZSN4QkKVT7pump",
+    "name": "Aped",
+    "symbol": "APED",
+    "imageUrl": "https://assets.geckoterminal.com/jngu1eg69liwsagk5c1lfvudhl9n"
+  },
+  "pools": [
+    {
+      "address": "EuVpxba2Havigm9UVuDC3xU4ecmtfbk1Uk5Y61kdiywC",
+      "dex": "pumpswap",
+      "name": "APED / SOL",
+      "reserveUsd": 1671.5922,
+      "baseTokenAddress": "ATLqiQSDCMCBUHjrNX4G5HushJuxDbZSN4QkKVT7pump",
+      "createdAt": "2026-11-16T00:59:29Z"
+    },
+    {
+      "address": "D5Cn7KBJrG83tVmwCek2C7AncuXr6J7PUVEEXxVUpiuB",
+      "dex": "meteora-damm-v2",
+      "name": "APED / SOL",
+      "reserveUsd": 2.12749855251209e-7,
+      "baseTokenAddress": "ATLqiQSDCMCBUHjrNX4G5HushJuxDbZSN4QkKVT7pump",
+      "createdAt": "2026-11-16T00:29:09Z"
+    },
+    {
+      "address": "AxbcC1ipgJz3vVsFwDSrwdZvkyzJNkbR2XgeXPaKYTvk",
+      "dex": "pump-fun",
+      "name": "APED / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ATLqiQSDCMCBUHjrNX4G5HushJuxDbZSN4QkKVT7pump",
+      "createdAt": "2026-11-16T00:24:50Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

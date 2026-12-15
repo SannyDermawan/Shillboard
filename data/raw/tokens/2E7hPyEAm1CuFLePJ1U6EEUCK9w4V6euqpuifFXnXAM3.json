@@ -1,0 +1,38 @@
+{
+  "address": "2E7hPyEAm1CuFLePJ1U6EEUCK9w4V6euqpuifFXnXAM3",
+  "kind": "token",
+  "mint": "2E7hPyEAm1CuFLePJ1U6EEUCK9w4V6euqpuifFXnXAM3",
+  "meta": {
+    "address": "2E7hPyEAm1CuFLePJ1U6EEUCK9w4V6euqpuifFXnXAM3",
+    "name": "SPCX6900",
+    "symbol": "SPCX6900",
+    "imageUrl": "https://assets.geckoterminal.com/dckx3i69tg6j7sb6nejmhutl9bm8"
+  },
+  "pools": [
+    {
+      "address": "4Db6EBmFY8Xg7kUB1ermzaKXys4bkcek1q7i65d2Ymuc",
+      "dex": "meteora-damm-v2",
+      "name": "SPCX6900 / SOL",
+      "reserveUsd": 0.0389,
+      "baseTokenAddress": "2E7hPyEAm1CuFLePJ1U6EEUCK9w4V6euqpuifFXnXAM3",
+      "createdAt": "2026-12-14T06:58:09Z"
+    },
+    {
+      "address": "EicKzAqc9tXGo5x438DLiSjhEG2MQgcXVEmbQaDsRFJY",
+      "dex": "pumpswap",
+      "name": "SPCX6900 / SOL",
+      "reserveUsd": 0.00001144063058,
+      "baseTokenAddress": "2E7hPyEAm1CuFLePJ1U6EEUCK9w4V6euqpuifFXnXAM3",
+      "createdAt": "2026-12-14T06:58:09Z"
+    },
+    {
+      "address": "5GNWfy1YPr2aQjWxHero4U19gLZKTc78mNmVh2YK9d5C",
+      "dex": "meteora-dbc",
+      "name": "SPCX6900 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2E7hPyEAm1CuFLePJ1U6EEUCK9w4V6euqpuifFXnXAM3",
+      "createdAt": "2026-12-14T06:58:09Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

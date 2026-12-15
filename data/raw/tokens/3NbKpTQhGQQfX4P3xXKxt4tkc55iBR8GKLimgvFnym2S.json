@@ -1,0 +1,46 @@
+{
+  "address": "3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S",
+  "kind": "token",
+  "mint": "3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S",
+  "meta": {
+    "address": "3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S",
+    "name": "berd",
+    "symbol": "BERD",
+    "imageUrl": "https://assets.geckoterminal.com/k5c4e1dsrd88b3p9jjoijpk26fvv"
+  },
+  "pools": [
+    {
+      "address": "FtgTNTX7o8hVqcPgr8HNhjT747SYNBzdei4P2GrZDjYC",
+      "dex": "raydium",
+      "name": "BERD / EURC",
+      "reserveUsd": 6473.3434,
+      "baseTokenAddress": "3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S",
+      "createdAt": "2026-12-15T00:56:21Z"
+    },
+    {
+      "address": "8v7xkKNvmr9Lw7Fc1skyGHuaSwxJMY3meFxAxNDWfw9R",
+      "dex": "meteora",
+      "name": "BERD / SOL",
+      "reserveUsd": 80.0789,
+      "baseTokenAddress": "3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S",
+      "createdAt": "2026-12-15T01:02:27Z"
+    },
+    {
+      "address": "7YYZoT99KJ1dWFMZF9Ac48Wm1FQcyftzaJqpHZ6PzD1",
+      "dex": "meteora-dlmm-pro",
+      "name": "BERD / SOL",
+      "reserveUsd": 6.6102,
+      "baseTokenAddress": "3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S",
+      "createdAt": "2026-12-15T01:06:16Z"
+    },
+    {
+      "address": "Cn4tdn3QBgb1ZLR9oa3Sou6zFWWa51pL6KpM8uyNsyUT",
+      "dex": "raydium-launchlab",
+      "name": "BERD / EURC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S",
+      "createdAt": "2026-12-15T00:47:46Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

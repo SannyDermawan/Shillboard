@@ -1,0 +1,30 @@
+{
+  "address": "67Ke9FXwssh2knJ22fzDxku9QMPZ5Ls6REKdqHxLpump",
+  "kind": "token",
+  "mint": "67Ke9FXwssh2knJ22fzDxku9QMPZ5Ls6REKdqHxLpump",
+  "meta": {
+    "address": "67Ke9FXwssh2knJ22fzDxku9QMPZ5Ls6REKdqHxLpump",
+    "name": "Most Wanted",
+    "symbol": "6STAR",
+    "imageUrl": "https://assets.geckoterminal.com/brcpiy4tudevl44dmg0jks9536zt"
+  },
+  "pools": [
+    {
+      "address": "DV2gdsmRYLaFLRqetoQnXthvzbEkhEN3GyqZxnR3BLzS",
+      "dex": "pumpswap",
+      "name": "6STAR / SOL",
+      "reserveUsd": 1395.6379,
+      "baseTokenAddress": "67Ke9FXwssh2knJ22fzDxku9QMPZ5Ls6REKdqHxLpump",
+      "createdAt": "2026-11-16T05:30:30Z"
+    },
+    {
+      "address": "AWSr1D6gxi3ij6Ku5jVjSybHBVtumzAeUtUFPaRWGThV",
+      "dex": "pump-fun",
+      "name": "6STAR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "67Ke9FXwssh2knJ22fzDxku9QMPZ5Ls6REKdqHxLpump",
+      "createdAt": "2026-11-16T05:30:30Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,46 @@
+{
+  "address": "6zxPvMjsRny6BMQ9U4pRRn7pxpmU2DvaFsvxqPuNpump",
+  "kind": "token",
+  "mint": "6zxPvMjsRny6BMQ9U4pRRn7pxpmU2DvaFsvxqPuNpump",
+  "meta": {
+    "address": "6zxPvMjsRny6BMQ9U4pRRn7pxpmU2DvaFsvxqPuNpump",
+    "name": "ni hao chai quan",
+    "symbol": "CHAIHAO",
+    "imageUrl": "https://assets.geckoterminal.com/tjqqcuas93n851vyi80w6uq11ie6"
+  },
+  "pools": [
+    {
+      "address": "DgL3N7A6Cv1s8k3DPT3RTXfuNJoboTrS8obwVwEvy7vM",
+      "dex": "meteora-damm-v2",
+      "name": "CHAIHAO / USDT",
+      "reserveUsd": 0.00000199259567908077,
+      "baseTokenAddress": "6zxPvMjsRny6BMQ9U4pRRn7pxpmU2DvaFsvxqPuNpump",
+      "createdAt": "2026-11-10T23:47:40Z"
+    },
+    {
+      "address": "Ch8xe2caezw3brRzUXgqEuyoDf24PioJmMJT51UGBgnj",
+      "dex": "meteora-damm-v2",
+      "name": "CHAIHAO / USDC",
+      "reserveUsd": 0.00000100109876540704,
+      "baseTokenAddress": "6zxPvMjsRny6BMQ9U4pRRn7pxpmU2DvaFsvxqPuNpump",
+      "createdAt": "2026-11-10T23:47:40Z"
+    },
+    {
+      "address": "BWgNJinz9QQzWAZ7hrVaxJRq3QmJvznQGYUhnssxog35",
+      "dex": "meteora-damm-v2",
+      "name": "CHAIHAO / SOL",
+      "reserveUsd": 3.3168729779795e-7,
+      "baseTokenAddress": "6zxPvMjsRny6BMQ9U4pRRn7pxpmU2DvaFsvxqPuNpump",
+      "createdAt": "2026-11-10T23:43:49Z"
+    },
+    {
+      "address": "2QaJrkJK7TW8n4Tn4DS2gg1w7aC2k9UvmgU2scVjTi6y",
+      "dex": "pump-fun",
+      "name": "CHAIHAO / mihao",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6zxPvMjsRny6BMQ9U4pRRn7pxpmU2DvaFsvxqPuNpump",
+      "createdAt": "2026-11-10T23:38:28Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

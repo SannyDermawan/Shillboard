@@ -1,0 +1,38 @@
+{
+  "address": "D2xYkMmtVYqNTJnc5zZPeQ6BSjEwwmd6c3BMfj2Npump",
+  "kind": "token",
+  "mint": "D2xYkMmtVYqNTJnc5zZPeQ6BSjEwwmd6c3BMfj2Npump",
+  "meta": {
+    "address": "D2xYkMmtVYqNTJnc5zZPeQ6BSjEwwmd6c3BMfj2Npump",
+    "name": "Firework Cat",
+    "symbol": "FIRE",
+    "imageUrl": "https://assets.geckoterminal.com/amu0z32tvgp2f17zm3sz28ua6l80"
+  },
+  "pools": [
+    {
+      "address": "54w5ezsUhP3dAu5jUUUPU2CTMvd2NfgkhreSnoMrye7t",
+      "dex": "pumpswap",
+      "name": "FIRE / SOL",
+      "reserveUsd": 1347.9141,
+      "baseTokenAddress": "D2xYkMmtVYqNTJnc5zZPeQ6BSjEwwmd6c3BMfj2Npump",
+      "createdAt": "2026-11-11T23:19:29Z"
+    },
+    {
+      "address": "8uk5LGFxMVdriHRpLUmjTvhyT8FE2wio1T9jmwPiEnak",
+      "dex": "meteora-damm-v2",
+      "name": "FIRE / SOL",
+      "reserveUsd": 8.35550381256152e-8,
+      "baseTokenAddress": "D2xYkMmtVYqNTJnc5zZPeQ6BSjEwwmd6c3BMfj2Npump",
+      "createdAt": "2026-11-11T23:10:02Z"
+    },
+    {
+      "address": "5Cro5hNJ63Kb4SSEWggaxrMdZPQDzBStP4aX15UjfsZU",
+      "dex": "pump-fun",
+      "name": "FIRE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "D2xYkMmtVYqNTJnc5zZPeQ6BSjEwwmd6c3BMfj2Npump",
+      "createdAt": "2026-11-11T22:42:44Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

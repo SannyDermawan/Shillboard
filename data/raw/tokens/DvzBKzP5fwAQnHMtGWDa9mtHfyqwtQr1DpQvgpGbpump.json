@@ -1,0 +1,30 @@
+{
+  "address": "DvzBKzP5fwAQnHMtGWDa9mtHfyqwtQr1DpQvgpGbpump",
+  "kind": "token",
+  "mint": "DvzBKzP5fwAQnHMtGWDa9mtHfyqwtQr1DpQvgpGbpump",
+  "meta": {
+    "address": "DvzBKzP5fwAQnHMtGWDa9mtHfyqwtQr1DpQvgpGbpump",
+    "name": "Mogger of the United States",
+    "symbol": "MOTUS",
+    "imageUrl": "https://assets.geckoterminal.com/u4tke8p7x5e5gv7z4f4uszwtuwg2"
+  },
+  "pools": [
+    {
+      "address": "HkRQY17iVSfGuvc722q7E4fg6ubhjzvMFkdP7Bx2ij3w",
+      "dex": "pumpswap",
+      "name": "MOTUS / SOL",
+      "reserveUsd": 1267.0281,
+      "baseTokenAddress": "DvzBKzP5fwAQnHMtGWDa9mtHfyqwtQr1DpQvgpGbpump",
+      "createdAt": "2026-12-14T21:51:35Z"
+    },
+    {
+      "address": "Fa3htui2G2A3xVvE47KNCATBaW1RoeBXPwJamUQLzQu2",
+      "dex": "pump-fun",
+      "name": "MOTUS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DvzBKzP5fwAQnHMtGWDa9mtHfyqwtQr1DpQvgpGbpump",
+      "createdAt": "2026-12-14T21:50:24Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,46 @@
+{
+  "address": "HnwmCecgrfkEeFCVKtnRs195Mq5ydnaQcM7ZxqzV14yE",
+  "kind": "token",
+  "mint": "HnwmCecgrfkEeFCVKtnRs195Mq5ydnaQcM7ZxqzV14yE",
+  "meta": {
+    "address": "HnwmCecgrfkEeFCVKtnRs195Mq5ydnaQcM7ZxqzV14yE",
+    "name": "Make More Money",
+    "symbol": "MMM",
+    "imageUrl": "https://assets.geckoterminal.com/p29qp5raina029d322pp58xst65o"
+  },
+  "pools": [
+    {
+      "address": "CJuJy2PRbseDJ2VUcp8X5nm4GqWWAiKHz5yAwvPQ6edY",
+      "dex": "pumpswap",
+      "name": "MMM / SOL",
+      "reserveUsd": 1282.9239,
+      "baseTokenAddress": "HnwmCecgrfkEeFCVKtnRs195Mq5ydnaQcM7ZxqzV14yE",
+      "createdAt": "2026-11-16T02:19:13Z"
+    },
+    {
+      "address": "23yqeVKxA73pPdtK8vxan1LBJqrixk2jz9SPVNocRC2J",
+      "dex": "pump-fun",
+      "name": "CMC / MMM",
+      "reserveUsd": 76.5002,
+      "baseTokenAddress": "AevKz9ykn3rpESgbgEdWBMiqKwAkoRrX3vU94sdcpump",
+      "createdAt": "2026-11-16T02:29:40Z"
+    },
+    {
+      "address": "5fhQuo3qJhPAipUVz1WNyMiaRQjTzfcwWAPFBBdyZbQ7",
+      "dex": "meteora-damm-v2",
+      "name": "MMM / SOL",
+      "reserveUsd": 3.56052101000507e-7,
+      "baseTokenAddress": "HnwmCecgrfkEeFCVKtnRs195Mq5ydnaQcM7ZxqzV14yE",
+      "createdAt": "2026-11-16T02:18:20Z"
+    },
+    {
+      "address": "BX9Erh7hTyTrTd7TN6Cp8cBdhu92ZYcxZzejeEGvj7mm",
+      "dex": "pump-fun",
+      "name": "MMM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HnwmCecgrfkEeFCVKtnRs195Mq5ydnaQcM7ZxqzV14yE",
+      "createdAt": "2026-11-16T02:16:26Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

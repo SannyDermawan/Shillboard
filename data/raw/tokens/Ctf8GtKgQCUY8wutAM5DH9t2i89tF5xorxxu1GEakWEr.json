@@ -10,18 +10,18 @@
   },
   "pools": [
     {
-      "address": "BDiXaFPmjHVCMbfiU5HQBiwqaQRJfrs4CxyyeYB9XzGZ",
-      "dex": "meteora-damm-v2",
+      "address": "CTdZcHocXJDxpYVcDrjHTdt4AS8NTXNeeMc21JiWk4w7",
+      "dex": "pumpswap",
       "name": "ENERGY / SOL",
-      "reserveUsd": 0.0116,
+      "reserveUsd": 0.0115,
       "baseTokenAddress": "Ctf8GtKgQCUY8wutAM5DH9t2i89tF5xorxxu1GEakWEr",
       "createdAt": "2026-12-12T00:22:05Z"
     },
     {
-      "address": "CTdZcHocXJDxpYVcDrjHTdt4AS8NTXNeeMc21JiWk4w7",
-      "dex": "pumpswap",
+      "address": "BDiXaFPmjHVCMbfiU5HQBiwqaQRJfrs4CxyyeYB9XzGZ",
+      "dex": "meteora-damm-v2",
       "name": "ENERGY / SOL",
-      "reserveUsd": 0.0116,
+      "reserveUsd": 0.0058,
       "baseTokenAddress": "Ctf8GtKgQCUY8wutAM5DH9t2i89tF5xorxxu1GEakWEr",
       "createdAt": "2026-12-12T00:22:05Z"
     },
@@ -34,5 +34,5 @@
       "createdAt": "2026-12-12T00:22:05Z"
     }
   ],
-  "checkedAt": 1797145972
+  "checkedAt": 1797304794
 }

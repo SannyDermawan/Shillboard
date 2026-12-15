@@ -1,0 +1,30 @@
+{
+  "address": "6b8nPV5qK6QTryC83XYCwAHPwMVPiJgHanMiSg9npump",
+  "kind": "token",
+  "mint": "6b8nPV5qK6QTryC83XYCwAHPwMVPiJgHanMiSg9npump",
+  "meta": {
+    "address": "6b8nPV5qK6QTryC83XYCwAHPwMVPiJgHanMiSg9npump",
+    "name": "Justin the bear",
+    "symbol": "Justin",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "8xGZrXecokLHWo6nsVGWvHEsVpD4A8HXFvVypKizgELq",
+      "dex": "pumpswap",
+      "name": "Justin / SOL",
+      "reserveUsd": 1496.2228,
+      "baseTokenAddress": "6b8nPV5qK6QTryC83XYCwAHPwMVPiJgHanMiSg9npump",
+      "createdAt": "2026-11-07T18:14:03Z"
+    },
+    {
+      "address": "3dJaizj6cmraBbkrVjKZJXhgDzinqivcXD1rr6Q32HKC",
+      "dex": "pump-fun",
+      "name": "Justin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6b8nPV5qK6QTryC83XYCwAHPwMVPiJgHanMiSg9npump",
+      "createdAt": "2026-11-07T18:11:12Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

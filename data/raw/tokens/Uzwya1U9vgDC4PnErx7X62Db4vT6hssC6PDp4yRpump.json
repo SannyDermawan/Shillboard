@@ -1,0 +1,30 @@
+{
+  "address": "Uzwya1U9vgDC4PnErx7X62Db4vT6hssC6PDp4yRpump",
+  "kind": "token",
+  "mint": "Uzwya1U9vgDC4PnErx7X62Db4vT6hssC6PDp4yRpump",
+  "meta": {
+    "address": "Uzwya1U9vgDC4PnErx7X62Db4vT6hssC6PDp4yRpump",
+    "name": "Normal Fit",
+    "symbol": "NORMALFIT",
+    "imageUrl": "https://assets.geckoterminal.com/k7ghhy5kp7jq923vp841pw9xwpun"
+  },
+  "pools": [
+    {
+      "address": "98GrFnxV13mzx5oNTVLfoDfWZtUdgQLjydHVFHabG3xL",
+      "dex": "pumpswap",
+      "name": "NORMALFIT / SOL",
+      "reserveUsd": 1144.3094,
+      "baseTokenAddress": "Uzwya1U9vgDC4PnErx7X62Db4vT6hssC6PDp4yRpump",
+      "createdAt": "2026-12-14T07:52:49Z"
+    },
+    {
+      "address": "HM2eT28etzT31Nq7thgxd2T4RKgYth2aPqsZdw5nNoQJ",
+      "dex": "pump-fun",
+      "name": "NORMALFIT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Uzwya1U9vgDC4PnErx7X62Db4vT6hssC6PDp4yRpump",
+      "createdAt": "2026-12-14T07:41:27Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,30 @@
+{
+  "address": "4VAg95SeJp79wrP6qQehne7Szj6UUwLZ32WJgTJnpump",
+  "kind": "token",
+  "mint": "4VAg95SeJp79wrP6qQehne7Szj6UUwLZ32WJgTJnpump",
+  "meta": {
+    "address": "4VAg95SeJp79wrP6qQehne7Szj6UUwLZ32WJgTJnpump",
+    "name": "im good mane",
+    "symbol": "mane",
+    "imageUrl": "https://assets.geckoterminal.com/3nq83i2jjfhpdvyvyhyco9bzfecw"
+  },
+  "pools": [
+    {
+      "address": "4U7WbeyKocayeKXwyCcHHLEcKmxtbGrWazNkTfCqUQVs",
+      "dex": "pumpswap",
+      "name": "mane / SOL",
+      "reserveUsd": 1717.3495,
+      "baseTokenAddress": "4VAg95SeJp79wrP6qQehne7Szj6UUwLZ32WJgTJnpump",
+      "createdAt": "2026-11-13T23:51:24Z"
+    },
+    {
+      "address": "GfKjmLPT4SWcrMZnxZfX53hMUuAJBQr12PgstspaRrCv",
+      "dex": "pump-fun",
+      "name": "mane / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4VAg95SeJp79wrP6qQehne7Szj6UUwLZ32WJgTJnpump",
+      "createdAt": "2026-11-13T23:50:42Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

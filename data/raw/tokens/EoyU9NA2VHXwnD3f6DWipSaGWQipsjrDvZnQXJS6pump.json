@@ -1,0 +1,38 @@
+{
+  "address": "EoyU9NA2VHXwnD3f6DWipSaGWQipsjrDvZnQXJS6pump",
+  "kind": "token",
+  "mint": "EoyU9NA2VHXwnD3f6DWipSaGWQipsjrDvZnQXJS6pump",
+  "meta": {
+    "address": "EoyU9NA2VHXwnD3f6DWipSaGWQipsjrDvZnQXJS6pump",
+    "name": "Santa Chrome",
+    "symbol": "CHROME",
+    "imageUrl": "https://assets.geckoterminal.com/4wu1bc6iwbufbvr07cdu1z4a2sp7"
+  },
+  "pools": [
+    {
+      "address": "GzWLpCgLit2ubZxHTBb3bmJek4cR1BMJitvBR3P7ZH1G",
+      "dex": "pumpswap",
+      "name": "CHROME / SOL",
+      "reserveUsd": 1713.6891,
+      "baseTokenAddress": "EoyU9NA2VHXwnD3f6DWipSaGWQipsjrDvZnQXJS6pump",
+      "createdAt": "2026-12-14T10:03:14Z"
+    },
+    {
+      "address": "56nMGCJ4HYWPvcSM3PhrhGJ76D3i6gzi2hNHzJxSDMin",
+      "dex": "meteora",
+      "name": "CHROME / SOL",
+      "reserveUsd": 6.5793,
+      "baseTokenAddress": "EoyU9NA2VHXwnD3f6DWipSaGWQipsjrDvZnQXJS6pump",
+      "createdAt": "2026-12-14T10:42:28Z"
+    },
+    {
+      "address": "C3nrgfeHs51D43qNBonHXss1a9gUMrY7NdF33UdtrQJK",
+      "dex": "pump-fun",
+      "name": "CHROME / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EoyU9NA2VHXwnD3f6DWipSaGWQipsjrDvZnQXJS6pump",
+      "createdAt": "2026-12-14T10:01:58Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

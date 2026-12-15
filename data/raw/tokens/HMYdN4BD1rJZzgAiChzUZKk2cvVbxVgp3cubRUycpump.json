@@ -1,0 +1,38 @@
+{
+  "address": "HMYdN4BD1rJZzgAiChzUZKk2cvVbxVgp3cubRUycpump",
+  "kind": "token",
+  "mint": "HMYdN4BD1rJZzgAiChzUZKk2cvVbxVgp3cubRUycpump",
+  "meta": {
+    "address": "HMYdN4BD1rJZzgAiChzUZKk2cvVbxVgp3cubRUycpump",
+    "name": "Cucurella Cat",
+    "symbol": "CUCU",
+    "imageUrl": "https://assets.geckoterminal.com/djo3sgxbzq36gj8l549ukard2vz8"
+  },
+  "pools": [
+    {
+      "address": "5Kc8tQGDqg42QChZQNGYqXD2E54bEHVBswn5GAP9FMWQ",
+      "dex": "pumpswap",
+      "name": "CUCU / SOL",
+      "reserveUsd": 1305.0127,
+      "baseTokenAddress": "HMYdN4BD1rJZzgAiChzUZKk2cvVbxVgp3cubRUycpump",
+      "createdAt": "2026-11-11T04:05:54Z"
+    },
+    {
+      "address": "GETzANztn38tNptxkoGmUxtFDU5NyK72iVDtTSFFNKdb",
+      "dex": "meteora-damm-v2",
+      "name": "CUCU / SOL",
+      "reserveUsd": 3.35668681798943e-7,
+      "baseTokenAddress": "HMYdN4BD1rJZzgAiChzUZKk2cvVbxVgp3cubRUycpump",
+      "createdAt": "2026-11-11T04:08:43Z"
+    },
+    {
+      "address": "2BAwTUz6KahH4poA2K9s5q7HEAc6i1uKsZV8xW3rLPi2",
+      "dex": "pump-fun",
+      "name": "CUCU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HMYdN4BD1rJZzgAiChzUZKk2cvVbxVgp3cubRUycpump",
+      "createdAt": "2026-11-11T04:05:54Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,38 @@
+{
+  "address": "8vSAxABbPAFFqQjUUuSSTUgaR24K1Kfx93o3Ahz9pump",
+  "kind": "token",
+  "mint": "8vSAxABbPAFFqQjUUuSSTUgaR24K1Kfx93o3Ahz9pump",
+  "meta": {
+    "address": "8vSAxABbPAFFqQjUUuSSTUgaR24K1Kfx93o3Ahz9pump",
+    "name": "Rambler",
+    "symbol": "RAMBLER",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "ujYnSmuaHmBdTxCbeM55Wy3rzTuXALNwquRckSN1dW9",
+      "dex": "pump-fun",
+      "name": "RAMBLER / SOL",
+      "reserveUsd": 6935.0446,
+      "baseTokenAddress": "8vSAxABbPAFFqQjUUuSSTUgaR24K1Kfx93o3Ahz9pump",
+      "createdAt": "2026-11-10T19:04:43Z"
+    },
+    {
+      "address": "AeZLDCNWsDBg6wVphc6kAN9tbMTQLYV3cfwpc8KJsXYo",
+      "dex": "pumpswap",
+      "name": "RAMBLER / SOL",
+      "reserveUsd": 1457.5492,
+      "baseTokenAddress": "8vSAxABbPAFFqQjUUuSSTUgaR24K1Kfx93o3Ahz9pump",
+      "createdAt": "2026-11-10T19:08:17Z"
+    },
+    {
+      "address": "A4t6fEqignx9GMU79jgpWguUqCWZNwjhjmn4EVH13h1b",
+      "dex": "meteora-damm-v2",
+      "name": "RAMBLER / SOL",
+      "reserveUsd": 1.66681633196743e-7,
+      "baseTokenAddress": "8vSAxABbPAFFqQjUUuSSTUgaR24K1Kfx93o3Ahz9pump",
+      "createdAt": "2026-11-10T19:12:32Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

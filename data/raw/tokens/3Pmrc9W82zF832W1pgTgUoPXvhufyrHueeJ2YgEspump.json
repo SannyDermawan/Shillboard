@@ -1,0 +1,38 @@
+{
+  "address": "3Pmrc9W82zF832W1pgTgUoPXvhufyrHueeJ2YgEspump",
+  "kind": "token",
+  "mint": "3Pmrc9W82zF832W1pgTgUoPXvhufyrHueeJ2YgEspump",
+  "meta": {
+    "address": "3Pmrc9W82zF832W1pgTgUoPXvhufyrHueeJ2YgEspump",
+    "name": "X Coin",
+    "symbol": "X",
+    "imageUrl": "https://assets.geckoterminal.com/mrdb6sa0kg85j7f21zgl84cieb9t"
+  },
+  "pools": [
+    {
+      "address": "9zS98CuamdRwb9a7dt5uMMxv4Xzb697NkVofEBWHWMwH",
+      "dex": "pumpswap",
+      "name": "X / SOL",
+      "reserveUsd": 1534.3669,
+      "baseTokenAddress": "3Pmrc9W82zF832W1pgTgUoPXvhufyrHueeJ2YgEspump",
+      "createdAt": "2026-11-12T01:49:50Z"
+    },
+    {
+      "address": "EMh5MiymsDJYHgru5w3RU32SUSmQbHZHRyNxZdyUgUaG",
+      "dex": "meteora-damm-v2",
+      "name": "X / SOL",
+      "reserveUsd": 1.66390345267627e-7,
+      "baseTokenAddress": "3Pmrc9W82zF832W1pgTgUoPXvhufyrHueeJ2YgEspump",
+      "createdAt": "2026-11-12T01:53:26Z"
+    },
+    {
+      "address": "EcMxebHAME9m6T4eWFgz4B3c7zudQEprjibXdymvpNVj",
+      "dex": "pump-fun",
+      "name": "X / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3Pmrc9W82zF832W1pgTgUoPXvhufyrHueeJ2YgEspump",
+      "createdAt": "2026-11-12T01:49:50Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

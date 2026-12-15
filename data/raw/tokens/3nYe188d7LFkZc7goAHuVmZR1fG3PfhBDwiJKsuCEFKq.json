@@ -1,0 +1,30 @@
+{
+  "address": "3nYe188d7LFkZc7goAHuVmZR1fG3PfhBDwiJKsuCEFKq",
+  "kind": "token",
+  "mint": "3nYe188d7LFkZc7goAHuVmZR1fG3PfhBDwiJKsuCEFKq",
+  "meta": {
+    "address": "3nYe188d7LFkZc7goAHuVmZR1fG3PfhBDwiJKsuCEFKq",
+    "name": "Stockr",
+    "symbol": "STOCKR",
+    "imageUrl": "https://assets.geckoterminal.com/usz5yn204tcepkguw0glyq6mj6s9"
+  },
+  "pools": [
+    {
+      "address": "71qJmNcSxenpMBRarrS9kytYkgGDXEgofdCzGug7aB7R",
+      "dex": "pumpswap",
+      "name": "STOCKR / SOL",
+      "reserveUsd": 1767.2282,
+      "baseTokenAddress": "3nYe188d7LFkZc7goAHuVmZR1fG3PfhBDwiJKsuCEFKq",
+      "createdAt": "2026-11-13T23:49:00Z"
+    },
+    {
+      "address": "AELbRJRhfWpfUhAg8Uso2otzDK6KrKYt5YZgf8jrKJ9T",
+      "dex": "pump-fun",
+      "name": "STOCKR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3nYe188d7LFkZc7goAHuVmZR1fG3PfhBDwiJKsuCEFKq",
+      "createdAt": "2026-11-13T23:44:57Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

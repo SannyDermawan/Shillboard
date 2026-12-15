@@ -1,0 +1,46 @@
+{
+  "address": "2Ts79qFEV7drBzp4Ya7qs8EKkr7fkTgNXiVdFEaNpump",
+  "kind": "token",
+  "mint": "2Ts79qFEV7drBzp4Ya7qs8EKkr7fkTgNXiVdFEaNpump",
+  "meta": {
+    "address": "2Ts79qFEV7drBzp4Ya7qs8EKkr7fkTgNXiVdFEaNpump",
+    "name": "Super Inu",
+    "symbol": "SI",
+    "imageUrl": "https://assets.geckoterminal.com/llrg369pqt0gwub4rdvsfmtfwcei"
+  },
+  "pools": [
+    {
+      "address": "BcXP7UShW9Auy2T6wXay3xtzQB8VzgEZWg5bFpzsS4jf",
+      "dex": "pumpswap",
+      "name": "SI / SOL",
+      "reserveUsd": 1624.8973,
+      "baseTokenAddress": "2Ts79qFEV7drBzp4Ya7qs8EKkr7fkTgNXiVdFEaNpump",
+      "createdAt": "2026-12-14T20:19:19Z"
+    },
+    {
+      "address": "3nGApLSQzp2BPxPsF7bfi5RNXpTStK3MEZXUtGNeMtef",
+      "dex": "meteora-damm-v2",
+      "name": "SI / SOL",
+      "reserveUsd": 0.1441,
+      "baseTokenAddress": "2Ts79qFEV7drBzp4Ya7qs8EKkr7fkTgNXiVdFEaNpump",
+      "createdAt": "2026-12-14T20:31:33Z"
+    },
+    {
+      "address": "E1Q8ySaT6k2jwxtqisPuufr7WfdrgUNg3TZQvDJdcyAq",
+      "dex": "meteora-damm-v2",
+      "name": "SI / SOL",
+      "reserveUsd": 6.79412332130735e-7,
+      "baseTokenAddress": "2Ts79qFEV7drBzp4Ya7qs8EKkr7fkTgNXiVdFEaNpump",
+      "createdAt": "2026-12-14T21:45:33Z"
+    },
+    {
+      "address": "GPENQCCmvNy1ytQUSbrSwjNxu11jexpyFrTx2vvo6AJ6",
+      "dex": "pump-fun",
+      "name": "SI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2Ts79qFEV7drBzp4Ya7qs8EKkr7fkTgNXiVdFEaNpump",
+      "createdAt": "2026-12-14T20:16:57Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

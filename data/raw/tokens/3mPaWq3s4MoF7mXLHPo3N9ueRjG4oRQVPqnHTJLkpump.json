@@ -1,0 +1,38 @@
+{
+  "address": "3mPaWq3s4MoF7mXLHPo3N9ueRjG4oRQVPqnHTJLkpump",
+  "kind": "token",
+  "mint": "3mPaWq3s4MoF7mXLHPo3N9ueRjG4oRQVPqnHTJLkpump",
+  "meta": {
+    "address": "3mPaWq3s4MoF7mXLHPo3N9ueRjG4oRQVPqnHTJLkpump",
+    "name": "NVIDIH",
+    "symbol": "NVIDIH",
+    "imageUrl": "https://assets.geckoterminal.com/o1upebyc4kp7fysx96l6hwj86cix"
+  },
+  "pools": [
+    {
+      "address": "A45t4ikrS5LyaN8ne8vTNvmZ3iebnfJ9kj1C5LuziY79",
+      "dex": "pumpswap",
+      "name": "NVIDIH / SOL",
+      "reserveUsd": 1633.8465,
+      "baseTokenAddress": "3mPaWq3s4MoF7mXLHPo3N9ueRjG4oRQVPqnHTJLkpump",
+      "createdAt": "2026-11-09T00:44:52Z"
+    },
+    {
+      "address": "AAnoGqT7TR87c6EBAxnypG4efZjcfwPGK2qmaNsZL3Gu",
+      "dex": "meteora-damm-v2",
+      "name": "NVIDIH / SOL",
+      "reserveUsd": 0.2304,
+      "baseTokenAddress": "3mPaWq3s4MoF7mXLHPo3N9ueRjG4oRQVPqnHTJLkpump",
+      "createdAt": "2026-11-09T00:46:52Z"
+    },
+    {
+      "address": "HxRn2UTQr9hAKGAVHC7MozYe6rLkXGHSUHpM6cEnERVn",
+      "dex": "pump-fun",
+      "name": "NVIDIH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3mPaWq3s4MoF7mXLHPo3N9ueRjG4oRQVPqnHTJLkpump",
+      "createdAt": "2026-11-09T00:44:52Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

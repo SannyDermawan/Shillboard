@@ -1,0 +1,38 @@
+{
+  "address": "9E1pg8UhFnfkoQX2o1BZWcNCwzA9TxLUP2Ff7Czdpump",
+  "kind": "token",
+  "mint": "9E1pg8UhFnfkoQX2o1BZWcNCwzA9TxLUP2Ff7Czdpump",
+  "meta": {
+    "address": "9E1pg8UhFnfkoQX2o1BZWcNCwzA9TxLUP2Ff7Czdpump",
+    "name": "ANTHROPIG",
+    "symbol": "ANTHROPIG",
+    "imageUrl": "https://assets.geckoterminal.com/oyd0qd4vf5omf26252jum8tva8a3"
+  },
+  "pools": [
+    {
+      "address": "BDVLrWDMpLNALY7ot8AuCVDsrN1z8aDYQQTXFpUEURPa",
+      "dex": "pumpswap",
+      "name": "ANTHROPIG / SOL",
+      "reserveUsd": 1461.2768,
+      "baseTokenAddress": "9E1pg8UhFnfkoQX2o1BZWcNCwzA9TxLUP2Ff7Czdpump",
+      "createdAt": "2026-11-09T21:28:06Z"
+    },
+    {
+      "address": "9EP9mmZvQGjfMQnNgRfXX5fPj9AxaVLexPCzJWg6Uymn",
+      "dex": "meteora-damm-v2",
+      "name": "ANTHROPIG / SOL",
+      "reserveUsd": 1.72557867233124e-7,
+      "baseTokenAddress": "9E1pg8UhFnfkoQX2o1BZWcNCwzA9TxLUP2Ff7Czdpump",
+      "createdAt": "2026-11-09T21:28:07Z"
+    },
+    {
+      "address": "3TGX2g5DMXuDhaNuErHz34quu4iSTtAx796pj6roEdw8",
+      "dex": "pump-fun",
+      "name": "ANTHROPIG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9E1pg8UhFnfkoQX2o1BZWcNCwzA9TxLUP2Ff7Czdpump",
+      "createdAt": "2026-11-09T21:20:11Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

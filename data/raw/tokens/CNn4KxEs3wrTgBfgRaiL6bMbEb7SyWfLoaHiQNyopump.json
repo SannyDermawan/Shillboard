@@ -1,0 +1,62 @@
+{
+  "address": "CNn4KxEs3wrTgBfgRaiL6bMbEb7SyWfLoaHiQNyopump",
+  "kind": "token",
+  "mint": "CNn4KxEs3wrTgBfgRaiL6bMbEb7SyWfLoaHiQNyopump",
+  "meta": {
+    "address": "CNn4KxEs3wrTgBfgRaiL6bMbEb7SyWfLoaHiQNyopump",
+    "name": "P'Nuts Freedom Farm",
+    "symbol": "PNUT",
+    "imageUrl": "https://assets.geckoterminal.com/vev2gvybcn1hdtjbxcvjdhkeo9be"
+  },
+  "pools": [
+    {
+      "address": "8vsHYhzFZBLdAU12FSByL3r99NwJa7fc7J4rCC2knuyn",
+      "dex": "pumpswap",
+      "name": "PNUT / SOL",
+      "reserveUsd": 1446.135,
+      "baseTokenAddress": "CNn4KxEs3wrTgBfgRaiL6bMbEb7SyWfLoaHiQNyopump",
+      "createdAt": "2026-11-15T13:12:35Z"
+    },
+    {
+      "address": "5douJi4JCcqEcAcGtvqxjbGQhoMngM4oKdbpoN7a1w1R",
+      "dex": "pump-fun",
+      "name": "FarmCat / PNUT",
+      "reserveUsd": 296.9986,
+      "baseTokenAddress": "EscbWuDpGwZsX43PBY86KBWbzWQJzCQAu9jkCwaJpump",
+      "createdAt": "2026-11-15T13:14:20Z"
+    },
+    {
+      "address": "GxNE13xc5Jf9bxxUEc7XSURUxrZcXXNsuvggvpofkwSH",
+      "dex": "pump-fun",
+      "name": "PNUT / PNUT",
+      "reserveUsd": 283.0846,
+      "baseTokenAddress": "EVTJLKDPpxt2vBY44H1P2eazQLpZEQ8qFxifZAzxpump",
+      "createdAt": "2026-11-15T13:14:18Z"
+    },
+    {
+      "address": "AfZPX9HDJn2LwLYJ5RVDeqKZyDngcjoD52ba6ronxgyC",
+      "dex": "pump-fun",
+      "name": "FarmDog / PNUT",
+      "reserveUsd": 276.7883,
+      "baseTokenAddress": "CbZFxh3yGN3iGWd9UyirjFxt6BBMiQFEkP1FsF6Spump",
+      "createdAt": "2026-11-15T13:15:25Z"
+    },
+    {
+      "address": "B9vAPWMVNwAb9membAAhyovDPP8VFKof12uxwMPtWkdJ",
+      "dex": "meteora-damm-v2",
+      "name": "PNUT / SOL",
+      "reserveUsd": 7.17152359672743e-7,
+      "baseTokenAddress": "CNn4KxEs3wrTgBfgRaiL6bMbEb7SyWfLoaHiQNyopump",
+      "createdAt": "2026-11-15T13:11:37Z"
+    },
+    {
+      "address": "HFW4gz8Uevm4xqk68W9MViGRaNLs2e9oYsrp4hWiH1Uw",
+      "dex": "pump-fun",
+      "name": "PNUT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CNn4KxEs3wrTgBfgRaiL6bMbEb7SyWfLoaHiQNyopump",
+      "createdAt": "2026-11-15T13:06:53Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

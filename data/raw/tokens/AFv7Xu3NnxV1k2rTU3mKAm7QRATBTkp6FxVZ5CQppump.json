@@ -1,0 +1,46 @@
+{
+  "address": "AFv7Xu3NnxV1k2rTU3mKAm7QRATBTkp6FxVZ5CQppump",
+  "kind": "token",
+  "mint": "AFv7Xu3NnxV1k2rTU3mKAm7QRATBTkp6FxVZ5CQppump",
+  "meta": {
+    "address": "AFv7Xu3NnxV1k2rTU3mKAm7QRATBTkp6FxVZ5CQppump",
+    "name": "Puddgy",
+    "symbol": "Puddgy",
+    "imageUrl": "https://assets.geckoterminal.com/s4xploj07c3pwglgb1ynod5jgxcu"
+  },
+  "pools": [
+    {
+      "address": "A3fhWV6SPymErGADebYr3BTHRkrRys6FbFQ9HGapVrVu",
+      "dex": "pumpswap",
+      "name": "Puddgy / SOL",
+      "reserveUsd": 1438.6796,
+      "baseTokenAddress": "AFv7Xu3NnxV1k2rTU3mKAm7QRATBTkp6FxVZ5CQppump",
+      "createdAt": "2026-11-08T09:12:00Z"
+    },
+    {
+      "address": "D6ejsppzatSKLxhyWZ7vdxLjtQUaTUHPJ1hsadqBHAgH",
+      "dex": "pump-fun",
+      "name": "Pengu / Puddgy",
+      "reserveUsd": 30.3817,
+      "baseTokenAddress": "FybfQbjVYumqUwdnxBRSWxYtAPp5VCVutPTZQnUNpump",
+      "createdAt": "2026-11-08T09:47:55Z"
+    },
+    {
+      "address": "4MqJZ2xL4UgDoKGSX1dud3QYqtnb4BLctGQQKpaamxwV",
+      "dex": "manifest",
+      "name": "Puddgy / USDC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AFv7Xu3NnxV1k2rTU3mKAm7QRATBTkp6FxVZ5CQppump",
+      "createdAt": "2026-11-08T10:12:21Z"
+    },
+    {
+      "address": "GZ9wY46fH5ChzLEHiUVqjuD3dJV4dLVXoLfiHjhWTG41",
+      "dex": "pump-fun",
+      "name": "Puddgy / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AFv7Xu3NnxV1k2rTU3mKAm7QRATBTkp6FxVZ5CQppump",
+      "createdAt": "2026-11-08T08:31:24Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

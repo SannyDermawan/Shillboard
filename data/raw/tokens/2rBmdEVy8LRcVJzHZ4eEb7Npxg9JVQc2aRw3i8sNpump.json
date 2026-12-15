@@ -1,0 +1,30 @@
+{
+  "address": "2rBmdEVy8LRcVJzHZ4eEb7Npxg9JVQc2aRw3i8sNpump",
+  "kind": "token",
+  "mint": "2rBmdEVy8LRcVJzHZ4eEb7Npxg9JVQc2aRw3i8sNpump",
+  "meta": {
+    "address": "2rBmdEVy8LRcVJzHZ4eEb7Npxg9JVQc2aRw3i8sNpump",
+    "name": "enginechecklight",
+    "symbol": "ECL",
+    "imageUrl": "https://assets.geckoterminal.com/9pkbyq9le0pqoywy7f58t8rff2rg"
+  },
+  "pools": [
+    {
+      "address": "9gsZm5fsz5SLCzjgREvkaeW7XuB26UBUkGHvMP4kowiA",
+      "dex": "pumpswap",
+      "name": "ECL / SOL",
+      "reserveUsd": 1351.3745,
+      "baseTokenAddress": "2rBmdEVy8LRcVJzHZ4eEb7Npxg9JVQc2aRw3i8sNpump",
+      "createdAt": "2026-11-12T17:47:57Z"
+    },
+    {
+      "address": "DC1S4cxaKTBgeWDShmmTVG924863JzL5jcUszM7Dt6bY",
+      "dex": "pump-fun",
+      "name": "ECL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2rBmdEVy8LRcVJzHZ4eEb7Npxg9JVQc2aRw3i8sNpump",
+      "createdAt": "2026-11-12T17:26:48Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

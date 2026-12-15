@@ -1,0 +1,54 @@
+{
+  "address": "6MUDGbRdi9Jgx3awxvb1VQpywXVvrSwpm5aDSQwPpump",
+  "kind": "token",
+  "mint": "6MUDGbRdi9Jgx3awxvb1VQpywXVvrSwpm5aDSQwPpump",
+  "meta": {
+    "address": "6MUDGbRdi9Jgx3awxvb1VQpywXVvrSwpm5aDSQwPpump",
+    "name": "Noodle the Giraffe",
+    "symbol": "NOODLE",
+    "imageUrl": "https://assets.geckoterminal.com/xu5g6qul7fa6wcc9rl61bnqiuwqj"
+  },
+  "pools": [
+    {
+      "address": "FswgQKcxXqZPn4iYDBL1epGkGWz1t25Ym735PT3GnQXd",
+      "dex": "pumpswap",
+      "name": "NOODLE / SOL",
+      "reserveUsd": 1274.6655,
+      "baseTokenAddress": "6MUDGbRdi9Jgx3awxvb1VQpywXVvrSwpm5aDSQwPpump",
+      "createdAt": "2026-11-16T06:15:49Z"
+    },
+    {
+      "address": "Bu3ENPzdBt3QSsDN2CeE3TJvTfexm8mvZK9hKHfxcwFM",
+      "dex": "pump-fun",
+      "name": "legend / NOODLE",
+      "reserveUsd": 814.9646,
+      "baseTokenAddress": "CcnM5K6KERMWVQX6ZoDadQnog7biR6VQ4ZCS3DEXpump",
+      "createdAt": "2026-11-16T06:28:00Z"
+    },
+    {
+      "address": "CEadcZv1GphjEYxvsf112AdNYZLMgwyNMq9ehr6Nhcfe",
+      "dex": "pump-fun",
+      "name": "MOCHA / NOODLE",
+      "reserveUsd": 634.3329,
+      "baseTokenAddress": "CSVjxz5pgV7odrRRWrThtyngxUSdpRyzcoNHuJTvpump",
+      "createdAt": "2026-11-16T06:28:37Z"
+    },
+    {
+      "address": "E6jK1KRonrk3db6T1wCkuksxS1oVGZDSZFHxkRNoZCJi",
+      "dex": "meteora",
+      "name": "NOODLE / SOL",
+      "reserveUsd": 1.0327,
+      "baseTokenAddress": "6MUDGbRdi9Jgx3awxvb1VQpywXVvrSwpm5aDSQwPpump",
+      "createdAt": "2026-11-16T06:27:54Z"
+    },
+    {
+      "address": "FyBkiiDbfsGQrSoGK5YKPgeMVBudZcfJqKbQRfkpXvF4",
+      "dex": "pump-fun",
+      "name": "NOODLE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6MUDGbRdi9Jgx3awxvb1VQpywXVvrSwpm5aDSQwPpump",
+      "createdAt": "2026-11-16T06:10:06Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

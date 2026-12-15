@@ -1,0 +1,46 @@
+{
+  "address": "EphCWcWcVcG7fjtGhvk2UjCUqhRcRfpuTbCyn5xoBAGS",
+  "kind": "token",
+  "mint": "EphCWcWcVcG7fjtGhvk2UjCUqhRcRfpuTbCyn5xoBAGS",
+  "meta": {
+    "address": "EphCWcWcVcG7fjtGhvk2UjCUqhRcRfpuTbCyn5xoBAGS",
+    "name": "Dacity Coin",
+    "symbol": "DACITY",
+    "imageUrl": "https://assets.geckoterminal.com/occm9nkevpaui40quj82z7e8smnu"
+  },
+  "pools": [
+    {
+      "address": "Ab2T5DnxAJRmkUd7T636Ey4m4nvV8XWiwtS5vvPSxE2s",
+      "dex": "meteora-damm-v2",
+      "name": "DACITY / SOL",
+      "reserveUsd": 3300.944,
+      "baseTokenAddress": "EphCWcWcVcG7fjtGhvk2UjCUqhRcRfpuTbCyn5xoBAGS",
+      "createdAt": "2026-11-07T11:43:00Z"
+    },
+    {
+      "address": "BY6grpQaBY66NUZnQSd3WFbV9FiEYrx1Y7TUzN3JoSK8",
+      "dex": "orca",
+      "name": "DACITY / SOL",
+      "reserveUsd": 38.8407,
+      "baseTokenAddress": "EphCWcWcVcG7fjtGhvk2UjCUqhRcRfpuTbCyn5xoBAGS",
+      "createdAt": "2026-11-07T12:24:21Z"
+    },
+    {
+      "address": "4fE5mXgXgKqFVnMWkCLVHX9VakZR3DZgr9fLaoatYX24",
+      "dex": "meteora",
+      "name": "DACITY / SOL",
+      "reserveUsd": 34.5881,
+      "baseTokenAddress": "EphCWcWcVcG7fjtGhvk2UjCUqhRcRfpuTbCyn5xoBAGS",
+      "createdAt": "2026-11-07T12:18:05Z"
+    },
+    {
+      "address": "B51PSPKuvJcFvqmzaeMALcFj23WJ4HStVmuuxQcB89c1",
+      "dex": "bags-fm",
+      "name": "DACITY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EphCWcWcVcG7fjtGhvk2UjCUqhRcRfpuTbCyn5xoBAGS",
+      "createdAt": "2026-11-07T03:16:31Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

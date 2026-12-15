@@ -1,0 +1,38 @@
+{
+  "address": "GLQgYoK9MiVaY4iYfntqKPX7YT2widA2Pw16CKJCpump",
+  "kind": "token",
+  "mint": "GLQgYoK9MiVaY4iYfntqKPX7YT2widA2Pw16CKJCpump",
+  "meta": {
+    "address": "GLQgYoK9MiVaY4iYfntqKPX7YT2widA2Pw16CKJCpump",
+    "name": "Nutella The Sloth",
+    "symbol": "Nutella",
+    "imageUrl": "https://assets.geckoterminal.com/ma4idjdmgqxhe8fejgjjfo9zxo95"
+  },
+  "pools": [
+    {
+      "address": "B1KzHma89VBNzCn5CBP279V4vWxFr7MQpapBbXNP663Z",
+      "dex": "pumpswap",
+      "name": "Nutella / SOL",
+      "reserveUsd": 1467.302,
+      "baseTokenAddress": "GLQgYoK9MiVaY4iYfntqKPX7YT2widA2Pw16CKJCpump",
+      "createdAt": "2026-11-14T01:51:38Z"
+    },
+    {
+      "address": "6A8ge5MZRZmQeLLLB7FFTRofgKVu9L5s4i7BhkfeLj7s",
+      "dex": "meteora-damm-v2",
+      "name": "Nutella / SOL",
+      "reserveUsd": 1.51182237696398e-7,
+      "baseTokenAddress": "GLQgYoK9MiVaY4iYfntqKPX7YT2widA2Pw16CKJCpump",
+      "createdAt": "2026-11-14T01:51:50Z"
+    },
+    {
+      "address": "FcTHoedpkyjfxPEdDd14ucSwcweG3UQVNdrkoZm5jdGu",
+      "dex": "pump-fun",
+      "name": "Nutella / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GLQgYoK9MiVaY4iYfntqKPX7YT2widA2Pw16CKJCpump",
+      "createdAt": "2026-11-14T01:50:12Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

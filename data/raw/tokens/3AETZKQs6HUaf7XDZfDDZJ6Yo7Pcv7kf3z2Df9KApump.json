@@ -1,0 +1,38 @@
+{
+  "address": "3AETZKQs6HUaf7XDZfDDZJ6Yo7Pcv7kf3z2Df9KApump",
+  "kind": "token",
+  "mint": "3AETZKQs6HUaf7XDZfDDZJ6Yo7Pcv7kf3z2Df9KApump",
+  "meta": {
+    "address": "3AETZKQs6HUaf7XDZfDDZJ6Yo7Pcv7kf3z2Df9KApump",
+    "name": "The Drunk Raccoon",
+    "symbol": "Cole",
+    "imageUrl": "https://assets.geckoterminal.com/othf4tjrb9xcbvj2rskbrva565oe"
+  },
+  "pools": [
+    {
+      "address": "6NkkuELu5bVYTjo1LCxH8XEvHUBAiXTcGMdFtMDa8zhB",
+      "dex": "pumpswap",
+      "name": "Cole / SOL",
+      "reserveUsd": 1249.2946,
+      "baseTokenAddress": "3AETZKQs6HUaf7XDZfDDZJ6Yo7Pcv7kf3z2Df9KApump",
+      "createdAt": "2026-11-13T07:33:24Z"
+    },
+    {
+      "address": "Ds4AwVRonf2yQ7VhchiayLCArH2FtinVWRX44u9BxH3V",
+      "dex": "pump-fun",
+      "name": "Cole / Cole",
+      "reserveUsd": 69.3031,
+      "baseTokenAddress": "ATAATLov1jRLUDo1WYVbiyFYrGwvM1bHcnnoi93CMyNi",
+      "createdAt": "2026-11-13T07:32:59Z"
+    },
+    {
+      "address": "AicxFBNe4a6oppXmDPhaDxaEJ2Lbm4vcf1FynERyxBzZ",
+      "dex": "pump-fun",
+      "name": "Cole / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3AETZKQs6HUaf7XDZfDDZJ6Yo7Pcv7kf3z2Df9KApump",
+      "createdAt": "2026-11-13T07:29:37Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,30 @@
+{
+  "address": "7csfMgiRcBy9Y4GbGVMz8qJWFUk718KG58xfCKpXpump",
+  "kind": "token",
+  "mint": "7csfMgiRcBy9Y4GbGVMz8qJWFUk718KG58xfCKpXpump",
+  "meta": {
+    "address": "7csfMgiRcBy9Y4GbGVMz8qJWFUk718KG58xfCKpXpump",
+    "name": "IShowSpeed",
+    "symbol": "SPEED",
+    "imageUrl": "https://assets.geckoterminal.com/9ztlv05ij0p3ma62ctx2otftxw22"
+  },
+  "pools": [
+    {
+      "address": "7dpySu2kp3Jdj387tWNiQ58kPSt4EcDMVr5jdk3rjUsH",
+      "dex": "pumpswap",
+      "name": "SPEED / SOL",
+      "reserveUsd": 1258.287,
+      "baseTokenAddress": "7csfMgiRcBy9Y4GbGVMz8qJWFUk718KG58xfCKpXpump",
+      "createdAt": "2026-11-13T21:20:58Z"
+    },
+    {
+      "address": "rpCmxboeZtoLpfF4NBiaf9hoZTyyNc31jAqhbHa7rmK",
+      "dex": "pump-fun",
+      "name": "SPEED / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7csfMgiRcBy9Y4GbGVMz8qJWFUk718KG58xfCKpXpump",
+      "createdAt": "2026-11-13T21:20:58Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

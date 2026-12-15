@@ -1,0 +1,38 @@
+{
+  "address": "5HscbYF5mqnjzNC5v3usNRHCrrYFczWZqx67TpNVpump",
+  "kind": "token",
+  "mint": "5HscbYF5mqnjzNC5v3usNRHCrrYFczWZqx67TpNVpump",
+  "meta": {
+    "address": "5HscbYF5mqnjzNC5v3usNRHCrrYFczWZqx67TpNVpump",
+    "name": "steve coin",
+    "symbol": "STEVE",
+    "imageUrl": "https://assets.geckoterminal.com/8fw5uuacd6vkwn9fdf9tx8m61tcq"
+  },
+  "pools": [
+    {
+      "address": "AVqrW9yXKibKnP1mGCzMz2S2GFsiCoEQJcbxQaT4o9cF",
+      "dex": "pumpswap",
+      "name": "STEVE / SOL",
+      "reserveUsd": 1435.5023,
+      "baseTokenAddress": "5HscbYF5mqnjzNC5v3usNRHCrrYFczWZqx67TpNVpump",
+      "createdAt": "2026-12-14T15:32:47Z"
+    },
+    {
+      "address": "7SGBMYFffbzufiQCVwu1o8ZXn6ZGu4w9qbLXngybYR92",
+      "dex": "meteora-dlmm-pro",
+      "name": "STEVE / SOL",
+      "reserveUsd": 0.0056,
+      "baseTokenAddress": "5HscbYF5mqnjzNC5v3usNRHCrrYFczWZqx67TpNVpump",
+      "createdAt": "2026-12-14T15:37:34Z"
+    },
+    {
+      "address": "6NuVcCnphHnjsLQpZ8LKhqyxGfojqYsd97Kg3ok5mjgT",
+      "dex": "pump-fun",
+      "name": "STEVE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5HscbYF5mqnjzNC5v3usNRHCrrYFczWZqx67TpNVpump",
+      "createdAt": "2026-12-14T15:26:28Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

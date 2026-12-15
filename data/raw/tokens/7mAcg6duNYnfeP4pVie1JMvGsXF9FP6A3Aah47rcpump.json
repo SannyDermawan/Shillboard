@@ -1,0 +1,38 @@
+{
+  "address": "7mAcg6duNYnfeP4pVie1JMvGsXF9FP6A3Aah47rcpump",
+  "kind": "token",
+  "mint": "7mAcg6duNYnfeP4pVie1JMvGsXF9FP6A3Aah47rcpump",
+  "meta": {
+    "address": "7mAcg6duNYnfeP4pVie1JMvGsXF9FP6A3Aah47rcpump",
+    "name": "クラウディアコイン",
+    "symbol": "CLAUDIA",
+    "imageUrl": "https://assets.geckoterminal.com/n7m9r533nuffyx0e3kka9c5iaeea"
+  },
+  "pools": [
+    {
+      "address": "J78PrLKVZmSGLLH4qRPNp6GY2epKx4xDJ9KQBRnVH53j",
+      "dex": "pumpswap",
+      "name": "CLAUDIA / SOL",
+      "reserveUsd": 1253.1042,
+      "baseTokenAddress": "7mAcg6duNYnfeP4pVie1JMvGsXF9FP6A3Aah47rcpump",
+      "createdAt": "2026-11-08T15:08:32Z"
+    },
+    {
+      "address": "J9NfK1zJFA5DMKn6YEDEJXUc1BCWuVSe6jQRZj9NDPT2",
+      "dex": "meteora-damm-v2",
+      "name": "CLAUDIA / SOL",
+      "reserveUsd": 8.90549506532558e-8,
+      "baseTokenAddress": "7mAcg6duNYnfeP4pVie1JMvGsXF9FP6A3Aah47rcpump",
+      "createdAt": "2026-11-08T15:12:16Z"
+    },
+    {
+      "address": "6iTtXu6rZEixWQVuwb5jwNKPQnRBhcsqc1MPnzy7esbv",
+      "dex": "pump-fun",
+      "name": "CLAUDIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7mAcg6duNYnfeP4pVie1JMvGsXF9FP6A3Aah47rcpump",
+      "createdAt": "2026-11-08T15:08:32Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,30 @@
+{
+  "address": "AgUoiBLG512xDk76BPcj3jC1mYkkxrkiwjQuAbHvBAGS",
+  "kind": "token",
+  "mint": "AgUoiBLG512xDk76BPcj3jC1mYkkxrkiwjQuAbHvBAGS",
+  "meta": {
+    "address": "AgUoiBLG512xDk76BPcj3jC1mYkkxrkiwjQuAbHvBAGS",
+    "name": "fundicoapp",
+    "symbol": "FUNDICOAPP",
+    "imageUrl": "https://assets.geckoterminal.com/injzdd7otnx93dce55fpwfbkhmg8"
+  },
+  "pools": [
+    {
+      "address": "B7qrWWiY8k6YaRFCqBvLUEnrTbFjXm5LPKkvfgm3iV4n",
+      "dex": "meteora-dbc",
+      "name": "FUNDICOAPP / SOL",
+      "reserveUsd": 2128.5267,
+      "baseTokenAddress": "AgUoiBLG512xDk76BPcj3jC1mYkkxrkiwjQuAbHvBAGS",
+      "createdAt": "2026-02-21T21:32:13Z"
+    },
+    {
+      "address": "BCczYpggCaF3PAkSsha8TU4uVTHjNLrsfMK7mXyw4put",
+      "dex": "meteora-damm-v2",
+      "name": "FUNDICOAPP / SOL",
+      "reserveUsd": 0.00000152091259099608,
+      "baseTokenAddress": "AgUoiBLG512xDk76BPcj3jC1mYkkxrkiwjQuAbHvBAGS",
+      "createdAt": "2026-11-13T01:36:58Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

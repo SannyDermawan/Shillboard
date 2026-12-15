@@ -1,0 +1,30 @@
+{
+  "address": "E4h6B6miEHgvXFU5uRAHk5V8hzhDZ47mGJEZUHHspump",
+  "kind": "token",
+  "mint": "E4h6B6miEHgvXFU5uRAHk5V8hzhDZ47mGJEZUHHspump",
+  "meta": {
+    "address": "E4h6B6miEHgvXFU5uRAHk5V8hzhDZ47mGJEZUHHspump",
+    "name": "weights.sol",
+    "symbol": "WEIGHTS",
+    "imageUrl": "https://assets.geckoterminal.com/kmh2nsivvt3bq685xw9m987t3c02"
+  },
+  "pools": [
+    {
+      "address": "CzQXKybme17aBuVPNN1TireB77AyLjdSo1d2YjrFeurk",
+      "dex": "pumpswap",
+      "name": "WEIGHTS / SOL",
+      "reserveUsd": 1433.6532,
+      "baseTokenAddress": "E4h6B6miEHgvXFU5uRAHk5V8hzhDZ47mGJEZUHHspump",
+      "createdAt": "2026-12-14T03:44:19Z"
+    },
+    {
+      "address": "5w1Zw84gBa5Z29tLqF5oQcmEMHWmEw3wScfBD5AW62ES",
+      "dex": "pump-fun",
+      "name": "WEIGHTS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E4h6B6miEHgvXFU5uRAHk5V8hzhDZ47mGJEZUHHspump",
+      "createdAt": "2026-12-14T03:43:16Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

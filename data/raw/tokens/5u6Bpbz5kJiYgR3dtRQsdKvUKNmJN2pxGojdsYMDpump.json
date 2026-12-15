@@ -1,0 +1,30 @@
+{
+  "address": "5u6Bpbz5kJiYgR3dtRQsdKvUKNmJN2pxGojdsYMDpump",
+  "kind": "token",
+  "mint": "5u6Bpbz5kJiYgR3dtRQsdKvUKNmJN2pxGojdsYMDpump",
+  "meta": {
+    "address": "5u6Bpbz5kJiYgR3dtRQsdKvUKNmJN2pxGojdsYMDpump",
+    "name": "Official Jensen Coin",
+    "symbol": "1JENSEN",
+    "imageUrl": "https://assets.geckoterminal.com/nbuveiw75onhhvqe04cmbymqog9y"
+  },
+  "pools": [
+    {
+      "address": "FEq7hQTbqkeH6dedadga6JrAJQFXb7pypL7B3gzQZPZ6",
+      "dex": "pumpswap",
+      "name": "1JENSEN / SOL",
+      "reserveUsd": 1380.6399,
+      "baseTokenAddress": "5u6Bpbz5kJiYgR3dtRQsdKvUKNmJN2pxGojdsYMDpump",
+      "createdAt": "2026-11-12T19:19:21Z"
+    },
+    {
+      "address": "7sKGD5f7uB27kyzBu8jzd4fydhm5RWNmPp14GCqSNVs4",
+      "dex": "pump-fun",
+      "name": "1JENSEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5u6Bpbz5kJiYgR3dtRQsdKvUKNmJN2pxGojdsYMDpump",
+      "createdAt": "2026-11-12T19:19:21Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

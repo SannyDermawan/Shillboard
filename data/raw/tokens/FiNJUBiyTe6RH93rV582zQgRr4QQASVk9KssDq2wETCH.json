@@ -1,0 +1,62 @@
+{
+  "address": "FiNJUBiyTe6RH93rV582zQgRr4QQASVk9KssDq2wETCH",
+  "kind": "token",
+  "mint": "FiNJUBiyTe6RH93rV582zQgRr4QQASVk9KssDq2wETCH",
+  "meta": {
+    "address": "FiNJUBiyTe6RH93rV582zQgRr4QQASVk9KssDq2wETCH",
+    "name": "The First Bitcoin Cat",
+    "symbol": "CHESHIRE",
+    "imageUrl": "https://assets.geckoterminal.com/v04tx43prz5hzzbnwc1s6w9bi8ds"
+  },
+  "pools": [
+    {
+      "address": "GAmn1UexxVPsQxydVSH3Lr6UUJXLEWDPy6V57yWDeUkA",
+      "dex": "pumpswap",
+      "name": "CHESHIRE / WBTC",
+      "reserveUsd": 8711.7599,
+      "baseTokenAddress": "FiNJUBiyTe6RH93rV582zQgRr4QQASVk9KssDq2wETCH",
+      "createdAt": "2026-12-14T02:58:02Z"
+    },
+    {
+      "address": "2ytwddWMtAw3vGuba4afEKhE5zyricLVn9ktkAftHNZ3",
+      "dex": "pump-fun",
+      "name": "BI / CHESHIRE",
+      "reserveUsd": 1210.8299,
+      "baseTokenAddress": "8gtKVUowhU15Mva4XCAMUnLoz3KwRKLmSneHkkeypump",
+      "createdAt": "2026-12-14T04:35:40Z"
+    },
+    {
+      "address": "FvpbvREkX7zGR1RsDEhgC4FPmdaQkk5cDyXgpTdn4VJE",
+      "dex": "pump-fun",
+      "name": "BCAT / CHESHIRE",
+      "reserveUsd": 1208.2252,
+      "baseTokenAddress": "3Wjf9MsARfwDowGB9G7MPVeSSkqCg7Y7sQMmQ2yJoyb1",
+      "createdAt": "2026-12-14T02:58:31Z"
+    },
+    {
+      "address": "8RFKAW6MchbqYqy1Aec9ZSF8PfU3cXkX3JPDFdQmgwjN",
+      "dex": "pump-fun",
+      "name": "BCAT / CHESHIRE",
+      "reserveUsd": 1196.5289,
+      "baseTokenAddress": "BwwKx8trC7aBmvBToQ9bP1eMHi6hHSQ6NeZ7rEpTkQGm",
+      "createdAt": "2026-12-14T02:58:41Z"
+    },
+    {
+      "address": "snZgzUqr19nx5uUhapAS7V1bKdmoVqbTi6ybC5cEK91",
+      "dex": "pump-fun",
+      "name": "BitDog / CHESHIRE",
+      "reserveUsd": 1163.1118,
+      "baseTokenAddress": "CpWjJenzw94mQD3GZxCqZTKVUgMCqUWnP1qHDYMxkiwf",
+      "createdAt": "2026-12-14T02:59:18Z"
+    },
+    {
+      "address": "C8itdrkLJXzLjMWdXQFuVXaHRVWVvtk5DHCB2MenBPAC",
+      "dex": "pump-fun",
+      "name": "CHESHIRE / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FiNJUBiyTe6RH93rV582zQgRr4QQASVk9KssDq2wETCH",
+      "createdAt": "2026-12-13T21:04:49Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

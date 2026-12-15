@@ -1,0 +1,38 @@
+{
+  "address": "EW1BXS4USU1qyCLybEpxzM7vmqhAAZhv5wDXxsjNYwXz",
+  "kind": "token",
+  "mint": "EW1BXS4USU1qyCLybEpxzM7vmqhAAZhv5wDXxsjNYwXz",
+  "meta": {
+    "address": "EW1BXS4USU1qyCLybEpxzM7vmqhAAZhv5wDXxsjNYwXz",
+    "name": "Mike Nihaoson",
+    "symbol": "NIHAOSON",
+    "imageUrl": "https://assets.geckoterminal.com/5ode72z7xqgm9l11mw4heo8m4q4c"
+  },
+  "pools": [
+    {
+      "address": "3hAJEeYEcbKCif5nYV77z7FthVQ9JYBSnUz9TsKopUKL",
+      "dex": "pumpswap",
+      "name": "NIHAOSON / SOL",
+      "reserveUsd": 1449.8011,
+      "baseTokenAddress": "EW1BXS4USU1qyCLybEpxzM7vmqhAAZhv5wDXxsjNYwXz",
+      "createdAt": "2026-11-13T03:54:08Z"
+    },
+    {
+      "address": "7n8FcXfgcesRGMEJBeorxQzFLsM9wcfUh1GYQeDKLsbd",
+      "dex": "meteora-damm-v2",
+      "name": "NIHAOSON / SOL",
+      "reserveUsd": 7.88261923930398e-7,
+      "baseTokenAddress": "EW1BXS4USU1qyCLybEpxzM7vmqhAAZhv5wDXxsjNYwXz",
+      "createdAt": "2026-11-13T03:30:10Z"
+    },
+    {
+      "address": "7xZQsqbJprhENbVTkw9zi8JGtGtcvoSr6uDKFNvpHsH3",
+      "dex": "pump-fun",
+      "name": "NIHAOSON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EW1BXS4USU1qyCLybEpxzM7vmqhAAZhv5wDXxsjNYwXz",
+      "createdAt": "2026-11-13T03:10:57Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

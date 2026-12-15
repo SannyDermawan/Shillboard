@@ -1,0 +1,62 @@
+{
+  "address": "6XHLyhwfY43HVHcPrBWdcg1t8Je1xrC1MQLiVjU6Zfwb",
+  "kind": "token",
+  "mint": "6XHLyhwfY43HVHcPrBWdcg1t8Je1xrC1MQLiVjU6Zfwb",
+  "meta": {
+    "address": "6XHLyhwfY43HVHcPrBWdcg1t8Je1xrC1MQLiVjU6Zfwb",
+    "name": "Hold Bull",
+    "symbol": "HBULL",
+    "imageUrl": "https://assets.geckoterminal.com/99bff6y9qqm3p9lt9y99l9ksavo0"
+  },
+  "pools": [
+    {
+      "address": "DQK79G6mWDCCBEhPyVSfJT38is7Q9mxGquVRswazw2n4",
+      "dex": "pumpswap",
+      "name": "HBULL / SOL",
+      "reserveUsd": 1287.6556,
+      "baseTokenAddress": "6XHLyhwfY43HVHcPrBWdcg1t8Je1xrC1MQLiVjU6Zfwb",
+      "createdAt": "2026-11-11T12:30:56Z"
+    },
+    {
+      "address": "4Y4RjNczHSvSevrk5ewtp92Z9dkv5cgixJvgAoj9Zj4C",
+      "dex": "pump-fun",
+      "name": "HOLD / HBULL",
+      "reserveUsd": 849.9582,
+      "baseTokenAddress": "CzunTXUX4yu8otv1f5mxcuzPUJNyVNXv7qUJKMjepump",
+      "createdAt": "2026-11-11T12:39:26Z"
+    },
+    {
+      "address": "AXs2qrxrGP95YS9UgMpxk6o78LJfiL8k4mdKk3ikPCLs",
+      "dex": "pump-fun",
+      "name": "RBEAR / HBULL",
+      "reserveUsd": 62.1417,
+      "baseTokenAddress": "9ZtFWM91fQxYRUX86kT7Bt74zKJdVtsr42HBj7knpump",
+      "createdAt": "2026-11-11T12:21:47Z"
+    },
+    {
+      "address": "B7MqypUGGR8vQ3sumi56udBJggaDwotxvx2VG5hTkCZR",
+      "dex": "pump-fun",
+      "name": "APEMONK / HBULL",
+      "reserveUsd": 50.4741,
+      "baseTokenAddress": "Bk2bkNf7nisxSHrssjhuzai2eVQQVo2jXH54eTrWpump",
+      "createdAt": "2026-11-11T12:26:42Z"
+    },
+    {
+      "address": "BCcYZqoSshd7kp2zS2jUFhEU8um511M2vtGXjcxPk9jt",
+      "dex": "meteora-damm-v2",
+      "name": "HBULL / SOL",
+      "reserveUsd": 8.53771065071308e-8,
+      "baseTokenAddress": "6XHLyhwfY43HVHcPrBWdcg1t8Je1xrC1MQLiVjU6Zfwb",
+      "createdAt": "2026-11-11T12:08:51Z"
+    },
+    {
+      "address": "6mSnp6E7TrjvQ2ekfrkvK3cp3mbUWYhh3VUV1nHzcVge",
+      "dex": "pump-fun",
+      "name": "HBULL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6XHLyhwfY43HVHcPrBWdcg1t8Je1xrC1MQLiVjU6Zfwb",
+      "createdAt": "2026-11-11T11:57:43Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

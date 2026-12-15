@@ -1,0 +1,30 @@
+{
+  "address": "HsZJzHBYQy2Z1goLskXTk68F6YTMh84vbM3zzUNvpump",
+  "kind": "token",
+  "mint": "HsZJzHBYQy2Z1goLskXTk68F6YTMh84vbM3zzUNvpump",
+  "meta": {
+    "address": "HsZJzHBYQy2Z1goLskXTk68F6YTMh84vbM3zzUNvpump",
+    "name": "Solchy",
+    "symbol": "Solchy",
+    "imageUrl": "https://assets.geckoterminal.com/kvtakf0qf50366jyr42p0celdey3"
+  },
+  "pools": [
+    {
+      "address": "BBpihjo3cadjGPptQa6tsfYJaVLde7qQsC9ERVqrnGvd",
+      "dex": "pumpswap",
+      "name": "Solchy / SOL",
+      "reserveUsd": 1351.6226,
+      "baseTokenAddress": "HsZJzHBYQy2Z1goLskXTk68F6YTMh84vbM3zzUNvpump",
+      "createdAt": "2026-12-14T17:17:15Z"
+    },
+    {
+      "address": "9F853VP4hbUvS2fuhoPE2731EcULpNinNSmQTBetN3hq",
+      "dex": "pump-fun",
+      "name": "Solchy / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HsZJzHBYQy2Z1goLskXTk68F6YTMh84vbM3zzUNvpump",
+      "createdAt": "2026-12-14T17:16:52Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -10,20 +10,20 @@
   },
   "pools": [
     {
-      "address": "AcvSJZWfV4jMRNaCwkcAK4j7qPSZmKs8CdEteehgagf9",
-      "dex": "pumpswap",
-      "name": "BOYSCLUB / SOL",
-      "reserveUsd": 3176.0067,
-      "baseTokenAddress": "9fGUUmhHxDubrne6LCSiomD1FW56NxsBfJiF6eMzpump",
-      "createdAt": "2026-12-06T06:23:33Z"
-    },
-    {
       "address": "BfqBBrFKbVb4GFRdQDQvs9bBYwGBFqR2ZoCZb5gB5bC1",
       "dex": "pump-fun",
       "name": "PEPE / BOYSCLUB",
       "reserveUsd": 2987.2654,
       "baseTokenAddress": "CUr3wV9rE1hGh2cuVuB2dyATg4nQN7vgixYXGorLaor1",
       "createdAt": "2026-12-06T06:23:22Z"
+    },
+    {
+      "address": "AcvSJZWfV4jMRNaCwkcAK4j7qPSZmKs8CdEteehgagf9",
+      "dex": "pumpswap",
+      "name": "BOYSCLUB / SOL",
+      "reserveUsd": 2981.6684,
+      "baseTokenAddress": "9fGUUmhHxDubrne6LCSiomD1FW56NxsBfJiF6eMzpump",
+      "createdAt": "2026-12-06T06:23:33Z"
     },
     {
       "address": "7Us1DtnK6a2u17wmHHrPJuHvveDnjWKz24bZFCzNestv",
@@ -170,5 +170,5 @@
       "createdAt": "2026-12-06T06:59:18Z"
     }
   ],
-  "checkedAt": 1797145972
+  "checkedAt": 1797304794
 }

@@ -1,0 +1,38 @@
+{
+  "address": "LUPd5rwXAEeBpaUuCZ1sUVuZvVYJQU7uBqkEP7rpump",
+  "kind": "token",
+  "mint": "LUPd5rwXAEeBpaUuCZ1sUVuZvVYJQU7uBqkEP7rpump",
+  "meta": {
+    "address": "LUPd5rwXAEeBpaUuCZ1sUVuZvVYJQU7uBqkEP7rpump",
+    "name": "Bobcoin",
+    "symbol": "Bobcoin",
+    "imageUrl": "https://assets.geckoterminal.com/3bzzppsxcya2tv4wt2n0yapvjryw"
+  },
+  "pools": [
+    {
+      "address": "2FvPyBorM8gtvwiV3Yk7aQLJQ7W5mLwbEoTNB1ydWMn4",
+      "dex": "meteora-damm-v2",
+      "name": "Bobcoin / SOL",
+      "reserveUsd": 13.111,
+      "baseTokenAddress": "LUPd5rwXAEeBpaUuCZ1sUVuZvVYJQU7uBqkEP7rpump",
+      "createdAt": "2026-12-14T16:16:19Z"
+    },
+    {
+      "address": "6aRyLsfR8T7zHhdgCDrz9AhbswaF2erzp8c5FjkDzyDb",
+      "dex": "meteora-dlmm-pro",
+      "name": "Bobcoin / SOL",
+      "reserveUsd": 0.1332,
+      "baseTokenAddress": "LUPd5rwXAEeBpaUuCZ1sUVuZvVYJQU7uBqkEP7rpump",
+      "createdAt": "2026-12-14T16:15:48Z"
+    },
+    {
+      "address": "A2PodRE2xKSGAkkdsDhNekv2DHeMe8bS4jZ4gTsmobfi",
+      "dex": "pump-fun",
+      "name": "Bobcoin / IBM",
+      "reserveUsd": 0,
+      "baseTokenAddress": "LUPd5rwXAEeBpaUuCZ1sUVuZvVYJQU7uBqkEP7rpump",
+      "createdAt": "2026-12-14T04:30:28Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

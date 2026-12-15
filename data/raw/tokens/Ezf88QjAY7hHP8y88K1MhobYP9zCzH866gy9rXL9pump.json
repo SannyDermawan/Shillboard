@@ -1,0 +1,30 @@
+{
+  "address": "Ezf88QjAY7hHP8y88K1MhobYP9zCzH866gy9rXL9pump",
+  "kind": "token",
+  "mint": "Ezf88QjAY7hHP8y88K1MhobYP9zCzH866gy9rXL9pump",
+  "meta": {
+    "address": "Ezf88QjAY7hHP8y88K1MhobYP9zCzH866gy9rXL9pump",
+    "name": "Retarded Super Inu",
+    "symbol": "RSI",
+    "imageUrl": "https://assets.geckoterminal.com/rhbog71p15nhvj8qqyatvhe7keni"
+  },
+  "pools": [
+    {
+      "address": "2VC1GJL5QCLXibDqmSJY23cAkW7cWh7bj6j982hFSU33",
+      "dex": "pump-fun",
+      "name": "RSI / SOL",
+      "reserveUsd": 4705.9886,
+      "baseTokenAddress": "Ezf88QjAY7hHP8y88K1MhobYP9zCzH866gy9rXL9pump",
+      "createdAt": "2026-12-14T23:13:25Z"
+    },
+    {
+      "address": "5GTWon3SrZbE2RwptiKTv1mxdMHD24cqNrvUFKaCHjp9",
+      "dex": "pumpswap",
+      "name": "RSI / SOL",
+      "reserveUsd": 1082.3742,
+      "baseTokenAddress": "Ezf88QjAY7hHP8y88K1MhobYP9zCzH866gy9rXL9pump",
+      "createdAt": "2026-12-14T23:16:06Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

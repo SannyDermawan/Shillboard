@@ -1,0 +1,38 @@
+{
+  "address": "An9JGYWc2Gf4LtMXwC6e1jjJjysVxmfJJevAm2Tam66e",
+  "kind": "token",
+  "mint": "An9JGYWc2Gf4LtMXwC6e1jjJjysVxmfJJevAm2Tam66e",
+  "meta": {
+    "address": "An9JGYWc2Gf4LtMXwC6e1jjJjysVxmfJJevAm2Tam66e",
+    "name": "Stupid Inu",
+    "symbol": "SI",
+    "imageUrl": "https://assets.geckoterminal.com/t83m4mnrzwr84qwf04vzm6tnac7j"
+  },
+  "pools": [
+    {
+      "address": "2Xsc8JorXLCgKZUdBTRNW3xv6zGM2ueyeGNjjAybbNn3",
+      "dex": "pumpswap",
+      "name": "SI / SOL",
+      "reserveUsd": 1450.4081,
+      "baseTokenAddress": "An9JGYWc2Gf4LtMXwC6e1jjJjysVxmfJJevAm2Tam66e",
+      "createdAt": "2026-11-13T22:16:57Z"
+    },
+    {
+      "address": "C6hfthu7ErvZtmDQL7oyQwBYeSLc85BudbMqU3MzSPfZ",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / SI",
+      "reserveUsd": 3.73106030742504e-11,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-11-13T22:47:12Z"
+    },
+    {
+      "address": "99PejL5DzFgNsEGpwheQYhTur2FicJBCwqSTJWcuzyYr",
+      "dex": "pump-fun",
+      "name": "SI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "An9JGYWc2Gf4LtMXwC6e1jjJjysVxmfJJevAm2Tam66e",
+      "createdAt": "2026-11-13T22:13:04Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

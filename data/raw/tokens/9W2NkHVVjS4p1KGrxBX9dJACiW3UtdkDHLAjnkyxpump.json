@@ -1,0 +1,38 @@
+{
+  "address": "9W2NkHVVjS4p1KGrxBX9dJACiW3UtdkDHLAjnkyxpump",
+  "kind": "token",
+  "mint": "9W2NkHVVjS4p1KGrxBX9dJACiW3UtdkDHLAjnkyxpump",
+  "meta": {
+    "address": "9W2NkHVVjS4p1KGrxBX9dJACiW3UtdkDHLAjnkyxpump",
+    "name": "The Short Spined Twins",
+    "symbol": "Twinothy",
+    "imageUrl": "https://assets.geckoterminal.com/b4tr5v8sj4vrhwdhpef32bjglx4f"
+  },
+  "pools": [
+    {
+      "address": "Cn7F8VmZ5BnJCpEpafFpJNLVUUPtQFfszgvXoeFqpSUb",
+      "dex": "pumpswap",
+      "name": "Twinothy / SOL",
+      "reserveUsd": 1514.5115,
+      "baseTokenAddress": "9W2NkHVVjS4p1KGrxBX9dJACiW3UtdkDHLAjnkyxpump",
+      "createdAt": "2026-11-14T05:35:21Z"
+    },
+    {
+      "address": "6WpmbpsGAfSoCGw6QYC4qTXZUkbF9zKNHA1zRjNkiecE",
+      "dex": "meteora-damm-v2",
+      "name": "Twinothy / SOL",
+      "reserveUsd": 7.58877184084163e-8,
+      "baseTokenAddress": "9W2NkHVVjS4p1KGrxBX9dJACiW3UtdkDHLAjnkyxpump",
+      "createdAt": "2026-11-14T05:45:27Z"
+    },
+    {
+      "address": "8GivsiM9966tWHs4xV5TvxZCN2UUk7PJMo4bGWbmtiDx",
+      "dex": "pump-fun",
+      "name": "Twinothy / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9W2NkHVVjS4p1KGrxBX9dJACiW3UtdkDHLAjnkyxpump",
+      "createdAt": "2026-11-14T05:35:21Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,54 @@
+{
+  "address": "3mCvCUtgELaFwWjkeDQn3bkTYnKquec732dJFsCUpump",
+  "kind": "token",
+  "mint": "3mCvCUtgELaFwWjkeDQn3bkTYnKquec732dJFsCUpump",
+  "meta": {
+    "address": "3mCvCUtgELaFwWjkeDQn3bkTYnKquec732dJFsCUpump",
+    "name": "The Cupsey Files",
+    "symbol": "Cupsey",
+    "imageUrl": "https://assets.geckoterminal.com/qnuwbynpl873mcy81iifrcid4trh"
+  },
+  "pools": [
+    {
+      "address": "7uWLArYbUgh4mkeCYAeQyyYGbuoxKxqiAb74voui39xQ",
+      "dex": "pumpswap",
+      "name": "Cupsey / SOL",
+      "reserveUsd": 1503.3006,
+      "baseTokenAddress": "3mCvCUtgELaFwWjkeDQn3bkTYnKquec732dJFsCUpump",
+      "createdAt": "2026-11-09T17:31:36Z"
+    },
+    {
+      "address": "4MpXiq3zUigTYmMYHAjecrJEd6WJN9qaN6LiH3BLhoaq",
+      "dex": "orca",
+      "name": "Cupsey / USDC",
+      "reserveUsd": 143.9098,
+      "baseTokenAddress": "3mCvCUtgELaFwWjkeDQn3bkTYnKquec732dJFsCUpump",
+      "createdAt": "2026-11-09T18:25:20Z"
+    },
+    {
+      "address": "DnFRmrM74QQbu7PS93C477xwR7fKoMy4R878JHPqKVD7",
+      "dex": "meteora-damm-v2",
+      "name": "Cupsey / SOL",
+      "reserveUsd": 8.71520739302869e-8,
+      "baseTokenAddress": "3mCvCUtgELaFwWjkeDQn3bkTYnKquec732dJFsCUpump",
+      "createdAt": "2026-11-09T17:35:14Z"
+    },
+    {
+      "address": "y4Q5GmrV76rJxtGX9PZ7FekaS5aTW9A2NqkPachUMNC",
+      "dex": "meteora-damm-v2",
+      "name": "Cupsey / LPPP",
+      "reserveUsd": 5.77592687963396e-9,
+      "baseTokenAddress": "3mCvCUtgELaFwWjkeDQn3bkTYnKquec732dJFsCUpump",
+      "createdAt": "2026-11-09T17:51:34Z"
+    },
+    {
+      "address": "6b4xjtvngYYV6twDPdTKyEJtdfe6wKceHy6bffbmD12",
+      "dex": "pump-fun",
+      "name": "Cupsey / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3mCvCUtgELaFwWjkeDQn3bkTYnKquec732dJFsCUpump",
+      "createdAt": "2026-11-09T17:31:36Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

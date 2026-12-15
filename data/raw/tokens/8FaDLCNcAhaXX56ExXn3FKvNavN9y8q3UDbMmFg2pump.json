@@ -1,0 +1,30 @@
+{
+  "address": "8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump",
+  "kind": "token",
+  "mint": "8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump",
+  "meta": {
+    "address": "8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump",
+    "name": "SpaceXDoge",
+    "symbol": "XDOGE",
+    "imageUrl": "https://assets.geckoterminal.com/3vxrwjrngxf6rabz38djlj6xfu7m"
+  },
+  "pools": [
+    {
+      "address": "3r183p9hzYH7M3pnitTckknHUWN7wYWy3D9SVMjsyyQQ",
+      "dex": "pumpswap",
+      "name": "XDOGE / SOL",
+      "reserveUsd": 1149.5037,
+      "baseTokenAddress": "8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump",
+      "createdAt": "2026-12-15T01:51:04Z"
+    },
+    {
+      "address": "FBymxp2J5b9nyZv4juwYmRvgwMusMMU7NpVe9cupeWKE",
+      "dex": "pump-fun",
+      "name": "XDOGE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump",
+      "createdAt": "2026-12-15T01:51:04Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

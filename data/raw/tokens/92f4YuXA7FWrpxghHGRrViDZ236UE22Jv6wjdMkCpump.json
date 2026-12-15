@@ -10,20 +10,20 @@
   },
   "pools": [
     {
-      "address": "FZfRUcsGNuv25JhLYE6m1piTryd29Eb5XZ3sbuGExJWQ",
-      "dex": "pumpswap",
-      "name": "AI / SOL",
-      "reserveUsd": 2049.6191,
-      "baseTokenAddress": "92f4YuXA7FWrpxghHGRrViDZ236UE22Jv6wjdMkCpump",
-      "createdAt": "2026-11-29T02:05:24Z"
-    },
-    {
       "address": "ATXBh9ReajcF8nGnnzpuhcUfFzakaMG8sfHCfu72z2Cb",
       "dex": "pump-fun",
       "name": "CASINU / AI",
       "reserveUsd": 1955.9641,
       "baseTokenAddress": "33o1ZbuTNQwSpNZmnxfgiQErbchwNXPjNp1AGpXQpump",
       "createdAt": "2026-11-29T02:08:30Z"
+    },
+    {
+      "address": "FZfRUcsGNuv25JhLYE6m1piTryd29Eb5XZ3sbuGExJWQ",
+      "dex": "pumpswap",
+      "name": "AI / SOL",
+      "reserveUsd": 1850.8223,
+      "baseTokenAddress": "92f4YuXA7FWrpxghHGRrViDZ236UE22Jv6wjdMkCpump",
+      "createdAt": "2026-11-29T02:05:24Z"
     },
     {
       "address": "Q7w21WL37Aw8yLpKD6gHBvKoZZT4A5rp3zGpdwM47vb",
@@ -170,5 +170,5 @@
       "createdAt": "2026-11-29T02:14:25Z"
     }
   ],
-  "checkedAt": 1797133697
+  "checkedAt": 1797304794
 }

@@ -1,0 +1,38 @@
+{
+  "address": "467aeeMSuKJXVKL7eLdjBjAakBbjpGgxnA8LKX5Spump",
+  "kind": "token",
+  "mint": "467aeeMSuKJXVKL7eLdjBjAakBbjpGgxnA8LKX5Spump",
+  "meta": {
+    "address": "467aeeMSuKJXVKL7eLdjBjAakBbjpGgxnA8LKX5Spump",
+    "name": "Project Crystal Sun",
+    "symbol": "CRYSTAL",
+    "imageUrl": "https://assets.geckoterminal.com/gyyrwt0fup36ydf528ivf87alom2"
+  },
+  "pools": [
+    {
+      "address": "FCCCAu2GwEnc9mWF4SyCh2fKK7gRF3MYJ3CavHBbaQr6",
+      "dex": "pump-fun",
+      "name": "CRYSTAL / SPCX",
+      "reserveUsd": 2385.423,
+      "baseTokenAddress": "467aeeMSuKJXVKL7eLdjBjAakBbjpGgxnA8LKX5Spump",
+      "createdAt": "2026-11-09T15:24:17Z"
+    },
+    {
+      "address": "9ik3ByogB5sg6yU1hHvuqykXYYQNzFRuYtPYCh4MQEjf",
+      "dex": "meteora-damm-v2",
+      "name": "CRYSTAL / SOL",
+      "reserveUsd": 24.3875,
+      "baseTokenAddress": "467aeeMSuKJXVKL7eLdjBjAakBbjpGgxnA8LKX5Spump",
+      "createdAt": "2026-11-09T15:35:26Z"
+    },
+    {
+      "address": "8VRPhdJVTXWRy4H9G6wCdV134uuz6NtiAXbYsLtTmng2",
+      "dex": "meteora-damm-v2",
+      "name": "CRYSTAL / SOL",
+      "reserveUsd": 8.62825412466592e-8,
+      "baseTokenAddress": "467aeeMSuKJXVKL7eLdjBjAakBbjpGgxnA8LKX5Spump",
+      "createdAt": "2026-11-09T21:33:18Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

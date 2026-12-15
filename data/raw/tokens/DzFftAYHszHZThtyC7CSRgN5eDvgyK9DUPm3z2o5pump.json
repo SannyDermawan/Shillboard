@@ -1,0 +1,46 @@
+{
+  "address": "DzFftAYHszHZThtyC7CSRgN5eDvgyK9DUPm3z2o5pump",
+  "kind": "token",
+  "mint": "DzFftAYHszHZThtyC7CSRgN5eDvgyK9DUPm3z2o5pump",
+  "meta": {
+    "address": "DzFftAYHszHZThtyC7CSRgN5eDvgyK9DUPm3z2o5pump",
+    "name": "Jensen the White",
+    "symbol": "JENSEN",
+    "imageUrl": "https://assets.geckoterminal.com/78n2zofmccycvusqqi5gabd184rb"
+  },
+  "pools": [
+    {
+      "address": "Cn8iseJyKkvDFBh1sN7hUUaprDaNjupLXLqZ4Xo4ZV1z",
+      "dex": "pumpswap",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 1478.0321,
+      "baseTokenAddress": "DzFftAYHszHZThtyC7CSRgN5eDvgyK9DUPm3z2o5pump",
+      "createdAt": "2026-11-13T18:15:28Z"
+    },
+    {
+      "address": "24cLmxXPPfPJisdBF44tQVpjPe1wLTwdEGV2njpWYcdx",
+      "dex": "pump-fun",
+      "name": "$JENSENB / JENSEN",
+      "reserveUsd": 1131.0211,
+      "baseTokenAddress": "DtM6wbnY1EPGehRhFAHF5NaqgkUGRYt26myWsKvQpump",
+      "createdAt": "2026-11-13T18:25:55Z"
+    },
+    {
+      "address": "6yiSBEU4E3igm4Mug3GC7ik18ir288HQuiCbGGfEGd11",
+      "dex": "meteora-damm-v2",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 2.40183204324248e-7,
+      "baseTokenAddress": "DzFftAYHszHZThtyC7CSRgN5eDvgyK9DUPm3z2o5pump",
+      "createdAt": "2026-11-13T18:20:28Z"
+    },
+    {
+      "address": "8TjzmAeX99LrfQiVBnJa56TDeeRBm4zMVsmMjxWNboyH",
+      "dex": "pump-fun",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DzFftAYHszHZThtyC7CSRgN5eDvgyK9DUPm3z2o5pump",
+      "createdAt": "2026-11-13T18:13:51Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

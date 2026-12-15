@@ -1,0 +1,38 @@
+{
+  "address": "H85fZUboWQpRgmNuC2ZMmfU8wJ1cpGgy8jn43SGXpump",
+  "kind": "token",
+  "mint": "H85fZUboWQpRgmNuC2ZMmfU8wJ1cpGgy8jn43SGXpump",
+  "meta": {
+    "address": "H85fZUboWQpRgmNuC2ZMmfU8wJ1cpGgy8jn43SGXpump",
+    "name": "Crypto Coin",
+    "symbol": "Crypto",
+    "imageUrl": "https://assets.geckoterminal.com/7ejhgoo3dgsgdcvivy534abg7qly"
+  },
+  "pools": [
+    {
+      "address": "32Ba9TH7rt3bNdcJviX21JfFTQTgEbvfQ93gb736UKgf",
+      "dex": "pumpswap",
+      "name": "Crypto / SOL",
+      "reserveUsd": 1514.2088,
+      "baseTokenAddress": "H85fZUboWQpRgmNuC2ZMmfU8wJ1cpGgy8jn43SGXpump",
+      "createdAt": "2026-12-15T00:27:06Z"
+    },
+    {
+      "address": "4Hu2F2b7A7MZMv99ZByBi4aeHo1AkHXRTMEhc41KPoKr",
+      "dex": "meteora",
+      "name": "Crypto / SOL",
+      "reserveUsd": 11.0515,
+      "baseTokenAddress": "H85fZUboWQpRgmNuC2ZMmfU8wJ1cpGgy8jn43SGXpump",
+      "createdAt": "2026-12-15T01:06:29Z"
+    },
+    {
+      "address": "AqfEwrQcR6inJhdeUTBVPEAJMY9hCse9y9GDnre7BGDU",
+      "dex": "pump-fun",
+      "name": "Crypto / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "H85fZUboWQpRgmNuC2ZMmfU8wJ1cpGgy8jn43SGXpump",
+      "createdAt": "2026-12-15T00:25:46Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

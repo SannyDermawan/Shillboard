@@ -1,0 +1,38 @@
+{
+  "address": "FLEVVG7V7KnKrL4hw8NFqvz6tcUh1u5ggPKj4nEdpump",
+  "kind": "token",
+  "mint": "FLEVVG7V7KnKrL4hw8NFqvz6tcUh1u5ggPKj4nEdpump",
+  "meta": {
+    "address": "FLEVVG7V7KnKrL4hw8NFqvz6tcUh1u5ggPKj4nEdpump",
+    "name": "The Muskrat",
+    "symbol": "Muskratht",
+    "imageUrl": "https://assets.geckoterminal.com/ybh10rhlvtwbg659tm2pxzs1w0kb"
+  },
+  "pools": [
+    {
+      "address": "HiUk3Je89kHdYSW6QyCHWUf4S9aQkzH8HLTNAn1ioW9R",
+      "dex": "pumpswap",
+      "name": "Muskratht / SOL",
+      "reserveUsd": 1370.8626,
+      "baseTokenAddress": "FLEVVG7V7KnKrL4hw8NFqvz6tcUh1u5ggPKj4nEdpump",
+      "createdAt": "2026-11-11T12:10:38Z"
+    },
+    {
+      "address": "44ZoJR3ygRULskDj7vmNo69KUUNS9LsUmEyyGtxzetFH",
+      "dex": "meteora-damm-v2",
+      "name": "Muskratht / SOL",
+      "reserveUsd": 8.53632728865832e-8,
+      "baseTokenAddress": "FLEVVG7V7KnKrL4hw8NFqvz6tcUh1u5ggPKj4nEdpump",
+      "createdAt": "2026-11-11T12:18:54Z"
+    },
+    {
+      "address": "8oSvfBmhg883iLgsrSrmG4PMipccBsJN4i6T2ThcdSD3",
+      "dex": "pump-fun",
+      "name": "Muskratht / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FLEVVG7V7KnKrL4hw8NFqvz6tcUh1u5ggPKj4nEdpump",
+      "createdAt": "2026-11-11T12:10:38Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

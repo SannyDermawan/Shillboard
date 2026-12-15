@@ -1,0 +1,30 @@
+{
+  "address": "BQnQYPUwAkNX2GGctWMeY6hDn1Mh6teo6k6Hd9wtpump",
+  "kind": "token",
+  "mint": "BQnQYPUwAkNX2GGctWMeY6hDn1Mh6teo6k6Hd9wtpump",
+  "meta": {
+    "address": "BQnQYPUwAkNX2GGctWMeY6hDn1Mh6teo6k6Hd9wtpump",
+    "name": "Act C: The Cyberpocalypse",
+    "symbol": "ACT:C",
+    "imageUrl": "https://assets.geckoterminal.com/77mlg3sfpfr7dd8i07tvot1ezcys"
+  },
+  "pools": [
+    {
+      "address": "2SKEB5wdTkrWBF4a4H8XjVBvLF9Uz8C5WgcwaZRiuMrH",
+      "dex": "pumpswap",
+      "name": "ACT:C / SOL",
+      "reserveUsd": 1136.1594,
+      "baseTokenAddress": "BQnQYPUwAkNX2GGctWMeY6hDn1Mh6teo6k6Hd9wtpump",
+      "createdAt": "2026-12-14T11:55:16Z"
+    },
+    {
+      "address": "BiJj6n5vLkPhab6hwFZGMPTusMiVJ4PdBumKFCW7fT77",
+      "dex": "pump-fun",
+      "name": "ACT:C / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BQnQYPUwAkNX2GGctWMeY6hDn1Mh6teo6k6Hd9wtpump",
+      "createdAt": "2026-12-14T11:55:04Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

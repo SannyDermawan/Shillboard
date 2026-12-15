@@ -1,0 +1,38 @@
+{
+  "address": "4f2KsphcoyUCWRh9UEFiALJ338E3ShfWXWRkqwSvpump",
+  "kind": "token",
+  "mint": "4f2KsphcoyUCWRh9UEFiALJ338E3ShfWXWRkqwSvpump",
+  "meta": {
+    "address": "4f2KsphcoyUCWRh9UEFiALJ338E3ShfWXWRkqwSvpump",
+    "name": "ORVIX",
+    "symbol": "ORVIX",
+    "imageUrl": "https://assets.geckoterminal.com/uwav17yuufpxyhkhrtii0i156iru"
+  },
+  "pools": [
+    {
+      "address": "CRSNrvdfgHc3reJHApSumandvspHN1pdAySwQvbodCsi",
+      "dex": "pumpswap",
+      "name": "ORVIX / SOL",
+      "reserveUsd": 2044.7843,
+      "baseTokenAddress": "4f2KsphcoyUCWRh9UEFiALJ338E3ShfWXWRkqwSvpump",
+      "createdAt": "2026-11-11T03:47:39Z"
+    },
+    {
+      "address": "juoe4jd3PXZhdXbpyu5epPKWC57V8xCYAqFFUjuJPiJ",
+      "dex": "meteora-damm-v2",
+      "name": "ORVIX / SOL",
+      "reserveUsd": 9.15208512371908e-7,
+      "baseTokenAddress": "4f2KsphcoyUCWRh9UEFiALJ338E3ShfWXWRkqwSvpump",
+      "createdAt": "2026-11-11T03:58:25Z"
+    },
+    {
+      "address": "7KqQiNphUGFuWmkegCSJQRr3sWEnVxZLnapPKVYdpfiy",
+      "dex": "pump-fun",
+      "name": "ORVIX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4f2KsphcoyUCWRh9UEFiALJ338E3ShfWXWRkqwSvpump",
+      "createdAt": "2026-11-11T03:45:39Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

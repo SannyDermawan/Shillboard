@@ -1,0 +1,30 @@
+{
+  "address": "3X2nYpxpURGbsgkbKekAnMBh3EAFBqNiwKkBVzAUpump",
+  "kind": "token",
+  "mint": "3X2nYpxpURGbsgkbKekAnMBh3EAFBqNiwKkBVzAUpump",
+  "meta": {
+    "address": "3X2nYpxpURGbsgkbKekAnMBh3EAFBqNiwKkBVzAUpump",
+    "name": "Dividend",
+    "symbol": "DIVIDEND",
+    "imageUrl": "https://assets.geckoterminal.com/bo0yii2rnn29zayva2njt6wdvmsa"
+  },
+  "pools": [
+    {
+      "address": "Ferzu9KiZ9J2eXWmymUFDC13y2HPjVuVac6mf1UeVmXs",
+      "dex": "pumpswap",
+      "name": "DIVIDEND / SOL",
+      "reserveUsd": 1228.6552,
+      "baseTokenAddress": "3X2nYpxpURGbsgkbKekAnMBh3EAFBqNiwKkBVzAUpump",
+      "createdAt": "2026-11-13T05:14:18Z"
+    },
+    {
+      "address": "8TbJJHm3htqrLtf1DBYR19BgLN9v7cgdduP4dPTdDFjW",
+      "dex": "pump-fun",
+      "name": "DIVIDEND / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3X2nYpxpURGbsgkbKekAnMBh3EAFBqNiwKkBVzAUpump",
+      "createdAt": "2026-11-13T04:57:25Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

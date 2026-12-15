@@ -1,0 +1,30 @@
+{
+  "address": "D9ZLVLFC5yVtqCTQDMz72v3Utz9FBCGt8t7YVt6tpump",
+  "kind": "token",
+  "mint": "D9ZLVLFC5yVtqCTQDMz72v3Utz9FBCGt8t7YVt6tpump",
+  "meta": {
+    "address": "D9ZLVLFC5yVtqCTQDMz72v3Utz9FBCGt8t7YVt6tpump",
+    "name": "ASTEX",
+    "symbol": "ASTEX",
+    "imageUrl": "https://assets.geckoterminal.com/00ue7mvtgt4rs3ea829oyspx3xzc"
+  },
+  "pools": [
+    {
+      "address": "EpoAwAhvrbTStxxa3p1aArqX3Czxtk5HGB1TALGNWpyN",
+      "dex": "pumpswap",
+      "name": "ASTEX / SOL",
+      "reserveUsd": 1348.6781,
+      "baseTokenAddress": "D9ZLVLFC5yVtqCTQDMz72v3Utz9FBCGt8t7YVt6tpump",
+      "createdAt": "2026-11-09T03:24:21Z"
+    },
+    {
+      "address": "DAypo2JgFyJBQeRSWUv52EPsYKrwNreD2qrE2TbG7kEF",
+      "dex": "pump-fun",
+      "name": "ASTEX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "D9ZLVLFC5yVtqCTQDMz72v3Utz9FBCGt8t7YVt6tpump",
+      "createdAt": "2026-11-09T03:21:51Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,38 @@
+{
+  "address": "CfMqKoLnFy3YiZTSgN8LcPqkdbEoLTsiUbB8JRXZpump",
+  "kind": "token",
+  "mint": "CfMqKoLnFy3YiZTSgN8LcPqkdbEoLTsiUbB8JRXZpump",
+  "meta": {
+    "address": "CfMqKoLnFy3YiZTSgN8LcPqkdbEoLTsiUbB8JRXZpump",
+    "name": "The Nietzschean Deer",
+    "symbol": "DEER",
+    "imageUrl": "https://assets.geckoterminal.com/y7c4g131hdljhhkutk00ikber963"
+  },
+  "pools": [
+    {
+      "address": "4WC1KrWAT2eSBBgWzWUuYNWFXwSdu9mkWWrJRXgtTxu1",
+      "dex": "pumpswap",
+      "name": "DEER / SOL",
+      "reserveUsd": 1329.9991,
+      "baseTokenAddress": "CfMqKoLnFy3YiZTSgN8LcPqkdbEoLTsiUbB8JRXZpump",
+      "createdAt": "2026-12-13T23:20:48Z"
+    },
+    {
+      "address": "GHGekHpmdEQPEFBLYCye5MHCwHsmfBRtJk3yUxpuQPUp",
+      "dex": "meteora-dlmm-pro",
+      "name": "DEER / SOL",
+      "reserveUsd": 0.0333,
+      "baseTokenAddress": "CfMqKoLnFy3YiZTSgN8LcPqkdbEoLTsiUbB8JRXZpump",
+      "createdAt": "2026-12-13T23:25:18Z"
+    },
+    {
+      "address": "DFZy7VEZ6ojWzy8MoHye8NYUSqfkwrRJuFT8Xea7E2Ax",
+      "dex": "pump-fun",
+      "name": "DEER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CfMqKoLnFy3YiZTSgN8LcPqkdbEoLTsiUbB8JRXZpump",
+      "createdAt": "2026-12-13T23:16:59Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,30 @@
+{
+  "address": "Fr2XeYLcQCGrqtYV9E9briTL4KEavUq9P5zhsRYQpump",
+  "kind": "token",
+  "mint": "Fr2XeYLcQCGrqtYV9E9briTL4KEavUq9P5zhsRYQpump",
+  "meta": {
+    "address": "Fr2XeYLcQCGrqtYV9E9briTL4KEavUq9P5zhsRYQpump",
+    "name": "Kek Finance",
+    "symbol": "KEK",
+    "imageUrl": "https://assets.geckoterminal.com/qtaj3hq4xwgh28vlx03noq36n3uo"
+  },
+  "pools": [
+    {
+      "address": "6tpnFpZ7LGjuTN8KntCGQhviYwTo8wvRtETDtBaUyAdc",
+      "dex": "pump-fun",
+      "name": "KEK / SOL",
+      "reserveUsd": 1517.3097,
+      "baseTokenAddress": "Fr2XeYLcQCGrqtYV9E9briTL4KEavUq9P5zhsRYQpump",
+      "createdAt": "2026-11-11T10:40:32Z"
+    },
+    {
+      "address": "23x9ciCo185Gh6bbf4iZLVkMjzALmzsvJKtU8JemJysb",
+      "dex": "meteora-damm-v2",
+      "name": "KEK / SOL",
+      "reserveUsd": 1.70782083519117e-7,
+      "baseTokenAddress": "Fr2XeYLcQCGrqtYV9E9briTL4KEavUq9P5zhsRYQpump",
+      "createdAt": "2026-11-11T10:50:54Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

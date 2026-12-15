@@ -1,0 +1,38 @@
+{
+  "address": "72bhteKvdv6zgd8knxMM3AoVeDstZ1XNjeZoQLespump",
+  "kind": "token",
+  "mint": "72bhteKvdv6zgd8knxMM3AoVeDstZ1XNjeZoQLespump",
+  "meta": {
+    "address": "72bhteKvdv6zgd8knxMM3AoVeDstZ1XNjeZoQLespump",
+    "name": "Cryjak",
+    "symbol": "CRYJAK",
+    "imageUrl": "https://assets.geckoterminal.com/zblu7r8g3al4n0bz8vlnygo3rpq7"
+  },
+  "pools": [
+    {
+      "address": "DnHHufm56TrNiT5sVkh9jp3ZyJQyAs8a9QP3cenn3pmv",
+      "dex": "pumpswap",
+      "name": "CRYJAK / SOL",
+      "reserveUsd": 1581.3465,
+      "baseTokenAddress": "72bhteKvdv6zgd8knxMM3AoVeDstZ1XNjeZoQLespump",
+      "createdAt": "2026-11-11T05:19:39Z"
+    },
+    {
+      "address": "8LviZzHfr6fTTJoy8ioWeBVZKReVrWF26pnVqqmwAoh9",
+      "dex": "meteora-damm-v2",
+      "name": "CRYJAK / SOL",
+      "reserveUsd": 4.19843342202535e-7,
+      "baseTokenAddress": "72bhteKvdv6zgd8knxMM3AoVeDstZ1XNjeZoQLespump",
+      "createdAt": "2026-11-11T05:22:49Z"
+    },
+    {
+      "address": "Fr2adUFSu6j8yF5DwWbAy9n2oFonTyXun3gr75JXshuD",
+      "dex": "pump-fun",
+      "name": "CRYJAK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "72bhteKvdv6zgd8knxMM3AoVeDstZ1XNjeZoQLespump",
+      "createdAt": "2026-11-11T05:19:39Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

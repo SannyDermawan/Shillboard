@@ -1,0 +1,30 @@
+{
+  "address": "BwWAxKj3UPwgsVVoD9pZFR7GzE2BDQiYUNHJERPtpump",
+  "kind": "token",
+  "mint": "BwWAxKj3UPwgsVVoD9pZFR7GzE2BDQiYUNHJERPtpump",
+  "meta": {
+    "address": "BwWAxKj3UPwgsVVoD9pZFR7GzE2BDQiYUNHJERPtpump",
+    "name": "Trap Map",
+    "symbol": "Tmap",
+    "imageUrl": "https://assets.geckoterminal.com/fb5sgtudwvig067tisdacz19tygh"
+  },
+  "pools": [
+    {
+      "address": "AWqZbDaGEGSpqNCDCzfqEBZPjLp2bf4a66JniJbMk9K9",
+      "dex": "pump-fun",
+      "name": "Tmap / SOL",
+      "reserveUsd": 1327.4817,
+      "baseTokenAddress": "BwWAxKj3UPwgsVVoD9pZFR7GzE2BDQiYUNHJERPtpump",
+      "createdAt": "2026-11-09T17:24:44Z"
+    },
+    {
+      "address": "G9z8EjE4EkKMAs6X3DuSEznZsBSiU1LygcST7pXgpzbD",
+      "dex": "meteora",
+      "name": "Tmap / USDC",
+      "reserveUsd": 118.7467,
+      "baseTokenAddress": "BwWAxKj3UPwgsVVoD9pZFR7GzE2BDQiYUNHJERPtpump",
+      "createdAt": "2026-11-09T17:47:02Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

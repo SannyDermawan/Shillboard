@@ -1,0 +1,30 @@
+{
+  "address": "6WJSruiT4TkHjzw9CWis8nWuxq5hBaMr7gdvcY49pump",
+  "kind": "token",
+  "mint": "6WJSruiT4TkHjzw9CWis8nWuxq5hBaMr7gdvcY49pump",
+  "meta": {
+    "address": "6WJSruiT4TkHjzw9CWis8nWuxq5hBaMr7gdvcY49pump",
+    "name": "Erocoin",
+    "symbol": "ERO",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "CTr2QGFN4SJv8rdJoNdeceNifvUg47HyRJMcXxm7bb9u",
+      "dex": "pump-fun",
+      "name": "ERO / SOL",
+      "reserveUsd": 1510.4592,
+      "baseTokenAddress": "6WJSruiT4TkHjzw9CWis8nWuxq5hBaMr7gdvcY49pump",
+      "createdAt": "2026-11-09T21:50:19Z"
+    },
+    {
+      "address": "GBV4qGnMLhptAqQCHMxTPCUuvKPtMsGuiGzCUP31eeak",
+      "dex": "meteora-damm-v2",
+      "name": "ERO / SOL",
+      "reserveUsd": 8.63508455880838e-8,
+      "baseTokenAddress": "6WJSruiT4TkHjzw9CWis8nWuxq5hBaMr7gdvcY49pump",
+      "createdAt": "2026-11-09T21:58:28Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

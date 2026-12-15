@@ -1,0 +1,38 @@
+{
+  "address": "BGaSEEKTedrtSCdVCLFMMxuqMz2tHyt87tXMcrbLpump",
+  "kind": "token",
+  "mint": "BGaSEEKTedrtSCdVCLFMMxuqMz2tHyt87tXMcrbLpump",
+  "meta": {
+    "address": "BGaSEEKTedrtSCdVCLFMMxuqMz2tHyt87tXMcrbLpump",
+    "name": "Hanvo",
+    "symbol": "HANVO",
+    "imageUrl": "https://assets.geckoterminal.com/bm2mw872nqzavep2acf3w5h08uhb"
+  },
+  "pools": [
+    {
+      "address": "7a2MBA6a5QZ7YVrWCY5Yr9njkNSbUPH8ZH931Dd3kiqk",
+      "dex": "pumpswap",
+      "name": "HANVO / SOL",
+      "reserveUsd": 1421.7448,
+      "baseTokenAddress": "BGaSEEKTedrtSCdVCLFMMxuqMz2tHyt87tXMcrbLpump",
+      "createdAt": "2026-11-13T13:46:27Z"
+    },
+    {
+      "address": "CpfJtvygBMyLvqLUtZaj3mZLFyt7B2Ws44y5gTJwvk2e",
+      "dex": "meteora-damm-v2",
+      "name": "HANVO / SOL",
+      "reserveUsd": 4.00374706618513e-7,
+      "baseTokenAddress": "BGaSEEKTedrtSCdVCLFMMxuqMz2tHyt87tXMcrbLpump",
+      "createdAt": "2026-11-13T13:45:43Z"
+    },
+    {
+      "address": "EJT9yKaXxRAVx4kvRxguDNNaZSDKUiV2TfRCezh1nudP",
+      "dex": "pump-fun",
+      "name": "HANVO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BGaSEEKTedrtSCdVCLFMMxuqMz2tHyt87tXMcrbLpump",
+      "createdAt": "2026-11-13T13:42:35Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

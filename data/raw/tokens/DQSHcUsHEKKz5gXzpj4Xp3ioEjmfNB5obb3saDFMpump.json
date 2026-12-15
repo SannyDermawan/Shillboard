@@ -1,0 +1,38 @@
+{
+  "address": "DQSHcUsHEKKz5gXzpj4Xp3ioEjmfNB5obb3saDFMpump",
+  "kind": "token",
+  "mint": "DQSHcUsHEKKz5gXzpj4Xp3ioEjmfNB5obb3saDFMpump",
+  "meta": {
+    "address": "DQSHcUsHEKKz5gXzpj4Xp3ioEjmfNB5obb3saDFMpump",
+    "name": "Mission Passed",
+    "symbol": "Retire",
+    "imageUrl": "https://assets.geckoterminal.com/8f92nniyxg8mg5nmm7dv55317fn1"
+  },
+  "pools": [
+    {
+      "address": "4AE6GwmB7Vm2xBwijPQ5DfLuuZGLrtB6Sdq8c6hKmKhW",
+      "dex": "pumpswap",
+      "name": "Retire / SOL",
+      "reserveUsd": 1493.3818,
+      "baseTokenAddress": "DQSHcUsHEKKz5gXzpj4Xp3ioEjmfNB5obb3saDFMpump",
+      "createdAt": "2026-11-15T21:53:30Z"
+    },
+    {
+      "address": "DHqzU84ePoceAzw2GFtNUWJWqxhdaEjpm5RYUKeet1x",
+      "dex": "meteora-damm-v2",
+      "name": "Retire / SOL",
+      "reserveUsd": 4.94648438278106e-7,
+      "baseTokenAddress": "DQSHcUsHEKKz5gXzpj4Xp3ioEjmfNB5obb3saDFMpump",
+      "createdAt": "2026-11-15T21:59:27Z"
+    },
+    {
+      "address": "2D2gvUHZNqdTk3sM3GaGvRYCyTXEsT2RvAZztKY465wQ",
+      "dex": "pump-fun",
+      "name": "Retire / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DQSHcUsHEKKz5gXzpj4Xp3ioEjmfNB5obb3saDFMpump",
+      "createdAt": "2026-11-15T21:53:30Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

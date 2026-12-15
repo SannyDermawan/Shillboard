@@ -1,0 +1,30 @@
+{
+  "address": "9U82yfQfLG55sZmMFFRqa6QFuC5TnUHX4BHp2KSoikxe",
+  "kind": "token",
+  "mint": "9U82yfQfLG55sZmMFFRqa6QFuC5TnUHX4BHp2KSoikxe",
+  "meta": {
+    "address": "9U82yfQfLG55sZmMFFRqa6QFuC5TnUHX4BHp2KSoikxe",
+    "name": "X Coin",
+    "symbol": "X",
+    "imageUrl": "https://assets.geckoterminal.com/anqzrdzuwjpojvgdrndmj8wn8g1c"
+  },
+  "pools": [
+    {
+      "address": "7ZHjjPoAKQnnJAJ1u8hUEikbeZweZZjfEbUcGs9XFwjN",
+      "dex": "pumpswap",
+      "name": "X / SOL",
+      "reserveUsd": 1532.4885,
+      "baseTokenAddress": "9U82yfQfLG55sZmMFFRqa6QFuC5TnUHX4BHp2KSoikxe",
+      "createdAt": "2026-12-15T01:51:23Z"
+    },
+    {
+      "address": "9McVLFcGdyt51Gh5RNHVpCsvtq6Jfd2jJ3fzizooh14B",
+      "dex": "pump-fun",
+      "name": "X / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9U82yfQfLG55sZmMFFRqa6QFuC5TnUHX4BHp2KSoikxe",
+      "createdAt": "2026-12-15T01:41:41Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

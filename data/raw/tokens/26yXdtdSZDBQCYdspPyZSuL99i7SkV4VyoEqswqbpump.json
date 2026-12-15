@@ -1,0 +1,38 @@
+{
+  "address": "26yXdtdSZDBQCYdspPyZSuL99i7SkV4VyoEqswqbpump",
+  "kind": "token",
+  "mint": "26yXdtdSZDBQCYdspPyZSuL99i7SkV4VyoEqswqbpump",
+  "meta": {
+    "address": "26yXdtdSZDBQCYdspPyZSuL99i7SkV4VyoEqswqbpump",
+    "name": "すい",
+    "symbol": "Sui",
+    "imageUrl": "https://assets.geckoterminal.com/vu0ec4vhfu9dacwpt99foentra98"
+  },
+  "pools": [
+    {
+      "address": "9r6q5LqEZc7tkzEMkpVDNs898SYNbHHVF5DJqixEDLBU",
+      "dex": "pumpswap",
+      "name": "Sui / SOL",
+      "reserveUsd": 1426.7265,
+      "baseTokenAddress": "26yXdtdSZDBQCYdspPyZSuL99i7SkV4VyoEqswqbpump",
+      "createdAt": "2026-11-09T12:44:54Z"
+    },
+    {
+      "address": "c6EJYEZMpTvsdNF37B5irtQNLqephnbRJosEUwk9BJe",
+      "dex": "meteora-damm-v2",
+      "name": "Sui / SOL",
+      "reserveUsd": 1.73866498885823e-7,
+      "baseTokenAddress": "26yXdtdSZDBQCYdspPyZSuL99i7SkV4VyoEqswqbpump",
+      "createdAt": "2026-11-09T12:48:00Z"
+    },
+    {
+      "address": "3PMsW4JcDh8LEy42FA95j9ruifrTJme4Jm8UiHsn6Brz",
+      "dex": "pump-fun",
+      "name": "Sui / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "26yXdtdSZDBQCYdspPyZSuL99i7SkV4VyoEqswqbpump",
+      "createdAt": "2026-11-09T12:42:26Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

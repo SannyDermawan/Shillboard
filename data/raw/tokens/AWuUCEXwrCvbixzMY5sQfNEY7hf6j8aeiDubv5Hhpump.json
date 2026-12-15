@@ -1,0 +1,38 @@
+{
+  "address": "AWuUCEXwrCvbixzMY5sQfNEY7hf6j8aeiDubv5Hhpump",
+  "kind": "token",
+  "mint": "AWuUCEXwrCvbixzMY5sQfNEY7hf6j8aeiDubv5Hhpump",
+  "meta": {
+    "address": "AWuUCEXwrCvbixzMY5sQfNEY7hf6j8aeiDubv5Hhpump",
+    "name": "째무",
+    "symbol": "jjaemu",
+    "imageUrl": "https://assets.geckoterminal.com/swlaeaes2jhbvo4wnwr6ei5mc9j6"
+  },
+  "pools": [
+    {
+      "address": "ASkgoEzt6Pp6LPMwajqQh1QrXTAxZfdfCiAxnE3PBahW",
+      "dex": "pumpswap",
+      "name": "jjaemu / SOL",
+      "reserveUsd": 1586.166,
+      "baseTokenAddress": "AWuUCEXwrCvbixzMY5sQfNEY7hf6j8aeiDubv5Hhpump",
+      "createdAt": "2026-11-12T15:59:52Z"
+    },
+    {
+      "address": "E6GDEcwnw2eT6UzC4UN2txdFp6BUKni5cE7ov9xQi5ff",
+      "dex": "meteora-damm-v2",
+      "name": "jjaemu / SOL",
+      "reserveUsd": 3.02902718559771e-7,
+      "baseTokenAddress": "AWuUCEXwrCvbixzMY5sQfNEY7hf6j8aeiDubv5Hhpump",
+      "createdAt": "2026-11-12T15:52:51Z"
+    },
+    {
+      "address": "DEJQaoDHcW62UV6EuvSNe72vgaLv2Tqut8Z9cnHwPix7",
+      "dex": "pump-fun",
+      "name": "jjaemu / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AWuUCEXwrCvbixzMY5sQfNEY7hf6j8aeiDubv5Hhpump",
+      "createdAt": "2026-11-12T15:18:21Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

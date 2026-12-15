@@ -1,0 +1,38 @@
+{
+  "address": "8Tb8v5MX1JyQ5JUEKXz5UoGDGwBh9KvfiYwoW6zzGR1w",
+  "kind": "token",
+  "mint": "8Tb8v5MX1JyQ5JUEKXz5UoGDGwBh9KvfiYwoW6zzGR1w",
+  "meta": {
+    "address": "8Tb8v5MX1JyQ5JUEKXz5UoGDGwBh9KvfiYwoW6zzGR1w",
+    "name": "Mordant",
+    "symbol": "MORD",
+    "imageUrl": "https://assets.geckoterminal.com/3jtrgldxo8e51cznyjb3x2oymy7z"
+  },
+  "pools": [
+    {
+      "address": "9sUHojE7KttkuLFMBcg8waGkjft5SmY3z8YfQ2AYZx8W",
+      "dex": "meteora-damm-v2",
+      "name": "MORD / SOL",
+      "reserveUsd": 2216.2391,
+      "baseTokenAddress": "8Tb8v5MX1JyQ5JUEKXz5UoGDGwBh9KvfiYwoW6zzGR1w",
+      "createdAt": "2026-12-14T17:57:14Z"
+    },
+    {
+      "address": "9of9YFvdw1y1h13MFnoQgDezFGMUYS6PbhWKmk56Xeux",
+      "dex": "meteora-damm-v2",
+      "name": "MORD / SOL",
+      "reserveUsd": 1.0992,
+      "baseTokenAddress": "8Tb8v5MX1JyQ5JUEKXz5UoGDGwBh9KvfiYwoW6zzGR1w",
+      "createdAt": "2026-12-14T19:11:05Z"
+    },
+    {
+      "address": "CzKKxKqPVndau5rsDmbQBamVquLbxQP7YFnWY2oCfSdN",
+      "dex": "meteora-dbc",
+      "name": "MORD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8Tb8v5MX1JyQ5JUEKXz5UoGDGwBh9KvfiYwoW6zzGR1w",
+      "createdAt": "2026-12-14T17:43:24Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

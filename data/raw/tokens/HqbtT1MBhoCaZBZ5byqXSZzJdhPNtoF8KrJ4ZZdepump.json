@@ -1,0 +1,46 @@
+{
+  "address": "HqbtT1MBhoCaZBZ5byqXSZzJdhPNtoF8KrJ4ZZdepump",
+  "kind": "token",
+  "mint": "HqbtT1MBhoCaZBZ5byqXSZzJdhPNtoF8KrJ4ZZdepump",
+  "meta": {
+    "address": "HqbtT1MBhoCaZBZ5byqXSZzJdhPNtoF8KrJ4ZZdepump",
+    "name": "GrandTheftCrypto",
+    "symbol": "GTA",
+    "imageUrl": "https://assets.geckoterminal.com/nignbr40dzj03g801x8wi3v42mgs"
+  },
+  "pools": [
+    {
+      "address": "3yMsQuYMF8gDH4GRD1QuT7DKp7eV3Z8EK23Kc4bSRhs8",
+      "dex": "pumpswap",
+      "name": "GTA / SOL",
+      "reserveUsd": 1217.3369,
+      "baseTokenAddress": "HqbtT1MBhoCaZBZ5byqXSZzJdhPNtoF8KrJ4ZZdepump",
+      "createdAt": "2026-11-14T04:57:55Z"
+    },
+    {
+      "address": "DE9AeofDGBAEefvKwrFKWMM7PBF6zt8kJUkhNDGqnDK5",
+      "dex": "pump-fun",
+      "name": "GTA$ / GTA",
+      "reserveUsd": 128.0313,
+      "baseTokenAddress": "A3ZJDZ7BeUuMHwb25ZZDzguq8Q7QfwMogTF4p9kSpump",
+      "createdAt": "2026-11-14T12:59:14Z"
+    },
+    {
+      "address": "3D4rpNnj4fC1R37Cgk3FoofUsjV3W2o725vQLf7Mbjq1",
+      "dex": "pump-fun",
+      "name": "GTA6 / GTA",
+      "reserveUsd": 117.4884,
+      "baseTokenAddress": "CW7txBmqETFpizmoHfoF4GwZ2dWph2YrPs9s9126pump",
+      "createdAt": "2026-11-14T04:48:58Z"
+    },
+    {
+      "address": "CWjz5ZCyTXJTVEP1c5yAbc2mPUZqWZy7BoRubKS6c3BF",
+      "dex": "pump-fun",
+      "name": "GTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HqbtT1MBhoCaZBZ5byqXSZzJdhPNtoF8KrJ4ZZdepump",
+      "createdAt": "2026-11-13T20:17:48Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

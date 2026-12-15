@@ -1,0 +1,54 @@
+{
+  "address": "HTaBmiNnLkMZEcgmpAFU76LG3akLKPSfJxfXu3pffork",
+  "kind": "token",
+  "mint": "HTaBmiNnLkMZEcgmpAFU76LG3akLKPSfJxfXu3pffork",
+  "meta": {
+    "address": "HTaBmiNnLkMZEcgmpAFU76LG3akLKPSfJxfXu3pffork",
+    "name": "doge",
+    "symbol": "DOGE",
+    "imageUrl": "https://assets.geckoterminal.com/lotdpdtsbztr5plqdlmelflkm1u6"
+  },
+  "pools": [
+    {
+      "address": "CyVQWhhTYCzApXgTnA39LBoSehGwihd848j1sTT7eSY3",
+      "dex": "pumpswap",
+      "name": "DOGE / SOL",
+      "reserveUsd": 1474.0758,
+      "baseTokenAddress": "HTaBmiNnLkMZEcgmpAFU76LG3akLKPSfJxfXu3pffork",
+      "createdAt": "2026-11-10T17:41:26Z"
+    },
+    {
+      "address": "GBSdmPpph9345HniHXvwaF3GgDK4b66W8ChNVvtMS2xh",
+      "dex": "pump-fun",
+      "name": "CATE / DOGE",
+      "reserveUsd": 817.594,
+      "baseTokenAddress": "2EHUYgwfL6q2XNWvh556iv8oRfKHuytbn7CLavW2pump",
+      "createdAt": "2026-11-10T17:50:04Z"
+    },
+    {
+      "address": "GF5DvR2s86HYo7wr9QeSrepHxkm1Xi5aKgKevMogcjmy",
+      "dex": "meteora-damm-v2",
+      "name": "DOGE / USDC",
+      "reserveUsd": 0.0000120055666030597,
+      "baseTokenAddress": "HTaBmiNnLkMZEcgmpAFU76LG3akLKPSfJxfXu3pffork",
+      "createdAt": "2026-11-10T19:23:02Z"
+    },
+    {
+      "address": "etZAH8QavuBd79SVGi2Qkhu7ipdDAwfF8weLDRVYygX",
+      "dex": "meteora-damm-v2",
+      "name": "DOGE / SOL",
+      "reserveUsd": 2.48879598425873e-7,
+      "baseTokenAddress": "HTaBmiNnLkMZEcgmpAFU76LG3akLKPSfJxfXu3pffork",
+      "createdAt": "2026-11-10T17:42:36Z"
+    },
+    {
+      "address": "BW65iEzDg8Uu8WEQGDUKeWGPK9vV6bWL918DSM7HmHww",
+      "dex": "pump-fun",
+      "name": "DOGE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HTaBmiNnLkMZEcgmpAFU76LG3akLKPSfJxfXu3pffork",
+      "createdAt": "2026-11-10T17:34:22Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

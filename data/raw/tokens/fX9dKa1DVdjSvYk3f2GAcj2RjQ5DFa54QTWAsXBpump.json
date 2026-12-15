@@ -1,0 +1,38 @@
+{
+  "address": "fX9dKa1DVdjSvYk3f2GAcj2RjQ5DFa54QTWAsXBpump",
+  "kind": "token",
+  "mint": "fX9dKa1DVdjSvYk3f2GAcj2RjQ5DFa54QTWAsXBpump",
+  "meta": {
+    "address": "fX9dKa1DVdjSvYk3f2GAcj2RjQ5DFa54QTWAsXBpump",
+    "name": "capybara",
+    "symbol": "capy",
+    "imageUrl": "https://assets.geckoterminal.com/a33eb90vnq5ozn7o3xp78mlhezvn"
+  },
+  "pools": [
+    {
+      "address": "79DdcHGTNdCzPp6UXxsNru5kpzWP9cZBpANjo97JEH88",
+      "dex": "pumpswap",
+      "name": "capy / SOL",
+      "reserveUsd": 1212.432,
+      "baseTokenAddress": "fX9dKa1DVdjSvYk3f2GAcj2RjQ5DFa54QTWAsXBpump",
+      "createdAt": "2026-11-14T18:16:36Z"
+    },
+    {
+      "address": "CdTKrWY3z5iz3fqQSDRF7DabwsJxpxTJkmGHcSMEWDgR",
+      "dex": "pump-fun",
+      "name": "CVGV / capy",
+      "reserveUsd": 224.007,
+      "baseTokenAddress": "CvxS65ppxXKCYmaYx2VByoguBtNr7bjra96exgpbpump",
+      "createdAt": "2026-11-17T03:12:09Z"
+    },
+    {
+      "address": "7Dod3r3MrDHbbQUMtpD2ushxpmjXvWKVmb4GewSDWwa6",
+      "dex": "pump-fun",
+      "name": "capy / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "fX9dKa1DVdjSvYk3f2GAcj2RjQ5DFa54QTWAsXBpump",
+      "createdAt": "2026-11-14T18:16:09Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

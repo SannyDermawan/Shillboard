@@ -1,0 +1,30 @@
+{
+  "address": "Gid1XcbEPPNb7pQUb3imU5Nj6jxLkcxkoToNenA6pump",
+  "kind": "token",
+  "mint": "Gid1XcbEPPNb7pQUb3imU5Nj6jxLkcxkoToNenA6pump",
+  "meta": {
+    "address": "Gid1XcbEPPNb7pQUb3imU5Nj6jxLkcxkoToNenA6pump",
+    "name": "Forthnite",
+    "symbol": "FORTHNITE",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "GjZz22k5LMAFwpPpZPG9PZe7pj6XHht4ZiVNc8GUinkK",
+      "dex": "pumpswap",
+      "name": "FORTHNITE / SOL",
+      "reserveUsd": 1168.5271,
+      "baseTokenAddress": "Gid1XcbEPPNb7pQUb3imU5Nj6jxLkcxkoToNenA6pump",
+      "createdAt": "2026-12-14T00:40:46Z"
+    },
+    {
+      "address": "81Ky8LqHpCTBkDxiUbcpt1xXe9cvoAch8jE2iezYNk5m",
+      "dex": "pump-fun",
+      "name": "FORTHNITE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Gid1XcbEPPNb7pQUb3imU5Nj6jxLkcxkoToNenA6pump",
+      "createdAt": "2026-12-14T00:39:00Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

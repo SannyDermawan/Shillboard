@@ -1,0 +1,38 @@
+{
+  "address": "5QdFH15aJgz8XWXVMK9boRyARzaTjWGNhh2zQ9y4pump",
+  "kind": "token",
+  "mint": "5QdFH15aJgz8XWXVMK9boRyARzaTjWGNhh2zQ9y4pump",
+  "meta": {
+    "address": "5QdFH15aJgz8XWXVMK9boRyARzaTjWGNhh2zQ9y4pump",
+    "name": "Spy Inu",
+    "symbol": "SI",
+    "imageUrl": "https://assets.geckoterminal.com/1d94iyngb0tpk4q7uv25j5w1gl4p"
+  },
+  "pools": [
+    {
+      "address": "Bzdcm1CX3nvrBBY2PXsu8BCfHKQatfFhJab48Psgvtec",
+      "dex": "pumpswap",
+      "name": "SI / SOL",
+      "reserveUsd": 1440.1784,
+      "baseTokenAddress": "5QdFH15aJgz8XWXVMK9boRyARzaTjWGNhh2zQ9y4pump",
+      "createdAt": "2026-11-12T21:59:59Z"
+    },
+    {
+      "address": "5MDD9LqksYkxX89B5zP7Ug2PrHUrmRbh1X1v36QrcDJE",
+      "dex": "meteora-damm-v2",
+      "name": "SI / SOL",
+      "reserveUsd": 5.70976955648464e-7,
+      "baseTokenAddress": "5QdFH15aJgz8XWXVMK9boRyARzaTjWGNhh2zQ9y4pump",
+      "createdAt": "2026-11-12T22:08:00Z"
+    },
+    {
+      "address": "E538Mx7xSKxLoNYEHzEaY5QtpFtyrJkbUVutKUrB3XQZ",
+      "dex": "pump-fun",
+      "name": "SI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5QdFH15aJgz8XWXVMK9boRyARzaTjWGNhh2zQ9y4pump",
+      "createdAt": "2026-11-12T21:59:59Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,46 @@
+{
+  "address": "2ECeFpEh8HC8pvumAPDJKPPpEKVLvMBtbVFAmsDHpump",
+  "kind": "token",
+  "mint": "2ECeFpEh8HC8pvumAPDJKPPpEKVLvMBtbVFAmsDHpump",
+  "meta": {
+    "address": "2ECeFpEh8HC8pvumAPDJKPPpEKVLvMBtbVFAmsDHpump",
+    "name": "Chicken Bacon Ranch",
+    "symbol": "CBR",
+    "imageUrl": "https://assets.geckoterminal.com/6f7sagmoe0064dqzsnw2aemsjnac"
+  },
+  "pools": [
+    {
+      "address": "FrBFPjkZBniNao8VkC7NECcNYPxsbGyrJkWHSAY8eDP6",
+      "dex": "pumpswap",
+      "name": "CBR / PUMP",
+      "reserveUsd": 1467.331,
+      "baseTokenAddress": "2ECeFpEh8HC8pvumAPDJKPPpEKVLvMBtbVFAmsDHpump",
+      "createdAt": "2026-11-10T01:01:59Z"
+    },
+    {
+      "address": "6qPRh29R9xoa5fHWVVMcrRqA3fPzTx8CJbtLCCRvpctM",
+      "dex": "meteora",
+      "name": "CBR / SOL",
+      "reserveUsd": 16.0931,
+      "baseTokenAddress": "2ECeFpEh8HC8pvumAPDJKPPpEKVLvMBtbVFAmsDHpump",
+      "createdAt": "2026-11-10T01:07:30Z"
+    },
+    {
+      "address": "DV7QTF5sdLqkgUAVWfMXnoxopfgqiSogAHVRXewC8tab",
+      "dex": "meteora-damm-v2",
+      "name": "CBR / SOL",
+      "reserveUsd": 3.45084949878128e-7,
+      "baseTokenAddress": "2ECeFpEh8HC8pvumAPDJKPPpEKVLvMBtbVFAmsDHpump",
+      "createdAt": "2026-11-10T01:10:00Z"
+    },
+    {
+      "address": "EyXoamufz3LZn7YQniekXaTJbnUgTh9fXk2H5yLueXcD",
+      "dex": "pump-fun",
+      "name": "CBR / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2ECeFpEh8HC8pvumAPDJKPPpEKVLvMBtbVFAmsDHpump",
+      "createdAt": "2026-11-10T00:33:31Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

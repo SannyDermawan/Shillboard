@@ -1,0 +1,30 @@
+{
+  "address": "4QhwAw8ituDjJbMMJG3zLLgHmrhL74WZ2BximAYYBAGS",
+  "kind": "token",
+  "mint": "4QhwAw8ituDjJbMMJG3zLLgHmrhL74WZ2BximAYYBAGS",
+  "meta": {
+    "address": "4QhwAw8ituDjJbMMJG3zLLgHmrhL74WZ2BximAYYBAGS",
+    "name": "Maggie",
+    "symbol": "MAGGIE",
+    "imageUrl": "https://assets.geckoterminal.com/l9kohqectwqzmfya4hpp65ramqtq"
+  },
+  "pools": [
+    {
+      "address": "ENk9oUuWRQEVbHJ1ourrYpHpHePEp49PyTj7bPXR4fG9",
+      "dex": "meteora-damm-v2",
+      "name": "MAGGIE / SOL",
+      "reserveUsd": 1876.2416,
+      "baseTokenAddress": "4QhwAw8ituDjJbMMJG3zLLgHmrhL74WZ2BximAYYBAGS",
+      "createdAt": "2026-11-08T01:19:07Z"
+    },
+    {
+      "address": "AC4ds6zn9fWNGPwu3HV8XNAt1Tqmp2FK5PQEqHo1JGQe",
+      "dex": "bags-fm",
+      "name": "MAGGIE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4QhwAw8ituDjJbMMJG3zLLgHmrhL74WZ2BximAYYBAGS",
+      "createdAt": "2026-11-07T23:57:24Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

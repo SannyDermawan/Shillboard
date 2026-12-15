@@ -1,0 +1,30 @@
+{
+  "address": "E6cdUGjrtDN3v5zE1cS2ukvfqvP4JmeM7mA8NqMAUJ7b",
+  "kind": "token",
+  "mint": "E6cdUGjrtDN3v5zE1cS2ukvfqvP4JmeM7mA8NqMAUJ7b",
+  "meta": {
+    "address": "E6cdUGjrtDN3v5zE1cS2ukvfqvP4JmeM7mA8NqMAUJ7b",
+    "name": "Etchy Index",
+    "symbol": "ENDEX",
+    "imageUrl": "https://assets.geckoterminal.com/zj89hs0ammyjr8bb5oy6d44wp7ag"
+  },
+  "pools": [
+    {
+      "address": "95e17Xi7WPDNxszLN5KBqkG85Zmd7VRbJuNfBohKhaVN",
+      "dex": "meteora-damm-v2",
+      "name": "ENDEX / SOL",
+      "reserveUsd": 8078.3648,
+      "baseTokenAddress": "E6cdUGjrtDN3v5zE1cS2ukvfqvP4JmeM7mA8NqMAUJ7b",
+      "createdAt": "2026-12-14T20:19:16Z"
+    },
+    {
+      "address": "GnBLHXyntyiBC6fbPMAD8cKp8s2V2bBLRZ1G7J19e4Lm",
+      "dex": "meteora-dbc",
+      "name": "ENDEX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E6cdUGjrtDN3v5zE1cS2ukvfqvP4JmeM7mA8NqMAUJ7b",
+      "createdAt": "2026-12-14T20:10:36Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,30 @@
+{
+  "address": "8wbQR6pdDESBrbHvQnBaxhUEuyx4fXonQhECKKRbpump",
+  "kind": "token",
+  "mint": "8wbQR6pdDESBrbHvQnBaxhUEuyx4fXonQhECKKRbpump",
+  "meta": {
+    "address": "8wbQR6pdDESBrbHvQnBaxhUEuyx4fXonQhECKKRbpump",
+    "name": "xi hao cat",
+    "symbol": "xihao",
+    "imageUrl": "https://assets.geckoterminal.com/adh2pk946cubv9nf9gnihn8tworx"
+  },
+  "pools": [
+    {
+      "address": "291NfyHwhKWC5NAxaLeuTHnUvqmdp9bzszynjD4qJXZ1",
+      "dex": "pump-fun",
+      "name": "xihao / SOL",
+      "reserveUsd": 1590.1063,
+      "baseTokenAddress": "8wbQR6pdDESBrbHvQnBaxhUEuyx4fXonQhECKKRbpump",
+      "createdAt": "2026-11-12T03:30:20Z"
+    },
+    {
+      "address": "BaecQCZE2VynpKiYNBd9wbjEmUn3ZScTD55pDACjGZ3Y",
+      "dex": "meteora-damm-v2",
+      "name": "xihao / SOL",
+      "reserveUsd": 8.30041517673273e-8,
+      "baseTokenAddress": "8wbQR6pdDESBrbHvQnBaxhUEuyx4fXonQhECKKRbpump",
+      "createdAt": "2026-11-12T03:49:17Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

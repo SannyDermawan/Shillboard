@@ -1,0 +1,38 @@
+{
+  "address": "2wt4B6hskQxSEPevuoxTwSoJPv3R7xqRYoCkXUkNpump",
+  "kind": "token",
+  "mint": "2wt4B6hskQxSEPevuoxTwSoJPv3R7xqRYoCkXUkNpump",
+  "meta": {
+    "address": "2wt4B6hskQxSEPevuoxTwSoJPv3R7xqRYoCkXUkNpump",
+    "name": "Solana Inu",
+    "symbol": "SI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "4cAjS6duqoZ5JFYiwstGe9uJNdqrTZcWiRM2VSjjrdbK",
+      "dex": "pumpswap",
+      "name": "SI / SOL",
+      "reserveUsd": 1083.8527,
+      "baseTokenAddress": "2wt4B6hskQxSEPevuoxTwSoJPv3R7xqRYoCkXUkNpump",
+      "createdAt": "2026-11-13T20:16:16Z"
+    },
+    {
+      "address": "54EGth1fV7eEK55DJYkWSnr5g75aN38qLYWtMgxnyRcb",
+      "dex": "meteora-damm-v2",
+      "name": "SI / SOL",
+      "reserveUsd": 5.5372788160214e-7,
+      "baseTokenAddress": "2wt4B6hskQxSEPevuoxTwSoJPv3R7xqRYoCkXUkNpump",
+      "createdAt": "2026-11-13T20:22:37Z"
+    },
+    {
+      "address": "C3WFrSPFm4bxLr1ALziSB9hejuHvcThRAspqbxyUGqn8",
+      "dex": "pump-fun",
+      "name": "SI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2wt4B6hskQxSEPevuoxTwSoJPv3R7xqRYoCkXUkNpump",
+      "createdAt": "2026-11-13T20:13:40Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

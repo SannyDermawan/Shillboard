@@ -1,0 +1,30 @@
+{
+  "address": "GUkwiQYxXzutiaF1io6i1j67BDd7UzJsgMinLRQ8pump",
+  "kind": "token",
+  "mint": "GUkwiQYxXzutiaF1io6i1j67BDd7UzJsgMinLRQ8pump",
+  "meta": {
+    "address": "GUkwiQYxXzutiaF1io6i1j67BDd7UzJsgMinLRQ8pump",
+    "name": "Wanted Lucia",
+    "symbol": "WANTED",
+    "imageUrl": "https://assets.geckoterminal.com/xumjv0bz6bqe64sglt62ekj083u8"
+  },
+  "pools": [
+    {
+      "address": "ATme4n27S3Cs26uUFhJarywipNdJ8taP1GUnuurkLa35",
+      "dex": "pumpswap",
+      "name": "WANTED / SOL",
+      "reserveUsd": 1395.7018,
+      "baseTokenAddress": "GUkwiQYxXzutiaF1io6i1j67BDd7UzJsgMinLRQ8pump",
+      "createdAt": "2026-11-15T13:57:48Z"
+    },
+    {
+      "address": "FgL6VbajtN4K1uEtGAkeVrKELJstbFvjyFkP8wWgifGv",
+      "dex": "pump-fun",
+      "name": "WANTED / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GUkwiQYxXzutiaF1io6i1j67BDd7UzJsgMinLRQ8pump",
+      "createdAt": "2026-11-15T13:57:48Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,54 @@
+{
+  "address": "ENdPZyCaoUeS4Evfb9YxK2y3U9LjLHYzTomhZFx7Qpay",
+  "kind": "token",
+  "mint": "ENdPZyCaoUeS4Evfb9YxK2y3U9LjLHYzTomhZFx7Qpay",
+  "meta": {
+    "address": "ENdPZyCaoUeS4Evfb9YxK2y3U9LjLHYzTomhZFx7Qpay",
+    "name": "X Coin",
+    "symbol": "X",
+    "imageUrl": "https://assets.geckoterminal.com/2ec3key8m4qp2hj6xz5aafa6hkni"
+  },
+  "pools": [
+    {
+      "address": "FqLY4N3t57x4FcQnDFnkQmss6nk1rdPQ8h7yzUcXjCWH",
+      "dex": "pumpswap",
+      "name": "X / SOL",
+      "reserveUsd": 1179.9134,
+      "baseTokenAddress": "ENdPZyCaoUeS4Evfb9YxK2y3U9LjLHYzTomhZFx7Qpay",
+      "createdAt": "2026-11-12T01:17:43Z"
+    },
+    {
+      "address": "fKj97vB34Xvhnt9fjbi9cfjpXokSNPxoJqTn8m5AMyA",
+      "dex": "pump-fun",
+      "name": "X / X",
+      "reserveUsd": 74.6976,
+      "baseTokenAddress": "E5aSnCXQAByqkKTCKFMqdX7jv7hjT9p8ACeLHE3Hpump",
+      "createdAt": "2026-11-12T01:29:27Z"
+    },
+    {
+      "address": "2pMSTMesfU463HY1qvUDmArJuvQsCGDLKagbzN9m5nKE",
+      "dex": "pump-fun",
+      "name": "X Inu / X",
+      "reserveUsd": 74.0887,
+      "baseTokenAddress": "3Fj4RTuEDFFWsQkXCxKD9XbhDDN5krUs5WqJ8XpDpump",
+      "createdAt": "2026-11-12T01:32:06Z"
+    },
+    {
+      "address": "CywJPVauujnkcAgQ2DkTDQWxwwHtGU1eVbvv4fkzifv4",
+      "dex": "meteora-damm-v2",
+      "name": "X / SOL",
+      "reserveUsd": 8.36089656673069e-8,
+      "baseTokenAddress": "ENdPZyCaoUeS4Evfb9YxK2y3U9LjLHYzTomhZFx7Qpay",
+      "createdAt": "2026-11-12T01:15:47Z"
+    },
+    {
+      "address": "2jrjuJSomyDYYnfMG8ctA3Pc8R4nhmFUWYyTpwU5t9wv",
+      "dex": "pump-fun",
+      "name": "X / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ENdPZyCaoUeS4Evfb9YxK2y3U9LjLHYzTomhZFx7Qpay",
+      "createdAt": "2026-11-12T01:12:57Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

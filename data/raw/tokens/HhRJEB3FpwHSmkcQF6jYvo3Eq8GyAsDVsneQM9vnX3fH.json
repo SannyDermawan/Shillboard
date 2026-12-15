@@ -1,0 +1,38 @@
+{
+  "address": "HhRJEB3FpwHSmkcQF6jYvo3Eq8GyAsDVsneQM9vnX3fH",
+  "kind": "token",
+  "mint": "HhRJEB3FpwHSmkcQF6jYvo3Eq8GyAsDVsneQM9vnX3fH",
+  "meta": {
+    "address": "HhRJEB3FpwHSmkcQF6jYvo3Eq8GyAsDVsneQM9vnX3fH",
+    "name": "Welcome to the Unknown",
+    "symbol": "UNKNOWN",
+    "imageUrl": "https://assets.geckoterminal.com/i796fg1l6a27drm3ei3hvpaun3tz"
+  },
+  "pools": [
+    {
+      "address": "AgDqzRPhegR3LZdSyTJB1aBDXLGhs26nNg3jRaVsBhsX",
+      "dex": "pumpswap",
+      "name": "UNKNOWN / SOL",
+      "reserveUsd": 2692.4825,
+      "baseTokenAddress": "HhRJEB3FpwHSmkcQF6jYvo3Eq8GyAsDVsneQM9vnX3fH",
+      "createdAt": "2026-12-13T17:05:02Z"
+    },
+    {
+      "address": "Cb7ugkHnQdzj6b26GTpE5gSwVdnEFB36uHgbN1Zc8tQm",
+      "dex": "meteora-dlmm-pro",
+      "name": "UNKNOWN / SOL",
+      "reserveUsd": 8.3851,
+      "baseTokenAddress": "HhRJEB3FpwHSmkcQF6jYvo3Eq8GyAsDVsneQM9vnX3fH",
+      "createdAt": "2026-12-13T17:10:03Z"
+    },
+    {
+      "address": "HiGKMsmwpQfQrRATVhcVP3aJJ4jadHpu4AGpubbAUPDX",
+      "dex": "pump-fun",
+      "name": "UNKNOWN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HhRJEB3FpwHSmkcQF6jYvo3Eq8GyAsDVsneQM9vnX3fH",
+      "createdAt": "2026-12-13T17:03:02Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

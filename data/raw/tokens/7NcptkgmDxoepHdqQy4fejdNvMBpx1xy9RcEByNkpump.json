@@ -1,0 +1,38 @@
+{
+  "address": "7NcptkgmDxoepHdqQy4fejdNvMBpx1xy9RcEByNkpump",
+  "kind": "token",
+  "mint": "7NcptkgmDxoepHdqQy4fejdNvMBpx1xy9RcEByNkpump",
+  "meta": {
+    "address": "7NcptkgmDxoepHdqQy4fejdNvMBpx1xy9RcEByNkpump",
+    "name": "Advanced Processing Unit",
+    "symbol": "APU",
+    "imageUrl": "https://assets.geckoterminal.com/yqih96x3wijm9kqqgpju008tygcr"
+  },
+  "pools": [
+    {
+      "address": "8JCg3R1ENxfZCVe6QN7GWWDqxbsWh8cWbkNMEG8K4XX2",
+      "dex": "pumpswap",
+      "name": "APU / AMD",
+      "reserveUsd": 2055.9519,
+      "baseTokenAddress": "7NcptkgmDxoepHdqQy4fejdNvMBpx1xy9RcEByNkpump",
+      "createdAt": "2026-11-08T23:54:36Z"
+    },
+    {
+      "address": "BchACmhnviiWkLG5pahwDjZcZGrrpfceoY58E7zdfw8p",
+      "dex": "meteora-damm-v2",
+      "name": "APU / SOL",
+      "reserveUsd": 4.3259002108316e-7,
+      "baseTokenAddress": "7NcptkgmDxoepHdqQy4fejdNvMBpx1xy9RcEByNkpump",
+      "createdAt": "2026-11-08T23:55:26Z"
+    },
+    {
+      "address": "4zqPZfH9Dihn3H23pSYyyTmdJgENq3VyknTQcvarVAMB",
+      "dex": "pump-fun",
+      "name": "APU / AMD",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7NcptkgmDxoepHdqQy4fejdNvMBpx1xy9RcEByNkpump",
+      "createdAt": "2026-11-08T23:50:12Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

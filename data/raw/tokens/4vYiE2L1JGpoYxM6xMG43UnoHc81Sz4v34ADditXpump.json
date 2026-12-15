@@ -1,0 +1,38 @@
+{
+  "address": "4vYiE2L1JGpoYxM6xMG43UnoHc81Sz4v34ADditXpump",
+  "kind": "token",
+  "mint": "4vYiE2L1JGpoYxM6xMG43UnoHc81Sz4v34ADditXpump",
+  "meta": {
+    "address": "4vYiE2L1JGpoYxM6xMG43UnoHc81Sz4v34ADditXpump",
+    "name": "The Sisyphean Turtle",
+    "symbol": "DOA",
+    "imageUrl": "https://assets.geckoterminal.com/zvb2dmfpszachykix2kvosh3kwsc"
+  },
+  "pools": [
+    {
+      "address": "7shqMjAwUWNS2dY48qaTKPkQ2DryaE2J6QmnMMZMqutk",
+      "dex": "pumpswap",
+      "name": "DOA / SOL",
+      "reserveUsd": 1757.1454,
+      "baseTokenAddress": "4vYiE2L1JGpoYxM6xMG43UnoHc81Sz4v34ADditXpump",
+      "createdAt": "2026-11-13T18:21:13Z"
+    },
+    {
+      "address": "7Z6hK9SP8dhVu6bUpDqshQ7jemA6QSg4SVzMzGtnyqAx",
+      "dex": "meteora-damm-v2",
+      "name": "DOA / SOL",
+      "reserveUsd": 1.60258473368562e-7,
+      "baseTokenAddress": "4vYiE2L1JGpoYxM6xMG43UnoHc81Sz4v34ADditXpump",
+      "createdAt": "2026-11-13T18:24:37Z"
+    },
+    {
+      "address": "4R8aNtoweTT8wy32CvPhnF9T9NxMUmnDyABTvFaaN7a9",
+      "dex": "pump-fun",
+      "name": "DOA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4vYiE2L1JGpoYxM6xMG43UnoHc81Sz4v34ADditXpump",
+      "createdAt": "2026-11-13T18:20:08Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

@@ -1,0 +1,38 @@
+{
+  "address": "5ZA32FxzsxcSXZuYDbrxa9QVVvzkiLbisDb5VKmNpump",
+  "kind": "token",
+  "mint": "5ZA32FxzsxcSXZuYDbrxa9QVVvzkiLbisDb5VKmNpump",
+  "meta": {
+    "address": "5ZA32FxzsxcSXZuYDbrxa9QVVvzkiLbisDb5VKmNpump",
+    "name": "Ballscoin",
+    "symbol": "BALLS",
+    "imageUrl": "https://assets.geckoterminal.com/7jnywavacun33w2ln0343kkicltz"
+  },
+  "pools": [
+    {
+      "address": "BKuWVT66paCpS5YXowV8mcmgWbvBc53AtF3jBspCrCZa",
+      "dex": "pumpswap",
+      "name": "BALLS / SOL",
+      "reserveUsd": 1410.1039,
+      "baseTokenAddress": "5ZA32FxzsxcSXZuYDbrxa9QVVvzkiLbisDb5VKmNpump",
+      "createdAt": "2026-11-12T16:22:49Z"
+    },
+    {
+      "address": "BrYcus7Ys4HqmbUtbzd6qDNSDAAw2Zqsku4XXB8KULqG",
+      "dex": "meteora-damm-v2",
+      "name": "BALLS / SOL",
+      "reserveUsd": 8.46688938565219e-8,
+      "baseTokenAddress": "5ZA32FxzsxcSXZuYDbrxa9QVVvzkiLbisDb5VKmNpump",
+      "createdAt": "2026-11-12T16:28:01Z"
+    },
+    {
+      "address": "G7mVoXZqwm9CUCYzkdxUwNPeZzp3Z2GbEuYr34TniSgP",
+      "dex": "pump-fun",
+      "name": "BALLS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5ZA32FxzsxcSXZuYDbrxa9QVVvzkiLbisDb5VKmNpump",
+      "createdAt": "2026-11-12T16:22:49Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

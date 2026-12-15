@@ -1,0 +1,38 @@
+{
+  "address": "7GofB1P2pKkDi4aCCALo33f6PyXrtkanq3EsDWwHpump",
+  "kind": "token",
+  "mint": "7GofB1P2pKkDi4aCCALo33f6PyXrtkanq3EsDWwHpump",
+  "meta": {
+    "address": "7GofB1P2pKkDi4aCCALo33f6PyXrtkanq3EsDWwHpump",
+    "name": "TOAD",
+    "symbol": "TOAD",
+    "imageUrl": "https://assets.geckoterminal.com/zn0klby67a91fl5rxe3n2bryoakl"
+  },
+  "pools": [
+    {
+      "address": "BweUnGeQHzqvusSYYppDymMQMnTtEgdaKZcTFSEeoago",
+      "dex": "pumpswap",
+      "name": "TOAD / SOL",
+      "reserveUsd": 1389.2294,
+      "baseTokenAddress": "7GofB1P2pKkDi4aCCALo33f6PyXrtkanq3EsDWwHpump",
+      "createdAt": "2026-11-09T20:21:34Z"
+    },
+    {
+      "address": "Ezxucf12Y8oAvkFMPB2ND54APdeK4LjMsSBwRoBRCnaC",
+      "dex": "meteora-damm-v2",
+      "name": "TOAD / SOL",
+      "reserveUsd": 2.58808271532246e-7,
+      "baseTokenAddress": "7GofB1P2pKkDi4aCCALo33f6PyXrtkanq3EsDWwHpump",
+      "createdAt": "2026-11-09T20:21:34Z"
+    },
+    {
+      "address": "6pT7RHGi2RKMv4zZDURny2ypp1QkqUctAjc3W5FDeK4h",
+      "dex": "pump-fun",
+      "name": "TOAD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7GofB1P2pKkDi4aCCALo33f6PyXrtkanq3EsDWwHpump",
+      "createdAt": "2026-11-09T20:16:33Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

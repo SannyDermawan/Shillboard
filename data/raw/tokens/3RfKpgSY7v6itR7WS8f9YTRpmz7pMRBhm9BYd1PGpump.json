@@ -1,0 +1,38 @@
+{
+  "address": "3RfKpgSY7v6itR7WS8f9YTRpmz7pMRBhm9BYd1PGpump",
+  "kind": "token",
+  "mint": "3RfKpgSY7v6itR7WS8f9YTRpmz7pMRBhm9BYd1PGpump",
+  "meta": {
+    "address": "3RfKpgSY7v6itR7WS8f9YTRpmz7pMRBhm9BYd1PGpump",
+    "name": "Scamgoor",
+    "symbol": "Scamgoor",
+    "imageUrl": "https://assets.geckoterminal.com/ynrppcrzvvwyzgedtdrjegdjgsj0"
+  },
+  "pools": [
+    {
+      "address": "Fg5TknmY6CAwD1xu8hnKMTJ7nrAZ1LRD2Wa8vsArVysV",
+      "dex": "pumpswap",
+      "name": "Scamgoor / PUMP",
+      "reserveUsd": 2485.9629,
+      "baseTokenAddress": "3RfKpgSY7v6itR7WS8f9YTRpmz7pMRBhm9BYd1PGpump",
+      "createdAt": "2026-11-08T17:37:48Z"
+    },
+    {
+      "address": "4oa9h79Zwh1ek5FfpGykZswcmw2VUNVxD1Q1vptG3iqW",
+      "dex": "meteora-damm-v2",
+      "name": "Scamgoor / SOL",
+      "reserveUsd": 1.4509,
+      "baseTokenAddress": "3RfKpgSY7v6itR7WS8f9YTRpmz7pMRBhm9BYd1PGpump",
+      "createdAt": "2026-11-08T17:40:18Z"
+    },
+    {
+      "address": "FGuaCasAqZWFkR9PHtqpXkzmB2HkJWsXvoZDLyfVBnqk",
+      "dex": "pump-fun",
+      "name": "Scamgoor / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3RfKpgSY7v6itR7WS8f9YTRpmz7pMRBhm9BYd1PGpump",
+      "createdAt": "2026-11-08T17:35:24Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

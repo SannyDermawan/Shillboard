@@ -1,0 +1,38 @@
+{
+  "address": "AqQCmcUSWt7SsNVbruq7X93VchQUSsRXE9oYaxR4pump",
+  "kind": "token",
+  "mint": "AqQCmcUSWt7SsNVbruq7X93VchQUSsRXE9oYaxR4pump",
+  "meta": {
+    "address": "AqQCmcUSWt7SsNVbruq7X93VchQUSsRXE9oYaxR4pump",
+    "name": "Chimera Vocal Synth",
+    "symbol": "CHIMERA",
+    "imageUrl": "https://assets.geckoterminal.com/nnz9cwbas0gk7a8infeuvojmsr07"
+  },
+  "pools": [
+    {
+      "address": "G13wAQBqSXtvYcdcFVpGuX4sHq6YaDYcJzFPiggTVpuP",
+      "dex": "pumpswap",
+      "name": "CHIMERA / SOL",
+      "reserveUsd": 1440.3397,
+      "baseTokenAddress": "AqQCmcUSWt7SsNVbruq7X93VchQUSsRXE9oYaxR4pump",
+      "createdAt": "2026-11-08T21:01:11Z"
+    },
+    {
+      "address": "2TD3pyKMeFUEW6TKuNPhDQrZ61vXNyNe5TwqMZM2YVdQ",
+      "dex": "pump-fun",
+      "name": "CHIMCAT / CHIMERA",
+      "reserveUsd": 99.9195,
+      "baseTokenAddress": "5CX55D6abUEYY9rPPfmvKvTA31HzxUzzg8m9j3etpump",
+      "createdAt": "2026-11-09T02:21:51Z"
+    },
+    {
+      "address": "9t4PUF1igeguh45vQao6RBT53TkRh5iWYuWb3PsydWsT",
+      "dex": "pump-fun",
+      "name": "CHIMERA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AqQCmcUSWt7SsNVbruq7X93VchQUSsRXE9oYaxR4pump",
+      "createdAt": "2026-11-08T12:18:15Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

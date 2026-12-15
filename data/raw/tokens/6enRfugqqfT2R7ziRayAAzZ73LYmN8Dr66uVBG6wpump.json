@@ -1,0 +1,38 @@
+{
+  "address": "6enRfugqqfT2R7ziRayAAzZ73LYmN8Dr66uVBG6wpump",
+  "kind": "token",
+  "mint": "6enRfugqqfT2R7ziRayAAzZ73LYmN8Dr66uVBG6wpump",
+  "meta": {
+    "address": "6enRfugqqfT2R7ziRayAAzZ73LYmN8Dr66uVBG6wpump",
+    "name": "銀ちゃん",
+    "symbol": "銀ちゃん",
+    "imageUrl": "https://assets.geckoterminal.com/yt5qo174477nhzwdmicxu2ibuqpi"
+  },
+  "pools": [
+    {
+      "address": "GVu2GZMQtVFmM7r8DSKoBAbH3KvqzYvSGNcTEFK2BmDi",
+      "dex": "pumpswap",
+      "name": "銀ちゃん / SOL",
+      "reserveUsd": 1377.1638,
+      "baseTokenAddress": "6enRfugqqfT2R7ziRayAAzZ73LYmN8Dr66uVBG6wpump",
+      "createdAt": "2026-11-09T22:55:08Z"
+    },
+    {
+      "address": "HjfaQjCGaKA1FCdEn32VHkG1zNpyoULjoR5SLrEvPEhk",
+      "dex": "meteora-damm-v2",
+      "name": "銀ちゃん / SOL",
+      "reserveUsd": 3.33593329977689e-7,
+      "baseTokenAddress": "6enRfugqqfT2R7ziRayAAzZ73LYmN8Dr66uVBG6wpump",
+      "createdAt": "2026-11-09T22:58:00Z"
+    },
+    {
+      "address": "3w23Q7b7zsADX8NaFmuzKTkAEND16bqrX3H7UDL4bXSp",
+      "dex": "pump-fun",
+      "name": "銀ちゃん / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6enRfugqqfT2R7ziRayAAzZ73LYmN8Dr66uVBG6wpump",
+      "createdAt": "2026-11-09T22:45:20Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

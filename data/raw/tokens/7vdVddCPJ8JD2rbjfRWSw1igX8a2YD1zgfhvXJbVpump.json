@@ -1,0 +1,30 @@
+{
+  "address": "7vdVddCPJ8JD2rbjfRWSw1igX8a2YD1zgfhvXJbVpump",
+  "kind": "token",
+  "mint": "7vdVddCPJ8JD2rbjfRWSw1igX8a2YD1zgfhvXJbVpump",
+  "meta": {
+    "address": "7vdVddCPJ8JD2rbjfRWSw1igX8a2YD1zgfhvXJbVpump",
+    "name": "Private Z",
+    "symbol": "PZ",
+    "imageUrl": "https://assets.geckoterminal.com/4e8zc2de2x8vqbiljumw181p9224"
+  },
+  "pools": [
+    {
+      "address": "y9yytGT8qY7RuGY4cZ97svWcPmVBCx9EekSpqV5abma",
+      "dex": "pump-fun",
+      "name": "PZ / ZEC",
+      "reserveUsd": 2089.6122,
+      "baseTokenAddress": "7vdVddCPJ8JD2rbjfRWSw1igX8a2YD1zgfhvXJbVpump",
+      "createdAt": "2026-11-12T03:04:34Z"
+    },
+    {
+      "address": "3qKnP1YjvnGD4vvpjh7gY9gjb25zmq8Sts7gBUGbi374",
+      "dex": "meteora-damm-v2",
+      "name": "PZ / SOL",
+      "reserveUsd": 8.59447064549655e-7,
+      "baseTokenAddress": "7vdVddCPJ8JD2rbjfRWSw1igX8a2YD1zgfhvXJbVpump",
+      "createdAt": "2026-11-12T05:08:09Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

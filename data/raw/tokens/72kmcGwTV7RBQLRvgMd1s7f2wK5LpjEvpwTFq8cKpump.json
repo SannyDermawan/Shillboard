@@ -1,0 +1,38 @@
+{
+  "address": "72kmcGwTV7RBQLRvgMd1s7f2wK5LpjEvpwTFq8cKpump",
+  "kind": "token",
+  "mint": "72kmcGwTV7RBQLRvgMd1s7f2wK5LpjEvpwTFq8cKpump",
+  "meta": {
+    "address": "72kmcGwTV7RBQLRvgMd1s7f2wK5LpjEvpwTFq8cKpump",
+    "name": "ミームマン",
+    "symbol": "MEMEMAN",
+    "imageUrl": "https://assets.geckoterminal.com/i1ux86ib13h1mp04g4u6s3z31uii"
+  },
+  "pools": [
+    {
+      "address": "BK7Pt3N1gosDRUcGXQEBKRgGXb4gWLyTw1XJULyj6ccE",
+      "dex": "pumpswap",
+      "name": "MEMEMAN / SOL",
+      "reserveUsd": 1585.8899,
+      "baseTokenAddress": "72kmcGwTV7RBQLRvgMd1s7f2wK5LpjEvpwTFq8cKpump",
+      "createdAt": "2026-11-14T01:24:57Z"
+    },
+    {
+      "address": "uLWB4ok7rHEhMZTfNAZEFefnCazLF4eNiKzrSovShgz",
+      "dex": "meteora-damm-v2",
+      "name": "MEMEMAN / SOL",
+      "reserveUsd": 7.56259507813568e-8,
+      "baseTokenAddress": "72kmcGwTV7RBQLRvgMd1s7f2wK5LpjEvpwTFq8cKpump",
+      "createdAt": "2026-11-14T01:22:36Z"
+    },
+    {
+      "address": "9wqKJysvc5KMQvW6jcWxxiWSe8J5zWqMBwB6bgb5rnvJ",
+      "dex": "pump-fun",
+      "name": "MEMEMAN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "72kmcGwTV7RBQLRvgMd1s7f2wK5LpjEvpwTFq8cKpump",
+      "createdAt": "2026-11-14T01:13:35Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}

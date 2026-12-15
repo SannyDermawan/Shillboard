@@ -1,0 +1,62 @@
+{
+  "address": "3dq3xBZHXD9wwUD2xjetwh2S9JXUUPhZ2AJD26zkpump",
+  "kind": "token",
+  "mint": "3dq3xBZHXD9wwUD2xjetwh2S9JXUUPhZ2AJD26zkpump",
+  "meta": {
+    "address": "3dq3xBZHXD9wwUD2xjetwh2S9JXUUPhZ2AJD26zkpump",
+    "name": "Sanctum",
+    "symbol": "Sanctum",
+    "imageUrl": "https://assets.geckoterminal.com/m9od73oneqgdyisx6gkmtdevv9n6"
+  },
+  "pools": [
+    {
+      "address": "77tH9woQjGxwKFEuWWyXoP6HjAqioPjFekrDQqMJtQ6a",
+      "dex": "pumpswap",
+      "name": "Sanctum / SOL",
+      "reserveUsd": 1430.7959,
+      "baseTokenAddress": "3dq3xBZHXD9wwUD2xjetwh2S9JXUUPhZ2AJD26zkpump",
+      "createdAt": "2026-11-13T23:42:35Z"
+    },
+    {
+      "address": "2P1awAsVdhDcCrob42wmYmdpXLEnGdLUAxVzsjG9jJQb",
+      "dex": "pump-fun",
+      "name": "RINGCAT / Sanctum",
+      "reserveUsd": 82.9203,
+      "baseTokenAddress": "CpsWYpWewspUB9ToByJ1g2QHW311NCsGRsSferVhpump",
+      "createdAt": "2026-11-13T23:44:07Z"
+    },
+    {
+      "address": "8xeSCsfYggwMgT32Y9icirQDeKcW3r1Hqqyg1wTxsqzV",
+      "dex": "pump-fun",
+      "name": "SANCAT / Sanctum",
+      "reserveUsd": 57.7308,
+      "baseTokenAddress": "AUp9gL2zQS2FFgd44UcdrNZYamBXkdAq1ZL4owVfpump",
+      "createdAt": "2026-11-13T23:43:43Z"
+    },
+    {
+      "address": "EVb9eGft9eYjfDJfRz1qRt6oL2KKPezRh6G2KL4MNNoT",
+      "dex": "pump-fun",
+      "name": "privacy / Sanctum",
+      "reserveUsd": 49.7859,
+      "baseTokenAddress": "DtrqDSGRhpM7EBDq8rW4kPig7De1o7FWhYEdKfmKpump",
+      "createdAt": "2026-11-14T01:00:16Z"
+    },
+    {
+      "address": "H1HcX77C7YCXeeonzRABb3pU8NxKc8y6PNFM7UvXvZiZ",
+      "dex": "pump-fun",
+      "name": "Sanctum / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3dq3xBZHXD9wwUD2xjetwh2S9JXUUPhZ2AJD26zkpump",
+      "createdAt": "2026-11-13T23:26:39Z"
+    },
+    {
+      "address": "DuKuwMiVpFouVNU9ZUJjjmECbtMwzwmJiF3pu3yiNb2w",
+      "dex": "pump-fun",
+      "name": "PRIVACY / Sanctum",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GRrzzWcP1KEFChRjJsk29da1cFyMcdRaE48GxzuMpump",
+      "createdAt": "2026-11-14T01:31:21Z"
+    }
+  ],
+  "checkedAt": 1797304794
+}
