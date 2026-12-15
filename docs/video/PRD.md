@@ -59,10 +59,11 @@ The demo part may shift a few seconds between scenes, but the first 30 s are fix
 
 ## 5. Audio
 
-- Default: **no voiceover, captions carry everything.** This is the safe path and must be complete on its own.
-- Optional voiceover: an open-source local TTS (Piper, MIT license, English voice such as `en_US-lessac-high` or `en_US-ryan-high`) reading the same lines as the captions, about 150 words per minute, mixed at -16 LUFS. Use it only if the model downloads and the result sounds natural; otherwise ship without it.
-- Music: none unless veez puts a track veez has rights to at `video/assets/music.mp3`. If present, mix at -26 LUFS under the voice, fade in 1 s, fade out 2 s.
-- Subtle UI sounds are off by default.
+- The video must still work **muted**: captions carry every point.
+- **Voiceover, first choice: ElevenLabs**, through veez's own Chrome, where ElevenLabs is already signed in and the Claude in Chrome extension is connected. A calm, clear English voice reads the caption lines at about 150 words per minute, mixed at -16 LUFS. Use only what the account already includes: check the remaining character quota first and stay well inside it. Never buy, upgrade, change plan, settings or payment, accept new terms, clone a voice, or read or copy an API key.
+- If Chrome or ElevenLabs is not reachable from the build session, fall back to Piper (open-source, MIT, `en_US-lessac-high` or `en_US-ryan-high`), and if that fails too, ship captions only.
+- If the ElevenLabs plan asks for attribution, add "Voice by ElevenLabs" to the outro's small print.
+- Music: none unless veez puts a track veez has rights to at `video/assets/music.mp3`. A short ElevenLabs sound effect (a soft whoosh, a stamp) is allowed only within the same quota. Music under the voice at -26 LUFS, fade in 1 s, fade out 2 s.
 
 ## 6. Data and honesty rules
 
@@ -88,7 +89,7 @@ The demo part may shift a few seconds between scenes, but the first 30 s are fix
 
 ## 9. Out of scope
 
-Posting the video anywhere, filling the submission form, any paid generation service, any change to the website itself.
+Posting the video anywhere, filling the submission form, any paid generation service other than the ElevenLabs quota veez already has, any change to the website itself.
 
 ## 10. Risks
 
@@ -97,5 +98,6 @@ Posting the video anywhere, filling the submission form, any paid generation ser
 | Live site unreachable from the build machine | Record the local build |
 | Remotion cannot download its Chrome | Point Remotion at an existing Chromium (`browserExecutable`), e.g. Playwright's or `@sparticuz/chromium` |
 | Three.js scene fails to render headless | 2D version of the hook |
-| TTS model download blocked | Captions only |
+| Chrome or ElevenLabs not reachable, or quota too low | Piper TTS, then captions only |
+| ElevenLabs audio can't be moved from Chrome into the build | Pull it from the page in chunks (see prompt), or ask veez to download the clips and hand them over |
 | Run out of time | Ship the captions-only cut once it passes the checks in §2, then improve |

@@ -20,7 +20,7 @@ Deadline: the file must exist and pass the checks below well before Tue 15 Dec 2
 2. After any root config edit, run `npm ci --legacy-peer-deps` if needed, then `npm run build` and `npm test` at the repo root. Both must still pass, because Vercel redeploys the site on every push to main.
 3. Never commit video files, recordings, `node_modules` or large binaries. Add `video/out/`, `video/recordings/`, `video/node_modules/` and `video/.cache/` to `.gitignore`.
 4. On the site, never press "Grade this channel", never submit any form, never join the Pro waitlist, never open GitHub issue links. These start real jobs. Typing into a field without submitting is fine.
-5. Use no paid service and no API key. No cloud TTS, no AI video generators, no stock music. Only open-source tools installed from npm or pip.
+5. Use no paid service and no API key. No AI video generators, no stock music. The one exception is ElevenLabs for the voiceover, used only through veez's own Chrome and only within the quota the account already has (see step 7). Everything else is open-source from npm or pip.
 6. Every number on screen is read at build time from `data/public/meta.json` and `data/public/leaderboard.json`. Never type a statistic by hand.
 7. Neutral language only. Never call a person or channel a scam, fraud, rug, rugger or similar. Hook cards never pair a real channel name with a loss.
 8. Outro must show: "Data provided by CoinGecko", "On-chain data provided by GeckoTerminal", "Past performance, not financial advice."
@@ -33,7 +33,8 @@ Deadline: the file must exist and pass the checks below well before Tue 15 Dec 2
 - **Playwright** (`playwright` npm package) with Chromium to record the real site.
 - **ffmpeg** (Remotion bundles one; `ffprobe` is needed for checks: use the system one or `@remotion/renderer`'s binaries, or `npx remotion ffprobe`).
 - Fonts: the `geist` npm package (Geist and Geist Mono), loaded with `@remotion/fonts` or `staticFile`.
-- Optional voice: **Piper TTS** (`pip install piper-tts`, voice `en_US-lessac-high` or `en_US-ryan-high`). Captions-only is the default.
+- Voice, first choice: **ElevenLabs in veez's Chrome**, through the Claude in Chrome tools (`mcp__claude-in-chrome__*`). veez is already signed in to ElevenLabs there and the extension is connected. See step 7.
+- Voice fallback: **Piper TTS** (`pip install piper-tts`, voice `en_US-lessac-high` or `en_US-ryan-high`). If both fail, captions only.
 
 If a browser download is blocked by the network: install `@sparticuz/chromium` and pass its `executablePath()` to both Playwright (`chromium.launch({ executablePath })`) and Remotion (`browserExecutable` in `remotion.config.ts` / render options). If the live site is blocked, run the site locally: at the repo root `npm ci --legacy-peer-deps && npm run build && npx next start -p 3100`, and record `http://localhost:3100`. The local build uses the same data.
 
@@ -77,8 +78,28 @@ A muted judge who stops at 0:30 must understand what Shillboard is, why it is di
 ### 6. Outro (~2:50 to the end)
 Logo, "Shillboard. Know who's calling.", the URL, `github.com/SannyDermawan/Shillboard`, then in small text: "Data provided by CoinGecko · On-chain data provided by GeckoTerminal · Past performance, not financial advice." Hold 4 s.
 
-### 7. Audio (optional)
-Captions-only is the default and must be complete. If you have time, generate the voiceover with Piper from the caption lines in `PLAN.md`, align each line to its scene, and mix at about -16 LUFS. If `video/assets/music.mp3` exists, mix it at -26 LUFS with 1 s fade in and 2 s fade out. If the TTS sounds robotic, drop it.
+### 7. Audio
+Build the captions-only cut first and make sure it is complete. Then add the voiceover.
+
+**ElevenLabs through Claude in Chrome (first choice)**
+1. Check whether you have the Claude in Chrome tools (`mcp__claude-in-chrome__*`, maybe deferred: load them with ToolSearch in one call). If not, skip to the Piper fallback.
+2. Call `tabs_context_mcp`, then open a **new tab** at https://elevenlabs.io/app/speech-synthesis. veez is already signed in. If it shows a sign-in page, stop using ElevenLabs and fall back; do not sign in, create an account or enter any code.
+3. **Check the quota before generating anything.** Count the characters of the whole voiceover script (all caption lines from `PLAN.md`, joined) and read the remaining credits on the account's usage or subscription page. Only go on if the script needs **less than half** of what is left, so there is room for one retake of a few lines. Write both numbers in `video/PLAN.md`.
+4. Pick one calm, clear English voice from the default library (no voice cloning, no Voice Design). Keep the model and settings the account already uses; stability around 0.5, style low.
+5. Generate **one clip per caption line**, so each line can be placed on its scene. Retake a line at most once, only if it is mispronounced ("Shillboard" = "SHILL-board", "CoinGecko" = "coin-GECK-oh", "Solana" = "so-LAH-nah").
+6. Get each clip into `video/public/voice/line-XX.mp3`:
+   - If Chrome's downloads land on the machine you are working on, download each clip and move it there.
+   - If they don't (for example, you run in a cloud container and Chrome is on veez's computer), read the clip inside the page with `javascript_tool`: fetch the audio element's `src` (a blob or an https URL on elevenlabs.io), base64-encode it, and return it in chunks of at most 30,000 characters per call. Reassemble and decode in your workspace, then check each file with `ffprobe`.
+   - If neither works, list the clip filenames and line texts in your report and ask veez to download them and hand them over. Meanwhile ship the Piper or captions-only version.
+7. Never buy anything, upgrade, change the plan, payment, settings or profile, accept new terms, open the API keys page, or read or copy any key or token. Close the tab when done.
+8. If the account's plan asks for attribution, add "Voice by ElevenLabs" to the outro's small print.
+9. Optional, same quota rule: one or two short ElevenLabs sound effects (a soft whoosh for the zoom into the browser, a light stamp for the grade badge). No music generation.
+
+**Mixing**
+Place each line at the start of its caption with Remotion `<Audio>`, mix the voice at about -16 LUFS, and make sure no line runs past its scene (lengthen the scene a little, or speed the clip by at most 5% with ffmpeg `atempo`, keeping the total ≤ 180 s). If `video/assets/music.mp3` exists, mix it at -26 LUFS under the voice with a 1 s fade in and 2 s fade out.
+
+**Piper fallback**
+If ElevenLabs is not reachable or the quota is too low, generate the same lines with Piper and mix them the same way. If Piper sounds robotic or will not install, ship captions only.
 
 ### 8. Render and check
 - `npx remotion render ShillboardDemo out/shillboard-demo.mp4 --codec h264 --crf 18 --pixel-format yuv420p` (add `--browser-executable` if needed), then `ffmpeg -i … -c copy -movflags +faststart`.
@@ -97,4 +118,4 @@ Captions-only is the default and must be complete. If you have time, generate th
 ### 9. Finish
 - `video/README.md`: what the folder is, how to rebuild in one command (`npm run build:video` that records and renders), and the fallbacks.
 - Commit to `main` (no video files), push.
-- Report: final duration, where the files are, what you could not do (e.g. no voiceover), and anything a human should look at before submitting.
+- Report: final duration, where the files are, which voice path you used (ElevenLabs, Piper or none) and how many ElevenLabs credits it used, what you could not do, and anything a human should look at before submitting.
