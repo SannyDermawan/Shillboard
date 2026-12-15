@@ -1,0 +1,30 @@
+{
+  "address": "LCY6GViCRp3VHrucbrTRh7hcZNsD78Xo4ruJusCpump",
+  "kind": "token",
+  "mint": "LCY6GViCRp3VHrucbrTRh7hcZNsD78Xo4ruJusCpump",
+  "meta": {
+    "address": "LCY6GViCRp3VHrucbrTRh7hcZNsD78Xo4ruJusCpump",
+    "name": "A Nice Set Of Enormous Melons",
+    "symbol": "ANSEM",
+    "imageUrl": "https://assets.geckoterminal.com/4ucgf6u7txbw2wj8oaeobb7uofk4"
+  },
+  "pools": [
+    {
+      "address": "3TFPgbTt19svfVtC4Zqvw5uADWnR9HMAxdSrsWsx3tDD",
+      "dex": "meteora-damm-v2",
+      "name": "ANSEM / SOL",
+      "reserveUsd": 9.52467192649103e-8,
+      "baseTokenAddress": "LCY6GViCRp3VHrucbrTRh7hcZNsD78Xo4ruJusCpump",
+      "createdAt": "2026-11-03T22:11:49Z"
+    },
+    {
+      "address": "9Hjwnen8rW8D5FAANK2KpZomareRwSCyCBxHAouoHsv4",
+      "dex": "pump-fun",
+      "name": "ANSEM / BTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "LCY6GViCRp3VHrucbrTRh7hcZNsD78Xo4ruJusCpump",
+      "createdAt": "2026-11-03T21:06:02Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

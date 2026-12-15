@@ -1,0 +1,30 @@
+{
+  "address": "6Rgpv3aG2zyxM387N5Vg6HgtMw8A7GGEU8mMbBvy7ZvL",
+  "kind": "token",
+  "mint": "6Rgpv3aG2zyxM387N5Vg6HgtMw8A7GGEU8mMbBvy7ZvL",
+  "meta": {
+    "address": "6Rgpv3aG2zyxM387N5Vg6HgtMw8A7GGEU8mMbBvy7ZvL",
+    "name": "Bunker",
+    "symbol": "BUNKER",
+    "imageUrl": "https://assets.geckoterminal.com/kglmbf8lzwldzaengny6c565a4aj"
+  },
+  "pools": [
+    {
+      "address": "DAnirV263UMYwAZweTwJczTNkYpWXun1iuXHsKn77pLy",
+      "dex": "pumpswap",
+      "name": "BUNKER / SOL",
+      "reserveUsd": 1224.7658,
+      "baseTokenAddress": "6Rgpv3aG2zyxM387N5Vg6HgtMw8A7GGEU8mMbBvy7ZvL",
+      "createdAt": "2026-12-09T04:18:16Z"
+    },
+    {
+      "address": "CZcpSJh9jfZHCvQzNX1n2jRtCiTYNHk4skh1vujdkxSk",
+      "dex": "pump-fun",
+      "name": "BUNKER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6Rgpv3aG2zyxM387N5Vg6HgtMw8A7GGEU8mMbBvy7ZvL",
+      "createdAt": "2026-12-09T03:58:24Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

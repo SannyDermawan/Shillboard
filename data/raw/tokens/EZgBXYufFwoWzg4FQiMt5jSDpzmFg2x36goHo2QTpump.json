@@ -1,0 +1,38 @@
+{
+  "address": "EZgBXYufFwoWzg4FQiMt5jSDpzmFg2x36goHo2QTpump",
+  "kind": "token",
+  "mint": "EZgBXYufFwoWzg4FQiMt5jSDpzmFg2x36goHo2QTpump",
+  "meta": {
+    "address": "EZgBXYufFwoWzg4FQiMt5jSDpzmFg2x36goHo2QTpump",
+    "name": "blackpill",
+    "symbol": "bp",
+    "imageUrl": "https://assets.geckoterminal.com/xafoxb8w4grix44clhptsaqzahk7"
+  },
+  "pools": [
+    {
+      "address": "99sdH9ewjFPGmbUwnoCGUNALtszgqNv4gg1vGMiWL6ZA",
+      "dex": "pumpswap",
+      "name": "bp / SOL",
+      "reserveUsd": 1356.4592,
+      "baseTokenAddress": "EZgBXYufFwoWzg4FQiMt5jSDpzmFg2x36goHo2QTpump",
+      "createdAt": "2026-12-09T01:13:42Z"
+    },
+    {
+      "address": "8XnkcdCin8qSZEi3BdwxdC2Na7QYwMmH1BLSBreceGPB",
+      "dex": "pump-fun",
+      "name": "op / bp",
+      "reserveUsd": 143.9356,
+      "baseTokenAddress": "FJGLegZ7xyVt5u9ERRB6NuQjaPgLyM2ZE7qxG71Epump",
+      "createdAt": "2026-12-09T01:15:42Z"
+    },
+    {
+      "address": "8BzfZR3jhWdjfakA2sQ7WnCGrzBQEHZ1ogogi698fN1Z",
+      "dex": "pump-fun",
+      "name": "bp / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EZgBXYufFwoWzg4FQiMt5jSDpzmFg2x36goHo2QTpump",
+      "createdAt": "2026-12-09T01:10:23Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

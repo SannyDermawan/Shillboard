@@ -1,0 +1,38 @@
+{
+  "address": "BAr5by4dpVXM43VE6YiFggEjTy6hwwG1rfvQDRwdy5KG",
+  "kind": "token",
+  "mint": "BAr5by4dpVXM43VE6YiFggEjTy6hwwG1rfvQDRwdy5KG",
+  "meta": {
+    "address": "BAr5by4dpVXM43VE6YiFggEjTy6hwwG1rfvQDRwdy5KG",
+    "name": "Private Quantum Cat",
+    "symbol": "PQC",
+    "imageUrl": "https://assets.geckoterminal.com/97pzk2nkkk14svz4jjyap27mbewn"
+  },
+  "pools": [
+    {
+      "address": "69WxipvtAY1U3efk13YJWeF7QXNLrnvTfn424wWpR9nM",
+      "dex": "raydium",
+      "name": "PQC / ZEC",
+      "reserveUsd": 2524.0278,
+      "baseTokenAddress": "BAr5by4dpVXM43VE6YiFggEjTy6hwwG1rfvQDRwdy5KG",
+      "createdAt": "2026-12-07T17:14:16Z"
+    },
+    {
+      "address": "BjJaDqztq9HmLgPvVJ9F1qsT4GSCTKTjwe3ApLFM3a8q",
+      "dex": "meteora-damm-v2",
+      "name": "PQC / SOL",
+      "reserveUsd": 4.26235725055411e-7,
+      "baseTokenAddress": "BAr5by4dpVXM43VE6YiFggEjTy6hwwG1rfvQDRwdy5KG",
+      "createdAt": "2026-12-07T17:15:30Z"
+    },
+    {
+      "address": "Hq387e5QNYmoBdBJzZ1z2DuSk6gzW2tAyG4LdYxVPSaw",
+      "dex": "stonkfun",
+      "name": "PQC / ZEC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BAr5by4dpVXM43VE6YiFggEjTy6hwwG1rfvQDRwdy5KG",
+      "createdAt": "2026-12-07T17:13:07Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

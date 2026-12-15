@@ -1,0 +1,38 @@
+{
+  "address": "5GCWGUcY35ew8FDGUswBwrdXNxpvTmWk8L3Yxegmpump",
+  "kind": "token",
+  "mint": "5GCWGUcY35ew8FDGUswBwrdXNxpvTmWk8L3Yxegmpump",
+  "meta": {
+    "address": "5GCWGUcY35ew8FDGUswBwrdXNxpvTmWk8L3Yxegmpump",
+    "name": "SOLGATO",
+    "symbol": "SOLGATO",
+    "imageUrl": "https://assets.geckoterminal.com/m9uubrgfnucpboawont7s7rl70k4"
+  },
+  "pools": [
+    {
+      "address": "9AApCH5nA3mc2LEu6vw3QvKWKbDiE3A4Vq3RpfVwZkNt",
+      "dex": "pumpswap",
+      "name": "SOLGATO / SOL",
+      "reserveUsd": 1644.8042,
+      "baseTokenAddress": "5GCWGUcY35ew8FDGUswBwrdXNxpvTmWk8L3Yxegmpump",
+      "createdAt": "2026-11-09T10:42:15Z"
+    },
+    {
+      "address": "5JJeceYAwwy6YzuhLJ9BwYHqbGnr6LzCpeLFpYxUm27Z",
+      "dex": "meteora-damm-v2",
+      "name": "SOLGATO / SOL",
+      "reserveUsd": 8.67370663999868e-8,
+      "baseTokenAddress": "5GCWGUcY35ew8FDGUswBwrdXNxpvTmWk8L3Yxegmpump",
+      "createdAt": "2026-11-09T10:40:38Z"
+    },
+    {
+      "address": "2hzpHZihkSQMUZDjefkW8thG5gAgDHUJaiDn6bNAQNJ1",
+      "dex": "pump-fun",
+      "name": "SOLGATO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5GCWGUcY35ew8FDGUswBwrdXNxpvTmWk8L3Yxegmpump",
+      "createdAt": "2026-11-09T10:34:14Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

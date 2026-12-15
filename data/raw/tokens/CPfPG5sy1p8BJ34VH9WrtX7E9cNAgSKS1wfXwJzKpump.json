@@ -1,0 +1,38 @@
+{
+  "address": "CPfPG5sy1p8BJ34VH9WrtX7E9cNAgSKS1wfXwJzKpump",
+  "kind": "token",
+  "mint": "CPfPG5sy1p8BJ34VH9WrtX7E9cNAgSKS1wfXwJzKpump",
+  "meta": {
+    "address": "CPfPG5sy1p8BJ34VH9WrtX7E9cNAgSKS1wfXwJzKpump",
+    "name": "The GTAVI Bull",
+    "symbol": "GTANSEM",
+    "imageUrl": "https://assets.geckoterminal.com/7ouymp80gmjtkqxh4htx4emn8v6v"
+  },
+  "pools": [
+    {
+      "address": "Cj1PJPBtDD66Naer6L6oPCnpAbkaxZw2KUHapiyfSWHn",
+      "dex": "pumpswap",
+      "name": "GTANSEM / SOL",
+      "reserveUsd": 2044.969,
+      "baseTokenAddress": "CPfPG5sy1p8BJ34VH9WrtX7E9cNAgSKS1wfXwJzKpump",
+      "createdAt": "2026-11-02T19:01:47Z"
+    },
+    {
+      "address": "WUQdV41YniTD71gRr8iqryvHVvZgAFw2G4xX59LVdhU",
+      "dex": "meteora",
+      "name": "GTANSEM / SOL",
+      "reserveUsd": 52.3576,
+      "baseTokenAddress": "CPfPG5sy1p8BJ34VH9WrtX7E9cNAgSKS1wfXwJzKpump",
+      "createdAt": "2026-11-02T19:18:04Z"
+    },
+    {
+      "address": "BpZasUqBCoYKFX5cSnnstpixDbR7ELz87FjNUmDgV6Vm",
+      "dex": "pump-fun",
+      "name": "GTANSEM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CPfPG5sy1p8BJ34VH9WrtX7E9cNAgSKS1wfXwJzKpump",
+      "createdAt": "2026-11-02T19:01:47Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

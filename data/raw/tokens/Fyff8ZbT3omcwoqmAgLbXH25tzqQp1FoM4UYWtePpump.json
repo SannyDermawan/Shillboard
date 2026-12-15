@@ -1,0 +1,30 @@
+{
+  "address": "Fyff8ZbT3omcwoqmAgLbXH25tzqQp1FoM4UYWtePpump",
+  "kind": "token",
+  "mint": "Fyff8ZbT3omcwoqmAgLbXH25tzqQp1FoM4UYWtePpump",
+  "meta": {
+    "address": "Fyff8ZbT3omcwoqmAgLbXH25tzqQp1FoM4UYWtePpump",
+    "name": "The Market Chan",
+    "symbol": "Chika",
+    "imageUrl": "https://assets.geckoterminal.com/fno7fld8tvlnr20gipksw2a86lpp"
+  },
+  "pools": [
+    {
+      "address": "4EX919Yj68xQNAZjbJJ8XpE5rMnmCu5mkgGX5jTz41Zx",
+      "dex": "pumpswap",
+      "name": "Chika / SOL",
+      "reserveUsd": 1519.5642,
+      "baseTokenAddress": "Fyff8ZbT3omcwoqmAgLbXH25tzqQp1FoM4UYWtePpump",
+      "createdAt": "2026-11-06T01:52:50Z"
+    },
+    {
+      "address": "7vNHB2ZxshbVkWEn998PGwwL6YVAEtNKkeQRCaySdXyW",
+      "dex": "pump-fun",
+      "name": "Chika / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Fyff8ZbT3omcwoqmAgLbXH25tzqQp1FoM4UYWtePpump",
+      "createdAt": "2026-11-06T01:52:50Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

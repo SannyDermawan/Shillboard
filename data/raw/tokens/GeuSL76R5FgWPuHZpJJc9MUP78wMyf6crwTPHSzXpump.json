@@ -1,0 +1,30 @@
+{
+  "address": "GeuSL76R5FgWPuHZpJJc9MUP78wMyf6crwTPHSzXpump",
+  "kind": "token",
+  "mint": "GeuSL76R5FgWPuHZpJJc9MUP78wMyf6crwTPHSzXpump",
+  "meta": {
+    "address": "GeuSL76R5FgWPuHZpJJc9MUP78wMyf6crwTPHSzXpump",
+    "name": "PEPECOIN",
+    "symbol": "PEPECOIN",
+    "imageUrl": "https://assets.geckoterminal.com/uzc907jwuv0pr7a7hvg8a0px0vwu"
+  },
+  "pools": [
+    {
+      "address": "77ymUE3GErrGnn2SEG4MQfvHRou9rTENddHYExbWN4VR",
+      "dex": "pumpswap",
+      "name": "PEPECOIN / SOL",
+      "reserveUsd": 1393.7004,
+      "baseTokenAddress": "GeuSL76R5FgWPuHZpJJc9MUP78wMyf6crwTPHSzXpump",
+      "createdAt": "2026-11-03T19:09:48Z"
+    },
+    {
+      "address": "2ejKR6RQQz33h95XAkjv7SDvE3NC772J6e3fXVFrKSA5",
+      "dex": "pump-fun",
+      "name": "PEPECOIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GeuSL76R5FgWPuHZpJJc9MUP78wMyf6crwTPHSzXpump",
+      "createdAt": "2026-11-03T18:53:54Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

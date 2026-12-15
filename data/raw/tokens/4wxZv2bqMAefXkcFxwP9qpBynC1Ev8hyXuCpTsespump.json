@@ -1,0 +1,30 @@
+{
+  "address": "4wxZv2bqMAefXkcFxwP9qpBynC1Ev8hyXuCpTsespump",
+  "kind": "token",
+  "mint": "4wxZv2bqMAefXkcFxwP9qpBynC1Ev8hyXuCpTsespump",
+  "meta": {
+    "address": "4wxZv2bqMAefXkcFxwP9qpBynC1Ev8hyXuCpTsespump",
+    "name": "hoss",
+    "symbol": "hoss",
+    "imageUrl": "https://assets.geckoterminal.com/hm1iv5ysjm33fmo1ib5cc4c3nx7s"
+  },
+  "pools": [
+    {
+      "address": "7Mvp3XSxzHXjEsQBfLf3GtxQCrJdWHguUc5bkB5QF9g3",
+      "dex": "pumpswap",
+      "name": "hoss / SOL",
+      "reserveUsd": 1123.896,
+      "baseTokenAddress": "4wxZv2bqMAefXkcFxwP9qpBynC1Ev8hyXuCpTsespump",
+      "createdAt": "2026-12-07T04:38:18Z"
+    },
+    {
+      "address": "39z3wAz2r43TSwbFfpv1zPJVFi625mLbci2EhVGx9Ytq",
+      "dex": "pump-fun",
+      "name": "hoss / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4wxZv2bqMAefXkcFxwP9qpBynC1Ev8hyXuCpTsespump",
+      "createdAt": "2026-12-07T04:24:51Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

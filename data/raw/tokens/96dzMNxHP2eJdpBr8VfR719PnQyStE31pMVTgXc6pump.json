@@ -1,0 +1,54 @@
+{
+  "address": "96dzMNxHP2eJdpBr8VfR719PnQyStE31pMVTgXc6pump",
+  "kind": "token",
+  "mint": "96dzMNxHP2eJdpBr8VfR719PnQyStE31pMVTgXc6pump",
+  "meta": {
+    "address": "96dzMNxHP2eJdpBr8VfR719PnQyStE31pMVTgXc6pump",
+    "name": "Prime Minister Trump",
+    "symbol": "PMT",
+    "imageUrl": "https://assets.geckoterminal.com/16ga8n9c4wexiu0vq1acrj1g4bye"
+  },
+  "pools": [
+    {
+      "address": "32KoYcRN3eHeZv7wiWmRLFF8uDdBCmCHfhESum9bCqJZ",
+      "dex": "pump-fun",
+      "name": "1 / PMT",
+      "reserveUsd": 1536.5162,
+      "baseTokenAddress": "BGNzp83x1YEmwBPhfEjG3P3ikFkWK9Mk1HYV94tdpump",
+      "createdAt": "2026-11-03T15:14:18Z"
+    },
+    {
+      "address": "9G6x8q15WcTzD4u9N7vQ8ytVGhWK5aki75Ep9jAZ3KUP",
+      "dex": "pumpswap",
+      "name": "PMT / SOL",
+      "reserveUsd": 1463.2394,
+      "baseTokenAddress": "96dzMNxHP2eJdpBr8VfR719PnQyStE31pMVTgXc6pump",
+      "createdAt": "2026-11-03T14:53:06Z"
+    },
+    {
+      "address": "58hxTT74AjWppZMfYPSvpmpmMoGVsdSBcXwvji6vqLLh",
+      "dex": "pump-fun",
+      "name": "PMDOGE / PMT",
+      "reserveUsd": 16.7653,
+      "baseTokenAddress": "ByBVyvmesgE2iEm5q5uZjf3Ejhi15nxHSzDi2KtDpump",
+      "createdAt": "2026-11-03T15:18:57Z"
+    },
+    {
+      "address": "13oENraHN2h3jCmcJfFmS7ZQWV8wTPbngmVoPfKX2E6v",
+      "dex": "pump-fun",
+      "name": "PMC / PMT",
+      "reserveUsd": 7.9854,
+      "baseTokenAddress": "5t1sGFhaD87jubRdyne93uEQoFQ2EfcbqJHFxF3epump",
+      "createdAt": "2026-11-03T15:16:52Z"
+    },
+    {
+      "address": "FVXDiedxdVWFPcnfF84yZhKENpQQzn1qwekH7X6eeJwS",
+      "dex": "pump-fun",
+      "name": "PMT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "96dzMNxHP2eJdpBr8VfR719PnQyStE31pMVTgXc6pump",
+      "createdAt": "2026-11-03T14:53:06Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,38 @@
+{
+  "address": "75PuySorBFud9wK6wbMj5NUDuapyQkk2Z2fK86WxyQT8",
+  "kind": "token",
+  "mint": "75PuySorBFud9wK6wbMj5NUDuapyQkk2Z2fK86WxyQT8",
+  "meta": {
+    "address": "75PuySorBFud9wK6wbMj5NUDuapyQkk2Z2fK86WxyQT8",
+    "name": "咪咪",
+    "symbol": "mimi",
+    "imageUrl": "https://assets.geckoterminal.com/gt5bl9ls40766ft48mvzjh1kss65"
+  },
+  "pools": [
+    {
+      "address": "xhL52bvrNRXDFhMfMrWkbaD6cRS1XGFLS7rA7XarJCc",
+      "dex": "meteora-damm-v2",
+      "name": "mimi / SOL",
+      "reserveUsd": 0.0472,
+      "baseTokenAddress": "75PuySorBFud9wK6wbMj5NUDuapyQkk2Z2fK86WxyQT8",
+      "createdAt": "2026-12-06T14:59:23Z"
+    },
+    {
+      "address": "57zmvN82iG2FyiWYmeaReTMGTL38pUqp2ujso6NnTUXf",
+      "dex": "pumpswap",
+      "name": "mimi / SOL",
+      "reserveUsd": 0.0059,
+      "baseTokenAddress": "75PuySorBFud9wK6wbMj5NUDuapyQkk2Z2fK86WxyQT8",
+      "createdAt": "2026-12-06T14:59:32Z"
+    },
+    {
+      "address": "DEpzxTYvRhUybSDdofE4DmMsrs4vAZBUwdCuwABKXuBo",
+      "dex": "meteora-dbc",
+      "name": "mimi / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "75PuySorBFud9wK6wbMj5NUDuapyQkk2Z2fK86WxyQT8",
+      "createdAt": "2026-12-06T14:59:23Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

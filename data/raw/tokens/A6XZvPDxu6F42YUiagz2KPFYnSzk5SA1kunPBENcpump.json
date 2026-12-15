@@ -1,0 +1,38 @@
+{
+  "address": "A6XZvPDxu6F42YUiagz2KPFYnSzk5SA1kunPBENcpump",
+  "kind": "token",
+  "mint": "A6XZvPDxu6F42YUiagz2KPFYnSzk5SA1kunPBENcpump",
+  "meta": {
+    "address": "A6XZvPDxu6F42YUiagz2KPFYnSzk5SA1kunPBENcpump",
+    "name": "spoon coin",
+    "symbol": "spoon",
+    "imageUrl": "https://assets.geckoterminal.com/xoxjfnh0bea7shln5w4fbflp54zz"
+  },
+  "pools": [
+    {
+      "address": "HQXs2Ce5bx44oqXg6nvijqJc2Ni6YXESGF3PEawb13tk",
+      "dex": "pumpswap",
+      "name": "spoon / SOL",
+      "reserveUsd": 1478.2514,
+      "baseTokenAddress": "A6XZvPDxu6F42YUiagz2KPFYnSzk5SA1kunPBENcpump",
+      "createdAt": "2026-11-06T14:42:18Z"
+    },
+    {
+      "address": "EYkfdNJcBQa7ACzc3tTjzPP8rY88NBVHB3kXtdqJ6DzY",
+      "dex": "pump-fun",
+      "name": "spooncat / spoon",
+      "reserveUsd": 39.3771,
+      "baseTokenAddress": "Egg43TuBbY3udom53G1h3R7j4XTadYFYCJxGcY8Spump",
+      "createdAt": "2026-11-06T14:43:09Z"
+    },
+    {
+      "address": "FfWavqhbdrVixECeQkNrrHqAGvrDdGR9ZtM3zZJDgLJi",
+      "dex": "pump-fun",
+      "name": "spoon / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "A6XZvPDxu6F42YUiagz2KPFYnSzk5SA1kunPBENcpump",
+      "createdAt": "2026-11-06T14:28:05Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

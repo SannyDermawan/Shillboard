@@ -1,0 +1,30 @@
+{
+  "address": "AHeqsFYqdm7eKa1hgdjbZ68AgNEq3Kr8c7E72eo9pump",
+  "kind": "token",
+  "mint": "AHeqsFYqdm7eKa1hgdjbZ68AgNEq3Kr8c7E72eo9pump",
+  "meta": {
+    "address": "AHeqsFYqdm7eKa1hgdjbZ68AgNEq3Kr8c7E72eo9pump",
+    "name": "Two Cats",
+    "symbol": "2CATS",
+    "imageUrl": "https://assets.geckoterminal.com/mk5kg06mqszi3u458et8ra1qbu8a"
+  },
+  "pools": [
+    {
+      "address": "EpaZrpfbnMb4Gvjgs95g61kTkJBp47QEu1n3bqZh6HvH",
+      "dex": "pumpswap",
+      "name": "2CATS / SOL",
+      "reserveUsd": 35064.5748,
+      "baseTokenAddress": "AHeqsFYqdm7eKa1hgdjbZ68AgNEq3Kr8c7E72eo9pump",
+      "createdAt": "2026-12-15T20:06:31Z"
+    },
+    {
+      "address": "GzyyCugBojve5z5HjprgRxSgtt1dePtYJSxKj5NFfKRK",
+      "dex": "pump-fun",
+      "name": "2CATS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AHeqsFYqdm7eKa1hgdjbZ68AgNEq3Kr8c7E72eo9pump",
+      "createdAt": "2026-12-15T20:06:31Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

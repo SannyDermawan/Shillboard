@@ -1,0 +1,38 @@
+{
+  "address": "Ad8jHhxVsAJ1DHecFuZc2usXdKFJCPcgQhdiq2JYpump",
+  "kind": "token",
+  "mint": "Ad8jHhxVsAJ1DHecFuZc2usXdKFJCPcgQhdiq2JYpump",
+  "meta": {
+    "address": "Ad8jHhxVsAJ1DHecFuZc2usXdKFJCPcgQhdiq2JYpump",
+    "name": "Rip Kira-Chan",
+    "symbol": "キラ",
+    "imageUrl": "https://assets.geckoterminal.com/1mmur7nhhvy45selqzmq7d1gm5i1"
+  },
+  "pools": [
+    {
+      "address": "3YUnbYMWybfj5bpgLaqjK437ZXbnbZ7wJ1NMst4qNYwv",
+      "dex": "pump-fun",
+      "name": "メイ / キラ",
+      "reserveUsd": 1865.2833,
+      "baseTokenAddress": "Fv2ob5RXr1GEpPaF9TJZzBp4AcfzcDb5jeJwtdo9pump",
+      "createdAt": "2026-11-05T06:53:37Z"
+    },
+    {
+      "address": "AJ81ikEzyZXxcgtGiMWDShb45nh7Be51GRbwRYdGH6Ej",
+      "dex": "pumpswap",
+      "name": "キラ / SOL",
+      "reserveUsd": 1223.463,
+      "baseTokenAddress": "Ad8jHhxVsAJ1DHecFuZc2usXdKFJCPcgQhdiq2JYpump",
+      "createdAt": "2026-11-05T06:57:02Z"
+    },
+    {
+      "address": "7jcMmsnHxvPHAaKcYcW76Z3aZG3v4YY6igjvoZeyfASZ",
+      "dex": "pump-fun",
+      "name": "キラ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Ad8jHhxVsAJ1DHecFuZc2usXdKFJCPcgQhdiq2JYpump",
+      "createdAt": "2026-11-02T04:32:50Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

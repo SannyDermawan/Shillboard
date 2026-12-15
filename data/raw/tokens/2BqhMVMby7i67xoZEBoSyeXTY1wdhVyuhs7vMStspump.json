@@ -1,0 +1,30 @@
+{
+  "address": "2BqhMVMby7i67xoZEBoSyeXTY1wdhVyuhs7vMStspump",
+  "kind": "token",
+  "mint": "2BqhMVMby7i67xoZEBoSyeXTY1wdhVyuhs7vMStspump",
+  "meta": {
+    "address": "2BqhMVMby7i67xoZEBoSyeXTY1wdhVyuhs7vMStspump",
+    "name": "MONEKO",
+    "symbol": "MONEKO",
+    "imageUrl": "https://assets.geckoterminal.com/hrvi7ni02qg2tf5eorrwxdmtue2c"
+  },
+  "pools": [
+    {
+      "address": "2MhLzqCniqXWBbYjj2CLsNKPHQbf9HkqLpv3rtNbPF3a",
+      "dex": "meteora-damm-v2",
+      "name": "MONEKO / SOL",
+      "reserveUsd": 1.89977638005852e-7,
+      "baseTokenAddress": "2BqhMVMby7i67xoZEBoSyeXTY1wdhVyuhs7vMStspump",
+      "createdAt": "2026-10-30T07:29:44Z"
+    },
+    {
+      "address": "89DHUwp7iHqP5dqyfSsjJfLnDfZEuah7znjMGZpGHUt1",
+      "dex": "pump-fun",
+      "name": "MONEKO / wXMR",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2BqhMVMby7i67xoZEBoSyeXTY1wdhVyuhs7vMStspump",
+      "createdAt": "2026-10-30T07:22:04Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

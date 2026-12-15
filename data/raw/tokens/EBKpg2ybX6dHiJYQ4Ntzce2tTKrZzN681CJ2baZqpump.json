@@ -1,0 +1,30 @@
+{
+  "address": "EBKpg2ybX6dHiJYQ4Ntzce2tTKrZzN681CJ2baZqpump",
+  "kind": "token",
+  "mint": "EBKpg2ybX6dHiJYQ4Ntzce2tTKrZzN681CJ2baZqpump",
+  "meta": {
+    "address": "EBKpg2ybX6dHiJYQ4Ntzce2tTKrZzN681CJ2baZqpump",
+    "name": "The Trencher",
+    "symbol": "Trencher",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "BfpNKhHVwcKpTywb7u8TE7vGHq3SVqHdhCMbSZAw9Tzo",
+      "dex": "pumpswap",
+      "name": "Trencher / SOL",
+      "reserveUsd": 1192.1993,
+      "baseTokenAddress": "EBKpg2ybX6dHiJYQ4Ntzce2tTKrZzN681CJ2baZqpump",
+      "createdAt": "2026-12-04T16:05:22Z"
+    },
+    {
+      "address": "8Nv4evTRR1Nmh9wU8WuWrqgVbVHw93ND3kzvL2Js6TZH",
+      "dex": "pump-fun",
+      "name": "Trencher / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EBKpg2ybX6dHiJYQ4Ntzce2tTKrZzN681CJ2baZqpump",
+      "createdAt": "2026-12-04T16:01:58Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

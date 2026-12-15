@@ -1,0 +1,38 @@
+{
+  "address": "25dvNJvxim8NKjQJ2aXeH156LmmabhQHJ7pBVQR8pump",
+  "kind": "token",
+  "mint": "25dvNJvxim8NKjQJ2aXeH156LmmabhQHJ7pBVQR8pump",
+  "meta": {
+    "address": "25dvNJvxim8NKjQJ2aXeH156LmmabhQHJ7pBVQR8pump",
+    "name": "Mimicoin",
+    "symbol": "MIMI",
+    "imageUrl": "https://assets.geckoterminal.com/or74fzw0xrd9m0lpytpy6f05shth"
+  },
+  "pools": [
+    {
+      "address": "7Gi1kA4oE1XPR6uvXdXr2ce6mZZ6TTR72ERfE2g1X2Q6",
+      "dex": "pumpswap",
+      "name": "MIMI / SOL",
+      "reserveUsd": 1422.1807,
+      "baseTokenAddress": "25dvNJvxim8NKjQJ2aXeH156LmmabhQHJ7pBVQR8pump",
+      "createdAt": "2026-11-06T20:49:25Z"
+    },
+    {
+      "address": "8E8UXyxhQhdNmzbPiAPHZp5rJbxxeooXsaYgsEQwTX8o",
+      "dex": "pump-fun",
+      "name": "MINU / MIMI",
+      "reserveUsd": 322.3114,
+      "baseTokenAddress": "4DiwogPLfqgQah3NsW3Y9qkWnYcD7t9Ne7Tyc5Bqpump",
+      "createdAt": "2026-11-06T20:52:05Z"
+    },
+    {
+      "address": "84xXf5Ctv9CQnj3Ga44RukYSVeRDAPcbPWQGAGz5UJKb",
+      "dex": "pump-fun",
+      "name": "MIMI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "25dvNJvxim8NKjQJ2aXeH156LmmabhQHJ7pBVQR8pump",
+      "createdAt": "2026-11-06T20:46:28Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

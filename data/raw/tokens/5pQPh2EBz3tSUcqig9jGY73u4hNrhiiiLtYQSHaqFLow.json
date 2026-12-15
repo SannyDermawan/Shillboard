@@ -1,0 +1,38 @@
+{
+  "address": "5pQPh2EBz3tSUcqig9jGY73u4hNrhiiiLtYQSHaqFLow",
+  "kind": "token",
+  "mint": "5pQPh2EBz3tSUcqig9jGY73u4hNrhiiiLtYQSHaqFLow",
+  "meta": {
+    "address": "5pQPh2EBz3tSUcqig9jGY73u4hNrhiiiLtYQSHaqFLow",
+    "name": "FlowFi",
+    "symbol": "FLOWFI",
+    "imageUrl": "https://assets.geckoterminal.com/pvk44i8fkq7rrnllx8wm3rekk8qo"
+  },
+  "pools": [
+    {
+      "address": "6tvKdJTopJPiVP1V3jHAtpuxgdctqsqiZhE1E28SAEvE",
+      "dex": "pumpswap",
+      "name": "FLOWFI / SOL",
+      "reserveUsd": 1668.1225,
+      "baseTokenAddress": "5pQPh2EBz3tSUcqig9jGY73u4hNrhiiiLtYQSHaqFLow",
+      "createdAt": "2026-11-03T13:14:57Z"
+    },
+    {
+      "address": "9H58bGat69aEdhtKXvEJmQ5h5U5RkGnRGajxMqD7ms1N",
+      "dex": "pump-fun",
+      "name": "FCAT / FLOWFI",
+      "reserveUsd": 741.6122,
+      "baseTokenAddress": "9MHR76prSu75nx96eJCJmFzbcnwao2RLTTxpfP3apump",
+      "createdAt": "2026-11-03T13:23:32Z"
+    },
+    {
+      "address": "7SqYWcNtVZJgUWMK5UZ9n8b2y7riBamCjwh5VzQ7hEuk",
+      "dex": "pump-fun",
+      "name": "FLOWFI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5pQPh2EBz3tSUcqig9jGY73u4hNrhiiiLtYQSHaqFLow",
+      "createdAt": "2026-11-02T20:16:58Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

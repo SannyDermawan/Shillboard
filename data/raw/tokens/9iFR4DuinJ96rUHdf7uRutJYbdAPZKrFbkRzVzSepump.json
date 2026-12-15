@@ -1,0 +1,30 @@
+{
+  "address": "9iFR4DuinJ96rUHdf7uRutJYbdAPZKrFbkRzVzSepump",
+  "kind": "token",
+  "mint": "9iFR4DuinJ96rUHdf7uRutJYbdAPZKrFbkRzVzSepump",
+  "meta": {
+    "address": "9iFR4DuinJ96rUHdf7uRutJYbdAPZKrFbkRzVzSepump",
+    "name": "Dacity Coin",
+    "symbol": "$DCYC",
+    "imageUrl": "https://assets.geckoterminal.com/dfua4u1jf106wp5mv58iuhemu698"
+  },
+  "pools": [
+    {
+      "address": "eNEtukVyFMwqWti58imQK2oAAUDWcrqn9S7ihbjw9rd",
+      "dex": "pumpswap",
+      "name": "$DCYC / SOL",
+      "reserveUsd": 1500.434,
+      "baseTokenAddress": "9iFR4DuinJ96rUHdf7uRutJYbdAPZKrFbkRzVzSepump",
+      "createdAt": "2026-11-03T17:58:19Z"
+    },
+    {
+      "address": "H4LuaRtyKq7kjgfKZwrog8yqsU8PftxVoEYpkZ9JexwF",
+      "dex": "pump-fun",
+      "name": "$DCYC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9iFR4DuinJ96rUHdf7uRutJYbdAPZKrFbkRzVzSepump",
+      "createdAt": "2026-11-03T17:58:19Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "LXCHPycSpNQimscFxxdVrJtjTAszbgeRJqkWCZnpump",
+  "kind": "token",
+  "mint": "LXCHPycSpNQimscFxxdVrJtjTAszbgeRJqkWCZnpump",
+  "meta": {
+    "address": "LXCHPycSpNQimscFxxdVrJtjTAszbgeRJqkWCZnpump",
+    "name": "Shield Cat",
+    "symbol": "SCAT",
+    "imageUrl": "https://assets.geckoterminal.com/dqevxnisiuu1oy19npq4pjmwuotv"
+  },
+  "pools": [
+    {
+      "address": "Ej1a7psvbU3KfWCfsKmdcngcgFFPwbNJjSnAHMimEKyy",
+      "dex": "pumpswap",
+      "name": "SCAT / SOL",
+      "reserveUsd": 1273.7855,
+      "baseTokenAddress": "LXCHPycSpNQimscFxxdVrJtjTAszbgeRJqkWCZnpump",
+      "createdAt": "2026-12-07T18:00:54Z"
+    },
+    {
+      "address": "AVM987b4CGgGFx9hU4KR7ocCqAoTaSeSg1iJEyZXk33C",
+      "dex": "pump-fun",
+      "name": "SCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "LXCHPycSpNQimscFxxdVrJtjTAszbgeRJqkWCZnpump",
+      "createdAt": "2026-12-07T17:58:56Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

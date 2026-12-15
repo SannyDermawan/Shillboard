@@ -1,0 +1,30 @@
+{
+  "address": "4NPHWnrS9UjtGKkt4iAc5EQQ2zD1LsYJxeXRvGJZpump",
+  "kind": "token",
+  "mint": "4NPHWnrS9UjtGKkt4iAc5EQQ2zD1LsYJxeXRvGJZpump",
+  "meta": {
+    "address": "4NPHWnrS9UjtGKkt4iAc5EQQ2zD1LsYJxeXRvGJZpump",
+    "name": "Anonymous Crime",
+    "symbol": "AnonCrime",
+    "imageUrl": "https://assets.geckoterminal.com/4zqu9eoqu0djqs9nj1xn94fzlx1a"
+  },
+  "pools": [
+    {
+      "address": "ABawRUECX1ixjnBPp8sF1MeQSnBG3SUJALWzoo2Wg5xF",
+      "dex": "pumpswap",
+      "name": "AnonCrime / SOL",
+      "reserveUsd": 1558.6965,
+      "baseTokenAddress": "4NPHWnrS9UjtGKkt4iAc5EQQ2zD1LsYJxeXRvGJZpump",
+      "createdAt": "2026-11-03T06:55:12Z"
+    },
+    {
+      "address": "rS99NztBdpkHBUiUjrATvp1KUk2hZKDkQEbPg91P6Zk",
+      "dex": "pump-fun",
+      "name": "AnonCrime / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4NPHWnrS9UjtGKkt4iAc5EQQ2zD1LsYJxeXRvGJZpump",
+      "createdAt": "2026-11-03T06:55:12Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

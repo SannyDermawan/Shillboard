@@ -1,0 +1,30 @@
+{
+  "address": "ZaHZGtU6MvjGHJKqycHQHMDMPB6AMbf2FD4gv4Rpump",
+  "kind": "token",
+  "mint": "ZaHZGtU6MvjGHJKqycHQHMDMPB6AMbf2FD4gv4Rpump",
+  "meta": {
+    "address": "ZaHZGtU6MvjGHJKqycHQHMDMPB6AMbf2FD4gv4Rpump",
+    "name": "Trump Dividend Fund",
+    "symbol": "TDF",
+    "imageUrl": "https://assets.geckoterminal.com/o9lp0id4tp2wocll5p2lqs0wdcif"
+  },
+  "pools": [
+    {
+      "address": "Dt13QRX5byfx3ZBydGPsu3P7VQxsDNdY8EcrJnGFCRbp",
+      "dex": "pumpswap",
+      "name": "TDF / SOL",
+      "reserveUsd": 2168.8381,
+      "baseTokenAddress": "ZaHZGtU6MvjGHJKqycHQHMDMPB6AMbf2FD4gv4Rpump",
+      "createdAt": "2026-11-03T13:21:06Z"
+    },
+    {
+      "address": "7ZaABXgJM2ciVTMXruHV89HdpKuzJRGpHj199LwxBvY5",
+      "dex": "pump-fun",
+      "name": "TDF / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ZaHZGtU6MvjGHJKqycHQHMDMPB6AMbf2FD4gv4Rpump",
+      "createdAt": "2026-11-03T13:21:06Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

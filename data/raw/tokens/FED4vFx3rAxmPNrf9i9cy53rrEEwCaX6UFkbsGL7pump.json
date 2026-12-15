@@ -1,0 +1,30 @@
+{
+  "address": "FED4vFx3rAxmPNrf9i9cy53rrEEwCaX6UFkbsGL7pump",
+  "kind": "token",
+  "mint": "FED4vFx3rAxmPNrf9i9cy53rrEEwCaX6UFkbsGL7pump",
+  "meta": {
+    "address": "FED4vFx3rAxmPNrf9i9cy53rrEEwCaX6UFkbsGL7pump",
+    "name": "SAGAS",
+    "symbol": "SAGAS",
+    "imageUrl": "https://assets.geckoterminal.com/f26iuxir5qd1z1oef1tprfy5wvgw"
+  },
+  "pools": [
+    {
+      "address": "FKVD76qJV3bk3wNL4MTaDZjzRbLcZDugsoSJ5Ahsz1oe",
+      "dex": "pumpswap",
+      "name": "SAGAS / SOL",
+      "reserveUsd": 1692.5168,
+      "baseTokenAddress": "FED4vFx3rAxmPNrf9i9cy53rrEEwCaX6UFkbsGL7pump",
+      "createdAt": "2026-11-04T17:17:57Z"
+    },
+    {
+      "address": "EzBVYkBNjakur7DgP9TsrWAcSafw5eaAXNjVkKhmQXBs",
+      "dex": "pump-fun",
+      "name": "SAGAS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FED4vFx3rAxmPNrf9i9cy53rrEEwCaX6UFkbsGL7pump",
+      "createdAt": "2026-11-04T17:11:59Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

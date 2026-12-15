@@ -1,0 +1,30 @@
+{
+  "address": "7tSMEsYfx2vdPSmnmqBRbFuaPUMmVuiCVsmpFtfLpump",
+  "kind": "token",
+  "mint": "7tSMEsYfx2vdPSmnmqBRbFuaPUMmVuiCVsmpFtfLpump",
+  "meta": {
+    "address": "7tSMEsYfx2vdPSmnmqBRbFuaPUMmVuiCVsmpFtfLpump",
+    "name": "The Nvidia Spy",
+    "symbol": "Alice",
+    "imageUrl": "https://assets.geckoterminal.com/tgq12gq171597yrfav89yy0gprlu"
+  },
+  "pools": [
+    {
+      "address": "7tjjmqNrGt1pySMrpKTxVknXMAutgqvXDtzLJBe7SZVE",
+      "dex": "pumpswap",
+      "name": "Alice / SOL",
+      "reserveUsd": 1355.0231,
+      "baseTokenAddress": "7tSMEsYfx2vdPSmnmqBRbFuaPUMmVuiCVsmpFtfLpump",
+      "createdAt": "2026-11-07T06:32:51Z"
+    },
+    {
+      "address": "6QKxDorEHb52XkCSfe9UazAFfWcqtv6mvSJHGPZ3KMYY",
+      "dex": "pump-fun",
+      "name": "Alice / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7tSMEsYfx2vdPSmnmqBRbFuaPUMmVuiCVsmpFtfLpump",
+      "createdAt": "2026-11-07T06:32:51Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

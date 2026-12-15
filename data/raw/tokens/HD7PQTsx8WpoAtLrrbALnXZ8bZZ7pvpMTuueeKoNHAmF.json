@@ -1,0 +1,30 @@
+{
+  "address": "HD7PQTsx8WpoAtLrrbALnXZ8bZZ7pvpMTuueeKoNHAmF",
+  "kind": "token",
+  "mint": "HD7PQTsx8WpoAtLrrbALnXZ8bZZ7pvpMTuueeKoNHAmF",
+  "meta": {
+    "address": "HD7PQTsx8WpoAtLrrbALnXZ8bZZ7pvpMTuueeKoNHAmF",
+    "name": "WeenieX",
+    "symbol": "WEENIEX",
+    "imageUrl": "https://assets.geckoterminal.com/7cya7gfs9dkqh7v12py35vrhvb00"
+  },
+  "pools": [
+    {
+      "address": "43hjKs3pLusBoE8tYBrCzGigSDacfdd2fbtCjbndbeZF",
+      "dex": "meteora-damm-v2",
+      "name": "WEENIEX / SOL",
+      "reserveUsd": 1.68744669853304e-7,
+      "baseTokenAddress": "HD7PQTsx8WpoAtLrrbALnXZ8bZZ7pvpMTuueeKoNHAmF",
+      "createdAt": "2026-12-15T18:08:23Z"
+    },
+    {
+      "address": "EXM38fKmFycC1PmGQxFr6xph7vgoKZGXz6PWjZXnALjv",
+      "dex": "pump-fun",
+      "name": "WEENIEX / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HD7PQTsx8WpoAtLrrbALnXZ8bZZ7pvpMTuueeKoNHAmF",
+      "createdAt": "2026-12-15T18:02:48Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

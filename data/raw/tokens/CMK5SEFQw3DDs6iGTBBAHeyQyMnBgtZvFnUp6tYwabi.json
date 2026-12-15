@@ -1,0 +1,46 @@
+{
+  "address": "CMK5SEFQw3DDs6iGTBBAHeyQyMnBgtZvFnUp6tYwabi",
+  "kind": "token",
+  "mint": "CMK5SEFQw3DDs6iGTBBAHeyQyMnBgtZvFnUp6tYwabi",
+  "meta": {
+    "address": "CMK5SEFQw3DDs6iGTBBAHeyQyMnBgtZvFnUp6tYwabi",
+    "name": "Wabi",
+    "symbol": "WABI",
+    "imageUrl": "https://assets.geckoterminal.com/u1jficuiyktre5lmmowhvpq92jz2"
+  },
+  "pools": [
+    {
+      "address": "9EYVyve28Psr8keLB3HRRzgWupUKMc1aR1GUGmCo3hdr",
+      "dex": "raydium",
+      "name": "WABI / ZEC",
+      "reserveUsd": 2185.8911,
+      "baseTokenAddress": "CMK5SEFQw3DDs6iGTBBAHeyQyMnBgtZvFnUp6tYwabi",
+      "createdAt": "2026-11-06T01:37:16Z"
+    },
+    {
+      "address": "9fSHTmBYKgETpRJtUGsBgDGBF3aq8hvBtqW6yB3Nwyvu",
+      "dex": "meteora",
+      "name": "WABI / SOL",
+      "reserveUsd": 168.9028,
+      "baseTokenAddress": "CMK5SEFQw3DDs6iGTBBAHeyQyMnBgtZvFnUp6tYwabi",
+      "createdAt": "2026-11-06T03:41:31Z"
+    },
+    {
+      "address": "H3mec5QKMt46igCmSXEessnEDz9igXbFQaAivzAzrE27",
+      "dex": "meteora-damm-v2",
+      "name": "WABI / SOL",
+      "reserveUsd": 1.60241760512303e-7,
+      "baseTokenAddress": "CMK5SEFQw3DDs6iGTBBAHeyQyMnBgtZvFnUp6tYwabi",
+      "createdAt": "2026-11-06T03:41:58Z"
+    },
+    {
+      "address": "BHDo2VYHHCkcm8nTy6So4akarTLHoeefzvrZUcXCVSrS",
+      "dex": "raydium-launchlab",
+      "name": "WABI / ZEC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CMK5SEFQw3DDs6iGTBBAHeyQyMnBgtZvFnUp6tYwabi",
+      "createdAt": "2026-11-06T01:31:33Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

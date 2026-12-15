@@ -1,0 +1,30 @@
+{
+  "address": "9vrEeQSTctTPSCdzbiHWLrb4xcjSn91YcoJFLDyopump",
+  "kind": "token",
+  "mint": "9vrEeQSTctTPSCdzbiHWLrb4xcjSn91YcoJFLDyopump",
+  "meta": {
+    "address": "9vrEeQSTctTPSCdzbiHWLrb4xcjSn91YcoJFLDyopump",
+    "name": "Giga Titty Ass",
+    "symbol": "GTA",
+    "imageUrl": "https://assets.geckoterminal.com/owwhcki7q0b4mi3eusrogcq0frmy"
+  },
+  "pools": [
+    {
+      "address": "4XBsV7YFtzzEaXdjK77SGTeAS1MEhWBb73gHuWhvJ8Sg",
+      "dex": "pumpswap",
+      "name": "GTA / SOL",
+      "reserveUsd": 1366.2874,
+      "baseTokenAddress": "9vrEeQSTctTPSCdzbiHWLrb4xcjSn91YcoJFLDyopump",
+      "createdAt": "2026-11-05T20:30:46Z"
+    },
+    {
+      "address": "HNaA7EcfV6AaYw9pUjpcSJpqf65ByBtdcGUNawqbvWRN",
+      "dex": "pump-fun",
+      "name": "GTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9vrEeQSTctTPSCdzbiHWLrb4xcjSn91YcoJFLDyopump",
+      "createdAt": "2026-11-05T20:30:46Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

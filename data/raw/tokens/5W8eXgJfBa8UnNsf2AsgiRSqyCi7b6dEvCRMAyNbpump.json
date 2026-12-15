@@ -1,0 +1,30 @@
+{
+  "address": "5W8eXgJfBa8UnNsf2AsgiRSqyCi7b6dEvCRMAyNbpump",
+  "kind": "token",
+  "mint": "5W8eXgJfBa8UnNsf2AsgiRSqyCi7b6dEvCRMAyNbpump",
+  "meta": {
+    "address": "5W8eXgJfBa8UnNsf2AsgiRSqyCi7b6dEvCRMAyNbpump",
+    "name": "MUSKS",
+    "symbol": "MUSKS",
+    "imageUrl": "https://assets.geckoterminal.com/jx58myugyqpmruiokken5est6zdd"
+  },
+  "pools": [
+    {
+      "address": "DZqjReHWYDgW1tD5rZKeUw9DiWHySbXi1w3keH9UveyF",
+      "dex": "pumpswap",
+      "name": "MUSKS / SOL",
+      "reserveUsd": 1199.8968,
+      "baseTokenAddress": "5W8eXgJfBa8UnNsf2AsgiRSqyCi7b6dEvCRMAyNbpump",
+      "createdAt": "2026-11-03T16:44:38Z"
+    },
+    {
+      "address": "3K5F7d7hxfrHk3iA571jiu2YdBPYdMuv3t1qVYRJF87m",
+      "dex": "pump-fun",
+      "name": "MUSKS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5W8eXgJfBa8UnNsf2AsgiRSqyCi7b6dEvCRMAyNbpump",
+      "createdAt": "2026-11-03T16:38:55Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

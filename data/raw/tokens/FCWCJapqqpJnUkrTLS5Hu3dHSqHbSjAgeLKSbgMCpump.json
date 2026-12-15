@@ -1,0 +1,30 @@
+{
+  "address": "FCWCJapqqpJnUkrTLS5Hu3dHSqHbSjAgeLKSbgMCpump",
+  "kind": "token",
+  "mint": "FCWCJapqqpJnUkrTLS5Hu3dHSqHbSjAgeLKSbgMCpump",
+  "meta": {
+    "address": "FCWCJapqqpJnUkrTLS5Hu3dHSqHbSjAgeLKSbgMCpump",
+    "name": "Bob",
+    "symbol": "Bob",
+    "imageUrl": "https://assets.geckoterminal.com/swsg0bc1fnu0o41fpaezrwzm373o"
+  },
+  "pools": [
+    {
+      "address": "EhWy8vGz8byJ9uN8W92xXpZCKm1E4ZVUiKQ7CGbRL3VA",
+      "dex": "pumpswap",
+      "name": "Bob / SOL",
+      "reserveUsd": 1464.5127,
+      "baseTokenAddress": "FCWCJapqqpJnUkrTLS5Hu3dHSqHbSjAgeLKSbgMCpump",
+      "createdAt": "2026-11-01T12:27:04Z"
+    },
+    {
+      "address": "GqhJys83spbDRqCXey15CGv1qUk4ATkLNvx5CLEbZN8i",
+      "dex": "pump-fun",
+      "name": "Bob / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FCWCJapqqpJnUkrTLS5Hu3dHSqHbSjAgeLKSbgMCpump",
+      "createdAt": "2026-11-01T12:23:24Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

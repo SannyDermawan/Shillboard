@@ -1,0 +1,30 @@
+{
+  "address": "MmBtmct8BB97r8W1gtUBCF1hH7F72wYvEH7Ewqrpump",
+  "kind": "token",
+  "mint": "MmBtmct8BB97r8W1gtUBCF1hH7F72wYvEH7Ewqrpump",
+  "meta": {
+    "address": "MmBtmct8BB97r8W1gtUBCF1hH7F72wYvEH7Ewqrpump",
+    "name": "Woke",
+    "symbol": "WOKE",
+    "imageUrl": "https://assets.geckoterminal.com/bycu5i9tilmrnjnamptw3lr31gti"
+  },
+  "pools": [
+    {
+      "address": "9q4NaRKZfe8PWMocaBrCfbtjyBdmW6X3N621U2XzbeGj",
+      "dex": "pumpswap",
+      "name": "WOKE / SOL",
+      "reserveUsd": 1509.2559,
+      "baseTokenAddress": "MmBtmct8BB97r8W1gtUBCF1hH7F72wYvEH7Ewqrpump",
+      "createdAt": "2026-11-04T02:01:00Z"
+    },
+    {
+      "address": "35o1YqmTgi2XX31C42obAjXiWL8rEavhqQcteYntu8ZP",
+      "dex": "pump-fun",
+      "name": "WOKE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "MmBtmct8BB97r8W1gtUBCF1hH7F72wYvEH7Ewqrpump",
+      "createdAt": "2026-11-04T02:00:19Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

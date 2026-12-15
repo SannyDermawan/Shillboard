@@ -1,0 +1,30 @@
+{
+  "address": "DDpovfKqWUBQPpjYYp3u1jUNHCuaigRSHjA9edsgpump",
+  "kind": "token",
+  "mint": "DDpovfKqWUBQPpjYYp3u1jUNHCuaigRSHjA9edsgpump",
+  "meta": {
+    "address": "DDpovfKqWUBQPpjYYp3u1jUNHCuaigRSHjA9edsgpump",
+    "name": "Flokicoin",
+    "symbol": "Floki",
+    "imageUrl": "https://assets.geckoterminal.com/63o7euka220njod3xcsj8cfjys5k"
+  },
+  "pools": [
+    {
+      "address": "2cU75MaWeKbgDo6UkVdL6xNhfunBf21ZQwtBXDMt3NLu",
+      "dex": "pumpswap",
+      "name": "Floki / SOL",
+      "reserveUsd": 1906.2199,
+      "baseTokenAddress": "DDpovfKqWUBQPpjYYp3u1jUNHCuaigRSHjA9edsgpump",
+      "createdAt": "2026-10-31T16:48:44Z"
+    },
+    {
+      "address": "J19h3Asedim7JETst3NfjCUraFH7ouQxBrJkHV9171nY",
+      "dex": "pump-fun",
+      "name": "Floki / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DDpovfKqWUBQPpjYYp3u1jUNHCuaigRSHjA9edsgpump",
+      "createdAt": "2026-10-31T16:44:57Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

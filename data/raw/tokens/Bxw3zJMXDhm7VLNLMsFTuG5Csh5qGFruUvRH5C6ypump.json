@@ -1,0 +1,30 @@
+{
+  "address": "Bxw3zJMXDhm7VLNLMsFTuG5Csh5qGFruUvRH5C6ypump",
+  "kind": "token",
+  "mint": "Bxw3zJMXDhm7VLNLMsFTuG5Csh5qGFruUvRH5C6ypump",
+  "meta": {
+    "address": "Bxw3zJMXDhm7VLNLMsFTuG5Csh5qGFruUvRH5C6ypump",
+    "name": "Save The Chimps",
+    "symbol": "Chimps",
+    "imageUrl": "https://assets.geckoterminal.com/6rc0w0su8fpwycet0qdh53ebt1r5"
+  },
+  "pools": [
+    {
+      "address": "F8BN3tbSSYkAfinzDVaYrTKp7rqAYVUZbvQ9GWfAu7s",
+      "dex": "pumpswap",
+      "name": "Chimps / SOL",
+      "reserveUsd": 1418.6793,
+      "baseTokenAddress": "Bxw3zJMXDhm7VLNLMsFTuG5Csh5qGFruUvRH5C6ypump",
+      "createdAt": "2026-11-07T09:51:49Z"
+    },
+    {
+      "address": "AZCnSWcBa9a1wSnr6LCD6ktEVrhfgoVJDyf1H12TyMK9",
+      "dex": "pump-fun",
+      "name": "Chimps / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Bxw3zJMXDhm7VLNLMsFTuG5Csh5qGFruUvRH5C6ypump",
+      "createdAt": "2026-11-07T09:51:49Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

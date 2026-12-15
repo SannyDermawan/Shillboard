@@ -1,0 +1,30 @@
+{
+  "address": "3MfZ4URVxmB4mfPuy4AxUxpcC5U7aXe7TDA7XVoGpump",
+  "kind": "token",
+  "mint": "3MfZ4URVxmB4mfPuy4AxUxpcC5U7aXe7TDA7XVoGpump",
+  "meta": {
+    "address": "3MfZ4URVxmB4mfPuy4AxUxpcC5U7aXe7TDA7XVoGpump",
+    "name": "A Meme Doge",
+    "symbol": "AMD",
+    "imageUrl": "https://assets.geckoterminal.com/bc780qdwd9jlytgxbxnw8pw1el9h"
+  },
+  "pools": [
+    {
+      "address": "92iuo2CNfpgrzUYoMjyJe5WRMSLaujHit7AZxAgS8BdF",
+      "dex": "pumpswap",
+      "name": "AMD / SOL",
+      "reserveUsd": 1344.0013,
+      "baseTokenAddress": "3MfZ4URVxmB4mfPuy4AxUxpcC5U7aXe7TDA7XVoGpump",
+      "createdAt": "2026-11-03T22:57:22Z"
+    },
+    {
+      "address": "Cj4P1UXt9TdYQ8odk5Zxqv8XxXNbWtNko1aVKH7treiR",
+      "dex": "pump-fun",
+      "name": "AMD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3MfZ4URVxmB4mfPuy4AxUxpcC5U7aXe7TDA7XVoGpump",
+      "createdAt": "2026-11-03T22:57:22Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

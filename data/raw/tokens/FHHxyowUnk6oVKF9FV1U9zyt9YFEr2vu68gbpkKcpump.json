@@ -1,0 +1,54 @@
+{
+  "address": "FHHxyowUnk6oVKF9FV1U9zyt9YFEr2vu68gbpkKcpump",
+  "kind": "token",
+  "mint": "FHHxyowUnk6oVKF9FV1U9zyt9YFEr2vu68gbpkKcpump",
+  "meta": {
+    "address": "FHHxyowUnk6oVKF9FV1U9zyt9YFEr2vu68gbpkKcpump",
+    "name": "iCat",
+    "symbol": "iCat",
+    "imageUrl": "https://assets.geckoterminal.com/y8kovbw9jqnshyfbpevrxt32bnfz"
+  },
+  "pools": [
+    {
+      "address": "BdCeN4S3cNcUHUvpfYNUyPnQc6TGcRTSzqWQgkd9Vya9",
+      "dex": "pump-fun",
+      "name": "IDOG / iCat",
+      "reserveUsd": 2363.9719,
+      "baseTokenAddress": "EbhMDeJ9Gg4KWwdxojfGhFbjwjCdmcpxQjnLWNoCpump",
+      "createdAt": "2026-10-31T05:17:05Z"
+    },
+    {
+      "address": "5BxrRSjuqL7dHVrRdhvumnn1STU6Zjx9Vqr2xgBjphZg",
+      "dex": "pumpswap",
+      "name": "iCat / SOL",
+      "reserveUsd": 1512.863,
+      "baseTokenAddress": "FHHxyowUnk6oVKF9FV1U9zyt9YFEr2vu68gbpkKcpump",
+      "createdAt": "2026-10-31T04:33:47Z"
+    },
+    {
+      "address": "6AupCHeeTQErpoiPUNaiKGkjLiRkrSRPC4MxpFV8sBQv",
+      "dex": "meteora",
+      "name": "iCat / SOL",
+      "reserveUsd": 847.1425,
+      "baseTokenAddress": "FHHxyowUnk6oVKF9FV1U9zyt9YFEr2vu68gbpkKcpump",
+      "createdAt": "2026-10-31T07:50:08Z"
+    },
+    {
+      "address": "D4DJq4Vt6NGLFeWwRNTQCjQitP2U9YFesxZKj2FUGWNR",
+      "dex": "orca",
+      "name": "iCat / SOL",
+      "reserveUsd": 47.4988,
+      "baseTokenAddress": "FHHxyowUnk6oVKF9FV1U9zyt9YFEr2vu68gbpkKcpump",
+      "createdAt": "2026-10-31T05:46:55Z"
+    },
+    {
+      "address": "DzWeHSEgg6wTY3U4CyTd9mvxmX3RQL3XQrV9SyMVeqiq",
+      "dex": "pump-fun",
+      "name": "iCat / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FHHxyowUnk6oVKF9FV1U9zyt9YFEr2vu68gbpkKcpump",
+      "createdAt": "2026-10-31T04:33:47Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

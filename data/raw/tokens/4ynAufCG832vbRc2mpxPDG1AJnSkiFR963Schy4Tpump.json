@@ -1,0 +1,30 @@
+{
+  "address": "4ynAufCG832vbRc2mpxPDG1AJnSkiFR963Schy4Tpump",
+  "kind": "token",
+  "mint": "4ynAufCG832vbRc2mpxPDG1AJnSkiFR963Schy4Tpump",
+  "meta": {
+    "address": "4ynAufCG832vbRc2mpxPDG1AJnSkiFR963Schy4Tpump",
+    "name": "svmLLM",
+    "symbol": "svmLLM",
+    "imageUrl": "https://assets.geckoterminal.com/mywsjcvrnhy1w2rlewbfml90ul6d"
+  },
+  "pools": [
+    {
+      "address": "4RCfw6o55Anbg8yyL3K4BG9nwmq9WzEWaSUNQgPBBixC",
+      "dex": "pumpswap",
+      "name": "svmLLM / SOL",
+      "reserveUsd": 1407.5095,
+      "baseTokenAddress": "4ynAufCG832vbRc2mpxPDG1AJnSkiFR963Schy4Tpump",
+      "createdAt": "2026-10-31T21:43:13Z"
+    },
+    {
+      "address": "GgRaB1XpByFZyTjNhpkqGbBKjdMqarb2fDXV7Ci9iYjg",
+      "dex": "pump-fun",
+      "name": "svmLLM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4ynAufCG832vbRc2mpxPDG1AJnSkiFR963Schy4Tpump",
+      "createdAt": "2026-10-31T21:38:32Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

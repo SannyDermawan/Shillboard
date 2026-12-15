@@ -1,0 +1,30 @@
+{
+  "address": "FbcNvCYPRfuVcepP6kMUquQNQoDuE5WE1EutMepcpump",
+  "kind": "token",
+  "mint": "FbcNvCYPRfuVcepP6kMUquQNQoDuE5WE1EutMepcpump",
+  "meta": {
+    "address": "FbcNvCYPRfuVcepP6kMUquQNQoDuE5WE1EutMepcpump",
+    "name": "GIGAINU",
+    "symbol": "GIGAINU",
+    "imageUrl": "https://assets.geckoterminal.com/hb80vd08mlej79vj5cqcspkag1xk"
+  },
+  "pools": [
+    {
+      "address": "EtJ8kkTfMXaG9wzLZFeNjLJwX2MWHEECRVC7GrK5Jrwy",
+      "dex": "pumpswap",
+      "name": "GIGAINU / SOL",
+      "reserveUsd": 1378.0884,
+      "baseTokenAddress": "FbcNvCYPRfuVcepP6kMUquQNQoDuE5WE1EutMepcpump",
+      "createdAt": "2026-11-09T17:51:27Z"
+    },
+    {
+      "address": "3dWwchRqNb2pCMBMoYE9vNemrjuMtMgqFcxDhkcQbqGx",
+      "dex": "pump-fun",
+      "name": "GIGAINU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FbcNvCYPRfuVcepP6kMUquQNQoDuE5WE1EutMepcpump",
+      "createdAt": "2026-11-09T17:51:27Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

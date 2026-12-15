@@ -10,20 +10,20 @@
   },
   "pools": [
     {
-      "address": "DgdRZVQir7WARv6JRwerrApGfeSjpcwihUU7brZioDyT",
-      "dex": "pumpswap",
-      "name": "Xcoin / SOL",
-      "reserveUsd": 1490.6805,
-      "baseTokenAddress": "KhMyQbLBpeAGo9HurAY82QYYGBeFvBW8YJGJEnJpump",
-      "createdAt": "2026-11-10T02:00:57Z"
-    },
-    {
       "address": "D7YUfvCstPsQWdzuP5YUiaEBnKpmqvnotG8qsRmv9TTG",
       "dex": "pump-fun",
       "name": "B / Xcoin",
       "reserveUsd": 1479.5632,
       "baseTokenAddress": "FB78eQbcAb2PdBHWst8nGs2urmkf7LKEXcZpCRo3pump",
       "createdAt": "2026-11-10T02:07:51Z"
+    },
+    {
+      "address": "DgdRZVQir7WARv6JRwerrApGfeSjpcwihUU7brZioDyT",
+      "dex": "pumpswap",
+      "name": "Xcoin / SOL",
+      "reserveUsd": 1477.0401,
+      "baseTokenAddress": "KhMyQbLBpeAGo9HurAY82QYYGBeFvBW8YJGJEnJpump",
+      "createdAt": "2026-11-10T02:00:57Z"
     },
     {
       "address": "2yNvHKtApByB5FkngoPeckZV6WKb1CjAzXsr6Wg9YVJR",
@@ -170,5 +170,5 @@
       "createdAt": "2026-11-10T02:30:19Z"
     }
   ],
-  "checkedAt": 1797304794
+  "checkedAt": 1797366290
 }

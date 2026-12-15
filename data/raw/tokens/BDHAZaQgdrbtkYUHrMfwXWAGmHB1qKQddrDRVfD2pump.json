@@ -1,0 +1,38 @@
+{
+  "address": "BDHAZaQgdrbtkYUHrMfwXWAGmHB1qKQddrDRVfD2pump",
+  "kind": "token",
+  "mint": "BDHAZaQgdrbtkYUHrMfwXWAGmHB1qKQddrDRVfD2pump",
+  "meta": {
+    "address": "BDHAZaQgdrbtkYUHrMfwXWAGmHB1qKQddrDRVfD2pump",
+    "name": "just a dog",
+    "symbol": "dog",
+    "imageUrl": "https://assets.geckoterminal.com/xsqyptf8mns7mrjc5qsrvcvrr1l6"
+  },
+  "pools": [
+    {
+      "address": "2zioH8frh6nkdEXJvQu7Pqy7bDBFGbymHNY48SCR3kCL",
+      "dex": "pumpswap",
+      "name": "dog / SOL",
+      "reserveUsd": 1258.1797,
+      "baseTokenAddress": "BDHAZaQgdrbtkYUHrMfwXWAGmHB1qKQddrDRVfD2pump",
+      "createdAt": "2026-12-04T13:36:57Z"
+    },
+    {
+      "address": "6NKdwttEaJJKrieDXcGrshSAxSoHbdui3S7WSvs4wCUD",
+      "dex": "meteora-damm-v2",
+      "name": "dog / SOL",
+      "reserveUsd": 5.80060898492523e-7,
+      "baseTokenAddress": "BDHAZaQgdrbtkYUHrMfwXWAGmHB1qKQddrDRVfD2pump",
+      "createdAt": "2026-12-04T13:17:53Z"
+    },
+    {
+      "address": "EqPzq3YZhVHZxB6K7csFFyyQndBCQUW6xdxdtgPtrJ7w",
+      "dex": "pump-fun",
+      "name": "dog / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BDHAZaQgdrbtkYUHrMfwXWAGmHB1qKQddrDRVfD2pump",
+      "createdAt": "2026-12-04T13:10:26Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,38 @@
+{
+  "address": "E6YzNTXqCCWYq8WqKRZGct6pVTig1uNbNGT37ERYpump",
+  "kind": "token",
+  "mint": "E6YzNTXqCCWYq8WqKRZGct6pVTig1uNbNGT37ERYpump",
+  "meta": {
+    "address": "E6YzNTXqCCWYq8WqKRZGct6pVTig1uNbNGT37ERYpump",
+    "name": "Lucia the Baddie",
+    "symbol": "LUCIA",
+    "imageUrl": "https://assets.geckoterminal.com/jxhdybikcxq3ia145mbhde5s1688"
+  },
+  "pools": [
+    {
+      "address": "FqB75VmjP7nuAsKd4Te5ijTp5CA6XfuYK7ZeSNm4f9iw",
+      "dex": "pumpswap",
+      "name": "LUCIA / SOL",
+      "reserveUsd": 1278.5621,
+      "baseTokenAddress": "E6YzNTXqCCWYq8WqKRZGct6pVTig1uNbNGT37ERYpump",
+      "createdAt": "2026-11-08T16:59:13Z"
+    },
+    {
+      "address": "647kszD4PPKXYVKvxGbTTgeBG3he6gVjQdd5GoEdbRUd",
+      "dex": "meteora-damm-v2",
+      "name": "LUCIA / SOL",
+      "reserveUsd": 2.67797891492116e-7,
+      "baseTokenAddress": "E6YzNTXqCCWYq8WqKRZGct6pVTig1uNbNGT37ERYpump",
+      "createdAt": "2026-11-08T17:10:42Z"
+    },
+    {
+      "address": "6wnwtsGYKoebQTaWRLJiqWmpM3H17usgrChaXCVp9Eps",
+      "dex": "pump-fun",
+      "name": "LUCIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E6YzNTXqCCWYq8WqKRZGct6pVTig1uNbNGT37ERYpump",
+      "createdAt": "2026-11-08T16:59:13Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

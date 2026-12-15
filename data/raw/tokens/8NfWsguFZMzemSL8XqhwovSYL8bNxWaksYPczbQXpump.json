@@ -1,0 +1,38 @@
+{
+  "address": "8NfWsguFZMzemSL8XqhwovSYL8bNxWaksYPczbQXpump",
+  "kind": "token",
+  "mint": "8NfWsguFZMzemSL8XqhwovSYL8bNxWaksYPczbQXpump",
+  "meta": {
+    "address": "8NfWsguFZMzemSL8XqhwovSYL8bNxWaksYPczbQXpump",
+    "name": "Kori &amp; Mu",
+    "symbol": "KoriMu",
+    "imageUrl": "https://assets.geckoterminal.com/xtf5i7qomz0rpih4wkvor3glx5jm"
+  },
+  "pools": [
+    {
+      "address": "VckNvYmiFj6fBzYvHrKeog5ADojztt8q6CPWURrXysA",
+      "dex": "pumpswap",
+      "name": "KoriMu / SOL",
+      "reserveUsd": 1384.1143,
+      "baseTokenAddress": "8NfWsguFZMzemSL8XqhwovSYL8bNxWaksYPczbQXpump",
+      "createdAt": "2026-11-06T16:17:25Z"
+    },
+    {
+      "address": "D3zfmeS18vx7nbTyMrtW3JKH7YwuCNufB76CdSEuF8nN",
+      "dex": "orca",
+      "name": "KoriMu / SOL",
+      "reserveUsd": 44.7337,
+      "baseTokenAddress": "8NfWsguFZMzemSL8XqhwovSYL8bNxWaksYPczbQXpump",
+      "createdAt": "2026-11-06T22:59:06Z"
+    },
+    {
+      "address": "CLESy1yC47MvPsp4T7mfFRoPL5mhVpCuy39k5CvF3KSU",
+      "dex": "pump-fun",
+      "name": "KoriMu / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8NfWsguFZMzemSL8XqhwovSYL8bNxWaksYPczbQXpump",
+      "createdAt": "2026-11-06T16:17:25Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

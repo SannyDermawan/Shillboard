@@ -1,0 +1,30 @@
+{
+  "address": "9h7jtmsdLTiyhKBLQ3SHt7MAFzKyZe2K1ea9WKftULFT",
+  "kind": "token",
+  "mint": "9h7jtmsdLTiyhKBLQ3SHt7MAFzKyZe2K1ea9WKftULFT",
+  "meta": {
+    "address": "9h7jtmsdLTiyhKBLQ3SHt7MAFzKyZe2K1ea9WKftULFT",
+    "name": "Spider-Pig",
+    "symbol": "Spider-Pig",
+    "imageUrl": "https://assets.geckoterminal.com/gk6p6g9jtpdqa3tu37zzgx97gnhe"
+  },
+  "pools": [
+    {
+      "address": "2kJGojWmcFfpoVBaRbBndQS8iFTUGehpgfHo4XKZwbx6",
+      "dex": "pumpswap",
+      "name": "Spider-Pig / SOL",
+      "reserveUsd": 1502.5245,
+      "baseTokenAddress": "9h7jtmsdLTiyhKBLQ3SHt7MAFzKyZe2K1ea9WKftULFT",
+      "createdAt": "2026-12-07T17:44:27Z"
+    },
+    {
+      "address": "J9RJxJRoQugrTr4bHqzNxYA3tnjfRarSaTgSi7vt48bk",
+      "dex": "pump-fun",
+      "name": "Spider-Pig / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9h7jtmsdLTiyhKBLQ3SHt7MAFzKyZe2K1ea9WKftULFT",
+      "createdAt": "2026-12-07T17:43:13Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,38 @@
+{
+  "address": "FZNjj6s9TJTsxs9KNrLqcKi8oPn42AZmTpjV9ebgSpA9",
+  "kind": "token",
+  "mint": "FZNjj6s9TJTsxs9KNrLqcKi8oPn42AZmTpjV9ebgSpA9",
+  "meta": {
+    "address": "FZNjj6s9TJTsxs9KNrLqcKi8oPn42AZmTpjV9ebgSpA9",
+    "name": "Solence",
+    "symbol": "Solence",
+    "imageUrl": "https://assets.geckoterminal.com/kc96u6gdgl4hqoq96j1g17p0jl7e"
+  },
+  "pools": [
+    {
+      "address": "GWzMSssqqmvmV63d2gpoAvDWd9xkVuPJnoAV16AWn8HG",
+      "dex": "meteora-damm-v2",
+      "name": "Solence / SOL",
+      "reserveUsd": 0.0224,
+      "baseTokenAddress": "FZNjj6s9TJTsxs9KNrLqcKi8oPn42AZmTpjV9ebgSpA9",
+      "createdAt": "2026-12-15T17:01:10Z"
+    },
+    {
+      "address": "38iP9DxycwHN9nUQXtLKvCAMuTWCVE3Nhjv1XidwhUZe",
+      "dex": "pumpswap",
+      "name": "Solence / SOL",
+      "reserveUsd": 0.0056,
+      "baseTokenAddress": "FZNjj6s9TJTsxs9KNrLqcKi8oPn42AZmTpjV9ebgSpA9",
+      "createdAt": "2026-12-15T17:02:09Z"
+    },
+    {
+      "address": "J6Wfa9XhNZXKc6Q9S8rssQ1c67TpX6XaxtLdcYpQVrSA",
+      "dex": "meteora-dbc",
+      "name": "Solence / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FZNjj6s9TJTsxs9KNrLqcKi8oPn42AZmTpjV9ebgSpA9",
+      "createdAt": "2026-12-15T17:01:10Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

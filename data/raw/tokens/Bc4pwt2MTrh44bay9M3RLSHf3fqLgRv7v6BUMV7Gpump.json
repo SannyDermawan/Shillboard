@@ -1,0 +1,30 @@
+{
+  "address": "Bc4pwt2MTrh44bay9M3RLSHf3fqLgRv7v6BUMV7Gpump",
+  "kind": "token",
+  "mint": "Bc4pwt2MTrh44bay9M3RLSHf3fqLgRv7v6BUMV7Gpump",
+  "meta": {
+    "address": "Bc4pwt2MTrh44bay9M3RLSHf3fqLgRv7v6BUMV7Gpump",
+    "name": "Buy You Fools",
+    "symbol": "BUY",
+    "imageUrl": "https://assets.geckoterminal.com/db4kamuzww59qq8ajombbgos9pua"
+  },
+  "pools": [
+    {
+      "address": "7ehx11evdHVrLmCUjTUEQm4TXePbhLtCQmWU3LGSiJeY",
+      "dex": "pumpswap",
+      "name": "BUY / SOL",
+      "reserveUsd": 1364.7304,
+      "baseTokenAddress": "Bc4pwt2MTrh44bay9M3RLSHf3fqLgRv7v6BUMV7Gpump",
+      "createdAt": "2026-12-04T17:42:05Z"
+    },
+    {
+      "address": "EC5dTBQg23usAPkLF8uVcvQneNL2Ec9HyqvKJPKNzA41",
+      "dex": "pump-fun",
+      "name": "BUY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Bc4pwt2MTrh44bay9M3RLSHf3fqLgRv7v6BUMV7Gpump",
+      "createdAt": "2026-12-04T17:39:43Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

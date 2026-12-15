@@ -1,0 +1,30 @@
+{
+  "address": "HrikLwEACkBhp12RnUYE3eAbBgh5kTAKKPTxVs1Nhype",
+  "kind": "token",
+  "mint": "HrikLwEACkBhp12RnUYE3eAbBgh5kTAKKPTxVs1Nhype",
+  "meta": {
+    "address": "HrikLwEACkBhp12RnUYE3eAbBgh5kTAKKPTxVs1Nhype",
+    "name": "HyperOnPump",
+    "symbol": "HYPER",
+    "imageUrl": "https://assets.geckoterminal.com/ykjtw4a8wdbzhcqq6zdli6ep0stz"
+  },
+  "pools": [
+    {
+      "address": "6Gndry2WePihoxh7Ny919ZiQeHLTsyRFdnKnUk2QGgom",
+      "dex": "pumpswap",
+      "name": "HYPER / SOL",
+      "reserveUsd": 1407.398,
+      "baseTokenAddress": "HrikLwEACkBhp12RnUYE3eAbBgh5kTAKKPTxVs1Nhype",
+      "createdAt": "2026-10-30T21:02:26Z"
+    },
+    {
+      "address": "Fh9mn9HRWY9c6DMAfFs5Kzsyp798h5KpB7xw3BL5mUeq",
+      "dex": "pump-fun",
+      "name": "HYPER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HrikLwEACkBhp12RnUYE3eAbBgh5kTAKKPTxVs1Nhype",
+      "createdAt": "2026-10-30T17:48:12Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

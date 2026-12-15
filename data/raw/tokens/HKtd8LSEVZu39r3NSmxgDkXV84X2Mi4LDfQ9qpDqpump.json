@@ -1,0 +1,38 @@
+{
+  "address": "HKtd8LSEVZu39r3NSmxgDkXV84X2Mi4LDfQ9qpDqpump",
+  "kind": "token",
+  "mint": "HKtd8LSEVZu39r3NSmxgDkXV84X2Mi4LDfQ9qpDqpump",
+  "meta": {
+    "address": "HKtd8LSEVZu39r3NSmxgDkXV84X2Mi4LDfQ9qpDqpump",
+    "name": "Kamil Kosiń",
+    "symbol": "KAMIL",
+    "imageUrl": "https://assets.geckoterminal.com/knn5bw991yd5exyqc54wd6rj318m"
+  },
+  "pools": [
+    {
+      "address": "9FPu21GuJUBZXaudjnjQNGyKgyNUQfXdiYQcGsx2bApo",
+      "dex": "pumpswap",
+      "name": "KAMIL / SOL",
+      "reserveUsd": 1401.3086,
+      "baseTokenAddress": "HKtd8LSEVZu39r3NSmxgDkXV84X2Mi4LDfQ9qpDqpump",
+      "createdAt": "2026-11-07T20:24:26Z"
+    },
+    {
+      "address": "3Ey7GwhsG8rXeViQNtECVm7jKdgLLQJmLF6qVPDcLM7Q",
+      "dex": "meteora-damm-v2",
+      "name": "KAMIL / SOL",
+      "reserveUsd": 7.13571925337133e-7,
+      "baseTokenAddress": "HKtd8LSEVZu39r3NSmxgDkXV84X2Mi4LDfQ9qpDqpump",
+      "createdAt": "2026-11-07T20:24:46Z"
+    },
+    {
+      "address": "3VPADpMZLTgKwMu8y4ZNrDMSoxX42Hsz2mg48KDDhZma",
+      "dex": "pump-fun",
+      "name": "KAMIL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HKtd8LSEVZu39r3NSmxgDkXV84X2Mi4LDfQ9qpDqpump",
+      "createdAt": "2026-11-07T20:24:26Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "GJ4GR93VgWnkArzkoap3P7ofKaUxMWXQ4p3iKfq3pump",
+  "kind": "token",
+  "mint": "GJ4GR93VgWnkArzkoap3P7ofKaUxMWXQ4p3iKfq3pump",
+  "meta": {
+    "address": "GJ4GR93VgWnkArzkoap3P7ofKaUxMWXQ4p3iKfq3pump",
+    "name": "rock bottom",
+    "symbol": "bottom",
+    "imageUrl": "https://assets.geckoterminal.com/w5qcr5rnmcac161ht7nv6s04d552"
+  },
+  "pools": [
+    {
+      "address": "8ZkZbmmSTzhWQhZMssW4WvVHiCSS7M5AgUNdJaHkpVsn",
+      "dex": "pumpswap",
+      "name": "bottom / SOL",
+      "reserveUsd": 1308.416,
+      "baseTokenAddress": "GJ4GR93VgWnkArzkoap3P7ofKaUxMWXQ4p3iKfq3pump",
+      "createdAt": "2026-12-06T21:51:30Z"
+    },
+    {
+      "address": "2EHrZfAgV3FXecb8rn2LdAXMGuQVzZdvbsKmzNTaL7bJ",
+      "dex": "pump-fun",
+      "name": "bottom / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GJ4GR93VgWnkArzkoap3P7ofKaUxMWXQ4p3iKfq3pump",
+      "createdAt": "2026-12-06T21:43:28Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "CJbtx7iFWuwiajopE9z9mSCDGr9X8idSXQgEbH4Gpump",
+  "kind": "token",
+  "mint": "CJbtx7iFWuwiajopE9z9mSCDGr9X8idSXQgEbH4Gpump",
+  "meta": {
+    "address": "CJbtx7iFWuwiajopE9z9mSCDGr9X8idSXQgEbH4Gpump",
+    "name": "OpenAI",
+    "symbol": "OpenAI",
+    "imageUrl": "https://assets.geckoterminal.com/ovy3u6c37odb5xqeb66xuhtt43ub"
+  },
+  "pools": [
+    {
+      "address": "4Fe6BiPK3dTiNKmQrXCWEEofHuvgrAwPzWAE3N29SWAA",
+      "dex": "pumpswap",
+      "name": "OpenAI / SOL",
+      "reserveUsd": 1289.5314,
+      "baseTokenAddress": "CJbtx7iFWuwiajopE9z9mSCDGr9X8idSXQgEbH4Gpump",
+      "createdAt": "2026-11-02T10:43:41Z"
+    },
+    {
+      "address": "Fdk6C4xt4sBHqueWf8Xcx6zEc5kMBa2vG6S1ETiYKHXu",
+      "dex": "pump-fun",
+      "name": "OpenAI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CJbtx7iFWuwiajopE9z9mSCDGr9X8idSXQgEbH4Gpump",
+      "createdAt": "2026-11-02T10:43:41Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

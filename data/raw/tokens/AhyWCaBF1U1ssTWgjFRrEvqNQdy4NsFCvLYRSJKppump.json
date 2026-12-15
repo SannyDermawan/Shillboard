@@ -1,0 +1,38 @@
+{
+  "address": "AhyWCaBF1U1ssTWgjFRrEvqNQdy4NsFCvLYRSJKppump",
+  "kind": "token",
+  "mint": "AhyWCaBF1U1ssTWgjFRrEvqNQdy4NsFCvLYRSJKppump",
+  "meta": {
+    "address": "AhyWCaBF1U1ssTWgjFRrEvqNQdy4NsFCvLYRSJKppump",
+    "name": "Cramersan",
+    "symbol": "CRAMERSAN",
+    "imageUrl": "https://assets.geckoterminal.com/ftwac8tmt5z8iotsqmlyzce0sw2s"
+  },
+  "pools": [
+    {
+      "address": "4V4bKQX37WTbojtkLogM2p62Fggyqg9m6XSLEmouLHZf",
+      "dex": "pump-fun",
+      "name": "BABYCS / CRAMERSAN",
+      "reserveUsd": 1382.9939,
+      "baseTokenAddress": "CEJrFzEs6FzZ76JULFxv3NYQt8LKVPssaEgZye9Spump",
+      "createdAt": "2026-10-31T08:38:54Z"
+    },
+    {
+      "address": "Dt8efo2CFoXELeeF6VE9FTpicQzAAbWPiX3okwszJ3jc",
+      "dex": "pumpswap",
+      "name": "CRAMERSAN / SOL",
+      "reserveUsd": 1289.1667,
+      "baseTokenAddress": "AhyWCaBF1U1ssTWgjFRrEvqNQdy4NsFCvLYRSJKppump",
+      "createdAt": "2026-10-31T07:19:18Z"
+    },
+    {
+      "address": "9aQWxJ8tcNz4vJsSVV4nof51jnLCveXYaPhF1JCtWEwG",
+      "dex": "pump-fun",
+      "name": "CRAMERSAN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AhyWCaBF1U1ssTWgjFRrEvqNQdy4NsFCvLYRSJKppump",
+      "createdAt": "2026-10-31T07:19:18Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "2pKpMwUQXNZeAf93LoomnZSworH3ezFzweCiuvrppump",
+  "kind": "token",
+  "mint": "2pKpMwUQXNZeAf93LoomnZSworH3ezFzweCiuvrppump",
+  "meta": {
+    "address": "2pKpMwUQXNZeAf93LoomnZSworH3ezFzweCiuvrppump",
+    "name": "Anakinius Maximus",
+    "symbol": "Anakinius",
+    "imageUrl": "https://assets.geckoterminal.com/rwl24y42t1w5mztk7z0lagq4u4n6"
+  },
+  "pools": [
+    {
+      "address": "9FCA7K7oVCmFDdAjxtoDN4nNnuymskuodSV33LMELu5P",
+      "dex": "pumpswap",
+      "name": "Anakinius / SOL",
+      "reserveUsd": 1315.4285,
+      "baseTokenAddress": "2pKpMwUQXNZeAf93LoomnZSworH3ezFzweCiuvrppump",
+      "createdAt": "2026-11-01T22:54:17Z"
+    },
+    {
+      "address": "HyknyUvuSsXbmSNSHzAH3RfrVY7EufQED9XXXoyzLnSV",
+      "dex": "pump-fun",
+      "name": "Anakinius / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2pKpMwUQXNZeAf93LoomnZSworH3ezFzweCiuvrppump",
+      "createdAt": "2026-11-01T22:54:17Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

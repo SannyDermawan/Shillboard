@@ -1,0 +1,30 @@
+{
+  "address": "CMLJLxxFYGzYGvsZhgR3963VzZ87pdKCYCTaFSr4pump",
+  "kind": "token",
+  "mint": "CMLJLxxFYGzYGvsZhgR3963VzZ87pdKCYCTaFSr4pump",
+  "meta": {
+    "address": "CMLJLxxFYGzYGvsZhgR3963VzZ87pdKCYCTaFSr4pump",
+    "name": "NEO",
+    "symbol": "K9 Neo",
+    "imageUrl": "https://assets.geckoterminal.com/ojjzw7yk4rj84t9yp03ate2otu3j"
+  },
+  "pools": [
+    {
+      "address": "2Zts3ggt45L4VwRTb32aqDzEhf6y96Y4dDWA2NR6iFfy",
+      "dex": "pumpswap",
+      "name": "K9 Neo / SOL",
+      "reserveUsd": 1117.0297,
+      "baseTokenAddress": "CMLJLxxFYGzYGvsZhgR3963VzZ87pdKCYCTaFSr4pump",
+      "createdAt": "2026-11-07T15:11:37Z"
+    },
+    {
+      "address": "H289QxCPTxvGQkG1LfZcDLzqQ6xwGc1seyATPc7t953d",
+      "dex": "pump-fun",
+      "name": "K9 Neo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CMLJLxxFYGzYGvsZhgR3963VzZ87pdKCYCTaFSr4pump",
+      "createdAt": "2026-11-07T15:11:37Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

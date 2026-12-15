@@ -1,0 +1,30 @@
+{
+  "address": "AX8tCmvdoV8W1ywtcqoURZUpdLY8Pr2TfzFxfG6ppump",
+  "kind": "token",
+  "mint": "AX8tCmvdoV8W1ywtcqoURZUpdLY8Pr2TfzFxfG6ppump",
+  "meta": {
+    "address": "AX8tCmvdoV8W1ywtcqoURZUpdLY8Pr2TfzFxfG6ppump",
+    "name": "Neet Pepe",
+    "symbol": "NEPE",
+    "imageUrl": "https://assets.geckoterminal.com/yw7u0lmq429bbv2o27ellwyrlza6"
+  },
+  "pools": [
+    {
+      "address": "GwE4vgFSTdmXXux4H8xxSSKhNkMtsnPGPaiPftoFodv",
+      "dex": "pumpswap",
+      "name": "NEPE / SOL",
+      "reserveUsd": 1439.3251,
+      "baseTokenAddress": "AX8tCmvdoV8W1ywtcqoURZUpdLY8Pr2TfzFxfG6ppump",
+      "createdAt": "2026-10-31T18:26:07Z"
+    },
+    {
+      "address": "8PkgDzEg8Hd2hHy68GchW4GgdeoST5PUv9GJAc4C1rwC",
+      "dex": "pump-fun",
+      "name": "NEPE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AX8tCmvdoV8W1ywtcqoURZUpdLY8Pr2TfzFxfG6ppump",
+      "createdAt": "2026-10-31T18:23:20Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "4GZhE8bs2GZLcszNZumnL1uEqk32bxAKC7hVK1HHpump",
+  "kind": "token",
+  "mint": "4GZhE8bs2GZLcszNZumnL1uEqk32bxAKC7hVK1HHpump",
+  "meta": {
+    "address": "4GZhE8bs2GZLcszNZumnL1uEqk32bxAKC7hVK1HHpump",
+    "name": "Tum Swooney",
+    "symbol": "Swooney",
+    "imageUrl": "https://assets.geckoterminal.com/u6kbsbgmk654qtkue5n8rg0mgund"
+  },
+  "pools": [
+    {
+      "address": "iKem1Maz7vR4j1nLR8nEd6BVE7q8tFZsumhqr8wdHnc",
+      "dex": "pump-fun",
+      "name": "Swooney / SOL",
+      "reserveUsd": 5278.4758,
+      "baseTokenAddress": "4GZhE8bs2GZLcszNZumnL1uEqk32bxAKC7hVK1HHpump",
+      "createdAt": "2026-12-08T14:21:42Z"
+    },
+    {
+      "address": "BfJCeKpKqUgfQqM5JdNQYXjZfdLdj14JFquqawfV5chL",
+      "dex": "pumpswap",
+      "name": "Swooney / SOL",
+      "reserveUsd": 1172.3289,
+      "baseTokenAddress": "4GZhE8bs2GZLcszNZumnL1uEqk32bxAKC7hVK1HHpump",
+      "createdAt": "2026-12-08T14:27:31Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

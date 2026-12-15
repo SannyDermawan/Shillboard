@@ -1,0 +1,38 @@
+{
+  "address": "utRdhLopgf2oR7HcyH741xDL423NrYRLAfFd89Tpump",
+  "kind": "token",
+  "mint": "utRdhLopgf2oR7HcyH741xDL423NrYRLAfFd89Tpump",
+  "meta": {
+    "address": "utRdhLopgf2oR7HcyH741xDL423NrYRLAfFd89Tpump",
+    "name": "Auction",
+    "symbol": "Auction",
+    "imageUrl": "https://assets.geckoterminal.com/9gwdk7al1528hu9rnvncmkc4ytsn"
+  },
+  "pools": [
+    {
+      "address": "2A7J827ReyoFd3haEPFHB2Pr4N6crgpGyNkHrh6EKUtC",
+      "dex": "pumpswap",
+      "name": "Auction / SOL",
+      "reserveUsd": 1273.9916,
+      "baseTokenAddress": "utRdhLopgf2oR7HcyH741xDL423NrYRLAfFd89Tpump",
+      "createdAt": "2026-11-09T16:42:04Z"
+    },
+    {
+      "address": "9UmFvfMoUyjGEeh3Xae2Q9BZNSR261CzjhhPFVarPo1Q",
+      "dex": "meteora-damm-v2",
+      "name": "Auction / SOL",
+      "reserveUsd": 0.00000100608463113921,
+      "baseTokenAddress": "utRdhLopgf2oR7HcyH741xDL423NrYRLAfFd89Tpump",
+      "createdAt": "2026-11-09T16:28:30Z"
+    },
+    {
+      "address": "CqJJAFVLL7ga4k1B8izNJFvMxZSfsew6BSuDT96CsCkd",
+      "dex": "pump-fun",
+      "name": "Auction / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "utRdhLopgf2oR7HcyH741xDL423NrYRLAfFd89Tpump",
+      "createdAt": "2026-11-09T16:27:06Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

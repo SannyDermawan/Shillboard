@@ -1,0 +1,30 @@
+{
+  "address": "hW4D49PnPukMcpU26pKAU9Xm4SZshneC7WvN3fRpump",
+  "kind": "token",
+  "mint": "hW4D49PnPukMcpU26pKAU9Xm4SZshneC7WvN3fRpump",
+  "meta": {
+    "address": "hW4D49PnPukMcpU26pKAU9Xm4SZshneC7WvN3fRpump",
+    "name": "9:58 Cat",
+    "symbol": "958CAT",
+    "imageUrl": "https://assets.geckoterminal.com/mxhrqai8na7dcaye95uxraxdfcry"
+  },
+  "pools": [
+    {
+      "address": "ERpZRwzPgeWggFSzmbuujEE64zB61JLAtRpnyFJ1pPyH",
+      "dex": "pumpswap",
+      "name": "958CAT / SOL",
+      "reserveUsd": 1237.003,
+      "baseTokenAddress": "hW4D49PnPukMcpU26pKAU9Xm4SZshneC7WvN3fRpump",
+      "createdAt": "2026-12-09T17:42:58Z"
+    },
+    {
+      "address": "5Tp8u7QRCWAmZKTCE4tjVAVNhe2T29xGuQkfjSZ67nGL",
+      "dex": "pump-fun",
+      "name": "958CAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "hW4D49PnPukMcpU26pKAU9Xm4SZshneC7WvN3fRpump",
+      "createdAt": "2026-12-09T17:36:16Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

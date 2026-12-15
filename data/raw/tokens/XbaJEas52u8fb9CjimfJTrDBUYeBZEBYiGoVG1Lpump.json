@@ -1,0 +1,38 @@
+{
+  "address": "XbaJEas52u8fb9CjimfJTrDBUYeBZEBYiGoVG1Lpump",
+  "kind": "token",
+  "mint": "XbaJEas52u8fb9CjimfJTrDBUYeBZEBYiGoVG1Lpump",
+  "meta": {
+    "address": "XbaJEas52u8fb9CjimfJTrDBUYeBZEBYiGoVG1Lpump",
+    "name": "I Heard That",
+    "symbol": "IHEARDTHAT",
+    "imageUrl": "https://assets.geckoterminal.com/oj63apx1zczn2vpckngkcgri6g6p"
+  },
+  "pools": [
+    {
+      "address": "8mbLCg5uPSFfsWTdjNhCfRvd2gb5PJSaAocN7FGoYJqW",
+      "dex": "pumpswap",
+      "name": "IHEARDTHAT / SOL",
+      "reserveUsd": 1197.0554,
+      "baseTokenAddress": "XbaJEas52u8fb9CjimfJTrDBUYeBZEBYiGoVG1Lpump",
+      "createdAt": "2026-12-08T08:27:34Z"
+    },
+    {
+      "address": "CBh9m1GxwyLoaL9jWtMxCaVBSESmBPgkTA7eoHyEjmMJ",
+      "dex": "meteora-damm-v2",
+      "name": "IHEARDTHAT / SOL",
+      "reserveUsd": 5.39360806068351e-7,
+      "baseTokenAddress": "XbaJEas52u8fb9CjimfJTrDBUYeBZEBYiGoVG1Lpump",
+      "createdAt": "2026-12-08T08:29:25Z"
+    },
+    {
+      "address": "BvRY181PiSG7eUtpCGiNW8jyN3fVDEkhZKQUgQFJTwNs",
+      "dex": "pump-fun",
+      "name": "IHEARDTHAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "XbaJEas52u8fb9CjimfJTrDBUYeBZEBYiGoVG1Lpump",
+      "createdAt": "2026-12-08T08:19:54Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

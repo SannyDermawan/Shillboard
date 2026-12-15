@@ -1,0 +1,30 @@
+{
+  "address": "5pBuzWM4XNFRpKxNtUXGgFq9ZTJksimsjiy4TjLzpump",
+  "kind": "token",
+  "mint": "5pBuzWM4XNFRpKxNtUXGgFq9ZTJksimsjiy4TjLzpump",
+  "meta": {
+    "address": "5pBuzWM4XNFRpKxNtUXGgFq9ZTJksimsjiy4TjLzpump",
+    "name": "soybean",
+    "symbol": "SOYBEAN",
+    "imageUrl": "https://assets.geckoterminal.com/wzwiefh3fd5dgloxc0cbhbiqdf5i"
+  },
+  "pools": [
+    {
+      "address": "AjkkAi64cfa5Fm2JvWLrB4dtpfBWz8PVnxSLoDhQdvHH",
+      "dex": "pumpswap",
+      "name": "SOYBEAN / SOL",
+      "reserveUsd": 1225.0276,
+      "baseTokenAddress": "5pBuzWM4XNFRpKxNtUXGgFq9ZTJksimsjiy4TjLzpump",
+      "createdAt": "2026-12-15T15:45:44Z"
+    },
+    {
+      "address": "6StS7KZqLQErYFp1UeSnqcRbx6W3toAi7q1cWEykyN4h",
+      "dex": "pump-fun",
+      "name": "SOYBEAN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5pBuzWM4XNFRpKxNtUXGgFq9ZTJksimsjiy4TjLzpump",
+      "createdAt": "2026-12-15T15:41:21Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

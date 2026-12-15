@@ -1,0 +1,54 @@
+{
+  "address": "vbwaGhEv9hY7LpP2KNRV6ujRXixvRcTnLLA5gwJz6Rz",
+  "kind": "token",
+  "mint": "vbwaGhEv9hY7LpP2KNRV6ujRXixvRcTnLLA5gwJz6Rz",
+  "meta": {
+    "address": "vbwaGhEv9hY7LpP2KNRV6ujRXixvRcTnLLA5gwJz6Rz",
+    "name": "We are all Satoshi",
+    "symbol": "SATOSHI",
+    "imageUrl": "https://assets.geckoterminal.com/j99duqn95do5e35yu9yom4efo5iw"
+  },
+  "pools": [
+    {
+      "address": "9dFaSxgwAAP3wcmyx9UvUpgQe2AcdJgzMtZzqC2p8fBW",
+      "dex": "pumpswap",
+      "name": "SATOSHI / WBTC",
+      "reserveUsd": 3132.2296,
+      "baseTokenAddress": "vbwaGhEv9hY7LpP2KNRV6ujRXixvRcTnLLA5gwJz6Rz",
+      "createdAt": "2026-12-04T14:25:31Z"
+    },
+    {
+      "address": "AhCW7FdFwoDRNT63smdPzGpXu5pb5ocJK3iMhCJsQkW1",
+      "dex": "pump-fun",
+      "name": "WAAC / SATOSHI",
+      "reserveUsd": 354.6626,
+      "baseTokenAddress": "2uUvkPJpw2MLYatN2CSiJnxJhJhor56ijuV5UmoMpump",
+      "createdAt": "2026-12-04T14:25:13Z"
+    },
+    {
+      "address": "4adr2JdrN2oSjM44LrTRWuQHkm83QpxHtTaSZ1YCFXJH",
+      "dex": "meteora-damm-v2",
+      "name": "SATOSHI / SOL",
+      "reserveUsd": 5.8103939887088e-7,
+      "baseTokenAddress": "vbwaGhEv9hY7LpP2KNRV6ujRXixvRcTnLLA5gwJz6Rz",
+      "createdAt": "2026-12-04T14:07:52Z"
+    },
+    {
+      "address": "HmmgCKcAk11fcmJrs2jkQYAVf71KLgQ7uVZQhshncexE",
+      "dex": "meteora-damm-v2",
+      "name": "SATOSHI / SOL",
+      "reserveUsd": 5.62694312229049e-7,
+      "baseTokenAddress": "vbwaGhEv9hY7LpP2KNRV6ujRXixvRcTnLLA5gwJz6Rz",
+      "createdAt": "2026-12-04T14:14:12Z"
+    },
+    {
+      "address": "AdMfcmbsVi6JpXsnaAAPw6Fg615wyD7FSd7aNrN8zZRx",
+      "dex": "pump-fun",
+      "name": "SATOSHI / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "vbwaGhEv9hY7LpP2KNRV6ujRXixvRcTnLLA5gwJz6Rz",
+      "createdAt": "2026-12-04T14:05:43Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

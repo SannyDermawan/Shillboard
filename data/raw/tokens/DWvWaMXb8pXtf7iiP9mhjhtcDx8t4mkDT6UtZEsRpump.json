@@ -1,0 +1,54 @@
+{
+  "address": "DWvWaMXb8pXtf7iiP9mhjhtcDx8t4mkDT6UtZEsRpump",
+  "kind": "token",
+  "mint": "DWvWaMXb8pXtf7iiP9mhjhtcDx8t4mkDT6UtZEsRpump",
+  "meta": {
+    "address": "DWvWaMXb8pXtf7iiP9mhjhtcDx8t4mkDT6UtZEsRpump",
+    "name": "dog",
+    "symbol": "dog",
+    "imageUrl": "https://assets.geckoterminal.com/6n6p9pdo1b0fedsk85neam2ssm6x"
+  },
+  "pools": [
+    {
+      "address": "GxJtsN9VSx8epUo7hbpA9rQDpSMLZKAGpUvYRVib7Bj6",
+      "dex": "pumpswap",
+      "name": "dog / SOL",
+      "reserveUsd": 1487.918,
+      "baseTokenAddress": "DWvWaMXb8pXtf7iiP9mhjhtcDx8t4mkDT6UtZEsRpump",
+      "createdAt": "2026-11-06T06:09:28Z"
+    },
+    {
+      "address": "3fRwBrVijCBARrMU3F1ghKcTn8knHLeyDuzg4otkfJsZ",
+      "dex": "pump-fun",
+      "name": "Joe / dog",
+      "reserveUsd": 1056.6893,
+      "baseTokenAddress": "3P8ZseZmikvetHknFUWttuaPZnRuD5JRL6dYg5ebpump",
+      "createdAt": "2026-11-06T06:10:02Z"
+    },
+    {
+      "address": "Eu2vXniM7FfuedF7dc1uvWk4ZKu8F1jLaT8xC6jJwpTK",
+      "dex": "pump-fun",
+      "name": "Joe / dog",
+      "reserveUsd": 527.0483,
+      "baseTokenAddress": "7CgDCmcnjNhmmTW81qp3SY3YHRFp2LtPg4oj1daGpump",
+      "createdAt": "2026-11-06T06:13:39Z"
+    },
+    {
+      "address": "466WaJ3iZ9f1TmZip2ZD4P3VeHDyJ4NCbgSagqssdeuG",
+      "dex": "pump-fun",
+      "name": "inu / dog",
+      "reserveUsd": 66.9902,
+      "baseTokenAddress": "6vvkdd8FJnH1rZJcghSyB3KWm6B3TQiopCHEnEqspump",
+      "createdAt": "2026-11-06T06:10:05Z"
+    },
+    {
+      "address": "FdVXxMPfJiiCNYjS1AsQi7zs6Ah94CkgUuiErBuKNuNm",
+      "dex": "pump-fun",
+      "name": "dog / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DWvWaMXb8pXtf7iiP9mhjhtcDx8t4mkDT6UtZEsRpump",
+      "createdAt": "2026-11-06T06:08:03Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

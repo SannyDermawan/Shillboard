@@ -1,0 +1,30 @@
+{
+  "address": "GWiWCpuX3sSjRy5K7rW2hfVeF4cyZqxsasXk3QGvpump",
+  "kind": "token",
+  "mint": "GWiWCpuX3sSjRy5K7rW2hfVeF4cyZqxsasXk3QGvpump",
+  "meta": {
+    "address": "GWiWCpuX3sSjRy5K7rW2hfVeF4cyZqxsasXk3QGvpump",
+    "name": "War Asset Reserve Protocol",
+    "symbol": "WARP",
+    "imageUrl": "https://assets.geckoterminal.com/s9grnzjh5s3ab0qhqr1qm5rsuqae"
+  },
+  "pools": [
+    {
+      "address": "DYQBj3bhVi9jWvbrrDQH7fc1WZQ5FNLNESJGQPWFJ1py",
+      "dex": "pumpswap",
+      "name": "WARP / SOL",
+      "reserveUsd": 1802.0043,
+      "baseTokenAddress": "GWiWCpuX3sSjRy5K7rW2hfVeF4cyZqxsasXk3QGvpump",
+      "createdAt": "2026-11-09T20:26:36Z"
+    },
+    {
+      "address": "Gu4HfERLrsDv86DGuqTTNm7d6b7Aayp1uiyViee4ppGT",
+      "dex": "pump-fun",
+      "name": "WARP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GWiWCpuX3sSjRy5K7rW2hfVeF4cyZqxsasXk3QGvpump",
+      "createdAt": "2026-11-09T20:26:36Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

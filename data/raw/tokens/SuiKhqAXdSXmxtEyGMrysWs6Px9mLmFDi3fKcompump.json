@@ -1,0 +1,38 @@
+{
+  "address": "SuiKhqAXdSXmxtEyGMrysWs6Px9mLmFDi3fKcompump",
+  "kind": "token",
+  "mint": "SuiKhqAXdSXmxtEyGMrysWs6Px9mLmFDi3fKcompump",
+  "meta": {
+    "address": "SuiKhqAXdSXmxtEyGMrysWs6Px9mLmFDi3fKcompump",
+    "name": "NVIDIOT",
+    "symbol": "NVIDIOT",
+    "imageUrl": "https://assets.geckoterminal.com/k7bop25g5h3m5bznd30s4k33zsza"
+  },
+  "pools": [
+    {
+      "address": "VZSeS17qa2gzt1PZTRbYSy1W18qB2ZPw4bRYSZp4PAc",
+      "dex": "pumpswap",
+      "name": "NVIDIOT / SOL",
+      "reserveUsd": 1369.1038,
+      "baseTokenAddress": "SuiKhqAXdSXmxtEyGMrysWs6Px9mLmFDi3fKcompump",
+      "createdAt": "2026-11-10T00:38:06Z"
+    },
+    {
+      "address": "8hPhunoYRidxB95iscbQsqdZakxQNBWPwjfzk8CH1Sg2",
+      "dex": "meteora-damm-v2",
+      "name": "NVIDIOT / SOL",
+      "reserveUsd": 8.62527883386182e-8,
+      "baseTokenAddress": "SuiKhqAXdSXmxtEyGMrysWs6Px9mLmFDi3fKcompump",
+      "createdAt": "2026-11-10T00:48:00Z"
+    },
+    {
+      "address": "47yUk4jFZsJ1L6HzWzxdZYtzMMpQ9axtDgrCkPKJcFxJ",
+      "dex": "pump-fun",
+      "name": "NVIDIOT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "SuiKhqAXdSXmxtEyGMrysWs6Px9mLmFDi3fKcompump",
+      "createdAt": "2026-11-10T00:38:06Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

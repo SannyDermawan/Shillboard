@@ -1,0 +1,30 @@
+{
+  "address": "JEJA4dxgTLk741NjLCaNat1Z2KsXuYJhdik9MgEbpump",
+  "kind": "token",
+  "mint": "JEJA4dxgTLk741NjLCaNat1Z2KsXuYJhdik9MgEbpump",
+  "meta": {
+    "address": "JEJA4dxgTLk741NjLCaNat1Z2KsXuYJhdik9MgEbpump",
+    "name": "Let that sink in",
+    "symbol": "Sinklon",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "AAjCXD5FUidAGPkwA9xfXHyfuR2621hX6WBUieyFd9tU",
+      "dex": "pump-fun",
+      "name": "Sinklon / SOL",
+      "reserveUsd": 7982.091,
+      "baseTokenAddress": "JEJA4dxgTLk741NjLCaNat1Z2KsXuYJhdik9MgEbpump",
+      "createdAt": "2026-10-31T14:54:43Z"
+    },
+    {
+      "address": "EyBih6jfeCDoMxwQ8AQ7HbDrioY8o299ymoypGPhRtAP",
+      "dex": "pumpswap",
+      "name": "Sinklon / SOL",
+      "reserveUsd": 1457.0668,
+      "baseTokenAddress": "JEJA4dxgTLk741NjLCaNat1Z2KsXuYJhdik9MgEbpump",
+      "createdAt": "2026-10-31T14:58:12Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

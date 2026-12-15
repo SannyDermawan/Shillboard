@@ -10,13 +10,21 @@
   },
   "pools": [
     {
+      "address": "DNQttA4uwcTByYdRnSZFmsVpvS3iJCHftrg85nHa1yrG",
+      "dex": "pumpswap",
+      "name": "SHELDON / SOL",
+      "reserveUsd": 8031.9523,
+      "baseTokenAddress": "AjwLdwM1pY4L6FLi1fYRYpvf3DjFjyyujGC5zdxRpump",
+      "createdAt": "2026-12-15T06:54:55Z"
+    },
+    {
       "address": "2H76GBGWEacbUmbKxEreymRPiTNPhabHdXv3BTECmUwq",
       "dex": "pump-fun",
       "name": "SHELDON / SOL",
-      "reserveUsd": 3917.7695,
+      "reserveUsd": 0,
       "baseTokenAddress": "AjwLdwM1pY4L6FLi1fYRYpvf3DjFjyyujGC5zdxRpump",
       "createdAt": "2026-11-30T06:38:12Z"
     }
   ],
-  "checkedAt": 1797304794
+  "checkedAt": 1797366290
 }

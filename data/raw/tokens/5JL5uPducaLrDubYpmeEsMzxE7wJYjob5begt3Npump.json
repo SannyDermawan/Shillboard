@@ -1,0 +1,30 @@
+{
+  "address": "5JL5uPducaLrDubYpmeEsMzxE7wJYjob5begt3Npump",
+  "kind": "token",
+  "mint": "5JL5uPducaLrDubYpmeEsMzxE7wJYjob5begt3Npump",
+  "meta": {
+    "address": "5JL5uPducaLrDubYpmeEsMzxE7wJYjob5begt3Npump",
+    "name": "NVIDIA",
+    "symbol": "NVIDIA",
+    "imageUrl": "https://assets.geckoterminal.com/7v3jzp1sv74k1wf44o7mm2ngsqst"
+  },
+  "pools": [
+    {
+      "address": "4FZxpWDE9pDDTfi4teGJRioFd4PUYpe6jiF1fS6FnvM2",
+      "dex": "pumpswap",
+      "name": "NVIDIA / SOL",
+      "reserveUsd": 1099.7571,
+      "baseTokenAddress": "5JL5uPducaLrDubYpmeEsMzxE7wJYjob5begt3Npump",
+      "createdAt": "2026-11-01T10:49:03Z"
+    },
+    {
+      "address": "BmH5oxUiyLuqRPvT4GcjbkTcdPDV3JoYPkvZC7Qu74Q4",
+      "dex": "pump-fun",
+      "name": "NVIDIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5JL5uPducaLrDubYpmeEsMzxE7wJYjob5begt3Npump",
+      "createdAt": "2026-11-01T10:49:03Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

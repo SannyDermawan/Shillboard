@@ -1,0 +1,38 @@
+{
+  "address": "GmnJeWjQGNd4q9HsWVYahGNeCn8CYkzghKB2HxSVpump",
+  "kind": "token",
+  "mint": "GmnJeWjQGNd4q9HsWVYahGNeCn8CYkzghKB2HxSVpump",
+  "meta": {
+    "address": "GmnJeWjQGNd4q9HsWVYahGNeCn8CYkzghKB2HxSVpump",
+    "name": "PUMPBUCKS",
+    "symbol": "PUMPBUCKS",
+    "imageUrl": "https://assets.geckoterminal.com/zi0d0hjymq6sst275e6muiogt8kh"
+  },
+  "pools": [
+    {
+      "address": "9rw5aoJ8f1usijxRXvCeHz6pSt5okJeMN5fMCNB9zunM",
+      "dex": "pumpswap",
+      "name": "PUMPBUCKS / PUMP",
+      "reserveUsd": 1452.9096,
+      "baseTokenAddress": "GmnJeWjQGNd4q9HsWVYahGNeCn8CYkzghKB2HxSVpump",
+      "createdAt": "2026-10-30T19:56:22Z"
+    },
+    {
+      "address": "AKFoN3brr3GjkMveeGkf3xjw4AHbKgxiqKEzQkRRCwYJ",
+      "dex": "meteora-damm-v2",
+      "name": "PUMPBUCKS / SOL",
+      "reserveUsd": 0.00000162097544274174,
+      "baseTokenAddress": "GmnJeWjQGNd4q9HsWVYahGNeCn8CYkzghKB2HxSVpump",
+      "createdAt": "2026-10-30T20:00:45Z"
+    },
+    {
+      "address": "46BQpo4enXgzZBbN5fFTc4B7Sq9m5ZsDDFuBpA6SMeaX",
+      "dex": "pump-fun",
+      "name": "PUMPBUCKS / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GmnJeWjQGNd4q9HsWVYahGNeCn8CYkzghKB2HxSVpump",
+      "createdAt": "2026-10-30T19:42:56Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

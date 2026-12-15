@@ -1,0 +1,38 @@
+{
+  "address": "DAiwoNEeVefNzf9Tvt7gWmbnSpTzAydEqHvX4zoupump",
+  "kind": "token",
+  "mint": "DAiwoNEeVefNzf9Tvt7gWmbnSpTzAydEqHvX4zoupump",
+  "meta": {
+    "address": "DAiwoNEeVefNzf9Tvt7gWmbnSpTzAydEqHvX4zoupump",
+    "name": "i need u",
+    "symbol": "inu",
+    "imageUrl": "https://assets.geckoterminal.com/jce7j8fib0k8b2h0ubjifctf3le7"
+  },
+  "pools": [
+    {
+      "address": "EYAkvJACq1D6hfVzLXyvT5mMqLjikUT3pPgbd16N7rLt",
+      "dex": "pumpswap",
+      "name": "inu / SOL",
+      "reserveUsd": 1521.9694,
+      "baseTokenAddress": "DAiwoNEeVefNzf9Tvt7gWmbnSpTzAydEqHvX4zoupump",
+      "createdAt": "2026-11-03T02:31:54Z"
+    },
+    {
+      "address": "D4ZuLsow9oxcDZ6VVJThYdLHi49k6uS6QgKxCL1se7Rm",
+      "dex": "pump-fun",
+      "name": "NEKO / inu",
+      "reserveUsd": 26.2717,
+      "baseTokenAddress": "EbkQdn5E4U1NQ7m4szX2DT1jAmaH9gLXPRFRtR6Kpump",
+      "createdAt": "2026-11-03T02:39:50Z"
+    },
+    {
+      "address": "68BVetKaHYcVbAbYimFJCbjS6bHBNSNtDHmkLM15CFnE",
+      "dex": "pump-fun",
+      "name": "inu / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DAiwoNEeVefNzf9Tvt7gWmbnSpTzAydEqHvX4zoupump",
+      "createdAt": "2026-11-03T02:31:54Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

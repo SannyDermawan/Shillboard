@@ -1,0 +1,30 @@
+{
+  "address": "CMPgvtyfyQwXGeT8hDFGqegm5ehvJnmti7LMadjvpump",
+  "kind": "token",
+  "mint": "CMPgvtyfyQwXGeT8hDFGqegm5ehvJnmti7LMadjvpump",
+  "meta": {
+    "address": "CMPgvtyfyQwXGeT8hDFGqegm5ehvJnmti7LMadjvpump",
+    "name": "Choo Bot",
+    "symbol": "CHOOBOT",
+    "imageUrl": "https://assets.geckoterminal.com/ukqrxld1jr8b849tctcq39wetcpl"
+  },
+  "pools": [
+    {
+      "address": "E5X7xf7ro9CUkkFwetyJBU47gLBQVaUH3HM8Pcb5Cu7k",
+      "dex": "pumpswap",
+      "name": "CHOOBOT / SOL",
+      "reserveUsd": 1336.1748,
+      "baseTokenAddress": "CMPgvtyfyQwXGeT8hDFGqegm5ehvJnmti7LMadjvpump",
+      "createdAt": "2026-11-03T18:59:02Z"
+    },
+    {
+      "address": "3rhd3PbwpH1dqADhs8bTMyBGXNDxnfbogiCRwDfKMdAC",
+      "dex": "pump-fun",
+      "name": "CHOOBOT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CMPgvtyfyQwXGeT8hDFGqegm5ehvJnmti7LMadjvpump",
+      "createdAt": "2026-11-03T18:59:02Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

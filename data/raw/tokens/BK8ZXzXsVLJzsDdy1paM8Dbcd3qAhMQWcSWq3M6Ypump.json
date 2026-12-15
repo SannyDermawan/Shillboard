@@ -10,20 +10,20 @@
   },
   "pools": [
     {
+      "address": "2LjPfcwNotj5gDbeVGg8iKENTfgRan4MkMzvUM69fR72",
+      "dex": "pumpswap",
+      "name": "RWA / OPNW",
+      "reserveUsd": 5949.0189,
+      "baseTokenAddress": "BK8ZXzXsVLJzsDdy1paM8Dbcd3qAhMQWcSWq3M6Ypump",
+      "createdAt": "2026-11-10T20:23:48Z"
+    },
+    {
       "address": "YJ9HMq3iZkTAsb9uhzN55dyj5UENxRGUSNyjMxn57S4",
       "dex": "pump-fun",
       "name": "boyoyoing / RWA",
       "reserveUsd": 4975.3834,
       "baseTokenAddress": "Ex1AVwmiDvGqrNE43A4jc3U9uzhFtwFuKMXLSvqApump",
       "createdAt": "2026-11-10T20:34:15Z"
-    },
-    {
-      "address": "2LjPfcwNotj5gDbeVGg8iKENTfgRan4MkMzvUM69fR72",
-      "dex": "pumpswap",
-      "name": "RWA / OPNW",
-      "reserveUsd": 4842.3159,
-      "baseTokenAddress": "BK8ZXzXsVLJzsDdy1paM8Dbcd3qAhMQWcSWq3M6Ypump",
-      "createdAt": "2026-11-10T20:23:48Z"
     },
     {
       "address": "7KgH8eLtyqJWC6H8etr9tFVZ9MhaEP93QbR8BbVPQNBP",
@@ -170,5 +170,5 @@
       "createdAt": "2026-11-10T21:24:48Z"
     }
   ],
-  "checkedAt": 1797304794
+  "checkedAt": 1797366290
 }

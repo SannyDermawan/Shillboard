@@ -1,0 +1,38 @@
+{
+  "address": "FC26oeN3a1svdni7EFrGQBcCiAb8YuU5pZ2dfcwutKVC",
+  "kind": "token",
+  "mint": "FC26oeN3a1svdni7EFrGQBcCiAb8YuU5pZ2dfcwutKVC",
+  "meta": {
+    "address": "FC26oeN3a1svdni7EFrGQBcCiAb8YuU5pZ2dfcwutKVC",
+    "name": "Justice for Learjet",
+    "symbol": "LEARJET",
+    "imageUrl": "https://assets.geckoterminal.com/mukqe2zaibk0v4t7zgycpujw0k0i"
+  },
+  "pools": [
+    {
+      "address": "2ACdjwdAKDrecPYRMXEVzG9ExBgsga1dQ8hGC6wV2h8B",
+      "dex": "meteora-damm-v2",
+      "name": "LEARJET / SOL",
+      "reserveUsd": 0.0071,
+      "baseTokenAddress": "FC26oeN3a1svdni7EFrGQBcCiAb8YuU5pZ2dfcwutKVC",
+      "createdAt": "2026-11-01T22:48:55Z"
+    },
+    {
+      "address": "63eMCFEZAkg6Usvi77NWzD9NYtZFyAnNgQx2xmAmKW3a",
+      "dex": "pumpswap",
+      "name": "LEARJET / SOL",
+      "reserveUsd": 5.90503667271979e-7,
+      "baseTokenAddress": "FC26oeN3a1svdni7EFrGQBcCiAb8YuU5pZ2dfcwutKVC",
+      "createdAt": "2026-11-01T22:48:56Z"
+    },
+    {
+      "address": "BqoK7i7Pk5xCnbQ7Vr8ZqX8uRm984E4dxNZSxHM2AqMz",
+      "dex": "meteora-dbc",
+      "name": "LEARJET / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FC26oeN3a1svdni7EFrGQBcCiAb8YuU5pZ2dfcwutKVC",
+      "createdAt": "2026-11-01T22:48:55Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,46 @@
+{
+  "address": "6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ",
+  "kind": "token",
+  "mint": "6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ",
+  "meta": {
+    "address": "6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ",
+    "name": "Lean PQC",
+    "symbol": "LPQC",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "863RKyzcbcAx1JxsBGQotUgmXvtEDe7p5DzSbd9pa4tc",
+      "dex": "pumpswap",
+      "name": "LPQC / SOL",
+      "reserveUsd": 2295.1572,
+      "baseTokenAddress": "6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ",
+      "createdAt": "2026-12-05T20:07:15Z"
+    },
+    {
+      "address": "5GvXp3HHrvuR1zX7tstP1jp6R91u8vDxy5jt5Srdsweq",
+      "dex": "pump-fun",
+      "name": "TEK / LPQC",
+      "reserveUsd": 599.1502,
+      "baseTokenAddress": "88VWdJ4LWE22rMPbVtqraXgu6Z2CqtAJunqYYwMUpump",
+      "createdAt": "2026-12-06T01:05:34Z"
+    },
+    {
+      "address": "75seemoNBn9JTkdwpuzLtqDqh6RiEkWN7EAP9MQNxxDy",
+      "dex": "meteora",
+      "name": "LPQC / SOL",
+      "reserveUsd": 374.3225,
+      "baseTokenAddress": "6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ",
+      "createdAt": "2026-12-06T16:29:28Z"
+    },
+    {
+      "address": "EiiK1aosmvRDMbngy1DCVZnNRjLCicepe74cTjgz1TKp",
+      "dex": "pump-fun",
+      "name": "LPQC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ",
+      "createdAt": "2026-12-04T21:19:02Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

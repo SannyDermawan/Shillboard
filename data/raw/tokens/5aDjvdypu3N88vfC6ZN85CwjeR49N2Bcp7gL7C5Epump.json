@@ -1,0 +1,62 @@
+{
+  "address": "5aDjvdypu3N88vfC6ZN85CwjeR49N2Bcp7gL7C5Epump",
+  "kind": "token",
+  "mint": "5aDjvdypu3N88vfC6ZN85CwjeR49N2Bcp7gL7C5Epump",
+  "meta": {
+    "address": "5aDjvdypu3N88vfC6ZN85CwjeR49N2Bcp7gL7C5Epump",
+    "name": "Tax The Poor",
+    "symbol": "TTP",
+    "imageUrl": "https://assets.geckoterminal.com/609654a1l5oh1p2g6eq4z4cze3jt"
+  },
+  "pools": [
+    {
+      "address": "BpCBydZvMNDZ3wRYhAHCazD8jdKTorStDLX7q7RcGzVK",
+      "dex": "pumpswap",
+      "name": "TTP / SOL",
+      "reserveUsd": 1767.8912,
+      "baseTokenAddress": "5aDjvdypu3N88vfC6ZN85CwjeR49N2Bcp7gL7C5Epump",
+      "createdAt": "2026-11-06T16:36:57Z"
+    },
+    {
+      "address": "HX9gw8D9LspnKvND3nVWDdVXNdBFrFGSs82iDAAaPxAN",
+      "dex": "pump-fun",
+      "name": "Poor / TTP",
+      "reserveUsd": 869.7332,
+      "baseTokenAddress": "F5copYrGyCwGdEbYF4vkX7goULwz8m51qFPmgsx4pump",
+      "createdAt": "2026-11-06T17:34:40Z"
+    },
+    {
+      "address": "91nyfgZAEwzEp6RnPe6yDw99jUC6rN5gcCYqYi6iRQyu",
+      "dex": "pump-fun",
+      "name": "TAX / TTP",
+      "reserveUsd": 495.0756,
+      "baseTokenAddress": "8mGFgXFwC5psU8bfRePZZsbFp3r5rmUduytBd1Wfpump",
+      "createdAt": "2026-11-06T22:43:03Z"
+    },
+    {
+      "address": "3wSsvLuTkc1vfDkCrAMYU7mYGfpn9XQYpmkwDwcQ767o",
+      "dex": "meteora",
+      "name": "TTP / SOL",
+      "reserveUsd": 273.0484,
+      "baseTokenAddress": "5aDjvdypu3N88vfC6ZN85CwjeR49N2Bcp7gL7C5Epump",
+      "createdAt": "2026-11-06T17:21:49Z"
+    },
+    {
+      "address": "J7H96xKbgw785AUoBpztqKZAFFUY9VLqxuuWVwxtrbu4",
+      "dex": "pump-fun",
+      "name": "TTPCAT / TTP",
+      "reserveUsd": 131.6175,
+      "baseTokenAddress": "8nZrkRK57eyuGq1QTvMjfrnEWrnCsm7bTeFrUYUQpump",
+      "createdAt": "2026-11-06T16:19:00Z"
+    },
+    {
+      "address": "F8Dswsq9Uv7JzuMbJgmnvqB16GB69siYbLMTv1AVf7xb",
+      "dex": "pump-fun",
+      "name": "TTP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5aDjvdypu3N88vfC6ZN85CwjeR49N2Bcp7gL7C5Epump",
+      "createdAt": "2026-11-06T12:25:19Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

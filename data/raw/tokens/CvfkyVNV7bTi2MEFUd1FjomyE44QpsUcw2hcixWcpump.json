@@ -1,0 +1,30 @@
+{
+  "address": "CvfkyVNV7bTi2MEFUd1FjomyE44QpsUcw2hcixWcpump",
+  "kind": "token",
+  "mint": "CvfkyVNV7bTi2MEFUd1FjomyE44QpsUcw2hcixWcpump",
+  "meta": {
+    "address": "CvfkyVNV7bTi2MEFUd1FjomyE44QpsUcw2hcixWcpump",
+    "name": "Frontier Inu",
+    "symbol": "FI",
+    "imageUrl": "https://assets.geckoterminal.com/uoeqb74z3l7l4er8lp35iolc224g"
+  },
+  "pools": [
+    {
+      "address": "8jCVsbQgSwKnj2NQoFrohQRCw4gfS25Me9qwtSELU6id",
+      "dex": "pumpswap",
+      "name": "FI / SOL",
+      "reserveUsd": 1281.2485,
+      "baseTokenAddress": "CvfkyVNV7bTi2MEFUd1FjomyE44QpsUcw2hcixWcpump",
+      "createdAt": "2026-11-05T19:30:31Z"
+    },
+    {
+      "address": "6GrXNrPzZjjjEXs6MLVebckHYSkbQqNpKBdNGrNrvmmF",
+      "dex": "pump-fun",
+      "name": "FI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CvfkyVNV7bTi2MEFUd1FjomyE44QpsUcw2hcixWcpump",
+      "createdAt": "2026-11-05T19:24:18Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

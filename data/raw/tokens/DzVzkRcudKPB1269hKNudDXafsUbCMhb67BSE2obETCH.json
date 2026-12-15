@@ -1,0 +1,46 @@
+{
+  "address": "DzVzkRcudKPB1269hKNudDXafsUbCMhb67BSE2obETCH",
+  "kind": "token",
+  "mint": "DzVzkRcudKPB1269hKNudDXafsUbCMhb67BSE2obETCH",
+  "meta": {
+    "address": "DzVzkRcudKPB1269hKNudDXafsUbCMhb67BSE2obETCH",
+    "name": "Practical Quantum Safe Bitcoin",
+    "symbol": "PQSB",
+    "imageUrl": "https://assets.geckoterminal.com/0fsie5w2axbpm8q5u3mdbe4kybvo"
+  },
+  "pools": [
+    {
+      "address": "HnvXVkpB3qajzbQoCv2juWMxT6Yo8AwtD1tgWsz6h9Cd",
+      "dex": "pumpswap",
+      "name": "PQSB / WBTC",
+      "reserveUsd": 5826.9375,
+      "baseTokenAddress": "DzVzkRcudKPB1269hKNudDXafsUbCMhb67BSE2obETCH",
+      "createdAt": "2026-12-07T13:50:26Z"
+    },
+    {
+      "address": "4M68Z1AcH52MBCFRh2Nsw4UxMb8t8DAbVpeiMQfpuEdW",
+      "dex": "pump-fun",
+      "name": "lilo / PQSB",
+      "reserveUsd": 1003.6472,
+      "baseTokenAddress": "HoqUWgxj8W5aGcb4yxTPi1xoV3mnBDGTz9DaUEx7pump",
+      "createdAt": "2026-12-07T13:53:03Z"
+    },
+    {
+      "address": "8o5QDWdDLPLd9Y94qzLMVNmfntwvgw2HXbFs4ZBRohmm",
+      "dex": "meteora-damm-v2",
+      "name": "PQSB / SOL",
+      "reserveUsd": 4.26381444666199e-7,
+      "baseTokenAddress": "DzVzkRcudKPB1269hKNudDXafsUbCMhb67BSE2obETCH",
+      "createdAt": "2026-12-07T12:00:55Z"
+    },
+    {
+      "address": "HaELHQFxjUQStPQbJSmad6RVfsZJWAy7u6RF6mBzfEmJ",
+      "dex": "pump-fun",
+      "name": "PQSB / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DzVzkRcudKPB1269hKNudDXafsUbCMhb67BSE2obETCH",
+      "createdAt": "2026-12-07T09:35:29Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

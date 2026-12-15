@@ -1,0 +1,30 @@
+{
+  "address": "DxdY6uyPETSYejUMFwnKERPSPcsQii23tt6eEaJApump",
+  "kind": "token",
+  "mint": "DxdY6uyPETSYejUMFwnKERPSPcsQii23tt6eEaJApump",
+  "meta": {
+    "address": "DxdY6uyPETSYejUMFwnKERPSPcsQii23tt6eEaJApump",
+    "name": "Post-Quantum Cards",
+    "symbol": "PQC",
+    "imageUrl": "https://assets.geckoterminal.com/qn7ihjqnsm806pmeaanhnrejupoq"
+  },
+  "pools": [
+    {
+      "address": "5eKtYwbDt1BCXjcparu3rX7XP3RXdhfiExnP8XhzXDgi",
+      "dex": "pumpswap",
+      "name": "PQC / SOL",
+      "reserveUsd": 1228.7662,
+      "baseTokenAddress": "DxdY6uyPETSYejUMFwnKERPSPcsQii23tt6eEaJApump",
+      "createdAt": "2026-12-04T16:57:08Z"
+    },
+    {
+      "address": "G2Jjthbs95H1He9wj75ShgQXo6L5GCFJKxd4mPn2RxGi",
+      "dex": "pump-fun",
+      "name": "PQC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DxdY6uyPETSYejUMFwnKERPSPcsQii23tt6eEaJApump",
+      "createdAt": "2026-12-04T16:52:29Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

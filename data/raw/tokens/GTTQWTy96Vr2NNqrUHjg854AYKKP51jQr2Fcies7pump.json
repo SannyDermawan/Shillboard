@@ -1,0 +1,30 @@
+{
+  "address": "GTTQWTy96Vr2NNqrUHjg854AYKKP51jQr2Fcies7pump",
+  "kind": "token",
+  "mint": "GTTQWTy96Vr2NNqrUHjg854AYKKP51jQr2Fcies7pump",
+  "meta": {
+    "address": "GTTQWTy96Vr2NNqrUHjg854AYKKP51jQr2Fcies7pump",
+    "name": "LUNOX",
+    "symbol": "LUNOX",
+    "imageUrl": "https://assets.geckoterminal.com/istfhfwsyz5cfbt4stw16b8bdaqz"
+  },
+  "pools": [
+    {
+      "address": "Gnh9QAHHkYP3mVe8pzqkL4YHUCBbDHwfs4iBp3wkNztd",
+      "dex": "pumpswap",
+      "name": "LUNOX / SOL",
+      "reserveUsd": 1388.5712,
+      "baseTokenAddress": "GTTQWTy96Vr2NNqrUHjg854AYKKP51jQr2Fcies7pump",
+      "createdAt": "2026-11-06T02:53:34Z"
+    },
+    {
+      "address": "BQjt7FUEkvpf99FWnJje5tRkZENt8uNjxhJYd4T5Jyf5",
+      "dex": "pump-fun",
+      "name": "LUNOX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GTTQWTy96Vr2NNqrUHjg854AYKKP51jQr2Fcies7pump",
+      "createdAt": "2026-11-06T02:51:10Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,38 @@
+{
+  "address": "Bg7eRz7dgXL7dii7q4DNNv3uU9EuGH3Fea4r25jiXAeg",
+  "kind": "token",
+  "mint": "Bg7eRz7dgXL7dii7q4DNNv3uU9EuGH3Fea4r25jiXAeg",
+  "meta": {
+    "address": "Bg7eRz7dgXL7dii7q4DNNv3uU9EuGH3Fea4r25jiXAeg",
+    "name": "Alouatta Iroi",
+    "symbol": "Iroi",
+    "imageUrl": "https://assets.geckoterminal.com/6ds4qvv4sikhk2ehokmekrzzpy08"
+  },
+  "pools": [
+    {
+      "address": "AKDbqoTJYj99Agt9ghKE2aPrU93y3jvNK7j8r5i1EBGy",
+      "dex": "pumpswap",
+      "name": "Iroi / SOL",
+      "reserveUsd": 2160.6884,
+      "baseTokenAddress": "Bg7eRz7dgXL7dii7q4DNNv3uU9EuGH3Fea4r25jiXAeg",
+      "createdAt": "2026-11-03T18:58:55Z"
+    },
+    {
+      "address": "DNdwbbyXYLjUiYrNbqspY8DUgNJVc7ANE3aYGEwHXN6a",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / Iroi",
+      "reserveUsd": 3.301160516e-10,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-11-03T18:59:59Z"
+    },
+    {
+      "address": "5ZkHDMQGgHSUHw4wZNQHJBzfS1631prdpaYMWRFyAAax",
+      "dex": "pump-fun",
+      "name": "Iroi / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Bg7eRz7dgXL7dii7q4DNNv3uU9EuGH3Fea4r25jiXAeg",
+      "createdAt": "2026-11-03T18:58:17Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

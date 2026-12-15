@@ -1,0 +1,30 @@
+{
+  "address": "GoA8Eo4ywZp4FZAEetZF4EFqyiCUr8NbdtgEjJdBpump",
+  "kind": "token",
+  "mint": "GoA8Eo4ywZp4FZAEetZF4EFqyiCUr8NbdtgEjJdBpump",
+  "meta": {
+    "address": "GoA8Eo4ywZp4FZAEetZF4EFqyiCUr8NbdtgEjJdBpump",
+    "name": "Bet on Elonguy",
+    "symbol": "ELONGUY",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "Em7yNJcC3P1p3GvbkX1kZGWkv7BznoFJT8jXsW4ZnU6D",
+      "dex": "pumpswap",
+      "name": "ELONGUY / SOL",
+      "reserveUsd": 1261.9257,
+      "baseTokenAddress": "GoA8Eo4ywZp4FZAEetZF4EFqyiCUr8NbdtgEjJdBpump",
+      "createdAt": "2026-10-31T15:30:35Z"
+    },
+    {
+      "address": "CUvoDWu4r6kqagFxCxEoCgU4uP8EpwPtKVCVSz7JVMT3",
+      "dex": "pump-fun",
+      "name": "ELONGUY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GoA8Eo4ywZp4FZAEetZF4EFqyiCUr8NbdtgEjJdBpump",
+      "createdAt": "2026-10-31T15:26:25Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,54 @@
+{
+  "address": "FSWdS44P1vatSVnUved9VPBngyfXL3GDvT78J9tFtsYR",
+  "kind": "token",
+  "mint": "FSWdS44P1vatSVnUved9VPBngyfXL3GDvT78J9tFtsYR",
+  "meta": {
+    "address": "FSWdS44P1vatSVnUved9VPBngyfXL3GDvT78J9tFtsYR",
+    "name": "QuagBob",
+    "symbol": "QuagBob",
+    "imageUrl": "https://assets.geckoterminal.com/0jr3lrv7frcejr9ktp1pjriyah48"
+  },
+  "pools": [
+    {
+      "address": "GLw2mepvNjNksC99PFhpdA5nhk1MZSpGrYJyW6Yhoj7H",
+      "dex": "pump-fun",
+      "name": "QuagBob / SOL",
+      "reserveUsd": 5014.0375,
+      "baseTokenAddress": "FSWdS44P1vatSVnUved9VPBngyfXL3GDvT78J9tFtsYR",
+      "createdAt": "2026-12-06T14:01:44Z"
+    },
+    {
+      "address": "G9skPbLPUufipGXEFDfEGaqX4cvXmmxyvdN3bfkaVcUH",
+      "dex": "pumpswap",
+      "name": "QuagBob / SOL",
+      "reserveUsd": 1290.6986,
+      "baseTokenAddress": "FSWdS44P1vatSVnUved9VPBngyfXL3GDvT78J9tFtsYR",
+      "createdAt": "2026-12-06T14:08:17Z"
+    },
+    {
+      "address": "CQjTkm6NuNuFEP9ZTnp1YTq93sWrGtaLnZEtUs5MFe7K",
+      "dex": "pump-fun",
+      "name": "POWN / QuagBob",
+      "reserveUsd": 706.136,
+      "baseTokenAddress": "HCSze6dbEJYHDtPmYRyQy9mRHXF1CWgSRmihHsopump",
+      "createdAt": "2026-12-06T14:06:40Z"
+    },
+    {
+      "address": "7vZgvrjPJs16MdsLNAVDGDkDjxe4csR8ZkgLNtw28qbi",
+      "dex": "pump-fun",
+      "name": "CUPSEYPOO / QuagBob",
+      "reserveUsd": 563.2101,
+      "baseTokenAddress": "8sRccQf26iFmppsG2ey6AvSYSVyxSpr3y5a9HHy6on2o",
+      "createdAt": "2026-12-06T14:07:18Z"
+    },
+    {
+      "address": "FXXoD2dRW46utFNKWWfLic6Mb3ZyN1MpnJR2t2dcYtFv",
+      "dex": "pump-fun",
+      "name": "Freakbob / QuagBob",
+      "reserveUsd": 324.337,
+      "baseTokenAddress": "BSN7RnXPEAh7PrCKhMHztoT539vXias7EJC6gDN5yCaH",
+      "createdAt": "2026-12-06T14:09:34Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

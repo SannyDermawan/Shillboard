@@ -1,0 +1,30 @@
+{
+  "address": "FWTurdziu8qVHLc61kvRc4UzMgG5c76DdzowYhL1pump",
+  "kind": "token",
+  "mint": "FWTurdziu8qVHLc61kvRc4UzMgG5c76DdzowYhL1pump",
+  "meta": {
+    "address": "FWTurdziu8qVHLc61kvRc4UzMgG5c76DdzowYhL1pump",
+    "name": "perpscape.quest",
+    "symbol": "PerpScape",
+    "imageUrl": "https://assets.geckoterminal.com/b16yio245jtt08926qawxndr8uvq"
+  },
+  "pools": [
+    {
+      "address": "BsumUmTPRuKASrR8MKjQNjC15nQuvA2F6NMtuwmzDYDg",
+      "dex": "meteora-damm-v2",
+      "name": "PerpScape / SOL",
+      "reserveUsd": 0.00000173511820016436,
+      "baseTokenAddress": "FWTurdziu8qVHLc61kvRc4UzMgG5c76DdzowYhL1pump",
+      "createdAt": "2026-11-04T10:22:03Z"
+    },
+    {
+      "address": "Ha8T9zTADDokZNMqrYZL82urKypgCdE4QkwiurGnn2CN",
+      "dex": "pump-fun",
+      "name": "PerpScape / Percolator",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FWTurdziu8qVHLc61kvRc4UzMgG5c76DdzowYhL1pump",
+      "createdAt": "2026-11-04T09:02:11Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

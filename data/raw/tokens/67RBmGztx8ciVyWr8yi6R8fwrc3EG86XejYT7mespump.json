@@ -1,0 +1,46 @@
+{
+  "address": "67RBmGztx8ciVyWr8yi6R8fwrc3EG86XejYT7mespump",
+  "kind": "token",
+  "mint": "67RBmGztx8ciVyWr8yi6R8fwrc3EG86XejYT7mespump",
+  "meta": {
+    "address": "67RBmGztx8ciVyWr8yi6R8fwrc3EG86XejYT7mespump",
+    "name": "METEORITE",
+    "symbol": "METEORITE",
+    "imageUrl": "https://assets.geckoterminal.com/pt4tlomfbl4et2pf24ut85b8jomf"
+  },
+  "pools": [
+    {
+      "address": "8qfdKTa5Mub2DxLVyXkAq6c3skV6sdba5WGNChmQRVk4",
+      "dex": "pumpswap",
+      "name": "METEORITE / SOL",
+      "reserveUsd": 1976.26,
+      "baseTokenAddress": "67RBmGztx8ciVyWr8yi6R8fwrc3EG86XejYT7mespump",
+      "createdAt": "2026-11-03T03:57:59Z"
+    },
+    {
+      "address": "G7dtFj6pJQNuWZVJ5DnCMkoprsxNhNLXqP2RnFBcj2Ub",
+      "dex": "meteora",
+      "name": "METEORITE / SOL",
+      "reserveUsd": 893.5616,
+      "baseTokenAddress": "67RBmGztx8ciVyWr8yi6R8fwrc3EG86XejYT7mespump",
+      "createdAt": "2026-11-03T09:49:28Z"
+    },
+    {
+      "address": "6mSzWoxZLy1KqqwvpLQD8pcaWY85kFKxtwHy8v2n4XMW",
+      "dex": "orca",
+      "name": "METEORITE / SOL",
+      "reserveUsd": 55.9626,
+      "baseTokenAddress": "67RBmGztx8ciVyWr8yi6R8fwrc3EG86XejYT7mespump",
+      "createdAt": "2026-11-03T07:07:48Z"
+    },
+    {
+      "address": "8KndFyWYsWKFZQXPEAEWKfjj5rMkdFQRVBHwA6LnAjww",
+      "dex": "pump-fun",
+      "name": "METEORITE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "67RBmGztx8ciVyWr8yi6R8fwrc3EG86XejYT7mespump",
+      "createdAt": "2026-11-03T03:56:44Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "8AszYSjzNAbqGywVeJDSizLuvn55zBuWbByPbxzEpump",
+  "kind": "token",
+  "mint": "8AszYSjzNAbqGywVeJDSizLuvn55zBuWbByPbxzEpump",
+  "meta": {
+    "address": "8AszYSjzNAbqGywVeJDSizLuvn55zBuWbByPbxzEpump",
+    "name": "Looksmaxing",
+    "symbol": "Looksmaxing",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "GJNZTEEpFftUwBEAKq1tr4bCw7gLqpe88FpCV4CpNFg",
+      "dex": "pumpswap",
+      "name": "Looksmaxing / SOL",
+      "reserveUsd": 1182.7979,
+      "baseTokenAddress": "8AszYSjzNAbqGywVeJDSizLuvn55zBuWbByPbxzEpump",
+      "createdAt": "2026-12-15T15:14:46Z"
+    },
+    {
+      "address": "D1ZphR2u1oWF8dhteaecLZNYFjMqXS2f5EW7kMpTSUvC",
+      "dex": "pump-fun",
+      "name": "Looksmaxing / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8AszYSjzNAbqGywVeJDSizLuvn55zBuWbByPbxzEpump",
+      "createdAt": "2026-12-15T15:12:09Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

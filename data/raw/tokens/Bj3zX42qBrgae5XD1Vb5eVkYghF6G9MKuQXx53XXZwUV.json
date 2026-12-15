@@ -1,0 +1,38 @@
+{
+  "address": "Bj3zX42qBrgae5XD1Vb5eVkYghF6G9MKuQXx53XXZwUV",
+  "kind": "token",
+  "mint": "Bj3zX42qBrgae5XD1Vb5eVkYghF6G9MKuQXx53XXZwUV",
+  "meta": {
+    "address": "Bj3zX42qBrgae5XD1Vb5eVkYghF6G9MKuQXx53XXZwUV",
+    "name": "FUN",
+    "symbol": "FUN",
+    "imageUrl": "https://assets.geckoterminal.com/5oqwwhikfbqbutl6c0opqjleh2jo"
+  },
+  "pools": [
+    {
+      "address": "5wbSsuPUkgy2tTBMr9knVCmWQt78ziZtGb8GkDcGso3H",
+      "dex": "meteora-damm-v2",
+      "name": "FUN / SOL",
+      "reserveUsd": 3709.2744,
+      "baseTokenAddress": "Bj3zX42qBrgae5XD1Vb5eVkYghF6G9MKuQXx53XXZwUV",
+      "createdAt": "2026-11-03T15:29:42Z"
+    },
+    {
+      "address": "FTHvottE4pTyQvbw3W7kKbXusRF8JYQyJz5t5de2uLRX",
+      "dex": "meteora-dbc",
+      "name": "FUN / SOL",
+      "reserveUsd": 343.3688,
+      "baseTokenAddress": "Bj3zX42qBrgae5XD1Vb5eVkYghF6G9MKuQXx53XXZwUV",
+      "createdAt": "2026-11-03T15:29:30Z"
+    },
+    {
+      "address": "3dPBTya7AMNpBAiDhCHBnuKpym4xxzsR6ahxPeesJBah",
+      "dex": "meteora",
+      "name": "FUN / SOL",
+      "reserveUsd": 145.9214,
+      "baseTokenAddress": "Bj3zX42qBrgae5XD1Vb5eVkYghF6G9MKuQXx53XXZwUV",
+      "createdAt": "2026-11-03T15:34:20Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

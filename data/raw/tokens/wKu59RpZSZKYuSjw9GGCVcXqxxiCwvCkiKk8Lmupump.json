@@ -1,0 +1,30 @@
+{
+  "address": "wKu59RpZSZKYuSjw9GGCVcXqxxiCwvCkiKk8Lmupump",
+  "kind": "token",
+  "mint": "wKu59RpZSZKYuSjw9GGCVcXqxxiCwvCkiKk8Lmupump",
+  "meta": {
+    "address": "wKu59RpZSZKYuSjw9GGCVcXqxxiCwvCkiKk8Lmupump",
+    "name": "ROBINHOOD",
+    "symbol": "Robinhood",
+    "imageUrl": "https://assets.geckoterminal.com/n15m7b5672sfgdw15gkmi4ik66ha"
+  },
+  "pools": [
+    {
+      "address": "6VV6XiDRhfRP22jeaKsVL7L2QPbb5vkQhT9No6mViJcJ",
+      "dex": "pumpswap",
+      "name": "Robinhood / SOL",
+      "reserveUsd": 1265.2653,
+      "baseTokenAddress": "wKu59RpZSZKYuSjw9GGCVcXqxxiCwvCkiKk8Lmupump",
+      "createdAt": "2026-11-03T08:25:04Z"
+    },
+    {
+      "address": "7zrKka4re8jASXMZBLCvjyvDQZrfdY7LH9w5Gf2mERN7",
+      "dex": "pump-fun",
+      "name": "Robinhood / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "wKu59RpZSZKYuSjw9GGCVcXqxxiCwvCkiKk8Lmupump",
+      "createdAt": "2026-11-03T08:25:04Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

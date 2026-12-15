@@ -1,0 +1,30 @@
+{
+  "address": "4cuAN6K3toKpah4YeNyHu9jUcChRjB9kjnUfxUJEpump",
+  "kind": "token",
+  "mint": "4cuAN6K3toKpah4YeNyHu9jUcChRjB9kjnUfxUJEpump",
+  "meta": {
+    "address": "4cuAN6K3toKpah4YeNyHu9jUcChRjB9kjnUfxUJEpump",
+    "name": "Rico",
+    "symbol": "RICO",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "8wkQByJYmkhKapxKkYiuqFpowyYwaGePCR49aybPJT2W",
+      "dex": "pumpswap",
+      "name": "RICO / SOL",
+      "reserveUsd": 1338.0071,
+      "baseTokenAddress": "4cuAN6K3toKpah4YeNyHu9jUcChRjB9kjnUfxUJEpump",
+      "createdAt": "2026-11-02T16:37:12Z"
+    },
+    {
+      "address": "6oRpWXA3TweH68KfkAvX8pDeBRPLhWt7tLA6szGiNZC4",
+      "dex": "pump-fun",
+      "name": "RICO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4cuAN6K3toKpah4YeNyHu9jUcChRjB9kjnUfxUJEpump",
+      "createdAt": "2026-11-02T16:27:13Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

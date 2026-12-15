@@ -1,0 +1,54 @@
+{
+  "address": "141XGGGB1RZ9YTxmgMm92tavRwjH19YndJtB3aEwAYgK",
+  "kind": "token",
+  "mint": "141XGGGB1RZ9YTxmgMm92tavRwjH19YndJtB3aEwAYgK",
+  "meta": {
+    "address": "141XGGGB1RZ9YTxmgMm92tavRwjH19YndJtB3aEwAYgK",
+    "name": "Burn it",
+    "symbol": "BURNIT",
+    "imageUrl": "https://assets.geckoterminal.com/5l21hwneu0mhz76vqaiz1s5jsykf"
+  },
+  "pools": [
+    {
+      "address": "9bbt6hrU5sGw6o7hRiUsiCM4uvLvS1HpFiywmJqciFBa",
+      "dex": "pumpswap",
+      "name": "BURNIT / SOL",
+      "reserveUsd": 1582.794,
+      "baseTokenAddress": "141XGGGB1RZ9YTxmgMm92tavRwjH19YndJtB3aEwAYgK",
+      "createdAt": "2026-11-05T18:15:45Z"
+    },
+    {
+      "address": "A2Jpek6YsqLRtUPefXG5Qtc5CWe5QHyofMNEnRwMQHCG",
+      "dex": "pump-fun",
+      "name": "BCAT / BURNIT",
+      "reserveUsd": 1361.0379,
+      "baseTokenAddress": "8pHZhfDDhWY1KyzjYdg5iHhfanwh3Wuv2aQTQ38vpump",
+      "createdAt": "2026-11-05T17:41:22Z"
+    },
+    {
+      "address": "DQ4AMR5yuUz76RXvjQN9TxuzHVrEqi61uPsDbDp1Agui",
+      "dex": "pump-fun",
+      "name": "BURNCAT / BURNIT",
+      "reserveUsd": 90.1209,
+      "baseTokenAddress": "HzV6juAyZY3qwDdMyJv6GhQyJLrk8DKG7QhRXaGnpump",
+      "createdAt": "2026-11-05T17:40:20Z"
+    },
+    {
+      "address": "21kBfRQcMGzPMgwW4REw5ZBX1yv8umHWDgXXBCKF7A6w",
+      "dex": "pump-fun",
+      "name": "BURNINU / BURNIT",
+      "reserveUsd": 83.7435,
+      "baseTokenAddress": "BwBzWyLBPCdVwuw1fLZ6zWHdaqSTrfc2FGhmcBm5pump",
+      "createdAt": "2026-11-05T17:41:28Z"
+    },
+    {
+      "address": "5ZALBNxdCj43vEJhhfSxZiFvfLd8kdrGzoZz8noqs56P",
+      "dex": "pump-fun",
+      "name": "BURNIT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "141XGGGB1RZ9YTxmgMm92tavRwjH19YndJtB3aEwAYgK",
+      "createdAt": "2026-11-05T17:21:20Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

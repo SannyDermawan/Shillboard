@@ -1,0 +1,30 @@
+{
+  "address": "3vajh3wXe3EuLSXfSaCikyoCnzyhUJ3KPSoFhyAgpump",
+  "kind": "token",
+  "mint": "3vajh3wXe3EuLSXfSaCikyoCnzyhUJ3KPSoFhyAgpump",
+  "meta": {
+    "address": "3vajh3wXe3EuLSXfSaCikyoCnzyhUJ3KPSoFhyAgpump",
+    "name": "Prefire",
+    "symbol": "PREFIRE",
+    "imageUrl": "https://assets.geckoterminal.com/dtfrk0lfg6gd246om0msdhpig96i"
+  },
+  "pools": [
+    {
+      "address": "DmeYJaAGWGqvugcgTnHCchzjXyZgfiM3Pdc8VZmfggvo",
+      "dex": "pumpswap",
+      "name": "PREFIRE / SOL",
+      "reserveUsd": 1720.0774,
+      "baseTokenAddress": "3vajh3wXe3EuLSXfSaCikyoCnzyhUJ3KPSoFhyAgpump",
+      "createdAt": "2026-11-04T15:31:32Z"
+    },
+    {
+      "address": "2qeErmNLQTviixvSTozpMkaUaCQLV7uVk1X9vBqbLmaQ",
+      "dex": "pump-fun",
+      "name": "PREFIRE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3vajh3wXe3EuLSXfSaCikyoCnzyhUJ3KPSoFhyAgpump",
+      "createdAt": "2026-11-04T14:26:37Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

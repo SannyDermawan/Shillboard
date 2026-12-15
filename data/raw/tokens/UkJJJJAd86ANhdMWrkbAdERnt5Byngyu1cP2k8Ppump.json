@@ -1,0 +1,30 @@
+{
+  "address": "UkJJJJAd86ANhdMWrkbAdERnt5Byngyu1cP2k8Ppump",
+  "kind": "token",
+  "mint": "UkJJJJAd86ANhdMWrkbAdERnt5Byngyu1cP2k8Ppump",
+  "meta": {
+    "address": "UkJJJJAd86ANhdMWrkbAdERnt5Byngyu1cP2k8Ppump",
+    "name": "SANTA WADDLE",
+    "symbol": "WADDLE",
+    "imageUrl": "https://assets.geckoterminal.com/z7q6s2xzh6k753fz5qbg8ybndajt"
+  },
+  "pools": [
+    {
+      "address": "3kB5VYUQDjrCh3B1bFs4xTonWAfifWygPuHEswpM74jz",
+      "dex": "pumpswap",
+      "name": "WADDLE / SOL",
+      "reserveUsd": 1266.4991,
+      "baseTokenAddress": "UkJJJJAd86ANhdMWrkbAdERnt5Byngyu1cP2k8Ppump",
+      "createdAt": "2026-12-07T08:16:41Z"
+    },
+    {
+      "address": "EjsjXx7svuCskCYCEhzY99wpPuqMhGUZ4Cx7qmoZmsY7",
+      "dex": "pump-fun",
+      "name": "WADDLE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "UkJJJJAd86ANhdMWrkbAdERnt5Byngyu1cP2k8Ppump",
+      "createdAt": "2026-12-07T05:02:15Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

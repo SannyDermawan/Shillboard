@@ -1,0 +1,38 @@
+{
+  "address": "GrP9Ej7FzDcxHKTfLSywEofwVrWTzUAsnC4TM86Tpump",
+  "kind": "token",
+  "mint": "GrP9Ej7FzDcxHKTfLSywEofwVrWTzUAsnC4TM86Tpump",
+  "meta": {
+    "address": "GrP9Ej7FzDcxHKTfLSywEofwVrWTzUAsnC4TM86Tpump",
+    "name": "EEAGLE",
+    "symbol": "EEGL",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "7y7rYbtDmb8BLgktsxmtg7wCyAP91thp7fRhrhusqMYh",
+      "dex": "pumpswap",
+      "name": "EEGL / PUMP",
+      "reserveUsd": 2441.5241,
+      "baseTokenAddress": "GrP9Ej7FzDcxHKTfLSywEofwVrWTzUAsnC4TM86Tpump",
+      "createdAt": "2026-10-29T18:06:55Z"
+    },
+    {
+      "address": "AUY21waoarndSYZ1qGsd72HGBr2r187L73ug5L1sAKnS",
+      "dex": "pump-fun",
+      "name": "EEGL / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GrP9Ej7FzDcxHKTfLSywEofwVrWTzUAsnC4TM86Tpump",
+      "createdAt": "2026-10-29T18:06:03Z"
+    },
+    {
+      "address": "Ga5gm4MofytnFJydD5htFp6yZ13Aa979kiPV67mB3Rax",
+      "dex": "manifest",
+      "name": "EEGL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GrP9Ej7FzDcxHKTfLSywEofwVrWTzUAsnC4TM86Tpump",
+      "createdAt": "2026-11-06T19:08:11Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

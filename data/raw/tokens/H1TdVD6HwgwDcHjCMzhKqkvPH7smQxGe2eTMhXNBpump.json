@@ -1,0 +1,38 @@
+{
+  "address": "H1TdVD6HwgwDcHjCMzhKqkvPH7smQxGe2eTMhXNBpump",
+  "kind": "token",
+  "mint": "H1TdVD6HwgwDcHjCMzhKqkvPH7smQxGe2eTMhXNBpump",
+  "meta": {
+    "address": "H1TdVD6HwgwDcHjCMzhKqkvPH7smQxGe2eTMhXNBpump",
+    "name": "ASTEX",
+    "symbol": "ASTEX",
+    "imageUrl": "https://assets.geckoterminal.com/jk8usra89la17wdu9qeiqv7szjds"
+  },
+  "pools": [
+    {
+      "address": "5ULgTbrbXMWzoTnQmpurNZfQ3QAWxi1AYC5BqZmf4eMN",
+      "dex": "pumpswap",
+      "name": "ASTEX / SOL",
+      "reserveUsd": 1557.9814,
+      "baseTokenAddress": "H1TdVD6HwgwDcHjCMzhKqkvPH7smQxGe2eTMhXNBpump",
+      "createdAt": "2026-11-10T02:55:15Z"
+    },
+    {
+      "address": "2xPuVMv6ngKtkmWXCykRXtUhfBeeXSAkvizPjeYzf6C9",
+      "dex": "meteora-damm-v2",
+      "name": "ASTEX / SOL",
+      "reserveUsd": 3.45121064953911e-7,
+      "baseTokenAddress": "H1TdVD6HwgwDcHjCMzhKqkvPH7smQxGe2eTMhXNBpump",
+      "createdAt": "2026-11-10T03:06:25Z"
+    },
+    {
+      "address": "FQxiMZ225s5UBewCgMhKa771BkMD9voUVxogVgNMLC6a",
+      "dex": "pump-fun",
+      "name": "ASTEX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "H1TdVD6HwgwDcHjCMzhKqkvPH7smQxGe2eTMhXNBpump",
+      "createdAt": "2026-11-10T02:53:15Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

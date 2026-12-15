@@ -1,0 +1,54 @@
+{
+  "address": "9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT",
+  "kind": "token",
+  "mint": "9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT",
+  "meta": {
+    "address": "9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT",
+    "name": "The Fire Goat",
+    "symbol": "FIREGOAT",
+    "imageUrl": "https://assets.geckoterminal.com/43dtvn9uq13neldjezcqi1gkk5c0"
+  },
+  "pools": [
+    {
+      "address": "AuBab6oGZeSY1dzDgizMeZXb7nHs3g2RzAMEcXWDbxyv",
+      "dex": "pumpswap",
+      "name": "FIREGOAT / SOL",
+      "reserveUsd": 1336.5642,
+      "baseTokenAddress": "9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT",
+      "createdAt": "2026-12-08T08:13:52Z"
+    },
+    {
+      "address": "9PpenwUFJc2LWpWcf62CpvfEL5D3VKASpihCKDLPwUVS",
+      "dex": "pump-fun",
+      "name": "FINEGOAT / FIREGOAT",
+      "reserveUsd": 364.4976,
+      "baseTokenAddress": "FXa5WmYerz7i5XSagPGU3LZkhf8xSQFdXzSj4eT5pump",
+      "createdAt": "2026-12-08T08:21:16Z"
+    },
+    {
+      "address": "52vTWWzSUzv7oXQsUEGyQXnNjeo3wpSGpxB8dHCgzkvS",
+      "dex": "pump-fun",
+      "name": "Fireball / FIREGOAT",
+      "reserveUsd": 224.1671,
+      "baseTokenAddress": "7ijCvK2jo3n25rdqvyq3Dx6VVmDFibi2FipEtt9srqmf",
+      "createdAt": "2026-12-08T08:15:49Z"
+    },
+    {
+      "address": "6Ejuk8ejHq8VVCLbb5BAxKkHnh2hqLSURyemdfMesdn4",
+      "dex": "meteora-damm-v2",
+      "name": "FIREGOAT / SOL",
+      "reserveUsd": 4.799129033e-7,
+      "baseTokenAddress": "9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT",
+      "createdAt": "2026-12-08T08:09:47Z"
+    },
+    {
+      "address": "FrKtx6Xjh27tgmsKvzqYFQugPZz52AXdgHrGfqDRaQ7P",
+      "dex": "pump-fun",
+      "name": "FIREGOAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT",
+      "createdAt": "2026-12-08T08:00:34Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

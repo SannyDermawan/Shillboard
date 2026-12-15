@@ -1,0 +1,30 @@
+{
+  "address": "2vC5tHTuFmoABMg7b2WefHFTTXC1eQGgmyUdnerRpump",
+  "kind": "token",
+  "mint": "2vC5tHTuFmoABMg7b2WefHFTTXC1eQGgmyUdnerRpump",
+  "meta": {
+    "address": "2vC5tHTuFmoABMg7b2WefHFTTXC1eQGgmyUdnerRpump",
+    "name": "Ark",
+    "symbol": "Ark",
+    "imageUrl": "https://assets.geckoterminal.com/lfowvo3hhv9ls6p4224gtgkpnqwf"
+  },
+  "pools": [
+    {
+      "address": "WCr6AUbFU2mmLUWUcWftVkRAj612fW4wXmwBj7WS94D",
+      "dex": "pumpswap",
+      "name": "Ark / SOL",
+      "reserveUsd": 1300.0424,
+      "baseTokenAddress": "2vC5tHTuFmoABMg7b2WefHFTTXC1eQGgmyUdnerRpump",
+      "createdAt": "2026-12-06T02:44:38Z"
+    },
+    {
+      "address": "E6bmmyfGjEKo9TCy91xhcEwB3pu2u2xdiKFDQdJT3HWr",
+      "dex": "pump-fun",
+      "name": "Ark / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2vC5tHTuFmoABMg7b2WefHFTTXC1eQGgmyUdnerRpump",
+      "createdAt": "2026-12-06T02:43:39Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

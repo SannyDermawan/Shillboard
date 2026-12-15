@@ -1,0 +1,46 @@
+{
+  "address": "HpfpdYh8kaDU5BJHyTgJqshoybhCiT7x8CqwKSikpump",
+  "kind": "token",
+  "mint": "HpfpdYh8kaDU5BJHyTgJqshoybhCiT7x8CqwKSikpump",
+  "meta": {
+    "address": "HpfpdYh8kaDU5BJHyTgJqshoybhCiT7x8CqwKSikpump",
+    "name": "犀望",
+    "symbol": "犀望",
+    "imageUrl": "https://assets.geckoterminal.com/jlxzctt0yc1dy3s908iy3iuv2vx4"
+  },
+  "pools": [
+    {
+      "address": "F1kqX9Du52fMuoSEqJcZTKC1fMbjbpnxf4doPragD4hd",
+      "dex": "pumpswap",
+      "name": "犀望 / SOL",
+      "reserveUsd": 1873.2199,
+      "baseTokenAddress": "HpfpdYh8kaDU5BJHyTgJqshoybhCiT7x8CqwKSikpump",
+      "createdAt": "2026-11-08T10:31:06Z"
+    },
+    {
+      "address": "2x8RLbjCbfhnmBwuG6HiixiZprwbPhRe5BoTgHCJMPZu",
+      "dex": "pump-fun",
+      "name": "Rhino / 犀望",
+      "reserveUsd": 168.563,
+      "baseTokenAddress": "7bMJTe4xGZixAGB1KR9bnBCas5AcEHzQzF9iX249pump",
+      "createdAt": "2026-11-08T10:38:33Z"
+    },
+    {
+      "address": "DQwy248kwjmXobUhUFETAFeW4Kfyn2nne1cJEW4HS6D9",
+      "dex": "pump-fun",
+      "name": "宝厘望 / 犀望",
+      "reserveUsd": 76.6491,
+      "baseTokenAddress": "5SbgxNdPS44m9iVf5Z1txMXK24vawUrLPXoBWJ6apump",
+      "createdAt": "2026-11-08T10:04:32Z"
+    },
+    {
+      "address": "43H8XjRvvXRb7z7RUtgjzLRpitzGCuK2E3UhBKBNstvi",
+      "dex": "pump-fun",
+      "name": "犀望 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HpfpdYh8kaDU5BJHyTgJqshoybhCiT7x8CqwKSikpump",
+      "createdAt": "2026-11-08T09:46:02Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

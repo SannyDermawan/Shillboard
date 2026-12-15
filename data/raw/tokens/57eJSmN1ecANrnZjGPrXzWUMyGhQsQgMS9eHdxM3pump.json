@@ -1,0 +1,30 @@
+{
+  "address": "57eJSmN1ecANrnZjGPrXzWUMyGhQsQgMS9eHdxM3pump",
+  "kind": "token",
+  "mint": "57eJSmN1ecANrnZjGPrXzWUMyGhQsQgMS9eHdxM3pump",
+  "meta": {
+    "address": "57eJSmN1ecANrnZjGPrXzWUMyGhQsQgMS9eHdxM3pump",
+    "name": "Mamesuke Stonk",
+    "symbol": "MameStonk",
+    "imageUrl": "https://assets.geckoterminal.com/85pkag8wmxheqsvlnynsf3u4w2vm"
+  },
+  "pools": [
+    {
+      "address": "AZoM3GT1JvjSR3edKiAXb7ffReMCecoxoK4wS2DMUFhq",
+      "dex": "pumpswap",
+      "name": "MameStonk / SOL",
+      "reserveUsd": 1649.6651,
+      "baseTokenAddress": "57eJSmN1ecANrnZjGPrXzWUMyGhQsQgMS9eHdxM3pump",
+      "createdAt": "2026-11-02T14:31:10Z"
+    },
+    {
+      "address": "3XurKxLbU22FPKGRGXx5sWJgyVmunhnf41SxkNd7haA1",
+      "dex": "pump-fun",
+      "name": "MameStonk / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "57eJSmN1ecANrnZjGPrXzWUMyGhQsQgMS9eHdxM3pump",
+      "createdAt": "2026-11-02T14:31:10Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

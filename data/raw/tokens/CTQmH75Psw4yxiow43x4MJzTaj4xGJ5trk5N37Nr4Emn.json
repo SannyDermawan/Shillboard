@@ -1,0 +1,38 @@
+{
+  "address": "CTQmH75Psw4yxiow43x4MJzTaj4xGJ5trk5N37Nr4Emn",
+  "kind": "token",
+  "mint": "CTQmH75Psw4yxiow43x4MJzTaj4xGJ5trk5N37Nr4Emn",
+  "meta": {
+    "address": "CTQmH75Psw4yxiow43x4MJzTaj4xGJ5trk5N37Nr4Emn",
+    "name": "Quantum Cat",
+    "symbol": "QC",
+    "imageUrl": "https://assets.geckoterminal.com/mtj9eyp9shq9otgmov89x6q4our8"
+  },
+  "pools": [
+    {
+      "address": "2hS2dTfKYDLMWLFsUAZxvHXpD1HWu96Bu4y6x6u7a3rf",
+      "dex": "raydium",
+      "name": "QUANTUM / QC",
+      "reserveUsd": 2268.3909,
+      "baseTokenAddress": "QNTMzcEgmsTDz4wT7WPqRunJur6qWXUg4xDE2HWgC9M",
+      "createdAt": "2026-12-09T14:30:01Z"
+    },
+    {
+      "address": "D4fyoYQcSj6bxTX17zbR6MjBxNhx3Jwp1jkdw3piLkhz",
+      "dex": "meteora-damm-v2",
+      "name": "QC / SOL",
+      "reserveUsd": 1.1067,
+      "baseTokenAddress": "CTQmH75Psw4yxiow43x4MJzTaj4xGJ5trk5N37Nr4Emn",
+      "createdAt": "2026-12-09T14:22:43Z"
+    },
+    {
+      "address": "EJxgX7xNRB1SWWQSAw1AtitPjWsoFvkWbGfuDSX1dVRK",
+      "dex": "stonkfun",
+      "name": "QC / QUANTUM",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CTQmH75Psw4yxiow43x4MJzTaj4xGJ5trk5N37Nr4Emn",
+      "createdAt": "2026-12-09T14:18:38Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

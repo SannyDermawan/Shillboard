@@ -1,0 +1,38 @@
+{
+  "address": "8KwLDzEDYdp9hP8YNsx29Kjzp3pNHTacQHdYgjibpump",
+  "kind": "token",
+  "mint": "8KwLDzEDYdp9hP8YNsx29Kjzp3pNHTacQHdYgjibpump",
+  "meta": {
+    "address": "8KwLDzEDYdp9hP8YNsx29Kjzp3pNHTacQHdYgjibpump",
+    "name": "pumpcat",
+    "symbol": "pumpcat",
+    "imageUrl": "https://assets.geckoterminal.com/n3iioues8xjpaq0p2ih7cny4tbkz"
+  },
+  "pools": [
+    {
+      "address": "8ng1Co6hgCQH9PT7ojVSMMNDg2ibRG6UkdmEDxTjjQin",
+      "dex": "pumpswap",
+      "name": "pumpcat / PUMP",
+      "reserveUsd": 1602.1376,
+      "baseTokenAddress": "8KwLDzEDYdp9hP8YNsx29Kjzp3pNHTacQHdYgjibpump",
+      "createdAt": "2026-11-02T17:00:10Z"
+    },
+    {
+      "address": "8uYV4aboDiFyFQ96C6v69AEtD8W4jRVNjbNGdbNikW64",
+      "dex": "meteora-damm-v2",
+      "name": "pumpcat / SOL",
+      "reserveUsd": 0.8924,
+      "baseTokenAddress": "8KwLDzEDYdp9hP8YNsx29Kjzp3pNHTacQHdYgjibpump",
+      "createdAt": "2026-11-02T17:12:01Z"
+    },
+    {
+      "address": "3PzRromVvyyh5HwQajM37MN7ALetC7vMoajW1ue2k3KC",
+      "dex": "pump-fun",
+      "name": "pumpcat / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8KwLDzEDYdp9hP8YNsx29Kjzp3pNHTacQHdYgjibpump",
+      "createdAt": "2026-11-02T16:55:48Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

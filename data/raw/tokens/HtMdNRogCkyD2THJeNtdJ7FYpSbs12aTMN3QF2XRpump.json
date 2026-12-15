@@ -1,0 +1,30 @@
+{
+  "address": "HtMdNRogCkyD2THJeNtdJ7FYpSbs12aTMN3QF2XRpump",
+  "kind": "token",
+  "mint": "HtMdNRogCkyD2THJeNtdJ7FYpSbs12aTMN3QF2XRpump",
+  "meta": {
+    "address": "HtMdNRogCkyD2THJeNtdJ7FYpSbs12aTMN3QF2XRpump",
+    "name": "time to go",
+    "symbol": "PUMPGO",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "B9FenHf1xNsat2EsAoXXPLfHsBLFCex6v6ukKLpR6rmH",
+      "dex": "pumpswap",
+      "name": "PUMPGO / SOL",
+      "reserveUsd": 1152.9039,
+      "baseTokenAddress": "HtMdNRogCkyD2THJeNtdJ7FYpSbs12aTMN3QF2XRpump",
+      "createdAt": "2026-12-15T20:23:30Z"
+    },
+    {
+      "address": "61vwvw26A6thoDoCkzP5GeF5CQvtMsXB7yB3rF2EHc62",
+      "dex": "pump-fun",
+      "name": "PUMPGO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HtMdNRogCkyD2THJeNtdJ7FYpSbs12aTMN3QF2XRpump",
+      "createdAt": "2026-12-15T20:23:30Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

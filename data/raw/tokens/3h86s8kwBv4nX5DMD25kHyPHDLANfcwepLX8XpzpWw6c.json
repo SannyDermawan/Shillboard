@@ -1,0 +1,38 @@
+{
+  "address": "3h86s8kwBv4nX5DMD25kHyPHDLANfcwepLX8XpzpWw6c",
+  "kind": "token",
+  "mint": "3h86s8kwBv4nX5DMD25kHyPHDLANfcwepLX8XpzpWw6c",
+  "meta": {
+    "address": "3h86s8kwBv4nX5DMD25kHyPHDLANfcwepLX8XpzpWw6c",
+    "name": "Post-Quantum Meme",
+    "symbol": "PQM",
+    "imageUrl": "https://assets.geckoterminal.com/41jry09j9i3zeeg6vdxcja0l7py8"
+  },
+  "pools": [
+    {
+      "address": "JAzJNsMjQQnXprLrbXhCX5MdjjwxpeHqm56VsJNU4MW6",
+      "dex": "pumpswap",
+      "name": "PQM / SOL",
+      "reserveUsd": 1223.3487,
+      "baseTokenAddress": "3h86s8kwBv4nX5DMD25kHyPHDLANfcwepLX8XpzpWw6c",
+      "createdAt": "2026-12-08T13:42:32Z"
+    },
+    {
+      "address": "EVGEYwu1MtLafYXPtfUG9xyaMPhQg2dPJ5PXz7NZbBmq",
+      "dex": "meteora-damm-v2",
+      "name": "PQM / SOL",
+      "reserveUsd": 7.64508498211326e-7,
+      "baseTokenAddress": "3h86s8kwBv4nX5DMD25kHyPHDLANfcwepLX8XpzpWw6c",
+      "createdAt": "2026-12-08T13:43:32Z"
+    },
+    {
+      "address": "iUJtYtYmbHTBT1yCZ9diPezq5CiMiXNGyzbKypP8NZ4",
+      "dex": "pump-fun",
+      "name": "PQM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3h86s8kwBv4nX5DMD25kHyPHDLANfcwepLX8XpzpWw6c",
+      "createdAt": "2026-12-08T13:41:31Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

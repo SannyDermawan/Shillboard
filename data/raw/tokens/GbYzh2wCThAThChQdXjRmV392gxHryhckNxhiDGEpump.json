@@ -1,0 +1,38 @@
+{
+  "address": "GbYzh2wCThAThChQdXjRmV392gxHryhckNxhiDGEpump",
+  "kind": "token",
+  "mint": "GbYzh2wCThAThChQdXjRmV392gxHryhckNxhiDGEpump",
+  "meta": {
+    "address": "GbYzh2wCThAThChQdXjRmV392gxHryhckNxhiDGEpump",
+    "name": "Nabicoin",
+    "symbol": "NABI",
+    "imageUrl": "https://assets.geckoterminal.com/1g7ojmxd45n3zvkjw82vlet34gjq"
+  },
+  "pools": [
+    {
+      "address": "3BGMiAUo31ZEoGq7V5GacPYdu9JtpQGVVs7RAagjHJTd",
+      "dex": "pumpswap",
+      "name": "NABI / SOL",
+      "reserveUsd": 1249.1124,
+      "baseTokenAddress": "GbYzh2wCThAThChQdXjRmV392gxHryhckNxhiDGEpump",
+      "createdAt": "2026-12-06T10:39:15Z"
+    },
+    {
+      "address": "F5mVjXcMbAUNRyREyKdBXDxiDcHoheQKrXf9eKRpuiov",
+      "dex": "meteora-damm-v2",
+      "name": "NABI / SOL",
+      "reserveUsd": 3.6466627032769e-7,
+      "baseTokenAddress": "GbYzh2wCThAThChQdXjRmV392gxHryhckNxhiDGEpump",
+      "createdAt": "2026-12-06T10:39:06Z"
+    },
+    {
+      "address": "CNuCD2XPnT6LLjTcopadYjXP7NTMHAQ4TD1ry5JYq69k",
+      "dex": "pump-fun",
+      "name": "NABI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GbYzh2wCThAThChQdXjRmV392gxHryhckNxhiDGEpump",
+      "createdAt": "2026-12-06T10:29:38Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

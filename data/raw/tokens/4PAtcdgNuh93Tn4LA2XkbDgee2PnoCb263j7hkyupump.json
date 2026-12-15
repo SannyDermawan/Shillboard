@@ -1,0 +1,30 @@
+{
+  "address": "4PAtcdgNuh93Tn4LA2XkbDgee2PnoCb263j7hkyupump",
+  "kind": "token",
+  "mint": "4PAtcdgNuh93Tn4LA2XkbDgee2PnoCb263j7hkyupump",
+  "meta": {
+    "address": "4PAtcdgNuh93Tn4LA2XkbDgee2PnoCb263j7hkyupump",
+    "name": "GTA6 DOGE",
+    "symbol": "ROCCO",
+    "imageUrl": "https://assets.geckoterminal.com/uylmin35ira1dydc5shidr3minzt"
+  },
+  "pools": [
+    {
+      "address": "EENwnBco7LYUysB8R8oMaqUtZ85Jc52eiZxmfcfZwko7",
+      "dex": "pumpswap",
+      "name": "ROCCO / SOL",
+      "reserveUsd": 1426.5179,
+      "baseTokenAddress": "4PAtcdgNuh93Tn4LA2XkbDgee2PnoCb263j7hkyupump",
+      "createdAt": "2026-11-06T10:26:31Z"
+    },
+    {
+      "address": "2ZukUVN5EWjRkX52dXXCo2txunc7VGmC6ubFRh9ni8cz",
+      "dex": "pump-fun",
+      "name": "ROCCO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4PAtcdgNuh93Tn4LA2XkbDgee2PnoCb263j7hkyupump",
+      "createdAt": "2026-11-06T10:26:31Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

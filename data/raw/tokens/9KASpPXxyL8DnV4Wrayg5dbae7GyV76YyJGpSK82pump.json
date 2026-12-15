@@ -1,0 +1,30 @@
+{
+  "address": "9KASpPXxyL8DnV4Wrayg5dbae7GyV76YyJGpSK82pump",
+  "kind": "token",
+  "mint": "9KASpPXxyL8DnV4Wrayg5dbae7GyV76YyJGpSK82pump",
+  "meta": {
+    "address": "9KASpPXxyL8DnV4Wrayg5dbae7GyV76YyJGpSK82pump",
+    "name": "Pikachu Coin",
+    "symbol": "PIKACOIN",
+    "imageUrl": "https://assets.geckoterminal.com/xecaxzs94uke19mtu6y11e77uzgf"
+  },
+  "pools": [
+    {
+      "address": "BNq9T83F24LPRxfKA2fnkvXh2SuajhshwDfVEJk7SzEJ",
+      "dex": "meteora-damm-v2",
+      "name": "PIKACOIN / SOL",
+      "reserveUsd": 0.00000120102344549454,
+      "baseTokenAddress": "9KASpPXxyL8DnV4Wrayg5dbae7GyV76YyJGpSK82pump",
+      "createdAt": "2026-11-05T07:02:31Z"
+    },
+    {
+      "address": "CGekBbfG7t1WDdEWwwTBKBN75FtYs3PvqZajFgPo1nKo",
+      "dex": "pump-fun",
+      "name": "PIKACOIN / CARDS",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9KASpPXxyL8DnV4Wrayg5dbae7GyV76YyJGpSK82pump",
+      "createdAt": "2026-11-05T06:45:06Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

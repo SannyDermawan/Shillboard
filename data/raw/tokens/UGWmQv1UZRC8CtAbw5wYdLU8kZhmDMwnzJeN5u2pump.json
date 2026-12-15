@@ -1,0 +1,30 @@
+{
+  "address": "UGWmQv1UZRC8CtAbw5wYdLU8kZhmDMwnzJeN5u2pump",
+  "kind": "token",
+  "mint": "UGWmQv1UZRC8CtAbw5wYdLU8kZhmDMwnzJeN5u2pump",
+  "meta": {
+    "address": "UGWmQv1UZRC8CtAbw5wYdLU8kZhmDMwnzJeN5u2pump",
+    "name": "Messy Lois",
+    "symbol": "MESSYLOIS",
+    "imageUrl": "https://assets.geckoterminal.com/rcuimuq651qglfog09qcrr558mk8"
+  },
+  "pools": [
+    {
+      "address": "G21fDBQ2SWAudjQx1wgNK1g1cdZtKZ8FsozuDe93Lqc4",
+      "dex": "pumpswap",
+      "name": "MESSYLOIS / SOL",
+      "reserveUsd": 1091.8208,
+      "baseTokenAddress": "UGWmQv1UZRC8CtAbw5wYdLU8kZhmDMwnzJeN5u2pump",
+      "createdAt": "2026-12-09T15:26:32Z"
+    },
+    {
+      "address": "QDbc2VtdDT1riJM1kmA4FMhNQg1V4L4XoxKT4K2HmFw",
+      "dex": "pump-fun",
+      "name": "MESSYLOIS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "UGWmQv1UZRC8CtAbw5wYdLU8kZhmDMwnzJeN5u2pump",
+      "createdAt": "2026-12-09T15:19:02Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

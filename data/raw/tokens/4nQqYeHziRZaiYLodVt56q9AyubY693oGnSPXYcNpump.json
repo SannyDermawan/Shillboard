@@ -1,0 +1,38 @@
+{
+  "address": "4nQqYeHziRZaiYLodVt56q9AyubY693oGnSPXYcNpump",
+  "kind": "token",
+  "mint": "4nQqYeHziRZaiYLodVt56q9AyubY693oGnSPXYcNpump",
+  "meta": {
+    "address": "4nQqYeHziRZaiYLodVt56q9AyubY693oGnSPXYcNpump",
+    "name": "The Stoic Lion",
+    "symbol": "LION",
+    "imageUrl": "https://assets.geckoterminal.com/2nn7mmrzjzaqoik0ovc5ynr9ky5u"
+  },
+  "pools": [
+    {
+      "address": "3tsouf6ZMuzWwMdoFefVJxhpjCjzmJgpGgz7yzd13CFj",
+      "dex": "pumpswap",
+      "name": "LION / SOL",
+      "reserveUsd": 2511.7573,
+      "baseTokenAddress": "4nQqYeHziRZaiYLodVt56q9AyubY693oGnSPXYcNpump",
+      "createdAt": "2026-11-05T14:17:52Z"
+    },
+    {
+      "address": "8yQRyr2KDH3U9ZmmMy9RdFmXLXmFNuZqVPZJMBxdJjMS",
+      "dex": "pump-fun",
+      "name": "BuzzLion / LION",
+      "reserveUsd": 430.6832,
+      "baseTokenAddress": "ChMZyGQwnhiL4YZkYYVC2VtPtgSKKLV3PyJ3CVuspump",
+      "createdAt": "2026-11-05T14:22:21Z"
+    },
+    {
+      "address": "8Wpp721hViY1reT74gNhtJkJ1PxT96vZPgDyX3txNgwz",
+      "dex": "pump-fun",
+      "name": "LION / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4nQqYeHziRZaiYLodVt56q9AyubY693oGnSPXYcNpump",
+      "createdAt": "2026-11-05T13:58:29Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

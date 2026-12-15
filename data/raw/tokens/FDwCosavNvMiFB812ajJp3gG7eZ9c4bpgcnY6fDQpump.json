@@ -1,0 +1,38 @@
+{
+  "address": "FDwCosavNvMiFB812ajJp3gG7eZ9c4bpgcnY6fDQpump",
+  "kind": "token",
+  "mint": "FDwCosavNvMiFB812ajJp3gG7eZ9c4bpgcnY6fDQpump",
+  "meta": {
+    "address": "FDwCosavNvMiFB812ajJp3gG7eZ9c4bpgcnY6fDQpump",
+    "name": "Catori",
+    "symbol": "Catori",
+    "imageUrl": "https://assets.geckoterminal.com/5cp4g47dzvtm8tmz1cnt1ojh47j1"
+  },
+  "pools": [
+    {
+      "address": "6af3TKqifDAcbc5XmztL4i2zwBQLuKP6e1fAmED4T5uq",
+      "dex": "pumpswap",
+      "name": "Catori / SOL",
+      "reserveUsd": 1932.6785,
+      "baseTokenAddress": "FDwCosavNvMiFB812ajJp3gG7eZ9c4bpgcnY6fDQpump",
+      "createdAt": "2026-10-30T10:30:35Z"
+    },
+    {
+      "address": "GWNXRLMwFD7aJDmugKr6GMjXgHmT3ySmXn72pStirScQ",
+      "dex": "pump-fun",
+      "name": "DOGRI / Catori",
+      "reserveUsd": 541.8473,
+      "baseTokenAddress": "38fRpDnfanMWLdYVQ4oMpjoAsqaNdXAefpBnnjMD2jTL",
+      "createdAt": "2026-10-31T05:20:56Z"
+    },
+    {
+      "address": "CDKSmwyKccpFhyE6WPL6by5ywwqpBJpnGzVn69cDoZZY",
+      "dex": "pump-fun",
+      "name": "Catori / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FDwCosavNvMiFB812ajJp3gG7eZ9c4bpgcnY6fDQpump",
+      "createdAt": "2026-10-30T04:20:10Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

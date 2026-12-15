@@ -1,0 +1,38 @@
+{
+  "address": "7jXs2ff3dN4ZxngNADH3152Q2PNwMGg4mhTEZ7Rnpump",
+  "kind": "token",
+  "mint": "7jXs2ff3dN4ZxngNADH3152Q2PNwMGg4mhTEZ7Rnpump",
+  "meta": {
+    "address": "7jXs2ff3dN4ZxngNADH3152Q2PNwMGg4mhTEZ7Rnpump",
+    "name": "Habibi Cat",
+    "symbol": "HABIBI",
+    "imageUrl": "https://assets.geckoterminal.com/117w5212qmmudj60edv249yi13xf"
+  },
+  "pools": [
+    {
+      "address": "BvTWD987TZjJEkTHecee2A2s7MjgDfKiQY2qiuaWv5SY",
+      "dex": "pumpswap",
+      "name": "HABIBI / SOL",
+      "reserveUsd": 1292.4894,
+      "baseTokenAddress": "7jXs2ff3dN4ZxngNADH3152Q2PNwMGg4mhTEZ7Rnpump",
+      "createdAt": "2026-11-07T21:23:37Z"
+    },
+    {
+      "address": "HvEwM5d3nDr3gYnqwVak9Za7uBzMaosi4oNzvwJvpQNA",
+      "dex": "meteora-damm-v2",
+      "name": "HABIBI / SOL",
+      "reserveUsd": 9.85558786340476e-7,
+      "baseTokenAddress": "7jXs2ff3dN4ZxngNADH3152Q2PNwMGg4mhTEZ7Rnpump",
+      "createdAt": "2026-11-07T21:28:21Z"
+    },
+    {
+      "address": "FWpcqYZHuAcijTxeoie52mLk85EZUeHWZ16BA22GJUbR",
+      "dex": "pump-fun",
+      "name": "HABIBI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7jXs2ff3dN4ZxngNADH3152Q2PNwMGg4mhTEZ7Rnpump",
+      "createdAt": "2026-11-07T21:23:37Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

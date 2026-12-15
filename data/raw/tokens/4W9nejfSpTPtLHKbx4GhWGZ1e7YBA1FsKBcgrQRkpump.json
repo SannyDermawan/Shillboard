@@ -1,0 +1,54 @@
+{
+  "address": "4W9nejfSpTPtLHKbx4GhWGZ1e7YBA1FsKBcgrQRkpump",
+  "kind": "token",
+  "mint": "4W9nejfSpTPtLHKbx4GhWGZ1e7YBA1FsKBcgrQRkpump",
+  "meta": {
+    "address": "4W9nejfSpTPtLHKbx4GhWGZ1e7YBA1FsKBcgrQRkpump",
+    "name": "monke",
+    "symbol": "monke",
+    "imageUrl": "https://assets.geckoterminal.com/mz3z96x24v73ltdb7buonok3fr46"
+  },
+  "pools": [
+    {
+      "address": "6PorzzXEqs3YftetNYFYW5rKYhAb4CC8v7bnHdMV64x",
+      "dex": "pumpswap",
+      "name": "monke / SOL",
+      "reserveUsd": 1426.0537,
+      "baseTokenAddress": "4W9nejfSpTPtLHKbx4GhWGZ1e7YBA1FsKBcgrQRkpump",
+      "createdAt": "2026-11-04T19:48:01Z"
+    },
+    {
+      "address": "2cQxD9QBEDoDT6jFY1ExATh1j3CGQtgMdw8WPeZrB5uN",
+      "dex": "meteora-damm-v2",
+      "name": "monke / SOL",
+      "reserveUsd": 9.8118,
+      "baseTokenAddress": "4W9nejfSpTPtLHKbx4GhWGZ1e7YBA1FsKBcgrQRkpump",
+      "createdAt": "2026-11-04T19:44:00Z"
+    },
+    {
+      "address": "J4NUG2JbQ4h3epsLGQfkMykMCtEiwnXQHdR6uKtGM57s",
+      "dex": "meteora-damm-v2",
+      "name": "monke / USDC",
+      "reserveUsd": 0.00000100009194694084,
+      "baseTokenAddress": "4W9nejfSpTPtLHKbx4GhWGZ1e7YBA1FsKBcgrQRkpump",
+      "createdAt": "2026-11-04T20:01:29Z"
+    },
+    {
+      "address": "5Lt2wqjavQUamE8dNSrMEd9ZgVneyVGBeCoHxhC8BkiY",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / monke",
+      "reserveUsd": 2.25947149385151e-10,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-11-04T20:14:32Z"
+    },
+    {
+      "address": "6F6PTw8Zhkwtxjjn38RAMLnB2efQ3qgC2JPwCtjUEfbM",
+      "dex": "pump-fun",
+      "name": "monke / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4W9nejfSpTPtLHKbx4GhWGZ1e7YBA1FsKBcgrQRkpump",
+      "createdAt": "2026-11-04T19:39:46Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

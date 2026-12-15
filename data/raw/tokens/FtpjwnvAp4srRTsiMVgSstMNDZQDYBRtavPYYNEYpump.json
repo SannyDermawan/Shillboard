@@ -1,0 +1,30 @@
+{
+  "address": "FtpjwnvAp4srRTsiMVgSstMNDZQDYBRtavPYYNEYpump",
+  "kind": "token",
+  "mint": "FtpjwnvAp4srRTsiMVgSstMNDZQDYBRtavPYYNEYpump",
+  "meta": {
+    "address": "FtpjwnvAp4srRTsiMVgSstMNDZQDYBRtavPYYNEYpump",
+    "name": "Greatest Meme Ever",
+    "symbol": "GME",
+    "imageUrl": "https://assets.geckoterminal.com/pz1s28fh8xotjz5jh0bv8cnyuabp"
+  },
+  "pools": [
+    {
+      "address": "E6Q3vgqYQfZ7ngsDgV6ws7q92EdCxRz27pPPCAsGa4Bw",
+      "dex": "pumpswap",
+      "name": "GME / SOL",
+      "reserveUsd": 1639.2062,
+      "baseTokenAddress": "FtpjwnvAp4srRTsiMVgSstMNDZQDYBRtavPYYNEYpump",
+      "createdAt": "2026-12-08T22:48:41Z"
+    },
+    {
+      "address": "CzK5BbjdMRnz6C9eQUpP8vN3UUWf26bgB8717MZtUj5R",
+      "dex": "pump-fun",
+      "name": "GME / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FtpjwnvAp4srRTsiMVgSstMNDZQDYBRtavPYYNEYpump",
+      "createdAt": "2026-12-08T22:44:56Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

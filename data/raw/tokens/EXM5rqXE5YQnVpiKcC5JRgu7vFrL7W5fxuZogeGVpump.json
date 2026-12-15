@@ -1,0 +1,30 @@
+{
+  "address": "EXM5rqXE5YQnVpiKcC5JRgu7vFrL7W5fxuZogeGVpump",
+  "kind": "token",
+  "mint": "EXM5rqXE5YQnVpiKcC5JRgu7vFrL7W5fxuZogeGVpump",
+  "meta": {
+    "address": "EXM5rqXE5YQnVpiKcC5JRgu7vFrL7W5fxuZogeGVpump",
+    "name": "Slow Inu",
+    "symbol": "SI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "3hVWwvCDD3Y77rpY2Uq35kiKxD7s49X692fMBqxGVFxZ",
+      "dex": "pumpswap",
+      "name": "SI / SOL",
+      "reserveUsd": 1147.2189,
+      "baseTokenAddress": "EXM5rqXE5YQnVpiKcC5JRgu7vFrL7W5fxuZogeGVpump",
+      "createdAt": "2026-11-06T21:10:32Z"
+    },
+    {
+      "address": "AuLhCPi8nFLQdcyu4wy91MPbEXDJBuTGT5Zc3jQ1Dhdp",
+      "dex": "pump-fun",
+      "name": "SI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EXM5rqXE5YQnVpiKcC5JRgu7vFrL7W5fxuZogeGVpump",
+      "createdAt": "2026-11-06T21:04:48Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

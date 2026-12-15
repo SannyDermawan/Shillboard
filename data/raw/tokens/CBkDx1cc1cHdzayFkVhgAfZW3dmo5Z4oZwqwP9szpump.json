@@ -1,0 +1,38 @@
+{
+  "address": "CBkDx1cc1cHdzayFkVhgAfZW3dmo5Z4oZwqwP9szpump",
+  "kind": "token",
+  "mint": "CBkDx1cc1cHdzayFkVhgAfZW3dmo5Z4oZwqwP9szpump",
+  "meta": {
+    "address": "CBkDx1cc1cHdzayFkVhgAfZW3dmo5Z4oZwqwP9szpump",
+    "name": "Grandma The Trencher",
+    "symbol": "GRANDMA",
+    "imageUrl": "https://assets.geckoterminal.com/rmunx39vhojhnmsc4vevvn4tt6e2"
+  },
+  "pools": [
+    {
+      "address": "EaU5CX7QonXxq7KJDyb6cDcMFxgF5BGTo8pdibXHSR1P",
+      "dex": "pumpswap",
+      "name": "GRANDMA / PUMP",
+      "reserveUsd": 1728.7812,
+      "baseTokenAddress": "CBkDx1cc1cHdzayFkVhgAfZW3dmo5Z4oZwqwP9szpump",
+      "createdAt": "2026-11-03T02:45:49Z"
+    },
+    {
+      "address": "4XUtzdcRsJDgZU4PvaZ1pL6xmiBwtn8fBcN6PmgX7qse",
+      "dex": "meteora-damm-v2",
+      "name": "GRANDMA / SOL",
+      "reserveUsd": 0.00000540909739164727,
+      "baseTokenAddress": "CBkDx1cc1cHdzayFkVhgAfZW3dmo5Z4oZwqwP9szpump",
+      "createdAt": "2026-11-03T02:42:04Z"
+    },
+    {
+      "address": "Ghejxpq3SaGNrA8qF5Q4kdGRijxPnU18Tif1eH3Mnzp8",
+      "dex": "pump-fun",
+      "name": "GRANDMA / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CBkDx1cc1cHdzayFkVhgAfZW3dmo5Z4oZwqwP9szpump",
+      "createdAt": "2026-11-03T02:39:16Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

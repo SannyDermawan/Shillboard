@@ -1,0 +1,30 @@
+{
+  "address": "8m2Zb6Wy7s85sFBvR6WFaTgy2SoZZwWCHnnXPSb4pump",
+  "kind": "token",
+  "mint": "8m2Zb6Wy7s85sFBvR6WFaTgy2SoZZwWCHnnXPSb4pump",
+  "meta": {
+    "address": "8m2Zb6Wy7s85sFBvR6WFaTgy2SoZZwWCHnnXPSb4pump",
+    "name": "OreX",
+    "symbol": "OREX",
+    "imageUrl": "https://assets.geckoterminal.com/0k13vi6m53sh0mj9msr4tpaj85gq"
+  },
+  "pools": [
+    {
+      "address": "DjgS3ET6uBxWiD4xcj2Fe2pcG2pK5sekkXc8zQ6rcgAR",
+      "dex": "pumpswap",
+      "name": "OREX / SOL",
+      "reserveUsd": 1503.4651,
+      "baseTokenAddress": "8m2Zb6Wy7s85sFBvR6WFaTgy2SoZZwWCHnnXPSb4pump",
+      "createdAt": "2026-11-01T18:17:51Z"
+    },
+    {
+      "address": "4QZ3VjNTGtm8iUswnQcEJsS1mGtGYnHqdkBG8LBkEVwb",
+      "dex": "pump-fun",
+      "name": "OREX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8m2Zb6Wy7s85sFBvR6WFaTgy2SoZZwWCHnnXPSb4pump",
+      "createdAt": "2026-11-01T17:54:35Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

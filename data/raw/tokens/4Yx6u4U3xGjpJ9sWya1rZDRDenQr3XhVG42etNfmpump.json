@@ -1,0 +1,30 @@
+{
+  "address": "4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump",
+  "kind": "token",
+  "mint": "4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump",
+  "meta": {
+    "address": "4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump",
+    "name": "Qeys",
+    "symbol": "QEYS",
+    "imageUrl": "https://assets.geckoterminal.com/ec89errvrr669f5iqero4plwi47c"
+  },
+  "pools": [
+    {
+      "address": "GF2hzB5a5npvEruWyNxd47Dr6obUXAAXEvugt5gbxrZ9",
+      "dex": "pumpswap",
+      "name": "QEYS / SOL",
+      "reserveUsd": 1197.1811,
+      "baseTokenAddress": "4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump",
+      "createdAt": "2026-12-09T18:12:44Z"
+    },
+    {
+      "address": "8NmhPiGVg94huPMLwVM1HczqCu87tmcWoRvbCCP8DEZm",
+      "dex": "pump-fun",
+      "name": "QEYS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump",
+      "createdAt": "2026-12-09T17:49:48Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

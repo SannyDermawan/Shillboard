@@ -1,0 +1,38 @@
+{
+  "address": "3nPBoqmsNVtQFbaP3dL77UsX6GSKuRuuKeuBi66Jpump",
+  "kind": "token",
+  "mint": "3nPBoqmsNVtQFbaP3dL77UsX6GSKuRuuKeuBi66Jpump",
+  "meta": {
+    "address": "3nPBoqmsNVtQFbaP3dL77UsX6GSKuRuuKeuBi66Jpump",
+    "name": "The 7 FIgure Fish",
+    "symbol": "PARPY",
+    "imageUrl": "https://assets.geckoterminal.com/iqft00ews5x5sxrpcs81csgmubev"
+  },
+  "pools": [
+    {
+      "address": "E2iUrejFJNv5Yhf2Ak4xyz115oeaDaaNEJ88iW7opmmX",
+      "dex": "pumpswap",
+      "name": "PARPY / SOL",
+      "reserveUsd": 1448.6751,
+      "baseTokenAddress": "3nPBoqmsNVtQFbaP3dL77UsX6GSKuRuuKeuBi66Jpump",
+      "createdAt": "2026-11-06T16:29:02Z"
+    },
+    {
+      "address": "DhDjewPRzbVkNoZqURXWydHi2PCE39Wr6G5akTfHMuqe",
+      "dex": "pump-fun",
+      "name": "PARPYCAT / PARPY",
+      "reserveUsd": 36.3282,
+      "baseTokenAddress": "4k2xbFAfoWwgmH6SDTYdYpWapLjUTrcFgEP6rfQtpump",
+      "createdAt": "2026-11-06T16:32:42Z"
+    },
+    {
+      "address": "Cupqzi9yGSYYrVTVGDLZTzgLrRgG58WQM4PFviLHTyyC",
+      "dex": "pump-fun",
+      "name": "PARPY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3nPBoqmsNVtQFbaP3dL77UsX6GSKuRuuKeuBi66Jpump",
+      "createdAt": "2026-11-06T16:08:46Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

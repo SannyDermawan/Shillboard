@@ -1,0 +1,38 @@
+{
+  "address": "9eatZbVfte9UhQFoL4vYxxqfxU3huNobPq9TsfMApump",
+  "kind": "token",
+  "mint": "9eatZbVfte9UhQFoL4vYxxqfxU3huNobPq9TsfMApump",
+  "meta": {
+    "address": "9eatZbVfte9UhQFoL4vYxxqfxU3huNobPq9TsfMApump",
+    "name": "Cute Crypto Carrot",
+    "symbol": "CCC",
+    "imageUrl": "https://assets.geckoterminal.com/gcadwo7qpl0x1bhfyd5wh32mnvz7"
+  },
+  "pools": [
+    {
+      "address": "4FSn6zJiSXcjr1Qg7LfCD3CjPoSa5ngRfBXmC1rocaV4",
+      "dex": "pumpswap",
+      "name": "CCC / SOL",
+      "reserveUsd": 1423.1139,
+      "baseTokenAddress": "9eatZbVfte9UhQFoL4vYxxqfxU3huNobPq9TsfMApump",
+      "createdAt": "2026-11-08T18:53:09Z"
+    },
+    {
+      "address": "8L95o8kHNkHRYGMKss9MqnjwbhWu4koDFgLZVDB9XPKg",
+      "dex": "meteora-damm-v2",
+      "name": "CCC / SOL",
+      "reserveUsd": 4.37571642805826e-7,
+      "baseTokenAddress": "9eatZbVfte9UhQFoL4vYxxqfxU3huNobPq9TsfMApump",
+      "createdAt": "2026-11-08T18:14:00Z"
+    },
+    {
+      "address": "FfY6D3u6JaXYqHwg2cwcN3Ebo4yY2iUPgvBnEmLANJgb",
+      "dex": "pump-fun",
+      "name": "CCC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9eatZbVfte9UhQFoL4vYxxqfxU3huNobPq9TsfMApump",
+      "createdAt": "2026-11-08T18:01:16Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

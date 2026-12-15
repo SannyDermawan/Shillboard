@@ -1,0 +1,30 @@
+{
+  "address": "6G6p82ieTBmdg6GAdUaWAQSMZLKDhorwC1M9Czntpump",
+  "kind": "token",
+  "mint": "6G6p82ieTBmdg6GAdUaWAQSMZLKDhorwC1M9Czntpump",
+  "meta": {
+    "address": "6G6p82ieTBmdg6GAdUaWAQSMZLKDhorwC1M9Czntpump",
+    "name": "Baibo",
+    "symbol": "Baibo",
+    "imageUrl": "https://assets.geckoterminal.com/k33v5zl1bohxvl2z5o12tzndyzma"
+  },
+  "pools": [
+    {
+      "address": "3JN5T15YZtgcWs5FzNUAiEfzx2zHGrWUk4JYRsMzyTeE",
+      "dex": "pumpswap",
+      "name": "Baibo / SOL",
+      "reserveUsd": 1533.3742,
+      "baseTokenAddress": "6G6p82ieTBmdg6GAdUaWAQSMZLKDhorwC1M9Czntpump",
+      "createdAt": "2026-11-10T04:28:02Z"
+    },
+    {
+      "address": "3KzEsxE27DdgQ2pahHyefTAZ7J2egyC4ScTCSBP5rgLX",
+      "dex": "pump-fun",
+      "name": "Baibo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6G6p82ieTBmdg6GAdUaWAQSMZLKDhorwC1M9Czntpump",
+      "createdAt": "2026-11-10T04:25:12Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

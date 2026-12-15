@@ -1,0 +1,30 @@
+{
+  "address": "7E889cZJioQyKzLUahstCCbAoi8J6zzzD4XRjhy2pump",
+  "kind": "token",
+  "mint": "7E889cZJioQyKzLUahstCCbAoi8J6zzzD4XRjhy2pump",
+  "meta": {
+    "address": "7E889cZJioQyKzLUahstCCbAoi8J6zzzD4XRjhy2pump",
+    "name": "Yabyoo",
+    "symbol": "Yabyoo",
+    "imageUrl": "https://assets.geckoterminal.com/l72nrhhwcye8pcu5i8acez7cu34b"
+  },
+  "pools": [
+    {
+      "address": "BzJAM5jTaLyRFmbnrDgX5RFM2HLbodTogZEqnF4BJ9gS",
+      "dex": "pumpswap",
+      "name": "Yabyoo / SOL",
+      "reserveUsd": 1160.3209,
+      "baseTokenAddress": "7E889cZJioQyKzLUahstCCbAoi8J6zzzD4XRjhy2pump",
+      "createdAt": "2026-12-07T08:25:09Z"
+    },
+    {
+      "address": "P2Kuwhv9w1ddkTcudT34D5mih4NgYoFruMDRuFxg8gP",
+      "dex": "pump-fun",
+      "name": "Yabyoo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7E889cZJioQyKzLUahstCCbAoi8J6zzzD4XRjhy2pump",
+      "createdAt": "2026-12-07T08:25:00Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

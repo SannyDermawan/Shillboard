@@ -1,0 +1,30 @@
+{
+  "address": "YRw3pHveaSad5hoT8ctKjaz54yneCmTexHmqZZgpump",
+  "kind": "token",
+  "mint": "YRw3pHveaSad5hoT8ctKjaz54yneCmTexHmqZZgpump",
+  "meta": {
+    "address": "YRw3pHveaSad5hoT8ctKjaz54yneCmTexHmqZZgpump",
+    "name": "Elon Mosque",
+    "symbol": "MOSQUE",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "9cZxmu3iGk158FhiHH2j5EydC11YWeqcXic7ewnddXEv",
+      "dex": "pumpswap",
+      "name": "MOSQUE / SOL",
+      "reserveUsd": 1331.2748,
+      "baseTokenAddress": "YRw3pHveaSad5hoT8ctKjaz54yneCmTexHmqZZgpump",
+      "createdAt": "2026-11-05T15:10:05Z"
+    },
+    {
+      "address": "Emz3VyJrzrRtTbQxsC9dFxf4nb2dF3u8Gxcwc2636sxr",
+      "dex": "pump-fun",
+      "name": "MOSQUE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "YRw3pHveaSad5hoT8ctKjaz54yneCmTexHmqZZgpump",
+      "createdAt": "2026-11-05T14:55:28Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

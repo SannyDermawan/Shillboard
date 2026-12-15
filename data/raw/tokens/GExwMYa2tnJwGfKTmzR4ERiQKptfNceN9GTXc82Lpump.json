@@ -1,0 +1,30 @@
+{
+  "address": "GExwMYa2tnJwGfKTmzR4ERiQKptfNceN9GTXc82Lpump",
+  "kind": "token",
+  "mint": "GExwMYa2tnJwGfKTmzR4ERiQKptfNceN9GTXc82Lpump",
+  "meta": {
+    "address": "GExwMYa2tnJwGfKTmzR4ERiQKptfNceN9GTXc82Lpump",
+    "name": "Dog Wif Peptide",
+    "symbol": "PEPTDOG",
+    "imageUrl": "https://assets.geckoterminal.com/uxwzkf9hkq1bvq5hyac2s6rm4q2r"
+  },
+  "pools": [
+    {
+      "address": "EiAJTWaeLXLD8Lwsmj5h7qLjTDkQrLb1yLwwcgNBRgQC",
+      "dex": "pumpswap",
+      "name": "PEPTDOG / SOL",
+      "reserveUsd": 1486.4,
+      "baseTokenAddress": "GExwMYa2tnJwGfKTmzR4ERiQKptfNceN9GTXc82Lpump",
+      "createdAt": "2026-11-03T19:30:29Z"
+    },
+    {
+      "address": "D2iYASMywXTWtdopyttyP9sZcUtv2xcs99cCjH9NrSTj",
+      "dex": "pump-fun",
+      "name": "PEPTDOG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GExwMYa2tnJwGfKTmzR4ERiQKptfNceN9GTXc82Lpump",
+      "createdAt": "2026-11-03T19:30:28Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

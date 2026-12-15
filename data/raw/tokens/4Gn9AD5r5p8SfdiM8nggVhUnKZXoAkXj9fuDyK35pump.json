@@ -1,0 +1,30 @@
+{
+  "address": "4Gn9AD5r5p8SfdiM8nggVhUnKZXoAkXj9fuDyK35pump",
+  "kind": "token",
+  "mint": "4Gn9AD5r5p8SfdiM8nggVhUnKZXoAkXj9fuDyK35pump",
+  "meta": {
+    "address": "4Gn9AD5r5p8SfdiM8nggVhUnKZXoAkXj9fuDyK35pump",
+    "name": "Memestocks",
+    "symbol": "MEMESTOCKS",
+    "imageUrl": "https://assets.geckoterminal.com/yrcrjnnriz5li28eh67dz80shv9m"
+  },
+  "pools": [
+    {
+      "address": "7Mm4TLroW9vLnpdsn9bbsoEE387C2hhtRA8Qkace5AZv",
+      "dex": "pumpswap",
+      "name": "MEMESTOCKS / SOL",
+      "reserveUsd": 1087.9218,
+      "baseTokenAddress": "4Gn9AD5r5p8SfdiM8nggVhUnKZXoAkXj9fuDyK35pump",
+      "createdAt": "2026-12-15T16:02:18Z"
+    },
+    {
+      "address": "cgTcMoo8N8H4Hanp4yGdTevRKHNYVq2rCSm97g4NEYv",
+      "dex": "pump-fun",
+      "name": "MEMESTOCKS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4Gn9AD5r5p8SfdiM8nggVhUnKZXoAkXj9fuDyK35pump",
+      "createdAt": "2026-12-15T15:58:24Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,38 @@
+{
+  "address": "C6GWQjeRxo6PbJ5Kua2yAKxGnpeTRPK1HnyXWjdDb6aC",
+  "kind": "token",
+  "mint": "C6GWQjeRxo6PbJ5Kua2yAKxGnpeTRPK1HnyXWjdDb6aC",
+  "meta": {
+    "address": "C6GWQjeRxo6PbJ5Kua2yAKxGnpeTRPK1HnyXWjdDb6aC",
+    "name": "DOOTS WORLD",
+    "symbol": "DOOT",
+    "imageUrl": "https://assets.geckoterminal.com/g83qbr3xr09i3b4whvbuiwbmm8sj"
+  },
+  "pools": [
+    {
+      "address": "Az4fg98xyLR3Q3SaRir4XmTYGcKnuQe78YvoEe133Yes",
+      "dex": "pumpswap",
+      "name": "DOOT / SOL",
+      "reserveUsd": 0.0460797408602807,
+      "baseTokenAddress": "C6GWQjeRxo6PbJ5Kua2yAKxGnpeTRPK1HnyXWjdDb6aC",
+      "createdAt": "2026-10-31T15:39:40Z"
+    },
+    {
+      "address": "Au72fhp8hhULGDpkGAcy42P3PeMaqdBJ9zxLXEnnBirP",
+      "dex": "meteora-damm-v2",
+      "name": "DOOT / SOL",
+      "reserveUsd": 0.0214,
+      "baseTokenAddress": "C6GWQjeRxo6PbJ5Kua2yAKxGnpeTRPK1HnyXWjdDb6aC",
+      "createdAt": "2026-10-31T15:39:39Z"
+    },
+    {
+      "address": "6N9fuQQKT3VorBPw7GDojQYLzjyqdGw5e9UW2q9fmgp4",
+      "dex": "meteora-dbc",
+      "name": "DOOT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "C6GWQjeRxo6PbJ5Kua2yAKxGnpeTRPK1HnyXWjdDb6aC",
+      "createdAt": "2026-10-31T15:39:39Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

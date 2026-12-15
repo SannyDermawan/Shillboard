@@ -1,0 +1,30 @@
+{
+  "address": "8SQXVMEfccBmErcbFsdvk3iMjyTYbFt2vUHGKyLYpump",
+  "kind": "token",
+  "mint": "8SQXVMEfccBmErcbFsdvk3iMjyTYbFt2vUHGKyLYpump",
+  "meta": {
+    "address": "8SQXVMEfccBmErcbFsdvk3iMjyTYbFt2vUHGKyLYpump",
+    "name": "Just a turkey guy",
+    "symbol": "TURKEYGUY",
+    "imageUrl": "https://assets.geckoterminal.com/hik2iupsv2fhpff5wbhblfzaig3w"
+  },
+  "pools": [
+    {
+      "address": "odkesWqE5kt3y9smdWTsRhi8VZMBTxLY1sVWF4ZF2a8",
+      "dex": "pumpswap",
+      "name": "TURKEYGUY / SOL",
+      "reserveUsd": 1179.1688,
+      "baseTokenAddress": "8SQXVMEfccBmErcbFsdvk3iMjyTYbFt2vUHGKyLYpump",
+      "createdAt": "2026-11-08T00:59:55Z"
+    },
+    {
+      "address": "27sUHUoSMBc6oYBw4QcQMrx11XRx7ZePNegnSvKcdXy9",
+      "dex": "pump-fun",
+      "name": "TURKEYGUY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8SQXVMEfccBmErcbFsdvk3iMjyTYbFt2vUHGKyLYpump",
+      "createdAt": "2026-11-08T00:16:10Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

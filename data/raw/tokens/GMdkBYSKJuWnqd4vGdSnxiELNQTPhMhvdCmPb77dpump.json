@@ -1,0 +1,30 @@
+{
+  "address": "GMdkBYSKJuWnqd4vGdSnxiELNQTPhMhvdCmPb77dpump",
+  "kind": "token",
+  "mint": "GMdkBYSKJuWnqd4vGdSnxiELNQTPhMhvdCmPb77dpump",
+  "meta": {
+    "address": "GMdkBYSKJuWnqd4vGdSnxiELNQTPhMhvdCmPb77dpump",
+    "name": "チューちゃん",
+    "symbol": "Chewchan",
+    "imageUrl": "https://assets.geckoterminal.com/2mcafgjltnxpnrl6t1ogawbejy8l"
+  },
+  "pools": [
+    {
+      "address": "H1MHbKjDPqRhCRCKQfDqX1KtieGDeEe9sKneMPSAcd8A",
+      "dex": "pumpswap",
+      "name": "Chewchan / SOL",
+      "reserveUsd": 1527.757,
+      "baseTokenAddress": "GMdkBYSKJuWnqd4vGdSnxiELNQTPhMhvdCmPb77dpump",
+      "createdAt": "2026-11-05T18:26:47Z"
+    },
+    {
+      "address": "wtcm8m1HDgQKcZ4WAReP83nLVex8v8btXLoqwqo8hxM",
+      "dex": "pump-fun",
+      "name": "Chewchan / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GMdkBYSKJuWnqd4vGdSnxiELNQTPhMhvdCmPb77dpump",
+      "createdAt": "2026-11-05T18:26:47Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

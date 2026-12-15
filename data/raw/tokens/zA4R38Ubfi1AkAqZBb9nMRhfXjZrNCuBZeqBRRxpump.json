@@ -1,0 +1,38 @@
+{
+  "address": "zA4R38Ubfi1AkAqZBb9nMRhfXjZrNCuBZeqBRRxpump",
+  "kind": "token",
+  "mint": "zA4R38Ubfi1AkAqZBb9nMRhfXjZrNCuBZeqBRRxpump",
+  "meta": {
+    "address": "zA4R38Ubfi1AkAqZBb9nMRhfXjZrNCuBZeqBRRxpump",
+    "name": "Ruby",
+    "symbol": "Ruby",
+    "imageUrl": "https://assets.geckoterminal.com/oyjnjrysa13qk0npq0weziajxfpd"
+  },
+  "pools": [
+    {
+      "address": "HBPcNUQQE8okksDBxnKex7yz9ekferJUzqJt8cfdHsK3",
+      "dex": "pumpswap",
+      "name": "Ruby / AMD",
+      "reserveUsd": 1804.5143,
+      "baseTokenAddress": "zA4R38Ubfi1AkAqZBb9nMRhfXjZrNCuBZeqBRRxpump",
+      "createdAt": "2026-11-03T22:05:36Z"
+    },
+    {
+      "address": "FSd443Z3yVFMmK9mrg5FkUV2HE88Q9JJM1WwJ3T3sVSH",
+      "dex": "pump-fun",
+      "name": "AMD / Ruby",
+      "reserveUsd": 542.4933,
+      "baseTokenAddress": "2mP6Fm7v2T7EwQ2MSzEZXNW1tBRmcRwqHXDFp8dxpump",
+      "createdAt": "2026-11-12T19:10:32Z"
+    },
+    {
+      "address": "7NtA6LK8NrgnNrHH81zsvA9b2ZSAkemV3cc1NdRP8FUM",
+      "dex": "pump-fun",
+      "name": "Ruby / AMD",
+      "reserveUsd": 0,
+      "baseTokenAddress": "zA4R38Ubfi1AkAqZBb9nMRhfXjZrNCuBZeqBRRxpump",
+      "createdAt": "2026-11-03T21:45:30Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

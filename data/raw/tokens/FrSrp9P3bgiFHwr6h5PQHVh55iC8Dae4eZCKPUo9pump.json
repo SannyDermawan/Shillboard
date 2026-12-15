@@ -1,0 +1,54 @@
+{
+  "address": "FrSrp9P3bgiFHwr6h5PQHVh55iC8Dae4eZCKPUo9pump",
+  "kind": "token",
+  "mint": "FrSrp9P3bgiFHwr6h5PQHVh55iC8Dae4eZCKPUo9pump",
+  "meta": {
+    "address": "FrSrp9P3bgiFHwr6h5PQHVh55iC8Dae4eZCKPUo9pump",
+    "name": "TrendTrader Pro",
+    "symbol": "TTPRO",
+    "imageUrl": "https://assets.geckoterminal.com/tp0sb9iedpgmr0ki22suoqovxsx6"
+  },
+  "pools": [
+    {
+      "address": "6bXfdShw4ao3AX5J9bcNsv1rrEMcTU3SAgwioFZuTknM",
+      "dex": "pump-fun",
+      "name": "TCAT / TTPRO",
+      "reserveUsd": 1653.4954,
+      "baseTokenAddress": "G7C7YC5wweq8LiyY2c9aBmFxr25AgeuMCpFVFXAjWJHv",
+      "createdAt": "2026-11-04T04:26:36Z"
+    },
+    {
+      "address": "9YKQ3mZdT4FBSnsmm1jrPLiA997R12KMzToQtPT1RQpk",
+      "dex": "pumpswap",
+      "name": "TTPRO / SOL",
+      "reserveUsd": 1272.5533,
+      "baseTokenAddress": "FrSrp9P3bgiFHwr6h5PQHVh55iC8Dae4eZCKPUo9pump",
+      "createdAt": "2026-11-04T04:25:01Z"
+    },
+    {
+      "address": "42oTFzSQe2sv6bKjSqxG2CgmtSbWyGyVoJW9zHXkfVkz",
+      "dex": "pump-fun",
+      "name": "TTCAT / TTPRO",
+      "reserveUsd": 17.4866,
+      "baseTokenAddress": "BfYizy48DuAJiUCce24fMPK484zfgnYqhrKvYitKpump",
+      "createdAt": "2026-11-04T05:01:38Z"
+    },
+    {
+      "address": "HJpNVVSaNKd4S8Rk4SpfQiMj6TGSfpm4YjHW5VjCFmed",
+      "dex": "pump-fun",
+      "name": "TTDOGE / TTPRO",
+      "reserveUsd": 16.7386,
+      "baseTokenAddress": "8fYMkkKLGwRAthGUEJK4NPiQXFeVU8TPZZ2AtEqCpump",
+      "createdAt": "2026-11-04T05:02:35Z"
+    },
+    {
+      "address": "8qPicvCD8Uj2fdDSMnjwqTCWiScuGzutxRSR7WasabtH",
+      "dex": "pump-fun",
+      "name": "TTPRO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FrSrp9P3bgiFHwr6h5PQHVh55iC8Dae4eZCKPUo9pump",
+      "createdAt": "2026-11-04T03:59:11Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

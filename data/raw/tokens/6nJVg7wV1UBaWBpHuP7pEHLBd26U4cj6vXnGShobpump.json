@@ -1,0 +1,38 @@
+{
+  "address": "6nJVg7wV1UBaWBpHuP7pEHLBd26U4cj6vXnGShobpump",
+  "kind": "token",
+  "mint": "6nJVg7wV1UBaWBpHuP7pEHLBd26U4cj6vXnGShobpump",
+  "meta": {
+    "address": "6nJVg7wV1UBaWBpHuP7pEHLBd26U4cj6vXnGShobpump",
+    "name": "Apple Coin",
+    "symbol": "Apple",
+    "imageUrl": "https://assets.geckoterminal.com/wagnxhbq0t02m447wop2rwce6fbk"
+  },
+  "pools": [
+    {
+      "address": "9sTY6XpFmGCGANcidsHwsDZhe646iodd6Ym2CbHJTLZ4",
+      "dex": "pumpswap",
+      "name": "Apple / SOL",
+      "reserveUsd": 1945.2963,
+      "baseTokenAddress": "6nJVg7wV1UBaWBpHuP7pEHLBd26U4cj6vXnGShobpump",
+      "createdAt": "2026-10-31T00:40:43Z"
+    },
+    {
+      "address": "FpaBjhcSyQSkhBTVvPDx8cHY4Ldhdk7exR5zgPuA192",
+      "dex": "pump-fun",
+      "name": "iHope / Apple",
+      "reserveUsd": 1825.3937,
+      "baseTokenAddress": "HqRNtHepUFP5eg3b14WmfpDi3oZKZKHmGPkspjh7pump",
+      "createdAt": "2026-10-31T01:02:08Z"
+    },
+    {
+      "address": "CYpQnuKT16BrzV1oKb7HRShU3Q4c7LGmSNKoMFwLpqnN",
+      "dex": "pump-fun",
+      "name": "Apple / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6nJVg7wV1UBaWBpHuP7pEHLBd26U4cj6vXnGShobpump",
+      "createdAt": "2026-10-31T00:40:43Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

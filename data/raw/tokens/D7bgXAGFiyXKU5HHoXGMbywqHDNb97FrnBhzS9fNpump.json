@@ -1,0 +1,38 @@
+{
+  "address": "D7bgXAGFiyXKU5HHoXGMbywqHDNb97FrnBhzS9fNpump",
+  "kind": "token",
+  "mint": "D7bgXAGFiyXKU5HHoXGMbywqHDNb97FrnBhzS9fNpump",
+  "meta": {
+    "address": "D7bgXAGFiyXKU5HHoXGMbywqHDNb97FrnBhzS9fNpump",
+    "name": "CopySol",
+    "symbol": "CopySol",
+    "imageUrl": "https://assets.geckoterminal.com/ep3bhg3f79ewefft37jy3o31hi35"
+  },
+  "pools": [
+    {
+      "address": "9jbKRkH3fYh9pc8ALgCTDVMyMhbWGHuhMuTRW2jKYGWF",
+      "dex": "pumpswap",
+      "name": "CopySol / SOL",
+      "reserveUsd": 1211.5798,
+      "baseTokenAddress": "D7bgXAGFiyXKU5HHoXGMbywqHDNb97FrnBhzS9fNpump",
+      "createdAt": "2026-12-04T14:50:16Z"
+    },
+    {
+      "address": "6QzTQdRp5Pt2CHS8wh1KKELL1MZRQwLvGFe9eZtCqitF",
+      "dex": "meteora-damm-v2",
+      "name": "CopySol / SOL",
+      "reserveUsd": 1.29096026475284e-7,
+      "baseTokenAddress": "D7bgXAGFiyXKU5HHoXGMbywqHDNb97FrnBhzS9fNpump",
+      "createdAt": "2026-12-04T14:52:18Z"
+    },
+    {
+      "address": "6mBgcKZC2HTLmf1M9sUm8CFJmd4ekAftVy5iTUxD6mQ1",
+      "dex": "pump-fun",
+      "name": "CopySol / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "D7bgXAGFiyXKU5HHoXGMbywqHDNb97FrnBhzS9fNpump",
+      "createdAt": "2026-12-04T14:48:24Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

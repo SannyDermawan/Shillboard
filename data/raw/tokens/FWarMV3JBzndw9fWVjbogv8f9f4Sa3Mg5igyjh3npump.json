@@ -1,0 +1,30 @@
+{
+  "address": "FWarMV3JBzndw9fWVjbogv8f9f4Sa3Mg5igyjh3npump",
+  "kind": "token",
+  "mint": "FWarMV3JBzndw9fWVjbogv8f9f4Sa3Mg5igyjh3npump",
+  "meta": {
+    "address": "FWarMV3JBzndw9fWVjbogv8f9f4Sa3Mg5igyjh3npump",
+    "name": "dumb index fund",
+    "symbol": "DIF",
+    "imageUrl": "https://assets.geckoterminal.com/nspy9d5nuqn79mgszun0g06iqp2n"
+  },
+  "pools": [
+    {
+      "address": "B5zdDJTaavDgFS4Y419gwjpryLWE1kQtWqLnRJbukDxb",
+      "dex": "pumpswap",
+      "name": "DIF / SOL",
+      "reserveUsd": 1489.1979,
+      "baseTokenAddress": "FWarMV3JBzndw9fWVjbogv8f9f4Sa3Mg5igyjh3npump",
+      "createdAt": "2026-11-05T03:28:38Z"
+    },
+    {
+      "address": "413G6ZKiJU4HbVvVzdWFeTVGmxamz4SCZLZ6ZawvkTi3",
+      "dex": "pump-fun",
+      "name": "DIF / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FWarMV3JBzndw9fWVjbogv8f9f4Sa3Mg5igyjh3npump",
+      "createdAt": "2026-11-05T03:27:56Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

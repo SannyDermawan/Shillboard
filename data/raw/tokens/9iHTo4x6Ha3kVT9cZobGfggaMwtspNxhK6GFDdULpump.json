@@ -1,0 +1,46 @@
+{
+  "address": "9iHTo4x6Ha3kVT9cZobGfggaMwtspNxhK6GFDdULpump",
+  "kind": "token",
+  "mint": "9iHTo4x6Ha3kVT9cZobGfggaMwtspNxhK6GFDdULpump",
+  "meta": {
+    "address": "9iHTo4x6Ha3kVT9cZobGfggaMwtspNxhK6GFDdULpump",
+    "name": "Rocco",
+    "symbol": "ROCCO",
+    "imageUrl": "https://assets.geckoterminal.com/m6xms2xplaeplblu7848qxykls7h"
+  },
+  "pools": [
+    {
+      "address": "DdnrqtsGqSjHGAGwaTkcVCiih4WwrDYa62hHERsZyorm",
+      "dex": "pumpswap",
+      "name": "ROCCO / SOL",
+      "reserveUsd": 1405.4606,
+      "baseTokenAddress": "9iHTo4x6Ha3kVT9cZobGfggaMwtspNxhK6GFDdULpump",
+      "createdAt": "2026-10-31T16:06:28Z"
+    },
+    {
+      "address": "GtLJEYfG5DL1AWVaFaeBNTVEu5Eyhf6wD5iYHD2ojeBm",
+      "dex": "pump-fun",
+      "name": "BABYROCCO / ROCCO",
+      "reserveUsd": 1126.4286,
+      "baseTokenAddress": "BABY8jDtN8ZrVqyAWqHkZ6wi31rwczM4TzaN3Yakeqqh",
+      "createdAt": "2026-10-31T16:13:45Z"
+    },
+    {
+      "address": "6AqUvXWSd5opqzYzX1UtzdRpLFSs4aw5tUi2bvzPJP3M",
+      "dex": "pump-fun",
+      "name": "ROCCOFAUCET / ROCCO",
+      "reserveUsd": 1125.1251,
+      "baseTokenAddress": "FauCZLuAorLNafyXvzaqqgT7vWC7DoFufnzFJLKBops4",
+      "createdAt": "2026-10-31T16:13:43Z"
+    },
+    {
+      "address": "BdiAJwpsZ5HvMoE5g62fPu5gVNbGv6CNijoHmQNmoCPL",
+      "dex": "pump-fun",
+      "name": "ROCCO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9iHTo4x6Ha3kVT9cZobGfggaMwtspNxhK6GFDdULpump",
+      "createdAt": "2026-10-31T16:01:40Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

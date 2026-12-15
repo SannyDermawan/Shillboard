@@ -1,0 +1,30 @@
+{
+  "address": "UESguop6sMPFGrFNrgrK3msaPs6iZmQSdLW17uPpump",
+  "kind": "token",
+  "mint": "UESguop6sMPFGrFNrgrK3msaPs6iZmQSdLW17uPpump",
+  "meta": {
+    "address": "UESguop6sMPFGrFNrgrK3msaPs6iZmQSdLW17uPpump",
+    "name": "Pikachu Strategy",
+    "symbol": "PIKACHU",
+    "imageUrl": "https://assets.geckoterminal.com/xb27ayocizrhrrxdkixd3q3p7a95"
+  },
+  "pools": [
+    {
+      "address": "H7F41Q3C1DEnezr3EvNSbCeMN29zoMZUePvyDrUBzyUe",
+      "dex": "pumpswap",
+      "name": "PIKACHU / SOL",
+      "reserveUsd": 1294.6482,
+      "baseTokenAddress": "UESguop6sMPFGrFNrgrK3msaPs6iZmQSdLW17uPpump",
+      "createdAt": "2026-11-04T02:04:56Z"
+    },
+    {
+      "address": "Bw6B3cfqNKwDmQLAMevG6unMpRAzZ5Th6UAyMRQgaXaU",
+      "dex": "pump-fun",
+      "name": "PIKACHU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "UESguop6sMPFGrFNrgrK3msaPs6iZmQSdLW17uPpump",
+      "createdAt": "2026-11-04T02:04:56Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

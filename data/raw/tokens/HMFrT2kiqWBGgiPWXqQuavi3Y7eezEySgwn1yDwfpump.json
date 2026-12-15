@@ -1,0 +1,30 @@
+{
+  "address": "HMFrT2kiqWBGgiPWXqQuavi3Y7eezEySgwn1yDwfpump",
+  "kind": "token",
+  "mint": "HMFrT2kiqWBGgiPWXqQuavi3Y7eezEySgwn1yDwfpump",
+  "meta": {
+    "address": "HMFrT2kiqWBGgiPWXqQuavi3Y7eezEySgwn1yDwfpump",
+    "name": "Claudia Coin",
+    "symbol": "CLAUDIA",
+    "imageUrl": "https://assets.geckoterminal.com/j20floyowgh3dwx75dza73wrbkc9"
+  },
+  "pools": [
+    {
+      "address": "cc96smM3UTYfW585W7YoeEKwrDFS5gxM8RxRcgzdV5j",
+      "dex": "pumpswap",
+      "name": "CLAUDIA / SOL",
+      "reserveUsd": 1691.0182,
+      "baseTokenAddress": "HMFrT2kiqWBGgiPWXqQuavi3Y7eezEySgwn1yDwfpump",
+      "createdAt": "2026-11-07T23:16:29Z"
+    },
+    {
+      "address": "91DLL5kqXFgjQT4h1D9C7mqEKBcNqWbV4x4jHotVbqKw",
+      "dex": "pump-fun",
+      "name": "CLAUDIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HMFrT2kiqWBGgiPWXqQuavi3Y7eezEySgwn1yDwfpump",
+      "createdAt": "2026-11-07T23:16:29Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,38 @@
+{
+  "address": "BftUrBtYAmcwbXQZU2SjLLYLMNucQmqqWTSMP86tpump",
+  "kind": "token",
+  "mint": "BftUrBtYAmcwbXQZU2SjLLYLMNucQmqqWTSMP86tpump",
+  "meta": {
+    "address": "BftUrBtYAmcwbXQZU2SjLLYLMNucQmqqWTSMP86tpump",
+    "name": "迷因币",
+    "symbol": "迷因币",
+    "imageUrl": "https://assets.geckoterminal.com/fs7pcyqpy0yjx48hm2icqrklj5j4"
+  },
+  "pools": [
+    {
+      "address": "BGmgDfdQUKsLJVZZUgiBXXq5ZSxTZ6cT4kiM6eLfR7pL",
+      "dex": "pump-fun",
+      "name": "迷因币 / SOL",
+      "reserveUsd": 7350.9742,
+      "baseTokenAddress": "BftUrBtYAmcwbXQZU2SjLLYLMNucQmqqWTSMP86tpump",
+      "createdAt": "2026-11-07T22:11:10Z"
+    },
+    {
+      "address": "3fiCR5pJSkY5u2YqLFKuUtjLMwRWVhNem6EEPPdG1i6L",
+      "dex": "pumpswap",
+      "name": "迷因币 / SOL",
+      "reserveUsd": 1431.5317,
+      "baseTokenAddress": "BftUrBtYAmcwbXQZU2SjLLYLMNucQmqqWTSMP86tpump",
+      "createdAt": "2026-11-07T22:12:01Z"
+    },
+    {
+      "address": "6RPkmns2N7Lh9RUEgppVMU1Z3KbwsWdNVPD6njfPGWyJ",
+      "dex": "pump-fun",
+      "name": "memecoin / 迷因币",
+      "reserveUsd": 33.809,
+      "baseTokenAddress": "8H6226BQnzb42nF4W7ERZZJMiEtBsTB9o1CJ14X8pump",
+      "createdAt": "2026-11-07T22:13:39Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

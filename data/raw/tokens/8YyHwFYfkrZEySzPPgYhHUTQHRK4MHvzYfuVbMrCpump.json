@@ -1,0 +1,54 @@
+{
+  "address": "8YyHwFYfkrZEySzPPgYhHUTQHRK4MHvzYfuVbMrCpump",
+  "kind": "token",
+  "mint": "8YyHwFYfkrZEySzPPgYhHUTQHRK4MHvzYfuVbMrCpump",
+  "meta": {
+    "address": "8YyHwFYfkrZEySzPPgYhHUTQHRK4MHvzYfuVbMrCpump",
+    "name": "Bitcope",
+    "symbol": "BITCOPE",
+    "imageUrl": "https://assets.geckoterminal.com/64zqkrdligf841l33eamwtiqcwwn"
+  },
+  "pools": [
+    {
+      "address": "4ctVCursCraq7Two8A6PfGEwJafGDF7x9N18zCWUMeFN",
+      "dex": "pumpswap",
+      "name": "BITCOPE / WBTC",
+      "reserveUsd": 4714.4555,
+      "baseTokenAddress": "8YyHwFYfkrZEySzPPgYhHUTQHRK4MHvzYfuVbMrCpump",
+      "createdAt": "2026-12-03T17:15:54Z"
+    },
+    {
+      "address": "9qrCcJK1kx9arF1uWVoTWCriSJfZQ8o2hYC8gfuRiq1n",
+      "dex": "pump-fun",
+      "name": "FIAT / BITCOPE",
+      "reserveUsd": 973.1707,
+      "baseTokenAddress": "AFjaVU476av4dtzz6VPKZBHz5ZitTsqPQcU7ku6Bpump",
+      "createdAt": "2026-12-03T17:18:58Z"
+    },
+    {
+      "address": "FhRjcgXhYNoeAbnw3C1BfkLNXjj2YBKgFpJLDZ9s6DUk",
+      "dex": "pump-fun",
+      "name": "BOB / BITCOPE",
+      "reserveUsd": 816.4148,
+      "baseTokenAddress": "9ZgZwTpC4HEeX8qsBTJmuVagZnXmgvWS8aZQcCQ6pump",
+      "createdAt": "2026-12-03T17:25:16Z"
+    },
+    {
+      "address": "7cDsujoGcgRwsrveqkJDcbaPnhmmPHtqg28HQC8vmN35",
+      "dex": "meteora-damm-v2",
+      "name": "BITCOPE / SOL",
+      "reserveUsd": 3.9200744577228e-7,
+      "baseTokenAddress": "8YyHwFYfkrZEySzPPgYhHUTQHRK4MHvzYfuVbMrCpump",
+      "createdAt": "2026-12-03T17:16:48Z"
+    },
+    {
+      "address": "6Dt6qEgx6z1KgEDfczTv4GwuHKXFDuaTPXscMihg2nUt",
+      "dex": "pump-fun",
+      "name": "BITCOPE / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8YyHwFYfkrZEySzPPgYhHUTQHRK4MHvzYfuVbMrCpump",
+      "createdAt": "2026-12-03T17:00:32Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

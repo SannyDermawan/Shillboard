@@ -1,0 +1,30 @@
+{
+  "address": "EwKHTRqYUpxwFy3PrAqTnjJfpUsfQuF196UM6Umpump",
+  "kind": "token",
+  "mint": "EwKHTRqYUpxwFy3PrAqTnjJfpUsfQuF196UM6Umpump",
+  "meta": {
+    "address": "EwKHTRqYUpxwFy3PrAqTnjJfpUsfQuF196UM6Umpump",
+    "name": "Snowface",
+    "symbol": "SNOWFACE",
+    "imageUrl": "https://assets.geckoterminal.com/gziq0o9l98s1a95u0f1zjfsm2kmx"
+  },
+  "pools": [
+    {
+      "address": "BA28buKHhLkkqWS7s7AaQckjujus9DhMzbLxPPWJNjwd",
+      "dex": "pumpswap",
+      "name": "SNOWFACE / SOL",
+      "reserveUsd": 1196.656,
+      "baseTokenAddress": "EwKHTRqYUpxwFy3PrAqTnjJfpUsfQuF196UM6Umpump",
+      "createdAt": "2026-12-07T11:56:01Z"
+    },
+    {
+      "address": "4JFSU3BNX72LSsAmJ9aLbaiz7obcdRFTnFvrxzKARb85",
+      "dex": "pump-fun",
+      "name": "SNOWFACE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EwKHTRqYUpxwFy3PrAqTnjJfpUsfQuF196UM6Umpump",
+      "createdAt": "2026-12-07T11:50:44Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

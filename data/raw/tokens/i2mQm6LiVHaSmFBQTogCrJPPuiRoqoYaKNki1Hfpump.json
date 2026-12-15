@@ -1,0 +1,30 @@
+{
+  "address": "i2mQm6LiVHaSmFBQTogCrJPPuiRoqoYaKNki1Hfpump",
+  "kind": "token",
+  "mint": "i2mQm6LiVHaSmFBQTogCrJPPuiRoqoYaKNki1Hfpump",
+  "meta": {
+    "address": "i2mQm6LiVHaSmFBQTogCrJPPuiRoqoYaKNki1Hfpump",
+    "name": "Aslan",
+    "symbol": "ASLAN",
+    "imageUrl": "https://assets.geckoterminal.com/gk1t93tb8n6jgtmo35506jsi1qhg"
+  },
+  "pools": [
+    {
+      "address": "FgK8iwJDRGhNHLdkHdkyJ4C5gh3zsHmYnfjz5hjyZFDc",
+      "dex": "pumpswap",
+      "name": "ASLAN / SOL",
+      "reserveUsd": 1107.1792,
+      "baseTokenAddress": "i2mQm6LiVHaSmFBQTogCrJPPuiRoqoYaKNki1Hfpump",
+      "createdAt": "2026-12-15T15:43:16Z"
+    },
+    {
+      "address": "5FUSUPbRCNH6aWTQS8Hs936Jx1RSP1wD6iLY4KSmLbyA",
+      "dex": "pump-fun",
+      "name": "ASLAN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "i2mQm6LiVHaSmFBQTogCrJPPuiRoqoYaKNki1Hfpump",
+      "createdAt": "2026-12-15T15:36:05Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

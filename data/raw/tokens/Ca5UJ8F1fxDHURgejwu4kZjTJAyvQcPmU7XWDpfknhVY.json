@@ -1,0 +1,38 @@
+{
+  "address": "Ca5UJ8F1fxDHURgejwu4kZjTJAyvQcPmU7XWDpfknhVY",
+  "kind": "token",
+  "mint": "Ca5UJ8F1fxDHURgejwu4kZjTJAyvQcPmU7XWDpfknhVY",
+  "meta": {
+    "address": "Ca5UJ8F1fxDHURgejwu4kZjTJAyvQcPmU7XWDpfknhVY",
+    "name": "Jobcoin",
+    "symbol": "JOB",
+    "imageUrl": "https://assets.geckoterminal.com/blme1b3v7e17qtr50l8odepdqtnz"
+  },
+  "pools": [
+    {
+      "address": "5fVLJ7Ff1ktqDL3P5AfRJXZGNjmVpLqqFieWkQHN49gL",
+      "dex": "pumpswap",
+      "name": "JOB / MCDx",
+      "reserveUsd": 3283.1476,
+      "baseTokenAddress": "Ca5UJ8F1fxDHURgejwu4kZjTJAyvQcPmU7XWDpfknhVY",
+      "createdAt": "2026-12-05T16:08:23Z"
+    },
+    {
+      "address": "8Pthk8fPFRUCuL4C3Xsznn5Nw877BZ8kitHENL6bdfcR",
+      "dex": "meteora-dlmm-pro",
+      "name": "JOB / SOL",
+      "reserveUsd": 4.2688,
+      "baseTokenAddress": "Ca5UJ8F1fxDHURgejwu4kZjTJAyvQcPmU7XWDpfknhVY",
+      "createdAt": "2026-12-05T16:09:11Z"
+    },
+    {
+      "address": "9EJmPXfvyHqE7JNjSVaFHhwc43hB3pbvKDLkP77FYjSV",
+      "dex": "pump-fun",
+      "name": "JOB / MCDx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Ca5UJ8F1fxDHURgejwu4kZjTJAyvQcPmU7XWDpfknhVY",
+      "createdAt": "2026-12-05T16:01:23Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

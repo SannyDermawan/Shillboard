@@ -1,0 +1,38 @@
+{
+  "address": "5rv5JjNxfVtzCy2fUUZRTZwrEe6VEZH49VxEE75vvZAR",
+  "kind": "token",
+  "mint": "5rv5JjNxfVtzCy2fUUZRTZwrEe6VEZH49VxEE75vvZAR",
+  "meta": {
+    "address": "5rv5JjNxfVtzCy2fUUZRTZwrEe6VEZH49VxEE75vvZAR",
+    "name": "one life, its worth an attempt",
+    "symbol": "worth",
+    "imageUrl": "https://assets.geckoterminal.com/i1pcw1ym7rxhe6dfmm0ibjh3748r"
+  },
+  "pools": [
+    {
+      "address": "3kzEz9M4M6JLbvnwaAFt42jW9VFYFQxCpWq9jgFufmcB",
+      "dex": "raydium",
+      "name": "worth / WBTC",
+      "reserveUsd": 2476.9795,
+      "baseTokenAddress": "5rv5JjNxfVtzCy2fUUZRTZwrEe6VEZH49VxEE75vvZAR",
+      "createdAt": "2026-12-05T22:33:33Z"
+    },
+    {
+      "address": "EcTGjkNzXv1wVgtw1xEoDe9yqJSfbJEz7ZJjuC88YU5g",
+      "dex": "meteora-damm-v2",
+      "name": "worth / SOL",
+      "reserveUsd": 3.66341150856253e-7,
+      "baseTokenAddress": "5rv5JjNxfVtzCy2fUUZRTZwrEe6VEZH49VxEE75vvZAR",
+      "createdAt": "2026-12-05T22:42:02Z"
+    },
+    {
+      "address": "68YPpnjRE9XBWWMkquoV9yM4Tv3d3oxGsj4USXE5wHHt",
+      "dex": "stonkfun",
+      "name": "worth / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5rv5JjNxfVtzCy2fUUZRTZwrEe6VEZH49VxEE75vvZAR",
+      "createdAt": "2026-12-05T22:29:42Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

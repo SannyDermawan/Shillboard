@@ -1,0 +1,38 @@
+{
+  "address": "Ewc8QSwnrzSkW5rC437HtrWs3EA523NoyZk9Y3Rcpump",
+  "kind": "token",
+  "mint": "Ewc8QSwnrzSkW5rC437HtrWs3EA523NoyZk9Y3Rcpump",
+  "meta": {
+    "address": "Ewc8QSwnrzSkW5rC437HtrWs3EA523NoyZk9Y3Rcpump",
+    "name": "Rentcoin",
+    "symbol": "RENT",
+    "imageUrl": "https://assets.geckoterminal.com/wjr5wlwaobyrwdo2nlsmft4gmpsx"
+  },
+  "pools": [
+    {
+      "address": "HAu5zXWrf9o67rsWDt3TjB8Zx4ctQnG9rBucG6JJzXRZ",
+      "dex": "pumpswap",
+      "name": "RENT / SOL",
+      "reserveUsd": 1420.6497,
+      "baseTokenAddress": "Ewc8QSwnrzSkW5rC437HtrWs3EA523NoyZk9Y3Rcpump",
+      "createdAt": "2026-12-05T08:08:00Z"
+    },
+    {
+      "address": "2DJ65qeCL5BVCDWZS67Zpc7iURtA6njvQtbUj2nPgZh2",
+      "dex": "pump-fun",
+      "name": "homeless / RENT",
+      "reserveUsd": 91.7157,
+      "baseTokenAddress": "4VsNWicqK8BrrFTXPxtJNq9AW3dKJCZeYG9qBLyopump",
+      "createdAt": "2026-12-05T08:41:22Z"
+    },
+    {
+      "address": "F6WEyPinVfUgN5Z43nCAuvRwPBS4GwbwEFcVaWmArgEP",
+      "dex": "pump-fun",
+      "name": "RENT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Ewc8QSwnrzSkW5rC437HtrWs3EA523NoyZk9Y3Rcpump",
+      "createdAt": "2026-12-05T07:49:28Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

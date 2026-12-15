@@ -1,0 +1,46 @@
+{
+  "address": "AJ2BzSuXFU8LWGwmLdiVQwPbs7764fma6T9ssGzXpump",
+  "kind": "token",
+  "mint": "AJ2BzSuXFU8LWGwmLdiVQwPbs7764fma6T9ssGzXpump",
+  "meta": {
+    "address": "AJ2BzSuXFU8LWGwmLdiVQwPbs7764fma6T9ssGzXpump",
+    "name": "Neko",
+    "symbol": "Neko",
+    "imageUrl": "https://assets.geckoterminal.com/8ty2ydc2105mvqnpuafqfxke9202"
+  },
+  "pools": [
+    {
+      "address": "5aYDVyswzE8AH8sHTBpUBPAAAbYCFUBXh8MYoavzDDQr",
+      "dex": "pumpswap",
+      "name": "Neko / SOL",
+      "reserveUsd": 1196.1656,
+      "baseTokenAddress": "AJ2BzSuXFU8LWGwmLdiVQwPbs7764fma6T9ssGzXpump",
+      "createdAt": "2026-12-07T05:37:52Z"
+    },
+    {
+      "address": "7znQAhBTLiGHoT5h8zdjbsfz8Hqir1yheFnG77W6jwNe",
+      "dex": "pump-fun",
+      "name": "ETHEREUM / Neko",
+      "reserveUsd": 709.6749,
+      "baseTokenAddress": "DQcJMAwWvrJVpd9DB2Am5EwyArN1jzmaxt3Svhd2pump",
+      "createdAt": "2026-12-07T05:41:14Z"
+    },
+    {
+      "address": "6ECAviFS3DxRxPzUMvPgQQdMbiRcjLpZrEFayGYDYgJc",
+      "dex": "pump-fun",
+      "name": "inu / Neko",
+      "reserveUsd": 356.6367,
+      "baseTokenAddress": "ABPV5TE8NYZ6aRJeHuM5CiaZXS4uTaSUt4HVZk17pump",
+      "createdAt": "2026-12-07T05:38:41Z"
+    },
+    {
+      "address": "3ycNREUWvfFbn4ix2j6CWQG5DpqRrWJ1vwhhCQvKUqYB",
+      "dex": "pump-fun",
+      "name": "Neko / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AJ2BzSuXFU8LWGwmLdiVQwPbs7764fma6T9ssGzXpump",
+      "createdAt": "2026-12-07T05:22:22Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

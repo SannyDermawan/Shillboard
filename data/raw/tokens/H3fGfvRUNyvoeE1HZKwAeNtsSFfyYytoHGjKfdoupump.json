@@ -1,0 +1,30 @@
+{
+  "address": "H3fGfvRUNyvoeE1HZKwAeNtsSFfyYytoHGjKfdoupump",
+  "kind": "token",
+  "mint": "H3fGfvRUNyvoeE1HZKwAeNtsSFfyYytoHGjKfdoupump",
+  "meta": {
+    "address": "H3fGfvRUNyvoeE1HZKwAeNtsSFfyYytoHGjKfdoupump",
+    "name": "funhog",
+    "symbol": "funhog",
+    "imageUrl": "https://assets.geckoterminal.com/z3bujqgsvpcfg0z9vxppgno7a9rj"
+  },
+  "pools": [
+    {
+      "address": "3QF7A3iJxyyogXj4YPkZUuWgS4s1CCGB9b3xEvicDDpY",
+      "dex": "pumpswap",
+      "name": "funhog / SOL",
+      "reserveUsd": 1688.0945,
+      "baseTokenAddress": "H3fGfvRUNyvoeE1HZKwAeNtsSFfyYytoHGjKfdoupump",
+      "createdAt": "2026-11-05T23:05:58Z"
+    },
+    {
+      "address": "AFW7yb2TXZoq3eMEFxwHvm6WJZ884WrLEuGyg8eJ4kfh",
+      "dex": "pump-fun",
+      "name": "funhog / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "H3fGfvRUNyvoeE1HZKwAeNtsSFfyYytoHGjKfdoupump",
+      "createdAt": "2026-11-05T22:59:24Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "7Wjz3RQK2rnXU6maN5cW4XmNgxE1YaJXafBVi9haJCoS",
+  "kind": "token",
+  "mint": "7Wjz3RQK2rnXU6maN5cW4XmNgxE1YaJXafBVi9haJCoS",
+  "meta": {
+    "address": "7Wjz3RQK2rnXU6maN5cW4XmNgxE1YaJXafBVi9haJCoS",
+    "name": "WORTHLESS COIN",
+    "symbol": "WORTHLESS",
+    "imageUrl": "https://assets.geckoterminal.com/ke4avbm704mrhggdvxkhjtff62pb"
+  },
+  "pools": [
+    {
+      "address": "HashYfKmLMVH9wVfcr5Ei4mDvTzpoPeKjKS4aNF8a4EQ",
+      "dex": "pumpswap",
+      "name": "WORTHLESS / SOL",
+      "reserveUsd": 1521.144,
+      "baseTokenAddress": "7Wjz3RQK2rnXU6maN5cW4XmNgxE1YaJXafBVi9haJCoS",
+      "createdAt": "2026-11-03T17:07:23Z"
+    },
+    {
+      "address": "4ZW33X7TSU5kos52DNA8VxmbcQJ4Ec987dbJ9cQsb8Ao",
+      "dex": "pump-fun",
+      "name": "WORTHLESS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7Wjz3RQK2rnXU6maN5cW4XmNgxE1YaJXafBVi9haJCoS",
+      "createdAt": "2026-11-03T16:58:51Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

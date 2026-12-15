@@ -1,0 +1,38 @@
+{
+  "address": "D7KYCJxjrWrhJwrhMsK3wdotukFjQmAi5TuYbXaPpump",
+  "kind": "token",
+  "mint": "D7KYCJxjrWrhJwrhMsK3wdotukFjQmAi5TuYbXaPpump",
+  "meta": {
+    "address": "D7KYCJxjrWrhJwrhMsK3wdotukFjQmAi5TuYbXaPpump",
+    "name": "TwoStrangers",
+    "symbol": "TWO",
+    "imageUrl": "https://assets.geckoterminal.com/yya7o1gybzxp1e5nrbi495wu5h9q"
+  },
+  "pools": [
+    {
+      "address": "G3ZQ4VJVtQR4xyvr3uLxPP1zbB74AdoEg6YRWEBfaWnE",
+      "dex": "pump-fun",
+      "name": "TWO / SOL",
+      "reserveUsd": 4849.4649,
+      "baseTokenAddress": "D7KYCJxjrWrhJwrhMsK3wdotukFjQmAi5TuYbXaPpump",
+      "createdAt": "2026-12-08T21:54:19Z"
+    },
+    {
+      "address": "5j5q299tQqxuCT8pES8cTYK4aiSYo9CpcHMZHgQEAF3a",
+      "dex": "pumpswap",
+      "name": "TWO / SOL",
+      "reserveUsd": 2237.909,
+      "baseTokenAddress": "D7KYCJxjrWrhJwrhMsK3wdotukFjQmAi5TuYbXaPpump",
+      "createdAt": "2026-12-09T09:33:53Z"
+    },
+    {
+      "address": "72LRYKf6Q5RpT4gseYNJUDRVQ8tKHgohbAe67xW8dkev",
+      "dex": "meteora-dlmm-pro",
+      "name": "TWO / SOL",
+      "reserveUsd": 0.668,
+      "baseTokenAddress": "D7KYCJxjrWrhJwrhMsK3wdotukFjQmAi5TuYbXaPpump",
+      "createdAt": "2026-12-09T09:43:36Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "CURBo5iEBzaHXu4aUc85QTkotaovf8YzePsqxcBApump",
+  "kind": "token",
+  "mint": "CURBo5iEBzaHXu4aUc85QTkotaovf8YzePsqxcBApump",
+  "meta": {
+    "address": "CURBo5iEBzaHXu4aUc85QTkotaovf8YzePsqxcBApump",
+    "name": "Bitty the Snail",
+    "symbol": "Bitty",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "EE9HBPBTqei4iEqEwrw46rJScjBcE5apPbEssW49ijT3",
+      "dex": "pumpswap",
+      "name": "Bitty / SOL",
+      "reserveUsd": 1356.0838,
+      "baseTokenAddress": "CURBo5iEBzaHXu4aUc85QTkotaovf8YzePsqxcBApump",
+      "createdAt": "2026-10-31T18:36:09Z"
+    },
+    {
+      "address": "GFJLc4QbDHZ1dALrY4V7bR958oef1ikgpdsXWfZAxHcY",
+      "dex": "pump-fun",
+      "name": "Bitty / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CURBo5iEBzaHXu4aUc85QTkotaovf8YzePsqxcBApump",
+      "createdAt": "2026-10-31T18:31:02Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

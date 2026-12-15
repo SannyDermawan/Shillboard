@@ -1,0 +1,30 @@
+{
+  "address": "PJqUDDfV4iqeRMjBPQw5seqeHLC9Wvsu9sCZ3X3pump",
+  "kind": "token",
+  "mint": "PJqUDDfV4iqeRMjBPQw5seqeHLC9Wvsu9sCZ3X3pump",
+  "meta": {
+    "address": "PJqUDDfV4iqeRMjBPQw5seqeHLC9Wvsu9sCZ3X3pump",
+    "name": "Official Barron Trump",
+    "symbol": "BARRON",
+    "imageUrl": "https://assets.geckoterminal.com/02p6bq10iguspqu5r1qum0v2f200"
+  },
+  "pools": [
+    {
+      "address": "HtjZ6LqNVpxDx3NgSGQn22ya91Eg8dmkkD9bMSwehqE1",
+      "dex": "pumpswap",
+      "name": "BARRON / SOL",
+      "reserveUsd": 1581.6043,
+      "baseTokenAddress": "PJqUDDfV4iqeRMjBPQw5seqeHLC9Wvsu9sCZ3X3pump",
+      "createdAt": "2026-11-01T23:14:41Z"
+    },
+    {
+      "address": "GBEsDikxyYQS1iaf7No5ik8JU4pd939e7B1poUyxiGGz",
+      "dex": "pump-fun",
+      "name": "BARRON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "PJqUDDfV4iqeRMjBPQw5seqeHLC9Wvsu9sCZ3X3pump",
+      "createdAt": "2026-11-01T23:14:41Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

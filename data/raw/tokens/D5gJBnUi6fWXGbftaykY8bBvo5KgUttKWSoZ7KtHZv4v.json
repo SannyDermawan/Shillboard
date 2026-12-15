@@ -1,0 +1,38 @@
+{
+  "address": "D5gJBnUi6fWXGbftaykY8bBvo5KgUttKWSoZ7KtHZv4v",
+  "kind": "token",
+  "mint": "D5gJBnUi6fWXGbftaykY8bBvo5KgUttKWSoZ7KtHZv4v",
+  "meta": {
+    "address": "D5gJBnUi6fWXGbftaykY8bBvo5KgUttKWSoZ7KtHZv4v",
+    "name": "ETCHY•RUNE•BIZ",
+    "symbol": "ERB",
+    "imageUrl": "https://assets.geckoterminal.com/p0ymzl2que5nw6cw6gnahpzw53dh"
+  },
+  "pools": [
+    {
+      "address": "B83h8cnvSvfoT7gGUhYNAPAtfqTvnJNeWs5jiVojbyL5",
+      "dex": "pumpswap",
+      "name": "ERB / WBTC",
+      "reserveUsd": 9123.4746,
+      "baseTokenAddress": "D5gJBnUi6fWXGbftaykY8bBvo5KgUttKWSoZ7KtHZv4v",
+      "createdAt": "2026-12-15T19:31:04Z"
+    },
+    {
+      "address": "5fQeRjff8YRgxUNpRdoF1KfTauJycNoNDy4sSysEb38v",
+      "dex": "meteora-dlmm-pro",
+      "name": "ERB / SOL",
+      "reserveUsd": 1.5944,
+      "baseTokenAddress": "D5gJBnUi6fWXGbftaykY8bBvo5KgUttKWSoZ7KtHZv4v",
+      "createdAt": "2026-12-15T19:33:02Z"
+    },
+    {
+      "address": "F7kos9QcnTYnDhCoPfXE5G18TuUiXwCkyK1yGgQTBhEe",
+      "dex": "pump-fun",
+      "name": "ERB / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "D5gJBnUi6fWXGbftaykY8bBvo5KgUttKWSoZ7KtHZv4v",
+      "createdAt": "2026-12-15T19:21:17Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

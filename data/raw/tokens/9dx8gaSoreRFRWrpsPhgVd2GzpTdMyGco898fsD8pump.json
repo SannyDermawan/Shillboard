@@ -1,0 +1,30 @@
+{
+  "address": "9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump",
+  "kind": "token",
+  "mint": "9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump",
+  "meta": {
+    "address": "9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump",
+    "name": "Roko's Basilisk",
+    "symbol": "BASILISK",
+    "imageUrl": "https://assets.geckoterminal.com/95bri0jb2ushd5lb6fnwidjlzilm"
+  },
+  "pools": [
+    {
+      "address": "EbYamo9t74Pp7wpBei1kdYBq3Veac8GkNgFgAEX1yFG9",
+      "dex": "pumpswap",
+      "name": "BASILISK / SOL",
+      "reserveUsd": 1322.7116,
+      "baseTokenAddress": "9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump",
+      "createdAt": "2026-12-15T03:43:30Z"
+    },
+    {
+      "address": "Bgo9aPyA6iVTY93ZvAKmDS1RqwXaH8Gs8biSJGUkPj1t",
+      "dex": "pump-fun",
+      "name": "BASILISK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump",
+      "createdAt": "2026-12-15T03:43:30Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "4QmzE5EiVqGmy6UYA6gv7cQFKqZvhT8rHkbqYt5vpump",
+  "kind": "token",
+  "mint": "4QmzE5EiVqGmy6UYA6gv7cQFKqZvhT8rHkbqYt5vpump",
+  "meta": {
+    "address": "4QmzE5EiVqGmy6UYA6gv7cQFKqZvhT8rHkbqYt5vpump",
+    "name": "Float Like Oversized Anime Tits",
+    "symbol": "FLOAT",
+    "imageUrl": "https://assets.geckoterminal.com/t5bisdxhcgp5v10ffie9gd2o0qz8"
+  },
+  "pools": [
+    {
+      "address": "DwrRkAGKVPfANzdLy6eFbNbi9PCB7HgxJo284o7iYtTd",
+      "dex": "pumpswap",
+      "name": "FLOAT / SOL",
+      "reserveUsd": 1602.3699,
+      "baseTokenAddress": "4QmzE5EiVqGmy6UYA6gv7cQFKqZvhT8rHkbqYt5vpump",
+      "createdAt": "2026-11-08T01:40:27Z"
+    },
+    {
+      "address": "8wuXf7wx23ZNUt2bV4gnu5P5xtvaiWg3W97nxSUyHRYE",
+      "dex": "pump-fun",
+      "name": "FLOAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4QmzE5EiVqGmy6UYA6gv7cQFKqZvhT8rHkbqYt5vpump",
+      "createdAt": "2026-11-08T01:40:27Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

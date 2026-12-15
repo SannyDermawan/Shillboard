@@ -1,0 +1,30 @@
+{
+  "address": "6GjZvj8aT5t4jEi7xiMkK3nqqKNiYVes1n5Va8Zfpump",
+  "kind": "token",
+  "mint": "6GjZvj8aT5t4jEi7xiMkK3nqqKNiYVes1n5Va8Zfpump",
+  "meta": {
+    "address": "6GjZvj8aT5t4jEi7xiMkK3nqqKNiYVes1n5Va8Zfpump",
+    "name": "Nuts",
+    "symbol": "NUTS",
+    "imageUrl": "https://assets.geckoterminal.com/2912p5by8hnhkiqska2rh11ql9ju"
+  },
+  "pools": [
+    {
+      "address": "tHi77YKtAKfMSXLEKE3aWCWJxSFpf8Zmxyy4LMmSFcV",
+      "dex": "pumpswap",
+      "name": "NUTS / PUMP",
+      "reserveUsd": 1479.3029,
+      "baseTokenAddress": "6GjZvj8aT5t4jEi7xiMkK3nqqKNiYVes1n5Va8Zfpump",
+      "createdAt": "2026-11-04T23:43:06Z"
+    },
+    {
+      "address": "9HLrDXBukERJwNJo8rhnFab3UpH2WBVuh1kBZJH3hTAh",
+      "dex": "pump-fun",
+      "name": "NUTS / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6GjZvj8aT5t4jEi7xiMkK3nqqKNiYVes1n5Va8Zfpump",
+      "createdAt": "2026-11-04T23:40:55Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

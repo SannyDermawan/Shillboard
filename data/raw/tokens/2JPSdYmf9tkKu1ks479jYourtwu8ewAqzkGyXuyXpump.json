@@ -1,0 +1,30 @@
+{
+  "address": "2JPSdYmf9tkKu1ks479jYourtwu8ewAqzkGyXuyXpump",
+  "kind": "token",
+  "mint": "2JPSdYmf9tkKu1ks479jYourtwu8ewAqzkGyXuyXpump",
+  "meta": {
+    "address": "2JPSdYmf9tkKu1ks479jYourtwu8ewAqzkGyXuyXpump",
+    "name": "Kotanosuke",
+    "symbol": "KOTANOSUKE",
+    "imageUrl": "https://assets.geckoterminal.com/d7ujs0wrbnwbb2l0ncihmzq5bom6"
+  },
+  "pools": [
+    {
+      "address": "7xGruZLKvi9EoozysWqgDon98fGqkHGBjTWYYsvSvJEK",
+      "dex": "pumpswap",
+      "name": "KOTANOSUKE / SOL",
+      "reserveUsd": 1384.6076,
+      "baseTokenAddress": "2JPSdYmf9tkKu1ks479jYourtwu8ewAqzkGyXuyXpump",
+      "createdAt": "2026-11-03T17:08:51Z"
+    },
+    {
+      "address": "CbrRurw8pVELwiKakzes5ZS9tUkecXJzx9TAXZzHzZHz",
+      "dex": "pump-fun",
+      "name": "KOTANOSUKE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2JPSdYmf9tkKu1ks479jYourtwu8ewAqzkGyXuyXpump",
+      "createdAt": "2026-11-03T17:08:51Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "DMgry6A9C6U6jopS7bAawukAvAcgpUvWfJULcbnfpump",
+  "kind": "token",
+  "mint": "DMgry6A9C6U6jopS7bAawukAvAcgpUvWfJULcbnfpump",
+  "meta": {
+    "address": "DMgry6A9C6U6jopS7bAawukAvAcgpUvWfJULcbnfpump",
+    "name": "LowPoly",
+    "symbol": "POLY",
+    "imageUrl": "https://assets.geckoterminal.com/sh10uj0xl9b6nndbb9fkh4hcb3rq"
+  },
+  "pools": [
+    {
+      "address": "DL5swHgqbCngJhJfAQSXR2fNPqQYa1Ch7KZfx2XXAVvC",
+      "dex": "pumpswap",
+      "name": "POLY / SOL",
+      "reserveUsd": 1478.1243,
+      "baseTokenAddress": "DMgry6A9C6U6jopS7bAawukAvAcgpUvWfJULcbnfpump",
+      "createdAt": "2026-11-04T01:57:31Z"
+    },
+    {
+      "address": "455W8Tz3gEN7Pq2aGSNdVhmZtvJsEKEbrC9sThJg5buR",
+      "dex": "pump-fun",
+      "name": "POLY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DMgry6A9C6U6jopS7bAawukAvAcgpUvWfJULcbnfpump",
+      "createdAt": "2026-11-04T01:57:07Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

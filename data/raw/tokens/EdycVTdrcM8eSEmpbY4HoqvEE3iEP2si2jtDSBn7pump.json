@@ -1,0 +1,30 @@
+{
+  "address": "EdycVTdrcM8eSEmpbY4HoqvEE3iEP2si2jtDSBn7pump",
+  "kind": "token",
+  "mint": "EdycVTdrcM8eSEmpbY4HoqvEE3iEP2si2jtDSBn7pump",
+  "meta": {
+    "address": "EdycVTdrcM8eSEmpbY4HoqvEE3iEP2si2jtDSBn7pump",
+    "name": "Meme Underdog",
+    "symbol": "MU",
+    "imageUrl": "https://assets.geckoterminal.com/d0exthlebfdjcd699gij62m0sd1d"
+  },
+  "pools": [
+    {
+      "address": "67PYzEAGc7Y1cWQvYhMWG2W9vWLugiGVZJGS54D7DkAD",
+      "dex": "pumpswap",
+      "name": "MU / SOL",
+      "reserveUsd": 1601.7777,
+      "baseTokenAddress": "EdycVTdrcM8eSEmpbY4HoqvEE3iEP2si2jtDSBn7pump",
+      "createdAt": "2026-11-03T23:26:15Z"
+    },
+    {
+      "address": "34p6qvwPPeseWbXmgDWFmgXhuAk4M5GeViWb78z6ppYo",
+      "dex": "pump-fun",
+      "name": "MU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EdycVTdrcM8eSEmpbY4HoqvEE3iEP2si2jtDSBn7pump",
+      "createdAt": "2026-11-03T23:25:23Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

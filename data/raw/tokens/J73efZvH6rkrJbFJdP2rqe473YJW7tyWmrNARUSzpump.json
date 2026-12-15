@@ -1,0 +1,30 @@
+{
+  "address": "J73efZvH6rkrJbFJdP2rqe473YJW7tyWmrNARUSzpump",
+  "kind": "token",
+  "mint": "J73efZvH6rkrJbFJdP2rqe473YJW7tyWmrNARUSzpump",
+  "meta": {
+    "address": "J73efZvH6rkrJbFJdP2rqe473YJW7tyWmrNARUSzpump",
+    "name": "the blue pill",
+    "symbol": "onlypump",
+    "imageUrl": "https://assets.geckoterminal.com/0uhpu8b21mc2mtfvki0xdcsyqucn"
+  },
+  "pools": [
+    {
+      "address": "1xiwcqXMkPXgo1vBjK3Cx4kt4WoYLQsCs61aAf3Xr6R",
+      "dex": "pumpswap",
+      "name": "onlypump / SOL",
+      "reserveUsd": 1603.2309,
+      "baseTokenAddress": "J73efZvH6rkrJbFJdP2rqe473YJW7tyWmrNARUSzpump",
+      "createdAt": "2026-11-01T03:25:45Z"
+    },
+    {
+      "address": "EgXukkEw21Cy3GVNv51Cxb3v5Z6dr3FEZXrW2weWshhA",
+      "dex": "pump-fun",
+      "name": "onlypump / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J73efZvH6rkrJbFJdP2rqe473YJW7tyWmrNARUSzpump",
+      "createdAt": "2026-11-01T03:25:45Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

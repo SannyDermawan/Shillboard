@@ -1,0 +1,30 @@
+{
+  "address": "BZmegZf4jmhx2YM3epmUagbAe8mFwrvKAjBQnjq8yhKx",
+  "kind": "token",
+  "mint": "BZmegZf4jmhx2YM3epmUagbAe8mFwrvKAjBQnjq8yhKx",
+  "meta": {
+    "address": "BZmegZf4jmhx2YM3epmUagbAe8mFwrvKAjBQnjq8yhKx",
+    "name": "Balognese Cabanese",
+    "symbol": "Balognese",
+    "imageUrl": "https://assets.geckoterminal.com/u0rx35rcrdwtwai4ek6hm7m83ekq"
+  },
+  "pools": [
+    {
+      "address": "54mnH4J1ChogyebDuY1bZwGEeXe4gNcgA96JruKuqLAW",
+      "dex": "pumpswap",
+      "name": "Balognese / SOL",
+      "reserveUsd": 1375.7053,
+      "baseTokenAddress": "BZmegZf4jmhx2YM3epmUagbAe8mFwrvKAjBQnjq8yhKx",
+      "createdAt": "2026-12-09T11:06:50Z"
+    },
+    {
+      "address": "GTbpXp8Q9LyYUiQ37nVxKjFX9veTv3jSPZ2MXDvLuZLj",
+      "dex": "pump-fun",
+      "name": "Balognese / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BZmegZf4jmhx2YM3epmUagbAe8mFwrvKAjBQnjq8yhKx",
+      "createdAt": "2026-12-09T10:46:49Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,38 @@
+{
+  "address": "CqtohE9UjVtVgt58PYHUTK3T2jtynKo23TUesSRupump",
+  "kind": "token",
+  "mint": "CqtohE9UjVtVgt58PYHUTK3T2jtynKo23TUesSRupump",
+  "meta": {
+    "address": "CqtohE9UjVtVgt58PYHUTK3T2jtynKo23TUesSRupump",
+    "name": "slop",
+    "symbol": "slop",
+    "imageUrl": "https://assets.geckoterminal.com/ghabs443qvz5wkuo0rmitljbao80"
+  },
+  "pools": [
+    {
+      "address": "39rW5UQz9hzy3jQV6moEjGh5DCaKknYaQmnM6TXjozrF",
+      "dex": "pumpswap",
+      "name": "slop / SOL",
+      "reserveUsd": 1614.8637,
+      "baseTokenAddress": "CqtohE9UjVtVgt58PYHUTK3T2jtynKo23TUesSRupump",
+      "createdAt": "2026-11-04T01:53:05Z"
+    },
+    {
+      "address": "FHffCFC1GLCqXbBgAWz2JsAVJGqEAPqZPLwEu8qRiJvU",
+      "dex": "pump-fun",
+      "name": "SLOP / slop",
+      "reserveUsd": 220.6834,
+      "baseTokenAddress": "2yabtknWLiSG8i8Pc54z3NxWP9HhLFGnjFeDvq58pump",
+      "createdAt": "2026-11-04T02:00:03Z"
+    },
+    {
+      "address": "BqoGQsevzUZENdCc8tDs6fJnQhZTtGXWCMToxERGd6oS",
+      "dex": "pump-fun",
+      "name": "slop / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CqtohE9UjVtVgt58PYHUTK3T2jtynKo23TUesSRupump",
+      "createdAt": "2026-11-04T01:48:00Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

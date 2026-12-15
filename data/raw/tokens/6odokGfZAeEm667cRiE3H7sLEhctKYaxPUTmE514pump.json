@@ -1,0 +1,38 @@
+{
+  "address": "6odokGfZAeEm667cRiE3H7sLEhctKYaxPUTmE514pump",
+  "kind": "token",
+  "mint": "6odokGfZAeEm667cRiE3H7sLEhctKYaxPUTmE514pump",
+  "meta": {
+    "address": "6odokGfZAeEm667cRiE3H7sLEhctKYaxPUTmE514pump",
+    "name": "Nvidia Mascot",
+    "symbol": "NIVI",
+    "imageUrl": "https://assets.geckoterminal.com/qot2q09ryyymfbaft12n52k71jk7"
+  },
+  "pools": [
+    {
+      "address": "7izWLpjQHimqpipWhZa4QbGNrKuEGbmBzJVFNAoJtgNG",
+      "dex": "pumpswap",
+      "name": "NIVI / SOL",
+      "reserveUsd": 1389.5409,
+      "baseTokenAddress": "6odokGfZAeEm667cRiE3H7sLEhctKYaxPUTmE514pump",
+      "createdAt": "2026-11-08T23:40:17Z"
+    },
+    {
+      "address": "ALrPFSs6d4SDVAHNQpgWrD1eGcNhWCETh6E9prGCyoYk",
+      "dex": "meteora-damm-v2",
+      "name": "NIVI / SOL",
+      "reserveUsd": 5.21309310988781e-7,
+      "baseTokenAddress": "6odokGfZAeEm667cRiE3H7sLEhctKYaxPUTmE514pump",
+      "createdAt": "2026-11-08T23:43:50Z"
+    },
+    {
+      "address": "6TfMEA665dWnJ4ngqNNGE8G7G4vKMBAw8zLPj6RVqvNN",
+      "dex": "pump-fun",
+      "name": "NIVI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6odokGfZAeEm667cRiE3H7sLEhctKYaxPUTmE514pump",
+      "createdAt": "2026-11-08T23:40:17Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

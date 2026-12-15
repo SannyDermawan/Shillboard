@@ -1,0 +1,70 @@
+{
+  "address": "5MzF4oHZyG6uzyLDeXtoNb8JoTZLfVUvoFpDYPFvpump",
+  "kind": "token",
+  "mint": "5MzF4oHZyG6uzyLDeXtoNb8JoTZLfVUvoFpDYPFvpump",
+  "meta": {
+    "address": "5MzF4oHZyG6uzyLDeXtoNb8JoTZLfVUvoFpDYPFvpump",
+    "name": "MemeWheel",
+    "symbol": "Wheel",
+    "imageUrl": "https://assets.geckoterminal.com/cdx4on043tvzmn1hxfz3no8w7teg"
+  },
+  "pools": [
+    {
+      "address": "HLHqb61gnSWvJRhZURnJTQZgofMx4G9EtmS685dHv9S",
+      "dex": "pumpswap",
+      "name": "Wheel / SOL",
+      "reserveUsd": 15628.6089,
+      "baseTokenAddress": "5MzF4oHZyG6uzyLDeXtoNb8JoTZLfVUvoFpDYPFvpump",
+      "createdAt": "2026-12-03T06:40:55Z"
+    },
+    {
+      "address": "9S7P4BwfSdz2Kf88a7mgFswQvKraepLtuGuVBiwzvaa",
+      "dex": "pump-fun",
+      "name": "Dream / Wheel",
+      "reserveUsd": 6524.8587,
+      "baseTokenAddress": "Dn3YTtiqzucX2BcYo1caFF9g7AG49DJYJVzeR299pump",
+      "createdAt": "2026-12-03T06:41:01Z"
+    },
+    {
+      "address": "AHvvL8EKWFBS5KcbyDYi34RVUEz2TCVY9iQ2CoxDVPf1",
+      "dex": "meteora-damm-v2",
+      "name": "SPIN / Wheel",
+      "reserveUsd": 2735.3419,
+      "baseTokenAddress": "A9JFxaRmaXevx1wEYw3qJ7Gi77wMXupTNRfkfpFQmeme",
+      "createdAt": "2026-12-12T06:21:12Z"
+    },
+    {
+      "address": "Wi5f6PUkxCE7bv6iq65MxZtTttgsNijYLCqf8J21YMa",
+      "dex": "pump-fun",
+      "name": "Q/WHEEL / Wheel",
+      "reserveUsd": 1801.7075,
+      "baseTokenAddress": "8V8ik9rPZsgDDr7g41rTiuk38ei3NFRTWNTyaZjvpump",
+      "createdAt": "2026-12-03T08:55:26Z"
+    },
+    {
+      "address": "2YcQsqT2giX1FK8QD1XVd6WFb1gQJ9aTpmm6kJhrYSBm",
+      "dex": "pump-fun",
+      "name": "TRUTHONLY / Wheel",
+      "reserveUsd": 1195.0803,
+      "baseTokenAddress": "87SJv3KiwpLZgJcukhC5pqar35YGbM8aYsmtonLPpump",
+      "createdAt": "2026-12-04T16:28:14Z"
+    },
+    {
+      "address": "HbRqPhZcE988HHBuyX6ELtNhziJPkWZdy8TohMT2v99F",
+      "dex": "orca",
+      "name": "Wheel / SOL",
+      "reserveUsd": 125.0473,
+      "baseTokenAddress": "5MzF4oHZyG6uzyLDeXtoNb8JoTZLfVUvoFpDYPFvpump",
+      "createdAt": "2026-12-03T08:35:24Z"
+    },
+    {
+      "address": "HpRqRXS83kivKcqNCNB6Buf8fUZZGvY5dE24SSVxKTxf",
+      "dex": "pump-fun",
+      "name": "Wheel / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5MzF4oHZyG6uzyLDeXtoNb8JoTZLfVUvoFpDYPFvpump",
+      "createdAt": "2026-12-03T05:19:22Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

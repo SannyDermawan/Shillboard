@@ -1,0 +1,30 @@
+{
+  "address": "1JgSwg98EzMJ2CeUNzVwUcswVoQpmjq7BmC3isYpump",
+  "kind": "token",
+  "mint": "1JgSwg98EzMJ2CeUNzVwUcswVoQpmjq7BmC3isYpump",
+  "meta": {
+    "address": "1JgSwg98EzMJ2CeUNzVwUcswVoQpmjq7BmC3isYpump",
+    "name": "Burnout",
+    "symbol": "BURNOUT",
+    "imageUrl": "https://assets.geckoterminal.com/cf91cwjlgj8qrawmxb7ke20frmgs"
+  },
+  "pools": [
+    {
+      "address": "9mA9D2uiYmZhT7kMAp4ZEqMJMANb3FQqE7BXvzDTMdSV",
+      "dex": "pumpswap",
+      "name": "BURNOUT / SOL",
+      "reserveUsd": 1167.2963,
+      "baseTokenAddress": "1JgSwg98EzMJ2CeUNzVwUcswVoQpmjq7BmC3isYpump",
+      "createdAt": "2026-12-09T14:19:32Z"
+    },
+    {
+      "address": "BPdXcA6RvVyr8PDykhk7aZZccDEeo8AUAWMqpyd4T815",
+      "dex": "pump-fun",
+      "name": "BURNOUT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "1JgSwg98EzMJ2CeUNzVwUcswVoQpmjq7BmC3isYpump",
+      "createdAt": "2026-12-09T14:11:20Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

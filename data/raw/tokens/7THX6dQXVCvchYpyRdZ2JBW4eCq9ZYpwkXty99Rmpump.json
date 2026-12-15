@@ -1,0 +1,30 @@
+{
+  "address": "7THX6dQXVCvchYpyRdZ2JBW4eCq9ZYpwkXty99Rmpump",
+  "kind": "token",
+  "mint": "7THX6dQXVCvchYpyRdZ2JBW4eCq9ZYpwkXty99Rmpump",
+  "meta": {
+    "address": "7THX6dQXVCvchYpyRdZ2JBW4eCq9ZYpwkXty99Rmpump",
+    "name": "JACOBITA",
+    "symbol": "JACOBITA",
+    "imageUrl": "https://assets.geckoterminal.com/vlgsocvoc8ydn2gl0iar2qi4gmlo"
+  },
+  "pools": [
+    {
+      "address": "39oFcwGepNqTMAHgGC51tBx5tHmWtWiqQtQ2Leei6v3p",
+      "dex": "pumpswap",
+      "name": "JACOBITA / SOL",
+      "reserveUsd": 1474.2979,
+      "baseTokenAddress": "7THX6dQXVCvchYpyRdZ2JBW4eCq9ZYpwkXty99Rmpump",
+      "createdAt": "2026-11-05T06:52:44Z"
+    },
+    {
+      "address": "8jxkNQ7pqKBpuHTLpiYMBVk3tWARBAGWAzVbxCWabfa9",
+      "dex": "pump-fun",
+      "name": "JACOBITA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7THX6dQXVCvchYpyRdZ2JBW4eCq9ZYpwkXty99Rmpump",
+      "createdAt": "2026-11-05T06:50:37Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

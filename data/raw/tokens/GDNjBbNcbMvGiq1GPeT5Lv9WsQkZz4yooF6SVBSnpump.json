@@ -1,0 +1,54 @@
+{
+  "address": "GDNjBbNcbMvGiq1GPeT5Lv9WsQkZz4yooF6SVBSnpump",
+  "kind": "token",
+  "mint": "GDNjBbNcbMvGiq1GPeT5Lv9WsQkZz4yooF6SVBSnpump",
+  "meta": {
+    "address": "GDNjBbNcbMvGiq1GPeT5Lv9WsQkZz4yooF6SVBSnpump",
+    "name": "White Elephant",
+    "symbol": "ELEPHANT",
+    "imageUrl": "https://assets.geckoterminal.com/hc6shea2m9c039ta9yjlmvme5n3t"
+  },
+  "pools": [
+    {
+      "address": "2FrW5vyiuLG4MCExXZvnianBQECBwzwRKibZgrLoqfaD",
+      "dex": "pumpswap",
+      "name": "ELEPHANT / QQQx",
+      "reserveUsd": 2314.2939,
+      "baseTokenAddress": "GDNjBbNcbMvGiq1GPeT5Lv9WsQkZz4yooF6SVBSnpump",
+      "createdAt": "2026-12-06T17:05:32Z"
+    },
+    {
+      "address": "727FS46WaDjpDyTNrmo96TVaWEsyJSn3Px5eaCv7DM49",
+      "dex": "pump-fun",
+      "name": "WM / ELEPHANT",
+      "reserveUsd": 1641.8984,
+      "baseTokenAddress": "6cjGwnEHzL3kpqMcc8mGkVVn9reqSbNwGAqSCqwapump",
+      "createdAt": "2026-12-06T17:12:26Z"
+    },
+    {
+      "address": "CA5WEiJjjAaTQVRKVQfGL39Bj9MzroWQ3ior3iFsp8bp",
+      "dex": "pump-fun",
+      "name": "BLACKYPHANT / ELEPHANT",
+      "reserveUsd": 1241.817,
+      "baseTokenAddress": "DcLXwVwMEUJ9tBzKaPfAYfKn7FBQ8DuvqCfrznNJUFpH",
+      "createdAt": "2026-12-06T17:22:13Z"
+    },
+    {
+      "address": "EsySw9CVz87xVyhD7RX6h1nEd8deNyicNKG9p4dn3tGb",
+      "dex": "meteora-damm-v2",
+      "name": "ELEPHANT / SOL",
+      "reserveUsd": 0.00000217056239146601,
+      "baseTokenAddress": "GDNjBbNcbMvGiq1GPeT5Lv9WsQkZz4yooF6SVBSnpump",
+      "createdAt": "2026-12-06T16:59:50Z"
+    },
+    {
+      "address": "En26ky1Gr6kiHLj6CJN7ZyimbtFyR2pS78gTzASkvfsS",
+      "dex": "pump-fun",
+      "name": "ELEPHANT / QQQx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GDNjBbNcbMvGiq1GPeT5Lv9WsQkZz4yooF6SVBSnpump",
+      "createdAt": "2026-12-06T16:46:27Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

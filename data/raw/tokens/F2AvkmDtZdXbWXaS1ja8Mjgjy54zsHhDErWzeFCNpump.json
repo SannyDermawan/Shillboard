@@ -1,0 +1,62 @@
+{
+  "address": "F2AvkmDtZdXbWXaS1ja8Mjgjy54zsHhDErWzeFCNpump",
+  "kind": "token",
+  "mint": "F2AvkmDtZdXbWXaS1ja8Mjgjy54zsHhDErWzeFCNpump",
+  "meta": {
+    "address": "F2AvkmDtZdXbWXaS1ja8Mjgjy54zsHhDErWzeFCNpump",
+    "name": "Givest",
+    "symbol": "GIVEST",
+    "imageUrl": "https://assets.geckoterminal.com/qr7wr8iet1p7ohtmujiu66efqoef"
+  },
+  "pools": [
+    {
+      "address": "B85sjH4ekNtZjpSTAw11NuhGDpBLtGz8FmBbe8NFoXZn",
+      "dex": "pumpswap",
+      "name": "GIVEST / SPYx",
+      "reserveUsd": 2451.0776,
+      "baseTokenAddress": "F2AvkmDtZdXbWXaS1ja8Mjgjy54zsHhDErWzeFCNpump",
+      "createdAt": "2026-11-05T20:22:32Z"
+    },
+    {
+      "address": "4GsQCGvuLC7tXAboSiX4onhc3HbGtHzjPWqBwnCZV56X",
+      "dex": "pump-fun",
+      "name": "GCAT / GIVEST",
+      "reserveUsd": 1166.7308,
+      "baseTokenAddress": "ConUVqAyREUkaJKn9eZoJhodCJxZVKWqdoAvDQgBpump",
+      "createdAt": "2026-11-05T20:39:04Z"
+    },
+    {
+      "address": "HzfUF3kzDMGa2CPjCaa9LQFr1xn39MaGv3c8qEPPncLm",
+      "dex": "pump-fun",
+      "name": "GCAT / GIVEST",
+      "reserveUsd": 292.0625,
+      "baseTokenAddress": "F9eMmqGxp3Bob2ZfGGP6Hxjip4iJjoKjM352WS6Wpump",
+      "createdAt": "2026-11-05T20:26:31Z"
+    },
+    {
+      "address": "BUWNuwT3cMJSuEtKwqFFBxDqC7Nq2trfhgwam22xo1F9",
+      "dex": "pump-fun",
+      "name": "GINU / GIVEST",
+      "reserveUsd": 269.9952,
+      "baseTokenAddress": "2G9E4N22MiD6mL81bgrXVhWDR53nduLvgkTxdMespump",
+      "createdAt": "2026-11-05T20:26:08Z"
+    },
+    {
+      "address": "EY3qsVNo3hkEhGxhfFRAYqj1ibukzMtGywphDeCqAtbp",
+      "dex": "meteora-damm-v2",
+      "name": "GIVEST / SOL",
+      "reserveUsd": 7.04924959775368e-7,
+      "baseTokenAddress": "F2AvkmDtZdXbWXaS1ja8Mjgjy54zsHhDErWzeFCNpump",
+      "createdAt": "2026-11-05T20:27:08Z"
+    },
+    {
+      "address": "Ddpd9nfFKezpV1mM2hzxz9dyizMSUHpZj3PuMejp7mYx",
+      "dex": "pump-fun",
+      "name": "GIVEST / SPYx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F2AvkmDtZdXbWXaS1ja8Mjgjy54zsHhDErWzeFCNpump",
+      "createdAt": "2026-11-05T20:09:08Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

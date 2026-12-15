@@ -1,0 +1,38 @@
+{
+  "address": "8VAciMCkjBsNz9A9ZWEGNvaPko26e86oGqPWPVtfBGQ5",
+  "kind": "token",
+  "mint": "8VAciMCkjBsNz9A9ZWEGNvaPko26e86oGqPWPVtfBGQ5",
+  "meta": {
+    "address": "8VAciMCkjBsNz9A9ZWEGNvaPko26e86oGqPWPVtfBGQ5",
+    "name": "TRUMP.FUN",
+    "symbol": "TRUMP.FUN",
+    "imageUrl": "https://assets.geckoterminal.com/dejazka72listi34c1m4xu7tvfho"
+  },
+  "pools": [
+    {
+      "address": "8fGf8BZfGXaBsReNd5L7MHosn1BSPMrJqzdrQ9oNNCqN",
+      "dex": "meteora-damm-v2",
+      "name": "TRUMP.FUN / SOL",
+      "reserveUsd": 0.0143,
+      "baseTokenAddress": "8VAciMCkjBsNz9A9ZWEGNvaPko26e86oGqPWPVtfBGQ5",
+      "createdAt": "2026-11-05T20:59:46Z"
+    },
+    {
+      "address": "GWCPzsQqdLStzaVrYe9HN3iPX6rASHuu7dkYnJfMd5fU",
+      "dex": "pumpswap",
+      "name": "TRUMP.FUN / SOL",
+      "reserveUsd": 5.56900168102831e-7,
+      "baseTokenAddress": "8VAciMCkjBsNz9A9ZWEGNvaPko26e86oGqPWPVtfBGQ5",
+      "createdAt": "2026-11-05T20:59:47Z"
+    },
+    {
+      "address": "5o2iYLysXMzTcKeoUyeCXnnX2CgmNB38xP4R7n92XrqL",
+      "dex": "meteora-dbc",
+      "name": "TRUMP.FUN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8VAciMCkjBsNz9A9ZWEGNvaPko26e86oGqPWPVtfBGQ5",
+      "createdAt": "2026-11-05T20:59:46Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

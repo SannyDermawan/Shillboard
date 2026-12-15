@@ -1,0 +1,30 @@
+{
+  "address": "6Rej66MBPWiHp2xYUE7236UWTfAfMi8zC5Epxu6epump",
+  "kind": "token",
+  "mint": "6Rej66MBPWiHp2xYUE7236UWTfAfMi8zC5Epxu6epump",
+  "meta": {
+    "address": "6Rej66MBPWiHp2xYUE7236UWTfAfMi8zC5Epxu6epump",
+    "name": "Justice For Saffron",
+    "symbol": "Saffron",
+    "imageUrl": "https://assets.geckoterminal.com/c4d42ms9rjc73xavzahc4edw0bbh"
+  },
+  "pools": [
+    {
+      "address": "DHsvsxVcLJDcHzdEXxVszRnmCRSXWGV6v6Rp361AQn1L",
+      "dex": "pumpswap",
+      "name": "Saffron / SOL",
+      "reserveUsd": 1179.5806,
+      "baseTokenAddress": "6Rej66MBPWiHp2xYUE7236UWTfAfMi8zC5Epxu6epump",
+      "createdAt": "2026-10-31T18:10:36Z"
+    },
+    {
+      "address": "CyBN9JN7AArP8U3coa4AhqjKYq2Qkrd6ucNpPXJayyPF",
+      "dex": "pump-fun",
+      "name": "Saffron / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6Rej66MBPWiHp2xYUE7236UWTfAfMi8zC5Epxu6epump",
+      "createdAt": "2026-10-31T17:59:32Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

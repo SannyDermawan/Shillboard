@@ -1,0 +1,46 @@
+{
+  "address": "ECNQSQA7Y5bnXzbotgv6XcG15c6jpJ6V2BFbYzJrpump",
+  "kind": "token",
+  "mint": "ECNQSQA7Y5bnXzbotgv6XcG15c6jpJ6V2BFbYzJrpump",
+  "meta": {
+    "address": "ECNQSQA7Y5bnXzbotgv6XcG15c6jpJ6V2BFbYzJrpump",
+    "name": "Pocket Money for your AI Agent",
+    "symbol": "PAWKET",
+    "imageUrl": "https://assets.geckoterminal.com/spusysnmp2g46thxbmqzonxt6j38"
+  },
+  "pools": [
+    {
+      "address": "9icJRrZeVFLonFyC5XJ9CJekdyirt2KvLSzQ9GMtahFD",
+      "dex": "pumpswap",
+      "name": "PAWKET / SOL",
+      "reserveUsd": 26454.663,
+      "baseTokenAddress": "ECNQSQA7Y5bnXzbotgv6XcG15c6jpJ6V2BFbYzJrpump",
+      "createdAt": "2026-11-05T15:09:09Z"
+    },
+    {
+      "address": "63qo4avgFYjLLPWhrX8tbaHFjPr9FpB8k97xYFCe5XyH",
+      "dex": "meteora",
+      "name": "PAWKET / SOL",
+      "reserveUsd": 1254.9717,
+      "baseTokenAddress": "ECNQSQA7Y5bnXzbotgv6XcG15c6jpJ6V2BFbYzJrpump",
+      "createdAt": "2026-11-05T15:20:55Z"
+    },
+    {
+      "address": "AahHdtQ5u1FF1Rqc4iEfsYAST1qzZdcxXp5ZMJPfDwpP",
+      "dex": "orca",
+      "name": "PAWKET / USDT",
+      "reserveUsd": 32.1775,
+      "baseTokenAddress": "ECNQSQA7Y5bnXzbotgv6XcG15c6jpJ6V2BFbYzJrpump",
+      "createdAt": "2026-11-05T15:21:53Z"
+    },
+    {
+      "address": "CBCH39QCXHHBja7Gp35h7ZRWjCi7xuwdn9DnAGdnXySj",
+      "dex": "pump-fun",
+      "name": "PAWKET / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ECNQSQA7Y5bnXzbotgv6XcG15c6jpJ6V2BFbYzJrpump",
+      "createdAt": "2026-11-05T14:50:15Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

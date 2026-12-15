@@ -1,0 +1,38 @@
+{
+  "address": "D5TRC4ZQyTEHra3QEg3ApRKwA5QETb4whMEqAUzaEvc5",
+  "kind": "token",
+  "mint": "D5TRC4ZQyTEHra3QEg3ApRKwA5QETb4whMEqAUzaEvc5",
+  "meta": {
+    "address": "D5TRC4ZQyTEHra3QEg3ApRKwA5QETb4whMEqAUzaEvc5",
+    "name": "The Fallen Hero",
+    "symbol": "躺枪",
+    "imageUrl": "https://assets.geckoterminal.com/o58e0a073fzufez853htvwofh8y6"
+  },
+  "pools": [
+    {
+      "address": "HGfxL1gPuoARGfnCU4KDDmhrJkzq4qGznZZGhv9x7XqC",
+      "dex": "meteora-damm-v2",
+      "name": "躺枪 / SOL",
+      "reserveUsd": 0.0214,
+      "baseTokenAddress": "D5TRC4ZQyTEHra3QEg3ApRKwA5QETb4whMEqAUzaEvc5",
+      "createdAt": "2026-11-06T08:00:23Z"
+    },
+    {
+      "address": "8kck2Ci59pcFuESY4wafmWvbmg7DYGbtL5wfCWV23mBw",
+      "dex": "pumpswap",
+      "name": "躺枪 / SOL",
+      "reserveUsd": 0.0089,
+      "baseTokenAddress": "D5TRC4ZQyTEHra3QEg3ApRKwA5QETb4whMEqAUzaEvc5",
+      "createdAt": "2026-11-06T08:00:54Z"
+    },
+    {
+      "address": "2hHDjSKmJuxaTFK5Xj1KprL5YhokCfB9yHJzd7KqMt2u",
+      "dex": "meteora-dbc",
+      "name": "躺枪 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "D5TRC4ZQyTEHra3QEg3ApRKwA5QETb4whMEqAUzaEvc5",
+      "createdAt": "2026-11-06T08:00:23Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

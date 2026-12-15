@@ -1,0 +1,54 @@
+{
+  "address": "7H2vderegQuhCtnCR44yynZ5WzQaxZZYuFXu5EeRETCH",
+  "kind": "token",
+  "mint": "7H2vderegQuhCtnCR44yynZ5WzQaxZZYuFXu5EeRETCH",
+  "meta": {
+    "address": "7H2vderegQuhCtnCR44yynZ5WzQaxZZYuFXu5EeRETCH",
+    "name": "Bitcoin",
+    "symbol": "BTC",
+    "imageUrl": "https://assets.geckoterminal.com/gwiub2252gzu0a2dkhtrb65metr2"
+  },
+  "pools": [
+    {
+      "address": "CTwMbAZqntcquS1KzjZuugXQgE3RTDSW3oXgZxtAuZak",
+      "dex": "pumpswap",
+      "name": "BTC / WBTC",
+      "reserveUsd": 2566.87,
+      "baseTokenAddress": "7H2vderegQuhCtnCR44yynZ5WzQaxZZYuFXu5EeRETCH",
+      "createdAt": "2026-12-07T00:40:46Z"
+    },
+    {
+      "address": "7dd7x7ikz7nv4vhiADSkURguUZHSABB3vECcPBTGQCeD",
+      "dex": "pump-fun",
+      "name": "BTC / BTC",
+      "reserveUsd": 1117.5868,
+      "baseTokenAddress": "55XqrM1Zga4TfzyPsgK4FVqcuspS2XBhk4Hz6iLtYTEN",
+      "createdAt": "2026-12-07T00:42:29Z"
+    },
+    {
+      "address": "EEsrA3r648mUYH1rxA7TJqzYX2wZQZZbzoDPxrAKAEnu",
+      "dex": "orca",
+      "name": "CREDIT / BTC",
+      "reserveUsd": 41.1031,
+      "baseTokenAddress": "SxeDuxk8J6ntUpiL4wShKAVhhLuyxzrS9QBYYMMpump",
+      "createdAt": "2026-12-07T00:42:59Z"
+    },
+    {
+      "address": "3gaeybqyEHPmGUktaUBRYHuCLRZ9jNsDQ5ZWi2oKdkZu",
+      "dex": "meteora-dlmm-pro",
+      "name": "BTC / SOL",
+      "reserveUsd": 0.2759,
+      "baseTokenAddress": "7H2vderegQuhCtnCR44yynZ5WzQaxZZYuFXu5EeRETCH",
+      "createdAt": "2026-12-07T00:43:00Z"
+    },
+    {
+      "address": "D6sYLZYotiJPpCMnCDG4SiCoySHhErNNUMSWvwXH8pjE",
+      "dex": "pump-fun",
+      "name": "BTC / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7H2vderegQuhCtnCR44yynZ5WzQaxZZYuFXu5EeRETCH",
+      "createdAt": "2026-12-07T00:38:46Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

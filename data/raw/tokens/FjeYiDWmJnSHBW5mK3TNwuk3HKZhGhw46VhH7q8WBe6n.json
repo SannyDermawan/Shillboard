@@ -1,0 +1,38 @@
+{
+  "address": "FjeYiDWmJnSHBW5mK3TNwuk3HKZhGhw46VhH7q8WBe6n",
+  "kind": "token",
+  "mint": "FjeYiDWmJnSHBW5mK3TNwuk3HKZhGhw46VhH7q8WBe6n",
+  "meta": {
+    "address": "FjeYiDWmJnSHBW5mK3TNwuk3HKZhGhw46VhH7q8WBe6n",
+    "name": "zPEPE",
+    "symbol": "zPEPE",
+    "imageUrl": "https://assets.geckoterminal.com/16bstr01qyw24i0e43yhvitey852"
+  },
+  "pools": [
+    {
+      "address": "BdMvkMNC9Ugj1iPJZ76MFYEjJkPMprFVEtufgvjn7KXW",
+      "dex": "stonkfun",
+      "name": "zPEPE / xZEC",
+      "reserveUsd": 15031.0244,
+      "baseTokenAddress": "FjeYiDWmJnSHBW5mK3TNwuk3HKZhGhw46VhH7q8WBe6n",
+      "createdAt": "2026-11-06T19:26:34Z"
+    },
+    {
+      "address": "DDqZoqFGj7RV2PhrYqbPXq6jRYteFNCfarR12fpettPK",
+      "dex": "raydium",
+      "name": "xZEC / zPEPE",
+      "reserveUsd": 1419.7835,
+      "baseTokenAddress": "FgLfLhT3QoPWynZ53L3KUUsPhspWbdPUfMtmPfezXci6",
+      "createdAt": "2026-11-06T20:04:16Z"
+    },
+    {
+      "address": "Giz5ZiSpEmiT9frpk4jHpfbvzBvfB2ephxPeotjn46Pw",
+      "dex": "meteora",
+      "name": "zPEPE / SOL",
+      "reserveUsd": 149.548,
+      "baseTokenAddress": "FjeYiDWmJnSHBW5mK3TNwuk3HKZhGhw46VhH7q8WBe6n",
+      "createdAt": "2026-11-06T20:46:19Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

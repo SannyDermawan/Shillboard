@@ -1,0 +1,30 @@
+{
+  "address": "EAqmgSTREypN7rgsPinZzzzG8NwtqwZAvbgMhnxmpump",
+  "kind": "token",
+  "mint": "EAqmgSTREypN7rgsPinZzzzG8NwtqwZAvbgMhnxmpump",
+  "meta": {
+    "address": "EAqmgSTREypN7rgsPinZzzzG8NwtqwZAvbgMhnxmpump",
+    "name": "Federal Boob Inspector",
+    "symbol": "FBI",
+    "imageUrl": "https://assets.geckoterminal.com/1ux2l51qxzeky3ly7am5msy3u3j5"
+  },
+  "pools": [
+    {
+      "address": "FLV3zPvmUXmj9xosKzaJroKwgPs7vRqJMbv1zGUvu3vi",
+      "dex": "pumpswap",
+      "name": "FBI / SOL",
+      "reserveUsd": 1424.5497,
+      "baseTokenAddress": "EAqmgSTREypN7rgsPinZzzzG8NwtqwZAvbgMhnxmpump",
+      "createdAt": "2026-11-03T08:24:54Z"
+    },
+    {
+      "address": "HKrgHEYUpYHb3PFRFkGyXsfDdvL9b7ETM6cZjeeqEuVv",
+      "dex": "pump-fun",
+      "name": "FBI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EAqmgSTREypN7rgsPinZzzzG8NwtqwZAvbgMhnxmpump",
+      "createdAt": "2026-11-03T08:24:54Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,38 @@
+{
+  "address": "HonEQ5chprkY5n7jSZFBb4sdghDtVChu9fVA3YEBpump",
+  "kind": "token",
+  "mint": "HonEQ5chprkY5n7jSZFBb4sdghDtVChu9fVA3YEBpump",
+  "meta": {
+    "address": "HonEQ5chprkY5n7jSZFBb4sdghDtVChu9fVA3YEBpump",
+    "name": "Tattie, Tunnock, Toddy",
+    "symbol": "TRIPLET",
+    "imageUrl": "https://assets.geckoterminal.com/a5b35u9av4i8xwaqxlatg5kjv1mu"
+  },
+  "pools": [
+    {
+      "address": "2DaVByfGqKFWKTKpmv28YAniJ5MeNu3zDUdrNkB3yMyo",
+      "dex": "pumpswap",
+      "name": "TRIPLET / SOL",
+      "reserveUsd": 1542.0524,
+      "baseTokenAddress": "HonEQ5chprkY5n7jSZFBb4sdghDtVChu9fVA3YEBpump",
+      "createdAt": "2026-11-04T13:18:24Z"
+    },
+    {
+      "address": "BhWhC7xTR7wpa9jX9LCNcUVnZmVgT15zrafPDAp79R6T",
+      "dex": "meteora",
+      "name": "TRIPLET / SOL",
+      "reserveUsd": 444.0042,
+      "baseTokenAddress": "HonEQ5chprkY5n7jSZFBb4sdghDtVChu9fVA3YEBpump",
+      "createdAt": "2026-11-04T13:32:42Z"
+    },
+    {
+      "address": "HrANWAdHAoGZz8EMyaZ4LWKbdsctWZLtrELZKRmXMER8",
+      "dex": "pump-fun",
+      "name": "TRIPLET / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HonEQ5chprkY5n7jSZFBb4sdghDtVChu9fVA3YEBpump",
+      "createdAt": "2026-11-04T13:13:51Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

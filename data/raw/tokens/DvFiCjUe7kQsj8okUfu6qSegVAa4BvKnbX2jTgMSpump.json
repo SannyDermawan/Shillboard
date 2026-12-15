@@ -1,0 +1,30 @@
+{
+  "address": "DvFiCjUe7kQsj8okUfu6qSegVAa4BvKnbX2jTgMSpump",
+  "kind": "token",
+  "mint": "DvFiCjUe7kQsj8okUfu6qSegVAa4BvKnbX2jTgMSpump",
+  "meta": {
+    "address": "DvFiCjUe7kQsj8okUfu6qSegVAa4BvKnbX2jTgMSpump",
+    "name": "pairless",
+    "symbol": "pairless",
+    "imageUrl": "https://assets.geckoterminal.com/7phqnuwep2myr6yye4footd5mryb"
+  },
+  "pools": [
+    {
+      "address": "FXEJnnWtZqkeWE5zuBb9mUitoNvpqSoKhPK5Ztuj3LTv",
+      "dex": "pumpswap",
+      "name": "pairless / SOL",
+      "reserveUsd": 1439.324,
+      "baseTokenAddress": "DvFiCjUe7kQsj8okUfu6qSegVAa4BvKnbX2jTgMSpump",
+      "createdAt": "2026-11-01T15:54:30Z"
+    },
+    {
+      "address": "2onZ6FohxaHq1YVqYjdH6kXmYjMhsEgy3bWHBE37p8wx",
+      "dex": "pump-fun",
+      "name": "pairless / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DvFiCjUe7kQsj8okUfu6qSegVAa4BvKnbX2jTgMSpump",
+      "createdAt": "2026-11-01T15:54:30Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

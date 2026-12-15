@@ -1,0 +1,38 @@
+{
+  "address": "VVWoFCEx5a2Q2hSanw79tSMxqwCxsRhLr7KShNHpump",
+  "kind": "token",
+  "mint": "VVWoFCEx5a2Q2hSanw79tSMxqwCxsRhLr7KShNHpump",
+  "meta": {
+    "address": "VVWoFCEx5a2Q2hSanw79tSMxqwCxsRhLr7KShNHpump",
+    "name": "Denald Tremp",
+    "symbol": "TREMP",
+    "imageUrl": "https://assets.geckoterminal.com/ut5aqhjp3741yxf2vw43c5gm073e"
+  },
+  "pools": [
+    {
+      "address": "36zyC8ATDT4aqfoABLGEwm6kXzFu2BoRjqPBP42P9Hjz",
+      "dex": "pumpswap",
+      "name": "TREMP / SOL",
+      "reserveUsd": 1497.7816,
+      "baseTokenAddress": "VVWoFCEx5a2Q2hSanw79tSMxqwCxsRhLr7KShNHpump",
+      "createdAt": "2026-11-09T18:14:34Z"
+    },
+    {
+      "address": "6PXqmj7EGhomecFqmq7XEX2vMMQ2BpHUz9awysKqH7hC",
+      "dex": "meteora-damm-v2",
+      "name": "TREMP / SOL",
+      "reserveUsd": 3.46162588922722e-7,
+      "baseTokenAddress": "VVWoFCEx5a2Q2hSanw79tSMxqwCxsRhLr7KShNHpump",
+      "createdAt": "2026-11-09T18:17:24Z"
+    },
+    {
+      "address": "EySEsWXuLnwYnfzw7L7Li47GRixXDpJuuHnoqf7trqo3",
+      "dex": "pump-fun",
+      "name": "TREMP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "VVWoFCEx5a2Q2hSanw79tSMxqwCxsRhLr7KShNHpump",
+      "createdAt": "2026-11-09T18:12:04Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

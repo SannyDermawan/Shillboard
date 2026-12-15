@@ -1,0 +1,38 @@
+{
+  "address": "3oA3cE9jSkvUZjsQLSxCnkoxEi8Lt8LHPPeD7cZpX6g5",
+  "kind": "token",
+  "mint": "3oA3cE9jSkvUZjsQLSxCnkoxEi8Lt8LHPPeD7cZpX6g5",
+  "meta": {
+    "address": "3oA3cE9jSkvUZjsQLSxCnkoxEi8Lt8LHPPeD7cZpX6g5",
+    "name": "sharkcat",
+    "symbol": "SHARKCAT",
+    "imageUrl": "https://assets.geckoterminal.com/35xrz7ganprkbuu2wz2js7hohujv"
+  },
+  "pools": [
+    {
+      "address": "6JVrBSZqJtRndp1CNbeAwroXVqnCAF3TefgYnUgzHtXV",
+      "dex": "pumpswap",
+      "name": "SHARKCAT / SOL",
+      "reserveUsd": 0.046112330014903,
+      "baseTokenAddress": "3oA3cE9jSkvUZjsQLSxCnkoxEi8Lt8LHPPeD7cZpX6g5",
+      "createdAt": "2026-11-01T13:39:39Z"
+    },
+    {
+      "address": "HFXc47ig8mwUme9ozLnK7gHMfuEbFmrbFG6YzQUUfydA",
+      "dex": "meteora-damm-v2",
+      "name": "SHARKCAT / SOL",
+      "reserveUsd": 0.0143,
+      "baseTokenAddress": "3oA3cE9jSkvUZjsQLSxCnkoxEi8Lt8LHPPeD7cZpX6g5",
+      "createdAt": "2026-11-01T13:39:38Z"
+    },
+    {
+      "address": "Fv7UMbXTJB4bdViu24cuatiY1cZKZMKCwU4dJaLYPv9D",
+      "dex": "meteora-dbc",
+      "name": "SHARKCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3oA3cE9jSkvUZjsQLSxCnkoxEi8Lt8LHPPeD7cZpX6g5",
+      "createdAt": "2026-11-01T13:39:38Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

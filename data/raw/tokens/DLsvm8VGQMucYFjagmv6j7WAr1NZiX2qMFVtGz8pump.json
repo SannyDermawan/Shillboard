@@ -1,0 +1,38 @@
+{
+  "address": "DLsvm8VGQMucYFjagmv6j7WAr1NZiX2qMFVtGz8pump",
+  "kind": "token",
+  "mint": "DLsvm8VGQMucYFjagmv6j7WAr1NZiX2qMFVtGz8pump",
+  "meta": {
+    "address": "DLsvm8VGQMucYFjagmv6j7WAr1NZiX2qMFVtGz8pump",
+    "name": "Ultra Sized Double Cups",
+    "symbol": "USDC",
+    "imageUrl": "https://assets.geckoterminal.com/1x020t3pdy69ggarl1eh8cvgrxee"
+  },
+  "pools": [
+    {
+      "address": "ASisU1HquSbs6ad2cP3eMejDxLUdL3VBmgxkTtRfvMXg",
+      "dex": "pumpswap",
+      "name": "USDC / USDC",
+      "reserveUsd": 3069.1876,
+      "baseTokenAddress": "DLsvm8VGQMucYFjagmv6j7WAr1NZiX2qMFVtGz8pump",
+      "createdAt": "2026-11-03T00:39:54Z"
+    },
+    {
+      "address": "BfEum5YXRuWRqAYTu224fUHzNkX6H7W68PBdqNj1DR8u",
+      "dex": "orca",
+      "name": "USDC / SOL",
+      "reserveUsd": 48.2746,
+      "baseTokenAddress": "DLsvm8VGQMucYFjagmv6j7WAr1NZiX2qMFVtGz8pump",
+      "createdAt": "2026-11-03T02:12:14Z"
+    },
+    {
+      "address": "CZjTmtoK8PXpcPT6G3T2DmQk73KPCNR1zVstZK4N9tC3",
+      "dex": "pump-fun",
+      "name": "USDC / USDC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DLsvm8VGQMucYFjagmv6j7WAr1NZiX2qMFVtGz8pump",
+      "createdAt": "2026-11-03T00:39:54Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

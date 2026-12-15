@@ -1,0 +1,38 @@
+{
+  "address": "9grujRgBDPyZaWqWAhz6AxXLJZjhZMwiQKf96hVVpump",
+  "kind": "token",
+  "mint": "9grujRgBDPyZaWqWAhz6AxXLJZjhZMwiQKf96hVVpump",
+  "meta": {
+    "address": "9grujRgBDPyZaWqWAhz6AxXLJZjhZMwiQKf96hVVpump",
+    "name": "Ondo Finance",
+    "symbol": "Ondo",
+    "imageUrl": "https://assets.geckoterminal.com/k4huthjfb6t49w6zy4cpophysrzj"
+  },
+  "pools": [
+    {
+      "address": "GYvDKZRg48npymL4R4q3gv9orvuF4XN1MX2aj9xDxZ7G",
+      "dex": "pumpswap",
+      "name": "Ondo / SOL",
+      "reserveUsd": 1270.0041,
+      "baseTokenAddress": "9grujRgBDPyZaWqWAhz6AxXLJZjhZMwiQKf96hVVpump",
+      "createdAt": "2026-11-06T23:17:33Z"
+    },
+    {
+      "address": "7Rha8aus9oghiSV7dxnjAEsQGSyuDWxkSbmfyMGvozdp",
+      "dex": "orca",
+      "name": "Ondo / SOL",
+      "reserveUsd": 47.9947,
+      "baseTokenAddress": "9grujRgBDPyZaWqWAhz6AxXLJZjhZMwiQKf96hVVpump",
+      "createdAt": "2026-11-07T00:06:50Z"
+    },
+    {
+      "address": "D77AqoVcCTKxvHUhHsi1AvsReLXFJjKrb2XePoUATh6r",
+      "dex": "pump-fun",
+      "name": "Ondo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9grujRgBDPyZaWqWAhz6AxXLJZjhZMwiQKf96hVVpump",
+      "createdAt": "2026-11-06T23:17:33Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

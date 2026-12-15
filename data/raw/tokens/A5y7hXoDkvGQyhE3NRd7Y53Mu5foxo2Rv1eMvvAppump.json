@@ -1,0 +1,30 @@
+{
+  "address": "A5y7hXoDkvGQyhE3NRd7Y53Mu5foxo2Rv1eMvvAppump",
+  "kind": "token",
+  "mint": "A5y7hXoDkvGQyhE3NRd7Y53Mu5foxo2Rv1eMvvAppump",
+  "meta": {
+    "address": "A5y7hXoDkvGQyhE3NRd7Y53Mu5foxo2Rv1eMvvAppump",
+    "name": "T3coin",
+    "symbol": "T3",
+    "imageUrl": "https://assets.geckoterminal.com/a3qydv9g0cbjcnf8y1azr7d2tqt5"
+  },
+  "pools": [
+    {
+      "address": "HY3YfsHzjHQHSNLLk3hCEH5ovXciiP8SFZda8Nf5kG8o",
+      "dex": "pumpswap",
+      "name": "T3 / SOL",
+      "reserveUsd": 1769.9472,
+      "baseTokenAddress": "A5y7hXoDkvGQyhE3NRd7Y53Mu5foxo2Rv1eMvvAppump",
+      "createdAt": "2026-12-08T00:35:15Z"
+    },
+    {
+      "address": "5erkJQNHDFejWsqB7wvnL1tJcwmBYraTdnsMZdT3hmWP",
+      "dex": "pump-fun",
+      "name": "T3 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "A5y7hXoDkvGQyhE3NRd7Y53Mu5foxo2Rv1eMvvAppump",
+      "createdAt": "2026-12-08T00:34:20Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

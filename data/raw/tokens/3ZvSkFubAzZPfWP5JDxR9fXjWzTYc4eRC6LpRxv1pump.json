@@ -1,0 +1,38 @@
+{
+  "address": "3ZvSkFubAzZPfWP5JDxR9fXjWzTYc4eRC6LpRxv1pump",
+  "kind": "token",
+  "mint": "3ZvSkFubAzZPfWP5JDxR9fXjWzTYc4eRC6LpRxv1pump",
+  "meta": {
+    "address": "3ZvSkFubAzZPfWP5JDxR9fXjWzTYc4eRC6LpRxv1pump",
+    "name": "Glass",
+    "symbol": "GLASS",
+    "imageUrl": "https://assets.geckoterminal.com/f8zm8n0v6gksnimxvtp6hht8499a"
+  },
+  "pools": [
+    {
+      "address": "AuGQYaC83pD7h5QHgovTxQNMR3gy6PxXFHsGKGDaMaGi",
+      "dex": "pumpswap",
+      "name": "GLASS / SOL",
+      "reserveUsd": 1325.6634,
+      "baseTokenAddress": "3ZvSkFubAzZPfWP5JDxR9fXjWzTYc4eRC6LpRxv1pump",
+      "createdAt": "2026-11-04T01:15:07Z"
+    },
+    {
+      "address": "4quJu79ZAv9SRB6JdnvqkrdH5ujoJhGpFWraxZ4k2mPH",
+      "dex": "pump-fun",
+      "name": "GLASSCAT / GLASS",
+      "reserveUsd": 45.0646,
+      "baseTokenAddress": "HVS8mgfJWoUgP3x8LhEqZJjpfAnaVS8af21VJ6Skpump",
+      "createdAt": "2026-11-04T01:21:07Z"
+    },
+    {
+      "address": "7KAyWHCZSYpNx2f5MFTipK1F2gDDphfwiwggpGyZ4WVH",
+      "dex": "pump-fun",
+      "name": "GLASS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3ZvSkFubAzZPfWP5JDxR9fXjWzTYc4eRC6LpRxv1pump",
+      "createdAt": "2026-11-04T00:53:32Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

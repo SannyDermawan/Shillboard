@@ -1,0 +1,38 @@
+{
+  "address": "5e7hA6uwV3uA7rhukaEF6shYXQy1ctHJLvzrZ5Yso1o1",
+  "kind": "token",
+  "mint": "5e7hA6uwV3uA7rhukaEF6shYXQy1ctHJLvzrZ5Yso1o1",
+  "meta": {
+    "address": "5e7hA6uwV3uA7rhukaEF6shYXQy1ctHJLvzrZ5Yso1o1",
+    "name": "0101",
+    "symbol": "0101",
+    "imageUrl": "https://assets.geckoterminal.com/1ww8m9uuq7mqk62bheq3tlmscv1k"
+  },
+  "pools": [
+    {
+      "address": "BkumUZDKaTQW4ZoWCrncocf1vgJq3vRZ2WRUJrm5NSFu",
+      "dex": "raydium",
+      "name": "0101 / SOL",
+      "reserveUsd": 4717.9679,
+      "baseTokenAddress": "5e7hA6uwV3uA7rhukaEF6shYXQy1ctHJLvzrZ5Yso1o1",
+      "createdAt": "2026-12-09T18:23:31Z"
+    },
+    {
+      "address": "BixEpj4FykhnEpAi8nGSzftNte1xfoL21RCwu5p1x6nc",
+      "dex": "meteora-damm-v2",
+      "name": "0101 / SOL",
+      "reserveUsd": 4.89557516663232e-7,
+      "baseTokenAddress": "5e7hA6uwV3uA7rhukaEF6shYXQy1ctHJLvzrZ5Yso1o1",
+      "createdAt": "2026-12-09T18:25:57Z"
+    },
+    {
+      "address": "EJjvSpvi3z9keaFkYPo6CmZ4KiBhFv3BBzxj46BHByXK",
+      "dex": "raydium-launchlab",
+      "name": "0101 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5e7hA6uwV3uA7rhukaEF6shYXQy1ctHJLvzrZ5Yso1o1",
+      "createdAt": "2026-12-09T17:31:06Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

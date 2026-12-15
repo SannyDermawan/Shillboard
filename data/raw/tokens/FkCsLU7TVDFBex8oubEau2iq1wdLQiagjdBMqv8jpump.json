@@ -1,0 +1,30 @@
+{
+  "address": "FkCsLU7TVDFBex8oubEau2iq1wdLQiagjdBMqv8jpump",
+  "kind": "token",
+  "mint": "FkCsLU7TVDFBex8oubEau2iq1wdLQiagjdBMqv8jpump",
+  "meta": {
+    "address": "FkCsLU7TVDFBex8oubEau2iq1wdLQiagjdBMqv8jpump",
+    "name": "debtdog",
+    "symbol": "debtdog",
+    "imageUrl": "https://assets.geckoterminal.com/3flmt0jisik5qq2jupg4m0sglkjy"
+  },
+  "pools": [
+    {
+      "address": "ovdgA3NcfR7zVPc2xszo72VPPy2rSDPhAZHVRJhvcTf",
+      "dex": "pumpswap",
+      "name": "debtdog / SOL",
+      "reserveUsd": 1419.7505,
+      "baseTokenAddress": "FkCsLU7TVDFBex8oubEau2iq1wdLQiagjdBMqv8jpump",
+      "createdAt": "2026-11-07T14:33:38Z"
+    },
+    {
+      "address": "Ch9u7wm31sg3n1DdFeK8kRSceYMweiqv9MXbLeLbfmUa",
+      "dex": "pump-fun",
+      "name": "debtdog / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FkCsLU7TVDFBex8oubEau2iq1wdLQiagjdBMqv8jpump",
+      "createdAt": "2026-11-07T14:33:38Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

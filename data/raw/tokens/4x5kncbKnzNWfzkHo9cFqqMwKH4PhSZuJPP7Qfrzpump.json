@@ -1,0 +1,46 @@
+{
+  "address": "4x5kncbKnzNWfzkHo9cFqqMwKH4PhSZuJPP7Qfrzpump",
+  "kind": "token",
+  "mint": "4x5kncbKnzNWfzkHo9cFqqMwKH4PhSZuJPP7Qfrzpump",
+  "meta": {
+    "address": "4x5kncbKnzNWfzkHo9cFqqMwKH4PhSZuJPP7Qfrzpump",
+    "name": "tapcat",
+    "symbol": "TAPCAT",
+    "imageUrl": "https://assets.geckoterminal.com/irk433103p00ei13u511v90xfxoh"
+  },
+  "pools": [
+    {
+      "address": "5CPY2HN838pZpVFmdY8XTwFvM1T7V4YTVQmynEzyZRnB",
+      "dex": "pumpswap",
+      "name": "TAPCAT / SOL",
+      "reserveUsd": 1430.9434,
+      "baseTokenAddress": "4x5kncbKnzNWfzkHo9cFqqMwKH4PhSZuJPP7Qfrzpump",
+      "createdAt": "2026-11-09T20:58:02Z"
+    },
+    {
+      "address": "2rP8M9RRaoh73YVqQCc8Foeg1dmPcFkG5dJcLQRTy9fx",
+      "dex": "pump-fun",
+      "name": "tagcat / TAPCAT",
+      "reserveUsd": 1262.4782,
+      "baseTokenAddress": "G1EFsimSwdQwyEavg3tEf5HJZqc9Q8aRktSGc32Npump",
+      "createdAt": "2026-11-09T21:04:13Z"
+    },
+    {
+      "address": "Em4aYYHNtRF7a1LphaSuqFYyhpxEC33yAHq5Axx1EY9Z",
+      "dex": "meteora-damm-v2",
+      "name": "TAPCAT / SOL",
+      "reserveUsd": 4.3179064367759e-7,
+      "baseTokenAddress": "4x5kncbKnzNWfzkHo9cFqqMwKH4PhSZuJPP7Qfrzpump",
+      "createdAt": "2026-11-09T21:03:13Z"
+    },
+    {
+      "address": "TBGidt7BtSGqCRx987KhU3FrfRSsKTaAVFrpF98xAX1",
+      "dex": "pump-fun",
+      "name": "TAPCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4x5kncbKnzNWfzkHo9cFqqMwKH4PhSZuJPP7Qfrzpump",
+      "createdAt": "2026-11-09T20:58:02Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "9A9vMe8m78yWJpKv7DqgTSSNHSKKeF64neivVkripump",
+  "kind": "token",
+  "mint": "9A9vMe8m78yWJpKv7DqgTSSNHSKKeF64neivVkripump",
+  "meta": {
+    "address": "9A9vMe8m78yWJpKv7DqgTSSNHSKKeF64neivVkripump",
+    "name": "The Pink Bull",
+    "symbol": "Tanisha",
+    "imageUrl": "https://assets.geckoterminal.com/vvwej4qt22z27h1o91ae0vym7dtm"
+  },
+  "pools": [
+    {
+      "address": "fTh1L8tA6eksXbQwqzwurLXMJNsh5vrXuqSfP96BnAT",
+      "dex": "pumpswap",
+      "name": "Tanisha / SOL",
+      "reserveUsd": 10109.3658,
+      "baseTokenAddress": "9A9vMe8m78yWJpKv7DqgTSSNHSKKeF64neivVkripump",
+      "createdAt": "2026-11-05T00:43:05Z"
+    },
+    {
+      "address": "2SRUoaQQ6NXyqwymfhTbSKJ58ehyCcVJQXFxoT91Kb36",
+      "dex": "pump-fun",
+      "name": "Tanisha / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9A9vMe8m78yWJpKv7DqgTSSNHSKKeF64neivVkripump",
+      "createdAt": "2026-11-05T00:43:05Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

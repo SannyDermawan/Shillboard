@@ -1,0 +1,38 @@
+{
+  "address": "kveB1g2E4fEgJYRgcBtiDV68pTNuF7BTTvmr3SYpump",
+  "kind": "token",
+  "mint": "kveB1g2E4fEgJYRgcBtiDV68pTNuF7BTTvmr3SYpump",
+  "meta": {
+    "address": "kveB1g2E4fEgJYRgcBtiDV68pTNuF7BTTvmr3SYpump",
+    "name": "Lionel Legsworth",
+    "symbol": "LEGSWORTH",
+    "imageUrl": "https://assets.geckoterminal.com/nnpu0e6vvs5xemkkoyb3kvtx4ns9"
+  },
+  "pools": [
+    {
+      "address": "4fTy3DmyDprD9vWpnuf58uDioJjxDTLeSUWDPLhzqxbD",
+      "dex": "pumpswap",
+      "name": "LEGSWORTH / SOL",
+      "reserveUsd": 1175.9859,
+      "baseTokenAddress": "kveB1g2E4fEgJYRgcBtiDV68pTNuF7BTTvmr3SYpump",
+      "createdAt": "2026-12-05T18:32:16Z"
+    },
+    {
+      "address": "GZrEoFipg1cVYTg5U4nGJSUVW99FMqY1tkAq3oLUvoR",
+      "dex": "meteora-damm-v2",
+      "name": "LEGSWORTH / SOL",
+      "reserveUsd": 3.38111672798222e-7,
+      "baseTokenAddress": "kveB1g2E4fEgJYRgcBtiDV68pTNuF7BTTvmr3SYpump",
+      "createdAt": "2026-12-05T18:17:45Z"
+    },
+    {
+      "address": "DcHuQUXTQiHsqiWgh2wpuasZmYpD8qXEy8HEWqowEzyv",
+      "dex": "pump-fun",
+      "name": "LEGSWORTH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "kveB1g2E4fEgJYRgcBtiDV68pTNuF7BTTvmr3SYpump",
+      "createdAt": "2026-12-05T18:07:16Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

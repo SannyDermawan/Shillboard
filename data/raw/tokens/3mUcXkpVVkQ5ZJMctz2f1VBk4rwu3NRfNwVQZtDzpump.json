@@ -1,0 +1,30 @@
+{
+  "address": "3mUcXkpVVkQ5ZJMctz2f1VBk4rwu3NRfNwVQZtDzpump",
+  "kind": "token",
+  "mint": "3mUcXkpVVkQ5ZJMctz2f1VBk4rwu3NRfNwVQZtDzpump",
+  "meta": {
+    "address": "3mUcXkpVVkQ5ZJMctz2f1VBk4rwu3NRfNwVQZtDzpump",
+    "name": "The Axiom Mascot",
+    "symbol": "AXIO",
+    "imageUrl": "https://assets.geckoterminal.com/6ei8sxrae29eoi03fzek7d93xt2w"
+  },
+  "pools": [
+    {
+      "address": "BdjttoChvw2xnHjPpkAiQvGVSfTFDRom3kZFfT3ogVQa",
+      "dex": "pump-fun",
+      "name": "AXIO / SOL",
+      "reserveUsd": 8006.6137,
+      "baseTokenAddress": "3mUcXkpVVkQ5ZJMctz2f1VBk4rwu3NRfNwVQZtDzpump",
+      "createdAt": "2026-10-30T21:04:31Z"
+    },
+    {
+      "address": "BtfaixZdakpRhYvETGHoahv9D3zzDXgzAcyB1oLtDJAr",
+      "dex": "pumpswap",
+      "name": "AXIO / SOL",
+      "reserveUsd": 1512.6034,
+      "baseTokenAddress": "3mUcXkpVVkQ5ZJMctz2f1VBk4rwu3NRfNwVQZtDzpump",
+      "createdAt": "2026-10-30T23:58:45Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

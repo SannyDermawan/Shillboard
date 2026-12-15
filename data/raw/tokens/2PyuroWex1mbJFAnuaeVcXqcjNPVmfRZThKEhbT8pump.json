@@ -1,0 +1,30 @@
+{
+  "address": "2PyuroWex1mbJFAnuaeVcXqcjNPVmfRZThKEhbT8pump",
+  "kind": "token",
+  "mint": "2PyuroWex1mbJFAnuaeVcXqcjNPVmfRZThKEhbT8pump",
+  "meta": {
+    "address": "2PyuroWex1mbJFAnuaeVcXqcjNPVmfRZThKEhbT8pump",
+    "name": "Simulation Theory",
+    "symbol": "SIMULATION",
+    "imageUrl": "https://assets.geckoterminal.com/fvxbke16tng89sxutbylkvn82q8l"
+  },
+  "pools": [
+    {
+      "address": "6vLgV2vyBz6piyFUY5744dfEPEhWEBd2tQDCnYfRrhr6",
+      "dex": "pumpswap",
+      "name": "SIMULATION / SOL",
+      "reserveUsd": 1212.703,
+      "baseTokenAddress": "2PyuroWex1mbJFAnuaeVcXqcjNPVmfRZThKEhbT8pump",
+      "createdAt": "2026-12-15T17:46:44Z"
+    },
+    {
+      "address": "6JbtweoJQv2qNc13soyohygexK74tPjTDUzZw6fVPrSc",
+      "dex": "pump-fun",
+      "name": "SIMULATION / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2PyuroWex1mbJFAnuaeVcXqcjNPVmfRZThKEhbT8pump",
+      "createdAt": "2026-12-15T17:44:41Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

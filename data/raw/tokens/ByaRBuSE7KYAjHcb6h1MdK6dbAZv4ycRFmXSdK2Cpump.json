@@ -1,0 +1,30 @@
+{
+  "address": "ByaRBuSE7KYAjHcb6h1MdK6dbAZv4ycRFmXSdK2Cpump",
+  "kind": "token",
+  "mint": "ByaRBuSE7KYAjHcb6h1MdK6dbAZv4ycRFmXSdK2Cpump",
+  "meta": {
+    "address": "ByaRBuSE7KYAjHcb6h1MdK6dbAZv4ycRFmXSdK2Cpump",
+    "name": "ElunMesk",
+    "symbol": "ElunMesk",
+    "imageUrl": "https://assets.geckoterminal.com/fpk10g1cmk3gfsnb7uzj0cr5hd2b"
+  },
+  "pools": [
+    {
+      "address": "GEz8jt8WFGKdXnY6YvRhRMHVbvmeJTBDv5KHS8CUxqFW",
+      "dex": "pumpswap",
+      "name": "ElunMesk / SOL",
+      "reserveUsd": 1478.0755,
+      "baseTokenAddress": "ByaRBuSE7KYAjHcb6h1MdK6dbAZv4ycRFmXSdK2Cpump",
+      "createdAt": "2026-11-03T17:02:14Z"
+    },
+    {
+      "address": "Cm6bU1VDXP9zpZJDBT4VZvaQHSH4E52sppPrMqMhwq2V",
+      "dex": "pump-fun",
+      "name": "ElunMesk / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ByaRBuSE7KYAjHcb6h1MdK6dbAZv4ycRFmXSdK2Cpump",
+      "createdAt": "2026-11-03T17:02:14Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

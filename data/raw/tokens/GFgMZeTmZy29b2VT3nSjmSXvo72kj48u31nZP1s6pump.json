@@ -1,0 +1,30 @@
+{
+  "address": "GFgMZeTmZy29b2VT3nSjmSXvo72kj48u31nZP1s6pump",
+  "kind": "token",
+  "mint": "GFgMZeTmZy29b2VT3nSjmSXvo72kj48u31nZP1s6pump",
+  "meta": {
+    "address": "GFgMZeTmZy29b2VT3nSjmSXvo72kj48u31nZP1s6pump",
+    "name": "Apple Cat",
+    "symbol": "iCat",
+    "imageUrl": "https://assets.geckoterminal.com/q1ho78pllcmfkkhvhrqwtxoeanl5"
+  },
+  "pools": [
+    {
+      "address": "Ac1TTbqm3xDUQRh3SCtTN4sMR9KDnozSBRqmHdQ7SvZ4",
+      "dex": "pumpswap",
+      "name": "iCat / SOL",
+      "reserveUsd": 1402.2829,
+      "baseTokenAddress": "GFgMZeTmZy29b2VT3nSjmSXvo72kj48u31nZP1s6pump",
+      "createdAt": "2026-11-04T18:08:03Z"
+    },
+    {
+      "address": "G51AVrFPWeqGpLEx1FF6BdSZCQtDWgBnUTPHj9FuH58e",
+      "dex": "pump-fun",
+      "name": "iCat / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GFgMZeTmZy29b2VT3nSjmSXvo72kj48u31nZP1s6pump",
+      "createdAt": "2026-11-04T18:04:31Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "2CZ5sX3MZnwVXGUDLt2o6mBbrgKBey7tkhcXjUhTpump",
+  "kind": "token",
+  "mint": "2CZ5sX3MZnwVXGUDLt2o6mBbrgKBey7tkhcXjUhTpump",
+  "meta": {
+    "address": "2CZ5sX3MZnwVXGUDLt2o6mBbrgKBey7tkhcXjUhTpump",
+    "name": "MOONVEMBER",
+    "symbol": "MOONVEMBER",
+    "imageUrl": "https://assets.geckoterminal.com/c4xr8amufyoy92uu05vta8ky3n3s"
+  },
+  "pools": [
+    {
+      "address": "97tz8VhA8inuMySEAciXdkVN4BWveFmXqAQ2FTR1n3zF",
+      "dex": "pumpswap",
+      "name": "MOONVEMBER / SOL",
+      "reserveUsd": 1414.8276,
+      "baseTokenAddress": "2CZ5sX3MZnwVXGUDLt2o6mBbrgKBey7tkhcXjUhTpump",
+      "createdAt": "2026-11-05T17:21:02Z"
+    },
+    {
+      "address": "EdGn2w3ocMVnbPmXUikUaNJCw2Sqmke5XGx1yyscGuBb",
+      "dex": "pump-fun",
+      "name": "MOONVEMBER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2CZ5sX3MZnwVXGUDLt2o6mBbrgKBey7tkhcXjUhTpump",
+      "createdAt": "2026-11-05T17:21:02Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

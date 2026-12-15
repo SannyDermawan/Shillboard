@@ -1,0 +1,30 @@
+{
+  "address": "7kqWni27vRVCKjcuBAmAbs8t7PxXgxdEjUSyRfeFpump",
+  "kind": "token",
+  "mint": "7kqWni27vRVCKjcuBAmAbs8t7PxXgxdEjUSyRfeFpump",
+  "meta": {
+    "address": "7kqWni27vRVCKjcuBAmAbs8t7PxXgxdEjUSyRfeFpump",
+    "name": "Legend of Zelda",
+    "symbol": "Link",
+    "imageUrl": "https://assets.geckoterminal.com/mk9vrqzdz8i71gzmvc1ahlhbipgg"
+  },
+  "pools": [
+    {
+      "address": "2wPQ1ZP3zgBGqofmetbzD1e6Mok1TbTCY6N4rTqpdMHK",
+      "dex": "pumpswap",
+      "name": "Link / SOL",
+      "reserveUsd": 1597.9381,
+      "baseTokenAddress": "7kqWni27vRVCKjcuBAmAbs8t7PxXgxdEjUSyRfeFpump",
+      "createdAt": "2026-11-04T03:49:03Z"
+    },
+    {
+      "address": "6rEwjNu2t4UHei5BR2f2dNvouRh3tNuszhX7pV8K6aSj",
+      "dex": "pump-fun",
+      "name": "Link / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7kqWni27vRVCKjcuBAmAbs8t7PxXgxdEjUSyRfeFpump",
+      "createdAt": "2026-11-04T03:42:20Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

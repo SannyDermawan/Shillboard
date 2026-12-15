@@ -1,0 +1,30 @@
+{
+  "address": "5NZgHTXdUVyxHGWgAVX9yHjRq9z9dPXhGZTX22SEpump",
+  "kind": "token",
+  "mint": "5NZgHTXdUVyxHGWgAVX9yHjRq9z9dPXhGZTX22SEpump",
+  "meta": {
+    "address": "5NZgHTXdUVyxHGWgAVX9yHjRq9z9dPXhGZTX22SEpump",
+    "name": "MrBeast",
+    "symbol": "MrBeast",
+    "imageUrl": "https://assets.geckoterminal.com/ofsqsp523z7fl0ul0przik7lcqf5"
+  },
+  "pools": [
+    {
+      "address": "4tvHmLtPmYRtGBikBG7zxPNd3XLXUmEdhqJcwNshyZ73",
+      "dex": "pumpswap",
+      "name": "MrBeast / SOL",
+      "reserveUsd": 1271.8739,
+      "baseTokenAddress": "5NZgHTXdUVyxHGWgAVX9yHjRq9z9dPXhGZTX22SEpump",
+      "createdAt": "2026-11-03T08:05:08Z"
+    },
+    {
+      "address": "2iNeYmPdLqUs5PtWy83BQcgr6mBADCLrcS4BKqw65GT7",
+      "dex": "pump-fun",
+      "name": "MrBeast / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5NZgHTXdUVyxHGWgAVX9yHjRq9z9dPXhGZTX22SEpump",
+      "createdAt": "2026-11-03T08:05:08Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

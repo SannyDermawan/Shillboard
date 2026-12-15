@@ -1,0 +1,38 @@
+{
+  "address": "GXCPt3b7jDhGHmtrgN9KxQetrzHfa4nbnkAPdwRSpump",
+  "kind": "token",
+  "mint": "GXCPt3b7jDhGHmtrgN9KxQetrzHfa4nbnkAPdwRSpump",
+  "meta": {
+    "address": "GXCPt3b7jDhGHmtrgN9KxQetrzHfa4nbnkAPdwRSpump",
+    "name": "BIMA",
+    "symbol": "BIMA",
+    "imageUrl": "https://assets.geckoterminal.com/6dy41e6uxrdpiz7xy2a1ll0rfnk5"
+  },
+  "pools": [
+    {
+      "address": "C69i4g5545AsaJWhSowyceV1WZweDp6PFu3BD6vkg7cC",
+      "dex": "pumpswap",
+      "name": "BIMA / SOL",
+      "reserveUsd": 1166.2676,
+      "baseTokenAddress": "GXCPt3b7jDhGHmtrgN9KxQetrzHfa4nbnkAPdwRSpump",
+      "createdAt": "2026-12-06T06:46:38Z"
+    },
+    {
+      "address": "798JBA31mJJLJnAbGrufQavQqegvsPckDk8X6jm5DjXD",
+      "dex": "meteora-damm-v2",
+      "name": "BIMA / SOL",
+      "reserveUsd": 6.00696751761788e-8,
+      "baseTokenAddress": "GXCPt3b7jDhGHmtrgN9KxQetrzHfa4nbnkAPdwRSpump",
+      "createdAt": "2026-12-06T07:02:26Z"
+    },
+    {
+      "address": "Gfr6TZFpshhYkU1vfFbJoetsJBRKgmEd483k7yY4mxoL",
+      "dex": "pump-fun",
+      "name": "BIMA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GXCPt3b7jDhGHmtrgN9KxQetrzHfa4nbnkAPdwRSpump",
+      "createdAt": "2026-12-06T06:42:27Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

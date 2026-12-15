@@ -1,0 +1,30 @@
+{
+  "address": "9rLJo35NJYgakqEpnUCkiUDAMA2htJqdQxbYhWBK9cKg",
+  "kind": "token",
+  "mint": "9rLJo35NJYgakqEpnUCkiUDAMA2htJqdQxbYhWBK9cKg",
+  "meta": {
+    "address": "9rLJo35NJYgakqEpnUCkiUDAMA2htJqdQxbYhWBK9cKg",
+    "name": "Xi Jin Pooh",
+    "symbol": "Pooh",
+    "imageUrl": "https://assets.geckoterminal.com/a5328z2ox9tayy5kb2c56zw64egu"
+  },
+  "pools": [
+    {
+      "address": "8pP3d1ry8DuvSiXkNAnzXHN9DRGvMWFurkqnY5gTJD3b",
+      "dex": "pumpswap",
+      "name": "Pooh / SOL",
+      "reserveUsd": 1461.7064,
+      "baseTokenAddress": "9rLJo35NJYgakqEpnUCkiUDAMA2htJqdQxbYhWBK9cKg",
+      "createdAt": "2026-11-06T18:13:38Z"
+    },
+    {
+      "address": "HoTXPZJ3wZJQZr3NfPc5nT8CMF1A6HsJ64CaTZaUVk7y",
+      "dex": "pump-fun",
+      "name": "Pooh / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9rLJo35NJYgakqEpnUCkiUDAMA2htJqdQxbYhWBK9cKg",
+      "createdAt": "2026-11-06T18:10:32Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

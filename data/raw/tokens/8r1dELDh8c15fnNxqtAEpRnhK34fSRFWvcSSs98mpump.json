@@ -1,0 +1,46 @@
+{
+  "address": "8r1dELDh8c15fnNxqtAEpRnhK34fSRFWvcSSs98mpump",
+  "kind": "token",
+  "mint": "8r1dELDh8c15fnNxqtAEpRnhK34fSRFWvcSSs98mpump",
+  "meta": {
+    "address": "8r1dELDh8c15fnNxqtAEpRnhK34fSRFWvcSSs98mpump",
+    "name": "용자 The Brave Cat",
+    "symbol": "YONGJA",
+    "imageUrl": "https://assets.geckoterminal.com/j07auxnkdi012o1aifcfeuhm1x5m"
+  },
+  "pools": [
+    {
+      "address": "9zyXm4zWd6wq8WrobgzYAZPiGh2fUzmiNESJrJii3C7D",
+      "dex": "pumpswap",
+      "name": "YONGJA / SOL",
+      "reserveUsd": 1466.7546,
+      "baseTokenAddress": "8r1dELDh8c15fnNxqtAEpRnhK34fSRFWvcSSs98mpump",
+      "createdAt": "2026-11-08T14:02:48Z"
+    },
+    {
+      "address": "DSKi9M8KaWBKoo7NW5Uxxsh32ftar82U7wMJi6yTyjtx",
+      "dex": "pump-fun",
+      "name": "YONGGU / YONGJA",
+      "reserveUsd": 247.4596,
+      "baseTokenAddress": "3f4BnauyttWpv77Pi6LUNfMoADzngjLbSmuRYTyPpump",
+      "createdAt": "2026-11-08T14:01:51Z"
+    },
+    {
+      "address": "A7AEPu9DiGWsoiQbXDW2DeHu4usunCiuaCxSdX63Cgut",
+      "dex": "meteora-damm-v2",
+      "name": "YONGJA / SOL",
+      "reserveUsd": 8.9766996658165e-8,
+      "baseTokenAddress": "8r1dELDh8c15fnNxqtAEpRnhK34fSRFWvcSSs98mpump",
+      "createdAt": "2026-11-08T13:47:04Z"
+    },
+    {
+      "address": "7EopFSC9K1MswXJbbyVKHby9i7564ATHHcC5pUnvyoAk",
+      "dex": "pump-fun",
+      "name": "YONGJA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8r1dELDh8c15fnNxqtAEpRnhK34fSRFWvcSSs98mpump",
+      "createdAt": "2026-11-08T13:16:27Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

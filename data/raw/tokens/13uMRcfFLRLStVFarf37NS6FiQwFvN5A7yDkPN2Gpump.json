@@ -1,0 +1,30 @@
+{
+  "address": "13uMRcfFLRLStVFarf37NS6FiQwFvN5A7yDkPN2Gpump",
+  "kind": "token",
+  "mint": "13uMRcfFLRLStVFarf37NS6FiQwFvN5A7yDkPN2Gpump",
+  "meta": {
+    "address": "13uMRcfFLRLStVFarf37NS6FiQwFvN5A7yDkPN2Gpump",
+    "name": "gudcoin",
+    "symbol": "gud",
+    "imageUrl": "https://assets.geckoterminal.com/lrrwfmbnh1a9792xw65mkhvs69da"
+  },
+  "pools": [
+    {
+      "address": "G8dVyx2XRVBARGes6AeuBNHbt2MaiB1hQgtpcZXPErf1",
+      "dex": "pumpswap",
+      "name": "gud / SOL",
+      "reserveUsd": 1678.5329,
+      "baseTokenAddress": "13uMRcfFLRLStVFarf37NS6FiQwFvN5A7yDkPN2Gpump",
+      "createdAt": "2026-11-02T19:43:31Z"
+    },
+    {
+      "address": "7jEGjBhPAAJMTPK2rXEU8k6jrRbHMSjR2P7xNEpHgAGv",
+      "dex": "pump-fun",
+      "name": "gud / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "13uMRcfFLRLStVFarf37NS6FiQwFvN5A7yDkPN2Gpump",
+      "createdAt": "2026-11-02T19:32:47Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

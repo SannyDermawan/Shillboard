@@ -1,0 +1,30 @@
+{
+  "address": "2nUaDdA3TvSFVx2EENX3WxWc2AYiEKo7xJU2jzYrpump",
+  "kind": "token",
+  "mint": "2nUaDdA3TvSFVx2EENX3WxWc2AYiEKo7xJU2jzYrpump",
+  "meta": {
+    "address": "2nUaDdA3TvSFVx2EENX3WxWc2AYiEKo7xJU2jzYrpump",
+    "name": "Meme Strategy",
+    "symbol": "MSTRT",
+    "imageUrl": "https://assets.geckoterminal.com/f2u67cg69rli1ftx64iw686766a8"
+  },
+  "pools": [
+    {
+      "address": "4SrnVzZhtiujB5djks7wxbdtZufGtYhqEFVw29YedxCB",
+      "dex": "pumpswap",
+      "name": "MSTRT / SOL",
+      "reserveUsd": 1377.2377,
+      "baseTokenAddress": "2nUaDdA3TvSFVx2EENX3WxWc2AYiEKo7xJU2jzYrpump",
+      "createdAt": "2026-11-03T20:49:01Z"
+    },
+    {
+      "address": "3g2FZUs2v7nghenvGzNDaW4t4MewsvRisNwqvi17u9t2",
+      "dex": "pump-fun",
+      "name": "MSTRT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2nUaDdA3TvSFVx2EENX3WxWc2AYiEKo7xJU2jzYrpump",
+      "createdAt": "2026-11-03T20:49:01Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,38 @@
+{
+  "address": "7ku3pcgXiGBqCCd6VZ8AyGe7t89BXtVpe6cVXwCLpump",
+  "kind": "token",
+  "mint": "7ku3pcgXiGBqCCd6VZ8AyGe7t89BXtVpe6cVXwCLpump",
+  "meta": {
+    "address": "7ku3pcgXiGBqCCd6VZ8AyGe7t89BXtVpe6cVXwCLpump",
+    "name": "David Dobrik Coin",
+    "symbol": "DAVID",
+    "imageUrl": "https://assets.geckoterminal.com/ihgzjgfipinjj7t5lolblz3vgoct"
+  },
+  "pools": [
+    {
+      "address": "9Rs4GBAFoxuGTSX6GecZozNcQU9U7PutN1cj3zkbCv77",
+      "dex": "pumpswap",
+      "name": "DAVID / SOL",
+      "reserveUsd": 1887.8107,
+      "baseTokenAddress": "7ku3pcgXiGBqCCd6VZ8AyGe7t89BXtVpe6cVXwCLpump",
+      "createdAt": "2026-10-31T16:36:16Z"
+    },
+    {
+      "address": "9xgoW6qgz5huwV9t2EJYsVSC9i6rkcPMx9bU2GFgAoob",
+      "dex": "pump-fun",
+      "name": "DAVIDFAUCET / DAVID",
+      "reserveUsd": 1611.8649,
+      "baseTokenAddress": "FAUcnH21k9K7XpXNj4nRjMhcCkaLTCgJeWgT3ig8YSty",
+      "createdAt": "2026-10-31T16:41:06Z"
+    },
+    {
+      "address": "72yJgCDQ1C28WVmB4dKcuWY5RiHGMHLFydyupXX6bC5L",
+      "dex": "pump-fun",
+      "name": "DAVID / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7ku3pcgXiGBqCCd6VZ8AyGe7t89BXtVpe6cVXwCLpump",
+      "createdAt": "2026-10-31T16:36:16Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

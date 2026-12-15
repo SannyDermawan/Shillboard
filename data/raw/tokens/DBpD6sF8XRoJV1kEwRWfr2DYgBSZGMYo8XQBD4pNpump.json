@@ -1,0 +1,38 @@
+{
+  "address": "DBpD6sF8XRoJV1kEwRWfr2DYgBSZGMYo8XQBD4pNpump",
+  "kind": "token",
+  "mint": "DBpD6sF8XRoJV1kEwRWfr2DYgBSZGMYo8XQBD4pNpump",
+  "meta": {
+    "address": "DBpD6sF8XRoJV1kEwRWfr2DYgBSZGMYo8XQBD4pNpump",
+    "name": "Lever",
+    "symbol": "LEVER",
+    "imageUrl": "https://assets.geckoterminal.com/bo8qgbqvc4l9wql0lfxbowk8ds7i"
+  },
+  "pools": [
+    {
+      "address": "727W5MsvCyQL12PXUSnYT53iekorLAEadNh92kSoJEbA",
+      "dex": "pumpswap",
+      "name": "LEVER / SOL",
+      "reserveUsd": 1398.9601,
+      "baseTokenAddress": "DBpD6sF8XRoJV1kEwRWfr2DYgBSZGMYo8XQBD4pNpump",
+      "createdAt": "2026-11-10T09:50:33Z"
+    },
+    {
+      "address": "8Peq2tXPcCqrqgM3hJ9dP2Qy3FM5wd4W8p6u9c4PVUji",
+      "dex": "pump-fun",
+      "name": "LEVERCAT / LEVER",
+      "reserveUsd": 47.8598,
+      "baseTokenAddress": "2SQvBQ98KCi84gbfDMC8gDi1eyXikTsGuTqEvahmpump",
+      "createdAt": "2026-11-10T10:08:11Z"
+    },
+    {
+      "address": "nBejrz46Lr3g4wCXBX3Jk9KHQZVeoVXrkiSyizTxwsp",
+      "dex": "pump-fun",
+      "name": "LEVER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DBpD6sF8XRoJV1kEwRWfr2DYgBSZGMYo8XQBD4pNpump",
+      "createdAt": "2026-11-10T09:50:05Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

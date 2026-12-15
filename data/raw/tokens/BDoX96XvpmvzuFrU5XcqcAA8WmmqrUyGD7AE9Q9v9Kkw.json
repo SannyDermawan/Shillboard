@@ -1,0 +1,38 @@
+{
+  "address": "BDoX96XvpmvzuFrU5XcqcAA8WmmqrUyGD7AE9Q9v9Kkw",
+  "kind": "token",
+  "mint": "BDoX96XvpmvzuFrU5XcqcAA8WmmqrUyGD7AE9Q9v9Kkw",
+  "meta": {
+    "address": "BDoX96XvpmvzuFrU5XcqcAA8WmmqrUyGD7AE9Q9v9Kkw",
+    "name": "bracket",
+    "symbol": "bracket",
+    "imageUrl": "https://assets.geckoterminal.com/b1jxdohasi1sys02h1bcgjzq35vs"
+  },
+  "pools": [
+    {
+      "address": "CorEg17ow7hTcwLGYxpqKS596xtamoW1BJw7D5utpawq",
+      "dex": "meteora-damm-v2",
+      "name": "bracket / SOL",
+      "reserveUsd": 0.0143,
+      "baseTokenAddress": "BDoX96XvpmvzuFrU5XcqcAA8WmmqrUyGD7AE9Q9v9Kkw",
+      "createdAt": "2026-11-06T05:01:08Z"
+    },
+    {
+      "address": "553dxZH9jJjYKDFiQdPSrs786iYkKSQaFQh8UvXvaKgW",
+      "dex": "pumpswap",
+      "name": "bracket / SOL",
+      "reserveUsd": 0.00000495325695976648,
+      "baseTokenAddress": "BDoX96XvpmvzuFrU5XcqcAA8WmmqrUyGD7AE9Q9v9Kkw",
+      "createdAt": "2026-11-06T05:01:16Z"
+    },
+    {
+      "address": "2pjUNM2ts67pnK3EwV4FsZMjZekAZMNHj7E55daMGe9h",
+      "dex": "meteora-dbc",
+      "name": "bracket / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BDoX96XvpmvzuFrU5XcqcAA8WmmqrUyGD7AE9Q9v9Kkw",
+      "createdAt": "2026-11-06T05:01:08Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

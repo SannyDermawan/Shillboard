@@ -1,0 +1,30 @@
+{
+  "address": "F5Cd4wWe7PgvgQkRWcCRYPJGyQPjKPLE7xDx22YMpump",
+  "kind": "token",
+  "mint": "F5Cd4wWe7PgvgQkRWcCRYPJGyQPjKPLE7xDx22YMpump",
+  "meta": {
+    "address": "F5Cd4wWe7PgvgQkRWcCRYPJGyQPjKPLE7xDx22YMpump",
+    "name": "Fifi",
+    "symbol": "FIFI",
+    "imageUrl": "https://assets.geckoterminal.com/sztx5dol1drpb3rb31m9049iacqm"
+  },
+  "pools": [
+    {
+      "address": "CVJkDSB4S6ocHFST55Scibyag4uoKX2TxE4C1Bjbo4SL",
+      "dex": "pumpswap",
+      "name": "FIFI / SOL",
+      "reserveUsd": 1212.5605,
+      "baseTokenAddress": "F5Cd4wWe7PgvgQkRWcCRYPJGyQPjKPLE7xDx22YMpump",
+      "createdAt": "2026-12-04T22:06:49Z"
+    },
+    {
+      "address": "EV9VVH5u7p7DiAN3HdNXPLv4AfLoxzDDvcA9f6UXWChC",
+      "dex": "pump-fun",
+      "name": "FIFI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F5Cd4wWe7PgvgQkRWcCRYPJGyQPjKPLE7xDx22YMpump",
+      "createdAt": "2026-12-04T22:01:47Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

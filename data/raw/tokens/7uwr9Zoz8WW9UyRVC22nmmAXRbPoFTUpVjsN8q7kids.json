@@ -1,0 +1,30 @@
+{
+  "address": "7uwr9Zoz8WW9UyRVC22nmmAXRbPoFTUpVjsN8q7kids",
+  "kind": "token",
+  "mint": "7uwr9Zoz8WW9UyRVC22nmmAXRbPoFTUpVjsN8q7kids",
+  "meta": {
+    "address": "7uwr9Zoz8WW9UyRVC22nmmAXRbPoFTUpVjsN8q7kids",
+    "name": "KIDS",
+    "symbol": "KIDS",
+    "imageUrl": "https://assets.geckoterminal.com/9dkaozp26d0pjb07c7iw2cycc5xo"
+  },
+  "pools": [
+    {
+      "address": "5LYYrqgLvey9CZotbxRugJS5cnHUmZrNrV8Gdf7nxfQo",
+      "dex": "pumpswap",
+      "name": "KIDS / SOL",
+      "reserveUsd": 1572.5121,
+      "baseTokenAddress": "7uwr9Zoz8WW9UyRVC22nmmAXRbPoFTUpVjsN8q7kids",
+      "createdAt": "2026-11-02T18:56:33Z"
+    },
+    {
+      "address": "B61FuHLehBXMdo1caHaiuqjtQz1Yov6eGGTm7rtDheFG",
+      "dex": "pump-fun",
+      "name": "KIDS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7uwr9Zoz8WW9UyRVC22nmmAXRbPoFTUpVjsN8q7kids",
+      "createdAt": "2026-11-02T18:56:10Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

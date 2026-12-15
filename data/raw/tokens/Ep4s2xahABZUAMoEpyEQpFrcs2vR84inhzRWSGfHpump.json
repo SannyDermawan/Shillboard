@@ -1,0 +1,30 @@
+{
+  "address": "Ep4s2xahABZUAMoEpyEQpFrcs2vR84inhzRWSGfHpump",
+  "kind": "token",
+  "mint": "Ep4s2xahABZUAMoEpyEQpFrcs2vR84inhzRWSGfHpump",
+  "meta": {
+    "address": "Ep4s2xahABZUAMoEpyEQpFrcs2vR84inhzRWSGfHpump",
+    "name": "Claude Claus",
+    "symbol": "Claus",
+    "imageUrl": "https://assets.geckoterminal.com/hyir53zs0qls7yqfe47ddcebjtul"
+  },
+  "pools": [
+    {
+      "address": "Cvc6peZ5dAFQudpHw5bk48bPynkBs6jfQbqrVkVnLonc",
+      "dex": "pumpswap",
+      "name": "Claus / SOL",
+      "reserveUsd": 1221.0752,
+      "baseTokenAddress": "Ep4s2xahABZUAMoEpyEQpFrcs2vR84inhzRWSGfHpump",
+      "createdAt": "2026-12-07T18:30:43Z"
+    },
+    {
+      "address": "43NgTm7JfPDZAHnmbpBAf3NMpsi8vFfCZUxNiZNcME6N",
+      "dex": "pump-fun",
+      "name": "Claus / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Ep4s2xahABZUAMoEpyEQpFrcs2vR84inhzRWSGfHpump",
+      "createdAt": "2026-12-07T18:29:30Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

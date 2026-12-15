@@ -1,0 +1,30 @@
+{
+  "address": "YMaUNDiVNeyy6wDB99a1uKCTkGRCRhmDmx8mw7hpump",
+  "kind": "token",
+  "mint": "YMaUNDiVNeyy6wDB99a1uKCTkGRCRhmDmx8mw7hpump",
+  "meta": {
+    "address": "YMaUNDiVNeyy6wDB99a1uKCTkGRCRhmDmx8mw7hpump",
+    "name": "One GIF Fits All",
+    "symbol": "ONEGIF",
+    "imageUrl": "https://assets.geckoterminal.com/4ib6emk963rf93nuktwypy868ijw"
+  },
+  "pools": [
+    {
+      "address": "38NE8XyRfFbzmVAjWvEPujYRKxxEKWnMxWHjRHscT3FU",
+      "dex": "pumpswap",
+      "name": "ONEGIF / SOL",
+      "reserveUsd": 1122.0128,
+      "baseTokenAddress": "YMaUNDiVNeyy6wDB99a1uKCTkGRCRhmDmx8mw7hpump",
+      "createdAt": "2026-12-08T15:21:11Z"
+    },
+    {
+      "address": "F8YDz3JzgT48eWooyFcKmL4zA49giuy8Hm7pr7GMuNfP",
+      "dex": "pump-fun",
+      "name": "ONEGIF / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "YMaUNDiVNeyy6wDB99a1uKCTkGRCRhmDmx8mw7hpump",
+      "createdAt": "2026-12-08T15:10:52Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

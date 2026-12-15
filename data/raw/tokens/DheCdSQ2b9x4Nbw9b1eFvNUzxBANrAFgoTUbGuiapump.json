@@ -1,0 +1,38 @@
+{
+  "address": "DheCdSQ2b9x4Nbw9b1eFvNUzxBANrAFgoTUbGuiapump",
+  "kind": "token",
+  "mint": "DheCdSQ2b9x4Nbw9b1eFvNUzxBANrAFgoTUbGuiapump",
+  "meta": {
+    "address": "DheCdSQ2b9x4Nbw9b1eFvNUzxBANrAFgoTUbGuiapump",
+    "name": "Shillion",
+    "symbol": "Shillion",
+    "imageUrl": "https://assets.geckoterminal.com/nx4b1qlqucpe0ajtqiibp4x3xkzx"
+  },
+  "pools": [
+    {
+      "address": "DV7j6KS1FH3dXMKzHXc9bbwYQBXn6ji9dQUwR9dK5DQv",
+      "dex": "pumpswap",
+      "name": "Shillion / SOL",
+      "reserveUsd": 1482.3475,
+      "baseTokenAddress": "DheCdSQ2b9x4Nbw9b1eFvNUzxBANrAFgoTUbGuiapump",
+      "createdAt": "2026-11-05T18:25:57Z"
+    },
+    {
+      "address": "5tRKQxtWkGDmVEXJvfQL47jsG6Lgg1xhgbCm95mEAiFA",
+      "dex": "pump-fun",
+      "name": "Billions / Shillion",
+      "reserveUsd": 1203.7278,
+      "baseTokenAddress": "5VPT1BcKb1DHv1CxMEukiWrH36PFkQP3P6Zmh17Mpump",
+      "createdAt": "2026-11-05T18:30:19Z"
+    },
+    {
+      "address": "6mRoFx5iKqs7kNfkPj1p6S6bSnZnaumWkJeTbJY5jqDT",
+      "dex": "pump-fun",
+      "name": "Shillion / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DheCdSQ2b9x4Nbw9b1eFvNUzxBANrAFgoTUbGuiapump",
+      "createdAt": "2026-11-05T18:23:58Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

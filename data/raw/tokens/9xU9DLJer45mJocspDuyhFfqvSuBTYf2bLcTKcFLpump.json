@@ -1,0 +1,46 @@
+{
+  "address": "9xU9DLJer45mJocspDuyhFfqvSuBTYf2bLcTKcFLpump",
+  "kind": "token",
+  "mint": "9xU9DLJer45mJocspDuyhFfqvSuBTYf2bLcTKcFLpump",
+  "meta": {
+    "address": "9xU9DLJer45mJocspDuyhFfqvSuBTYf2bLcTKcFLpump",
+    "name": "onestop trade",
+    "symbol": "ONE",
+    "imageUrl": "https://assets.geckoterminal.com/npf0zvyo0pgb4sn05dhv59ukcjmq"
+  },
+  "pools": [
+    {
+      "address": "GoYjDPDtWfSQRiWD9S4sfPh2XC3jPTNkv2rmWvfYhbJL",
+      "dex": "pumpswap",
+      "name": "ONE / SOL",
+      "reserveUsd": 1661.3624,
+      "baseTokenAddress": "9xU9DLJer45mJocspDuyhFfqvSuBTYf2bLcTKcFLpump",
+      "createdAt": "2026-11-03T23:45:53Z"
+    },
+    {
+      "address": "8i3HRFeNd4gDmPb4ubC4YJS9RNbxma4mXuPTBFJhj1Hi",
+      "dex": "pump-fun",
+      "name": "ONE / ONE",
+      "reserveUsd": 1133.826,
+      "baseTokenAddress": "21e6q2gNC8ULfm15VmU8pdUE2YP2iaW6ewmjwTChpump",
+      "createdAt": "2026-11-04T00:49:19Z"
+    },
+    {
+      "address": "CvD98jPcdsXtSGfAs6MPuDHeQptE5ssrJkoxE8euqnP7",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / ONE",
+      "reserveUsd": 2.151774751e-10,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-11-03T23:59:15Z"
+    },
+    {
+      "address": "8oKeoWouMwssbKHCzSDGLA85RFdGyRiVCLt1BH8Eyvjn",
+      "dex": "pump-fun",
+      "name": "ONE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9xU9DLJer45mJocspDuyhFfqvSuBTYf2bLcTKcFLpump",
+      "createdAt": "2026-11-03T23:45:27Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

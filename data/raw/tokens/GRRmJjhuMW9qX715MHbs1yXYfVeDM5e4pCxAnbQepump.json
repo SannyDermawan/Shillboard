@@ -1,0 +1,38 @@
+{
+  "address": "GRRmJjhuMW9qX715MHbs1yXYfVeDM5e4pCxAnbQepump",
+  "kind": "token",
+  "mint": "GRRmJjhuMW9qX715MHbs1yXYfVeDM5e4pCxAnbQepump",
+  "meta": {
+    "address": "GRRmJjhuMW9qX715MHbs1yXYfVeDM5e4pCxAnbQepump",
+    "name": "sat",
+    "symbol": "sat",
+    "imageUrl": "https://assets.geckoterminal.com/uyrkhvt7oo5sz1t9wor5crt0fhuo"
+  },
+  "pools": [
+    {
+      "address": "EzWkPAKsPtn7GEiihvvzfiyjLFzoAWZNzTp9VDkrsyMg",
+      "dex": "pumpswap",
+      "name": "sat / WBTC",
+      "reserveUsd": 2675.9056,
+      "baseTokenAddress": "GRRmJjhuMW9qX715MHbs1yXYfVeDM5e4pCxAnbQepump",
+      "createdAt": "2026-12-07T16:36:35Z"
+    },
+    {
+      "address": "GbtgtfTJrbA5MyNASUersZzkdhZmZX2bp7LBNduUmSm6",
+      "dex": "pump-fun",
+      "name": "SAT / sat",
+      "reserveUsd": 74.2662,
+      "baseTokenAddress": "HjWSMz2Y9vWdFKZhbHXujyQJ5vWYsT7arpnx6hZF8eDW",
+      "createdAt": "2026-12-07T16:37:15Z"
+    },
+    {
+      "address": "6aKXq5QnkSKC4U8CXbgWaRvmR4cpiokVeLECNJaaKHU",
+      "dex": "pump-fun",
+      "name": "sat / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GRRmJjhuMW9qX715MHbs1yXYfVeDM5e4pCxAnbQepump",
+      "createdAt": "2026-12-07T16:33:28Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

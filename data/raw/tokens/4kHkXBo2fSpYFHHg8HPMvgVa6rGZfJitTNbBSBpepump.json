@@ -1,0 +1,30 @@
+{
+  "address": "4kHkXBo2fSpYFHHg8HPMvgVa6rGZfJitTNbBSBpepump",
+  "kind": "token",
+  "mint": "4kHkXBo2fSpYFHHg8HPMvgVa6rGZfJitTNbBSBpepump",
+  "meta": {
+    "address": "4kHkXBo2fSpYFHHg8HPMvgVa6rGZfJitTNbBSBpepump",
+    "name": "Solana Wrapped Anoncoin",
+    "symbol": "solANON",
+    "imageUrl": "https://assets.geckoterminal.com/zvnkq0cmhbcezk2e8hrac6k68mbg"
+  },
+  "pools": [
+    {
+      "address": "DE7SMNbYTDttcgqWi4eVrauyFxWMv2A4GdsdrqL2EdcJ",
+      "dex": "pumpswap",
+      "name": "solANON / SOL",
+      "reserveUsd": 1639.4446,
+      "baseTokenAddress": "4kHkXBo2fSpYFHHg8HPMvgVa6rGZfJitTNbBSBpepump",
+      "createdAt": "2026-12-07T21:06:47Z"
+    },
+    {
+      "address": "FqpNfnfb4EHX4XwjXyz1qPVgYcfaPeqvv5dYCzKnJm72",
+      "dex": "pump-fun",
+      "name": "solANON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4kHkXBo2fSpYFHHg8HPMvgVa6rGZfJitTNbBSBpepump",
+      "createdAt": "2026-12-07T21:05:24Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

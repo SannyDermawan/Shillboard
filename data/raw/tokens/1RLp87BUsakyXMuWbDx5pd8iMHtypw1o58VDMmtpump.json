@@ -1,0 +1,38 @@
+{
+  "address": "1RLp87BUsakyXMuWbDx5pd8iMHtypw1o58VDMmtpump",
+  "kind": "token",
+  "mint": "1RLp87BUsakyXMuWbDx5pd8iMHtypw1o58VDMmtpump",
+  "meta": {
+    "address": "1RLp87BUsakyXMuWbDx5pd8iMHtypw1o58VDMmtpump",
+    "name": "Elysium",
+    "symbol": "Elysium",
+    "imageUrl": "https://assets.geckoterminal.com/a8888j1eu51ci0wqog1wpn5u488p"
+  },
+  "pools": [
+    {
+      "address": "DWx6iczPUjFCiV4X6bYdWpdS1dFn1rUPD2PbK5wpTjVr",
+      "dex": "pumpswap",
+      "name": "Elysium / SOL",
+      "reserveUsd": 1496.0208,
+      "baseTokenAddress": "1RLp87BUsakyXMuWbDx5pd8iMHtypw1o58VDMmtpump",
+      "createdAt": "2026-11-09T13:33:00Z"
+    },
+    {
+      "address": "F87eJxxhKxtFmfRh1YZpwsngytBesbTYaa1GzJvp7Ki5",
+      "dex": "pump-fun",
+      "name": "ELYSIUM / Elysium",
+      "reserveUsd": 1236.9285,
+      "baseTokenAddress": "ADK6YfB5a3jP66dymB7vpfRBUsUY7QUPZ9sSUveJpump",
+      "createdAt": "2026-11-09T13:49:55Z"
+    },
+    {
+      "address": "8Vs28a4bqGKt4TcDdS1qgjcokP2uLbSRcEpfKhV12rKs",
+      "dex": "pump-fun",
+      "name": "Elysium / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "1RLp87BUsakyXMuWbDx5pd8iMHtypw1o58VDMmtpump",
+      "createdAt": "2026-11-09T13:33:00Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

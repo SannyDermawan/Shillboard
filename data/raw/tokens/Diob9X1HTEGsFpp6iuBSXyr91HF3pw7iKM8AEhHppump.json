@@ -1,0 +1,46 @@
+{
+  "address": "Diob9X1HTEGsFpp6iuBSXyr91HF3pw7iKM8AEhHppump",
+  "kind": "token",
+  "mint": "Diob9X1HTEGsFpp6iuBSXyr91HF3pw7iKM8AEhHppump",
+  "meta": {
+    "address": "Diob9X1HTEGsFpp6iuBSXyr91HF3pw7iKM8AEhHppump",
+    "name": "Under the Table",
+    "symbol": "UTT",
+    "imageUrl": "https://assets.geckoterminal.com/i0d4x7zy1hji0o6vwvin6vncg2z7"
+  },
+  "pools": [
+    {
+      "address": "5zh7bEgPE4RomhLWk1MYGVprWJ85NVKXFC6Typx6hdhb",
+      "dex": "pump-fun",
+      "name": "UTT / SOL",
+      "reserveUsd": 7590.7874,
+      "baseTokenAddress": "Diob9X1HTEGsFpp6iuBSXyr91HF3pw7iKM8AEhHppump",
+      "createdAt": "2026-11-05T04:14:01Z"
+    },
+    {
+      "address": "8HcEs7UumCsaNeJzMh5SvGf6PkJ6AfMYR3RxD6yy8tH3",
+      "dex": "pumpswap",
+      "name": "UTT / SOL",
+      "reserveUsd": 1210.43,
+      "baseTokenAddress": "Diob9X1HTEGsFpp6iuBSXyr91HF3pw7iKM8AEhHppump",
+      "createdAt": "2026-11-05T05:24:07Z"
+    },
+    {
+      "address": "9fEZcSBGSFBJshSnmqVD3uk9VhK48eQ7vPDJhpf6GkYQ",
+      "dex": "pump-fun",
+      "name": "UTTINU / UTT",
+      "reserveUsd": 300.3523,
+      "baseTokenAddress": "GETLj3CMKmFSbfwUAkvWpu5VHSDQg5JMbK85Gjcypump",
+      "createdAt": "2026-11-05T05:33:05Z"
+    },
+    {
+      "address": "5S52rD8bSGpeYsCK4SLeZmE86pGJJ5YEoZKqjmDRLJQC",
+      "dex": "pump-fun",
+      "name": "UTTCAT / UTT",
+      "reserveUsd": 249.2822,
+      "baseTokenAddress": "DrX7wjAvf7scPS6ziDCjPpj3ExqpMEkB2T9cch6jpump",
+      "createdAt": "2026-11-05T05:32:27Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

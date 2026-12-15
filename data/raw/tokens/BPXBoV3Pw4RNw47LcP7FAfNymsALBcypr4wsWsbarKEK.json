@@ -1,0 +1,54 @@
+{
+  "address": "BPXBoV3Pw4RNw47LcP7FAfNymsALBcypr4wsWsbarKEK",
+  "kind": "token",
+  "mint": "BPXBoV3Pw4RNw47LcP7FAfNymsALBcypr4wsWsbarKEK",
+  "meta": {
+    "address": "BPXBoV3Pw4RNw47LcP7FAfNymsALBcypr4wsWsbarKEK",
+    "name": "Neuralese",
+    "symbol": "NEURALESE",
+    "imageUrl": "https://assets.geckoterminal.com/hfgmoi9jobw0f9yg76yiitw6ybxk"
+  },
+  "pools": [
+    {
+      "address": "Dmt4DJygjKaiaSvFCKAN2646X2GjGR9phmQHbUaAMyyp",
+      "dex": "raydium",
+      "name": "FRONTIER / NEURALESE",
+      "reserveUsd": 6250.831,
+      "baseTokenAddress": "58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ",
+      "createdAt": "2026-12-08T15:37:04Z"
+    },
+    {
+      "address": "5ABXmAodM7x5s4jBBKm98aMurwwMk3eJGHcCtv4hz3er",
+      "dex": "meteora",
+      "name": "NEURALESE / SOL",
+      "reserveUsd": 113.5877,
+      "baseTokenAddress": "BPXBoV3Pw4RNw47LcP7FAfNymsALBcypr4wsWsbarKEK",
+      "createdAt": "2026-12-15T16:49:01Z"
+    },
+    {
+      "address": "G12ZmBDsRX9uNbqGkDzsEwb7JGPepGwmo5iq6pienKPi",
+      "dex": "meteora-damm-v2",
+      "name": "NEURALESE / SOL",
+      "reserveUsd": 96.674,
+      "baseTokenAddress": "BPXBoV3Pw4RNw47LcP7FAfNymsALBcypr4wsWsbarKEK",
+      "createdAt": "2026-12-08T15:38:25Z"
+    },
+    {
+      "address": "7hRJ6v4pJzGSkpXivLQU5kuXJio1A7ceBCLbSon7xFPQ",
+      "dex": "meteora-damm-v2",
+      "name": "NEURALESE / SOL",
+      "reserveUsd": 0.00000999121791946972,
+      "baseTokenAddress": "BPXBoV3Pw4RNw47LcP7FAfNymsALBcypr4wsWsbarKEK",
+      "createdAt": "2026-12-08T15:39:38Z"
+    },
+    {
+      "address": "4kpZJ7SvewbX1ERApc4hXKzDYSj2SkLPQoeieEkM5bLB",
+      "dex": "raydium-launchlab",
+      "name": "NEURALESE / FRONTIER",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BPXBoV3Pw4RNw47LcP7FAfNymsALBcypr4wsWsbarKEK",
+      "createdAt": "2026-12-08T15:29:53Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

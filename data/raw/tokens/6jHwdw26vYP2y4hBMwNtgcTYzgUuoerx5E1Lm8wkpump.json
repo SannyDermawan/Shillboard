@@ -1,0 +1,38 @@
+{
+  "address": "6jHwdw26vYP2y4hBMwNtgcTYzgUuoerx5E1Lm8wkpump",
+  "kind": "token",
+  "mint": "6jHwdw26vYP2y4hBMwNtgcTYzgUuoerx5E1Lm8wkpump",
+  "meta": {
+    "address": "6jHwdw26vYP2y4hBMwNtgcTYzgUuoerx5E1Lm8wkpump",
+    "name": "OTX",
+    "symbol": "OTX",
+    "imageUrl": "https://assets.geckoterminal.com/s4l2kcm59loud97wpd3wlltagugu"
+  },
+  "pools": [
+    {
+      "address": "G1HthXptRRuTVRMV7XqMMu6RnTp3HvjwTGbNEKpBiXEb",
+      "dex": "pumpswap",
+      "name": "OTX / SOL",
+      "reserveUsd": 1857.0594,
+      "baseTokenAddress": "6jHwdw26vYP2y4hBMwNtgcTYzgUuoerx5E1Lm8wkpump",
+      "createdAt": "2026-11-06T23:10:33Z"
+    },
+    {
+      "address": "DxYq5tHtGCJ82KL8NSe17sEjhjqv6tc5QjQuwoYtGz4X",
+      "dex": "pump-fun",
+      "name": "Ss / OTX",
+      "reserveUsd": 89.2478,
+      "baseTokenAddress": "4XbgJtBJpPCZ5SQF99XvWAXyCPi3LLgWnUKTtxqnpump",
+      "createdAt": "2026-11-06T23:11:53Z"
+    },
+    {
+      "address": "5xibP1vPNbbpZRjvh4iNLsu4vtprPUcHESMkG7p71qA2",
+      "dex": "pump-fun",
+      "name": "OTX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6jHwdw26vYP2y4hBMwNtgcTYzgUuoerx5E1Lm8wkpump",
+      "createdAt": "2026-11-06T23:10:28Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

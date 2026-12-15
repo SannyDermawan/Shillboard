@@ -1,0 +1,46 @@
+{
+  "address": "9uvtKztoSGhTPhXV4Bq34Bi95GL2FFHQ4jB94vnFHrN5",
+  "kind": "token",
+  "mint": "9uvtKztoSGhTPhXV4Bq34Bi95GL2FFHQ4jB94vnFHrN5",
+  "meta": {
+    "address": "9uvtKztoSGhTPhXV4Bq34Bi95GL2FFHQ4jB94vnFHrN5",
+    "name": "Inucoin",
+    "symbol": "INU",
+    "imageUrl": "https://assets.geckoterminal.com/97lx8k2olvvib5layg42ga02gboy"
+  },
+  "pools": [
+    {
+      "address": "CSoHQ98BWo2eXWezsahPtzTdZEwtCfTRd7p5Fz884aWX",
+      "dex": "pumpswap",
+      "name": "INU / SOL",
+      "reserveUsd": 1640.6223,
+      "baseTokenAddress": "9uvtKztoSGhTPhXV4Bq34Bi95GL2FFHQ4jB94vnFHrN5",
+      "createdAt": "2026-11-01T21:54:22Z"
+    },
+    {
+      "address": "EzqoNQbS6uSzbhhMo2tLxRBxXz6BqFwznhkHHD3qDbBF",
+      "dex": "pump-fun",
+      "name": "NEKOCOIN / INU",
+      "reserveUsd": 230.5884,
+      "baseTokenAddress": "Xd6ezG9RZDGYMSbFrPrXYFnhc2xZdSmvWPMjvfmpump",
+      "createdAt": "2026-11-01T21:54:50Z"
+    },
+    {
+      "address": "3AQoj2ZFcFMCF5hCa5yWEgNxDogG7c1pq7aHWniWYDy6",
+      "dex": "meteora-damm-v2",
+      "name": "INU / SOL",
+      "reserveUsd": 0.00000164667584770733,
+      "baseTokenAddress": "9uvtKztoSGhTPhXV4Bq34Bi95GL2FFHQ4jB94vnFHrN5",
+      "createdAt": "2026-11-01T21:50:22Z"
+    },
+    {
+      "address": "EAFywYN3WQ76TskLh317HDRWmsat7XofJWfy6MH9VyVW",
+      "dex": "pump-fun",
+      "name": "INU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9uvtKztoSGhTPhXV4Bq34Bi95GL2FFHQ4jB94vnFHrN5",
+      "createdAt": "2026-11-01T21:49:00Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

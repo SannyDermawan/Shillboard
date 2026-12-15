@@ -1,0 +1,30 @@
+{
+  "address": "E5aeDjgq6ZSzAmihKoh9JPEhwK2bMCbZLJf6LYT9pump",
+  "kind": "token",
+  "mint": "E5aeDjgq6ZSzAmihKoh9JPEhwK2bMCbZLJf6LYT9pump",
+  "meta": {
+    "address": "E5aeDjgq6ZSzAmihKoh9JPEhwK2bMCbZLJf6LYT9pump",
+    "name": "Dojak",
+    "symbol": "DOJAK",
+    "imageUrl": "https://assets.geckoterminal.com/5jvpyigttv027kaetxq3fk8xzxhh"
+  },
+  "pools": [
+    {
+      "address": "8h4zpiserQ7dngWE8ZTFsW3HxxPPL16iSTvMnfbiv5zd",
+      "dex": "pumpswap",
+      "name": "DOJAK / SOL",
+      "reserveUsd": 1465.5577,
+      "baseTokenAddress": "E5aeDjgq6ZSzAmihKoh9JPEhwK2bMCbZLJf6LYT9pump",
+      "createdAt": "2026-11-01T13:36:19Z"
+    },
+    {
+      "address": "7MDUYJkSaAEMurpDrR6RdChcHEV1h4QFu9RRSmAp1RZY",
+      "dex": "pump-fun",
+      "name": "DOJAK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E5aeDjgq6ZSzAmihKoh9JPEhwK2bMCbZLJf6LYT9pump",
+      "createdAt": "2026-11-01T13:32:50Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

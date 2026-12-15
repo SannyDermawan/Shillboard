@@ -1,0 +1,30 @@
+{
+  "address": "GAGDqXtsZyEb3meqYDVfZ61bpbeCmhQJpxXffhkapump",
+  "kind": "token",
+  "mint": "GAGDqXtsZyEb3meqYDVfZ61bpbeCmhQJpxXffhkapump",
+  "meta": {
+    "address": "GAGDqXtsZyEb3meqYDVfZ61bpbeCmhQJpxXffhkapump",
+    "name": "Macca The Gator",
+    "symbol": "MACCA",
+    "imageUrl": "https://assets.geckoterminal.com/qpj5p1t6kgiog17uuqx3dhk5xfv2"
+  },
+  "pools": [
+    {
+      "address": "8NV6b1xxHux7snhjgWszppFZm2e8kHeVSijfA795UVfS",
+      "dex": "pumpswap",
+      "name": "MACCA / SOL",
+      "reserveUsd": 1706.785,
+      "baseTokenAddress": "GAGDqXtsZyEb3meqYDVfZ61bpbeCmhQJpxXffhkapump",
+      "createdAt": "2026-11-07T17:58:52Z"
+    },
+    {
+      "address": "6qFWFaZL7WjJEKPutEqxag9v3wsPfu6y1j1WXd86XFUB",
+      "dex": "pump-fun",
+      "name": "MACCA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GAGDqXtsZyEb3meqYDVfZ61bpbeCmhQJpxXffhkapump",
+      "createdAt": "2026-11-07T17:58:52Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

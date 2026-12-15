@@ -1,0 +1,38 @@
+{
+  "address": "5izkW6J9Kp1Ph9P72J8YxYN9qpybMeZusd4M37hFpump",
+  "kind": "token",
+  "mint": "5izkW6J9Kp1Ph9P72J8YxYN9qpybMeZusd4M37hFpump",
+  "meta": {
+    "address": "5izkW6J9Kp1Ph9P72J8YxYN9qpybMeZusd4M37hFpump",
+    "name": "el gatito",
+    "symbol": "gatito",
+    "imageUrl": "https://assets.geckoterminal.com/818v1j9y3dr8knj1lrtkxg611aar"
+  },
+  "pools": [
+    {
+      "address": "MKPdrg3TniKhNuGep29XkXGnudRSpPqJjfsCNiaRNCj",
+      "dex": "pump-fun",
+      "name": "gatito / SOL",
+      "reserveUsd": 7615.6921,
+      "baseTokenAddress": "5izkW6J9Kp1Ph9P72J8YxYN9qpybMeZusd4M37hFpump",
+      "createdAt": "2026-11-05T18:14:02Z"
+    },
+    {
+      "address": "HfUoZ82s7PiH1v3axGhJnNeuQpovv6pBT3AnwwSkF3uw",
+      "dex": "pumpswap",
+      "name": "gatito / SOL",
+      "reserveUsd": 1379.2868,
+      "baseTokenAddress": "5izkW6J9Kp1Ph9P72J8YxYN9qpybMeZusd4M37hFpump",
+      "createdAt": "2026-11-05T19:28:32Z"
+    },
+    {
+      "address": "H6qUqp9r9kedSdffCKkUyvra1yjRkUrQh6UcctCsrDeF",
+      "dex": "meteora-damm-v2",
+      "name": "gatito / SOL",
+      "reserveUsd": 0.4292,
+      "baseTokenAddress": "5izkW6J9Kp1Ph9P72J8YxYN9qpybMeZusd4M37hFpump",
+      "createdAt": "2026-11-05T18:16:33Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

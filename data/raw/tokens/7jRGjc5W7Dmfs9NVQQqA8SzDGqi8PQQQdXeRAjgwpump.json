@@ -1,0 +1,38 @@
+{
+  "address": "7jRGjc5W7Dmfs9NVQQqA8SzDGqi8PQQQdXeRAjgwpump",
+  "kind": "token",
+  "mint": "7jRGjc5W7Dmfs9NVQQqA8SzDGqi8PQQQdXeRAjgwpump",
+  "meta": {
+    "address": "7jRGjc5W7Dmfs9NVQQqA8SzDGqi8PQQQdXeRAjgwpump",
+    "name": "Work Coin",
+    "symbol": "Work",
+    "imageUrl": "https://assets.geckoterminal.com/8x0duhsbc1zirhaboslxczv8vs2i"
+  },
+  "pools": [
+    {
+      "address": "4QRGTgd4hNWbJ9HaLEp6pk4k29jJUJXmTV5abmSS9Gh7",
+      "dex": "pumpswap",
+      "name": "Work / SOL",
+      "reserveUsd": 1552.579,
+      "baseTokenAddress": "7jRGjc5W7Dmfs9NVQQqA8SzDGqi8PQQQdXeRAjgwpump",
+      "createdAt": "2026-11-07T00:51:12Z"
+    },
+    {
+      "address": "5BeB4PG4S7uYyfwXtrsWkQv44Nx8MhPxu2ad1yBvfJnp",
+      "dex": "pump-fun",
+      "name": "FRIES / Work",
+      "reserveUsd": 237.702,
+      "baseTokenAddress": "4neeky46WKj6PPGYfVuZjwJshJmihZM1Pdfh25Bxpump",
+      "createdAt": "2026-11-07T01:04:30Z"
+    },
+    {
+      "address": "DpG7JHSLUMNdmain4pcTx6VDGtgNxp63wQC8e6ki7RLB",
+      "dex": "pump-fun",
+      "name": "Work / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7jRGjc5W7Dmfs9NVQQqA8SzDGqi8PQQQdXeRAjgwpump",
+      "createdAt": "2026-11-07T00:39:28Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

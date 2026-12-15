@@ -1,0 +1,30 @@
+{
+  "address": "Cy2XH7dLwwovkzNAFtWVEDkJNCdZ4u5cpcMHnCNHpump",
+  "kind": "token",
+  "mint": "Cy2XH7dLwwovkzNAFtWVEDkJNCdZ4u5cpcMHnCNHpump",
+  "meta": {
+    "address": "Cy2XH7dLwwovkzNAFtWVEDkJNCdZ4u5cpcMHnCNHpump",
+    "name": "crude inu",
+    "symbol": "CI",
+    "imageUrl": "https://assets.geckoterminal.com/yfbq2313iblrgwjtm1vdmarfxi77"
+  },
+  "pools": [
+    {
+      "address": "817TWWQebsn7jgya67ceuPDGNQ1CEzFhSLehPRde6Z9D",
+      "dex": "pumpswap",
+      "name": "CI / SOL",
+      "reserveUsd": 1455.6949,
+      "baseTokenAddress": "Cy2XH7dLwwovkzNAFtWVEDkJNCdZ4u5cpcMHnCNHpump",
+      "createdAt": "2026-11-06T10:19:03Z"
+    },
+    {
+      "address": "2P1dfb7Aon8HoUzQpMBUVg2RVBQFkeevR6tc5Up1j332",
+      "dex": "pump-fun",
+      "name": "CI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Cy2XH7dLwwovkzNAFtWVEDkJNCdZ4u5cpcMHnCNHpump",
+      "createdAt": "2026-11-06T10:19:03Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

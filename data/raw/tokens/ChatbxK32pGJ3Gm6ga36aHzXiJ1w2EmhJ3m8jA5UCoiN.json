@@ -1,0 +1,38 @@
+{
+  "address": "ChatbxK32pGJ3Gm6ga36aHzXiJ1w2EmhJ3m8jA5UCoiN",
+  "kind": "token",
+  "mint": "ChatbxK32pGJ3Gm6ga36aHzXiJ1w2EmhJ3m8jA5UCoiN",
+  "meta": {
+    "address": "ChatbxK32pGJ3Gm6ga36aHzXiJ1w2EmhJ3m8jA5UCoiN",
+    "name": "Rooms",
+    "symbol": "CHATCOIN",
+    "imageUrl": "https://assets.geckoterminal.com/bdh8jm3rzztmvcobulvl8zthivf4"
+  },
+  "pools": [
+    {
+      "address": "2X7jPDZD3x6YW11eu7s1W3HLaSpG2LdkCR8WGhZpL4bT",
+      "dex": "pump-fun",
+      "name": "CHATCOIN / NTRNDM",
+      "reserveUsd": 6346.8046,
+      "baseTokenAddress": "ChatbxK32pGJ3Gm6ga36aHzXiJ1w2EmhJ3m8jA5UCoiN",
+      "createdAt": "2026-11-03T20:42:32Z"
+    },
+    {
+      "address": "GHhBgPsGgX8b1McKNf23KXs8tYjHdnHy6georu1hXg4e",
+      "dex": "meteora",
+      "name": "CHATCOIN / SOL",
+      "reserveUsd": 19.4328,
+      "baseTokenAddress": "ChatbxK32pGJ3Gm6ga36aHzXiJ1w2EmhJ3m8jA5UCoiN",
+      "createdAt": "2026-11-03T20:46:01Z"
+    },
+    {
+      "address": "F2sWfKJRaJeRM9QvMuXMa5D9pG13AjVvtjuEGakgLAZn",
+      "dex": "meteora-damm-v2",
+      "name": "CHATCOIN / SOL",
+      "reserveUsd": 6.32103139849807e-7,
+      "baseTokenAddress": "ChatbxK32pGJ3Gm6ga36aHzXiJ1w2EmhJ3m8jA5UCoiN",
+      "createdAt": "2026-11-03T20:43:52Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

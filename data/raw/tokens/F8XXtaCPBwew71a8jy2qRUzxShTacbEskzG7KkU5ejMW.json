@@ -1,0 +1,46 @@
+{
+  "address": "F8XXtaCPBwew71a8jy2qRUzxShTacbEskzG7KkU5ejMW",
+  "kind": "token",
+  "mint": "F8XXtaCPBwew71a8jy2qRUzxShTacbEskzG7KkU5ejMW",
+  "meta": {
+    "address": "F8XXtaCPBwew71a8jy2qRUzxShTacbEskzG7KkU5ejMW",
+    "name": "universal extremely high income",
+    "symbol": "UEHI",
+    "imageUrl": "https://assets.geckoterminal.com/9rzkj304jmoiom5nfzpsaciyoxm8"
+  },
+  "pools": [
+    {
+      "address": "BxrF8foAHDLTQ1RKRXNiZx3mWKrCg549TboLA3QG4ADf",
+      "dex": "pumpswap",
+      "name": "UEHI / SOL",
+      "reserveUsd": 1469.6234,
+      "baseTokenAddress": "F8XXtaCPBwew71a8jy2qRUzxShTacbEskzG7KkU5ejMW",
+      "createdAt": "2026-11-06T21:55:07Z"
+    },
+    {
+      "address": "ABTACvxXifziXCVojC1o2G3HRnsh6cTH7BpD6pGLhbgb",
+      "dex": "pump-fun",
+      "name": "VOC / UEHI",
+      "reserveUsd": 604.9446,
+      "baseTokenAddress": "NUJBwXrzs6ZxJxzNW9koGDtDVvDY3LFhxbJVDFwpump",
+      "createdAt": "2026-11-06T22:00:53Z"
+    },
+    {
+      "address": "D7wkTLg6ED48YUpFbhW1MP6Jq7tkvq7CBVpxCfUDmDEy",
+      "dex": "meteora-damm-v2",
+      "name": "UEHI / SOL",
+      "reserveUsd": 5.39920825592662e-7,
+      "baseTokenAddress": "F8XXtaCPBwew71a8jy2qRUzxShTacbEskzG7KkU5ejMW",
+      "createdAt": "2026-11-06T21:51:03Z"
+    },
+    {
+      "address": "41RcYcJ3giuy9UqreccEksCBPeW4cDGHxU3qVpWAJBMf",
+      "dex": "pump-fun",
+      "name": "UEHI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F8XXtaCPBwew71a8jy2qRUzxShTacbEskzG7KkU5ejMW",
+      "createdAt": "2026-11-06T21:50:29Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

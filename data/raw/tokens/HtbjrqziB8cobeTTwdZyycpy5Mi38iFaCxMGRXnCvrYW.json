@@ -1,0 +1,30 @@
+{
+  "address": "HtbjrqziB8cobeTTwdZyycpy5Mi38iFaCxMGRXnCvrYW",
+  "kind": "token",
+  "mint": "HtbjrqziB8cobeTTwdZyycpy5Mi38iFaCxMGRXnCvrYW",
+  "meta": {
+    "address": "HtbjrqziB8cobeTTwdZyycpy5Mi38iFaCxMGRXnCvrYW",
+    "name": "Bitcat",
+    "symbol": "BITCAT",
+    "imageUrl": "https://assets.geckoterminal.com/tgizy5dda15n2f62oplmyp2s3ryw"
+  },
+  "pools": [
+    {
+      "address": "7Ga4MCfsyenWsmF2woE2sn6xD25md2FdYV3sqRrjng87",
+      "dex": "raydium",
+      "name": "BITCAT / WBTC",
+      "reserveUsd": 23704.8614,
+      "baseTokenAddress": "HtbjrqziB8cobeTTwdZyycpy5Mi38iFaCxMGRXnCvrYW",
+      "createdAt": "2026-12-15T15:21:12Z"
+    },
+    {
+      "address": "GG9LwdNXyiV2N4uaX3aFaq9K6N6iwXrYEYqhZbaTP1Bu",
+      "dex": "raydium-launchlab",
+      "name": "BITCAT / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HtbjrqziB8cobeTTwdZyycpy5Mi38iFaCxMGRXnCvrYW",
+      "createdAt": "2026-12-15T13:55:11Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

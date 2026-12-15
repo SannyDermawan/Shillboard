@@ -1,0 +1,30 @@
+{
+  "address": "GGVs673aVEFBvNZ6ZE4fPhojDSveWuatA1FgAD7Wpump",
+  "kind": "token",
+  "mint": "GGVs673aVEFBvNZ6ZE4fPhojDSveWuatA1FgAD7Wpump",
+  "meta": {
+    "address": "GGVs673aVEFBvNZ6ZE4fPhojDSveWuatA1FgAD7Wpump",
+    "name": "COPE",
+    "symbol": "COPE",
+    "imageUrl": "https://assets.geckoterminal.com/exta8vgv8qm470yn1uxelj72b21q"
+  },
+  "pools": [
+    {
+      "address": "DQ9Cwn7s6g8VDiEwwCf9zREtKm89kN3fi9RxZKqDtfr9",
+      "dex": "pumpswap",
+      "name": "COPE / SOL",
+      "reserveUsd": 1340.9773,
+      "baseTokenAddress": "GGVs673aVEFBvNZ6ZE4fPhojDSveWuatA1FgAD7Wpump",
+      "createdAt": "2026-11-05T21:12:45Z"
+    },
+    {
+      "address": "AMh7ae41AevBJq8BMUB2STDtT6NPwyKWAwMUagdLsbdW",
+      "dex": "pump-fun",
+      "name": "COPE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GGVs673aVEFBvNZ6ZE4fPhojDSveWuatA1FgAD7Wpump",
+      "createdAt": "2026-11-05T21:12:45Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

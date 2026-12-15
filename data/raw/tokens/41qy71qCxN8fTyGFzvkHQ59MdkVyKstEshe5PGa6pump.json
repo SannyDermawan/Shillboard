@@ -1,0 +1,30 @@
+{
+  "address": "41qy71qCxN8fTyGFzvkHQ59MdkVyKstEshe5PGa6pump",
+  "kind": "token",
+  "mint": "41qy71qCxN8fTyGFzvkHQ59MdkVyKstEshe5PGa6pump",
+  "meta": {
+    "address": "41qy71qCxN8fTyGFzvkHQ59MdkVyKstEshe5PGa6pump",
+    "name": "Cash Dog",
+    "symbol": "CASHDOG",
+    "imageUrl": "https://assets.geckoterminal.com/6qqt8fgxum34vlflx5gvra82qlme"
+  },
+  "pools": [
+    {
+      "address": "8a4o5VbojHVwCWJe7ZBxdUz7VUgdCxEfz9zwfaWoeuVw",
+      "dex": "pumpswap",
+      "name": "CASHDOG / SOL",
+      "reserveUsd": 1431.4171,
+      "baseTokenAddress": "41qy71qCxN8fTyGFzvkHQ59MdkVyKstEshe5PGa6pump",
+      "createdAt": "2026-11-04T18:52:40Z"
+    },
+    {
+      "address": "D1D6p2DNW5LUnJZ1zdnZW2bVoYuUCa7wAmymRWsg2fXa",
+      "dex": "pump-fun",
+      "name": "CASHDOG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "41qy71qCxN8fTyGFzvkHQ59MdkVyKstEshe5PGa6pump",
+      "createdAt": "2026-11-04T18:52:07Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

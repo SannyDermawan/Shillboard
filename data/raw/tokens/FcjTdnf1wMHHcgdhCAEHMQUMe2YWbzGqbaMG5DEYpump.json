@@ -1,0 +1,30 @@
+{
+  "address": "FcjTdnf1wMHHcgdhCAEHMQUMe2YWbzGqbaMG5DEYpump",
+  "kind": "token",
+  "mint": "FcjTdnf1wMHHcgdhCAEHMQUMe2YWbzGqbaMG5DEYpump",
+  "meta": {
+    "address": "FcjTdnf1wMHHcgdhCAEHMQUMe2YWbzGqbaMG5DEYpump",
+    "name": "Super Intelligence",
+    "symbol": "SI",
+    "imageUrl": "https://assets.geckoterminal.com/69sxfjx9103nsfnexp7ajxngjs90"
+  },
+  "pools": [
+    {
+      "address": "EQfoKwzorQcoi12jvXmTn2nexNW9FAASZRa116coUqPA",
+      "dex": "pumpswap",
+      "name": "SI / SOL",
+      "reserveUsd": 1343.2643,
+      "baseTokenAddress": "FcjTdnf1wMHHcgdhCAEHMQUMe2YWbzGqbaMG5DEYpump",
+      "createdAt": "2026-12-15T16:32:20Z"
+    },
+    {
+      "address": "8Ey7x526DakVJYQdU8ikTnMshynYxb6E9DkRLnJ8owsX",
+      "dex": "pump-fun",
+      "name": "SI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FcjTdnf1wMHHcgdhCAEHMQUMe2YWbzGqbaMG5DEYpump",
+      "createdAt": "2026-12-15T16:30:17Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

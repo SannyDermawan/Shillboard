@@ -1,0 +1,30 @@
+{
+  "address": "9Rayp6kRZwrfBXU4qyaaW3nUHunCDCfhMnvAK9z9PgBN",
+  "kind": "token",
+  "mint": "9Rayp6kRZwrfBXU4qyaaW3nUHunCDCfhMnvAK9z9PgBN",
+  "meta": {
+    "address": "9Rayp6kRZwrfBXU4qyaaW3nUHunCDCfhMnvAK9z9PgBN",
+    "name": "Kim Jong Un Coin",
+    "symbol": "KIM",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "mJrRTfS8EayncFkq6jVjiiwHS3WPnY52MWyNy4abdHZ",
+      "dex": "meteora-damm-v2",
+      "name": "KIM / SOL",
+      "reserveUsd": 3.1001,
+      "baseTokenAddress": "9Rayp6kRZwrfBXU4qyaaW3nUHunCDCfhMnvAK9z9PgBN",
+      "createdAt": "2026-11-01T11:50:04Z"
+    },
+    {
+      "address": "Bca9nueuXL4wfS8r5A7Awkc2FooRQg3tTADrmjKgtRvp",
+      "dex": "meteora-dbc",
+      "name": "KIM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9Rayp6kRZwrfBXU4qyaaW3nUHunCDCfhMnvAK9z9PgBN",
+      "createdAt": "2026-11-01T11:49:13Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

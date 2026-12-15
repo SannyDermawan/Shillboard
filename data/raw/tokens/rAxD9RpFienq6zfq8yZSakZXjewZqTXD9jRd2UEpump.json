@@ -1,0 +1,30 @@
+{
+  "address": "rAxD9RpFienq6zfq8yZSakZXjewZqTXD9jRd2UEpump",
+  "kind": "token",
+  "mint": "rAxD9RpFienq6zfq8yZSakZXjewZqTXD9jRd2UEpump",
+  "meta": {
+    "address": "rAxD9RpFienq6zfq8yZSakZXjewZqTXD9jRd2UEpump",
+    "name": "GTA6ATM",
+    "symbol": "ATM",
+    "imageUrl": "https://assets.geckoterminal.com/tjyr4nxoskjtx221sumu0338086d"
+  },
+  "pools": [
+    {
+      "address": "1UkBuR4Jm7vbzFa6aNncN9gr2HkaCtFBL9YAe7543xZ",
+      "dex": "pumpswap",
+      "name": "ATM / SOL",
+      "reserveUsd": 1545.7442,
+      "baseTokenAddress": "rAxD9RpFienq6zfq8yZSakZXjewZqTXD9jRd2UEpump",
+      "createdAt": "2026-11-06T11:11:12Z"
+    },
+    {
+      "address": "7TSU8p6Q1KCqTnuCTUYLV7JztW8UwQFPQn7q1eNJAPR",
+      "dex": "pump-fun",
+      "name": "ATM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "rAxD9RpFienq6zfq8yZSakZXjewZqTXD9jRd2UEpump",
+      "createdAt": "2026-11-06T10:42:48Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

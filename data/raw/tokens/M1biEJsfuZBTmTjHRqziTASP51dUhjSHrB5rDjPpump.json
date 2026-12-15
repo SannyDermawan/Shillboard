@@ -1,0 +1,30 @@
+{
+  "address": "M1biEJsfuZBTmTjHRqziTASP51dUhjSHrB5rDjPpump",
+  "kind": "token",
+  "mint": "M1biEJsfuZBTmTjHRqziTASP51dUhjSHrB5rDjPpump",
+  "meta": {
+    "address": "M1biEJsfuZBTmTjHRqziTASP51dUhjSHrB5rDjPpump",
+    "name": "THE BAGWORKER",
+    "symbol": "SHADOW",
+    "imageUrl": "https://assets.geckoterminal.com/x7tbvqnqlj0d4sf3jswgwztaz9au"
+  },
+  "pools": [
+    {
+      "address": "3j5k1WgcFL92tSvB7XWiMVj45YbaQ866pbDeS6ebaq7f",
+      "dex": "pumpswap",
+      "name": "SHADOW / SOL",
+      "reserveUsd": 1625.5637,
+      "baseTokenAddress": "M1biEJsfuZBTmTjHRqziTASP51dUhjSHrB5rDjPpump",
+      "createdAt": "2026-11-06T01:26:45Z"
+    },
+    {
+      "address": "3o1ojK29KusTuW6pMwp7YRsBTYhSVe1KKj14PKbDnxMj",
+      "dex": "pump-fun",
+      "name": "SHADOW / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "M1biEJsfuZBTmTjHRqziTASP51dUhjSHrB5rDjPpump",
+      "createdAt": "2026-11-06T01:00:22Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

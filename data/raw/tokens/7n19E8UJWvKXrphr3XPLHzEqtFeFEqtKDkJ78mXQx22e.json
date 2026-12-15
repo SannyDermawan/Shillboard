@@ -1,0 +1,38 @@
+{
+  "address": "7n19E8UJWvKXrphr3XPLHzEqtFeFEqtKDkJ78mXQx22e",
+  "kind": "token",
+  "mint": "7n19E8UJWvKXrphr3XPLHzEqtFeFEqtKDkJ78mXQx22e",
+  "meta": {
+    "address": "7n19E8UJWvKXrphr3XPLHzEqtFeFEqtKDkJ78mXQx22e",
+    "name": "Una Nipi Cali Imaq",
+    "symbol": "UNCI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "GGUrHH2hSSNch1JDheuuG2TKTkSiWxoemVvnkhTGrHru",
+      "dex": "meteora-damm-v2",
+      "name": "UNCI / SOL",
+      "reserveUsd": 1.1882,
+      "baseTokenAddress": "7n19E8UJWvKXrphr3XPLHzEqtFeFEqtKDkJ78mXQx22e",
+      "createdAt": "2026-12-06T14:56:16Z"
+    },
+    {
+      "address": "H472X2MYJLXuoG6qarybuDwPYsAzLGagjApPqkLFkUNA",
+      "dex": "pumpswap",
+      "name": "UNCI / SOL",
+      "reserveUsd": 0.0734684251172484,
+      "baseTokenAddress": "7n19E8UJWvKXrphr3XPLHzEqtFeFEqtKDkJ78mXQx22e",
+      "createdAt": "2026-12-06T14:56:22Z"
+    },
+    {
+      "address": "73GydEjyEUioigNrEFsNgGFnGAwQSk4WquYeSt9c5Wp9",
+      "dex": "meteora-dbc",
+      "name": "UNCI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7n19E8UJWvKXrphr3XPLHzEqtFeFEqtKDkJ78mXQx22e",
+      "createdAt": "2026-12-06T14:56:16Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

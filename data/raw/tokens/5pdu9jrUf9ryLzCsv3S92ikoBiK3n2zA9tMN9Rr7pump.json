@@ -1,0 +1,38 @@
+{
+  "address": "5pdu9jrUf9ryLzCsv3S92ikoBiK3n2zA9tMN9Rr7pump",
+  "kind": "token",
+  "mint": "5pdu9jrUf9ryLzCsv3S92ikoBiK3n2zA9tMN9Rr7pump",
+  "meta": {
+    "address": "5pdu9jrUf9ryLzCsv3S92ikoBiK3n2zA9tMN9Rr7pump",
+    "name": "Diamond Cat",
+    "symbol": "DCAT",
+    "imageUrl": "https://assets.geckoterminal.com/fqah8iez3fybmlkd1kpx0mwugwdt"
+  },
+  "pools": [
+    {
+      "address": "GbCzV3VF1LPzoqyPoaLNvfzHBAK3ZQc3AJCA9G79VHgn",
+      "dex": "pumpswap",
+      "name": "DCAT / SOL",
+      "reserveUsd": 1468.3844,
+      "baseTokenAddress": "5pdu9jrUf9ryLzCsv3S92ikoBiK3n2zA9tMN9Rr7pump",
+      "createdAt": "2026-11-06T22:50:01Z"
+    },
+    {
+      "address": "8bQ3dHSNTrcdAK5ffZCj3y9Dpg28pvy5UR3bXqYHmz7y",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / DCAT",
+      "reserveUsd": 1.15020082556996e-9,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-11-06T23:00:56Z"
+    },
+    {
+      "address": "BFjhqDfkpe4thq5arMMd2LvzTT1xoyaE8evPA7xkj5Fz",
+      "dex": "pump-fun",
+      "name": "DCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5pdu9jrUf9ryLzCsv3S92ikoBiK3n2zA9tMN9Rr7pump",
+      "createdAt": "2026-11-06T22:50:01Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

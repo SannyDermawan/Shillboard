@@ -1,0 +1,38 @@
+{
+  "address": "4VyS1DWXDEbu8jVyJUjqNJN3SXGgZYf2uo3YZ6QLpump",
+  "kind": "token",
+  "mint": "4VyS1DWXDEbu8jVyJUjqNJN3SXGgZYf2uo3YZ6QLpump",
+  "meta": {
+    "address": "4VyS1DWXDEbu8jVyJUjqNJN3SXGgZYf2uo3YZ6QLpump",
+    "name": "pay wif pump",
+    "symbol": "pip",
+    "imageUrl": "https://assets.geckoterminal.com/yjr6rgk2xvoz4fu08vcdtktau9v2"
+  },
+  "pools": [
+    {
+      "address": "JDPAoNZcZKdEahxoXShtNSEPZa6hQRiPAfVNUqC3gYJK",
+      "dex": "pumpswap",
+      "name": "pip / SOL",
+      "reserveUsd": 1490.9961,
+      "baseTokenAddress": "4VyS1DWXDEbu8jVyJUjqNJN3SXGgZYf2uo3YZ6QLpump",
+      "createdAt": "2026-11-06T21:07:51Z"
+    },
+    {
+      "address": "8KY9n8rmMMXbyybmeG6zXNZRs2c7CEq3Zv6kS6Yfn85e",
+      "dex": "meteora",
+      "name": "pip / SOL",
+      "reserveUsd": 46.2852,
+      "baseTokenAddress": "4VyS1DWXDEbu8jVyJUjqNJN3SXGgZYf2uo3YZ6QLpump",
+      "createdAt": "2026-11-06T21:35:25Z"
+    },
+    {
+      "address": "FsbNWRY1jtucKnUwLQwLiWkLxbx5TM7SFrZ9AnqgrDc7",
+      "dex": "pump-fun",
+      "name": "pip / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4VyS1DWXDEbu8jVyJUjqNJN3SXGgZYf2uo3YZ6QLpump",
+      "createdAt": "2026-11-06T20:37:22Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

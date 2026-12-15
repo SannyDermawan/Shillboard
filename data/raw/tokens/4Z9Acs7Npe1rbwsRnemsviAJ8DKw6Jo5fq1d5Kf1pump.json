@@ -1,0 +1,30 @@
+{
+  "address": "4Z9Acs7Npe1rbwsRnemsviAJ8DKw6Jo5fq1d5Kf1pump",
+  "kind": "token",
+  "mint": "4Z9Acs7Npe1rbwsRnemsviAJ8DKw6Jo5fq1d5Kf1pump",
+  "meta": {
+    "address": "4Z9Acs7Npe1rbwsRnemsviAJ8DKw6Jo5fq1d5Kf1pump",
+    "name": "Solence",
+    "symbol": "Solence",
+    "imageUrl": "https://assets.geckoterminal.com/wxwhqwzwnhkxnp3fdax4fesc0bci"
+  },
+  "pools": [
+    {
+      "address": "BZrs9x64TGtMDMB2JRfuCzMGqFNomeH23bSkxWmnfNqs",
+      "dex": "pumpswap",
+      "name": "Solence / SOL",
+      "reserveUsd": 3003.1081,
+      "baseTokenAddress": "4Z9Acs7Npe1rbwsRnemsviAJ8DKw6Jo5fq1d5Kf1pump",
+      "createdAt": "2026-12-15T16:56:16Z"
+    },
+    {
+      "address": "CFQr2LHHWgMpW5q5BXgsiB59uDXFjKKNcjv8quno4L1M",
+      "dex": "pump-fun",
+      "name": "Solence / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4Z9Acs7Npe1rbwsRnemsviAJ8DKw6Jo5fq1d5Kf1pump",
+      "createdAt": "2026-12-15T16:26:00Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

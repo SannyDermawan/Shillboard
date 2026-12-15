@@ -10,14 +10,6 @@
   },
   "pools": [
     {
-      "address": "2xZdCzxe2w1sDPWMssUpMqPHhvN8pvZPXQBQEvgydtmY",
-      "dex": "pumpswap",
-      "name": "MOON / BP",
-      "reserveUsd": 3150.3516,
-      "baseTokenAddress": "3PNQaC87SkC2emUbBMddwWWfKFX4h5fPjGeiUNqJqboA",
-      "createdAt": "2026-11-16T22:39:41Z"
-    },
-    {
       "address": "F7x77tzE293tHM7pUrFtdi1UCNsHnZ4dQG61vPxtPtkj",
       "dex": "pump-fun",
       "name": "USELESS / MOON",
@@ -32,6 +24,14 @@
       "reserveUsd": 2561.1805,
       "baseTokenAddress": "9TCUHzfZ2tNVtaY8ZvQXS7SDoGjhCey1m4ZGbfTUpump",
       "createdAt": "2026-11-16T22:49:36Z"
+    },
+    {
+      "address": "2xZdCzxe2w1sDPWMssUpMqPHhvN8pvZPXQBQEvgydtmY",
+      "dex": "pumpswap",
+      "name": "MOON / BP",
+      "reserveUsd": 2555.1828,
+      "baseTokenAddress": "3PNQaC87SkC2emUbBMddwWWfKFX4h5fPjGeiUNqJqboA",
+      "createdAt": "2026-11-16T22:39:41Z"
     },
     {
       "address": "DNMCbMENS8johJVHQky29zkRasqREpA5qUadTfnZohqd",
@@ -162,13 +162,13 @@
       "createdAt": "2026-11-16T22:49:39Z"
     },
     {
-      "address": "9aSdzz87TrNMYkfJvrdbe37V3toUEU85VHhkK8F7kvd9",
+      "address": "HGcLYRs2cStqC6GyqXJMPopPXUrpgtnfXWJDCbsjucsd",
       "dex": "pump-fun",
-      "name": "ARMANI / MOON",
+      "name": "MOON / BP",
       "reserveUsd": 0,
-      "baseTokenAddress": "3SDFQcfxXwmLUjuiGo7VPAMvT81WPFwZtTSgoDxfpump",
-      "createdAt": "2026-11-16T23:53:22Z"
+      "baseTokenAddress": "3PNQaC87SkC2emUbBMddwWWfKFX4h5fPjGeiUNqJqboA",
+      "createdAt": "2026-11-16T22:34:21Z"
     }
   ],
-  "checkedAt": 1797304794
+  "checkedAt": 1797366290
 }

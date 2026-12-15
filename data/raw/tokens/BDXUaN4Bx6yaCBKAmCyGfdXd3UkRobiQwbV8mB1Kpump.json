@@ -1,0 +1,38 @@
+{
+  "address": "BDXUaN4Bx6yaCBKAmCyGfdXd3UkRobiQwbV8mB1Kpump",
+  "kind": "token",
+  "mint": "BDXUaN4Bx6yaCBKAmCyGfdXd3UkRobiQwbV8mB1Kpump",
+  "meta": {
+    "address": "BDXUaN4Bx6yaCBKAmCyGfdXd3UkRobiQwbV8mB1Kpump",
+    "name": "chihuahua",
+    "symbol": "chihuahua",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "5yTpSrqWDSM68UHfpawVhDSV3RyRavxGLUYtAYKBih2d",
+      "dex": "pumpswap",
+      "name": "chihuahua / SOL",
+      "reserveUsd": 4016.0685,
+      "baseTokenAddress": "BDXUaN4Bx6yaCBKAmCyGfdXd3UkRobiQwbV8mB1Kpump",
+      "createdAt": "2026-08-20T19:58:43Z"
+    },
+    {
+      "address": "GRymonbifMtE2bPQMwujzx5tBmys8wsJHrjsodj3fz58",
+      "dex": "meteora",
+      "name": "chihuahua / SOL",
+      "reserveUsd": 68.3286,
+      "baseTokenAddress": "BDXUaN4Bx6yaCBKAmCyGfdXd3UkRobiQwbV8mB1Kpump",
+      "createdAt": "2026-08-21T13:09:45Z"
+    },
+    {
+      "address": "82zKH6wUqWc75p2bkvyvEML1TnUiEeeQitC4uZFekrxo",
+      "dex": "pump-fun",
+      "name": "chihuahua / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BDXUaN4Bx6yaCBKAmCyGfdXd3UkRobiQwbV8mB1Kpump",
+      "createdAt": "2026-08-20T19:33:16Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

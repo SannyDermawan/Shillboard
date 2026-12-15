@@ -1,0 +1,30 @@
+{
+  "address": "DLPeij9Bbs1XS27Re7eGcfd19ScXFr3obAuZuXespump",
+  "kind": "token",
+  "mint": "DLPeij9Bbs1XS27Re7eGcfd19ScXFr3obAuZuXespump",
+  "meta": {
+    "address": "DLPeij9Bbs1XS27Re7eGcfd19ScXFr3obAuZuXespump",
+    "name": "Pumpfun Ruined my Life",
+    "symbol": "LIFE",
+    "imageUrl": "https://assets.geckoterminal.com/34yo13a0hu9t9ewsqw1awylxsp8d"
+  },
+  "pools": [
+    {
+      "address": "HcYcTy4KPiCdjVsqy1aaZukG4MNgqqr9eqjMdCBhMboj",
+      "dex": "pumpswap",
+      "name": "LIFE / SOL",
+      "reserveUsd": 1455.0089,
+      "baseTokenAddress": "DLPeij9Bbs1XS27Re7eGcfd19ScXFr3obAuZuXespump",
+      "createdAt": "2026-11-05T23:19:10Z"
+    },
+    {
+      "address": "61YsDdtwGLqx2pASvcTK9XdjntNx1wMF9T2PnFvvR9AD",
+      "dex": "pump-fun",
+      "name": "LIFE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DLPeij9Bbs1XS27Re7eGcfd19ScXFr3obAuZuXespump",
+      "createdAt": "2026-11-05T23:15:36Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

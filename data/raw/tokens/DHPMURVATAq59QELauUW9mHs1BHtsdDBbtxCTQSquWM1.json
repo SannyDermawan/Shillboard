@@ -1,0 +1,30 @@
+{
+  "address": "DHPMURVATAq59QELauUW9mHs1BHtsdDBbtxCTQSquWM1",
+  "kind": "token",
+  "mint": "DHPMURVATAq59QELauUW9mHs1BHtsdDBbtxCTQSquWM1",
+  "meta": {
+    "address": "DHPMURVATAq59QELauUW9mHs1BHtsdDBbtxCTQSquWM1",
+    "name": "UAV",
+    "symbol": "UAV",
+    "imageUrl": "https://assets.geckoterminal.com/bonghse58cri20rlkocf0k4fpxy2"
+  },
+  "pools": [
+    {
+      "address": "HUYkwsprqthqirgRmGUkkE489TqGfdZYKNHk8VfyDHs5",
+      "dex": "pumpswap",
+      "name": "UAV / SOL",
+      "reserveUsd": 0.0483566713929623,
+      "baseTokenAddress": "DHPMURVATAq59QELauUW9mHs1BHtsdDBbtxCTQSquWM1",
+      "createdAt": "2026-11-04T14:47:47Z"
+    },
+    {
+      "address": "BPbePcbzbHpEo4oxHu1xgHKMWzocMpRDKyRKyjSrSrcx",
+      "dex": "meteora-damm-v2",
+      "name": "UAV / SOL",
+      "reserveUsd": 0.0143,
+      "baseTokenAddress": "DHPMURVATAq59QELauUW9mHs1BHtsdDBbtxCTQSquWM1",
+      "createdAt": "2026-11-04T14:47:45Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

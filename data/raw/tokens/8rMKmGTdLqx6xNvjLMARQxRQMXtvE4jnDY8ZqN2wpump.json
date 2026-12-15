@@ -1,0 +1,30 @@
+{
+  "address": "8rMKmGTdLqx6xNvjLMARQxRQMXtvE4jnDY8ZqN2wpump",
+  "kind": "token",
+  "mint": "8rMKmGTdLqx6xNvjLMARQxRQMXtvE4jnDY8ZqN2wpump",
+  "meta": {
+    "address": "8rMKmGTdLqx6xNvjLMARQxRQMXtvE4jnDY8ZqN2wpump",
+    "name": "TRENCHER",
+    "symbol": "TRENCHER",
+    "imageUrl": "https://assets.geckoterminal.com/mxfm6u1u89jxz5kvwwkg9ykk1vqx"
+  },
+  "pools": [
+    {
+      "address": "DMqpC1WC6nHvbSUF3zXUQ1gnWxXHa1WPDANJsbpVsxYo",
+      "dex": "pumpswap",
+      "name": "TRENCHER / SOL",
+      "reserveUsd": 1315.2967,
+      "baseTokenAddress": "8rMKmGTdLqx6xNvjLMARQxRQMXtvE4jnDY8ZqN2wpump",
+      "createdAt": "2026-11-03T03:28:49Z"
+    },
+    {
+      "address": "HCjCJaXJggXCGVuowRNeNRz7npNrtC8GiFPVE4L3U4N4",
+      "dex": "pump-fun",
+      "name": "TRENCHER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8rMKmGTdLqx6xNvjLMARQxRQMXtvE4jnDY8ZqN2wpump",
+      "createdAt": "2026-11-02T14:34:23Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,38 @@
+{
+  "address": "ETHgDzFEG9gqBrjpPyiLvi12LSN9m7aPSdvWWjyZpump",
+  "kind": "token",
+  "mint": "ETHgDzFEG9gqBrjpPyiLvi12LSN9m7aPSdvWWjyZpump",
+  "meta": {
+    "address": "ETHgDzFEG9gqBrjpPyiLvi12LSN9m7aPSdvWWjyZpump",
+    "name": "useparity.fun",
+    "symbol": "PARITY",
+    "imageUrl": "https://assets.geckoterminal.com/abykvod0mkhre4pe8os3fatwz49j"
+  },
+  "pools": [
+    {
+      "address": "29Z8Z7zxSVwhkdrE5SamR4ZBo19qdnCs5BoA4hkGTmvt",
+      "dex": "pumpswap",
+      "name": "PARITY / SOL",
+      "reserveUsd": 1511.4854,
+      "baseTokenAddress": "ETHgDzFEG9gqBrjpPyiLvi12LSN9m7aPSdvWWjyZpump",
+      "createdAt": "2026-11-01T15:32:33Z"
+    },
+    {
+      "address": "3inP4MfG6CCJquoDAW8YQw3h9x2twemPHHbQMt1DPUhN",
+      "dex": "pump-fun",
+      "name": "PARITYCAT / PARITY",
+      "reserveUsd": 51.9796,
+      "baseTokenAddress": "2vDhNJtjbFhbb8n2qYgQPhEyrJrVEVyxr7jPjnofpump",
+      "createdAt": "2026-11-01T15:25:53Z"
+    },
+    {
+      "address": "oPYZyVGxKR6QqWpkaBRGxRn8PdfoRCgMWCJJCgpQmxC",
+      "dex": "pump-fun",
+      "name": "PARITY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ETHgDzFEG9gqBrjpPyiLvi12LSN9m7aPSdvWWjyZpump",
+      "createdAt": "2026-11-01T14:05:26Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

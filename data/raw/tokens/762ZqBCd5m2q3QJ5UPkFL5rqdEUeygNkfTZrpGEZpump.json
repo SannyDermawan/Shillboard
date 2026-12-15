@@ -1,0 +1,46 @@
+{
+  "address": "762ZqBCd5m2q3QJ5UPkFL5rqdEUeygNkfTZrpGEZpump",
+  "kind": "token",
+  "mint": "762ZqBCd5m2q3QJ5UPkFL5rqdEUeygNkfTZrpGEZpump",
+  "meta": {
+    "address": "762ZqBCd5m2q3QJ5UPkFL5rqdEUeygNkfTZrpGEZpump",
+    "name": "PAWCAT",
+    "symbol": "PAWCAT",
+    "imageUrl": "https://assets.geckoterminal.com/ih9kr9uluxx9cd1rcby6oqwt0meb"
+  },
+  "pools": [
+    {
+      "address": "eEJ4ZYpgiNTCwRq4cVBdUbqq7s45KrM7XaEFcu3uuGb",
+      "dex": "pumpswap",
+      "name": "PAWCAT / SOL",
+      "reserveUsd": 1651.8227,
+      "baseTokenAddress": "762ZqBCd5m2q3QJ5UPkFL5rqdEUeygNkfTZrpGEZpump",
+      "createdAt": "2026-10-31T19:54:21Z"
+    },
+    {
+      "address": "58HLiM8TtK4ykYw8v18yvxSv2Ug5B63Ap4EZhyK9H28J",
+      "dex": "pump-fun",
+      "name": "PAWCATFAUCET / PAWCAT",
+      "reserveUsd": 17.2941,
+      "baseTokenAddress": "FauCE4HJxZm1GR5okaMiEVypR96p3x6jUvyntCpvZyaL",
+      "createdAt": "2026-10-31T19:59:03Z"
+    },
+    {
+      "address": "7HJGYuZcpTkM7u2YstZozW7d2DWyJb6HiDjb5xmjoQxJ",
+      "dex": "pump-fun",
+      "name": "BABYPAWCAT / PAWCAT",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BABySSpueVczNiCJX9MvTiiGvnTHXbZM7ii9avzMfiCQ",
+      "createdAt": "2026-10-31T19:59:01Z"
+    },
+    {
+      "address": "HDLYPvyZ4ySrnZsQ4BjHnNHDTkoE64TsxrNSmbpEqMWZ",
+      "dex": "pump-fun",
+      "name": "PAWCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "762ZqBCd5m2q3QJ5UPkFL5rqdEUeygNkfTZrpGEZpump",
+      "createdAt": "2026-10-31T19:54:21Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,38 @@
+{
+  "address": "5PR6Fc92TzatQ1DzAJe2hKVtWSQbZTUtiwpXXN5spump",
+  "kind": "token",
+  "mint": "5PR6Fc92TzatQ1DzAJe2hKVtWSQbZTUtiwpXXN5spump",
+  "meta": {
+    "address": "5PR6Fc92TzatQ1DzAJe2hKVtWSQbZTUtiwpXXN5spump",
+    "name": "TwoBeats",
+    "symbol": "2BEATS",
+    "imageUrl": "https://assets.geckoterminal.com/s2bsnp2sbo3z245e95hg1pvbbvyg"
+  },
+  "pools": [
+    {
+      "address": "4DLuHnmKfjfdTRwSQUBfDadEhBLiAifXpKJcLpctkwzY",
+      "dex": "pumpswap",
+      "name": "2BEATS / SOL",
+      "reserveUsd": 1381.1945,
+      "baseTokenAddress": "5PR6Fc92TzatQ1DzAJe2hKVtWSQbZTUtiwpXXN5spump",
+      "createdAt": "2026-12-15T15:51:46Z"
+    },
+    {
+      "address": "9sXK7ZPTDosiqX759ueyipPNqie5aqKfMgEqimagYfBc",
+      "dex": "meteora-damm-v2",
+      "name": "2BEATS / SOL",
+      "reserveUsd": 5.095791998e-7,
+      "baseTokenAddress": "5PR6Fc92TzatQ1DzAJe2hKVtWSQbZTUtiwpXXN5spump",
+      "createdAt": "2026-12-15T16:47:02Z"
+    },
+    {
+      "address": "DHVxEvkZbH6hSuepeQjvWDahK55sb4YvSPwKy8WiPsoD",
+      "dex": "pump-fun",
+      "name": "2BEATS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5PR6Fc92TzatQ1DzAJe2hKVtWSQbZTUtiwpXXN5spump",
+      "createdAt": "2026-12-15T15:51:46Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

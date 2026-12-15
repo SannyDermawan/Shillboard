@@ -1,0 +1,54 @@
+{
+  "address": "3NhrkMjhSJJwW6mNuYJEMxmXK5KjvbqZ8MeWSjhcmwHC",
+  "kind": "token",
+  "mint": "3NhrkMjhSJJwW6mNuYJEMxmXK5KjvbqZ8MeWSjhcmwHC",
+  "meta": {
+    "address": "3NhrkMjhSJJwW6mNuYJEMxmXK5KjvbqZ8MeWSjhcmwHC",
+    "name": "Don't Panic",
+    "symbol": "PANIC",
+    "imageUrl": "https://assets.geckoterminal.com/fkum2331s09hbh4qi65azxj3e0q8"
+  },
+  "pools": [
+    {
+      "address": "HKaxTQibYzPR5SZKHKFhUpBNRHSphtsMJM9VSwwKuo1n",
+      "dex": "pumpswap",
+      "name": "PANIC / SOL",
+      "reserveUsd": 1153.6333,
+      "baseTokenAddress": "3NhrkMjhSJJwW6mNuYJEMxmXK5KjvbqZ8MeWSjhcmwHC",
+      "createdAt": "2026-11-06T06:37:16Z"
+    },
+    {
+      "address": "BJ7xh2GSuzNhJGToLBGMo1Ny558nLq1zsneYPH88ujPZ",
+      "dex": "pump-fun",
+      "name": "PANIC / PANIC",
+      "reserveUsd": 102.0481,
+      "baseTokenAddress": "9Z1ERW2rb2FtQHKWJx59xaXurnk7KrWZjK7Bh2kSpump",
+      "createdAt": "2026-11-06T06:45:05Z"
+    },
+    {
+      "address": "79Bz9nngts6T8gyLMKNUs9nN37A8fm269UzR869wQfcF",
+      "dex": "pump-fun",
+      "name": "CALM / PANIC",
+      "reserveUsd": 48.1434,
+      "baseTokenAddress": "BhtW1YBJ24Gp9AyQ14NwiuGnCpqgxatXwLrbo2bRpump",
+      "createdAt": "2026-11-06T06:39:22Z"
+    },
+    {
+      "address": "53qQGx9wtG3PbUs41uFZquHA67siLG3bk8yKD1mbH9zE",
+      "dex": "meteora-damm-v2",
+      "name": "PANIC / SOL",
+      "reserveUsd": 9.03906673926992e-8,
+      "baseTokenAddress": "3NhrkMjhSJJwW6mNuYJEMxmXK5KjvbqZ8MeWSjhcmwHC",
+      "createdAt": "2026-11-06T06:37:16Z"
+    },
+    {
+      "address": "2oiYDnhMBNENXu9hsDaZkqZQdi4nudFnJsKPu8ezzstM",
+      "dex": "pump-fun",
+      "name": "PANIC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3NhrkMjhSJJwW6mNuYJEMxmXK5KjvbqZ8MeWSjhcmwHC",
+      "createdAt": "2026-11-06T06:33:58Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,38 @@
+{
+  "address": "48gFtnHMv5vksAS3ZwsMdpinLhKEYqd2n29F13ihpump",
+  "kind": "token",
+  "mint": "48gFtnHMv5vksAS3ZwsMdpinLhKEYqd2n29F13ihpump",
+  "meta": {
+    "address": "48gFtnHMv5vksAS3ZwsMdpinLhKEYqd2n29F13ihpump",
+    "name": "Space Dog",
+    "symbol": "SPACEDOG",
+    "imageUrl": "https://assets.geckoterminal.com/yyhx77lq80rjf02ojnjnd3rnnwmd"
+  },
+  "pools": [
+    {
+      "address": "Yh8jb2buKsEoHzYJdWHH5P4XmFPwFRH15CKEh9sfEHK",
+      "dex": "pumpswap",
+      "name": "SPACEDOG / SOL",
+      "reserveUsd": 1138.8503,
+      "baseTokenAddress": "48gFtnHMv5vksAS3ZwsMdpinLhKEYqd2n29F13ihpump",
+      "createdAt": "2026-12-08T13:04:38Z"
+    },
+    {
+      "address": "9kPrwLXGkkVmpbBYoc4cZrrNvaJeL1Pq1FdeAArWCHv6",
+      "dex": "pump-fun",
+      "name": "SPACECAT / SPACEDOG",
+      "reserveUsd": 672.2919,
+      "baseTokenAddress": "5xVESKCNyyx62fiuPA2PCg9qnzyNC8oZ6Pwp4qdUpump",
+      "createdAt": "2026-12-08T13:16:31Z"
+    },
+    {
+      "address": "6Cb7rE2ZfZCcJcnyUiaBEd1fj49JrTUcrk2BToZ9HH4j",
+      "dex": "pump-fun",
+      "name": "SPACEDOG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "48gFtnHMv5vksAS3ZwsMdpinLhKEYqd2n29F13ihpump",
+      "createdAt": "2026-12-08T12:59:20Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,38 @@
+{
+  "address": "4RKEFqT6tozTFUNuCGS9Dd4fbiMgzuDqmRtY2yezpump",
+  "kind": "token",
+  "mint": "4RKEFqT6tozTFUNuCGS9Dd4fbiMgzuDqmRtY2yezpump",
+  "meta": {
+    "address": "4RKEFqT6tozTFUNuCGS9Dd4fbiMgzuDqmRtY2yezpump",
+    "name": "Peacecoin",
+    "symbol": "Peace",
+    "imageUrl": "https://assets.geckoterminal.com/e34cjpfmkgbdy7qrga6ih3m2zmen"
+  },
+  "pools": [
+    {
+      "address": "BLoAcQTe2Pkm3igYoJ7mEeaSCTLgcKF2cMNB6g1M1cCu",
+      "dex": "pumpswap",
+      "name": "Peace / SOL",
+      "reserveUsd": 1243.8836,
+      "baseTokenAddress": "4RKEFqT6tozTFUNuCGS9Dd4fbiMgzuDqmRtY2yezpump",
+      "createdAt": "2026-11-10T00:06:57Z"
+    },
+    {
+      "address": "39iMwsMk8y74Fag5btSUM3FMQaavbE73UAcEZmBdxW98",
+      "dex": "meteora-damm-v2",
+      "name": "Peace / SOL",
+      "reserveUsd": 4.31325576981636e-7,
+      "baseTokenAddress": "4RKEFqT6tozTFUNuCGS9Dd4fbiMgzuDqmRtY2yezpump",
+      "createdAt": "2026-11-10T00:09:22Z"
+    },
+    {
+      "address": "4ghfnQ3goMwyvJoaambwCcbvAE9KZueHF1z1jxkgs9mt",
+      "dex": "pump-fun",
+      "name": "Peace / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4RKEFqT6tozTFUNuCGS9Dd4fbiMgzuDqmRtY2yezpump",
+      "createdAt": "2026-11-10T00:00:45Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

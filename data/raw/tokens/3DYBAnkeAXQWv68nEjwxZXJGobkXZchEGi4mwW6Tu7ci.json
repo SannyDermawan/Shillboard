@@ -1,0 +1,38 @@
+{
+  "address": "3DYBAnkeAXQWv68nEjwxZXJGobkXZchEGi4mwW6Tu7ci",
+  "kind": "token",
+  "mint": "3DYBAnkeAXQWv68nEjwxZXJGobkXZchEGi4mwW6Tu7ci",
+  "meta": {
+    "address": "3DYBAnkeAXQWv68nEjwxZXJGobkXZchEGi4mwW6Tu7ci",
+    "name": "TWUMP",
+    "symbol": "TWUMP",
+    "imageUrl": "https://assets.geckoterminal.com/dg2zojgi8zxtx2mka9th424nmcw5"
+  },
+  "pools": [
+    {
+      "address": "8D4MHD2AEseKMCqJJcknsuACVuQLe1oCJ1ftR8NWhSdG",
+      "dex": "pumpswap",
+      "name": "TWUMP / SOL",
+      "reserveUsd": 1193.7814,
+      "baseTokenAddress": "3DYBAnkeAXQWv68nEjwxZXJGobkXZchEGi4mwW6Tu7ci",
+      "createdAt": "2026-11-04T00:22:46Z"
+    },
+    {
+      "address": "8afBxTdv8s5h4SGmC69Qr9kzi7GY6AG6Qim4MmxGJBm7",
+      "dex": "meteora-damm-v2",
+      "name": "TWUMP / SOL",
+      "reserveUsd": 9.20477576987464e-8,
+      "baseTokenAddress": "3DYBAnkeAXQWv68nEjwxZXJGobkXZchEGi4mwW6Tu7ci",
+      "createdAt": "2026-11-03T23:31:58Z"
+    },
+    {
+      "address": "FssjpVVxLtFvJddZLrkJWrVnT1jhDHqiWSxz1qgBmSvJ",
+      "dex": "pump-fun",
+      "name": "TWUMP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3DYBAnkeAXQWv68nEjwxZXJGobkXZchEGi4mwW6Tu7ci",
+      "createdAt": "2026-11-03T23:26:17Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

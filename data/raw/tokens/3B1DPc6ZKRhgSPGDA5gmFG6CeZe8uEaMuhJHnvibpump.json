@@ -1,0 +1,30 @@
+{
+  "address": "3B1DPc6ZKRhgSPGDA5gmFG6CeZe8uEaMuhJHnvibpump",
+  "kind": "token",
+  "mint": "3B1DPc6ZKRhgSPGDA5gmFG6CeZe8uEaMuhJHnvibpump",
+  "meta": {
+    "address": "3B1DPc6ZKRhgSPGDA5gmFG6CeZe8uEaMuhJHnvibpump",
+    "name": "Floki",
+    "symbol": "Floki",
+    "imageUrl": "https://assets.geckoterminal.com/rlbalenzmt47ld7m6pc225ov1wjv"
+  },
+  "pools": [
+    {
+      "address": "GTKXx7PYA5MVxAMWP6pgYWSarLDk5BL7Xc6EJ3yCiGv8",
+      "dex": "pumpswap",
+      "name": "Floki / SOL",
+      "reserveUsd": 1456.7831,
+      "baseTokenAddress": "3B1DPc6ZKRhgSPGDA5gmFG6CeZe8uEaMuhJHnvibpump",
+      "createdAt": "2026-10-31T16:45:42Z"
+    },
+    {
+      "address": "5R19yK6jsKZ2dkqGrLesGvvkdiHYPTHAh5mqrjnbfEAz",
+      "dex": "pump-fun",
+      "name": "Floki / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3B1DPc6ZKRhgSPGDA5gmFG6CeZe8uEaMuhJHnvibpump",
+      "createdAt": "2026-10-31T16:42:11Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

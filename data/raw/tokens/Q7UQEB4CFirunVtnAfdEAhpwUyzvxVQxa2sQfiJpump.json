@@ -1,0 +1,38 @@
+{
+  "address": "Q7UQEB4CFirunVtnAfdEAhpwUyzvxVQxa2sQfiJpump",
+  "kind": "token",
+  "mint": "Q7UQEB4CFirunVtnAfdEAhpwUyzvxVQxa2sQfiJpump",
+  "meta": {
+    "address": "Q7UQEB4CFirunVtnAfdEAhpwUyzvxVQxa2sQfiJpump",
+    "name": "Quantumglow",
+    "symbol": "qGlow",
+    "imageUrl": "https://assets.geckoterminal.com/h341zy3e0a043w58xyjus7pahqzr"
+  },
+  "pools": [
+    {
+      "address": "3Td3mSiUaeVonJrHx8uhCEWTn4hU72FGriMv6vBEDMC1",
+      "dex": "pumpswap",
+      "name": "qGlow / SOL",
+      "reserveUsd": 1423.5671,
+      "baseTokenAddress": "Q7UQEB4CFirunVtnAfdEAhpwUyzvxVQxa2sQfiJpump",
+      "createdAt": "2026-12-06T07:08:32Z"
+    },
+    {
+      "address": "FeXh2y7T7F21VTMZi9u1bCNAsLwCA8jJXrTvHfTxnCyg",
+      "dex": "meteora-damm-v2",
+      "name": "qGlow / SOL",
+      "reserveUsd": 6.00519146060571e-7,
+      "baseTokenAddress": "Q7UQEB4CFirunVtnAfdEAhpwUyzvxVQxa2sQfiJpump",
+      "createdAt": "2026-12-06T07:03:42Z"
+    },
+    {
+      "address": "BFEYGUy2Lz7sJT1shdzGULFzaWwmjLnQaihGvy7R5Lub",
+      "dex": "pump-fun",
+      "name": "qGlow / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Q7UQEB4CFirunVtnAfdEAhpwUyzvxVQxa2sQfiJpump",
+      "createdAt": "2026-12-06T06:57:52Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

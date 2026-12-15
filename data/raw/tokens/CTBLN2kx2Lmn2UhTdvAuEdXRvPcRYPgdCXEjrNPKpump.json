@@ -1,0 +1,38 @@
+{
+  "address": "CTBLN2kx2Lmn2UhTdvAuEdXRvPcRYPgdCXEjrNPKpump",
+  "kind": "token",
+  "mint": "CTBLN2kx2Lmn2UhTdvAuEdXRvPcRYPgdCXEjrNPKpump",
+  "meta": {
+    "address": "CTBLN2kx2Lmn2UhTdvAuEdXRvPcRYPgdCXEjrNPKpump",
+    "name": "The Libtard",
+    "symbol": "LIBTARD",
+    "imageUrl": "https://assets.geckoterminal.com/mkiikh6mc2ihgq70cnesz3ph9xlz"
+  },
+  "pools": [
+    {
+      "address": "EQgeXSWhGJ3muLdFAFHKvXsx4AdUkj2wm1fKtjtFCBN1",
+      "dex": "pumpswap",
+      "name": "LIBTARD / SOL",
+      "reserveUsd": 1227.2609,
+      "baseTokenAddress": "CTBLN2kx2Lmn2UhTdvAuEdXRvPcRYPgdCXEjrNPKpump",
+      "createdAt": "2026-11-06T01:46:30Z"
+    },
+    {
+      "address": "FScBNUiwZ2okiTEorEQZR6L4ZDwRF45Afr5CGCqY4s4u",
+      "dex": "pump-fun",
+      "name": "DUMOCRAT / LIBTARD",
+      "reserveUsd": 207.3219,
+      "baseTokenAddress": "FNHAVzhyp9KsZUm1To7th5mQ48BAm51yiStohmWpump",
+      "createdAt": "2026-11-06T01:50:28Z"
+    },
+    {
+      "address": "7njh9DT42eHh2bexbbRgEtjZqeoLmdE4FvgmBkJahYuu",
+      "dex": "pump-fun",
+      "name": "LIBTARD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CTBLN2kx2Lmn2UhTdvAuEdXRvPcRYPgdCXEjrNPKpump",
+      "createdAt": "2026-11-06T01:35:03Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "7LTxfQiHmNr8823qcMbg4F9sWKHvSRNod2CLUhm23nsk",
+  "kind": "token",
+  "mint": "7LTxfQiHmNr8823qcMbg4F9sWKHvSRNod2CLUhm23nsk",
+  "meta": {
+    "address": "7LTxfQiHmNr8823qcMbg4F9sWKHvSRNod2CLUhm23nsk",
+    "name": "Zatoshi",
+    "symbol": "ZAT",
+    "imageUrl": "https://assets.geckoterminal.com/a6apsh5nnpvl7h4shrxhwgnk4hwg"
+  },
+  "pools": [
+    {
+      "address": "2XE47VPsCp8gVBKWn7AgRcz8QK6Lp4711TUrLxJvoK1H",
+      "dex": "meteora",
+      "name": "ZAT / SOL",
+      "reserveUsd": 15.7884,
+      "baseTokenAddress": "7LTxfQiHmNr8823qcMbg4F9sWKHvSRNod2CLUhm23nsk",
+      "createdAt": "2026-12-04T16:54:48Z"
+    },
+    {
+      "address": "6VG5UkeT1KDNShw5Dsf7pGoy9Gg38G1GV2hxYno1hwrk",
+      "dex": "pump-fun",
+      "name": "ZAT / ZEC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7LTxfQiHmNr8823qcMbg4F9sWKHvSRNod2CLUhm23nsk",
+      "createdAt": "2026-12-04T16:26:51Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

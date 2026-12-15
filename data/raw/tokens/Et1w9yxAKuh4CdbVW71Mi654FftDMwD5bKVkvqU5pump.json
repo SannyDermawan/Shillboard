@@ -1,0 +1,30 @@
+{
+  "address": "Et1w9yxAKuh4CdbVW71Mi654FftDMwD5bKVkvqU5pump",
+  "kind": "token",
+  "mint": "Et1w9yxAKuh4CdbVW71Mi654FftDMwD5bKVkvqU5pump",
+  "meta": {
+    "address": "Et1w9yxAKuh4CdbVW71Mi654FftDMwD5bKVkvqU5pump",
+    "name": "Inukin Skywalker",
+    "symbol": "INUKIN",
+    "imageUrl": "https://assets.geckoterminal.com/22hlx1gf6ht4sy1anq3ppcssmkzw"
+  },
+  "pools": [
+    {
+      "address": "8vPSN3BKEM4CFAMFP9D2X5kxDFS2XD7zdRReE8XQ1E2g",
+      "dex": "pumpswap",
+      "name": "INUKIN / SOL",
+      "reserveUsd": 1751.9446,
+      "baseTokenAddress": "Et1w9yxAKuh4CdbVW71Mi654FftDMwD5bKVkvqU5pump",
+      "createdAt": "2026-11-02T22:26:50Z"
+    },
+    {
+      "address": "G4qMAuuJCef2uiFDthFNJ4kcWBXnEcgnNuVFYZasa6Lx",
+      "dex": "pump-fun",
+      "name": "INUKIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Et1w9yxAKuh4CdbVW71Mi654FftDMwD5bKVkvqU5pump",
+      "createdAt": "2026-11-02T22:26:50Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

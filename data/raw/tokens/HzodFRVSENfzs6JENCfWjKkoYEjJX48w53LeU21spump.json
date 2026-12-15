@@ -1,0 +1,30 @@
+{
+  "address": "HzodFRVSENfzs6JENCfWjKkoYEjJX48w53LeU21spump",
+  "kind": "token",
+  "mint": "HzodFRVSENfzs6JENCfWjKkoYEjJX48w53LeU21spump",
+  "meta": {
+    "address": "HzodFRVSENfzs6JENCfWjKkoYEjJX48w53LeU21spump",
+    "name": "YouTube",
+    "symbol": "YouTube",
+    "imageUrl": "https://assets.geckoterminal.com/rkhbz71tg6n5p0c90dqyg6qtht6c"
+  },
+  "pools": [
+    {
+      "address": "98x9VNQ8cLWk4GN3yQoHruZXopSzXJYVGrAMNmdBZbog",
+      "dex": "pumpswap",
+      "name": "YouTube / SOL",
+      "reserveUsd": 1278.601,
+      "baseTokenAddress": "HzodFRVSENfzs6JENCfWjKkoYEjJX48w53LeU21spump",
+      "createdAt": "2026-11-01T23:59:49Z"
+    },
+    {
+      "address": "FPSbTP5koPN3emBHpMF5gSBCzpmERLPCYMKVucakPuhL",
+      "dex": "pump-fun",
+      "name": "YouTube / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HzodFRVSENfzs6JENCfWjKkoYEjJX48w53LeU21spump",
+      "createdAt": "2026-11-01T23:59:49Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

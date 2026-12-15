@@ -1,0 +1,30 @@
+{
+  "address": "DYnG9pEpW8yumAdcPsvBhm4dwtcGMPjHQKk8e6SXpump",
+  "kind": "token",
+  "mint": "DYnG9pEpW8yumAdcPsvBhm4dwtcGMPjHQKk8e6SXpump",
+  "meta": {
+    "address": "DYnG9pEpW8yumAdcPsvBhm4dwtcGMPjHQKk8e6SXpump",
+    "name": "Dodo the Black Swan",
+    "symbol": "DODO",
+    "imageUrl": "https://assets.geckoterminal.com/trwuwvlwm5h0lzraijr4lshwd3g5"
+  },
+  "pools": [
+    {
+      "address": "3jvzHWALs5Lc2swWdgttb1n2HG97iaqHnHjE32kfK3rx",
+      "dex": "pumpswap",
+      "name": "DODO / SOL",
+      "reserveUsd": 1970.0882,
+      "baseTokenAddress": "DYnG9pEpW8yumAdcPsvBhm4dwtcGMPjHQKk8e6SXpump",
+      "createdAt": "2026-11-05T15:17:59Z"
+    },
+    {
+      "address": "Dj7X3MvahbJ9bNLfc4WWhwpPrUZP89ybMoSnpwKKtdWb",
+      "dex": "pump-fun",
+      "name": "DODO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DYnG9pEpW8yumAdcPsvBhm4dwtcGMPjHQKk8e6SXpump",
+      "createdAt": "2026-11-05T15:15:13Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

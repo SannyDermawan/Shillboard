@@ -1,0 +1,30 @@
+{
+  "address": "8CRQDSrzg2zoJNMQX26s5WFwYKyerExEyyox5tHpump",
+  "kind": "token",
+  "mint": "8CRQDSrzg2zoJNMQX26s5WFwYKyerExEyyox5tHpump",
+  "meta": {
+    "address": "8CRQDSrzg2zoJNMQX26s5WFwYKyerExEyyox5tHpump",
+    "name": "Multi Cycle Cockroach",
+    "symbol": "Cockroach",
+    "imageUrl": "https://assets.geckoterminal.com/pbj8mfs7mrh2r2l27gbswg0aamd2"
+  },
+  "pools": [
+    {
+      "address": "BZ8V2m14PaVGMBkpiS6GuG6A1LyPP6JkTFTjUGkcdar7",
+      "dex": "pumpswap",
+      "name": "Cockroach / SOL",
+      "reserveUsd": 1743.4343,
+      "baseTokenAddress": "8CRQDSrzg2zoJNMQX26s5WFwYKyerExEyyox5tHpump",
+      "createdAt": "2026-12-06T22:11:25Z"
+    },
+    {
+      "address": "4Z2eJVDssL6kch1LE5xsnPPvr2pq1ZajfLDAkptF1qcc",
+      "dex": "pump-fun",
+      "name": "Cockroach / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8CRQDSrzg2zoJNMQX26s5WFwYKyerExEyyox5tHpump",
+      "createdAt": "2026-12-06T22:09:13Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

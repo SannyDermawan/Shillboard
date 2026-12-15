@@ -1,0 +1,30 @@
+{
+  "address": "7PkAK3KbDyCSVwS8mSPhstH3eQ4mNmgiP9RQJsCQpump",
+  "kind": "token",
+  "mint": "7PkAK3KbDyCSVwS8mSPhstH3eQ4mNmgiP9RQJsCQpump",
+  "meta": {
+    "address": "7PkAK3KbDyCSVwS8mSPhstH3eQ4mNmgiP9RQJsCQpump",
+    "name": "Magic internet zazu",
+    "symbol": "MIZ",
+    "imageUrl": "https://assets.geckoterminal.com/d5ujilaf567gx4cf53qy1z1l3icu"
+  },
+  "pools": [
+    {
+      "address": "HbCCVh6b3N3z8zaFYSK93dNRnQzs9H2YB3WDmRNM2gAn",
+      "dex": "pumpswap",
+      "name": "MIZ / SOL",
+      "reserveUsd": 1811.9351,
+      "baseTokenAddress": "7PkAK3KbDyCSVwS8mSPhstH3eQ4mNmgiP9RQJsCQpump",
+      "createdAt": "2026-11-02T21:55:51Z"
+    },
+    {
+      "address": "WM3iKNBvadiCyvsBWEapnXWpPF2UKxG7FyfG9bXsj8v",
+      "dex": "pump-fun",
+      "name": "MIZ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7PkAK3KbDyCSVwS8mSPhstH3eQ4mNmgiP9RQJsCQpump",
+      "createdAt": "2026-11-02T21:53:53Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

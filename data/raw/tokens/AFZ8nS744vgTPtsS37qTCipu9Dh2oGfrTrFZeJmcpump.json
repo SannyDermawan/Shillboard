@@ -1,0 +1,62 @@
+{
+  "address": "AFZ8nS744vgTPtsS37qTCipu9Dh2oGfrTrFZeJmcpump",
+  "kind": "token",
+  "mint": "AFZ8nS744vgTPtsS37qTCipu9Dh2oGfrTrFZeJmcpump",
+  "meta": {
+    "address": "AFZ8nS744vgTPtsS37qTCipu9Dh2oGfrTrFZeJmcpump",
+    "name": "HAMSTER",
+    "symbol": "HAMSTER",
+    "imageUrl": "https://assets.geckoterminal.com/buzwncxo7hiocnwqx7asmt90pdup"
+  },
+  "pools": [
+    {
+      "address": "2Wu9VxzMybjHP1JZ9sL1sHpM5g5nQGAxdEpt45KjZ4DE",
+      "dex": "pumpswap",
+      "name": "HAMSTER / SOL",
+      "reserveUsd": 20371.3709,
+      "baseTokenAddress": "AFZ8nS744vgTPtsS37qTCipu9Dh2oGfrTrFZeJmcpump",
+      "createdAt": "2026-12-03T19:46:11Z"
+    },
+    {
+      "address": "FMVKkQuYaxMiw12isWjnerYE59yJCJjds38NpXQY8DU9",
+      "dex": "meteora",
+      "name": "HAMSTER / USDC",
+      "reserveUsd": 1494.9615,
+      "baseTokenAddress": "AFZ8nS744vgTPtsS37qTCipu9Dh2oGfrTrFZeJmcpump",
+      "createdAt": "2026-12-04T06:21:01Z"
+    },
+    {
+      "address": "A6uVb2kKNgc2YrX81auBqoN337aBVRihWUnbuUypY6VX",
+      "dex": "pump-fun",
+      "name": "BHAMSTER / HAMSTER",
+      "reserveUsd": 1417.4185,
+      "baseTokenAddress": "J95TweTD4oqQSr396eZK3iCk1Vx7eQY97LinXJ9npump",
+      "createdAt": "2026-12-06T21:46:28Z"
+    },
+    {
+      "address": "8YLPGeuSAd9vyJ3rRUEYALJvFuLfehKrhDUyqE9Hn38w",
+      "dex": "pump-fun",
+      "name": "WHEELSPIN / HAMSTER",
+      "reserveUsd": 507.7128,
+      "baseTokenAddress": "J8kJzjJYZqjiDSQhg5r97aa4KQvGGqJEJXYp2oTwpump",
+      "createdAt": "2026-12-09T14:44:55Z"
+    },
+    {
+      "address": "3pX4WUfFnLcA9CBScgvDSvZxsDcyxwpiwFVhCM66dBoZ",
+      "dex": "pump-fun",
+      "name": "BOBO / HAMSTER",
+      "reserveUsd": 397.927,
+      "baseTokenAddress": "232nBQGmcdDAk3zxz8rRrNLR9tsexHF1CHUhEJyVpump",
+      "createdAt": "2026-12-07T21:34:29Z"
+    },
+    {
+      "address": "5CisyVy1Am6Gz66p6f7UTkKP8TAZCbNnoKHgkfLKTukE",
+      "dex": "pump-fun",
+      "name": "HAMSTER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AFZ8nS744vgTPtsS37qTCipu9Dh2oGfrTrFZeJmcpump",
+      "createdAt": "2026-12-03T07:44:26Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

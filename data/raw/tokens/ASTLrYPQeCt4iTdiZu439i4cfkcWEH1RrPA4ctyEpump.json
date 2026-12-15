@@ -1,0 +1,46 @@
+{
+  "address": "ASTLrYPQeCt4iTdiZu439i4cfkcWEH1RrPA4ctyEpump",
+  "kind": "token",
+  "mint": "ASTLrYPQeCt4iTdiZu439i4cfkcWEH1RrPA4ctyEpump",
+  "meta": {
+    "address": "ASTLrYPQeCt4iTdiZu439i4cfkcWEH1RrPA4ctyEpump",
+    "name": "Green Wojak",
+    "symbol": "GW",
+    "imageUrl": "https://assets.geckoterminal.com/osyk1t267n4go7gavlfqmsmr64al"
+  },
+  "pools": [
+    {
+      "address": "6RarwVTKtWzVAYqraUdj8wgywU587vBjAwjQ7RTMW846",
+      "dex": "meteora",
+      "name": "GW / SOL",
+      "reserveUsd": 1956.7341,
+      "baseTokenAddress": "ASTLrYPQeCt4iTdiZu439i4cfkcWEH1RrPA4ctyEpump",
+      "createdAt": "2026-11-07T13:26:00Z"
+    },
+    {
+      "address": "4SrbouSjaxXDZNjv6EMW3V3Ka5tu3jyjYZwyugksZLeb",
+      "dex": "pumpswap",
+      "name": "GW / SOL",
+      "reserveUsd": 1559.028,
+      "baseTokenAddress": "ASTLrYPQeCt4iTdiZu439i4cfkcWEH1RrPA4ctyEpump",
+      "createdAt": "2026-11-07T13:12:56Z"
+    },
+    {
+      "address": "DE8pV4gFAPTf6XypAMq2iveh3KZ6wKHaCb3CvdHch7AB",
+      "dex": "orca",
+      "name": "GW / USDT",
+      "reserveUsd": 137.3399,
+      "baseTokenAddress": "ASTLrYPQeCt4iTdiZu439i4cfkcWEH1RrPA4ctyEpump",
+      "createdAt": "2026-11-07T13:36:48Z"
+    },
+    {
+      "address": "JKPhn8BW58aJbm6mV3vWJEK3uYdKWHPSXfkj7RJrFAG",
+      "dex": "pump-fun",
+      "name": "GW / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ASTLrYPQeCt4iTdiZu439i4cfkcWEH1RrPA4ctyEpump",
+      "createdAt": "2026-11-07T13:04:20Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

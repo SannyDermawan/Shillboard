@@ -1,0 +1,70 @@
+{
+  "address": "DiW28kFHUuDKuWZ9NRKkVdTaDJwEBPXy7RZcwx1YhyEj",
+  "kind": "token",
+  "mint": "DiW28kFHUuDKuWZ9NRKkVdTaDJwEBPXy7RZcwx1YhyEj",
+  "meta": {
+    "address": "DiW28kFHUuDKuWZ9NRKkVdTaDJwEBPXy7RZcwx1YhyEj",
+    "name": "Picolas Cage",
+    "symbol": "PICOLAS",
+    "imageUrl": "https://assets.geckoterminal.com/vcqnbk3o2ceofeooik2o6h5ibb5k"
+  },
+  "pools": [
+    {
+      "address": "5YPNZUSG21t4ZEkEPWyekzzPgM8Y34o4k9bBPU1xzXZ6",
+      "dex": "pumpswap",
+      "name": "PICOLAS / SOL",
+      "reserveUsd": 1243.5187,
+      "baseTokenAddress": "DiW28kFHUuDKuWZ9NRKkVdTaDJwEBPXy7RZcwx1YhyEj",
+      "createdAt": "2026-12-06T09:26:43Z"
+    },
+    {
+      "address": "6brv7oR9KAtTP4rR3CiRUij4fDunJ1dHLqH7LxxUVWrc",
+      "dex": "pump-fun",
+      "name": "PICOLAS / PICOLAS",
+      "reserveUsd": 641.6346,
+      "baseTokenAddress": "6Jzf7KCFn1Dq9U8TeTKceXMMo8hCJZfx2gUFbg1apump",
+      "createdAt": "2026-12-06T10:51:39Z"
+    },
+    {
+      "address": "6233csPF4A3MEfxzsi7k8EXGfFp54F62S2AiWPu8SxoH",
+      "dex": "pump-fun",
+      "name": "PICOLAS / PICOLAS",
+      "reserveUsd": 603.8707,
+      "baseTokenAddress": "4Hw467mjYqhGhZgXiTV6s178FfU2tNGizGgZmvRvpump",
+      "createdAt": "2026-12-06T10:51:49Z"
+    },
+    {
+      "address": "ytHi2GLVKugu7AQ6TTusfyaxL5vgQcTjs4qZPoXFYUy",
+      "dex": "pump-fun",
+      "name": "SAFE / PICOLAS",
+      "reserveUsd": 301.4017,
+      "baseTokenAddress": "7BNT1tj6vYDmLgY5iyhLPyLBArLGM6nNSfm21gvxybss",
+      "createdAt": "2026-12-06T10:56:10Z"
+    },
+    {
+      "address": "69dVa9zNMfTq3unUPnbZieaM3U24r43MAYmRWD6tfbjE",
+      "dex": "pump-fun",
+      "name": "Vyro / PICOLAS",
+      "reserveUsd": 254.8849,
+      "baseTokenAddress": "BEDaPXC9xPWFj61HU5Xbc3Kzj5WZuhhr1GCQ7qjG6ysc",
+      "createdAt": "2026-12-12T14:35:35Z"
+    },
+    {
+      "address": "AbpAYkDgzw8hXwet6kgCgiBPmenTFkzzoXBW9SMWp72s",
+      "dex": "meteora-damm-v2",
+      "name": "PICOLAS / SOL",
+      "reserveUsd": 0.00000145800608099033,
+      "baseTokenAddress": "DiW28kFHUuDKuWZ9NRKkVdTaDJwEBPXy7RZcwx1YhyEj",
+      "createdAt": "2026-12-06T09:20:06Z"
+    },
+    {
+      "address": "CEuMUJuuMmXoojs5pV3MSyDUkXhUQDeVsWoX7kPVmGPW",
+      "dex": "pump-fun",
+      "name": "PICOLAS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DiW28kFHUuDKuWZ9NRKkVdTaDJwEBPXy7RZcwx1YhyEj",
+      "createdAt": "2026-12-06T09:18:18Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

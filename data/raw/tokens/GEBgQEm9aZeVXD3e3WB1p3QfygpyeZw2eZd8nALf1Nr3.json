@@ -1,0 +1,38 @@
+{
+  "address": "GEBgQEm9aZeVXD3e3WB1p3QfygpyeZw2eZd8nALf1Nr3",
+  "kind": "token",
+  "mint": "GEBgQEm9aZeVXD3e3WB1p3QfygpyeZw2eZd8nALf1Nr3",
+  "meta": {
+    "address": "GEBgQEm9aZeVXD3e3WB1p3QfygpyeZw2eZd8nALf1Nr3",
+    "name": "iCoin",
+    "symbol": "iCoin",
+    "imageUrl": "https://assets.geckoterminal.com/n2mn3kicxcxpv4k39foerqzxcy9b"
+  },
+  "pools": [
+    {
+      "address": "j22bfBST536dxKPUMtVo9MNvUq6HgdUvuCDdSGKJDsY",
+      "dex": "pumpswap",
+      "name": "iCoin / SOL",
+      "reserveUsd": 0.0586131953193152,
+      "baseTokenAddress": "GEBgQEm9aZeVXD3e3WB1p3QfygpyeZw2eZd8nALf1Nr3",
+      "createdAt": "2026-10-31T06:10:10Z"
+    },
+    {
+      "address": "9k8VRA7Af4icbW8b1eaxEi4vAGvbRs7CnQJMB5DAQRov",
+      "dex": "meteora-damm-v2",
+      "name": "iCoin / SOL",
+      "reserveUsd": 0.0356,
+      "baseTokenAddress": "GEBgQEm9aZeVXD3e3WB1p3QfygpyeZw2eZd8nALf1Nr3",
+      "createdAt": "2026-10-31T06:10:00Z"
+    },
+    {
+      "address": "81kJvCwzYVNNYmVMNKcrnDWKe11TQx22LWnxYtZR7CYi",
+      "dex": "meteora-dbc",
+      "name": "iCoin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GEBgQEm9aZeVXD3e3WB1p3QfygpyeZw2eZd8nALf1Nr3",
+      "createdAt": "2026-10-31T06:10:00Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

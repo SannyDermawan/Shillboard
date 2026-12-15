@@ -1,0 +1,30 @@
+{
+  "address": "8MXutEfRLTZ6XW2EEFvGTtyjKGYLXmnAAiMENE2kpump",
+  "kind": "token",
+  "mint": "8MXutEfRLTZ6XW2EEFvGTtyjKGYLXmnAAiMENE2kpump",
+  "meta": {
+    "address": "8MXutEfRLTZ6XW2EEFvGTtyjKGYLXmnAAiMENE2kpump",
+    "name": "Solana Claus",
+    "symbol": "CLAUS",
+    "imageUrl": "https://assets.geckoterminal.com/f1th5h71hudicy33c77cayep7btu"
+  },
+  "pools": [
+    {
+      "address": "DaYhWQp2mqM8Zq2KDUrXDSzZwwjng8Es45M5hRBNKMPF",
+      "dex": "pumpswap",
+      "name": "CLAUS / SOL",
+      "reserveUsd": 1645.8345,
+      "baseTokenAddress": "8MXutEfRLTZ6XW2EEFvGTtyjKGYLXmnAAiMENE2kpump",
+      "createdAt": "2026-12-15T19:16:08Z"
+    },
+    {
+      "address": "KJ8Rs1mdxPio5V5YeQ4tkhDB2Lu2KtjuoZ5YUUmjm2G",
+      "dex": "pump-fun",
+      "name": "CLAUS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8MXutEfRLTZ6XW2EEFvGTtyjKGYLXmnAAiMENE2kpump",
+      "createdAt": "2026-12-15T19:16:08Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

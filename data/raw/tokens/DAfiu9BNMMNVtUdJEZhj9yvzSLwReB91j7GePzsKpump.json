@@ -1,0 +1,30 @@
+{
+  "address": "DAfiu9BNMMNVtUdJEZhj9yvzSLwReB91j7GePzsKpump",
+  "kind": "token",
+  "mint": "DAfiu9BNMMNVtUdJEZhj9yvzSLwReB91j7GePzsKpump",
+  "meta": {
+    "address": "DAfiu9BNMMNVtUdJEZhj9yvzSLwReB91j7GePzsKpump",
+    "name": "Mag Screenland",
+    "symbol": "MAG",
+    "imageUrl": "https://assets.geckoterminal.com/tccy29ngv7ap76q3ujxe6y4htts6"
+  },
+  "pools": [
+    {
+      "address": "FRGXWEYihiwBVGbRVJWVb1YSuPRgPZpdmk6GFTgCJKNr",
+      "dex": "pumpswap",
+      "name": "MAG / SOL",
+      "reserveUsd": 2046.2714,
+      "baseTokenAddress": "DAfiu9BNMMNVtUdJEZhj9yvzSLwReB91j7GePzsKpump",
+      "createdAt": "2026-11-03T20:39:44Z"
+    },
+    {
+      "address": "DFmXkmMdwWcoVXa7bsRjaWw9dCrTAsxsQdSwABALshhK",
+      "dex": "pump-fun",
+      "name": "MAG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DAfiu9BNMMNVtUdJEZhj9yvzSLwReB91j7GePzsKpump",
+      "createdAt": "2026-11-03T20:38:41Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

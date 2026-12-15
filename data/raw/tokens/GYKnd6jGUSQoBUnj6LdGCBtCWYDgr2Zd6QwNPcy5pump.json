@@ -1,0 +1,70 @@
+{
+  "address": "GYKnd6jGUSQoBUnj6LdGCBtCWYDgr2Zd6QwNPcy5pump",
+  "kind": "token",
+  "mint": "GYKnd6jGUSQoBUnj6LdGCBtCWYDgr2Zd6QwNPcy5pump",
+  "meta": {
+    "address": "GYKnd6jGUSQoBUnj6LdGCBtCWYDgr2Zd6QwNPcy5pump",
+    "name": "Apple Cat",
+    "symbol": "AAPLCAT",
+    "imageUrl": "https://assets.geckoterminal.com/29bqeky39ggwdsz02oayywvb9gbm"
+  },
+  "pools": [
+    {
+      "address": "6BNptAEKGETQFGQgDWiDhFqAgAmHusyqXqJnLLw74Exw",
+      "dex": "pumpswap",
+      "name": "AAPLCAT / SOL",
+      "reserveUsd": 1848.2744,
+      "baseTokenAddress": "GYKnd6jGUSQoBUnj6LdGCBtCWYDgr2Zd6QwNPcy5pump",
+      "createdAt": "2026-10-31T18:44:53Z"
+    },
+    {
+      "address": "EXCz95iiovhT3Qe3VAn6Uzw73yAzVxcyUWy1NVNDZns4",
+      "dex": "pump-fun",
+      "name": "AAPLCAT / AAPLCAT",
+      "reserveUsd": 1834.788,
+      "baseTokenAddress": "2ZAeAQdTP24ijy3pvrmeAXWMKgGGiKkNYErsrpaCpump",
+      "createdAt": "2026-11-01T19:30:42Z"
+    },
+    {
+      "address": "5eoGc5BYiDCxzKnZYKT7kwdm6osjGu6C5MUsHwUcDZJs",
+      "dex": "pump-fun",
+      "name": "AAPLCATFAUCET / AAPLCAT",
+      "reserveUsd": 1409.2993,
+      "baseTokenAddress": "FAUCAEczMJwoQNR5XTKfCYZhEjfBeS1hLYq2WUGXa7mY",
+      "createdAt": "2026-10-31T18:51:13Z"
+    },
+    {
+      "address": "8vk3WPfMyh5kvFJBUWNYXN7QM1E9Zc6Z53mEUYy16zPL",
+      "dex": "pump-fun",
+      "name": "BABYAAPLCAT / AAPLCAT",
+      "reserveUsd": 1364.5667,
+      "baseTokenAddress": "BabYg5AgUhVeHC2AZYhf34QrY7EcCs3HbVMGAsre1G3e",
+      "createdAt": "2026-10-31T18:51:10Z"
+    },
+    {
+      "address": "4oLofJoduP1uiiR1ZAhjvQx86Nut4RTuJZ1KVvyHKQAM",
+      "dex": "orca",
+      "name": "AAPLCAT / SOL",
+      "reserveUsd": 0.5938,
+      "baseTokenAddress": "GYKnd6jGUSQoBUnj6LdGCBtCWYDgr2Zd6QwNPcy5pump",
+      "createdAt": "2026-11-01T20:44:15Z"
+    },
+    {
+      "address": "Hxh7S46F1beA8gcyR9tiuKokndzqh8MwPXxPCZkJyRVL",
+      "dex": "meteora-damm-v2",
+      "name": "AAPLCAT / USDT",
+      "reserveUsd": 0.4561,
+      "baseTokenAddress": "GYKnd6jGUSQoBUnj6LdGCBtCWYDgr2Zd6QwNPcy5pump",
+      "createdAt": "2026-11-01T19:10:18Z"
+    },
+    {
+      "address": "3zs1Bo5cdtoYTSrybXeSftH2vvtogxU3ppQGHVJ7BzyS",
+      "dex": "pump-fun",
+      "name": "AAPLCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GYKnd6jGUSQoBUnj6LdGCBtCWYDgr2Zd6QwNPcy5pump",
+      "createdAt": "2026-10-31T18:44:53Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

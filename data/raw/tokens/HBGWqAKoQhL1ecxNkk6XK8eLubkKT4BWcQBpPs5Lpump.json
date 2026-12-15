@@ -1,0 +1,46 @@
+{
+  "address": "HBGWqAKoQhL1ecxNkk6XK8eLubkKT4BWcQBpPs5Lpump",
+  "kind": "token",
+  "mint": "HBGWqAKoQhL1ecxNkk6XK8eLubkKT4BWcQBpPs5Lpump",
+  "meta": {
+    "address": "HBGWqAKoQhL1ecxNkk6XK8eLubkKT4BWcQBpPs5Lpump",
+    "name": "#ReleaseTheOdds",
+    "symbol": "ODDS",
+    "imageUrl": "https://assets.geckoterminal.com/6nwr8jf2dy3hx1ej2tqyv3uyu4m3"
+  },
+  "pools": [
+    {
+      "address": "F8uK9jWg2a6oEitpZASyZrx6WeB4gGd61HouZFfRGLby",
+      "dex": "pumpswap",
+      "name": "ODDS / SOL",
+      "reserveUsd": 1477.5175,
+      "baseTokenAddress": "HBGWqAKoQhL1ecxNkk6XK8eLubkKT4BWcQBpPs5Lpump",
+      "createdAt": "2026-11-07T01:32:54Z"
+    },
+    {
+      "address": "2szaskQUkhqGMd8xmauG7Qo3bVnEhNLdJAYqYscSQayc",
+      "dex": "pump-fun",
+      "name": "ODDSCAT / ODDS",
+      "reserveUsd": 26.3193,
+      "baseTokenAddress": "4PYgmQ4gf73cZqjUEyyWDPwdCFPKkkosnCFMTPE3pump",
+      "createdAt": "2026-11-07T01:35:43Z"
+    },
+    {
+      "address": "C2X3oyftaAh8BmnWafkwqeTjdfp3VME1pkhWXYBGwaV1",
+      "dex": "meteora-damm-v2",
+      "name": "ODDS / SOL",
+      "reserveUsd": 4.50894965404177e-7,
+      "baseTokenAddress": "HBGWqAKoQhL1ecxNkk6XK8eLubkKT4BWcQBpPs5Lpump",
+      "createdAt": "2026-11-07T01:38:57Z"
+    },
+    {
+      "address": "9Cz7Hrg4LBwMT8gajutRf1aY9LwVfPGcAowcefLMDHnG",
+      "dex": "pump-fun",
+      "name": "ODDS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HBGWqAKoQhL1ecxNkk6XK8eLubkKT4BWcQBpPs5Lpump",
+      "createdAt": "2026-11-07T01:32:10Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

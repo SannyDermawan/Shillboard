@@ -1,0 +1,38 @@
+{
+  "address": "cpRAGK3YJTbjn9sKUupRSjkkhgceZnqvCbsacZqpump",
+  "kind": "token",
+  "mint": "cpRAGK3YJTbjn9sKUupRSjkkhgceZnqvCbsacZqpump",
+  "meta": {
+    "address": "cpRAGK3YJTbjn9sKUupRSjkkhgceZnqvCbsacZqpump",
+    "name": "quantumaxinu",
+    "symbol": "max",
+    "imageUrl": "https://assets.geckoterminal.com/28d7trnd8ilu9c8d0rt8868hy4mk"
+  },
+  "pools": [
+    {
+      "address": "6wFyTA7dAe9D8V1uwFsCK9qHZ9LrXyM6jFTwuRV26uhu",
+      "dex": "pumpswap",
+      "name": "max / SOL",
+      "reserveUsd": 1229.8163,
+      "baseTokenAddress": "cpRAGK3YJTbjn9sKUupRSjkkhgceZnqvCbsacZqpump",
+      "createdAt": "2026-12-09T05:25:29Z"
+    },
+    {
+      "address": "Hv78anXhH9iRyfyuPa1WggS6keQZEtvnumV1Tc69796H",
+      "dex": "pump-fun",
+      "name": "maxinu / max",
+      "reserveUsd": 122.1825,
+      "baseTokenAddress": "3qNnTccDh4uraqoCEcT3fa3a5wJtDnWfdrtkDkphpump",
+      "createdAt": "2026-12-09T05:59:37Z"
+    },
+    {
+      "address": "Cr7WvroTs5eT7u88anxoJpgGFBrwBjiaEX3hbVMgqhTd",
+      "dex": "pump-fun",
+      "name": "max / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "cpRAGK3YJTbjn9sKUupRSjkkhgceZnqvCbsacZqpump",
+      "createdAt": "2026-12-09T05:21:27Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

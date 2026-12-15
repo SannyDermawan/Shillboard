@@ -1,0 +1,30 @@
+{
+  "address": "5uevEv4hxPoohvdr6rXE7wba2DNW9L8uQRR4FWGxpump",
+  "kind": "token",
+  "mint": "5uevEv4hxPoohvdr6rXE7wba2DNW9L8uQRR4FWGxpump",
+  "meta": {
+    "address": "5uevEv4hxPoohvdr6rXE7wba2DNW9L8uQRR4FWGxpump",
+    "name": "Pokémon Dollar",
+    "symbol": "₽",
+    "imageUrl": "https://assets.geckoterminal.com/cz2pmsxkw2duwzuhcxtfunwi4kfw"
+  },
+  "pools": [
+    {
+      "address": "AAv5WWy4GqBT65zgcP91j7gjawmCDbBzFKFjBf5K8ALR",
+      "dex": "meteora-damm-v2",
+      "name": "₽ / SOL",
+      "reserveUsd": 5.35578779033954e-7,
+      "baseTokenAddress": "5uevEv4hxPoohvdr6rXE7wba2DNW9L8uQRR4FWGxpump",
+      "createdAt": "2026-11-05T07:23:30Z"
+    },
+    {
+      "address": "FFhZwoLTzjJxo1CWcPrsCMRfpUjq5TPKGzcsroFh88SU",
+      "dex": "pump-fun",
+      "name": "₽ / CARDS",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5uevEv4hxPoohvdr6rXE7wba2DNW9L8uQRR4FWGxpump",
+      "createdAt": "2026-11-05T07:06:15Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

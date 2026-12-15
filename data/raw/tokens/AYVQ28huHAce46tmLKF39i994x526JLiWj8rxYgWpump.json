@@ -1,0 +1,54 @@
+{
+  "address": "AYVQ28huHAce46tmLKF39i994x526JLiWj8rxYgWpump",
+  "kind": "token",
+  "mint": "AYVQ28huHAce46tmLKF39i994x526JLiWj8rxYgWpump",
+  "meta": {
+    "address": "AYVQ28huHAce46tmLKF39i994x526JLiWj8rxYgWpump",
+    "name": "STOCKZ",
+    "symbol": "STOCKZ",
+    "imageUrl": "https://assets.geckoterminal.com/l1n2030dos7co8ciwy852txwbvem"
+  },
+  "pools": [
+    {
+      "address": "8jAfsaiRsbaLmR2RD9PQYBiDDLH7nvS8ij94MuK8dMMb",
+      "dex": "pumpswap",
+      "name": "STOCKZ / SOL",
+      "reserveUsd": 1723.1793,
+      "baseTokenAddress": "AYVQ28huHAce46tmLKF39i994x526JLiWj8rxYgWpump",
+      "createdAt": "2026-11-07T21:31:50Z"
+    },
+    {
+      "address": "8KVjqc7SspDYakUnh1uSDtiZ97VemMVLpvF1D8EtxhUd",
+      "dex": "pump-fun",
+      "name": "STOCKZCAT / STOCKZ",
+      "reserveUsd": 1245.1988,
+      "baseTokenAddress": "BAUPgoMdwwQimXdk3GrcEXks4kgpyeFwLYkwQECNjfhZ",
+      "createdAt": "2026-11-07T21:47:07Z"
+    },
+    {
+      "address": "HPmUTSmEvmQyenduZcvieFbRqvgzAmRjcBfnzQyN88Wp",
+      "dex": "pump-fun",
+      "name": "STOCKZAT / STOCKZ",
+      "reserveUsd": 64.0113,
+      "baseTokenAddress": "EyiG5UCnG7GLs5mEiCfhMHwNFGbsSjv4A3CBBxMnpump",
+      "createdAt": "2026-11-07T21:37:13Z"
+    },
+    {
+      "address": "6auGDx6XZG9QptNrzpdDAi3QJQbhs3nr75NSypzvCBkP",
+      "dex": "meteora-damm-v2",
+      "name": "STOCKZ / SOL",
+      "reserveUsd": 0.00000152324996900991,
+      "baseTokenAddress": "AYVQ28huHAce46tmLKF39i994x526JLiWj8rxYgWpump",
+      "createdAt": "2026-11-07T21:24:10Z"
+    },
+    {
+      "address": "2Rrtw2Huk3LthxLifRz6LYaNiDSdUWXd3t3A1ifZEehJ",
+      "dex": "pump-fun",
+      "name": "STOCKZ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AYVQ28huHAce46tmLKF39i994x526JLiWj8rxYgWpump",
+      "createdAt": "2026-11-07T21:18:28Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

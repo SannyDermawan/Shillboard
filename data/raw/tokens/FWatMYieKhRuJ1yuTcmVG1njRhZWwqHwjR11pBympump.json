@@ -1,0 +1,62 @@
+{
+  "address": "FWatMYieKhRuJ1yuTcmVG1njRhZWwqHwjR11pBympump",
+  "kind": "token",
+  "mint": "FWatMYieKhRuJ1yuTcmVG1njRhZWwqHwjR11pBympump",
+  "meta": {
+    "address": "FWatMYieKhRuJ1yuTcmVG1njRhZWwqHwjR11pBympump",
+    "name": "Leverhedge",
+    "symbol": "Leverhedge",
+    "imageUrl": "https://assets.geckoterminal.com/cwzskvnpz4yzvouojbr0u01tgml5"
+  },
+  "pools": [
+    {
+      "address": "6d3uJEzDB2WDbvVryFycvgXSiH9fW6ML6hScia5QVHwp",
+      "dex": "pumpswap",
+      "name": "Leverhedge / SOL",
+      "reserveUsd": 1923.7458,
+      "baseTokenAddress": "FWatMYieKhRuJ1yuTcmVG1njRhZWwqHwjR11pBympump",
+      "createdAt": "2026-10-30T23:41:12Z"
+    },
+    {
+      "address": "6gfHUtKrDyKzspoyzRT2bbLMLUvGZZ18FNXvtvt6344b",
+      "dex": "pump-fun",
+      "name": "BABYHEDGE / Leverhedge",
+      "reserveUsd": 1309.7659,
+      "baseTokenAddress": "6bR2p2qFqZQxKxPbKWGpmmGkw2HwnYeHqNortr6ypump",
+      "createdAt": "2026-10-31T03:19:09Z"
+    },
+    {
+      "address": "3wwc2n6QqToDQ3dAqQ7f5CKgWfkpHX5xQGge8aWuqCsu",
+      "dex": "hadron",
+      "name": "Leverhedge / SOL",
+      "reserveUsd": 265.3522,
+      "baseTokenAddress": "FWatMYieKhRuJ1yuTcmVG1njRhZWwqHwjR11pBympump",
+      "createdAt": "2026-10-31T11:58:09Z"
+    },
+    {
+      "address": "HCRsXhoYutRBBFZLuZxuXsxfBBGCdEUny2i3c34htMZM",
+      "dex": "orca",
+      "name": "Leverhedge / SOL",
+      "reserveUsd": 44.2723,
+      "baseTokenAddress": "FWatMYieKhRuJ1yuTcmVG1njRhZWwqHwjR11pBympump",
+      "createdAt": "2026-10-31T03:19:53Z"
+    },
+    {
+      "address": "AyBaDdamcQmhLJqbk7UhMVqy6QAyMDhekpukFUvjJdm5",
+      "dex": "pump-fun",
+      "name": "LEVTRUMP / Leverhedge",
+      "reserveUsd": 3.1168,
+      "baseTokenAddress": "2JECwnT4qAek6JnfBEdmKLQcGrmuna52XgVY9kfZpump",
+      "createdAt": "2026-11-01T15:30:40Z"
+    },
+    {
+      "address": "6McDZcRspUS5FQ5GQdvCbTwB4ujrQYcLehAPjgvkYRoY",
+      "dex": "pump-fun",
+      "name": "Leverhedge / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FWatMYieKhRuJ1yuTcmVG1njRhZWwqHwjR11pBympump",
+      "createdAt": "2026-10-30T23:41:12Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,38 @@
+{
+  "address": "jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump",
+  "kind": "token",
+  "mint": "jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump",
+  "meta": {
+    "address": "jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump",
+    "name": "Tamtry Launchpad",
+    "symbol": "Tamtry",
+    "imageUrl": "https://assets.geckoterminal.com/k12m3iaokj26d2fyu8c9m319vx9e"
+  },
+  "pools": [
+    {
+      "address": "2XFbSHhSgVfDdZtJhbnJwi5EaqYMyCCsYxtGqpZLtxup",
+      "dex": "pumpswap",
+      "name": "Tamtry / SOL",
+      "reserveUsd": 1380.53,
+      "baseTokenAddress": "jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump",
+      "createdAt": "2026-12-08T20:35:21Z"
+    },
+    {
+      "address": "BUU9za9Do1F9a2Szwai9oGp1nEL9UAb2VgsV7u8q8wqF",
+      "dex": "pump-fun",
+      "name": "TCAT / Tamtry",
+      "reserveUsd": 371.0728,
+      "baseTokenAddress": "5g5MestcwxNt8B3agMhxmmEWPFDdLneEkjSv28yWpump",
+      "createdAt": "2026-12-08T17:57:48Z"
+    },
+    {
+      "address": "6Diwkw5axVPuYy5nNXwsM3u5XHhxj6JdqFCCmeW4peUp",
+      "dex": "pump-fun",
+      "name": "Tamtry / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump",
+      "createdAt": "2026-12-08T17:56:13Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

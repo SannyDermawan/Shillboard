@@ -1,0 +1,38 @@
+{
+  "address": "AkXJFp21L3Q2krBFZowFAVkqVN5yGJJaRsXZfBPRbi1U",
+  "kind": "token",
+  "mint": "AkXJFp21L3Q2krBFZowFAVkqVN5yGJJaRsXZfBPRbi1U",
+  "meta": {
+    "address": "AkXJFp21L3Q2krBFZowFAVkqVN5yGJJaRsXZfBPRbi1U",
+    "name": "Girlcoin",
+    "symbol": "GIRLCOIN",
+    "imageUrl": "https://assets.geckoterminal.com/q3ci2etjntqgh2q80085f3r3cubv"
+  },
+  "pools": [
+    {
+      "address": "2RToEW63NMWVZyeC32ic7jLy8LTwkqvxq6sQ1gZPMkKU",
+      "dex": "pumpswap",
+      "name": "GIRLCOIN / SOL",
+      "reserveUsd": 0.046197547090541,
+      "baseTokenAddress": "AkXJFp21L3Q2krBFZowFAVkqVN5yGJJaRsXZfBPRbi1U",
+      "createdAt": "2026-11-06T06:00:28Z"
+    },
+    {
+      "address": "86uXKBoLxyZYDhhv56xKepty6REzcEf9wjJNnzrqCMqX",
+      "dex": "meteora-damm-v2",
+      "name": "GIRLCOIN / SOL",
+      "reserveUsd": 0.0069,
+      "baseTokenAddress": "AkXJFp21L3Q2krBFZowFAVkqVN5yGJJaRsXZfBPRbi1U",
+      "createdAt": "2026-11-06T06:00:27Z"
+    },
+    {
+      "address": "J1QbtBKs3og5xeR1ge7pvu9orjek847hvHwwTzhURkRp",
+      "dex": "meteora-dbc",
+      "name": "GIRLCOIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AkXJFp21L3Q2krBFZowFAVkqVN5yGJJaRsXZfBPRbi1U",
+      "createdAt": "2026-11-06T06:00:27Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

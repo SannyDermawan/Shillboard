@@ -1,0 +1,38 @@
+{
+  "address": "X7Fk2APb7rjMnPDNjHhYvb2L8tWbNfVxXzr7RWspump",
+  "kind": "token",
+  "mint": "X7Fk2APb7rjMnPDNjHhYvb2L8tWbNfVxXzr7RWspump",
+  "meta": {
+    "address": "X7Fk2APb7rjMnPDNjHhYvb2L8tWbNfVxXzr7RWspump",
+    "name": "Pokémon Happy Meal",
+    "symbol": "PokéMeal",
+    "imageUrl": "https://assets.geckoterminal.com/zb8g5ymurngg8jfl16y7whgwg4l1"
+  },
+  "pools": [
+    {
+      "address": "Fx7ut9LFZ3gm4RxcJzpG8ZoBWK7Am8LXtvCkWF59QEBx",
+      "dex": "pumpswap",
+      "name": "PokéMeal / SOL",
+      "reserveUsd": 1286.8227,
+      "baseTokenAddress": "X7Fk2APb7rjMnPDNjHhYvb2L8tWbNfVxXzr7RWspump",
+      "createdAt": "2026-11-10T13:21:06Z"
+    },
+    {
+      "address": "Hd423JMaJw6HzktHWBYVnvUKoRQV4EttM4NzL9t9knsv",
+      "dex": "meteora-damm-v2",
+      "name": "PokéMeal / SOL",
+      "reserveUsd": 8.40008260759785e-8,
+      "baseTokenAddress": "X7Fk2APb7rjMnPDNjHhYvb2L8tWbNfVxXzr7RWspump",
+      "createdAt": "2026-11-10T13:42:05Z"
+    },
+    {
+      "address": "7jwLVoM1Z5tzYJcYYBmN3gXHLTabfWFp4jzLRgnVS6SE",
+      "dex": "pump-fun",
+      "name": "PokéMeal / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "X7Fk2APb7rjMnPDNjHhYvb2L8tWbNfVxXzr7RWspump",
+      "createdAt": "2026-11-10T13:21:06Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

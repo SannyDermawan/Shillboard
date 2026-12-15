@@ -1,0 +1,30 @@
+{
+  "address": "3rp2VaMe9Jbm6SMxAiiBVsV5hKYUv5ufLhU67Jbrpump",
+  "kind": "token",
+  "mint": "3rp2VaMe9Jbm6SMxAiiBVsV5hKYUv5ufLhU67Jbrpump",
+  "meta": {
+    "address": "3rp2VaMe9Jbm6SMxAiiBVsV5hKYUv5ufLhU67Jbrpump",
+    "name": "Wrapsy",
+    "symbol": "Wrapsy",
+    "imageUrl": "https://assets.geckoterminal.com/9roktnxnabioqpf51vcx9gu2iacv"
+  },
+  "pools": [
+    {
+      "address": "4BbcHHqup3bSVoE3pu5BXwVc82HwUAeGkteH1i3BfgTw",
+      "dex": "pumpswap",
+      "name": "Wrapsy / SOL",
+      "reserveUsd": 1738.2658,
+      "baseTokenAddress": "3rp2VaMe9Jbm6SMxAiiBVsV5hKYUv5ufLhU67Jbrpump",
+      "createdAt": "2026-11-05T01:57:16Z"
+    },
+    {
+      "address": "DmL7xUePfHKR9FTGGa296d7nC1yg6GEKLnaean5BsyG1",
+      "dex": "pump-fun",
+      "name": "Wrapsy / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3rp2VaMe9Jbm6SMxAiiBVsV5hKYUv5ufLhU67Jbrpump",
+      "createdAt": "2026-11-05T01:56:54Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

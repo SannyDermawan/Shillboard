@@ -1,0 +1,30 @@
+{
+  "address": "6MidA49VWEJaYoyDGTcDKxmFFxrq3ohyCYgZQWfbpump",
+  "kind": "token",
+  "mint": "6MidA49VWEJaYoyDGTcDKxmFFxrq3ohyCYgZQWfbpump",
+  "meta": {
+    "address": "6MidA49VWEJaYoyDGTcDKxmFFxrq3ohyCYgZQWfbpump",
+    "name": "Boobie Ike",
+    "symbol": "BOOBIE",
+    "imageUrl": "https://assets.geckoterminal.com/yb35eelwbmyg3ws0nyn018bo9aya"
+  },
+  "pools": [
+    {
+      "address": "Di1gQLvVsSaK3515fJ53huRtPjGqEsB1gajXrKYeBQ8X",
+      "dex": "pump-fun",
+      "name": "BOOBIE / SOL",
+      "reserveUsd": 7355.8529,
+      "baseTokenAddress": "6MidA49VWEJaYoyDGTcDKxmFFxrq3ohyCYgZQWfbpump",
+      "createdAt": "2026-11-07T18:58:20Z"
+    },
+    {
+      "address": "AADBrg3PDVDEuQgY58n8Tm3Prk8ywq26xx64jkQBGMjM",
+      "dex": "pumpswap",
+      "name": "BOOBIE / SOL",
+      "reserveUsd": 1633.0354,
+      "baseTokenAddress": "6MidA49VWEJaYoyDGTcDKxmFFxrq3ohyCYgZQWfbpump",
+      "createdAt": "2026-11-07T19:06:16Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,62 @@
+{
+  "address": "ESNwY7rzR2PAbzKywBe7K6nqqZLFBEtSnzKSh7g4pump",
+  "kind": "token",
+  "mint": "ESNwY7rzR2PAbzKywBe7K6nqqZLFBEtSnzKSh7g4pump",
+  "meta": {
+    "address": "ESNwY7rzR2PAbzKywBe7K6nqqZLFBEtSnzKSh7g4pump",
+    "name": "Pinocchiocoin",
+    "symbol": "Pinocoin",
+    "imageUrl": "https://assets.geckoterminal.com/of26ohwq6ksuc7p6zcf5w5oevefa"
+  },
+  "pools": [
+    {
+      "address": "GfcMxd6tJwrYDckUKjxg7earMBfWa19SPctdcTeR1EKX",
+      "dex": "pump-fun",
+      "name": "Pinocoin / MSFTx",
+      "reserveUsd": 8767.1102,
+      "baseTokenAddress": "ESNwY7rzR2PAbzKywBe7K6nqqZLFBEtSnzKSh7g4pump",
+      "createdAt": "2026-11-05T01:30:42Z"
+    },
+    {
+      "address": "A3EqkDmx48mF2dkBNaaYUGj82dFpUEDTxPXMXrJSpL1r",
+      "dex": "pumpswap",
+      "name": "Pinocoin / MSFTx",
+      "reserveUsd": 1697.1869,
+      "baseTokenAddress": "ESNwY7rzR2PAbzKywBe7K6nqqZLFBEtSnzKSh7g4pump",
+      "createdAt": "2026-11-05T01:53:24Z"
+    },
+    {
+      "address": "4T5VAofHMrWCjepD7YTEAkPb4auz4UzB4tA3mQe8wCiB",
+      "dex": "pump-fun",
+      "name": "INU / Pinocoin",
+      "reserveUsd": 161.224,
+      "baseTokenAddress": "81j8QX6kpRxzTGH5cgepFPx35MFtqnpHybMgUqnKpump",
+      "createdAt": "2026-11-05T02:00:05Z"
+    },
+    {
+      "address": "EE4PZnyyqf2yg15Cm6fYzAnHxsMz5ZSFoPvTw1k4LcTp",
+      "dex": "pump-fun",
+      "name": "PINU / Pinocoin",
+      "reserveUsd": 108.9394,
+      "baseTokenAddress": "9Cv62qDpz2nH7aQiwzk1VexdH457Pc26en1NDgaSpump",
+      "createdAt": "2026-11-05T02:00:32Z"
+    },
+    {
+      "address": "AreH295MMKYqHijYvx1aaNxJFnVc7kW58LXjPWs4P55n",
+      "dex": "pump-fun",
+      "name": "PCat / Pinocoin",
+      "reserveUsd": 72.5398,
+      "baseTokenAddress": "GfKQhhnUQS3d1dnLGiiWk4KVzLqxv4oCxCBjzyVqpump",
+      "createdAt": "2026-11-05T01:58:19Z"
+    },
+    {
+      "address": "Gz2Z8Aatz4JJn46oHygM3KvgP9gRDHSRbJ5trczhY7kH",
+      "dex": "meteora-damm-v2",
+      "name": "Pinocoin / SOL",
+      "reserveUsd": 0.00000190753492430809,
+      "baseTokenAddress": "ESNwY7rzR2PAbzKywBe7K6nqqZLFBEtSnzKSh7g4pump",
+      "createdAt": "2026-11-05T01:41:43Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

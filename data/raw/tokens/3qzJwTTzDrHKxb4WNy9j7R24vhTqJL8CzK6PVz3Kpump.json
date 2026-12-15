@@ -1,0 +1,30 @@
+{
+  "address": "3qzJwTTzDrHKxb4WNy9j7R24vhTqJL8CzK6PVz3Kpump",
+  "kind": "token",
+  "mint": "3qzJwTTzDrHKxb4WNy9j7R24vhTqJL8CzK6PVz3Kpump",
+  "meta": {
+    "address": "3qzJwTTzDrHKxb4WNy9j7R24vhTqJL8CzK6PVz3Kpump",
+    "name": "SpaceX Squirrel",
+    "symbol": "Squirrel",
+    "imageUrl": "https://assets.geckoterminal.com/sn11ozwrd9rjvqlwplsje98bqjjf"
+  },
+  "pools": [
+    {
+      "address": "BY3GYdJgfs2Ez6j4u4QNje3VmFJDRvTp3FzxKsZU68N8",
+      "dex": "pumpswap",
+      "name": "Squirrel / SOL",
+      "reserveUsd": 1262.1964,
+      "baseTokenAddress": "3qzJwTTzDrHKxb4WNy9j7R24vhTqJL8CzK6PVz3Kpump",
+      "createdAt": "2026-12-15T17:56:41Z"
+    },
+    {
+      "address": "FoEEooDe1eC7YUFdpj3iLKqmD3T2STUxDWSvSkVneZ1n",
+      "dex": "pump-fun",
+      "name": "Squirrel / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3qzJwTTzDrHKxb4WNy9j7R24vhTqJL8CzK6PVz3Kpump",
+      "createdAt": "2026-12-15T17:56:41Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

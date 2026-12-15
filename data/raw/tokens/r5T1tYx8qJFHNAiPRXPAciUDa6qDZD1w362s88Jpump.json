@@ -1,0 +1,30 @@
+{
+  "address": "r5T1tYx8qJFHNAiPRXPAciUDa6qDZD1w362s88Jpump",
+  "kind": "token",
+  "mint": "r5T1tYx8qJFHNAiPRXPAciUDa6qDZD1w362s88Jpump",
+  "meta": {
+    "address": "r5T1tYx8qJFHNAiPRXPAciUDa6qDZD1w362s88Jpump",
+    "name": "Max Pain",
+    "symbol": "MAXPAIN",
+    "imageUrl": "https://assets.geckoterminal.com/dyvnwtx9kpee5pza8eltjx4h4lhj"
+  },
+  "pools": [
+    {
+      "address": "12SW2A1xAEvqAaTC8pxx6us3Kb7AcgiMzoZrUBBZMK6w",
+      "dex": "pumpswap",
+      "name": "MAXPAIN / SOL",
+      "reserveUsd": 1191.1585,
+      "baseTokenAddress": "r5T1tYx8qJFHNAiPRXPAciUDa6qDZD1w362s88Jpump",
+      "createdAt": "2026-12-05T17:24:56Z"
+    },
+    {
+      "address": "untxdPkq1mbKLaavfeUdDNHNZNA4RXHEw8SHM6F62PQ",
+      "dex": "pump-fun",
+      "name": "MAXPAIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "r5T1tYx8qJFHNAiPRXPAciUDa6qDZD1w362s88Jpump",
+      "createdAt": "2026-12-05T17:22:18Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

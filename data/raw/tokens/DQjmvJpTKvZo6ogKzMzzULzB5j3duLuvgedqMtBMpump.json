@@ -1,0 +1,30 @@
+{
+  "address": "DQjmvJpTKvZo6ogKzMzzULzB5j3duLuvgedqMtBMpump",
+  "kind": "token",
+  "mint": "DQjmvJpTKvZo6ogKzMzzULzB5j3duLuvgedqMtBMpump",
+  "meta": {
+    "address": "DQjmvJpTKvZo6ogKzMzzULzB5j3duLuvgedqMtBMpump",
+    "name": "Muse In A Shoe",
+    "symbol": "SHOE",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "BwtnDHHn9g6Qd7aUxPWQwFxhfX1FZKvnyYuepoYqYMMp",
+      "dex": "pumpswap",
+      "name": "SHOE / SOL",
+      "reserveUsd": 1126.7265,
+      "baseTokenAddress": "DQjmvJpTKvZo6ogKzMzzULzB5j3duLuvgedqMtBMpump",
+      "createdAt": "2026-12-15T18:23:47Z"
+    },
+    {
+      "address": "BnKBTa7z5g9KNgjgJE56J8ieLbfwFCNLLpq1LvJVXuzg",
+      "dex": "pump-fun",
+      "name": "SHOE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DQjmvJpTKvZo6ogKzMzzULzB5j3duLuvgedqMtBMpump",
+      "createdAt": "2026-12-15T18:20:50Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

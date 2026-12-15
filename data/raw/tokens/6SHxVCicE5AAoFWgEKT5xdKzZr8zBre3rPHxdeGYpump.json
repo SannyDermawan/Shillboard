@@ -1,0 +1,38 @@
+{
+  "address": "6SHxVCicE5AAoFWgEKT5xdKzZr8zBre3rPHxdeGYpump",
+  "kind": "token",
+  "mint": "6SHxVCicE5AAoFWgEKT5xdKzZr8zBre3rPHxdeGYpump",
+  "meta": {
+    "address": "6SHxVCicE5AAoFWgEKT5xdKzZr8zBre3rPHxdeGYpump",
+    "name": "yoshi",
+    "symbol": "yoshi",
+    "imageUrl": "https://assets.geckoterminal.com/uex716iuzwidpj2ja7fc26ql648j"
+  },
+  "pools": [
+    {
+      "address": "GGoKvRwsPaWq2nKGX52UPfcVWuHgHHa9NzfCEUE4j6gm",
+      "dex": "pumpswap",
+      "name": "yoshi / SOL",
+      "reserveUsd": 1210.7194,
+      "baseTokenAddress": "6SHxVCicE5AAoFWgEKT5xdKzZr8zBre3rPHxdeGYpump",
+      "createdAt": "2026-12-08T11:14:11Z"
+    },
+    {
+      "address": "HaRAEEyUxjhvMCbMmGSVUJiKWEDpSMDi6eczBUfLdq37",
+      "dex": "pump-fun",
+      "name": "Sadoshi / yoshi",
+      "reserveUsd": 151.2301,
+      "baseTokenAddress": "C5fR5cKz5Qr2uZsFx1hYUnfrXn3GdDxbHQEuFCgupump",
+      "createdAt": "2026-12-08T11:11:04Z"
+    },
+    {
+      "address": "HQoYQ5JTthQv78JB6EZsD64EzqjQnK44vqXiUoN1cWLM",
+      "dex": "pump-fun",
+      "name": "yoshi / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6SHxVCicE5AAoFWgEKT5xdKzZr8zBre3rPHxdeGYpump",
+      "createdAt": "2026-12-08T11:03:48Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

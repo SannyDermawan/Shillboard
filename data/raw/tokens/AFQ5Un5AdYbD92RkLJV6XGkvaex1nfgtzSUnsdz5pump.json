@@ -1,0 +1,30 @@
+{
+  "address": "AFQ5Un5AdYbD92RkLJV6XGkvaex1nfgtzSUnsdz5pump",
+  "kind": "token",
+  "mint": "AFQ5Un5AdYbD92RkLJV6XGkvaex1nfgtzSUnsdz5pump",
+  "meta": {
+    "address": "AFQ5Un5AdYbD92RkLJV6XGkvaex1nfgtzSUnsdz5pump",
+    "name": "Tail Inu",
+    "symbol": "TI",
+    "imageUrl": "https://assets.geckoterminal.com/sfyxakzpqsfp2mnu3r2vraxhc8dw"
+  },
+  "pools": [
+    {
+      "address": "CGAezsCXUptUGbFEbXHSR4cb1xxpdQYV1911P6Vz3uYw",
+      "dex": "pumpswap",
+      "name": "TI / PUMP",
+      "reserveUsd": 1435.4345,
+      "baseTokenAddress": "AFQ5Un5AdYbD92RkLJV6XGkvaex1nfgtzSUnsdz5pump",
+      "createdAt": "2026-11-06T23:00:36Z"
+    },
+    {
+      "address": "8SZNZv6x3a2t9Pkx6q5xhydp1ir4rmJCiRghWcnteurT",
+      "dex": "pump-fun",
+      "name": "TI / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AFQ5Un5AdYbD92RkLJV6XGkvaex1nfgtzSUnsdz5pump",
+      "createdAt": "2026-11-06T22:46:52Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

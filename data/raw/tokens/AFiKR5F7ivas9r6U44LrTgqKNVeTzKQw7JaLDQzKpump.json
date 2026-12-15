@@ -1,0 +1,38 @@
+{
+  "address": "AFiKR5F7ivas9r6U44LrTgqKNVeTzKQw7JaLDQzKpump",
+  "kind": "token",
+  "mint": "AFiKR5F7ivas9r6U44LrTgqKNVeTzKQw7JaLDQzKpump",
+  "meta": {
+    "address": "AFiKR5F7ivas9r6U44LrTgqKNVeTzKQw7JaLDQzKpump",
+    "name": "Magic Tesla Cat",
+    "symbol": "MTC",
+    "imageUrl": "https://assets.geckoterminal.com/dtix4ohzpdydhsy80vav4r54f5rx"
+  },
+  "pools": [
+    {
+      "address": "58AoT5mmNhz7RGu9Gr71SLym6nisyomeMvGguPckqdFi",
+      "dex": "pumpswap",
+      "name": "MTC / TSLAx",
+      "reserveUsd": 2122.4362,
+      "baseTokenAddress": "AFiKR5F7ivas9r6U44LrTgqKNVeTzKQw7JaLDQzKpump",
+      "createdAt": "2026-12-04T03:32:50Z"
+    },
+    {
+      "address": "4rH2ZJMJRmSYxFNFzwfabhPKgBAeMbBK2TFFKunVF7nK",
+      "dex": "pump-fun",
+      "name": "BMTC / MTC",
+      "reserveUsd": 897.6679,
+      "baseTokenAddress": "DStYRxEfzfBduzV95jjYt9oyooLB7mrbeq6NZMg6pump",
+      "createdAt": "2026-12-04T03:43:44Z"
+    },
+    {
+      "address": "4BbaKfXKc1niA238TpEF8H4zMUfYcesPCN6UhrWghRvE",
+      "dex": "pump-fun",
+      "name": "MTC / TSLAx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AFiKR5F7ivas9r6U44LrTgqKNVeTzKQw7JaLDQzKpump",
+      "createdAt": "2026-12-04T03:28:48Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

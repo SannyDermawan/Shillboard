@@ -1,0 +1,46 @@
+{
+  "address": "GMvusXXQaNzV6AzSzvoKzjeZmnQ4j8jWVSCk53supump",
+  "kind": "token",
+  "mint": "GMvusXXQaNzV6AzSzvoKzjeZmnQ4j8jWVSCk53supump",
+  "meta": {
+    "address": "GMvusXXQaNzV6AzSzvoKzjeZmnQ4j8jWVSCk53supump",
+    "name": "I Voted",
+    "symbol": "Votter",
+    "imageUrl": "https://assets.geckoterminal.com/0r988i8r3ej2ios89xt0nn7q57p2"
+  },
+  "pools": [
+    {
+      "address": "25R4HR6q97ehjprrXhR6AP9BmPKX1zEVim1hE852tRS4",
+      "dex": "pumpswap",
+      "name": "Votter / SOL",
+      "reserveUsd": 1495.4431,
+      "baseTokenAddress": "GMvusXXQaNzV6AzSzvoKzjeZmnQ4j8jWVSCk53supump",
+      "createdAt": "2026-11-03T17:45:35Z"
+    },
+    {
+      "address": "HuTytxrJHwJiowrTHe4hXnWk8pE1fW8kjRqidH7PDQaq",
+      "dex": "pump-fun",
+      "name": "REPUBLICAN / Votter",
+      "reserveUsd": 449.6985,
+      "baseTokenAddress": "39HzXuh6kxWjVnCWAKkr5BUxxBzVKGLV7kjdqHRepump",
+      "createdAt": "2026-11-03T17:48:29Z"
+    },
+    {
+      "address": "6pMwViGuU4uo7DeUHC1jwrhEKNxNv1vaUZ3Z1NXaYjGW",
+      "dex": "pump-fun",
+      "name": "Democrats / Votter",
+      "reserveUsd": 304.2052,
+      "baseTokenAddress": "5CDX4uYw487rGeMkbYMRpvDxCwpivQcPPSBLt51xpump",
+      "createdAt": "2026-11-03T17:42:24Z"
+    },
+    {
+      "address": "HNZXghp6x2AKFercABmN5CqoakEQoYf8LLEAtjs4aKgu",
+      "dex": "pump-fun",
+      "name": "Votter / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GMvusXXQaNzV6AzSzvoKzjeZmnQ4j8jWVSCk53supump",
+      "createdAt": "2026-11-03T17:11:49Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

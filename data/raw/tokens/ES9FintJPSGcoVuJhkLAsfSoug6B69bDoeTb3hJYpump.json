@@ -1,0 +1,30 @@
+{
+  "address": "ES9FintJPSGcoVuJhkLAsfSoug6B69bDoeTb3hJYpump",
+  "kind": "token",
+  "mint": "ES9FintJPSGcoVuJhkLAsfSoug6B69bDoeTb3hJYpump",
+  "meta": {
+    "address": "ES9FintJPSGcoVuJhkLAsfSoug6B69bDoeTb3hJYpump",
+    "name": "Cougar Of Great Excitement",
+    "symbol": "COGE",
+    "imageUrl": "https://assets.geckoterminal.com/sbcr63miqnig9qgwcd9tnwadlp5e"
+  },
+  "pools": [
+    {
+      "address": "6WspZPcQkbQsagyuo6e2kdQ3DmHDgBE4jXapyqZRaa3h",
+      "dex": "pumpswap",
+      "name": "COGE / SOL",
+      "reserveUsd": 1525.818,
+      "baseTokenAddress": "ES9FintJPSGcoVuJhkLAsfSoug6B69bDoeTb3hJYpump",
+      "createdAt": "2026-11-05T21:52:07Z"
+    },
+    {
+      "address": "BKZ9A3jWrA5v57SMJxmdcURpJyv98SmXovnsmDH6wqAX",
+      "dex": "pump-fun",
+      "name": "COGE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ES9FintJPSGcoVuJhkLAsfSoug6B69bDoeTb3hJYpump",
+      "createdAt": "2026-11-05T21:52:07Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

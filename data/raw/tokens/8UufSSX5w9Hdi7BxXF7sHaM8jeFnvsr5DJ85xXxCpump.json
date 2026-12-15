@@ -1,0 +1,30 @@
+{
+  "address": "8UufSSX5w9Hdi7BxXF7sHaM8jeFnvsr5DJ85xXxCpump",
+  "kind": "token",
+  "mint": "8UufSSX5w9Hdi7BxXF7sHaM8jeFnvsr5DJ85xXxCpump",
+  "meta": {
+    "address": "8UufSSX5w9Hdi7BxXF7sHaM8jeFnvsr5DJ85xXxCpump",
+    "name": "panthrum",
+    "symbol": "panthrum",
+    "imageUrl": "https://assets.geckoterminal.com/793hl4t3zz00azgbnadbparokzji"
+  },
+  "pools": [
+    {
+      "address": "HxcCzfAWjRM9piKANRzUCvsqd51RW41JWL2QU9jjV54H",
+      "dex": "pumpswap",
+      "name": "panthrum / SOL",
+      "reserveUsd": 1642.0249,
+      "baseTokenAddress": "8UufSSX5w9Hdi7BxXF7sHaM8jeFnvsr5DJ85xXxCpump",
+      "createdAt": "2026-12-01T04:47:17Z"
+    },
+    {
+      "address": "2b47xsSD2tfavcpkDKqFz5zJUQKKwCzuDYjL4bnUG7MT",
+      "dex": "pump-fun",
+      "name": "panthrum / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8UufSSX5w9Hdi7BxXF7sHaM8jeFnvsr5DJ85xXxCpump",
+      "createdAt": "2026-12-01T04:41:52Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

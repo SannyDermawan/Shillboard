@@ -1,0 +1,30 @@
+{
+  "address": "5WDqXjhatHiBkTwHVD3PsE9ZcBDJtsKvd5SUDL3Epump",
+  "kind": "token",
+  "mint": "5WDqXjhatHiBkTwHVD3PsE9ZcBDJtsKvd5SUDL3Epump",
+  "meta": {
+    "address": "5WDqXjhatHiBkTwHVD3PsE9ZcBDJtsKvd5SUDL3Epump",
+    "name": "The Artist",
+    "symbol": "Marcello",
+    "imageUrl": "https://assets.geckoterminal.com/58m0956whbwv4h8redrr5ekrg8kv"
+  },
+  "pools": [
+    {
+      "address": "9bww2WZL9dUhZnSiBzNhi2UNYx5Ah8YrCjNGi82jwcfW",
+      "dex": "pumpswap",
+      "name": "Marcello / SOL",
+      "reserveUsd": 1206.2141,
+      "baseTokenAddress": "5WDqXjhatHiBkTwHVD3PsE9ZcBDJtsKvd5SUDL3Epump",
+      "createdAt": "2026-12-07T11:43:18Z"
+    },
+    {
+      "address": "AUt8geS3pajUNHMCZRijpKfLnhqc2XYrbWk1sLBF8y5j",
+      "dex": "pump-fun",
+      "name": "Marcello / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5WDqXjhatHiBkTwHVD3PsE9ZcBDJtsKvd5SUDL3Epump",
+      "createdAt": "2026-12-07T11:27:53Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

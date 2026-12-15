@@ -1,0 +1,30 @@
+{
+  "address": "Bz7kUDwG1KWZX9m9JrZyzhveUUcw6RTXVbjHseMjpump",
+  "kind": "token",
+  "mint": "Bz7kUDwG1KWZX9m9JrZyzhveUUcw6RTXVbjHseMjpump",
+  "meta": {
+    "address": "Bz7kUDwG1KWZX9m9JrZyzhveUUcw6RTXVbjHseMjpump",
+    "name": "Cum Processing Unit",
+    "symbol": "CPU",
+    "imageUrl": "https://assets.geckoterminal.com/18x63z8agr47fk3ir66pgn0zgsqa"
+  },
+  "pools": [
+    {
+      "address": "2MdzDUK4SWxm6qjSdveWNDeHM1mso3a23WfS72cbJKw9",
+      "dex": "pumpswap",
+      "name": "CPU / SOL",
+      "reserveUsd": 1415.6021,
+      "baseTokenAddress": "Bz7kUDwG1KWZX9m9JrZyzhveUUcw6RTXVbjHseMjpump",
+      "createdAt": "2026-11-04T05:20:46Z"
+    },
+    {
+      "address": "FoZRQdhLcnkBkpZd5RYE6RLSWYVxWH1XSJb7GidaEoYq",
+      "dex": "pump-fun",
+      "name": "CPU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Bz7kUDwG1KWZX9m9JrZyzhveUUcw6RTXVbjHseMjpump",
+      "createdAt": "2026-11-04T05:20:46Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

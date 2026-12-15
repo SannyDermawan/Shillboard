@@ -1,0 +1,30 @@
+{
+  "address": "9YyoJYkPLYz5N5auASXEa9jCpg3j2m6SVbNZDhTTpump",
+  "kind": "token",
+  "mint": "9YyoJYkPLYz5N5auASXEa9jCpg3j2m6SVbNZDhTTpump",
+  "meta": {
+    "address": "9YyoJYkPLYz5N5auASXEa9jCpg3j2m6SVbNZDhTTpump",
+    "name": "Phantom",
+    "symbol": "Phantom",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "DnsQckqTuLd5qJ3u1qiiroocTVqsauY2bd1LLCRB8jzF",
+      "dex": "pumpswap",
+      "name": "Phantom / SOL",
+      "reserveUsd": 1377.1441,
+      "baseTokenAddress": "9YyoJYkPLYz5N5auASXEa9jCpg3j2m6SVbNZDhTTpump",
+      "createdAt": "2026-10-31T19:52:19Z"
+    },
+    {
+      "address": "Ei7NDurBFRevvmZxQaQsbMtCyhTw2jxhPZHmB41Pr28N",
+      "dex": "pump-fun",
+      "name": "Phantom / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9YyoJYkPLYz5N5auASXEa9jCpg3j2m6SVbNZDhTTpump",
+      "createdAt": "2026-10-31T19:44:38Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

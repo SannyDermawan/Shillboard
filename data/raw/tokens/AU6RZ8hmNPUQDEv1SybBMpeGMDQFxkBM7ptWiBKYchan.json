@@ -1,0 +1,46 @@
+{
+  "address": "AU6RZ8hmNPUQDEv1SybBMpeGMDQFxkBM7ptWiBKYchan",
+  "kind": "token",
+  "mint": "AU6RZ8hmNPUQDEv1SybBMpeGMDQFxkBM7ptWiBKYchan",
+  "meta": {
+    "address": "AU6RZ8hmNPUQDEv1SybBMpeGMDQFxkBM7ptWiBKYchan",
+    "name": "4chanonchain.meme",
+    "symbol": "4CHAN",
+    "imageUrl": "https://assets.geckoterminal.com/8z74gov2mjvtxb29r3rrvb4jynf6"
+  },
+  "pools": [
+    {
+      "address": "HDQNuwvueSZ7CwkFDJrzYagnr9WcssWcGknL2KXWRqz9",
+      "dex": "pumpswap",
+      "name": "4CHAN / SOL",
+      "reserveUsd": 1098.2285,
+      "baseTokenAddress": "AU6RZ8hmNPUQDEv1SybBMpeGMDQFxkBM7ptWiBKYchan",
+      "createdAt": "2026-12-06T18:14:23Z"
+    },
+    {
+      "address": "4c33vxtWcdek6VMGp4jfo7yn9yRvvcVKY2m1tPFcPAYs",
+      "dex": "pump-fun",
+      "name": "4chan / 4CHAN",
+      "reserveUsd": 95.8654,
+      "baseTokenAddress": "9cntpsUXULByuzAGGnw6kgBdQYeh8VZFpiTfK9fApump",
+      "createdAt": "2026-12-06T18:04:28Z"
+    },
+    {
+      "address": "7v1pnpYp1vN1akzmGjKGPZ6WgiU4J9fhMUMTn3oibv6L",
+      "dex": "pump-fun",
+      "name": "PEPE / 4CHAN",
+      "reserveUsd": 28.3482,
+      "baseTokenAddress": "8bEMwhD2LS6VoTX2JFi66AFWbRD2L2L976KNRbf7pump",
+      "createdAt": "2026-12-06T18:23:15Z"
+    },
+    {
+      "address": "DspiKgBQGmFHPSGNiZhsxxWDHNWHHoxFp1MYtant7GFA",
+      "dex": "pump-fun",
+      "name": "4CHAN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AU6RZ8hmNPUQDEv1SybBMpeGMDQFxkBM7ptWiBKYchan",
+      "createdAt": "2026-12-06T17:53:48Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,38 @@
+{
+  "address": "wMHBD2B8KbDagvXUEapginhtJdrH4QSvSezBM8Tpump",
+  "kind": "token",
+  "mint": "wMHBD2B8KbDagvXUEapginhtJdrH4QSvSezBM8Tpump",
+  "meta": {
+    "address": "wMHBD2B8KbDagvXUEapginhtJdrH4QSvSezBM8Tpump",
+    "name": "Anthropic",
+    "symbol": "ANTS",
+    "imageUrl": "https://assets.geckoterminal.com/4jmxawmet1e6powjzogbh701o5u8"
+  },
+  "pools": [
+    {
+      "address": "CnGpHrpgnoeh37YakXvYipfgsvMuU2fcKKtLYEsSDQqc",
+      "dex": "pumpswap",
+      "name": "ANTS / SOL",
+      "reserveUsd": 1900.1412,
+      "baseTokenAddress": "wMHBD2B8KbDagvXUEapginhtJdrH4QSvSezBM8Tpump",
+      "createdAt": "2026-10-31T15:34:07Z"
+    },
+    {
+      "address": "DUG9aubwgj3FQegKow5bsMvr9cT2gHDSyEgzJLmWRqgh",
+      "dex": "orca",
+      "name": "ANTS / SOL",
+      "reserveUsd": 89.9858,
+      "baseTokenAddress": "wMHBD2B8KbDagvXUEapginhtJdrH4QSvSezBM8Tpump",
+      "createdAt": "2026-11-01T02:54:39Z"
+    },
+    {
+      "address": "496xakBhVLRAuLkTN9YHtrEgBPZoUxrtPV1eQx3qQCWJ",
+      "dex": "pump-fun",
+      "name": "ANTS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "wMHBD2B8KbDagvXUEapginhtJdrH4QSvSezBM8Tpump",
+      "createdAt": "2026-10-31T15:34:07Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

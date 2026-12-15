@@ -1,0 +1,38 @@
+{
+  "address": "AqgfyBJoiwAKSzfwV7d11vDqQZ4GqwJFvyjaYDxfLwBY",
+  "kind": "token",
+  "mint": "AqgfyBJoiwAKSzfwV7d11vDqQZ4GqwJFvyjaYDxfLwBY",
+  "meta": {
+    "address": "AqgfyBJoiwAKSzfwV7d11vDqQZ4GqwJFvyjaYDxfLwBY",
+    "name": "Estela",
+    "symbol": "Estela",
+    "imageUrl": "https://assets.geckoterminal.com/xy7d4buci97kimx5h8lx3tynyuo0"
+  },
+  "pools": [
+    {
+      "address": "Hegj9beHkvhGBXnWmUYeuMsHnJnFbWQG6CKkNuT4vyEU",
+      "dex": "meteora-damm-v2",
+      "name": "Estela / SOL",
+      "reserveUsd": 0.0224,
+      "baseTokenAddress": "AqgfyBJoiwAKSzfwV7d11vDqQZ4GqwJFvyjaYDxfLwBY",
+      "createdAt": "2026-12-15T04:31:11Z"
+    },
+    {
+      "address": "DCfiZetbmE38CTmERU1zLsupU6Jc1gQkpKTX5M6CFYho",
+      "dex": "pumpswap",
+      "name": "Estela / SOL",
+      "reserveUsd": 0.0112,
+      "baseTokenAddress": "AqgfyBJoiwAKSzfwV7d11vDqQZ4GqwJFvyjaYDxfLwBY",
+      "createdAt": "2026-12-15T04:31:11Z"
+    },
+    {
+      "address": "4Tundwg1SDXGjao2mECXjtdp4Kq7LKKDTMS8791KUcmv",
+      "dex": "meteora-dbc",
+      "name": "Estela / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AqgfyBJoiwAKSzfwV7d11vDqQZ4GqwJFvyjaYDxfLwBY",
+      "createdAt": "2026-12-15T04:31:11Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

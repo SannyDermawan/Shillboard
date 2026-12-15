@@ -1,0 +1,30 @@
+{
+  "address": "8pa2v2YeBHeGB9RBnuQuAbV1UCvmqYXYHRAnYtSGpump",
+  "kind": "token",
+  "mint": "8pa2v2YeBHeGB9RBnuQuAbV1UCvmqYXYHRAnYtSGpump",
+  "meta": {
+    "address": "8pa2v2YeBHeGB9RBnuQuAbV1UCvmqYXYHRAnYtSGpump",
+    "name": "Blue Tsunami",
+    "symbol": "Tsunami",
+    "imageUrl": "https://assets.geckoterminal.com/3v6ndli8tb6j7zuar5x3h86mef1p"
+  },
+  "pools": [
+    {
+      "address": "7iWttAcb3usjMJJtN7Tm5StUJu41VoLtU7gS5LTULdk8",
+      "dex": "pumpswap",
+      "name": "Tsunami / SOL",
+      "reserveUsd": 1275.254,
+      "baseTokenAddress": "8pa2v2YeBHeGB9RBnuQuAbV1UCvmqYXYHRAnYtSGpump",
+      "createdAt": "2026-11-04T15:14:16Z"
+    },
+    {
+      "address": "H2BrPW3EsbYN5YACCB54pbLiFtM32VNsQ9Fxhq5acvZH",
+      "dex": "pump-fun",
+      "name": "Tsunami / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8pa2v2YeBHeGB9RBnuQuAbV1UCvmqYXYHRAnYtSGpump",
+      "createdAt": "2026-11-04T15:12:25Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

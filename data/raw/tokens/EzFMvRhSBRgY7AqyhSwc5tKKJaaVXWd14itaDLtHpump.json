@@ -1,0 +1,30 @@
+{
+  "address": "EzFMvRhSBRgY7AqyhSwc5tKKJaaVXWd14itaDLtHpump",
+  "kind": "token",
+  "mint": "EzFMvRhSBRgY7AqyhSwc5tKKJaaVXWd14itaDLtHpump",
+  "meta": {
+    "address": "EzFMvRhSBRgY7AqyhSwc5tKKJaaVXWd14itaDLtHpump",
+    "name": "MR BEAST",
+    "symbol": "BEAST",
+    "imageUrl": "https://assets.geckoterminal.com/gmn2svme2x1c5erns3v946gs7pby"
+  },
+  "pools": [
+    {
+      "address": "GULH8e7YcsJ4R8wAQKF6nEgsPoet1QmQpN5rFvnJjonD",
+      "dex": "pumpswap",
+      "name": "BEAST / SOL",
+      "reserveUsd": 1250.1551,
+      "baseTokenAddress": "EzFMvRhSBRgY7AqyhSwc5tKKJaaVXWd14itaDLtHpump",
+      "createdAt": "2026-11-02T14:33:57Z"
+    },
+    {
+      "address": "2Fw7TGVHg2KWV5kJ76PQQjwzBbkSxvT9FhC44sKzshh4",
+      "dex": "pump-fun",
+      "name": "BEAST / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EzFMvRhSBRgY7AqyhSwc5tKKJaaVXWd14itaDLtHpump",
+      "createdAt": "2026-11-02T14:33:57Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

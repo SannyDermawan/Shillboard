@@ -1,0 +1,38 @@
+{
+  "address": "EB9YZeiawwhx1Dhrqwgc4gL2ohtQHVY3pa34hXNzpump",
+  "kind": "token",
+  "mint": "EB9YZeiawwhx1Dhrqwgc4gL2ohtQHVY3pa34hXNzpump",
+  "meta": {
+    "address": "EB9YZeiawwhx1Dhrqwgc4gL2ohtQHVY3pa34hXNzpump",
+    "name": "Alice Huang",
+    "symbol": "ALICE",
+    "imageUrl": "https://assets.geckoterminal.com/1o38xmffgpcg2tu4hl2ygfy9b5kz"
+  },
+  "pools": [
+    {
+      "address": "61zZYemwrCE8ch5qzgdWQNcDU7yLdntFLwQbQGJ7TSEG",
+      "dex": "pumpswap",
+      "name": "ALICE / SOL",
+      "reserveUsd": 1309.2236,
+      "baseTokenAddress": "EB9YZeiawwhx1Dhrqwgc4gL2ohtQHVY3pa34hXNzpump",
+      "createdAt": "2026-11-09T02:24:37Z"
+    },
+    {
+      "address": "BM3xAvaBArpNpyGDSNb4TFNRgZr5br1ByZ4zCYjx5JST",
+      "dex": "meteora-damm-v2",
+      "name": "ALICE / SOL",
+      "reserveUsd": 4.16873399357191e-7,
+      "baseTokenAddress": "EB9YZeiawwhx1Dhrqwgc4gL2ohtQHVY3pa34hXNzpump",
+      "createdAt": "2026-11-09T02:28:58Z"
+    },
+    {
+      "address": "7qe55iqZphngxZWNssVvHiVvzkSfFQMcjxmGxA5sLSq4",
+      "dex": "pump-fun",
+      "name": "ALICE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EB9YZeiawwhx1Dhrqwgc4gL2ohtQHVY3pa34hXNzpump",
+      "createdAt": "2026-11-09T02:24:22Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

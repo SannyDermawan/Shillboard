@@ -1,0 +1,38 @@
+{
+  "address": "Eq8UZ5oadKvLtiDnPrb41dwDwU4BuB2tFXRT8rw8pump",
+  "kind": "token",
+  "mint": "Eq8UZ5oadKvLtiDnPrb41dwDwU4BuB2tFXRT8rw8pump",
+  "meta": {
+    "address": "Eq8UZ5oadKvLtiDnPrb41dwDwU4BuB2tFXRT8rw8pump",
+    "name": "A Meme Democrats",
+    "symbol": "AMD",
+    "imageUrl": "https://assets.geckoterminal.com/pv0mmhs1r9asi0912usbfefnuccr"
+  },
+  "pools": [
+    {
+      "address": "ErQ7k7g7MAtN5VosnDQ1Cxp9kuPvRs3R1P23AKAWmNyT",
+      "dex": "pumpswap",
+      "name": "AMD / SOL",
+      "reserveUsd": 1225.047,
+      "baseTokenAddress": "Eq8UZ5oadKvLtiDnPrb41dwDwU4BuB2tFXRT8rw8pump",
+      "createdAt": "2026-11-05T14:40:18Z"
+    },
+    {
+      "address": "EJYFvJbmg6dg444TVhj8vfBTjMMnzPtNVQ3buTW3Xn8a",
+      "dex": "meteora",
+      "name": "AMD / SOL",
+      "reserveUsd": 261.5873,
+      "baseTokenAddress": "Eq8UZ5oadKvLtiDnPrb41dwDwU4BuB2tFXRT8rw8pump",
+      "createdAt": "2026-11-05T15:02:22Z"
+    },
+    {
+      "address": "GhsPWmBChcpjSbBoYJRNrYnca5Db37jiCLqNk7bvTYJw",
+      "dex": "pump-fun",
+      "name": "AMD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Eq8UZ5oadKvLtiDnPrb41dwDwU4BuB2tFXRT8rw8pump",
+      "createdAt": "2026-11-05T14:40:18Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

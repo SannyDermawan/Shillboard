@@ -1,0 +1,30 @@
+{
+  "address": "8CUGS3dN8g9WBY3QVsh6DwSXThdksYgJWpQ1XiYVpump",
+  "kind": "token",
+  "mint": "8CUGS3dN8g9WBY3QVsh6DwSXThdksYgJWpQ1XiYVpump",
+  "meta": {
+    "address": "8CUGS3dN8g9WBY3QVsh6DwSXThdksYgJWpQ1XiYVpump",
+    "name": "Pepe Floor Inspector",
+    "symbol": "PeFloor",
+    "imageUrl": "https://assets.geckoterminal.com/05n8gadl4g0dfuuh1o8a1f1ysdxx"
+  },
+  "pools": [
+    {
+      "address": "DJjPfcnaAVqzNBzX4taZPLgmM9GctwAYD6yw3NabsazY",
+      "dex": "pumpswap",
+      "name": "PeFloor / SOL",
+      "reserveUsd": 1220.5757,
+      "baseTokenAddress": "8CUGS3dN8g9WBY3QVsh6DwSXThdksYgJWpQ1XiYVpump",
+      "createdAt": "2026-12-04T06:02:44Z"
+    },
+    {
+      "address": "FSmsi8jYBzAeBUQF8vighD3Tzw35XJxkCYqHGELDnD4w",
+      "dex": "pump-fun",
+      "name": "PeFloor / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8CUGS3dN8g9WBY3QVsh6DwSXThdksYgJWpQ1XiYVpump",
+      "createdAt": "2026-12-03T22:00:49Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

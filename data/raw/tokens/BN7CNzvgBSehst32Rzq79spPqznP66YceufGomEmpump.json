@@ -1,0 +1,30 @@
+{
+  "address": "BN7CNzvgBSehst32Rzq79spPqznP66YceufGomEmpump",
+  "kind": "token",
+  "mint": "BN7CNzvgBSehst32Rzq79spPqznP66YceufGomEmpump",
+  "meta": {
+    "address": "BN7CNzvgBSehst32Rzq79spPqznP66YceufGomEmpump",
+    "name": "Reflect",
+    "symbol": "REFLECT",
+    "imageUrl": "https://assets.geckoterminal.com/vfq8c8hf1wcb40fjwsy56l4k9qtb"
+  },
+  "pools": [
+    {
+      "address": "HKQ8HLXKnQoxkMEcPqwEjV3XcuEsjEddWe69bRqYfUP6",
+      "dex": "pumpswap",
+      "name": "REFLECT / SOL",
+      "reserveUsd": 1367.2539,
+      "baseTokenAddress": "BN7CNzvgBSehst32Rzq79spPqznP66YceufGomEmpump",
+      "createdAt": "2026-12-15T17:18:45Z"
+    },
+    {
+      "address": "DK6gwFFVpgkrUH8DM4j6nj7pcdU9cADX1xUeUc9ypvNo",
+      "dex": "pump-fun",
+      "name": "REFLECT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BN7CNzvgBSehst32Rzq79spPqznP66YceufGomEmpump",
+      "createdAt": "2026-12-15T17:05:48Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

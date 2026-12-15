@@ -1,0 +1,46 @@
+{
+  "address": "ALTRgkReDWGmhisjTXwqHvbZRUcVoJicj54bQzVCpump",
+  "kind": "token",
+  "mint": "ALTRgkReDWGmhisjTXwqHvbZRUcVoJicj54bQzVCpump",
+  "meta": {
+    "address": "ALTRgkReDWGmhisjTXwqHvbZRUcVoJicj54bQzVCpump",
+    "name": "PizzaGate",
+    "symbol": "PizzaGate",
+    "imageUrl": "https://assets.geckoterminal.com/6s51cs5kq5zcmpklwchqmio1zg3j"
+  },
+  "pools": [
+    {
+      "address": "CiEfaRz2JRP33hhywyPFLvtPmLrTSTx69hQ3fycwwU3E",
+      "dex": "pumpswap",
+      "name": "PizzaGate / SOL",
+      "reserveUsd": 1520.6858,
+      "baseTokenAddress": "ALTRgkReDWGmhisjTXwqHvbZRUcVoJicj54bQzVCpump",
+      "createdAt": "2026-11-02T18:48:33Z"
+    },
+    {
+      "address": "HVjuomSqRvjGgEbqWaJZKrA37Kk7gLM2WyRmbe1pZiwv",
+      "dex": "pump-fun",
+      "name": "AZZIP / PizzaGate",
+      "reserveUsd": 576.5474,
+      "baseTokenAddress": "6xcVVuJmiuxRoKYUGw1Ct2mAbG47Gg6JkopVEraWpump",
+      "createdAt": "2026-11-02T19:00:02Z"
+    },
+    {
+      "address": "fsioLT6NKp888iFQD385FJzeGBTbL5FfTHcqQejv4MH",
+      "dex": "pump-fun",
+      "name": "PIZZA / PizzaGate",
+      "reserveUsd": 178.4218,
+      "baseTokenAddress": "6gL6BffzeegZiW3vfRjhy5Rd8pTaqpqp4jpEBwnhpump",
+      "createdAt": "2026-11-02T18:53:57Z"
+    },
+    {
+      "address": "29gp6bXDrmFXyAaXfmBFiYYm6e6hPNHeX2fkcemzdw3L",
+      "dex": "pump-fun",
+      "name": "PizzaGate / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ALTRgkReDWGmhisjTXwqHvbZRUcVoJicj54bQzVCpump",
+      "createdAt": "2026-11-02T18:40:24Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

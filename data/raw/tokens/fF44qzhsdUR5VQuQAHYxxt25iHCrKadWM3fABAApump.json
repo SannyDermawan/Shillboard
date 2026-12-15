@@ -1,0 +1,38 @@
+{
+  "address": "fF44qzhsdUR5VQuQAHYxxt25iHCrKadWM3fABAApump",
+  "kind": "token",
+  "mint": "fF44qzhsdUR5VQuQAHYxxt25iHCrKadWM3fABAApump",
+  "meta": {
+    "address": "fF44qzhsdUR5VQuQAHYxxt25iHCrKadWM3fABAApump",
+    "name": "callinu",
+    "symbol": "callinu",
+    "imageUrl": "https://assets.geckoterminal.com/qxs90urj810xa10mzpdtcdpc5yrk"
+  },
+  "pools": [
+    {
+      "address": "CxGWJQHmNwhG5aicpC6r8tCoEovWjJYKT24x1rEYzaWM",
+      "dex": "pumpswap",
+      "name": "callinu / PUMP",
+      "reserveUsd": 1727.2025,
+      "baseTokenAddress": "fF44qzhsdUR5VQuQAHYxxt25iHCrKadWM3fABAApump",
+      "createdAt": "2026-11-06T03:09:52Z"
+    },
+    {
+      "address": "4QqEW13J2aiYaRtVCh9NpR6AycZhKCD36Ea8fyHCSzoe",
+      "dex": "pump-fun",
+      "name": "Calloor / callinu",
+      "reserveUsd": 74.881,
+      "baseTokenAddress": "4cjVAbEDKBZufGB4SPgACF7jkuDh6fUmmgSjJ4sRpump",
+      "createdAt": "2026-11-06T03:27:32Z"
+    },
+    {
+      "address": "DzSGpW519749p5gXdfQsr8vi7VKtC7cDzCvr3TYuGmn4",
+      "dex": "pump-fun",
+      "name": "callinu / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "fF44qzhsdUR5VQuQAHYxxt25iHCrKadWM3fABAApump",
+      "createdAt": "2026-11-06T03:04:35Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

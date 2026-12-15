@@ -1,0 +1,38 @@
+{
+  "address": "6g16UK4wHoFhC7PCmw8LYYCdt9q8m99fyoAwxeCrpump",
+  "kind": "token",
+  "mint": "6g16UK4wHoFhC7PCmw8LYYCdt9q8m99fyoAwxeCrpump",
+  "meta": {
+    "address": "6g16UK4wHoFhC7PCmw8LYYCdt9q8m99fyoAwxeCrpump",
+    "name": "VetoTrump",
+    "symbol": "VETOTRUMP",
+    "imageUrl": "https://assets.geckoterminal.com/g1uq5sisnf4n9dttuajo5wahbk3v"
+  },
+  "pools": [
+    {
+      "address": "93mouQs3udoFXMe6thgfecSKjQ6ajBiU5BKLP5rF1LPA",
+      "dex": "pumpswap",
+      "name": "VETOTRUMP / SOL",
+      "reserveUsd": 1597.863,
+      "baseTokenAddress": "6g16UK4wHoFhC7PCmw8LYYCdt9q8m99fyoAwxeCrpump",
+      "createdAt": "2026-11-01T21:27:27Z"
+    },
+    {
+      "address": "GTf2vqHPEnHy6VALq7LBn5Rp3DfPBL35KWupvESFbJEh",
+      "dex": "orca",
+      "name": "VETOTRUMP / SOL",
+      "reserveUsd": 50.7717,
+      "baseTokenAddress": "6g16UK4wHoFhC7PCmw8LYYCdt9q8m99fyoAwxeCrpump",
+      "createdAt": "2026-11-02T02:21:37Z"
+    },
+    {
+      "address": "2grvSqYA8EVmJbpRNfAdTVr422QbjAQVG2SMFtFsgkZW",
+      "dex": "pump-fun",
+      "name": "VETOTRUMP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6g16UK4wHoFhC7PCmw8LYYCdt9q8m99fyoAwxeCrpump",
+      "createdAt": "2026-11-01T21:27:27Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

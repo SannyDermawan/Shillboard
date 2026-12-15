@@ -1,0 +1,46 @@
+{
+  "address": "Eqx3sZXKgZ49XrZfKkUAdNz8D8keZtQtNG83wisxpump",
+  "kind": "token",
+  "mint": "Eqx3sZXKgZ49XrZfKkUAdNz8D8keZtQtNG83wisxpump",
+  "meta": {
+    "address": "Eqx3sZXKgZ49XrZfKkUAdNz8D8keZtQtNG83wisxpump",
+    "name": "Chikuwa and Nene",
+    "symbol": "KAWAENE",
+    "imageUrl": "https://assets.geckoterminal.com/ru2nxx7e9tw2iytqt1v8l16ruit8"
+  },
+  "pools": [
+    {
+      "address": "Hn73kdSjtRQG19uy9znVNLCY9ovfXmFQADf7EMth1Bhg",
+      "dex": "pumpswap",
+      "name": "KAWAENE / SOL",
+      "reserveUsd": 1368.3087,
+      "baseTokenAddress": "Eqx3sZXKgZ49XrZfKkUAdNz8D8keZtQtNG83wisxpump",
+      "createdAt": "2026-11-10T04:01:08Z"
+    },
+    {
+      "address": "2JKbKFEKx2rwxPdhEnc1GRb8Mqs7YhHBxdyGcJAQnudK",
+      "dex": "orca",
+      "name": "KAWAENE / SOL",
+      "reserveUsd": 2.6745,
+      "baseTokenAddress": "Eqx3sZXKgZ49XrZfKkUAdNz8D8keZtQtNG83wisxpump",
+      "createdAt": "2026-11-10T05:14:08Z"
+    },
+    {
+      "address": "HKK5UeWG59Yc77PeeKct4nXJrsTifgjkpEavpCtP69hS",
+      "dex": "meteora-damm-v2",
+      "name": "KAWAENE / SOL",
+      "reserveUsd": 5.87459156919547e-7,
+      "baseTokenAddress": "Eqx3sZXKgZ49XrZfKkUAdNz8D8keZtQtNG83wisxpump",
+      "createdAt": "2026-11-10T04:03:50Z"
+    },
+    {
+      "address": "32fMim2dVPNPDbm5S1cKxLwRLsFMLrLSfGKmsKBVMk52",
+      "dex": "pump-fun",
+      "name": "KAWAENE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Eqx3sZXKgZ49XrZfKkUAdNz8D8keZtQtNG83wisxpump",
+      "createdAt": "2026-11-10T04:01:08Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

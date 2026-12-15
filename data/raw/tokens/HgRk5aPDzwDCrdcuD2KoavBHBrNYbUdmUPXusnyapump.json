@@ -1,0 +1,38 @@
+{
+  "address": "HgRk5aPDzwDCrdcuD2KoavBHBrNYbUdmUPXusnyapump",
+  "kind": "token",
+  "mint": "HgRk5aPDzwDCrdcuD2KoavBHBrNYbUdmUPXusnyapump",
+  "meta": {
+    "address": "HgRk5aPDzwDCrdcuD2KoavBHBrNYbUdmUPXusnyapump",
+    "name": "José Musk",
+    "symbol": "José",
+    "imageUrl": "https://assets.geckoterminal.com/f29th84930wr7ei4e73s0555t9z0"
+  },
+  "pools": [
+    {
+      "address": "yLtbWtVT4BdEPgqokXstv78RMHjErJKUqCNYRTRkgK4",
+      "dex": "pumpswap",
+      "name": "José / SOL",
+      "reserveUsd": 1730.0049,
+      "baseTokenAddress": "HgRk5aPDzwDCrdcuD2KoavBHBrNYbUdmUPXusnyapump",
+      "createdAt": "2026-11-07T20:32:02Z"
+    },
+    {
+      "address": "DJiqJR2757SC1VZE5HgKJ2JBP43gwegPbcizoLVVd4Tf",
+      "dex": "meteora-damm-v2",
+      "name": "José / SOL",
+      "reserveUsd": 0.00000160644847560987,
+      "baseTokenAddress": "HgRk5aPDzwDCrdcuD2KoavBHBrNYbUdmUPXusnyapump",
+      "createdAt": "2026-11-07T20:34:43Z"
+    },
+    {
+      "address": "Bav23N3Ey3b1H3dThRKNX9iPsqG3NvDLyxAUq5gs4WV",
+      "dex": "pump-fun",
+      "name": "José / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HgRk5aPDzwDCrdcuD2KoavBHBrNYbUdmUPXusnyapump",
+      "createdAt": "2026-11-07T20:32:02Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

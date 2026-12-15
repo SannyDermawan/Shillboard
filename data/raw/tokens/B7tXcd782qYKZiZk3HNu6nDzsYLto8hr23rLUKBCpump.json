@@ -1,0 +1,46 @@
+{
+  "address": "B7tXcd782qYKZiZk3HNu6nDzsYLto8hr23rLUKBCpump",
+  "kind": "token",
+  "mint": "B7tXcd782qYKZiZk3HNu6nDzsYLto8hr23rLUKBCpump",
+  "meta": {
+    "address": "B7tXcd782qYKZiZk3HNu6nDzsYLto8hr23rLUKBCpump",
+    "name": "GUY MORNING",
+    "symbol": "GM",
+    "imageUrl": "https://assets.geckoterminal.com/ubozotoq37nfcyxe37tlnvulyh6l"
+  },
+  "pools": [
+    {
+      "address": "3ZhdeL91qEMcDjHuaqhuyMqp2wSJCsVYWPzYgMXAL1KM",
+      "dex": "meteora",
+      "name": "GM / SOL",
+      "reserveUsd": 5573.3513,
+      "baseTokenAddress": "B7tXcd782qYKZiZk3HNu6nDzsYLto8hr23rLUKBCpump",
+      "createdAt": "2026-11-06T13:39:21Z"
+    },
+    {
+      "address": "Cxg1G8vPbFcdvDfFKSDDjXM7VJuS83JnEMnqVwdFjfqu",
+      "dex": "pumpswap",
+      "name": "GM / SOL",
+      "reserveUsd": 1486.7901,
+      "baseTokenAddress": "B7tXcd782qYKZiZk3HNu6nDzsYLto8hr23rLUKBCpump",
+      "createdAt": "2026-11-06T13:05:02Z"
+    },
+    {
+      "address": "9m7y7HdP1UmuKMCmK2C3iFsqymcVc52T6uM6sEBpwuGv",
+      "dex": "pump-fun",
+      "name": "GM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B7tXcd782qYKZiZk3HNu6nDzsYLto8hr23rLUKBCpump",
+      "createdAt": "2026-11-06T12:54:35Z"
+    },
+    {
+      "address": "8Wpotrt9hnWr7HiWgQaMNgw2DPiP1ZdZ1GwSSKduaiKh",
+      "dex": "pump-fun",
+      "name": "CCZ / GM",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AuGktNcC5Gd4CSEcPDydu2sUfw9QtHC6ZcnRWHDGpump",
+      "createdAt": "2026-11-06T13:32:05Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

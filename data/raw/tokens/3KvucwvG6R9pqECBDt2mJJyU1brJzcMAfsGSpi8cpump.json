@@ -1,0 +1,30 @@
+{
+  "address": "3KvucwvG6R9pqECBDt2mJJyU1brJzcMAfsGSpi8cpump",
+  "kind": "token",
+  "mint": "3KvucwvG6R9pqECBDt2mJJyU1brJzcMAfsGSpi8cpump",
+  "meta": {
+    "address": "3KvucwvG6R9pqECBDt2mJJyU1brJzcMAfsGSpi8cpump",
+    "name": "Sheep Intelligence",
+    "symbol": "SI",
+    "imageUrl": "https://assets.geckoterminal.com/336o0ioyubbessl857rapjfz77i5"
+  },
+  "pools": [
+    {
+      "address": "PzmNNM5AXBWHXYde4kAAvAiLEVLwqyiWckgMhQqFveH",
+      "dex": "pumpswap",
+      "name": "SI / SOL",
+      "reserveUsd": 1368.2125,
+      "baseTokenAddress": "3KvucwvG6R9pqECBDt2mJJyU1brJzcMAfsGSpi8cpump",
+      "createdAt": "2026-12-08T02:37:20Z"
+    },
+    {
+      "address": "BBfLGapcq6tGe7h9ChogLQYaWfpBuH9wwciVVVfsNqmj",
+      "dex": "pump-fun",
+      "name": "SI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3KvucwvG6R9pqECBDt2mJJyU1brJzcMAfsGSpi8cpump",
+      "createdAt": "2026-12-08T02:35:51Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

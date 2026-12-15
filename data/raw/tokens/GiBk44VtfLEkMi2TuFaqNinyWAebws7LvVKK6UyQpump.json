@@ -1,0 +1,46 @@
+{
+  "address": "GiBk44VtfLEkMi2TuFaqNinyWAebws7LvVKK6UyQpump",
+  "kind": "token",
+  "mint": "GiBk44VtfLEkMi2TuFaqNinyWAebws7LvVKK6UyQpump",
+  "meta": {
+    "address": "GiBk44VtfLEkMi2TuFaqNinyWAebws7LvVKK6UyQpump",
+    "name": "Boom cat",
+    "symbol": "BOOM",
+    "imageUrl": "https://assets.geckoterminal.com/0bju3vn3eil8cviqeogykel921x6"
+  },
+  "pools": [
+    {
+      "address": "2tpVZjrn1MG8bhShDanEaXPns3n7PmQ2H3Keypgpoiet",
+      "dex": "pumpswap",
+      "name": "BOOM / SOL",
+      "reserveUsd": 1312.3883,
+      "baseTokenAddress": "GiBk44VtfLEkMi2TuFaqNinyWAebws7LvVKK6UyQpump",
+      "createdAt": "2026-12-08T15:40:35Z"
+    },
+    {
+      "address": "15LYJ5KpHJzZvGmmed3oV2DC5VuutVHutrjJQkYjUiH",
+      "dex": "pump-fun",
+      "name": "Frog / BOOM",
+      "reserveUsd": 102.0979,
+      "baseTokenAddress": "FKcCppJLBbCgkPTvdr6GLHvMsPBUaPaeWWaj5Huopump",
+      "createdAt": "2026-12-09T01:29:25Z"
+    },
+    {
+      "address": "8r3kNXyMTFfPezkXoqpxYzBJJiQVHXLpGeHz9sy6VxMW",
+      "dex": "pump-fun",
+      "name": "Boom / BOOM",
+      "reserveUsd": 74.3817,
+      "baseTokenAddress": "ALGFLi1qwcG81d5yG6wPPmbHUb1Jb8gDSCHckhZdpump",
+      "createdAt": "2026-12-08T15:21:10Z"
+    },
+    {
+      "address": "77yAsnmFtjRebgh5UUZG5Xv3y9XJ2ynbRFDH5t6eQgx4",
+      "dex": "pump-fun",
+      "name": "BOOM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GiBk44VtfLEkMi2TuFaqNinyWAebws7LvVKK6UyQpump",
+      "createdAt": "2026-12-07T23:47:44Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

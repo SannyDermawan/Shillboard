@@ -1,0 +1,30 @@
+{
+  "address": "DAuGrLrorCHkfquQWgQqeKFTogzfVHhZrukvru7Dpump",
+  "kind": "token",
+  "mint": "DAuGrLrorCHkfquQWgQqeKFTogzfVHhZrukvru7Dpump",
+  "meta": {
+    "address": "DAuGrLrorCHkfquQWgQqeKFTogzfVHhZrukvru7Dpump",
+    "name": "Anti Terminal",
+    "symbol": "ANTI",
+    "imageUrl": "https://assets.geckoterminal.com/trq61v5ma1z4tlyh0tevl0p87vzs"
+  },
+  "pools": [
+    {
+      "address": "E4vq6SxkBFnUAbP2GdAxsPFxbuqUf6KzjqheGKZtxWsD",
+      "dex": "pumpswap",
+      "name": "ANTI / SOL",
+      "reserveUsd": 1348.7685,
+      "baseTokenAddress": "DAuGrLrorCHkfquQWgQqeKFTogzfVHhZrukvru7Dpump",
+      "createdAt": "2026-11-06T13:56:42Z"
+    },
+    {
+      "address": "5aDomRMtdT7mYfn9BQnSSaFeokhyGAzfa3J6op2CsL2b",
+      "dex": "pump-fun",
+      "name": "ANTI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DAuGrLrorCHkfquQWgQqeKFTogzfVHhZrukvru7Dpump",
+      "createdAt": "2026-11-06T13:51:01Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

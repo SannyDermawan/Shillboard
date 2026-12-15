@@ -1,0 +1,38 @@
+{
+  "address": "8Qs6dBPCw7EVcxXHpWJrNvUqYnMLfR4RivdWi3zFpump",
+  "kind": "token",
+  "mint": "8Qs6dBPCw7EVcxXHpWJrNvUqYnMLfR4RivdWi3zFpump",
+  "meta": {
+    "address": "8Qs6dBPCw7EVcxXHpWJrNvUqYnMLfR4RivdWi3zFpump",
+    "name": "potato",
+    "symbol": "potato",
+    "imageUrl": "https://assets.geckoterminal.com/9mpf127mfce7kbeqa1ihz65entyo"
+  },
+  "pools": [
+    {
+      "address": "7W47K2YUNjfWvj25YSJ8Xyg6rybQLCynmQTdx9zYTKAa",
+      "dex": "pumpswap",
+      "name": "potato / SOL",
+      "reserveUsd": 1370.2531,
+      "baseTokenAddress": "8Qs6dBPCw7EVcxXHpWJrNvUqYnMLfR4RivdWi3zFpump",
+      "createdAt": "2026-12-15T19:30:19Z"
+    },
+    {
+      "address": "FKTw4JTXj2TQkFjSMs3AZKyavNACSD8cwKxnTZ8acUqH",
+      "dex": "pump-fun",
+      "name": "Pocato / potato",
+      "reserveUsd": 389.3421,
+      "baseTokenAddress": "xvzkjb4T8CuZVFTVeZAub81AGWPcHzoRecmaJphpump",
+      "createdAt": "2026-12-15T19:34:19Z"
+    },
+    {
+      "address": "3y3WazGjQMNCM6LxJFTgrctzJTFrzGUGkfyTVkcxottS",
+      "dex": "pump-fun",
+      "name": "potato / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8Qs6dBPCw7EVcxXHpWJrNvUqYnMLfR4RivdWi3zFpump",
+      "createdAt": "2026-12-15T19:28:35Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

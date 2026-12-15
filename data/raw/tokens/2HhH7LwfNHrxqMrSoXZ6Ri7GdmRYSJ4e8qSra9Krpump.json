@@ -1,0 +1,38 @@
+{
+  "address": "2HhH7LwfNHrxqMrSoXZ6Ri7GdmRYSJ4e8qSra9Krpump",
+  "kind": "token",
+  "mint": "2HhH7LwfNHrxqMrSoXZ6Ri7GdmRYSJ4e8qSra9Krpump",
+  "meta": {
+    "address": "2HhH7LwfNHrxqMrSoXZ6Ri7GdmRYSJ4e8qSra9Krpump",
+    "name": "forg",
+    "symbol": "forg",
+    "imageUrl": "https://assets.geckoterminal.com/l1dr7jp84rja9mkmcl3prle5u4vj"
+  },
+  "pools": [
+    {
+      "address": "4sHXry7sVmew899ozJaxgkprrbQLqogHZmrHYswcmRjU",
+      "dex": "pumpswap",
+      "name": "forg / SOL",
+      "reserveUsd": 1775.0243,
+      "baseTokenAddress": "2HhH7LwfNHrxqMrSoXZ6Ri7GdmRYSJ4e8qSra9Krpump",
+      "createdAt": "2026-11-08T14:37:06Z"
+    },
+    {
+      "address": "5QPs8onmPtQTC35BmPsvNzP3sUu4QBKYi7nYcvxsesSq",
+      "dex": "orca",
+      "name": "forg / SOL",
+      "reserveUsd": 42.4522,
+      "baseTokenAddress": "2HhH7LwfNHrxqMrSoXZ6Ri7GdmRYSJ4e8qSra9Krpump",
+      "createdAt": "2026-11-09T02:05:12Z"
+    },
+    {
+      "address": "CRSr7s6FU8EPg2bGTZyz8AzsMCyPfpubu5hsWdQUmn2t",
+      "dex": "pump-fun",
+      "name": "forg / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2HhH7LwfNHrxqMrSoXZ6Ri7GdmRYSJ4e8qSra9Krpump",
+      "createdAt": "2026-11-08T14:35:08Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

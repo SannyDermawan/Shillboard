@@ -1,0 +1,30 @@
+{
+  "address": "FyssV1JTad1ViCHxPsuWgVArEHPcHWvgs15EbNH6ugWJ",
+  "kind": "token",
+  "mint": "FyssV1JTad1ViCHxPsuWgVArEHPcHWvgs15EbNH6ugWJ",
+  "meta": {
+    "address": "FyssV1JTad1ViCHxPsuWgVArEHPcHWvgs15EbNH6ugWJ",
+    "name": "The Oracle",
+    "symbol": "ORACLE",
+    "imageUrl": "https://assets.geckoterminal.com/ooxsvzq2zg8e4yhzjvkeqhykvyyo"
+  },
+  "pools": [
+    {
+      "address": "APoH3kpMS1JkZ8gznaCbAik2zBUEEQY59chU5UTFaGnf",
+      "dex": "pumpswap",
+      "name": "ORACLE / SOL",
+      "reserveUsd": 1413.1431,
+      "baseTokenAddress": "FyssV1JTad1ViCHxPsuWgVArEHPcHWvgs15EbNH6ugWJ",
+      "createdAt": "2026-11-04T00:49:43Z"
+    },
+    {
+      "address": "4ph9iEE4CtYg9Cqf99gLTVvXoMcnUvdoPtmFApjtM9aA",
+      "dex": "pump-fun",
+      "name": "ORACLE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FyssV1JTad1ViCHxPsuWgVArEHPcHWvgs15EbNH6ugWJ",
+      "createdAt": "2026-11-04T00:45:17Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

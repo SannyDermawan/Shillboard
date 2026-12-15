@@ -1,0 +1,46 @@
+{
+  "address": "3DKwzMvpkkdtQLRBX8jQZCKUQxZrafddNm5w7Sr1SgRX",
+  "kind": "token",
+  "mint": "3DKwzMvpkkdtQLRBX8jQZCKUQxZrafddNm5w7Sr1SgRX",
+  "meta": {
+    "address": "3DKwzMvpkkdtQLRBX8jQZCKUQxZrafddNm5w7Sr1SgRX",
+    "name": "MOG",
+    "symbol": "MOG",
+    "imageUrl": "https://assets.geckoterminal.com/tm64wdsbn4vszpiakeecgxcpukpj"
+  },
+  "pools": [
+    {
+      "address": "AkkRAz7tKCC6D5YVNoKW37dhJjYvy1KvntAyb9iSrNmf",
+      "dex": "pumpswap",
+      "name": "MOG / WBTC",
+      "reserveUsd": 2456.8862,
+      "baseTokenAddress": "3DKwzMvpkkdtQLRBX8jQZCKUQxZrafddNm5w7Sr1SgRX",
+      "createdAt": "2026-12-06T16:04:35Z"
+    },
+    {
+      "address": "HgDAtdHkwqTnBeSNEBaudeC7QCzdMw3A5o3Hr98B9ahT",
+      "dex": "pump-fun",
+      "name": "MOGCAT / MOG",
+      "reserveUsd": 792.5433,
+      "baseTokenAddress": "DTe25RnAoMEQ86x5Z4ZPGhsvf9BT8C6urrKY23prpump",
+      "createdAt": "2026-12-06T16:05:40Z"
+    },
+    {
+      "address": "j4mnWUXBoPKvnx2Tc1KiXowsHr943gRXsBz5GUNcxYV",
+      "dex": "pump-fun",
+      "name": "DUEL / MOG",
+      "reserveUsd": 552.2894,
+      "baseTokenAddress": "6HHvkEsxswM51RwyoNeiyxjoWVS1LJrFBhtkxDyox3Ri",
+      "createdAt": "2026-12-06T16:01:06Z"
+    },
+    {
+      "address": "65xAY9zxW7x9GCahsP1QeEYFAQMTt6CNed6wf8risL2u",
+      "dex": "pump-fun",
+      "name": "MOG / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3DKwzMvpkkdtQLRBX8jQZCKUQxZrafddNm5w7Sr1SgRX",
+      "createdAt": "2026-12-06T15:59:16Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

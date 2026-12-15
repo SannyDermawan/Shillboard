@@ -1,0 +1,30 @@
+{
+  "address": "6irMF83k5vXPeZS54GruZjp8fjNDofQ37AqGkub6pump",
+  "kind": "token",
+  "mint": "6irMF83k5vXPeZS54GruZjp8fjNDofQ37AqGkub6pump",
+  "meta": {
+    "address": "6irMF83k5vXPeZS54GruZjp8fjNDofQ37AqGkub6pump",
+    "name": "The Bull",
+    "symbol": "MUMU",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "jEzvZPdZ4u5SBxRjAP9P9ygSxjqxcju78qqq6m1kUxv",
+      "dex": "pumpswap",
+      "name": "MUMU / SOL",
+      "reserveUsd": 1468.8205,
+      "baseTokenAddress": "6irMF83k5vXPeZS54GruZjp8fjNDofQ37AqGkub6pump",
+      "createdAt": "2026-11-04T15:57:54Z"
+    },
+    {
+      "address": "FxunBBNFFmcqk52DkfruiCWjgeBxig7bfMkKYsoPy8o9",
+      "dex": "pump-fun",
+      "name": "MUMU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6irMF83k5vXPeZS54GruZjp8fjNDofQ37AqGkub6pump",
+      "createdAt": "2026-11-04T15:21:41Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

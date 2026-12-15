@@ -1,0 +1,38 @@
+{
+  "address": "BqZdzpWsvwh8DExu1f8T3vKqayKJisnjy63pYRQdvBj3",
+  "kind": "token",
+  "mint": "BqZdzpWsvwh8DExu1f8T3vKqayKJisnjy63pYRQdvBj3",
+  "meta": {
+    "address": "BqZdzpWsvwh8DExu1f8T3vKqayKJisnjy63pYRQdvBj3",
+    "name": "raydium.earth",
+    "symbol": "earth",
+    "imageUrl": "https://assets.geckoterminal.com/2ls6ddsa1yivzzt0ux3qvi5j3ebu"
+  },
+  "pools": [
+    {
+      "address": "GeiJ6Q57c3vjGsHkXCcAVaneebzKsBKMDtjMAup31Fiz",
+      "dex": "raydium",
+      "name": "earth / SOL",
+      "reserveUsd": 2498.4003,
+      "baseTokenAddress": "BqZdzpWsvwh8DExu1f8T3vKqayKJisnjy63pYRQdvBj3",
+      "createdAt": "2026-12-10T00:53:42Z"
+    },
+    {
+      "address": "5zs9u368vdYpibkdWacVqB8n8EcZu8Y8FWYkfLeRoHZp",
+      "dex": "meteora-damm-v2",
+      "name": "PEPE / earth",
+      "reserveUsd": 1.1428,
+      "baseTokenAddress": "21Dt6Ne2tQ8wQ5j6G2zahtF1tskJqRmtSaaSwXjyBJVz",
+      "createdAt": "2026-12-10T03:03:13Z"
+    },
+    {
+      "address": "BXzhqbXXj4zdzMyhwtR26UjG8mzkjVbvApxjhNwp3ghC",
+      "dex": "raydium-launchlab",
+      "name": "earth / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BqZdzpWsvwh8DExu1f8T3vKqayKJisnjy63pYRQdvBj3",
+      "createdAt": "2026-12-10T00:50:33Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

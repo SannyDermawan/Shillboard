@@ -1,0 +1,30 @@
+{
+  "address": "eU26YFkPuKEk8FCYmA2krwBZhjDusWKQQZ2w4vcpump",
+  "kind": "token",
+  "mint": "eU26YFkPuKEk8FCYmA2krwBZhjDusWKQQZ2w4vcpump",
+  "meta": {
+    "address": "eU26YFkPuKEk8FCYmA2krwBZhjDusWKQQZ2w4vcpump",
+    "name": "TrendTrader",
+    "symbol": "TRND",
+    "imageUrl": "https://assets.geckoterminal.com/kblgvnd1tkazf93ju7qcavob0pbr"
+  },
+  "pools": [
+    {
+      "address": "8GaKNh4yS3qC68hfGARKTu1UkrnRGCP1xRopFq86siE3",
+      "dex": "pumpswap",
+      "name": "TRND / SOL",
+      "reserveUsd": 1370.9997,
+      "baseTokenAddress": "eU26YFkPuKEk8FCYmA2krwBZhjDusWKQQZ2w4vcpump",
+      "createdAt": "2026-11-06T16:02:57Z"
+    },
+    {
+      "address": "A1jfgD7JdBR4ZqX2gck2nuArwDLZ6RZxhDjr5hoVNfBd",
+      "dex": "pump-fun",
+      "name": "TRND / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "eU26YFkPuKEk8FCYmA2krwBZhjDusWKQQZ2w4vcpump",
+      "createdAt": "2026-11-06T15:55:59Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

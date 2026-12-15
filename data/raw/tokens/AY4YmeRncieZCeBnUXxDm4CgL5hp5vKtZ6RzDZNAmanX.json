@@ -1,0 +1,38 @@
+{
+  "address": "AY4YmeRncieZCeBnUXxDm4CgL5hp5vKtZ6RzDZNAmanX",
+  "kind": "token",
+  "mint": "AY4YmeRncieZCeBnUXxDm4CgL5hp5vKtZ6RzDZNAmanX",
+  "meta": {
+    "address": "AY4YmeRncieZCeBnUXxDm4CgL5hp5vKtZ6RzDZNAmanX",
+    "name": "Murtin Shkruli",
+    "symbol": "MURTIN",
+    "imageUrl": "https://assets.geckoterminal.com/t4w9at93l6t63g5arcfqqbzs1lpk"
+  },
+  "pools": [
+    {
+      "address": "CPPJcWScXeLNZhULpX6LmQrpP24DzyyH2QGaZPxfhkaZ",
+      "dex": "pumpswap",
+      "name": "MURTIN / SOL",
+      "reserveUsd": 1203.3794,
+      "baseTokenAddress": "AY4YmeRncieZCeBnUXxDm4CgL5hp5vKtZ6RzDZNAmanX",
+      "createdAt": "2026-12-04T23:48:53Z"
+    },
+    {
+      "address": "EYh6sAbw4ioRoX7WVDHXNmFcpC32yWXqtzs7HswDdSkT",
+      "dex": "pump-fun",
+      "name": "P=NIS / MURTIN",
+      "reserveUsd": 611.3657,
+      "baseTokenAddress": "3jESmK3x7rXWwdJqxZWVaex5csnXX5GF1dxzYV4Npump",
+      "createdAt": "2026-12-05T00:58:38Z"
+    },
+    {
+      "address": "J9hhy5t8EFA9Ek8CLZQdLzFE2zxyRwxQRibtDdNQDkVj",
+      "dex": "pump-fun",
+      "name": "MURTIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AY4YmeRncieZCeBnUXxDm4CgL5hp5vKtZ6RzDZNAmanX",
+      "createdAt": "2026-12-04T23:39:01Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

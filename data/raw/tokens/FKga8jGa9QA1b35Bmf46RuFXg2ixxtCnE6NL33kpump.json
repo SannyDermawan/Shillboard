@@ -1,0 +1,30 @@
+{
+  "address": "FKga8jGa9QA1b35Bmf46RuFXg2ixxtCnE6NL33kpump",
+  "kind": "token",
+  "mint": "FKga8jGa9QA1b35Bmf46RuFXg2ixxtCnE6NL33kpump",
+  "meta": {
+    "address": "FKga8jGa9QA1b35Bmf46RuFXg2ixxtCnE6NL33kpump",
+    "name": "Be Nice To Claude",
+    "symbol": "Claude",
+    "imageUrl": "https://assets.geckoterminal.com/no5zrtrlp49649dx7p9mxrcrkadw"
+  },
+  "pools": [
+    {
+      "address": "2GuiuYLEeUFCNzj68r4CiGBpmHQvpfuYHe5f9QwiMjM5",
+      "dex": "pumpswap",
+      "name": "Claude / SOL",
+      "reserveUsd": 1276.144,
+      "baseTokenAddress": "FKga8jGa9QA1b35Bmf46RuFXg2ixxtCnE6NL33kpump",
+      "createdAt": "2026-11-06T05:49:22Z"
+    },
+    {
+      "address": "766jypg4TbyUDN7RAuVXkARsfd6L18M8Ht8EcfncHVZr",
+      "dex": "pump-fun",
+      "name": "Claude / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FKga8jGa9QA1b35Bmf46RuFXg2ixxtCnE6NL33kpump",
+      "createdAt": "2026-11-06T05:49:22Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

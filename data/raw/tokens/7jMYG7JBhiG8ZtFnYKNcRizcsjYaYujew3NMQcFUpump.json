@@ -1,0 +1,38 @@
+{
+  "address": "7jMYG7JBhiG8ZtFnYKNcRizcsjYaYujew3NMQcFUpump",
+  "kind": "token",
+  "mint": "7jMYG7JBhiG8ZtFnYKNcRizcsjYaYujew3NMQcFUpump",
+  "meta": {
+    "address": "7jMYG7JBhiG8ZtFnYKNcRizcsjYaYujew3NMQcFUpump",
+    "name": "Kitmancoin",
+    "symbol": "Kitman",
+    "imageUrl": "https://assets.geckoterminal.com/ub8zzllc0mctmv53ncup7js1xqd8"
+  },
+  "pools": [
+    {
+      "address": "AqgEwX6RWjPyVoU9QtS3FiCa9yfe6xNB4SQXmAgTM2iH",
+      "dex": "pumpswap",
+      "name": "Kitman / SOL",
+      "reserveUsd": 1487.8717,
+      "baseTokenAddress": "7jMYG7JBhiG8ZtFnYKNcRizcsjYaYujew3NMQcFUpump",
+      "createdAt": "2026-11-06T03:51:01Z"
+    },
+    {
+      "address": "BPGCj9UZPJcCxVKdDrSra9uVUDTSBFqjc9thPmrt3pmY",
+      "dex": "pump-fun",
+      "name": "KITKAT / Kitman",
+      "reserveUsd": 968.9949,
+      "baseTokenAddress": "CfNkbCyNm6sqhMH5khkdtouqY2UCWrwkntSNjnNFpump",
+      "createdAt": "2026-11-06T03:59:03Z"
+    },
+    {
+      "address": "4rJyxRex5TQ5YyEeo7zrxvKKjGL2vVMF6JwNQrWDt8zg",
+      "dex": "pump-fun",
+      "name": "Kitman / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7jMYG7JBhiG8ZtFnYKNcRizcsjYaYujew3NMQcFUpump",
+      "createdAt": "2026-11-06T03:50:28Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

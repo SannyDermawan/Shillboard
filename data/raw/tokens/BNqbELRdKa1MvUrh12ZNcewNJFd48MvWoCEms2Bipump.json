@@ -1,0 +1,30 @@
+{
+  "address": "BNqbELRdKa1MvUrh12ZNcewNJFd48MvWoCEms2Bipump",
+  "kind": "token",
+  "mint": "BNqbELRdKa1MvUrh12ZNcewNJFd48MvWoCEms2Bipump",
+  "meta": {
+    "address": "BNqbELRdKa1MvUrh12ZNcewNJFd48MvWoCEms2Bipump",
+    "name": "Vibeschooling",
+    "symbol": "VIBESCHOOL",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "5fEdaUuKdAL23syW39BzgkVUWLiLWdRErQUQvcz9nNt4",
+      "dex": "pumpswap",
+      "name": "VIBESCHOOL / SOL",
+      "reserveUsd": 1381.8559,
+      "baseTokenAddress": "BNqbELRdKa1MvUrh12ZNcewNJFd48MvWoCEms2Bipump",
+      "createdAt": "2026-12-15T18:15:52Z"
+    },
+    {
+      "address": "2Q92R5Bq7sbd2nhvhASJa444naVGvLaECkkiHt9CXCNM",
+      "dex": "pump-fun",
+      "name": "VIBESCHOOL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BNqbELRdKa1MvUrh12ZNcewNJFd48MvWoCEms2Bipump",
+      "createdAt": "2026-12-15T18:14:09Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "DFD7pfbAQRyViHFDsJcWZfPxWJrHacf4ureAn2jjpump",
+  "kind": "token",
+  "mint": "DFD7pfbAQRyViHFDsJcWZfPxWJrHacf4ureAn2jjpump",
+  "meta": {
+    "address": "DFD7pfbAQRyViHFDsJcWZfPxWJrHacf4ureAn2jjpump",
+    "name": "reverse ICO",
+    "symbol": "rICO",
+    "imageUrl": "https://assets.geckoterminal.com/nnm6xkew113hx97j1yv28s69fofb"
+  },
+  "pools": [
+    {
+      "address": "5K8iYphW1wXx6ApLmzRbwJoPDaGjVs5ZXJssv5i4NvYa",
+      "dex": "pumpswap",
+      "name": "rICO / SOL",
+      "reserveUsd": 1468.9692,
+      "baseTokenAddress": "DFD7pfbAQRyViHFDsJcWZfPxWJrHacf4ureAn2jjpump",
+      "createdAt": "2026-11-02T19:46:34Z"
+    },
+    {
+      "address": "65u4FzeuqfR1kHvXbjeYHJ19hsKFZHjLq18g8TfKyuxR",
+      "dex": "pump-fun",
+      "name": "rICO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DFD7pfbAQRyViHFDsJcWZfPxWJrHacf4ureAn2jjpump",
+      "createdAt": "2026-11-02T19:46:30Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -13,7 +13,7 @@
       "address": "86FbfpLQCjAuZ3utsmzN8TqKnbZWzjF7jhRbC9mvUxCh",
       "dex": "meteora",
       "name": "LEAN / SOL",
-      "reserveUsd": 128344.4719,
+      "reserveUsd": 121932.5916,
       "baseTokenAddress": "B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111",
       "createdAt": "2026-12-02T13:41:50Z"
     },
@@ -21,7 +21,7 @@
       "address": "6VxucyJRTbi6WzX3wSZe4bpW5eHHC4EeJrCcsJXhynPw",
       "dex": "meteora-damm-v2",
       "name": "LEAN / SOL",
-      "reserveUsd": 95484.9483,
+      "reserveUsd": 95974.4366,
       "baseTokenAddress": "B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111",
       "createdAt": "2026-11-28T00:02:10Z"
     },
@@ -29,7 +29,7 @@
       "address": "7NzYfPf9KmDBE91xikbbE51rn4H2yLthZmhAa7NBuqp1",
       "dex": "meteora-damm-v2",
       "name": "LEAN / JupSOL",
-      "reserveUsd": 63675.5332,
+      "reserveUsd": 63251.7536,
       "baseTokenAddress": "B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111",
       "createdAt": "2026-12-03T15:01:11Z"
     },
@@ -74,12 +74,28 @@
       "createdAt": "2026-12-03T00:16:21Z"
     },
     {
+      "address": "4jY9RkLRrb9xDLhYLjx55JYsF7h6skVFE6T4z2Kwtqjk",
+      "dex": "meteora-dlmm-pro",
+      "name": "LEAN / SOL",
+      "reserveUsd": 576.8055,
+      "baseTokenAddress": "B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111",
+      "createdAt": "2026-11-30T03:48:22Z"
+    },
+    {
       "address": "D4FBpu59d8M6Pvx5wRy1mG2g2yQ6h5GunZzkYF9Rqqox",
       "dex": "meteora-damm-v2",
       "name": "LEAN / USDC",
-      "reserveUsd": 295.4559,
+      "reserveUsd": 304.0695,
       "baseTokenAddress": "B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111",
       "createdAt": "2026-11-28T00:13:20Z"
+    },
+    {
+      "address": "4KSbeSG1CbZuMec8Wd4LFB3CgtMZeXoWhokbz4VCy9cu",
+      "dex": "orca",
+      "name": "LEAN / SOL",
+      "reserveUsd": 152.6037,
+      "baseTokenAddress": "B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111",
+      "createdAt": "2026-12-02T15:13:41Z"
     },
     {
       "address": "7kSvkcwR3svXhgisftSeFokrdGcGyqcVLFXvVxDSZiaQ",
@@ -98,28 +114,12 @@
       "createdAt": "2026-12-02T13:40:01Z"
     },
     {
-      "address": "4KSbeSG1CbZuMec8Wd4LFB3CgtMZeXoWhokbz4VCy9cu",
-      "dex": "orca",
-      "name": "LEAN / SOL",
-      "reserveUsd": 82.8687,
-      "baseTokenAddress": "B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111",
-      "createdAt": "2026-12-02T15:13:41Z"
-    },
-    {
       "address": "7AVm8tRCK4PYp4n6uzPPgzcnYKNzfgw8hM6Cr7Bm1Wu9",
       "dex": "orca",
       "name": "LEAN / SOL",
-      "reserveUsd": 22.7191,
+      "reserveUsd": 23.152,
       "baseTokenAddress": "B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111",
       "createdAt": "2026-12-03T13:09:30Z"
-    },
-    {
-      "address": "4jY9RkLRrb9xDLhYLjx55JYsF7h6skVFE6T4z2Kwtqjk",
-      "dex": "meteora-dlmm-pro",
-      "name": "LEAN / SOL",
-      "reserveUsd": 15.3612,
-      "baseTokenAddress": "B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111",
-      "createdAt": "2026-11-30T03:48:22Z"
     },
     {
       "address": "YnAJcr5Kw3XqKymqCqE3eoxhz3wUARTp2nSREGZEc4V",
@@ -133,7 +133,7 @@
       "address": "7z1hecTfrr1HqwyVY8yVZCWsUXbrPn7erwjL2tx83h5a",
       "dex": "meteora-damm-v2",
       "name": "PEPE / LEAN",
-      "reserveUsd": 4.2306,
+      "reserveUsd": 4.2072,
       "baseTokenAddress": "21Dt6Ne2tQ8wQ5j6G2zahtF1tskJqRmtSaaSwXjyBJVz",
       "createdAt": "2026-12-12T04:44:31Z"
     },
@@ -170,5 +170,5 @@
       "createdAt": "2026-11-29T15:53:19Z"
     }
   ],
-  "checkedAt": 1797304794
+  "checkedAt": 1797366290
 }

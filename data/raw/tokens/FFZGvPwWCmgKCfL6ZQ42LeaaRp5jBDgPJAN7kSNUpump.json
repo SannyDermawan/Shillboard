@@ -1,0 +1,30 @@
+{
+  "address": "FFZGvPwWCmgKCfL6ZQ42LeaaRp5jBDgPJAN7kSNUpump",
+  "kind": "token",
+  "mint": "FFZGvPwWCmgKCfL6ZQ42LeaaRp5jBDgPJAN7kSNUpump",
+  "meta": {
+    "address": "FFZGvPwWCmgKCfL6ZQ42LeaaRp5jBDgPJAN7kSNUpump",
+    "name": "Hyperagent",
+    "symbol": "HYPERAGENT",
+    "imageUrl": "https://assets.geckoterminal.com/bl49eqd6i37na1g834uwgm6ykjzg"
+  },
+  "pools": [
+    {
+      "address": "HkcPCYcVdxNFVMDv4yeDK7DTTqsQExdyQ7PAVpDMBWvP",
+      "dex": "pumpswap",
+      "name": "HYPERAGENT / SOL",
+      "reserveUsd": 1117.3836,
+      "baseTokenAddress": "FFZGvPwWCmgKCfL6ZQ42LeaaRp5jBDgPJAN7kSNUpump",
+      "createdAt": "2026-12-15T17:59:21Z"
+    },
+    {
+      "address": "Hy7HYNkFmUZhkJTyBok6vqBeca7cuNvXd178ATjKF8nA",
+      "dex": "pump-fun",
+      "name": "HYPERAGENT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FFZGvPwWCmgKCfL6ZQ42LeaaRp5jBDgPJAN7kSNUpump",
+      "createdAt": "2026-12-15T17:55:46Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

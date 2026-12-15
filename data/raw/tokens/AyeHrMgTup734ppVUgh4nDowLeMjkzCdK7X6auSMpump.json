@@ -1,0 +1,30 @@
+{
+  "address": "AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump",
+  "kind": "token",
+  "mint": "AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump",
+  "meta": {
+    "address": "AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump",
+    "name": "Do Your Own Research",
+    "symbol": "DYOR",
+    "imageUrl": "https://assets.geckoterminal.com/57frwygznoa93c0ja24wvrk19bdv"
+  },
+  "pools": [
+    {
+      "address": "5CYUoY5fTy76Y71BQ3kSfKZF3yv3vbJqi5hfHzEdMEj2",
+      "dex": "pumpswap",
+      "name": "DYOR / SOL",
+      "reserveUsd": 1867.3983,
+      "baseTokenAddress": "AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump",
+      "createdAt": "2026-12-15T09:54:45Z"
+    },
+    {
+      "address": "HqUfHSnMYkekPDN8bQgWGoMB8kcrpxAuC2TFYEhGDUAK",
+      "dex": "pump-fun",
+      "name": "DYOR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump",
+      "createdAt": "2026-12-15T09:36:12Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

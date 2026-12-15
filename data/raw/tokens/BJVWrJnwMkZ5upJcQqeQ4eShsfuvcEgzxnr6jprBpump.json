@@ -1,0 +1,30 @@
+{
+  "address": "BJVWrJnwMkZ5upJcQqeQ4eShsfuvcEgzxnr6jprBpump",
+  "kind": "token",
+  "mint": "BJVWrJnwMkZ5upJcQqeQ4eShsfuvcEgzxnr6jprBpump",
+  "meta": {
+    "address": "BJVWrJnwMkZ5upJcQqeQ4eShsfuvcEgzxnr6jprBpump",
+    "name": "pissdog",
+    "symbol": "pissdog",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "2rquub99beDJ6g67pzTCL48JrvCwKeLPL7R3siGoUixt",
+      "dex": "pump-fun",
+      "name": "pissdog / SOL",
+      "reserveUsd": 7774.2862,
+      "baseTokenAddress": "BJVWrJnwMkZ5upJcQqeQ4eShsfuvcEgzxnr6jprBpump",
+      "createdAt": "2026-10-31T18:19:58Z"
+    },
+    {
+      "address": "5ZGRsHPJkvyrwcCMpChwf1TWknWn3m7vvAeZ6ccNyCQj",
+      "dex": "pumpswap",
+      "name": "pissdog / SOL",
+      "reserveUsd": 1789.262,
+      "baseTokenAddress": "BJVWrJnwMkZ5upJcQqeQ4eShsfuvcEgzxnr6jprBpump",
+      "createdAt": "2026-10-31T18:25:40Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

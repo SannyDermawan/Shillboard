@@ -1,0 +1,38 @@
+{
+  "address": "9zBU4GGk6rWqYihpGWXv388mmQrFEMjZVZkzhpTxpump",
+  "kind": "token",
+  "mint": "9zBU4GGk6rWqYihpGWXv388mmQrFEMjZVZkzhpTxpump",
+  "meta": {
+    "address": "9zBU4GGk6rWqYihpGWXv388mmQrFEMjZVZkzhpTxpump",
+    "name": "Normal Coin",
+    "symbol": "NORMAL",
+    "imageUrl": "https://assets.geckoterminal.com/1qn6eirrigtmv27w8sawhiv7ub7d"
+  },
+  "pools": [
+    {
+      "address": "AcPuf1ejcdD4iHxiRFivmPcZm6j5ntGcqrBhUMwsyvvz",
+      "dex": "pumpswap",
+      "name": "NORMAL / SOL",
+      "reserveUsd": 1157.6603,
+      "baseTokenAddress": "9zBU4GGk6rWqYihpGWXv388mmQrFEMjZVZkzhpTxpump",
+      "createdAt": "2026-12-08T03:49:06Z"
+    },
+    {
+      "address": "9jcJFjGWDyPg75ifRin3XFiLvQABYpi7wJfxoqw4QmFf",
+      "dex": "pump-fun",
+      "name": "NORMAS / NORMAL",
+      "reserveUsd": 364.536,
+      "baseTokenAddress": "Hsuk5skiSP2EpzmYvkecoTtiZYKMxc4yAuXmazTxpump",
+      "createdAt": "2026-12-08T03:48:15Z"
+    },
+    {
+      "address": "99C5fpKcT1XqPuyB3az4Xf3FDSZzLj54kco9nWYwiu5D",
+      "dex": "pump-fun",
+      "name": "NORMAL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9zBU4GGk6rWqYihpGWXv388mmQrFEMjZVZkzhpTxpump",
+      "createdAt": "2026-12-08T03:38:32Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

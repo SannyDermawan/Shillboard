@@ -1,0 +1,30 @@
+{
+  "address": "CQtHYHhevYkB8YLsBAaXSawupK1JWwZyEEXpu1g7pump",
+  "kind": "token",
+  "mint": "CQtHYHhevYkB8YLsBAaXSawupK1JWwZyEEXpu1g7pump",
+  "meta": {
+    "address": "CQtHYHhevYkB8YLsBAaXSawupK1JWwZyEEXpu1g7pump",
+    "name": "The Financial War",
+    "symbol": "WWIII",
+    "imageUrl": "https://assets.geckoterminal.com/6p3tiy508o0ryhfnwb7ameon8v7z"
+  },
+  "pools": [
+    {
+      "address": "CFFd78nDgnFnFRNUPrnw3YkY9Z61xwcuikSS8DxaCrtX",
+      "dex": "pumpswap",
+      "name": "WWIII / SOL",
+      "reserveUsd": 1363.6209,
+      "baseTokenAddress": "CQtHYHhevYkB8YLsBAaXSawupK1JWwZyEEXpu1g7pump",
+      "createdAt": "2026-11-05T18:03:35Z"
+    },
+    {
+      "address": "6s46Srj8fGr1igmDS9rjDcPsZ4Eok8vsof1VJSAbuW1J",
+      "dex": "pump-fun",
+      "name": "WWIII / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CQtHYHhevYkB8YLsBAaXSawupK1JWwZyEEXpu1g7pump",
+      "createdAt": "2026-11-05T17:49:44Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

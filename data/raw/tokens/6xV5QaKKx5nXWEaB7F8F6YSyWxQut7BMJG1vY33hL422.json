@@ -1,0 +1,38 @@
+{
+  "address": "6xV5QaKKx5nXWEaB7F8F6YSyWxQut7BMJG1vY33hL422",
+  "kind": "token",
+  "mint": "6xV5QaKKx5nXWEaB7F8F6YSyWxQut7BMJG1vY33hL422",
+  "meta": {
+    "address": "6xV5QaKKx5nXWEaB7F8F6YSyWxQut7BMJG1vY33hL422",
+    "name": "Internet Magic Computer",
+    "symbol": "IMC",
+    "imageUrl": "https://assets.geckoterminal.com/eusomabcq8plgopgovhrs2gjbx1y"
+  },
+  "pools": [
+    {
+      "address": "6Jdx5fSkXJn2rGahzG43fdussKjD9CCBbJdg3TXZUMR3",
+      "dex": "pumpswap",
+      "name": "IMC / SOL",
+      "reserveUsd": 1451.1598,
+      "baseTokenAddress": "6xV5QaKKx5nXWEaB7F8F6YSyWxQut7BMJG1vY33hL422",
+      "createdAt": "2026-11-09T23:55:05Z"
+    },
+    {
+      "address": "qizasiu1zM4Kd2UDLqRuducPXMhxqYQ3CXyv4KpeGGi",
+      "dex": "meteora-damm-v2",
+      "name": "IMC / SOL",
+      "reserveUsd": 8.64033246134054e-8,
+      "baseTokenAddress": "6xV5QaKKx5nXWEaB7F8F6YSyWxQut7BMJG1vY33hL422",
+      "createdAt": "2026-11-09T23:58:49Z"
+    },
+    {
+      "address": "29oArqSS17FVFpYVypGtiaGn27mw8AwZKBwPwdY9FpDC",
+      "dex": "pump-fun",
+      "name": "IMC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6xV5QaKKx5nXWEaB7F8F6YSyWxQut7BMJG1vY33hL422",
+      "createdAt": "2026-11-09T23:55:03Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

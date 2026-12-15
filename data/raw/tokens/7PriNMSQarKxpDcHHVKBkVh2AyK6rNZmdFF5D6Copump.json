@@ -1,0 +1,30 @@
+{
+  "address": "7PriNMSQarKxpDcHHVKBkVh2AyK6rNZmdFF5D6Copump",
+  "kind": "token",
+  "mint": "7PriNMSQarKxpDcHHVKBkVh2AyK6rNZmdFF5D6Copump",
+  "meta": {
+    "address": "7PriNMSQarKxpDcHHVKBkVh2AyK6rNZmdFF5D6Copump",
+    "name": "donut fade",
+    "symbol": "DNUT",
+    "imageUrl": "https://assets.geckoterminal.com/oxl6lng2e707a97rqx4vqc2tptmd"
+  },
+  "pools": [
+    {
+      "address": "9qdoajYoERrPVbACWiXhKUEDmLTCotVdnQP7rYrRcpvd",
+      "dex": "meteora-damm-v2",
+      "name": "DNUT / SOL",
+      "reserveUsd": 0.00000467143863926454,
+      "baseTokenAddress": "7PriNMSQarKxpDcHHVKBkVh2AyK6rNZmdFF5D6Copump",
+      "createdAt": "2026-11-05T19:42:08Z"
+    },
+    {
+      "address": "7pb7sXoFQ7Fq3vHEA2eNTrHMCNF2Zqc54jE7MYsLMoCS",
+      "dex": "pump-fun",
+      "name": "DNUT / DNUT",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7PriNMSQarKxpDcHHVKBkVh2AyK6rNZmdFF5D6Copump",
+      "createdAt": "2026-11-05T19:37:28Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

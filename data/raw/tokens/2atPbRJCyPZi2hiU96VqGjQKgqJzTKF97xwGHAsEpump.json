@@ -1,0 +1,30 @@
+{
+  "address": "2atPbRJCyPZi2hiU96VqGjQKgqJzTKF97xwGHAsEpump",
+  "kind": "token",
+  "mint": "2atPbRJCyPZi2hiU96VqGjQKgqJzTKF97xwGHAsEpump",
+  "meta": {
+    "address": "2atPbRJCyPZi2hiU96VqGjQKgqJzTKF97xwGHAsEpump",
+    "name": "Translan",
+    "symbol": "Translan",
+    "imageUrl": "https://assets.geckoterminal.com/nowm9kohvv02nc2ompwbkwrtinj7"
+  },
+  "pools": [
+    {
+      "address": "sg6ZLEpCT3DtzJTmvJx2xwcLpSy3A7g1Qrc76VP4bYa",
+      "dex": "pumpswap",
+      "name": "Translan / SOL",
+      "reserveUsd": 1190.8065,
+      "baseTokenAddress": "2atPbRJCyPZi2hiU96VqGjQKgqJzTKF97xwGHAsEpump",
+      "createdAt": "2026-12-15T16:03:43Z"
+    },
+    {
+      "address": "EcdJUHrC86qRWr56HapGRdq4qdsoKyAcrn2m4bQZvcKF",
+      "dex": "pump-fun",
+      "name": "Translan / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2atPbRJCyPZi2hiU96VqGjQKgqJzTKF97xwGHAsEpump",
+      "createdAt": "2026-12-15T16:01:52Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

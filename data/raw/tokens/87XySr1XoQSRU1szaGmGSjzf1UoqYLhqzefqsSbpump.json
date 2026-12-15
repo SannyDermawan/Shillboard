@@ -1,0 +1,30 @@
+{
+  "address": "87XySr1XoQSRU1szaGmGSjzf1UoqYLhqzefqsSbpump",
+  "kind": "token",
+  "mint": "87XySr1XoQSRU1szaGmGSjzf1UoqYLhqzefqsSbpump",
+  "meta": {
+    "address": "87XySr1XoQSRU1szaGmGSjzf1UoqYLhqzefqsSbpump",
+    "name": "Courage From Afar",
+    "symbol": "COURAGE",
+    "imageUrl": "https://assets.geckoterminal.com/6l05gndzl2cbwwgk2i9bvwj9hts0"
+  },
+  "pools": [
+    {
+      "address": "6Xf3eu6eb552Hv74GMgnFPPrEsQN62N3WX43Zb9HQwD8",
+      "dex": "pumpswap",
+      "name": "COURAGE / SOL",
+      "reserveUsd": 1187.0949,
+      "baseTokenAddress": "87XySr1XoQSRU1szaGmGSjzf1UoqYLhqzefqsSbpump",
+      "createdAt": "2026-12-07T13:35:35Z"
+    },
+    {
+      "address": "6wVdhLN7Naw8GPBeMFbWxQEw1eDdEFN1jWUKhQykuRub",
+      "dex": "pump-fun",
+      "name": "COURAGE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "87XySr1XoQSRU1szaGmGSjzf1UoqYLhqzefqsSbpump",
+      "createdAt": "2026-12-07T13:29:36Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,38 @@
+{
+  "address": "HChT9g3WzfkaG3ia7AKeYgYW4wjFzxso5KQW6yempump",
+  "kind": "token",
+  "mint": "HChT9g3WzfkaG3ia7AKeYgYW4wjFzxso5KQW6yempump",
+  "meta": {
+    "address": "HChT9g3WzfkaG3ia7AKeYgYW4wjFzxso5KQW6yempump",
+    "name": "Everyone Buy",
+    "symbol": "BUY",
+    "imageUrl": "https://assets.geckoterminal.com/4u3oqxrm1qdlxf87iuvglwuh45az"
+  },
+  "pools": [
+    {
+      "address": "qZHNYTthCCaFuirUpUUqa1iuT3tqrUhwHMvGhTQdjqF",
+      "dex": "pumpswap",
+      "name": "BUY / SOL",
+      "reserveUsd": 1801.6183,
+      "baseTokenAddress": "HChT9g3WzfkaG3ia7AKeYgYW4wjFzxso5KQW6yempump",
+      "createdAt": "2026-11-05T21:37:28Z"
+    },
+    {
+      "address": "2muSUZ3gNh11ArWcYipRfthxxuHEXX3VxXYmduBNPX7M",
+      "dex": "pump-fun",
+      "name": "SELL / BUY",
+      "reserveUsd": 67.175,
+      "baseTokenAddress": "2T97HMmov9teLzYK6WmuxS3jtwsgAiPjosmvTJjupump",
+      "createdAt": "2026-11-05T21:41:33Z"
+    },
+    {
+      "address": "AxFkVtXic5hpx2nPXjyTnmxw4ZbXEi78y9wt7riYx1iZ",
+      "dex": "pump-fun",
+      "name": "BUY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HChT9g3WzfkaG3ia7AKeYgYW4wjFzxso5KQW6yempump",
+      "createdAt": "2026-11-05T21:36:45Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

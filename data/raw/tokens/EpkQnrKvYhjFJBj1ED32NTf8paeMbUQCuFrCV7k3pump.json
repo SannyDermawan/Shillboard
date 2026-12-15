@@ -1,0 +1,30 @@
+{
+  "address": "EpkQnrKvYhjFJBj1ED32NTf8paeMbUQCuFrCV7k3pump",
+  "kind": "token",
+  "mint": "EpkQnrKvYhjFJBj1ED32NTf8paeMbUQCuFrCV7k3pump",
+  "meta": {
+    "address": "EpkQnrKvYhjFJBj1ED32NTf8paeMbUQCuFrCV7k3pump",
+    "name": "Ottocoin",
+    "symbol": "Otto",
+    "imageUrl": "https://assets.geckoterminal.com/bwcu6slelj1n6lds4n06f88qqg5q"
+  },
+  "pools": [
+    {
+      "address": "CqsTpcfMW3u26oVwfVav5BXSJ7srGXYcmmJRai5taqdD",
+      "dex": "pumpswap",
+      "name": "Otto / SOL",
+      "reserveUsd": 1316.0472,
+      "baseTokenAddress": "EpkQnrKvYhjFJBj1ED32NTf8paeMbUQCuFrCV7k3pump",
+      "createdAt": "2026-12-05T22:42:03Z"
+    },
+    {
+      "address": "4CLcRGcLEVzB895juoBaqpoHrx2bT6RiZ7PEs75gpnXD",
+      "dex": "pump-fun",
+      "name": "Otto / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EpkQnrKvYhjFJBj1ED32NTf8paeMbUQCuFrCV7k3pump",
+      "createdAt": "2026-12-05T22:41:30Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

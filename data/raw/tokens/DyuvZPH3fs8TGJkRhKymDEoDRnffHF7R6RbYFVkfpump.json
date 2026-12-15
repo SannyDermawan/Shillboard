@@ -1,0 +1,30 @@
+{
+  "address": "DyuvZPH3fs8TGJkRhKymDEoDRnffHF7R6RbYFVkfpump",
+  "kind": "token",
+  "mint": "DyuvZPH3fs8TGJkRhKymDEoDRnffHF7R6RbYFVkfpump",
+  "meta": {
+    "address": "DyuvZPH3fs8TGJkRhKymDEoDRnffHF7R6RbYFVkfpump",
+    "name": "Elon Musk",
+    "symbol": "Satoshi",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FdZ5siQPEwrpz7aVj7MhHxuwUqBZrT3RLPVV49W3CS8w",
+      "dex": "pumpswap",
+      "name": "Satoshi / SOL",
+      "reserveUsd": 1752.9135,
+      "baseTokenAddress": "DyuvZPH3fs8TGJkRhKymDEoDRnffHF7R6RbYFVkfpump",
+      "createdAt": "2026-11-05T13:08:07Z"
+    },
+    {
+      "address": "2QZiw3eGrxC8R9799YhgdLgj9gANRB169RYgkqaPW84a",
+      "dex": "pump-fun",
+      "name": "Satoshi / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DyuvZPH3fs8TGJkRhKymDEoDRnffHF7R6RbYFVkfpump",
+      "createdAt": "2026-11-05T13:03:07Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

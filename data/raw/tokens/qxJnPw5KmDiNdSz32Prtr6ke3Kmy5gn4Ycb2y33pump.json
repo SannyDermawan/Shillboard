@@ -1,0 +1,38 @@
+{
+  "address": "qxJnPw5KmDiNdSz32Prtr6ke3Kmy5gn4Ycb2y33pump",
+  "kind": "token",
+  "mint": "qxJnPw5KmDiNdSz32Prtr6ke3Kmy5gn4Ycb2y33pump",
+  "meta": {
+    "address": "qxJnPw5KmDiNdSz32Prtr6ke3Kmy5gn4Ycb2y33pump",
+    "name": "zakura cat",
+    "symbol": "ZKAT",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "HsCTGrhL2PaHCpYva9fJyFkydYYN19py9PVSFTmvcN91",
+      "dex": "pumpswap",
+      "name": "ZKAT / SOL",
+      "reserveUsd": 1167.7581,
+      "baseTokenAddress": "qxJnPw5KmDiNdSz32Prtr6ke3Kmy5gn4Ycb2y33pump",
+      "createdAt": "2026-12-04T19:55:25Z"
+    },
+    {
+      "address": "FXDUBTLw16wjGct4fdn2nV9D5PmBrfjLyz2QzG8efg5t",
+      "dex": "meteora-damm-v2",
+      "name": "ZKAT / SOL",
+      "reserveUsd": 3.99811976086219e-7,
+      "baseTokenAddress": "qxJnPw5KmDiNdSz32Prtr6ke3Kmy5gn4Ycb2y33pump",
+      "createdAt": "2026-12-04T19:56:00Z"
+    },
+    {
+      "address": "BRU4K4VBhMkmFTcknXdz9GP9qnorhBrLq8LgY9Kgd7fs",
+      "dex": "pump-fun",
+      "name": "ZKAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "qxJnPw5KmDiNdSz32Prtr6ke3Kmy5gn4Ycb2y33pump",
+      "createdAt": "2026-12-04T19:53:30Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

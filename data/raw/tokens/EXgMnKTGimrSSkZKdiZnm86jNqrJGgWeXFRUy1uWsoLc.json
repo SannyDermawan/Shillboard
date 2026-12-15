@@ -1,0 +1,38 @@
+{
+  "address": "EXgMnKTGimrSSkZKdiZnm86jNqrJGgWeXFRUy1uWsoLc",
+  "kind": "token",
+  "mint": "EXgMnKTGimrSSkZKdiZnm86jNqrJGgWeXFRUy1uWsoLc",
+  "meta": {
+    "address": "EXgMnKTGimrSSkZKdiZnm86jNqrJGgWeXFRUy1uWsoLc",
+    "name": "Solana Classic",
+    "symbol": "SOLC",
+    "imageUrl": "https://assets.geckoterminal.com/yxz84cbxr5mtk6eb4ohd8k1dtf5n"
+  },
+  "pools": [
+    {
+      "address": "5aArpv3BeLSUbNNaRiz7tK1XXYXhs74HojeghQDBYy9M",
+      "dex": "pumpswap",
+      "name": "SOLC / SOL",
+      "reserveUsd": 1228.2694,
+      "baseTokenAddress": "EXgMnKTGimrSSkZKdiZnm86jNqrJGgWeXFRUy1uWsoLc",
+      "createdAt": "2026-11-08T03:24:15Z"
+    },
+    {
+      "address": "E5V7m1wADa1dnFJkuC84dLziDqzkWkTusmD2KMGTwT8E",
+      "dex": "pump-fun",
+      "name": "SOLC / SOLC",
+      "reserveUsd": 1225.0987,
+      "baseTokenAddress": "9oSRWV9at1UbD7F81SqRk7fBgg23TjNrXWwJJjSZpump",
+      "createdAt": "2026-11-08T03:24:41Z"
+    },
+    {
+      "address": "HgAhZth4A8J22eq5r9mbebq43Nzgi1FSybPhhPeZRGWC",
+      "dex": "pump-fun",
+      "name": "SOLC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EXgMnKTGimrSSkZKdiZnm86jNqrJGgWeXFRUy1uWsoLc",
+      "createdAt": "2026-11-08T02:59:24Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

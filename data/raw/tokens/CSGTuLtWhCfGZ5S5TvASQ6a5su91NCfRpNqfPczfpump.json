@@ -1,0 +1,46 @@
+{
+  "address": "CSGTuLtWhCfGZ5S5TvASQ6a5su91NCfRpNqfPczfpump",
+  "kind": "token",
+  "mint": "CSGTuLtWhCfGZ5S5TvASQ6a5su91NCfRpNqfPczfpump",
+  "meta": {
+    "address": "CSGTuLtWhCfGZ5S5TvASQ6a5su91NCfRpNqfPczfpump",
+    "name": "House Of God",
+    "symbol": "GODHOUSE",
+    "imageUrl": "https://assets.geckoterminal.com/apchjrnkl9x55dc2nfrl9fxr8dfi"
+  },
+  "pools": [
+    {
+      "address": "5VGuzRNW9uzQUo5HbkWyFvH8A43VxPLtES6uB32xDqBq",
+      "dex": "pumpswap",
+      "name": "GODHOUSE / SOL",
+      "reserveUsd": 1368.2318,
+      "baseTokenAddress": "CSGTuLtWhCfGZ5S5TvASQ6a5su91NCfRpNqfPczfpump",
+      "createdAt": "2026-11-02T21:03:29Z"
+    },
+    {
+      "address": "fvjHdtXMgha9DfRSWG2F1WtqyTWgDeYTvyvrrX3o99Y",
+      "dex": "pump-fun",
+      "name": "GODHOUSE / GODHOUSE",
+      "reserveUsd": 432.0537,
+      "baseTokenAddress": "AKuxpTt39jfNd42dguEQejC7N6BPF557QGrHuPGspump",
+      "createdAt": "2026-11-02T21:17:05Z"
+    },
+    {
+      "address": "EGRQ9p1HqqYYKFfBuBJaFRc4RczHcoyUffNzVuNHsM9k",
+      "dex": "pump-fun",
+      "name": "MILLI / GODHOUSE",
+      "reserveUsd": 39.2402,
+      "baseTokenAddress": "7Gj23cXpr7e4kxL3ADW888sPFC1TQFYJ2wAfSyRhpump",
+      "createdAt": "2026-11-02T21:04:31Z"
+    },
+    {
+      "address": "A4qsXbTByAnBCdF22gYbU83Kz9AfdUSXedtGQzpJzBg",
+      "dex": "pump-fun",
+      "name": "GODHOUSE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CSGTuLtWhCfGZ5S5TvASQ6a5su91NCfRpNqfPczfpump",
+      "createdAt": "2026-11-02T20:34:37Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

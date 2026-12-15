@@ -1,0 +1,38 @@
+{
+  "address": "C7R6UUik8qiaFF8fTz4cC2r5AxPMauMs9d2S8kKspump",
+  "kind": "token",
+  "mint": "C7R6UUik8qiaFF8fTz4cC2r5AxPMauMs9d2S8kKspump",
+  "meta": {
+    "address": "C7R6UUik8qiaFF8fTz4cC2r5AxPMauMs9d2S8kKspump",
+    "name": "Elysion Cat",
+    "symbol": "ECAT",
+    "imageUrl": "https://assets.geckoterminal.com/exz2h13humt1155tdrw86rswt073"
+  },
+  "pools": [
+    {
+      "address": "BM5rmNTy74zY6Qgq3sQpdKNKF3X5NEG9jVo3gYjdJedf",
+      "dex": "pumpswap",
+      "name": "ECAT / SOL",
+      "reserveUsd": 1314.1221,
+      "baseTokenAddress": "C7R6UUik8qiaFF8fTz4cC2r5AxPMauMs9d2S8kKspump",
+      "createdAt": "2026-11-08T18:11:08Z"
+    },
+    {
+      "address": "4SPYL3YkyE524PWchYWWYB5jWYykX1mNhu4XyUcxyEB8",
+      "dex": "meteora-damm-v2",
+      "name": "ECAT / SOL",
+      "reserveUsd": 3.57275515590948e-7,
+      "baseTokenAddress": "C7R6UUik8qiaFF8fTz4cC2r5AxPMauMs9d2S8kKspump",
+      "createdAt": "2026-11-08T18:18:38Z"
+    },
+    {
+      "address": "3dvZXHrAEuaLPuPdvWW1Fqnvcr9pre3wTdtgxe2ABEjT",
+      "dex": "pump-fun",
+      "name": "ECAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "C7R6UUik8qiaFF8fTz4cC2r5AxPMauMs9d2S8kKspump",
+      "createdAt": "2026-11-08T18:11:08Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

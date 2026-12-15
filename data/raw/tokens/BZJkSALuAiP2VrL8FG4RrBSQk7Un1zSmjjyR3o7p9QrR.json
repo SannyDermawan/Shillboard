@@ -1,0 +1,38 @@
+{
+  "address": "BZJkSALuAiP2VrL8FG4RrBSQk7Un1zSmjjyR3o7p9QrR",
+  "kind": "token",
+  "mint": "BZJkSALuAiP2VrL8FG4RrBSQk7Un1zSmjjyR3o7p9QrR",
+  "meta": {
+    "address": "BZJkSALuAiP2VrL8FG4RrBSQk7Un1zSmjjyR3o7p9QrR",
+    "name": "Official Donald Tusk",
+    "symbol": "TUSK",
+    "imageUrl": "https://assets.geckoterminal.com/b7bgqyz9ayjiaw3bt3ea3ccktz6h"
+  },
+  "pools": [
+    {
+      "address": "7k2wMxB5oNhUp17r5kmoJ4poqY116RqSHPSoPCEk2pWw",
+      "dex": "meteora-damm-v2",
+      "name": "TUSK / SOL",
+      "reserveUsd": 0.0144,
+      "baseTokenAddress": "BZJkSALuAiP2VrL8FG4RrBSQk7Un1zSmjjyR3o7p9QrR",
+      "createdAt": "2026-10-31T01:45:07Z"
+    },
+    {
+      "address": "ABQXT4kgk6NGjHwpD1L1mgQxYpywzKkoqMvXpqW22Ptq",
+      "dex": "pumpswap",
+      "name": "TUSK / SOL",
+      "reserveUsd": 5.59918298023792e-7,
+      "baseTokenAddress": "BZJkSALuAiP2VrL8FG4RrBSQk7Un1zSmjjyR3o7p9QrR",
+      "createdAt": "2026-10-31T01:45:08Z"
+    },
+    {
+      "address": "8znQUJJBbzPXsD5TppwgCppgyVPtsbH6N1KFXtA83ZrN",
+      "dex": "meteora-dbc",
+      "name": "TUSK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BZJkSALuAiP2VrL8FG4RrBSQk7Un1zSmjjyR3o7p9QrR",
+      "createdAt": "2026-10-31T01:45:07Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

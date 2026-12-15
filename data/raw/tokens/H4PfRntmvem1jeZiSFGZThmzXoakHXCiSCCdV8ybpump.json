@@ -1,0 +1,30 @@
+{
+  "address": "H4PfRntmvem1jeZiSFGZThmzXoakHXCiSCCdV8ybpump",
+  "kind": "token",
+  "mint": "H4PfRntmvem1jeZiSFGZThmzXoakHXCiSCCdV8ybpump",
+  "meta": {
+    "address": "H4PfRntmvem1jeZiSFGZThmzXoakHXCiSCCdV8ybpump",
+    "name": "just a memecoin",
+    "symbol": "MEMECOIN",
+    "imageUrl": "https://assets.geckoterminal.com/l1f5s6so7edv97be3cszwwbfc48k"
+  },
+  "pools": [
+    {
+      "address": "F1dXNaehvM9RDpX8CxN7939Zk2nFtSALSmXbjnawyQCd",
+      "dex": "pumpswap",
+      "name": "MEMECOIN / SOL",
+      "reserveUsd": 1402.0113,
+      "baseTokenAddress": "H4PfRntmvem1jeZiSFGZThmzXoakHXCiSCCdV8ybpump",
+      "createdAt": "2026-11-03T21:21:26Z"
+    },
+    {
+      "address": "6gJNJQ4qgEUJjnUGkDdFMVhoL7j8E1xQbd1xdrsKsi5Z",
+      "dex": "pump-fun",
+      "name": "MEMECOIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "H4PfRntmvem1jeZiSFGZThmzXoakHXCiSCCdV8ybpump",
+      "createdAt": "2026-11-01T21:56:46Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "CTYV1T3bhRUMATLjnj1fNzBJo44oqVjq1qT5PTpvpump",
+  "kind": "token",
+  "mint": "CTYV1T3bhRUMATLjnj1fNzBJo44oqVjq1qT5PTpvpump",
+  "meta": {
+    "address": "CTYV1T3bhRUMATLjnj1fNzBJo44oqVjq1qT5PTpvpump",
+    "name": "Just tail",
+    "symbol": "Tail",
+    "imageUrl": "https://assets.geckoterminal.com/jm6fyhehsn7l2kt7husaq0op2w84"
+  },
+  "pools": [
+    {
+      "address": "39xWxrdExmLRPtMSqhzm6xHgnRyYfzqJw6d4oeEjdYw1",
+      "dex": "pumpswap",
+      "name": "Tail / SOL",
+      "reserveUsd": 1704.6312,
+      "baseTokenAddress": "CTYV1T3bhRUMATLjnj1fNzBJo44oqVjq1qT5PTpvpump",
+      "createdAt": "2026-11-02T21:11:32Z"
+    },
+    {
+      "address": "GyLrJ4voxrrMWGRe86N411BGYewNoRVq3kdZYPchoQZ2",
+      "dex": "pump-fun",
+      "name": "Tail / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CTYV1T3bhRUMATLjnj1fNzBJo44oqVjq1qT5PTpvpump",
+      "createdAt": "2026-11-02T21:04:44Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "6AvBoqADnMTdWnVy36WNntjd9xjvuTYfaxK2C4gWpump",
+  "kind": "token",
+  "mint": "6AvBoqADnMTdWnVy36WNntjd9xjvuTYfaxK2C4gWpump",
+  "meta": {
+    "address": "6AvBoqADnMTdWnVy36WNntjd9xjvuTYfaxK2C4gWpump",
+    "name": "WOKEDOGE",
+    "symbol": "WOKEDOGE",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "BQEyPQymnQUSe4ou1RCPJ7CwS43UafpLskjeFSv135bK",
+      "dex": "pumpswap",
+      "name": "WOKEDOGE / SOL",
+      "reserveUsd": 1430.5455,
+      "baseTokenAddress": "6AvBoqADnMTdWnVy36WNntjd9xjvuTYfaxK2C4gWpump",
+      "createdAt": "2026-10-31T20:26:53Z"
+    },
+    {
+      "address": "5K2a2Uz2txfDrZuYGHpZXFtFDsxTksXN5CAXfxEoq1sN",
+      "dex": "pump-fun",
+      "name": "WOKEDOGE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6AvBoqADnMTdWnVy36WNntjd9xjvuTYfaxK2C4gWpump",
+      "createdAt": "2026-10-31T20:20:25Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

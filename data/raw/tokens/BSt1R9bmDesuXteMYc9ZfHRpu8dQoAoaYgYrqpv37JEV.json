@@ -1,0 +1,46 @@
+{
+  "address": "BSt1R9bmDesuXteMYc9ZfHRpu8dQoAoaYgYrqpv37JEV",
+  "kind": "token",
+  "mint": "BSt1R9bmDesuXteMYc9ZfHRpu8dQoAoaYgYrqpv37JEV",
+  "meta": {
+    "address": "BSt1R9bmDesuXteMYc9ZfHRpu8dQoAoaYgYrqpv37JEV",
+    "name": "peg",
+    "symbol": "peg",
+    "imageUrl": "https://assets.geckoterminal.com/qvmzqncy07oji7czwf8cmweyihvt"
+  },
+  "pools": [
+    {
+      "address": "82FU5fJSHgkkzsx5upcm6oJYXHEtE7LBV8duZHrmiEFb",
+      "dex": "raydium",
+      "name": "peg / USDT",
+      "reserveUsd": 2842.0848,
+      "baseTokenAddress": "BSt1R9bmDesuXteMYc9ZfHRpu8dQoAoaYgYrqpv37JEV",
+      "createdAt": "2026-12-04T23:28:03Z"
+    },
+    {
+      "address": "EXUmboKb388bzS9L4ktnGFdWCgsti7vMjHCFgsvgEgb6",
+      "dex": "meteora-dlmm-pro",
+      "name": "peg / SOL",
+      "reserveUsd": 1.056,
+      "baseTokenAddress": "BSt1R9bmDesuXteMYc9ZfHRpu8dQoAoaYgYrqpv37JEV",
+      "createdAt": "2026-12-04T23:34:49Z"
+    },
+    {
+      "address": "4ipLLHbgYt73qFG2s6URBczKXXrHKn79jAVGfrGvqYSw",
+      "dex": "meteora-damm-v2",
+      "name": "peg / SOL",
+      "reserveUsd": 3.08589105455172e-7,
+      "baseTokenAddress": "BSt1R9bmDesuXteMYc9ZfHRpu8dQoAoaYgYrqpv37JEV",
+      "createdAt": "2026-12-04T23:50:18Z"
+    },
+    {
+      "address": "3MvW4Q6NyNtGTTPTX6VUSX4xpijVAEYPycSd67b55gGu",
+      "dex": "stonkfun",
+      "name": "peg / USDT",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BSt1R9bmDesuXteMYc9ZfHRpu8dQoAoaYgYrqpv37JEV",
+      "createdAt": "2026-12-04T23:26:03Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

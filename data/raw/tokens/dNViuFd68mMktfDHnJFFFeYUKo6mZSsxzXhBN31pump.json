@@ -1,0 +1,38 @@
+{
+  "address": "dNViuFd68mMktfDHnJFFFeYUKo6mZSsxzXhBN31pump",
+  "kind": "token",
+  "mint": "dNViuFd68mMktfDHnJFFFeYUKo6mZSsxzXhBN31pump",
+  "meta": {
+    "address": "dNViuFd68mMktfDHnJFFFeYUKo6mZSsxzXhBN31pump",
+    "name": "Pumpkin",
+    "symbol": "PUMPKIN",
+    "imageUrl": "https://assets.geckoterminal.com/i1og1b2mqwm29o6vcvp9360l5gin"
+  },
+  "pools": [
+    {
+      "address": "HaBy38VXaSxbH9a5LqdhsLeDq9zkrtcv6AZW4VjWiRjn",
+      "dex": "pumpswap",
+      "name": "PUMPKIN / PUMP",
+      "reserveUsd": 1454.4223,
+      "baseTokenAddress": "dNViuFd68mMktfDHnJFFFeYUKo6mZSsxzXhBN31pump",
+      "createdAt": "2026-10-31T17:22:01Z"
+    },
+    {
+      "address": "G9LgnLZGYXohh2XRZhfnZ3St3jpmfeDyJ9BpHfg8iEGn",
+      "dex": "meteora-damm-v2",
+      "name": "PUMPKIN / SOL",
+      "reserveUsd": 4.78542408479545e-7,
+      "baseTokenAddress": "dNViuFd68mMktfDHnJFFFeYUKo6mZSsxzXhBN31pump",
+      "createdAt": "2026-10-31T17:25:53Z"
+    },
+    {
+      "address": "3SUiiqmd8efUXs9EhPKij6jPdCXkioepGSvYeeyA393q",
+      "dex": "pump-fun",
+      "name": "PUMPKIN / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "dNViuFd68mMktfDHnJFFFeYUKo6mZSsxzXhBN31pump",
+      "createdAt": "2026-10-31T16:43:39Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

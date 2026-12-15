@@ -1,0 +1,30 @@
+{
+  "address": "KJEGTVnx8cTQSkDWU4J9YSVpAC8iZCSiRhfX15gpump",
+  "kind": "token",
+  "mint": "KJEGTVnx8cTQSkDWU4J9YSVpAC8iZCSiRhfX15gpump",
+  "meta": {
+    "address": "KJEGTVnx8cTQSkDWU4J9YSVpAC8iZCSiRhfX15gpump",
+    "name": "Pump Quantum Fepe",
+    "symbol": "FEPE",
+    "imageUrl": "https://assets.geckoterminal.com/6nywncikz146gyjqtaiu4kqjguh9"
+  },
+  "pools": [
+    {
+      "address": "5kY7NnJQwNjT9nDtCXaFGge6GHt9CbvdGELZz3f3enbs",
+      "dex": "pumpswap",
+      "name": "FEPE / SOL",
+      "reserveUsd": 1078.677,
+      "baseTokenAddress": "KJEGTVnx8cTQSkDWU4J9YSVpAC8iZCSiRhfX15gpump",
+      "createdAt": "2026-12-05T05:25:29Z"
+    },
+    {
+      "address": "UVqQkaHuQWg8WWG8DodGw3pQKR74kEigqqeajButHtx",
+      "dex": "pump-fun",
+      "name": "FEPE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "KJEGTVnx8cTQSkDWU4J9YSVpAC8iZCSiRhfX15gpump",
+      "createdAt": "2026-12-05T05:18:37Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

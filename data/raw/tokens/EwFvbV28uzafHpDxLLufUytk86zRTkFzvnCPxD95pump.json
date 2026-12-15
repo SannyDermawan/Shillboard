@@ -1,0 +1,30 @@
+{
+  "address": "EwFvbV28uzafHpDxLLufUytk86zRTkFzvnCPxD95pump",
+  "kind": "token",
+  "mint": "EwFvbV28uzafHpDxLLufUytk86zRTkFzvnCPxD95pump",
+  "meta": {
+    "address": "EwFvbV28uzafHpDxLLufUytk86zRTkFzvnCPxD95pump",
+    "name": "EvilGPT",
+    "symbol": "EvilGPT",
+    "imageUrl": "https://assets.geckoterminal.com/ku1ikabdgu846jfltg89ftdhnnkw"
+  },
+  "pools": [
+    {
+      "address": "5dijVdJhmSEcPX5Eu6qhusGSB2ZvpMpQeEUiMSfdgudW",
+      "dex": "pumpswap",
+      "name": "EvilGPT / SOL",
+      "reserveUsd": 1221.4986,
+      "baseTokenAddress": "EwFvbV28uzafHpDxLLufUytk86zRTkFzvnCPxD95pump",
+      "createdAt": "2026-11-05T21:53:37Z"
+    },
+    {
+      "address": "8f9vtwTtY2Nwr1vF88zpRDag849eiaJ9xp2n3MuaxuXC",
+      "dex": "pump-fun",
+      "name": "EvilGPT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EwFvbV28uzafHpDxLLufUytk86zRTkFzvnCPxD95pump",
+      "createdAt": "2026-11-05T21:48:31Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

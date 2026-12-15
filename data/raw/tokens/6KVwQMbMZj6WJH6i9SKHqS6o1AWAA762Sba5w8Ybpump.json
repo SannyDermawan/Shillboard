@@ -1,0 +1,30 @@
+{
+  "address": "6KVwQMbMZj6WJH6i9SKHqS6o1AWAA762Sba5w8Ybpump",
+  "kind": "token",
+  "mint": "6KVwQMbMZj6WJH6i9SKHqS6o1AWAA762Sba5w8Ybpump",
+  "meta": {
+    "address": "6KVwQMbMZj6WJH6i9SKHqS6o1AWAA762Sba5w8Ybpump",
+    "name": "Cogecoin",
+    "symbol": "COGE",
+    "imageUrl": "https://assets.geckoterminal.com/6oqitmqqkj6lawr1e2joaj5efm4q"
+  },
+  "pools": [
+    {
+      "address": "C2awbJKaR5WCZoQyFE8TtvgQySDVgDbSUYJy4dTfUgae",
+      "dex": "pumpswap",
+      "name": "COGE / SOL",
+      "reserveUsd": 1398.4933,
+      "baseTokenAddress": "6KVwQMbMZj6WJH6i9SKHqS6o1AWAA762Sba5w8Ybpump",
+      "createdAt": "2026-11-05T18:47:18Z"
+    },
+    {
+      "address": "2rWxwdE4dfMkEoBriNpCNnvQrtJv1EGNxYpcUN8TqLsi",
+      "dex": "pump-fun",
+      "name": "COGE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6KVwQMbMZj6WJH6i9SKHqS6o1AWAA762Sba5w8Ybpump",
+      "createdAt": "2026-11-05T18:43:48Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

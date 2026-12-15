@@ -1,0 +1,30 @@
+{
+  "address": "HsbaxVYQuGmjp9iigLwVCeqcJLXq71fjXpM92Z3mpump",
+  "kind": "token",
+  "mint": "HsbaxVYQuGmjp9iigLwVCeqcJLXq71fjXpM92Z3mpump",
+  "meta": {
+    "address": "HsbaxVYQuGmjp9iigLwVCeqcJLXq71fjXpM92Z3mpump",
+    "name": "This coin is from 2027",
+    "symbol": "2027COIN",
+    "imageUrl": "https://assets.geckoterminal.com/j8brx2g8ximnlxd1eldcafvlwxtj"
+  },
+  "pools": [
+    {
+      "address": "J9ZiHrQoKHNbENA81YJK7LKU4uyuTW4atvvxKHGvWCAw",
+      "dex": "pumpswap",
+      "name": "2027COIN / SOL",
+      "reserveUsd": 1423.7961,
+      "baseTokenAddress": "HsbaxVYQuGmjp9iigLwVCeqcJLXq71fjXpM92Z3mpump",
+      "createdAt": "2026-11-05T13:34:57Z"
+    },
+    {
+      "address": "JBz63wnJUKAenXERwYnh3fxccnZqJCvH2ioEd1mm8M7F",
+      "dex": "pump-fun",
+      "name": "2027COIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HsbaxVYQuGmjp9iigLwVCeqcJLXq71fjXpM92Z3mpump",
+      "createdAt": "2026-11-05T13:28:13Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

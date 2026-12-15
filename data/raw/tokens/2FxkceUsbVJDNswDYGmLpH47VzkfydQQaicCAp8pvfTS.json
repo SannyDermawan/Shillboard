@@ -1,0 +1,38 @@
+{
+  "address": "2FxkceUsbVJDNswDYGmLpH47VzkfydQQaicCAp8pvfTS",
+  "kind": "token",
+  "mint": "2FxkceUsbVJDNswDYGmLpH47VzkfydQQaicCAp8pvfTS",
+  "meta": {
+    "address": "2FxkceUsbVJDNswDYGmLpH47VzkfydQQaicCAp8pvfTS",
+    "name": "World War III",
+    "symbol": "WWIII",
+    "imageUrl": "https://assets.geckoterminal.com/f5omsnddj8lvefdu0lx5vw72mtb2"
+  },
+  "pools": [
+    {
+      "address": "A2A5aCb1E7MKndVLYmAgUA1YWigv1pEaAwN6DRQzjjJJ",
+      "dex": "pumpswap",
+      "name": "WWIII / SOL",
+      "reserveUsd": 23374.5743,
+      "baseTokenAddress": "2FxkceUsbVJDNswDYGmLpH47VzkfydQQaicCAp8pvfTS",
+      "createdAt": "2026-11-02T08:08:46Z"
+    },
+    {
+      "address": "ELVsWsSaf9AuGwnsvPCyRBYNYZf7dbggpF4gwWUW7paw",
+      "dex": "meteora-damm-v2",
+      "name": "WWIII / SOL",
+      "reserveUsd": 0.0142,
+      "baseTokenAddress": "2FxkceUsbVJDNswDYGmLpH47VzkfydQQaicCAp8pvfTS",
+      "createdAt": "2026-11-02T08:08:45Z"
+    },
+    {
+      "address": "4yAJwnowFj9RZd6D1jDnP55mGRLAetdA1Y2WhbF91N2Q",
+      "dex": "meteora-dbc",
+      "name": "WWIII / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2FxkceUsbVJDNswDYGmLpH47VzkfydQQaicCAp8pvfTS",
+      "createdAt": "2026-11-02T08:08:45Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

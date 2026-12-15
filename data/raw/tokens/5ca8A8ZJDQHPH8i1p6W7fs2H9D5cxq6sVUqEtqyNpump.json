@@ -1,0 +1,38 @@
+{
+  "address": "5ca8A8ZJDQHPH8i1p6W7fs2H9D5cxq6sVUqEtqyNpump",
+  "kind": "token",
+  "mint": "5ca8A8ZJDQHPH8i1p6W7fs2H9D5cxq6sVUqEtqyNpump",
+  "meta": {
+    "address": "5ca8A8ZJDQHPH8i1p6W7fs2H9D5cxq6sVUqEtqyNpump",
+    "name": "Glazecoin",
+    "symbol": "GLAZE",
+    "imageUrl": "https://assets.geckoterminal.com/355ajomc4w6u91rh45zf81rh9060"
+  },
+  "pools": [
+    {
+      "address": "6pwvnk4R3PUxnNqvZMx3ZK6yt1dXyGXjTHJ9SrZWLCZ7",
+      "dex": "meteora-damm-v2",
+      "name": "GLAZE / SOL",
+      "reserveUsd": 0.00000619224342909367,
+      "baseTokenAddress": "5ca8A8ZJDQHPH8i1p6W7fs2H9D5cxq6sVUqEtqyNpump",
+      "createdAt": "2026-11-06T15:17:14Z"
+    },
+    {
+      "address": "6nLFHs4bTgqdfJur1XYW99FHyvEeJPDMFvtM6w9yXuzJ",
+      "dex": "meteora-damm-v2",
+      "name": "GLAZE / SOL",
+      "reserveUsd": 5.42441224055793e-7,
+      "baseTokenAddress": "5ca8A8ZJDQHPH8i1p6W7fs2H9D5cxq6sVUqEtqyNpump",
+      "createdAt": "2026-11-06T13:27:00Z"
+    },
+    {
+      "address": "7AnjWPZMRdPBx2eMs7yGYGFL5oePRM3DUWD2UpTLpu4C",
+      "dex": "pump-fun",
+      "name": "GLAZE / DNUT",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5ca8A8ZJDQHPH8i1p6W7fs2H9D5cxq6sVUqEtqyNpump",
+      "createdAt": "2026-11-06T13:13:18Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "9okwT7syLTFXDv4W64Xp7QUgTx6yKE82SDjzitHNpump",
+  "kind": "token",
+  "mint": "9okwT7syLTFXDv4W64Xp7QUgTx6yKE82SDjzitHNpump",
+  "meta": {
+    "address": "9okwT7syLTFXDv4W64Xp7QUgTx6yKE82SDjzitHNpump",
+    "name": "Ocarina of Time",
+    "symbol": "ZELDA",
+    "imageUrl": "https://assets.geckoterminal.com/506s184bf9tjn5kxwqurxf9ct9n1"
+  },
+  "pools": [
+    {
+      "address": "GjUqaii4SVwiNLP2T9x5ce4uMAuGmZKKfLmdvt4az3Jm",
+      "dex": "pumpswap",
+      "name": "ZELDA / SOL",
+      "reserveUsd": 1540.9318,
+      "baseTokenAddress": "9okwT7syLTFXDv4W64Xp7QUgTx6yKE82SDjzitHNpump",
+      "createdAt": "2026-11-05T08:21:39Z"
+    },
+    {
+      "address": "B16Yj5Xwj2ZN8Hm71RminU6ubJqsWHqDtW5hDGSuW797",
+      "dex": "pump-fun",
+      "name": "ZELDA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9okwT7syLTFXDv4W64Xp7QUgTx6yKE82SDjzitHNpump",
+      "createdAt": "2026-11-05T08:21:39Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

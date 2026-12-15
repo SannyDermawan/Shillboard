@@ -1,0 +1,30 @@
+{
+  "address": "B9ZyM1ThanipJMw1c5Za9dvyPjbiPGtHgxt7uLW7pump",
+  "kind": "token",
+  "mint": "B9ZyM1ThanipJMw1c5Za9dvyPjbiPGtHgxt7uLW7pump",
+  "meta": {
+    "address": "B9ZyM1ThanipJMw1c5Za9dvyPjbiPGtHgxt7uLW7pump",
+    "name": "Ugly Stupid Duck Coin",
+    "symbol": "USDC",
+    "imageUrl": "https://assets.geckoterminal.com/il0ktg0qqerkm3ej8nzziyudks3c"
+  },
+  "pools": [
+    {
+      "address": "41FzZLR8nHHqWvmeB4WdufGnU4xBR5MYfjrvrA9y4yBm",
+      "dex": "pumpswap",
+      "name": "USDC / SOL",
+      "reserveUsd": 1117.7694,
+      "baseTokenAddress": "B9ZyM1ThanipJMw1c5Za9dvyPjbiPGtHgxt7uLW7pump",
+      "createdAt": "2026-12-15T18:38:27Z"
+    },
+    {
+      "address": "4rnFwHttA62vvhMNhLHRwFP62UHu5oHY1zb3QpcSPLra",
+      "dex": "pump-fun",
+      "name": "USDC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B9ZyM1ThanipJMw1c5Za9dvyPjbiPGtHgxt7uLW7pump",
+      "createdAt": "2026-12-15T18:37:01Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

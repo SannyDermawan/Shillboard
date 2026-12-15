@@ -1,0 +1,30 @@
+{
+  "address": "Bz23Ronsq6z3PZTA9rDi7r17etcuuxNk5YtS6sb3pump",
+  "kind": "token",
+  "mint": "Bz23Ronsq6z3PZTA9rDi7r17etcuuxNk5YtS6sb3pump",
+  "meta": {
+    "address": "Bz23Ronsq6z3PZTA9rDi7r17etcuuxNk5YtS6sb3pump",
+    "name": "GHOST",
+    "symbol": "GHOST",
+    "imageUrl": "https://assets.geckoterminal.com/k6txqzylv81vvbhuei0cwnuzzigd"
+  },
+  "pools": [
+    {
+      "address": "F1aPbCemrodS7Vvar8szZDdNdQLtfdiqL32f7TVtjVGx",
+      "dex": "pumpswap",
+      "name": "GHOST / SOL",
+      "reserveUsd": 1401.036,
+      "baseTokenAddress": "Bz23Ronsq6z3PZTA9rDi7r17etcuuxNk5YtS6sb3pump",
+      "createdAt": "2026-11-06T00:13:40Z"
+    },
+    {
+      "address": "EEooWGuonDNoHPtdqVqbZvkcDjDtnF8iUxjMhzVe9fsx",
+      "dex": "pump-fun",
+      "name": "GHOST / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Bz23Ronsq6z3PZTA9rDi7r17etcuuxNk5YtS6sb3pump",
+      "createdAt": "2026-11-06T00:13:40Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

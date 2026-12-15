@@ -1,0 +1,38 @@
+{
+  "address": "71cqAGDx5omsqaYaXjVEpZKyN4YJ8pRYCjHRwxPjpump",
+  "kind": "token",
+  "mint": "71cqAGDx5omsqaYaXjVEpZKyN4YJ8pRYCjHRwxPjpump",
+  "meta": {
+    "address": "71cqAGDx5omsqaYaXjVEpZKyN4YJ8pRYCjHRwxPjpump",
+    "name": "ジェジェ",
+    "symbol": "Jeje",
+    "imageUrl": "https://assets.geckoterminal.com/qt1qel0pbli7oe2mc9lne70x2ore"
+  },
+  "pools": [
+    {
+      "address": "GtXxNJvs3hysZ2La39fN3JDvYy51mSBjLHs1wNMKf8np",
+      "dex": "pumpswap",
+      "name": "Jeje / SOL",
+      "reserveUsd": 2042.8413,
+      "baseTokenAddress": "71cqAGDx5omsqaYaXjVEpZKyN4YJ8pRYCjHRwxPjpump",
+      "createdAt": "2026-12-08T18:41:03Z"
+    },
+    {
+      "address": "GxSihvPTq7H5UAAG2x6HmPfw7xkKfLwqzkFPq2VawZaR",
+      "dex": "pump-fun",
+      "name": "Bleep Cat / Jeje",
+      "reserveUsd": 942.2479,
+      "baseTokenAddress": "G3DUdhLPAcqy7sswnjmWC4fszKp4Gma3K64JgTFBpump",
+      "createdAt": "2026-12-08T19:07:50Z"
+    },
+    {
+      "address": "6gJs1UxbxN1vve8EUbWpffHY6MpULzU7Tz6w8VfsBQD4",
+      "dex": "pump-fun",
+      "name": "Jeje / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "71cqAGDx5omsqaYaXjVEpZKyN4YJ8pRYCjHRwxPjpump",
+      "createdAt": "2026-12-08T18:30:40Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

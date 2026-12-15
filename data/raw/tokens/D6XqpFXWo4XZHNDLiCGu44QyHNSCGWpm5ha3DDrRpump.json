@@ -1,0 +1,30 @@
+{
+  "address": "D6XqpFXWo4XZHNDLiCGu44QyHNSCGWpm5ha3DDrRpump",
+  "kind": "token",
+  "mint": "D6XqpFXWo4XZHNDLiCGu44QyHNSCGWpm5ha3DDrRpump",
+  "meta": {
+    "address": "D6XqpFXWo4XZHNDLiCGu44QyHNSCGWpm5ha3DDrRpump",
+    "name": "Cyberpunks",
+    "symbol": "Cyberpunks",
+    "imageUrl": "https://assets.geckoterminal.com/60dj67uz8q7qxhf8xtcaeko9dvvf"
+  },
+  "pools": [
+    {
+      "address": "3ZramC9kKXDMQeebXk34TUJfG6159GoxtmL8MRpukqKx",
+      "dex": "pumpswap",
+      "name": "Cyberpunks / SOL",
+      "reserveUsd": 1757.6646,
+      "baseTokenAddress": "D6XqpFXWo4XZHNDLiCGu44QyHNSCGWpm5ha3DDrRpump",
+      "createdAt": "2026-11-02T15:06:22Z"
+    },
+    {
+      "address": "7qFYmo1HKBx5QXuKxV8m3DhXb5feLyn3Y57yNT6be2SX",
+      "dex": "pump-fun",
+      "name": "Cyberpunks / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "D6XqpFXWo4XZHNDLiCGu44QyHNSCGWpm5ha3DDrRpump",
+      "createdAt": "2026-11-02T15:04:23Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

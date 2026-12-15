@@ -1,0 +1,38 @@
+{
+  "address": "31Lddm2WbW1WJ31Tb4aHUW3nA9Q7dTfpazerNDLdpump",
+  "kind": "token",
+  "mint": "31Lddm2WbW1WJ31Tb4aHUW3nA9Q7dTfpazerNDLdpump",
+  "meta": {
+    "address": "31Lddm2WbW1WJ31Tb4aHUW3nA9Q7dTfpazerNDLdpump",
+    "name": "Memecoin",
+    "symbol": "Memecoin",
+    "imageUrl": "https://assets.geckoterminal.com/7ke3mhcak7a9fkk6g4q2vfa1v0r3"
+  },
+  "pools": [
+    {
+      "address": "5A7mtT5yCDotMySEY4JjxExAw1uaBUf1WcrSurNpFfG6",
+      "dex": "pumpswap",
+      "name": "Memecoin / SOL",
+      "reserveUsd": 1536.9701,
+      "baseTokenAddress": "31Lddm2WbW1WJ31Tb4aHUW3nA9Q7dTfpazerNDLdpump",
+      "createdAt": "2026-11-08T04:51:36Z"
+    },
+    {
+      "address": "92yVDKNLLzfrFj5hKpjuMm5DoCtFDMc5AgPsBHnMCaeH",
+      "dex": "meteora-damm-v2",
+      "name": "Memecoin / SOL",
+      "reserveUsd": 1.80854977874766e-7,
+      "baseTokenAddress": "31Lddm2WbW1WJ31Tb4aHUW3nA9Q7dTfpazerNDLdpump",
+      "createdAt": "2026-11-06T06:14:57Z"
+    },
+    {
+      "address": "3TzYabWpNhdgdvXz5YG6h3qKadVhYcyp2zBsd9Yqs3Qj",
+      "dex": "pump-fun",
+      "name": "Memecoin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "31Lddm2WbW1WJ31Tb4aHUW3nA9Q7dTfpazerNDLdpump",
+      "createdAt": "2026-11-06T06:13:53Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

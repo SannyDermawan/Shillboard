@@ -1,0 +1,30 @@
+{
+  "address": "CCF6ui6YjjhLaVtuYLH8b5jza8jHathqww5VbrMapump",
+  "kind": "token",
+  "mint": "CCF6ui6YjjhLaVtuYLH8b5jza8jHathqww5VbrMapump",
+  "meta": {
+    "address": "CCF6ui6YjjhLaVtuYLH8b5jza8jHathqww5VbrMapump",
+    "name": "paws at you",
+    "symbol": "paws",
+    "imageUrl": "https://assets.geckoterminal.com/uqkbgg875iw56p7o7se1y2vrv0lj"
+  },
+  "pools": [
+    {
+      "address": "B2Tp5jDkYnwMid2iECsaHPACQV1tsGdWP9cMULv7g5Pr",
+      "dex": "pumpswap",
+      "name": "paws / SOL",
+      "reserveUsd": 1793.5109,
+      "baseTokenAddress": "CCF6ui6YjjhLaVtuYLH8b5jza8jHathqww5VbrMapump",
+      "createdAt": "2026-11-01T09:11:47Z"
+    },
+    {
+      "address": "DDDgKQmiRWWUndM9LNvkrKL6qc3SeQkUrynZ4tXHrkoa",
+      "dex": "pump-fun",
+      "name": "paws / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CCF6ui6YjjhLaVtuYLH8b5jza8jHathqww5VbrMapump",
+      "createdAt": "2026-11-01T09:11:47Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,38 @@
+{
+  "address": "5bYNAh19cRtu6ucUyXGixtkFWGy4FnLy2UnVv1A8T2yq",
+  "kind": "token",
+  "mint": "5bYNAh19cRtu6ucUyXGixtkFWGy4FnLy2UnVv1A8T2yq",
+  "meta": {
+    "address": "5bYNAh19cRtu6ucUyXGixtkFWGy4FnLy2UnVv1A8T2yq",
+    "name": "buy and retire",
+    "symbol": "401K",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "Cdyr38seCWVpbM8w2zfUENfH6srAAYvkLoXPE8zUGfzN",
+      "dex": "meteora-damm-v2",
+      "name": "401K / SOL",
+      "reserveUsd": 0.0266,
+      "baseTokenAddress": "5bYNAh19cRtu6ucUyXGixtkFWGy4FnLy2UnVv1A8T2yq",
+      "createdAt": "2026-11-06T14:34:42Z"
+    },
+    {
+      "address": "4gQ8FM8aK18t1fseAYrD6AXpC9HayiGwg7fyJvaVbg8V",
+      "dex": "pumpswap",
+      "name": "401K / SOL",
+      "reserveUsd": 5.67027302650711e-7,
+      "baseTokenAddress": "5bYNAh19cRtu6ucUyXGixtkFWGy4FnLy2UnVv1A8T2yq",
+      "createdAt": "2026-11-06T14:34:50Z"
+    },
+    {
+      "address": "S4jBphaKzmeS4DXxska1G29mRGp1pK158G83cxhBG6e",
+      "dex": "meteora-dbc",
+      "name": "401K / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5bYNAh19cRtu6ucUyXGixtkFWGy4FnLy2UnVv1A8T2yq",
+      "createdAt": "2026-11-06T14:34:42Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

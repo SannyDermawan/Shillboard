@@ -1,0 +1,54 @@
+{
+  "address": "GqKPuf2wafWL69nigjBcHJ9gvK71zLqH38dYN83ppump",
+  "kind": "token",
+  "mint": "GqKPuf2wafWL69nigjBcHJ9gvK71zLqH38dYN83ppump",
+  "meta": {
+    "address": "GqKPuf2wafWL69nigjBcHJ9gvK71zLqH38dYN83ppump",
+    "name": "Pandacoin",
+    "symbol": "Panda",
+    "imageUrl": "https://assets.geckoterminal.com/7qzanek7h84swt4fyhlol24tkcz5"
+  },
+  "pools": [
+    {
+      "address": "F3zXN7gDQRkR1bikB8TcBi1nFkFjcEeuudYGvRdCgESU",
+      "dex": "pumpswap",
+      "name": "Panda / SOL",
+      "reserveUsd": 1094.9196,
+      "baseTokenAddress": "GqKPuf2wafWL69nigjBcHJ9gvK71zLqH38dYN83ppump",
+      "createdAt": "2026-12-08T05:50:41Z"
+    },
+    {
+      "address": "CUvNNesKYnZfrnZyQ6Ca5EMQcevKqCGnSeFMamZa9E7v",
+      "dex": "pump-fun",
+      "name": "LIANG / Panda",
+      "reserveUsd": 698.7717,
+      "baseTokenAddress": "5MrqdM1P6q6ng2jqBZFw6pQgXeD6BFoUoTtAhAN7pump",
+      "createdAt": "2026-12-08T05:56:50Z"
+    },
+    {
+      "address": "GdNHEzFmL7pWvvURDSZzyUyqjD4vTLC6vdVRQCZwotcN",
+      "dex": "pump-fun",
+      "name": "APM / Panda",
+      "reserveUsd": 78.573,
+      "baseTokenAddress": "2iWSiZAyAV9GV6tPwHtHQb4N78xbFJYXjHKU5tMnpump",
+      "createdAt": "2026-12-08T05:49:56Z"
+    },
+    {
+      "address": "2P7nhgXFuXojtJUi77vt9GbZvyJwppzTbpe2uiBEjfcp",
+      "dex": "pump-fun",
+      "name": "ALM / Panda",
+      "reserveUsd": 36.4088,
+      "baseTokenAddress": "GknaTheYYkLPRyHaK55jNek8KpFoTdvDAGP1Ys8Vpump",
+      "createdAt": "2026-12-08T05:54:21Z"
+    },
+    {
+      "address": "C7xYFuYxSu5KXSYuagwH35Y3Bu9xX6kYCrwd3WKUjqHp",
+      "dex": "pump-fun",
+      "name": "Panda / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GqKPuf2wafWL69nigjBcHJ9gvK71zLqH38dYN83ppump",
+      "createdAt": "2026-12-08T05:43:12Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

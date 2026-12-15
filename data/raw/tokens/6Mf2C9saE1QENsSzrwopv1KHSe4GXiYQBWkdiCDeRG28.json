@@ -1,0 +1,38 @@
+{
+  "address": "6Mf2C9saE1QENsSzrwopv1KHSe4GXiYQBWkdiCDeRG28",
+  "kind": "token",
+  "mint": "6Mf2C9saE1QENsSzrwopv1KHSe4GXiYQBWkdiCDeRG28",
+  "meta": {
+    "address": "6Mf2C9saE1QENsSzrwopv1KHSe4GXiYQBWkdiCDeRG28",
+    "name": "Dr. Patchup",
+    "symbol": "Patchup",
+    "imageUrl": "https://assets.geckoterminal.com/2kfu2c2cz1jnj7nqiccofku9v6on"
+  },
+  "pools": [
+    {
+      "address": "E89aiDiACjBERuun5RMh8hs5fq5MGVimbHw4XJ5DYRJM",
+      "dex": "pumpswap",
+      "name": "Patchup / SOL",
+      "reserveUsd": 33590.9664,
+      "baseTokenAddress": "6Mf2C9saE1QENsSzrwopv1KHSe4GXiYQBWkdiCDeRG28",
+      "createdAt": "2026-12-09T16:35:17Z"
+    },
+    {
+      "address": "6EsUDgtRUbvGyLswu77jCNBrrUYXGniNNpj3RQQnhGTD",
+      "dex": "meteora-damm-v2",
+      "name": "Patchup / SOL",
+      "reserveUsd": 1.4091,
+      "baseTokenAddress": "6Mf2C9saE1QENsSzrwopv1KHSe4GXiYQBWkdiCDeRG28",
+      "createdAt": "2026-12-09T16:35:08Z"
+    },
+    {
+      "address": "FYm3wacj1oLGXEnTcsgUSaQpL487WfGfAZG1G7Ff53um",
+      "dex": "meteora-dbc",
+      "name": "Patchup / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6Mf2C9saE1QENsSzrwopv1KHSe4GXiYQBWkdiCDeRG28",
+      "createdAt": "2026-12-09T16:35:08Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

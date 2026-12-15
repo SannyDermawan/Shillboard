@@ -1,0 +1,30 @@
+{
+  "address": "47CfRhKSnUNdL4GnRTy5tcXiNKqXdua3pDg49Fhipump",
+  "kind": "token",
+  "mint": "47CfRhKSnUNdL4GnRTy5tcXiNKqXdua3pDg49Fhipump",
+  "meta": {
+    "address": "47CfRhKSnUNdL4GnRTy5tcXiNKqXdua3pDg49Fhipump",
+    "name": "TwoIdiots",
+    "symbol": "TWO",
+    "imageUrl": "https://assets.geckoterminal.com/hk0ndrp1r4h11mdhxh0shxy2qule"
+  },
+  "pools": [
+    {
+      "address": "HFdwAVZakqs3mxNTQPYFvjcPsV7z8yGJfjpgtCTHXCSh",
+      "dex": "pumpswap",
+      "name": "TWO / SOL",
+      "reserveUsd": 1122.4639,
+      "baseTokenAddress": "47CfRhKSnUNdL4GnRTy5tcXiNKqXdua3pDg49Fhipump",
+      "createdAt": "2026-12-15T17:56:18Z"
+    },
+    {
+      "address": "BzBfK8kdPTDC2VBLN1urwksfSxeLsVXQA1eQ6bKBVn58",
+      "dex": "pump-fun",
+      "name": "TWO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "47CfRhKSnUNdL4GnRTy5tcXiNKqXdua3pDg49Fhipump",
+      "createdAt": "2026-12-15T17:56:18Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,38 @@
+{
+  "address": "VvRXg7rYm2GVCL9CuP1khhdjHi6EJYiRJiiBBKTpump",
+  "kind": "token",
+  "mint": "VvRXg7rYm2GVCL9CuP1khhdjHi6EJYiRJiiBBKTpump",
+  "meta": {
+    "address": "VvRXg7rYm2GVCL9CuP1khhdjHi6EJYiRJiiBBKTpump",
+    "name": "Missed a Spot",
+    "symbol": "SPOT",
+    "imageUrl": "https://assets.geckoterminal.com/4p5ebw7r4mhu0pvqi64qb01g2hmy"
+  },
+  "pools": [
+    {
+      "address": "ELBUrKVqGB44GrxPcpsSBQKtRjn6R81E7CStUaF7hSAf",
+      "dex": "pumpswap",
+      "name": "SPOT / SOL",
+      "reserveUsd": 1228.256,
+      "baseTokenAddress": "VvRXg7rYm2GVCL9CuP1khhdjHi6EJYiRJiiBBKTpump",
+      "createdAt": "2026-12-04T15:29:08Z"
+    },
+    {
+      "address": "wA1UcVyRCH7EYVG3LcxPzGvC4JxtpYrnKAX7dqMb7MN",
+      "dex": "meteora-damm-v2",
+      "name": "SPOT / SOL",
+      "reserveUsd": 2.46634114942047e-7,
+      "baseTokenAddress": "VvRXg7rYm2GVCL9CuP1khhdjHi6EJYiRJiiBBKTpump",
+      "createdAt": "2026-12-04T15:35:32Z"
+    },
+    {
+      "address": "B4J6TYtf5Yo7uXcVChYNb5yu3rfiwShHpScDceAjBWf7",
+      "dex": "pump-fun",
+      "name": "SPOT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "VvRXg7rYm2GVCL9CuP1khhdjHi6EJYiRJiiBBKTpump",
+      "createdAt": "2026-12-04T15:23:35Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,54 @@
+{
+  "address": "F92cYmoxRaobkAh5VJJstNEEFsEvtkqS86ftXRL7pump",
+  "kind": "token",
+  "mint": "F92cYmoxRaobkAh5VJJstNEEFsEvtkqS86ftXRL7pump",
+  "meta": {
+    "address": "F92cYmoxRaobkAh5VJJstNEEFsEvtkqS86ftXRL7pump",
+    "name": "GTApad",
+    "symbol": "GTAPAD",
+    "imageUrl": "https://assets.geckoterminal.com/2wl58r1bg6vkt44p0xsk8zjglj46"
+  },
+  "pools": [
+    {
+      "address": "FAYTe9XEmHevg1ymgvxey5ALgmap4JcjsojyQLD1NM1n",
+      "dex": "pumpswap",
+      "name": "GTAPAD / SOL",
+      "reserveUsd": 1540.7924,
+      "baseTokenAddress": "F92cYmoxRaobkAh5VJJstNEEFsEvtkqS86ftXRL7pump",
+      "createdAt": "2026-11-04T12:14:13Z"
+    },
+    {
+      "address": "HvwAcpkgGXpGYKS8xfVJKyQxmjQUG1f2KZpbRxd26Mf",
+      "dex": "pump-fun",
+      "name": "GTAPADOGE / GTAPAD",
+      "reserveUsd": 71.8465,
+      "baseTokenAddress": "7os7FSzWynrKMb4zuEV3Ed7yMHmRpCVQiSCMJje4pump",
+      "createdAt": "2026-11-04T11:59:53Z"
+    },
+    {
+      "address": "AnpGu5bJS5gWfzQ4cFBoFJiS4fkrcQrEUgYFVu51h1BT",
+      "dex": "pump-fun",
+      "name": "GTACAT / GTAPAD",
+      "reserveUsd": 63.9624,
+      "baseTokenAddress": "6r91jxvDBiChxaVzZ1kZwokmtMuWyj3bW1EcCLeipump",
+      "createdAt": "2026-11-04T11:57:56Z"
+    },
+    {
+      "address": "iZ918d6hWB3jweLMWybWmxoeaiNauQZsCbzmMsmVRmC",
+      "dex": "pump-fun",
+      "name": "GTACOIN / GTAPAD",
+      "reserveUsd": 60.6375,
+      "baseTokenAddress": "GvXdSoedChdMyLuj1aiehTQsubAnSpzerKkuspEypump",
+      "createdAt": "2026-11-04T12:02:16Z"
+    },
+    {
+      "address": "Bo2TNnZBoSZLNusnPaZrGTWD1yXbCAD4tX9soxW3WTSR",
+      "dex": "pump-fun",
+      "name": "GTAPAD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F92cYmoxRaobkAh5VJJstNEEFsEvtkqS86ftXRL7pump",
+      "createdAt": "2026-11-04T11:53:48Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "EeDcgY6uJXLGKSF22uQKUqCvC8HH7Pc92Hk2qZ6npump",
+  "kind": "token",
+  "mint": "EeDcgY6uJXLGKSF22uQKUqCvC8HH7Pc92Hk2qZ6npump",
+  "meta": {
+    "address": "EeDcgY6uJXLGKSF22uQKUqCvC8HH7Pc92Hk2qZ6npump",
+    "name": "Solarcoin",
+    "symbol": "SOLAR",
+    "imageUrl": "https://assets.geckoterminal.com/9u9ogll8cantaqdug1chaygagw2u"
+  },
+  "pools": [
+    {
+      "address": "6MuhMNCEWspD1eTGukeKRtHuTTW2A7BUWYcvpBEkETsa",
+      "dex": "pumpswap",
+      "name": "SOLAR / SOL",
+      "reserveUsd": 1112.7717,
+      "baseTokenAddress": "EeDcgY6uJXLGKSF22uQKUqCvC8HH7Pc92Hk2qZ6npump",
+      "createdAt": "2026-12-15T16:08:03Z"
+    },
+    {
+      "address": "FasiUd4RQZCWBbAAiqsysuRMkohqBbHcuKSVBD9A75u2",
+      "dex": "pump-fun",
+      "name": "SOLAR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EeDcgY6uJXLGKSF22uQKUqCvC8HH7Pc92Hk2qZ6npump",
+      "createdAt": "2026-12-15T16:04:35Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,38 @@
+{
+  "address": "2VypjrrrsJ5WjEJKDzNLzxzjiLg3uNjtqiFFe1sJpump",
+  "kind": "token",
+  "mint": "2VypjrrrsJ5WjEJKDzNLzxzjiLg3uNjtqiFFe1sJpump",
+  "meta": {
+    "address": "2VypjrrrsJ5WjEJKDzNLzxzjiLg3uNjtqiFFe1sJpump",
+    "name": "phoneuse",
+    "symbol": "phoneuse",
+    "imageUrl": "https://assets.geckoterminal.com/tc5iv0syhb3blx1gvrg8dz0crl2e"
+  },
+  "pools": [
+    {
+      "address": "5PAUdBaZsLmrAPy7R7XtyUkFuogAdvDtAwyRuzvF6hon",
+      "dex": "pumpswap",
+      "name": "phoneuse / SOL",
+      "reserveUsd": 1579.3125,
+      "baseTokenAddress": "2VypjrrrsJ5WjEJKDzNLzxzjiLg3uNjtqiFFe1sJpump",
+      "createdAt": "2026-11-08T03:39:43Z"
+    },
+    {
+      "address": "EyUzuzTCiJ7aZH9DvzDpc3cMQ8qd9tTPU1ZpwHUFVhGg",
+      "dex": "pump-fun",
+      "name": "PUCAT / phoneuse",
+      "reserveUsd": 95.4744,
+      "baseTokenAddress": "91t5oPzDj5BJVtuuJfyBGGVSAphPLGmkLwngSUo2pump",
+      "createdAt": "2026-11-08T04:07:51Z"
+    },
+    {
+      "address": "GzneeyUMDMtRRnHrjFFBFRHw8JX5vYa7VNHZpzFDmymq",
+      "dex": "pump-fun",
+      "name": "phoneuse / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2VypjrrrsJ5WjEJKDzNLzxzjiLg3uNjtqiFFe1sJpump",
+      "createdAt": "2026-11-08T03:18:44Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

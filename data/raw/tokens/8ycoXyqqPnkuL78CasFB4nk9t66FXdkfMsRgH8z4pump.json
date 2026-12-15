@@ -1,0 +1,30 @@
+{
+  "address": "8ycoXyqqPnkuL78CasFB4nk9t66FXdkfMsRgH8z4pump",
+  "kind": "token",
+  "mint": "8ycoXyqqPnkuL78CasFB4nk9t66FXdkfMsRgH8z4pump",
+  "meta": {
+    "address": "8ycoXyqqPnkuL78CasFB4nk9t66FXdkfMsRgH8z4pump",
+    "name": "Gooner Pussy Unit",
+    "symbol": "GPU",
+    "imageUrl": "https://assets.geckoterminal.com/uixymkt69lunkw9c514dx89s9pkp"
+  },
+  "pools": [
+    {
+      "address": "HZkgh3qakNtDrupSVh6gjRMaQftepwxXHg73qXNQANq5",
+      "dex": "pumpswap",
+      "name": "GPU / SOL",
+      "reserveUsd": 1592.5252,
+      "baseTokenAddress": "8ycoXyqqPnkuL78CasFB4nk9t66FXdkfMsRgH8z4pump",
+      "createdAt": "2026-11-09T22:30:06Z"
+    },
+    {
+      "address": "FAnevAxn5zmoGEJWBHJoKsYGaeGMuxfhv1mCceM9Ghn1",
+      "dex": "pump-fun",
+      "name": "GPU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8ycoXyqqPnkuL78CasFB4nk9t66FXdkfMsRgH8z4pump",
+      "createdAt": "2026-11-09T22:30:06Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

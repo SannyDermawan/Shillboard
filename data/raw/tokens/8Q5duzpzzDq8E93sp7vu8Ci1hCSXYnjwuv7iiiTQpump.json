@@ -1,0 +1,30 @@
+{
+  "address": "8Q5duzpzzDq8E93sp7vu8Ci1hCSXYnjwuv7iiiTQpump",
+  "kind": "token",
+  "mint": "8Q5duzpzzDq8E93sp7vu8Ci1hCSXYnjwuv7iiiTQpump",
+  "meta": {
+    "address": "8Q5duzpzzDq8E93sp7vu8Ci1hCSXYnjwuv7iiiTQpump",
+    "name": "peng",
+    "symbol": "peng",
+    "imageUrl": "https://assets.geckoterminal.com/5mgwbpesfh0irik7bcwabxtgmjfm"
+  },
+  "pools": [
+    {
+      "address": "HEHgppyv1GEpavSkw7NzQbW4s5CkiTVWqmvcjUn1CXR",
+      "dex": "pumpswap",
+      "name": "peng / SOL",
+      "reserveUsd": 1431.8441,
+      "baseTokenAddress": "8Q5duzpzzDq8E93sp7vu8Ci1hCSXYnjwuv7iiiTQpump",
+      "createdAt": "2026-11-05T06:47:48Z"
+    },
+    {
+      "address": "EGwP8en21FCXJ3KzjiDHJgQdrQkt2rgyuJPKjq2JERB4",
+      "dex": "pump-fun",
+      "name": "peng / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8Q5duzpzzDq8E93sp7vu8Ci1hCSXYnjwuv7iiiTQpump",
+      "createdAt": "2026-11-05T06:37:06Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

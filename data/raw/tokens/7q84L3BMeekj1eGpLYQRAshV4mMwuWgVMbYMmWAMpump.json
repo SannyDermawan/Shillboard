@@ -1,0 +1,46 @@
+{
+  "address": "7q84L3BMeekj1eGpLYQRAshV4mMwuWgVMbYMmWAMpump",
+  "kind": "token",
+  "mint": "7q84L3BMeekj1eGpLYQRAshV4mMwuWgVMbYMmWAMpump",
+  "meta": {
+    "address": "7q84L3BMeekj1eGpLYQRAshV4mMwuWgVMbYMmWAMpump",
+    "name": "hypha",
+    "symbol": "hypha",
+    "imageUrl": "https://assets.geckoterminal.com/lbfqm4faatx58p5eze5nqlpa86pr"
+  },
+  "pools": [
+    {
+      "address": "969SVgLt47rkW86ntnH3gHyBtjPeTrGqGAwhLXatTTpa",
+      "dex": "pumpswap",
+      "name": "hypha / SOL",
+      "reserveUsd": 1208.6005,
+      "baseTokenAddress": "7q84L3BMeekj1eGpLYQRAshV4mMwuWgVMbYMmWAMpump",
+      "createdAt": "2026-11-03T23:31:21Z"
+    },
+    {
+      "address": "FtYwQAbMrTPgi3a9mUeH8QwTavXEGxmFo8dgQ8VXSv6q",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / hypha",
+      "reserveUsd": 4.757831564e-10,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-11-03T23:32:32Z"
+    },
+    {
+      "address": "8Y3vXU3DPzPanJNiZ1wdYfm1B6hYX6jXJ7kMDjUD1s4d",
+      "dex": "meteora-damm-v2",
+      "name": "hypha / LPPP",
+      "reserveUsd": 9.2205223521872e-11,
+      "baseTokenAddress": "7q84L3BMeekj1eGpLYQRAshV4mMwuWgVMbYMmWAMpump",
+      "createdAt": "2026-11-03T23:40:18Z"
+    },
+    {
+      "address": "4sVW587HyBPJJizAjv3GQ3vUMmMewZ4hMsp9RuWVbR5z",
+      "dex": "pump-fun",
+      "name": "hypha / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7q84L3BMeekj1eGpLYQRAshV4mMwuWgVMbYMmWAMpump",
+      "createdAt": "2026-11-03T01:18:12Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

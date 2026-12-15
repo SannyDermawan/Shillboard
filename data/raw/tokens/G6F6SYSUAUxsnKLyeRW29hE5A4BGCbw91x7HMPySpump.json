@@ -1,0 +1,30 @@
+{
+  "address": "G6F6SYSUAUxsnKLyeRW29hE5A4BGCbw91x7HMPySpump",
+  "kind": "token",
+  "mint": "G6F6SYSUAUxsnKLyeRW29hE5A4BGCbw91x7HMPySpump",
+  "meta": {
+    "address": "G6F6SYSUAUxsnKLyeRW29hE5A4BGCbw91x7HMPySpump",
+    "name": "Grand Theft America",
+    "symbol": "GTA",
+    "imageUrl": "https://assets.geckoterminal.com/ytu1jgrvq63nq1yrmcjzveemyw88"
+  },
+  "pools": [
+    {
+      "address": "yu4Uk83R3sCtMNnZqgqoPerR2aJeNy6JiwpNQ1SeWvT",
+      "dex": "pumpswap",
+      "name": "GTA / SOL",
+      "reserveUsd": 1553.4614,
+      "baseTokenAddress": "G6F6SYSUAUxsnKLyeRW29hE5A4BGCbw91x7HMPySpump",
+      "createdAt": "2026-11-02T23:29:58Z"
+    },
+    {
+      "address": "UR9uv7R6YNmrXqvvHskgwjaH9oLUMXSRz1scTokyUqX",
+      "dex": "pump-fun",
+      "name": "GTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G6F6SYSUAUxsnKLyeRW29hE5A4BGCbw91x7HMPySpump",
+      "createdAt": "2026-11-02T13:29:53Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

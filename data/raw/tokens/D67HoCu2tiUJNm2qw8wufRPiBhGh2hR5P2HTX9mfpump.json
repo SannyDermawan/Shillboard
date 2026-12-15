@@ -1,0 +1,30 @@
+{
+  "address": "D67HoCu2tiUJNm2qw8wufRPiBhGh2hR5P2HTX9mfpump",
+  "kind": "token",
+  "mint": "D67HoCu2tiUJNm2qw8wufRPiBhGh2hR5P2HTX9mfpump",
+  "meta": {
+    "address": "D67HoCu2tiUJNm2qw8wufRPiBhGh2hR5P2HTX9mfpump",
+    "name": "CommissionOnGovernmentEfficiency",
+    "symbol": "COGE",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "3JUxxALi9obkRpHWZYeoRUzsTTf4AHn9LASoDqgdBjmL",
+      "dex": "pumpswap",
+      "name": "COGE / SOL",
+      "reserveUsd": 1424.9918,
+      "baseTokenAddress": "D67HoCu2tiUJNm2qw8wufRPiBhGh2hR5P2HTX9mfpump",
+      "createdAt": "2026-11-05T18:48:30Z"
+    },
+    {
+      "address": "Fc8MfvmfU9mFxTAK93UYWf74ZwQX7VD5wPwdVwk74RyP",
+      "dex": "pump-fun",
+      "name": "COGE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "D67HoCu2tiUJNm2qw8wufRPiBhGh2hR5P2HTX9mfpump",
+      "createdAt": "2026-11-05T18:45:51Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

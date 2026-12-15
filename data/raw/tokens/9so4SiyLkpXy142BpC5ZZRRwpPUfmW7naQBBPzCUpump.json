@@ -1,0 +1,38 @@
+{
+  "address": "9so4SiyLkpXy142BpC5ZZRRwpPUfmW7naQBBPzCUpump",
+  "kind": "token",
+  "mint": "9so4SiyLkpXy142BpC5ZZRRwpPUfmW7naQBBPzCUpump",
+  "meta": {
+    "address": "9so4SiyLkpXy142BpC5ZZRRwpPUfmW7naQBBPzCUpump",
+    "name": "Call This",
+    "symbol": "CALL",
+    "imageUrl": "https://assets.geckoterminal.com/e95xpiwrgkf5so6lvczsjqwch53l"
+  },
+  "pools": [
+    {
+      "address": "4e7XQEcuYUxKrvL3kQ8bFhn36AaZDF1eDuMjbFhRpuwe",
+      "dex": "pumpswap",
+      "name": "CALL / SOL",
+      "reserveUsd": 1229.9769,
+      "baseTokenAddress": "9so4SiyLkpXy142BpC5ZZRRwpPUfmW7naQBBPzCUpump",
+      "createdAt": "2026-12-04T18:37:00Z"
+    },
+    {
+      "address": "6mvZBn3C8gwvDCJq9P6u66yLqQtoYmdDJovLp5QcuAHA",
+      "dex": "meteora",
+      "name": "CALL / SOL",
+      "reserveUsd": 81.7166,
+      "baseTokenAddress": "9so4SiyLkpXy142BpC5ZZRRwpPUfmW7naQBBPzCUpump",
+      "createdAt": "2026-12-04T18:49:04Z"
+    },
+    {
+      "address": "HBSiU8s7Vm5YoPtpLsBaouzNCQZT7QgJTfAmDuaGNVeH",
+      "dex": "pump-fun",
+      "name": "CALL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9so4SiyLkpXy142BpC5ZZRRwpPUfmW7naQBBPzCUpump",
+      "createdAt": "2026-12-04T18:22:16Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

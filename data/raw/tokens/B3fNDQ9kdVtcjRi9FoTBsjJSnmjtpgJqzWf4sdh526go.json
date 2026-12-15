@@ -1,0 +1,38 @@
+{
+  "address": "B3fNDQ9kdVtcjRi9FoTBsjJSnmjtpgJqzWf4sdh526go",
+  "kind": "token",
+  "mint": "B3fNDQ9kdVtcjRi9FoTBsjJSnmjtpgJqzWf4sdh526go",
+  "meta": {
+    "address": "B3fNDQ9kdVtcjRi9FoTBsjJSnmjtpgJqzWf4sdh526go",
+    "name": "GO",
+    "symbol": "GO",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FYMahmibLissZf8NiARRmMQi4CTDpCDDBP2FYKBFqNWX",
+      "dex": "pumpswap",
+      "name": "GO / SOL",
+      "reserveUsd": 1218.8343,
+      "baseTokenAddress": "B3fNDQ9kdVtcjRi9FoTBsjJSnmjtpgJqzWf4sdh526go",
+      "createdAt": "2026-12-08T13:34:36Z"
+    },
+    {
+      "address": "Dd2xkTQSXgi9caVqQsxh1AzWCVyTNi8pEcQYEsmXWJVZ",
+      "dex": "meteora-damm-v2",
+      "name": "GO / SOL",
+      "reserveUsd": 6.003907756e-7,
+      "baseTokenAddress": "B3fNDQ9kdVtcjRi9FoTBsjJSnmjtpgJqzWf4sdh526go",
+      "createdAt": "2026-12-08T13:42:14Z"
+    },
+    {
+      "address": "GQT9gt92fRUUnCxr2ZgbvFqJ8YUHvKH9uzMMT2dtgq1P",
+      "dex": "pump-fun",
+      "name": "GO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B3fNDQ9kdVtcjRi9FoTBsjJSnmjtpgJqzWf4sdh526go",
+      "createdAt": "2026-12-08T13:27:12Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

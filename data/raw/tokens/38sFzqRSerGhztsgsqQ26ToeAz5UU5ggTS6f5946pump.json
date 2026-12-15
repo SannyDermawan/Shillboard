@@ -1,0 +1,30 @@
+{
+  "address": "38sFzqRSerGhztsgsqQ26ToeAz5UU5ggTS6f5946pump",
+  "kind": "token",
+  "mint": "38sFzqRSerGhztsgsqQ26ToeAz5UU5ggTS6f5946pump",
+  "meta": {
+    "address": "38sFzqRSerGhztsgsqQ26ToeAz5UU5ggTS6f5946pump",
+    "name": "Lucia the Baddie",
+    "symbol": "LUCIA",
+    "imageUrl": "https://assets.geckoterminal.com/rxxhubudmwaqqdmu4gvmw0a0awmb"
+  },
+  "pools": [
+    {
+      "address": "5nkvaRGFd8uhn8FcVPQPRSpqHWR26ts1euLBP4UCFVSc",
+      "dex": "pumpswap",
+      "name": "LUCIA / SOL",
+      "reserveUsd": 1367.3791,
+      "baseTokenAddress": "38sFzqRSerGhztsgsqQ26ToeAz5UU5ggTS6f5946pump",
+      "createdAt": "2026-11-05T19:21:16Z"
+    },
+    {
+      "address": "4NPJwgpXvWULnv3npvVk2S8ka1tREydL6qN8Jijk52Sz",
+      "dex": "pump-fun",
+      "name": "LUCIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "38sFzqRSerGhztsgsqQ26ToeAz5UU5ggTS6f5946pump",
+      "createdAt": "2026-11-05T19:21:16Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

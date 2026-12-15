@@ -1,0 +1,38 @@
+{
+  "address": "9rpT23Qhhrh9D2WY6RmHuhyB2vcVsw9gcDfcTCapETCH",
+  "kind": "token",
+  "mint": "9rpT23Qhhrh9D2WY6RmHuhyB2vcVsw9gcDfcTCapETCH",
+  "meta": {
+    "address": "9rpT23Qhhrh9D2WY6RmHuhyB2vcVsw9gcDfcTCapETCH",
+    "name": "HASHCASH",
+    "symbol": "HASH",
+    "imageUrl": "https://assets.geckoterminal.com/5v2z8ay4mihkizlg1lqw89u66txw"
+  },
+  "pools": [
+    {
+      "address": "4mHPizzrbCFUPhp9V9qQ7ZkrzgquTGZgxqD8zwokHS7q",
+      "dex": "pumpswap",
+      "name": "HASH / WBTC",
+      "reserveUsd": 3091.1584,
+      "baseTokenAddress": "9rpT23Qhhrh9D2WY6RmHuhyB2vcVsw9gcDfcTCapETCH",
+      "createdAt": "2026-12-07T14:09:02Z"
+    },
+    {
+      "address": "EHweyFbf9gBV6hkwXYd8nJmoYDesWtPWtFzRkuoHz8fG",
+      "dex": "pump-fun",
+      "name": "PAPERHAND / HASH",
+      "reserveUsd": 821.8668,
+      "baseTokenAddress": "DoRuJJLBxMJPzbZztFsYkogQFLet9VQWjDZSH9YLpump",
+      "createdAt": "2026-12-07T13:32:14Z"
+    },
+    {
+      "address": "Hjc6BtSE7n2AQgQWKvS7XvGQaTWF6Mn6JNDxk9YKFhxo",
+      "dex": "pump-fun",
+      "name": "HASH / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9rpT23Qhhrh9D2WY6RmHuhyB2vcVsw9gcDfcTCapETCH",
+      "createdAt": "2026-12-07T13:24:03Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

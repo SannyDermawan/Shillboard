@@ -1,0 +1,30 @@
+{
+  "address": "AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump",
+  "kind": "token",
+  "mint": "AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump",
+  "meta": {
+    "address": "AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump",
+    "name": "Frog Inu",
+    "symbol": "FINU",
+    "imageUrl": "https://assets.geckoterminal.com/u17rqokyaxttvn33awkard9pbflq"
+  },
+  "pools": [
+    {
+      "address": "oCduUMbAHuZX2BKYhhxZSsEX81HwS4x8fW9HKnDrZWK",
+      "dex": "pumpswap",
+      "name": "FINU / SOL",
+      "reserveUsd": 23868.5804,
+      "baseTokenAddress": "AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump",
+      "createdAt": "2026-12-15T18:01:00Z"
+    },
+    {
+      "address": "ARPmMb4dzpGpq1SZ5mCqTN6XjTpbLHAs34zLuu3JZmjS",
+      "dex": "pump-fun",
+      "name": "FINU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump",
+      "createdAt": "2026-12-15T17:53:52Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

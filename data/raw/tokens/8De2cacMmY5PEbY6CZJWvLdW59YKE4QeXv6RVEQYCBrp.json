@@ -1,0 +1,30 @@
+{
+  "address": "8De2cacMmY5PEbY6CZJWvLdW59YKE4QeXv6RVEQYCBrp",
+  "kind": "token",
+  "mint": "8De2cacMmY5PEbY6CZJWvLdW59YKE4QeXv6RVEQYCBrp",
+  "meta": {
+    "address": "8De2cacMmY5PEbY6CZJWvLdW59YKE4QeXv6RVEQYCBrp",
+    "name": "ANANTA",
+    "symbol": "ANANTA",
+    "imageUrl": "https://assets.geckoterminal.com/ykxah4mnan47vsef7dtc1ltizem9"
+  },
+  "pools": [
+    {
+      "address": "CUgH6aJsZtd1WgzvYVywFEjDsayWZ8HEhpyUzoHpGpHF",
+      "dex": "pumpswap",
+      "name": "ANANTA / SOL",
+      "reserveUsd": 9429.539,
+      "baseTokenAddress": "8De2cacMmY5PEbY6CZJWvLdW59YKE4QeXv6RVEQYCBrp",
+      "createdAt": "2026-12-04T23:13:36Z"
+    },
+    {
+      "address": "7rhUGMENX2FRBdyZ1QBQsBf1k7VYYvcQVDLxcvytjoER",
+      "dex": "pump-fun",
+      "name": "ANANTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8De2cacMmY5PEbY6CZJWvLdW59YKE4QeXv6RVEQYCBrp",
+      "createdAt": "2026-12-04T22:21:46Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

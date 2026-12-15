@@ -1,0 +1,38 @@
+{
+  "address": "FzmSx4UuG8Jhsrxvyt1xNtk6qFxo7KY4zGwPifKZpump",
+  "kind": "token",
+  "mint": "FzmSx4UuG8Jhsrxvyt1xNtk6qFxo7KY4zGwPifKZpump",
+  "meta": {
+    "address": "FzmSx4UuG8Jhsrxvyt1xNtk6qFxo7KY4zGwPifKZpump",
+    "name": "Busted",
+    "symbol": "Busted",
+    "imageUrl": "https://assets.geckoterminal.com/4gcu9imsh3fdi9s09rm8da6thse6"
+  },
+  "pools": [
+    {
+      "address": "GWpxi3LT6WznhS2zgJdBDymyYxBHt7Vk38fpeiRZVFcS",
+      "dex": "pumpswap",
+      "name": "Busted / SOL",
+      "reserveUsd": 1493.3547,
+      "baseTokenAddress": "FzmSx4UuG8Jhsrxvyt1xNtk6qFxo7KY4zGwPifKZpump",
+      "createdAt": "2026-11-07T00:24:13Z"
+    },
+    {
+      "address": "81SnG6wHsWXwrGnzyBKahSojNLc1vXXYewTzwZTF5euA",
+      "dex": "orca",
+      "name": "Busted / SOL",
+      "reserveUsd": 44.3673,
+      "baseTokenAddress": "FzmSx4UuG8Jhsrxvyt1xNtk6qFxo7KY4zGwPifKZpump",
+      "createdAt": "2026-11-07T01:46:31Z"
+    },
+    {
+      "address": "CPfChjFUgqPZoFXeGVDJCvB8uRYbi8bHVmoLF1zwxmyw",
+      "dex": "pump-fun",
+      "name": "Busted / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FzmSx4UuG8Jhsrxvyt1xNtk6qFxo7KY4zGwPifKZpump",
+      "createdAt": "2026-11-07T00:24:13Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

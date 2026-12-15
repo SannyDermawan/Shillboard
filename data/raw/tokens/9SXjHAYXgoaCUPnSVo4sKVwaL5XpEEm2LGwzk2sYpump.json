@@ -1,0 +1,46 @@
+{
+  "address": "9SXjHAYXgoaCUPnSVo4sKVwaL5XpEEm2LGwzk2sYpump",
+  "kind": "token",
+  "mint": "9SXjHAYXgoaCUPnSVo4sKVwaL5XpEEm2LGwzk2sYpump",
+  "meta": {
+    "address": "9SXjHAYXgoaCUPnSVo4sKVwaL5XpEEm2LGwzk2sYpump",
+    "name": "Foreign Inu",
+    "symbol": "FI",
+    "imageUrl": "https://assets.geckoterminal.com/303rvzzge71gq93qymu7gp6k7hwg"
+  },
+  "pools": [
+    {
+      "address": "BERwGimpiVoTHtq635Awu4dq7LQfFuWn8sNUsJv9f97D",
+      "dex": "pumpswap",
+      "name": "FI / SOL",
+      "reserveUsd": 1448.8978,
+      "baseTokenAddress": "9SXjHAYXgoaCUPnSVo4sKVwaL5XpEEm2LGwzk2sYpump",
+      "createdAt": "2026-11-08T20:41:32Z"
+    },
+    {
+      "address": "3MzeGqxLPvsxuMKFkJYAMP88UbEFw8XDtbTjNP8X2ZDa",
+      "dex": "pump-fun",
+      "name": "Local Inu / FI",
+      "reserveUsd": 40.8107,
+      "baseTokenAddress": "DQms1KFYz9Z33Z4Cc4DQrU3Q4MkUWF4K8oe92xibpump",
+      "createdAt": "2026-11-08T20:43:54Z"
+    },
+    {
+      "address": "AXYSGmZC6Eg3hX1jkGWfguRhVb7DCb5LNyM3qPL8M1Bj",
+      "dex": "meteora-damm-v2",
+      "name": "FI / SOL",
+      "reserveUsd": 1.72319420540605e-7,
+      "baseTokenAddress": "9SXjHAYXgoaCUPnSVo4sKVwaL5XpEEm2LGwzk2sYpump",
+      "createdAt": "2026-11-08T20:40:36Z"
+    },
+    {
+      "address": "5RrQhWrBVFGkqVaVhnyuqT6ZjcFi7MdXHtqcuSB6Ux5H",
+      "dex": "pump-fun",
+      "name": "FI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9SXjHAYXgoaCUPnSVo4sKVwaL5XpEEm2LGwzk2sYpump",
+      "createdAt": "2026-11-08T20:36:53Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,38 @@
+{
+  "address": "2tHh71KSPRWSAW3uQ9qQE8CG4EBqfKaM8SaYEATvpump",
+  "kind": "token",
+  "mint": "2tHh71KSPRWSAW3uQ9qQE8CG4EBqfKaM8SaYEATvpump",
+  "meta": {
+    "address": "2tHh71KSPRWSAW3uQ9qQE8CG4EBqfKaM8SaYEATvpump",
+    "name": "Big Titty Coin",
+    "symbol": "BTC",
+    "imageUrl": "https://assets.geckoterminal.com/7zk1wsilkvf5e6fiyroh4nns0h88"
+  },
+  "pools": [
+    {
+      "address": "96ytgXufT68xJGrK4KpTnjrSEuPhZmStPXyN35DSh3p",
+      "dex": "pumpswap",
+      "name": "BTC / SOL",
+      "reserveUsd": 1434.6179,
+      "baseTokenAddress": "2tHh71KSPRWSAW3uQ9qQE8CG4EBqfKaM8SaYEATvpump",
+      "createdAt": "2026-11-08T12:12:57Z"
+    },
+    {
+      "address": "Ad7RwrqKDPizBh429pdAgpiJQFgZcmwUViwBpMYXsvX9",
+      "dex": "meteora-damm-v2",
+      "name": "BTC / SOL",
+      "reserveUsd": 1.79140529007424e-7,
+      "baseTokenAddress": "2tHh71KSPRWSAW3uQ9qQE8CG4EBqfKaM8SaYEATvpump",
+      "createdAt": "2026-11-08T12:28:33Z"
+    },
+    {
+      "address": "BFx8z18pXvHvbqiTskgqwZXcBoVeTgjogmKwPJoy6SEq",
+      "dex": "pump-fun",
+      "name": "BTC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2tHh71KSPRWSAW3uQ9qQE8CG4EBqfKaM8SaYEATvpump",
+      "createdAt": "2026-11-08T12:12:57Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

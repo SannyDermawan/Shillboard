@@ -1,0 +1,30 @@
+{
+  "address": "4GLArRcXzDtTkAW3whucs37C8tbRyHpcVRwHkAbzpump",
+  "kind": "token",
+  "mint": "4GLArRcXzDtTkAW3whucs37C8tbRyHpcVRwHkAbzpump",
+  "meta": {
+    "address": "4GLArRcXzDtTkAW3whucs37C8tbRyHpcVRwHkAbzpump",
+    "name": "terrorfab",
+    "symbol": "terrorfab",
+    "imageUrl": "https://assets.geckoterminal.com/ned0xeybp88tqzlnxw286gmgrg4w"
+  },
+  "pools": [
+    {
+      "address": "GmhTNRHDshRKPkRoYyj2YTLDepXkRJkCgVFqFt185vdZ",
+      "dex": "pumpswap",
+      "name": "terrorfab / SOL",
+      "reserveUsd": 1351.4247,
+      "baseTokenAddress": "4GLArRcXzDtTkAW3whucs37C8tbRyHpcVRwHkAbzpump",
+      "createdAt": "2026-11-06T21:45:50Z"
+    },
+    {
+      "address": "DUfqUf9FpV3oUwhTj9gdDGRcM3xvhWMNchY6yfvrVQ5K",
+      "dex": "pump-fun",
+      "name": "terrorfab / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4GLArRcXzDtTkAW3whucs37C8tbRyHpcVRwHkAbzpump",
+      "createdAt": "2026-11-06T21:33:52Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

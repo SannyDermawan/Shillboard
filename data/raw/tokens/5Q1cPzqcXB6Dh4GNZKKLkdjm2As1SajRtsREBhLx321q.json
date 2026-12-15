@@ -1,0 +1,30 @@
+{
+  "address": "5Q1cPzqcXB6Dh4GNZKKLkdjm2As1SajRtsREBhLx321q",
+  "kind": "token",
+  "mint": "5Q1cPzqcXB6Dh4GNZKKLkdjm2As1SajRtsREBhLx321q",
+  "meta": {
+    "address": "5Q1cPzqcXB6Dh4GNZKKLkdjm2As1SajRtsREBhLx321q",
+    "name": "Donald Trump Coin",
+    "symbol": "TRUMP",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "3mgesz9Eo7LerEHe3MXST6K2kgmHgUkZSz3htLa29aca",
+      "dex": "meteora-damm-v2",
+      "name": "TRUMP / SOL",
+      "reserveUsd": 3.0921,
+      "baseTokenAddress": "5Q1cPzqcXB6Dh4GNZKKLkdjm2As1SajRtsREBhLx321q",
+      "createdAt": "2026-11-01T09:44:06Z"
+    },
+    {
+      "address": "8XnBGdLEwuNnCHAq8vCb8d8ygogDgWCbfwo9QBJWnpee",
+      "dex": "meteora-dbc",
+      "name": "TRUMP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5Q1cPzqcXB6Dh4GNZKKLkdjm2As1SajRtsREBhLx321q",
+      "createdAt": "2026-11-01T09:43:22Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

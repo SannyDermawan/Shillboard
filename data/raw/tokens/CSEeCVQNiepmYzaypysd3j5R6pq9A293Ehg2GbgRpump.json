@@ -1,0 +1,30 @@
+{
+  "address": "CSEeCVQNiepmYzaypysd3j5R6pq9A293Ehg2GbgRpump",
+  "kind": "token",
+  "mint": "CSEeCVQNiepmYzaypysd3j5R6pq9A293Ehg2GbgRpump",
+  "meta": {
+    "address": "CSEeCVQNiepmYzaypysd3j5R6pq9A293Ehg2GbgRpump",
+    "name": "Champy",
+    "symbol": "Champ",
+    "imageUrl": "https://assets.geckoterminal.com/1rb8gh3nh212ifg97n0jyny9z0fc"
+  },
+  "pools": [
+    {
+      "address": "G4KUVMRZArHAHTPuYrojwe4g9hS8t3jw2p293McAnefL",
+      "dex": "pumpswap",
+      "name": "Champ / SOL",
+      "reserveUsd": 1603.6409,
+      "baseTokenAddress": "CSEeCVQNiepmYzaypysd3j5R6pq9A293Ehg2GbgRpump",
+      "createdAt": "2026-10-31T12:19:56Z"
+    },
+    {
+      "address": "4pKasGnnSDrnGAAFi6ejC22kLQsutBBAG2TxJqxsC5jq",
+      "dex": "pump-fun",
+      "name": "Champ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CSEeCVQNiepmYzaypysd3j5R6pq9A293Ehg2GbgRpump",
+      "createdAt": "2026-10-31T12:16:50Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

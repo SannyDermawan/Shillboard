@@ -1,0 +1,30 @@
+{
+  "address": "CMFKnW5wUtq5HGPvigqM9qfz2Jpx5rmNaczqhtdpump",
+  "kind": "token",
+  "mint": "CMFKnW5wUtq5HGPvigqM9qfz2Jpx5rmNaczqhtdpump",
+  "meta": {
+    "address": "CMFKnW5wUtq5HGPvigqM9qfz2Jpx5rmNaczqhtdpump",
+    "name": "Grok",
+    "symbol": "Grok",
+    "imageUrl": "https://assets.geckoterminal.com/k1pem2zfthh1jokbs2rnl6rzlyj8"
+  },
+  "pools": [
+    {
+      "address": "8aPniWjCiTp9Fj1Uhv5cFkHNwG4ZYTCLa6WxaRM43u77",
+      "dex": "pumpswap",
+      "name": "Grok / SOL",
+      "reserveUsd": 1391.3054,
+      "baseTokenAddress": "CMFKnW5wUtq5HGPvigqM9qfz2Jpx5rmNaczqhtdpump",
+      "createdAt": "2026-11-02T05:13:25Z"
+    },
+    {
+      "address": "4XmqiixpjxDVY9KWdoqdigfbdLvBDtxTwRYuV49xUtRL",
+      "dex": "pump-fun",
+      "name": "Grok / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CMFKnW5wUtq5HGPvigqM9qfz2Jpx5rmNaczqhtdpump",
+      "createdAt": "2026-11-02T05:13:25Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

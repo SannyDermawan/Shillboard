@@ -1,0 +1,30 @@
+{
+  "address": "CrGLKHfa3Qo73MgZVzaCeHvvdom4dto9qV7yUYUxpump",
+  "kind": "token",
+  "mint": "CrGLKHfa3Qo73MgZVzaCeHvvdom4dto9qV7yUYUxpump",
+  "meta": {
+    "address": "CrGLKHfa3Qo73MgZVzaCeHvvdom4dto9qV7yUYUxpump",
+    "name": "callcoin",
+    "symbol": "callcoin",
+    "imageUrl": "https://assets.geckoterminal.com/9bw5jgjh5epp6ayfkw641u0q4b42"
+  },
+  "pools": [
+    {
+      "address": "41kKkB2RFVPBDuDVAxVdYJ9q9MNfatnEK8JhGbEZKCzv",
+      "dex": "pumpswap",
+      "name": "callcoin / SOL",
+      "reserveUsd": 1917.1051,
+      "baseTokenAddress": "CrGLKHfa3Qo73MgZVzaCeHvvdom4dto9qV7yUYUxpump",
+      "createdAt": "2026-12-08T03:41:52Z"
+    },
+    {
+      "address": "CziAJARnYhV45pmwiKKaQRLaySMsjbh7fscZokDfYqub",
+      "dex": "pump-fun",
+      "name": "callcoin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CrGLKHfa3Qo73MgZVzaCeHvvdom4dto9qV7yUYUxpump",
+      "createdAt": "2026-12-08T03:26:09Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

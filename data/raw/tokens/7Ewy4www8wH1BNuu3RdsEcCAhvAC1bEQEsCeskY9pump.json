@@ -1,0 +1,30 @@
+{
+  "address": "7Ewy4www8wH1BNuu3RdsEcCAhvAC1bEQEsCeskY9pump",
+  "kind": "token",
+  "mint": "7Ewy4www8wH1BNuu3RdsEcCAhvAC1bEQEsCeskY9pump",
+  "meta": {
+    "address": "7Ewy4www8wH1BNuu3RdsEcCAhvAC1bEQEsCeskY9pump",
+    "name": "Monke GTA6",
+    "symbol": "MTA6",
+    "imageUrl": "https://assets.geckoterminal.com/sb1zn92rkftxm0hzo64xu5g2j584"
+  },
+  "pools": [
+    {
+      "address": "FGfdUMvdcGLKcq4zEq11SgqHkLBV3EW8pWYBX1mUm4Ys",
+      "dex": "pumpswap",
+      "name": "MTA6 / SOL",
+      "reserveUsd": 1461.9638,
+      "baseTokenAddress": "7Ewy4www8wH1BNuu3RdsEcCAhvAC1bEQEsCeskY9pump",
+      "createdAt": "2026-11-06T18:49:08Z"
+    },
+    {
+      "address": "C2mRK1WARRc8sVTBzmYYQwu48Jt2g3c99hVgDg7SVKyB",
+      "dex": "pump-fun",
+      "name": "MTA6 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7Ewy4www8wH1BNuu3RdsEcCAhvAC1bEQEsCeskY9pump",
+      "createdAt": "2026-11-06T18:37:52Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

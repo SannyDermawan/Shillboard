@@ -1,0 +1,30 @@
+{
+  "address": "249i2W4nC5fSkmcKsqXWKi82SDmAec6KF2hHThZNpump",
+  "kind": "token",
+  "mint": "249i2W4nC5fSkmcKsqXWKi82SDmAec6KF2hHThZNpump",
+  "meta": {
+    "address": "249i2W4nC5fSkmcKsqXWKi82SDmAec6KF2hHThZNpump",
+    "name": "The Muskrats",
+    "symbol": "Muskrats",
+    "imageUrl": "https://assets.geckoterminal.com/zd7i0ao6g8p98bforl6b8j6iyf07"
+  },
+  "pools": [
+    {
+      "address": "Dh4ijFY3UqjwjmwhzdQzSPCSwkiJEWUZHDFCpMKms6T",
+      "dex": "meteora-damm-v2",
+      "name": "Muskrats / SOL",
+      "reserveUsd": 3.36419524434017e-7,
+      "baseTokenAddress": "249i2W4nC5fSkmcKsqXWKi82SDmAec6KF2hHThZNpump",
+      "createdAt": "2026-12-04T05:11:47Z"
+    },
+    {
+      "address": "GBabLVm1AaATcQcZgumhwNKZAdGKMCzntaCoE6vsiKfA",
+      "dex": "pump-fun",
+      "name": "Muskrats / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "249i2W4nC5fSkmcKsqXWKi82SDmAec6KF2hHThZNpump",
+      "createdAt": "2026-12-04T05:07:13Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

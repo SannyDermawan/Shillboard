@@ -1,0 +1,30 @@
+{
+  "address": "sWxGfkuEUMjEhAue5TF2tvRYYVPf2TanSgg6SWspump",
+  "kind": "token",
+  "mint": "sWxGfkuEUMjEhAue5TF2tvRYYVPf2TanSgg6SWspump",
+  "meta": {
+    "address": "sWxGfkuEUMjEhAue5TF2tvRYYVPf2TanSgg6SWspump",
+    "name": "Halloween Coin",
+    "symbol": "HALLOWEEN",
+    "imageUrl": "https://assets.geckoterminal.com/ff84yu18ar35pro5i8edo99wt131"
+  },
+  "pools": [
+    {
+      "address": "8T4e6Eq78tc1A5e1AYdpChe5vasSiwQgjGBRn2MfYyps",
+      "dex": "pumpswap",
+      "name": "HALLOWEEN / SOL",
+      "reserveUsd": 1322.5243,
+      "baseTokenAddress": "sWxGfkuEUMjEhAue5TF2tvRYYVPf2TanSgg6SWspump",
+      "createdAt": "2026-10-31T20:14:16Z"
+    },
+    {
+      "address": "8z4vo4DynGGKjkzhT5rF5ak8wkx9mqhMG2szBuj21QwK",
+      "dex": "pump-fun",
+      "name": "HALLOWEEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "sWxGfkuEUMjEhAue5TF2tvRYYVPf2TanSgg6SWspump",
+      "createdAt": "2026-10-31T20:14:16Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

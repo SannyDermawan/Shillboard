@@ -1,0 +1,30 @@
+{
+  "address": "87RZEMrnZai3iSgP9fggnUuN9ZJCeCttafB9PVwhpump",
+  "kind": "token",
+  "mint": "87RZEMrnZai3iSgP9fggnUuN9ZJCeCttafB9PVwhpump",
+  "meta": {
+    "address": "87RZEMrnZai3iSgP9fggnUuN9ZJCeCttafB9PVwhpump",
+    "name": "pumponomics",
+    "symbol": "PUMPONOMICS",
+    "imageUrl": "https://assets.geckoterminal.com/hezhwl1351lq568hck4nufnqdbn9"
+  },
+  "pools": [
+    {
+      "address": "Cc3546EtfJqnYuUwhwDynU7UeaGqPQNWzGFecBGBS63A",
+      "dex": "pumpswap",
+      "name": "PUMPONOMICS / SOL",
+      "reserveUsd": 1711.6383,
+      "baseTokenAddress": "87RZEMrnZai3iSgP9fggnUuN9ZJCeCttafB9PVwhpump",
+      "createdAt": "2026-11-04T17:02:32Z"
+    },
+    {
+      "address": "GDucnpK31Tc5Rb8vvZrrecDV1xCewjwaxtY3t3tkKJbd",
+      "dex": "pump-fun",
+      "name": "PUMPONOMICS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "87RZEMrnZai3iSgP9fggnUuN9ZJCeCttafB9PVwhpump",
+      "createdAt": "2026-11-04T17:02:32Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

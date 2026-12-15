@@ -1,0 +1,30 @@
+{
+  "address": "U5pXY35WU1cZvsUXpnr8nGMDeii5vpfpPCYSb6upump",
+  "kind": "token",
+  "mint": "U5pXY35WU1cZvsUXpnr8nGMDeii5vpfpPCYSb6upump",
+  "meta": {
+    "address": "U5pXY35WU1cZvsUXpnr8nGMDeii5vpfpPCYSb6upump",
+    "name": "The Mhm Wizard",
+    "symbol": "MHM",
+    "imageUrl": "https://assets.geckoterminal.com/y79w69xwr0rw256wt0rmdnvgsn6n"
+  },
+  "pools": [
+    {
+      "address": "CUZaxXhzLWjFtcZwmLHSG76FHRZ2FZXMbD6vtUUmCNTu",
+      "dex": "pumpswap",
+      "name": "MHM / SOL",
+      "reserveUsd": 1171.1928,
+      "baseTokenAddress": "U5pXY35WU1cZvsUXpnr8nGMDeii5vpfpPCYSb6upump",
+      "createdAt": "2026-12-07T15:19:11Z"
+    },
+    {
+      "address": "BHaA9KmW3ET91ZkQGLHYBPifS2imFLLXYd5G1YMN6ytE",
+      "dex": "pump-fun",
+      "name": "MHM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "U5pXY35WU1cZvsUXpnr8nGMDeii5vpfpPCYSb6upump",
+      "createdAt": "2026-12-07T15:13:36Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

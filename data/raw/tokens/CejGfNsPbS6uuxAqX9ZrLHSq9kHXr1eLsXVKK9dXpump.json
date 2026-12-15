@@ -1,0 +1,46 @@
+{
+  "address": "CejGfNsPbS6uuxAqX9ZrLHSq9kHXr1eLsXVKK9dXpump",
+  "kind": "token",
+  "mint": "CejGfNsPbS6uuxAqX9ZrLHSq9kHXr1eLsXVKK9dXpump",
+  "meta": {
+    "address": "CejGfNsPbS6uuxAqX9ZrLHSq9kHXr1eLsXVKK9dXpump",
+    "name": "Anubis",
+    "symbol": "ANUBIS",
+    "imageUrl": "https://assets.geckoterminal.com/s8ogks067jjfjzcjm6m5836fc1fm"
+  },
+  "pools": [
+    {
+      "address": "8Jns9wjpjm5wdFJqoFBZvzCYCEzdDtoy1HHDuE81RjmK",
+      "dex": "pumpswap",
+      "name": "ANUBIS / SOL",
+      "reserveUsd": 1438.1002,
+      "baseTokenAddress": "CejGfNsPbS6uuxAqX9ZrLHSq9kHXr1eLsXVKK9dXpump",
+      "createdAt": "2026-10-31T21:50:52Z"
+    },
+    {
+      "address": "758MGAZTiKAimjaJR84ev2gpf3ZsJzCRM1ZDd8Bzp9yb",
+      "dex": "pump-fun",
+      "name": "EMO / ANUBIS",
+      "reserveUsd": 1277.7779,
+      "baseTokenAddress": "6eFP399LVM4NsjBNFKGYhXiYsuSJtxQjYJ6kuByQpump",
+      "createdAt": "2026-10-31T22:01:33Z"
+    },
+    {
+      "address": "AEnRqZZvTAzEnTyrLyRkAMCbgf4ZsyhF36ZW8w7MQMQw",
+      "dex": "pump-fun",
+      "name": "ANUBIS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CejGfNsPbS6uuxAqX9ZrLHSq9kHXr1eLsXVKK9dXpump",
+      "createdAt": "2026-10-31T21:42:37Z"
+    },
+    {
+      "address": "AC5H2o9u8LBbondNgCWrZLKQxT9o7UyyZXZMZ8SxfBuD",
+      "dex": "pump-fun",
+      "name": "BBYANUBIS / ANUBIS",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J6nmyReFNZmdEtCKFm6eQCCbdeiny2DiWMCpcsZDpump",
+      "createdAt": "2026-10-31T21:58:47Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

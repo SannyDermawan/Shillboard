@@ -1,0 +1,30 @@
+{
+  "address": "BasL6j1MNkjFyuvRRFsmbm3bKqFPr6Yg3UhShii6pump",
+  "kind": "token",
+  "mint": "BasL6j1MNkjFyuvRRFsmbm3bKqFPr6Yg3UhShii6pump",
+  "meta": {
+    "address": "BasL6j1MNkjFyuvRRFsmbm3bKqFPr6Yg3UhShii6pump",
+    "name": "KYBER",
+    "symbol": "KYBER",
+    "imageUrl": "https://assets.geckoterminal.com/isl5tlc13bm74mhtp2k1yko3xlwi"
+  },
+  "pools": [
+    {
+      "address": "G6GCu2DWDNfYKnjuTx51EAvSq2mkMNC4wNW7M83U3KhU",
+      "dex": "pumpswap",
+      "name": "KYBER / SOL",
+      "reserveUsd": 1156.4682,
+      "baseTokenAddress": "BasL6j1MNkjFyuvRRFsmbm3bKqFPr6Yg3UhShii6pump",
+      "createdAt": "2026-11-03T02:25:26Z"
+    },
+    {
+      "address": "A3JJ61MX5QMYNzJcK8b8dtFUtrHqtBpnK6o3uciNjDG4",
+      "dex": "pump-fun",
+      "name": "KYBER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BasL6j1MNkjFyuvRRFsmbm3bKqFPr6Yg3UhShii6pump",
+      "createdAt": "2026-11-03T00:19:24Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

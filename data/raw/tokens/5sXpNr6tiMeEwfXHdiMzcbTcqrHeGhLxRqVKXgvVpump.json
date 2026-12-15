@@ -1,0 +1,46 @@
+{
+  "address": "5sXpNr6tiMeEwfXHdiMzcbTcqrHeGhLxRqVKXgvVpump",
+  "kind": "token",
+  "mint": "5sXpNr6tiMeEwfXHdiMzcbTcqrHeGhLxRqVKXgvVpump",
+  "meta": {
+    "address": "5sXpNr6tiMeEwfXHdiMzcbTcqrHeGhLxRqVKXgvVpump",
+    "name": "Dodo the Black Swan",
+    "symbol": "DODO",
+    "imageUrl": "https://assets.geckoterminal.com/rh48p8803er7smwmec9h1m2jtf8t"
+  },
+  "pools": [
+    {
+      "address": "DgFWu3VZvyHkdYUQ4742sXjRhvZ3y63tiD5RTNFVDHzg",
+      "dex": "pumpswap",
+      "name": "DODO / SOL",
+      "reserveUsd": 1261.0353,
+      "baseTokenAddress": "5sXpNr6tiMeEwfXHdiMzcbTcqrHeGhLxRqVKXgvVpump",
+      "createdAt": "2026-12-05T23:00:54Z"
+    },
+    {
+      "address": "Ey3k77XDcigJkKd6sg5Y6N3XUCsQTpanSfjKBRvCRRRa",
+      "dex": "pump-fun",
+      "name": "FEAR / DODO",
+      "reserveUsd": 246.5588,
+      "baseTokenAddress": "6kRn1UMeYZokmzWJQkCnt7WJdBrshcnZaowAMT1Npump",
+      "createdAt": "2026-12-05T23:04:14Z"
+    },
+    {
+      "address": "39WFxjfFhaCGQMTWokxD7KDvQESGbakH8ounFjkKb4E8",
+      "dex": "pump-fun",
+      "name": "FEAR / DODO",
+      "reserveUsd": 190.093,
+      "baseTokenAddress": "82c4C6y89t7YhnCs4RXNgREFAdYZXaxHn8mrPcWFpump",
+      "createdAt": "2026-12-05T23:01:57Z"
+    },
+    {
+      "address": "HDGRDiwBBMruHocqJxuDwuVXi5u6Ei2dTnV9fQNyA953",
+      "dex": "pump-fun",
+      "name": "DODO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5sXpNr6tiMeEwfXHdiMzcbTcqrHeGhLxRqVKXgvVpump",
+      "createdAt": "2026-12-05T22:53:08Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "Ah5MEEg7Vdji6yuF65V1UNBgZ5fKcguUsVeYsCrypump",
+  "kind": "token",
+  "mint": "Ah5MEEg7Vdji6yuF65V1UNBgZ5fKcguUsVeYsCrypump",
+  "meta": {
+    "address": "Ah5MEEg7Vdji6yuF65V1UNBgZ5fKcguUsVeYsCrypump",
+    "name": "Justice for Pepe",
+    "symbol": "Pepe",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "GExUWaW7WGkJwb2MDRa83YssMKxcuSfQzeVxQh6ZQUYD",
+      "dex": "pumpswap",
+      "name": "Pepe / SOL",
+      "reserveUsd": 1329.9014,
+      "baseTokenAddress": "Ah5MEEg7Vdji6yuF65V1UNBgZ5fKcguUsVeYsCrypump",
+      "createdAt": "2026-10-31T16:17:29Z"
+    },
+    {
+      "address": "CgDLrsYpcP1Cr55oST77EuQsC3wLAXt9VsC6Jn9BmpPY",
+      "dex": "pump-fun",
+      "name": "Pepe / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Ah5MEEg7Vdji6yuF65V1UNBgZ5fKcguUsVeYsCrypump",
+      "createdAt": "2026-10-31T16:12:39Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

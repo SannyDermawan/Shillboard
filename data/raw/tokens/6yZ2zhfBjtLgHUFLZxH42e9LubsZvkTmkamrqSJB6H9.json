@@ -1,0 +1,38 @@
+{
+  "address": "6yZ2zhfBjtLgHUFLZxH42e9LubsZvkTmkamrqSJB6H9",
+  "kind": "token",
+  "mint": "6yZ2zhfBjtLgHUFLZxH42e9LubsZvkTmkamrqSJB6H9",
+  "meta": {
+    "address": "6yZ2zhfBjtLgHUFLZxH42e9LubsZvkTmkamrqSJB6H9",
+    "name": "Frank",
+    "symbol": "FRANK",
+    "imageUrl": "https://assets.geckoterminal.com/ga4iz02rajs2r0wqgwthfvw3cwpi"
+  },
+  "pools": [
+    {
+      "address": "CmiBeeZ38HjckLWAZJeWcSrdHGb7iBcBrtLNoV8xv4VZ",
+      "dex": "pumpswap",
+      "name": "FRANK / SOL",
+      "reserveUsd": 1483.8631,
+      "baseTokenAddress": "6yZ2zhfBjtLgHUFLZxH42e9LubsZvkTmkamrqSJB6H9",
+      "createdAt": "2026-11-02T10:03:42Z"
+    },
+    {
+      "address": "85ohcGnediKyUwZEQZvL8o5HzSoPEJvXfWBaAUmcQuoP",
+      "dex": "meteora-damm-v2",
+      "name": "FRANK / SOL",
+      "reserveUsd": 0.00000165697784381583,
+      "baseTokenAddress": "6yZ2zhfBjtLgHUFLZxH42e9LubsZvkTmkamrqSJB6H9",
+      "createdAt": "2026-11-02T10:26:30Z"
+    },
+    {
+      "address": "H4UD3aRogEYEqjL1auKUSLkSD5MgMW56774kj3Z7P4VC",
+      "dex": "pump-fun",
+      "name": "FRANK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6yZ2zhfBjtLgHUFLZxH42e9LubsZvkTmkamrqSJB6H9",
+      "createdAt": "2026-11-02T05:45:46Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

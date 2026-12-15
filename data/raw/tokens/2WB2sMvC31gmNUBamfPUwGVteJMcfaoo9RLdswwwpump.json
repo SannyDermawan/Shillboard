@@ -1,0 +1,46 @@
+{
+  "address": "2WB2sMvC31gmNUBamfPUwGVteJMcfaoo9RLdswwwpump",
+  "kind": "token",
+  "mint": "2WB2sMvC31gmNUBamfPUwGVteJMcfaoo9RLdswwwpump",
+  "meta": {
+    "address": "2WB2sMvC31gmNUBamfPUwGVteJMcfaoo9RLdswwwpump",
+    "name": "doudou",
+    "symbol": "DOUDOU",
+    "imageUrl": "https://assets.geckoterminal.com/7uogo49k7fnwfv8kbr6htodd13dk"
+  },
+  "pools": [
+    {
+      "address": "6D8M3pyNijaGTigFvyiX3v2k5Cs4LNUpc8t43mR9WJLM",
+      "dex": "pumpswap",
+      "name": "DOUDOU / SOL",
+      "reserveUsd": 1877.4881,
+      "baseTokenAddress": "2WB2sMvC31gmNUBamfPUwGVteJMcfaoo9RLdswwwpump",
+      "createdAt": "2026-11-08T22:54:24Z"
+    },
+    {
+      "address": "AZH5WXSrmc8Rt7CfKX489NdYZPMAe8xcwsNRyDwRwyMj",
+      "dex": "meteora",
+      "name": "DOUDOU / SOL",
+      "reserveUsd": 26.2794,
+      "baseTokenAddress": "2WB2sMvC31gmNUBamfPUwGVteJMcfaoo9RLdswwwpump",
+      "createdAt": "2026-11-08T23:06:37Z"
+    },
+    {
+      "address": "HMMJyH3uLaWx9ZevCDWAsvQgjbuyxFcC95g4vWMC4n2F",
+      "dex": "meteora-damm-v2",
+      "name": "DOUDOU / SOL",
+      "reserveUsd": 6.06842225028273e-7,
+      "baseTokenAddress": "2WB2sMvC31gmNUBamfPUwGVteJMcfaoo9RLdswwwpump",
+      "createdAt": "2026-11-08T22:55:58Z"
+    },
+    {
+      "address": "A2HQ5D5HqeLxJ6Bo7bCJo6rVZjknQFjaUNjaQKpTn9j9",
+      "dex": "pump-fun",
+      "name": "DOUDOU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2WB2sMvC31gmNUBamfPUwGVteJMcfaoo9RLdswwwpump",
+      "createdAt": "2026-11-08T22:53:04Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

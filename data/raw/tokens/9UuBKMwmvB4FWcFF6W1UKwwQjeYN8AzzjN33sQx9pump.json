@@ -1,0 +1,38 @@
+{
+  "address": "9UuBKMwmvB4FWcFF6W1UKwwQjeYN8AzzjN33sQx9pump",
+  "kind": "token",
+  "mint": "9UuBKMwmvB4FWcFF6W1UKwwQjeYN8AzzjN33sQx9pump",
+  "meta": {
+    "address": "9UuBKMwmvB4FWcFF6W1UKwwQjeYN8AzzjN33sQx9pump",
+    "name": "Pillheads",
+    "symbol": "Pillheads",
+    "imageUrl": "https://assets.geckoterminal.com/y1d6co2yywzngezye0fugt5xia73"
+  },
+  "pools": [
+    {
+      "address": "GdENv4dsKWNwPJakwzkWdG7cKMy6yH4teNPhneUNxxoi",
+      "dex": "pumpswap",
+      "name": "Pillheads / PUMP",
+      "reserveUsd": 1351.3495,
+      "baseTokenAddress": "9UuBKMwmvB4FWcFF6W1UKwwQjeYN8AzzjN33sQx9pump",
+      "createdAt": "2026-11-05T13:16:26Z"
+    },
+    {
+      "address": "HVzT2y4XAAkVe4ReB5TUn259DFr2nk7RESgA4PDcsXEY",
+      "dex": "meteora-damm-v2",
+      "name": "Pillheads / SOL",
+      "reserveUsd": 6.34253048109059e-7,
+      "baseTokenAddress": "9UuBKMwmvB4FWcFF6W1UKwwQjeYN8AzzjN33sQx9pump",
+      "createdAt": "2026-11-05T13:04:47Z"
+    },
+    {
+      "address": "5w4qhEFVZ2D3r8Mu2utXWa1juvQc4M6BuCuiMRzt13oc",
+      "dex": "pump-fun",
+      "name": "Pillheads / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9UuBKMwmvB4FWcFF6W1UKwwQjeYN8AzzjN33sQx9pump",
+      "createdAt": "2026-11-05T12:58:31Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

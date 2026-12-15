@@ -1,0 +1,30 @@
+{
+  "address": "7jpQyywZm2KD9NTZX7DoZkcvETWCEf56wb1nmfJmpump",
+  "kind": "token",
+  "mint": "7jpQyywZm2KD9NTZX7DoZkcvETWCEf56wb1nmfJmpump",
+  "meta": {
+    "address": "7jpQyywZm2KD9NTZX7DoZkcvETWCEf56wb1nmfJmpump",
+    "name": "dont ignore this kitten",
+    "symbol": "lucky",
+    "imageUrl": "https://assets.geckoterminal.com/c5z90tnvfq2kiqfskylckbr91m90"
+  },
+  "pools": [
+    {
+      "address": "F6fig5PmCENhhnUtsNVjthPm1bYiKytVGGX8jdd6HFic",
+      "dex": "pumpswap",
+      "name": "lucky / SOL",
+      "reserveUsd": 1517.7959,
+      "baseTokenAddress": "7jpQyywZm2KD9NTZX7DoZkcvETWCEf56wb1nmfJmpump",
+      "createdAt": "2026-11-07T08:29:43Z"
+    },
+    {
+      "address": "BwQamLH37jg6pR1RbcF6aXUpHSB45hEmugMhjwW2PgR9",
+      "dex": "pump-fun",
+      "name": "lucky / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7jpQyywZm2KD9NTZX7DoZkcvETWCEf56wb1nmfJmpump",
+      "createdAt": "2026-11-07T08:29:43Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

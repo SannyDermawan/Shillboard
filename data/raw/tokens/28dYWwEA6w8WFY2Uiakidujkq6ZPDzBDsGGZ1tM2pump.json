@@ -1,0 +1,46 @@
+{
+  "address": "28dYWwEA6w8WFY2Uiakidujkq6ZPDzBDsGGZ1tM2pump",
+  "kind": "token",
+  "mint": "28dYWwEA6w8WFY2Uiakidujkq6ZPDzBDsGGZ1tM2pump",
+  "meta": {
+    "address": "28dYWwEA6w8WFY2Uiakidujkq6ZPDzBDsGGZ1tM2pump",
+    "name": "Security Agent",
+    "symbol": "TRACER",
+    "imageUrl": "https://assets.geckoterminal.com/l410urqk4mj595b43nryp2z1ytmc"
+  },
+  "pools": [
+    {
+      "address": "7AD1vHzLY1N87v5A7ymjfZW7xUgzZF3Fxsyw1FsePKMm",
+      "dex": "pumpswap",
+      "name": "TRACER / SOL",
+      "reserveUsd": 1578.2489,
+      "baseTokenAddress": "28dYWwEA6w8WFY2Uiakidujkq6ZPDzBDsGGZ1tM2pump",
+      "createdAt": "2026-10-31T18:25:11Z"
+    },
+    {
+      "address": "9bU9LT1PXhQHAwiQwyzUPwHQuja2T9UroCMf2bXeLcNj",
+      "dex": "pump-fun",
+      "name": "BABYTRACER / TRACER",
+      "reserveUsd": 1426.6473,
+      "baseTokenAddress": "BABYcSG6QsQ42XjHXNH7659ik9XmcjZYPUSkkS9Ru4BA",
+      "createdAt": "2026-10-31T18:48:16Z"
+    },
+    {
+      "address": "HfPF6ZW4QZ4gdLLuxCazTx7p5LUTbsQqibPQab4pzFff",
+      "dex": "pump-fun",
+      "name": "TRACERFAUCET / TRACER",
+      "reserveUsd": 1409.6032,
+      "baseTokenAddress": "FaUCA9mqAChLQu3VRy4sfVRgE5o3FdY57ZwWBKzhvEag",
+      "createdAt": "2026-10-31T18:48:19Z"
+    },
+    {
+      "address": "AziQaQCmL13BszgHJCSYdURZv91gE4vVmmDB7RQFLFa2",
+      "dex": "pump-fun",
+      "name": "TRACER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "28dYWwEA6w8WFY2Uiakidujkq6ZPDzBDsGGZ1tM2pump",
+      "createdAt": "2026-10-31T18:15:30Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "4xP6YFwwz7N3Pv59zZMJ1747PTQaLvYA69ZPezuRpump",
+  "kind": "token",
+  "mint": "4xP6YFwwz7N3Pv59zZMJ1747PTQaLvYA69ZPezuRpump",
+  "meta": {
+    "address": "4xP6YFwwz7N3Pv59zZMJ1747PTQaLvYA69ZPezuRpump",
+    "name": "Vurr",
+    "symbol": "VURR",
+    "imageUrl": "https://assets.geckoterminal.com/f53rhlzkp4lh7cpcu3kwqli6axeh"
+  },
+  "pools": [
+    {
+      "address": "FggkGezYZvTpexG3rem2dCjYF9XKwkPxq5wDwFsmQFM5",
+      "dex": "pumpswap",
+      "name": "VURR / SOL",
+      "reserveUsd": 1301.4578,
+      "baseTokenAddress": "4xP6YFwwz7N3Pv59zZMJ1747PTQaLvYA69ZPezuRpump",
+      "createdAt": "2026-10-31T01:12:20Z"
+    },
+    {
+      "address": "3h551woz4dT56UVM96LcZXgSytbAfaXrC3R5uGLnPHgK",
+      "dex": "pump-fun",
+      "name": "VURR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4xP6YFwwz7N3Pv59zZMJ1747PTQaLvYA69ZPezuRpump",
+      "createdAt": "2026-10-31T00:42:51Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "DACG6aXqzSb5FisWPAKbaDwDonpBhCW7q41hsQ96pump",
+  "kind": "token",
+  "mint": "DACG6aXqzSb5FisWPAKbaDwDonpBhCW7q41hsQ96pump",
+  "meta": {
+    "address": "DACG6aXqzSb5FisWPAKbaDwDonpBhCW7q41hsQ96pump",
+    "name": "Pcoin",
+    "symbol": "P",
+    "imageUrl": "https://assets.geckoterminal.com/zjvsyn6gz15vyf2avmruia5tdtye"
+  },
+  "pools": [
+    {
+      "address": "BmmKn5ydXNP9NPY8AmTX7KBjaGuohKWx1LHW9paymZax",
+      "dex": "pump-fun",
+      "name": "P / SOL",
+      "reserveUsd": 5153.0862,
+      "baseTokenAddress": "DACG6aXqzSb5FisWPAKbaDwDonpBhCW7q41hsQ96pump",
+      "createdAt": "2026-12-05T00:41:14Z"
+    },
+    {
+      "address": "Hd119EBHUNAyXyu41ko12Roio4jBkTL6hfiVpQa8hvEM",
+      "dex": "pumpswap",
+      "name": "P / SOL",
+      "reserveUsd": 1250.379,
+      "baseTokenAddress": "DACG6aXqzSb5FisWPAKbaDwDonpBhCW7q41hsQ96pump",
+      "createdAt": "2026-12-05T00:43:05Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

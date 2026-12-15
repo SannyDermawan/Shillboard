@@ -1,0 +1,38 @@
+{
+  "address": "8mCBqQsvLtyaW93PGWFGZrj7ZjWn395TBZ9TCsvipump",
+  "kind": "token",
+  "mint": "8mCBqQsvLtyaW93PGWFGZrj7ZjWn395TBZ9TCsvipump",
+  "meta": {
+    "address": "8mCBqQsvLtyaW93PGWFGZrj7ZjWn395TBZ9TCsvipump",
+    "name": "usesperm.fun",
+    "symbol": "SPERM",
+    "imageUrl": "https://assets.geckoterminal.com/oivanlu4mu7f5v2wnqn4txmx3e08"
+  },
+  "pools": [
+    {
+      "address": "HWdvcZuHLkTwGzzpeB2BQEhxHJ6xD6QYzMEVu2MkoEA4",
+      "dex": "pumpswap",
+      "name": "SPERM / SOL",
+      "reserveUsd": 1219.2018,
+      "baseTokenAddress": "8mCBqQsvLtyaW93PGWFGZrj7ZjWn395TBZ9TCsvipump",
+      "createdAt": "2026-11-02T11:30:11Z"
+    },
+    {
+      "address": "9JG3TfSChTwy4S24MkXAkGLtdkaRNKHE6LSxNYm2wykr",
+      "dex": "meteora-damm-v2",
+      "name": "SPERM / SOL",
+      "reserveUsd": 8.45086419295885e-7,
+      "baseTokenAddress": "8mCBqQsvLtyaW93PGWFGZrj7ZjWn395TBZ9TCsvipump",
+      "createdAt": "2026-11-02T11:34:59Z"
+    },
+    {
+      "address": "25hK2UjNWA5XM32FcFcLUwvVYi7eMh6qS5s2zPYD2Dz9",
+      "dex": "pump-fun",
+      "name": "SPERM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8mCBqQsvLtyaW93PGWFGZrj7ZjWn395TBZ9TCsvipump",
+      "createdAt": "2026-11-02T11:12:32Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

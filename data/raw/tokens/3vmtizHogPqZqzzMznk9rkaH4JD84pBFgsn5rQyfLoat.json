@@ -1,0 +1,46 @@
+{
+  "address": "3vmtizHogPqZqzzMznk9rkaH4JD84pBFgsn5rQyfLoat",
+  "kind": "token",
+  "mint": "3vmtizHogPqZqzzMznk9rkaH4JD84pBFgsn5rQyfLoat",
+  "meta": {
+    "address": "3vmtizHogPqZqzzMznk9rkaH4JD84pBFgsn5rQyfLoat",
+    "name": "Intelligent Meme",
+    "symbol": "iMeme",
+    "imageUrl": "https://assets.geckoterminal.com/6qiou5beh3s9tef4y030poai02y1"
+  },
+  "pools": [
+    {
+      "address": "DGWoybcsGMGBxpm9UWGUdie31Fa6deFFZya5bxTrWdaG",
+      "dex": "raydium",
+      "name": "wNEAR / iMeme",
+      "reserveUsd": 12997.3892,
+      "baseTokenAddress": "3ZLekZYq2qkZiSpnSvabjit34tUkjSwD1JFuW9as9wBG",
+      "createdAt": "2026-11-05T22:08:17Z"
+    },
+    {
+      "address": "5FF1HW6QELSqMfvvX1XRDLGgRNSnp1J5JtSx62j4LQ4Q",
+      "dex": "meteora",
+      "name": "iMeme / SOL",
+      "reserveUsd": 634.9467,
+      "baseTokenAddress": "3vmtizHogPqZqzzMznk9rkaH4JD84pBFgsn5rQyfLoat",
+      "createdAt": "2026-11-05T22:12:56Z"
+    },
+    {
+      "address": "An9xsAjDjipqZaMiAtn6Lrstk42DVWT2FWo4AaiFqmFV",
+      "dex": "meteora-damm-v2",
+      "name": "iMeme / SOL",
+      "reserveUsd": 3.60784072785549e-7,
+      "baseTokenAddress": "3vmtizHogPqZqzzMznk9rkaH4JD84pBFgsn5rQyfLoat",
+      "createdAt": "2026-11-05T22:10:40Z"
+    },
+    {
+      "address": "GRK5jmcz21j5F5tedNjufDCwFXFMv54fk4LuSWmVc6Y5",
+      "dex": "raydium-launchlab",
+      "name": "iMeme / wNEAR",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3vmtizHogPqZqzzMznk9rkaH4JD84pBFgsn5rQyfLoat",
+      "createdAt": "2026-11-05T22:04:03Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

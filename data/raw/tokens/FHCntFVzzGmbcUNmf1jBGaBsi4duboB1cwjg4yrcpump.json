@@ -1,0 +1,30 @@
+{
+  "address": "FHCntFVzzGmbcUNmf1jBGaBsi4duboB1cwjg4yrcpump",
+  "kind": "token",
+  "mint": "FHCntFVzzGmbcUNmf1jBGaBsi4duboB1cwjg4yrcpump",
+  "meta": {
+    "address": "FHCntFVzzGmbcUNmf1jBGaBsi4duboB1cwjg4yrcpump",
+    "name": "funny trauma",
+    "symbol": "trauma",
+    "imageUrl": "https://assets.geckoterminal.com/hc5m3kb4xl8sfjztfa4zgcnpn1ix"
+  },
+  "pools": [
+    {
+      "address": "Azbo2X5mvDarkp4H81gyBSP3Dd3qwrpVJshd72LqzcVu",
+      "dex": "pumpswap",
+      "name": "trauma / SOL",
+      "reserveUsd": 1515.018,
+      "baseTokenAddress": "FHCntFVzzGmbcUNmf1jBGaBsi4duboB1cwjg4yrcpump",
+      "createdAt": "2026-11-07T11:26:30Z"
+    },
+    {
+      "address": "rRrhQLgtNs6HKX12DJTCxksEihgFeYQT6cnibKDLXSP",
+      "dex": "pump-fun",
+      "name": "trauma / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FHCntFVzzGmbcUNmf1jBGaBsi4duboB1cwjg4yrcpump",
+      "createdAt": "2026-11-07T11:26:30Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

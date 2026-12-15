@@ -1,0 +1,38 @@
+{
+  "address": "HSUVjgv7nLdnWHMp1kxFAKR8FadisPqa55LJf6M4pump",
+  "kind": "token",
+  "mint": "HSUVjgv7nLdnWHMp1kxFAKR8FadisPqa55LJf6M4pump",
+  "meta": {
+    "address": "HSUVjgv7nLdnWHMp1kxFAKR8FadisPqa55LJf6M4pump",
+    "name": "John Stockman",
+    "symbol": "JOHN",
+    "imageUrl": "https://assets.geckoterminal.com/vuir9rlzvdkdcmim62qjtntdqhjo"
+  },
+  "pools": [
+    {
+      "address": "5vvTZmhS9GVN2VYE6z8QAiaNeqPWWvFApATAt5TbEq9f",
+      "dex": "pumpswap",
+      "name": "JOHN / SOL",
+      "reserveUsd": 1745.8704,
+      "baseTokenAddress": "HSUVjgv7nLdnWHMp1kxFAKR8FadisPqa55LJf6M4pump",
+      "createdAt": "2026-11-06T17:11:06Z"
+    },
+    {
+      "address": "AYLqC2Tzd4xbdidDPvoUkyQamLbnyoW4fiadvLQusfLT",
+      "dex": "meteora",
+      "name": "JOHN / SOL",
+      "reserveUsd": 982.6979,
+      "baseTokenAddress": "HSUVjgv7nLdnWHMp1kxFAKR8FadisPqa55LJf6M4pump",
+      "createdAt": "2026-11-06T20:02:31Z"
+    },
+    {
+      "address": "5Hj1AygrDcM9zAEtQ7RKQMQMy4pAnKVgK1iWDBvp4QD5",
+      "dex": "pump-fun",
+      "name": "JOHN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HSUVjgv7nLdnWHMp1kxFAKR8FadisPqa55LJf6M4pump",
+      "createdAt": "2026-11-06T17:10:41Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

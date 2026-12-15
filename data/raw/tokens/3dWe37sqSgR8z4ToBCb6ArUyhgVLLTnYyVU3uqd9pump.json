@@ -1,0 +1,30 @@
+{
+  "address": "3dWe37sqSgR8z4ToBCb6ArUyhgVLLTnYyVU3uqd9pump",
+  "kind": "token",
+  "mint": "3dWe37sqSgR8z4ToBCb6ArUyhgVLLTnYyVU3uqd9pump",
+  "meta": {
+    "address": "3dWe37sqSgR8z4ToBCb6ArUyhgVLLTnYyVU3uqd9pump",
+    "name": "Baby Don’t Hurt Me",
+    "symbol": "BDHM",
+    "imageUrl": "https://assets.geckoterminal.com/48ourmswbvlpmo3tonrmtm3hn9e2"
+  },
+  "pools": [
+    {
+      "address": "A75ycWZ18QJ9euCQzAHfceDWTgoFVKWVtyyVucWLVzAn",
+      "dex": "pumpswap",
+      "name": "BDHM / SOL",
+      "reserveUsd": 1538.339,
+      "baseTokenAddress": "3dWe37sqSgR8z4ToBCb6ArUyhgVLLTnYyVU3uqd9pump",
+      "createdAt": "2026-11-06T09:33:19Z"
+    },
+    {
+      "address": "5BJBDCrZHop8drCtXRdgTThhHfsR3fnaafsG5SQCvGn8",
+      "dex": "pump-fun",
+      "name": "BDHM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3dWe37sqSgR8z4ToBCb6ArUyhgVLLTnYyVU3uqd9pump",
+      "createdAt": "2026-11-06T09:33:19Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "61nPLZLFkGGGNSEHr4c7LmF82jESvagFsV3jfYLYpump",
+  "kind": "token",
+  "mint": "61nPLZLFkGGGNSEHr4c7LmF82jESvagFsV3jfYLYpump",
+  "meta": {
+    "address": "61nPLZLFkGGGNSEHr4c7LmF82jESvagFsV3jfYLYpump",
+    "name": "A Meme Cat",
+    "symbol": "AMC",
+    "imageUrl": "https://assets.geckoterminal.com/9pgj6v8cfrlx7tviehnj9hf0cb4s"
+  },
+  "pools": [
+    {
+      "address": "AkQq4Lpm6tddoebKU39AgbbjJrPFkMgYSfgpMw6b3x1e",
+      "dex": "orca",
+      "name": "AMC / SOL",
+      "reserveUsd": 71.0152,
+      "baseTokenAddress": "61nPLZLFkGGGNSEHr4c7LmF82jESvagFsV3jfYLYpump",
+      "createdAt": "2026-11-23T21:57:24Z"
+    },
+    {
+      "address": "HZctBXgfxSUDv8pk5JniuACeJT3ZyS1gyS1Zbu9FgcaF",
+      "dex": "pump-fun",
+      "name": "AMC / AMC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "61nPLZLFkGGGNSEHr4c7LmF82jESvagFsV3jfYLYpump",
+      "createdAt": "2026-11-03T21:57:21Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

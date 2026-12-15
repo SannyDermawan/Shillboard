@@ -1,0 +1,38 @@
+{
+  "address": "5Kc2PwwPkyvRXC8wHgkVfKwxrMGktRuDpwTgAy1bpump",
+  "kind": "token",
+  "mint": "5Kc2PwwPkyvRXC8wHgkVfKwxrMGktRuDpwTgAy1bpump",
+  "meta": {
+    "address": "5Kc2PwwPkyvRXC8wHgkVfKwxrMGktRuDpwTgAy1bpump",
+    "name": "Lunar Lad",
+    "symbol": "LAD",
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/102172815/large/photo_2025-06-18_20-52-37.jpg?1775916996"
+  },
+  "pools": [
+    {
+      "address": "J7DKJjzuUUYbodFMFjomy7aG3bW93DEJKSUYvbLsBoeN",
+      "dex": "pumpswap",
+      "name": "LAD / SOL",
+      "reserveUsd": 33048.159,
+      "baseTokenAddress": "5Kc2PwwPkyvRXC8wHgkVfKwxrMGktRuDpwTgAy1bpump",
+      "createdAt": "2026-03-04T13:19:30Z"
+    },
+    {
+      "address": "HysyxLNSD2mLar4JSGhtZa2sUdG2K1SzoShP4jfkgbqA",
+      "dex": "meteora-damm-v2",
+      "name": "LAD / SOL",
+      "reserveUsd": 7.8913,
+      "baseTokenAddress": "5Kc2PwwPkyvRXC8wHgkVfKwxrMGktRuDpwTgAy1bpump",
+      "createdAt": "2026-03-04T13:26:48Z"
+    },
+    {
+      "address": "9AUyMiLDz8VJx3JHuPpvAA9fbDYDCDGQowMPZoKQNNoz",
+      "dex": "pump-fun",
+      "name": "LAD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5Kc2PwwPkyvRXC8wHgkVfKwxrMGktRuDpwTgAy1bpump",
+      "createdAt": "2026-03-03T15:39:15Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

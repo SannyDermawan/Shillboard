@@ -1,0 +1,38 @@
+{
+  "address": "2ysS3jF4zFcYT4vCwg45DuV9yJDXpVqJDZY32cKRpump",
+  "kind": "token",
+  "mint": "2ysS3jF4zFcYT4vCwg45DuV9yJDXpVqJDZY32cKRpump",
+  "meta": {
+    "address": "2ysS3jF4zFcYT4vCwg45DuV9yJDXpVqJDZY32cKRpump",
+    "name": "Santa Guy",
+    "symbol": "SANTAGUY",
+    "imageUrl": "https://assets.geckoterminal.com/idspkweo2pgej1rhmdu5l8z7ishf"
+  },
+  "pools": [
+    {
+      "address": "8t4NZSk8cwGZf3ZkVTDBzYZXoBxNSPf7xxRA4jJjfRzs",
+      "dex": "pumpswap",
+      "name": "SANTAGUY / SOL",
+      "reserveUsd": 1798.7497,
+      "baseTokenAddress": "2ysS3jF4zFcYT4vCwg45DuV9yJDXpVqJDZY32cKRpump",
+      "createdAt": "2026-12-04T05:49:51Z"
+    },
+    {
+      "address": "C7jkAnqUiSsyhpvzoa2pULWDx4tkmF6YrAm3FPfHD9u8",
+      "dex": "meteora-damm-v2",
+      "name": "SANTAGUY / SOL",
+      "reserveUsd": 7.35690192087651e-7,
+      "baseTokenAddress": "2ysS3jF4zFcYT4vCwg45DuV9yJDXpVqJDZY32cKRpump",
+      "createdAt": "2026-12-04T05:35:40Z"
+    },
+    {
+      "address": "CjuCHka2DLAmXtPm9USt9GmYiH6gsk9iZJkW2dNhkb6k",
+      "dex": "pump-fun",
+      "name": "SANTAGUY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2ysS3jF4zFcYT4vCwg45DuV9yJDXpVqJDZY32cKRpump",
+      "createdAt": "2026-12-04T05:14:56Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

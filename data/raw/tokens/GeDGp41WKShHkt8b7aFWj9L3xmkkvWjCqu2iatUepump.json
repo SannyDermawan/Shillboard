@@ -1,0 +1,30 @@
+{
+  "address": "GeDGp41WKShHkt8b7aFWj9L3xmkkvWjCqu2iatUepump",
+  "kind": "token",
+  "mint": "GeDGp41WKShHkt8b7aFWj9L3xmkkvWjCqu2iatUepump",
+  "meta": {
+    "address": "GeDGp41WKShHkt8b7aFWj9L3xmkkvWjCqu2iatUepump",
+    "name": "Major the Dog",
+    "symbol": "MNUT",
+    "imageUrl": "https://assets.geckoterminal.com/hd1cll4fms8gaggjhm8zvbh22iev"
+  },
+  "pools": [
+    {
+      "address": "Aov2hRNKY7K9jacj1iT2Hfy8x75F5SJDvnb979Momtck",
+      "dex": "pumpswap",
+      "name": "MNUT / SOL",
+      "reserveUsd": 1255.9247,
+      "baseTokenAddress": "GeDGp41WKShHkt8b7aFWj9L3xmkkvWjCqu2iatUepump",
+      "createdAt": "2026-10-31T18:14:50Z"
+    },
+    {
+      "address": "5AbMPoYBqRFi88sPm8ALsALPLbJzsQtDMHbxGHHFAQXm",
+      "dex": "pump-fun",
+      "name": "MNUT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GeDGp41WKShHkt8b7aFWj9L3xmkkvWjCqu2iatUepump",
+      "createdAt": "2026-10-31T18:12:01Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

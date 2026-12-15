@@ -1,0 +1,38 @@
+{
+  "address": "GJam2w9yczvryb19MawYw7kejTdDBCWMphoUPXYzpump",
+  "kind": "token",
+  "mint": "GJam2w9yczvryb19MawYw7kejTdDBCWMphoUPXYzpump",
+  "meta": {
+    "address": "GJam2w9yczvryb19MawYw7kejTdDBCWMphoUPXYzpump",
+    "name": "GIMODELO",
+    "symbol": "GIMODELO",
+    "imageUrl": "https://assets.geckoterminal.com/i1okzpds1mjsy77unm3r7tyi98nf"
+  },
+  "pools": [
+    {
+      "address": "DsQjVTWyQ3buew3nsEJAUhzju51sD74155vFEqHoKj72",
+      "dex": "pumpswap",
+      "name": "GIMODELO / SOL",
+      "reserveUsd": 2466.8269,
+      "baseTokenAddress": "GJam2w9yczvryb19MawYw7kejTdDBCWMphoUPXYzpump",
+      "createdAt": "2026-11-04T02:46:52Z"
+    },
+    {
+      "address": "3DwQQqoXGEUA6HTowLCHfg2XSJV8kjAZWc9khLhC7Wbo",
+      "dex": "orca",
+      "name": "GIMODELO / SOL",
+      "reserveUsd": 47.3703,
+      "baseTokenAddress": "GJam2w9yczvryb19MawYw7kejTdDBCWMphoUPXYzpump",
+      "createdAt": "2026-11-05T01:10:12Z"
+    },
+    {
+      "address": "4D7GMSidocd76NCz5QbMYCZUmQqqby2p52NeF5fkp86k",
+      "dex": "pump-fun",
+      "name": "GIMODELO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GJam2w9yczvryb19MawYw7kejTdDBCWMphoUPXYzpump",
+      "createdAt": "2026-11-04T02:36:06Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

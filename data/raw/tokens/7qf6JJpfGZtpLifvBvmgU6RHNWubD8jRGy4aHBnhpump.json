@@ -1,0 +1,38 @@
+{
+  "address": "7qf6JJpfGZtpLifvBvmgU6RHNWubD8jRGy4aHBnhpump",
+  "kind": "token",
+  "mint": "7qf6JJpfGZtpLifvBvmgU6RHNWubD8jRGy4aHBnhpump",
+  "meta": {
+    "address": "7qf6JJpfGZtpLifvBvmgU6RHNWubD8jRGy4aHBnhpump",
+    "name": "Dacity Cat",
+    "symbol": "DACAT",
+    "imageUrl": "https://assets.geckoterminal.com/m880sux47lfkhexppvt1v41a4noc"
+  },
+  "pools": [
+    {
+      "address": "7N8MKZb7hTgQnY6TYSu6THKs5YS5j6NqjS4S59cvajWa",
+      "dex": "pumpswap",
+      "name": "DACAT / SOL",
+      "reserveUsd": 1295.3246,
+      "baseTokenAddress": "7qf6JJpfGZtpLifvBvmgU6RHNWubD8jRGy4aHBnhpump",
+      "createdAt": "2026-11-08T15:44:35Z"
+    },
+    {
+      "address": "DmCZe7Tf5XjH96SZGuPRsF3N9Bb3MuYmAfQsWhxD5SWR",
+      "dex": "meteora-damm-v2",
+      "name": "DACAT / SOL",
+      "reserveUsd": 2.67508464099893e-7,
+      "baseTokenAddress": "7qf6JJpfGZtpLifvBvmgU6RHNWubD8jRGy4aHBnhpump",
+      "createdAt": "2026-11-08T15:53:00Z"
+    },
+    {
+      "address": "ERMeUut8kMLfa6Y11cN1LTMGdtHgyY3B6A5NVRoTjpPV",
+      "dex": "pump-fun",
+      "name": "DACAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7qf6JJpfGZtpLifvBvmgU6RHNWubD8jRGy4aHBnhpump",
+      "createdAt": "2026-11-08T15:44:35Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

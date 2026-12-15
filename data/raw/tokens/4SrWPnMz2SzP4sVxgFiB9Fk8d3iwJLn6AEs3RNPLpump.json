@@ -1,0 +1,38 @@
+{
+  "address": "4SrWPnMz2SzP4sVxgFiB9Fk8d3iwJLn6AEs3RNPLpump",
+  "kind": "token",
+  "mint": "4SrWPnMz2SzP4sVxgFiB9Fk8d3iwJLn6AEs3RNPLpump",
+  "meta": {
+    "address": "4SrWPnMz2SzP4sVxgFiB9Fk8d3iwJLn6AEs3RNPLpump",
+    "name": "Mr. Popo",
+    "symbol": "POPO",
+    "imageUrl": "https://assets.geckoterminal.com/cnebpyw2a85t9vc2we08xib1rmxx"
+  },
+  "pools": [
+    {
+      "address": "C983GaZJMGDfg1hQFRZbyXu96VeKVA6uuixiAzBcSkcH",
+      "dex": "pumpswap",
+      "name": "POPO / SOL",
+      "reserveUsd": 1336.0725,
+      "baseTokenAddress": "4SrWPnMz2SzP4sVxgFiB9Fk8d3iwJLn6AEs3RNPLpump",
+      "createdAt": "2026-11-06T15:52:18Z"
+    },
+    {
+      "address": "GENYw7vpBpqqG7d8hPUFrNoqWJgHKbausJEybF3dFqzj",
+      "dex": "pump-fun",
+      "name": "DBZ / POPO",
+      "reserveUsd": 178.4584,
+      "baseTokenAddress": "A8tDGhHe4MDBkMZD1gMBUZXxDFzBzwL77NCPCX2Fpump",
+      "createdAt": "2026-11-06T15:54:15Z"
+    },
+    {
+      "address": "Dc2v2iXYJeqBABmGC7Vc5xLFaGnidfkjiLGLRAeS4YC9",
+      "dex": "pump-fun",
+      "name": "POPO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4SrWPnMz2SzP4sVxgFiB9Fk8d3iwJLn6AEs3RNPLpump",
+      "createdAt": "2026-11-06T15:31:37Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

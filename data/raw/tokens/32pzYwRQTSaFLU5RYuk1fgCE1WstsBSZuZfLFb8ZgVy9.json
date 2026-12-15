@@ -1,0 +1,46 @@
+{
+  "address": "32pzYwRQTSaFLU5RYuk1fgCE1WstsBSZuZfLFb8ZgVy9",
+  "kind": "token",
+  "mint": "32pzYwRQTSaFLU5RYuk1fgCE1WstsBSZuZfLFb8ZgVy9",
+  "meta": {
+    "address": "32pzYwRQTSaFLU5RYuk1fgCE1WstsBSZuZfLFb8ZgVy9",
+    "name": "Dolly",
+    "symbol": "Dolly",
+    "imageUrl": "https://assets.geckoterminal.com/a3u6zdlabbo4hg4sc3v8v2a73jj7"
+  },
+  "pools": [
+    {
+      "address": "3XzSpErKWjiS198iBweQvbtn7XNdYkwiBDwx6sDwHV9n",
+      "dex": "pumpswap",
+      "name": "Dolly / SOL",
+      "reserveUsd": 3741.6151,
+      "baseTokenAddress": "32pzYwRQTSaFLU5RYuk1fgCE1WstsBSZuZfLFb8ZgVy9",
+      "createdAt": "2026-12-08T15:17:14Z"
+    },
+    {
+      "address": "Gdti8pKDgBKrWzm52qHnx42x4d8tx471JSkVaoHsFmNG",
+      "dex": "pump-fun",
+      "name": "FIONA / Dolly",
+      "reserveUsd": 253.087,
+      "baseTokenAddress": "4YGsCMkwt6eKqgBA6JdobLEBigqBbnFvPoWuizaGpump",
+      "createdAt": "2026-12-08T19:40:50Z"
+    },
+    {
+      "address": "8s3WxpK6TmyEE32yaaNdMg5qHPBu27WsfHhWKCbMz6yt",
+      "dex": "pump-fun",
+      "name": "Harambe / Dolly",
+      "reserveUsd": 252.4912,
+      "baseTokenAddress": "3DPZhQDZjDHCMY9LGZAyHcbarxDv2hMHnj5t61HFpump",
+      "createdAt": "2026-12-08T19:41:09Z"
+    },
+    {
+      "address": "AwyvHXV3LpQMBFV8HwAUscZa6MzfKdW2qrMxrbqSF4CN",
+      "dex": "pump-fun",
+      "name": "Dolly / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "32pzYwRQTSaFLU5RYuk1fgCE1WstsBSZuZfLFb8ZgVy9",
+      "createdAt": "2026-12-08T13:10:08Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

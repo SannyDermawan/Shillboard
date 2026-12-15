@@ -1,0 +1,30 @@
+{
+  "address": "79zuA7obQuVMdCWTdkS7uEY7KkctYyZF9nSjaFPVpump",
+  "kind": "token",
+  "mint": "79zuA7obQuVMdCWTdkS7uEY7KkctYyZF9nSjaFPVpump",
+  "meta": {
+    "address": "79zuA7obQuVMdCWTdkS7uEY7KkctYyZF9nSjaFPVpump",
+    "name": "Callout Inu",
+    "symbol": "CALLINU",
+    "imageUrl": "https://assets.geckoterminal.com/qtvcpqletdgjumtrpgoj4k32dbhq"
+  },
+  "pools": [
+    {
+      "address": "57KuxXtkRYhEK5zfekpJ994rSdPWPyQyJJyM2FpxEj5P",
+      "dex": "pumpswap",
+      "name": "CALLINU / PUMP",
+      "reserveUsd": 1274.4962,
+      "baseTokenAddress": "79zuA7obQuVMdCWTdkS7uEY7KkctYyZF9nSjaFPVpump",
+      "createdAt": "2026-11-05T02:56:01Z"
+    },
+    {
+      "address": "4uS5YTqv8HUjFf25Zo3eqeMB7Yo4HX6oMDK9rQCSgPVZ",
+      "dex": "pump-fun",
+      "name": "CALLINU / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "79zuA7obQuVMdCWTdkS7uEY7KkctYyZF9nSjaFPVpump",
+      "createdAt": "2026-11-05T00:48:38Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

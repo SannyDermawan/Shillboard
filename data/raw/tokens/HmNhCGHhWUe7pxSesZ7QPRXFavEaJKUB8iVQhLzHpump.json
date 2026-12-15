@@ -1,0 +1,38 @@
+{
+  "address": "HmNhCGHhWUe7pxSesZ7QPRXFavEaJKUB8iVQhLzHpump",
+  "kind": "token",
+  "mint": "HmNhCGHhWUe7pxSesZ7QPRXFavEaJKUB8iVQhLzHpump",
+  "meta": {
+    "address": "HmNhCGHhWUe7pxSesZ7QPRXFavEaJKUB8iVQhLzHpump",
+    "name": "InuCoin",
+    "symbol": "Inu",
+    "imageUrl": "https://assets.geckoterminal.com/4dlebsbu0ijvxvxznj7sf19ywf4v"
+  },
+  "pools": [
+    {
+      "address": "8aQZ9ihP3N81AdCUXKf34818RFdu26yDn5sRStXQbwVz",
+      "dex": "pumpswap",
+      "name": "Inu / SOL",
+      "reserveUsd": 1239.8157,
+      "baseTokenAddress": "HmNhCGHhWUe7pxSesZ7QPRXFavEaJKUB8iVQhLzHpump",
+      "createdAt": "2026-12-15T15:09:45Z"
+    },
+    {
+      "address": "Ebkj3kJqHRguEKxoRViP9vVBmxiyxnnjNRfA9KdhXQyC",
+      "dex": "meteora-dlmm-pro",
+      "name": "Inu / SOL",
+      "reserveUsd": 1.0042,
+      "baseTokenAddress": "HmNhCGHhWUe7pxSesZ7QPRXFavEaJKUB8iVQhLzHpump",
+      "createdAt": "2026-12-15T15:39:51Z"
+    },
+    {
+      "address": "qq1Z4eMZsDTZB1GEBjxh4efrRZJjYnEPs3qGxtomGc3",
+      "dex": "pump-fun",
+      "name": "Inu / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HmNhCGHhWUe7pxSesZ7QPRXFavEaJKUB8iVQhLzHpump",
+      "createdAt": "2026-12-15T15:02:55Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

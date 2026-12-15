@@ -1,0 +1,46 @@
+{
+  "address": "4CLJSkwJ7JsNvrtZrVwqcXecYrAwUTSkTC1p7gzqpump",
+  "kind": "token",
+  "mint": "4CLJSkwJ7JsNvrtZrVwqcXecYrAwUTSkTC1p7gzqpump",
+  "meta": {
+    "address": "4CLJSkwJ7JsNvrtZrVwqcXecYrAwUTSkTC1p7gzqpump",
+    "name": "Lumi",
+    "symbol": "LUMI",
+    "imageUrl": "https://assets.geckoterminal.com/ryh7q2gv4md4eekys8lb5f3xf2rh"
+  },
+  "pools": [
+    {
+      "address": "74G6msHWVtKafzsdeGKJs37sccSWnx77NeNUm6kX75rn",
+      "dex": "pumpswap",
+      "name": "LUMI / SOL",
+      "reserveUsd": 1203.515,
+      "baseTokenAddress": "4CLJSkwJ7JsNvrtZrVwqcXecYrAwUTSkTC1p7gzqpump",
+      "createdAt": "2026-10-31T07:38:01Z"
+    },
+    {
+      "address": "EpwqphXvkFthQnQfGnLsUfo696PX2qVuNUBEjgoUrcaM",
+      "dex": "pump-fun",
+      "name": "BABYLUMI / LUMI",
+      "reserveUsd": 482.7366,
+      "baseTokenAddress": "Aht2BbeZSXR4VAuu1gAHZdXwwvbdqFa17mXsJvV8pump",
+      "createdAt": "2026-10-31T07:35:07Z"
+    },
+    {
+      "address": "HD4r6bu23zSPaWS6bzy7TFZQrR9XLhxMBq1Mx5jS3BPU",
+      "dex": "pump-fun",
+      "name": "Lumicat / LUMI",
+      "reserveUsd": 80.8453,
+      "baseTokenAddress": "7yWcrHW2HiPLUCzusy8mBxkxLp8sMBeEFSJg4bkepump",
+      "createdAt": "2026-10-31T07:37:53Z"
+    },
+    {
+      "address": "8gW6gcVj9N1mNm9KmuzByJjkQencEb8Cmq6Pd2HzPbj9",
+      "dex": "pump-fun",
+      "name": "LUMI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4CLJSkwJ7JsNvrtZrVwqcXecYrAwUTSkTC1p7gzqpump",
+      "createdAt": "2026-08-26T17:48:34Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

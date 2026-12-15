@@ -1,0 +1,30 @@
+{
+  "address": "44YW7os9MRbpU7WJXgT4aN5KjURLL1g5Nc7Tjbntpump",
+  "kind": "token",
+  "mint": "44YW7os9MRbpU7WJXgT4aN5KjURLL1g5Nc7Tjbntpump",
+  "meta": {
+    "address": "44YW7os9MRbpU7WJXgT4aN5KjURLL1g5Nc7Tjbntpump",
+    "name": "nut",
+    "symbol": "nut",
+    "imageUrl": "https://assets.geckoterminal.com/809sxuxikbmsn4pucgmoixu0uo4e"
+  },
+  "pools": [
+    {
+      "address": "AL9uVWfw8L6wbSJMByJJJiuC3jhXEAqtK38RWSmsmHmS",
+      "dex": "pumpswap",
+      "name": "nut / SOL",
+      "reserveUsd": 1632.5759,
+      "baseTokenAddress": "44YW7os9MRbpU7WJXgT4aN5KjURLL1g5Nc7Tjbntpump",
+      "createdAt": "2026-11-03T16:38:05Z"
+    },
+    {
+      "address": "7P2oorfE3VocnCKQD9vCVvVUz7SyhHtxV44TjeqSELvA",
+      "dex": "pump-fun",
+      "name": "nut / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "44YW7os9MRbpU7WJXgT4aN5KjURLL1g5Nc7Tjbntpump",
+      "createdAt": "2026-11-03T16:37:43Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

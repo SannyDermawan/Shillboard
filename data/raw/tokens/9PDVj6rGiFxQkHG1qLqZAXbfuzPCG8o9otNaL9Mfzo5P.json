@@ -1,0 +1,30 @@
+{
+  "address": "9PDVj6rGiFxQkHG1qLqZAXbfuzPCG8o9otNaL9Mfzo5P",
+  "kind": "token",
+  "mint": "9PDVj6rGiFxQkHG1qLqZAXbfuzPCG8o9otNaL9Mfzo5P",
+  "meta": {
+    "address": "9PDVj6rGiFxQkHG1qLqZAXbfuzPCG8o9otNaL9Mfzo5P",
+    "name": "SuperBowl 2027",
+    "symbol": "SUPERBOWL",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "AF459DzBPfEW2TofaFi7xNJBCTqHBSGsWRcNW1jtBU8P",
+      "dex": "raydium",
+      "name": "SUPERBOWL / SOL",
+      "reserveUsd": 21492.0163,
+      "baseTokenAddress": "9PDVj6rGiFxQkHG1qLqZAXbfuzPCG8o9otNaL9Mfzo5P",
+      "createdAt": "2026-12-14T17:52:22Z"
+    },
+    {
+      "address": "GbWjfyKHeVYegftqaJs6SkbDx7F7q4r1aGPFJBhCiTE5",
+      "dex": "raydium-launchlab",
+      "name": "SUPERBOWL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9PDVj6rGiFxQkHG1qLqZAXbfuzPCG8o9otNaL9Mfzo5P",
+      "createdAt": "2026-12-14T17:47:28Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

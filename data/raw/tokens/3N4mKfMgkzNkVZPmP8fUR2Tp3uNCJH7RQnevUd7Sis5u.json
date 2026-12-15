@@ -1,0 +1,38 @@
+{
+  "address": "3N4mKfMgkzNkVZPmP8fUR2Tp3uNCJH7RQnevUd7Sis5u",
+  "kind": "token",
+  "mint": "3N4mKfMgkzNkVZPmP8fUR2Tp3uNCJH7RQnevUd7Sis5u",
+  "meta": {
+    "address": "3N4mKfMgkzNkVZPmP8fUR2Tp3uNCJH7RQnevUd7Sis5u",
+    "name": "Official Satoshi Nakamoto",
+    "symbol": "Satoshi",
+    "imageUrl": "https://assets.geckoterminal.com/0yus5vnpaj49tanpzvd9egmskd5k"
+  },
+  "pools": [
+    {
+      "address": "B2EGLTQj8MzuvLMKBf8VB6eLQpaMVKEwpnRN7DDpKyZs",
+      "dex": "raydium",
+      "name": "Satoshi / WBTC",
+      "reserveUsd": 2573.0058,
+      "baseTokenAddress": "3N4mKfMgkzNkVZPmP8fUR2Tp3uNCJH7RQnevUd7Sis5u",
+      "createdAt": "2026-12-04T17:36:36Z"
+    },
+    {
+      "address": "6G2NCnMJTSKSiSzADLzhqVztq1YSwJUt4V4a7DWvPWmH",
+      "dex": "meteora-damm-v2",
+      "name": "Satoshi / SOL",
+      "reserveUsd": 0.00000117301008733542,
+      "baseTokenAddress": "3N4mKfMgkzNkVZPmP8fUR2Tp3uNCJH7RQnevUd7Sis5u",
+      "createdAt": "2026-12-04T17:37:39Z"
+    },
+    {
+      "address": "UwaZxnShRZP28NW1sgPQ2kkybXLcq8CveKBssk7a6gk",
+      "dex": "letsbonk-fun",
+      "name": "Satoshi / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3N4mKfMgkzNkVZPmP8fUR2Tp3uNCJH7RQnevUd7Sis5u",
+      "createdAt": "2026-12-04T17:33:46Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "4t8graX7am8QudKjvo4rFiR9cJMYa5bdFqbjVJa2pump",
+  "kind": "token",
+  "mint": "4t8graX7am8QudKjvo4rFiR9cJMYa5bdFqbjVJa2pump",
+  "meta": {
+    "address": "4t8graX7am8QudKjvo4rFiR9cJMYa5bdFqbjVJa2pump",
+    "name": "Polar Pump",
+    "symbol": "POLAR",
+    "imageUrl": "https://assets.geckoterminal.com/nkpolsphrggp60kak25xvmmfrmxf"
+  },
+  "pools": [
+    {
+      "address": "2ioLnwJtA43vf9ZCCPHLrtTYBVMhSKXaHCuiYgDzbf8Y",
+      "dex": "pumpswap",
+      "name": "POLAR / SOL",
+      "reserveUsd": 1514.8482,
+      "baseTokenAddress": "4t8graX7am8QudKjvo4rFiR9cJMYa5bdFqbjVJa2pump",
+      "createdAt": "2026-11-04T11:01:50Z"
+    },
+    {
+      "address": "7B9QkJHLRL1Dv6U1R9AMft8XuHuexjVpvcJpJyAyxJK1",
+      "dex": "pump-fun",
+      "name": "POLAR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4t8graX7am8QudKjvo4rFiR9cJMYa5bdFqbjVJa2pump",
+      "createdAt": "2026-11-04T10:59:14Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

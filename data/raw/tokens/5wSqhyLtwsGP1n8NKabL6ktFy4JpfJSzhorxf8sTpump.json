@@ -1,0 +1,30 @@
+{
+  "address": "5wSqhyLtwsGP1n8NKabL6ktFy4JpfJSzhorxf8sTpump",
+  "kind": "token",
+  "mint": "5wSqhyLtwsGP1n8NKabL6ktFy4JpfJSzhorxf8sTpump",
+  "meta": {
+    "address": "5wSqhyLtwsGP1n8NKabL6ktFy4JpfJSzhorxf8sTpump",
+    "name": "HomerBucks",
+    "symbol": "HomerBucks",
+    "imageUrl": "https://assets.geckoterminal.com/r3yn0j4ovdr5ulj57xf916ag1ple"
+  },
+  "pools": [
+    {
+      "address": "dSpZP6fr87hAZg6M71MqVv6gJXTXnXvuMdPwvo6y8oJ",
+      "dex": "pumpswap",
+      "name": "HomerBucks / SOL",
+      "reserveUsd": 1307.8384,
+      "baseTokenAddress": "5wSqhyLtwsGP1n8NKabL6ktFy4JpfJSzhorxf8sTpump",
+      "createdAt": "2026-11-02T22:52:51Z"
+    },
+    {
+      "address": "8z46YZ5DTChsg9w2UGGWbzCWv4YzjDAFgEZycLFC1fg7",
+      "dex": "pump-fun",
+      "name": "HomerBucks / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5wSqhyLtwsGP1n8NKabL6ktFy4JpfJSzhorxf8sTpump",
+      "createdAt": "2026-11-02T22:50:11Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

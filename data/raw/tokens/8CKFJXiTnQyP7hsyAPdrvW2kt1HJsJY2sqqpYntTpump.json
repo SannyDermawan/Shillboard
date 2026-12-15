@@ -1,0 +1,54 @@
+{
+  "address": "8CKFJXiTnQyP7hsyAPdrvW2kt1HJsJY2sqqpYntTpump",
+  "kind": "token",
+  "mint": "8CKFJXiTnQyP7hsyAPdrvW2kt1HJsJY2sqqpYntTpump",
+  "meta": {
+    "address": "8CKFJXiTnQyP7hsyAPdrvW2kt1HJsJY2sqqpYntTpump",
+    "name": "pumplean",
+    "symbol": "pumplean",
+    "imageUrl": "https://assets.geckoterminal.com/e80wy0nzsry8l7pxb9nrzd8eqprw"
+  },
+  "pools": [
+    {
+      "address": "HZCUxjGcJzJERmampy7CZUp5HebecYvvLq2cLXgHAvGT",
+      "dex": "pump-fun",
+      "name": "PUMPLEANFAUC / pumplean",
+      "reserveUsd": 1739.2735,
+      "baseTokenAddress": "FaUCR28b2FmLPWiFynUfin5486Mi48tHWNa1MNufHnwa",
+      "createdAt": "2026-10-31T20:24:44Z"
+    },
+    {
+      "address": "AgnXirpVBJVmv58opWG5iuyS8eHtDR3tM4BmGMWayMcx",
+      "dex": "pump-fun",
+      "name": "BABYPUMPLEAN / pumplean",
+      "reserveUsd": 1726.699,
+      "baseTokenAddress": "BabYqtnR77USkffoS45gTNiSUXHiwcejAV5VSed3JPDN",
+      "createdAt": "2026-10-31T20:24:41Z"
+    },
+    {
+      "address": "EpU7jTdvc25seiWD5qMKVeud9mTJCkQSCT6zY5Kr7ipB",
+      "dex": "pumpswap",
+      "name": "pumplean / SOL",
+      "reserveUsd": 1633.5359,
+      "baseTokenAddress": "8CKFJXiTnQyP7hsyAPdrvW2kt1HJsJY2sqqpYntTpump",
+      "createdAt": "2026-10-31T19:52:20Z"
+    },
+    {
+      "address": "ZXRwpiHWuaZtr2WJjaHPH993SDg8NrEB3pttvRTBbKE",
+      "dex": "meteora",
+      "name": "pumplean / SOL",
+      "reserveUsd": 593.5107,
+      "baseTokenAddress": "8CKFJXiTnQyP7hsyAPdrvW2kt1HJsJY2sqqpYntTpump",
+      "createdAt": "2026-10-31T20:08:30Z"
+    },
+    {
+      "address": "3xM94cRyt65x1F1rvL3nA4xQJPFmPyLY1bAkoRS6xUMX",
+      "dex": "pump-fun",
+      "name": "pumplean / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8CKFJXiTnQyP7hsyAPdrvW2kt1HJsJY2sqqpYntTpump",
+      "createdAt": "2026-10-31T19:52:12Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

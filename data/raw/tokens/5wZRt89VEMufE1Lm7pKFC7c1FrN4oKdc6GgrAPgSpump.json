@@ -1,0 +1,30 @@
+{
+  "address": "5wZRt89VEMufE1Lm7pKFC7c1FrN4oKdc6GgrAPgSpump",
+  "kind": "token",
+  "mint": "5wZRt89VEMufE1Lm7pKFC7c1FrN4oKdc6GgrAPgSpump",
+  "meta": {
+    "address": "5wZRt89VEMufE1Lm7pKFC7c1FrN4oKdc6GgrAPgSpump",
+    "name": "Aztec",
+    "symbol": "Aztec",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "39kD53NQ5B8L9euABLLNgABf7N8Ri8CJGarMvgGiuBs5",
+      "dex": "pump-fun",
+      "name": "Aztec / SOL",
+      "reserveUsd": 5216.0693,
+      "baseTokenAddress": "5wZRt89VEMufE1Lm7pKFC7c1FrN4oKdc6GgrAPgSpump",
+      "createdAt": "2026-12-08T21:26:09Z"
+    },
+    {
+      "address": "3qXi2fifHb5emRtTMufMTaaNRD6q1Hs9cCRc5Pwy4CxC",
+      "dex": "pumpswap",
+      "name": "Aztec / SOL",
+      "reserveUsd": 1113.5278,
+      "baseTokenAddress": "5wZRt89VEMufE1Lm7pKFC7c1FrN4oKdc6GgrAPgSpump",
+      "createdAt": "2026-12-08T21:29:55Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

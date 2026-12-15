@@ -1,0 +1,30 @@
+{
+  "address": "AdNqCG9CeMb8i6KjQBCDLyuUkBRtb5AMnfNqzjUcpump",
+  "kind": "token",
+  "mint": "AdNqCG9CeMb8i6KjQBCDLyuUkBRtb5AMnfNqzjUcpump",
+  "meta": {
+    "address": "AdNqCG9CeMb8i6KjQBCDLyuUkBRtb5AMnfNqzjUcpump",
+    "name": "Xing Xing",
+    "symbol": "XingXing",
+    "imageUrl": "https://assets.geckoterminal.com/yuaiv192r8eue5dnumaf26q461q0"
+  },
+  "pools": [
+    {
+      "address": "HJEM7x4y6mWyE2wHpSEKCJSGS6M9468dgt57FSNjnTFE",
+      "dex": "pumpswap",
+      "name": "XingXing / SOL",
+      "reserveUsd": 1672.3247,
+      "baseTokenAddress": "AdNqCG9CeMb8i6KjQBCDLyuUkBRtb5AMnfNqzjUcpump",
+      "createdAt": "2026-11-03T19:31:46Z"
+    },
+    {
+      "address": "BgnWz9reHPCfBCdHR2jC18VACkNgAAneL6CTvH7T9dJT",
+      "dex": "pump-fun",
+      "name": "XingXing / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AdNqCG9CeMb8i6KjQBCDLyuUkBRtb5AMnfNqzjUcpump",
+      "createdAt": "2026-11-03T18:09:12Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

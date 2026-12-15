@@ -1,0 +1,30 @@
+{
+  "address": "HekahVohmeokPUhscg5taNme3Qs2fcSQoNgEeUPMpump",
+  "kind": "token",
+  "mint": "HekahVohmeokPUhscg5taNme3Qs2fcSQoNgEeUPMpump",
+  "meta": {
+    "address": "HekahVohmeokPUhscg5taNme3Qs2fcSQoNgEeUPMpump",
+    "name": "GTAVI ARC",
+    "symbol": "GTAVI",
+    "imageUrl": "https://assets.geckoterminal.com/whm0ifllvv7t9o0hw6ajc8yl9499"
+  },
+  "pools": [
+    {
+      "address": "GpoKn6BNGANGcELbLYKRCgXXv2mEVaznZy1frMafbcMd",
+      "dex": "pumpswap",
+      "name": "GTAVI / SOL",
+      "reserveUsd": 1406.4879,
+      "baseTokenAddress": "HekahVohmeokPUhscg5taNme3Qs2fcSQoNgEeUPMpump",
+      "createdAt": "2026-11-03T17:06:43Z"
+    },
+    {
+      "address": "8HURWPPBy2oGJPoZoZFEipEhw5uY6PHrG8PNv1oG5tEY",
+      "dex": "pump-fun",
+      "name": "GTAVI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HekahVohmeokPUhscg5taNme3Qs2fcSQoNgEeUPMpump",
+      "createdAt": "2026-11-03T17:06:42Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

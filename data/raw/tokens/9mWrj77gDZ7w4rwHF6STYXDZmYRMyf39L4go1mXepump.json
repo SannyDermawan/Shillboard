@@ -1,0 +1,30 @@
+{
+  "address": "9mWrj77gDZ7w4rwHF6STYXDZmYRMyf39L4go1mXepump",
+  "kind": "token",
+  "mint": "9mWrj77gDZ7w4rwHF6STYXDZmYRMyf39L4go1mXepump",
+  "meta": {
+    "address": "9mWrj77gDZ7w4rwHF6STYXDZmYRMyf39L4go1mXepump",
+    "name": "Gavel Drop",
+    "symbol": "GAVELDROP",
+    "imageUrl": "https://assets.geckoterminal.com/b454s6r2ajb462g4pu686wt2bg0n"
+  },
+  "pools": [
+    {
+      "address": "GgGoctYNusmGdFpqmrC9pv8JX6JPG4mkm4RkeNzkakTo",
+      "dex": "pumpswap",
+      "name": "GAVELDROP / SOL",
+      "reserveUsd": 2191.9762,
+      "baseTokenAddress": "9mWrj77gDZ7w4rwHF6STYXDZmYRMyf39L4go1mXepump",
+      "createdAt": "2026-11-04T22:44:57Z"
+    },
+    {
+      "address": "GJCbzKqSqjzRrwpMzTAZ27H1spKM8yUSDqHZV9V5X2mf",
+      "dex": "orca",
+      "name": "USDS / GAVELDROP",
+      "reserveUsd": 50.1349,
+      "baseTokenAddress": "USDSwr9ApdHk5bvJKMjzff41FfuX8bSxdKcR81vTwcA",
+      "createdAt": "2026-11-05T17:55:50Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

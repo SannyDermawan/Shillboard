@@ -1,0 +1,30 @@
+{
+  "address": "FLbYxpsdE1PaZrvDjUZHPYUf7m1Xn9TJiHRrzSe4pump",
+  "kind": "token",
+  "mint": "FLbYxpsdE1PaZrvDjUZHPYUf7m1Xn9TJiHRrzSe4pump",
+  "meta": {
+    "address": "FLbYxpsdE1PaZrvDjUZHPYUf7m1Xn9TJiHRrzSe4pump",
+    "name": "A Meme Donald",
+    "symbol": "AMD",
+    "imageUrl": "https://assets.geckoterminal.com/urnzeyze615pj6xmj3jxnzauauel"
+  },
+  "pools": [
+    {
+      "address": "9MKdpZb9by4uxjTp4DchYKo9aS89NmseQZKPT2NkcrxC",
+      "dex": "pumpswap",
+      "name": "AMD / SOL",
+      "reserveUsd": 1509.0908,
+      "baseTokenAddress": "FLbYxpsdE1PaZrvDjUZHPYUf7m1Xn9TJiHRrzSe4pump",
+      "createdAt": "2026-11-04T18:05:19Z"
+    },
+    {
+      "address": "BvdbyZn9DLVPXpUUSiB2hKFqvSimgH2TdrMn1c2FrNAV",
+      "dex": "pump-fun",
+      "name": "AMD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FLbYxpsdE1PaZrvDjUZHPYUf7m1Xn9TJiHRrzSe4pump",
+      "createdAt": "2026-11-04T18:05:19Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

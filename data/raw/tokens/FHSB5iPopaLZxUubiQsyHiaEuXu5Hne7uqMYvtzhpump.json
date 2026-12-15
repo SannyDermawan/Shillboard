@@ -1,0 +1,38 @@
+{
+  "address": "FHSB5iPopaLZxUubiQsyHiaEuXu5Hne7uqMYvtzhpump",
+  "kind": "token",
+  "mint": "FHSB5iPopaLZxUubiQsyHiaEuXu5Hne7uqMYvtzhpump",
+  "meta": {
+    "address": "FHSB5iPopaLZxUubiQsyHiaEuXu5Hne7uqMYvtzhpump",
+    "name": "Gigahug",
+    "symbol": "GIGAHUG",
+    "imageUrl": "https://assets.geckoterminal.com/g4x6zn4bqnd7xlj5zw7w0numlewz"
+  },
+  "pools": [
+    {
+      "address": "5jPWaNZPRBtwr33qxcPWDvAZaPuE1VgD2wDu14Rh8AvA",
+      "dex": "pumpswap",
+      "name": "GIGAHUG / SOL",
+      "reserveUsd": 1446.7261,
+      "baseTokenAddress": "FHSB5iPopaLZxUubiQsyHiaEuXu5Hne7uqMYvtzhpump",
+      "createdAt": "2026-11-07T19:35:53Z"
+    },
+    {
+      "address": "3eY3f8SFUP5gNNU7AUvVPfYa7xXhEw3XXjLqPVKrWMLr",
+      "dex": "meteora-damm-v2",
+      "name": "GIGAHUG / SOL",
+      "reserveUsd": 0.00000115973635553709,
+      "baseTokenAddress": "FHSB5iPopaLZxUubiQsyHiaEuXu5Hne7uqMYvtzhpump",
+      "createdAt": "2026-11-07T19:40:14Z"
+    },
+    {
+      "address": "Bb9LkubJp1P873sFdRzfw3QzxDSijzNsiuVieMVGDrrs",
+      "dex": "pump-fun",
+      "name": "GIGAHUG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FHSB5iPopaLZxUubiQsyHiaEuXu5Hne7uqMYvtzhpump",
+      "createdAt": "2026-11-07T19:35:53Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

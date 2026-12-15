@@ -1,0 +1,30 @@
+{
+  "address": "92sp4RbWqofFqyGmQwvtkkzcbUADciGVF8nqbrZFpump",
+  "kind": "token",
+  "mint": "92sp4RbWqofFqyGmQwvtkkzcbUADciGVF8nqbrZFpump",
+  "meta": {
+    "address": "92sp4RbWqofFqyGmQwvtkkzcbUADciGVF8nqbrZFpump",
+    "name": "ShitRat",
+    "symbol": "ShitRat",
+    "imageUrl": "https://assets.geckoterminal.com/63mo0ih9m8luwawsqggoj8cocdt5"
+  },
+  "pools": [
+    {
+      "address": "AHGVKmLnvkeeLA44ENZAJoJ38GBsygRLJknsd6L2xhPC",
+      "dex": "pumpswap",
+      "name": "ShitRat / SOL",
+      "reserveUsd": 1445.811,
+      "baseTokenAddress": "92sp4RbWqofFqyGmQwvtkkzcbUADciGVF8nqbrZFpump",
+      "createdAt": "2026-10-30T20:18:37Z"
+    },
+    {
+      "address": "CfMbhZ466GT6iwS4i3zLQWP4UvEbt9MvFeHG4MjKACoV",
+      "dex": "pump-fun",
+      "name": "ShitRat / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "92sp4RbWqofFqyGmQwvtkkzcbUADciGVF8nqbrZFpump",
+      "createdAt": "2026-10-30T20:10:32Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

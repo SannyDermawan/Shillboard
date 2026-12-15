@@ -1,0 +1,62 @@
+{
+  "address": "BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T",
+  "kind": "token",
+  "mint": "BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T",
+  "meta": {
+    "address": "BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T",
+    "name": "SHRINCS",
+    "symbol": "SHRINCS",
+    "imageUrl": "https://assets.geckoterminal.com/5m9i326m9aqp9awf9o34d3y28vo0"
+  },
+  "pools": [
+    {
+      "address": "7m1NxFzi92UgNb2hMdxq2RQDe8Nf9rnvakoYCVwh67R5",
+      "dex": "pumpswap",
+      "name": "SHRINCS / WBTC",
+      "reserveUsd": 9638.6621,
+      "baseTokenAddress": "BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T",
+      "createdAt": "2026-12-07T16:47:24Z"
+    },
+    {
+      "address": "FqZH7C66GwbyA2QfKWZV2s7wUwGVAtLXESuA9LM5vkQy",
+      "dex": "pump-fun",
+      "name": "SPHINX / SHRINCS",
+      "reserveUsd": 2477.3673,
+      "baseTokenAddress": "8iWRXJfYtSNz5CLRjgKysrRwiZ1Rouu1QxxGqFZhpump",
+      "createdAt": "2026-12-07T16:49:50Z"
+    },
+    {
+      "address": "i1aVQSiofm9v2d3YQSVeBJpCZN4F6pAvJNRtmHyXMGp",
+      "dex": "pump-fun",
+      "name": "BBB / SHRINCS",
+      "reserveUsd": 756.1403,
+      "baseTokenAddress": "GXHEXNcyAyUWHm9F2BhR58qszaesfbRw2jgJrKRKpump",
+      "createdAt": "2026-12-07T22:46:03Z"
+    },
+    {
+      "address": "DJPzQ1rK31vKNsmmzj7UdjK7uGoPcLvPMMgwPJdTq1he",
+      "dex": "meteora-damm-v2",
+      "name": "SHRINCS / SOL",
+      "reserveUsd": 0.00000186820650193877,
+      "baseTokenAddress": "BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T",
+      "createdAt": "2026-12-08T00:26:21Z"
+    },
+    {
+      "address": "E8ekKurtcyMKj8zZVCoHo5iYLN6vJREBxErHpeCTFmub",
+      "dex": "meteora-damm-v2",
+      "name": "SHRINCS / SOL",
+      "reserveUsd": 6.71234669590925e-7,
+      "baseTokenAddress": "BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T",
+      "createdAt": "2026-12-07T16:49:11Z"
+    },
+    {
+      "address": "8uoiYfvdkLGiSVZQE6SDLrAztJGwTPQ6tLZNkX458LaV",
+      "dex": "pump-fun",
+      "name": "SHRINCS / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T",
+      "createdAt": "2026-12-07T16:24:37Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

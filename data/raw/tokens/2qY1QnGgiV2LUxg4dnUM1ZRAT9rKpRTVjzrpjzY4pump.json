@@ -1,0 +1,30 @@
+{
+  "address": "2qY1QnGgiV2LUxg4dnUM1ZRAT9rKpRTVjzrpjzY4pump",
+  "kind": "token",
+  "mint": "2qY1QnGgiV2LUxg4dnUM1ZRAT9rKpRTVjzrpjzY4pump",
+  "meta": {
+    "address": "2qY1QnGgiV2LUxg4dnUM1ZRAT9rKpRTVjzrpjzY4pump",
+    "name": "Thesis The Frog",
+    "symbol": "Thesis",
+    "imageUrl": "https://assets.geckoterminal.com/43wkbghsgj9cyr75dbosn1jwl3i0"
+  },
+  "pools": [
+    {
+      "address": "CKGx7ykTAMgcEFXFTjsC2qBJSXBSM7nVgXvJEaiW4HMK",
+      "dex": "pumpswap",
+      "name": "Thesis / SOL",
+      "reserveUsd": 1633.3117,
+      "baseTokenAddress": "2qY1QnGgiV2LUxg4dnUM1ZRAT9rKpRTVjzrpjzY4pump",
+      "createdAt": "2026-12-07T00:57:09Z"
+    },
+    {
+      "address": "3dwpvQrtDoM3qfhcmmXRWryetRfti2gNnT2NV2cW8kEp",
+      "dex": "pump-fun",
+      "name": "Thesis / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2qY1QnGgiV2LUxg4dnUM1ZRAT9rKpRTVjzrpjzY4pump",
+      "createdAt": "2026-12-07T00:55:26Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

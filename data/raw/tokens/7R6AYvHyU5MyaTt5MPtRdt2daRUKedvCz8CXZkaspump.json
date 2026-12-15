@@ -1,0 +1,46 @@
+{
+  "address": "7R6AYvHyU5MyaTt5MPtRdt2daRUKedvCz8CXZkaspump",
+  "kind": "token",
+  "mint": "7R6AYvHyU5MyaTt5MPtRdt2daRUKedvCz8CXZkaspump",
+  "meta": {
+    "address": "7R6AYvHyU5MyaTt5MPtRdt2daRUKedvCz8CXZkaspump",
+    "name": "Offpool",
+    "symbol": "OPOL",
+    "imageUrl": "https://assets.geckoterminal.com/5oo41nzel662joq4gnni7s9bii9i"
+  },
+  "pools": [
+    {
+      "address": "CeJfcbzgrQxWs1jbfTsFmR1Ae4iREN5Y3nMN8G72h4Xy",
+      "dex": "pumpswap",
+      "name": "OPOL / SOL",
+      "reserveUsd": 1511.1916,
+      "baseTokenAddress": "7R6AYvHyU5MyaTt5MPtRdt2daRUKedvCz8CXZkaspump",
+      "createdAt": "2026-11-03T19:54:08Z"
+    },
+    {
+      "address": "HWnTSfavrrBEuKL6UhVm2u4WYRYdmsMrM2hDFfS2Jfgy",
+      "dex": "pump-fun",
+      "name": "OPOLCAT / OPOL",
+      "reserveUsd": 143.5325,
+      "baseTokenAddress": "7F4UpU8UjxgEUe5AhRHEBjGi94ihmgLojQex6oWRpump",
+      "createdAt": "2026-11-03T19:56:57Z"
+    },
+    {
+      "address": "J9z315aFCwADEFrXwUMR8XGNLEpNPyGa8SuiqUzJu6qg",
+      "dex": "pump-fun",
+      "name": "OPOLINU / OPOL",
+      "reserveUsd": 77.3418,
+      "baseTokenAddress": "8MShP89mfejSh4kcjTr34H8CpCmQK3ndaKPEC8Sspump",
+      "createdAt": "2026-11-03T19:59:18Z"
+    },
+    {
+      "address": "3YCBe8rJDNb9SwUrVLmyGhW1gdcqqPegY6oDVSiGhEKm",
+      "dex": "pump-fun",
+      "name": "OPOL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7R6AYvHyU5MyaTt5MPtRdt2daRUKedvCz8CXZkaspump",
+      "createdAt": "2026-11-03T18:00:25Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "83eVWmGeyXf1BxSXTnMjnRm8gR7bPvoQERANzzgDpump",
+  "kind": "token",
+  "mint": "83eVWmGeyXf1BxSXTnMjnRm8gR7bPvoQERANzzgDpump",
+  "meta": {
+    "address": "83eVWmGeyXf1BxSXTnMjnRm8gR7bPvoQERANzzgDpump",
+    "name": "Orbit Pad",
+    "symbol": "ORBIT",
+    "imageUrl": "https://assets.geckoterminal.com/xvhy6ekvq18odcvne0076iqwi9qm"
+  },
+  "pools": [
+    {
+      "address": "5AWkK3aeLtV8AULtScPPJczdmPCXQuxJxopRqd7oUnHU",
+      "dex": "pumpswap",
+      "name": "ORBIT / SOL",
+      "reserveUsd": 1293.232,
+      "baseTokenAddress": "83eVWmGeyXf1BxSXTnMjnRm8gR7bPvoQERANzzgDpump",
+      "createdAt": "2026-11-10T05:22:04Z"
+    },
+    {
+      "address": "Ej4hSepm32k6Y6mMj9nSDvTfijWDnFyLsoDLyiV4kCFv",
+      "dex": "pump-fun",
+      "name": "ORBIT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "83eVWmGeyXf1BxSXTnMjnRm8gR7bPvoQERANzzgDpump",
+      "createdAt": "2026-11-10T05:22:04Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

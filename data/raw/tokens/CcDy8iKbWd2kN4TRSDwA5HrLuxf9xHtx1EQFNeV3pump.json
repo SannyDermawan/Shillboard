@@ -1,0 +1,38 @@
+{
+  "address": "CcDy8iKbWd2kN4TRSDwA5HrLuxf9xHtx1EQFNeV3pump",
+  "kind": "token",
+  "mint": "CcDy8iKbWd2kN4TRSDwA5HrLuxf9xHtx1EQFNeV3pump",
+  "meta": {
+    "address": "CcDy8iKbWd2kN4TRSDwA5HrLuxf9xHtx1EQFNeV3pump",
+    "name": "RAGEBAIT",
+    "symbol": "RAGEBAIT",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "5mo8VUgvcvPALxS7oJ8Bk8BcJK9iPj6KzyD4HHATu752",
+      "dex": "pumpswap",
+      "name": "RAGEBAIT / SOL",
+      "reserveUsd": 1504.0935,
+      "baseTokenAddress": "CcDy8iKbWd2kN4TRSDwA5HrLuxf9xHtx1EQFNeV3pump",
+      "createdAt": "2026-11-06T14:00:35Z"
+    },
+    {
+      "address": "4tHEWRcbMpJyfpdFLTgCTnmpJKgdkmtTmfidVNSf67rq",
+      "dex": "pump-fun",
+      "name": "RAGECAT / RAGEBAIT",
+      "reserveUsd": 52.1177,
+      "baseTokenAddress": "3yje1rL7PkjJ2zabYQDYPuhHd3AdmMQVUmh1otGppump",
+      "createdAt": "2026-11-06T14:01:44Z"
+    },
+    {
+      "address": "4J9xP34w1J4XsysVXVjBDyV2VTjg9ZHvvoF9DJFMLzRn",
+      "dex": "pump-fun",
+      "name": "RAGEBAIT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CcDy8iKbWd2kN4TRSDwA5HrLuxf9xHtx1EQFNeV3pump",
+      "createdAt": "2026-11-06T13:45:20Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

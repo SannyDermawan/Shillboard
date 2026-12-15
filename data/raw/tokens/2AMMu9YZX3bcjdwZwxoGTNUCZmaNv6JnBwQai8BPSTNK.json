@@ -1,0 +1,46 @@
+{
+  "address": "2AMMu9YZX3bcjdwZwxoGTNUCZmaNv6JnBwQai8BPSTNK",
+  "kind": "token",
+  "mint": "2AMMu9YZX3bcjdwZwxoGTNUCZmaNv6JnBwQai8BPSTNK",
+  "meta": {
+    "address": "2AMMu9YZX3bcjdwZwxoGTNUCZmaNv6JnBwQai8BPSTNK",
+    "name": "TaxlessCoin",
+    "symbol": "TAXLESS",
+    "imageUrl": "https://assets.geckoterminal.com/8n0v45tewcuec984ie3wfbt1mojw"
+  },
+  "pools": [
+    {
+      "address": "2suSm3RUWdKVw2uFSpRm1QuGpz9YoJa1iRwDsG4MWnDv",
+      "dex": "raydium",
+      "name": "TAXLESS / STONK",
+      "reserveUsd": 2568.7981,
+      "baseTokenAddress": "2AMMu9YZX3bcjdwZwxoGTNUCZmaNv6JnBwQai8BPSTNK",
+      "createdAt": "2026-12-08T01:14:01Z"
+    },
+    {
+      "address": "Ay1gK3ueEGnhcMZF78DBSEAUy5j3cVwgpwkpu8k4vNfK",
+      "dex": "meteora",
+      "name": "TAXLESS / SOL",
+      "reserveUsd": 155.6094,
+      "baseTokenAddress": "2AMMu9YZX3bcjdwZwxoGTNUCZmaNv6JnBwQai8BPSTNK",
+      "createdAt": "2026-12-08T01:22:11Z"
+    },
+    {
+      "address": "69VR5cpxAi7WX9qiqdpubfAKae6XsCR3Hfim33oZE3FQ",
+      "dex": "meteora-damm-v2",
+      "name": "TAXLESS / SOL",
+      "reserveUsd": 0.00000151250708153123,
+      "baseTokenAddress": "2AMMu9YZX3bcjdwZwxoGTNUCZmaNv6JnBwQai8BPSTNK",
+      "createdAt": "2026-12-08T01:16:58Z"
+    },
+    {
+      "address": "APwhXwUGL8SNNoM7ZAHmqxT9NWza67a4zo2jk958unkG",
+      "dex": "raydium-launchlab",
+      "name": "TAXLESS / STONK",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2AMMu9YZX3bcjdwZwxoGTNUCZmaNv6JnBwQai8BPSTNK",
+      "createdAt": "2026-12-08T00:21:14Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

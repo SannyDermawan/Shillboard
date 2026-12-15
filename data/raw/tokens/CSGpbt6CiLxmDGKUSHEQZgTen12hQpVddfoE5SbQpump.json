@@ -1,0 +1,30 @@
+{
+  "address": "CSGpbt6CiLxmDGKUSHEQZgTen12hQpVddfoE5SbQpump",
+  "kind": "token",
+  "mint": "CSGpbt6CiLxmDGKUSHEQZgTen12hQpVddfoE5SbQpump",
+  "meta": {
+    "address": "CSGpbt6CiLxmDGKUSHEQZgTen12hQpVddfoE5SbQpump",
+    "name": "Bagpad",
+    "symbol": "BAGPAD",
+    "imageUrl": "https://assets.geckoterminal.com/hzx4oot76u7o6cpzk27ktymbqudq"
+  },
+  "pools": [
+    {
+      "address": "9YHD9kcgvB63vwWQ9AokZ4n5gwtAkoUadxXKmujeQjzz",
+      "dex": "pump-fun",
+      "name": "BAGPAD / SOL",
+      "reserveUsd": 7916.6323,
+      "baseTokenAddress": "CSGpbt6CiLxmDGKUSHEQZgTen12hQpVddfoE5SbQpump",
+      "createdAt": "2026-10-31T10:30:50Z"
+    },
+    {
+      "address": "2sDHq38gTmHULK7tMzBCJjEy1vfw8QizaN6cmp8JHEjq",
+      "dex": "pumpswap",
+      "name": "BAGPAD / SOL",
+      "reserveUsd": 2009.7472,
+      "baseTokenAddress": "CSGpbt6CiLxmDGKUSHEQZgTen12hQpVddfoE5SbQpump",
+      "createdAt": "2026-10-31T10:34:22Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

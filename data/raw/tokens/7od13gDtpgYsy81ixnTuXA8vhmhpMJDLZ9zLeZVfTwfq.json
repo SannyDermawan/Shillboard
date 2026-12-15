@@ -1,0 +1,62 @@
+{
+  "address": "7od13gDtpgYsy81ixnTuXA8vhmhpMJDLZ9zLeZVfTwfq",
+  "kind": "token",
+  "mint": "7od13gDtpgYsy81ixnTuXA8vhmhpMJDLZ9zLeZVfTwfq",
+  "meta": {
+    "address": "7od13gDtpgYsy81ixnTuXA8vhmhpMJDLZ9zLeZVfTwfq",
+    "name": "scum gates",
+    "symbol": "SCUM",
+    "imageUrl": "https://assets.geckoterminal.com/p7yct3aswtceuzifucwyv9rj4w0y"
+  },
+  "pools": [
+    {
+      "address": "2rH9yQ1qjzecAX9Lf6ZbnMV5v93mjjniZKAeUBCZ3T95",
+      "dex": "pumpswap",
+      "name": "SCUM / MSFTx",
+      "reserveUsd": 2727.3881,
+      "baseTokenAddress": "7od13gDtpgYsy81ixnTuXA8vhmhpMJDLZ9zLeZVfTwfq",
+      "createdAt": "2026-12-06T07:24:11Z"
+    },
+    {
+      "address": "Gzv4Y9YxrxjReU3yBh7VqQJJsqD6v2JFvApDAXZa1Hvb",
+      "dex": "pump-fun",
+      "name": "BAG / SCUM",
+      "reserveUsd": 1100.3812,
+      "baseTokenAddress": "gyAkZXjN4FEMK9hniMycDu9XKvKSpyccq1pw9Yupump",
+      "createdAt": "2026-12-06T07:31:40Z"
+    },
+    {
+      "address": "NWh8zCk5f2Dst1mT6534KoLyuwVitbbZehwDzewmJ4b",
+      "dex": "pump-fun",
+      "name": "SCUM / SCUM",
+      "reserveUsd": 924.7193,
+      "baseTokenAddress": "796poehNyySf8L8rsk39gsJX8iPwSLn5vT9dZKVpump",
+      "createdAt": "2026-12-06T07:40:41Z"
+    },
+    {
+      "address": "FZxtJANBwjF3MF1nYPJ9xcnm1qoDWGfCHn83Z6bKrRqP",
+      "dex": "meteora-dlmm-pro",
+      "name": "SCUM / SOL",
+      "reserveUsd": 80.5687,
+      "baseTokenAddress": "7od13gDtpgYsy81ixnTuXA8vhmhpMJDLZ9zLeZVfTwfq",
+      "createdAt": "2026-12-06T07:28:35Z"
+    },
+    {
+      "address": "5iSHqLhtrq7J3m4zCZc7RKNzS3dvSNshQz4FQEwbr4Qt",
+      "dex": "meteora-dlmm-pro",
+      "name": "SCUM / SOL",
+      "reserveUsd": 0.1791,
+      "baseTokenAddress": "7od13gDtpgYsy81ixnTuXA8vhmhpMJDLZ9zLeZVfTwfq",
+      "createdAt": "2026-12-06T07:27:15Z"
+    },
+    {
+      "address": "CR1eAVCKXfoAdHP3fzcHDssTMxyFn5MTcTMb3Wq9yyPM",
+      "dex": "pump-fun",
+      "name": "SCUM / MSFTx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7od13gDtpgYsy81ixnTuXA8vhmhpMJDLZ9zLeZVfTwfq",
+      "createdAt": "2026-12-06T07:05:52Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

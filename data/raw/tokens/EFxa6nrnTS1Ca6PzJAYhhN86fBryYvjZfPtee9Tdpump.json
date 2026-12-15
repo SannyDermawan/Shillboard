@@ -1,0 +1,30 @@
+{
+  "address": "EFxa6nrnTS1Ca6PzJAYhhN86fBryYvjZfPtee9Tdpump",
+  "kind": "token",
+  "mint": "EFxa6nrnTS1Ca6PzJAYhhN86fBryYvjZfPtee9Tdpump",
+  "meta": {
+    "address": "EFxa6nrnTS1Ca6PzJAYhhN86fBryYvjZfPtee9Tdpump",
+    "name": "Democratic Cat",
+    "symbol": "MEOWCRAT",
+    "imageUrl": "https://assets.geckoterminal.com/y0pwmyezsth13fy0c1e7sjcwi0ws"
+  },
+  "pools": [
+    {
+      "address": "3Nm14EBjWa6FRQPSnj5nCRwbJvG6dQ9rV2NayQEn3L3E",
+      "dex": "pumpswap",
+      "name": "MEOWCRAT / SOL",
+      "reserveUsd": 1261.9812,
+      "baseTokenAddress": "EFxa6nrnTS1Ca6PzJAYhhN86fBryYvjZfPtee9Tdpump",
+      "createdAt": "2026-11-06T16:55:54Z"
+    },
+    {
+      "address": "FbE4WinBdC9ypperzwbn4EZ889LeqcrjEiQzXk4eHP8w",
+      "dex": "pump-fun",
+      "name": "MEOWCRAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EFxa6nrnTS1Ca6PzJAYhhN86fBryYvjZfPtee9Tdpump",
+      "createdAt": "2026-11-06T16:55:53Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

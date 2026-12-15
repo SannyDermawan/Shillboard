@@ -1,0 +1,30 @@
+{
+  "address": "4FVKhkFoJGsmkXXziDPwNCAG57JFxvVQ3gSQet74pump",
+  "kind": "token",
+  "mint": "4FVKhkFoJGsmkXXziDPwNCAG57JFxvVQ3gSQet74pump",
+  "meta": {
+    "address": "4FVKhkFoJGsmkXXziDPwNCAG57JFxvVQ3gSQet74pump",
+    "name": "Crypto",
+    "symbol": "CRYPTO",
+    "imageUrl": "https://assets.geckoterminal.com/f6khsmnhkpjs1yejciq5z3zwk8kj"
+  },
+  "pools": [
+    {
+      "address": "7zETckd3a6Di2JcPLFKZEKZPsfGoEgzP1bpjDTj4WA9y",
+      "dex": "pumpswap",
+      "name": "CRYPTO / SOL",
+      "reserveUsd": 1360.4127,
+      "baseTokenAddress": "4FVKhkFoJGsmkXXziDPwNCAG57JFxvVQ3gSQet74pump",
+      "createdAt": "2026-11-05T17:37:49Z"
+    },
+    {
+      "address": "DxxvBaE8zPpeQnfVgPYzJsXicmJEDqeAP1cbcXuD3VvV",
+      "dex": "pump-fun",
+      "name": "CRYPTO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4FVKhkFoJGsmkXXziDPwNCAG57JFxvVQ3gSQet74pump",
+      "createdAt": "2026-11-05T17:27:46Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

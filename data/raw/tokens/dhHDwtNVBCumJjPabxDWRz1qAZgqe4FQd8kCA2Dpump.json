@@ -1,0 +1,38 @@
+{
+  "address": "dhHDwtNVBCumJjPabxDWRz1qAZgqe4FQd8kCA2Dpump",
+  "kind": "token",
+  "mint": "dhHDwtNVBCumJjPabxDWRz1qAZgqe4FQd8kCA2Dpump",
+  "meta": {
+    "address": "dhHDwtNVBCumJjPabxDWRz1qAZgqe4FQd8kCA2Dpump",
+    "name": "Kaia",
+    "symbol": "KAIA",
+    "imageUrl": "https://assets.geckoterminal.com/x4nixsbsbihwfv0sopl4y30dctj4"
+  },
+  "pools": [
+    {
+      "address": "ppoVTS7JoTWiz8UAyry2w7prhDfNX3ieJDSpF4s2q5i",
+      "dex": "pumpswap",
+      "name": "KAIA / SOL",
+      "reserveUsd": 1678.3567,
+      "baseTokenAddress": "dhHDwtNVBCumJjPabxDWRz1qAZgqe4FQd8kCA2Dpump",
+      "createdAt": "2026-11-04T22:50:29Z"
+    },
+    {
+      "address": "AZMCRzvunhhe2CQ7spSYSL88KV3EcAS7xVxmmVYNxDLb",
+      "dex": "meteora-damm-v2",
+      "name": "KAIA / SOL",
+      "reserveUsd": 3.82318890479064e-7,
+      "baseTokenAddress": "dhHDwtNVBCumJjPabxDWRz1qAZgqe4FQd8kCA2Dpump",
+      "createdAt": "2026-11-04T22:48:06Z"
+    },
+    {
+      "address": "EebQz9MRqjxZpE1iPoxqJKVKxCC1NTNbZzrAm8kfq6Va",
+      "dex": "pump-fun",
+      "name": "KAIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "dhHDwtNVBCumJjPabxDWRz1qAZgqe4FQd8kCA2Dpump",
+      "createdAt": "2026-11-04T22:45:16Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

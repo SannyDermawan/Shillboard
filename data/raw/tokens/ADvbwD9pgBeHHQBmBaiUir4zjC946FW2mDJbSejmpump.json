@@ -1,0 +1,38 @@
+{
+  "address": "ADvbwD9pgBeHHQBmBaiUir4zjC946FW2mDJbSejmpump",
+  "kind": "token",
+  "mint": "ADvbwD9pgBeHHQBmBaiUir4zjC946FW2mDJbSejmpump",
+  "meta": {
+    "address": "ADvbwD9pgBeHHQBmBaiUir4zjC946FW2mDJbSejmpump",
+    "name": "Politicats",
+    "symbol": "POLITICATS",
+    "imageUrl": "https://assets.geckoterminal.com/4t6opysrwluh0ncbtlj5x7kz9i2w"
+  },
+  "pools": [
+    {
+      "address": "G1xDNtQp1EKPjAAgcHd4oJWfAsAfdxe7VEUnqP4SjGdV",
+      "dex": "pumpswap",
+      "name": "POLITICATS / PUMP",
+      "reserveUsd": 1554.138,
+      "baseTokenAddress": "ADvbwD9pgBeHHQBmBaiUir4zjC946FW2mDJbSejmpump",
+      "createdAt": "2026-11-03T23:18:53Z"
+    },
+    {
+      "address": "2BMVMLAHWPgJeEiDr9G4P4xC6LDn5YFZvYZgs9cZQQX5",
+      "dex": "meteora-damm-v2",
+      "name": "POLITICATS / SOL",
+      "reserveUsd": 1.90722208193756e-7,
+      "baseTokenAddress": "ADvbwD9pgBeHHQBmBaiUir4zjC946FW2mDJbSejmpump",
+      "createdAt": "2026-11-03T23:25:42Z"
+    },
+    {
+      "address": "BFChbMMZY5w6eivuBNUrPRrPhco5TLSYpiCtTE6Xxo9B",
+      "dex": "pump-fun",
+      "name": "POLITICATS / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ADvbwD9pgBeHHQBmBaiUir4zjC946FW2mDJbSejmpump",
+      "createdAt": "2026-11-03T21:02:01Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

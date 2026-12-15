@@ -1,0 +1,30 @@
+{
+  "address": "63f2b9FdWAxL2SPqHQuThWi3q8vZkhbqqNvUN6Hc8dbP",
+  "kind": "token",
+  "mint": "63f2b9FdWAxL2SPqHQuThWi3q8vZkhbqqNvUN6Hc8dbP",
+  "meta": {
+    "address": "63f2b9FdWAxL2SPqHQuThWi3q8vZkhbqqNvUN6Hc8dbP",
+    "name": "Post Quantum Bitcoin",
+    "symbol": "PQB",
+    "imageUrl": "https://assets.geckoterminal.com/lv9zq1q8jbhdqtey74rj8xrdzml5"
+  },
+  "pools": [
+    {
+      "address": "GYfL4AYWWzAkxFZqTRBiT6R42KsooJQDTjv7ew7dAHSm",
+      "dex": "pumpswap",
+      "name": "PQB / SOL",
+      "reserveUsd": 1459.4354,
+      "baseTokenAddress": "63f2b9FdWAxL2SPqHQuThWi3q8vZkhbqqNvUN6Hc8dbP",
+      "createdAt": "2026-12-06T18:52:00Z"
+    },
+    {
+      "address": "5dYrkQohu86y76VTL2KAJ85DNT4Ncm88S6ASghReNw9k",
+      "dex": "pump-fun",
+      "name": "PQB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "63f2b9FdWAxL2SPqHQuThWi3q8vZkhbqqNvUN6Hc8dbP",
+      "createdAt": "2026-12-02T01:44:34Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "B4Fbb3ifAgUB2fmn3yrUPcff42GdDfYtMuuovGwBpump",
+  "kind": "token",
+  "mint": "B4Fbb3ifAgUB2fmn3yrUPcff42GdDfYtMuuovGwBpump",
+  "meta": {
+    "address": "B4Fbb3ifAgUB2fmn3yrUPcff42GdDfYtMuuovGwBpump",
+    "name": "Batcat",
+    "symbol": "Batcat",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "8LCq7t3udisEtAGwkP3ryM2mJsPKb2brGwk3yG3UqG44",
+      "dex": "pumpswap",
+      "name": "Batcat / SOL",
+      "reserveUsd": 1422.3494,
+      "baseTokenAddress": "B4Fbb3ifAgUB2fmn3yrUPcff42GdDfYtMuuovGwBpump",
+      "createdAt": "2026-10-31T23:22:55Z"
+    },
+    {
+      "address": "8ArBcVFHucEJH3h4LLuu8tUdkQQvkhFMYLTKNwPTbzgX",
+      "dex": "pump-fun",
+      "name": "Batcat / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B4Fbb3ifAgUB2fmn3yrUPcff42GdDfYtMuuovGwBpump",
+      "createdAt": "2026-10-31T23:16:34Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

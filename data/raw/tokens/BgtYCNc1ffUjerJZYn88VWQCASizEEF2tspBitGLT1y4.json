@@ -1,0 +1,30 @@
+{
+  "address": "BgtYCNc1ffUjerJZYn88VWQCASizEEF2tspBitGLT1y4",
+  "kind": "token",
+  "mint": "BgtYCNc1ffUjerJZYn88VWQCASizEEF2tspBitGLT1y4",
+  "meta": {
+    "address": "BgtYCNc1ffUjerJZYn88VWQCASizEEF2tspBitGLT1y4",
+    "name": "Mamecoin",
+    "symbol": "MAME",
+    "imageUrl": "https://assets.geckoterminal.com/v4astq0pwguw9qmc7u606bjmsw1p"
+  },
+  "pools": [
+    {
+      "address": "DvqEh24eLwgtmwtdQDLyhnjtUemxwiakkkbJh2NwfTwH",
+      "dex": "pump-fun",
+      "name": "MAME / SPCX",
+      "reserveUsd": 2764.1343,
+      "baseTokenAddress": "BgtYCNc1ffUjerJZYn88VWQCASizEEF2tspBitGLT1y4",
+      "createdAt": "2026-12-09T03:30:36Z"
+    },
+    {
+      "address": "GfWqPuZv5feKUriBum85NNbV7GteAr2QPi9ZNvhMPgxM",
+      "dex": "meteora-damm-v2",
+      "name": "MAME / SOL",
+      "reserveUsd": 1.18709981990492e-7,
+      "baseTokenAddress": "BgtYCNc1ffUjerJZYn88VWQCASizEEF2tspBitGLT1y4",
+      "createdAt": "2026-12-09T03:33:53Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

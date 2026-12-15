@@ -1,0 +1,46 @@
+{
+  "address": "9UsqNrLYDraDbCveJX4v9dLhzdmiyP7xHdQmVBM2pump",
+  "kind": "token",
+  "mint": "9UsqNrLYDraDbCveJX4v9dLhzdmiyP7xHdQmVBM2pump",
+  "meta": {
+    "address": "9UsqNrLYDraDbCveJX4v9dLhzdmiyP7xHdQmVBM2pump",
+    "name": "David Dobrik Coin",
+    "symbol": "DAVID",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FSYwypjQJsczgP5KLfCYQrcTPwsSnraC2auXz3Ys6ybf",
+      "dex": "pumpswap",
+      "name": "DAVID / SOL",
+      "reserveUsd": 1328.9875,
+      "baseTokenAddress": "9UsqNrLYDraDbCveJX4v9dLhzdmiyP7xHdQmVBM2pump",
+      "createdAt": "2026-10-31T16:15:42Z"
+    },
+    {
+      "address": "9fUhjSwA2QkDtAwUsptLC9PTBQ87aKvKVVrw4HKwkGhS",
+      "dex": "pump-fun",
+      "name": "DAVIDFAUCET / DAVID",
+      "reserveUsd": 1197.5016,
+      "baseTokenAddress": "FAUcjQVdse2PaP3ziycmG5zK3rfVZcuYhnaJbh6ShmP",
+      "createdAt": "2026-10-31T16:25:31Z"
+    },
+    {
+      "address": "CY8CTduhB84xqMspskwLQ8sagWn9cJsnFNTWsQAH99pL",
+      "dex": "pump-fun",
+      "name": "BABYDAVID / DAVID",
+      "reserveUsd": 1187.357,
+      "baseTokenAddress": "BaBY6S9UsymaKQJcspWabPJwtZNAg1c3cNeRD5FeBxbT",
+      "createdAt": "2026-10-31T16:25:28Z"
+    },
+    {
+      "address": "Dxea9wQXv7cVZ4r9k8PEFCrpBh9xbeX37PX5RTDJctDF",
+      "dex": "pump-fun",
+      "name": "DAVID / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9UsqNrLYDraDbCveJX4v9dLhzdmiyP7xHdQmVBM2pump",
+      "createdAt": "2026-10-31T16:12:01Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

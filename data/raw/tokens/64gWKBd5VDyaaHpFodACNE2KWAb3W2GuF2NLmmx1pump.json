@@ -1,0 +1,38 @@
+{
+  "address": "64gWKBd5VDyaaHpFodACNE2KWAb3W2GuF2NLmmx1pump",
+  "kind": "token",
+  "mint": "64gWKBd5VDyaaHpFodACNE2KWAb3W2GuF2NLmmx1pump",
+  "meta": {
+    "address": "64gWKBd5VDyaaHpFodACNE2KWAb3W2GuF2NLmmx1pump",
+    "name": "Anonymous Pepe",
+    "symbol": "ZEPE",
+    "imageUrl": "https://assets.geckoterminal.com/3mrqreh8co4kwdoo367dmz8hxosh"
+  },
+  "pools": [
+    {
+      "address": "qP6ZXnuxbcPRYcK9rJesbLarjwF3SJfL4dW5HgPxYDH",
+      "dex": "meteora-damm-v2",
+      "name": "ZEPE / SOL",
+      "reserveUsd": 0.00000263408743613234,
+      "baseTokenAddress": "64gWKBd5VDyaaHpFodACNE2KWAb3W2GuF2NLmmx1pump",
+      "createdAt": "2026-12-06T06:18:07Z"
+    },
+    {
+      "address": "CybuibXFfvJB18hzHcGxHGMpj3L5YqXQGvHujydvjUrG",
+      "dex": "meteora-damm-v2",
+      "name": "ZEPE / SOL",
+      "reserveUsd": 1.23213819635636e-7,
+      "baseTokenAddress": "64gWKBd5VDyaaHpFodACNE2KWAb3W2GuF2NLmmx1pump",
+      "createdAt": "2026-12-06T08:56:17Z"
+    },
+    {
+      "address": "HsV4Muq3d9iJFSNwBe7m7vGPVabpVSCpew5ce72qj3Di",
+      "dex": "pump-fun",
+      "name": "ZEPE / ZEC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "64gWKBd5VDyaaHpFodACNE2KWAb3W2GuF2NLmmx1pump",
+      "createdAt": "2026-12-06T06:04:47Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

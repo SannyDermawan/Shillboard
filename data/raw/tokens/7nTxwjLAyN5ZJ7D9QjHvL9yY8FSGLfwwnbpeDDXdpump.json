@@ -1,0 +1,30 @@
+{
+  "address": "7nTxwjLAyN5ZJ7D9QjHvL9yY8FSGLfwwnbpeDDXdpump",
+  "kind": "token",
+  "mint": "7nTxwjLAyN5ZJ7D9QjHvL9yY8FSGLfwwnbpeDDXdpump",
+  "meta": {
+    "address": "7nTxwjLAyN5ZJ7D9QjHvL9yY8FSGLfwwnbpeDDXdpump",
+    "name": "Quantum Inu",
+    "symbol": "QINU",
+    "imageUrl": "https://assets.geckoterminal.com/iiwf66k1cu4o3q32mf8y72jccoq9"
+  },
+  "pools": [
+    {
+      "address": "9qeFFoMX3ipFZpZg5u2tGPjvCSpnjtmb8QNRVKv7jC5U",
+      "dex": "pumpswap",
+      "name": "QINU / WBTC",
+      "reserveUsd": 3221.2975,
+      "baseTokenAddress": "7nTxwjLAyN5ZJ7D9QjHvL9yY8FSGLfwwnbpeDDXdpump",
+      "createdAt": "2026-12-10T01:04:37Z"
+    },
+    {
+      "address": "BQiTyfiHBEBNcgMCNnfdpkpLYnFDJHdSkpLoASKS2Fde",
+      "dex": "pump-fun",
+      "name": "QINU / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7nTxwjLAyN5ZJ7D9QjHvL9yY8FSGLfwwnbpeDDXdpump",
+      "createdAt": "2026-12-10T01:02:14Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

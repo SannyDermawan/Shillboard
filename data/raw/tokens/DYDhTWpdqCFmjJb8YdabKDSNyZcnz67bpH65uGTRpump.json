@@ -1,0 +1,30 @@
+{
+  "address": "DYDhTWpdqCFmjJb8YdabKDSNyZcnz67bpH65uGTRpump",
+  "kind": "token",
+  "mint": "DYDhTWpdqCFmjJb8YdabKDSNyZcnz67bpH65uGTRpump",
+  "meta": {
+    "address": "DYDhTWpdqCFmjJb8YdabKDSNyZcnz67bpH65uGTRpump",
+    "name": "420coin",
+    "symbol": "420",
+    "imageUrl": "https://assets.geckoterminal.com/os7nrtd8a5pm2oyjbk3hcqjq95xt"
+  },
+  "pools": [
+    {
+      "address": "uSoYhjmSpm5BHYtg25HcRHTLdngZRZurYuAZ7KosmB4",
+      "dex": "pumpswap",
+      "name": "420 / SOL",
+      "reserveUsd": 1472.6763,
+      "baseTokenAddress": "DYDhTWpdqCFmjJb8YdabKDSNyZcnz67bpH65uGTRpump",
+      "createdAt": "2026-11-05T22:50:55Z"
+    },
+    {
+      "address": "2VBsnGus4H7AowzEma3pin9av2jhaibc5jRhPFu3aNLJ",
+      "dex": "pump-fun",
+      "name": "420 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DYDhTWpdqCFmjJb8YdabKDSNyZcnz67bpH65uGTRpump",
+      "createdAt": "2026-11-05T22:46:39Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

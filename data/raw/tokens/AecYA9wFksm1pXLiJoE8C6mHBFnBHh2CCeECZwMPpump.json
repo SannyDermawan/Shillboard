@@ -1,0 +1,30 @@
+{
+  "address": "AecYA9wFksm1pXLiJoE8C6mHBFnBHh2CCeECZwMPpump",
+  "kind": "token",
+  "mint": "AecYA9wFksm1pXLiJoE8C6mHBFnBHh2CCeECZwMPpump",
+  "meta": {
+    "address": "AecYA9wFksm1pXLiJoE8C6mHBFnBHh2CCeECZwMPpump",
+    "name": "BAGMAS",
+    "symbol": "BAGMAS",
+    "imageUrl": "https://assets.geckoterminal.com/ugy2mtdch7fom2irpd62ymswim9i"
+  },
+  "pools": [
+    {
+      "address": "HFo3PzuBwEK8sKVJVioyKiy7HursFMg73M8VUsSLLYta",
+      "dex": "pumpswap",
+      "name": "BAGMAS / SOL",
+      "reserveUsd": 1142.3865,
+      "baseTokenAddress": "AecYA9wFksm1pXLiJoE8C6mHBFnBHh2CCeECZwMPpump",
+      "createdAt": "2026-12-07T23:56:04Z"
+    },
+    {
+      "address": "EX6qBREkpvZvEzz8RgCQF1MjuptW7w6LwZKrm7CCdjbx",
+      "dex": "pump-fun",
+      "name": "BAGMAS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AecYA9wFksm1pXLiJoE8C6mHBFnBHh2CCeECZwMPpump",
+      "createdAt": "2026-12-07T23:45:24Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

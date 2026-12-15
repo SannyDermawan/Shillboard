@@ -1,0 +1,30 @@
+{
+  "address": "EvUdvYvj68wtCL1o1NVqZ7Auyd8eB5ERB62kF5Bppump",
+  "kind": "token",
+  "mint": "EvUdvYvj68wtCL1o1NVqZ7Auyd8eB5ERB62kF5Bppump",
+  "meta": {
+    "address": "EvUdvYvj68wtCL1o1NVqZ7Auyd8eB5ERB62kF5Bppump",
+    "name": "Google Gemini",
+    "symbol": "Gemini",
+    "imageUrl": "https://assets.geckoterminal.com/6vq9h2wyr3ad3abmxb7ahsx3fnuo"
+  },
+  "pools": [
+    {
+      "address": "62Fan86Zo4vRsiqPuHcDtQ22TdUpxjATUPgGDH2F87Hh",
+      "dex": "pumpswap",
+      "name": "Gemini / SOL",
+      "reserveUsd": 1310.9501,
+      "baseTokenAddress": "EvUdvYvj68wtCL1o1NVqZ7Auyd8eB5ERB62kF5Bppump",
+      "createdAt": "2026-11-01T16:09:55Z"
+    },
+    {
+      "address": "8pmHfmtWrWdmXFAYAVw688EMLFVemktG4Y6bH4VsfA4f",
+      "dex": "pump-fun",
+      "name": "Gemini / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EvUdvYvj68wtCL1o1NVqZ7Auyd8eB5ERB62kF5Bppump",
+      "createdAt": "2026-11-01T16:09:55Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

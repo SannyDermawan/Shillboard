@@ -1,0 +1,30 @@
+{
+  "address": "8upv7s9NasqQuvVfqiBH9gEADQGx4fXQNRRKcXFwiyUw",
+  "kind": "token",
+  "mint": "8upv7s9NasqQuvVfqiBH9gEADQGx4fXQNRRKcXFwiyUw",
+  "meta": {
+    "address": "8upv7s9NasqQuvVfqiBH9gEADQGx4fXQNRRKcXFwiyUw",
+    "name": "SLAB UP",
+    "symbol": "SLAB",
+    "imageUrl": "https://assets.geckoterminal.com/gp3995wimh13vvpwmcmct0e88rb4"
+  },
+  "pools": [
+    {
+      "address": "Ge1RpyqkDLjunXfEVpBMF9edDGTLjtVRSiNMFs3on3cw",
+      "dex": "pump-fun",
+      "name": "SLAB / WBTC",
+      "reserveUsd": 1473.747,
+      "baseTokenAddress": "8upv7s9NasqQuvVfqiBH9gEADQGx4fXQNRRKcXFwiyUw",
+      "createdAt": "2026-11-05T07:07:26Z"
+    },
+    {
+      "address": "9tabrrBUZRCe7BciYRrrxbcCEcPfvv9iZWS7L2Q25fZj",
+      "dex": "meteora-damm-v2",
+      "name": "SLAB / SOL",
+      "reserveUsd": 3.183,
+      "baseTokenAddress": "8upv7s9NasqQuvVfqiBH9gEADQGx4fXQNRRKcXFwiyUw",
+      "createdAt": "2026-11-05T16:49:47Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

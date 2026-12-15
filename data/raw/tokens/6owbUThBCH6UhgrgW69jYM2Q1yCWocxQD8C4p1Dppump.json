@@ -1,0 +1,46 @@
+{
+  "address": "6owbUThBCH6UhgrgW69jYM2Q1yCWocxQD8C4p1Dppump",
+  "kind": "token",
+  "mint": "6owbUThBCH6UhgrgW69jYM2Q1yCWocxQD8C4p1Dppump",
+  "meta": {
+    "address": "6owbUThBCH6UhgrgW69jYM2Q1yCWocxQD8C4p1Dppump",
+    "name": "Defective Acceleration",
+    "symbol": "d/acc",
+    "imageUrl": "https://assets.geckoterminal.com/yv9igpr8lzhgtqzp707zpdcwkmrk"
+  },
+  "pools": [
+    {
+      "address": "9H1aadNY86H6YNEF68LtPhkfp7KhuLue289JgtER8bQ2",
+      "dex": "pumpswap",
+      "name": "d/acc / SOL",
+      "reserveUsd": 1436.2747,
+      "baseTokenAddress": "6owbUThBCH6UhgrgW69jYM2Q1yCWocxQD8C4p1Dppump",
+      "createdAt": "2026-11-05T08:03:54Z"
+    },
+    {
+      "address": "7mxijcoDbe2Eqdd5kLPJHt9qKjuNcuSCkBAu1RzVMNiN",
+      "dex": "pump-fun",
+      "name": "Ddoge / d/acc",
+      "reserveUsd": 224.531,
+      "baseTokenAddress": "th5WWStF2FqBAF3vEdo4YpN9FDQx3i9ZxqrGAD6pump",
+      "createdAt": "2026-11-05T08:32:37Z"
+    },
+    {
+      "address": "AWcebdHsTBjhXgqXYK68ug1DZkCJrZbdPR5y9Uzvxrmf",
+      "dex": "pump-fun",
+      "name": "DOGE/ACC / d/acc",
+      "reserveUsd": 63.895,
+      "baseTokenAddress": "4gysySHAFmGDBJ2ggwZTTuSDxVEVBHYbKw7dcuQJpump",
+      "createdAt": "2026-11-05T08:20:04Z"
+    },
+    {
+      "address": "6CFdZuCGDSf9E81NZM9Vq3uyTxUsYFCwqm2JMFTpvZjK",
+      "dex": "pump-fun",
+      "name": "d/acc / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6owbUThBCH6UhgrgW69jYM2Q1yCWocxQD8C4p1Dppump",
+      "createdAt": "2026-11-05T08:01:54Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

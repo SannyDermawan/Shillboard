@@ -1,0 +1,38 @@
+{
+  "address": "31KYsb8CVup5rW6LoQ4s5BFsLuCLwgDoxmJsRCjdjCfo",
+  "kind": "token",
+  "mint": "31KYsb8CVup5rW6LoQ4s5BFsLuCLwgDoxmJsRCjdjCfo",
+  "meta": {
+    "address": "31KYsb8CVup5rW6LoQ4s5BFsLuCLwgDoxmJsRCjdjCfo",
+    "name": "Contract Address Token",
+    "symbol": "CAT",
+    "imageUrl": "https://assets.geckoterminal.com/d0ikvv589mn04e57cqqxbhdjovte"
+  },
+  "pools": [
+    {
+      "address": "4xq8yR4z5eRuDrCtD463p3yC1cTXdpxh8gK4KpKns627",
+      "dex": "meteora-damm-v2",
+      "name": "CAT / SOL",
+      "reserveUsd": 0.0403,
+      "baseTokenAddress": "31KYsb8CVup5rW6LoQ4s5BFsLuCLwgDoxmJsRCjdjCfo",
+      "createdAt": "2026-12-09T23:01:50Z"
+    },
+    {
+      "address": "8wu9r1BafhYugkUDq6rQ4T58HtZeySd2FNQ1dEaDgQBR",
+      "dex": "pumpswap",
+      "name": "CAT / SOL",
+      "reserveUsd": 0.0000289247056368741,
+      "baseTokenAddress": "31KYsb8CVup5rW6LoQ4s5BFsLuCLwgDoxmJsRCjdjCfo",
+      "createdAt": "2026-12-09T23:02:00Z"
+    },
+    {
+      "address": "3TYNZqdYXQYBzJwRxZR5x31rvXP6ZaaUgUP7BYYomjhd",
+      "dex": "meteora-dbc",
+      "name": "CAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "31KYsb8CVup5rW6LoQ4s5BFsLuCLwgDoxmJsRCjdjCfo",
+      "createdAt": "2026-12-09T23:01:50Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

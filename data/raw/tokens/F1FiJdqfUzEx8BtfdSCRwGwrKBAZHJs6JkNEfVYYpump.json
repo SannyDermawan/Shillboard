@@ -1,0 +1,38 @@
+{
+  "address": "F1FiJdqfUzEx8BtfdSCRwGwrKBAZHJs6JkNEfVYYpump",
+  "kind": "token",
+  "mint": "F1FiJdqfUzEx8BtfdSCRwGwrKBAZHJs6JkNEfVYYpump",
+  "meta": {
+    "address": "F1FiJdqfUzEx8BtfdSCRwGwrKBAZHJs6JkNEfVYYpump",
+    "name": "Grand Democratic America",
+    "symbol": "GDA",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "C57RZqu5eDbFMkjBD5UJmu7r9UBhebHumRbrJBkXJNhe",
+      "dex": "pumpswap",
+      "name": "GDA / SOL",
+      "reserveUsd": 1225.4421,
+      "baseTokenAddress": "F1FiJdqfUzEx8BtfdSCRwGwrKBAZHJs6JkNEfVYYpump",
+      "createdAt": "2026-11-04T22:37:31Z"
+    },
+    {
+      "address": "DR4rteursk5UEHhE4cF4XQLsAXKKqEWRUd7ev4cgeCYj",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / GDA",
+      "reserveUsd": 3.092024861e-9,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-11-04T22:46:02Z"
+    },
+    {
+      "address": "69rZmZYNMPhPXg3KoUtSHDKBuGTDL6k9tebpPA2oo4f3",
+      "dex": "pump-fun",
+      "name": "GDA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F1FiJdqfUzEx8BtfdSCRwGwrKBAZHJs6JkNEfVYYpump",
+      "createdAt": "2026-11-04T22:19:05Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,38 @@
+{
+  "address": "DTmP2zzzakbV99e41nzCKp7BosgzHo63FNpUG88Dpump",
+  "kind": "token",
+  "mint": "DTmP2zzzakbV99e41nzCKp7BosgzHo63FNpUG88Dpump",
+  "meta": {
+    "address": "DTmP2zzzakbV99e41nzCKp7BosgzHo63FNpUG88Dpump",
+    "name": "Harriet The Badger",
+    "symbol": "HARRIET",
+    "imageUrl": "https://assets.geckoterminal.com/9gg6t07wkzjkzvzdj502fwkldtzj"
+  },
+  "pools": [
+    {
+      "address": "8c53fBmxfH2BSi6yHat2NWiFvhbyBk7p131t1k6ZAn1A",
+      "dex": "pumpswap",
+      "name": "HARRIET / SOL",
+      "reserveUsd": 1477.9446,
+      "baseTokenAddress": "DTmP2zzzakbV99e41nzCKp7BosgzHo63FNpUG88Dpump",
+      "createdAt": "2026-11-03T23:52:11Z"
+    },
+    {
+      "address": "4f9BoTbjUmhTdMNtpTYkjXvmQTp2fsgYawp8bf22eufy",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / HARRIET",
+      "reserveUsd": 6.15654063553002e-12,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-11-04T00:06:49Z"
+    },
+    {
+      "address": "CEnBSCwhv1Umqc1wenjyhGBg4hWFjM7kv5LfVrgxooVp",
+      "dex": "pump-fun",
+      "name": "HARRIET / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DTmP2zzzakbV99e41nzCKp7BosgzHo63FNpUG88Dpump",
+      "createdAt": "2026-11-03T23:05:27Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

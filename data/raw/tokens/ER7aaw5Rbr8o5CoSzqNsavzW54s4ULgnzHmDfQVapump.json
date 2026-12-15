@@ -1,0 +1,30 @@
+{
+  "address": "ER7aaw5Rbr8o5CoSzqNsavzW54s4ULgnzHmDfQVapump",
+  "kind": "token",
+  "mint": "ER7aaw5Rbr8o5CoSzqNsavzW54s4ULgnzHmDfQVapump",
+  "meta": {
+    "address": "ER7aaw5Rbr8o5CoSzqNsavzW54s4ULgnzHmDfQVapump",
+    "name": "MegaPump",
+    "symbol": "MEGA",
+    "imageUrl": "https://assets.geckoterminal.com/ttq0qi3nc5ec68kgb1q5tnuzekil"
+  },
+  "pools": [
+    {
+      "address": "gvnA1CVYKh47bV2kiXMwNgk7MxxxBeKg8yQKNscStiG",
+      "dex": "pumpswap",
+      "name": "MEGA / SOL",
+      "reserveUsd": 1656.7007,
+      "baseTokenAddress": "ER7aaw5Rbr8o5CoSzqNsavzW54s4ULgnzHmDfQVapump",
+      "createdAt": "2026-10-31T14:47:52Z"
+    },
+    {
+      "address": "FDDsxMA3YGYTPAxW1L46Nvj2xdHkY3iPC7mU1Ba4F9Jy",
+      "dex": "pump-fun",
+      "name": "MEGA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ER7aaw5Rbr8o5CoSzqNsavzW54s4ULgnzHmDfQVapump",
+      "createdAt": "2026-10-31T14:46:05Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

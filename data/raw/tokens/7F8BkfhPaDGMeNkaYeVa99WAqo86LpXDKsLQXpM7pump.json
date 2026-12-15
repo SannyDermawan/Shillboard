@@ -1,0 +1,38 @@
+{
+  "address": "7F8BkfhPaDGMeNkaYeVa99WAqo86LpXDKsLQXpM7pump",
+  "kind": "token",
+  "mint": "7F8BkfhPaDGMeNkaYeVa99WAqo86LpXDKsLQXpM7pump",
+  "meta": {
+    "address": "7F8BkfhPaDGMeNkaYeVa99WAqo86LpXDKsLQXpM7pump",
+    "name": "Grab That Ass",
+    "symbol": "GTA",
+    "imageUrl": "https://assets.geckoterminal.com/1q6ax7pz5r01408yhmf0pxc22esn"
+  },
+  "pools": [
+    {
+      "address": "DMCn25oKj7zCiWS9SS1bxEo6QbzGb8r9tA6CSfR6LG3k",
+      "dex": "pumpswap",
+      "name": "GTA / SOL",
+      "reserveUsd": 1596.9162,
+      "baseTokenAddress": "7F8BkfhPaDGMeNkaYeVa99WAqo86LpXDKsLQXpM7pump",
+      "createdAt": "2026-11-04T20:24:16Z"
+    },
+    {
+      "address": "7emkC6FU63eTpGcAJ3afiAPCFxnnq7oh1fVDn5cf8JtD",
+      "dex": "pump-fun",
+      "name": "CALLING / GTA",
+      "reserveUsd": 1567.4754,
+      "baseTokenAddress": "CTEAGRh4qotTvGqjEb2uvZjM4vK68D8nShuz7oj42MTp",
+      "createdAt": "2026-11-04T20:31:11Z"
+    },
+    {
+      "address": "AZ18CPGGCm838FT9N9zMHXsEG73jgBhAJJmGt9f2Do1s",
+      "dex": "pump-fun",
+      "name": "GTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7F8BkfhPaDGMeNkaYeVa99WAqo86LpXDKsLQXpM7pump",
+      "createdAt": "2026-11-04T20:24:16Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

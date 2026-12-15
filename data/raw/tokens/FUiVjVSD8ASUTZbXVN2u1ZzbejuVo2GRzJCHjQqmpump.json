@@ -1,0 +1,30 @@
+{
+  "address": "FUiVjVSD8ASUTZbXVN2u1ZzbejuVo2GRzJCHjQqmpump",
+  "kind": "token",
+  "mint": "FUiVjVSD8ASUTZbXVN2u1ZzbejuVo2GRzJCHjQqmpump",
+  "meta": {
+    "address": "FUiVjVSD8ASUTZbXVN2u1ZzbejuVo2GRzJCHjQqmpump",
+    "name": "kreo",
+    "symbol": "Kreo",
+    "imageUrl": "https://assets.geckoterminal.com/r8faifwyxjldjg52kt26m7wiwnfi"
+  },
+  "pools": [
+    {
+      "address": "H87Qkp4LfZzoUqXJEqrTG4tXuNNmJXp2okfzr5S1YpLv",
+      "dex": "pumpswap",
+      "name": "Kreo / SOL",
+      "reserveUsd": 1159.2232,
+      "baseTokenAddress": "FUiVjVSD8ASUTZbXVN2u1ZzbejuVo2GRzJCHjQqmpump",
+      "createdAt": "2026-10-30T20:33:59Z"
+    },
+    {
+      "address": "7DkijWDBtrUSx2CA6DNbcNdmEfJRXxWXm8Pzqb9KEnwn",
+      "dex": "pump-fun",
+      "name": "Kreo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FUiVjVSD8ASUTZbXVN2u1ZzbejuVo2GRzJCHjQqmpump",
+      "createdAt": "2026-10-30T20:29:25Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

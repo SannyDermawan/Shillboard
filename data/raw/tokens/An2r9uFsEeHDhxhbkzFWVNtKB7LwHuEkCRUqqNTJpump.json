@@ -1,0 +1,30 @@
+{
+  "address": "An2r9uFsEeHDhxhbkzFWVNtKB7LwHuEkCRUqqNTJpump",
+  "kind": "token",
+  "mint": "An2r9uFsEeHDhxhbkzFWVNtKB7LwHuEkCRUqqNTJpump",
+  "meta": {
+    "address": "An2r9uFsEeHDhxhbkzFWVNtKB7LwHuEkCRUqqNTJpump",
+    "name": "Anime Solana",
+    "symbol": "ASOL",
+    "imageUrl": "https://assets.geckoterminal.com/zfriw32fag1ol0oafpbnzqxhk6wk"
+  },
+  "pools": [
+    {
+      "address": "4da6vACt7CzPBKT5b1qdNndozTEoZR26dXw7fng4o6tD",
+      "dex": "pumpswap",
+      "name": "ASOL / SOL",
+      "reserveUsd": 1483.1819,
+      "baseTokenAddress": "An2r9uFsEeHDhxhbkzFWVNtKB7LwHuEkCRUqqNTJpump",
+      "createdAt": "2026-11-05T06:13:28Z"
+    },
+    {
+      "address": "23sRDFzHjNxRLo8exjANem8Bw4q59gMPEyfCFPA2hymj",
+      "dex": "pump-fun",
+      "name": "ASOL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "An2r9uFsEeHDhxhbkzFWVNtKB7LwHuEkCRUqqNTJpump",
+      "createdAt": "2026-11-05T06:13:28Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

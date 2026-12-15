@@ -1,0 +1,30 @@
+{
+  "address": "BqfcW7H258eaT2wA4JefkvoAE1guEfrMQf95pLZGpump",
+  "kind": "token",
+  "mint": "BqfcW7H258eaT2wA4JefkvoAE1guEfrMQf95pLZGpump",
+  "meta": {
+    "address": "BqfcW7H258eaT2wA4JefkvoAE1guEfrMQf95pLZGpump",
+    "name": "Dog With Christmas",
+    "symbol": "DOGWIF",
+    "imageUrl": "https://assets.geckoterminal.com/kzrw39ji66dm5fqco71va46be6qm"
+  },
+  "pools": [
+    {
+      "address": "BjE6C5xJHT3QXYiEePorRepzXpxPTmqG1pRUtC46Rh7C",
+      "dex": "pumpswap",
+      "name": "DOGWIF / SOL",
+      "reserveUsd": 1415.1555,
+      "baseTokenAddress": "BqfcW7H258eaT2wA4JefkvoAE1guEfrMQf95pLZGpump",
+      "createdAt": "2026-11-08T20:06:18Z"
+    },
+    {
+      "address": "D4UfhxdzKGFhDQKu7N4UYbFja6Dfkz3HSnxrU4Wa1acH",
+      "dex": "pump-fun",
+      "name": "DOGWIF / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BqfcW7H258eaT2wA4JefkvoAE1guEfrMQf95pLZGpump",
+      "createdAt": "2026-11-08T20:06:18Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

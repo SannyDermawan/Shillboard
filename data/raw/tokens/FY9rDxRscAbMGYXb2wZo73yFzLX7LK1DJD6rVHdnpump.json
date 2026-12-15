@@ -1,0 +1,30 @@
+{
+  "address": "FY9rDxRscAbMGYXb2wZo73yFzLX7LK1DJD6rVHdnpump",
+  "kind": "token",
+  "mint": "FY9rDxRscAbMGYXb2wZo73yFzLX7LK1DJD6rVHdnpump",
+  "meta": {
+    "address": "FY9rDxRscAbMGYXb2wZo73yFzLX7LK1DJD6rVHdnpump",
+    "name": "Bangercoin",
+    "symbol": "Banger",
+    "imageUrl": "https://assets.geckoterminal.com/x59o0l30cc78sl2nxsnkjkzi57ji"
+  },
+  "pools": [
+    {
+      "address": "9ZuTJ3d2rNF4QEqhhczafVv4LnUjRBVE9XT19vLtEG8h",
+      "dex": "meteora-damm-v2",
+      "name": "Banger / SOL",
+      "reserveUsd": 1.34893351094544e-7,
+      "baseTokenAddress": "FY9rDxRscAbMGYXb2wZo73yFzLX7LK1DJD6rVHdnpump",
+      "createdAt": "2026-12-04T07:27:21Z"
+    },
+    {
+      "address": "88QB3yAu1eZfBiFYSazJYZ29sM57g7cZz69KureguEP8",
+      "dex": "pump-fun",
+      "name": "Banger / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FY9rDxRscAbMGYXb2wZo73yFzLX7LK1DJD6rVHdnpump",
+      "createdAt": "2026-12-04T07:20:07Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "ETtbYva2Wwqu9DgvyuxRRdkTN8NerDgCPA1awGZ1pump",
+  "kind": "token",
+  "mint": "ETtbYva2Wwqu9DgvyuxRRdkTN8NerDgCPA1awGZ1pump",
+  "meta": {
+    "address": "ETtbYva2Wwqu9DgvyuxRRdkTN8NerDgCPA1awGZ1pump",
+    "name": "Wangcai",
+    "symbol": "旺财",
+    "imageUrl": "https://assets.geckoterminal.com/3i4oqc9ibq7c2691tjqpzt8tuqk8"
+  },
+  "pools": [
+    {
+      "address": "4AUeccYnySqEu6jDSRYUFeEKV9AJPgtmZMLct1mmjg1V",
+      "dex": "pumpswap",
+      "name": "旺财 / SOL",
+      "reserveUsd": 1538.6149,
+      "baseTokenAddress": "ETtbYva2Wwqu9DgvyuxRRdkTN8NerDgCPA1awGZ1pump",
+      "createdAt": "2026-10-31T00:53:42Z"
+    },
+    {
+      "address": "8242paVjY7nTDabMoezUpLavAbGcDYYy1xpJftpcTZMg",
+      "dex": "pump-fun",
+      "name": "旺财 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ETtbYva2Wwqu9DgvyuxRRdkTN8NerDgCPA1awGZ1pump",
+      "createdAt": "2026-10-30T17:01:31Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

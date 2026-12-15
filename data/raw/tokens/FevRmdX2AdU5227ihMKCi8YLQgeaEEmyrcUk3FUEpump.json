@@ -1,0 +1,38 @@
+{
+  "address": "FevRmdX2AdU5227ihMKCi8YLQgeaEEmyrcUk3FUEpump",
+  "kind": "token",
+  "mint": "FevRmdX2AdU5227ihMKCi8YLQgeaEEmyrcUk3FUEpump",
+  "meta": {
+    "address": "FevRmdX2AdU5227ihMKCi8YLQgeaEEmyrcUk3FUEpump",
+    "name": "This Coin WIll Work For You",
+    "symbol": "Job",
+    "imageUrl": "https://assets.geckoterminal.com/j1576bkewkhwvpm8b56kw8izv1v5"
+  },
+  "pools": [
+    {
+      "address": "5twZcLrxUAE16Mq6es2xb4EtJ9FMoUra9uaeKNGp3MNt",
+      "dex": "pumpswap",
+      "name": "Job / SOL",
+      "reserveUsd": 1241.9117,
+      "baseTokenAddress": "FevRmdX2AdU5227ihMKCi8YLQgeaEEmyrcUk3FUEpump",
+      "createdAt": "2026-11-08T00:54:09Z"
+    },
+    {
+      "address": "4QsVUxYZhnMxgzgEsZsygms6dgTAoTk9tdTkiVUTc4uv",
+      "dex": "pump-fun",
+      "name": "WORK / Job",
+      "reserveUsd": 153.8433,
+      "baseTokenAddress": "DDr2LXUtvd53aHT1VX8MHQ57jvx24pNrjqPWKuMipump",
+      "createdAt": "2026-11-08T00:33:52Z"
+    },
+    {
+      "address": "9DxAh2ce5ta4XMBbPbjrDSKuPahc2Z8TtE9M3DFcCTRP",
+      "dex": "pump-fun",
+      "name": "Job / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FevRmdX2AdU5227ihMKCi8YLQgeaEEmyrcUk3FUEpump",
+      "createdAt": "2026-11-08T00:21:50Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,38 @@
+{
+  "address": "CvkjZ4kHeMKdV5iXNsEMW25VdK58ELBVd9pQgfccWwZL",
+  "kind": "token",
+  "mint": "CvkjZ4kHeMKdV5iXNsEMW25VdK58ELBVd9pQgfccWwZL",
+  "meta": {
+    "address": "CvkjZ4kHeMKdV5iXNsEMW25VdK58ELBVd9pQgfccWwZL",
+    "name": "Turdstock",
+    "symbol": "Turdstock",
+    "imageUrl": "https://assets.geckoterminal.com/rjja9t58q6vzb5dfaozol6ntyadw"
+  },
+  "pools": [
+    {
+      "address": "8NDdTnqFcaEXPoSnMrteq7V5kzD7JXEgmr1J2mHCBcge",
+      "dex": "pumpswap",
+      "name": "Turdstock / SOL",
+      "reserveUsd": 1113.4477,
+      "baseTokenAddress": "CvkjZ4kHeMKdV5iXNsEMW25VdK58ELBVd9pQgfccWwZL",
+      "createdAt": "2026-12-08T07:32:14Z"
+    },
+    {
+      "address": "8FX6D8aqjC4UBoA2LuubKvRLbQYa5TMNRHZ7swdbyGCn",
+      "dex": "meteora-damm-v2",
+      "name": "Turdstock / SOL",
+      "reserveUsd": 7.84518545779129e-7,
+      "baseTokenAddress": "CvkjZ4kHeMKdV5iXNsEMW25VdK58ELBVd9pQgfccWwZL",
+      "createdAt": "2026-12-08T07:32:30Z"
+    },
+    {
+      "address": "FYXg15hFvqX8tWJziayRAZpfsUPkxHQcxDEVHeb8ALyZ",
+      "dex": "pump-fun",
+      "name": "Turdstock / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CvkjZ4kHeMKdV5iXNsEMW25VdK58ELBVd9pQgfccWwZL",
+      "createdAt": "2026-12-08T07:24:35Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

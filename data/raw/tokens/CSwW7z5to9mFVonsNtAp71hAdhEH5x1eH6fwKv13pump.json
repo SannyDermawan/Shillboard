@@ -1,0 +1,30 @@
+{
+  "address": "CSwW7z5to9mFVonsNtAp71hAdhEH5x1eH6fwKv13pump",
+  "kind": "token",
+  "mint": "CSwW7z5to9mFVonsNtAp71hAdhEH5x1eH6fwKv13pump",
+  "meta": {
+    "address": "CSwW7z5to9mFVonsNtAp71hAdhEH5x1eH6fwKv13pump",
+    "name": "AMD Mascot",
+    "symbol": "Rosie",
+    "imageUrl": "https://assets.geckoterminal.com/k148uzl80rw6okqu9yjl8dh3an13"
+  },
+  "pools": [
+    {
+      "address": "fgt9jwqst1qHDHU83HzrU5xDF6GvTSHPjgrH265pGDj",
+      "dex": "pumpswap",
+      "name": "Rosie / SOL",
+      "reserveUsd": 1540.2899,
+      "baseTokenAddress": "CSwW7z5to9mFVonsNtAp71hAdhEH5x1eH6fwKv13pump",
+      "createdAt": "2026-11-04T16:41:49Z"
+    },
+    {
+      "address": "GS1ao6sLHSTPZPiF7qRXdN4DtQ6A2H6D7LHczte9tJGx",
+      "dex": "pump-fun",
+      "name": "Rosie / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CSwW7z5to9mFVonsNtAp71hAdhEH5x1eH6fwKv13pump",
+      "createdAt": "2026-11-04T16:41:49Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

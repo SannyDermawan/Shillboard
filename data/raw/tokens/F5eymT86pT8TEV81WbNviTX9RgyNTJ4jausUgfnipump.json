@@ -10,12 +10,76 @@
   },
   "pools": [
     {
+      "address": "EUmrZzhAv9qXoNd1Rmy9cQTvwEamnnQzFEZakTSvJ4tE",
+      "dex": "pumpswap",
+      "name": "SI-01 / AgenC",
+      "reserveUsd": 79281.3796,
+      "baseTokenAddress": "F5eymT86pT8TEV81WbNviTX9RgyNTJ4jausUgfnipump",
+      "createdAt": "2026-12-07T09:59:48Z"
+    },
+    {
+      "address": "GhhmJD2Dmd7wCBYG3TDGXycYE5FCE9ABwN9rzVvFacWi",
+      "dex": "pumpswap",
+      "name": "tetsuo / SI-01",
+      "reserveUsd": 20276.341,
+      "baseTokenAddress": "Bf8jtQqWvNHkxVPfXcasxKkFkbrvuMNVbaq6EDxnpump",
+      "createdAt": "2026-12-15T03:02:33Z"
+    },
+    {
+      "address": "FtKcxZnHe5LaYA7jUzdwZsvkqEPFpsCDbZTg48K8tvL",
+      "dex": "pump-fun",
+      "name": "SI-02 / SI-01",
+      "reserveUsd": 4538.1071,
+      "baseTokenAddress": "GcokZPn549ya1tBVoQTckWYbEpdwy24vAcQ4Ch8rpump",
+      "createdAt": "2026-12-08T03:14:32Z"
+    },
+    {
       "address": "F26wTXrj8bQzHhLXPDRj1EeKB49uvt7sPskzf1WnCzfp",
       "dex": "meteora",
       "name": "SI-01 / SOL",
-      "reserveUsd": 55.4131,
+      "reserveUsd": 3533.3913,
       "baseTokenAddress": "F5eymT86pT8TEV81WbNviTX9RgyNTJ4jausUgfnipump",
       "createdAt": "2026-12-08T00:02:54Z"
+    },
+    {
+      "address": "A9xGiB2KfB2w6sqvXRZQgaSL1GUVWwCQ5g3JFeqQr94v",
+      "dex": "pump-fun",
+      "name": "BROK / SI-01",
+      "reserveUsd": 2574.5995,
+      "baseTokenAddress": "3hhFnH1qN4dMdyCbdXPXLFuk1WY7n5v66LuFVyyBpump",
+      "createdAt": "2026-12-15T04:48:28Z"
+    },
+    {
+      "address": "AcFbauzNg6tesFReGAVvFfmEpUpjHCrMcwvyNQ2DRJFp",
+      "dex": "pump-fun",
+      "name": "TITSUO / SI-01",
+      "reserveUsd": 2430.0487,
+      "baseTokenAddress": "H5FhJfAvB7Ad2uXEDkv847xa6PfdT2Pew3HSzQuTpump",
+      "createdAt": "2026-12-15T04:13:57Z"
+    },
+    {
+      "address": "9h9nfmemFqw5d8jW1oG9AHbGmQEQ646RJcUW1VteHu35",
+      "dex": "pump-fun",
+      "name": "BABYSI-01 / SI-01",
+      "reserveUsd": 1563.9877,
+      "baseTokenAddress": "DE7WXQXmG1PvbEhn1kFuhJCe4hmhB3sUyNDtUoB3pump",
+      "createdAt": "2026-12-15T03:21:34Z"
+    },
+    {
+      "address": "CYj4nYft1CTKS84hVji4LYPgG1RLxNwSWqdagXaXiKtW",
+      "dex": "meteora-damm-v2",
+      "name": "RNLD / SI-01",
+      "reserveUsd": 21.2299,
+      "baseTokenAddress": "6VoGmoGsCP7eraJoXiQ6n3fTeJW4g6tap7cNRBEsXbD1",
+      "createdAt": "2026-12-15T11:21:18Z"
+    },
+    {
+      "address": "ZHV2rQZnSD7UqFzuXccVHNbjSew1u3Gp7rb7w3D6Dgn",
+      "dex": "meteora-dlmm-pro",
+      "name": "SI-01 / SOL",
+      "reserveUsd": 0.0336,
+      "baseTokenAddress": "F5eymT86pT8TEV81WbNviTX9RgyNTJ4jausUgfnipump",
+      "createdAt": "2026-12-15T06:20:00Z"
     },
     {
       "address": "H9c87iYqaeeecyoSx6fyCZWj9xpDghVFkCVCxNbEmr54",
@@ -29,7 +93,7 @@
       "address": "4jLHDLiG1go1EKQMVRTFqNWjWux832f2Vd55K6BkaoTa",
       "dex": "meteora-damm-v2",
       "name": "SI-01 / SOL",
-      "reserveUsd": 4.44847008213441e-7,
+      "reserveUsd": 4.98116051716363e-7,
       "baseTokenAddress": "F5eymT86pT8TEV81WbNviTX9RgyNTJ4jausUgfnipump",
       "createdAt": "2026-12-07T06:52:34Z"
     },
@@ -48,7 +112,15 @@
       "reserveUsd": 0,
       "baseTokenAddress": "F5eymT86pT8TEV81WbNviTX9RgyNTJ4jausUgfnipump",
       "createdAt": "2026-10-26T08:32:36Z"
+    },
+    {
+      "address": "3qrKbtZxUXEkVxwQHiCgbHmYtYRMx6zqH3dpUCwNXj6c",
+      "dex": "pump-fun",
+      "name": "SOE / SI-01",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G5SFBjRsM7DBW3ngAxTii6SQYLsaHH3W9ukpLsUnpump",
+      "createdAt": "2026-12-13T03:27:54Z"
     }
   ],
-  "checkedAt": 1797304794
+  "checkedAt": 1797366290
 }

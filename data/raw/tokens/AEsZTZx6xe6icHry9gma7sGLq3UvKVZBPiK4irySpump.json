@@ -1,0 +1,30 @@
+{
+  "address": "AEsZTZx6xe6icHry9gma7sGLq3UvKVZBPiK4irySpump",
+  "kind": "token",
+  "mint": "AEsZTZx6xe6icHry9gma7sGLq3UvKVZBPiK4irySpump",
+  "meta": {
+    "address": "AEsZTZx6xe6icHry9gma7sGLq3UvKVZBPiK4irySpump",
+    "name": "Señor Inteligente",
+    "symbol": "SI",
+    "imageUrl": "https://assets.geckoterminal.com/9rpkbu3blxlqufi9r4yxtencom1z"
+  },
+  "pools": [
+    {
+      "address": "7jCjxHryvmZXpHGHShb6TuwFXJgqV4GsTCtzeF8BV3zv",
+      "dex": "pumpswap",
+      "name": "SI / SOL",
+      "reserveUsd": 1459.1748,
+      "baseTokenAddress": "AEsZTZx6xe6icHry9gma7sGLq3UvKVZBPiK4irySpump",
+      "createdAt": "2026-11-06T17:22:23Z"
+    },
+    {
+      "address": "8DUqNai92exAP3MX2ArVo1AEXQ98njb8gTKKELwBjEFv",
+      "dex": "pump-fun",
+      "name": "SI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AEsZTZx6xe6icHry9gma7sGLq3UvKVZBPiK4irySpump",
+      "createdAt": "2026-11-06T17:11:34Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

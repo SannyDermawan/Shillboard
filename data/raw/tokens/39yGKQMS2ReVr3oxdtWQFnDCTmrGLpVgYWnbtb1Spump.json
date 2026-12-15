@@ -1,0 +1,38 @@
+{
+  "address": "39yGKQMS2ReVr3oxdtWQFnDCTmrGLpVgYWnbtb1Spump",
+  "kind": "token",
+  "mint": "39yGKQMS2ReVr3oxdtWQFnDCTmrGLpVgYWnbtb1Spump",
+  "meta": {
+    "address": "39yGKQMS2ReVr3oxdtWQFnDCTmrGLpVgYWnbtb1Spump",
+    "name": "Nasdaqistan",
+    "symbol": "NASDAQISTA",
+    "imageUrl": "https://assets.geckoterminal.com/wethiegnswb1z1anj2blgddwm37y"
+  },
+  "pools": [
+    {
+      "address": "DP3ELBnHnpvAS9qAQDT5VvJXn8wpkUg6rVTAHwotN94e",
+      "dex": "pumpswap",
+      "name": "NASDAQISTA / SOL",
+      "reserveUsd": 1350.6193,
+      "baseTokenAddress": "39yGKQMS2ReVr3oxdtWQFnDCTmrGLpVgYWnbtb1Spump",
+      "createdAt": "2026-11-05T16:46:15Z"
+    },
+    {
+      "address": "FJR1baaXrAH89WTxMBhuy9vjrshqfpAwtGKtLWPiFakp",
+      "dex": "pump-fun",
+      "name": "Candle / NASDAQISTA",
+      "reserveUsd": 139.9824,
+      "baseTokenAddress": "8Lum4ngB9SbQGJSkReP57QWG6XFdEuTuewACDUFFpump",
+      "createdAt": "2026-11-05T16:49:34Z"
+    },
+    {
+      "address": "9MYPdjha4DpWn248KZRLvM56ZboNqJgE31nQpXZha5d9",
+      "dex": "pump-fun",
+      "name": "NASDAQISTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "39yGKQMS2ReVr3oxdtWQFnDCTmrGLpVgYWnbtb1Spump",
+      "createdAt": "2026-11-05T16:46:15Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

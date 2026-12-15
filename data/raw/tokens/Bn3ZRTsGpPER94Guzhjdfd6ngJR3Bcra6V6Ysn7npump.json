@@ -1,0 +1,70 @@
+{
+  "address": "Bn3ZRTsGpPER94Guzhjdfd6ngJR3Bcra6V6Ysn7npump",
+  "kind": "token",
+  "mint": "Bn3ZRTsGpPER94Guzhjdfd6ngJR3Bcra6V6Ysn7npump",
+  "meta": {
+    "address": "Bn3ZRTsGpPER94Guzhjdfd6ngJR3Bcra6V6Ysn7npump",
+    "name": "otc",
+    "symbol": "otc",
+    "imageUrl": "https://assets.geckoterminal.com/wen0gaofk3rdpcfrm69i46kj2olk"
+  },
+  "pools": [
+    {
+      "address": "tvRRjfJuJSkVQaErQ2b2b8LPTzBtR9AyA9hVu9wxxbN",
+      "dex": "pumpswap",
+      "name": "otc / SOL",
+      "reserveUsd": 1371.0648,
+      "baseTokenAddress": "Bn3ZRTsGpPER94Guzhjdfd6ngJR3Bcra6V6Ysn7npump",
+      "createdAt": "2026-11-01T05:34:14Z"
+    },
+    {
+      "address": "AV49fHpVQuwXWtLAirvSz8Sm4DdPywEBqhkgUvj4p8Nq",
+      "dex": "pump-fun",
+      "name": "OTC / otc",
+      "reserveUsd": 65.6748,
+      "baseTokenAddress": "EPNgekGEEYAMpHSobDD7L3SqVqvkKKNhz3S6Br3Vpump",
+      "createdAt": "2026-11-01T05:42:31Z"
+    },
+    {
+      "address": "h37mrfK9aipSdyyFLiGcj28jxfh7jWTpsGkqD4MxR5N",
+      "dex": "pump-fun",
+      "name": "CTO / otc",
+      "reserveUsd": 47.0009,
+      "baseTokenAddress": "EiGc15jKLokGCHoeo6BWvRYa7B89HAJozu7RTMj2pump",
+      "createdAt": "2026-11-01T05:53:00Z"
+    },
+    {
+      "address": "FCSipNQ7m8uLSSQQ6yUbTAzyiPCxR77LpQ1E89NMBXc3",
+      "dex": "pump-fun",
+      "name": "OTM / otc",
+      "reserveUsd": 35.7558,
+      "baseTokenAddress": "3xJciGYfZK7YnfQJvzRzm6FVgqx2E5GzwCTSXZ5Upump",
+      "createdAt": "2026-11-01T05:37:39Z"
+    },
+    {
+      "address": "G9YanJ6oQfz4f7xuFR4Bcwf3rkQbTubUnBUhHeMYy2cf",
+      "dex": "pump-fun",
+      "name": "BTC / otc",
+      "reserveUsd": 32.804,
+      "baseTokenAddress": "EhSq4JGnELStA7cQyC52iaqo55F6pV2u3yBcrr1ipump",
+      "createdAt": "2026-11-01T05:49:04Z"
+    },
+    {
+      "address": "8NQBtSRns9iFGrdhBVrcZCLPSLhJfNEj1GWB3SULsDXX",
+      "dex": "pump-fun",
+      "name": "UTC / otc",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2dpbyRXJRdsuY9U5YF3gyVGnQVuQuephMj43igAApump",
+      "createdAt": "2026-11-01T05:39:42Z"
+    },
+    {
+      "address": "FxqwVjMLojtFakfPrBRRuebuxXj6JdShWeqRUm6wELWu",
+      "dex": "pump-fun",
+      "name": "otc / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Bn3ZRTsGpPER94Guzhjdfd6ngJR3Bcra6V6Ysn7npump",
+      "createdAt": "2026-11-01T05:13:41Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

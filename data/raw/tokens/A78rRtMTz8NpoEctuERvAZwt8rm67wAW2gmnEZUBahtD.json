@@ -1,0 +1,30 @@
+{
+  "address": "A78rRtMTz8NpoEctuERvAZwt8rm67wAW2gmnEZUBahtD",
+  "kind": "token",
+  "mint": "A78rRtMTz8NpoEctuERvAZwt8rm67wAW2gmnEZUBahtD",
+  "meta": {
+    "address": "A78rRtMTz8NpoEctuERvAZwt8rm67wAW2gmnEZUBahtD",
+    "name": "Vote Red",
+    "symbol": "RED",
+    "imageUrl": "https://assets.geckoterminal.com/8mwuks1hw6juz6jslhw73y0er0ho"
+  },
+  "pools": [
+    {
+      "address": "61P9VswEFJdSnWHbas76YmZEFr2Ag5MUHPLjWRkzS6bc",
+      "dex": "meteora-damm-v2",
+      "name": "RED / SOL",
+      "reserveUsd": 0.00000426774073698057,
+      "baseTokenAddress": "A78rRtMTz8NpoEctuERvAZwt8rm67wAW2gmnEZUBahtD",
+      "createdAt": "2026-11-03T17:23:47Z"
+    },
+    {
+      "address": "x4CR9JG4S7ptwFyAGtK61XhQ8yKbWnYS8sP7QCck3ws",
+      "dex": "pump-fun",
+      "name": "RED / DJT",
+      "reserveUsd": 0,
+      "baseTokenAddress": "A78rRtMTz8NpoEctuERvAZwt8rm67wAW2gmnEZUBahtD",
+      "createdAt": "2026-11-03T14:35:41Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

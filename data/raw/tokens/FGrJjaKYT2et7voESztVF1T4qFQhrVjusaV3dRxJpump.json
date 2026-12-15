@@ -1,0 +1,30 @@
+{
+  "address": "FGrJjaKYT2et7voESztVF1T4qFQhrVjusaV3dRxJpump",
+  "kind": "token",
+  "mint": "FGrJjaKYT2et7voESztVF1T4qFQhrVjusaV3dRxJpump",
+  "meta": {
+    "address": "FGrJjaKYT2et7voESztVF1T4qFQhrVjusaV3dRxJpump",
+    "name": "ungone",
+    "symbol": "ungone",
+    "imageUrl": "https://assets.geckoterminal.com/h2f8srus7wqwze7w9vr9tuwlm88x"
+  },
+  "pools": [
+    {
+      "address": "4SDw5Z8e5jUoGfFkjYwZTtX6kdEXSmyjthcsz2599D6s",
+      "dex": "pumpswap",
+      "name": "ungone / SOL",
+      "reserveUsd": 1966.5421,
+      "baseTokenAddress": "FGrJjaKYT2et7voESztVF1T4qFQhrVjusaV3dRxJpump",
+      "createdAt": "2026-11-04T00:26:45Z"
+    },
+    {
+      "address": "4KqEkNkJ2SqFF63Y7xpssvwLRvPxR5WnLiFthJ5Gdjrn",
+      "dex": "pump-fun",
+      "name": "ungone / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FGrJjaKYT2et7voESztVF1T4qFQhrVjusaV3dRxJpump",
+      "createdAt": "2026-11-04T00:16:20Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

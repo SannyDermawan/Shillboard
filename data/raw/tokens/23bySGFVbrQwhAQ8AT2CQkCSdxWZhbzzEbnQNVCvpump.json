@@ -1,0 +1,46 @@
+{
+  "address": "23bySGFVbrQwhAQ8AT2CQkCSdxWZhbzzEbnQNVCvpump",
+  "kind": "token",
+  "mint": "23bySGFVbrQwhAQ8AT2CQkCSdxWZhbzzEbnQNVCvpump",
+  "meta": {
+    "address": "23bySGFVbrQwhAQ8AT2CQkCSdxWZhbzzEbnQNVCvpump",
+    "name": "SXSI.com",
+    "symbol": "SXSI",
+    "imageUrl": "https://assets.geckoterminal.com/490m410olj6qu5lvkdtp6myw245g"
+  },
+  "pools": [
+    {
+      "address": "GVbBbyX8WxhkCN6RARhwCn68TcctzxCnjEY9tktX6fDt",
+      "dex": "pumpswap",
+      "name": "SXSI / SOL",
+      "reserveUsd": 1585.1016,
+      "baseTokenAddress": "23bySGFVbrQwhAQ8AT2CQkCSdxWZhbzzEbnQNVCvpump",
+      "createdAt": "2026-11-07T21:26:49Z"
+    },
+    {
+      "address": "8pcuQK9yQy9yXN2VMyLUyH7UR7h7rL6rLdSxbXDuUFmF",
+      "dex": "pump-fun",
+      "name": "SXSI / SXSI",
+      "reserveUsd": 882.6497,
+      "baseTokenAddress": "34WGkiyZxps6Uf3dnAyPxGXwbkpwfUtkGeqnMQu6pump",
+      "createdAt": "2026-11-07T21:33:24Z"
+    },
+    {
+      "address": "Ht7tYQ3s2GVKPSibLFkvHQzXyUTQBZr6ofB846nxpEbN",
+      "dex": "meteora-damm-v2",
+      "name": "SXSI / SOL",
+      "reserveUsd": 4.47999892330649e-7,
+      "baseTokenAddress": "23bySGFVbrQwhAQ8AT2CQkCSdxWZhbzzEbnQNVCvpump",
+      "createdAt": "2026-11-07T21:29:19Z"
+    },
+    {
+      "address": "BPfii4R8W1hvvCHp35Vm1PLwy9cPUTvMTtFvsCc2QVNE",
+      "dex": "pump-fun",
+      "name": "SXSI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "23bySGFVbrQwhAQ8AT2CQkCSdxWZhbzzEbnQNVCvpump",
+      "createdAt": "2026-11-06T19:27:25Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "8atToNdNZjh5xHK69AxqnrScJTvEThscyRChSpDqpump",
+  "kind": "token",
+  "mint": "8atToNdNZjh5xHK69AxqnrScJTvEThscyRChSpDqpump",
+  "meta": {
+    "address": "8atToNdNZjh5xHK69AxqnrScJTvEThscyRChSpDqpump",
+    "name": "xcat",
+    "symbol": "XCAT",
+    "imageUrl": "https://assets.geckoterminal.com/2s1xhm0v20y80qg2eokxt07vhrfq"
+  },
+  "pools": [
+    {
+      "address": "4ATeyaWZ1dediXG7F9V4MjDqzTRKWnruv7kXB8wDoVaY",
+      "dex": "pumpswap",
+      "name": "XCAT / SOL",
+      "reserveUsd": 1490.9066,
+      "baseTokenAddress": "8atToNdNZjh5xHK69AxqnrScJTvEThscyRChSpDqpump",
+      "createdAt": "2026-12-15T16:17:18Z"
+    },
+    {
+      "address": "4mLB545zUHdu4MteXwhswEiDvJYXDdg7296ZuAHmbYdB",
+      "dex": "pump-fun",
+      "name": "XCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8atToNdNZjh5xHK69AxqnrScJTvEThscyRChSpDqpump",
+      "createdAt": "2026-12-15T16:16:25Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

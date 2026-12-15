@@ -1,0 +1,30 @@
+{
+  "address": "BWuGFPaEDgDUaeMboj7x8KMHePCMN9bG7mW4gUgppump",
+  "kind": "token",
+  "mint": "BWuGFPaEDgDUaeMboj7x8KMHePCMN9bG7mW4gUgppump",
+  "meta": {
+    "address": "BWuGFPaEDgDUaeMboj7x8KMHePCMN9bG7mW4gUgppump",
+    "name": "Buy and double your money",
+    "symbol": "MUSCK",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "B6sQF1AmuLt2yN6MxQHANVxdWgTRXAYN5U4Ff8YMuCVm",
+      "dex": "pumpswap",
+      "name": "MUSCK / SOL",
+      "reserveUsd": 1418.8601,
+      "baseTokenAddress": "BWuGFPaEDgDUaeMboj7x8KMHePCMN9bG7mW4gUgppump",
+      "createdAt": "2026-10-31T12:54:10Z"
+    },
+    {
+      "address": "DLsTeknAn5abt9PHZu32SgTu1HBXNCkV448hEny5JpBx",
+      "dex": "pump-fun",
+      "name": "MUSCK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BWuGFPaEDgDUaeMboj7x8KMHePCMN9bG7mW4gUgppump",
+      "createdAt": "2026-10-31T12:48:31Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

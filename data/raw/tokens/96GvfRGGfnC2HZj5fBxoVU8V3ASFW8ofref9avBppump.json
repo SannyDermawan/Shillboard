@@ -1,0 +1,30 @@
+{
+  "address": "96GvfRGGfnC2HZj5fBxoVU8V3ASFW8ofref9avBppump",
+  "kind": "token",
+  "mint": "96GvfRGGfnC2HZj5fBxoVU8V3ASFW8ofref9avBppump",
+  "meta": {
+    "address": "96GvfRGGfnC2HZj5fBxoVU8V3ASFW8ofref9avBppump",
+    "name": "Bull Time Coin",
+    "symbol": "BTC",
+    "imageUrl": "https://assets.geckoterminal.com/e0g6a1nsfmq72wfud9ny6690y8dn"
+  },
+  "pools": [
+    {
+      "address": "21YLYnzq2CRD6wLHLqu4z5AXtooxBZDzgm4NXE6bGEJi",
+      "dex": "pumpswap",
+      "name": "BTC / SOL",
+      "reserveUsd": 1286.5904,
+      "baseTokenAddress": "96GvfRGGfnC2HZj5fBxoVU8V3ASFW8ofref9avBppump",
+      "createdAt": "2026-11-07T10:54:22Z"
+    },
+    {
+      "address": "5fPuLhSNsrDXaNPo4wY4U3hy81FRdarbssA8WydpNxSo",
+      "dex": "pump-fun",
+      "name": "BTC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "96GvfRGGfnC2HZj5fBxoVU8V3ASFW8ofref9avBppump",
+      "createdAt": "2026-11-07T10:54:22Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

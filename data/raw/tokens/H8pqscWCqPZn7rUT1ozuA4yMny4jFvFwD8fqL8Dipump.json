@@ -1,0 +1,30 @@
+{
+  "address": "H8pqscWCqPZn7rUT1ozuA4yMny4jFvFwD8fqL8Dipump",
+  "kind": "token",
+  "mint": "H8pqscWCqPZn7rUT1ozuA4yMny4jFvFwD8fqL8Dipump",
+  "meta": {
+    "address": "H8pqscWCqPZn7rUT1ozuA4yMny4jFvFwD8fqL8Dipump",
+    "name": "Dog In Vest",
+    "symbol": "invest",
+    "imageUrl": "https://assets.geckoterminal.com/vp413xjfk2m1n6bfm7olfv9xf9t1"
+  },
+  "pools": [
+    {
+      "address": "87KR7x1VuC8NmEopB3iytGtZ2EPWQi2oe6P8Vgr5yVg6",
+      "dex": "pumpswap",
+      "name": "invest / SOL",
+      "reserveUsd": 1825.7699,
+      "baseTokenAddress": "H8pqscWCqPZn7rUT1ozuA4yMny4jFvFwD8fqL8Dipump",
+      "createdAt": "2026-11-08T01:17:15Z"
+    },
+    {
+      "address": "4Ay2jVXEiwgEnw7HBgWTWaEXrLohvDD9kG9j8buRMvtb",
+      "dex": "pump-fun",
+      "name": "invest / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "H8pqscWCqPZn7rUT1ozuA4yMny4jFvFwD8fqL8Dipump",
+      "createdAt": "2026-11-08T01:17:15Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

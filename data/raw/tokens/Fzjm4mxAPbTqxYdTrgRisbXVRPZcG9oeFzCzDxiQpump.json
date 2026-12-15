@@ -1,0 +1,30 @@
+{
+  "address": "Fzjm4mxAPbTqxYdTrgRisbXVRPZcG9oeFzCzDxiQpump",
+  "kind": "token",
+  "mint": "Fzjm4mxAPbTqxYdTrgRisbXVRPZcG9oeFzCzDxiQpump",
+  "meta": {
+    "address": "Fzjm4mxAPbTqxYdTrgRisbXVRPZcG9oeFzCzDxiQpump",
+    "name": "Chrome-Chan",
+    "symbol": "Chrome-Chan",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "9xv8Hp3LQd5inPn3T6NVviJaN6rZNxV9XQFBFRRF6oGg",
+      "dex": "pumpswap",
+      "name": "Chrome-Chan / SOL",
+      "reserveUsd": 1333.3559,
+      "baseTokenAddress": "Fzjm4mxAPbTqxYdTrgRisbXVRPZcG9oeFzCzDxiQpump",
+      "createdAt": "2026-11-05T14:00:54Z"
+    },
+    {
+      "address": "Dud962uWiN3jzEu6hiDRkm1NHEVFrFGo4HtNy9LPX7ED",
+      "dex": "pump-fun",
+      "name": "Chrome-Chan / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Fzjm4mxAPbTqxYdTrgRisbXVRPZcG9oeFzCzDxiQpump",
+      "createdAt": "2026-11-05T13:45:16Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

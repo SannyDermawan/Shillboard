@@ -1,0 +1,30 @@
+{
+  "address": "72QNkZqiTBsq5dvn4DEwaC5qBPDkc7SZJ38xXy4jpump",
+  "kind": "token",
+  "mint": "72QNkZqiTBsq5dvn4DEwaC5qBPDkc7SZJ38xXy4jpump",
+  "meta": {
+    "address": "72QNkZqiTBsq5dvn4DEwaC5qBPDkc7SZJ38xXy4jpump",
+    "name": "Rich Ass Motherfuckers",
+    "symbol": "RAM",
+    "imageUrl": "https://assets.geckoterminal.com/orpfnk5a3ymnk1on79wtni7f0jro"
+  },
+  "pools": [
+    {
+      "address": "pQh29DDFkSHTzRLeqC7ZjrFBFqKDNTyCdXCRCTrVvvN",
+      "dex": "pumpswap",
+      "name": "RAM / SOL",
+      "reserveUsd": 1215.9337,
+      "baseTokenAddress": "72QNkZqiTBsq5dvn4DEwaC5qBPDkc7SZJ38xXy4jpump",
+      "createdAt": "2026-11-04T08:12:54Z"
+    },
+    {
+      "address": "GENpvXwTSwKGtTMTmMTi9yUNrxLqAUgpz3jmXRDGQiWq",
+      "dex": "pump-fun",
+      "name": "RAM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "72QNkZqiTBsq5dvn4DEwaC5qBPDkc7SZJ38xXy4jpump",
+      "createdAt": "2026-11-04T07:21:36Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

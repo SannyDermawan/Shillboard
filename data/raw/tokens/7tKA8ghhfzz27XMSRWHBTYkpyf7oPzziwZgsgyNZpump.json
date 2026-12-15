@@ -1,0 +1,30 @@
+{
+  "address": "7tKA8ghhfzz27XMSRWHBTYkpyf7oPzziwZgsgyNZpump",
+  "kind": "token",
+  "mint": "7tKA8ghhfzz27XMSRWHBTYkpyf7oPzziwZgsgyNZpump",
+  "meta": {
+    "address": "7tKA8ghhfzz27XMSRWHBTYkpyf7oPzziwZgsgyNZpump",
+    "name": "RATELLO",
+    "symbol": "RATELLO",
+    "imageUrl": "https://assets.geckoterminal.com/e125qyvor3qmw90wu403c5i3foa4"
+  },
+  "pools": [
+    {
+      "address": "H4GSgeZX2QjY3hTE8uBhSYd7sCJZuuJxWcV4rpQn7Bhd",
+      "dex": "pumpswap",
+      "name": "RATELLO / SOL",
+      "reserveUsd": 2087.0008,
+      "baseTokenAddress": "7tKA8ghhfzz27XMSRWHBTYkpyf7oPzziwZgsgyNZpump",
+      "createdAt": "2026-11-05T15:00:18Z"
+    },
+    {
+      "address": "2nS1qnZEZTtHDk6xKTVgTQyLL2wrAAF3uN9SUHpgx1vs",
+      "dex": "pump-fun",
+      "name": "RATELLO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7tKA8ghhfzz27XMSRWHBTYkpyf7oPzziwZgsgyNZpump",
+      "createdAt": "2026-11-05T15:00:18Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "CaWLWg1Uh2K95fLqJK19vXn282GSgq3BmQi64dzHpump",
+  "kind": "token",
+  "mint": "CaWLWg1Uh2K95fLqJK19vXn282GSgq3BmQi64dzHpump",
+  "meta": {
+    "address": "CaWLWg1Uh2K95fLqJK19vXn282GSgq3BmQi64dzHpump",
+    "name": "Quantus",
+    "symbol": "QTC",
+    "imageUrl": "https://assets.geckoterminal.com/kkjx7koxb3ullqtnsj97foycvvch"
+  },
+  "pools": [
+    {
+      "address": "86rSaF9uYKsj8SUxfcEYfpMWWneyE78noae3ppngEov2",
+      "dex": "pumpswap",
+      "name": "QTC / SOL",
+      "reserveUsd": 1214.7241,
+      "baseTokenAddress": "CaWLWg1Uh2K95fLqJK19vXn282GSgq3BmQi64dzHpump",
+      "createdAt": "2026-12-08T16:57:34Z"
+    },
+    {
+      "address": "HmtU1k9MNesTgsbAKL7K96HixqDmT58KLnWximFFeMh8",
+      "dex": "pump-fun",
+      "name": "QTC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CaWLWg1Uh2K95fLqJK19vXn282GSgq3BmQi64dzHpump",
+      "createdAt": "2026-12-08T16:54:15Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

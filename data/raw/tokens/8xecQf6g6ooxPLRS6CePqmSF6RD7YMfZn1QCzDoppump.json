@@ -1,0 +1,38 @@
+{
+  "address": "8xecQf6g6ooxPLRS6CePqmSF6RD7YMfZn1QCzDoppump",
+  "kind": "token",
+  "mint": "8xecQf6g6ooxPLRS6CePqmSF6RD7YMfZn1QCzDoppump",
+  "meta": {
+    "address": "8xecQf6g6ooxPLRS6CePqmSF6RD7YMfZn1QCzDoppump",
+    "name": "Super Perky Yams",
+    "symbol": "SPY",
+    "imageUrl": "https://assets.geckoterminal.com/07gg4gqo9hniy5lchqi3dr8b14da"
+  },
+  "pools": [
+    {
+      "address": "AvRKw7vLWJawhG8pR7mvX4vqtvqgMa3Aq8jKzaJXPGVL",
+      "dex": "pumpswap",
+      "name": "SPY / SOL",
+      "reserveUsd": 1439.0486,
+      "baseTokenAddress": "8xecQf6g6ooxPLRS6CePqmSF6RD7YMfZn1QCzDoppump",
+      "createdAt": "2026-11-09T00:32:16Z"
+    },
+    {
+      "address": "5nScZadDtSm1Qcaa3gabLg7ZVEHWwd81mwsKc1maJLJw",
+      "dex": "meteora-damm-v2",
+      "name": "SPY / SOL",
+      "reserveUsd": 8.75797391742716e-8,
+      "baseTokenAddress": "8xecQf6g6ooxPLRS6CePqmSF6RD7YMfZn1QCzDoppump",
+      "createdAt": "2026-11-09T00:37:46Z"
+    },
+    {
+      "address": "8B537QusWSVusfbzDPcg2f72jH8JbLEpXNSNcyBvmEyu",
+      "dex": "pump-fun",
+      "name": "SPY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8xecQf6g6ooxPLRS6CePqmSF6RD7YMfZn1QCzDoppump",
+      "createdAt": "2026-11-09T00:32:16Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,54 @@
+{
+  "address": "7ZHHyEWbV6ZcnzGQrPJwFNnP5r7Q41qXKamXfdzGpump",
+  "kind": "token",
+  "mint": "7ZHHyEWbV6ZcnzGQrPJwFNnP5r7Q41qXKamXfdzGpump",
+  "meta": {
+    "address": "7ZHHyEWbV6ZcnzGQrPJwFNnP5r7Q41qXKamXfdzGpump",
+    "name": "usedebit.app",
+    "symbol": "DEBIT",
+    "imageUrl": "https://assets.geckoterminal.com/0nx1mh7bbftcqjnhvb9lz27d0qzh"
+  },
+  "pools": [
+    {
+      "address": "AFF7makXGSzRyQQdxy2PkmaeJKVsd5phG48mgfkbZDwZ",
+      "dex": "pumpswap",
+      "name": "DEBIT / AAPLx",
+      "reserveUsd": 2116.4492,
+      "baseTokenAddress": "7ZHHyEWbV6ZcnzGQrPJwFNnP5r7Q41qXKamXfdzGpump",
+      "createdAt": "2026-10-31T07:13:47Z"
+    },
+    {
+      "address": "3uAgVjyC2c1c79Qjd14GRWuAF8DPtBjJy3C77DiGDm71",
+      "dex": "pump-fun",
+      "name": "AAPLCAT / DEBIT",
+      "reserveUsd": 88.2547,
+      "baseTokenAddress": "BdWQYYsmhNFNUFNqt2fk88V45Q2QCdbU97FFCgTgpump",
+      "createdAt": "2026-10-31T07:16:03Z"
+    },
+    {
+      "address": "6AiaHNkRFPDYpddq6r941kahtecm5de5XNWobeiG7yq4",
+      "dex": "pump-fun",
+      "name": "DEBITCAT / DEBIT",
+      "reserveUsd": 81.3054,
+      "baseTokenAddress": "DjyyGtkWCDePjKf3vv71UTMQ7NrgJAQvVzuNweRhpump",
+      "createdAt": "2026-10-31T07:16:29Z"
+    },
+    {
+      "address": "89wcMqPurZLsSzZ58Ss5uwyYxVPf2ZBuFGZCkTs4waFx",
+      "dex": "meteora-damm-v2",
+      "name": "DEBIT / SOL",
+      "reserveUsd": 9.555296212e-7,
+      "baseTokenAddress": "7ZHHyEWbV6ZcnzGQrPJwFNnP5r7Q41qXKamXfdzGpump",
+      "createdAt": "2026-10-31T07:13:16Z"
+    },
+    {
+      "address": "Km3mJHYBjmxJkHCDDGeBt6YQDC2a94CjCwSJikex7in",
+      "dex": "pump-fun",
+      "name": "DEBIT / AAPLx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7ZHHyEWbV6ZcnzGQrPJwFNnP5r7Q41qXKamXfdzGpump",
+      "createdAt": "2026-10-31T07:00:35Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

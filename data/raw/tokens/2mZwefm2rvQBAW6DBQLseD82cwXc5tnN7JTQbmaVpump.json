@@ -1,0 +1,30 @@
+{
+  "address": "2mZwefm2rvQBAW6DBQLseD82cwXc5tnN7JTQbmaVpump",
+  "kind": "token",
+  "mint": "2mZwefm2rvQBAW6DBQLseD82cwXc5tnN7JTQbmaVpump",
+  "meta": {
+    "address": "2mZwefm2rvQBAW6DBQLseD82cwXc5tnN7JTQbmaVpump",
+    "name": "New Delivery Drivers",
+    "symbol": "TRADERS",
+    "imageUrl": "https://assets.geckoterminal.com/0u60exdnsgcw0h4o8ogxii8pu3zp"
+  },
+  "pools": [
+    {
+      "address": "ED6PAK7ksj3ir5pWNi5k84BCru2krx5nzKCbzfbvYT9y",
+      "dex": "pumpswap",
+      "name": "TRADERS / PUMP",
+      "reserveUsd": 157.2414,
+      "baseTokenAddress": "2mZwefm2rvQBAW6DBQLseD82cwXc5tnN7JTQbmaVpump",
+      "createdAt": "2026-11-01T00:24:31Z"
+    },
+    {
+      "address": "HJLjUPKF6bPWJRw49R7MgEHpPHtj8eyMN3e1h1iufJho",
+      "dex": "pump-fun",
+      "name": "TRADERS / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2mZwefm2rvQBAW6DBQLseD82cwXc5tnN7JTQbmaVpump",
+      "createdAt": "2026-10-31T23:36:27Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

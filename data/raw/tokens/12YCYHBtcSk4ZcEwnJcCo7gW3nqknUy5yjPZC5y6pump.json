@@ -1,0 +1,30 @@
+{
+  "address": "12YCYHBtcSk4ZcEwnJcCo7gW3nqknUy5yjPZC5y6pump",
+  "kind": "token",
+  "mint": "12YCYHBtcSk4ZcEwnJcCo7gW3nqknUy5yjPZC5y6pump",
+  "meta": {
+    "address": "12YCYHBtcSk4ZcEwnJcCo7gW3nqknUy5yjPZC5y6pump",
+    "name": "Satoimo Blames You",
+    "symbol": "SATOIMO",
+    "imageUrl": "https://assets.geckoterminal.com/ushqou4ckcktw7g9agsnu1nla7wy"
+  },
+  "pools": [
+    {
+      "address": "CaCRme4zVMWFApi8QqBrZareqi4vfdHU3GNh5KbHYRkC",
+      "dex": "pumpswap",
+      "name": "SATOIMO / SOL",
+      "reserveUsd": 1182.3321,
+      "baseTokenAddress": "12YCYHBtcSk4ZcEwnJcCo7gW3nqknUy5yjPZC5y6pump",
+      "createdAt": "2026-12-08T05:54:57Z"
+    },
+    {
+      "address": "9hJhJnMvptJE6jdCDwxwxBMvRfVzZzbJR9UZC9nApLJS",
+      "dex": "pump-fun",
+      "name": "SATOIMO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "12YCYHBtcSk4ZcEwnJcCo7gW3nqknUy5yjPZC5y6pump",
+      "createdAt": "2026-12-08T05:48:48Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

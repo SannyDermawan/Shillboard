@@ -1,0 +1,30 @@
+{
+  "address": "3tw1J6Cp7kHZvCTMkPmzKvQoAT9hy8ocDVFYgiaepump",
+  "kind": "token",
+  "mint": "3tw1J6Cp7kHZvCTMkPmzKvQoAT9hy8ocDVFYgiaepump",
+  "meta": {
+    "address": "3tw1J6Cp7kHZvCTMkPmzKvQoAT9hy8ocDVFYgiaepump",
+    "name": "Minerva",
+    "symbol": "MRV",
+    "imageUrl": "https://assets.geckoterminal.com/f03zrr6cs7yc20rklrno12sjg7k6"
+  },
+  "pools": [
+    {
+      "address": "2QeUGJBo2KmUQbcteEewMiFubnMvfRnrqZDtNDJxQtDm",
+      "dex": "pumpswap",
+      "name": "MRV / SOL",
+      "reserveUsd": 1213.4384,
+      "baseTokenAddress": "3tw1J6Cp7kHZvCTMkPmzKvQoAT9hy8ocDVFYgiaepump",
+      "createdAt": "2026-12-06T12:40:54Z"
+    },
+    {
+      "address": "EsLd99gJMz1YForsg5hJdd7NPdW7XPN69PKDrPQVPH4c",
+      "dex": "pump-fun",
+      "name": "MRV / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3tw1J6Cp7kHZvCTMkPmzKvQoAT9hy8ocDVFYgiaepump",
+      "createdAt": "2026-12-06T12:15:07Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

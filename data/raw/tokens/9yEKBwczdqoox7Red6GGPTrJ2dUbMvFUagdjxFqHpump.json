@@ -1,0 +1,46 @@
+{
+  "address": "9yEKBwczdqoox7Red6GGPTrJ2dUbMvFUagdjxFqHpump",
+  "kind": "token",
+  "mint": "9yEKBwczdqoox7Red6GGPTrJ2dUbMvFUagdjxFqHpump",
+  "meta": {
+    "address": "9yEKBwczdqoox7Red6GGPTrJ2dUbMvFUagdjxFqHpump",
+    "name": "Minted",
+    "symbol": "MINTED",
+    "imageUrl": "https://assets.geckoterminal.com/1siuh08k6x3neob5v261b2vxsrjb"
+  },
+  "pools": [
+    {
+      "address": "Ed4eGECAFPeC2VwRepNrTMwWdiJyKxLaw2yTWDz5p1eg",
+      "dex": "pumpswap",
+      "name": "MINTED / SOL",
+      "reserveUsd": 1163.9025,
+      "baseTokenAddress": "9yEKBwczdqoox7Red6GGPTrJ2dUbMvFUagdjxFqHpump",
+      "createdAt": "2026-11-01T10:43:52Z"
+    },
+    {
+      "address": "3kSYjeyqCk2NfvT5co3Fjqs7qYnT1yPhmQiRcUVwee6p",
+      "dex": "pump-fun",
+      "name": "BURNED / MINTED",
+      "reserveUsd": 1108.6926,
+      "baseTokenAddress": "6LxTE6rCfRzqDeKGJ29r3EWcxRvGXZkc7f5XBXQpump",
+      "createdAt": "2026-11-01T10:51:48Z"
+    },
+    {
+      "address": "8hmWzKtTiuQSx4TYJceY1egeZuj3cFYRdpsTD2RoEPYu",
+      "dex": "pump-fun",
+      "name": "FREEZED / MINTED",
+      "reserveUsd": 920.842,
+      "baseTokenAddress": "4rhrSBSdFzA3uPfh8ddxpckHKDkU7MkdtwTnw74Gpump",
+      "createdAt": "2026-11-01T10:54:18Z"
+    },
+    {
+      "address": "BAowdBB3nKh7V3ikPXUyPTFHxG9BvH89omxLVmLCjLUG",
+      "dex": "pump-fun",
+      "name": "MINTED / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9yEKBwczdqoox7Red6GGPTrJ2dUbMvFUagdjxFqHpump",
+      "createdAt": "2026-11-01T10:30:38Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

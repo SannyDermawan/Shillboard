@@ -1,0 +1,30 @@
+{
+  "address": "DESkT8TTj9TinUznRbTDhLRvHK2VHyggsJgyAWUspump",
+  "kind": "token",
+  "mint": "DESkT8TTj9TinUznRbTDhLRvHK2VHyggsJgyAWUspump",
+  "meta": {
+    "address": "DESkT8TTj9TinUznRbTDhLRvHK2VHyggsJgyAWUspump",
+    "name": "Blueface Official Coin",
+    "symbol": "Blueface",
+    "imageUrl": "https://assets.geckoterminal.com/c8al6orlak8s42h8pp9y88wye080"
+  },
+  "pools": [
+    {
+      "address": "DgMTJ6AGW78aotz66PRdfuqi2FR23LogbGPEGmgaTk8U",
+      "dex": "pumpswap",
+      "name": "Blueface / SOL",
+      "reserveUsd": 1702.5188,
+      "baseTokenAddress": "DESkT8TTj9TinUznRbTDhLRvHK2VHyggsJgyAWUspump",
+      "createdAt": "2026-11-07T01:01:42Z"
+    },
+    {
+      "address": "FGKsLWtYw2cxCSyqLQ6QoAW1BgLq4NprSuMuMXz4795o",
+      "dex": "pump-fun",
+      "name": "Blueface / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DESkT8TTj9TinUznRbTDhLRvHK2VHyggsJgyAWUspump",
+      "createdAt": "2026-11-07T01:01:38Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

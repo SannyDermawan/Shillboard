@@ -1,0 +1,30 @@
+{
+  "address": "6iH2Pp2883ytfnhcKRz5y2P1yQ8YES1UMUvsJx91pump",
+  "kind": "token",
+  "mint": "6iH2Pp2883ytfnhcKRz5y2P1yQ8YES1UMUvsJx91pump",
+  "meta": {
+    "address": "6iH2Pp2883ytfnhcKRz5y2P1yQ8YES1UMUvsJx91pump",
+    "name": "Mootun",
+    "symbol": "Mootun",
+    "imageUrl": "https://assets.geckoterminal.com/atl2is2la7j5o79mzxtxdah80r5n"
+  },
+  "pools": [
+    {
+      "address": "9bv1FzSvVJhVKU961c8QzUDzN4tJAZ5FgZ76MQUyrrLi",
+      "dex": "pumpswap",
+      "name": "Mootun / SOL",
+      "reserveUsd": 1667.8526,
+      "baseTokenAddress": "6iH2Pp2883ytfnhcKRz5y2P1yQ8YES1UMUvsJx91pump",
+      "createdAt": "2026-11-06T01:00:42Z"
+    },
+    {
+      "address": "CBT7oyqF1BQPTPkMFZdKhrDmowqX4imXoin8ELiPCgE3",
+      "dex": "pump-fun",
+      "name": "Mootun / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6iH2Pp2883ytfnhcKRz5y2P1yQ8YES1UMUvsJx91pump",
+      "createdAt": "2026-11-06T01:00:21Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "7PcJB8ooqEfWLPRZ6y1BYuQuAZL1Tm7csG5JqTjXpump",
+  "kind": "token",
+  "mint": "7PcJB8ooqEfWLPRZ6y1BYuQuAZL1Tm7csG5JqTjXpump",
+  "meta": {
+    "address": "7PcJB8ooqEfWLPRZ6y1BYuQuAZL1Tm7csG5JqTjXpump",
+    "name": "Stonk Inu",
+    "symbol": "STONKINU",
+    "imageUrl": "https://assets.geckoterminal.com/ctaut884fxjhcpyda5eiuthar0vx"
+  },
+  "pools": [
+    {
+      "address": "8Bweyr6ziUtmgGWeEhQUMHVZf5MpgxNcZV7nVLJ1PPQp",
+      "dex": "pumpswap",
+      "name": "STONKINU / SOL",
+      "reserveUsd": 1307.6369,
+      "baseTokenAddress": "7PcJB8ooqEfWLPRZ6y1BYuQuAZL1Tm7csG5JqTjXpump",
+      "createdAt": "2026-11-03T19:52:48Z"
+    },
+    {
+      "address": "HoS9QuMjQMoZzBLMyijW9C644yVUM6QMumXcEXzRU8kE",
+      "dex": "pump-fun",
+      "name": "STONKINU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7PcJB8ooqEfWLPRZ6y1BYuQuAZL1Tm7csG5JqTjXpump",
+      "createdAt": "2026-11-03T19:52:48Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

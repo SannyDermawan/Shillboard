@@ -1,0 +1,30 @@
+{
+  "address": "7zFXW5a3ySnfRXHuKX6sK9A9K5zQm35dA4JpwrdDpump",
+  "kind": "token",
+  "mint": "7zFXW5a3ySnfRXHuKX6sK9A9K5zQm35dA4JpwrdDpump",
+  "meta": {
+    "address": "7zFXW5a3ySnfRXHuKX6sK9A9K5zQm35dA4JpwrdDpump",
+    "name": "401kinu",
+    "symbol": "401kinu",
+    "imageUrl": "https://assets.geckoterminal.com/7pb0q4ru7bu9xyfa051khshl5tfh"
+  },
+  "pools": [
+    {
+      "address": "7SqbpnyreaD2zjEgFPKDmeCe17Xmpg9ta15UukkFhzez",
+      "dex": "pumpswap",
+      "name": "401kinu / SOL",
+      "reserveUsd": 1569.8202,
+      "baseTokenAddress": "7zFXW5a3ySnfRXHuKX6sK9A9K5zQm35dA4JpwrdDpump",
+      "createdAt": "2026-11-06T16:07:36Z"
+    },
+    {
+      "address": "6YxA7bhJHca1BRddH8UD9oVUnmrj9owySgQm6GogcTwV",
+      "dex": "pump-fun",
+      "name": "401kinu / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7zFXW5a3ySnfRXHuKX6sK9A9K5zQm35dA4JpwrdDpump",
+      "createdAt": "2026-11-06T16:07:36Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

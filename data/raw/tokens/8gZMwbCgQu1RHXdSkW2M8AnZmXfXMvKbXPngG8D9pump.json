@@ -1,0 +1,38 @@
+{
+  "address": "8gZMwbCgQu1RHXdSkW2M8AnZmXfXMvKbXPngG8D9pump",
+  "kind": "token",
+  "mint": "8gZMwbCgQu1RHXdSkW2M8AnZmXfXMvKbXPngG8D9pump",
+  "meta": {
+    "address": "8gZMwbCgQu1RHXdSkW2M8AnZmXfXMvKbXPngG8D9pump",
+    "name": "USA Final Boss",
+    "symbol": "Donald",
+    "imageUrl": "https://assets.geckoterminal.com/fso9eftrppwy7pj02g1m5og8urr3"
+  },
+  "pools": [
+    {
+      "address": "5MWzD6Zn5taWJtJQxqrm4YqTevTnrTnFaCB7kfhciycD",
+      "dex": "meteora",
+      "name": "Donald / SOL",
+      "reserveUsd": 11413.8019,
+      "baseTokenAddress": "8gZMwbCgQu1RHXdSkW2M8AnZmXfXMvKbXPngG8D9pump",
+      "createdAt": "2026-11-01T20:44:36Z"
+    },
+    {
+      "address": "Bc4xuDhKDUnNJximdQpEMmEtce5vGL2S3HndpbKbPLnQ",
+      "dex": "pumpswap",
+      "name": "Donald / SOL",
+      "reserveUsd": 2008.9512,
+      "baseTokenAddress": "8gZMwbCgQu1RHXdSkW2M8AnZmXfXMvKbXPngG8D9pump",
+      "createdAt": "2026-11-01T20:27:20Z"
+    },
+    {
+      "address": "Cf8sFSZDfg5hccSMqEfVfJ65nYP41HE5mm7jYixjq3kw",
+      "dex": "pump-fun",
+      "name": "Donald / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8gZMwbCgQu1RHXdSkW2M8AnZmXfXMvKbXPngG8D9pump",
+      "createdAt": "2026-11-01T20:27:20Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

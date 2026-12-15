@@ -1,0 +1,30 @@
+{
+  "address": "GmjYNc2qxrUsBe2o8xqB3wkXdCNZD9FFZn6TDogPpump",
+  "kind": "token",
+  "mint": "GmjYNc2qxrUsBe2o8xqB3wkXdCNZD9FFZn6TDogPpump",
+  "meta": {
+    "address": "GmjYNc2qxrUsBe2o8xqB3wkXdCNZD9FFZn6TDogPpump",
+    "name": "LookingEducationEmployTraining",
+    "symbol": "LEET",
+    "imageUrl": "https://assets.geckoterminal.com/c5bte15to7k0guqoz0p7p85oqgpg"
+  },
+  "pools": [
+    {
+      "address": "9Ldj6U3QhFe9hoNkPAB4XyBHWsL5nM8uYfJnhz7K4WbU",
+      "dex": "pumpswap",
+      "name": "LEET / SOL",
+      "reserveUsd": 1141.5766,
+      "baseTokenAddress": "GmjYNc2qxrUsBe2o8xqB3wkXdCNZD9FFZn6TDogPpump",
+      "createdAt": "2026-12-05T21:56:22Z"
+    },
+    {
+      "address": "FUMbjVLkRJSTtZVRWyuzSEL1cFVyXDityURUi8Kwxtmm",
+      "dex": "pump-fun",
+      "name": "LEET / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GmjYNc2qxrUsBe2o8xqB3wkXdCNZD9FFZn6TDogPpump",
+      "createdAt": "2026-12-05T21:35:37Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

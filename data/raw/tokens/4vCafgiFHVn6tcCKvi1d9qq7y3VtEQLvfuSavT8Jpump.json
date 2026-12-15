@@ -1,0 +1,30 @@
+{
+  "address": "4vCafgiFHVn6tcCKvi1d9qq7y3VtEQLvfuSavT8Jpump",
+  "kind": "token",
+  "mint": "4vCafgiFHVn6tcCKvi1d9qq7y3VtEQLvfuSavT8Jpump",
+  "meta": {
+    "address": "4vCafgiFHVn6tcCKvi1d9qq7y3VtEQLvfuSavT8Jpump",
+    "name": "Deez Nuts",
+    "symbol": "DNUT",
+    "imageUrl": "https://assets.geckoterminal.com/6b6q7aud9a1qckqmftc0nyect7mx"
+  },
+  "pools": [
+    {
+      "address": "FUhYxNTmpVrYmcufHDb3AaGTcG8YyMRnKWecqwNK1JVF",
+      "dex": "pumpswap",
+      "name": "DNUT / SOL",
+      "reserveUsd": 1501.0555,
+      "baseTokenAddress": "4vCafgiFHVn6tcCKvi1d9qq7y3VtEQLvfuSavT8Jpump",
+      "createdAt": "2026-11-06T12:32:52Z"
+    },
+    {
+      "address": "2nm7W9JGhLsSHbRSuivBNRLkcvhtZpq5yqahkEi5e8Ra",
+      "dex": "pump-fun",
+      "name": "DNUT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4vCafgiFHVn6tcCKvi1d9qq7y3VtEQLvfuSavT8Jpump",
+      "createdAt": "2026-11-06T12:32:52Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

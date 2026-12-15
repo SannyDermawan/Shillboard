@@ -1,0 +1,46 @@
+{
+  "address": "Hn5gbDkZQXk5hW1CBd8kwMXbRToATJSiRT4MJybooEj6",
+  "kind": "token",
+  "mint": "Hn5gbDkZQXk5hW1CBd8kwMXbRToATJSiRT4MJybooEj6",
+  "meta": {
+    "address": "Hn5gbDkZQXk5hW1CBd8kwMXbRToATJSiRT4MJybooEj6",
+    "name": "P=PE",
+    "symbol": "P=PE",
+    "imageUrl": "https://assets.geckoterminal.com/1ovxub5ugqam2a9bdwzosk7jk591"
+  },
+  "pools": [
+    {
+      "address": "J1832Ak5ReaCmGM34n2oAutmqhum7tqTCBrPLuWJr91G",
+      "dex": "pumpswap",
+      "name": "P=PE / SOL",
+      "reserveUsd": 1142.0564,
+      "baseTokenAddress": "Hn5gbDkZQXk5hW1CBd8kwMXbRToATJSiRT4MJybooEj6",
+      "createdAt": "2026-12-09T13:40:17Z"
+    },
+    {
+      "address": "57HPAGdp5EBzZg81FbxspGQikTNm1nDHyewvDoiLkz8g",
+      "dex": "pump-fun",
+      "name": "D-IH / P=PE",
+      "reserveUsd": 42.5931,
+      "baseTokenAddress": "8ti1UbLqHT7NZnu5GywuVFC7iHMNin8B291ZWYyFpump",
+      "createdAt": "2026-12-09T13:43:29Z"
+    },
+    {
+      "address": "Chg1WRoJnEFSPgXk2RdoPe7mZQ12EvmtNSoGW8xhzMxy",
+      "dex": "pump-fun",
+      "name": "P=VE / P=PE",
+      "reserveUsd": 28.424,
+      "baseTokenAddress": "D3vPdfWwPmm585fQTwmoZxD11kc8mk5E1EAndaVobP7D",
+      "createdAt": "2026-12-09T13:41:11Z"
+    },
+    {
+      "address": "CUWjzo3XvCrXYwcFYAner3gnPAbMiuziVxxMvPZxTi3q",
+      "dex": "pump-fun",
+      "name": "P=PE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Hn5gbDkZQXk5hW1CBd8kwMXbRToATJSiRT4MJybooEj6",
+      "createdAt": "2026-12-09T13:34:20Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

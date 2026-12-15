@@ -1,0 +1,46 @@
+{
+  "address": "9JKe5hMxSfmf3V5kx73oHAXpKzriwZpifgD5pRYApump",
+  "kind": "token",
+  "mint": "9JKe5hMxSfmf3V5kx73oHAXpKzriwZpifgD5pRYApump",
+  "meta": {
+    "address": "9JKe5hMxSfmf3V5kx73oHAXpKzriwZpifgD5pRYApump",
+    "name": "Big Baby Pepe",
+    "symbol": "BBP",
+    "imageUrl": "https://assets.geckoterminal.com/hq176th8k5r32uy6wajs676o9j45"
+  },
+  "pools": [
+    {
+      "address": "45ccdKoWXpJm6aRLL1nQBiEiE7tBaqhL3JXViPREBp74",
+      "dex": "pumpswap",
+      "name": "BBP / SOL",
+      "reserveUsd": 1319.27,
+      "baseTokenAddress": "9JKe5hMxSfmf3V5kx73oHAXpKzriwZpifgD5pRYApump",
+      "createdAt": "2026-10-31T22:59:57Z"
+    },
+    {
+      "address": "Dcskia4xPM2qN3yu8KqKnpssiVaMJPD8pakqP2FLDnCn",
+      "dex": "pump-fun",
+      "name": "BBC / BBP",
+      "reserveUsd": 376.2508,
+      "baseTokenAddress": "FRsBbicbbFgj45Y8Z3p8tFwzaPACft5FWjEhFNQpump",
+      "createdAt": "2026-10-31T23:14:38Z"
+    },
+    {
+      "address": "68VE1qvVDe3CbpgsC9xUSvgGNfcRpvaZ3vafV1nSJk2K",
+      "dex": "pump-fun",
+      "name": "BBD / BBP",
+      "reserveUsd": 22.769,
+      "baseTokenAddress": "EjnfP35nFQ7SUR3rniCxirrNV2XHnVm6CgWuxPdTpump",
+      "createdAt": "2026-10-31T23:12:14Z"
+    },
+    {
+      "address": "5ZKngDZRo1J1Tp5BHEQR1NWp45w3rfwQbSRbTYMvJUoG",
+      "dex": "pump-fun",
+      "name": "BBP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9JKe5hMxSfmf3V5kx73oHAXpKzriwZpifgD5pRYApump",
+      "createdAt": "2026-10-31T22:59:54Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

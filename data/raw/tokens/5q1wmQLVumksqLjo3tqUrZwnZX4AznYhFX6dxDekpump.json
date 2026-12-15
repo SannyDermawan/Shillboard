@@ -1,0 +1,30 @@
+{
+  "address": "5q1wmQLVumksqLjo3tqUrZwnZX4AznYhFX6dxDekpump",
+  "kind": "token",
+  "mint": "5q1wmQLVumksqLjo3tqUrZwnZX4AznYhFX6dxDekpump",
+  "meta": {
+    "address": "5q1wmQLVumksqLjo3tqUrZwnZX4AznYhFX6dxDekpump",
+    "name": "PQCrypto",
+    "symbol": "PQC",
+    "imageUrl": "https://assets.geckoterminal.com/jk8d10zrn2f92y6q1ef5vsiuk588"
+  },
+  "pools": [
+    {
+      "address": "CegvVzzvHqQVeAztkK9shrdRsW3otRYtFAZD8G6kjvzF",
+      "dex": "pumpswap",
+      "name": "PQC / SOL",
+      "reserveUsd": 1426.6579,
+      "baseTokenAddress": "5q1wmQLVumksqLjo3tqUrZwnZX4AznYhFX6dxDekpump",
+      "createdAt": "2026-12-07T12:28:37Z"
+    },
+    {
+      "address": "E8SyEwogQeieTBoVcmiAmGDrq6uop6nRzcKvrULnE7Qx",
+      "dex": "pump-fun",
+      "name": "PQC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5q1wmQLVumksqLjo3tqUrZwnZX4AznYhFX6dxDekpump",
+      "createdAt": "2026-12-07T12:25:11Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

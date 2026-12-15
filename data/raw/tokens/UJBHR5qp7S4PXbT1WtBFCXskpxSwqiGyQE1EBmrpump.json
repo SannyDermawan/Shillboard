@@ -1,0 +1,38 @@
+{
+  "address": "UJBHR5qp7S4PXbT1WtBFCXskpxSwqiGyQE1EBmrpump",
+  "kind": "token",
+  "mint": "UJBHR5qp7S4PXbT1WtBFCXskpxSwqiGyQE1EBmrpump",
+  "meta": {
+    "address": "UJBHR5qp7S4PXbT1WtBFCXskpxSwqiGyQE1EBmrpump",
+    "name": "SPEED-VERSE",
+    "symbol": "SPEED-VERSE",
+    "imageUrl": "https://assets.geckoterminal.com/8szyle852yass3d8wcm8pyns62mh"
+  },
+  "pools": [
+    {
+      "address": "2WnvjWCYHjMj7KckBF48tmcus8Wi918wfzN12KaRhsMt",
+      "dex": "pumpswap",
+      "name": "SPEED-VERSE / SOL",
+      "reserveUsd": 1454.0844,
+      "baseTokenAddress": "UJBHR5qp7S4PXbT1WtBFCXskpxSwqiGyQE1EBmrpump",
+      "createdAt": "2026-10-31T17:07:53Z"
+    },
+    {
+      "address": "kaT3YN7dU6ruxJ9hEuUZ5KXM7QX5W9QPwk9hTvwwEAN",
+      "dex": "pump-fun",
+      "name": "ISHOWMEAT / SPEED-VERSE",
+      "reserveUsd": 35.7986,
+      "baseTokenAddress": "4FwTEnrwPfnUGQ9875dGtwXpQPve4UrxT7JGAbkqpump",
+      "createdAt": "2026-10-31T17:12:52Z"
+    },
+    {
+      "address": "BgqjtmCPwfqfqxVPcUSiSouycw2nyTEA7XAhYsrTMhnH",
+      "dex": "pump-fun",
+      "name": "SPEED-VERSE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "UJBHR5qp7S4PXbT1WtBFCXskpxSwqiGyQE1EBmrpump",
+      "createdAt": "2026-10-31T17:04:39Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "8H2jgwnkNZp3TDLwhD9Z9H7ynbNXBa3ZFRpw8NWzpump",
+  "kind": "token",
+  "mint": "8H2jgwnkNZp3TDLwhD9Z9H7ynbNXBa3ZFRpw8NWzpump",
+  "meta": {
+    "address": "8H2jgwnkNZp3TDLwhD9Z9H7ynbNXBa3ZFRpw8NWzpump",
+    "name": "Chiplon Musk",
+    "symbol": "Chiplon",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "B4JMYRbNmnnDUXesby4FMaS45ExvpwuBVYU2QtfKWCv8",
+      "dex": "pumpswap",
+      "name": "Chiplon / SOL",
+      "reserveUsd": 1380.8873,
+      "baseTokenAddress": "8H2jgwnkNZp3TDLwhD9Z9H7ynbNXBa3ZFRpw8NWzpump",
+      "createdAt": "2026-11-04T21:55:35Z"
+    },
+    {
+      "address": "9zuCzTAKs8NXrKhVRhAaV49E1TXknfBbwTSm4ykCyUhk",
+      "dex": "pump-fun",
+      "name": "Chiplon / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8H2jgwnkNZp3TDLwhD9Z9H7ynbNXBa3ZFRpw8NWzpump",
+      "createdAt": "2026-11-04T21:38:10Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

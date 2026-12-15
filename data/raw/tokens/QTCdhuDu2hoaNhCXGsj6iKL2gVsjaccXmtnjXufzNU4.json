@@ -1,0 +1,38 @@
+{
+  "address": "QTCdhuDu2hoaNhCXGsj6iKL2gVsjaccXmtnjXufzNU4",
+  "kind": "token",
+  "mint": "QTCdhuDu2hoaNhCXGsj6iKL2gVsjaccXmtnjXufzNU4",
+  "meta": {
+    "address": "QTCdhuDu2hoaNhCXGsj6iKL2gVsjaccXmtnjXufzNU4",
+    "name": "QTC Desks",
+    "symbol": "QTC",
+    "imageUrl": "https://assets.geckoterminal.com/y6hxquviavx9lk2uiqq1cvwpzzzv"
+  },
+  "pools": [
+    {
+      "address": "E5WnpsrBsDCSVYMvjQybTXSxxuszNXpyNq3cehz4fm92",
+      "dex": "pumpswap",
+      "name": "QTC / SOL",
+      "reserveUsd": 1165.7254,
+      "baseTokenAddress": "QTCdhuDu2hoaNhCXGsj6iKL2gVsjaccXmtnjXufzNU4",
+      "createdAt": "2026-12-04T04:53:27Z"
+    },
+    {
+      "address": "CzqwGdvpM7phufmnEAmRFxmTTTormT1Txb8BCg8cSSLV",
+      "dex": "meteora-damm-v2",
+      "name": "QTC / SOL",
+      "reserveUsd": 8.039568411e-7,
+      "baseTokenAddress": "QTCdhuDu2hoaNhCXGsj6iKL2gVsjaccXmtnjXufzNU4",
+      "createdAt": "2026-12-04T04:02:28Z"
+    },
+    {
+      "address": "8rv5cqSnjLrQ4BbCK6GnRGuAXq9mN3HwrWTu2HSrYoow",
+      "dex": "pump-fun",
+      "name": "QTC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "QTCdhuDu2hoaNhCXGsj6iKL2gVsjaccXmtnjXufzNU4",
+      "createdAt": "2026-12-04T03:36:46Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

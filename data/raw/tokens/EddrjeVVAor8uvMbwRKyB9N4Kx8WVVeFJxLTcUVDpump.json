@@ -1,0 +1,38 @@
+{
+  "address": "EddrjeVVAor8uvMbwRKyB9N4Kx8WVVeFJxLTcUVDpump",
+  "kind": "token",
+  "mint": "EddrjeVVAor8uvMbwRKyB9N4Kx8WVVeFJxLTcUVDpump",
+  "meta": {
+    "address": "EddrjeVVAor8uvMbwRKyB9N4Kx8WVVeFJxLTcUVDpump",
+    "name": "MamesukeCoin",
+    "symbol": "Mamesuke",
+    "imageUrl": "https://assets.geckoterminal.com/jroc2wig9zsy3y90wr9xang4f7ur"
+  },
+  "pools": [
+    {
+      "address": "DLHT6uDwRH4BC4W2VyKqxx3EwaGWLBb7pX8GvrdKmGUk",
+      "dex": "pumpswap",
+      "name": "Mamesuke / SOL",
+      "reserveUsd": 2030.7834,
+      "baseTokenAddress": "EddrjeVVAor8uvMbwRKyB9N4Kx8WVVeFJxLTcUVDpump",
+      "createdAt": "2026-11-01T03:57:50Z"
+    },
+    {
+      "address": "Hy8daGcCswPCiDEFP1acx5Bv62H1JddvJhKjc2kYPH5D",
+      "dex": "pump-fun",
+      "name": "SI / Mamesuke",
+      "reserveUsd": 457.7716,
+      "baseTokenAddress": "E6qwpmpv8RSwCq2YK3DthhGUHvc2UMNhuhXReQYApump",
+      "createdAt": "2026-11-01T04:10:59Z"
+    },
+    {
+      "address": "2JSwDsyXyB3w9x9CWkmbn8fp76WzJ8BKEjB6tHVBifKS",
+      "dex": "pump-fun",
+      "name": "Mamesuke / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EddrjeVVAor8uvMbwRKyB9N4Kx8WVVeFJxLTcUVDpump",
+      "createdAt": "2026-11-01T03:53:04Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

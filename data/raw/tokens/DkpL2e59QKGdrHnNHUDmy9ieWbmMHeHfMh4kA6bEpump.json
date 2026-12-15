@@ -1,0 +1,46 @@
+{
+  "address": "DkpL2e59QKGdrHnNHUDmy9ieWbmMHeHfMh4kA6bEpump",
+  "kind": "token",
+  "mint": "DkpL2e59QKGdrHnNHUDmy9ieWbmMHeHfMh4kA6bEpump",
+  "meta": {
+    "address": "DkpL2e59QKGdrHnNHUDmy9ieWbmMHeHfMh4kA6bEpump",
+    "name": "Central Intelligence",
+    "symbol": "CI",
+    "imageUrl": "https://assets.geckoterminal.com/92mpax7y1pw1dvw0wik8ihfei1uf"
+  },
+  "pools": [
+    {
+      "address": "23vkggZDSbtohjA4vPuG4KyWkqTfLQdKsX3q7r3qUuA6",
+      "dex": "pumpswap",
+      "name": "CI / WBTC",
+      "reserveUsd": 1844.6528,
+      "baseTokenAddress": "DkpL2e59QKGdrHnNHUDmy9ieWbmMHeHfMh4kA6bEpump",
+      "createdAt": "2026-11-02T06:33:18Z"
+    },
+    {
+      "address": "AwRauHHiwzpKuCADSoQCs6eNXUMWrzzycyxWNsYxyZvc",
+      "dex": "pump-fun",
+      "name": "CI / CI",
+      "reserveUsd": 265.7637,
+      "baseTokenAddress": "tdGUA8dC1FvXuaLtpd3m6qv66BWhJ5JmY2tM5K6pump",
+      "createdAt": "2026-11-02T06:29:00Z"
+    },
+    {
+      "address": "DR5aSZNgDMiMV4efdeSBGVmHcPcXy4cqqR19Rvh1pF38",
+      "dex": "meteora-damm-v2",
+      "name": "CI / SOL",
+      "reserveUsd": 2.824133483e-7,
+      "baseTokenAddress": "DkpL2e59QKGdrHnNHUDmy9ieWbmMHeHfMh4kA6bEpump",
+      "createdAt": "2026-11-02T06:30:45Z"
+    },
+    {
+      "address": "2XCwVGN9LJd3UbnA4S7yFeDmaCZpcgyE52vEJAojcWfK",
+      "dex": "pump-fun",
+      "name": "CI / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DkpL2e59QKGdrHnNHUDmy9ieWbmMHeHfMh4kA6bEpump",
+      "createdAt": "2026-11-02T06:18:23Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

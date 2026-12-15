@@ -1,0 +1,30 @@
+{
+  "address": "HynFxFcxAH82Y6PLJghGD4XUj2TqgHfFWLckiHcHpump",
+  "kind": "token",
+  "mint": "HynFxFcxAH82Y6PLJghGD4XUj2TqgHfFWLckiHcHpump",
+  "meta": {
+    "address": "HynFxFcxAH82Y6PLJghGD4XUj2TqgHfFWLckiHcHpump",
+    "name": "Strategic American Protocol",
+    "symbol": "SARP",
+    "imageUrl": "https://assets.geckoterminal.com/4c1y98lwjt1ubm6h8d57fqjatbsr"
+  },
+  "pools": [
+    {
+      "address": "2GQdgg9EdvUcSa8vXaBrhkiT3LCho65iBB5npnWDmi25",
+      "dex": "pumpswap",
+      "name": "SARP / SOL",
+      "reserveUsd": 2462.3875,
+      "baseTokenAddress": "HynFxFcxAH82Y6PLJghGD4XUj2TqgHfFWLckiHcHpump",
+      "createdAt": "2026-11-02T00:44:32Z"
+    },
+    {
+      "address": "3ZfFuHFicq4GKCvnTP6bamu1zKMjQKqMWu1k3c7V2HPY",
+      "dex": "pump-fun",
+      "name": "SARP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HynFxFcxAH82Y6PLJghGD4XUj2TqgHfFWLckiHcHpump",
+      "createdAt": "2026-11-01T23:14:37Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

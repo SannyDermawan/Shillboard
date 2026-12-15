@@ -1,0 +1,38 @@
+{
+  "address": "8h7utURBcRQNUKQk5jri3Wvks8bbhJLR4YxTMugcfeet",
+  "kind": "token",
+  "mint": "8h7utURBcRQNUKQk5jri3Wvks8bbhJLR4YxTMugcfeet",
+  "meta": {
+    "address": "8h7utURBcRQNUKQk5jri3Wvks8bbhJLR4YxTMugcfeet",
+    "name": "feetchain",
+    "symbol": "feetchain",
+    "imageUrl": "https://assets.geckoterminal.com/a7jqj7tcuiaxqrpf55v5s8hm1sq5"
+  },
+  "pools": [
+    {
+      "address": "34bE7Ymnf1xddEzvnB4cgCbfTHWALoDr5d4ZQnJPqWbv",
+      "dex": "pumpswap",
+      "name": "feetchain / SOL",
+      "reserveUsd": 1162.1913,
+      "baseTokenAddress": "8h7utURBcRQNUKQk5jri3Wvks8bbhJLR4YxTMugcfeet",
+      "createdAt": "2026-12-07T02:56:22Z"
+    },
+    {
+      "address": "G6RgxHuFTTCLEawfVqwFeQuiEwJTGZtkqoMqbWMjCrck",
+      "dex": "pump-fun",
+      "name": "feet / feetchain",
+      "reserveUsd": 66.1048,
+      "baseTokenAddress": "7EqY1xm4UzB7knWkSUy9qq8Cc5H8vgKT4pw88sSgpump",
+      "createdAt": "2026-12-07T02:49:10Z"
+    },
+    {
+      "address": "EzXWGVrbxrAcfYyXQESpNAyWKVU5PkcNN6qpqSu5wXGZ",
+      "dex": "pump-fun",
+      "name": "feetchain / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8h7utURBcRQNUKQk5jri3Wvks8bbhJLR4YxTMugcfeet",
+      "createdAt": "2026-12-07T02:38:20Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

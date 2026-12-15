@@ -1,0 +1,30 @@
+{
+  "address": "A8CT7iyA1WCYo8w4kGNWbA42s22Z3zdpHxfavC5wpump",
+  "kind": "token",
+  "mint": "A8CT7iyA1WCYo8w4kGNWbA42s22Z3zdpHxfavC5wpump",
+  "meta": {
+    "address": "A8CT7iyA1WCYo8w4kGNWbA42s22Z3zdpHxfavC5wpump",
+    "name": "Moo Cha Siu",
+    "symbol": "Suzy",
+    "imageUrl": "https://assets.geckoterminal.com/0r03v6kvec8k4kbong3pqcd15wlp"
+  },
+  "pools": [
+    {
+      "address": "HipTZr25ki3PS1TtnQsoU59hFNcuWBzXXAFPy2x3ctt",
+      "dex": "pumpswap",
+      "name": "Suzy / SOL",
+      "reserveUsd": 3230.1834,
+      "baseTokenAddress": "A8CT7iyA1WCYo8w4kGNWbA42s22Z3zdpHxfavC5wpump",
+      "createdAt": "2026-12-04T11:51:58Z"
+    },
+    {
+      "address": "AmhRsDZR7v4caMJNjDgwVrb7Nk7McTSH9DHLfLwzmqou",
+      "dex": "pump-fun",
+      "name": "Suzy / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "A8CT7iyA1WCYo8w4kGNWbA42s22Z3zdpHxfavC5wpump",
+      "createdAt": "2026-12-04T11:38:07Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "4atxiQkyt5UiurefXxEQZY1MxVcStQaxdG8XvEtUpump",
+  "kind": "token",
+  "mint": "4atxiQkyt5UiurefXxEQZY1MxVcStQaxdG8XvEtUpump",
+  "meta": {
+    "address": "4atxiQkyt5UiurefXxEQZY1MxVcStQaxdG8XvEtUpump",
+    "name": "67Coin",
+    "symbol": "67",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "83aYc71D6ox1d9guJmw6X2zt6qkHaS77VXaHsQZbZnfz",
+      "dex": "pumpswap",
+      "name": "67 / SOL",
+      "reserveUsd": 1380.7562,
+      "baseTokenAddress": "4atxiQkyt5UiurefXxEQZY1MxVcStQaxdG8XvEtUpump",
+      "createdAt": "2026-11-06T20:49:52Z"
+    },
+    {
+      "address": "FYQpsBeEy9fry3NkiehwvLm51ebHgt9xi6Gc1WJorT1J",
+      "dex": "pump-fun",
+      "name": "67 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4atxiQkyt5UiurefXxEQZY1MxVcStQaxdG8XvEtUpump",
+      "createdAt": "2026-11-06T20:35:52Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

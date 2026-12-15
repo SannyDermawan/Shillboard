@@ -1,0 +1,38 @@
+{
+  "address": "HJpuqAYiktfZz6NGu5qB9h59GJQbi2iaYNLXEg5Epump",
+  "kind": "token",
+  "mint": "HJpuqAYiktfZz6NGu5qB9h59GJQbi2iaYNLXEg5Epump",
+  "meta": {
+    "address": "HJpuqAYiktfZz6NGu5qB9h59GJQbi2iaYNLXEg5Epump",
+    "name": "Kim Jong Un Statue",
+    "symbol": "STATUE",
+    "imageUrl": "https://assets.geckoterminal.com/odf9y45gmtbrich4inq8oo07pgap"
+  },
+  "pools": [
+    {
+      "address": "GwNWNGpKnz8eBzEA6gHkhx9sX7d3M7B2LkMPJsFPY2mi",
+      "dex": "pumpswap",
+      "name": "STATUE / SOL",
+      "reserveUsd": 1481.5094,
+      "baseTokenAddress": "HJpuqAYiktfZz6NGu5qB9h59GJQbi2iaYNLXEg5Epump",
+      "createdAt": "2026-11-08T01:45:45Z"
+    },
+    {
+      "address": "CfWJmrvY829QZaMvYvUgaMSbNfFmBcpiS6BuFukwrM4T",
+      "dex": "meteora-damm-v2",
+      "name": "STATUE / SOL",
+      "reserveUsd": 9.77277547230029e-7,
+      "baseTokenAddress": "HJpuqAYiktfZz6NGu5qB9h59GJQbi2iaYNLXEg5Epump",
+      "createdAt": "2026-11-08T01:47:23Z"
+    },
+    {
+      "address": "9qN15onNuNvMoUet2Nz9QciEksipFSxdhSoXK4RbgLx2",
+      "dex": "pump-fun",
+      "name": "STATUE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HJpuqAYiktfZz6NGu5qB9h59GJQbi2iaYNLXEg5Epump",
+      "createdAt": "2026-11-08T01:45:02Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

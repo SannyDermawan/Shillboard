@@ -1,0 +1,30 @@
+{
+  "address": "2z63MhtNHSTk7VGfKkEwVrL7vQE9RuSqEUgSPZ8S6map",
+  "kind": "token",
+  "mint": "2z63MhtNHSTk7VGfKkEwVrL7vQE9RuSqEUgSPZ8S6map",
+  "meta": {
+    "address": "2z63MhtNHSTk7VGfKkEwVrL7vQE9RuSqEUgSPZ8S6map",
+    "name": "Project Map",
+    "symbol": "MAP",
+    "imageUrl": "https://assets.geckoterminal.com/iiqtdhq8v91212ey71r8nfan9c8f"
+  },
+  "pools": [
+    {
+      "address": "CB8oLK82TUrG7rJMRTdD55iTPQzpFLKAhisoenhN35fT",
+      "dex": "pumpswap",
+      "name": "MAP / SOL",
+      "reserveUsd": 1179.3897,
+      "baseTokenAddress": "2z63MhtNHSTk7VGfKkEwVrL7vQE9RuSqEUgSPZ8S6map",
+      "createdAt": "2026-11-05T16:52:02Z"
+    },
+    {
+      "address": "9TUVeSfAAGcnj377FEJdxFg2xSKSweS5eemkutkW9sgg",
+      "dex": "pump-fun",
+      "name": "MAP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2z63MhtNHSTk7VGfKkEwVrL7vQE9RuSqEUgSPZ8S6map",
+      "createdAt": "2026-11-05T16:50:59Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

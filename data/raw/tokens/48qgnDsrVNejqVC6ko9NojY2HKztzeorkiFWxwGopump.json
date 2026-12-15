@@ -1,0 +1,30 @@
+{
+  "address": "48qgnDsrVNejqVC6ko9NojY2HKztzeorkiFWxwGopump",
+  "kind": "token",
+  "mint": "48qgnDsrVNejqVC6ko9NojY2HKztzeorkiFWxwGopump",
+  "meta": {
+    "address": "48qgnDsrVNejqVC6ko9NojY2HKztzeorkiFWxwGopump",
+    "name": "we're so early",
+    "symbol": "early",
+    "imageUrl": "https://assets.geckoterminal.com/b4uv1eyk7vdmde5hvtu8o540cavz"
+  },
+  "pools": [
+    {
+      "address": "yr72CM5BaNtmAqjcWoRuz6ioEAXT5r5vLKToBaJ5ZMX",
+      "dex": "pumpswap",
+      "name": "early / SOL",
+      "reserveUsd": 1501.4148,
+      "baseTokenAddress": "48qgnDsrVNejqVC6ko9NojY2HKztzeorkiFWxwGopump",
+      "createdAt": "2026-12-15T17:37:43Z"
+    },
+    {
+      "address": "HTPU19UfbSgqVPriYBVNuTCWtThPnk2b6GGoGqaJQzoa",
+      "dex": "pump-fun",
+      "name": "early / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "48qgnDsrVNejqVC6ko9NojY2HKztzeorkiFWxwGopump",
+      "createdAt": "2026-12-15T17:36:01Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

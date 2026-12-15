@@ -1,0 +1,30 @@
+{
+  "address": "Dh9SpWfpWDkeJTdNU5KTa2eCxYe1EfS49ZZyjuf4pump",
+  "kind": "token",
+  "mint": "Dh9SpWfpWDkeJTdNU5KTa2eCxYe1EfS49ZZyjuf4pump",
+  "meta": {
+    "address": "Dh9SpWfpWDkeJTdNU5KTa2eCxYe1EfS49ZZyjuf4pump",
+    "name": "uncledvents",
+    "symbol": "unc",
+    "imageUrl": "https://assets.geckoterminal.com/tkgtpys3ktsi25gm30wls5s9cnbt"
+  },
+  "pools": [
+    {
+      "address": "8k9UpXr5BbrZ4t3EtWxAVuY4TVaRUdFRKdryTDCAmJAu",
+      "dex": "pumpswap",
+      "name": "unc / SOL",
+      "reserveUsd": 1649.1592,
+      "baseTokenAddress": "Dh9SpWfpWDkeJTdNU5KTa2eCxYe1EfS49ZZyjuf4pump",
+      "createdAt": "2026-10-30T23:32:29Z"
+    },
+    {
+      "address": "2VW5ousjFMmsKRxqjtxEiCh5wLTMa14skac1usRcE5aT",
+      "dex": "pump-fun",
+      "name": "unc / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Dh9SpWfpWDkeJTdNU5KTa2eCxYe1EfS49ZZyjuf4pump",
+      "createdAt": "2026-10-30T23:31:00Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

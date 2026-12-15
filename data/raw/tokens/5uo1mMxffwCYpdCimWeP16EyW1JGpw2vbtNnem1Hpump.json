@@ -1,0 +1,30 @@
+{
+  "address": "5uo1mMxffwCYpdCimWeP16EyW1JGpw2vbtNnem1Hpump",
+  "kind": "token",
+  "mint": "5uo1mMxffwCYpdCimWeP16EyW1JGpw2vbtNnem1Hpump",
+  "meta": {
+    "address": "5uo1mMxffwCYpdCimWeP16EyW1JGpw2vbtNnem1Hpump",
+    "name": "THE KOL",
+    "symbol": "ALON",
+    "imageUrl": "https://assets.geckoterminal.com/qhdzivaplgijst1v05vtkizv7jiw"
+  },
+  "pools": [
+    {
+      "address": "3LtYvAgUCgwr8dHqCRdCJSVbJm3esNdwmbabpbZvj3C4",
+      "dex": "pumpswap",
+      "name": "ALON / PUMP",
+      "reserveUsd": 2146.9081,
+      "baseTokenAddress": "5uo1mMxffwCYpdCimWeP16EyW1JGpw2vbtNnem1Hpump",
+      "createdAt": "2026-11-02T16:39:43Z"
+    },
+    {
+      "address": "A1ws8GbAcY27swZr5nd5i5rzyGmXhMxbv3MGuFmGYvXD",
+      "dex": "meteora-damm-v2",
+      "name": "ALON / SOL",
+      "reserveUsd": 2.802384054e-7,
+      "baseTokenAddress": "5uo1mMxffwCYpdCimWeP16EyW1JGpw2vbtNnem1Hpump",
+      "createdAt": "2026-11-02T16:47:10Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

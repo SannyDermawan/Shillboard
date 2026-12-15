@@ -1,0 +1,38 @@
+{
+  "address": "2z1XKwy3yBujFujGAztZubTEtayhYSaGfjM39uVMpump",
+  "kind": "token",
+  "mint": "2z1XKwy3yBujFujGAztZubTEtayhYSaGfjM39uVMpump",
+  "meta": {
+    "address": "2z1XKwy3yBujFujGAztZubTEtayhYSaGfjM39uVMpump",
+    "name": "Crypto Inu",
+    "symbol": "CI",
+    "imageUrl": "https://assets.geckoterminal.com/wx09smr57nwndulha3hj2l014xfy"
+  },
+  "pools": [
+    {
+      "address": "DLvVgpemnfKnsgbqzaxwYArfLCTqkA9eyTd5imXNEprU",
+      "dex": "pumpswap",
+      "name": "CI / SOL",
+      "reserveUsd": 1720.3483,
+      "baseTokenAddress": "2z1XKwy3yBujFujGAztZubTEtayhYSaGfjM39uVMpump",
+      "createdAt": "2026-11-05T03:04:47Z"
+    },
+    {
+      "address": "8nEx41TErZJL8jVgkk1UtGQnYfJv24Vx5KXqCjBHehKR",
+      "dex": "meteora",
+      "name": "CI / SOL",
+      "reserveUsd": 10.371,
+      "baseTokenAddress": "2z1XKwy3yBujFujGAztZubTEtayhYSaGfjM39uVMpump",
+      "createdAt": "2026-11-05T04:08:12Z"
+    },
+    {
+      "address": "7bconJFXmspvoenpvC2PuwWNZREjJHypWW8hdRmVDvxC",
+      "dex": "pump-fun",
+      "name": "CI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2z1XKwy3yBujFujGAztZubTEtayhYSaGfjM39uVMpump",
+      "createdAt": "2026-11-05T03:04:47Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

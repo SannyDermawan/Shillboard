@@ -1,0 +1,30 @@
+{
+  "address": "H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump",
+  "kind": "token",
+  "mint": "H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump",
+  "meta": {
+    "address": "H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump",
+    "name": "The Titty Bull",
+    "symbol": "Slingoor",
+    "imageUrl": "https://assets.geckoterminal.com/s0v6jkrsg7us0n54tbgsaui8x7mj"
+  },
+  "pools": [
+    {
+      "address": "5cMbj7GRP3zW1Ja2VoD2rnBW1z5BbTotojhtXFmiAnoK",
+      "dex": "pumpswap",
+      "name": "Slingoor / SOL",
+      "reserveUsd": 1480.4424,
+      "baseTokenAddress": "H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump",
+      "createdAt": "2026-11-02T19:06:22Z"
+    },
+    {
+      "address": "24eDdpSX6eJ1Ee7XjGd9PE6qp3jwgbvjp3qkQGgzVuLw",
+      "dex": "pump-fun",
+      "name": "Slingoor / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump",
+      "createdAt": "2026-11-02T19:06:22Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

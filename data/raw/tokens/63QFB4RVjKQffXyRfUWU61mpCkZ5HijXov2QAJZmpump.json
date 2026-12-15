@@ -1,0 +1,30 @@
+{
+  "address": "63QFB4RVjKQffXyRfUWU61mpCkZ5HijXov2QAJZmpump",
+  "kind": "token",
+  "mint": "63QFB4RVjKQffXyRfUWU61mpCkZ5HijXov2QAJZmpump",
+  "meta": {
+    "address": "63QFB4RVjKQffXyRfUWU61mpCkZ5HijXov2QAJZmpump",
+    "name": "なごち",
+    "symbol": "Nagochi",
+    "imageUrl": "https://assets.geckoterminal.com/rdkra6k20gaeqbcg5jemhc4tjr7h"
+  },
+  "pools": [
+    {
+      "address": "33n2nt7bcpYpJjUWRHSMwaCFvQEUpCaf1wzCorjABLQi",
+      "dex": "pumpswap",
+      "name": "Nagochi / SOL",
+      "reserveUsd": 1642.4642,
+      "baseTokenAddress": "63QFB4RVjKQffXyRfUWU61mpCkZ5HijXov2QAJZmpump",
+      "createdAt": "2026-10-31T10:05:39Z"
+    },
+    {
+      "address": "HzxytRhjTyvg8D8bucB2snt9KNq9CQQawPDiQSe3DULR",
+      "dex": "pump-fun",
+      "name": "Nagochi / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "63QFB4RVjKQffXyRfUWU61mpCkZ5HijXov2QAJZmpump",
+      "createdAt": "2026-10-31T10:03:10Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "EJPWoVgMrkZrqZAtRkGvA4jppbo15rMF2hhe1EPzpump",
+  "kind": "token",
+  "mint": "EJPWoVgMrkZrqZAtRkGvA4jppbo15rMF2hhe1EPzpump",
+  "meta": {
+    "address": "EJPWoVgMrkZrqZAtRkGvA4jppbo15rMF2hhe1EPzpump",
+    "name": "Dacity Coin",
+    "symbol": "DCYC",
+    "imageUrl": "https://assets.geckoterminal.com/gzjl7hjx3w2uwxh7tnny9clbjv9c"
+  },
+  "pools": [
+    {
+      "address": "4Gf2a4y826vmuwa9RMwBrPaw1NmEBXddwd5U3twHWAqs",
+      "dex": "meteora-damm-v2",
+      "name": "DCYC / SOL",
+      "reserveUsd": 7.39535325881424e-7,
+      "baseTokenAddress": "EJPWoVgMrkZrqZAtRkGvA4jppbo15rMF2hhe1EPzpump",
+      "createdAt": "2026-11-03T17:51:55Z"
+    },
+    {
+      "address": "DCwmbqMyVHpAYBLivW1eePmXfUME6iVC3UAAWBEcMYJD",
+      "dex": "pump-fun",
+      "name": "DCYC / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EJPWoVgMrkZrqZAtRkGvA4jppbo15rMF2hhe1EPzpump",
+      "createdAt": "2026-11-03T17:45:56Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

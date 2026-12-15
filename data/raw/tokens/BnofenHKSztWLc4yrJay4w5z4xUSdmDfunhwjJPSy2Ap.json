@@ -1,0 +1,38 @@
+{
+  "address": "BnofenHKSztWLc4yrJay4w5z4xUSdmDfunhwjJPSy2Ap",
+  "kind": "token",
+  "mint": "BnofenHKSztWLc4yrJay4w5z4xUSdmDfunhwjJPSy2Ap",
+  "meta": {
+    "address": "BnofenHKSztWLc4yrJay4w5z4xUSdmDfunhwjJPSy2Ap",
+    "name": "tipr",
+    "symbol": "tipr",
+    "imageUrl": "https://assets.geckoterminal.com/9ojf4nmv8sndjzkpu7bzawi6frlw"
+  },
+  "pools": [
+    {
+      "address": "7DtWP9ZFPDULydZHRR4fTXbfy1UuTxmNhZiWUZKgWSAA",
+      "dex": "pumpswap",
+      "name": "tipr / SOL",
+      "reserveUsd": 0.0685785411594882,
+      "baseTokenAddress": "BnofenHKSztWLc4yrJay4w5z4xUSdmDfunhwjJPSy2Ap",
+      "createdAt": "2026-11-01T05:04:00Z"
+    },
+    {
+      "address": "CNsZ7JELS64449nzEvzkwFVb6EoHnFnRYXz8DnoR3HXL",
+      "dex": "meteora-damm-v2",
+      "name": "tipr / SOL",
+      "reserveUsd": 0.0143,
+      "baseTokenAddress": "BnofenHKSztWLc4yrJay4w5z4xUSdmDfunhwjJPSy2Ap",
+      "createdAt": "2026-11-01T05:03:47Z"
+    },
+    {
+      "address": "JCDXCzyTgAbGmUnoygFBdsF5SAm7Wzg8cjp2govPUUuR",
+      "dex": "meteora-dbc",
+      "name": "tipr / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BnofenHKSztWLc4yrJay4w5z4xUSdmDfunhwjJPSy2Ap",
+      "createdAt": "2026-11-01T05:03:47Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

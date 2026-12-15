@@ -1,0 +1,54 @@
+{
+  "address": "5nMbMFxkzCEUbStJQsjreiYco46bJWqzfer23Xwcpump",
+  "kind": "token",
+  "mint": "5nMbMFxkzCEUbStJQsjreiYco46bJWqzfer23Xwcpump",
+  "meta": {
+    "address": "5nMbMFxkzCEUbStJQsjreiYco46bJWqzfer23Xwcpump",
+    "name": "Tur Tur Baton",
+    "symbol": "TURTUR",
+    "imageUrl": "https://assets.geckoterminal.com/ym5j4m1yy3onh7v9goposq774smi"
+  },
+  "pools": [
+    {
+      "address": "BpGSGAhyfwZkGymnjFQm48azzCbmbGVokeBUJqy4fir7",
+      "dex": "pumpswap",
+      "name": "TURTUR / SOL",
+      "reserveUsd": 1464.8938,
+      "baseTokenAddress": "5nMbMFxkzCEUbStJQsjreiYco46bJWqzfer23Xwcpump",
+      "createdAt": "2026-11-06T17:24:22Z"
+    },
+    {
+      "address": "EhcFcheQtLY3xhWkXhegk1rytmqPeDW5ojEMsev2ZppN",
+      "dex": "meteora",
+      "name": "TURTUR / SOL",
+      "reserveUsd": 923.4624,
+      "baseTokenAddress": "5nMbMFxkzCEUbStJQsjreiYco46bJWqzfer23Xwcpump",
+      "createdAt": "2026-11-06T17:41:30Z"
+    },
+    {
+      "address": "FUuFgAbrReRRGXpRb2d6m8Wxnit2FshXNqwL8kPWKBiJ",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / TURTUR",
+      "reserveUsd": 1.13531386537053e-9,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-11-06T17:47:10Z"
+    },
+    {
+      "address": "5yGCRUfvcSvkiWK3GRKP9qxVV47rGEi9MVCv1xLQmb4q",
+      "dex": "pump-fun",
+      "name": "TURTUR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5nMbMFxkzCEUbStJQsjreiYco46bJWqzfer23Xwcpump",
+      "createdAt": "2026-11-06T17:16:00Z"
+    },
+    {
+      "address": "2zmV9vYzdwcZtU3cpsNqPGfLwr9sH73KRaU8cXRuGbLT",
+      "dex": "pump-fun",
+      "name": "TB / TURTUR",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4hJpxHt93tYR6RB6eRGUZ5KWkRnK2UbfK8UJKZWrpump",
+      "createdAt": "2026-11-06T17:46:03Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

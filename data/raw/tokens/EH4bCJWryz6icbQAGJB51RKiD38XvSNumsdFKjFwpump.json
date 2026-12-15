@@ -1,0 +1,38 @@
+{
+  "address": "EH4bCJWryz6icbQAGJB51RKiD38XvSNumsdFKjFwpump",
+  "kind": "token",
+  "mint": "EH4bCJWryz6icbQAGJB51RKiD38XvSNumsdFKjFwpump",
+  "meta": {
+    "address": "EH4bCJWryz6icbQAGJB51RKiD38XvSNumsdFKjFwpump",
+    "name": "longcat",
+    "symbol": "long",
+    "imageUrl": "https://assets.geckoterminal.com/z26965b69iud7tbnv2pqviyjtm6l"
+  },
+  "pools": [
+    {
+      "address": "6RN6DXdZXkAeSEKrxdeeHozzXbvNM7aDjJ5TpHcEZc3e",
+      "dex": "pumpswap",
+      "name": "long / SOL",
+      "reserveUsd": 1225.2623,
+      "baseTokenAddress": "EH4bCJWryz6icbQAGJB51RKiD38XvSNumsdFKjFwpump",
+      "createdAt": "2026-11-03T18:42:57Z"
+    },
+    {
+      "address": "ctKpuGVTsWk5Bf5er5ZazmEMHpTztiJbYWk59ALy4ZA",
+      "dex": "meteora",
+      "name": "long / SOL",
+      "reserveUsd": 31.0567,
+      "baseTokenAddress": "EH4bCJWryz6icbQAGJB51RKiD38XvSNumsdFKjFwpump",
+      "createdAt": "2026-11-03T18:47:23Z"
+    },
+    {
+      "address": "GnYF2VozH8EQEpNoAUMhfpoEB16Kiy3paVftyzmXYKTV",
+      "dex": "pump-fun",
+      "name": "long / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EH4bCJWryz6icbQAGJB51RKiD38XvSNumsdFKjFwpump",
+      "createdAt": "2026-11-03T18:20:40Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

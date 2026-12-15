@@ -1,0 +1,30 @@
+{
+  "address": "BM1Q9KfjgVoERj1eipkPqueMvhz1kfkUfE835ZjJpump",
+  "kind": "token",
+  "mint": "BM1Q9KfjgVoERj1eipkPqueMvhz1kfkUfE835ZjJpump",
+  "meta": {
+    "address": "BM1Q9KfjgVoERj1eipkPqueMvhz1kfkUfE835ZjJpump",
+    "name": "ChatBLT",
+    "symbol": "CHATBLT",
+    "imageUrl": "https://assets.geckoterminal.com/gcn9hkc6ujx80shm4lojqg6c8eh8"
+  },
+  "pools": [
+    {
+      "address": "EZMfcxYdtQ5su6bQ9UvttwAtsqLAeLMnVLNu9C4uGUC",
+      "dex": "pumpswap",
+      "name": "CHATBLT / SOL",
+      "reserveUsd": 1477.9579,
+      "baseTokenAddress": "BM1Q9KfjgVoERj1eipkPqueMvhz1kfkUfE835ZjJpump",
+      "createdAt": "2026-11-04T07:57:59Z"
+    },
+    {
+      "address": "BLCrAdSxf5FbDD4EWyJEtEcAee3ujHQBakif581Bz5Vg",
+      "dex": "pump-fun",
+      "name": "CHATBLT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BM1Q9KfjgVoERj1eipkPqueMvhz1kfkUfE835ZjJpump",
+      "createdAt": "2026-11-04T07:57:59Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

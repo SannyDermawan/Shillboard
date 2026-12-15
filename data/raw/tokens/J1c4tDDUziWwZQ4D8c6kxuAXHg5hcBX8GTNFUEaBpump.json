@@ -1,0 +1,30 @@
+{
+  "address": "J1c4tDDUziWwZQ4D8c6kxuAXHg5hcBX8GTNFUEaBpump",
+  "kind": "token",
+  "mint": "J1c4tDDUziWwZQ4D8c6kxuAXHg5hcBX8GTNFUEaBpump",
+  "meta": {
+    "address": "J1c4tDDUziWwZQ4D8c6kxuAXHg5hcBX8GTNFUEaBpump",
+    "name": "Mars Inu",
+    "symbol": "MI",
+    "imageUrl": "https://assets.geckoterminal.com/qnhexmdobqz6uuvurl603f8izsk8"
+  },
+  "pools": [
+    {
+      "address": "ABmJcycubxyxo5wk5bz4YBC2nMU1e6hkhHBMJe2RxGH4",
+      "dex": "pumpswap",
+      "name": "MI / SOL",
+      "reserveUsd": 1458.1945,
+      "baseTokenAddress": "J1c4tDDUziWwZQ4D8c6kxuAXHg5hcBX8GTNFUEaBpump",
+      "createdAt": "2026-11-08T06:57:43Z"
+    },
+    {
+      "address": "CAw4hnD1rk3xkf8mM2YD4dQN3wNfTf1NmfNHsiphQEjh",
+      "dex": "pump-fun",
+      "name": "MI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J1c4tDDUziWwZQ4D8c6kxuAXHg5hcBX8GTNFUEaBpump",
+      "createdAt": "2026-11-08T06:57:43Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

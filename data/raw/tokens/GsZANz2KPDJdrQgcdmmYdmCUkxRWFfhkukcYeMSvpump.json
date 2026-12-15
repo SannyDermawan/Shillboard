@@ -1,0 +1,30 @@
+{
+  "address": "GsZANz2KPDJdrQgcdmmYdmCUkxRWFfhkukcYeMSvpump",
+  "kind": "token",
+  "mint": "GsZANz2KPDJdrQgcdmmYdmCUkxRWFfhkukcYeMSvpump",
+  "meta": {
+    "address": "GsZANz2KPDJdrQgcdmmYdmCUkxRWFfhkukcYeMSvpump",
+    "name": "PALICO",
+    "symbol": "PALICO",
+    "imageUrl": "https://assets.geckoterminal.com/69myxdplwnmiqymsh4n9rwifeb5m"
+  },
+  "pools": [
+    {
+      "address": "U2n9hsaFs4YLNyfH4qQnEqRSJHKzaXDpanoJXr5NLtZ",
+      "dex": "pumpswap",
+      "name": "PALICO / SOL",
+      "reserveUsd": 1474.2888,
+      "baseTokenAddress": "GsZANz2KPDJdrQgcdmmYdmCUkxRWFfhkukcYeMSvpump",
+      "createdAt": "2026-11-07T03:58:34Z"
+    },
+    {
+      "address": "FMDA5XGSMW3kzBeDfBz1i9LzJrVaQWnGDExr1WQfFr3x",
+      "dex": "pump-fun",
+      "name": "PALICO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GsZANz2KPDJdrQgcdmmYdmCUkxRWFfhkukcYeMSvpump",
+      "createdAt": "2026-11-07T03:52:55Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

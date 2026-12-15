@@ -1,0 +1,38 @@
+{
+  "address": "9uBHqaonKXKWtiYKwEZBe9Mjc5JxMHXjB36KT58mFQam",
+  "kind": "token",
+  "mint": "9uBHqaonKXKWtiYKwEZBe9Mjc5JxMHXjB36KT58mFQam",
+  "meta": {
+    "address": "9uBHqaonKXKWtiYKwEZBe9Mjc5JxMHXjB36KT58mFQam",
+    "name": "McAfee Coin",
+    "symbol": "McAfee",
+    "imageUrl": "https://assets.geckoterminal.com/rfq3yhnpmx30ujfepbpfmu2mol8v"
+  },
+  "pools": [
+    {
+      "address": "Ab8yYdF92tZYRuAZDqWLcXJdyKJKmxW63kim6frv9zfY",
+      "dex": "meteora-damm-v2",
+      "name": "McAfee / SOL",
+      "reserveUsd": 0.017,
+      "baseTokenAddress": "9uBHqaonKXKWtiYKwEZBe9Mjc5JxMHXjB36KT58mFQam",
+      "createdAt": "2026-12-09T20:07:38Z"
+    },
+    {
+      "address": "69hQsKCJ2XBEo3kZsVsKcv9bZY7AgyRFJiHzqkAcFWPV",
+      "dex": "pumpswap",
+      "name": "McAfee / SOL",
+      "reserveUsd": 3.08513402622107e-7,
+      "baseTokenAddress": "9uBHqaonKXKWtiYKwEZBe9Mjc5JxMHXjB36KT58mFQam",
+      "createdAt": "2026-12-09T20:07:50Z"
+    },
+    {
+      "address": "e6RhuhETWxZyf2bR2FfJ4KmaMAAcNfuPf3VM9gcRyWg",
+      "dex": "meteora-dbc",
+      "name": "McAfee / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9uBHqaonKXKWtiYKwEZBe9Mjc5JxMHXjB36KT58mFQam",
+      "createdAt": "2026-12-09T20:07:38Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

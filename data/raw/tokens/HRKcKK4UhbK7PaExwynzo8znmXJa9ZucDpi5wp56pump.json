@@ -1,0 +1,30 @@
+{
+  "address": "HRKcKK4UhbK7PaExwynzo8znmXJa9ZucDpi5wp56pump",
+  "kind": "token",
+  "mint": "HRKcKK4UhbK7PaExwynzo8znmXJa9ZucDpi5wp56pump",
+  "meta": {
+    "address": "HRKcKK4UhbK7PaExwynzo8znmXJa9ZucDpi5wp56pump",
+    "name": "Ollie The Tutor",
+    "symbol": "Ollie",
+    "imageUrl": "https://assets.geckoterminal.com/b0f1b9i2bznpdy4kn9kuqsw1b4k6"
+  },
+  "pools": [
+    {
+      "address": "Ge1ZmNSynpTn2Dd1t8ZtAxnzywAhhjyr6xAjMe8m6Dmq",
+      "dex": "pumpswap",
+      "name": "Ollie / SOL",
+      "reserveUsd": 1810.8423,
+      "baseTokenAddress": "HRKcKK4UhbK7PaExwynzo8znmXJa9ZucDpi5wp56pump",
+      "createdAt": "2026-12-07T14:55:47Z"
+    },
+    {
+      "address": "ChnrhsexUUkNUdVrwoqUTee76Uthjva6zzBaZz4quj74",
+      "dex": "pump-fun",
+      "name": "Ollie / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HRKcKK4UhbK7PaExwynzo8znmXJa9ZucDpi5wp56pump",
+      "createdAt": "2026-12-07T14:50:44Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

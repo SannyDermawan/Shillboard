@@ -1,0 +1,38 @@
+{
+  "address": "FYLzx7Evdy1Gyv3ABvKgeS3NfoEeF41rpyBtctFU4NSq",
+  "kind": "token",
+  "mint": "FYLzx7Evdy1Gyv3ABvKgeS3NfoEeF41rpyBtctFU4NSq",
+  "meta": {
+    "address": "FYLzx7Evdy1Gyv3ABvKgeS3NfoEeF41rpyBtctFU4NSq",
+    "name": "TRENCHES",
+    "symbol": "TRENCHES",
+    "imageUrl": "https://assets.geckoterminal.com/ljd77r90xo8ximybxfnmm39vr61s"
+  },
+  "pools": [
+    {
+      "address": "HJWKmq8SideAYvyk39uE7Z7XNbtaUpursSLUyaPYqWqb",
+      "dex": "meteora-damm-v2",
+      "name": "TRENCHES / WBTC",
+      "reserveUsd": 11954.651,
+      "baseTokenAddress": "FYLzx7Evdy1Gyv3ABvKgeS3NfoEeF41rpyBtctFU4NSq",
+      "createdAt": "2026-12-12T22:30:53Z"
+    },
+    {
+      "address": "FGpq9KnnrJ5qYEsXeadMQHKmpFJcYryqut5DpWsJfqKy",
+      "dex": "meteora-dbc",
+      "name": "TRENCHES / WBTC",
+      "reserveUsd": 193.2629,
+      "baseTokenAddress": "FYLzx7Evdy1Gyv3ABvKgeS3NfoEeF41rpyBtctFU4NSq",
+      "createdAt": "2026-12-11T01:48:34Z"
+    },
+    {
+      "address": "FbSns6DZgVR9x8GfAYxYb9zikWCkPCxN6M2GZekvK5MZ",
+      "dex": "meteora-damm-v2",
+      "name": "TRENCHES / SOL",
+      "reserveUsd": 4.02314997098307e-7,
+      "baseTokenAddress": "FYLzx7Evdy1Gyv3ABvKgeS3NfoEeF41rpyBtctFU4NSq",
+      "createdAt": "2026-12-12T23:03:06Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

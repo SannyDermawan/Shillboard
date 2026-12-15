@@ -1,0 +1,38 @@
+{
+  "address": "B2YVxwN7HbBmuPARU3a6QoJbkTaX6Jqko8VRdc4apump",
+  "kind": "token",
+  "mint": "B2YVxwN7HbBmuPARU3a6QoJbkTaX6Jqko8VRdc4apump",
+  "meta": {
+    "address": "B2YVxwN7HbBmuPARU3a6QoJbkTaX6Jqko8VRdc4apump",
+    "name": "The Caller",
+    "symbol": "Cupsey",
+    "imageUrl": "https://assets.geckoterminal.com/yq88lnwr1xrjgccog7u1i6p5nh2g"
+  },
+  "pools": [
+    {
+      "address": "4HkiwRiQ4xc5xKJ4jtE58yw8JJpApnXfKLfHVuvii4rn",
+      "dex": "pumpswap",
+      "name": "Cupsey / SOL",
+      "reserveUsd": 1253.0117,
+      "baseTokenAddress": "B2YVxwN7HbBmuPARU3a6QoJbkTaX6Jqko8VRdc4apump",
+      "createdAt": "2026-12-08T00:18:02Z"
+    },
+    {
+      "address": "6v3Ajr1hhPkx9EE1E6fsyLSaYt8tp2tD8gfSnSKSbYxv",
+      "dex": "pump-fun",
+      "name": "Cupsey / Cupsey",
+      "reserveUsd": 575.8985,
+      "baseTokenAddress": "ADiTorjxt71yAKNKqncuWrKcqh64aJ9MXx9c8pjkpump",
+      "createdAt": "2026-12-08T00:20:31Z"
+    },
+    {
+      "address": "48mZjEhtjap86QbD6qCFKJwYQkYEfRsVL8on9LDgZ1Vy",
+      "dex": "pump-fun",
+      "name": "Cupsey / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B2YVxwN7HbBmuPARU3a6QoJbkTaX6Jqko8VRdc4apump",
+      "createdAt": "2026-12-08T00:16:59Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

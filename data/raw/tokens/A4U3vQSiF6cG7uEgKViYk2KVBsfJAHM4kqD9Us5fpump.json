@@ -1,0 +1,30 @@
+{
+  "address": "A4U3vQSiF6cG7uEgKViYk2KVBsfJAHM4kqD9Us5fpump",
+  "kind": "token",
+  "mint": "A4U3vQSiF6cG7uEgKViYk2KVBsfJAHM4kqD9Us5fpump",
+  "meta": {
+    "address": "A4U3vQSiF6cG7uEgKViYk2KVBsfJAHM4kqD9Us5fpump",
+    "name": "Another Meme Coin",
+    "symbol": "AMC",
+    "imageUrl": "https://assets.geckoterminal.com/bs7s741d5ushtgwgqbvdo3euua8e"
+  },
+  "pools": [
+    {
+      "address": "AqRNKAhpsRdhonmD8MPBHHgB2jYsWqGpoXsJT4yb8C2y",
+      "dex": "meteora-damm-v2",
+      "name": "AMC / SOL",
+      "reserveUsd": 0.00000468389636884359,
+      "baseTokenAddress": "A4U3vQSiF6cG7uEgKViYk2KVBsfJAHM4kqD9Us5fpump",
+      "createdAt": "2026-11-04T22:01:33Z"
+    },
+    {
+      "address": "HuV7hi57afW6U5yyCRocCcGek2RcKbFwn4vZCHAZRmdo",
+      "dex": "pump-fun",
+      "name": "AMC / AMC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "A4U3vQSiF6cG7uEgKViYk2KVBsfJAHM4kqD9Us5fpump",
+      "createdAt": "2026-11-04T21:57:31Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

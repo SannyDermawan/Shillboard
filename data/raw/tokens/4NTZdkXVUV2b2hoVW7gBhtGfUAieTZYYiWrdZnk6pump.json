@@ -1,0 +1,38 @@
+{
+  "address": "4NTZdkXVUV2b2hoVW7gBhtGfUAieTZYYiWrdZnk6pump",
+  "kind": "token",
+  "mint": "4NTZdkXVUV2b2hoVW7gBhtGfUAieTZYYiWrdZnk6pump",
+  "meta": {
+    "address": "4NTZdkXVUV2b2hoVW7gBhtGfUAieTZYYiWrdZnk6pump",
+    "name": "Just a Chill Quantum guy",
+    "symbol": "QUANTUMGUY",
+    "imageUrl": "https://assets.geckoterminal.com/ddtu8po7tycwnyfpge0yr4h7b8ps"
+  },
+  "pools": [
+    {
+      "address": "4nNRKWRjneRSgVEYu8KXtooGua3a462eBWeXyXMFB1E1",
+      "dex": "pumpswap",
+      "name": "QUANTUMGUY / SOL",
+      "reserveUsd": 1259.1339,
+      "baseTokenAddress": "4NTZdkXVUV2b2hoVW7gBhtGfUAieTZYYiWrdZnk6pump",
+      "createdAt": "2026-12-04T22:55:44Z"
+    },
+    {
+      "address": "5naSiHSmqwTtitDghmR4vsExjr1goMAGo3j6VU3PE9r4",
+      "dex": "pump-fun",
+      "name": "QUANTUMNIGGA / QUANTUMGUY",
+      "reserveUsd": 295.8038,
+      "baseTokenAddress": "G6yfCP4zgAjMcHjJ6YBZVnRKu12VsQz63XcYBNZapump",
+      "createdAt": "2026-12-04T22:12:16Z"
+    },
+    {
+      "address": "3FVtUAKKhx1bq3mJ73Z4AN1NMSsQtC3Jeb87XdbrfXBR",
+      "dex": "pump-fun",
+      "name": "QUANTUMGUY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4NTZdkXVUV2b2hoVW7gBhtGfUAieTZYYiWrdZnk6pump",
+      "createdAt": "2026-12-04T21:59:56Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "2DQNid7psyH1SbzuVvsVTjHWhhJXQfb3GVkwrNiApump",
+  "kind": "token",
+  "mint": "2DQNid7psyH1SbzuVvsVTjHWhhJXQfb3GVkwrNiApump",
+  "meta": {
+    "address": "2DQNid7psyH1SbzuVvsVTjHWhhJXQfb3GVkwrNiApump",
+    "name": "Nigga There Is Hope",
+    "symbol": "HOPE",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "8ESjTE3ZbDTxAd1z3kZVPJm4BU6oT3ELyBk95VmxcuCx",
+      "dex": "pumpswap",
+      "name": "HOPE / SOL",
+      "reserveUsd": 1556.3217,
+      "baseTokenAddress": "2DQNid7psyH1SbzuVvsVTjHWhhJXQfb3GVkwrNiApump",
+      "createdAt": "2026-11-06T20:12:37Z"
+    },
+    {
+      "address": "AE9biASQREST6ptCnHnNQTu79EZEdNzDArmByt6RPd7H",
+      "dex": "pump-fun",
+      "name": "HOPE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2DQNid7psyH1SbzuVvsVTjHWhhJXQfb3GVkwrNiApump",
+      "createdAt": "2026-11-06T20:01:01Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

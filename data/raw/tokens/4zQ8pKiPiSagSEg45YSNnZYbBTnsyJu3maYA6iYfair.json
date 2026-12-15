@@ -1,0 +1,38 @@
+{
+  "address": "4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair",
+  "kind": "token",
+  "mint": "4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair",
+  "meta": {
+    "address": "4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair",
+    "name": "Fair",
+    "symbol": "FAIR",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "EGdRGik1fJns493roWBPifQfrX8kJFRakNF9Aaykzypw",
+      "dex": "raydium",
+      "name": "FAIR / SOL",
+      "reserveUsd": 9109.3166,
+      "baseTokenAddress": "4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair",
+      "createdAt": "2026-12-06T15:29:52Z"
+    },
+    {
+      "address": "39EEvDU2U1dxqfo1FJDNqLoTHkhWpUsFGKB1pmfLpe44",
+      "dex": "meteora-damm-v2",
+      "name": "FAIR / SOL",
+      "reserveUsd": 2.8313,
+      "baseTokenAddress": "4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair",
+      "createdAt": "2026-12-06T15:29:51Z"
+    },
+    {
+      "address": "31pNH62GjujZDW1u71tcAqU3cB6PPrA5sB5DyDiHVQWT",
+      "dex": "raydium-launchlab",
+      "name": "FAIR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair",
+      "createdAt": "2026-12-06T15:29:48Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

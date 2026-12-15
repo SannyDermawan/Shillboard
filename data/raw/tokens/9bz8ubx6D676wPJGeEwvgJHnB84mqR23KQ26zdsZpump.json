@@ -1,0 +1,30 @@
+{
+  "address": "9bz8ubx6D676wPJGeEwvgJHnB84mqR23KQ26zdsZpump",
+  "kind": "token",
+  "mint": "9bz8ubx6D676wPJGeEwvgJHnB84mqR23KQ26zdsZpump",
+  "meta": {
+    "address": "9bz8ubx6D676wPJGeEwvgJHnB84mqR23KQ26zdsZpump",
+    "name": "A Meme Coin",
+    "symbol": "AMC",
+    "imageUrl": "https://assets.geckoterminal.com/8rlcpsby4h8gw58gfhej22s7pjgu"
+  },
+  "pools": [
+    {
+      "address": "3Qw7TYfC31h96zk3X5HdpvgPo1JztSENZ5eJ77MMk7Yx",
+      "dex": "pumpswap",
+      "name": "AMC / SOL",
+      "reserveUsd": 1460.139,
+      "baseTokenAddress": "9bz8ubx6D676wPJGeEwvgJHnB84mqR23KQ26zdsZpump",
+      "createdAt": "2026-11-04T03:46:51Z"
+    },
+    {
+      "address": "33VL7uN7xCptpjqsn5XMFTGtHeNVSEsHXamW2WfHbZ9F",
+      "dex": "pump-fun",
+      "name": "AMC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9bz8ubx6D676wPJGeEwvgJHnB84mqR23KQ26zdsZpump",
+      "createdAt": "2026-11-04T03:46:51Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "9ZmdP8q22ebRhEkcwd5EDkitu7ypeDFXTQXpv2kUpump",
+  "kind": "token",
+  "mint": "9ZmdP8q22ebRhEkcwd5EDkitu7ypeDFXTQXpv2kUpump",
+  "meta": {
+    "address": "9ZmdP8q22ebRhEkcwd5EDkitu7ypeDFXTQXpv2kUpump",
+    "name": "New America",
+    "symbol": "NA",
+    "imageUrl": "https://assets.geckoterminal.com/g7n8a4c0ay4ktc2w5rcozh3w8yce"
+  },
+  "pools": [
+    {
+      "address": "C8BfBhqk6RMqSCSiujXUE5q2Hwzb1Nk66MTnUPHS8hPL",
+      "dex": "pumpswap",
+      "name": "NA / SOL",
+      "reserveUsd": 1437.0543,
+      "baseTokenAddress": "9ZmdP8q22ebRhEkcwd5EDkitu7ypeDFXTQXpv2kUpump",
+      "createdAt": "2026-11-02T04:17:16Z"
+    },
+    {
+      "address": "9sekmiGroJVcBvowbgYMCdy9mkpvLvG89NxV9FCSFQCW",
+      "dex": "pump-fun",
+      "name": "NA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9ZmdP8q22ebRhEkcwd5EDkitu7ypeDFXTQXpv2kUpump",
+      "createdAt": "2026-11-02T04:17:16Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

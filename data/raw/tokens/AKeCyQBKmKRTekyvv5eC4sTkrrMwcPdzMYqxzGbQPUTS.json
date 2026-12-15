@@ -1,0 +1,54 @@
+{
+  "address": "AKeCyQBKmKRTekyvv5eC4sTkrrMwcPdzMYqxzGbQPUTS",
+  "kind": "token",
+  "mint": "AKeCyQBKmKRTekyvv5eC4sTkrrMwcPdzMYqxzGbQPUTS",
+  "meta": {
+    "address": "AKeCyQBKmKRTekyvv5eC4sTkrrMwcPdzMYqxzGbQPUTS",
+    "name": "fiat",
+    "symbol": "fiat",
+    "imageUrl": "https://assets.geckoterminal.com/whr8yjgzzlr3j60ptxrs1zg2m6d1"
+  },
+  "pools": [
+    {
+      "address": "5VhXvjquebNLZwxTXVVKfs5RDytTwdEXkhPEmXpHvqFm",
+      "dex": "pumpswap",
+      "name": "fiat / USDC",
+      "reserveUsd": 3376.7543,
+      "baseTokenAddress": "AKeCyQBKmKRTekyvv5eC4sTkrrMwcPdzMYqxzGbQPUTS",
+      "createdAt": "2026-11-08T10:58:48Z"
+    },
+    {
+      "address": "EYT9xTiZ9qjpsYYNGjZRfbMLa2Eh7Aqq5G3oeUxbRXNA",
+      "dex": "pump-fun",
+      "name": "Fcat / fiat",
+      "reserveUsd": 233.7641,
+      "baseTokenAddress": "8yDHdxG4r6W2bicSJyomyhcZr7bWzVqC4XxjSt7Gpump",
+      "createdAt": "2026-11-08T11:03:11Z"
+    },
+    {
+      "address": "4yMjsViVEgmXyg1xjZ1ziPWzd4XiAKwU4eVVzoF24qb2",
+      "dex": "pump-fun",
+      "name": "rari / fiat",
+      "reserveUsd": 153.2224,
+      "baseTokenAddress": "8URo7q6uEXTw92ikXAYcuP2R1oJFkJTSaYq9p2PNpump",
+      "createdAt": "2026-11-08T10:58:31Z"
+    },
+    {
+      "address": "FsepJZVxR4dGZ27zDAH3ndfKRDQBtcXKGuB184EBFQkX",
+      "dex": "meteora-damm-v2",
+      "name": "fiat / SOL",
+      "reserveUsd": 7.00983017967545e-7,
+      "baseTokenAddress": "AKeCyQBKmKRTekyvv5eC4sTkrrMwcPdzMYqxzGbQPUTS",
+      "createdAt": "2026-11-08T10:45:31Z"
+    },
+    {
+      "address": "GnTfRKJbPFgyaQQShibMQ1RncJQueSGPU1aQzFenxPo8",
+      "dex": "pump-fun",
+      "name": "fiat / USDC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AKeCyQBKmKRTekyvv5eC4sTkrrMwcPdzMYqxzGbQPUTS",
+      "createdAt": "2026-11-08T10:26:06Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

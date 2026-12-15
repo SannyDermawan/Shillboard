@@ -1,0 +1,54 @@
+{
+  "address": "BZYkZXtHNK7g1ZQ26iNgkLe1ufDrLUX8EcCGLGF7pump",
+  "kind": "token",
+  "mint": "BZYkZXtHNK7g1ZQ26iNgkLe1ufDrLUX8EcCGLGF7pump",
+  "meta": {
+    "address": "BZYkZXtHNK7g1ZQ26iNgkLe1ufDrLUX8EcCGLGF7pump",
+    "name": "Mag Screenland",
+    "symbol": "mag",
+    "imageUrl": "https://assets.geckoterminal.com/uyra4bfq15tojmkukyktig1314rb"
+  },
+  "pools": [
+    {
+      "address": "ukDo8kyBDrbU4A4uqPJ4myvQj23LXSvhSRR1PzmV3fp",
+      "dex": "pump-fun",
+      "name": "Willy / mag",
+      "reserveUsd": 2072.8339,
+      "baseTokenAddress": "H9rtiZcCeFp4ogGSJpK6AuKTFEtcXmLZP2TB8q5Upump",
+      "createdAt": "2026-11-03T20:02:34Z"
+    },
+    {
+      "address": "G6dgH9RrJU57zbLAyxktyCsThraPzmNS7xbHHdxaGSTP",
+      "dex": "pump-fun",
+      "name": "MAGCAT / mag",
+      "reserveUsd": 1511.2017,
+      "baseTokenAddress": "EH2L7DwWuFXUgK5HL56Fsuh47EBKwL7XsxFRFgZJpump",
+      "createdAt": "2026-11-03T19:59:16Z"
+    },
+    {
+      "address": "2bSqm9qdY6unpC6DwwdfxyizL1dHrCKasVR74JXX3cXN",
+      "dex": "pumpswap",
+      "name": "mag / SOL",
+      "reserveUsd": 1470.9594,
+      "baseTokenAddress": "BZYkZXtHNK7g1ZQ26iNgkLe1ufDrLUX8EcCGLGF7pump",
+      "createdAt": "2026-11-03T19:24:58Z"
+    },
+    {
+      "address": "7mnffRGm73JNEcn24VfTjoMdrMbEGe7idribRaWMWPma",
+      "dex": "meteora",
+      "name": "mag / SOL",
+      "reserveUsd": 105.7864,
+      "baseTokenAddress": "BZYkZXtHNK7g1ZQ26iNgkLe1ufDrLUX8EcCGLGF7pump",
+      "createdAt": "2026-11-03T19:46:07Z"
+    },
+    {
+      "address": "CHB6khv3AVqDMb5SCoVThiJDkw8KeMpVRD61thyAY1TB",
+      "dex": "pump-fun",
+      "name": "mag / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BZYkZXtHNK7g1ZQ26iNgkLe1ufDrLUX8EcCGLGF7pump",
+      "createdAt": "2026-11-03T19:24:58Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

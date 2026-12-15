@@ -1,0 +1,30 @@
+{
+  "address": "7Feem5zEhWhPeW1eTYZBVe8fJmVUqkM9j4pvQUURRDS6",
+  "kind": "token",
+  "mint": "7Feem5zEhWhPeW1eTYZBVe8fJmVUqkM9j4pvQUURRDS6",
+  "meta": {
+    "address": "7Feem5zEhWhPeW1eTYZBVe8fJmVUqkM9j4pvQUURRDS6",
+    "name": "Bananacoin",
+    "symbol": "Banana",
+    "imageUrl": "https://assets.geckoterminal.com/gp5nllf53m3nvm7urwm3bz7waxyb"
+  },
+  "pools": [
+    {
+      "address": "82uE3TxXSt7TLWbmHyHSphgNYkQWDHZPCqBpVSzuMxHZ",
+      "dex": "pumpswap",
+      "name": "Banana / SOL",
+      "reserveUsd": 1134.8259,
+      "baseTokenAddress": "7Feem5zEhWhPeW1eTYZBVe8fJmVUqkM9j4pvQUURRDS6",
+      "createdAt": "2026-12-06T14:33:50Z"
+    },
+    {
+      "address": "6PJW3NYZh6QC7bjqtYxM4FN2Mv5iRckknSrZ9Mdz3ub8",
+      "dex": "pump-fun",
+      "name": "Banana / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7Feem5zEhWhPeW1eTYZBVe8fJmVUqkM9j4pvQUURRDS6",
+      "createdAt": "2026-12-06T12:51:08Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

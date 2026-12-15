@@ -1,0 +1,38 @@
+{
+  "address": "h8P33Qjd7vXsJrntUqheAsJ6gCQrZYBYaSYisXbpump",
+  "kind": "token",
+  "mint": "h8P33Qjd7vXsJrntUqheAsJ6gCQrZYBYaSYisXbpump",
+  "meta": {
+    "address": "h8P33Qjd7vXsJrntUqheAsJ6gCQrZYBYaSYisXbpump",
+    "name": "Quantara",
+    "symbol": "QNTA",
+    "imageUrl": "https://assets.geckoterminal.com/zzjqy0mko5853qdvnrspcjxr3xcc"
+  },
+  "pools": [
+    {
+      "address": "EbtAPZL9y2UqVNsJx1PbWo3wtNm8ab6PtDebSeUpNbi",
+      "dex": "pumpswap",
+      "name": "QNTA / SOL",
+      "reserveUsd": 1131.5026,
+      "baseTokenAddress": "h8P33Qjd7vXsJrntUqheAsJ6gCQrZYBYaSYisXbpump",
+      "createdAt": "2026-12-05T03:50:15Z"
+    },
+    {
+      "address": "H7zcoAkQcpaDSxvzTrWwjuicDD5PNWd7NUFmv5wPwS9Z",
+      "dex": "meteora-damm-v2",
+      "name": "QNTA / SOL",
+      "reserveUsd": 7.48210942695441e-7,
+      "baseTokenAddress": "h8P33Qjd7vXsJrntUqheAsJ6gCQrZYBYaSYisXbpump",
+      "createdAt": "2026-12-05T03:38:46Z"
+    },
+    {
+      "address": "DNeXamYB4pu4Vzf7Kj7Bx61ZkB3i2s3srqznxMt1NEBC",
+      "dex": "pump-fun",
+      "name": "QNTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "h8P33Qjd7vXsJrntUqheAsJ6gCQrZYBYaSYisXbpump",
+      "createdAt": "2026-12-05T03:35:05Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

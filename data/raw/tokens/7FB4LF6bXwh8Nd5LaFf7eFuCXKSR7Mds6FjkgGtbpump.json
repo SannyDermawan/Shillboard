@@ -1,0 +1,30 @@
+{
+  "address": "7FB4LF6bXwh8Nd5LaFf7eFuCXKSR7Mds6FjkgGtbpump",
+  "kind": "token",
+  "mint": "7FB4LF6bXwh8Nd5LaFf7eFuCXKSR7Mds6FjkgGtbpump",
+  "meta": {
+    "address": "7FB4LF6bXwh8Nd5LaFf7eFuCXKSR7Mds6FjkgGtbpump",
+    "name": "Habibi PAC",
+    "symbol": "HABIBI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FCg9Z4WxXkFxqM7WjVCb1S34VCfVbkvfEBt7DHzkJnPM",
+      "dex": "pumpswap",
+      "name": "HABIBI / SOL",
+      "reserveUsd": 1318.6315,
+      "baseTokenAddress": "7FB4LF6bXwh8Nd5LaFf7eFuCXKSR7Mds6FjkgGtbpump",
+      "createdAt": "2026-11-06T18:16:40Z"
+    },
+    {
+      "address": "CDBhP1NT5m96RHjvjeFaDG3x9BZQvSquvyv8R1uncT1k",
+      "dex": "pump-fun",
+      "name": "HABIBI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7FB4LF6bXwh8Nd5LaFf7eFuCXKSR7Mds6FjkgGtbpump",
+      "createdAt": "2026-11-06T18:09:02Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

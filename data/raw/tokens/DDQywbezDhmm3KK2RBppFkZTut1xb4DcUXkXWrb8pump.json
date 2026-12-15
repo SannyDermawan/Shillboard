@@ -1,0 +1,38 @@
+{
+  "address": "DDQywbezDhmm3KK2RBppFkZTut1xb4DcUXkXWrb8pump",
+  "kind": "token",
+  "mint": "DDQywbezDhmm3KK2RBppFkZTut1xb4DcUXkXWrb8pump",
+  "meta": {
+    "address": "DDQywbezDhmm3KK2RBppFkZTut1xb4DcUXkXWrb8pump",
+    "name": "Fancoin",
+    "symbol": "FAN",
+    "imageUrl": "https://assets.geckoterminal.com/vznrz5z5jclhte0b0r1oz5rsueqi"
+  },
+  "pools": [
+    {
+      "address": "ALyqJTETjT2DNTGjo1VFDZ2YfNtZ5vrE8seaZAq8RJUd",
+      "dex": "pumpswap",
+      "name": "FAN / WBTC",
+      "reserveUsd": 1698.9941,
+      "baseTokenAddress": "DDQywbezDhmm3KK2RBppFkZTut1xb4DcUXkXWrb8pump",
+      "createdAt": "2026-11-04T19:01:03Z"
+    },
+    {
+      "address": "2XywCQQyscAYLA9469C8LFprqid2FDa979AigSmJaZvf",
+      "dex": "meteora-damm-v2",
+      "name": "FAN / SOL",
+      "reserveUsd": 0.000001136281053746,
+      "baseTokenAddress": "DDQywbezDhmm3KK2RBppFkZTut1xb4DcUXkXWrb8pump",
+      "createdAt": "2026-11-04T18:55:21Z"
+    },
+    {
+      "address": "GZJMPpCXGVdhRu3fR9xEktC8iQfeFAYLLTeCBPFofnMY",
+      "dex": "pump-fun",
+      "name": "FAN / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DDQywbezDhmm3KK2RBppFkZTut1xb4DcUXkXWrb8pump",
+      "createdAt": "2026-11-04T07:26:54Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

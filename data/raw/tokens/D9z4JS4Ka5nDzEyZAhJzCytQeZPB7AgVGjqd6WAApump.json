@@ -1,0 +1,30 @@
+{
+  "address": "D9z4JS4Ka5nDzEyZAhJzCytQeZPB7AgVGjqd6WAApump",
+  "kind": "token",
+  "mint": "D9z4JS4Ka5nDzEyZAhJzCytQeZPB7AgVGjqd6WAApump",
+  "meta": {
+    "address": "D9z4JS4Ka5nDzEyZAhJzCytQeZPB7AgVGjqd6WAApump",
+    "name": "RSA Final Boss",
+    "symbol": "RSABOSS",
+    "imageUrl": "https://assets.geckoterminal.com/vosreuq33iz29n0iw8ntkk348ogc"
+  },
+  "pools": [
+    {
+      "address": "89Su2tTQ9MgSHvpGEn2BweagKXCeXYNdohs5BT319iCT",
+      "dex": "pumpswap",
+      "name": "RSABOSS / SOL",
+      "reserveUsd": 1183.2116,
+      "baseTokenAddress": "D9z4JS4Ka5nDzEyZAhJzCytQeZPB7AgVGjqd6WAApump",
+      "createdAt": "2026-12-04T15:42:29Z"
+    },
+    {
+      "address": "JTGdvaaVKZyXBY2uTxyvmQ51fcCoNszguFAJCdZmUEY",
+      "dex": "pump-fun",
+      "name": "RSABOSS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "D9z4JS4Ka5nDzEyZAhJzCytQeZPB7AgVGjqd6WAApump",
+      "createdAt": "2026-12-03T21:27:54Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

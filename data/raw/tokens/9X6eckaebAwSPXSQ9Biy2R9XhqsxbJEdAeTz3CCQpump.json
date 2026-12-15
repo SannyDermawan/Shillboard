@@ -1,0 +1,38 @@
+{
+  "address": "9X6eckaebAwSPXSQ9Biy2R9XhqsxbJEdAeTz3CCQpump",
+  "kind": "token",
+  "mint": "9X6eckaebAwSPXSQ9Biy2R9XhqsxbJEdAeTz3CCQpump",
+  "meta": {
+    "address": "9X6eckaebAwSPXSQ9Biy2R9XhqsxbJEdAeTz3CCQpump",
+    "name": "flying space datacenter",
+    "symbol": "FSD",
+    "imageUrl": "https://assets.geckoterminal.com/m01vrsf0oktro3e211uvro1sfbk9"
+  },
+  "pools": [
+    {
+      "address": "DJh1Kd6eHJQUbaZSzm9rJbB451gYRmuvUmfSjqThwdtd",
+      "dex": "meteora",
+      "name": "FSD / SOL",
+      "reserveUsd": 17.7829,
+      "baseTokenAddress": "9X6eckaebAwSPXSQ9Biy2R9XhqsxbJEdAeTz3CCQpump",
+      "createdAt": "2026-11-04T06:34:13Z"
+    },
+    {
+      "address": "5KeX9BqAK9GkqCLXgRk23aK2nHv4NLDZjTcsVR6zhBJA",
+      "dex": "meteora-damm-v2",
+      "name": "FSD / SOL",
+      "reserveUsd": 13.182,
+      "baseTokenAddress": "9X6eckaebAwSPXSQ9Biy2R9XhqsxbJEdAeTz3CCQpump",
+      "createdAt": "2026-11-04T06:25:30Z"
+    },
+    {
+      "address": "3jJxr5RbpRwztGudHRMqrtngpvAJFtz87MpkaMy8TeRJ",
+      "dex": "pump-fun",
+      "name": "FSD / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9X6eckaebAwSPXSQ9Biy2R9XhqsxbJEdAeTz3CCQpump",
+      "createdAt": "2026-11-04T06:12:21Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

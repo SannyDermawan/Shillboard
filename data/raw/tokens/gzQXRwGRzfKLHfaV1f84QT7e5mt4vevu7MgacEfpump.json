@@ -1,0 +1,30 @@
+{
+  "address": "gzQXRwGRzfKLHfaV1f84QT7e5mt4vevu7MgacEfpump",
+  "kind": "token",
+  "mint": "gzQXRwGRzfKLHfaV1f84QT7e5mt4vevu7MgacEfpump",
+  "meta": {
+    "address": "gzQXRwGRzfKLHfaV1f84QT7e5mt4vevu7MgacEfpump",
+    "name": "Pirate Coin",
+    "symbol": "PIRATE",
+    "imageUrl": "https://assets.geckoterminal.com/9vfllxehq393vstvrhvyj8pldlf5"
+  },
+  "pools": [
+    {
+      "address": "FVtefHsBJg3x2zE84wkhYvndFSiRyChdRgACa17vLkFh",
+      "dex": "pumpswap",
+      "name": "PIRATE / SOL",
+      "reserveUsd": 1182.4825,
+      "baseTokenAddress": "gzQXRwGRzfKLHfaV1f84QT7e5mt4vevu7MgacEfpump",
+      "createdAt": "2026-11-01T12:47:14Z"
+    },
+    {
+      "address": "4yihPGGfvXewgG2tmbjygTiQAaTHzUiwq9yuW7XFb3RV",
+      "dex": "pump-fun",
+      "name": "PIRATE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "gzQXRwGRzfKLHfaV1f84QT7e5mt4vevu7MgacEfpump",
+      "createdAt": "2026-11-01T12:34:41Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

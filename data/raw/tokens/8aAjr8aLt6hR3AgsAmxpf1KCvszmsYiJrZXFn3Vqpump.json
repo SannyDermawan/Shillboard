@@ -1,0 +1,30 @@
+{
+  "address": "8aAjr8aLt6hR3AgsAmxpf1KCvszmsYiJrZXFn3Vqpump",
+  "kind": "token",
+  "mint": "8aAjr8aLt6hR3AgsAmxpf1KCvszmsYiJrZXFn3Vqpump",
+  "meta": {
+    "address": "8aAjr8aLt6hR3AgsAmxpf1KCvszmsYiJrZXFn3Vqpump",
+    "name": "the white bull",
+    "symbol": "DIP",
+    "imageUrl": "https://assets.geckoterminal.com/5x93j82p0pyqct3m14sa2i6qoyu8"
+  },
+  "pools": [
+    {
+      "address": "AbqpQz16yWXsUUqdjaQrTnLrW9GHu941JVxcaHuh7mEy",
+      "dex": "pumpswap",
+      "name": "DIP / SOL",
+      "reserveUsd": 1284.5589,
+      "baseTokenAddress": "8aAjr8aLt6hR3AgsAmxpf1KCvszmsYiJrZXFn3Vqpump",
+      "createdAt": "2026-11-04T03:21:15Z"
+    },
+    {
+      "address": "H6DEr3CAuJue1FR2FpsvBeRSoRQfPuJwk2uv3rBuyhDg",
+      "dex": "pump-fun",
+      "name": "DIP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8aAjr8aLt6hR3AgsAmxpf1KCvszmsYiJrZXFn3Vqpump",
+      "createdAt": "2026-11-04T03:21:15Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,46 @@
+{
+  "address": "AgNyxjdT17R78aNCbooraENiJysDLNMZbZnPtRzpump",
+  "kind": "token",
+  "mint": "AgNyxjdT17R78aNCbooraENiJysDLNMZbZnPtRzpump",
+  "meta": {
+    "address": "AgNyxjdT17R78aNCbooraENiJysDLNMZbZnPtRzpump",
+    "name": "Stoa",
+    "symbol": "STOA",
+    "imageUrl": "https://assets.geckoterminal.com/kzzg7ukt8z9yz967twg4xwq3vsc3"
+  },
+  "pools": [
+    {
+      "address": "B9j7ThxPu2Rh9chaKBcSbGm4AzEGeasrqncLPNAtAytx",
+      "dex": "pumpswap",
+      "name": "STOA / SOL",
+      "reserveUsd": 1395.8416,
+      "baseTokenAddress": "AgNyxjdT17R78aNCbooraENiJysDLNMZbZnPtRzpump",
+      "createdAt": "2026-11-05T05:13:41Z"
+    },
+    {
+      "address": "99tUpuqpqKkfsGg8S21k1AHGje35hDdbxLLpWtJ1wFZb",
+      "dex": "pump-fun",
+      "name": "STOADOGE / STOA",
+      "reserveUsd": 126.3418,
+      "baseTokenAddress": "6cvvSKxYdv1TDW6NL4VMntnaVp7PLo8XvYjYJuy4pump",
+      "createdAt": "2026-11-05T05:33:27Z"
+    },
+    {
+      "address": "5RZggoUeyAwB7tPvUeZaREgC4YLd1NJWfkPj29FDCCQf",
+      "dex": "pump-fun",
+      "name": "STOACAT / STOA",
+      "reserveUsd": 66.6645,
+      "baseTokenAddress": "HybJT4VwEQdiQz1VMJmXLejasAZdr3aQdAJG6iNEpump",
+      "createdAt": "2026-11-05T05:07:53Z"
+    },
+    {
+      "address": "9FbX84xkeMnn5scp4EwdEbNTmG6wLwLaD9hxuHZP5hDc",
+      "dex": "pump-fun",
+      "name": "STOA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AgNyxjdT17R78aNCbooraENiJysDLNMZbZnPtRzpump",
+      "createdAt": "2026-11-05T04:45:37Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

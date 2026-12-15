@@ -1,0 +1,38 @@
+{
+  "address": "zTZC4AAXBg4j4CRoGzgVp6wuhJcNxbk4Ai4bgAxHzcE",
+  "kind": "token",
+  "mint": "zTZC4AAXBg4j4CRoGzgVp6wuhJcNxbk4Ai4bgAxHzcE",
+  "meta": {
+    "address": "zTZC4AAXBg4j4CRoGzgVp6wuhJcNxbk4Ai4bgAxHzcE",
+    "name": "RotTai",
+    "symbol": "รถไถ",
+    "imageUrl": "https://assets.geckoterminal.com/45d3a46lbp99yb1e871ayf9hsfxu"
+  },
+  "pools": [
+    {
+      "address": "8kM6MksKPMbYqgY6bQrs1N7RmtGc91ZtmcLYmguaTRhT",
+      "dex": "meteora-damm-v2",
+      "name": "รถไถ / SOL",
+      "reserveUsd": 0.0142,
+      "baseTokenAddress": "zTZC4AAXBg4j4CRoGzgVp6wuhJcNxbk4Ai4bgAxHzcE",
+      "createdAt": "2026-11-03T07:50:04Z"
+    },
+    {
+      "address": "4rCAR1D3yeQuvggobcBEBsVRyaeEt2gYaNK8u5uhwcF4",
+      "dex": "pumpswap",
+      "name": "รถไถ / SOL",
+      "reserveUsd": 5.65156625810855e-7,
+      "baseTokenAddress": "zTZC4AAXBg4j4CRoGzgVp6wuhJcNxbk4Ai4bgAxHzcE",
+      "createdAt": "2026-11-03T07:50:05Z"
+    },
+    {
+      "address": "HMXJsVfRfpzNxAsgq5K6xdrCVDRe1gR4wAX1bEqUziUm",
+      "dex": "meteora-dbc",
+      "name": "รถไถ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "zTZC4AAXBg4j4CRoGzgVp6wuhJcNxbk4Ai4bgAxHzcE",
+      "createdAt": "2026-11-03T07:50:04Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

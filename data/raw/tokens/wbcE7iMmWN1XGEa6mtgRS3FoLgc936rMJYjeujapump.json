@@ -1,0 +1,70 @@
+{
+  "address": "wbcE7iMmWN1XGEa6mtgRS3FoLgc936rMJYjeujapump",
+  "kind": "token",
+  "mint": "wbcE7iMmWN1XGEa6mtgRS3FoLgc936rMJYjeujapump",
+  "meta": {
+    "address": "wbcE7iMmWN1XGEa6mtgRS3FoLgc936rMJYjeujapump",
+    "name": "CLMFND",
+    "symbol": "CLMFND",
+    "imageUrl": "https://assets.geckoterminal.com/hnxui5ajbkruzuwsctqhkqj55kga"
+  },
+  "pools": [
+    {
+      "address": "7LANrQamVd2VuAAuvUCkJu19iwqLc3DeBwVHP18XsNmh",
+      "dex": "pumpswap",
+      "name": "CLMFND / SOL",
+      "reserveUsd": 1780.4005,
+      "baseTokenAddress": "wbcE7iMmWN1XGEa6mtgRS3FoLgc936rMJYjeujapump",
+      "createdAt": "2026-11-09T19:52:08Z"
+    },
+    {
+      "address": "3yZw3t8UAsLB2sN5oWny9BF5pQ69m8XyLrVysPRGouLq",
+      "dex": "pump-fun",
+      "name": "Mike / CLMFND",
+      "reserveUsd": 452.1161,
+      "baseTokenAddress": "2uc7DRJ4jM1oxFR8tKyPBSEUcVam5h7LzK9P8EEipump",
+      "createdAt": "2026-11-09T19:48:59Z"
+    },
+    {
+      "address": "DvDdLQ6kdATTwnGYohTB7aEt6HmuhRmCXQRc5yCTH8cR",
+      "dex": "pump-fun",
+      "name": "FM / CLMFND",
+      "reserveUsd": 360.4374,
+      "baseTokenAddress": "C98FrRcfHo3rzT9yEi1MfZ65CWxmTL6ddDvFoeqwpump",
+      "createdAt": "2026-11-09T20:21:28Z"
+    },
+    {
+      "address": "byhjL9QC3tJgPvRZkKWtNaZuZUpCkzDgNxsj8chPqTG",
+      "dex": "pump-fun",
+      "name": "CLMFNDCAT / CLMFND",
+      "reserveUsd": 255.4478,
+      "baseTokenAddress": "2SbDtEmBZmXzJx3rHAgvD2Mx6Qdbi13KRwdyUQFrpump",
+      "createdAt": "2026-11-10T12:49:03Z"
+    },
+    {
+      "address": "Go24DiwAXk3uWhVP9WJggwFRaS9u5DAC9mEUT5pKVsU",
+      "dex": "pump-fun",
+      "name": "CLMFND / CLMFND",
+      "reserveUsd": 194.9914,
+      "baseTokenAddress": "Ej8ByMeYoFDPxHkbxkmLzdVpvjas9tMrBoLuMwwfpump",
+      "createdAt": "2026-11-09T19:53:57Z"
+    },
+    {
+      "address": "6Gu7PsYUKhnm4Bns63J2TD91oGadQY3HcPJGmvciDvLd",
+      "dex": "meteora-damm-v2",
+      "name": "CLMFND / SOL",
+      "reserveUsd": 8.65451967616456e-8,
+      "baseTokenAddress": "wbcE7iMmWN1XGEa6mtgRS3FoLgc936rMJYjeujapump",
+      "createdAt": "2026-11-09T19:49:40Z"
+    },
+    {
+      "address": "8mspmVNCZKArzJCsbmb1oihBQ344pvY7reRRdkUVK1Kt",
+      "dex": "pump-fun",
+      "name": "CLMFND / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "wbcE7iMmWN1XGEa6mtgRS3FoLgc936rMJYjeujapump",
+      "createdAt": "2026-11-09T19:38:46Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

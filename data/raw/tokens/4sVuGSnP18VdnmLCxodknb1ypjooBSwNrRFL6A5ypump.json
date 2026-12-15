@@ -1,0 +1,30 @@
+{
+  "address": "4sVuGSnP18VdnmLCxodknb1ypjooBSwNrRFL6A5ypump",
+  "kind": "token",
+  "mint": "4sVuGSnP18VdnmLCxodknb1ypjooBSwNrRFL6A5ypump",
+  "meta": {
+    "address": "4sVuGSnP18VdnmLCxodknb1ypjooBSwNrRFL6A5ypump",
+    "name": "Tinkcoin",
+    "symbol": "Tink",
+    "imageUrl": "https://assets.geckoterminal.com/udnm9gaa73x0q9gqzzet4pmpvqm5"
+  },
+  "pools": [
+    {
+      "address": "ErmnTHSt5wYWvkJPe8hsU6aLdHbSRhb4Fgfci2Pd7KtQ",
+      "dex": "pumpswap",
+      "name": "Tink / SOL",
+      "reserveUsd": 1167.4529,
+      "baseTokenAddress": "4sVuGSnP18VdnmLCxodknb1ypjooBSwNrRFL6A5ypump",
+      "createdAt": "2026-12-15T16:23:06Z"
+    },
+    {
+      "address": "BFnT7MyoupXNpoLcYPLaJyHMpX5txyq5EYrpMFANSn9b",
+      "dex": "pump-fun",
+      "name": "Tink / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4sVuGSnP18VdnmLCxodknb1ypjooBSwNrRFL6A5ypump",
+      "createdAt": "2026-12-15T16:18:10Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

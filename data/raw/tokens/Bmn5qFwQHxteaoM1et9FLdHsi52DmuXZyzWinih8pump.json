@@ -1,0 +1,30 @@
+{
+  "address": "Bmn5qFwQHxteaoM1et9FLdHsi52DmuXZyzWinih8pump",
+  "kind": "token",
+  "mint": "Bmn5qFwQHxteaoM1et9FLdHsi52DmuXZyzWinih8pump",
+  "meta": {
+    "address": "Bmn5qFwQHxteaoM1et9FLdHsi52DmuXZyzWinih8pump",
+    "name": "LifeVal",
+    "symbol": "LIFEVAL",
+    "imageUrl": "https://assets.geckoterminal.com/c8e3qh9gvjf98repc266v24hft1j"
+  },
+  "pools": [
+    {
+      "address": "BHWHjafcQByvhxWvdigiNWvrsTz919RzgDaSBkBnBSMn",
+      "dex": "pumpswap",
+      "name": "LIFEVAL / SOL",
+      "reserveUsd": 2022.708,
+      "baseTokenAddress": "Bmn5qFwQHxteaoM1et9FLdHsi52DmuXZyzWinih8pump",
+      "createdAt": "2026-11-03T06:24:07Z"
+    },
+    {
+      "address": "DVdVak7rApEj2JMgUnzPSCa9yAysq5TNqM3qqEuiEjsH",
+      "dex": "pump-fun",
+      "name": "LIFEVAL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Bmn5qFwQHxteaoM1et9FLdHsi52DmuXZyzWinih8pump",
+      "createdAt": "2026-11-03T06:24:07Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

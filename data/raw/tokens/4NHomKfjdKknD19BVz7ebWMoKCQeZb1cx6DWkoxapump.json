@@ -1,0 +1,30 @@
+{
+  "address": "4NHomKfjdKknD19BVz7ebWMoKCQeZb1cx6DWkoxapump",
+  "kind": "token",
+  "mint": "4NHomKfjdKknD19BVz7ebWMoKCQeZb1cx6DWkoxapump",
+  "meta": {
+    "address": "4NHomKfjdKknD19BVz7ebWMoKCQeZb1cx6DWkoxapump",
+    "name": "Root",
+    "symbol": "Root",
+    "imageUrl": "https://assets.geckoterminal.com/j2k02fo6n0r7mj2k02jwude89t91"
+  },
+  "pools": [
+    {
+      "address": "CfYkUnJbFWHRDqbJ2H8EhSrdynFb7fPcDZjCPeZxQtNV",
+      "dex": "pumpswap",
+      "name": "Root / SOL",
+      "reserveUsd": 1116.1088,
+      "baseTokenAddress": "4NHomKfjdKknD19BVz7ebWMoKCQeZb1cx6DWkoxapump",
+      "createdAt": "2026-11-04T22:12:32Z"
+    },
+    {
+      "address": "25nQFHXDHNW5QMQvGsLehNKhZYycZiyPH2Ziq1uwDtN2",
+      "dex": "pump-fun",
+      "name": "Root / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4NHomKfjdKknD19BVz7ebWMoKCQeZb1cx6DWkoxapump",
+      "createdAt": "2026-11-04T21:41:19Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

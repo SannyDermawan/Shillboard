@@ -1,0 +1,54 @@
+{
+  "address": "8hzQwmdpmNkXGBTnP9kmd2Tx8zg3cSAz9Y6AFdbxpump",
+  "kind": "token",
+  "mint": "8hzQwmdpmNkXGBTnP9kmd2Tx8zg3cSAz9Y6AFdbxpump",
+  "meta": {
+    "address": "8hzQwmdpmNkXGBTnP9kmd2Tx8zg3cSAz9Y6AFdbxpump",
+    "name": "Tolls",
+    "symbol": "TOLLS",
+    "imageUrl": "https://assets.geckoterminal.com/ed814kqd6y2vgks5ux0ocq86g9v7"
+  },
+  "pools": [
+    {
+      "address": "4qYHKxE6ezSNBgV97NuprE7pLYkv13mR4E63P5SDrMNc",
+      "dex": "pumpswap",
+      "name": "TOLLS / SOL",
+      "reserveUsd": 1611.7943,
+      "baseTokenAddress": "8hzQwmdpmNkXGBTnP9kmd2Tx8zg3cSAz9Y6AFdbxpump",
+      "createdAt": "2026-11-05T18:31:11Z"
+    },
+    {
+      "address": "AQ63qpEk7WRxMAQrYnfHFiibFJhi7yz2gbrQnXNSJdLC",
+      "dex": "pump-fun",
+      "name": "TCAT / TOLLS",
+      "reserveUsd": 163.4851,
+      "baseTokenAddress": "Bha34vD7xVYgxxYm7qPfasfqk2sijwCoV9ji2AFBpump",
+      "createdAt": "2026-11-05T18:35:10Z"
+    },
+    {
+      "address": "GXxzmPGU5L4V2AQzw77Ed3LGdVY3ZE9cyL7zVnRNXEs2",
+      "dex": "pump-fun",
+      "name": "tollscat / TOLLS",
+      "reserveUsd": 45.1229,
+      "baseTokenAddress": "94hFPW47vEaw1HikgYMrR5zQ2ScnZ1ESt92zCdQ1pump",
+      "createdAt": "2026-11-05T18:34:29Z"
+    },
+    {
+      "address": "FMGWHBNNTEdXa7wjAkKjCtJZUwK1EXxU3zrJZNkZd7kL",
+      "dex": "meteora-damm-v2",
+      "name": "TOLLS / SOL",
+      "reserveUsd": 0.00000135748469846512,
+      "baseTokenAddress": "8hzQwmdpmNkXGBTnP9kmd2Tx8zg3cSAz9Y6AFdbxpump",
+      "createdAt": "2026-11-05T18:31:51Z"
+    },
+    {
+      "address": "FPKRESkmuu35JX7VddBzEvT1uaMJcHGaCcxoJDWgHxoo",
+      "dex": "pump-fun",
+      "name": "TOLLS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8hzQwmdpmNkXGBTnP9kmd2Tx8zg3cSAz9Y6AFdbxpump",
+      "createdAt": "2026-11-05T18:30:59Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

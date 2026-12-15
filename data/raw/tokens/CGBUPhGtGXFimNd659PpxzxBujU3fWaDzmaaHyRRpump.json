@@ -1,0 +1,30 @@
+{
+  "address": "CGBUPhGtGXFimNd659PpxzxBujU3fWaDzmaaHyRRpump",
+  "kind": "token",
+  "mint": "CGBUPhGtGXFimNd659PpxzxBujU3fWaDzmaaHyRRpump",
+  "meta": {
+    "address": "CGBUPhGtGXFimNd659PpxzxBujU3fWaDzmaaHyRRpump",
+    "name": "HolyBear",
+    "symbol": "HolyBear",
+    "imageUrl": "https://assets.geckoterminal.com/gk8s002g6goe39o1yvvhx17blq4i"
+  },
+  "pools": [
+    {
+      "address": "DaEdFqJBTbaPWaPPUmFrt6mGiAvR2fb79HmaNeDev1iA",
+      "dex": "pumpswap",
+      "name": "HolyBear / SOL",
+      "reserveUsd": 1241.9578,
+      "baseTokenAddress": "CGBUPhGtGXFimNd659PpxzxBujU3fWaDzmaaHyRRpump",
+      "createdAt": "2026-12-08T03:43:02Z"
+    },
+    {
+      "address": "h34NYT8CHEkdFHrHXYnS61KWuK4e68VPyowTEjX6DkX",
+      "dex": "pump-fun",
+      "name": "HolyBear / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CGBUPhGtGXFimNd659PpxzxBujU3fWaDzmaaHyRRpump",
+      "createdAt": "2026-12-08T03:40:56Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

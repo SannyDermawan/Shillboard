@@ -1,0 +1,30 @@
+{
+  "address": "BxkiHyVnKMPekmrEYDEo8MEu1arMy2dHsSQKmSLJHeLi",
+  "kind": "token",
+  "mint": "BxkiHyVnKMPekmrEYDEo8MEu1arMy2dHsSQKmSLJHeLi",
+  "meta": {
+    "address": "BxkiHyVnKMPekmrEYDEo8MEu1arMy2dHsSQKmSLJHeLi",
+    "name": "The Persistent Pеnguin",
+    "symbol": "PENGUIN",
+    "imageUrl": "https://assets.geckoterminal.com/3jyl8olxpa1th8uga0o73mmo4gsl"
+  },
+  "pools": [
+    {
+      "address": "81iigxpW5UCeGeg9UzDUM7tfYJA729eZ8AFLyNjgvUJ8",
+      "dex": "pumpswap",
+      "name": "PENGUIN / SOL",
+      "reserveUsd": 1545.0301,
+      "baseTokenAddress": "BxkiHyVnKMPekmrEYDEo8MEu1arMy2dHsSQKmSLJHeLi",
+      "createdAt": "2026-12-08T15:55:08Z"
+    },
+    {
+      "address": "8DB6sKbEmEN71CuTETy9K9YZm92ZRQRze3GSS924K3GE",
+      "dex": "pump-fun",
+      "name": "PENGUIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BxkiHyVnKMPekmrEYDEo8MEu1arMy2dHsSQKmSLJHeLi",
+      "createdAt": "2026-12-08T11:43:37Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "8TYbrEjAYUk5J5kMZtzQpmDnSCmUoY1r7eCYuZXApump",
+  "kind": "token",
+  "mint": "8TYbrEjAYUk5J5kMZtzQpmDnSCmUoY1r7eCYuZXApump",
+  "meta": {
+    "address": "8TYbrEjAYUk5J5kMZtzQpmDnSCmUoY1r7eCYuZXApump",
+    "name": "Never deleting this app",
+    "symbol": "NDTA",
+    "imageUrl": "https://assets.geckoterminal.com/tfekbk062ig8hd05zxq69coflos0"
+  },
+  "pools": [
+    {
+      "address": "6Tia9NH59se86prXomYMLVP25vabZnJmjJboHXTdMdkx",
+      "dex": "pumpswap",
+      "name": "NDTA / SOL",
+      "reserveUsd": 1481.7546,
+      "baseTokenAddress": "8TYbrEjAYUk5J5kMZtzQpmDnSCmUoY1r7eCYuZXApump",
+      "createdAt": "2026-11-06T20:21:14Z"
+    },
+    {
+      "address": "9C8H4qdwAGhzrAxAzYfvtAztMT5SBAuuQ2YMwxPvkqqQ",
+      "dex": "pump-fun",
+      "name": "NDTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8TYbrEjAYUk5J5kMZtzQpmDnSCmUoY1r7eCYuZXApump",
+      "createdAt": "2026-11-06T20:18:02Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

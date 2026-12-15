@@ -1,0 +1,38 @@
+{
+  "address": "XfqdPMC8sQdRcP1br8ngZU8rszp2pqbC8mmJDGhpump",
+  "kind": "token",
+  "mint": "XfqdPMC8sQdRcP1br8ngZU8rszp2pqbC8mmJDGhpump",
+  "meta": {
+    "address": "XfqdPMC8sQdRcP1br8ngZU8rszp2pqbC8mmJDGhpump",
+    "name": "rat poison squared",
+    "symbol": "BITCOIN",
+    "imageUrl": "https://assets.geckoterminal.com/c3rp4he13tzzrd37x8i2m92o9oer"
+  },
+  "pools": [
+    {
+      "address": "4z4L8wuRspt7xsxERiCT9nYMWGyf4ce6gZCJmYoLkeAz",
+      "dex": "pumpswap",
+      "name": "BITCOIN / SOL",
+      "reserveUsd": 1266.6628,
+      "baseTokenAddress": "XfqdPMC8sQdRcP1br8ngZU8rszp2pqbC8mmJDGhpump",
+      "createdAt": "2026-12-04T19:56:53Z"
+    },
+    {
+      "address": "AFgji9aZMCcwF4s9n4TbedW9eoEDGbKN7VhcrZ4jjPJf",
+      "dex": "meteora-damm-v2",
+      "name": "BITCOIN / SOL",
+      "reserveUsd": 2.85580337223342e-7,
+      "baseTokenAddress": "XfqdPMC8sQdRcP1br8ngZU8rszp2pqbC8mmJDGhpump",
+      "createdAt": "2026-12-04T19:59:14Z"
+    },
+    {
+      "address": "W3vr2BZK8SdoPUjDcmPgffxMuZNAT4Pp2AeJymtT782",
+      "dex": "pump-fun",
+      "name": "BITCOIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "XfqdPMC8sQdRcP1br8ngZU8rszp2pqbC8mmJDGhpump",
+      "createdAt": "2026-12-04T19:55:08Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

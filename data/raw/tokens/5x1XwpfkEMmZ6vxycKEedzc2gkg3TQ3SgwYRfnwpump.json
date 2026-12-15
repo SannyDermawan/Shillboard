@@ -1,0 +1,30 @@
+{
+  "address": "5x1XwpfkEMmZ6vxycKEedzc2gkg3TQ3SgwYRfnwpump",
+  "kind": "token",
+  "mint": "5x1XwpfkEMmZ6vxycKEedzc2gkg3TQ3SgwYRfnwpump",
+  "meta": {
+    "address": "5x1XwpfkEMmZ6vxycKEedzc2gkg3TQ3SgwYRfnwpump",
+    "name": "Snack Patrol",
+    "symbol": "SNACKK9",
+    "imageUrl": "https://assets.geckoterminal.com/0f2v85v4az7sa8j0x6vfjtrztaek"
+  },
+  "pools": [
+    {
+      "address": "9pFq66ySSQGvPAUtxZkYRdx6vZA3GqKvJJR6akesoKtJ",
+      "dex": "pumpswap",
+      "name": "SNACKK9 / SOL",
+      "reserveUsd": 1162.1365,
+      "baseTokenAddress": "5x1XwpfkEMmZ6vxycKEedzc2gkg3TQ3SgwYRfnwpump",
+      "createdAt": "2026-12-08T17:57:56Z"
+    },
+    {
+      "address": "3YsKCiUyVKfnb7SddpXHfybK1Rz8zZu3nnxPvHbzEQ2o",
+      "dex": "pump-fun",
+      "name": "SNACKK9 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5x1XwpfkEMmZ6vxycKEedzc2gkg3TQ3SgwYRfnwpump",
+      "createdAt": "2026-12-08T17:46:27Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

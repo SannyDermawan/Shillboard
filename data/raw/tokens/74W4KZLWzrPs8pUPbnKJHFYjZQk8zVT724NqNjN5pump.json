@@ -1,0 +1,30 @@
+{
+  "address": "74W4KZLWzrPs8pUPbnKJHFYjZQk8zVT724NqNjN5pump",
+  "kind": "token",
+  "mint": "74W4KZLWzrPs8pUPbnKJHFYjZQk8zVT724NqNjN5pump",
+  "meta": {
+    "address": "74W4KZLWzrPs8pUPbnKJHFYjZQk8zVT724NqNjN5pump",
+    "name": "Qianwen",
+    "symbol": "QWEN",
+    "imageUrl": "https://assets.geckoterminal.com/8mq7warfpde4m65hiqh3cpnlnj7z"
+  },
+  "pools": [
+    {
+      "address": "Euv7pmrBX5UxL2JNvvzowg8iMkyggWxMRPn1NmCWCEZp",
+      "dex": "pumpswap",
+      "name": "QWEN / SOL",
+      "reserveUsd": 1601.4546,
+      "baseTokenAddress": "74W4KZLWzrPs8pUPbnKJHFYjZQk8zVT724NqNjN5pump",
+      "createdAt": "2026-11-02T14:54:13Z"
+    },
+    {
+      "address": "8qtYDjn3DPcHCnMqGx3m3MeP8WVkmxtc4XaJgygckhz6",
+      "dex": "pump-fun",
+      "name": "QWEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "74W4KZLWzrPs8pUPbnKJHFYjZQk8zVT724NqNjN5pump",
+      "createdAt": "2026-11-02T14:54:13Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

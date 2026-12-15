@@ -1,0 +1,30 @@
+{
+  "address": "EiYnLUuc8ondojNx7aBBq6gcrYESop3qe6fXHnswpump",
+  "kind": "token",
+  "mint": "EiYnLUuc8ondojNx7aBBq6gcrYESop3qe6fXHnswpump",
+  "meta": {
+    "address": "EiYnLUuc8ondojNx7aBBq6gcrYESop3qe6fXHnswpump",
+    "name": "voicecat",
+    "symbol": "VC",
+    "imageUrl": "https://assets.geckoterminal.com/zacxoj6penzhv703lf4b74ssrkem"
+  },
+  "pools": [
+    {
+      "address": "7Cfbnr2CuXHxuVJv3w7Epae2LKkMQdh3joXy4g6H8QQK",
+      "dex": "pumpswap",
+      "name": "VC / PUMP",
+      "reserveUsd": 1814.2696,
+      "baseTokenAddress": "EiYnLUuc8ondojNx7aBBq6gcrYESop3qe6fXHnswpump",
+      "createdAt": "2026-11-05T21:43:33Z"
+    },
+    {
+      "address": "AK5Rv71E6JV8PLaZhhvEdnY6wNWyTh2oMDvvuNTLht4o",
+      "dex": "pump-fun",
+      "name": "VC / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EiYnLUuc8ondojNx7aBBq6gcrYESop3qe6fXHnswpump",
+      "createdAt": "2026-11-05T21:19:04Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

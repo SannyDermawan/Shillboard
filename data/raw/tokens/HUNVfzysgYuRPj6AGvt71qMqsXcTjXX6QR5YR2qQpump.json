@@ -1,0 +1,70 @@
+{
+  "address": "HUNVfzysgYuRPj6AGvt71qMqsXcTjXX6QR5YR2qQpump",
+  "kind": "token",
+  "mint": "HUNVfzysgYuRPj6AGvt71qMqsXcTjXX6QR5YR2qQpump",
+  "meta": {
+    "address": "HUNVfzysgYuRPj6AGvt71qMqsXcTjXX6QR5YR2qQpump",
+    "name": "The Quantum",
+    "symbol": "MUSK",
+    "imageUrl": "https://assets.geckoterminal.com/1ddznfvni29ujsbldimsecr4aocz"
+  },
+  "pools": [
+    {
+      "address": "655RvwyiXb9iGnDBBkZw1ZRPoiUBiNoBq2qf2RYHfWNf",
+      "dex": "pump-fun",
+      "name": "MUSK / WBTC",
+      "reserveUsd": 8028.4211,
+      "baseTokenAddress": "HUNVfzysgYuRPj6AGvt71qMqsXcTjXX6QR5YR2qQpump",
+      "createdAt": "2026-12-04T10:35:34Z"
+    },
+    {
+      "address": "B96gPafxi878tVrD7PYzyCDMTNRY5N1VtDjeg8WeiFjA",
+      "dex": "pumpswap",
+      "name": "MUSK / WBTC",
+      "reserveUsd": 2865.6201,
+      "baseTokenAddress": "HUNVfzysgYuRPj6AGvt71qMqsXcTjXX6QR5YR2qQpump",
+      "createdAt": "2026-12-04T10:43:22Z"
+    },
+    {
+      "address": "7fvvKqFfjzTh85auHV53vVpF4Wv8bqaYj6N7PkRTGMaf",
+      "dex": "pump-fun",
+      "name": "MERT / MUSK",
+      "reserveUsd": 479.37,
+      "baseTokenAddress": "6A4Vu1YkXHzNsp5XHnLdSsrMq2etiapPi9XGjgGC9bLs",
+      "createdAt": "2026-12-04T10:48:38Z"
+    },
+    {
+      "address": "2Ju9qWggJf9S4htwtgWzEhPrdB7UatubQoqT4dcNk9h2",
+      "dex": "pump-fun",
+      "name": "MERT / MUSK",
+      "reserveUsd": 123.2127,
+      "baseTokenAddress": "9t1gtdfqdakNcsUwLfNXP8fZ8iQptFrQ3zxEwPs1pump",
+      "createdAt": "2026-12-04T10:45:48Z"
+    },
+    {
+      "address": "7fsypwBFRZhU5E5NRxj4EwA79w1KooDZWHgx5BYJtEGS",
+      "dex": "meteora",
+      "name": "MUSK / SOL",
+      "reserveUsd": 9.837,
+      "baseTokenAddress": "HUNVfzysgYuRPj6AGvt71qMqsXcTjXX6QR5YR2qQpump",
+      "createdAt": "2026-12-04T10:47:15Z"
+    },
+    {
+      "address": "FDVkVNNU26foWPhrGxkMnUKiPRJuhwg3pYnokdUjiRvT",
+      "dex": "meteora-dlmm-pro",
+      "name": "MUSK / SOL",
+      "reserveUsd": 4.7495,
+      "baseTokenAddress": "HUNVfzysgYuRPj6AGvt71qMqsXcTjXX6QR5YR2qQpump",
+      "createdAt": "2026-12-04T10:46:57Z"
+    },
+    {
+      "address": "6PhYkbnP95eachAjC1DhezmMQXHL7hcbY9WjsW7npCSe",
+      "dex": "meteora-damm-v2",
+      "name": "MUSK / SOL",
+      "reserveUsd": 5.42717350436425e-7,
+      "baseTokenAddress": "HUNVfzysgYuRPj6AGvt71qMqsXcTjXX6QR5YR2qQpump",
+      "createdAt": "2026-12-04T10:45:06Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

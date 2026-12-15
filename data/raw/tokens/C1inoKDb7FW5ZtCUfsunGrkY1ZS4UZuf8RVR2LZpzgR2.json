@@ -1,0 +1,38 @@
+{
+  "address": "C1inoKDb7FW5ZtCUfsunGrkY1ZS4UZuf8RVR2LZpzgR2",
+  "kind": "token",
+  "mint": "C1inoKDb7FW5ZtCUfsunGrkY1ZS4UZuf8RVR2LZpzgR2",
+  "meta": {
+    "address": "C1inoKDb7FW5ZtCUfsunGrkY1ZS4UZuf8RVR2LZpzgR2",
+    "name": "275X",
+    "symbol": "275X",
+    "imageUrl": "https://assets.geckoterminal.com/5ukr81ji0dplqbnbqdg174bhrcwv"
+  },
+  "pools": [
+    {
+      "address": "E8xUS2yJEFAXVuAX9QzNtKfztu1x7z2F3E3BnyK4MbSt",
+      "dex": "pumpswap",
+      "name": "275X / SOL",
+      "reserveUsd": 1264.5805,
+      "baseTokenAddress": "C1inoKDb7FW5ZtCUfsunGrkY1ZS4UZuf8RVR2LZpzgR2",
+      "createdAt": "2026-12-06T22:34:32Z"
+    },
+    {
+      "address": "4krkW8mbWEAFHPcrPBq2BLZtKJbtsxjoWqJdLw5FJoxm",
+      "dex": "meteora-damm-v2",
+      "name": "275X / SOL",
+      "reserveUsd": 0.00000573723791065283,
+      "baseTokenAddress": "C1inoKDb7FW5ZtCUfsunGrkY1ZS4UZuf8RVR2LZpzgR2",
+      "createdAt": "2026-12-06T22:38:47Z"
+    },
+    {
+      "address": "FbcK1Wxz7DH2mPk4BMZbrbKc4xnaWgV2F1dMHtAEYehq",
+      "dex": "pump-fun",
+      "name": "275X / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "C1inoKDb7FW5ZtCUfsunGrkY1ZS4UZuf8RVR2LZpzgR2",
+      "createdAt": "2026-12-06T22:29:37Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

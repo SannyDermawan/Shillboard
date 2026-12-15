@@ -1,0 +1,30 @@
+{
+  "address": "5SvZ9T92BC1vhjAko7un8sZ25noMHgidP7CSQAdZLsbP",
+  "kind": "token",
+  "mint": "5SvZ9T92BC1vhjAko7un8sZ25noMHgidP7CSQAdZLsbP",
+  "meta": {
+    "address": "5SvZ9T92BC1vhjAko7un8sZ25noMHgidP7CSQAdZLsbP",
+    "name": "STANKS",
+    "symbol": "STANKS",
+    "imageUrl": "https://assets.geckoterminal.com/gxn2pmxo9tda9bhwt8v3jjd0sz0a"
+  },
+  "pools": [
+    {
+      "address": "GJbcd1t47azRn8xDy8fRQBCA6uJqeZCSnfJPYpYc2XFe",
+      "dex": "pumpswap",
+      "name": "STANKS / SOL",
+      "reserveUsd": 1157.0183,
+      "baseTokenAddress": "5SvZ9T92BC1vhjAko7un8sZ25noMHgidP7CSQAdZLsbP",
+      "createdAt": "2026-11-03T16:32:47Z"
+    },
+    {
+      "address": "EYUSCZ43pCsRh411s7YchQ4cMeND45FENJLngtyCzhGF",
+      "dex": "pump-fun",
+      "name": "STANKS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5SvZ9T92BC1vhjAko7un8sZ25noMHgidP7CSQAdZLsbP",
+      "createdAt": "2026-11-03T16:30:42Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

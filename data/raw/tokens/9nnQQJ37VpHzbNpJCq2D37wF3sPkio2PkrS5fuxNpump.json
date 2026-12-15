@@ -1,0 +1,38 @@
+{
+  "address": "9nnQQJ37VpHzbNpJCq2D37wF3sPkio2PkrS5fuxNpump",
+  "kind": "token",
+  "mint": "9nnQQJ37VpHzbNpJCq2D37wF3sPkio2PkrS5fuxNpump",
+  "meta": {
+    "address": "9nnQQJ37VpHzbNpJCq2D37wF3sPkio2PkrS5fuxNpump",
+    "name": "Face 2 Face",
+    "symbol": "F2F",
+    "imageUrl": "https://assets.geckoterminal.com/ccguug3hwxtfr3cmxpglfxdakq6f"
+  },
+  "pools": [
+    {
+      "address": "GDpxwQUCrY4dmjzL1Gx5y2PWhh6ByjKpzWxoXdRYo6LU",
+      "dex": "pumpswap",
+      "name": "F2F / SOL",
+      "reserveUsd": 7050.8838,
+      "baseTokenAddress": "9nnQQJ37VpHzbNpJCq2D37wF3sPkio2PkrS5fuxNpump",
+      "createdAt": "2026-12-15T15:09:50Z"
+    },
+    {
+      "address": "DagzqXc1X3mjReYDwP3MM8T2MWJYBekpFHcfAd81ax6k",
+      "dex": "meteora-damm-v2",
+      "name": "F2F / LPPP",
+      "reserveUsd": 23.4507,
+      "baseTokenAddress": "9nnQQJ37VpHzbNpJCq2D37wF3sPkio2PkrS5fuxNpump",
+      "createdAt": "2026-12-15T14:08:22Z"
+    },
+    {
+      "address": "DZ6dK74vk9ogJiCdG1PEptcPn95nWH1MKdZaa3k7V53T",
+      "dex": "pump-fun",
+      "name": "F2F / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9nnQQJ37VpHzbNpJCq2D37wF3sPkio2PkrS5fuxNpump",
+      "createdAt": "2026-12-15T12:01:45Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

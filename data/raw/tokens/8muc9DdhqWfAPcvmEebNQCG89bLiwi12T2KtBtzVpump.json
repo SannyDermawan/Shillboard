@@ -1,0 +1,46 @@
+{
+  "address": "8muc9DdhqWfAPcvmEebNQCG89bLiwi12T2KtBtzVpump",
+  "kind": "token",
+  "mint": "8muc9DdhqWfAPcvmEebNQCG89bLiwi12T2KtBtzVpump",
+  "meta": {
+    "address": "8muc9DdhqWfAPcvmEebNQCG89bLiwi12T2KtBtzVpump",
+    "name": "Anon Voyage",
+    "symbol": "ANONVOYAGE",
+    "imageUrl": "https://assets.geckoterminal.com/r98o45g4qkohg57vme2e0vvmknjq"
+  },
+  "pools": [
+    {
+      "address": "2Yx74Z677vrMWJn4QNm9AQThbxQi1DSXRYSiFk4RSMmA",
+      "dex": "pumpswap",
+      "name": "ANONVOYAGE / SOL",
+      "reserveUsd": 1931.8652,
+      "baseTokenAddress": "8muc9DdhqWfAPcvmEebNQCG89bLiwi12T2KtBtzVpump",
+      "createdAt": "2026-11-03T13:41:39Z"
+    },
+    {
+      "address": "9LzY5ekqHKrcV3bn7H7J1oBSuVJBwHc5UF8XxC3DDCUg",
+      "dex": "orca",
+      "name": "ANONVOYAGE / SOL",
+      "reserveUsd": 43.4618,
+      "baseTokenAddress": "8muc9DdhqWfAPcvmEebNQCG89bLiwi12T2KtBtzVpump",
+      "createdAt": "2026-11-03T20:33:44Z"
+    },
+    {
+      "address": "EdcW7DiukGRVovbwFQiDhffzfoHuh2Rs6T3io3oLnjX3",
+      "dex": "orca",
+      "name": "ANONVOYAGE / USD1",
+      "reserveUsd": 5.49,
+      "baseTokenAddress": "8muc9DdhqWfAPcvmEebNQCG89bLiwi12T2KtBtzVpump",
+      "createdAt": "2026-11-03T15:24:47Z"
+    },
+    {
+      "address": "2XEniTwPPBfX8WGHxPaSjoDXVKff9uc7gkUS1PyPcjCr",
+      "dex": "pump-fun",
+      "name": "ANONVOYAGE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8muc9DdhqWfAPcvmEebNQCG89bLiwi12T2KtBtzVpump",
+      "createdAt": "2026-11-03T13:41:39Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

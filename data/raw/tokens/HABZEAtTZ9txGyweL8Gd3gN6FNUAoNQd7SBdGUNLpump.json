@@ -1,0 +1,30 @@
+{
+  "address": "HABZEAtTZ9txGyweL8Gd3gN6FNUAoNQd7SBdGUNLpump",
+  "kind": "token",
+  "mint": "HABZEAtTZ9txGyweL8Gd3gN6FNUAoNQd7SBdGUNLpump",
+  "meta": {
+    "address": "HABZEAtTZ9txGyweL8Gd3gN6FNUAoNQd7SBdGUNLpump",
+    "name": "Solana Stimmy",
+    "symbol": "Stimmy",
+    "imageUrl": "https://assets.geckoterminal.com/zlee1wdp7bhf0jvdp2gi1rxkpvr3"
+  },
+  "pools": [
+    {
+      "address": "GYnYaceY6VGnNHWhyYybRTNCFc9eV2LB6CrDkFxqz3vB",
+      "dex": "pumpswap",
+      "name": "Stimmy / SOL",
+      "reserveUsd": 1159.515,
+      "baseTokenAddress": "HABZEAtTZ9txGyweL8Gd3gN6FNUAoNQd7SBdGUNLpump",
+      "createdAt": "2026-12-09T20:17:36Z"
+    },
+    {
+      "address": "94HGnhrBDQWC3KaJBzWweweNiEggfs4J7MRJTyrDjKev",
+      "dex": "pump-fun",
+      "name": "Stimmy / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HABZEAtTZ9txGyweL8Gd3gN6FNUAoNQd7SBdGUNLpump",
+      "createdAt": "2026-12-09T20:13:49Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

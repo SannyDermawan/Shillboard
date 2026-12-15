@@ -1,0 +1,30 @@
+{
+  "address": "4MNdQw5iYUZfuCT7pRq99YtAXLXbpu2xTXsfT7pFpump",
+  "kind": "token",
+  "mint": "4MNdQw5iYUZfuCT7pRq99YtAXLXbpu2xTXsfT7pFpump",
+  "meta": {
+    "address": "4MNdQw5iYUZfuCT7pRq99YtAXLXbpu2xTXsfT7pFpump",
+    "name": "Bawsaqs",
+    "symbol": "BAWSAQS",
+    "imageUrl": "https://assets.geckoterminal.com/f0r3tm6pbexofryqj4bofmmgvp1e"
+  },
+  "pools": [
+    {
+      "address": "31CeDFViDJUVgwZqKgitTCMi9yQr7a1uuGjxA5cqTPj6",
+      "dex": "meteora-damm-v2",
+      "name": "BAWSAQS / SOL",
+      "reserveUsd": 0.00000104388365462281,
+      "baseTokenAddress": "4MNdQw5iYUZfuCT7pRq99YtAXLXbpu2xTXsfT7pFpump",
+      "createdAt": "2026-11-03T05:03:33Z"
+    },
+    {
+      "address": "6E7nVH6pzFU2ZZK4SVuygtx9QRHv2mivSr4YtLf73F8i",
+      "dex": "pump-fun",
+      "name": "BAWSAQS / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4MNdQw5iYUZfuCT7pRq99YtAXLXbpu2xTXsfT7pFpump",
+      "createdAt": "2026-11-03T02:03:50Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

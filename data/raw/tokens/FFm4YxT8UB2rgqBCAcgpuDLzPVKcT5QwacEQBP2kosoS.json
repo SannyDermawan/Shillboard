@@ -1,0 +1,38 @@
+{
+  "address": "FFm4YxT8UB2rgqBCAcgpuDLzPVKcT5QwacEQBP2kosoS",
+  "kind": "token",
+  "mint": "FFm4YxT8UB2rgqBCAcgpuDLzPVKcT5QwacEQBP2kosoS",
+  "meta": {
+    "address": "FFm4YxT8UB2rgqBCAcgpuDLzPVKcT5QwacEQBP2kosoS",
+    "name": "Chief Troll Officer",
+    "symbol": "CTO",
+    "imageUrl": "https://assets.geckoterminal.com/j41ylugyc0mofe66qfljvqter9it"
+  },
+  "pools": [
+    {
+      "address": "BfuWJBnf8Q6S6SCeQwJagTxPSCgpjkfnqFC9V36D1Q7a",
+      "dex": "pumpswap",
+      "name": "CTO / SOL",
+      "reserveUsd": 0.0461523353182706,
+      "baseTokenAddress": "FFm4YxT8UB2rgqBCAcgpuDLzPVKcT5QwacEQBP2kosoS",
+      "createdAt": "2026-11-01T06:40:02Z"
+    },
+    {
+      "address": "ANaUPzDvZmX1jMrNzHwisLiGfo4EsqdHAakS1oV3Bque",
+      "dex": "meteora-damm-v2",
+      "name": "CTO / SOL",
+      "reserveUsd": 0.0143,
+      "baseTokenAddress": "FFm4YxT8UB2rgqBCAcgpuDLzPVKcT5QwacEQBP2kosoS",
+      "createdAt": "2026-11-01T06:40:01Z"
+    },
+    {
+      "address": "Bsd7uDwtGR2VrY2K4gy1j4Vi62gj5j7BfiWrx5G6VFaz",
+      "dex": "meteora-dbc",
+      "name": "CTO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FFm4YxT8UB2rgqBCAcgpuDLzPVKcT5QwacEQBP2kosoS",
+      "createdAt": "2026-11-01T06:40:01Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

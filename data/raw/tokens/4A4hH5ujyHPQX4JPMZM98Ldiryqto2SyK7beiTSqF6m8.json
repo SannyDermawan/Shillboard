@@ -1,0 +1,30 @@
+{
+  "address": "4A4hH5ujyHPQX4JPMZM98Ldiryqto2SyK7beiTSqF6m8",
+  "kind": "token",
+  "mint": "4A4hH5ujyHPQX4JPMZM98Ldiryqto2SyK7beiTSqF6m8",
+  "meta": {
+    "address": "4A4hH5ujyHPQX4JPMZM98Ldiryqto2SyK7beiTSqF6m8",
+    "name": "Fiat Inu",
+    "symbol": "FI",
+    "imageUrl": "https://assets.geckoterminal.com/baf66gbl8rxzhd4flos76cs537j0"
+  },
+  "pools": [
+    {
+      "address": "6Y4Tc2TbKw77h7kY7nvo73h12XFaCo1QDUVewuLq5jeu",
+      "dex": "pump-fun",
+      "name": "FI / USDC",
+      "reserveUsd": 3367.3992,
+      "baseTokenAddress": "4A4hH5ujyHPQX4JPMZM98Ldiryqto2SyK7beiTSqF6m8",
+      "createdAt": "2026-12-04T20:27:29Z"
+    },
+    {
+      "address": "CzkmPjV6mpxA1Kqom5tQEQCApisYKUoDKaZqGJGUGNY6",
+      "dex": "meteora-damm-v2",
+      "name": "FI / SOL",
+      "reserveUsd": 8.55693491931839e-7,
+      "baseTokenAddress": "4A4hH5ujyHPQX4JPMZM98Ldiryqto2SyK7beiTSqF6m8",
+      "createdAt": "2026-12-04T20:37:06Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

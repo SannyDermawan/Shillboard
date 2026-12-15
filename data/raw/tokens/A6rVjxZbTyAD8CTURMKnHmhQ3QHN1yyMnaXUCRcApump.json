@@ -1,0 +1,30 @@
+{
+  "address": "A6rVjxZbTyAD8CTURMKnHmhQ3QHN1yyMnaXUCRcApump",
+  "kind": "token",
+  "mint": "A6rVjxZbTyAD8CTURMKnHmhQ3QHN1yyMnaXUCRcApump",
+  "meta": {
+    "address": "A6rVjxZbTyAD8CTURMKnHmhQ3QHN1yyMnaXUCRcApump",
+    "name": "Oddly",
+    "symbol": "ODDLY",
+    "imageUrl": "https://assets.geckoterminal.com/g67wyranzcqnfkxnni1l8nr06d3y"
+  },
+  "pools": [
+    {
+      "address": "2JPbBFzPqyHgaavak5nGT38Y38j5wjK75ikpv3bkq7qV",
+      "dex": "pumpswap",
+      "name": "ODDLY / SOL",
+      "reserveUsd": 1461.0395,
+      "baseTokenAddress": "A6rVjxZbTyAD8CTURMKnHmhQ3QHN1yyMnaXUCRcApump",
+      "createdAt": "2026-11-06T13:56:41Z"
+    },
+    {
+      "address": "5JHnQKLT5SVApPN67veTqZweeej6uxfyrNvLTNyFj2ZL",
+      "dex": "pump-fun",
+      "name": "ODDLY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "A6rVjxZbTyAD8CTURMKnHmhQ3QHN1yyMnaXUCRcApump",
+      "createdAt": "2026-11-06T13:56:41Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

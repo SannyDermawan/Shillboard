@@ -1,0 +1,30 @@
+{
+  "address": "Dsx5J4h8VAyaa5BavGPSscYErtwHfHFVF9rrCKFUpump",
+  "kind": "token",
+  "mint": "Dsx5J4h8VAyaa5BavGPSscYErtwHfHFVF9rrCKFUpump",
+  "meta": {
+    "address": "Dsx5J4h8VAyaa5BavGPSscYErtwHfHFVF9rrCKFUpump",
+    "name": "The Four Horsemen",
+    "symbol": "HORSEMEN",
+    "imageUrl": "https://assets.geckoterminal.com/99ma910mrqi2nj7ux9g5i27unfwm"
+  },
+  "pools": [
+    {
+      "address": "DBYzbaMN4ZEnrYbdjcGSbcnsuYfhFgRmKRPmQr2xjd2J",
+      "dex": "pumpswap",
+      "name": "HORSEMEN / SOL",
+      "reserveUsd": 1192.1433,
+      "baseTokenAddress": "Dsx5J4h8VAyaa5BavGPSscYErtwHfHFVF9rrCKFUpump",
+      "createdAt": "2026-12-15T19:37:07Z"
+    },
+    {
+      "address": "6vcqmK75qQFvCEG3xWZErXhQnnrtDeT5B8YjN9yrgkWT",
+      "dex": "pump-fun",
+      "name": "HORSEMEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Dsx5J4h8VAyaa5BavGPSscYErtwHfHFVF9rrCKFUpump",
+      "createdAt": "2026-12-15T19:35:00Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

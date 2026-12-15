@@ -1,0 +1,30 @@
+{
+  "address": "38XfD5FLmYTUwxpGKYbTGHcPTj5vQEDD5Seo9iF3pump",
+  "kind": "token",
+  "mint": "38XfD5FLmYTUwxpGKYbTGHcPTj5vQEDD5Seo9iF3pump",
+  "meta": {
+    "address": "38XfD5FLmYTUwxpGKYbTGHcPTj5vQEDD5Seo9iF3pump",
+    "name": "CommissionOfPropagandaEverywhere",
+    "symbol": "COPE",
+    "imageUrl": "https://assets.geckoterminal.com/bafkjnjqi3bhbbmth73q87z7k0fw"
+  },
+  "pools": [
+    {
+      "address": "74moFHpvoziu9iFBstckJfnjQHJW7e8rkisnaZtow3xf",
+      "dex": "pumpswap",
+      "name": "COPE / SOL",
+      "reserveUsd": 1607.858,
+      "baseTokenAddress": "38XfD5FLmYTUwxpGKYbTGHcPTj5vQEDD5Seo9iF3pump",
+      "createdAt": "2026-11-05T23:14:32Z"
+    },
+    {
+      "address": "B2NSJy7JC8wySX299MRXbwCqwPG37Ui4ZxKeesM7p2Ub",
+      "dex": "pump-fun",
+      "name": "COPE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "38XfD5FLmYTUwxpGKYbTGHcPTj5vQEDD5Seo9iF3pump",
+      "createdAt": "2026-11-05T23:14:32Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

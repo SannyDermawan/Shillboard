@@ -1,0 +1,30 @@
+{
+  "address": "6xfCD17nTqpVtDwwALjFnchqxzQMMhocF7wELxC3pump",
+  "kind": "token",
+  "mint": "6xfCD17nTqpVtDwwALjFnchqxzQMMhocF7wELxC3pump",
+  "meta": {
+    "address": "6xfCD17nTqpVtDwwALjFnchqxzQMMhocF7wELxC3pump",
+    "name": "FURAX",
+    "symbol": "FURAX",
+    "imageUrl": "https://assets.geckoterminal.com/jp42xnuemcbq3sfkq4tbsbjjul7k"
+  },
+  "pools": [
+    {
+      "address": "4MSamMU5kEa9AP9qEJMMWihWvQutsrZobwnxNTeaLcpE",
+      "dex": "pumpswap",
+      "name": "FURAX / SOL",
+      "reserveUsd": 1312.1655,
+      "baseTokenAddress": "6xfCD17nTqpVtDwwALjFnchqxzQMMhocF7wELxC3pump",
+      "createdAt": "2026-11-05T04:00:33Z"
+    },
+    {
+      "address": "HcpjRfyVu3NtwRrjuS3JTADUE7rNtbVHMYHFcHvp6q7S",
+      "dex": "pump-fun",
+      "name": "FURAX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6xfCD17nTqpVtDwwALjFnchqxzQMMhocF7wELxC3pump",
+      "createdAt": "2026-11-05T03:58:02Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

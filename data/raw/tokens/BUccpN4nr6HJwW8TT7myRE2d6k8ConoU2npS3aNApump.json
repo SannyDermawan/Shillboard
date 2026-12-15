@@ -1,0 +1,30 @@
+{
+  "address": "BUccpN4nr6HJwW8TT7myRE2d6k8ConoU2npS3aNApump",
+  "kind": "token",
+  "mint": "BUccpN4nr6HJwW8TT7myRE2d6k8ConoU2npS3aNApump",
+  "meta": {
+    "address": "BUccpN4nr6HJwW8TT7myRE2d6k8ConoU2npS3aNApump",
+    "name": "Musk’s No Restock",
+    "symbol": "NORESTOCK",
+    "imageUrl": "https://assets.geckoterminal.com/3o4yfopbk0sn2xbj3wymwn817mfd"
+  },
+  "pools": [
+    {
+      "address": "2gQJETTKL9aNnUFsY39RCJMmjyJ7UE7v5Q48MA9guTzU",
+      "dex": "pumpswap",
+      "name": "NORESTOCK / SOL",
+      "reserveUsd": 1217.8131,
+      "baseTokenAddress": "BUccpN4nr6HJwW8TT7myRE2d6k8ConoU2npS3aNApump",
+      "createdAt": "2026-12-04T02:02:46Z"
+    },
+    {
+      "address": "HkDL5f7E2juQWgE4aAHZJWAaTavgKLBNoycD3JjE9Pjj",
+      "dex": "pump-fun",
+      "name": "NORESTOCK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BUccpN4nr6HJwW8TT7myRE2d6k8ConoU2npS3aNApump",
+      "createdAt": "2026-12-03T22:52:47Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

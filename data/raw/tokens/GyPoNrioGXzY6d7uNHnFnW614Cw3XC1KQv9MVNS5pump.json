@@ -1,0 +1,30 @@
+{
+  "address": "GyPoNrioGXzY6d7uNHnFnW614Cw3XC1KQv9MVNS5pump",
+  "kind": "token",
+  "mint": "GyPoNrioGXzY6d7uNHnFnW614Cw3XC1KQv9MVNS5pump",
+  "meta": {
+    "address": "GyPoNrioGXzY6d7uNHnFnW614Cw3XC1KQv9MVNS5pump",
+    "name": "BongoCat",
+    "symbol": "BongoCat",
+    "imageUrl": "https://assets.geckoterminal.com/bqgtzx0eewd5iuoliowelsz8rqil"
+  },
+  "pools": [
+    {
+      "address": "D7S31GaDYGmvqY4MDgvgGBQ2SK5jsvJwaE3Sgjh2BRQZ",
+      "dex": "pumpswap",
+      "name": "BongoCat / SOL",
+      "reserveUsd": 1800.1574,
+      "baseTokenAddress": "GyPoNrioGXzY6d7uNHnFnW614Cw3XC1KQv9MVNS5pump",
+      "createdAt": "2026-11-06T00:00:49Z"
+    },
+    {
+      "address": "8RQCBGVGjD3dW3msisvnYSQ1xpbVtLSMszoQ3fymJTre",
+      "dex": "pump-fun",
+      "name": "BongoCat / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GyPoNrioGXzY6d7uNHnFnW614Cw3XC1KQv9MVNS5pump",
+      "createdAt": "2026-11-05T23:38:10Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

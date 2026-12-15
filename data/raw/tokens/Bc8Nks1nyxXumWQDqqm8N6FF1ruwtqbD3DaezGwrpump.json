@@ -1,0 +1,38 @@
+{
+  "address": "Bc8Nks1nyxXumWQDqqm8N6FF1ruwtqbD3DaezGwrpump",
+  "kind": "token",
+  "mint": "Bc8Nks1nyxXumWQDqqm8N6FF1ruwtqbD3DaezGwrpump",
+  "meta": {
+    "address": "Bc8Nks1nyxXumWQDqqm8N6FF1ruwtqbD3DaezGwrpump",
+    "name": "LIBBING",
+    "symbol": "LIBBING",
+    "imageUrl": "https://assets.geckoterminal.com/g5hxgytj5it32u3x0q2sqmce1hbs"
+  },
+  "pools": [
+    {
+      "address": "2MvYfKH854JRTP8vgNDVNKafe6grxFc8fweuPtZgkAnp",
+      "dex": "pumpswap",
+      "name": "LIBBING / SOL",
+      "reserveUsd": 1653.8632,
+      "baseTokenAddress": "Bc8Nks1nyxXumWQDqqm8N6FF1ruwtqbD3DaezGwrpump",
+      "createdAt": "2026-11-04T04:19:50Z"
+    },
+    {
+      "address": "8QgFuYV8Nz4cXX5fEHGZRAm1KLVmxmzPTRFUAKg5E6Q1",
+      "dex": "pump-fun",
+      "name": "LIBBING / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Bc8Nks1nyxXumWQDqqm8N6FF1ruwtqbD3DaezGwrpump",
+      "createdAt": "2026-11-04T04:19:50Z"
+    },
+    {
+      "address": "5YdbtpvuQfKcAHcHzpNZa18q9obyh5ruuCoRmx5sZuHA",
+      "dex": "pump-fun",
+      "name": "LBb / LIBBING",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4otGjgdpnkUdaEKTFjjaa4zM42timRHQYagCFj1tpump",
+      "createdAt": "2026-11-04T04:26:30Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

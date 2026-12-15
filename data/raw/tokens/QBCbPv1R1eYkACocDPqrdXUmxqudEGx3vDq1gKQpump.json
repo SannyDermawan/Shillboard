@@ -1,0 +1,30 @@
+{
+  "address": "QBCbPv1R1eYkACocDPqrdXUmxqudEGx3vDq1gKQpump",
+  "kind": "token",
+  "mint": "QBCbPv1R1eYkACocDPqrdXUmxqudEGx3vDq1gKQpump",
+  "meta": {
+    "address": "QBCbPv1R1eYkACocDPqrdXUmxqudEGx3vDq1gKQpump",
+    "name": "Me vs Me",
+    "symbol": "MEVSME",
+    "imageUrl": "https://assets.geckoterminal.com/b80cbnwgncrzlwh6n7i6kq0yehyn"
+  },
+  "pools": [
+    {
+      "address": "GKJkLEqZ7HvDXSF5AQwSVC93vUTQyfamR5EVxXJRn3N5",
+      "dex": "pumpswap",
+      "name": "MEVSME / SOL",
+      "reserveUsd": 1119.776,
+      "baseTokenAddress": "QBCbPv1R1eYkACocDPqrdXUmxqudEGx3vDq1gKQpump",
+      "createdAt": "2026-12-15T16:38:32Z"
+    },
+    {
+      "address": "4ZjALZb5c29ArLg4BzUofdGSyDLJrrrzFCjvWbuC269z",
+      "dex": "pump-fun",
+      "name": "MEVSME / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "QBCbPv1R1eYkACocDPqrdXUmxqudEGx3vDq1gKQpump",
+      "createdAt": "2026-12-15T16:33:01Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

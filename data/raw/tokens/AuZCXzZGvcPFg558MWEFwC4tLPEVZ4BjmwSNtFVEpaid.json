@@ -1,0 +1,30 @@
+{
+  "address": "AuZCXzZGvcPFg558MWEFwC4tLPEVZ4BjmwSNtFVEpaid",
+  "kind": "token",
+  "mint": "AuZCXzZGvcPFg558MWEFwC4tLPEVZ4BjmwSNtFVEpaid",
+  "meta": {
+    "address": "AuZCXzZGvcPFg558MWEFwC4tLPEVZ4BjmwSNtFVEpaid",
+    "name": "Roaring Kitty Crew",
+    "symbol": "RKC",
+    "imageUrl": "https://assets.geckoterminal.com/uwxd2z95bawmfznsjzzm5v300aag"
+  },
+  "pools": [
+    {
+      "address": "92NaZt488po4we1UZF1LAHMwg9Fuzy9GCSpf3qKzUdUH",
+      "dex": "pumpswap",
+      "name": "RKC / SOL",
+      "reserveUsd": 1373.3931,
+      "baseTokenAddress": "AuZCXzZGvcPFg558MWEFwC4tLPEVZ4BjmwSNtFVEpaid",
+      "createdAt": "2026-10-30T23:47:57Z"
+    },
+    {
+      "address": "F7yHroAKWJFbFh944D7wwpLPBcm5Hj6Ucw1iNJfUmj7Z",
+      "dex": "pump-fun",
+      "name": "RKC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AuZCXzZGvcPFg558MWEFwC4tLPEVZ4BjmwSNtFVEpaid",
+      "createdAt": "2026-10-30T18:10:44Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

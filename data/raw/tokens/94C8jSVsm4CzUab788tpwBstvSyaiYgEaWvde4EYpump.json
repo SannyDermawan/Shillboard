@@ -1,0 +1,38 @@
+{
+  "address": "94C8jSVsm4CzUab788tpwBstvSyaiYgEaWvde4EYpump",
+  "kind": "token",
+  "mint": "94C8jSVsm4CzUab788tpwBstvSyaiYgEaWvde4EYpump",
+  "meta": {
+    "address": "94C8jSVsm4CzUab788tpwBstvSyaiYgEaWvde4EYpump",
+    "name": "milky",
+    "symbol": "milky",
+    "imageUrl": "https://assets.geckoterminal.com/hqkqywdp8yma6ly2z6j2ja0r53qi"
+  },
+  "pools": [
+    {
+      "address": "BMiFRDhKSdZHGaD9FF26kzLs3RMt7kWyvPvuRLUaJF3d",
+      "dex": "pumpswap",
+      "name": "milky / SOL",
+      "reserveUsd": 1182.0999,
+      "baseTokenAddress": "94C8jSVsm4CzUab788tpwBstvSyaiYgEaWvde4EYpump",
+      "createdAt": "2026-12-05T23:35:09Z"
+    },
+    {
+      "address": "7hL7hZ88rNa98diTejMH8sg9ptWPCwEoSewgMCEdhK5h",
+      "dex": "pump-fun",
+      "name": "BABYMILK / milky",
+      "reserveUsd": 466.3644,
+      "baseTokenAddress": "3eUdne6s5p1pEzUBfGvXyasSsPvjPWytHL7BzBVZpump",
+      "createdAt": "2026-12-05T23:38:44Z"
+    },
+    {
+      "address": "6H58xn8ZaosMj9iySuj9BrpyJQ82xsf9TNcYuAjXxFhR",
+      "dex": "pump-fun",
+      "name": "milky / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "94C8jSVsm4CzUab788tpwBstvSyaiYgEaWvde4EYpump",
+      "createdAt": "2026-12-05T23:00:46Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

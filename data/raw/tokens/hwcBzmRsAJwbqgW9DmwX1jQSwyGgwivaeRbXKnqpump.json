@@ -1,0 +1,30 @@
+{
+  "address": "hwcBzmRsAJwbqgW9DmwX1jQSwyGgwivaeRbXKnqpump",
+  "kind": "token",
+  "mint": "hwcBzmRsAJwbqgW9DmwX1jQSwyGgwivaeRbXKnqpump",
+  "meta": {
+    "address": "hwcBzmRsAJwbqgW9DmwX1jQSwyGgwivaeRbXKnqpump",
+    "name": "Avoidant Cat",
+    "symbol": "AVOIDCAT",
+    "imageUrl": "https://assets.geckoterminal.com/e6i8tv9zmtqz7o0gc0ppmo3pjvbk"
+  },
+  "pools": [
+    {
+      "address": "5A2weY3nA4hiYiFhU2afaMcETr9QX3A7m3WJo43Hvr4X",
+      "dex": "pump-fun",
+      "name": "AVOIDCAT / SOL",
+      "reserveUsd": 4831.1418,
+      "baseTokenAddress": "hwcBzmRsAJwbqgW9DmwX1jQSwyGgwivaeRbXKnqpump",
+      "createdAt": "2026-12-09T08:57:42Z"
+    },
+    {
+      "address": "9ydwkDW2XYCypWb2RBaaQVDfU1tQhaF3EWeYGstHX9zR",
+      "dex": "pumpswap",
+      "name": "AVOIDCAT / SOL",
+      "reserveUsd": 1154.7379,
+      "baseTokenAddress": "hwcBzmRsAJwbqgW9DmwX1jQSwyGgwivaeRbXKnqpump",
+      "createdAt": "2026-12-09T09:04:43Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

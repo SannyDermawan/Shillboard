@@ -1,0 +1,38 @@
+{
+  "address": "DZWR3Q9HXww6XoqKKTjD34zF8eAMXG7sPousH3zppump",
+  "kind": "token",
+  "mint": "DZWR3Q9HXww6XoqKKTjD34zF8eAMXG7sPousH3zppump",
+  "meta": {
+    "address": "DZWR3Q9HXww6XoqKKTjD34zF8eAMXG7sPousH3zppump",
+    "name": "KeyboardCrane",
+    "symbol": "KEYBOARDCRANE",
+    "imageUrl": "https://assets.geckoterminal.com/j69525np7qevvwgklfjyvrr7ifey"
+  },
+  "pools": [
+    {
+      "address": "FKrjhF1YpCSjtKtbdZmCYm8PEHBw7Wo8Kuw8CyTZ3kqH",
+      "dex": "pumpswap",
+      "name": "KEYBOARDCRANE / SOL",
+      "reserveUsd": 1636.7469,
+      "baseTokenAddress": "DZWR3Q9HXww6XoqKKTjD34zF8eAMXG7sPousH3zppump",
+      "createdAt": "2026-10-30T18:41:11Z"
+    },
+    {
+      "address": "DfS5ZvqKDSyE4DNaZ1sUiv5J9AZSKSbwsA8Xx4wJinb9",
+      "dex": "orca",
+      "name": "KEYBOARDCRANE / SOL",
+      "reserveUsd": 50.7437,
+      "baseTokenAddress": "DZWR3Q9HXww6XoqKKTjD34zF8eAMXG7sPousH3zppump",
+      "createdAt": "2026-10-30T19:37:31Z"
+    },
+    {
+      "address": "AWMhwkX61bRc9hkT4bCRAdCSotBVhSfFSMhsF9VGHQND",
+      "dex": "pump-fun",
+      "name": "KEYBOARDCRANE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DZWR3Q9HXww6XoqKKTjD34zF8eAMXG7sPousH3zppump",
+      "createdAt": "2026-10-30T18:35:51Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

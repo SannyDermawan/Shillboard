@@ -1,0 +1,30 @@
+{
+  "address": "F2isPtNz3gNBbwRV1LLZt9E2kbEvoiNeRj4bFxtApump",
+  "kind": "token",
+  "mint": "F2isPtNz3gNBbwRV1LLZt9E2kbEvoiNeRj4bFxtApump",
+  "meta": {
+    "address": "F2isPtNz3gNBbwRV1LLZt9E2kbEvoiNeRj4bFxtApump",
+    "name": "Microsoft",
+    "symbol": "Microsoft",
+    "imageUrl": "https://assets.geckoterminal.com/wbk4hwrdcnycnbkb8q7zfmk81ev2"
+  },
+  "pools": [
+    {
+      "address": "CKkzzw8Sg3PBVmKDmPPzqHXNWSRH7PKEJYSAHNMgffFa",
+      "dex": "pumpswap",
+      "name": "Microsoft / SOL",
+      "reserveUsd": 1469.2672,
+      "baseTokenAddress": "F2isPtNz3gNBbwRV1LLZt9E2kbEvoiNeRj4bFxtApump",
+      "createdAt": "2026-11-03T03:07:42Z"
+    },
+    {
+      "address": "4FTwNZteG7ENgatz8kBhoDx57yZiozGsZRGRpmU4MiMN",
+      "dex": "pump-fun",
+      "name": "Microsoft / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F2isPtNz3gNBbwRV1LLZt9E2kbEvoiNeRj4bFxtApump",
+      "createdAt": "2026-11-03T03:07:42Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

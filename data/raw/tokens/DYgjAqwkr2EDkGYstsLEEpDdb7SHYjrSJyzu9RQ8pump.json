@@ -1,0 +1,30 @@
+{
+  "address": "DYgjAqwkr2EDkGYstsLEEpDdb7SHYjrSJyzu9RQ8pump",
+  "kind": "token",
+  "mint": "DYgjAqwkr2EDkGYstsLEEpDdb7SHYjrSJyzu9RQ8pump",
+  "meta": {
+    "address": "DYgjAqwkr2EDkGYstsLEEpDdb7SHYjrSJyzu9RQ8pump",
+    "name": "L0ng",
+    "symbol": "L0ng",
+    "imageUrl": "https://assets.geckoterminal.com/jeu4klk2pzmzc049hvbot08nlr7m"
+  },
+  "pools": [
+    {
+      "address": "CHy7XWtNBhEx9DZW67cimybtiBDwXSjSBVbCmmexttA3",
+      "dex": "meteora-damm-v2",
+      "name": "L0ng / SOL",
+      "reserveUsd": 0.00000133765778314174,
+      "baseTokenAddress": "DYgjAqwkr2EDkGYstsLEEpDdb7SHYjrSJyzu9RQ8pump",
+      "createdAt": "2026-11-04T03:32:00Z"
+    },
+    {
+      "address": "G3s4arsXVVWkyN3t2cGHRcscqBHcXSG8ZeWVLgJXdYRE",
+      "dex": "pump-fun",
+      "name": "L0ng / HYPE",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DYgjAqwkr2EDkGYstsLEEpDdb7SHYjrSJyzu9RQ8pump",
+      "createdAt": "2026-11-04T02:45:41Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

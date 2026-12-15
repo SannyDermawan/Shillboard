@@ -1,0 +1,38 @@
+{
+  "address": "JrvC7qKnGVn163q1u11VDUno7JtJ4ME2euiJkaupump",
+  "kind": "token",
+  "mint": "JrvC7qKnGVn163q1u11VDUno7JtJ4ME2euiJkaupump",
+  "meta": {
+    "address": "JrvC7qKnGVn163q1u11VDUno7JtJ4ME2euiJkaupump",
+    "name": "Mimi The Cat",
+    "symbol": "咪咪",
+    "imageUrl": "https://assets.geckoterminal.com/pbviasfffztrrl7vq64kpsk3ipqu"
+  },
+  "pools": [
+    {
+      "address": "EZ59RnLH6rKWY7TtNdp825wbiaz3xgCsoNnEYgBjegqp",
+      "dex": "pumpswap",
+      "name": "咪咪 / SOL",
+      "reserveUsd": 2770.9376,
+      "baseTokenAddress": "JrvC7qKnGVn163q1u11VDUno7JtJ4ME2euiJkaupump",
+      "createdAt": "2026-10-30T16:28:56Z"
+    },
+    {
+      "address": "BLRWaLwUvFT2rmy3a8n59yTyzjRp5SThmPKk1arxiz74",
+      "dex": "meteora-damm-v2",
+      "name": "咪咪 / SOL",
+      "reserveUsd": 1.88377101686429e-7,
+      "baseTokenAddress": "JrvC7qKnGVn163q1u11VDUno7JtJ4ME2euiJkaupump",
+      "createdAt": "2026-10-30T17:14:27Z"
+    },
+    {
+      "address": "E6oJBxFdT2Ei4aPiVXAs9zkubaLdT5vCEWHGaCQpQWGe",
+      "dex": "pump-fun",
+      "name": "咪咪 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "JrvC7qKnGVn163q1u11VDUno7JtJ4ME2euiJkaupump",
+      "createdAt": "2026-10-30T16:15:16Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

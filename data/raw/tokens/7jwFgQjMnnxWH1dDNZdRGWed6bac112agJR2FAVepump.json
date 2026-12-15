@@ -1,0 +1,30 @@
+{
+  "address": "7jwFgQjMnnxWH1dDNZdRGWed6bac112agJR2FAVepump",
+  "kind": "token",
+  "mint": "7jwFgQjMnnxWH1dDNZdRGWed6bac112agJR2FAVepump",
+  "meta": {
+    "address": "7jwFgQjMnnxWH1dDNZdRGWed6bac112agJR2FAVepump",
+    "name": "The Bitcoiner",
+    "symbol": "Bitcoiner",
+    "imageUrl": "https://assets.geckoterminal.com/56s7urkwn9471c3ae1gevjd0d2lc"
+  },
+  "pools": [
+    {
+      "address": "BGMUW6G7HRRbyfvzj4GGMGk9y2TqkhuRiW2uzeLwSVsU",
+      "dex": "pumpswap",
+      "name": "Bitcoiner / WBTC",
+      "reserveUsd": 2524.6506,
+      "baseTokenAddress": "7jwFgQjMnnxWH1dDNZdRGWed6bac112agJR2FAVepump",
+      "createdAt": "2026-12-07T01:07:49Z"
+    },
+    {
+      "address": "4Mnxgz96hAWAN73PNABuQzojE24UwbViBEdqCMyBqQeA",
+      "dex": "pump-fun",
+      "name": "Bitcoiner / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7jwFgQjMnnxWH1dDNZdRGWed6bac112agJR2FAVepump",
+      "createdAt": "2026-12-07T00:23:04Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

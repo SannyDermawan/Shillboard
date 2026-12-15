@@ -1,0 +1,46 @@
+{
+  "address": "GJT8CyqgmfyJk1US65u4ud3dQLcz4nPrsFGqCVHjSTNK",
+  "kind": "token",
+  "mint": "GJT8CyqgmfyJk1US65u4ud3dQLcz4nPrsFGqCVHjSTNK",
+  "meta": {
+    "address": "GJT8CyqgmfyJk1US65u4ud3dQLcz4nPrsFGqCVHjSTNK",
+    "name": "UpSideDownTurtle",
+    "symbol": "USDT",
+    "imageUrl": "https://assets.geckoterminal.com/td0tf8eodmer1vjn0swwc4c95dij"
+  },
+  "pools": [
+    {
+      "address": "8NJttLFD7un53W2ppJwtW43HYsGYx9sm6AHRB3PUh4Q8",
+      "dex": "raydium",
+      "name": "USDT / USDT",
+      "reserveUsd": 2345.8233,
+      "baseTokenAddress": "GJT8CyqgmfyJk1US65u4ud3dQLcz4nPrsFGqCVHjSTNK",
+      "createdAt": "2026-12-05T15:51:23Z"
+    },
+    {
+      "address": "BPX6J8Q7FUr7y5g6Nsg5RNcKz1B93H8TxAEkYuopZXGh",
+      "dex": "meteora",
+      "name": "USDT / SOL",
+      "reserveUsd": 64.3869,
+      "baseTokenAddress": "GJT8CyqgmfyJk1US65u4ud3dQLcz4nPrsFGqCVHjSTNK",
+      "createdAt": "2026-12-05T15:55:02Z"
+    },
+    {
+      "address": "2ynip6HoS61YK8PesEMVN4NKoU51ftmQgJG2tQQ8pkbF",
+      "dex": "meteora-damm-v2",
+      "name": "USDT / SOL",
+      "reserveUsd": 8.981176921e-7,
+      "baseTokenAddress": "GJT8CyqgmfyJk1US65u4ud3dQLcz4nPrsFGqCVHjSTNK",
+      "createdAt": "2026-12-05T15:45:56Z"
+    },
+    {
+      "address": "GZcWdPoLYhV5vnibrmGpzrt7XGynnn2zdtE1v7uMJZov",
+      "dex": "stonkfun",
+      "name": "USDT / USDT",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GJT8CyqgmfyJk1US65u4ud3dQLcz4nPrsFGqCVHjSTNK",
+      "createdAt": "2026-12-05T15:45:15Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

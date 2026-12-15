@@ -1,0 +1,30 @@
+{
+  "address": "FuyGL3A2PKSKSb5dTASpp6r7USYr2eEisDTtrGjppump",
+  "kind": "token",
+  "mint": "FuyGL3A2PKSKSb5dTASpp6r7USYr2eEisDTtrGjppump",
+  "meta": {
+    "address": "FuyGL3A2PKSKSb5dTASpp6r7USYr2eEisDTtrGjppump",
+    "name": "Im tired boss",
+    "symbol": "TIRED",
+    "imageUrl": "https://assets.geckoterminal.com/i4cptp6f227ylq7ju2cjxz9w4ize"
+  },
+  "pools": [
+    {
+      "address": "6rL8HQgf26RP89qVbXL6wzUKj6iPrSDPaD3pYHYVArML",
+      "dex": "pumpswap",
+      "name": "TIRED / SOL",
+      "reserveUsd": 1381.7304,
+      "baseTokenAddress": "FuyGL3A2PKSKSb5dTASpp6r7USYr2eEisDTtrGjppump",
+      "createdAt": "2026-11-06T15:57:37Z"
+    },
+    {
+      "address": "6n4o4iLm7GwzzpeuLsGkZYQsscjWdmjMQ4wTTnf91yAc",
+      "dex": "pump-fun",
+      "name": "TIRED / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FuyGL3A2PKSKSb5dTASpp6r7USYr2eEisDTtrGjppump",
+      "createdAt": "2026-11-06T15:52:54Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

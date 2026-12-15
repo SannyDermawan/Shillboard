@@ -1,0 +1,38 @@
+{
+  "address": "697qJWKHWoAmPWioDEQvJ4P4C9UjuWYLvYK5nA5Mpump",
+  "kind": "token",
+  "mint": "697qJWKHWoAmPWioDEQvJ4P4C9UjuWYLvYK5nA5Mpump",
+  "meta": {
+    "address": "697qJWKHWoAmPWioDEQvJ4P4C9UjuWYLvYK5nA5Mpump",
+    "name": "Justice for Valor",
+    "symbol": "VALOR",
+    "imageUrl": "https://assets.geckoterminal.com/0ebm5bohbk4cip6lj8lmj82g6wsy"
+  },
+  "pools": [
+    {
+      "address": "BXEKSGrWHygmbRkQ2KHfRUpSBeZZgZWnzrw7a8URZZ7D",
+      "dex": "pumpswap",
+      "name": "VALOR / SOL",
+      "reserveUsd": 1391.7234,
+      "baseTokenAddress": "697qJWKHWoAmPWioDEQvJ4P4C9UjuWYLvYK5nA5Mpump",
+      "createdAt": "2026-11-03T23:04:29Z"
+    },
+    {
+      "address": "8RYJUqpizu6bntNjg4HDrwoEetGUJxKac1WopjwcRAMP",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / VALOR",
+      "reserveUsd": 1.2909533500855e-10,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-11-03T23:16:34Z"
+    },
+    {
+      "address": "A3HHWkn38LLam7FKxczzH68YWran5ixeuTHFbGzWCwZS",
+      "dex": "pump-fun",
+      "name": "VALOR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "697qJWKHWoAmPWioDEQvJ4P4C9UjuWYLvYK5nA5Mpump",
+      "createdAt": "2026-11-03T22:50:39Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

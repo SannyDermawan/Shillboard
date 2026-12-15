@@ -1,0 +1,54 @@
+{
+  "address": "GpL1Hy9jEVEBQggwXPCeZ9HbVMvwvJwsGzYQB3svpump",
+  "kind": "token",
+  "mint": "GpL1Hy9jEVEBQggwXPCeZ9HbVMvwvJwsGzYQB3svpump",
+  "meta": {
+    "address": "GpL1Hy9jEVEBQggwXPCeZ9HbVMvwvJwsGzYQB3svpump",
+    "name": "Slinguur",
+    "symbol": "Slinguur",
+    "imageUrl": "https://assets.geckoterminal.com/2n8teajowgs9y2v70mc8ibsnnz1y"
+  },
+  "pools": [
+    {
+      "address": "9v2vnN7F6pdGuGvVmCgJrr3Y9UZ8GYCPcXsZTPgQcPqr",
+      "dex": "pump-fun",
+      "name": "Slinguur / SOL",
+      "reserveUsd": 6982.369,
+      "baseTokenAddress": "GpL1Hy9jEVEBQggwXPCeZ9HbVMvwvJwsGzYQB3svpump",
+      "createdAt": "2026-11-08T16:58:29Z"
+    },
+    {
+      "address": "B5hQjdpBGeew2LWX3xKVC3vJDNvSkTrLNNBMUJWZzgUv",
+      "dex": "pumpswap",
+      "name": "Slinguur / SOL",
+      "reserveUsd": 1363.7437,
+      "baseTokenAddress": "GpL1Hy9jEVEBQggwXPCeZ9HbVMvwvJwsGzYQB3svpump",
+      "createdAt": "2026-11-08T16:59:11Z"
+    },
+    {
+      "address": "6HqqwnBRSJTfWpGKicSSRY7aq5NQhHL6B7AexgE2jixG",
+      "dex": "pump-fun",
+      "name": "Goor / Slinguur",
+      "reserveUsd": 258.5113,
+      "baseTokenAddress": "5QpN2hW3Tks1iXjk7TpPjy1rN6U6bQkgiKaf1Az2pump",
+      "createdAt": "2026-11-08T17:09:59Z"
+    },
+    {
+      "address": "JMuifZypXY2RwcMkjYZFSY5NyG2UsSKoYJF7RarCS8F",
+      "dex": "pump-fun",
+      "name": "Ansuum / Slinguur",
+      "reserveUsd": 28.1006,
+      "baseTokenAddress": "GWBMAa9TmEUQTUBTDcKCNkGFrvrVHXQEy4fPpEMrpump",
+      "createdAt": "2026-11-08T17:06:48Z"
+    },
+    {
+      "address": "GpNFs1Kda59qwjokfaxaHYJCNwR8QkL7r8eyZdcnC9mZ",
+      "dex": "meteora-damm-v2",
+      "name": "Slinguur / SOL",
+      "reserveUsd": 2.60472845438828e-7,
+      "baseTokenAddress": "GpL1Hy9jEVEBQggwXPCeZ9HbVMvwvJwsGzYQB3svpump",
+      "createdAt": "2026-11-08T17:01:11Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

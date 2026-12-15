@@ -1,0 +1,30 @@
+{
+  "address": "yjF8ynR8zcF4umGmFpX2kjG63xBBrXe7rUQjAYBpump",
+  "kind": "token",
+  "mint": "yjF8ynR8zcF4umGmFpX2kjG63xBBrXe7rUQjAYBpump",
+  "meta": {
+    "address": "yjF8ynR8zcF4umGmFpX2kjG63xBBrXe7rUQjAYBpump",
+    "name": "amped",
+    "symbol": "AMPED",
+    "imageUrl": "https://assets.geckoterminal.com/o1c3he4e10jy0z0tefzjh79j4xw2"
+  },
+  "pools": [
+    {
+      "address": "3jXXT7PTWyhk6YV8KBwU7fcoVx3QCqrQBaVYAYAhFAzB",
+      "dex": "pumpswap",
+      "name": "AMPED / SOL",
+      "reserveUsd": 1269.0327,
+      "baseTokenAddress": "yjF8ynR8zcF4umGmFpX2kjG63xBBrXe7rUQjAYBpump",
+      "createdAt": "2026-11-10T07:57:43Z"
+    },
+    {
+      "address": "i1VEa4yWL7d38jhDuwBAT8AkBuhXmiCKzKWv8ufAwFm",
+      "dex": "pump-fun",
+      "name": "AMPED / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "yjF8ynR8zcF4umGmFpX2kjG63xBBrXe7rUQjAYBpump",
+      "createdAt": "2026-11-10T07:57:43Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

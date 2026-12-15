@@ -1,0 +1,30 @@
+{
+  "address": "3eTd3C5xh58d4UPmc1VYm4qsxhRveB1SnLd6stGwpump",
+  "kind": "token",
+  "mint": "3eTd3C5xh58d4UPmc1VYm4qsxhRveB1SnLd6stGwpump",
+  "meta": {
+    "address": "3eTd3C5xh58d4UPmc1VYm4qsxhRveB1SnLd6stGwpump",
+    "name": "The Snickers Bar",
+    "symbol": "Snickers",
+    "imageUrl": "https://assets.geckoterminal.com/7jksesasywbtkq8tf89i3rgjcr62"
+  },
+  "pools": [
+    {
+      "address": "9LcGEntX9WGWYBQd5jRuS9N1szsvRztsAPP751KTuhcS",
+      "dex": "pumpswap",
+      "name": "Snickers / SOL",
+      "reserveUsd": 2084.3436,
+      "baseTokenAddress": "3eTd3C5xh58d4UPmc1VYm4qsxhRveB1SnLd6stGwpump",
+      "createdAt": "2026-10-31T15:52:46Z"
+    },
+    {
+      "address": "33KhWyHaxHiMUrSyvofiDMzEsJnGrfRJPSf9XxLZEfvB",
+      "dex": "pump-fun",
+      "name": "Snickers / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3eTd3C5xh58d4UPmc1VYm4qsxhRveB1SnLd6stGwpump",
+      "createdAt": "2026-10-31T15:50:17Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

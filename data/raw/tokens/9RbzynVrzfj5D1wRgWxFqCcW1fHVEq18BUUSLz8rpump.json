@@ -1,0 +1,38 @@
+{
+  "address": "9RbzynVrzfj5D1wRgWxFqCcW1fHVEq18BUUSLz8rpump",
+  "kind": "token",
+  "mint": "9RbzynVrzfj5D1wRgWxFqCcW1fHVEq18BUUSLz8rpump",
+  "meta": {
+    "address": "9RbzynVrzfj5D1wRgWxFqCcW1fHVEq18BUUSLz8rpump",
+    "name": "Treasures Finance",
+    "symbol": "Treasures",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "BSnxEa8RNvaxaHikbQEuDjL84QEy1RTFNMsrvALwp4aQ",
+      "dex": "pump-fun",
+      "name": "Treasures / SOL",
+      "reserveUsd": 5017.8463,
+      "baseTokenAddress": "9RbzynVrzfj5D1wRgWxFqCcW1fHVEq18BUUSLz8rpump",
+      "createdAt": "2026-12-06T05:52:32Z"
+    },
+    {
+      "address": "H9SBEAaiX19NAWvvp4QVC2ggwecX4zu3pd1J8ysry9ah",
+      "dex": "pumpswap",
+      "name": "Treasures / SOL",
+      "reserveUsd": 1165.2991,
+      "baseTokenAddress": "9RbzynVrzfj5D1wRgWxFqCcW1fHVEq18BUUSLz8rpump",
+      "createdAt": "2026-12-06T05:56:03Z"
+    },
+    {
+      "address": "HbHtY43vYiB3tPiDMdbNogr1zhGvMyASRRHhAixxPjTM",
+      "dex": "meteora-damm-v2",
+      "name": "Treasures / SOL",
+      "reserveUsd": 3.5606357365719e-7,
+      "baseTokenAddress": "9RbzynVrzfj5D1wRgWxFqCcW1fHVEq18BUUSLz8rpump",
+      "createdAt": "2026-12-06T06:21:04Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

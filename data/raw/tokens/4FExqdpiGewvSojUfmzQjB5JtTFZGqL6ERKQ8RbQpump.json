@@ -1,0 +1,38 @@
+{
+  "address": "4FExqdpiGewvSojUfmzQjB5JtTFZGqL6ERKQ8RbQpump",
+  "kind": "token",
+  "mint": "4FExqdpiGewvSojUfmzQjB5JtTFZGqL6ERKQ8RbQpump",
+  "meta": {
+    "address": "4FExqdpiGewvSojUfmzQjB5JtTFZGqL6ERKQ8RbQpump",
+    "name": "Elonsan",
+    "symbol": "ELONSAN",
+    "imageUrl": "https://assets.geckoterminal.com/x9e6arhq2aegasznsemd88pxj4fr"
+  },
+  "pools": [
+    {
+      "address": "4h91s9hRM419f2ZRc9M4c988aSqYJL1UijM1rCLRoFAf",
+      "dex": "meteora-damm-v2",
+      "name": "ELONSAN / SOL",
+      "reserveUsd": 0.00000119340370525721,
+      "baseTokenAddress": "4FExqdpiGewvSojUfmzQjB5JtTFZGqL6ERKQ8RbQpump",
+      "createdAt": "2026-12-07T17:33:57Z"
+    },
+    {
+      "address": "7AgTK8xfy95MR1HLr1TBcNvvWQGvNidLTX3vGTpiD2ZY",
+      "dex": "meteora-damm-v2",
+      "name": "ELONSAN / SOL",
+      "reserveUsd": 3.04355074560113e-7,
+      "baseTokenAddress": "4FExqdpiGewvSojUfmzQjB5JtTFZGqL6ERKQ8RbQpump",
+      "createdAt": "2026-12-07T17:35:37Z"
+    },
+    {
+      "address": "FZssjh2tHp3qW2PRerD9jqLf2Jjjzd4iUvCA97hVrudU",
+      "dex": "pump-fun",
+      "name": "ELONSAN / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4FExqdpiGewvSojUfmzQjB5JtTFZGqL6ERKQ8RbQpump",
+      "createdAt": "2026-12-07T17:27:38Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

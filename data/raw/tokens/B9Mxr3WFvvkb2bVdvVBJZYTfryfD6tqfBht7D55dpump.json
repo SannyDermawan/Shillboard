@@ -1,0 +1,38 @@
+{
+  "address": "B9Mxr3WFvvkb2bVdvVBJZYTfryfD6tqfBht7D55dpump",
+  "kind": "token",
+  "mint": "B9Mxr3WFvvkb2bVdvVBJZYTfryfD6tqfBht7D55dpump",
+  "meta": {
+    "address": "B9Mxr3WFvvkb2bVdvVBJZYTfryfD6tqfBht7D55dpump",
+    "name": "Jerry",
+    "symbol": "Jerry",
+    "imageUrl": "https://assets.geckoterminal.com/rqzgjp70yrup1no0k6fmu1cs0mcf"
+  },
+  "pools": [
+    {
+      "address": "Djnz8E11qoGhrw298RAVqcEtTSxU591hNicQjtyzXgGB",
+      "dex": "pumpswap",
+      "name": "Jerry / SOL",
+      "reserveUsd": 1471.3417,
+      "baseTokenAddress": "B9Mxr3WFvvkb2bVdvVBJZYTfryfD6tqfBht7D55dpump",
+      "createdAt": "2026-11-04T23:23:47Z"
+    },
+    {
+      "address": "J6ofPtR3d9W2UpjuX448TwsfKqb19TuyLpAXfsCtZe5E",
+      "dex": "pump-fun",
+      "name": "Tom / Jerry",
+      "reserveUsd": 65.4948,
+      "baseTokenAddress": "BjnGMmD7CYHJUuHL6cLzGFJjY5ftTnV6iBe3cJeJpump",
+      "createdAt": "2026-11-04T23:38:18Z"
+    },
+    {
+      "address": "Bcy6zpNoVxh3mfmwNzouhLNvn9actLWZVAJQCPbZwWMt",
+      "dex": "pump-fun",
+      "name": "Jerry / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B9Mxr3WFvvkb2bVdvVBJZYTfryfD6tqfBht7D55dpump",
+      "createdAt": "2026-11-04T23:23:23Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

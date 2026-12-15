@@ -1,0 +1,46 @@
+{
+  "address": "4wQ3aNY5my8gx8xKn2KTjuyxnP1svm9BHM9PvPjY1rcq",
+  "kind": "token",
+  "mint": "4wQ3aNY5my8gx8xKn2KTjuyxnP1svm9BHM9PvPjY1rcq",
+  "meta": {
+    "address": "4wQ3aNY5my8gx8xKn2KTjuyxnP1svm9BHM9PvPjY1rcq",
+    "name": "Percolator",
+    "symbol": "Percolator",
+    "imageUrl": "https://assets.geckoterminal.com/7zg1d6udelnpe7cq9wchx42ec6ng"
+  },
+  "pools": [
+    {
+      "address": "aiW6odcx26QLdVFMLrP9MeGJVuC1UBi8mSj6uAyeTyp",
+      "dex": "pumpswap",
+      "name": "Percolator / SOL",
+      "reserveUsd": 1609.7574,
+      "baseTokenAddress": "4wQ3aNY5my8gx8xKn2KTjuyxnP1svm9BHM9PvPjY1rcq",
+      "createdAt": "2026-11-08T12:54:27Z"
+    },
+    {
+      "address": "BDfd7kyAcNQAHbB5dEoz7PegLEafWnVG7Xz8LhCudKZG",
+      "dex": "pump-fun",
+      "name": "perc / Percolator",
+      "reserveUsd": 147.5865,
+      "baseTokenAddress": "6ZBJePKsVQGQ9DhHW8MZ6pSzBBVKWofDn9hnrqXypump",
+      "createdAt": "2026-11-08T13:00:15Z"
+    },
+    {
+      "address": "6rFoN4skzj1qk6VdicbwDsSKoK2RYo9goE5KhFgK1L9b",
+      "dex": "meteora-damm-v2",
+      "name": "Percolator / SOL",
+      "reserveUsd": 3.58473126381356e-7,
+      "baseTokenAddress": "4wQ3aNY5my8gx8xKn2KTjuyxnP1svm9BHM9PvPjY1rcq",
+      "createdAt": "2026-11-08T12:54:26Z"
+    },
+    {
+      "address": "BpoksYs5SMafP3JE5VWor4fp85Mj5SVEPb62sZxpuXFT",
+      "dex": "pump-fun",
+      "name": "Percolator / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4wQ3aNY5my8gx8xKn2KTjuyxnP1svm9BHM9PvPjY1rcq",
+      "createdAt": "2026-11-08T12:49:41Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,38 @@
+{
+  "address": "HEYcRZszmyRfXskSXrRyGGckAM6LaB6i6hmKixAopump",
+  "kind": "token",
+  "mint": "HEYcRZszmyRfXskSXrRyGGckAM6LaB6i6hmKixAopump",
+  "meta": {
+    "address": "HEYcRZszmyRfXskSXrRyGGckAM6LaB6i6hmKixAopump",
+    "name": "The Solanians",
+    "symbol": "Solanians",
+    "imageUrl": "https://assets.geckoterminal.com/iussr4y4g5y3ztukiray7f1oymwp"
+  },
+  "pools": [
+    {
+      "address": "2SyzioBieYQC8jpLT7ytUx97CxeP6trJe4Az9RMFPHhf",
+      "dex": "pumpswap",
+      "name": "Solanians / SOL",
+      "reserveUsd": 1112.7927,
+      "baseTokenAddress": "HEYcRZszmyRfXskSXrRyGGckAM6LaB6i6hmKixAopump",
+      "createdAt": "2026-12-07T14:42:41Z"
+    },
+    {
+      "address": "rp8BEsyvPBDdwrGxwJrGQ2WqM7EVzkaNMSKcUDC5YN6",
+      "dex": "pump-fun",
+      "name": "SCAT / Solanians",
+      "reserveUsd": 309.1418,
+      "baseTokenAddress": "GbK5Hn79UGWqQ1ZiJx4XkZNGgZG62JaHZNHP8ET4pump",
+      "createdAt": "2026-12-07T14:45:58Z"
+    },
+    {
+      "address": "9F8114yGwCx3KpWQXspztucQJEp9o33Hs4cyz9tpCgUg",
+      "dex": "pump-fun",
+      "name": "Solanians / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HEYcRZszmyRfXskSXrRyGGckAM6LaB6i6hmKixAopump",
+      "createdAt": "2026-12-07T14:40:16Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "FnNMqKryQx7ewNRuo4ZLb6oyyzYAxKQfFGDyZeyfpump",
+  "kind": "token",
+  "mint": "FnNMqKryQx7ewNRuo4ZLb6oyyzYAxKQfFGDyZeyfpump",
+  "meta": {
+    "address": "FnNMqKryQx7ewNRuo4ZLb6oyyzYAxKQfFGDyZeyfpump",
+    "name": "United Space of America",
+    "symbol": "USA",
+    "imageUrl": "https://assets.geckoterminal.com/wxetigshv6do7edjysztd3u3l5pg"
+  },
+  "pools": [
+    {
+      "address": "BEAsmFUatRFT4Znfeunmc9FhUoG8KJNPipUqoY9MadTq",
+      "dex": "meteora",
+      "name": "USA / SOL",
+      "reserveUsd": 2.4395,
+      "baseTokenAddress": "FnNMqKryQx7ewNRuo4ZLb6oyyzYAxKQfFGDyZeyfpump",
+      "createdAt": "2026-11-03T22:39:54Z"
+    },
+    {
+      "address": "DYHg5kn8EwHAAL4tPcCBhqFYZfUDiHun6SihzmUc31Mh",
+      "dex": "pump-fun",
+      "name": "USA / DJT",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FnNMqKryQx7ewNRuo4ZLb6oyyzYAxKQfFGDyZeyfpump",
+      "createdAt": "2026-11-03T22:30:27Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

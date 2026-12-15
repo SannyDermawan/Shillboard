@@ -1,0 +1,38 @@
+{
+  "address": "5ZndeMaC36YapnG4UpXsFg2DXDquHw6xEpBXGfmfpump",
+  "kind": "token",
+  "mint": "5ZndeMaC36YapnG4UpXsFg2DXDquHw6xEpBXGfmfpump",
+  "meta": {
+    "address": "5ZndeMaC36YapnG4UpXsFg2DXDquHw6xEpBXGfmfpump",
+    "name": "Transinu",
+    "symbol": "Transinu",
+    "imageUrl": "https://assets.geckoterminal.com/ekw1qn9aff34e21kcyz2v1k885jg"
+  },
+  "pools": [
+    {
+      "address": "sKmrh3qsXomciGKFnevXjyKme7V1tKJmAu4MQbPG5gm",
+      "dex": "pumpswap",
+      "name": "Transinu / SOL",
+      "reserveUsd": 1528.612,
+      "baseTokenAddress": "5ZndeMaC36YapnG4UpXsFg2DXDquHw6xEpBXGfmfpump",
+      "createdAt": "2026-11-04T07:31:13Z"
+    },
+    {
+      "address": "RRA1LGDcJWGdyD4K6ThYApZYEShDehj48avDVKctv5H",
+      "dex": "pump-fun",
+      "name": "TRANSCAT / Transinu",
+      "reserveUsd": 13.3828,
+      "baseTokenAddress": "HU14PTpNG8CC9WLMdb4Qx8JMdMipfaoTdXoS2nqqpump",
+      "createdAt": "2026-11-04T07:56:30Z"
+    },
+    {
+      "address": "Dhss1puSWL7irrocgom7NdFq7fCUR2yoWd3cGSteYnTJ",
+      "dex": "pump-fun",
+      "name": "Transinu / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5ZndeMaC36YapnG4UpXsFg2DXDquHw6xEpBXGfmfpump",
+      "createdAt": "2026-11-04T07:31:13Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

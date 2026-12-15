@@ -1,0 +1,54 @@
+{
+  "address": "4GMG7T7HvXhsYYTDHP9n1qT7jWiyaZky4jxSSwH7pump",
+  "kind": "token",
+  "mint": "4GMG7T7HvXhsYYTDHP9n1qT7jWiyaZky4jxSSwH7pump",
+  "meta": {
+    "address": "4GMG7T7HvXhsYYTDHP9n1qT7jWiyaZky4jxSSwH7pump",
+    "name": "CASSO",
+    "symbol": "CASSO",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "CHxsx87tCY8y2brpUJQG8ChgxS33YtKDdwgcpKdF5Dai",
+      "dex": "pumpswap",
+      "name": "CASSO / SOL",
+      "reserveUsd": 11048.8429,
+      "baseTokenAddress": "4GMG7T7HvXhsYYTDHP9n1qT7jWiyaZky4jxSSwH7pump",
+      "createdAt": "2026-11-04T23:07:12Z"
+    },
+    {
+      "address": "7dyxsPG6qaLcj1P8dZK5oWhgskeqcUNddMPazc8dFYD4",
+      "dex": "pump-fun",
+      "name": "Casinu / CASSO",
+      "reserveUsd": 1518.0658,
+      "baseTokenAddress": "8Y8V7xxt3iz4XhLyWpfZmKU8MdgxSBN1pgkfT81gpump",
+      "createdAt": "2026-11-05T15:43:25Z"
+    },
+    {
+      "address": "7HzVJ6mUbKc3VVWccSc2jSXkCty2EnBXbEGDKQ8nW56G",
+      "dex": "pump-fun",
+      "name": "Ccat / CASSO",
+      "reserveUsd": 1499.3981,
+      "baseTokenAddress": "GfA5YZtDQWZkdor3Qmd1YpDZmkN7tWhTfk4aVhTQpump",
+      "createdAt": "2026-11-05T15:33:13Z"
+    },
+    {
+      "address": "R4mPcUJFRnfGKBi9ySK7w6zLuDs8WgVSLcuv95faTdm",
+      "dex": "orca",
+      "name": "CASSO / SOL",
+      "reserveUsd": 24.7162,
+      "baseTokenAddress": "4GMG7T7HvXhsYYTDHP9n1qT7jWiyaZky4jxSSwH7pump",
+      "createdAt": "2026-11-04T23:56:15Z"
+    },
+    {
+      "address": "4bvVfnciigEK7t1FmKkmLRijhYkggK1zCzdHFvMxX9WR",
+      "dex": "pump-fun",
+      "name": "CASSO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4GMG7T7HvXhsYYTDHP9n1qT7jWiyaZky4jxSSwH7pump",
+      "createdAt": "2026-11-04T22:32:43Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

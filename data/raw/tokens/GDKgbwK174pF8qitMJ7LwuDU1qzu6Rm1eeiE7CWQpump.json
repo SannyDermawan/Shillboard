@@ -1,0 +1,38 @@
+{
+  "address": "GDKgbwK174pF8qitMJ7LwuDU1qzu6Rm1eeiE7CWQpump",
+  "kind": "token",
+  "mint": "GDKgbwK174pF8qitMJ7LwuDU1qzu6Rm1eeiE7CWQpump",
+  "meta": {
+    "address": "GDKgbwK174pF8qitMJ7LwuDU1qzu6Rm1eeiE7CWQpump",
+    "name": "CHAIR",
+    "symbol": "CHAIR",
+    "imageUrl": "https://assets.geckoterminal.com/frsl35psy3p4m4pjreqf6cfeap6v"
+  },
+  "pools": [
+    {
+      "address": "FRZuSNDrk4wPeUuhWiVm9qAydP2nwD16CXTebw6sS5A8",
+      "dex": "pumpswap",
+      "name": "CHAIR / SOL",
+      "reserveUsd": 1189.7426,
+      "baseTokenAddress": "GDKgbwK174pF8qitMJ7LwuDU1qzu6Rm1eeiE7CWQpump",
+      "createdAt": "2026-12-04T20:11:54Z"
+    },
+    {
+      "address": "GrtoNPNrvLKscrmKBHVpY6jmqVqNLuqL2v8SKdcyG6q8",
+      "dex": "meteora-damm-v2",
+      "name": "CHAIR / SOL",
+      "reserveUsd": 5.71171396988521e-7,
+      "baseTokenAddress": "GDKgbwK174pF8qitMJ7LwuDU1qzu6Rm1eeiE7CWQpump",
+      "createdAt": "2026-12-04T20:12:41Z"
+    },
+    {
+      "address": "C5bdWDym8qdoaHy3qnELsVmD58HmmD7kWxMGx5s9Nbzm",
+      "dex": "pump-fun",
+      "name": "CHAIR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GDKgbwK174pF8qitMJ7LwuDU1qzu6Rm1eeiE7CWQpump",
+      "createdAt": "2026-12-04T20:10:26Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

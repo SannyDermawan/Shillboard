@@ -1,0 +1,46 @@
+{
+  "address": "6MYgTZd7fzGKFuTgf3K3TBphu7NEsm7At1zsHJcfvJwH",
+  "kind": "token",
+  "mint": "6MYgTZd7fzGKFuTgf3K3TBphu7NEsm7At1zsHJcfvJwH",
+  "meta": {
+    "address": "6MYgTZd7fzGKFuTgf3K3TBphu7NEsm7At1zsHJcfvJwH",
+    "name": "unlit.pro",
+    "symbol": "UNLIT",
+    "imageUrl": "https://assets.geckoterminal.com/agt5genihfr7pjl0w8gjj49lhtf4"
+  },
+  "pools": [
+    {
+      "address": "EXABb6KeqykM3aAVrxUKvgeuPP2UNy8MgBB25WbWV7TY",
+      "dex": "meteora-damm-v2",
+      "name": "UNLIT / SOL",
+      "reserveUsd": 1956.9083,
+      "baseTokenAddress": "6MYgTZd7fzGKFuTgf3K3TBphu7NEsm7At1zsHJcfvJwH",
+      "createdAt": "2026-10-30T22:49:33Z"
+    },
+    {
+      "address": "7wTyXUnMjs7T2LrgjrvXoLtmeCjkBAf4eJxub4dZvdho",
+      "dex": "meteora-damm-v2",
+      "name": "UNLIT / USDT",
+      "reserveUsd": 4.2659,
+      "baseTokenAddress": "6MYgTZd7fzGKFuTgf3K3TBphu7NEsm7At1zsHJcfvJwH",
+      "createdAt": "2026-10-30T22:57:15Z"
+    },
+    {
+      "address": "9Bbr84x9tLGAxZ71LeYWieaFLXqumFpdEwRBqFy8uQY7",
+      "dex": "meteora-damm-v2",
+      "name": "UNLIT / USDC",
+      "reserveUsd": 0.00000500025288726758,
+      "baseTokenAddress": "6MYgTZd7fzGKFuTgf3K3TBphu7NEsm7At1zsHJcfvJwH",
+      "createdAt": "2026-10-30T22:57:15Z"
+    },
+    {
+      "address": "EoUNzQkFuvpb7w6hk56ym9gHG83ajFRbfEcsNYYbhMT1",
+      "dex": "meteora-dbc",
+      "name": "UNLIT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6MYgTZd7fzGKFuTgf3K3TBphu7NEsm7At1zsHJcfvJwH",
+      "createdAt": "2026-10-30T22:47:33Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

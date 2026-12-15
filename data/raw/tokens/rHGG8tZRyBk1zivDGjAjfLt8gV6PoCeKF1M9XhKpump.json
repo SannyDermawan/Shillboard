@@ -1,0 +1,38 @@
+{
+  "address": "rHGG8tZRyBk1zivDGjAjfLt8gV6PoCeKF1M9XhKpump",
+  "kind": "token",
+  "mint": "rHGG8tZRyBk1zivDGjAjfLt8gV6PoCeKF1M9XhKpump",
+  "meta": {
+    "address": "rHGG8tZRyBk1zivDGjAjfLt8gV6PoCeKF1M9XhKpump",
+    "name": "Wings Issued",
+    "symbol": "WINGS",
+    "imageUrl": "https://assets.geckoterminal.com/7eqf8ynalo86mcq5m3oqrdyktiro"
+  },
+  "pools": [
+    {
+      "address": "8w6bmeVe8VU9FwHAZwkH8JBe4YL9WDELuvCPSqi1ji6s",
+      "dex": "pumpswap",
+      "name": "WINGS / SOL",
+      "reserveUsd": 1295.3482,
+      "baseTokenAddress": "rHGG8tZRyBk1zivDGjAjfLt8gV6PoCeKF1M9XhKpump",
+      "createdAt": "2026-11-04T07:01:07Z"
+    },
+    {
+      "address": "8AJS7vbzhg3gFqndnxjmTPA7u2mknwsu6nzGLkPEEpGY",
+      "dex": "pump-fun",
+      "name": "WINGSDOGE / WINGS",
+      "reserveUsd": 9.228,
+      "baseTokenAddress": "DVihJFgpmwTeGqFqD27hQ88JTJTBcH8DvBi1KqQgpump",
+      "createdAt": "2026-11-04T07:13:18Z"
+    },
+    {
+      "address": "6KS4fE4F9FqDDpe29xP6iPV1MkEfELxwbcdhHspbi1cm",
+      "dex": "pump-fun",
+      "name": "WINGS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "rHGG8tZRyBk1zivDGjAjfLt8gV6PoCeKF1M9XhKpump",
+      "createdAt": "2026-11-04T07:01:07Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

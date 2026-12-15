@@ -1,0 +1,30 @@
+{
+  "address": "EKqaZ2gKt6e5DvCvDynHoTrmNUH1er82W6C2gXWLpump",
+  "kind": "token",
+  "mint": "EKqaZ2gKt6e5DvCvDynHoTrmNUH1er82W6C2gXWLpump",
+  "meta": {
+    "address": "EKqaZ2gKt6e5DvCvDynHoTrmNUH1er82W6C2gXWLpump",
+    "name": "McAfee Coin",
+    "symbol": "McAfee",
+    "imageUrl": "https://assets.geckoterminal.com/ct9p0eebvv5d73qs7lpi2a6yx59m"
+  },
+  "pools": [
+    {
+      "address": "7CXBaFa3GNeiwtNQMY98GJppS1H51ZbTCAo8gJYPtRa",
+      "dex": "pumpswap",
+      "name": "McAfee / WBTC",
+      "reserveUsd": 2132.102,
+      "baseTokenAddress": "EKqaZ2gKt6e5DvCvDynHoTrmNUH1er82W6C2gXWLpump",
+      "createdAt": "2026-12-09T20:08:09Z"
+    },
+    {
+      "address": "5dzsnSuz79rJxDAJxfAqXWMGQjUu5xmmiB9jyma32qRS",
+      "dex": "pump-fun",
+      "name": "McAfee / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EKqaZ2gKt6e5DvCvDynHoTrmNUH1er82W6C2gXWLpump",
+      "createdAt": "2026-12-09T19:47:10Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

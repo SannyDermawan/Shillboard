@@ -1,0 +1,38 @@
+{
+  "address": "EDd9xX3bR17r2NaQqHJ9gP5XZ4v3SQvSqJqi8DJmpump",
+  "kind": "token",
+  "mint": "EDd9xX3bR17r2NaQqHJ9gP5XZ4v3SQvSqJqi8DJmpump",
+  "meta": {
+    "address": "EDd9xX3bR17r2NaQqHJ9gP5XZ4v3SQvSqJqi8DJmpump",
+    "name": "YouTube",
+    "symbol": "YouTube",
+    "imageUrl": "https://assets.geckoterminal.com/6c2l0nn82nttlylgyt66uq2ddvso"
+  },
+  "pools": [
+    {
+      "address": "6LFJKLEaRCPyoFtxQYSPGbGQFgUmwrvpBpYiMj6Gjyey",
+      "dex": "pumpswap",
+      "name": "YouTube / SOL",
+      "reserveUsd": 1383.8474,
+      "baseTokenAddress": "EDd9xX3bR17r2NaQqHJ9gP5XZ4v3SQvSqJqi8DJmpump",
+      "createdAt": "2026-11-09T17:28:34Z"
+    },
+    {
+      "address": "HK12NGHAxyabSx4aUmscRLR8t9QaVGu3Szq5wY1tQQ9j",
+      "dex": "orca",
+      "name": "YouTube / SOL",
+      "reserveUsd": 18.0729,
+      "baseTokenAddress": "EDd9xX3bR17r2NaQqHJ9gP5XZ4v3SQvSqJqi8DJmpump",
+      "createdAt": "2026-11-09T18:15:57Z"
+    },
+    {
+      "address": "5tfUW32ouUcQ3YKH7VBBM4iNsweY98VKNhkovyAQVT8",
+      "dex": "pump-fun",
+      "name": "YouTube / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EDd9xX3bR17r2NaQqHJ9gP5XZ4v3SQvSqJqi8DJmpump",
+      "createdAt": "2026-11-09T17:28:34Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "EdD77xt9FZjj815Kdrygc2jDugYRsJfyPeUAc4Fdpump",
+  "kind": "token",
+  "mint": "EdD77xt9FZjj815Kdrygc2jDugYRsJfyPeUAc4Fdpump",
+  "meta": {
+    "address": "EdD77xt9FZjj815Kdrygc2jDugYRsJfyPeUAc4Fdpump",
+    "name": "The Tremps",
+    "symbol": "TREMPS",
+    "imageUrl": "https://assets.geckoterminal.com/4uwqnxg0wwza4mvp1ht7osygybvs"
+  },
+  "pools": [
+    {
+      "address": "5dALjAqLgEmpemvDVaSm1ZQJtsf4BXFJrUqsCP2a1Aar",
+      "dex": "pumpswap",
+      "name": "TREMPS / SOL",
+      "reserveUsd": 1493.4971,
+      "baseTokenAddress": "EdD77xt9FZjj815Kdrygc2jDugYRsJfyPeUAc4Fdpump",
+      "createdAt": "2026-11-05T09:53:32Z"
+    },
+    {
+      "address": "9Kfcs95SyNzPNVKtHVeZGSRJC6APnrzEBqJkLZuA8UNL",
+      "dex": "pump-fun",
+      "name": "TREMPS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EdD77xt9FZjj815Kdrygc2jDugYRsJfyPeUAc4Fdpump",
+      "createdAt": "2026-11-05T09:53:32Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

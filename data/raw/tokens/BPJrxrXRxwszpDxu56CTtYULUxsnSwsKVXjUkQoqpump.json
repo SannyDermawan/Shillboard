@@ -1,0 +1,46 @@
+{
+  "address": "BPJrxrXRxwszpDxu56CTtYULUxsnSwsKVXjUkQoqpump",
+  "kind": "token",
+  "mint": "BPJrxrXRxwszpDxu56CTtYULUxsnSwsKVXjUkQoqpump",
+  "meta": {
+    "address": "BPJrxrXRxwszpDxu56CTtYULUxsnSwsKVXjUkQoqpump",
+    "name": "iDOG",
+    "symbol": "iDOG",
+    "imageUrl": "https://assets.geckoterminal.com/4jwxzw8wfuhwi107xuoro98jtzk6"
+  },
+  "pools": [
+    {
+      "address": "FnQ1izAow9ue6RKTFADZVqRze65XCQcvb1xiBGJGAtKX",
+      "dex": "pumpswap",
+      "name": "iDOG / AAPLx",
+      "reserveUsd": 2281.2644,
+      "baseTokenAddress": "BPJrxrXRxwszpDxu56CTtYULUxsnSwsKVXjUkQoqpump",
+      "createdAt": "2026-11-04T18:47:55Z"
+    },
+    {
+      "address": "7FKo5Gofu1DyNmFRkeMP8fZaamL3SuQsqUhuUBd1rs6v",
+      "dex": "meteora",
+      "name": "iDOG / SOL",
+      "reserveUsd": 400.4647,
+      "baseTokenAddress": "BPJrxrXRxwszpDxu56CTtYULUxsnSwsKVXjUkQoqpump",
+      "createdAt": "2026-11-04T18:49:35Z"
+    },
+    {
+      "address": "CDgdAK2TK3gpRyBMfK74Hn9LQfWShU8vFpuEz1X7Y7cf",
+      "dex": "meteora-damm-v2",
+      "name": "iDOG / SOL",
+      "reserveUsd": 7.3603,
+      "baseTokenAddress": "BPJrxrXRxwszpDxu56CTtYULUxsnSwsKVXjUkQoqpump",
+      "createdAt": "2026-11-04T18:50:27Z"
+    },
+    {
+      "address": "4YxaxTuAkB6yrbrYhBYYoPCP9FAyULXGciLgaRmwKtij",
+      "dex": "pump-fun",
+      "name": "iDOG / AAPLx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BPJrxrXRxwszpDxu56CTtYULUxsnSwsKVXjUkQoqpump",
+      "createdAt": "2026-11-04T18:26:47Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

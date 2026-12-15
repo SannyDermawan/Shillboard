@@ -1,0 +1,30 @@
+{
+  "address": "Ei19qkvBM3amMyrveNLqKSPB1ESMEUQ6MrqDYwZVpump",
+  "kind": "token",
+  "mint": "Ei19qkvBM3amMyrveNLqKSPB1ESMEUQ6MrqDYwZVpump",
+  "meta": {
+    "address": "Ei19qkvBM3amMyrveNLqKSPB1ESMEUQ6MrqDYwZVpump",
+    "name": "Mamesuke",
+    "symbol": "豆助",
+    "imageUrl": "https://assets.geckoterminal.com/j7kbm4si7u6tqu5hy3bkzelcvvq4"
+  },
+  "pools": [
+    {
+      "address": "2ims9ErzYr885HpJAkXpY5fDLfnjjdCF5X95Rqg38SPN",
+      "dex": "pumpswap",
+      "name": "豆助 / SOL",
+      "reserveUsd": 1474.8916,
+      "baseTokenAddress": "Ei19qkvBM3amMyrveNLqKSPB1ESMEUQ6MrqDYwZVpump",
+      "createdAt": "2026-11-02T19:32:05Z"
+    },
+    {
+      "address": "CZaR8xeVvn4bn66FVjzV6u2NTCYryuvt5Vrr2YhBX3NT",
+      "dex": "pump-fun",
+      "name": "豆助 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Ei19qkvBM3amMyrveNLqKSPB1ESMEUQ6MrqDYwZVpump",
+      "createdAt": "2026-11-02T19:32:05Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

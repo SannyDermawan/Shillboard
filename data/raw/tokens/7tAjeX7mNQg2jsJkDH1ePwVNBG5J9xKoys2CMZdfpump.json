@@ -1,0 +1,46 @@
+{
+  "address": "7tAjeX7mNQg2jsJkDH1ePwVNBG5J9xKoys2CMZdfpump",
+  "kind": "token",
+  "mint": "7tAjeX7mNQg2jsJkDH1ePwVNBG5J9xKoys2CMZdfpump",
+  "meta": {
+    "address": "7tAjeX7mNQg2jsJkDH1ePwVNBG5J9xKoys2CMZdfpump",
+    "name": "Callset",
+    "symbol": "CALL",
+    "imageUrl": "https://assets.geckoterminal.com/dbzhj9g4v278dgpa7stgbnkhg3ft"
+  },
+  "pools": [
+    {
+      "address": "4W4xgE3r89iMRXwfoCwqS2TwCz8o7vZQ4k15qGxzGV49",
+      "dex": "pumpswap",
+      "name": "CALL / SOL",
+      "reserveUsd": 1533.7228,
+      "baseTokenAddress": "7tAjeX7mNQg2jsJkDH1ePwVNBG5J9xKoys2CMZdfpump",
+      "createdAt": "2026-11-07T01:10:08Z"
+    },
+    {
+      "address": "2ACtqGwCa1nvQCE82vHEwqSVFJuBUnUyguXD43jKuK2u",
+      "dex": "pump-fun",
+      "name": "CALLCAT / CALL",
+      "reserveUsd": 25.2036,
+      "baseTokenAddress": "8vVVD8hnouy6WfCxFtUKg2WHLZw5vAvbA9wiQiEJpump",
+      "createdAt": "2026-11-07T01:15:04Z"
+    },
+    {
+      "address": "FzgE3JxSNKthrcZBgrHW1p9xGwciqK2jPj8uBYqfqhbN",
+      "dex": "pump-fun",
+      "name": "CALLDOGE / CALL",
+      "reserveUsd": 24.547,
+      "baseTokenAddress": "8A7FdeZN8X2bryWY7f6MjXnW5wPcNGsoWy81TNERpump",
+      "createdAt": "2026-11-07T01:49:50Z"
+    },
+    {
+      "address": "7EwJMvUG9HtpohJQ6GBEfTeBhg3NtxSpghpfV51HYJrB",
+      "dex": "pump-fun",
+      "name": "CALL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7tAjeX7mNQg2jsJkDH1ePwVNBG5J9xKoys2CMZdfpump",
+      "createdAt": "2026-11-07T01:04:37Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

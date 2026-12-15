@@ -1,0 +1,38 @@
+{
+  "address": "6ZHKcfbqnh6QZenNNaRPLgtNiBzTKwrRr4SYMsCGqg6b",
+  "kind": "token",
+  "mint": "6ZHKcfbqnh6QZenNNaRPLgtNiBzTKwrRr4SYMsCGqg6b",
+  "meta": {
+    "address": "6ZHKcfbqnh6QZenNNaRPLgtNiBzTKwrRr4SYMsCGqg6b",
+    "name": "Remember November 2026",
+    "symbol": "POLARBEAR",
+    "imageUrl": "https://assets.geckoterminal.com/5ytyjgvyxm32vcwdui3xix4bk57f"
+  },
+  "pools": [
+    {
+      "address": "oyRDZadp72V2BYnAFM1s2rCkzVuUCjRxu7chTYapc6N",
+      "dex": "pumpswap",
+      "name": "POLARBEAR / SOL",
+      "reserveUsd": 31761.9294,
+      "baseTokenAddress": "6ZHKcfbqnh6QZenNNaRPLgtNiBzTKwrRr4SYMsCGqg6b",
+      "createdAt": "2026-11-02T12:59:49Z"
+    },
+    {
+      "address": "6vc2KiFrM2Kt8HamZ1fS733PC4YKsdJVuHCKhfTaSUr3",
+      "dex": "meteora-damm-v2",
+      "name": "POLARBEAR / SOL",
+      "reserveUsd": 0.0072,
+      "baseTokenAddress": "6ZHKcfbqnh6QZenNNaRPLgtNiBzTKwrRr4SYMsCGqg6b",
+      "createdAt": "2026-11-02T12:59:49Z"
+    },
+    {
+      "address": "7GD1embYALncpZ1pNrzpP8nmrhRSjLBYDpWRYeJF7BHh",
+      "dex": "meteora-dbc",
+      "name": "POLARBEAR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6ZHKcfbqnh6QZenNNaRPLgtNiBzTKwrRr4SYMsCGqg6b",
+      "createdAt": "2026-11-02T12:59:49Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

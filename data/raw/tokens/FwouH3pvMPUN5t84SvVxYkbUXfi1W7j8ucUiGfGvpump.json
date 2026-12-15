@@ -1,0 +1,30 @@
+{
+  "address": "FwouH3pvMPUN5t84SvVxYkbUXfi1W7j8ucUiGfGvpump",
+  "kind": "token",
+  "mint": "FwouH3pvMPUN5t84SvVxYkbUXfi1W7j8ucUiGfGvpump",
+  "meta": {
+    "address": "FwouH3pvMPUN5t84SvVxYkbUXfi1W7j8ucUiGfGvpump",
+    "name": "DIAMOND INU",
+    "symbol": "DINU",
+    "imageUrl": "https://assets.geckoterminal.com/92wylxxwd6n7d8tzuc1w2unga19z"
+  },
+  "pools": [
+    {
+      "address": "A5YP3mBdoAV7TmCEVbaUGhom2R9TMYJfjAJxS9PR9wiF",
+      "dex": "pumpswap",
+      "name": "DINU / SOL",
+      "reserveUsd": 1334.6688,
+      "baseTokenAddress": "FwouH3pvMPUN5t84SvVxYkbUXfi1W7j8ucUiGfGvpump",
+      "createdAt": "2026-11-06T21:49:37Z"
+    },
+    {
+      "address": "ErmsP5Y8G7eK73gvAWyvtBxK1GJiW64Z7DCATnivJ85P",
+      "dex": "pump-fun",
+      "name": "DINU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FwouH3pvMPUN5t84SvVxYkbUXfi1W7j8ucUiGfGvpump",
+      "createdAt": "2026-11-06T21:49:37Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

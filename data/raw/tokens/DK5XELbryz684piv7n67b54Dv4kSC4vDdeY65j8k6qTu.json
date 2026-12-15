@@ -1,0 +1,38 @@
+{
+  "address": "DK5XELbryz684piv7n67b54Dv4kSC4vDdeY65j8k6qTu",
+  "kind": "token",
+  "mint": "DK5XELbryz684piv7n67b54Dv4kSC4vDdeY65j8k6qTu",
+  "meta": {
+    "address": "DK5XELbryz684piv7n67b54Dv4kSC4vDdeY65j8k6qTu",
+    "name": "Washingtoncoin",
+    "symbol": "Washington",
+    "imageUrl": "https://assets.geckoterminal.com/pbryromctt8iuhrt6g6dlg3q40ks"
+  },
+  "pools": [
+    {
+      "address": "5Yn8MxBcKU3Lom76mjgbRTwHfPC3Svht21s2Jrb195W",
+      "dex": "pumpswap",
+      "name": "Washington / SOL",
+      "reserveUsd": 1349.5358,
+      "baseTokenAddress": "DK5XELbryz684piv7n67b54Dv4kSC4vDdeY65j8k6qTu",
+      "createdAt": "2026-12-06T22:47:18Z"
+    },
+    {
+      "address": "7mH9sTqCgcHmF4rTaRFht8zFW3aTSepkQXBhCsRrbPHx",
+      "dex": "pump-fun",
+      "name": "PNWS / Washington",
+      "reserveUsd": 61.4423,
+      "baseTokenAddress": "DJPNExb95oBe7cmT2U3SwQfmymUpUq5jivvuS426pump",
+      "createdAt": "2026-12-07T23:05:25Z"
+    },
+    {
+      "address": "27wSfGVuf3QarLRuyz9FAXq3g9XNQvz4SdKFM9Rfu6hc",
+      "dex": "pump-fun",
+      "name": "Washington / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DK5XELbryz684piv7n67b54Dv4kSC4vDdeY65j8k6qTu",
+      "createdAt": "2026-12-06T17:33:39Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

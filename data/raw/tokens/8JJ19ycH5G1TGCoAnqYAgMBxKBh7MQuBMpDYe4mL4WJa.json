@@ -1,0 +1,30 @@
+{
+  "address": "8JJ19ycH5G1TGCoAnqYAgMBxKBh7MQuBMpDYe4mL4WJa",
+  "kind": "token",
+  "mint": "8JJ19ycH5G1TGCoAnqYAgMBxKBh7MQuBMpDYe4mL4WJa",
+  "meta": {
+    "address": "8JJ19ycH5G1TGCoAnqYAgMBxKBh7MQuBMpDYe4mL4WJa",
+    "name": "P=BQP",
+    "symbol": "P=BQP",
+    "imageUrl": "https://assets.geckoterminal.com/3rnh1vqu6igaowqmtqstqygo2tqj"
+  },
+  "pools": [
+    {
+      "address": "BKEP9jzzZqFb99xoR9XNkvSHDLLNNBcaL7ft37pK4amF",
+      "dex": "meteora-damm-v2",
+      "name": "P=BQP / SOL",
+      "reserveUsd": 6.7928144977213e-7,
+      "baseTokenAddress": "8JJ19ycH5G1TGCoAnqYAgMBxKBh7MQuBMpDYe4mL4WJa",
+      "createdAt": "2026-12-04T19:57:56Z"
+    },
+    {
+      "address": "FNJcyxZ5ZcE2uPxFw2TC7uyTfCjjxvmAQmWpB5uTgqA1",
+      "dex": "pump-fun",
+      "name": "P=BQP / OPENAI",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8JJ19ycH5G1TGCoAnqYAgMBxKBh7MQuBMpDYe4mL4WJa",
+      "createdAt": "2026-12-04T19:55:01Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

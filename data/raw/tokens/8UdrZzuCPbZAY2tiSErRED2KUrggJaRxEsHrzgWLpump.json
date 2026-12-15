@@ -1,0 +1,54 @@
+{
+  "address": "8UdrZzuCPbZAY2tiSErRED2KUrggJaRxEsHrzgWLpump",
+  "kind": "token",
+  "mint": "8UdrZzuCPbZAY2tiSErRED2KUrggJaRxEsHrzgWLpump",
+  "meta": {
+    "address": "8UdrZzuCPbZAY2tiSErRED2KUrggJaRxEsHrzgWLpump",
+    "name": "Memecoin",
+    "symbol": "MEM",
+    "imageUrl": "https://assets.geckoterminal.com/xrcwcu34yhvft36sc6h007i3reed"
+  },
+  "pools": [
+    {
+      "address": "3DjGP2NYPwCQSVHxae54CpS7Q2qaP9GDbitBLEhDQqN6",
+      "dex": "pumpswap",
+      "name": "MEM / wXMR",
+      "reserveUsd": 1601.2038,
+      "baseTokenAddress": "8UdrZzuCPbZAY2tiSErRED2KUrggJaRxEsHrzgWLpump",
+      "createdAt": "2026-11-03T03:13:22Z"
+    },
+    {
+      "address": "9NhjkAZDDE2X54wbPFyutTaaLGozcjU1ryXHh23SK7UV",
+      "dex": "meteora",
+      "name": "MEM / SOL",
+      "reserveUsd": 20.65,
+      "baseTokenAddress": "8UdrZzuCPbZAY2tiSErRED2KUrggJaRxEsHrzgWLpump",
+      "createdAt": "2026-11-03T03:14:11Z"
+    },
+    {
+      "address": "2u4DEF1UMZjwQfoHFe25eD8qPfseLHGhJnB2GW5f73EX",
+      "dex": "meteora-damm-v2",
+      "name": "MEM / SOL",
+      "reserveUsd": 0.00000216775943798093,
+      "baseTokenAddress": "8UdrZzuCPbZAY2tiSErRED2KUrggJaRxEsHrzgWLpump",
+      "createdAt": "2026-11-03T03:08:58Z"
+    },
+    {
+      "address": "8kcWH6TuNrW1VSNP256RbArdPihP6ewtwZSUsuqj4JTj",
+      "dex": "pump-fun",
+      "name": "TOCK / MEM",
+      "reserveUsd": 0,
+      "baseTokenAddress": "vRWcZ79iMX6e7ttevf5XEWrGfuncLXyejzuWvmApump",
+      "createdAt": "2026-11-03T03:10:52Z"
+    },
+    {
+      "address": "FXQEF7Hhr5kGHU9GyW22GrNV9ZoYA8M45DHGRbYcB93r",
+      "dex": "pump-fun",
+      "name": "MEM / wXMR",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8UdrZzuCPbZAY2tiSErRED2KUrggJaRxEsHrzgWLpump",
+      "createdAt": "2026-11-03T02:54:19Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

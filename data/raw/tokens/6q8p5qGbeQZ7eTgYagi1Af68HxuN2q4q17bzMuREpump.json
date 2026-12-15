@@ -1,0 +1,30 @@
+{
+  "address": "6q8p5qGbeQZ7eTgYagi1Af68HxuN2q4q17bzMuREpump",
+  "kind": "token",
+  "mint": "6q8p5qGbeQZ7eTgYagi1Af68HxuN2q4q17bzMuREpump",
+  "meta": {
+    "address": "6q8p5qGbeQZ7eTgYagi1Af68HxuN2q4q17bzMuREpump",
+    "name": "Zesty Estrogenic Coin",
+    "symbol": "ZEC",
+    "imageUrl": "https://assets.geckoterminal.com/gntdp7keihhvvfcc0unluvfx9cji"
+  },
+  "pools": [
+    {
+      "address": "DvqBbY5GpB92Cgo735LjmNeNv1F2moUY7zwBsem3tY7N",
+      "dex": "meteora-damm-v2",
+      "name": "ZEC / SOL",
+      "reserveUsd": 3.66425502098051e-7,
+      "baseTokenAddress": "6q8p5qGbeQZ7eTgYagi1Af68HxuN2q4q17bzMuREpump",
+      "createdAt": "2026-12-07T10:24:01Z"
+    },
+    {
+      "address": "FQvy69QWrGYUjuu5tAmUN2j8Hpf6JiMAetMpJC9Td15m",
+      "dex": "pump-fun",
+      "name": "ZEC / ZEC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6q8p5qGbeQZ7eTgYagi1Af68HxuN2q4q17bzMuREpump",
+      "createdAt": "2026-12-07T10:06:41Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

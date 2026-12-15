@@ -1,0 +1,46 @@
+{
+  "address": "E8KkwnRHHJRcLyrzBTqtr1HHrY8zmDZgBwztGu6FLcy2",
+  "kind": "token",
+  "mint": "E8KkwnRHHJRcLyrzBTqtr1HHrY8zmDZgBwztGu6FLcy2",
+  "meta": {
+    "address": "E8KkwnRHHJRcLyrzBTqtr1HHrY8zmDZgBwztGu6FLcy2",
+    "name": "Fomocoin",
+    "symbol": "FOMO",
+    "imageUrl": "https://assets.geckoterminal.com/2zxkyrgfrf2l1hpj3c9i3xpwinee"
+  },
+  "pools": [
+    {
+      "address": "9uJexoDSyS5x2KNRmi2d9rtdDgrAbLs9FetPETvLh4Go",
+      "dex": "pumpswap",
+      "name": "FOMO / SOL",
+      "reserveUsd": 1196.2415,
+      "baseTokenAddress": "E8KkwnRHHJRcLyrzBTqtr1HHrY8zmDZgBwztGu6FLcy2",
+      "createdAt": "2026-11-10T08:35:53Z"
+    },
+    {
+      "address": "bz7qcYRvYA3vQMT3yEJTG96jVDecMQRNGZ9CesXZC6g",
+      "dex": "pump-fun",
+      "name": "PUMPFUN / FOMO",
+      "reserveUsd": 297.4629,
+      "baseTokenAddress": "ELvb74h6NK2sLeJvudNAukbJ26hUBY3FjjDdmoPopump",
+      "createdAt": "2026-11-10T08:50:59Z"
+    },
+    {
+      "address": "5uWLDYXFujveNUB9NpSEDp19b6v73wr2mBV3hJhLN7bM",
+      "dex": "pump-fun",
+      "name": "PUMPFUN / FOMO",
+      "reserveUsd": 42.0117,
+      "baseTokenAddress": "BEBQZPCdSrNYt3QfNiR3v3h814bBnaStZVu5u1DHpump",
+      "createdAt": "2026-11-10T08:40:44Z"
+    },
+    {
+      "address": "EpDeyZqcJmawmzxBYNHNhzPZzHJCauqJcnKtUMrQzwft",
+      "dex": "pump-fun",
+      "name": "FOMO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E8KkwnRHHJRcLyrzBTqtr1HHrY8zmDZgBwztGu6FLcy2",
+      "createdAt": "2026-11-10T08:26:42Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "6C1JdN6V7B4beZGxZxjhCGCncmWt22zD8i4Q4cq1pump",
+  "kind": "token",
+  "mint": "6C1JdN6V7B4beZGxZxjhCGCncmWt22zD8i4Q4cq1pump",
+  "meta": {
+    "address": "6C1JdN6V7B4beZGxZxjhCGCncmWt22zD8i4Q4cq1pump",
+    "name": "Pumpfluencer",
+    "symbol": "Pumpfluencer",
+    "imageUrl": "https://assets.geckoterminal.com/2ejxytvuwrsl6ul4a5af05acct7m"
+  },
+  "pools": [
+    {
+      "address": "6dNbJJ4Ysesw3CRzXvmFBHYa1f2YxkMhXunRoYSDuwxF",
+      "dex": "pumpswap",
+      "name": "Pumpfluencer / PUMP",
+      "reserveUsd": 280.3622,
+      "baseTokenAddress": "6C1JdN6V7B4beZGxZxjhCGCncmWt22zD8i4Q4cq1pump",
+      "createdAt": "2026-10-30T20:37:06Z"
+    },
+    {
+      "address": "6TD722a9eicR6gVFdbXCQb7m3WEzTd3rsG298DVj8hmT",
+      "dex": "pump-fun",
+      "name": "Pumpfluencer / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6C1JdN6V7B4beZGxZxjhCGCncmWt22zD8i4Q4cq1pump",
+      "createdAt": "2026-10-30T20:08:48Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

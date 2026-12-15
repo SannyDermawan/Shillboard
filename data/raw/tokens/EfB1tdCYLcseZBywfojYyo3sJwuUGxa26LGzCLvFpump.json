@@ -1,0 +1,46 @@
+{
+  "address": "EfB1tdCYLcseZBywfojYyo3sJwuUGxa26LGzCLvFpump",
+  "kind": "token",
+  "mint": "EfB1tdCYLcseZBywfojYyo3sJwuUGxa26LGzCLvFpump",
+  "meta": {
+    "address": "EfB1tdCYLcseZBywfojYyo3sJwuUGxa26LGzCLvFpump",
+    "name": "Solstars",
+    "symbol": "SOLSTARS",
+    "imageUrl": "https://assets.geckoterminal.com/tqp4c6qwn8cs05lipd7cy5cghexn"
+  },
+  "pools": [
+    {
+      "address": "DvTxosEdye9fnVMX2wMRGrAQhDoM378wLpZDBczQDwM",
+      "dex": "pumpswap",
+      "name": "SOLSTARS / SOL",
+      "reserveUsd": 1206.2279,
+      "baseTokenAddress": "EfB1tdCYLcseZBywfojYyo3sJwuUGxa26LGzCLvFpump",
+      "createdAt": "2026-11-01T12:29:07Z"
+    },
+    {
+      "address": "9yz23JyyPKW4b4ZBYo4pcebjuu7xy3cve3mjfzLeZPxM",
+      "dex": "pump-fun",
+      "name": "SOLCELL / SOLSTARS",
+      "reserveUsd": 44.918,
+      "baseTokenAddress": "HE6Uj2SUAkC2nBbM1Lji62zzceXBGFYFhzpJpdnHpump",
+      "createdAt": "2026-11-01T12:33:07Z"
+    },
+    {
+      "address": "5WoLPQ2gTyXcDK2MiwxtvKfaykB6txw812yMGa9diWNx",
+      "dex": "pump-fun",
+      "name": "SOLER / SOLSTARS",
+      "reserveUsd": 43.8994,
+      "baseTokenAddress": "7AE5L6hjR6k31qWujQJfVH6oG1KT6jdrCdKEXiNdpump",
+      "createdAt": "2026-11-01T12:30:43Z"
+    },
+    {
+      "address": "A4tvcNQ7PDR54CzuLWT3QzeH38hduQ8rHu1WFR5ecNDj",
+      "dex": "pump-fun",
+      "name": "SOLSTARS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EfB1tdCYLcseZBywfojYyo3sJwuUGxa26LGzCLvFpump",
+      "createdAt": "2026-11-01T12:05:34Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

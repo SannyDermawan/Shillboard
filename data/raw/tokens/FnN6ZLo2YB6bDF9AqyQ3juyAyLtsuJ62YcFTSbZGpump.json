@@ -1,0 +1,30 @@
+{
+  "address": "FnN6ZLo2YB6bDF9AqyQ3juyAyLtsuJ62YcFTSbZGpump",
+  "kind": "token",
+  "mint": "FnN6ZLo2YB6bDF9AqyQ3juyAyLtsuJ62YcFTSbZGpump",
+  "meta": {
+    "address": "FnN6ZLo2YB6bDF9AqyQ3juyAyLtsuJ62YcFTSbZGpump",
+    "name": "Hush Envelope",
+    "symbol": "Envelope",
+    "imageUrl": "https://assets.geckoterminal.com/1yk1qd0eoce0aqb2dgophxdum8vn"
+  },
+  "pools": [
+    {
+      "address": "FhPwJajxnVSKvGtNepF5qkKWet8Jgkoq8Jt3LvCrX5Ym",
+      "dex": "meteora-damm-v2",
+      "name": "Envelope / SOL",
+      "reserveUsd": 0.00000132184044532705,
+      "baseTokenAddress": "FnN6ZLo2YB6bDF9AqyQ3juyAyLtsuJ62YcFTSbZGpump",
+      "createdAt": "2026-11-05T19:09:31Z"
+    },
+    {
+      "address": "5aw7LimgBF8pMk5LySvqSvLxUJkH4fqiCg4gafwXABEa",
+      "dex": "pump-fun",
+      "name": "Envelope / ZEC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FnN6ZLo2YB6bDF9AqyQ3juyAyLtsuJ62YcFTSbZGpump",
+      "createdAt": "2026-11-05T19:07:05Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

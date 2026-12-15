@@ -1,0 +1,30 @@
+{
+  "address": "2jcHKUSeP2k5gqPsCGjp5wApShEjnT1d7h3qjbBL7pPV",
+  "kind": "token",
+  "mint": "2jcHKUSeP2k5gqPsCGjp5wApShEjnT1d7h3qjbBL7pPV",
+  "meta": {
+    "address": "2jcHKUSeP2k5gqPsCGjp5wApShEjnT1d7h3qjbBL7pPV",
+    "name": "Keep It",
+    "symbol": "Keep",
+    "imageUrl": "https://assets.geckoterminal.com/6ztsprmdt8lzlwj38kg93ks3y2yt"
+  },
+  "pools": [
+    {
+      "address": "Fbxv93zugRS6hRZ4Bc4daNf6fQgZhMbfXiX3kdrMzfYi",
+      "dex": "pumpswap",
+      "name": "Keep / SOL",
+      "reserveUsd": 1358.3524,
+      "baseTokenAddress": "2jcHKUSeP2k5gqPsCGjp5wApShEjnT1d7h3qjbBL7pPV",
+      "createdAt": "2026-12-15T18:12:46Z"
+    },
+    {
+      "address": "4iD4AavpNq1prXCcmVbgnW2ki8XYUzqeHcSZ6UZ6JMMM",
+      "dex": "pump-fun",
+      "name": "Keep / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2jcHKUSeP2k5gqPsCGjp5wApShEjnT1d7h3qjbBL7pPV",
+      "createdAt": "2026-12-15T18:11:56Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

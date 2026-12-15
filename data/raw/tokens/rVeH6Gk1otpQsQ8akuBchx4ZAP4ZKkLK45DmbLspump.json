@@ -1,0 +1,38 @@
+{
+  "address": "rVeH6Gk1otpQsQ8akuBchx4ZAP4ZKkLK45DmbLspump",
+  "kind": "token",
+  "mint": "rVeH6Gk1otpQsQ8akuBchx4ZAP4ZKkLK45DmbLspump",
+  "meta": {
+    "address": "rVeH6Gk1otpQsQ8akuBchx4ZAP4ZKkLK45DmbLspump",
+    "name": "Fart Cam",
+    "symbol": "FARTCAM",
+    "imageUrl": "https://assets.geckoterminal.com/wh3ph0addrv6ny7mdvi80rto8vqd"
+  },
+  "pools": [
+    {
+      "address": "8rDtJ6rmRH92L5dZK5yze1kkQci74hyLY7A1rkvDdKMA",
+      "dex": "pumpswap",
+      "name": "FARTCAM / SOL",
+      "reserveUsd": 1119.7175,
+      "baseTokenAddress": "rVeH6Gk1otpQsQ8akuBchx4ZAP4ZKkLK45DmbLspump",
+      "createdAt": "2026-12-09T08:27:57Z"
+    },
+    {
+      "address": "AzSUcBcvDNt89RM5s5eBTbAjVm52NaaMXpaqhr11Z7qn",
+      "dex": "pump-fun",
+      "name": "FARTCAT / FARTCAM",
+      "reserveUsd": 26.6644,
+      "baseTokenAddress": "7XpGkuPz91E3CoKgWE61pH5gHuh329gMPo1khT2wpump",
+      "createdAt": "2026-12-09T08:38:37Z"
+    },
+    {
+      "address": "2f4i56zGXbqsQxoYizAd92xBZLxwA22mavkSe8z9m1sH",
+      "dex": "pump-fun",
+      "name": "FARTCAM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "rVeH6Gk1otpQsQ8akuBchx4ZAP4ZKkLK45DmbLspump",
+      "createdAt": "2026-12-09T08:19:12Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,38 @@
+{
+  "address": "HmANFmkTXT8b4Jox5pNTuX5wEcBXhHufNB8i2fXGpump",
+  "kind": "token",
+  "mint": "HmANFmkTXT8b4Jox5pNTuX5wEcBXhHufNB8i2fXGpump",
+  "meta": {
+    "address": "HmANFmkTXT8b4Jox5pNTuX5wEcBXhHufNB8i2fXGpump",
+    "name": "Meaningless Coin",
+    "symbol": "Meaningless",
+    "imageUrl": "https://assets.geckoterminal.com/1hlwneogly4nnmj5dukwoj93j7pn"
+  },
+  "pools": [
+    {
+      "address": "7ozCzEJS9MDNRB5cSYXEXp18FUKQueR5HsRbKtB9jRVW",
+      "dex": "pumpswap",
+      "name": "Meaningless / SOL",
+      "reserveUsd": 1463.7378,
+      "baseTokenAddress": "HmANFmkTXT8b4Jox5pNTuX5wEcBXhHufNB8i2fXGpump",
+      "createdAt": "2026-11-04T17:27:39Z"
+    },
+    {
+      "address": "4dDXr9VhFzjwbBBxLYHmNjQut4f237fWWajiYDiZzwjJ",
+      "dex": "pump-fun",
+      "name": "M / Meaningless",
+      "reserveUsd": 915.2084,
+      "baseTokenAddress": "3DMEs4QjXwJgz8cs2nib7n9pRWFSpAuUp1otPVcFpump",
+      "createdAt": "2026-11-04T17:29:26Z"
+    },
+    {
+      "address": "5tDKYeVDpVwnshcoKPihnaoFiLVXmxRbJn4yzLCzuT4X",
+      "dex": "pump-fun",
+      "name": "Meaningless / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HmANFmkTXT8b4Jox5pNTuX5wEcBXhHufNB8i2fXGpump",
+      "createdAt": "2026-11-04T17:15:54Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

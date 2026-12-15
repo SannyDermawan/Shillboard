@@ -1,0 +1,30 @@
+{
+  "address": "L7818ermiTmfjoY5PU38ngtm6k6kDFsJBPSiAH5pump",
+  "kind": "token",
+  "mint": "L7818ermiTmfjoY5PU38ngtm6k6kDFsJBPSiAH5pump",
+  "meta": {
+    "address": "L7818ermiTmfjoY5PU38ngtm6k6kDFsJBPSiAH5pump",
+    "name": "Nala",
+    "symbol": "NALA",
+    "imageUrl": "https://assets.geckoterminal.com/gcd518epcah4i2knpa66o7ve9uxi"
+  },
+  "pools": [
+    {
+      "address": "D4bWPuVo55JnBVAGVGTybF45Mo6e9VKhBXTfSCL3pray",
+      "dex": "pumpswap",
+      "name": "NALA / SOL",
+      "reserveUsd": 1403.3923,
+      "baseTokenAddress": "L7818ermiTmfjoY5PU38ngtm6k6kDFsJBPSiAH5pump",
+      "createdAt": "2026-12-15T18:27:49Z"
+    },
+    {
+      "address": "HD5VNMdTaKXxmQAn1CTRiutT91hfT7F1jJgQdg8Zpb6",
+      "dex": "pump-fun",
+      "name": "NALA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "L7818ermiTmfjoY5PU38ngtm6k6kDFsJBPSiAH5pump",
+      "createdAt": "2026-12-15T18:25:33Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

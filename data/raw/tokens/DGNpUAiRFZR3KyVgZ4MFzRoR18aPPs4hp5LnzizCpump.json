@@ -1,0 +1,30 @@
+{
+  "address": "DGNpUAiRFZR3KyVgZ4MFzRoR18aPPs4hp5LnzizCpump",
+  "kind": "token",
+  "mint": "DGNpUAiRFZR3KyVgZ4MFzRoR18aPPs4hp5LnzizCpump",
+  "meta": {
+    "address": "DGNpUAiRFZR3KyVgZ4MFzRoR18aPPs4hp5LnzizCpump",
+    "name": "drained",
+    "symbol": "drained",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "RwnLiFR3ZZwwcQ8tfq6wbA4H34AY3eYzmFnjYZZDrfa",
+      "dex": "pumpswap",
+      "name": "drained / SOL",
+      "reserveUsd": 1482.5178,
+      "baseTokenAddress": "DGNpUAiRFZR3KyVgZ4MFzRoR18aPPs4hp5LnzizCpump",
+      "createdAt": "2026-10-31T19:49:53Z"
+    },
+    {
+      "address": "GwYVwVt8DF8gcnr5kJuck6Tya9nz1NmYNfvxbpugP9fK",
+      "dex": "pump-fun",
+      "name": "drained / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DGNpUAiRFZR3KyVgZ4MFzRoR18aPPs4hp5LnzizCpump",
+      "createdAt": "2026-10-31T19:43:57Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

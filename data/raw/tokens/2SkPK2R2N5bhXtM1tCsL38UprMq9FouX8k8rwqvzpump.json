@@ -1,0 +1,30 @@
+{
+  "address": "2SkPK2R2N5bhXtM1tCsL38UprMq9FouX8k8rwqvzpump",
+  "kind": "token",
+  "mint": "2SkPK2R2N5bhXtM1tCsL38UprMq9FouX8k8rwqvzpump",
+  "meta": {
+    "address": "2SkPK2R2N5bhXtM1tCsL38UprMq9FouX8k8rwqvzpump",
+    "name": "Justice For Queenie",
+    "symbol": "QUEENIE",
+    "imageUrl": "https://assets.geckoterminal.com/9lzxb7jnfttcfhr8gt67lfre8jmy"
+  },
+  "pools": [
+    {
+      "address": "GWZ8xq6GLb9Nnr538wWYPCoJwZXvMZzWFQqpj9YRmBAK",
+      "dex": "pumpswap",
+      "name": "QUEENIE / SOL",
+      "reserveUsd": 1337.3428,
+      "baseTokenAddress": "2SkPK2R2N5bhXtM1tCsL38UprMq9FouX8k8rwqvzpump",
+      "createdAt": "2026-11-06T19:54:52Z"
+    },
+    {
+      "address": "HhjCLAeUan4wKye8D2NbfgxMex2Fv1apvzmoo5uS9S1d",
+      "dex": "pump-fun",
+      "name": "QUEENIE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2SkPK2R2N5bhXtM1tCsL38UprMq9FouX8k8rwqvzpump",
+      "createdAt": "2026-11-06T19:51:42Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

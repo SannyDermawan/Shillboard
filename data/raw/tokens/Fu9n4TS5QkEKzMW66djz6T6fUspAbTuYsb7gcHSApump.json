@@ -1,0 +1,38 @@
+{
+  "address": "Fu9n4TS5QkEKzMW66djz6T6fUspAbTuYsb7gcHSApump",
+  "kind": "token",
+  "mint": "Fu9n4TS5QkEKzMW66djz6T6fUspAbTuYsb7gcHSApump",
+  "meta": {
+    "address": "Fu9n4TS5QkEKzMW66djz6T6fUspAbTuYsb7gcHSApump",
+    "name": "POOLS",
+    "symbol": "POOLS",
+    "imageUrl": "https://assets.geckoterminal.com/jiqijfjwi197r8no8mowa2c66hsi"
+  },
+  "pools": [
+    {
+      "address": "EZ3ia9mGyJjaRvoHnsUEkdF9NA1RBNm8w14EEpxNRUx9",
+      "dex": "pumpswap",
+      "name": "POOLS / PUMP",
+      "reserveUsd": 1529.6441,
+      "baseTokenAddress": "Fu9n4TS5QkEKzMW66djz6T6fUspAbTuYsb7gcHSApump",
+      "createdAt": "2026-11-04T08:37:49Z"
+    },
+    {
+      "address": "2dgRGQXMEQbKHhBggeinUNViK7ziDTQN5KdMirGCFTaC",
+      "dex": "meteora-damm-v2",
+      "name": "POOLS / SOL",
+      "reserveUsd": 0.00000142344600432563,
+      "baseTokenAddress": "Fu9n4TS5QkEKzMW66djz6T6fUspAbTuYsb7gcHSApump",
+      "createdAt": "2026-11-04T08:55:08Z"
+    },
+    {
+      "address": "peZzFGJJq6bfvReeutdKjx1h1i7aQvneBU2MsCnD8vG",
+      "dex": "pump-fun",
+      "name": "POOLS / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Fu9n4TS5QkEKzMW66djz6T6fUspAbTuYsb7gcHSApump",
+      "createdAt": "2026-11-04T08:01:06Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "8iVHzKBfmAXwbfma9WLyPA7qPdNRfWkUQoupbDgcCLTs",
+  "kind": "token",
+  "mint": "8iVHzKBfmAXwbfma9WLyPA7qPdNRfWkUQoupbDgcCLTs",
+  "meta": {
+    "address": "8iVHzKBfmAXwbfma9WLyPA7qPdNRfWkUQoupbDgcCLTs",
+    "name": "Tung Tung Tung Sahur",
+    "symbol": "TTT",
+    "imageUrl": "https://assets.geckoterminal.com/046a8qwa3iiwl6a4cc70byi5q7a8"
+  },
+  "pools": [
+    {
+      "address": "Bnex2tEB982m3YZ7q3x2Tv7BYX4XGV7Q4C3eDj6gWzWP",
+      "dex": "pumpswap",
+      "name": "TTT / SOL",
+      "reserveUsd": 1395.7053,
+      "baseTokenAddress": "8iVHzKBfmAXwbfma9WLyPA7qPdNRfWkUQoupbDgcCLTs",
+      "createdAt": "2026-12-09T21:23:26Z"
+    },
+    {
+      "address": "9Z8ajvm3MdFTsZmYUafeFQzDakmTGFX9Kqj4EpJRf6fn",
+      "dex": "pump-fun",
+      "name": "TTT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8iVHzKBfmAXwbfma9WLyPA7qPdNRfWkUQoupbDgcCLTs",
+      "createdAt": "2026-12-09T21:18:52Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

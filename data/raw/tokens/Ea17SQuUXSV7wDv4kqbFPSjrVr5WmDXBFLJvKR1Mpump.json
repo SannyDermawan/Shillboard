@@ -1,0 +1,30 @@
+{
+  "address": "Ea17SQuUXSV7wDv4kqbFPSjrVr5WmDXBFLJvKR1Mpump",
+  "kind": "token",
+  "mint": "Ea17SQuUXSV7wDv4kqbFPSjrVr5WmDXBFLJvKR1Mpump",
+  "meta": {
+    "address": "Ea17SQuUXSV7wDv4kqbFPSjrVr5WmDXBFLJvKR1Mpump",
+    "name": "Shark Cat",
+    "symbol": "NALA",
+    "imageUrl": "https://assets.geckoterminal.com/9fasb65qa7ao53coe3w3lrwxmw07"
+  },
+  "pools": [
+    {
+      "address": "Em7Df7NddnA3GE5TETidWUtRKrtqPuSMCf2EFHJ1ZFda",
+      "dex": "pumpswap",
+      "name": "NALA / SOL",
+      "reserveUsd": 1463.7792,
+      "baseTokenAddress": "Ea17SQuUXSV7wDv4kqbFPSjrVr5WmDXBFLJvKR1Mpump",
+      "createdAt": "2026-11-03T15:32:14Z"
+    },
+    {
+      "address": "DU9ByFVUbGA6hB7S7qi1NizqP2sCvjwxVpqjuiWFbSvi",
+      "dex": "pump-fun",
+      "name": "NALA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Ea17SQuUXSV7wDv4kqbFPSjrVr5WmDXBFLJvKR1Mpump",
+      "createdAt": "2026-11-03T15:32:14Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

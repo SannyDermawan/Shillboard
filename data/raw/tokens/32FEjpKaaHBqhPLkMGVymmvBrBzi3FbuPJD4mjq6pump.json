@@ -1,0 +1,30 @@
+{
+  "address": "32FEjpKaaHBqhPLkMGVymmvBrBzi3FbuPJD4mjq6pump",
+  "kind": "token",
+  "mint": "32FEjpKaaHBqhPLkMGVymmvBrBzi3FbuPJD4mjq6pump",
+  "meta": {
+    "address": "32FEjpKaaHBqhPLkMGVymmvBrBzi3FbuPJD4mjq6pump",
+    "name": "Grand Theft Airlines",
+    "symbol": "GTA",
+    "imageUrl": "https://assets.geckoterminal.com/c0xt3256f0pm407r3owm00lkyxev"
+  },
+  "pools": [
+    {
+      "address": "66LitXo66TC7G8kYg52C5kYqNuLosrUL6QoD4DcxCZVt",
+      "dex": "pumpswap",
+      "name": "GTA / SOL",
+      "reserveUsd": 1378.1236,
+      "baseTokenAddress": "32FEjpKaaHBqhPLkMGVymmvBrBzi3FbuPJD4mjq6pump",
+      "createdAt": "2026-11-06T09:18:28Z"
+    },
+    {
+      "address": "D76fFceuj17BC2WSM7Qi52WgdgjTYaDBGDnaBkXXEzjU",
+      "dex": "pump-fun",
+      "name": "GTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "32FEjpKaaHBqhPLkMGVymmvBrBzi3FbuPJD4mjq6pump",
+      "createdAt": "2026-11-06T09:18:28Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

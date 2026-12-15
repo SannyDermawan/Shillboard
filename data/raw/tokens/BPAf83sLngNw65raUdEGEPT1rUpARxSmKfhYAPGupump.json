@@ -1,0 +1,38 @@
+{
+  "address": "BPAf83sLngNw65raUdEGEPT1rUpARxSmKfhYAPGupump",
+  "kind": "token",
+  "mint": "BPAf83sLngNw65raUdEGEPT1rUpARxSmKfhYAPGupump",
+  "meta": {
+    "address": "BPAf83sLngNw65raUdEGEPT1rUpARxSmKfhYAPGupump",
+    "name": "the little guy",
+    "symbol": "guy",
+    "imageUrl": "https://assets.geckoterminal.com/9mo035j1555zj23mb84z6bhjy1sd"
+  },
+  "pools": [
+    {
+      "address": "C35g65rh4ewT9xjDzafLWPwavFCH7Lkx2Bp16VNvSLR9",
+      "dex": "pumpswap",
+      "name": "guy / SOL",
+      "reserveUsd": 1331.0815,
+      "baseTokenAddress": "BPAf83sLngNw65raUdEGEPT1rUpARxSmKfhYAPGupump",
+      "createdAt": "2026-11-07T01:34:58Z"
+    },
+    {
+      "address": "HB9fhxdLk9vdeRFWuWnD3SLdvUBnzP4cekJVhLjgDPZs",
+      "dex": "pump-fun",
+      "name": "catguy / guy",
+      "reserveUsd": 33.7275,
+      "baseTokenAddress": "AFhaGpGbZ75ZUKp4REQHg4u4uRtFwqSVkp3rv4vLpump",
+      "createdAt": "2026-11-07T01:41:45Z"
+    },
+    {
+      "address": "7F5VH8u4yBwFMCUgYpVyquP4hB88ds9k9dLjCxofy4ox",
+      "dex": "pump-fun",
+      "name": "guy / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BPAf83sLngNw65raUdEGEPT1rUpARxSmKfhYAPGupump",
+      "createdAt": "2026-11-07T01:21:51Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

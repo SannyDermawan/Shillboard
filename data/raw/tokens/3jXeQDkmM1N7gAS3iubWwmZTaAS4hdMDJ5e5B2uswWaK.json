@@ -1,0 +1,30 @@
+{
+  "address": "3jXeQDkmM1N7gAS3iubWwmZTaAS4hdMDJ5e5B2uswWaK",
+  "kind": "token",
+  "mint": "3jXeQDkmM1N7gAS3iubWwmZTaAS4hdMDJ5e5B2uswWaK",
+  "meta": {
+    "address": "3jXeQDkmM1N7gAS3iubWwmZTaAS4hdMDJ5e5B2uswWaK",
+    "name": "M1073 MONKAI",
+    "symbol": "MONKAI",
+    "imageUrl": "https://assets.geckoterminal.com/6tuaumb0xo9vn1softsi455cw8pl"
+  },
+  "pools": [
+    {
+      "address": "RoqUpdwiHiX5dmQKxzuqRZ6sNYVa6hJ8rKRHwuW2jb3",
+      "dex": "pumpswap",
+      "name": "MONKAI / SOL",
+      "reserveUsd": 13805.2839,
+      "baseTokenAddress": "3jXeQDkmM1N7gAS3iubWwmZTaAS4hdMDJ5e5B2uswWaK",
+      "createdAt": "2026-11-04T13:20:06Z"
+    },
+    {
+      "address": "3kKbn4oABSFTx9PkvjNtAMcr9dSfXnmPNe6X5UBnwKKa",
+      "dex": "pump-fun",
+      "name": "MONKAI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3jXeQDkmM1N7gAS3iubWwmZTaAS4hdMDJ5e5B2uswWaK",
+      "createdAt": "2026-11-04T13:11:21Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

@@ -1,0 +1,30 @@
+{
+  "address": "Hey3e2voJQXYAo7fWSzC9XLYqcZ4TC9Dm3RCiW1tpump",
+  "kind": "token",
+  "mint": "Hey3e2voJQXYAo7fWSzC9XLYqcZ4TC9Dm3RCiW1tpump",
+  "meta": {
+    "address": "Hey3e2voJQXYAo7fWSzC9XLYqcZ4TC9Dm3RCiW1tpump",
+    "name": "starmind",
+    "symbol": "STARMIND",
+    "imageUrl": "https://assets.geckoterminal.com/q7utdivgbjetzak59uce4qwrkz1t"
+  },
+  "pools": [
+    {
+      "address": "4wocbt3ktcrpne1X8MFeM3XUQhKY53F9CtgJFWuUtKmm",
+      "dex": "pumpswap",
+      "name": "STARMIND / SOL",
+      "reserveUsd": 1429.0614,
+      "baseTokenAddress": "Hey3e2voJQXYAo7fWSzC9XLYqcZ4TC9Dm3RCiW1tpump",
+      "createdAt": "2026-11-04T06:39:04Z"
+    },
+    {
+      "address": "FY2L5TLZ17K3V8NAifDKERaNBPgQtfy2xxofEkED2wvo",
+      "dex": "pump-fun",
+      "name": "STARMIND / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Hey3e2voJQXYAo7fWSzC9XLYqcZ4TC9Dm3RCiW1tpump",
+      "createdAt": "2026-11-04T06:39:04Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

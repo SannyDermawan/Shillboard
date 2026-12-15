@@ -1,0 +1,30 @@
+{
+  "address": "CpKmaX9WdKqJFVZC25XDTxwRkkkfjcHxtdg2ZyxSpump",
+  "kind": "token",
+  "mint": "CpKmaX9WdKqJFVZC25XDTxwRkkkfjcHxtdg2ZyxSpump",
+  "meta": {
+    "address": "CpKmaX9WdKqJFVZC25XDTxwRkkkfjcHxtdg2ZyxSpump",
+    "name": "Credibly360",
+    "symbol": "Credibly",
+    "imageUrl": "https://assets.geckoterminal.com/9fa444uugpehv50drdrqx7mrzhoc"
+  },
+  "pools": [
+    {
+      "address": "2U8dFtgbwwSFznKgEecVkAYMn7Q3q7N9tqkAA5Kuk4QP",
+      "dex": "pumpswap",
+      "name": "Credibly / SOL",
+      "reserveUsd": 1119.7076,
+      "baseTokenAddress": "CpKmaX9WdKqJFVZC25XDTxwRkkkfjcHxtdg2ZyxSpump",
+      "createdAt": "2026-12-15T04:44:21Z"
+    },
+    {
+      "address": "7HX47DWw4VxmU7F8YKJtZLpmy6SKNT9QwRKuvQbqmt5k",
+      "dex": "pump-fun",
+      "name": "Credibly / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CpKmaX9WdKqJFVZC25XDTxwRkkkfjcHxtdg2ZyxSpump",
+      "createdAt": "2026-12-15T04:37:42Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

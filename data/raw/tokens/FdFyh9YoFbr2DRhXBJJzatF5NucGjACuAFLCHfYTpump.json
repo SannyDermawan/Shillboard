@@ -1,0 +1,30 @@
+{
+  "address": "FdFyh9YoFbr2DRhXBJJzatF5NucGjACuAFLCHfYTpump",
+  "kind": "token",
+  "mint": "FdFyh9YoFbr2DRhXBJJzatF5NucGjACuAFLCHfYTpump",
+  "meta": {
+    "address": "FdFyh9YoFbr2DRhXBJJzatF5NucGjACuAFLCHfYTpump",
+    "name": "dePixy",
+    "symbol": "DEPIXY",
+    "imageUrl": "https://assets.geckoterminal.com/l1ys5qptlbpfwfnwv2hbwprm3wx1"
+  },
+  "pools": [
+    {
+      "address": "GrDfDqknfRsLQVL4LRckDxSRLbjb2ybb2rDtDXVxgtYQ",
+      "dex": "pumpswap",
+      "name": "DEPIXY / SOL",
+      "reserveUsd": 1646.1025,
+      "baseTokenAddress": "FdFyh9YoFbr2DRhXBJJzatF5NucGjACuAFLCHfYTpump",
+      "createdAt": "2026-11-01T03:17:14Z"
+    },
+    {
+      "address": "33umC1JQPfkq2kvWUvfGXeiH4BVW7gdVwMtedgnbhLuH",
+      "dex": "pump-fun",
+      "name": "DEPIXY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FdFyh9YoFbr2DRhXBJJzatF5NucGjACuAFLCHfYTpump",
+      "createdAt": "2026-11-01T03:15:20Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

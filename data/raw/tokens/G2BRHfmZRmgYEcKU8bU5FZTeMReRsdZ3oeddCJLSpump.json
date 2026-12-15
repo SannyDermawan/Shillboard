@@ -1,0 +1,30 @@
+{
+  "address": "G2BRHfmZRmgYEcKU8bU5FZTeMReRsdZ3oeddCJLSpump",
+  "kind": "token",
+  "mint": "G2BRHfmZRmgYEcKU8bU5FZTeMReRsdZ3oeddCJLSpump",
+  "meta": {
+    "address": "G2BRHfmZRmgYEcKU8bU5FZTeMReRsdZ3oeddCJLSpump",
+    "name": "alibi",
+    "symbol": "ALIBI",
+    "imageUrl": "https://assets.geckoterminal.com/3wljs95ei5trrwz2l4ywkhedvbk0"
+  },
+  "pools": [
+    {
+      "address": "8F1wJ1M3LpLjwe1r2p8JKRf53djRwRtX7WcnSnf5K3mj",
+      "dex": "pumpswap",
+      "name": "ALIBI / SOL",
+      "reserveUsd": 1697.4936,
+      "baseTokenAddress": "G2BRHfmZRmgYEcKU8bU5FZTeMReRsdZ3oeddCJLSpump",
+      "createdAt": "2026-11-06T15:01:51Z"
+    },
+    {
+      "address": "6whGiGoJMSbEgvDEpPcLu3sF23JAFfwLp7AfBdwBzyrf",
+      "dex": "pump-fun",
+      "name": "ALIBI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G2BRHfmZRmgYEcKU8bU5FZTeMReRsdZ3oeddCJLSpump",
+      "createdAt": "2026-11-06T14:53:36Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

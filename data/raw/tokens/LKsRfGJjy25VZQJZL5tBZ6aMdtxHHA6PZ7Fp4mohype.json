@@ -1,0 +1,46 @@
+{
+  "address": "LKsRfGJjy25VZQJZL5tBZ6aMdtxHHA6PZ7Fp4mohype",
+  "kind": "token",
+  "mint": "LKsRfGJjy25VZQJZL5tBZ6aMdtxHHA6PZ7Fp4mohype",
+  "meta": {
+    "address": "LKsRfGJjy25VZQJZL5tBZ6aMdtxHHA6PZ7Fp4mohype",
+    "name": "Elysium Pad",
+    "symbol": "ELYSIUM",
+    "imageUrl": "https://assets.geckoterminal.com/bt0r8cwvsixn030dvzjg8bl5n6dh"
+  },
+  "pools": [
+    {
+      "address": "EfUuLZ4NpaoHQHgFiqUANvXWZq7f4CtN7oTU3i6pqBor",
+      "dex": "hadron",
+      "name": "ELYSIUM / SOL",
+      "reserveUsd": 148.8014,
+      "baseTokenAddress": "LKsRfGJjy25VZQJZL5tBZ6aMdtxHHA6PZ7Fp4mohype",
+      "createdAt": "2026-11-05T13:13:17Z"
+    },
+    {
+      "address": "9LqdKAcdYWgoW7VGGf6ak94GxH4UGuDtLcS7Zik2DWk3",
+      "dex": "meteora",
+      "name": "ELYSIUM / SOL",
+      "reserveUsd": 24.9257,
+      "baseTokenAddress": "LKsRfGJjy25VZQJZL5tBZ6aMdtxHHA6PZ7Fp4mohype",
+      "createdAt": "2026-11-05T13:00:28Z"
+    },
+    {
+      "address": "58164xPAQESLU8P8FaQPaeFsTH2fwVohDbavcmDPt5Tt",
+      "dex": "meteora-damm-v2",
+      "name": "ELYSIUM / SOL",
+      "reserveUsd": 0.00000125193245889154,
+      "baseTokenAddress": "LKsRfGJjy25VZQJZL5tBZ6aMdtxHHA6PZ7Fp4mohype",
+      "createdAt": "2026-11-05T12:31:21Z"
+    },
+    {
+      "address": "9T37YE7knNx9sotohuAWUqGKATxwTnbjrD3JjqLedtiS",
+      "dex": "pump-fun",
+      "name": "ELYSIUM / HYPE",
+      "reserveUsd": 0,
+      "baseTokenAddress": "LKsRfGJjy25VZQJZL5tBZ6aMdtxHHA6PZ7Fp4mohype",
+      "createdAt": "2026-11-05T11:41:41Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

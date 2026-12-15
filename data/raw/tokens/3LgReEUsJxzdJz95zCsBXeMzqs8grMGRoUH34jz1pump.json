@@ -1,0 +1,30 @@
+{
+  "address": "3LgReEUsJxzdJz95zCsBXeMzqs8grMGRoUH34jz1pump",
+  "kind": "token",
+  "mint": "3LgReEUsJxzdJz95zCsBXeMzqs8grMGRoUH34jz1pump",
+  "meta": {
+    "address": "3LgReEUsJxzdJz95zCsBXeMzqs8grMGRoUH34jz1pump",
+    "name": "Super Inu Satellite",
+    "symbol": "SIS",
+    "imageUrl": "https://assets.geckoterminal.com/lv4vxb6oaqy9cjxhwc361cvz7y49"
+  },
+  "pools": [
+    {
+      "address": "8J7jSfhyiBaiuJPy5FG62D7AyTakhUwaCLP8NTBRowT8",
+      "dex": "meteora-damm-v2",
+      "name": "SIS / SOL",
+      "reserveUsd": 0.00000123914980983418,
+      "baseTokenAddress": "3LgReEUsJxzdJz95zCsBXeMzqs8grMGRoUH34jz1pump",
+      "createdAt": "2026-10-31T13:53:14Z"
+    },
+    {
+      "address": "HqfJVuhiSMjkP3bGpNhSYgyQQgYyn1SvZyTn1CTVz5Wh",
+      "dex": "pump-fun",
+      "name": "SIS / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3LgReEUsJxzdJz95zCsBXeMzqs8grMGRoUH34jz1pump",
+      "createdAt": "2026-10-31T13:43:34Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

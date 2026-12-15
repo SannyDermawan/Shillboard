@@ -1,0 +1,38 @@
+{
+  "address": "J1DUE6yxhWsfh1o8eyLtBpuGWJ6os7pCV7huwMhVpump",
+  "kind": "token",
+  "mint": "J1DUE6yxhWsfh1o8eyLtBpuGWJ6os7pCV7huwMhVpump",
+  "meta": {
+    "address": "J1DUE6yxhWsfh1o8eyLtBpuGWJ6os7pCV7huwMhVpump",
+    "name": "Script",
+    "symbol": "SCRIPT",
+    "imageUrl": "https://assets.geckoterminal.com/yc16sr09mf8e6aqy18fn4i7gmx91"
+  },
+  "pools": [
+    {
+      "address": "CSTXUBrSTyA48c6HVGQtTTwzyV9neLBysmpSKNFkxHXy",
+      "dex": "pumpswap",
+      "name": "SCRIPT / SOL",
+      "reserveUsd": 1599.7585,
+      "baseTokenAddress": "J1DUE6yxhWsfh1o8eyLtBpuGWJ6os7pCV7huwMhVpump",
+      "createdAt": "2026-11-05T20:37:07Z"
+    },
+    {
+      "address": "2k9VvXsufgbS2XPfubLrC19BSuX7onxKhiYePD9PVhwX",
+      "dex": "pump-fun",
+      "name": "SCAT / SCRIPT",
+      "reserveUsd": 100.201,
+      "baseTokenAddress": "3JCS7bVUY5kSuvNj8Y6s5wy6EshDsa3mRQ11g9J2pump",
+      "createdAt": "2026-11-05T20:45:55Z"
+    },
+    {
+      "address": "5CWw8kKDSftK1LVtUBmkRMmSnPdXR2rEk1m8C1dHuJgy",
+      "dex": "pump-fun",
+      "name": "SCRIPT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J1DUE6yxhWsfh1o8eyLtBpuGWJ6os7pCV7huwMhVpump",
+      "createdAt": "2026-11-05T20:36:42Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

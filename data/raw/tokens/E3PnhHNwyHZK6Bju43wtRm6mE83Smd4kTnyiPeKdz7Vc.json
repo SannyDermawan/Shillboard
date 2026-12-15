@@ -1,0 +1,38 @@
+{
+  "address": "E3PnhHNwyHZK6Bju43wtRm6mE83Smd4kTnyiPeKdz7Vc",
+  "kind": "token",
+  "mint": "E3PnhHNwyHZK6Bju43wtRm6mE83Smd4kTnyiPeKdz7Vc",
+  "meta": {
+    "address": "E3PnhHNwyHZK6Bju43wtRm6mE83Smd4kTnyiPeKdz7Vc",
+    "name": "Halloweenu",
+    "symbol": "HALLOWEENU",
+    "imageUrl": "https://assets.geckoterminal.com/55r6q7jzs3qj8wepu3k7749x7hvr"
+  },
+  "pools": [
+    {
+      "address": "4ZxMqzDi8Q1ErRE5Y8UvQ5WKATUirFj9qQrjnNyB3A1L",
+      "dex": "meteora-damm-v2",
+      "name": "HALLOWEENU / SOL",
+      "reserveUsd": 0.0144,
+      "baseTokenAddress": "E3PnhHNwyHZK6Bju43wtRm6mE83Smd4kTnyiPeKdz7Vc",
+      "createdAt": "2026-10-31T03:18:56Z"
+    },
+    {
+      "address": "xLZXGbApoxQmp3VoRGEMBx3Bn5CtUsjZY1oVvfaiLzk",
+      "dex": "pumpswap",
+      "name": "HALLOWEENU / SOL",
+      "reserveUsd": 5.5404372235062e-7,
+      "baseTokenAddress": "E3PnhHNwyHZK6Bju43wtRm6mE83Smd4kTnyiPeKdz7Vc",
+      "createdAt": "2026-10-31T03:18:56Z"
+    },
+    {
+      "address": "BqNeGHNNCqA2YUYaatX6neyAvHArr59MhWJ9eLGC8gSM",
+      "dex": "meteora-dbc",
+      "name": "HALLOWEENU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E3PnhHNwyHZK6Bju43wtRm6mE83Smd4kTnyiPeKdz7Vc",
+      "createdAt": "2026-10-31T03:18:56Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

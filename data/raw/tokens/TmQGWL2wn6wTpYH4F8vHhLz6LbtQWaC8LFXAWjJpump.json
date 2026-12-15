@@ -1,0 +1,30 @@
+{
+  "address": "TmQGWL2wn6wTpYH4F8vHhLz6LbtQWaC8LFXAWjJpump",
+  "kind": "token",
+  "mint": "TmQGWL2wn6wTpYH4F8vHhLz6LbtQWaC8LFXAWjJpump",
+  "meta": {
+    "address": "TmQGWL2wn6wTpYH4F8vHhLz6LbtQWaC8LFXAWjJpump",
+    "name": "CRUMB WARS",
+    "symbol": "CRUMB",
+    "imageUrl": "https://assets.geckoterminal.com/cpifk2r01byt7fhqs64wnqvw6wy6"
+  },
+  "pools": [
+    {
+      "address": "2ZuzPR9DG7zeM2NbdL4n3PTraukTd4Ee14aXDPhc1Thw",
+      "dex": "pumpswap",
+      "name": "CRUMB / SOL",
+      "reserveUsd": 1312.9174,
+      "baseTokenAddress": "TmQGWL2wn6wTpYH4F8vHhLz6LbtQWaC8LFXAWjJpump",
+      "createdAt": "2026-12-05T16:39:12Z"
+    },
+    {
+      "address": "1C9Y8a7TpRcp6gTF4pShCVSGZ6hXSRYy99a3YPVCsMT",
+      "dex": "pump-fun",
+      "name": "CRUMB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "TmQGWL2wn6wTpYH4F8vHhLz6LbtQWaC8LFXAWjJpump",
+      "createdAt": "2026-12-05T16:37:35Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}

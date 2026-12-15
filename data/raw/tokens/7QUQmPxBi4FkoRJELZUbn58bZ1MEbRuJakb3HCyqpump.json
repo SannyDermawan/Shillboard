@@ -1,0 +1,30 @@
+{
+  "address": "7QUQmPxBi4FkoRJELZUbn58bZ1MEbRuJakb3HCyqpump",
+  "kind": "token",
+  "mint": "7QUQmPxBi4FkoRJELZUbn58bZ1MEbRuJakb3HCyqpump",
+  "meta": {
+    "address": "7QUQmPxBi4FkoRJELZUbn58bZ1MEbRuJakb3HCyqpump",
+    "name": "Liminal Houseshare",
+    "symbol": "Houseshare",
+    "imageUrl": "https://assets.geckoterminal.com/m67u2a3dee7bhnsmjj088t8wgywm"
+  },
+  "pools": [
+    {
+      "address": "4JKGwhuhhzD4fLKDFj92M2UvUJ6GuSjqrCyBBdM148aR",
+      "dex": "pumpswap",
+      "name": "Houseshare / SOL",
+      "reserveUsd": 1424.266,
+      "baseTokenAddress": "7QUQmPxBi4FkoRJELZUbn58bZ1MEbRuJakb3HCyqpump",
+      "createdAt": "2026-12-06T20:57:13Z"
+    },
+    {
+      "address": "Hx5WZaRcqu8oKrJvpH3LG6sxXBULmwCVs6SSF1VEDbD5",
+      "dex": "pump-fun",
+      "name": "Houseshare / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7QUQmPxBi4FkoRJELZUbn58bZ1MEbRuJakb3HCyqpump",
+      "createdAt": "2026-12-06T20:52:53Z"
+    }
+  ],
+  "checkedAt": 1797366290
+}
