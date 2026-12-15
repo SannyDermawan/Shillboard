@@ -1,0 +1,31 @@
+{
+  "name": "shillboard-video",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "data": "tsx scripts/data.ts",
+    "record": "tsx scripts/record.ts",
+    "studio": "npm run data && remotion studio",
+    "render": "tsx scripts/render.ts",
+    "check": "tsx scripts/check.ts",
+    "build:video": "npm run data && npm run record && npm run render && npm run check"
+  },
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "@ffprobe-installer/ffprobe": "^2.1.2",
+    "@remotion/cli": "^4.0.550",
+    "@remotion/fonts": "^4.0.550",
+    "@remotion/media-utils": "^4.0.550",
+    "@remotion/renderer": "^4.0.550",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "geist": "^1.10.0",
+    "playwright": "^1.66.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.550",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  }
+}
