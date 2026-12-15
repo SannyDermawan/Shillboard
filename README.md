@@ -7,6 +7,8 @@
   <p>
     <a href="https://shillboard-drab.vercel.app"><strong>Live App</strong></a>
     &nbsp;|&nbsp;
+    <a href="https://youtu.be/B5XnTn7J10U"><strong>Demo video</strong></a>
+    &nbsp;|&nbsp;
     <a href="https://shillboard-drab.vercel.app/leaderboard"><strong>Leaderboard</strong></a>
     &nbsp;|&nbsp;
     <a href="docs/METHODOLOGY.md"><strong>Methodology</strong></a>
@@ -23,10 +25,10 @@
   </p>
   <p>
     <a href="https://www.coingecko.com/en/api"><img alt="CoinGecko on-chain API" src="https://img.shields.io/badge/CoinGecko_On--chain_API-8DC63F?style=for-the-badge&logoColor=111111"></a>
-    <a href="https://solscan.io/tx/3wHKgBvMGvspAXee25hrEGFaBMS6W36uDd5Swa3naKEnpKutca1WUNnAHptcDgEpkmLJkeETHmQ6B9AffFU2S6Xn?cluster=devnet"><img alt="Solana devnet memo published" src="https://img.shields.io/badge/Solana_Devnet_memo-published-000000?style=for-the-badge&logo=solana&logoColor=white"></a>
+    <a href="https://solscan.io/tx/HXCS5TxqBFZKZpVudbgjuDBVXUu7ohwJMXsZJ5mDJhkmSiaxyn1xHVZZDhkuBoyw3JVEHfczpicf6QFYH88scJe?cluster=devnet"><img alt="Solana devnet memo published" src="https://img.shields.io/badge/Solana_Devnet_memo-published-000000?style=for-the-badge&logo=solana&logoColor=white"></a>
     <a href="https://nextjs.org/"><img alt="Next.js 16" src="https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"></a>
     <a href="https://www.typescriptlang.org/"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"></a>
-    <a href="https://vitest.dev/"><img alt="Vitest, 74 tests" src="https://img.shields.io/badge/Vitest_74_tests-6E9F18?style=for-the-badge&logo=vitest&logoColor=white"></a>
+    <a href="https://vitest.dev/"><img alt="Vitest, 76 tests" src="https://img.shields.io/badge/Vitest_76_tests-6E9F18?style=for-the-badge&logo=vitest&logoColor=white"></a>
     <a href=".github/workflows/"><img alt="Refreshed twice a day" src="https://img.shields.io/badge/Refreshed_twice_a_day-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"></a>
     <a href="data/public/audit.json"><img alt="Audit 20 of 20 match" src="https://img.shields.io/badge/Audit-20%2F20_match-22C55E?style=for-the-badge"></a>
     <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/License-MIT-F2F2F2?style=for-the-badge"></a>
@@ -39,11 +41,11 @@
 
 | Real data | Checked twice | Tamper-evident |
 |---|---|---|
-| **2,208 calls** from **38** public Solana call channels, **2,021** priced with CoinGecko on-chain minute candles, dead tokens included | An [independent audit](data/public/audit.json) re-fetches 20 random calls with no cache: **20 of 20 match**. Plus [74 tests](#tests) for the parser, the scoring and the Solana code | Every leaderboard is hashed into a Merkle root and written to a **Solana devnet memo** ([latest transaction](https://solscan.io/tx/3wHKgBvMGvspAXee25hrEGFaBMS6W36uDd5Swa3naKEnpKutca1WUNnAHptcDgEpkmLJkeETHmQ6B9AffFU2S6Xn?cluster=devnet)). The [Verify page](https://shillboard-drab.vercel.app/verify) recomputes it in your browser and shows **✓ Match** |
+| **2,380 calls** from **39** public Solana call channels, **2,200** priced with CoinGecko on-chain minute candles, dead tokens included | An [independent audit](data/public/audit.json) re-fetches 20 random calls with no cache: **20 of 20 match**. Plus [76 tests](#tests) for the parser, the scoring and the Solana code | Every leaderboard is hashed into a Merkle root and written to a **Solana devnet memo** ([latest transaction](https://solscan.io/tx/HXCS5TxqBFZKZpVudbgjuDBVXUu7ohwJMXsZJ5mDJhkmSiaxyn1xHVZZDhkuBoyw3JVEHfczpicf6QFYH88scJe?cluster=devnet)). The [Verify page](https://shillboard-drab.vercel.app/verify) recomputes it in your browser and shows **✓ Match** |
 
 Public Telegram "call" channels post token addresses all day, and tens of thousands of people buy what they post. Nobody keeps score: the winners get screenshotted, the losers get deleted, and the tokens that died disappear. **Shillboard keeps the score.** It reads only public channels, prices every call at fixed checkpoints from the token's own pool, and turns each caller's last 30 days into one grade with the three numbers behind it.
 
-**Data status.** The pipeline runs in GitHub Actions at **01:17 and 13:17 UTC**, commits the new data and redeploys the site. The current dataset covers 45 days of history, 1,565 distinct tokens and **20 graded callers** (a grade needs at least 20 scored calls in 30 days). Across every scored call, the **median 24-hour return is −60.0%** and **74% of called tokens were dead by day 7**.
+**Data status.** The pipeline runs in GitHub Actions at **01:17 and 13:17 UTC**, commits the new data and redeploys the site. As of 15 December 2026 the dataset covers 45 days of history, 1,690 distinct tokens and **19 graded callers** (a grade needs at least 20 scored calls in 30 days). Across every scored call, the **median 24-hour return is −61.4%** and **74% of called tokens were dead by day 7**.
 
 **Deployment record:**
 
@@ -53,11 +55,11 @@ Public Telegram "call" channels post token addresses all day, and tens of thousa
 | Data refresh | [`pipeline.yml`](.github/workflows/pipeline.yml) twice a day, then [`audit.yml`](.github/workflows/audit.yml) and [`pages.yml`](.github/workflows/pages.yml) |
 | Market data | CoinGecko on-chain API (server-side only, cached), with the keyless GeckoTerminal API as fallback |
 | Methodology version | `1.0.0`, see [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) |
-| Latest snapshot root | `c486ed74ac98cefdd90d9465fa0e5d69375945223c34b8a3b9599e9bbeaebe00` (20 leaves, 13 Dec 2026 07:35 UTC) |
-| Latest memo transaction | [`3wHKgBvM…U2S6Xn`](https://solscan.io/tx/3wHKgBvMGvspAXee25hrEGFaBMS6W36uDd5Swa3naKEnpKutca1WUNnAHptcDgEpkmLJkeETHmQ6B9AffFU2S6Xn?cluster=devnet), devnet slot 532,547,191, status finalized |
+| Latest snapshot root | `190ba0ceb79b32090702d11e618c24c18db78ac4500b8f40418e3beebbe66c57` (19 leaves, 15 Dec 2026 15:03 UTC) |
+| Latest memo transaction | [`HXCS5Txq…88scJe`](https://solscan.io/tx/HXCS5TxqBFZKZpVudbgjuDBVXUu7ohwJMXsZJ5mDJhkmSiaxyn1xHVZZDhkuBoyw3JVEHfczpicf6QFYH88scJe?cluster=devnet), devnet slot 533,385,848, status finalized |
 | Snapshot network | Solana **devnet**, Memo program |
 | Snapshot signer | [`2MXCCjs7C9oRJz9cKZb9GsgM9ncUWaDW6HdJtjLtYzyx`](https://solscan.io/account/2MXCCjs7C9oRJz9cKZb9GsgM9ncUWaDW6HdJtjLtYzyx?cluster=devnet), a throwaway devnet key that lives only in the Actions cache |
-| Audit | 20 random calls re-fetched from GeckoTerminal with no cache, tolerance 0.5% on entry price and 1 point on the 24h return: **20 / 20 match** (seed `20261213`) |
+| Audit | 20 random calls re-fetched from GeckoTerminal with no cache, tolerance 0.5% on entry price and 1 point on the 24h return: **20 / 20 match** (seed `20261215`) |
 | Public API | Static JSON with open CORS: `/api/v1/leaderboard`, `/callers/{channel}`, `/calls/{slug}`, `/snapshot`, `/meta` |
 | Hackathon | Long Tail (CoinGecko × Superteam), Analytics, Data & Media track |
 
@@ -137,9 +139,9 @@ The navbar follows the order a first-time visitor needs: **Leaderboard, Check a 
 
 | Check | Result |
 |---|---|
-| Independent audit, 20 random calls, GeckoTerminal public API, no cache | [**20 / 20 match**](data/public/audit.json) (seed `20261213`, run 13 Dec 2026 07:44 UTC) |
-| Merkle root of the current leaderboard | `c486ed74…eabe00`, computed by [`src/lib/merkle.ts`](src/lib/merkle.ts) and again by `/verify` in the browser |
-| Solana devnet memo | **Published.** [Transaction `3wHKgBvM…U2S6Xn`](https://solscan.io/tx/3wHKgBvMGvspAXee25hrEGFaBMS6W36uDd5Swa3naKEnpKutca1WUNnAHptcDgEpkmLJkeETHmQ6B9AffFU2S6Xn?cluster=devnet) at slot 532,547,191, finalized. A new memo is written after each refresh and linked from `/verify` and [`data/public/snapshot.json`](data/public/snapshot.json) |
+| Independent audit, 20 random calls, GeckoTerminal public API, no cache | [**20 / 20 match**](data/public/audit.json) (seed `20261215`, run 15 Dec 2026 04:24 UTC) |
+| Merkle root of the current leaderboard | `190ba0ce…e66c57`, computed by [`src/lib/merkle.ts`](src/lib/merkle.ts) and again by `/verify` in the browser |
+| Solana devnet memo | **Published.** [Transaction `HXCS5Txq…88scJe`](https://solscan.io/tx/HXCS5TxqBFZKZpVudbgjuDBVXUu7ohwJMXsZJ5mDJhkmSiaxyn1xHVZZDhkuBoyw3JVEHfczpicf6QFYH88scJe?cluster=devnet) at slot 533,385,848, finalized. A new memo is written after each refresh and linked from `/verify` and [`data/public/snapshot.json`](data/public/snapshot.json) |
 | Browser recompute on `/verify` | **✓ Match**: the root rebuilt from the published grades equals the root in the memo |
 
 All Solana activity uses devnet and a throwaway key. No mainnet transaction is ever sent.
@@ -217,7 +219,7 @@ Every call page lists the exact requests behind its numbers under "Data sources"
 
 1. **The calls are Solana tokens.** Addresses are validated as base58 32-byte public keys and resolved through Solana pools on CoinGecko on-chain.
 2. **Every leaderboard is anchored on Solana devnet.** After each refresh, each graded caller becomes one line (`shillboard/v1|channel|grade|score|calls|median24h|%up7d|%died`). The lines are hashed into a SHA-256 Merkle tree ([`src/lib/merkle.ts`](src/lib/merkle.ts)) and the root is written in a **Memo program** transaction ([`scripts/publish-snapshot.ts`](scripts/publish-snapshot.ts)). The transaction is built by hand and signed with Node's ed25519 ([`scripts/lib/solana.ts`](scripts/lib/solana.ts)), and the RPC client refuses any URL that is not devnet.
-3. **Anyone can check it.** `/verify` recomputes the root in the browser, shows a Merkle proof for any caller and links the transaction on Solana Explorer. The latest memo is [on Solscan](https://solscan.io/tx/3wHKgBvMGvspAXee25hrEGFaBMS6W36uDd5Swa3naKEnpKutca1WUNnAHptcDgEpkmLJkeETHmQ6B9AffFU2S6Xn?cluster=devnet).
+3. **Anyone can check it.** `/verify` recomputes the root in the browser, shows a Merkle proof for any caller and links the transaction on Solana Explorer. The latest memo is [on Solscan](https://solscan.io/tx/HXCS5TxqBFZKZpVudbgjuDBVXUu7ohwJMXsZJ5mDJhkmSiaxyn1xHVZZDhkuBoyw3JVEHfczpicf6QFYH88scJe?cluster=devnet).
 
 ---
 
@@ -265,7 +267,7 @@ Every call page lists the exact requests behind its numbers under "Data sources"
 1. Open the [live app](https://shillboard-drab.vercel.app) and search for a channel, or open the [leaderboard](https://shillboard-drab.vercel.app/leaderboard).
 2. Open any graded caller (the ring around the letter is the score out of 100) and check that the three numbers on the report card produce the grade, using the calculator on `/methodology`.
 3. Open any call and compare its entry price and 24h price with the pool on [GeckoTerminal](https://www.geckoterminal.com), using the pool link on the page.
-4. Open `/verify` and press Recompute: the page rebuilds the Merkle root from the published leaderboard in your browser and shows ✓ Match against the snapshot. Open the [memo transaction](https://solscan.io/tx/3wHKgBvMGvspAXee25hrEGFaBMS6W36uDd5Swa3naKEnpKutca1WUNnAHptcDgEpkmLJkeETHmQ6B9AffFU2S6Xn?cluster=devnet) to see the same root on Solana devnet.
+4. Open `/verify` and press Recompute: the page rebuilds the Merkle root from the published leaderboard in your browser and shows ✓ Match against the snapshot. Then open the Solana transaction linked at the top of that page: its memo holds the same root, on devnet.
 5. Read [`data/public/audit.json`](data/public/audit.json) for the 20-call outside check, or run it yourself with `npx tsx scripts/audit.ts`.
 
 ## Privacy, fairness and safety
@@ -283,9 +285,9 @@ Every call page lists the exact requests behind its numbers under "Data sources"
 Free, read-only, static JSON with open CORS. Full reference on [`/api-docs`](https://shillboard-drab.vercel.app/api-docs).
 
 ```bash
-curl https://shillboard-drab.vercel.app/api/v1/leaderboard.json
-curl https://shillboard-drab.vercel.app/api/v1/callers/cryptoizoffice.json
-curl https://shillboard-drab.vercel.app/api/v1/snapshot.json
+curl https://shillboard-drab.vercel.app/api/v1/leaderboard
+curl https://shillboard-drab.vercel.app/api/v1/callers/cryptoizoffice
+curl https://shillboard-drab.vercel.app/api/v1/snapshot
 ```
 
 | Endpoint | Returns |
@@ -334,7 +336,7 @@ Without the token the form says checking on the site is not switched on yet and 
 ### Tests
 
 ```bash
-npm test                      # 74 tests: scoring, Telegram parser, pipeline end to end, Solana memo and Merkle, Check a channel API
+npm test                      # 76 tests: scoring, Telegram parser, pipeline end to end, Solana memo and Merkle, Check a channel API
 npx tsc --noEmit              # type check
 STATIC_EXPORT=1 npm run build # static fallback build (no serverless functions)
 ```
