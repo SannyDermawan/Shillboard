@@ -70,7 +70,7 @@ export function Timeline({ calls }: { calls: PublicCall[] }) {
                 stroke="#111111"
                 strokeWidth={1.5}
                 onMouseEnter={() => setH(c)}
-                className="cursor-pointer transition-[r] duration-100"
+                className="cursor-pointer transition-[r] duration-200"
               />
             </Link>
           );

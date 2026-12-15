@@ -5,17 +5,17 @@
   <p><strong>Every Solana Telegram caller gets a grade.</strong></p>
   <p>Shillboard logs every token that public Telegram call channels post, checks the price 1 hour, 24 hours and 7 days later with CoinGecko on-chain data, keeps the tokens that died, and gives each caller an A to F report card anchored on Solana.</p>
   <p>
-    <a href="https://sannydermawan.github.io/Shillboard"><strong>Live App</strong></a>
+    <a href="https://shillboard-drab.vercel.app"><strong>Live App</strong></a>
     &nbsp;|&nbsp;
-    <a href="https://sannydermawan.github.io/Shillboard/leaderboard"><strong>Leaderboard</strong></a>
+    <a href="https://shillboard-drab.vercel.app/leaderboard"><strong>Leaderboard</strong></a>
     &nbsp;|&nbsp;
     <a href="docs/METHODOLOGY.md"><strong>Methodology</strong></a>
     &nbsp;|&nbsp;
-    <a href="https://sannydermawan.github.io/Shillboard/verify"><strong>Verify</strong></a>
+    <a href="https://shillboard-drab.vercel.app/verify"><strong>Verify</strong></a>
     &nbsp;|&nbsp;
-    <a href="https://sannydermawan.github.io/Shillboard/faq"><strong>FAQ</strong></a>
+    <a href="https://shillboard-drab.vercel.app/faq"><strong>FAQ</strong></a>
     &nbsp;|&nbsp;
-    <a href="https://sannydermawan.github.io/Shillboard/api-docs"><strong>API</strong></a>
+    <a href="https://shillboard-drab.vercel.app/api-docs"><strong>API</strong></a>
     &nbsp;|&nbsp;
     <a href="data/public/audit.json"><strong>Audit</strong></a>
     &nbsp;|&nbsp;
@@ -39,7 +39,7 @@
 
 | Real data | Checked twice | Tamper-evident |
 |---|---|---|
-| **2,208 calls** from **38** public Solana call channels, **2,021** priced with CoinGecko on-chain minute candles, dead tokens included | An [independent audit](data/public/audit.json) re-fetches 20 random calls with no cache: **20 of 20 match**. Plus [74 tests](#tests) for the parser, the scoring and the Solana code | Every leaderboard is hashed into a Merkle root and written to a **Solana devnet memo** ([latest transaction](https://solscan.io/tx/3wHKgBvMGvspAXee25hrEGFaBMS6W36uDd5Swa3naKEnpKutca1WUNnAHptcDgEpkmLJkeETHmQ6B9AffFU2S6Xn?cluster=devnet)). The [Verify page](https://sannydermawan.github.io/Shillboard/verify) recomputes it in your browser and shows **✓ Match** |
+| **2,208 calls** from **38** public Solana call channels, **2,021** priced with CoinGecko on-chain minute candles, dead tokens included | An [independent audit](data/public/audit.json) re-fetches 20 random calls with no cache: **20 of 20 match**. Plus [74 tests](#tests) for the parser, the scoring and the Solana code | Every leaderboard is hashed into a Merkle root and written to a **Solana devnet memo** ([latest transaction](https://solscan.io/tx/3wHKgBvMGvspAXee25hrEGFaBMS6W36uDd5Swa3naKEnpKutca1WUNnAHptcDgEpkmLJkeETHmQ6B9AffFU2S6Xn?cluster=devnet)). The [Verify page](https://shillboard-drab.vercel.app/verify) recomputes it in your browser and shows **✓ Match** |
 
 Public Telegram "call" channels post token addresses all day, and tens of thousands of people buy what they post. Nobody keeps score: the winners get screenshotted, the losers get deleted, and the tokens that died disappear. **Shillboard keeps the score.** It reads only public channels, prices every call at fixed checkpoints from the token's own pool, and turns each caller's last 30 days into one grade with the three numbers behind it.
 
@@ -49,7 +49,7 @@ Public Telegram "call" channels post token addresses all day, and tens of thousa
 
 | Field | Value |
 |---|---|
-| Live app | https://sannydermawan.github.io/Shillboard (static export on GitHub Pages) |
+| Live app | https://shillboard-drab.vercel.app (Vercel, redeploys on every push to main) |
 | Data refresh | [`pipeline.yml`](.github/workflows/pipeline.yml) twice a day, then [`audit.yml`](.github/workflows/audit.yml) and [`pages.yml`](.github/workflows/pages.yml) |
 | Market data | CoinGecko on-chain API (server-side only, cached), with the keyless GeckoTerminal API as fallback |
 | Methodology version | `1.0.0`, see [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) |
@@ -156,7 +156,7 @@ sequenceDiagram
     participant P as Pipeline (scripts/pipeline.ts)
     participant CG as CoinGecko on-chain API
     participant S as Solana devnet
-    participant W as Website (GitHub Pages)
+    participant W as Website (Vercel)
 
     GH->>P: run
     loop each tracked channel
@@ -241,7 +241,7 @@ Every call page lists the exact requests behind its numbers under "Data sources"
                │ static build                │
                ▼                             │
 ┌────────────────────────────────────────────┴───┐
-│ Next.js 16 static site on GitHub Pages         │
+│ Next.js 16 site on Vercel                      │
 │ landing, leaderboard, report cards, calls,     │
 │ methodology, audit, verify, /api/v1 JSON       │
 └────────────────────────────────────────────────┘
@@ -262,7 +262,7 @@ Every call page lists the exact requests behind its numbers under "Data sources"
 
 ## Testing guide for judges
 
-1. Open the [live app](https://sannydermawan.github.io/Shillboard) and search for a channel, or open the [leaderboard](https://sannydermawan.github.io/Shillboard/leaderboard).
+1. Open the [live app](https://shillboard-drab.vercel.app) and search for a channel, or open the [leaderboard](https://shillboard-drab.vercel.app/leaderboard).
 2. Open any graded caller (the ring around the letter is the score out of 100) and check that the three numbers on the report card produce the grade, using the calculator on `/methodology`.
 3. Open any call and compare its entry price and 24h price with the pool on [GeckoTerminal](https://www.geckoterminal.com), using the pool link on the page.
 4. Open `/verify` and press Recompute: the page rebuilds the Merkle root from the published leaderboard in your browser and shows ✓ Match against the snapshot. Open the [memo transaction](https://solscan.io/tx/3wHKgBvMGvspAXee25hrEGFaBMS6W36uDd5Swa3naKEnpKutca1WUNnAHptcDgEpkmLJkeETHmQ6B9AffFU2S6Xn?cluster=devnet) to see the same root on Solana devnet.
@@ -273,19 +273,19 @@ Every call page lists the exact requests behind its numbers under "Data sources"
 - **Public sources only.** Only channels that anyone can open at `t.me/s/<channel>` without an account are read, at most one request every 2.1 seconds, and cached.
 - **Numbers, not labels.** Pages show measured outcomes of public posts. They never call a person anything, and they do not judge intent.
 - **Not financial advice.** "Past performance, not financial advice" is on every page with a grade.
-- **Corrections.** Channel owners can [request a correction](https://github.com/SannyDermawan/Shillboard/issues/new?template=correction.yml) or read [`/for-channels`](https://sannydermawan.github.io/Shillboard/for-channels).
+- **Corrections.** Channel owners can [request a correction](https://github.com/SannyDermawan/Shillboard/issues/new?template=correction.yml) or read [`/for-channels`](https://shillboard-drab.vercel.app/for-channels).
 - **Devnet only.** The Solana client refuses any RPC URL that is not devnet, and the signer holds only devnet SOL.
 
 ---
 
 ## Public API
 
-Free, read-only, static JSON with open CORS. Full reference on [`/api-docs`](https://sannydermawan.github.io/Shillboard/api-docs).
+Free, read-only, static JSON with open CORS. Full reference on [`/api-docs`](https://shillboard-drab.vercel.app/api-docs).
 
 ```bash
-curl https://sannydermawan.github.io/Shillboard/api/v1/leaderboard.json
-curl https://sannydermawan.github.io/Shillboard/api/v1/callers/cryptoizoffice.json
-curl https://sannydermawan.github.io/Shillboard/api/v1/snapshot.json
+curl https://shillboard-drab.vercel.app/api/v1/leaderboard.json
+curl https://shillboard-drab.vercel.app/api/v1/callers/cryptoizoffice.json
+curl https://shillboard-drab.vercel.app/api/v1/snapshot.json
 ```
 
 | Endpoint | Returns |
@@ -315,7 +315,7 @@ npm run pipeline              # refresh the data (reads Telegram and CoinGecko; 
 
 ### Deploying on Vercel (Check a channel on the site)
 
-The same code builds two ways. `STATIC_EXPORT=1` gives the static site GitHub Pages serves, where Check a channel falls back to a GitHub issue. A normal build on Vercel's free Hobby plan adds two serverless functions, so visitors grade a channel right on the site:
+The live app runs on Vercel's free Hobby plan and redeploys on every push to `main`, including each data refresh the pipeline commits. A normal build adds two serverless functions, so visitors grade a channel right on the site with no GitHub account. The same code can also build as a static site (`STATIC_EXPORT=1`), where Check a channel falls back to a GitHub issue:
 
 | Route | What it does |
 |---|---|
@@ -336,7 +336,7 @@ Without the token the form says checking on the site is not switched on yet and 
 ```bash
 npm test                      # 74 tests: scoring, Telegram parser, pipeline end to end, Solana memo and Merkle, Check a channel API
 npx tsc --noEmit              # type check
-STATIC_EXPORT=1 npm run build # the same static build GitHub Pages serves
+STATIC_EXPORT=1 npm run build # static fallback build (no serverless functions)
 ```
 
 ## Repository structure
@@ -374,7 +374,7 @@ STATIC_EXPORT=1 npm run build # the same static build GitHub Pages serves
 
 ## Business model
 
-Grades stay free for everyone. That is what makes them useful and what makes them trusted. Money comes from the tools around the same data. Nothing is on sale yet: the [Pro page](https://sannydermawan.github.io/Shillboard/pro/) is a waitlist and takes no payment.
+Grades stay free for everyone. That is what makes them useful and what makes them trusted. Money comes from the tools around the same data. Nothing is on sale yet: the [Pro page](https://shillboard-drab.vercel.app/pro/) is a waitlist and takes no payment.
 
 | Plan | Who pays | Why they pay | Planned price |
 |---|---|---|---|

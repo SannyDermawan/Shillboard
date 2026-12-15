@@ -389,7 +389,7 @@ export function Leaderboard({ rows, now }: { rows: CallerRow[]; now: number }) {
                     )}
                     <Link
                       href={`/caller/${r.channel}`}
-                      className={`spot group relative grid ${cols} min-h-[68px] items-center gap-3 px-3 py-3 transition-colors duration-150 hover:bg-surface-2 sm:px-4`}
+                      className={`spot group relative grid ${cols} min-h-[68px] items-center gap-3 px-3 py-3 transition-colors duration-200 hover:bg-surface-2 sm:px-4`}
                     >
                       {medal >= 0 && <span aria-hidden className="absolute inset-y-3 left-0 w-[2px] rounded-full" style={{ background: MEDAL[medal] }} />}
                       <span className={`num text-[14px] font-semibold ${medal >= 0 ? "" : "text-fg-3"}`} style={{ color: medal >= 0 ? MEDAL[medal] : undefined }}>
@@ -450,7 +450,7 @@ export function Leaderboard({ rows, now }: { rows: CallerRow[]; now: number }) {
                       <span className="hidden md:inline">
                         <Sparkline values={r.spark} width={100} height={28} />
                       </span>
-                      <svg className="hidden text-fg-3 transition-transform duration-150 group-hover:translate-x-0.5 group-hover:text-fg md:block" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.8">
+                      <svg className="hidden text-fg-3 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:text-fg md:block" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.8">
                         <path d="M6 3l5 5-5 5" />
                       </svg>
                     </Link>

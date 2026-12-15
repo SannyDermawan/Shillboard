@@ -100,7 +100,7 @@ export default function Home() {
 
   return (
     <>
-      <section className="relative isolate -mt-[108px] flex min-h-[100svh] flex-col overflow-hidden md:-mt-[63px]">
+      <section className="relative isolate -mt-[120px] flex min-h-[100svh] flex-col overflow-hidden md:-mt-[75px]">
         <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
           <div className="absolute inset-0 opacity-90 max-sm:opacity-60">
             <HeroScene items={scene} />
@@ -110,7 +110,7 @@ export default function Home() {
           <div className="absolute inset-x-0 bottom-0 h-56 bg-gradient-to-t from-bg via-bg/80 to-transparent" />
         </div>
 
-        <div className="flex flex-1 items-center justify-center px-5 pt-[108px] pb-24 text-center md:pt-[63px]">
+        <div className="flex flex-1 items-center justify-center px-5 pt-[120px] pb-24 text-center md:pt-[75px]">
           <div>
             <BlurIn>
               <h1 className="mx-auto text-[42px] leading-[1.02] font-semibold tracking-[-0.045em] text-fg sm:text-[76px]">
@@ -178,7 +178,7 @@ export default function Home() {
         </Reveal>
       </section>
 
-      <section className="mx-auto mt-20 max-w-[1200px] px-4 sm:px-6">
+      <section id="lookup" className="mx-auto mt-20 max-w-[1200px] scroll-mt-28 px-4 sm:px-6">
         <Reveal>
           <div className="text-center">
             <p className="label text-fg-3">Look up a caller</p>
@@ -215,7 +215,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="how" className="mx-auto mt-24 max-w-[1200px] scroll-mt-24 px-4 sm:px-6">
+      <section id="how" className="mx-auto mt-24 max-w-[1200px] scroll-mt-28 px-4 sm:px-6">
         <Reveal>
           <p className="label text-fg-3">How grading works</p>
           <h2 className="mt-3 text-[30px] leading-[1.1] font-semibold tracking-[-0.035em] sm:text-[40px]">Measured, not voted</h2>
@@ -267,7 +267,7 @@ export default function Home() {
         </Reveal>
       </section>
 
-      <section id="faq" className="mx-auto mt-28 grid max-w-[1200px] scroll-mt-24 gap-8 px-4 sm:px-6 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)]">
+      <section id="faq" className="mx-auto mt-28 grid max-w-[1200px] scroll-mt-28 gap-8 px-4 sm:px-6 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)]">
         <Reveal>
           <p className="label text-fg-3">FAQ</p>
           <h2 className="mt-3 text-[30px] leading-[1.1] font-semibold tracking-[-0.035em] sm:text-[40px]">Questions, in plain words</h2>

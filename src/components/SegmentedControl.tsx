@@ -25,7 +25,7 @@ export function SegmentedControl<T extends string>({
             aria-selected={active}
             type="button"
             onClick={() => onChange(o.value)}
-            className={`label relative h-7 rounded-[5px] px-3 transition-colors duration-100 ${active ? "text-fg" : "text-fg-3 hover:text-fg-2"}`}
+            className={`label relative h-7 rounded-[5px] px-3 transition-colors duration-200 ${active ? "text-fg" : "text-fg-3 hover:text-fg-2"}`}
           >
             {active && (
               <motion.span

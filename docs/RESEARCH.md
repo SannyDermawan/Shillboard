@@ -69,7 +69,7 @@ Participants get a free Analyst key until 31 December 2026: 500,000 calls, 500 r
 | Uses Solana | Met in code. The leaderboard's Merkle root is anchored on Solana devnet with the Memo program; `/verify` recomputes it. **Gap:** the devnet signer has no SOL yet, so no snapshot transaction exists on chain. |
 | No leaked keys | Met. Keys live in GitHub Actions secrets; `.env` is gitignored; the browser never sees a key. |
 | No fabricated results | Met. All grades come from the pipeline; the Pro page's revenue table is labelled as assumptions with no traction. |
-| Live app link | **Gap.** GitHub Pages is not switched on yet (Settings, Pages, Source: GitHub Actions). |
+| Live app link | Met. https://shillboard-drab.vercel.app (Vercel, redeploys on every push to `main`). |
 | Public repo | Met. |
 | Demo video ≤ 3 min | **Gap.** Not recorded yet; a shot list is in `docs/STORY.md`. |
 | README sections and `.env.example` | Met. "How Coingecko API is used" and "How Solana is used" are present. |

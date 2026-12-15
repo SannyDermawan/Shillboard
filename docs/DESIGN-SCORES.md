@@ -107,3 +107,11 @@ Every page was read top to bottom for things said twice. A repeat was removed on
 | Channel | "Median 24h" and "Win rate 7d" no longer shown twice with two different numbers | 20 | 19 | 19 | 19 | 19 | **96** |
 
 The data attribution and "Past performance, not financial advice" were printed both above the footer and in it on seven pages; they now appear once, in the footer of every page.
+
+## Round 8: calmer motion, landing navbar (Dec 15)
+
+| Area | Change | Score |
+|---|---|---|
+| Landing search | Card keeps one height while typing; rows fade and slide in and out; a "Check any public channel" line fills the space under few matches | 96 |
+| Navbar | Floating change takes 0.7 s with a soft ease and two scroll thresholds; sits 12 px lower; four links, three of them scroll to landing sections with the current one underlined | 96 |
+| Motion overall | Default hover and state transitions 250 ms with the same ease; section reveals 0.8 s | 95 |

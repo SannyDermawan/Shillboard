@@ -19,7 +19,7 @@ export function AddressPill({ address, href, label }: { address: string; href?: 
             setTimeout(() => setCopied(false), 1200);
           } catch {}
         }}
-        className="inline-flex h-6 w-6 items-center justify-center rounded-full text-fg-3 transition-colors duration-100 hover:bg-surface-3 hover:text-fg"
+        className="inline-flex h-6 w-6 items-center justify-center rounded-full text-fg-3 transition-colors duration-200 hover:bg-surface-3 hover:text-fg"
         aria-label="Copy address"
       >
         {copied ? (
@@ -33,7 +33,7 @@ export function AddressPill({ address, href, label }: { address: string; href?: 
           href={href}
           target="_blank"
           rel="noreferrer"
-          className="inline-flex h-6 w-6 items-center justify-center rounded-full text-fg-3 transition-colors duration-100 hover:bg-surface-3 hover:text-fg"
+          className="inline-flex h-6 w-6 items-center justify-center rounded-full text-fg-3 transition-colors duration-200 hover:bg-surface-3 hover:text-fg"
           aria-label="Open in explorer"
           onClick={(e) => e.stopPropagation()}
         >

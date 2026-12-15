@@ -110,7 +110,7 @@ export function CallsTable({ calls }: { calls: PublicCall[] }) {
             {view.map((c) => {
               const o = outcomeOf(c);
               return (
-                <tr key={c.id} className={`group border-t border-border transition-colors duration-100 hover:bg-surface-2 ${TINT[o] ?? ""}`}>
+                <tr key={c.id} className={`group border-t border-border transition-colors duration-200 hover:bg-surface-2 ${TINT[o] ?? ""}`}>
                   <td className="num px-4 py-2.5 whitespace-nowrap text-fg-2" title={utcDate(c.ts)}>
                     {utcDate(c.ts).replace(/, \d{4}/, "")}
                   </td>

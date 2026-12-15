@@ -10,6 +10,7 @@ const COLUMNS: { title: string; links: [string, string][] }[] = [
     title: "Product",
     links: [
       ["Leaderboard", "/leaderboard"],
+      ["Compare channels", "/compare"],
       ["Methodology", "/methodology"],
       ["FAQ", "/faq"],
       ["Data audit", "/audit"],
@@ -36,7 +37,7 @@ const COLUMNS: { title: string; links: [string, string][] }[] = [
 ];
 
 function FLink({ label, href }: { label: string; href: string }) {
-  const cls = "group inline-flex items-center gap-1 text-[14px] text-fg-2 transition-colors duration-150 hover:text-fg";
+  const cls = "group inline-flex items-center gap-1 text-[14px] text-fg-2 transition-colors duration-200 hover:text-fg";
   const arrow = <span className="translate-x-[-2px] opacity-0 transition-all duration-200 group-hover:translate-x-0 group-hover:opacity-100">↗</span>;
   return href.startsWith("http") ? (
     <a href={href} target="_blank" rel="noreferrer" className={cls}>
