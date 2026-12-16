@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-16T13:38:22.890Z",
+  "ranAt": "2026-12-16T22:21:14.694Z",
   "seed": 20261216,
   "source": "GeckoTerminal public API v2, minute OHLCV, no cache",
   "tolerance": {
@@ -10,345 +10,22 @@
   "matches": 20,
   "rows": [
     {
-      "slug": "degenseals_19053_2Lw9FQA1iAwg5Wo1NTh8GTs3zmVQc7XHGBbexqZgqtWJ",
-      "channel": "degenseals",
-      "symbol": "hello",
-      "pool": "2zXQoisGWLEhdBg3tAD2RMciAwDXgqT4DKijLr4BvjUx",
-      "p0Ts": 1795923660,
-      "ours": {
-        "p0": 0.0003078269353599185,
-        "r24h": 37.85
-      },
-      "geckoterminal": "https://www.geckoterminal.com/solana/pools/2zXQoisGWLEhdBg3tAD2RMciAwDXgqT4DKijLr4BvjUx",
-      "theirs": {
-        "p0": 0.0003078269353599185,
-        "r24h": 37.84996989670553
-      },
-      "p0DiffPct": 0,
-      "r24hDiffPp": 0.00003010329447050708,
-      "result": "match"
-    },
-    {
-      "slug": "monkecage_12300_AevQraDZtzR9LWxZcmJMiKGqHHWW9JMbfy4ihqpNpump",
-      "channel": "monkecage",
-      "symbol": "$1",
-      "pool": "5VchFwKeWWnCfgyKBZKu9cqCp7NsngLn4iJUc3NmTNqR",
-      "p0Ts": 1796853540,
-      "ours": {
-        "p0": 0.00007256244750835179,
-        "r24h": -94.318
-      },
-      "geckoterminal": "https://www.geckoterminal.com/solana/pools/5VchFwKeWWnCfgyKBZKu9cqCp7NsngLn4iJUc3NmTNqR",
-      "theirs": {
-        "p0": 0.00007256244750835179,
-        "r24h": -94.31798424639614
-      },
-      "p0DiffPct": 0,
-      "r24hDiffPp": 0.000015753603861412557,
-      "result": "match"
-    },
-    {
-      "slug": "richkidcalls_10678_Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump",
-      "channel": "richkidcalls",
-      "symbol": "STC",
-      "pool": "8jg3aCyg7VgytD6Hq4238ocjosJQu6n16U8viMFurQTP",
-      "p0Ts": 1796644680,
-      "ours": {
-        "p0": 0.00007505233866816302,
-        "r24h": -94.2887
-      },
-      "geckoterminal": "https://www.geckoterminal.com/solana/pools/8jg3aCyg7VgytD6Hq4238ocjosJQu6n16U8viMFurQTP",
-      "theirs": {
-        "p0": 0.00007505233866816302,
-        "r24h": -94.28869665528947
-      },
-      "p0DiffPct": 0,
-      "r24hDiffPp": 0.0000033447105352024664,
-      "result": "match"
-    },
-    {
-      "slug": "gemsmineeth_30084_UT93RNym2o4PBNiXGNWpWPxiGjTPdtLZi8kgKbHmM7U",
-      "channel": "gemsmineeth",
-      "symbol": "DAREKATO",
-      "pool": "7kdBQNgo3PSxeP7JYh3GHXQx2pRaHyvBjB1A1HuT9sVK",
-      "p0Ts": 1797250740,
-      "ours": {
-        "p0": 0.0000621224529805197,
-        "r24h": -99.9205
-      },
-      "geckoterminal": "https://www.geckoterminal.com/solana/pools/7kdBQNgo3PSxeP7JYh3GHXQx2pRaHyvBjB1A1HuT9sVK",
-      "theirs": {
-        "p0": 0.0000621224529805197,
-        "r24h": -99.92051586059112
-      },
-      "p0DiffPct": 0,
-      "r24hDiffPp": 0.000015860591119576384,
-      "result": "match"
-    },
-    {
-      "slug": "brodycalls_13198_AURA7HMWMRn7qrDYGPaN5LcQgXcpVV16ohCEnAebpURe",
+      "slug": "brodycalls_13189_B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump",
       "channel": "brodycalls",
-      "symbol": "AURA",
-      "pool": "5Ay7YSgzT66KqWMmgKWpRd3qh2CH5Q3AVtGH14YviWXb",
-      "p0Ts": 1797007800,
+      "symbol": "TAPPR",
+      "pool": "7N4eDa6Cp7GRa9jEYpt5pCJ5UJgqvFqEqysugxeGk4kx",
+      "p0Ts": 1796929560,
       "ours": {
-        "p0": 0.00010104796454935431,
-        "r24h": 0.0679
+        "p0": 0.00015206987041116148,
+        "r24h": -70.0152
       },
-      "geckoterminal": "https://www.geckoterminal.com/solana/pools/5Ay7YSgzT66KqWMmgKWpRd3qh2CH5Q3AVtGH14YviWXb",
+      "geckoterminal": "https://www.geckoterminal.com/solana/pools/7N4eDa6Cp7GRa9jEYpt5pCJ5UJgqvFqEqysugxeGk4kx",
       "theirs": {
-        "p0": 0.00010104796454935431,
-        "r24h": 0.06786114093594606
+        "p0": 0.00015206987041116148,
+        "r24h": -70.01517988278142
       },
       "p0DiffPct": 0,
-      "r24hDiffPp": 0.0000388590640539449,
-      "result": "match"
-    },
-    {
-      "slug": "legerlegends_1488_8Mi9E1V2bdPeAaRkR5yxUsAvpzP6UBUEEUrYmgKNpump",
-      "channel": "legerlegends",
-      "symbol": "WEALTH",
-      "pool": "5n8V68fCaNTRQvaXzrmBryDe5jFLrgm65pFfsmia6Nro",
-      "p0Ts": 1793915700,
-      "ours": {
-        "p0": 0.00016280956655265522,
-        "r24h": 106.1584
-      },
-      "geckoterminal": "https://www.geckoterminal.com/solana/pools/5n8V68fCaNTRQvaXzrmBryDe5jFLrgm65pFfsmia6Nro",
-      "theirs": {
-        "p0": 0.00016280956655265522,
-        "r24h": 106.15844675768795
-      },
-      "p0DiffPct": 0,
-      "r24hDiffPp": 0.00004675768795436852,
-      "result": "match"
-    },
-    {
-      "slug": "nakamoto_gamble_7078_CmsVQy7fDFAEn9GnXWGUfUwQeZHbVs9JPP6WcaBDpump",
-      "channel": "nakamoto_gamble",
-      "symbol": "TREECOIN",
-      "pool": "2t9JJeS9SoTMYb4zMsxD1XqCpNtts4TVWz5FbxwohMzB",
-      "p0Ts": 1794558300,
-      "ours": {
-        "p0": 0.00003231202369058974,
-        "r24h": -93.5289
-      },
-      "geckoterminal": "https://www.geckoterminal.com/solana/pools/2t9JJeS9SoTMYb4zMsxD1XqCpNtts4TVWz5FbxwohMzB",
-      "theirs": {
-        "p0": 0.00003231202369058974,
-        "r24h": -93.52894827617096
-      },
-      "p0DiffPct": 0,
-      "r24hDiffPp": 0.000048276170971917054,
-      "result": "match"
-    },
-    {
-      "slug": "niksgambles_14716_FoBCRFxR51i59C4CPzjavNg2GZKzQT1N4FGejQTUETCH",
-      "channel": "niksgambles",
-      "symbol": "MEOW",
-      "pool": "AavYFY1yRES23qzaxjNxsCGM78Yu1VrnbtJsTbjqThza",
-      "p0Ts": 1796610360,
-      "ours": {
-        "p0": 0.000006733394643887823,
-        "r24h": 16.6759
-      },
-      "geckoterminal": "https://www.geckoterminal.com/solana/pools/AavYFY1yRES23qzaxjNxsCGM78Yu1VrnbtJsTbjqThza",
-      "theirs": {
-        "p0": 0.000006733394643887823,
-        "r24h": 16.67591449195743
-      },
-      "p0DiffPct": 0,
-      "r24hDiffPp": 0.000014491957429640934,
-      "result": "match"
-    },
-    {
-      "slug": "signalcalls_37518_8Mi9E1V2bdPeAaRkR5yxUsAvpzP6UBUEEUrYmgKNpump",
-      "channel": "signalcalls",
-      "symbol": "WEALTH",
-      "pool": "5n8V68fCaNTRQvaXzrmBryDe5jFLrgm65pFfsmia6Nro",
-      "p0Ts": 1793918160,
-      "ours": {
-        "p0": 0.00015248749777356228,
-        "r24h": 94.8531
-      },
-      "geckoterminal": "https://www.geckoterminal.com/solana/pools/5n8V68fCaNTRQvaXzrmBryDe5jFLrgm65pFfsmia6Nro",
-      "theirs": {
-        "p0": 0.00015248749777356228,
-        "r24h": 94.85308012785231
-      },
-      "p0DiffPct": 0,
-      "r24hDiffPp": 0.00001987214768917056,
-      "result": "match"
-    },
-    {
-      "slug": "green_apes_calls_11335_RrU4Fh65AM8bkvL5aWhUcPBZ7MCjnQRTYGoj8gdpump",
-      "channel": "green_apes_calls",
-      "symbol": "GTA 6 Coin",
-      "pool": "AJnLFPrKBMQKdVbvVmrzWt3Vr1sA8eiXnLZKW9Yjs9hG",
-      "p0Ts": 1793564940,
-      "ours": {
-        "p0": 0.00021458535963304697,
-        "r24h": -99.2037
-      },
-      "geckoterminal": "https://www.geckoterminal.com/solana/pools/AJnLFPrKBMQKdVbvVmrzWt3Vr1sA8eiXnLZKW9Yjs9hG",
-      "theirs": {
-        "p0": 0.00021458535963304697,
-        "r24h": -99.20367192798301
-      },
-      "p0DiffPct": 0,
-      "r24hDiffPp": 0.00002807201698828976,
-      "result": "match"
-    },
-    {
-      "slug": "spacemancallzsolana_29568_ELdqPyV3mvA1Qvii2PEbjMV7LtBSqmT7igRRYuF9pump",
-      "channel": "spacemancallzsolana",
-      "symbol": "페페",
-      "pool": "7kfMkiAnBzMm3z4cYH8VPm1eVbVh5tNhnSX2W2FJybQw",
-      "p0Ts": 1796132040,
-      "ours": {
-        "p0": 0.000032068217428504656,
-        "r24h": -93.6051
-      },
-      "geckoterminal": "https://www.geckoterminal.com/solana/pools/7kfMkiAnBzMm3z4cYH8VPm1eVbVh5tNhnSX2W2FJybQw",
-      "theirs": {
-        "p0": 0.000032068217428504656,
-        "r24h": -93.60506586614495
-      },
-      "p0DiffPct": 0,
-      "r24hDiffPp": 0.00003413385503847621,
-      "result": "match"
-    },
-    {
-      "slug": "niksgambles_14798_7BFVuprDa5To3WBivJK9QuCHTwpoBHt7rZzCgbbdhigh",
-      "channel": "niksgambles",
-      "symbol": "Sasha",
-      "pool": "G67dAK3LEyoXJriw57XHX7TczQ4SLvte5q8wE3aWYK4v",
-      "p0Ts": 1796961660,
-      "ours": {
-        "p0": 0.0000694303344571681,
-        "r24h": -10.2668
-      },
-      "geckoterminal": "https://www.geckoterminal.com/solana/pools/G67dAK3LEyoXJriw57XHX7TczQ4SLvte5q8wE3aWYK4v",
-      "theirs": {
-        "p0": 0.0000694303344571681,
-        "r24h": -10.266803190382165
-      },
-      "p0DiffPct": 0,
-      "r24hDiffPp": 0.000003190382164675043,
-      "result": "match"
-    },
-    {
-      "slug": "green_apes_calls_11484_CRKqYn9bnEZaXK6K2uk627szTFjait52RXeY6CEnpump",
-      "channel": "green_apes_calls",
-      "symbol": "DOUG",
-      "pool": "DV41ZcfBkeuke4BKUjoSHwnGmXGC9oyxPPGzc3pokU9i",
-      "p0Ts": 1794833220,
-      "ours": {
-        "p0": 0.000035610350711465585,
-        "r24h": 126.1419
-      },
-      "geckoterminal": "https://www.geckoterminal.com/solana/pools/DV41ZcfBkeuke4BKUjoSHwnGmXGC9oyxPPGzc3pokU9i",
-      "theirs": {
-        "p0": 0.000035610350711465585,
-        "r24h": 126.14193360399146
-      },
-      "p0DiffPct": 0,
-      "r24hDiffPp": 0.00003360399145435622,
-      "result": "match"
-    },
-    {
-      "slug": "spacemancallzsolana_29750_GhDyN6MSJnSndrZnhZV541vEdvhAD87gihWuvH6zpump",
-      "channel": "spacemancallzsolana",
-      "symbol": "POGE",
-      "pool": "3Uv7EP2yiUPyoSYBkbmcqUbDbsCcQEjhH3cEGANn3Sck",
-      "p0Ts": 1796534880,
-      "ours": {
-        "p0": 0.00004718956559922746,
-        "r24h": -97.5744
-      },
-      "geckoterminal": "https://www.geckoterminal.com/solana/pools/3Uv7EP2yiUPyoSYBkbmcqUbDbsCcQEjhH3cEGANn3Sck",
-      "theirs": {
-        "p0": 0.00004718956559922746,
-        "r24h": -97.57443333639279
-      },
-      "p0DiffPct": 0,
-      "r24hDiffPp": 0.00003333639278935152,
-      "result": "match"
-    },
-    {
-      "slug": "jackjhonnychannel_5183_HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump",
-      "channel": "jackjhonnychannel",
-      "symbol": "Split",
-      "pool": "7zZfTaWgKSSbPy3FBHAkCipJeLF7hwL3oL6FCTZeMmzD",
-      "p0Ts": 1795878840,
-      "ours": {
-        "p0": 0.00018662255090500274,
-        "r24h": -71.1241
-      },
-      "geckoterminal": "https://www.geckoterminal.com/solana/pools/7zZfTaWgKSSbPy3FBHAkCipJeLF7hwL3oL6FCTZeMmzD",
-      "theirs": {
-        "p0": 0.00018662255090500274,
-        "r24h": -71.12406060449162
-      },
-      "p0DiffPct": 0,
-      "r24hDiffPp": 0.000039395508380835054,
-      "result": "match"
-    },
-    {
-      "slug": "richkidcalls_10722_56TqELz3iQeV31Ka9gdpHuwTdbMFkM3L5vQUnnvypump",
-      "channel": "richkidcalls",
-      "symbol": "WOT",
-      "pool": "GqU5JApSBv5dZWJUNnyn5QNAh17H58zJHy41PFR53SKv",
-      "p0Ts": 1797205680,
-      "ours": {
-        "p0": 0.000021844828775332097,
-        "r24h": -89.7975
-      },
-      "geckoterminal": "https://www.geckoterminal.com/solana/pools/GqU5JApSBv5dZWJUNnyn5QNAh17H58zJHy41PFR53SKv",
-      "theirs": {
-        "p0": 0.000021844828775332097,
-        "r24h": -89.79750449478061
-      },
-      "p0DiffPct": 0,
-      "r24hDiffPp": 0.000004494780611707938,
-      "result": "match"
-    },
-    {
-      "slug": "green_apes_calls_11610_FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m",
-      "channel": "green_apes_calls",
-      "symbol": "QI",
-      "pool": "5P8yrZ2oTj95dQ6G7A983obDNUY3mXFNvN3pbtJ38uwq",
-      "p0Ts": 1796319600,
-      "ours": {
-        "p0": 0.00007348813424989298,
-        "r24h": -61.3868
-      },
-      "geckoterminal": "https://www.geckoterminal.com/solana/pools/5P8yrZ2oTj95dQ6G7A983obDNUY3mXFNvN3pbtJ38uwq",
-      "theirs": {
-        "p0": 0.00007348813424989298,
-        "r24h": -61.38677884368066
-      },
-      "p0DiffPct": 0,
-      "r24hDiffPp": 0.00002115631934174189,
-      "result": "match"
-    },
-    {
-      "slug": "cryptoplatov_2579_BVxLZp89zQUqNL54ZVouABNqdUGgSVF5MZP76NpsXgft",
-      "channel": "cryptoplatov",
-      "symbol": "ABTC",
-      "pool": "8cQbe27ygsYP8Jt8RS2n3q48ZFVLEh1KysLSETsCmGzB",
-      "p0Ts": 1797273300,
-      "ours": {
-        "p0": 0.00006401830445714012,
-        "r24h": -60.5412
-      },
-      "geckoterminal": "https://www.geckoterminal.com/solana/pools/8cQbe27ygsYP8Jt8RS2n3q48ZFVLEh1KysLSETsCmGzB",
-      "theirs": {
-        "p0": 0.00006401830445714012,
-        "r24h": -60.54120460032941
-      },
-      "p0DiffPct": 0,
-      "r24hDiffPp": 0.000004600329404524928,
+      "r24hDiffPp": 0.000020117218568316275,
       "result": "match"
     },
     {
@@ -371,22 +48,345 @@
       "result": "match"
     },
     {
-      "slug": "spacemancallzsolana_29113_EmMtEMKKseN5mxrTeYFKREuJ2aUvkGMkCpVeJ5qYpump",
+      "slug": "spacemancallzsolana_29750_GhDyN6MSJnSndrZnhZV541vEdvhAD87gihWuvH6zpump",
       "channel": "spacemancallzsolana",
-      "symbol": "PUTIN",
-      "pool": "DaMazJiuMqFKDfZZnCiBm7zaeo9i6rmKoVTHmUE1s5yh",
-      "p0Ts": 1795295820,
+      "symbol": "POGE",
+      "pool": "3Uv7EP2yiUPyoSYBkbmcqUbDbsCcQEjhH3cEGANn3Sck",
+      "p0Ts": 1796534880,
       "ours": {
-        "p0": 0.00005483701887101134,
-        "r24h": -96.5701
+        "p0": 0.00004718956559922746,
+        "r24h": -97.5744
       },
-      "geckoterminal": "https://www.geckoterminal.com/solana/pools/DaMazJiuMqFKDfZZnCiBm7zaeo9i6rmKoVTHmUE1s5yh",
+      "geckoterminal": "https://www.geckoterminal.com/solana/pools/3Uv7EP2yiUPyoSYBkbmcqUbDbsCcQEjhH3cEGANn3Sck",
       "theirs": {
-        "p0": 0.00005483701887101134,
-        "r24h": -96.5701144843578
+        "p0": 0.00004718956559922746,
+        "r24h": -97.57443333639279
       },
       "p0DiffPct": 0,
-      "r24hDiffPp": 0.000014484357805599757,
+      "r24hDiffPp": 0.00003333639278935152,
+      "result": "match"
+    },
+    {
+      "slug": "cryptoplatov_2489_BNYhb2nsPMk9HsrrqvqtL9vWnjTZYNFYZm1V5saRsAth",
+      "channel": "cryptoplatov",
+      "symbol": "POORGOAT",
+      "pool": "51TMeCAD1FNwZYvZJSHou9BtB1eFxXzeGabPXJz6rXAU",
+      "p0Ts": 1795530420,
+      "ours": {
+        "p0": 0.00007155191249458753,
+        "r24h": -70.8023
+      },
+      "geckoterminal": "https://www.geckoterminal.com/solana/pools/51TMeCAD1FNwZYvZJSHou9BtB1eFxXzeGabPXJz6rXAU",
+      "theirs": {
+        "p0": 0.00007155191249458753,
+        "r24h": -70.80234376113349
+      },
+      "p0DiffPct": 0,
+      "r24hDiffPp": 0.000043761133483144476,
+      "result": "match"
+    },
+    {
+      "slug": "gemsmineeth_30133_2Ts79qFEV7drBzp4Ya7qs8EKkr7fkTgNXiVdFEaNpump",
+      "channel": "gemsmineeth",
+      "symbol": "SI",
+      "pool": "BcXP7UShW9Auy2T6wXay3xtzQB8VzgEZWg5bFpzsS4jf",
+      "p0Ts": 1797283800,
+      "ours": {
+        "p0": 0.00029597459958716,
+        "r24h": -99.5207
+      },
+      "geckoterminal": "https://www.geckoterminal.com/solana/pools/BcXP7UShW9Auy2T6wXay3xtzQB8VzgEZWg5bFpzsS4jf",
+      "theirs": {
+        "p0": 0.00029597459958716,
+        "r24h": -99.52068927090433
+      },
+      "p0DiffPct": 0,
+      "r24hDiffPp": 0.000010729095677675105,
+      "result": "match"
+    },
+    {
+      "slug": "kobecalls_7716_HYSQ3jfTF3gW4WKkNh62cszwaKeThamQYQAhoEL3BAGS",
+      "channel": "kobecalls",
+      "symbol": "CREAM",
+      "pool": "J6inoiNRMM4VzbZarYDLfqTTnmTTxDrUFSTZ3KJcCYz9",
+      "p0Ts": 1794151440,
+      "ours": {
+        "p0": 0.000052552075614353186,
+        "r24h": -32.9013
+      },
+      "geckoterminal": "https://www.geckoterminal.com/solana/pools/J6inoiNRMM4VzbZarYDLfqTTnmTTxDrUFSTZ3KJcCYz9",
+      "theirs": {
+        "p0": 0.000052552075614353186,
+        "r24h": -32.901336669273796
+      },
+      "p0DiffPct": 0,
+      "r24hDiffPp": 0.000036669273796974267,
+      "result": "match"
+    },
+    {
+      "slug": "pandacalls0_6645_E95f6TRF7Rw2GAXuzCahrz2LEhsMzrYHcHiV3N1Ppump",
+      "channel": "pandacalls0",
+      "symbol": "DIBS",
+      "pool": "55XpZXJNwedN5nke4dhu59h6zeGQ2ohN75BHeHop25WH",
+      "p0Ts": 1795994220,
+      "ours": {
+        "p0": 0.000045404674539853804,
+        "r24h": 7.0732
+      },
+      "geckoterminal": "https://www.geckoterminal.com/solana/pools/55XpZXJNwedN5nke4dhu59h6zeGQ2ohN75BHeHop25WH",
+      "theirs": {
+        "p0": 0.000045404674539853804,
+        "r24h": 7.073191510726137
+      },
+      "p0DiffPct": 0,
+      "r24hDiffPp": 0.000008489273862544167,
+      "result": "match"
+    },
+    {
+      "slug": "cryptoplatov_2426_EVGFr8x95KhSLGWZ789RXgnytSZKSwNbCTUoFzkqpump",
+      "channel": "cryptoplatov",
+      "symbol": "JENSENHUNG",
+      "pool": "CY4RmVWEvUxpuNUkfFBe8s7oV6ogpMhc9xta1tPtXWKm",
+      "p0Ts": 1794261720,
+      "ours": {
+        "p0": 0.00010162227317831874,
+        "r24h": -98.3006
+      },
+      "geckoterminal": "https://www.geckoterminal.com/solana/pools/CY4RmVWEvUxpuNUkfFBe8s7oV6ogpMhc9xta1tPtXWKm",
+      "theirs": {
+        "p0": 0.00010162227317831874,
+        "r24h": -98.3005717099148
+      },
+      "p0DiffPct": 0,
+      "r24hDiffPp": 0.000028290085197113513,
+      "result": "match"
+    },
+    {
+      "slug": "kulture_kall_10350_HxkU8c1WMSzhSYZxBL3mMEdGDGmb6gGGrhCR7GVMLKeH",
+      "channel": "kulture_kall",
+      "symbol": "D33P",
+      "pool": "GHtjeB3WEvQ19Re5Qx3Exsm6zK8eEuKDZy21jqBFcZAz",
+      "p0Ts": 1796455020,
+      "ours": {
+        "p0": 0.00003087504838203043,
+        "r24h": 70.8909
+      },
+      "geckoterminal": "https://www.geckoterminal.com/solana/pools/GHtjeB3WEvQ19Re5Qx3Exsm6zK8eEuKDZy21jqBFcZAz",
+      "theirs": {
+        "p0": 0.00003087504838203043,
+        "r24h": 70.8909065904532
+      },
+      "p0DiffPct": 0,
+      "r24hDiffPp": 0.000006590453196508861,
+      "result": "match"
+    },
+    {
+      "slug": "nakamoto_gamble_7091_FWrtYbukgGRxozggKzxgMJ78PQDFqgBHSJ8sd1MF1dPx",
+      "channel": "nakamoto_gamble",
+      "symbol": "Koda",
+      "pool": "6mcdY4KeGcUj5f7eD3pjCwyxXUSgYQEcQMcLcB2d7h9b",
+      "p0Ts": 1795009560,
+      "ours": {
+        "p0": 0.00019783604361141858,
+        "r24h": -89.4405
+      },
+      "geckoterminal": "https://www.geckoterminal.com/solana/pools/6mcdY4KeGcUj5f7eD3pjCwyxXUSgYQEcQMcLcB2d7h9b",
+      "theirs": {
+        "p0": 0.00019783604361141858,
+        "r24h": -89.44050075212142
+      },
+      "p0DiffPct": 0,
+      "r24hDiffPp": 7.521214229200268e-7,
+      "result": "match"
+    },
+    {
+      "slug": "casgems_3741_AQ2gmhnqAiPDd2P6jgYrrVvVh8X1de2pBKPLKQbKpump",
+      "channel": "casgems",
+      "symbol": "VC",
+      "pool": "43AdGWQt8CDYuY6TdbDdUF5wGx9ZC91bbn6Bpnjsg8sL",
+      "p0Ts": 1794330960,
+      "ours": {
+        "p0": 0.000048592279307145275,
+        "r24h": 22.1591
+      },
+      "geckoterminal": "https://www.geckoterminal.com/solana/pools/43AdGWQt8CDYuY6TdbDdUF5wGx9ZC91bbn6Bpnjsg8sL",
+      "theirs": {
+        "p0": 0.000048592279307145275,
+        "r24h": 22.159103658772363
+      },
+      "p0DiffPct": 0,
+      "r24hDiffPp": 0.0000036587723641900993,
+      "result": "match"
+    },
+    {
+      "slug": "nomsgems_13189_2VeUSgG7uyFdEvvPVn8vhBWDagegU3mZ6pL51r9Bvv2r",
+      "channel": "nomsgems",
+      "symbol": "TOGI",
+      "pool": "2t4x4gAFLaE5QumWRJp94nNrgmcTSSEEectEYwri9BHR",
+      "p0Ts": 1795736940,
+      "ours": {
+        "p0": 0.00021569869062136593,
+        "r24h": -20.7941
+      },
+      "geckoterminal": "https://www.geckoterminal.com/solana/pools/2t4x4gAFLaE5QumWRJp94nNrgmcTSSEEectEYwri9BHR",
+      "theirs": {
+        "p0": 0.00021569869062136593,
+        "r24h": -20.7940506469924
+      },
+      "p0DiffPct": 0,
+      "r24hDiffPp": 0.00004935300760067207,
+      "result": "match"
+    },
+    {
+      "slug": "niksgambles_14781_33uo2fha93CKBNr7UvGiApQt8VqTf72xxtTQCyLNETCH",
+      "channel": "niksgambles",
+      "symbol": "FGM",
+      "pool": "HBAAsezLewvUQj9FSNt1a3Q5L4d1EZneWQrLWpqbey8Y",
+      "p0Ts": 1796874180,
+      "ours": {
+        "p0": 0.000004676949804528109,
+        "r24h": -33.3273
+      },
+      "geckoterminal": "https://www.geckoterminal.com/solana/pools/HBAAsezLewvUQj9FSNt1a3Q5L4d1EZneWQrLWpqbey8Y",
+      "theirs": {
+        "p0": 0.000004676949804528109,
+        "r24h": -33.327333348192255
+      },
+      "p0DiffPct": 0,
+      "r24hDiffPp": 0.00003334819225386809,
+      "result": "match"
+    },
+    {
+      "slug": "spacemancallzsolana_29084_A8byGeNCcySFuLMYDKmDqaiWrq3bJXfU6BKSQzkUpump",
+      "channel": "spacemancallzsolana",
+      "symbol": "ANTZ",
+      "pool": "GdDKa7M6WD5zDqbwSDxrQHKjRrpYCyruGbnwehCecugL",
+      "p0Ts": 1795264200,
+      "ours": {
+        "p0": 0.000009341309567093345,
+        "r24h": -78.1756
+      },
+      "geckoterminal": "https://www.geckoterminal.com/solana/pools/GdDKa7M6WD5zDqbwSDxrQHKjRrpYCyruGbnwehCecugL",
+      "theirs": {
+        "p0": 0.000009341309567093345,
+        "r24h": -78.17560526019413
+      },
+      "p0DiffPct": 0,
+      "r24hDiffPp": 0.00000526019412916412,
+      "result": "match"
+    },
+    {
+      "slug": "dcacalls_13182_Bd7mSgkiBbMs6jGG2651KXGnUNqFW89u5gTEMieppump",
+      "channel": "dcacalls",
+      "symbol": "PIPI",
+      "pool": "kb883CC2QDJnC8q2fmhDiQncgVtoxbpwcQEYz4Z2t6b",
+      "p0Ts": 1795090980,
+      "ours": {
+        "p0": 0.0000402156771013176,
+        "r24h": 87.3208
+      },
+      "geckoterminal": "https://www.geckoterminal.com/solana/pools/kb883CC2QDJnC8q2fmhDiQncgVtoxbpwcQEYz4Z2t6b",
+      "theirs": {
+        "p0": 0.0000402156771013176,
+        "r24h": 87.32078107870868
+      },
+      "p0DiffPct": 0,
+      "r24hDiffPp": 0.000018921291328410916,
+      "result": "match"
+    },
+    {
+      "slug": "pawgems_8495_9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+      "channel": "pawgems",
+      "symbol": "JOB",
+      "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "p0Ts": 1793819040,
+      "ours": {
+        "p0": 0.0037507377668494182,
+        "r24h": 28.1812
+      },
+      "geckoterminal": "https://www.geckoterminal.com/solana/pools/HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "theirs": {
+        "p0": 0.0037507377668494182,
+        "r24h": 28.181212637788448
+      },
+      "p0DiffPct": 0,
+      "r24hDiffPp": 0.000012637788447733556,
+      "result": "match"
+    },
+    {
+      "slug": "richkidcalls_10666_J1pJaqLDdwZQgauEuRMagr97B4CGK4mqczcRN93PKR7q",
+      "channel": "richkidcalls",
+      "symbol": "Orion",
+      "pool": "7STmJwxNC4K25B1f7qiqMiA3BusFMB7H8u7QGVWUHiZe",
+      "p0Ts": 1796568600,
+      "ours": {
+        "p0": 0.00009359109476906027,
+        "r24h": -97.0448
+      },
+      "geckoterminal": "https://www.geckoterminal.com/solana/pools/7STmJwxNC4K25B1f7qiqMiA3BusFMB7H8u7QGVWUHiZe",
+      "theirs": {
+        "p0": 0.00009359109476906027,
+        "r24h": -97.0448260068279
+      },
+      "p0DiffPct": 0,
+      "r24hDiffPp": 0.000026006827908986452,
+      "result": "match"
+    },
+    {
+      "slug": "casgems_3823_2jLVB2yXUx5heiEUBWumcTFAveUhrag4HBBNYqNEpump",
+      "channel": "casgems",
+      "symbol": "GTA6",
+      "pool": "CjsQXXydD1vrZrLn5M1cVJd4qP4wve5YxAgU51zsBMS7",
+      "p0Ts": 1794997560,
+      "ours": {
+        "p0": 0.00014933222867458357,
+        "r24h": -88.0026
+      },
+      "geckoterminal": "https://www.geckoterminal.com/solana/pools/CjsQXXydD1vrZrLn5M1cVJd4qP4wve5YxAgU51zsBMS7",
+      "theirs": {
+        "p0": 0.00014933222867458357,
+        "r24h": -88.0026439294905
+      },
+      "p0DiffPct": 0,
+      "r24hDiffPp": 0.000043929490502137014,
+      "result": "match"
+    },
+    {
+      "slug": "niksgambles_14258_3yjHj9s9MukEHr7b7qhMiUfH5fSUz97Eb5J8SRjdpump",
+      "channel": "niksgambles",
+      "symbol": "VI",
+      "pool": "9JtizU4ZYak4jsGv5NJpo4qVnEpmTDhLbMVkv3NWP1WS",
+      "p0Ts": 1794841800,
+      "ours": {
+        "p0": 0.00004472895652455755,
+        "r24h": -87.0635
+      },
+      "geckoterminal": "https://www.geckoterminal.com/solana/pools/9JtizU4ZYak4jsGv5NJpo4qVnEpmTDhLbMVkv3NWP1WS",
+      "theirs": {
+        "p0": 0.00004472895652455755,
+        "r24h": -87.0635174911193
+      },
+      "p0DiffPct": 0,
+      "r24hDiffPp": 0.00001749111929427727,
+      "result": "match"
+    },
+    {
+      "slug": "richkidcalls_10570_HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump",
+      "channel": "richkidcalls",
+      "symbol": "GATO",
+      "pool": "5E3dXLXGwmTDCokA51WYYaKttjFZBwqCoyUHBUi5gt2m",
+      "p0Ts": 1793726460,
+      "ours": {
+        "p0": 0.012115582234374376,
+        "r24h": -4.1802
+      },
+      "geckoterminal": "https://www.geckoterminal.com/solana/pools/5E3dXLXGwmTDCokA51WYYaKttjFZBwqCoyUHBUi5gt2m",
+      "theirs": {
+        "p0": 0.012115582234374376,
+        "r24h": -4.180173422425976
+      },
+      "p0DiffPct": 0,
+      "r24hDiffPp": 0.000026577574024244655,
       "result": "match"
     }
   ]
