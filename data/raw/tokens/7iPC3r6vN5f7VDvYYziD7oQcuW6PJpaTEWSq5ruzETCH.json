@@ -1,0 +1,38 @@
+{
+  "address": "7iPC3r6vN5f7VDvYYziD7oQcuW6PJpaTEWSq5ruzETCH",
+  "kind": "token",
+  "mint": "7iPC3r6vN5f7VDvYYziD7oQcuW6PJpaTEWSq5ruzETCH",
+  "meta": {
+    "address": "7iPC3r6vN5f7VDvYYziD7oQcuW6PJpaTEWSq5ruzETCH",
+    "name": "Bitcoin Dog",
+    "symbol": "BDOG",
+    "imageUrl": "https://assets.geckoterminal.com/6d0ewmaz1t4l5jb9vlrm0ttbpzka"
+  },
+  "pools": [
+    {
+      "address": "ABe5zqfPSJwjB2pYzAvNDAcHQiJRiCTirnpiXUhxrB6z",
+      "dex": "pumpswap",
+      "name": "BDOG / WBTC",
+      "reserveUsd": 9184.9977,
+      "baseTokenAddress": "7iPC3r6vN5f7VDvYYziD7oQcuW6PJpaTEWSq5ruzETCH",
+      "createdAt": "2026-12-16T11:09:59Z"
+    },
+    {
+      "address": "2441gxce9VXmy48HquXWsi15SJxKwja19CzxvA4AVQrS",
+      "dex": "meteora-damm-v2",
+      "name": "BDOG / SOL",
+      "reserveUsd": 5.5580754162839e-8,
+      "baseTokenAddress": "7iPC3r6vN5f7VDvYYziD7oQcuW6PJpaTEWSq5ruzETCH",
+      "createdAt": "2026-12-16T11:04:22Z"
+    },
+    {
+      "address": "5ZqtqzmC5WSRoGbUYd5zZxVzqYhVgNGB4jbqYd7zpvKK",
+      "dex": "pump-fun",
+      "name": "BDOG / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7iPC3r6vN5f7VDvYYziD7oQcuW6PJpaTEWSq5ruzETCH",
+      "createdAt": "2026-12-16T10:31:26Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

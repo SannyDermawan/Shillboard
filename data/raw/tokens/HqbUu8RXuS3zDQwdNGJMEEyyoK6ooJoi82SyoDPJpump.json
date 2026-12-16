@@ -1,0 +1,38 @@
+{
+  "address": "HqbUu8RXuS3zDQwdNGJMEEyyoK6ooJoi82SyoDPJpump",
+  "kind": "token",
+  "mint": "HqbUu8RXuS3zDQwdNGJMEEyyoK6ooJoi82SyoDPJpump",
+  "meta": {
+    "address": "HqbUu8RXuS3zDQwdNGJMEEyyoK6ooJoi82SyoDPJpump",
+    "name": "Bullish",
+    "symbol": "BULLISH",
+    "imageUrl": "https://assets.geckoterminal.com/3y0jlc3t0uxmwbtqgdl0dh0mp6ns"
+  },
+  "pools": [
+    {
+      "address": "36eAqfkU6m4yXuwXEhTkUGd2fCBYVXb426a3xpg5tyqx",
+      "dex": "pumpswap",
+      "name": "BULLISH / SOL",
+      "reserveUsd": 1178.1784,
+      "baseTokenAddress": "HqbUu8RXuS3zDQwdNGJMEEyyoK6ooJoi82SyoDPJpump",
+      "createdAt": "2026-12-03T21:46:37Z"
+    },
+    {
+      "address": "29ZZ3DRe7phuVXVHqNnjpbmKV9vqwtuD3YHVDbysmprn",
+      "dex": "meteora-damm-v2",
+      "name": "BULLISH / SOL",
+      "reserveUsd": 2.07274138260281e-7,
+      "baseTokenAddress": "HqbUu8RXuS3zDQwdNGJMEEyyoK6ooJoi82SyoDPJpump",
+      "createdAt": "2026-12-03T21:48:12Z"
+    },
+    {
+      "address": "5UQUANqDUNSWZHeJBwVjBjmK9jXE99jKaHur4khMsHw2",
+      "dex": "pump-fun",
+      "name": "BULLISH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HqbUu8RXuS3zDQwdNGJMEEyyoK6ooJoi82SyoDPJpump",
+      "createdAt": "2026-12-03T21:44:11Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

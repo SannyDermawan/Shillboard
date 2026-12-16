@@ -1,0 +1,38 @@
+{
+  "address": "J3E49Pxat7Eu2PHoBr1UBQqEfuBJCxpuvS93Bfahzetb",
+  "kind": "token",
+  "mint": "J3E49Pxat7Eu2PHoBr1UBQqEfuBJCxpuvS93Bfahzetb",
+  "meta": {
+    "address": "J3E49Pxat7Eu2PHoBr1UBQqEfuBJCxpuvS93Bfahzetb",
+    "name": "Retire On Solana",
+    "symbol": "RETIRE",
+    "imageUrl": "https://assets.geckoterminal.com/a15j57y992k8zlq3itqfquqc243s"
+  },
+  "pools": [
+    {
+      "address": "AnBuU7jF71seNqcxpFBahkhw3fByrvLYLQeZu1aVVbFZ",
+      "dex": "pumpswap",
+      "name": "RETIRE / SOL",
+      "reserveUsd": 1410.6896,
+      "baseTokenAddress": "J3E49Pxat7Eu2PHoBr1UBQqEfuBJCxpuvS93Bfahzetb",
+      "createdAt": "2026-11-29T21:42:25Z"
+    },
+    {
+      "address": "9ySkmNPuF149d4UrFWQzTAZ6ATJSPv7gP8f9AmCpgvt7",
+      "dex": "pump-fun",
+      "name": "Solana / RETIRE",
+      "reserveUsd": 243.8083,
+      "baseTokenAddress": "G9Dmr1GUP4nGjy8pihPjbhe3e6c5m1Xqn9xVfw1Spump",
+      "createdAt": "2026-11-29T21:04:27Z"
+    },
+    {
+      "address": "8RMLfcQBsh7VSo2dRSd12EeBHFertKo6GzqznvtbUewY",
+      "dex": "pump-fun",
+      "name": "RETIRE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J3E49Pxat7Eu2PHoBr1UBQqEfuBJCxpuvS93Bfahzetb",
+      "createdAt": "2026-11-29T20:46:43Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

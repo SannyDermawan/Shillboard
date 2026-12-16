@@ -1,0 +1,54 @@
+{
+  "address": "9K3onRpTneznH5zHYeEbGvF8BNLZ4yskma4KnmqFAiFG",
+  "kind": "token",
+  "mint": "9K3onRpTneznH5zHYeEbGvF8BNLZ4yskma4KnmqFAiFG",
+  "meta": {
+    "address": "9K3onRpTneznH5zHYeEbGvF8BNLZ4yskma4KnmqFAiFG",
+    "name": "The Lion",
+    "symbol": "LION",
+    "imageUrl": "https://assets.geckoterminal.com/baw8i5s1a5roe9k9v8sn79xlj411"
+  },
+  "pools": [
+    {
+      "address": "A7SScTUpHp41arrFQ2TCxUQVFGRybUQQerXzcyphV4Y6",
+      "dex": "raydium",
+      "name": "STONK / LION",
+      "reserveUsd": 4076.6508,
+      "baseTokenAddress": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "createdAt": "2026-12-01T21:29:28Z"
+    },
+    {
+      "address": "HvkZdNEuQCUsVBMGVMGHkE4Mi1QjpDTdJZnMA5SxuYoM",
+      "dex": "meteora-damm-v2",
+      "name": "LION / SOL",
+      "reserveUsd": 5.5113,
+      "baseTokenAddress": "9K3onRpTneznH5zHYeEbGvF8BNLZ4yskma4KnmqFAiFG",
+      "createdAt": "2026-12-01T21:32:06Z"
+    },
+    {
+      "address": "4oPvPU67rVqjPBMsfpE7bUUWM9k1G9PxcrdYBuVw1A7d",
+      "dex": "meteora-dlmm-pro",
+      "name": "LION / SOL",
+      "reserveUsd": 1.0134,
+      "baseTokenAddress": "9K3onRpTneznH5zHYeEbGvF8BNLZ4yskma4KnmqFAiFG",
+      "createdAt": "2026-12-01T21:39:20Z"
+    },
+    {
+      "address": "5CTxW9JzxcLCcBwY4TfeUBj3B4gxgYsYyWiNVMGxoGwh",
+      "dex": "meteora-damm-v2",
+      "name": "LION / SOL",
+      "reserveUsd": 5.74308231309786e-7,
+      "baseTokenAddress": "9K3onRpTneznH5zHYeEbGvF8BNLZ4yskma4KnmqFAiFG",
+      "createdAt": "2026-12-01T21:39:09Z"
+    },
+    {
+      "address": "CHUZQjVYnex2ovoi71YibXhG32eU1PjMD3qMhPcmxkpn",
+      "dex": "stonkfun",
+      "name": "LION / STONK",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9K3onRpTneznH5zHYeEbGvF8BNLZ4yskma4KnmqFAiFG",
+      "createdAt": "2026-12-01T21:20:38Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

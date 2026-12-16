@@ -1,0 +1,30 @@
+{
+  "address": "8q1AicuaSgxk9b75MEdFpHnb2mrg4pNCsZXwe5DqP4Z5",
+  "kind": "token",
+  "mint": "8q1AicuaSgxk9b75MEdFpHnb2mrg4pNCsZXwe5DqP4Z5",
+  "meta": {
+    "address": "8q1AicuaSgxk9b75MEdFpHnb2mrg4pNCsZXwe5DqP4Z5",
+    "name": "Payroll",
+    "symbol": "PAYROLL",
+    "imageUrl": "https://assets.geckoterminal.com/omvcxe7b8dymcl15xekd8hu6s1et"
+  },
+  "pools": [
+    {
+      "address": "9WCM7YHJEFk8sxwB3okyXiyoeTCkKGZqeHHhhrAqybk7",
+      "dex": "raydium",
+      "name": "PAYROLL / USDC",
+      "reserveUsd": 2566.4207,
+      "baseTokenAddress": "8q1AicuaSgxk9b75MEdFpHnb2mrg4pNCsZXwe5DqP4Z5",
+      "createdAt": "2026-12-03T03:40:45Z"
+    },
+    {
+      "address": "3p3KFeHxdN8MaHC1f92pSLBPfepTwf3cLyEXMDAoeviv",
+      "dex": "stonkfun",
+      "name": "PAYROLL / USDC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8q1AicuaSgxk9b75MEdFpHnb2mrg4pNCsZXwe5DqP4Z5",
+      "createdAt": "2026-12-03T03:33:18Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

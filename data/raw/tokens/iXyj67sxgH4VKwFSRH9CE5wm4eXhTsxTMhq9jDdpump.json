@@ -1,0 +1,38 @@
+{
+  "address": "iXyj67sxgH4VKwFSRH9CE5wm4eXhTsxTMhq9jDdpump",
+  "kind": "token",
+  "mint": "iXyj67sxgH4VKwFSRH9CE5wm4eXhTsxTMhq9jDdpump",
+  "meta": {
+    "address": "iXyj67sxgH4VKwFSRH9CE5wm4eXhTsxTMhq9jDdpump",
+    "name": "Tree Toppurr",
+    "symbol": "TOPPURR",
+    "imageUrl": "https://assets.geckoterminal.com/w92f1hcqqo561u0llrb3ff9zf7ji"
+  },
+  "pools": [
+    {
+      "address": "Ci6zbAAYgEf8JXey3jgR9GFpSYJXT3dyxtCxs4pcdDpU",
+      "dex": "pumpswap",
+      "name": "TOPPURR / SOL",
+      "reserveUsd": 1213.8219,
+      "baseTokenAddress": "iXyj67sxgH4VKwFSRH9CE5wm4eXhTsxTMhq9jDdpump",
+      "createdAt": "2026-12-16T05:59:40Z"
+    },
+    {
+      "address": "E5akAn4Dto4AKJ18rEUQmJ9UieUZB6jZjwdJ9iEbTbWU",
+      "dex": "pump-fun",
+      "name": "TOPUPPY / TOPPURR",
+      "reserveUsd": 667.3179,
+      "baseTokenAddress": "HFmZSRhddDU6ASQ1qndpULWLFRSLR8iEV3WNHjrQpump",
+      "createdAt": "2026-12-16T06:20:45Z"
+    },
+    {
+      "address": "CCqYNZrAnr5DxUyJkefKwRFVn5MeEdg1Wzu7aRuN9yHX",
+      "dex": "pump-fun",
+      "name": "TOPPURR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "iXyj67sxgH4VKwFSRH9CE5wm4eXhTsxTMhq9jDdpump",
+      "createdAt": "2026-12-16T05:51:47Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

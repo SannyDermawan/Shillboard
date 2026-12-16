@@ -1,0 +1,38 @@
+{
+  "address": "7PKApB1eZBx6wJtaHbaFbC1eWhXkXuzbBKfB5KeDpump",
+  "kind": "token",
+  "mint": "7PKApB1eZBx6wJtaHbaFbC1eWhXkXuzbBKfB5KeDpump",
+  "meta": {
+    "address": "7PKApB1eZBx6wJtaHbaFbC1eWhXkXuzbBKfB5KeDpump",
+    "name": "DMR",
+    "symbol": "DMR",
+    "imageUrl": "https://assets.geckoterminal.com/qrsx3tfd1m71d5rgq0odbswtedxe"
+  },
+  "pools": [
+    {
+      "address": "FsCE1zChjwqHFP6boxqppehq7orCkByzUYhSxyC29omT",
+      "dex": "pumpswap",
+      "name": "DMR / SOL",
+      "reserveUsd": 9105.0328,
+      "baseTokenAddress": "7PKApB1eZBx6wJtaHbaFbC1eWhXkXuzbBKfB5KeDpump",
+      "createdAt": "2026-12-15T20:32:38Z"
+    },
+    {
+      "address": "GSrr17FmL4vhHbz2BMWUTJ7RSktUk84nHCM4FQobcf1x",
+      "dex": "pump-fun",
+      "name": "D~INU / DMR",
+      "reserveUsd": 229.5002,
+      "baseTokenAddress": "EDewxAd23thfckQSDiofs83nMiraqM4ETG92SHqcpump",
+      "createdAt": "2026-12-15T21:20:59Z"
+    },
+    {
+      "address": "DhzPcjp6oD2fXNsTc1n8F26Ron786ATuz2sQQNb83qDb",
+      "dex": "pump-fun",
+      "name": "DMR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7PKApB1eZBx6wJtaHbaFbC1eWhXkXuzbBKfB5KeDpump",
+      "createdAt": "2026-12-15T18:19:43Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

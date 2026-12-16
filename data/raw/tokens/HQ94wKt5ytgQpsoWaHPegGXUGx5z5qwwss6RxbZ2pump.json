@@ -1,0 +1,46 @@
+{
+  "address": "HQ94wKt5ytgQpsoWaHPegGXUGx5z5qwwss6RxbZ2pump",
+  "kind": "token",
+  "mint": "HQ94wKt5ytgQpsoWaHPegGXUGx5z5qwwss6RxbZ2pump",
+  "meta": {
+    "address": "HQ94wKt5ytgQpsoWaHPegGXUGx5z5qwwss6RxbZ2pump",
+    "name": "The Catman",
+    "symbol": "Catman",
+    "imageUrl": "https://assets.geckoterminal.com/g1cdd8x24nbr7f4h39qcys14mxry"
+  },
+  "pools": [
+    {
+      "address": "5Fak7fZZgsrqQbDwLnQC4uEUMVCoxuvzHcnU3623ZMyB",
+      "dex": "pumpswap",
+      "name": "Catman / SOL",
+      "reserveUsd": 1450.6514,
+      "baseTokenAddress": "HQ94wKt5ytgQpsoWaHPegGXUGx5z5qwwss6RxbZ2pump",
+      "createdAt": "2026-11-30T19:39:07Z"
+    },
+    {
+      "address": "ESdnoyjUUNcZmsug879DHxAgzE9b9ShtZw5szc6nYHpu",
+      "dex": "pump-fun",
+      "name": "CATCOIN / Catman",
+      "reserveUsd": 671.0272,
+      "baseTokenAddress": "CNKvStuPU7jJoXQvygG4BQoA8Uy6tuBoXYbAdhVJssoP",
+      "createdAt": "2026-11-30T19:42:57Z"
+    },
+    {
+      "address": "7guSqV3Q3MqM43MafM1ean9ND4qTwpiPada32HJqhDTz",
+      "dex": "pump-fun",
+      "name": "CATCOIN / Catman",
+      "reserveUsd": 104.922,
+      "baseTokenAddress": "QXDgMJx2YKAUn8rvhgCii94TMyKdUovCZPvR77cpump",
+      "createdAt": "2026-11-30T19:42:55Z"
+    },
+    {
+      "address": "DT6tsbW3SDMLnJNF4KKvmcY3yvBTbVorP2eH63ef6kgT",
+      "dex": "pump-fun",
+      "name": "Catman / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HQ94wKt5ytgQpsoWaHPegGXUGx5z5qwwss6RxbZ2pump",
+      "createdAt": "2026-11-30T19:32:43Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

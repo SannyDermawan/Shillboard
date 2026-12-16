@@ -1,0 +1,38 @@
+{
+  "address": "HEpf75gBBViFAKdEXHUdtSMGiXwcs1VztEX42YyUpump",
+  "kind": "token",
+  "mint": "HEpf75gBBViFAKdEXHUdtSMGiXwcs1VztEX42YyUpump",
+  "meta": {
+    "address": "HEpf75gBBViFAKdEXHUdtSMGiXwcs1VztEX42YyUpump",
+    "name": "Sigma",
+    "symbol": "Sigma",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "Akw83t5ZU7f2RGVTPijuPvMEkSuCMQCNMnEUa7hgqwjE",
+      "dex": "pumpswap",
+      "name": "Sigma / SOL",
+      "reserveUsd": 1395.0896,
+      "baseTokenAddress": "HEpf75gBBViFAKdEXHUdtSMGiXwcs1VztEX42YyUpump",
+      "createdAt": "2026-11-29T23:04:11Z"
+    },
+    {
+      "address": "E9Dt3HC2KRxM17EBZtswd8xKCNGdDG4AupTLwu8sy2mX",
+      "dex": "meteora-damm-v2",
+      "name": "Sigma / SOL",
+      "reserveUsd": 3.57847711598058e-7,
+      "baseTokenAddress": "HEpf75gBBViFAKdEXHUdtSMGiXwcs1VztEX42YyUpump",
+      "createdAt": "2026-11-29T23:07:29Z"
+    },
+    {
+      "address": "A6f4XvKYTBmft6Mkkc1Wq2tRt4sEP95BpJUHDKGjB6pq",
+      "dex": "pump-fun",
+      "name": "Sigma / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HEpf75gBBViFAKdEXHUdtSMGiXwcs1VztEX42YyUpump",
+      "createdAt": "2026-11-29T23:02:52Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "GBrgLVkjZ2hx32pGkZ4so31gks97cAKQiFR7fuyBpump",
+  "kind": "token",
+  "mint": "GBrgLVkjZ2hx32pGkZ4so31gks97cAKQiFR7fuyBpump",
+  "meta": {
+    "address": "GBrgLVkjZ2hx32pGkZ4so31gks97cAKQiFR7fuyBpump",
+    "name": "Reaper RC Aircraft",
+    "symbol": "Reaper",
+    "imageUrl": "https://assets.geckoterminal.com/1m72pduniqkxh6eap8giupk74fht"
+  },
+  "pools": [
+    {
+      "address": "EzTjDe4K6rGJjnmaCLWgoK7a9rCNgZuBd2hHNYr85NA8",
+      "dex": "pumpswap",
+      "name": "Reaper / SOL",
+      "reserveUsd": 1173.5049,
+      "baseTokenAddress": "GBrgLVkjZ2hx32pGkZ4so31gks97cAKQiFR7fuyBpump",
+      "createdAt": "2026-11-01T01:03:09Z"
+    },
+    {
+      "address": "FFwmXT2eJqGUKNr6AMUKcishRQVyhbFAnKHXgR4zDg2N",
+      "dex": "pump-fun",
+      "name": "Reaper / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GBrgLVkjZ2hx32pGkZ4so31gks97cAKQiFR7fuyBpump",
+      "createdAt": "2026-11-01T01:00:29Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

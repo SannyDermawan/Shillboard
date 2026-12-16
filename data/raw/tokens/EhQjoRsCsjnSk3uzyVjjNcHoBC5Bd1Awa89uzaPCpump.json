@@ -1,0 +1,30 @@
+{
+  "address": "EhQjoRsCsjnSk3uzyVjjNcHoBC5Bd1Awa89uzaPCpump",
+  "kind": "token",
+  "mint": "EhQjoRsCsjnSk3uzyVjjNcHoBC5Bd1Awa89uzaPCpump",
+  "meta": {
+    "address": "EhQjoRsCsjnSk3uzyVjjNcHoBC5Bd1Awa89uzaPCpump",
+    "name": "ByteGuard",
+    "symbol": "BYTEGUARD",
+    "imageUrl": "https://assets.geckoterminal.com/3noctc9mdxdslrqi5gps9g71yxkp"
+  },
+  "pools": [
+    {
+      "address": "F13qkk5RMdsbkmvA39zNrNzAkeXwXaFGCQbScCMWcpqz",
+      "dex": "pumpswap",
+      "name": "BYTEGUARD / SOL",
+      "reserveUsd": 1445.1783,
+      "baseTokenAddress": "EhQjoRsCsjnSk3uzyVjjNcHoBC5Bd1Awa89uzaPCpump",
+      "createdAt": "2026-11-02T14:53:54Z"
+    },
+    {
+      "address": "4Vf8VBChwDp9GQz1uQtr1LJu9RcbHzgygEDuwBcTvmgW",
+      "dex": "pump-fun",
+      "name": "BYTEGUARD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EhQjoRsCsjnSk3uzyVjjNcHoBC5Bd1Awa89uzaPCpump",
+      "createdAt": "2026-11-02T14:52:12Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

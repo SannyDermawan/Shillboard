@@ -1,0 +1,38 @@
+{
+  "address": "4RGFCEspCXydaXwH4siYcyeNduY2MABG1nWsTUAjpump",
+  "kind": "token",
+  "mint": "4RGFCEspCXydaXwH4siYcyeNduY2MABG1nWsTUAjpump",
+  "meta": {
+    "address": "4RGFCEspCXydaXwH4siYcyeNduY2MABG1nWsTUAjpump",
+    "name": "No Nut November",
+    "symbol": "NNN",
+    "imageUrl": "https://assets.geckoterminal.com/gfkyujyqzwoh5pqth6m8iv8s0xik"
+  },
+  "pools": [
+    {
+      "address": "4RCpYPa3Agbn5dZUk5TY3MwBZ1cyjT7WsQkjrNZXBXvW",
+      "dex": "pumpswap",
+      "name": "NNN / SOL",
+      "reserveUsd": 1463.4223,
+      "baseTokenAddress": "4RGFCEspCXydaXwH4siYcyeNduY2MABG1nWsTUAjpump",
+      "createdAt": "2026-11-01T02:15:59Z"
+    },
+    {
+      "address": "B7kdCzdseP7r2shfbPanVMwNe7P6enXpkgJixkUeVM1i",
+      "dex": "pump-fun",
+      "name": "NNN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4RGFCEspCXydaXwH4siYcyeNduY2MABG1nWsTUAjpump",
+      "createdAt": "2026-11-01T02:15:59Z"
+    },
+    {
+      "address": "EAjA7nVtHTVdBHmqfDaXyeQKV1h9d9ZAHmEHqv8tCpSZ",
+      "dex": "pump-fun",
+      "name": "NUTEMBER / NNN",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2TALK1ECB32PASx8pCQsjB1itGqQDsKzEjnVJuFrpump",
+      "createdAt": "2026-11-01T02:50:50Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

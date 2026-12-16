@@ -1,0 +1,30 @@
+{
+  "address": "2tgzBEEFr2sWCHDbL5nQ8M2F157XmApY61Wcc1v7pump",
+  "kind": "token",
+  "mint": "2tgzBEEFr2sWCHDbL5nQ8M2F157XmApY61Wcc1v7pump",
+  "meta": {
+    "address": "2tgzBEEFr2sWCHDbL5nQ8M2F157XmApY61Wcc1v7pump",
+    "name": "SIRI INU",
+    "symbol": "SI",
+    "imageUrl": "https://assets.geckoterminal.com/qatjzf8ar3dllk8du33gfk2v7g5e"
+  },
+  "pools": [
+    {
+      "address": "BiYUoEnYPtuxCV4mirb31s6ZkB3w7AhJQqJo1ax3QcmJ",
+      "dex": "pumpswap",
+      "name": "SI / SOL",
+      "reserveUsd": 1302.2763,
+      "baseTokenAddress": "2tgzBEEFr2sWCHDbL5nQ8M2F157XmApY61Wcc1v7pump",
+      "createdAt": "2026-12-16T00:42:07Z"
+    },
+    {
+      "address": "GnKUXvoVhjRPkHyHXXa8gtnVzkP49347hhNmBDgVNNrk",
+      "dex": "pump-fun",
+      "name": "SI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2tgzBEEFr2sWCHDbL5nQ8M2F157XmApY61Wcc1v7pump",
+      "createdAt": "2026-12-16T00:39:45Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

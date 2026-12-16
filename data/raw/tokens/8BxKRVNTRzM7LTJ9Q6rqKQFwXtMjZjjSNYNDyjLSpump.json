@@ -1,0 +1,30 @@
+{
+  "address": "8BxKRVNTRzM7LTJ9Q6rqKQFwXtMjZjjSNYNDyjLSpump",
+  "kind": "token",
+  "mint": "8BxKRVNTRzM7LTJ9Q6rqKQFwXtMjZjjSNYNDyjLSpump",
+  "meta": {
+    "address": "8BxKRVNTRzM7LTJ9Q6rqKQFwXtMjZjjSNYNDyjLSpump",
+    "name": "Baby Anakin",
+    "symbol": "BABYKIN",
+    "imageUrl": "https://assets.geckoterminal.com/e8j8ejfz1mkogdnj0al33a0vh2ea"
+  },
+  "pools": [
+    {
+      "address": "GMhJp7m2TSVugVWucRSwRFj4N9G7E7CeucLVSCKq4vX3",
+      "dex": "pumpswap",
+      "name": "BABYKIN / SOL",
+      "reserveUsd": 1452.9771,
+      "baseTokenAddress": "8BxKRVNTRzM7LTJ9Q6rqKQFwXtMjZjjSNYNDyjLSpump",
+      "createdAt": "2026-11-01T19:58:09Z"
+    },
+    {
+      "address": "2gdVjwfWuyWhwr2KqkZbsUbkSPSdSSjGDpr6sQHywqtg",
+      "dex": "pump-fun",
+      "name": "BABYKIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8BxKRVNTRzM7LTJ9Q6rqKQFwXtMjZjjSNYNDyjLSpump",
+      "createdAt": "2026-11-01T19:58:09Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

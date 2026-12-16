@@ -1,0 +1,38 @@
+{
+  "address": "28SUD7Qkj8bpGrWXEJsky6u3XJ7vDNUehcwv3XJMpump",
+  "kind": "token",
+  "mint": "28SUD7Qkj8bpGrWXEJsky6u3XJ7vDNUehcwv3XJMpump",
+  "meta": {
+    "address": "28SUD7Qkj8bpGrWXEJsky6u3XJ7vDNUehcwv3XJMpump",
+    "name": "genny",
+    "symbol": "genny",
+    "imageUrl": "https://assets.geckoterminal.com/w2lnxol14lwtwqjupowxv480l4c2"
+  },
+  "pools": [
+    {
+      "address": "9dm5W7MCooGDFcNwP3xaYrpxuEuhaR3FMQhbam8sy4Ap",
+      "dex": "pumpswap",
+      "name": "genny / SOL",
+      "reserveUsd": 1149.9405,
+      "baseTokenAddress": "28SUD7Qkj8bpGrWXEJsky6u3XJ7vDNUehcwv3XJMpump",
+      "createdAt": "2026-12-04T00:07:12Z"
+    },
+    {
+      "address": "4CtnguNNWDDSLqgnXJWp8MdH7rC5vYghcjThJP2RCQBt",
+      "dex": "meteora-damm-v2",
+      "name": "genny / SOL",
+      "reserveUsd": 0.00000102084628493612,
+      "baseTokenAddress": "28SUD7Qkj8bpGrWXEJsky6u3XJ7vDNUehcwv3XJMpump",
+      "createdAt": "2026-12-04T00:01:18Z"
+    },
+    {
+      "address": "6q67N1tmhnJ9Fqh4A8qk9bi3jmCSjiTejTXKKSSRsQz4",
+      "dex": "pump-fun",
+      "name": "genny / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "28SUD7Qkj8bpGrWXEJsky6u3XJ7vDNUehcwv3XJMpump",
+      "createdAt": "2026-12-03T23:58:21Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

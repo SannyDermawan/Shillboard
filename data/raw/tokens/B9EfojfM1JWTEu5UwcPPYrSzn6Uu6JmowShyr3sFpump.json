@@ -1,0 +1,70 @@
+{
+  "address": "B9EfojfM1JWTEu5UwcPPYrSzn6Uu6JmowShyr3sFpump",
+  "kind": "token",
+  "mint": "B9EfojfM1JWTEu5UwcPPYrSzn6Uu6JmowShyr3sFpump",
+  "meta": {
+    "address": "B9EfojfM1JWTEu5UwcPPYrSzn6Uu6JmowShyr3sFpump",
+    "name": "FAILCoin",
+    "symbol": "FAIL",
+    "imageUrl": "https://assets.geckoterminal.com/3adajsl20anz3l7uh0ld1wecwroi"
+  },
+  "pools": [
+    {
+      "address": "9AozhyQre23BvmtELbW1DZQvLJMTQK3NDTn8YoFqu4CN",
+      "dex": "pumpswap",
+      "name": "FAIL / SOL",
+      "reserveUsd": 1300.6778,
+      "baseTokenAddress": "B9EfojfM1JWTEu5UwcPPYrSzn6Uu6JmowShyr3sFpump",
+      "createdAt": "2026-12-02T15:11:19Z"
+    },
+    {
+      "address": "HccPhfNad8M2gSoTKTN4uguMCCu5v2Wbb6CAZfGpdCbk",
+      "dex": "pump-fun",
+      "name": "SUCCEED / FAIL",
+      "reserveUsd": 943.5205,
+      "baseTokenAddress": "9D1bx6QQasALeCKrGbe5LAUXh7MVkPk49tjHw3G6xYxL",
+      "createdAt": "2026-12-02T15:23:16Z"
+    },
+    {
+      "address": "HzRv7NGnKBUXxAWTtDCtcXFkSbzE15mRUWL55h3miKwf",
+      "dex": "pump-fun",
+      "name": "SUCCESS / FAIL",
+      "reserveUsd": 858.4908,
+      "baseTokenAddress": "Hyr2WrHXTWcW9QwgJYwckM5J3UW6yYnwp5361iv4pump",
+      "createdAt": "2026-12-02T15:23:28Z"
+    },
+    {
+      "address": "74s6HpEvBxS3FKqfu3n89CcyU6qhGjAN2mjThSVRbV5W",
+      "dex": "pump-fun",
+      "name": "SUCCEED / FAIL",
+      "reserveUsd": 186.5683,
+      "baseTokenAddress": "CRP6ncqnJMhWRLSK43kzCm7xSEdTqcc5dmdY5BXuTkw1",
+      "createdAt": "2026-12-02T15:21:03Z"
+    },
+    {
+      "address": "EVAPSHmBjTYkBcQLuc4SEFHdkrLW45AuySWBeN3mfMN7",
+      "dex": "pump-fun",
+      "name": "FAIL / FAIL",
+      "reserveUsd": 149.6112,
+      "baseTokenAddress": "GKTC1NnPHiKHSzHajs8Y58iWNnUFLXY1nEP89JV5rd3P",
+      "createdAt": "2026-12-02T19:16:36Z"
+    },
+    {
+      "address": "2DZZcMSYXz6qtG5JSea3Eq17aVJqiR2zsJfHHMzpHv1r",
+      "dex": "meteora",
+      "name": "FAIL / SOL",
+      "reserveUsd": 24.0866,
+      "baseTokenAddress": "B9EfojfM1JWTEu5UwcPPYrSzn6Uu6JmowShyr3sFpump",
+      "createdAt": "2026-12-02T15:17:57Z"
+    },
+    {
+      "address": "8hx4sZH8ZxpS7YngVYL8bpdBxZfCCC6xS9hHkSnit3qt",
+      "dex": "pump-fun",
+      "name": "FAIL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B9EfojfM1JWTEu5UwcPPYrSzn6Uu6JmowShyr3sFpump",
+      "createdAt": "2026-12-02T14:44:10Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

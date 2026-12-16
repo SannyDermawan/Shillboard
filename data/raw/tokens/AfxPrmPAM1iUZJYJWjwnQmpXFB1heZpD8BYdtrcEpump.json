@@ -1,0 +1,30 @@
+{
+  "address": "AfxPrmPAM1iUZJYJWjwnQmpXFB1heZpD8BYdtrcEpump",
+  "kind": "token",
+  "mint": "AfxPrmPAM1iUZJYJWjwnQmpXFB1heZpD8BYdtrcEpump",
+  "meta": {
+    "address": "AfxPrmPAM1iUZJYJWjwnQmpXFB1heZpD8BYdtrcEpump",
+    "name": "ビワくん",
+    "symbol": "Biwa",
+    "imageUrl": "https://assets.geckoterminal.com/0mpfcrekeg5qdnqorthrcs5xda4y"
+  },
+  "pools": [
+    {
+      "address": "FoqasVTmgxox5kL4QZJUQQ3MMxuYgA277hG5yFkSJr6N",
+      "dex": "pumpswap",
+      "name": "Biwa / SOL",
+      "reserveUsd": 1471.359,
+      "baseTokenAddress": "AfxPrmPAM1iUZJYJWjwnQmpXFB1heZpD8BYdtrcEpump",
+      "createdAt": "2026-11-03T14:16:36Z"
+    },
+    {
+      "address": "7ecAwkBopNyS6evzYzhqiNqDcgyAUbmBEmj4A3ySw1XL",
+      "dex": "pump-fun",
+      "name": "Biwa / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AfxPrmPAM1iUZJYJWjwnQmpXFB1heZpD8BYdtrcEpump",
+      "createdAt": "2026-11-03T14:16:36Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

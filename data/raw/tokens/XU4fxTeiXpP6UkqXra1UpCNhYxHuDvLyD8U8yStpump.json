@@ -1,0 +1,30 @@
+{
+  "address": "XU4fxTeiXpP6UkqXra1UpCNhYxHuDvLyD8U8yStpump",
+  "kind": "token",
+  "mint": "XU4fxTeiXpP6UkqXra1UpCNhYxHuDvLyD8U8yStpump",
+  "meta": {
+    "address": "XU4fxTeiXpP6UkqXra1UpCNhYxHuDvLyD8U8yStpump",
+    "name": "Three-Armed Pikachu",
+    "symbol": "Pikachu",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "614AEQg7rSsEeCB98iGpczTy1B3ztuMNc3Cr8TDCnY8P",
+      "dex": "pumpswap",
+      "name": "Pikachu / SOL",
+      "reserveUsd": 1227.0268,
+      "baseTokenAddress": "XU4fxTeiXpP6UkqXra1UpCNhYxHuDvLyD8U8yStpump",
+      "createdAt": "2026-12-01T21:37:26Z"
+    },
+    {
+      "address": "4ThXriGxFdWkiaT9LG4zJo8myZi5CaA9aad6z7aN2JQK",
+      "dex": "pump-fun",
+      "name": "Pikachu / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "XU4fxTeiXpP6UkqXra1UpCNhYxHuDvLyD8U8yStpump",
+      "createdAt": "2026-12-01T21:31:52Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "Eo6RwenB5deZctjUWhjQUFnk1ax51gK6fA5jXWm6pump",
+  "kind": "token",
+  "mint": "Eo6RwenB5deZctjUWhjQUFnk1ax51gK6fA5jXWm6pump",
+  "meta": {
+    "address": "Eo6RwenB5deZctjUWhjQUFnk1ax51gK6fA5jXWm6pump",
+    "name": "CryptoPixel",
+    "symbol": "PIXEL",
+    "imageUrl": "https://assets.geckoterminal.com/zqjnnpfrsl99ozhu2c9laq6c2ryh"
+  },
+  "pools": [
+    {
+      "address": "8nD7fWZe3pEDNDELr8Q7UWCcBXiEkggs1KtYHCHmwye1",
+      "dex": "pumpswap",
+      "name": "PIXEL / SOL",
+      "reserveUsd": 1350.4949,
+      "baseTokenAddress": "Eo6RwenB5deZctjUWhjQUFnk1ax51gK6fA5jXWm6pump",
+      "createdAt": "2026-12-15T21:59:57Z"
+    },
+    {
+      "address": "2cgrgswuUPTeSxKpdJ4AE5jz2LXxEJSBNG1cARHawTt1",
+      "dex": "pump-fun",
+      "name": "PIXEL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Eo6RwenB5deZctjUWhjQUFnk1ax51gK6fA5jXWm6pump",
+      "createdAt": "2026-12-15T21:30:02Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

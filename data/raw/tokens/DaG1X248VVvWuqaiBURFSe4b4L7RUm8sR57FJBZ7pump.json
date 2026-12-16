@@ -1,0 +1,30 @@
+{
+  "address": "DaG1X248VVvWuqaiBURFSe4b4L7RUm8sR57FJBZ7pump",
+  "kind": "token",
+  "mint": "DaG1X248VVvWuqaiBURFSe4b4L7RUm8sR57FJBZ7pump",
+  "meta": {
+    "address": "DaG1X248VVvWuqaiBURFSe4b4L7RUm8sR57FJBZ7pump",
+    "name": "Slightly crashed Learjet",
+    "symbol": "Learjet",
+    "imageUrl": "https://assets.geckoterminal.com/jw8p4m1uo3o8vu6cdnkrn4y1b6jm"
+  },
+  "pools": [
+    {
+      "address": "2SN6YVBoDF5uNk6iCboo3N8hPaNYMzgR6U1cpSaYBUJZ",
+      "dex": "pumpswap",
+      "name": "Learjet / SOL",
+      "reserveUsd": 1501.4099,
+      "baseTokenAddress": "DaG1X248VVvWuqaiBURFSe4b4L7RUm8sR57FJBZ7pump",
+      "createdAt": "2026-11-02T00:36:20Z"
+    },
+    {
+      "address": "CBYNXCmYyiq7aQy3AtftqcoXToEekfW6b4MMrc2mtvYk",
+      "dex": "pump-fun",
+      "name": "Learjet / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DaG1X248VVvWuqaiBURFSe4b4L7RUm8sR57FJBZ7pump",
+      "createdAt": "2026-11-02T00:36:20Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

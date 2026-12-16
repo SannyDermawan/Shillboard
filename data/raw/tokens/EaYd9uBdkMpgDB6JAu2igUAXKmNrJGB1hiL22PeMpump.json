@@ -1,0 +1,38 @@
+{
+  "address": "EaYd9uBdkMpgDB6JAu2igUAXKmNrJGB1hiL22PeMpump",
+  "kind": "token",
+  "mint": "EaYd9uBdkMpgDB6JAu2igUAXKmNrJGB1hiL22PeMpump",
+  "meta": {
+    "address": "EaYd9uBdkMpgDB6JAu2igUAXKmNrJGB1hiL22PeMpump",
+    "name": "Baby Uni",
+    "symbol": "BABYUNI",
+    "imageUrl": "https://assets.geckoterminal.com/jr52wx4uolq38m39r3esq6lwwc23"
+  },
+  "pools": [
+    {
+      "address": "HB9T5BAUSf1KGE8wTiGvsK3PbqdUEh3sDiT7Neu4Dway",
+      "dex": "meteora",
+      "name": "BABYUNI / SOL",
+      "reserveUsd": 7.2122,
+      "baseTokenAddress": "EaYd9uBdkMpgDB6JAu2igUAXKmNrJGB1hiL22PeMpump",
+      "createdAt": "2026-11-01T21:22:02Z"
+    },
+    {
+      "address": "8tKTYVnEThJiZZUe6HLKMH9b3tTQKgzzJuvxje4ZspLy",
+      "dex": "meteora-damm-v2",
+      "name": "BABYUNI / SOL",
+      "reserveUsd": 0.00000294030928979902,
+      "baseTokenAddress": "EaYd9uBdkMpgDB6JAu2igUAXKmNrJGB1hiL22PeMpump",
+      "createdAt": "2026-11-01T21:19:52Z"
+    },
+    {
+      "address": "HezbeVoUCweGjn6BQDLX6G2utM8sPDpP7PUvUXZ49iDr",
+      "dex": "pump-fun",
+      "name": "BABYUNI / uni",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EaYd9uBdkMpgDB6JAu2igUAXKmNrJGB1hiL22PeMpump",
+      "createdAt": "2026-11-01T21:18:51Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

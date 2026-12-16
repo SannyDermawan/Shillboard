@@ -1,0 +1,62 @@
+{
+  "address": "J6s7uWXQoi4i16S7X7iHATLB7NymMm4hJvq8oZ6d3P6S",
+  "kind": "token",
+  "mint": "J6s7uWXQoi4i16S7X7iHATLB7NymMm4hJvq8oZ6d3P6S",
+  "meta": {
+    "address": "J6s7uWXQoi4i16S7X7iHATLB7NymMm4hJvq8oZ6d3P6S",
+    "name": "USDC Faucet",
+    "symbol": "FreeUSD",
+    "imageUrl": "https://assets.geckoterminal.com/v3qgafmiq0rg4qdzpa7wrwjpim3k"
+  },
+  "pools": [
+    {
+      "address": "51KoMUruRoQVrRthYeLFDq1ZD7yWNxqobu2dWZCiKcRJ",
+      "dex": "meteora-damm-v2",
+      "name": "FreeUSD / USDC",
+      "reserveUsd": 8279.827,
+      "baseTokenAddress": "J6s7uWXQoi4i16S7X7iHATLB7NymMm4hJvq8oZ6d3P6S",
+      "createdAt": "2026-12-15T20:43:11Z"
+    },
+    {
+      "address": "8NVTHFZ3j8vEKiEyCiRaAEAqjCGvQkvyao1K6iaipvmD",
+      "dex": "meteora",
+      "name": "FreeUSD / SOL",
+      "reserveUsd": 320.8918,
+      "baseTokenAddress": "J6s7uWXQoi4i16S7X7iHATLB7NymMm4hJvq8oZ6d3P6S",
+      "createdAt": "2026-12-15T20:55:48Z"
+    },
+    {
+      "address": "AEmj6P4v6V5XPK82LMDWGJ1QVEPdipFpqXvzvc4DXZXA",
+      "dex": "meteora-dlmm-pro",
+      "name": "FreeUSD / SOL",
+      "reserveUsd": 95.3547,
+      "baseTokenAddress": "J6s7uWXQoi4i16S7X7iHATLB7NymMm4hJvq8oZ6d3P6S",
+      "createdAt": "2026-12-15T20:49:57Z"
+    },
+    {
+      "address": "9HG1cK6sBW7qQNiD8RVhcF1TnPK5tQD1cHg6FV5UQ4Q",
+      "dex": "meteora-damm-v2",
+      "name": "FreeUSD / SOL",
+      "reserveUsd": 42.8026,
+      "baseTokenAddress": "J6s7uWXQoi4i16S7X7iHATLB7NymMm4hJvq8oZ6d3P6S",
+      "createdAt": "2026-12-15T20:47:55Z"
+    },
+    {
+      "address": "GjNfUrXzzpowbanWJKBuRGWbiox5JpFMvCqaJ6PrJwW6",
+      "dex": "meteora-dlmm-pro",
+      "name": "FreeUSD / SOL",
+      "reserveUsd": 0.2488,
+      "baseTokenAddress": "J6s7uWXQoi4i16S7X7iHATLB7NymMm4hJvq8oZ6d3P6S",
+      "createdAt": "2026-12-15T20:49:50Z"
+    },
+    {
+      "address": "4GJbe5ep5nYyL8iE3nuzJ8vBVBMNGcE3tCCmJEfzA5vR",
+      "dex": "meteora-dbc",
+      "name": "FreeUSD / USDC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J6s7uWXQoi4i16S7X7iHATLB7NymMm4hJvq8oZ6d3P6S",
+      "createdAt": "2026-12-15T20:24:23Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

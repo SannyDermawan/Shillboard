@@ -1,0 +1,38 @@
+{
+  "address": "ALwUSWjwgJZUyBmPKDoTEftUD99UHMC2gs5mupSv6m4V",
+  "kind": "token",
+  "mint": "ALwUSWjwgJZUyBmPKDoTEftUD99UHMC2gs5mupSv6m4V",
+  "meta": {
+    "address": "ALwUSWjwgJZUyBmPKDoTEftUD99UHMC2gs5mupSv6m4V",
+    "name": "SQLANA",
+    "symbol": "SQL",
+    "imageUrl": "https://assets.geckoterminal.com/77xj0a1jh4fjyfdpzzt8pi8mn64d"
+  },
+  "pools": [
+    {
+      "address": "9cbN2mzW8pbC8ssQASEpPTM9hdekxcwC8RYE8dP77X1k",
+      "dex": "pumpswap",
+      "name": "SQL / SOL",
+      "reserveUsd": 1264.4473,
+      "baseTokenAddress": "ALwUSWjwgJZUyBmPKDoTEftUD99UHMC2gs5mupSv6m4V",
+      "createdAt": "2026-12-03T16:47:34Z"
+    },
+    {
+      "address": "5f9eYddCYygqvULDzqMzdSiRTCsTL7NSQJt5LhZkqXyJ",
+      "dex": "meteora-damm-v2",
+      "name": "SQL / SOL",
+      "reserveUsd": 0.00000115995601166139,
+      "baseTokenAddress": "ALwUSWjwgJZUyBmPKDoTEftUD99UHMC2gs5mupSv6m4V",
+      "createdAt": "2026-12-03T16:47:21Z"
+    },
+    {
+      "address": "HFqH8n9nahj9hFqDdQXZ2838h8TtoEj8ideCTDeirZ42",
+      "dex": "pump-fun",
+      "name": "SQL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ALwUSWjwgJZUyBmPKDoTEftUD99UHMC2gs5mupSv6m4V",
+      "createdAt": "2026-12-03T16:46:35Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

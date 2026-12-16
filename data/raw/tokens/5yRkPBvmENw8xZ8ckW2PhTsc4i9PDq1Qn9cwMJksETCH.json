@@ -13,7 +13,7 @@
       "address": "52Kh39tk2Y6vSEg4L74vM67gBuh1ox2jp4MnPhrzcvPW",
       "dex": "pumpswap",
       "name": "ORDILINK / WBTC",
-      "reserveUsd": 21919.6288,
+      "reserveUsd": 21412.1417,
       "baseTokenAddress": "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH",
       "createdAt": "2026-12-13T16:40:45Z"
     },
@@ -21,31 +21,31 @@
       "address": "ECZ2PM1utazCr26tc19dGZiFPQag9zbPHYnPC9Q1ZFez",
       "dex": "pump-fun",
       "name": "BTClink / ORDILINK",
-      "reserveUsd": 1647.7583,
+      "reserveUsd": 1630.4736,
       "baseTokenAddress": "CEddqj5VEgbAAaGUZ7Xf5yRuGcidEvuMmgavHpVPpump",
       "createdAt": "2026-12-13T17:07:13Z"
-    },
-    {
-      "address": "FTs1nCSMEXodYKWx3VkvPAxCGoyAemHmqEzcwe4FjajE",
-      "dex": "meteora",
-      "name": "ORDILINK / SOL",
-      "reserveUsd": 1014.2404,
-      "baseTokenAddress": "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH",
-      "createdAt": "2026-12-13T17:18:00Z"
     },
     {
       "address": "3HeNNuSaoY1NUvNKe44d4TicM1R3rqdHuyScfYmdVu24",
       "dex": "meteora-dlmm-pro",
       "name": "ORDILINK / SOL",
-      "reserveUsd": 673.639,
+      "reserveUsd": 666.1895,
       "baseTokenAddress": "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH",
       "createdAt": "2026-12-13T17:33:00Z"
+    },
+    {
+      "address": "FTs1nCSMEXodYKWx3VkvPAxCGoyAemHmqEzcwe4FjajE",
+      "dex": "meteora",
+      "name": "ORDILINK / SOL",
+      "reserveUsd": 574.5545,
+      "baseTokenAddress": "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH",
+      "createdAt": "2026-12-13T17:18:00Z"
     },
     {
       "address": "GRuaiFrJstCsAnic9wfAS1QTNjqZzY7gWQqQP23RgfJE",
       "dex": "meteora-dlmm-pro",
       "name": "ORDILINK / SOL",
-      "reserveUsd": 268.063,
+      "reserveUsd": 265.2515,
       "baseTokenAddress": "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH",
       "createdAt": "2026-12-13T17:08:04Z"
     },
@@ -53,7 +53,7 @@
       "address": "4ESZJ2PN1JutuA1Pz6ZjYBFyThkMgDkEo9GWnkwBGFi6",
       "dex": "meteora",
       "name": "ORDILINK / SOL",
-      "reserveUsd": 76.9667,
+      "reserveUsd": 76.0684,
       "baseTokenAddress": "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH",
       "createdAt": "2026-12-13T18:02:22Z"
     },
@@ -66,18 +66,10 @@
       "createdAt": "2026-12-13T17:31:24Z"
     },
     {
-      "address": "GzzMqwY7588D2coAbLbshj3uTSw54esahpDDjvnw17sT",
-      "dex": "meteora-damm-v2",
-      "name": "ORDILINK / SOL",
-      "reserveUsd": 25.1979,
-      "baseTokenAddress": "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH",
-      "createdAt": "2026-12-13T18:17:12Z"
-    },
-    {
       "address": "FmdY8j1L5wHHG1q9V99iDrjuGkWG7tKrLyDtpoqiXivc",
       "dex": "orca",
       "name": "ORDILINK / SOL",
-      "reserveUsd": 1.4519,
+      "reserveUsd": 1.425,
       "baseTokenAddress": "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH",
       "createdAt": "2026-12-13T22:06:17Z"
     },
@@ -85,7 +77,7 @@
       "address": "8hhLtXZL85cyeDWVQuXJXjKeS3peAeKywE7nGNFgkDTK",
       "dex": "meteora-damm-v2",
       "name": "ORDILINK / SOL",
-      "reserveUsd": 0.0617,
+      "reserveUsd": 0.0611,
       "baseTokenAddress": "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH",
       "createdAt": "2026-12-13T17:17:45Z"
     },
@@ -98,12 +90,28 @@
       "createdAt": "2026-12-13T18:20:01Z"
     },
     {
+      "address": "GzzMqwY7588D2coAbLbshj3uTSw54esahpDDjvnw17sT",
+      "dex": "meteora-damm-v2",
+      "name": "ORDILINK / SOL",
+      "reserveUsd": 4.94930978036821e-7,
+      "baseTokenAddress": "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH",
+      "createdAt": "2026-12-13T18:17:12Z"
+    },
+    {
       "address": "CrrAgp7Mhu2git4Y2CoYtevaXN7uTKBpqPWGejPzR9Kh",
       "dex": "meteora-damm-v2",
       "name": "ORDILINK / SOL",
       "reserveUsd": 1.21500365496374e-7,
       "baseTokenAddress": "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH",
       "createdAt": "2026-12-13T16:45:13Z"
+    },
+    {
+      "address": "Et4vViqrYHfCdHoHvo4JB5qAfCB381X7Ln7yYBmvRhRE",
+      "dex": "meteora-damm-v2",
+      "name": "ORDILINK / JOB",
+      "reserveUsd": 8.39000467147993e-8,
+      "baseTokenAddress": "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH",
+      "createdAt": "2026-12-15T22:05:44Z"
     },
     {
       "address": "HQxFYP9EvNHQ7fn2v1xYgh27WtbdQgm4Yo9hM6u6EEDN",
@@ -122,5 +130,5 @@
       "createdAt": "2026-12-11T10:45:19Z"
     }
   ],
-  "checkedAt": 1797366290
+  "checkedAt": 1797424269
 }

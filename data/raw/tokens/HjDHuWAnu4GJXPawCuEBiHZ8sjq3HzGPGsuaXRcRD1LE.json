@@ -1,0 +1,30 @@
+{
+  "address": "HjDHuWAnu4GJXPawCuEBiHZ8sjq3HzGPGsuaXRcRD1LE",
+  "kind": "token",
+  "mint": "HjDHuWAnu4GJXPawCuEBiHZ8sjq3HzGPGsuaXRcRD1LE",
+  "meta": {
+    "address": "HjDHuWAnu4GJXPawCuEBiHZ8sjq3HzGPGsuaXRcRD1LE",
+    "name": "Stonk Guy",
+    "symbol": "STONKGUY",
+    "imageUrl": "https://assets.geckoterminal.com/i7ewiu0brzwqat3tz93pxq2niee0"
+  },
+  "pools": [
+    {
+      "address": "DAxKEaLapjrk21cjphmwvTwfHR8CHX1jmvEDmCTQtTfY",
+      "dex": "raydium",
+      "name": "STONK / STONKGUY",
+      "reserveUsd": 4579.1902,
+      "baseTokenAddress": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "createdAt": "2026-12-02T20:38:59Z"
+    },
+    {
+      "address": "Dsd4zKPyYCpuT3XaFkYLmX7PkzyGNEtYTdDNvsx5y9yh",
+      "dex": "stonkfun",
+      "name": "STONKGUY / STONK",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HjDHuWAnu4GJXPawCuEBiHZ8sjq3HzGPGsuaXRcRD1LE",
+      "createdAt": "2026-12-01T20:07:54Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

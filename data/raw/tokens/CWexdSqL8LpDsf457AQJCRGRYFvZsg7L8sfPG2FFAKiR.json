@@ -1,0 +1,38 @@
+{
+  "address": "CWexdSqL8LpDsf457AQJCRGRYFvZsg7L8sfPG2FFAKiR",
+  "kind": "token",
+  "mint": "CWexdSqL8LpDsf457AQJCRGRYFvZsg7L8sfPG2FFAKiR",
+  "meta": {
+    "address": "CWexdSqL8LpDsf457AQJCRGRYFvZsg7L8sfPG2FFAKiR",
+    "name": "sigma",
+    "symbol": "SIGMA",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "HLscFe7XN7aiSKLexu1Ei693HxUE2nAzB2mWH53aSqLy",
+      "dex": "meteora-damm-v2",
+      "name": "SIGMA / SOL",
+      "reserveUsd": 0.2018,
+      "baseTokenAddress": "CWexdSqL8LpDsf457AQJCRGRYFvZsg7L8sfPG2FFAKiR",
+      "createdAt": "2026-11-29T22:57:41Z"
+    },
+    {
+      "address": "8AYJSztjbu4hsNW74bgwVNr919e5Vj2AnjqP2KVnXecz",
+      "dex": "pumpswap",
+      "name": "SIGMA / SOL",
+      "reserveUsd": 0.0073,
+      "baseTokenAddress": "CWexdSqL8LpDsf457AQJCRGRYFvZsg7L8sfPG2FFAKiR",
+      "createdAt": "2026-11-29T22:57:41Z"
+    },
+    {
+      "address": "9buZgNvg3YCSC7M1g91XNeqbdKx9NaKRdMUJfuGmtLs7",
+      "dex": "meteora-dbc",
+      "name": "SIGMA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CWexdSqL8LpDsf457AQJCRGRYFvZsg7L8sfPG2FFAKiR",
+      "createdAt": "2026-11-29T22:57:41Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

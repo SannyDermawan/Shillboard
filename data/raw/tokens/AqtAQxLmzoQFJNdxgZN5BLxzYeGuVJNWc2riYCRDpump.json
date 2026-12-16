@@ -1,0 +1,30 @@
+{
+  "address": "AqtAQxLmzoQFJNdxgZN5BLxzYeGuVJNWc2riYCRDpump",
+  "kind": "token",
+  "mint": "AqtAQxLmzoQFJNdxgZN5BLxzYeGuVJNWc2riYCRDpump",
+  "meta": {
+    "address": "AqtAQxLmzoQFJNdxgZN5BLxzYeGuVJNWc2riYCRDpump",
+    "name": "Liber Veritatis",
+    "symbol": "LIBER",
+    "imageUrl": "https://assets.geckoterminal.com/mxtueiizxz5yxwxj7feu7cd6vjff"
+  },
+  "pools": [
+    {
+      "address": "EwHM2GBn3itb5e3jE4sPHyLsfhK5mETUB4ehq4Jpadtz",
+      "dex": "pumpswap",
+      "name": "LIBER / SOL",
+      "reserveUsd": 1504.1545,
+      "baseTokenAddress": "AqtAQxLmzoQFJNdxgZN5BLxzYeGuVJNWc2riYCRDpump",
+      "createdAt": "2026-10-31T16:31:18Z"
+    },
+    {
+      "address": "7Be7NNPKPbknWaueWWErfRkd8LXKLkQkSBZWpqJPhQfh",
+      "dex": "pump-fun",
+      "name": "LIBER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AqtAQxLmzoQFJNdxgZN5BLxzYeGuVJNWc2riYCRDpump",
+      "createdAt": "2026-10-31T14:53:00Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

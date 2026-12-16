@@ -1,0 +1,30 @@
+{
+  "address": "G5SbP44FNV8RvQqxnWhCRJVscNghwDMwT5sTkCa4pump",
+  "kind": "token",
+  "mint": "G5SbP44FNV8RvQqxnWhCRJVscNghwDMwT5sTkCa4pump",
+  "meta": {
+    "address": "G5SbP44FNV8RvQqxnWhCRJVscNghwDMwT5sTkCa4pump",
+    "name": "むうちゃん",
+    "symbol": "Muu-chan",
+    "imageUrl": "https://assets.geckoterminal.com/a0citr8vd9u1ttyupuj52x96s2yt"
+  },
+  "pools": [
+    {
+      "address": "E9DX43tJA3LCJ1KSS8LUbPgmnxgp6YM69RZz6WxK3vWh",
+      "dex": "pumpswap",
+      "name": "Muu-chan / SOL",
+      "reserveUsd": 1487.878,
+      "baseTokenAddress": "G5SbP44FNV8RvQqxnWhCRJVscNghwDMwT5sTkCa4pump",
+      "createdAt": "2026-11-02T14:56:24Z"
+    },
+    {
+      "address": "BAjHus4bxr6QWTpPXQrarsWDBAZdhB9pgNCWoBzYkujn",
+      "dex": "pump-fun",
+      "name": "Muu-chan / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G5SbP44FNV8RvQqxnWhCRJVscNghwDMwT5sTkCa4pump",
+      "createdAt": "2026-11-02T14:56:24Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

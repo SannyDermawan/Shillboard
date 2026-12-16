@@ -1,0 +1,30 @@
+{
+  "address": "C1CBgAtg4vSbNWJNzw2CuNBVKLGP5xpTBkyrmuaXpump",
+  "kind": "token",
+  "mint": "C1CBgAtg4vSbNWJNzw2CuNBVKLGP5xpTBkyrmuaXpump",
+  "meta": {
+    "address": "C1CBgAtg4vSbNWJNzw2CuNBVKLGP5xpTBkyrmuaXpump",
+    "name": "Retard Pepe",
+    "symbol": "RPEP",
+    "imageUrl": "https://assets.geckoterminal.com/ejysg61sdlj2o3bfab27rp8ib022"
+  },
+  "pools": [
+    {
+      "address": "54qWGPLrRHkNdBeSopsjFSd8KV1i26CxfCGL7no5FNKW",
+      "dex": "pumpswap",
+      "name": "RPEP / SOL",
+      "reserveUsd": 1572.2437,
+      "baseTokenAddress": "C1CBgAtg4vSbNWJNzw2CuNBVKLGP5xpTBkyrmuaXpump",
+      "createdAt": "2026-11-03T10:04:37Z"
+    },
+    {
+      "address": "5w8QPsznceFFULCqXrFBbw1423x2zvR8aBC4YPEZbnZg",
+      "dex": "pump-fun",
+      "name": "RPEP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "C1CBgAtg4vSbNWJNzw2CuNBVKLGP5xpTBkyrmuaXpump",
+      "createdAt": "2026-11-03T10:04:37Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

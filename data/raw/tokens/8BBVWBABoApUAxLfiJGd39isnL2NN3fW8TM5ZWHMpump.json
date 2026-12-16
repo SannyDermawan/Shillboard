@@ -1,0 +1,30 @@
+{
+  "address": "8BBVWBABoApUAxLfiJGd39isnL2NN3fW8TM5ZWHMpump",
+  "kind": "token",
+  "mint": "8BBVWBABoApUAxLfiJGd39isnL2NN3fW8TM5ZWHMpump",
+  "meta": {
+    "address": "8BBVWBABoApUAxLfiJGd39isnL2NN3fW8TM5ZWHMpump",
+    "name": "Santa's Coin",
+    "symbol": "SANTA",
+    "imageUrl": "https://assets.geckoterminal.com/dxs8s8ezk2g0x5dkuiymlqyfi0sg"
+  },
+  "pools": [
+    {
+      "address": "3KJ26J3jjfiXYQZhzmnoa5DVzAB6mhML5hXhpJgNDcU8",
+      "dex": "pumpswap",
+      "name": "SANTA / SOL",
+      "reserveUsd": 1236.1477,
+      "baseTokenAddress": "8BBVWBABoApUAxLfiJGd39isnL2NN3fW8TM5ZWHMpump",
+      "createdAt": "2026-12-02T01:45:02Z"
+    },
+    {
+      "address": "DFHPFbUY5HSEYWcYchkwtJo1VDvkvsGFuQp74X3AQ11H",
+      "dex": "pump-fun",
+      "name": "SANTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8BBVWBABoApUAxLfiJGd39isnL2NN3fW8TM5ZWHMpump",
+      "createdAt": "2026-12-02T01:26:13Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

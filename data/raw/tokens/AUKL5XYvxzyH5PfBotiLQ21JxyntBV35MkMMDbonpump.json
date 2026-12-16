@@ -1,0 +1,30 @@
+{
+  "address": "AUKL5XYvxzyH5PfBotiLQ21JxyntBV35MkMMDbonpump",
+  "kind": "token",
+  "mint": "AUKL5XYvxzyH5PfBotiLQ21JxyntBV35MkMMDbonpump",
+  "meta": {
+    "address": "AUKL5XYvxzyH5PfBotiLQ21JxyntBV35MkMMDbonpump",
+    "name": "Greg Abel Coin",
+    "symbol": "Greg",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "HYLkd45jLNDxaPv6etf3P2T89PVmhSa61aRZLQAFtMcL",
+      "dex": "pumpswap",
+      "name": "Greg / SOL",
+      "reserveUsd": 1297.3274,
+      "baseTokenAddress": "AUKL5XYvxzyH5PfBotiLQ21JxyntBV35MkMMDbonpump",
+      "createdAt": "2026-12-02T00:43:01Z"
+    },
+    {
+      "address": "J4BRPJXT2mWjMtseZpyLoA3H67Avx9e1XbbGSKbK2EVs",
+      "dex": "pump-fun",
+      "name": "Greg / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AUKL5XYvxzyH5PfBotiLQ21JxyntBV35MkMMDbonpump",
+      "createdAt": "2026-12-02T00:38:33Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

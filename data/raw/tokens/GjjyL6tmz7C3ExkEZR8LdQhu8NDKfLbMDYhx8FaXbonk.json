@@ -1,0 +1,30 @@
+{
+  "address": "GjjyL6tmz7C3ExkEZR8LdQhu8NDKfLbMDYhx8FaXbonk",
+  "kind": "token",
+  "mint": "GjjyL6tmz7C3ExkEZR8LdQhu8NDKfLbMDYhx8FaXbonk",
+  "meta": {
+    "address": "GjjyL6tmz7C3ExkEZR8LdQhu8NDKfLbMDYhx8FaXbonk",
+    "name": "BaoBao",
+    "symbol": "BaoBao",
+    "imageUrl": "https://assets.geckoterminal.com/wvgofu7n3kaf5d8c6chsg3ysjl58"
+  },
+  "pools": [
+    {
+      "address": "G8tmwivSzt7KYCGk83xZVHJqJG2qCw43DjgeoQbJBtvA",
+      "dex": "letsbonk-fun",
+      "name": "BaoBao / Bonk",
+      "reserveUsd": 11450.5622,
+      "baseTokenAddress": "GjjyL6tmz7C3ExkEZR8LdQhu8NDKfLbMDYhx8FaXbonk",
+      "createdAt": "2026-12-02T03:20:30Z"
+    },
+    {
+      "address": "7p8zUNu3ZczbMo9jXKBpJ6PhDyc4K2xHpL7mhRemAjsN",
+      "dex": "raydium",
+      "name": "Bonk / BaoBao",
+      "reserveUsd": 2276.8641,
+      "baseTokenAddress": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "createdAt": "2026-12-02T03:43:01Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

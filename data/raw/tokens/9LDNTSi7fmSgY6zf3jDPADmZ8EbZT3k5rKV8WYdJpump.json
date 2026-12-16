@@ -1,0 +1,30 @@
+{
+  "address": "9LDNTSi7fmSgY6zf3jDPADmZ8EbZT3k5rKV8WYdJpump",
+  "kind": "token",
+  "mint": "9LDNTSi7fmSgY6zf3jDPADmZ8EbZT3k5rKV8WYdJpump",
+  "meta": {
+    "address": "9LDNTSi7fmSgY6zf3jDPADmZ8EbZT3k5rKV8WYdJpump",
+    "name": "Slopbeast",
+    "symbol": "SLOPIOS",
+    "imageUrl": "https://assets.geckoterminal.com/wgy688nwokzexng4dxy5tevisalf"
+  },
+  "pools": [
+    {
+      "address": "Gd5eBbTdXriKVLvCVp8fQunVfNcdYxjczFzoUdkMxkZD",
+      "dex": "pumpswap",
+      "name": "SLOPIOS / SOL",
+      "reserveUsd": 2748.4969,
+      "baseTokenAddress": "9LDNTSi7fmSgY6zf3jDPADmZ8EbZT3k5rKV8WYdJpump",
+      "createdAt": "2026-12-16T00:01:28Z"
+    },
+    {
+      "address": "8LAY77odiy6XdWPGWbP91zrK5PWsAEGGUEWA1M2W4BWL",
+      "dex": "pump-fun",
+      "name": "SLOPIOS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9LDNTSi7fmSgY6zf3jDPADmZ8EbZT3k5rKV8WYdJpump",
+      "createdAt": "2026-12-14T13:00:48Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

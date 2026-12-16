@@ -1,0 +1,30 @@
+{
+  "address": "BoGRrBkWnUuZgdCqav9WS9yV8hf8z54dxEHwGCtpump",
+  "kind": "token",
+  "mint": "BoGRrBkWnUuZgdCqav9WS9yV8hf8z54dxEHwGCtpump",
+  "meta": {
+    "address": "BoGRrBkWnUuZgdCqav9WS9yV8hf8z54dxEHwGCtpump",
+    "name": "The Great Rekey",
+    "symbol": "REKEY",
+    "imageUrl": "https://assets.geckoterminal.com/bmfbhupvcbu1j7di6jwyqm0ci8q5"
+  },
+  "pools": [
+    {
+      "address": "3LtZHa1L7KVBo24f84tuWnUUuKigmStQnJJZGWRzPVfo",
+      "dex": "pumpswap",
+      "name": "REKEY / SOL",
+      "reserveUsd": 1088.3901,
+      "baseTokenAddress": "BoGRrBkWnUuZgdCqav9WS9yV8hf8z54dxEHwGCtpump",
+      "createdAt": "2026-12-03T06:32:38Z"
+    },
+    {
+      "address": "2KjKRDkUdCmBmFz3hjG3jr5zWkh8JSPXyaveU2gmbv1d",
+      "dex": "pump-fun",
+      "name": "REKEY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BoGRrBkWnUuZgdCqav9WS9yV8hf8z54dxEHwGCtpump",
+      "createdAt": "2026-12-03T06:26:01Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

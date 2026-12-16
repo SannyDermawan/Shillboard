@@ -1,0 +1,46 @@
+{
+  "address": "TwEp1d7VrdUwxSMpodNg8PtFEm96ybxehiTd4kEpump",
+  "kind": "token",
+  "mint": "TwEp1d7VrdUwxSMpodNg8PtFEm96ybxehiTd4kEpump",
+  "meta": {
+    "address": "TwEp1d7VrdUwxSMpodNg8PtFEm96ybxehiTd4kEpump",
+    "name": "The Meme Virus",
+    "symbol": "MEMEVIRUS",
+    "imageUrl": "https://assets.geckoterminal.com/42aqvnvcerajhr0inqr11pzf19t3"
+  },
+  "pools": [
+    {
+      "address": "4TtC747nn23bRSycX2dHVQGjY75h38bBhe1K8Lz3QpK4",
+      "dex": "pumpswap",
+      "name": "MEMEVIRUS / SOL",
+      "reserveUsd": 16727.9859,
+      "baseTokenAddress": "TwEp1d7VrdUwxSMpodNg8PtFEm96ybxehiTd4kEpump",
+      "createdAt": "2026-12-16T00:38:09Z"
+    },
+    {
+      "address": "71dTSiMcHiUEtfhFh53nknHec4znxnBuHXvZ76wnddgr",
+      "dex": "pump-fun",
+      "name": "Virus / MEMEVIRUS",
+      "reserveUsd": 2461.9434,
+      "baseTokenAddress": "mnyfuEZM7u4KZupxtJDYYUrq16CMWbqUkHumYavpump",
+      "createdAt": "2026-12-16T00:38:27Z"
+    },
+    {
+      "address": "HdxQ6S5KfzCmQKWVAnK6Vibwj8EYFxvSqT6hFzjwWVq6",
+      "dex": "meteora-damm-v2",
+      "name": "MEMEVIRUS / FAIR",
+      "reserveUsd": 280.7473,
+      "baseTokenAddress": "TwEp1d7VrdUwxSMpodNg8PtFEm96ybxehiTd4kEpump",
+      "createdAt": "2026-12-16T12:42:41Z"
+    },
+    {
+      "address": "rp78tJRXpikpoq8KiwmPtL3XgRi3KTq9o6ZdrqwEYge",
+      "dex": "pump-fun",
+      "name": "MEMEVIRUS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "TwEp1d7VrdUwxSMpodNg8PtFEm96ybxehiTd4kEpump",
+      "createdAt": "2026-12-16T00:00:32Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

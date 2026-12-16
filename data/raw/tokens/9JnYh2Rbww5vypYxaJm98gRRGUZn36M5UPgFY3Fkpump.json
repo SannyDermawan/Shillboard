@@ -1,0 +1,30 @@
+{
+  "address": "9JnYh2Rbww5vypYxaJm98gRRGUZn36M5UPgFY3Fkpump",
+  "kind": "token",
+  "mint": "9JnYh2Rbww5vypYxaJm98gRRGUZn36M5UPgFY3Fkpump",
+  "meta": {
+    "address": "9JnYh2Rbww5vypYxaJm98gRRGUZn36M5UPgFY3Fkpump",
+    "name": "GTA6STAR",
+    "symbol": "GTA6STAR",
+    "imageUrl": "https://assets.geckoterminal.com/2dcxpzwlpahifqhecb0ns7dmotlc"
+  },
+  "pools": [
+    {
+      "address": "7MVD9zAZgoACoYSe5eMbKQ5xCaioiUfacg3UighXr5T2",
+      "dex": "pumpswap",
+      "name": "GTA6STAR / SOL",
+      "reserveUsd": 1420.8523,
+      "baseTokenAddress": "9JnYh2Rbww5vypYxaJm98gRRGUZn36M5UPgFY3Fkpump",
+      "createdAt": "2026-11-02T13:12:46Z"
+    },
+    {
+      "address": "8rwywgvLdvNqgHLPpp5ezNB883hg9L2ddiKu8xwWd32N",
+      "dex": "pump-fun",
+      "name": "GTA6STAR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9JnYh2Rbww5vypYxaJm98gRRGUZn36M5UPgFY3Fkpump",
+      "createdAt": "2026-11-02T13:12:46Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

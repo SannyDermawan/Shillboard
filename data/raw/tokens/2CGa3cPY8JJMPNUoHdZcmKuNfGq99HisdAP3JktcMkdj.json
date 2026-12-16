@@ -1,0 +1,46 @@
+{
+  "address": "2CGa3cPY8JJMPNUoHdZcmKuNfGq99HisdAP3JktcMkdj",
+  "kind": "token",
+  "mint": "2CGa3cPY8JJMPNUoHdZcmKuNfGq99HisdAP3JktcMkdj",
+  "meta": {
+    "address": "2CGa3cPY8JJMPNUoHdZcmKuNfGq99HisdAP3JktcMkdj",
+    "name": "Private Doge",
+    "symbol": "pDoge",
+    "imageUrl": "https://assets.geckoterminal.com/8qf7zw3glam9ol68m02gobv3m1ei"
+  },
+  "pools": [
+    {
+      "address": "FtSqs26LbdxRnjUuNXrqRzthrDZuTm5Gshynpaugyiys",
+      "dex": "raydium",
+      "name": "pDoge / DOGE",
+      "reserveUsd": 1847.2927,
+      "baseTokenAddress": "2CGa3cPY8JJMPNUoHdZcmKuNfGq99HisdAP3JktcMkdj",
+      "createdAt": "2026-12-01T15:23:06Z"
+    },
+    {
+      "address": "BC9fjcEazyndWqeUgHpPrgtDgujBCM3oCxMHKz4JERV3",
+      "dex": "meteora-dlmm-pro",
+      "name": "pDoge / SOL",
+      "reserveUsd": 0.2044,
+      "baseTokenAddress": "2CGa3cPY8JJMPNUoHdZcmKuNfGq99HisdAP3JktcMkdj",
+      "createdAt": "2026-12-01T15:38:35Z"
+    },
+    {
+      "address": "3sbQhLBipxFgsPmtJmSMHTPZBbd5nQaB4ZcR5XtPNvH1",
+      "dex": "meteora-damm-v2",
+      "name": "pDoge / SOL",
+      "reserveUsd": 8.64542492766673e-7,
+      "baseTokenAddress": "2CGa3cPY8JJMPNUoHdZcmKuNfGq99HisdAP3JktcMkdj",
+      "createdAt": "2026-12-01T15:26:52Z"
+    },
+    {
+      "address": "BbtKmoap8bH6NGbbtRbhaunJzsSeutoo64xGWMJSB9Vc",
+      "dex": "raydium-launchlab",
+      "name": "pDoge / DOGE",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2CGa3cPY8JJMPNUoHdZcmKuNfGq99HisdAP3JktcMkdj",
+      "createdAt": "2026-12-01T14:53:06Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

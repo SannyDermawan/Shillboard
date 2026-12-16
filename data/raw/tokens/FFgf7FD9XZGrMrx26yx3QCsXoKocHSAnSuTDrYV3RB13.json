@@ -1,0 +1,30 @@
+{
+  "address": "FFgf7FD9XZGrMrx26yx3QCsXoKocHSAnSuTDrYV3RB13",
+  "kind": "token",
+  "mint": "FFgf7FD9XZGrMrx26yx3QCsXoKocHSAnSuTDrYV3RB13",
+  "meta": {
+    "address": "FFgf7FD9XZGrMrx26yx3QCsXoKocHSAnSuTDrYV3RB13",
+    "name": "the backrooms",
+    "symbol": "backrooms",
+    "imageUrl": "https://assets.geckoterminal.com/xy4dqiywfn7so025d556un8xg8ar"
+  },
+  "pools": [
+    {
+      "address": "B3US2M31qNzE14rcYeZwxro9TMiWfYC7gQanCt9d9mBp",
+      "dex": "pumpswap",
+      "name": "backrooms / SOL",
+      "reserveUsd": 1485.4865,
+      "baseTokenAddress": "FFgf7FD9XZGrMrx26yx3QCsXoKocHSAnSuTDrYV3RB13",
+      "createdAt": "2026-12-16T00:37:01Z"
+    },
+    {
+      "address": "AYuNvpGgu4FhsgoTy5XayDdm9z4Xvqp9aaZmi2JeZsGq",
+      "dex": "pump-fun",
+      "name": "backrooms / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FFgf7FD9XZGrMrx26yx3QCsXoKocHSAnSuTDrYV3RB13",
+      "createdAt": "2026-12-16T00:32:25Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

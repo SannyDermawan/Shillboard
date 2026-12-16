@@ -1,0 +1,30 @@
+{
+  "address": "55Hq3Nm3fqUy3GkbqCxWcuUpaFWBqa5LMriXM9D1pump",
+  "kind": "token",
+  "mint": "55Hq3Nm3fqUy3GkbqCxWcuUpaFWBqa5LMriXM9D1pump",
+  "meta": {
+    "address": "55Hq3Nm3fqUy3GkbqCxWcuUpaFWBqa5LMriXM9D1pump",
+    "name": "Buffett Inu",
+    "symbol": "BUFFETTINU",
+    "imageUrl": "https://assets.geckoterminal.com/sy72z08urj5u2gc2r3jij1ca2lsh"
+  },
+  "pools": [
+    {
+      "address": "GEn5C19NvFAKASvLTKh7PFyumQjyc5on6F881yJDtAg3",
+      "dex": "pumpswap",
+      "name": "BUFFETTINU / SOL",
+      "reserveUsd": 1332.2724,
+      "baseTokenAddress": "55Hq3Nm3fqUy3GkbqCxWcuUpaFWBqa5LMriXM9D1pump",
+      "createdAt": "2026-12-02T11:13:15Z"
+    },
+    {
+      "address": "EQXoew2Ak3KrxRxedSwdSPm9cYWv7g7LdRw78QmTbgGT",
+      "dex": "pump-fun",
+      "name": "BUFFETTINU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "55Hq3Nm3fqUy3GkbqCxWcuUpaFWBqa5LMriXM9D1pump",
+      "createdAt": "2026-12-02T11:06:20Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,38 @@
+{
+  "address": "73V8b3dp7sdLbDbPxr7QU6is8HLrA9PCrkjGhpTnpump",
+  "kind": "token",
+  "mint": "73V8b3dp7sdLbDbPxr7QU6is8HLrA9PCrkjGhpTnpump",
+  "meta": {
+    "address": "73V8b3dp7sdLbDbPxr7QU6is8HLrA9PCrkjGhpTnpump",
+    "name": "Rip Joe Rogan",
+    "symbol": "Joe",
+    "imageUrl": "https://assets.geckoterminal.com/3hj0tbih5n9fh1o6jpgq7c47pllv"
+  },
+  "pools": [
+    {
+      "address": "GjWYwXGFUC1tKBGpivrdcW5u84Ns4zcvj1SmrwRxq2AE",
+      "dex": "pumpswap",
+      "name": "Joe / SOL",
+      "reserveUsd": 1756.1992,
+      "baseTokenAddress": "73V8b3dp7sdLbDbPxr7QU6is8HLrA9PCrkjGhpTnpump",
+      "createdAt": "2026-11-01T22:55:44Z"
+    },
+    {
+      "address": "4BA4xiNw2iCqCbdihu8AFpUNBrRHSu4CxYfDHasYuhmd",
+      "dex": "meteora-damm-v2",
+      "name": "Joe / SOL",
+      "reserveUsd": 0.00000275196831237374,
+      "baseTokenAddress": "73V8b3dp7sdLbDbPxr7QU6is8HLrA9PCrkjGhpTnpump",
+      "createdAt": "2026-11-01T22:53:29Z"
+    },
+    {
+      "address": "Hkn6hn5RBKxYspqYTVamvXJEmEhbKbbkj6MonnKSZRfc",
+      "dex": "pump-fun",
+      "name": "Joe / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "73V8b3dp7sdLbDbPxr7QU6is8HLrA9PCrkjGhpTnpump",
+      "createdAt": "2026-11-01T22:52:24Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

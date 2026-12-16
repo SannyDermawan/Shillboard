@@ -1,0 +1,38 @@
+{
+  "address": "Dvbn21qVj6DcLfDjTVUX5SR2sXG87eecHWxen4sApump",
+  "kind": "token",
+  "mint": "Dvbn21qVj6DcLfDjTVUX5SR2sXG87eecHWxen4sApump",
+  "meta": {
+    "address": "Dvbn21qVj6DcLfDjTVUX5SR2sXG87eecHWxen4sApump",
+    "name": "Post-Quantum Coin",
+    "symbol": "PQC",
+    "imageUrl": "https://assets.geckoterminal.com/rfp7cknpppw5e5sf9ciuzologjdp"
+  },
+  "pools": [
+    {
+      "address": "BkmXjM5CPy4jWRi8jmdBZF1dXkiMPFGyEHNpTx49EfAP",
+      "dex": "pumpswap",
+      "name": "PQC / SOL",
+      "reserveUsd": 1201.1339,
+      "baseTokenAddress": "Dvbn21qVj6DcLfDjTVUX5SR2sXG87eecHWxen4sApump",
+      "createdAt": "2026-12-03T17:55:55Z"
+    },
+    {
+      "address": "2TSjWLZhNtrgPFyZhycChwhicEnWrrQuBJjWXj7dSkMq",
+      "dex": "meteora-damm-v2",
+      "name": "PQC / SOL",
+      "reserveUsd": 3.41363799290903e-7,
+      "baseTokenAddress": "Dvbn21qVj6DcLfDjTVUX5SR2sXG87eecHWxen4sApump",
+      "createdAt": "2026-12-03T17:56:50Z"
+    },
+    {
+      "address": "BJGRxmQuBnUbTzWDRR1ikvsrSAkaMEYTavNZzf1v1tKW",
+      "dex": "pump-fun",
+      "name": "PQC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Dvbn21qVj6DcLfDjTVUX5SR2sXG87eecHWxen4sApump",
+      "createdAt": "2026-12-03T17:53:09Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

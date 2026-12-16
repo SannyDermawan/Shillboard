@@ -1,0 +1,30 @@
+{
+  "address": "4uSfQvUjAy9zQ5zrtjEGXNzcGwPfUe9igsgJvqfbpump",
+  "kind": "token",
+  "mint": "4uSfQvUjAy9zQ5zrtjEGXNzcGwPfUe9igsgJvqfbpump",
+  "meta": {
+    "address": "4uSfQvUjAy9zQ5zrtjEGXNzcGwPfUe9igsgJvqfbpump",
+    "name": "BONECAT",
+    "symbol": "BONECAT",
+    "imageUrl": "https://assets.geckoterminal.com/na8a3ru1x64qsl2g6gy97nyavn6u"
+  },
+  "pools": [
+    {
+      "address": "4M7LiDV436QRVGPG3iyZuNXGGnEH9d52kAkJv3HVNZdi",
+      "dex": "pumpswap",
+      "name": "BONECAT / SOL",
+      "reserveUsd": 1223.9565,
+      "baseTokenAddress": "4uSfQvUjAy9zQ5zrtjEGXNzcGwPfUe9igsgJvqfbpump",
+      "createdAt": "2026-12-03T04:26:43Z"
+    },
+    {
+      "address": "3r97rRbNHmAA8nGZfDFRdEU9xrzziAJAV8HRVBVLrwGk",
+      "dex": "pump-fun",
+      "name": "BONECAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4uSfQvUjAy9zQ5zrtjEGXNzcGwPfUe9igsgJvqfbpump",
+      "createdAt": "2026-12-02T20:35:45Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

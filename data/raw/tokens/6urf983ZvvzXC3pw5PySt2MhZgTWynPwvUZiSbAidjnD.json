@@ -1,0 +1,62 @@
+{
+  "address": "6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD",
+  "kind": "token",
+  "mint": "6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD",
+  "meta": {
+    "address": "6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD",
+    "name": "zakura cat",
+    "symbol": "ZCAT",
+    "imageUrl": "https://assets.geckoterminal.com/chjgc9jvrvc7env4yz4eoh8ki0za"
+  },
+  "pools": [
+    {
+      "address": "6EVZQT1WtbcQ742gNZJuNMuvJbw5ypchXqFTwewWrQ61",
+      "dex": "raydium",
+      "name": "ZCAT / ZEC",
+      "reserveUsd": 3404.1305,
+      "baseTokenAddress": "6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD",
+      "createdAt": "2026-12-03T15:40:45Z"
+    },
+    {
+      "address": "HdxoqrFC1v3EHqJWqvbrDmwWUtPjkJfq5VQCHEs1kbCZ",
+      "dex": "meteora-damm-v2",
+      "name": "ZCAT / USDC",
+      "reserveUsd": 0.00000800840191221113,
+      "baseTokenAddress": "6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD",
+      "createdAt": "2026-12-03T15:58:53Z"
+    },
+    {
+      "address": "DFSL2iSZPbWVLKqqVm2dPgyVBYgqTRrRtMG4aaAaBZ7A",
+      "dex": "meteora-damm-v2",
+      "name": "ZCAT / USDT",
+      "reserveUsd": 0.00000501430795358278,
+      "baseTokenAddress": "6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD",
+      "createdAt": "2026-12-03T15:58:59Z"
+    },
+    {
+      "address": "CTJSud8p6bmAu7FKbkQWPXQK5gMiX8dsL2AUxCfvDwA4",
+      "dex": "meteora-damm-v2",
+      "name": "ZCAT / SOL",
+      "reserveUsd": 7.39017082194537e-7,
+      "baseTokenAddress": "6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD",
+      "createdAt": "2026-12-03T15:58:35Z"
+    },
+    {
+      "address": "DRSF3YLqXuG15wv8o6spSoQfLAWbEQ6Uo7wyRvSmTRAL",
+      "dex": "meteora-damm-v2",
+      "name": "ZCAT / SOL",
+      "reserveUsd": 4.11773780673227e-7,
+      "baseTokenAddress": "6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD",
+      "createdAt": "2026-12-03T15:58:52Z"
+    },
+    {
+      "address": "GbgTxRzPk1HJC5QmMo1Kaw3JkevjusvRPTpUDGHu7m4V",
+      "dex": "stonkfun",
+      "name": "ZCAT / ZEC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD",
+      "createdAt": "2026-12-03T15:23:25Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

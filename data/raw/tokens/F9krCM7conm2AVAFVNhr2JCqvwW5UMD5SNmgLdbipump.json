@@ -1,0 +1,30 @@
+{
+  "address": "F9krCM7conm2AVAFVNhr2JCqvwW5UMD5SNmgLdbipump",
+  "kind": "token",
+  "mint": "F9krCM7conm2AVAFVNhr2JCqvwW5UMD5SNmgLdbipump",
+  "meta": {
+    "address": "F9krCM7conm2AVAFVNhr2JCqvwW5UMD5SNmgLdbipump",
+    "name": "lil unc",
+    "symbol": "unc",
+    "imageUrl": "https://assets.geckoterminal.com/9dp3ovmnhpd61vscu3u1q18gp8j7"
+  },
+  "pools": [
+    {
+      "address": "4EUo6UdkDp3Rm84yB6VvH8tuYNAmcije7nPsKedBiow1",
+      "dex": "pumpswap",
+      "name": "unc / SOL",
+      "reserveUsd": 8055.7533,
+      "baseTokenAddress": "F9krCM7conm2AVAFVNhr2JCqvwW5UMD5SNmgLdbipump",
+      "createdAt": "2026-12-15T21:45:25Z"
+    },
+    {
+      "address": "2wYQrP3yxpvaehohuBx3QmTttKXj9X9y2yJdQuNu9PJ5",
+      "dex": "pump-fun",
+      "name": "unc / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F9krCM7conm2AVAFVNhr2JCqvwW5UMD5SNmgLdbipump",
+      "createdAt": "2026-12-15T09:22:29Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

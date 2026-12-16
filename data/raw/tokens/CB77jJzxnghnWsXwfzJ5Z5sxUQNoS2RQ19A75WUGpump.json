@@ -1,0 +1,38 @@
+{
+  "address": "CB77jJzxnghnWsXwfzJ5Z5sxUQNoS2RQ19A75WUGpump",
+  "kind": "token",
+  "mint": "CB77jJzxnghnWsXwfzJ5Z5sxUQNoS2RQ19A75WUGpump",
+  "meta": {
+    "address": "CB77jJzxnghnWsXwfzJ5Z5sxUQNoS2RQ19A75WUGpump",
+    "name": "Lagtimus",
+    "symbol": "LAGTIMUS",
+    "imageUrl": "https://assets.geckoterminal.com/v5zexy8f5jh72tfxtm3db46rbkrl"
+  },
+  "pools": [
+    {
+      "address": "FfArbWGfKwz5kE3vcrZvxPDsMrS482s9TWsVVUxuKdV5",
+      "dex": "pumpswap",
+      "name": "LAGTIMUS / SOL",
+      "reserveUsd": 1348.3969,
+      "baseTokenAddress": "CB77jJzxnghnWsXwfzJ5Z5sxUQNoS2RQ19A75WUGpump",
+      "createdAt": "2026-12-01T07:40:07Z"
+    },
+    {
+      "address": "Dq6ohugNjtZt6gEQuFyNpfgA8CaVsRd4tLntCWejpyrF",
+      "dex": "pumpswap",
+      "name": "LAGTIMUS / SOL",
+      "reserveUsd": 0.013,
+      "baseTokenAddress": "CB77jJzxnghnWsXwfzJ5Z5sxUQNoS2RQ19A75WUGpump",
+      "createdAt": "2026-12-01T07:40:28Z"
+    },
+    {
+      "address": "B9ZdkyvBim6dArpkxRpVDidpuJjydEQ8yA5Kxw6J8KKv",
+      "dex": "pump-fun",
+      "name": "LAGTIMUS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CB77jJzxnghnWsXwfzJ5Z5sxUQNoS2RQ19A75WUGpump",
+      "createdAt": "2026-12-01T02:32:42Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

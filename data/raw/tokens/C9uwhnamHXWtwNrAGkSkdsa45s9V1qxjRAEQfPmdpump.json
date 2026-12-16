@@ -1,0 +1,30 @@
+{
+  "address": "C9uwhnamHXWtwNrAGkSkdsa45s9V1qxjRAEQfPmdpump",
+  "kind": "token",
+  "mint": "C9uwhnamHXWtwNrAGkSkdsa45s9V1qxjRAEQfPmdpump",
+  "meta": {
+    "address": "C9uwhnamHXWtwNrAGkSkdsa45s9V1qxjRAEQfPmdpump",
+    "name": "Onboard",
+    "symbol": "ONBOARD",
+    "imageUrl": "https://assets.geckoterminal.com/oxe86id004br2ttrp5xk5bytpnmv"
+  },
+  "pools": [
+    {
+      "address": "BVdZYi7rj2SxJ68ZyRwq2xnBWfV2kv392zLUAUR3T4xM",
+      "dex": "pumpswap",
+      "name": "ONBOARD / SOL",
+      "reserveUsd": 2568.7534,
+      "baseTokenAddress": "C9uwhnamHXWtwNrAGkSkdsa45s9V1qxjRAEQfPmdpump",
+      "createdAt": "2026-11-01T16:34:04Z"
+    },
+    {
+      "address": "4mPjdYLjyc3cFuN9RcK3ehS4Fcn9Lr4BB8gq2vBjLHLa",
+      "dex": "pump-fun",
+      "name": "ONBOARD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "C9uwhnamHXWtwNrAGkSkdsa45s9V1qxjRAEQfPmdpump",
+      "createdAt": "2026-11-01T16:34:02Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

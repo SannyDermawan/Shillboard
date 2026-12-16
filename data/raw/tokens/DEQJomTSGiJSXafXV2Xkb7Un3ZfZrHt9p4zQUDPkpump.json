@@ -1,0 +1,30 @@
+{
+  "address": "DEQJomTSGiJSXafXV2Xkb7Un3ZfZrHt9p4zQUDPkpump",
+  "kind": "token",
+  "mint": "DEQJomTSGiJSXafXV2Xkb7Un3ZfZrHt9p4zQUDPkpump",
+  "meta": {
+    "address": "DEQJomTSGiJSXafXV2Xkb7Un3ZfZrHt9p4zQUDPkpump",
+    "name": "LumiBot",
+    "symbol": "LumiBot",
+    "imageUrl": "https://assets.geckoterminal.com/13ao4hcx73aw8ryvpxqc4abqwlsr"
+  },
+  "pools": [
+    {
+      "address": "HEj8jnMmVBCmSWD7NyhQc1FGWaDDokQN2iAPP66PyWEe",
+      "dex": "pumpswap",
+      "name": "LumiBot / SOL",
+      "reserveUsd": 1600.7821,
+      "baseTokenAddress": "DEQJomTSGiJSXafXV2Xkb7Un3ZfZrHt9p4zQUDPkpump",
+      "createdAt": "2026-10-31T22:53:40Z"
+    },
+    {
+      "address": "FeUqDXxDhPcyRjwAQZktmWgqjnd2Bg4bgeDqieQ3Gr93",
+      "dex": "pump-fun",
+      "name": "LumiBot / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DEQJomTSGiJSXafXV2Xkb7Un3ZfZrHt9p4zQUDPkpump",
+      "createdAt": "2026-10-31T22:53:40Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "5TVdv9LRJ1ediiPoV95ZpSrn8QEegR1uHxz5e7Nmpump",
+  "kind": "token",
+  "mint": "5TVdv9LRJ1ediiPoV95ZpSrn8QEegR1uHxz5e7Nmpump",
+  "meta": {
+    "address": "5TVdv9LRJ1ediiPoV95ZpSrn8QEegR1uHxz5e7Nmpump",
+    "name": "Emonald",
+    "symbol": "EMONALD",
+    "imageUrl": "https://assets.geckoterminal.com/ovyb6hw1z53si25ab3tmt300f86f"
+  },
+  "pools": [
+    {
+      "address": "33L5ouXKBnRJgJbZHWdLntKNox1HEbTkumhSe2gHsBkG",
+      "dex": "pumpswap",
+      "name": "EMONALD / SOL",
+      "reserveUsd": 1369.7043,
+      "baseTokenAddress": "5TVdv9LRJ1ediiPoV95ZpSrn8QEegR1uHxz5e7Nmpump",
+      "createdAt": "2026-12-01T19:31:36Z"
+    },
+    {
+      "address": "7rprwsggyM4wf26GDrEW24nJAUjVUGHRAcqFb8NNUA1i",
+      "dex": "pump-fun",
+      "name": "EMONALD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5TVdv9LRJ1ediiPoV95ZpSrn8QEegR1uHxz5e7Nmpump",
+      "createdAt": "2026-12-01T19:31:26Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

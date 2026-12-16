@@ -1,0 +1,30 @@
+{
+  "address": "74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump",
+  "kind": "token",
+  "mint": "74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump",
+  "meta": {
+    "address": "74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump",
+    "name": "Zach's Neuralink Coin",
+    "symbol": "DEADMANROLIN",
+    "imageUrl": "https://assets.geckoterminal.com/0e1042176zd68kh91s9toyx8ptbb"
+  },
+  "pools": [
+    {
+      "address": "BTU4SwrZLvGszPNVqBoEivxbDGAKbxPa74YFTKtVbuyL",
+      "dex": "pumpswap",
+      "name": "DEADMANROLIN / SOL",
+      "reserveUsd": 1667.5374,
+      "baseTokenAddress": "74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump",
+      "createdAt": "2026-12-15T21:56:14Z"
+    },
+    {
+      "address": "APcquQxYXVk7a1RsAFKGUfhCAXexRaHhVouqcRYs5Bgi",
+      "dex": "pump-fun",
+      "name": "DEADMANROLIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump",
+      "createdAt": "2026-12-15T21:56:14Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

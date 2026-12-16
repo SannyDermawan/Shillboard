@@ -1,0 +1,30 @@
+{
+  "address": "HyXUTnyNp4noQRddxSUb6FjFsjv6jJtiEYBgAwanpump",
+  "kind": "token",
+  "mint": "HyXUTnyNp4noQRddxSUb6FjFsjv6jJtiEYBgAwanpump",
+  "meta": {
+    "address": "HyXUTnyNp4noQRddxSUb6FjFsjv6jJtiEYBgAwanpump",
+    "name": "Heidou",
+    "symbol": "Heidou",
+    "imageUrl": "https://assets.geckoterminal.com/rfy76c3tzmrbpo9lom5wska4robu"
+  },
+  "pools": [
+    {
+      "address": "9ezYmPHYR6JwUzAiehMduDqqwjWK4F6G5Z8tsm2zRK4y",
+      "dex": "pumpswap",
+      "name": "Heidou / SOL",
+      "reserveUsd": 1387.2333,
+      "baseTokenAddress": "HyXUTnyNp4noQRddxSUb6FjFsjv6jJtiEYBgAwanpump",
+      "createdAt": "2026-11-02T00:42:35Z"
+    },
+    {
+      "address": "9Tgf539S2E7BXKwP3NNeV2khRfgHkeiRciwxbi5egrun",
+      "dex": "pump-fun",
+      "name": "Heidou / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HyXUTnyNp4noQRddxSUb6FjFsjv6jJtiEYBgAwanpump",
+      "createdAt": "2026-11-01T23:19:46Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

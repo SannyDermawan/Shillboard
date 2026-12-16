@@ -1,0 +1,38 @@
+{
+  "address": "3wxxvJzJ7iP66QjB33zK56JFA7FP9QFfZ5GCZLXWFdEH",
+  "kind": "token",
+  "mint": "3wxxvJzJ7iP66QjB33zK56JFA7FP9QFfZ5GCZLXWFdEH",
+  "meta": {
+    "address": "3wxxvJzJ7iP66QjB33zK56JFA7FP9QFfZ5GCZLXWFdEH",
+    "name": "Knob",
+    "symbol": "KNOB",
+    "imageUrl": "https://assets.geckoterminal.com/8b0458x1fxc3s55rnw4fg8m00w0a"
+  },
+  "pools": [
+    {
+      "address": "BmBETsXQbHak8iMpcW8w2HVPGJaPCTsAWoey5fmx99xP",
+      "dex": "raydium",
+      "name": "KNOB / Bonk",
+      "reserveUsd": 2837.0906,
+      "baseTokenAddress": "3wxxvJzJ7iP66QjB33zK56JFA7FP9QFfZ5GCZLXWFdEH",
+      "createdAt": "2026-12-02T03:43:18Z"
+    },
+    {
+      "address": "cvAqf2Mb4QHTKXxMe2nM7DRUUfXXeqtFArUS13VBuVP",
+      "dex": "meteora-dlmm-pro",
+      "name": "KNOB / SOL",
+      "reserveUsd": 0.5282,
+      "baseTokenAddress": "3wxxvJzJ7iP66QjB33zK56JFA7FP9QFfZ5GCZLXWFdEH",
+      "createdAt": "2026-12-02T03:47:04Z"
+    },
+    {
+      "address": "Cg5SVjQRB7q7JNkwLd8GUatgZ7Y2vp2LeXatrwfGeQFb",
+      "dex": "letsbonk-fun",
+      "name": "KNOB / Bonk",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3wxxvJzJ7iP66QjB33zK56JFA7FP9QFfZ5GCZLXWFdEH",
+      "createdAt": "2026-12-02T03:33:27Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

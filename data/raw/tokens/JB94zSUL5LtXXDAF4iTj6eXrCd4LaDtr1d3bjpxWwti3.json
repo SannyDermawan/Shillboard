@@ -1,0 +1,38 @@
+{
+  "address": "JB94zSUL5LtXXDAF4iTj6eXrCd4LaDtr1d3bjpxWwti3",
+  "kind": "token",
+  "mint": "JB94zSUL5LtXXDAF4iTj6eXrCd4LaDtr1d3bjpxWwti3",
+  "meta": {
+    "address": "JB94zSUL5LtXXDAF4iTj6eXrCd4LaDtr1d3bjpxWwti3",
+    "name": "Shalom Inu",
+    "symbol": "SI",
+    "imageUrl": "https://assets.geckoterminal.com/b5d9lmzlp47jsgcp53fh901yw68x"
+  },
+  "pools": [
+    {
+      "address": "Heb3RnL6MZYcgo3GDkRiW6gaJ2EWa3f1hCVs9LQqEKSS",
+      "dex": "pump-fun",
+      "name": "SI / NVDAx",
+      "reserveUsd": 2464.7104,
+      "baseTokenAddress": "JB94zSUL5LtXXDAF4iTj6eXrCd4LaDtr1d3bjpxWwti3",
+      "createdAt": "2026-11-30T18:00:03Z"
+    },
+    {
+      "address": "58AKPKCaokFR6w9hXV9mV9rEDwgp2ZahPfTkJeJ2jZo1",
+      "dex": "meteora-damm-v2",
+      "name": "SI / SOL",
+      "reserveUsd": 0.00000103284621376321,
+      "baseTokenAddress": "JB94zSUL5LtXXDAF4iTj6eXrCd4LaDtr1d3bjpxWwti3",
+      "createdAt": "2026-11-30T18:11:31Z"
+    },
+    {
+      "address": "26Lhuyu3DS5wMK2ahmzFZ3yj1tmCknxuNGBDdJkPG7PM",
+      "dex": "meteora-damm-v2",
+      "name": "SI / SOL",
+      "reserveUsd": 1.47597663241916e-7,
+      "baseTokenAddress": "JB94zSUL5LtXXDAF4iTj6eXrCd4LaDtr1d3bjpxWwti3",
+      "createdAt": "2026-11-30T18:10:06Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

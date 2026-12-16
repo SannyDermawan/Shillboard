@@ -1,0 +1,30 @@
+{
+  "address": "AtcTj3NQkrMgbadTE4mPcUZa7Bn6uU7ACnShkTKypump",
+  "kind": "token",
+  "mint": "AtcTj3NQkrMgbadTE4mPcUZa7Bn6uU7ACnShkTKypump",
+  "meta": {
+    "address": "AtcTj3NQkrMgbadTE4mPcUZa7Bn6uU7ACnShkTKypump",
+    "name": "Goy Processing Unit",
+    "symbol": "GPU",
+    "imageUrl": "https://assets.geckoterminal.com/9pmgmha6xih6jk1ayogglvv2jsp9"
+  },
+  "pools": [
+    {
+      "address": "BcL1mjVJFzjRiLxg7DXu3UuRgjd619bzZ8QexS4KCQK4",
+      "dex": "pumpswap",
+      "name": "GPU / SOL",
+      "reserveUsd": 1264.1981,
+      "baseTokenAddress": "AtcTj3NQkrMgbadTE4mPcUZa7Bn6uU7ACnShkTKypump",
+      "createdAt": "2026-11-30T18:00:03Z"
+    },
+    {
+      "address": "2yJte3Wf6kWyivM4fsqmVPHGFajKCxoJzKBL1c8rSM2N",
+      "dex": "pump-fun",
+      "name": "GPU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AtcTj3NQkrMgbadTE4mPcUZa7Bn6uU7ACnShkTKypump",
+      "createdAt": "2026-11-30T17:59:02Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

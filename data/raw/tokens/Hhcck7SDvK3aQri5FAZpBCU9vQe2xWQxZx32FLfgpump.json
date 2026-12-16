@@ -1,0 +1,38 @@
+{
+  "address": "Hhcck7SDvK3aQri5FAZpBCU9vQe2xWQxZx32FLfgpump",
+  "kind": "token",
+  "mint": "Hhcck7SDvK3aQri5FAZpBCU9vQe2xWQxZx32FLfgpump",
+  "meta": {
+    "address": "Hhcck7SDvK3aQri5FAZpBCU9vQe2xWQxZx32FLfgpump",
+    "name": "Doppler Effect",
+    "symbol": "DOPPLER",
+    "imageUrl": "https://assets.geckoterminal.com/boiu6vfsojkil2qqokadxhsgqr26"
+  },
+  "pools": [
+    {
+      "address": "4zb3dfJKN8cCCoPuNn3bFLbx7M7MgjwawpgHAmWT41jg",
+      "dex": "pumpswap",
+      "name": "DOPPLER / SOL",
+      "reserveUsd": 1761.7827,
+      "baseTokenAddress": "Hhcck7SDvK3aQri5FAZpBCU9vQe2xWQxZx32FLfgpump",
+      "createdAt": "2026-11-03T01:37:44Z"
+    },
+    {
+      "address": "G8R9bBv9uXbjBVsHqkV9m8ZtyK9dK23bX6Uj5FrS5DLY",
+      "dex": "meteora-damm-v2",
+      "name": "DOPPLER / SOL",
+      "reserveUsd": 0.0000038881681059851,
+      "baseTokenAddress": "Hhcck7SDvK3aQri5FAZpBCU9vQe2xWQxZx32FLfgpump",
+      "createdAt": "2026-11-03T01:37:44Z"
+    },
+    {
+      "address": "3y3qm9LeFmjLky8bVviLnLYcnnoPvgf9LgFS6exA5MC6",
+      "dex": "pump-fun",
+      "name": "DOPPLER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Hhcck7SDvK3aQri5FAZpBCU9vQe2xWQxZx32FLfgpump",
+      "createdAt": "2026-11-03T01:34:12Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

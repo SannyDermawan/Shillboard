@@ -1,0 +1,38 @@
+{
+  "address": "Fgmy6MpdrH8jjJ9i8RY53PVVdFdKLz6JX34tHJvcpump",
+  "kind": "token",
+  "mint": "Fgmy6MpdrH8jjJ9i8RY53PVVdFdKLz6JX34tHJvcpump",
+  "meta": {
+    "address": "Fgmy6MpdrH8jjJ9i8RY53PVVdFdKLz6JX34tHJvcpump",
+    "name": "The Black Bear",
+    "symbol": "ANSEM",
+    "imageUrl": "https://assets.geckoterminal.com/8kbp8l3u20f2dfnlncf88iqqydgu"
+  },
+  "pools": [
+    {
+      "address": "Frpr3UWrs5sy1eoLDPH6CKnMcxvGP5GoK87FvAoiR3FY",
+      "dex": "pumpswap",
+      "name": "ANSEM / SOL",
+      "reserveUsd": 6607.9047,
+      "baseTokenAddress": "Fgmy6MpdrH8jjJ9i8RY53PVVdFdKLz6JX34tHJvcpump",
+      "createdAt": "2026-10-31T20:56:24Z"
+    },
+    {
+      "address": "Cu8U1pAJxsuNjpvsFCdJhiR66MgkbmbgYsaJZKC6vFck",
+      "dex": "meteora-damm-v2",
+      "name": "ANSEM / SOL",
+      "reserveUsd": 1.42082039527569e-7,
+      "baseTokenAddress": "Fgmy6MpdrH8jjJ9i8RY53PVVdFdKLz6JX34tHJvcpump",
+      "createdAt": "2026-11-24T08:59:36Z"
+    },
+    {
+      "address": "9ZVWCDi9nm7LmjByg8wGJauG89s3u5dSK5KRThPqtqJF",
+      "dex": "pump-fun",
+      "name": "ANSEM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Fgmy6MpdrH8jjJ9i8RY53PVVdFdKLz6JX34tHJvcpump",
+      "createdAt": "2026-10-31T20:56:24Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

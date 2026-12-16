@@ -1,0 +1,38 @@
+{
+  "address": "F81LCazZ26K93bu1CXhVJ8jrJpLUo48h1EyvnCKtffFG",
+  "kind": "token",
+  "mint": "F81LCazZ26K93bu1CXhVJ8jrJpLUo48h1EyvnCKtffFG",
+  "meta": {
+    "address": "F81LCazZ26K93bu1CXhVJ8jrJpLUo48h1EyvnCKtffFG",
+    "name": "neurapad",
+    "symbol": "NEURAPAD",
+    "imageUrl": "https://assets.geckoterminal.com/n6r1dcl33x3jvu9xrk4j67t98svy"
+  },
+  "pools": [
+    {
+      "address": "2KJEhXp8jgm3T1WsoTa9utTXPgXKAwwTbZdgj876gUYH",
+      "dex": "meteora-damm-v2",
+      "name": "NEURAPAD / SOL",
+      "reserveUsd": 0.4648,
+      "baseTokenAddress": "F81LCazZ26K93bu1CXhVJ8jrJpLUo48h1EyvnCKtffFG",
+      "createdAt": "2026-12-16T01:11:19Z"
+    },
+    {
+      "address": "71rUdikKjg8HAGwukWVBQ5ZTQ5E9hDNMtg4EJXSCHLWU",
+      "dex": "pumpswap",
+      "name": "NEURAPAD / SOL",
+      "reserveUsd": 0.0055,
+      "baseTokenAddress": "F81LCazZ26K93bu1CXhVJ8jrJpLUo48h1EyvnCKtffFG",
+      "createdAt": "2026-12-16T01:11:19Z"
+    },
+    {
+      "address": "43VoKdfpCuPWF5E9ipwycVvBYsYb3FoqyLJofFBVUFYc",
+      "dex": "meteora-dbc",
+      "name": "NEURAPAD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F81LCazZ26K93bu1CXhVJ8jrJpLUo48h1EyvnCKtffFG",
+      "createdAt": "2026-12-16T01:11:19Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

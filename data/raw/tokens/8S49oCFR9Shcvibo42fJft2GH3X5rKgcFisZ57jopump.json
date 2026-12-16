@@ -1,0 +1,38 @@
+{
+  "address": "8S49oCFR9Shcvibo42fJft2GH3X5rKgcFisZ57jopump",
+  "kind": "token",
+  "mint": "8S49oCFR9Shcvibo42fJft2GH3X5rKgcFisZ57jopump",
+  "meta": {
+    "address": "8S49oCFR9Shcvibo42fJft2GH3X5rKgcFisZ57jopump",
+    "name": "super intelligence satellites",
+    "symbol": "SIS",
+    "imageUrl": "https://assets.geckoterminal.com/rc1yxrdu8ucmni2ahog76808a29p"
+  },
+  "pools": [
+    {
+      "address": "7bW6tSNtBKij2KopUUa4Qe9yihFfXtXBmxJEu5VgwtxW",
+      "dex": "pumpswap",
+      "name": "SIS / SOL",
+      "reserveUsd": 1663.9318,
+      "baseTokenAddress": "8S49oCFR9Shcvibo42fJft2GH3X5rKgcFisZ57jopump",
+      "createdAt": "2026-10-31T15:07:46Z"
+    },
+    {
+      "address": "9thus6ZJEQFQRjdd6BCvBPqNaB5j3f5nNxLBdDBM3DFb",
+      "dex": "orca",
+      "name": "SIS / USDC",
+      "reserveUsd": 48.5092,
+      "baseTokenAddress": "8S49oCFR9Shcvibo42fJft2GH3X5rKgcFisZ57jopump",
+      "createdAt": "2026-10-31T15:44:30Z"
+    },
+    {
+      "address": "9PpgNH74pBS3khFAUi3KayogHCLHx4aLmDEwQk9VuTxN",
+      "dex": "pump-fun",
+      "name": "SIS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8S49oCFR9Shcvibo42fJft2GH3X5rKgcFisZ57jopump",
+      "createdAt": "2026-10-31T15:07:46Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "AroY3MN2wUfUqbQ1Q3GtgTpgiUYc3ScK4fAixjC5pump",
+  "kind": "token",
+  "mint": "AroY3MN2wUfUqbQ1Q3GtgTpgiUYc3ScK4fAixjC5pump",
+  "meta": {
+    "address": "AroY3MN2wUfUqbQ1Q3GtgTpgiUYc3ScK4fAixjC5pump",
+    "name": "Decoy Network",
+    "symbol": "Decoy",
+    "imageUrl": "https://assets.geckoterminal.com/hf0esnlzi0wx5caawutpx8n2onh9"
+  },
+  "pools": [
+    {
+      "address": "GAUjzaJyVaLvVPDxQ8CAM2PUaeYUT94Df5SWfbEC1xNF",
+      "dex": "pump-fun",
+      "name": "Decoy / wXMR",
+      "reserveUsd": 9854.6006,
+      "baseTokenAddress": "AroY3MN2wUfUqbQ1Q3GtgTpgiUYc3ScK4fAixjC5pump",
+      "createdAt": "2026-11-02T20:27:03Z"
+    },
+    {
+      "address": "7TFSmew8XE9zYGqvRakgLuoSTv7djZaeZsPZJvWPsJyr",
+      "dex": "meteora-damm-v2",
+      "name": "Decoy / SOL",
+      "reserveUsd": 6.54429046044727e-7,
+      "baseTokenAddress": "AroY3MN2wUfUqbQ1Q3GtgTpgiUYc3ScK4fAixjC5pump",
+      "createdAt": "2026-11-02T21:12:31Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

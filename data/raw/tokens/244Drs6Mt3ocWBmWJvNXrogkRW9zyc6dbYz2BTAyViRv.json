@@ -1,0 +1,38 @@
+{
+  "address": "244Drs6Mt3ocWBmWJvNXrogkRW9zyc6dbYz2BTAyViRv",
+  "kind": "token",
+  "mint": "244Drs6Mt3ocWBmWJvNXrogkRW9zyc6dbYz2BTAyViRv",
+  "meta": {
+    "address": "244Drs6Mt3ocWBmWJvNXrogkRW9zyc6dbYz2BTAyViRv",
+    "name": "TikTok Coin",
+    "symbol": "TIKTOK",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FS7pZAFMeX8x9RNhyZtpDmGzQp9JWEKkCmA1DnXBhoPZ",
+      "dex": "meteora-damm-v2",
+      "name": "TIKTOK / SOL",
+      "reserveUsd": 0.0217,
+      "baseTokenAddress": "244Drs6Mt3ocWBmWJvNXrogkRW9zyc6dbYz2BTAyViRv",
+      "createdAt": "2026-11-30T02:58:28Z"
+    },
+    {
+      "address": "8QDgoj8Dd5neKf5zHo6ufpu9zeH28a6uTF9XDQAab3Xo",
+      "dex": "pumpswap",
+      "name": "TIKTOK / SOL",
+      "reserveUsd": 4.91162683133458e-7,
+      "baseTokenAddress": "244Drs6Mt3ocWBmWJvNXrogkRW9zyc6dbYz2BTAyViRv",
+      "createdAt": "2026-11-30T02:58:28Z"
+    },
+    {
+      "address": "2MR6TaSdUGUHQyCo7BJE6wQGdy2vVEuhddEanhw9guoX",
+      "dex": "meteora-dbc",
+      "name": "TIKTOK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "244Drs6Mt3ocWBmWJvNXrogkRW9zyc6dbYz2BTAyViRv",
+      "createdAt": "2026-11-30T02:58:28Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

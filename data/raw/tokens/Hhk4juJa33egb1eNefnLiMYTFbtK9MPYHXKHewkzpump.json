@@ -1,0 +1,30 @@
+{
+  "address": "Hhk4juJa33egb1eNefnLiMYTFbtK9MPYHXKHewkzpump",
+  "kind": "token",
+  "mint": "Hhk4juJa33egb1eNefnLiMYTFbtK9MPYHXKHewkzpump",
+  "meta": {
+    "address": "Hhk4juJa33egb1eNefnLiMYTFbtK9MPYHXKHewkzpump",
+    "name": "Pear",
+    "symbol": "Pear",
+    "imageUrl": "https://assets.geckoterminal.com/cx4bglcimph1nzporz3ey8c146b4"
+  },
+  "pools": [
+    {
+      "address": "7wyYqxtAQi6UUTBZn42YePhu455cq1JDeBN4aFdCdghw",
+      "dex": "pumpswap",
+      "name": "Pear / SOL",
+      "reserveUsd": 1370.5771,
+      "baseTokenAddress": "Hhk4juJa33egb1eNefnLiMYTFbtK9MPYHXKHewkzpump",
+      "createdAt": "2026-12-02T15:19:37Z"
+    },
+    {
+      "address": "GLV2tRAEKbunBxdbvZsPmAvoU2JrDRixr4zazwFYRaDU",
+      "dex": "pump-fun",
+      "name": "Pear / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Hhk4juJa33egb1eNefnLiMYTFbtK9MPYHXKHewkzpump",
+      "createdAt": "2026-12-02T15:16:26Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

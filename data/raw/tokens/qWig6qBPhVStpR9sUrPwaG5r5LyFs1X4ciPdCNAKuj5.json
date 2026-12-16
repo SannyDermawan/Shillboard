@@ -1,0 +1,62 @@
+{
+  "address": "qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5",
+  "kind": "token",
+  "mint": "qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5",
+  "meta": {
+    "address": "qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5",
+    "name": "MIMICOIN",
+    "symbol": "MIMI",
+    "imageUrl": "https://assets.geckoterminal.com/iwaf6rsr4k5tx53ta4amksrytadd"
+  },
+  "pools": [
+    {
+      "address": "AQ1JPK8Wumtr6cAtybgqarzVZ6F3W2zZo9x9W5TNKw3j",
+      "dex": "pumpswap",
+      "name": "MIMI / SOL",
+      "reserveUsd": 7965.2015,
+      "baseTokenAddress": "qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5",
+      "createdAt": "2026-12-16T02:21:05Z"
+    },
+    {
+      "address": "3W8xudxMSR2dU7PsHb47dYg9Dri5WSeJyU4AQAoS3ixV",
+      "dex": "pump-fun",
+      "name": "MIMITO / MIMI",
+      "reserveUsd": 1193.7679,
+      "baseTokenAddress": "3tkMviyoUwz4VuAiHf2n3MBVr7tGyjgbnRBrPcS3pump",
+      "createdAt": "2026-12-16T02:42:55Z"
+    },
+    {
+      "address": "GRXGGUPRrwqbHo6GktiZSroHbCg2qzG52J5RE4C7fMJJ",
+      "dex": "pump-fun",
+      "name": "BABYMIMI / MIMI",
+      "reserveUsd": 718.5924,
+      "baseTokenAddress": "BkseNdY8u8po2tUCENEFHG7qzNhHSvwhScdTSGi4pump",
+      "createdAt": "2026-12-16T05:19:43Z"
+    },
+    {
+      "address": "G584duRs2Ho4SQaYBsXRAFG1EQFgC767GCc5TCYSxaEw",
+      "dex": "pump-fun",
+      "name": "PIG-KUN / MIMI",
+      "reserveUsd": 337.0343,
+      "baseTokenAddress": "EytKNqDdn5nQYEcTwaiRPaTJBfw468adX12vf3EZbXC3",
+      "createdAt": "2026-12-16T02:25:27Z"
+    },
+    {
+      "address": "BhrNVknN4ofKAk2wy3VKKVuuvPqb5V1nSknDXKkuAKfm",
+      "dex": "meteora",
+      "name": "MIMI / USDC",
+      "reserveUsd": 141.2167,
+      "baseTokenAddress": "qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5",
+      "createdAt": "2026-12-16T02:38:30Z"
+    },
+    {
+      "address": "GL5GYHUGpoVGCdUw4E1UbdyGmR6NXKEzKF3QwVxAJW3y",
+      "dex": "pump-fun",
+      "name": "MIMI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5",
+      "createdAt": "2026-12-16T02:18:48Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

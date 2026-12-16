@@ -1,0 +1,46 @@
+{
+  "address": "4zhDF9CgyPFMWi8qoamrY4RXHrnbbHfGL4oBANk5pump",
+  "kind": "token",
+  "mint": "4zhDF9CgyPFMWi8qoamrY4RXHrnbbHfGL4oBANk5pump",
+  "meta": {
+    "address": "4zhDF9CgyPFMWi8qoamrY4RXHrnbbHfGL4oBANk5pump",
+    "name": "Justice for Learjet 60",
+    "symbol": "LEARJET",
+    "imageUrl": "https://assets.geckoterminal.com/9i17u68snhezexviat4iy7d6dh0o"
+  },
+  "pools": [
+    {
+      "address": "9hV18t589WbnsoX9p44mxtYhJFaZDpL6e9fHpZkQtAyp",
+      "dex": "pumpswap",
+      "name": "LEARJET / SOL",
+      "reserveUsd": 1379.5482,
+      "baseTokenAddress": "4zhDF9CgyPFMWi8qoamrY4RXHrnbbHfGL4oBANk5pump",
+      "createdAt": "2026-11-01T23:03:59Z"
+    },
+    {
+      "address": "EFXvm8ZSQSwA7MEPnyys2JU8AmgLcRW5Rr9MWJZfn3jo",
+      "dex": "pump-fun",
+      "name": "Jet / LEARJET",
+      "reserveUsd": 115.6421,
+      "baseTokenAddress": "3gQtEQKyQJMAH9Ep4mQJkf5hFwCGKCbfqY3eYrrTpump",
+      "createdAt": "2026-11-01T23:04:38Z"
+    },
+    {
+      "address": "9AZDhscADtE6CjmGbn4nzG8z6d2fBNfrJFovkVdt7ShR",
+      "dex": "pump-fun",
+      "name": "JEETERS / LEARJET",
+      "reserveUsd": 56.9029,
+      "baseTokenAddress": "9PzWRkRQnRFmbacxo7V1Snj3whAJDP27YDKXLquepump",
+      "createdAt": "2026-11-01T23:13:12Z"
+    },
+    {
+      "address": "CerLkykS1AwYe9RHkUfajP1H4JQ7J7rdrepDr7nenMv1",
+      "dex": "pump-fun",
+      "name": "LEARJET / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4zhDF9CgyPFMWi8qoamrY4RXHrnbbHfGL4oBANk5pump",
+      "createdAt": "2026-11-01T22:38:04Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

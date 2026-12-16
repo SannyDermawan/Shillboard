@@ -1,0 +1,54 @@
+{
+  "address": "CcDxdWZknjKxucq6SgQtHSc5w1amottoBkheaaePpump",
+  "kind": "token",
+  "mint": "CcDxdWZknjKxucq6SgQtHSc5w1amottoBkheaaePpump",
+  "meta": {
+    "address": "CcDxdWZknjKxucq6SgQtHSc5w1amottoBkheaaePpump",
+    "name": "Anonymous Coin",
+    "symbol": "ANON",
+    "imageUrl": "https://assets.geckoterminal.com/4zku6n58cgv0p54byrbpjz2rkcjz"
+  },
+  "pools": [
+    {
+      "address": "ETSR6Kh3ophuMHQEcfPUZmSET1X6udL1TbFxqzEpWXam",
+      "dex": "pumpswap",
+      "name": "ANON / wXMR",
+      "reserveUsd": 1979.8815,
+      "baseTokenAddress": "CcDxdWZknjKxucq6SgQtHSc5w1amottoBkheaaePpump",
+      "createdAt": "2026-11-03T00:29:28Z"
+    },
+    {
+      "address": "Fi2fRiDFmhYMbsCSbpJcBGHv33j5N6A7XhubFocrMpL2",
+      "dex": "meteora",
+      "name": "ANON / SOL",
+      "reserveUsd": 476.5788,
+      "baseTokenAddress": "CcDxdWZknjKxucq6SgQtHSc5w1amottoBkheaaePpump",
+      "createdAt": "2026-11-03T00:53:21Z"
+    },
+    {
+      "address": "77iJxB1aFJDm2WednsFRKSNtj8EJ2a1ouzTA2z9rnyRp",
+      "dex": "meteora",
+      "name": "ANON / SOL",
+      "reserveUsd": 44.9925,
+      "baseTokenAddress": "CcDxdWZknjKxucq6SgQtHSc5w1amottoBkheaaePpump",
+      "createdAt": "2026-11-03T00:41:37Z"
+    },
+    {
+      "address": "5E25ropVwRzSf7JqSrMNVxtvpce3rdNMST5cgJB6n8UV",
+      "dex": "meteora",
+      "name": "ANON / SOL",
+      "reserveUsd": 39.4206,
+      "baseTokenAddress": "CcDxdWZknjKxucq6SgQtHSc5w1amottoBkheaaePpump",
+      "createdAt": "2026-11-03T00:40:03Z"
+    },
+    {
+      "address": "9cwJKgKbWppHACYpzi1QVvzoNKV17aQjvRXyGVq4iCqp",
+      "dex": "pump-fun",
+      "name": "ANON / wXMR",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CcDxdWZknjKxucq6SgQtHSc5w1amottoBkheaaePpump",
+      "createdAt": "2026-11-03T00:14:27Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "4MnM6aAuayLRhejDSuiaEm2QGyR4ye4Sxhdywt37pump",
+  "kind": "token",
+  "mint": "4MnM6aAuayLRhejDSuiaEm2QGyR4ye4Sxhdywt37pump",
+  "meta": {
+    "address": "4MnM6aAuayLRhejDSuiaEm2QGyR4ye4Sxhdywt37pump",
+    "name": "Slingoor Final Boss",
+    "symbol": "SLINGOOR",
+    "imageUrl": "https://assets.geckoterminal.com/926zwyf7kcft44vmnsgsr3y44vlx"
+  },
+  "pools": [
+    {
+      "address": "Ayyz7tMmpo8yE4hBzevaUWttmM29G3A7wnWi1tRNtz5j",
+      "dex": "pumpswap",
+      "name": "SLINGOOR / SOL",
+      "reserveUsd": 1135.2342,
+      "baseTokenAddress": "4MnM6aAuayLRhejDSuiaEm2QGyR4ye4Sxhdywt37pump",
+      "createdAt": "2026-11-02T17:56:21Z"
+    },
+    {
+      "address": "FLCeGvMRoQT9LqpaEB8FaSmNtNtwDxF6XMfYDYW5u2z1",
+      "dex": "pump-fun",
+      "name": "SLINGOOR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4MnM6aAuayLRhejDSuiaEm2QGyR4ye4Sxhdywt37pump",
+      "createdAt": "2026-11-02T17:56:21Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

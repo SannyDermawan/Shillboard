@@ -1,0 +1,38 @@
+{
+  "address": "7nRCLCMG5ktkJwsceChvtXDSbvewrmQyYaTTE9Ykpump",
+  "kind": "token",
+  "mint": "7nRCLCMG5ktkJwsceChvtXDSbvewrmQyYaTTE9Ykpump",
+  "meta": {
+    "address": "7nRCLCMG5ktkJwsceChvtXDSbvewrmQyYaTTE9Ykpump",
+    "name": "Justice For Cooper",
+    "symbol": "COOPER",
+    "imageUrl": "https://assets.geckoterminal.com/3trhe1z7cetd1f3ox6vu1jwcmtij"
+  },
+  "pools": [
+    {
+      "address": "2awVUwKjM1NXKyWPMLbQZfcKAQ1zEKg2o8EP7LpG9gWh",
+      "dex": "pumpswap",
+      "name": "COOPER / SOL",
+      "reserveUsd": 1369.3099,
+      "baseTokenAddress": "7nRCLCMG5ktkJwsceChvtXDSbvewrmQyYaTTE9Ykpump",
+      "createdAt": "2026-12-15T23:28:02Z"
+    },
+    {
+      "address": "DqHtpFSHR7SRPjH6iCFfMDW1EBQhwFYDouj4sCJez1nw",
+      "dex": "meteora-dlmm-pro",
+      "name": "COOPER / SOL",
+      "reserveUsd": 0.3381,
+      "baseTokenAddress": "7nRCLCMG5ktkJwsceChvtXDSbvewrmQyYaTTE9Ykpump",
+      "createdAt": "2026-12-15T23:46:10Z"
+    },
+    {
+      "address": "6SowddvUgRQTyHoDL7nHE48WP2B3TwhHZtT8oXWUVHhs",
+      "dex": "pump-fun",
+      "name": "COOPER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7nRCLCMG5ktkJwsceChvtXDSbvewrmQyYaTTE9Ykpump",
+      "createdAt": "2026-12-15T23:26:40Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

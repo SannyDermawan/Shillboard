@@ -1,0 +1,38 @@
+{
+  "address": "A5hPjgbUwD76ErapvCVyhbyse9B6ja5p12WVZSQ7mtei",
+  "kind": "token",
+  "mint": "A5hPjgbUwD76ErapvCVyhbyse9B6ja5p12WVZSQ7mtei",
+  "meta": {
+    "address": "A5hPjgbUwD76ErapvCVyhbyse9B6ja5p12WVZSQ7mtei",
+    "name": "Jake Schneider",
+    "symbol": "P7",
+    "imageUrl": "https://assets.geckoterminal.com/xns1h7ra9u0fmkiwe95ui3uypep0"
+  },
+  "pools": [
+    {
+      "address": "9So63N7fViePE1xubV3d6FMdmCFQwWrf1pDddrE24cY5",
+      "dex": "meteora-damm-v2",
+      "name": "P7 / SOL",
+      "reserveUsd": 0.0443,
+      "baseTokenAddress": "A5hPjgbUwD76ErapvCVyhbyse9B6ja5p12WVZSQ7mtei",
+      "createdAt": "2026-12-16T09:44:58Z"
+    },
+    {
+      "address": "6aZcMUzUUZ8SGHA7AJ8H8K1UbHnEjJsjXgjydnivabNy",
+      "dex": "pumpswap",
+      "name": "P7 / SOL",
+      "reserveUsd": 0.0055,
+      "baseTokenAddress": "A5hPjgbUwD76ErapvCVyhbyse9B6ja5p12WVZSQ7mtei",
+      "createdAt": "2026-12-16T09:44:58Z"
+    },
+    {
+      "address": "GhvhfCpZs2XwffaVSC4rKbFDati1aooLg2m7ph5K1vpn",
+      "dex": "meteora-dbc",
+      "name": "P7 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "A5hPjgbUwD76ErapvCVyhbyse9B6ja5p12WVZSQ7mtei",
+      "createdAt": "2026-12-16T09:44:58Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

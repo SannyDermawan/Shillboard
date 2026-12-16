@@ -1,0 +1,38 @@
+{
+  "address": "CWPG4Ao1EWZNcf7K2YWYZf2sW3FMzznCRVnp4dqCpump",
+  "kind": "token",
+  "mint": "CWPG4Ao1EWZNcf7K2YWYZf2sW3FMzznCRVnp4dqCpump",
+  "meta": {
+    "address": "CWPG4Ao1EWZNcf7K2YWYZf2sW3FMzznCRVnp4dqCpump",
+    "name": "N███",
+    "symbol": "N███",
+    "imageUrl": "https://assets.geckoterminal.com/danyq8fh4un3afs86nji1ymu2g5y"
+  },
+  "pools": [
+    {
+      "address": "4AuX6juziUNJXexmDiH6i33CJ2dhbG61vQVGfV9tGHCW",
+      "dex": "pumpswap",
+      "name": "N███ / SOL",
+      "reserveUsd": 1472.0085,
+      "baseTokenAddress": "CWPG4Ao1EWZNcf7K2YWYZf2sW3FMzznCRVnp4dqCpump",
+      "createdAt": "2026-11-03T11:01:09Z"
+    },
+    {
+      "address": "HD3TfqNYoe5gHzYGBxDtMBejQtjFAswhJRDDS8jvGJDP",
+      "dex": "pump-fun",
+      "name": "BADD / N███",
+      "reserveUsd": 58.8178,
+      "baseTokenAddress": "4SEqs5hFccdLooD8Hct6ABbGwSYQ1vpMtaC5wRevpump",
+      "createdAt": "2026-11-03T11:10:59Z"
+    },
+    {
+      "address": "7JP5D6YRFFoCx1mLUxyoZrQdnNBBiEUFjPPaxuZvAxux",
+      "dex": "pump-fun",
+      "name": "N███ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CWPG4Ao1EWZNcf7K2YWYZf2sW3FMzznCRVnp4dqCpump",
+      "createdAt": "2026-11-03T11:01:08Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

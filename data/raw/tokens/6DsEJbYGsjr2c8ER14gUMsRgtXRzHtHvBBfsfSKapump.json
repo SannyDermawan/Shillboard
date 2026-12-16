@@ -1,0 +1,30 @@
+{
+  "address": "6DsEJbYGsjr2c8ER14gUMsRgtXRzHtHvBBfsfSKapump",
+  "kind": "token",
+  "mint": "6DsEJbYGsjr2c8ER14gUMsRgtXRzHtHvBBfsfSKapump",
+  "meta": {
+    "address": "6DsEJbYGsjr2c8ER14gUMsRgtXRzHtHvBBfsfSKapump",
+    "name": "Warren Currency",
+    "symbol": "Warren",
+    "imageUrl": "https://assets.geckoterminal.com/k86u30fv2hwskcj19l3jcicttth3"
+  },
+  "pools": [
+    {
+      "address": "Dkx9T7L2r84bvdQbDybkzj9dQz2qBC6J5iQJc8bnFYGY",
+      "dex": "pumpswap",
+      "name": "Warren / SOL",
+      "reserveUsd": 1321.8865,
+      "baseTokenAddress": "6DsEJbYGsjr2c8ER14gUMsRgtXRzHtHvBBfsfSKapump",
+      "createdAt": "2026-12-01T23:20:50Z"
+    },
+    {
+      "address": "46cgJvgBUo2ACVNQNew92BVSoSa11Qj1JzcD2Pjg2mqv",
+      "dex": "pump-fun",
+      "name": "Warren / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6DsEJbYGsjr2c8ER14gUMsRgtXRzHtHvBBfsfSKapump",
+      "createdAt": "2026-12-01T23:17:54Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

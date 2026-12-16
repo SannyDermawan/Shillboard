@@ -1,0 +1,30 @@
+{
+  "address": "7Nr1NvVdsczHyLsVT1z3uAJ1tLBL7n6PkP8fYkFbpump",
+  "kind": "token",
+  "mint": "7Nr1NvVdsczHyLsVT1z3uAJ1tLBL7n6PkP8fYkFbpump",
+  "meta": {
+    "address": "7Nr1NvVdsczHyLsVT1z3uAJ1tLBL7n6PkP8fYkFbpump",
+    "name": "PUMPE",
+    "symbol": "PUMPE",
+    "imageUrl": "https://assets.geckoterminal.com/2axej7ceukbtf5j7qto1qb0oe4yh"
+  },
+  "pools": [
+    {
+      "address": "BXEueKBVmAXcifDJJrkvVg8rSocMm7Sn9dcVhBgEw7Yv",
+      "dex": "pumpswap",
+      "name": "PUMPE / SOL",
+      "reserveUsd": 1412.8996,
+      "baseTokenAddress": "7Nr1NvVdsczHyLsVT1z3uAJ1tLBL7n6PkP8fYkFbpump",
+      "createdAt": "2026-10-31T14:00:33Z"
+    },
+    {
+      "address": "55bUVJMyYiMufFiNNPHUcFLL6igQFYKaT1RWZRDRRPxK",
+      "dex": "pump-fun",
+      "name": "PUMPE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7Nr1NvVdsczHyLsVT1z3uAJ1tLBL7n6PkP8fYkFbpump",
+      "createdAt": "2026-10-31T14:00:33Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

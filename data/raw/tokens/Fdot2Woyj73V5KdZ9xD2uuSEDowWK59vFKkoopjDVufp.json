@@ -1,0 +1,38 @@
+{
+  "address": "Fdot2Woyj73V5KdZ9xD2uuSEDowWK59vFKkoopjDVufp",
+  "kind": "token",
+  "mint": "Fdot2Woyj73V5KdZ9xD2uuSEDowWK59vFKkoopjDVufp",
+  "meta": {
+    "address": "Fdot2Woyj73V5KdZ9xD2uuSEDowWK59vFKkoopjDVufp",
+    "name": "weenie",
+    "symbol": "weenie",
+    "imageUrl": "https://assets.geckoterminal.com/o1zbj3uvpba84i761j02plq8bf3c"
+  },
+  "pools": [
+    {
+      "address": "D75zv7hy9mSD8fbH4cXugHZ2tb6jnrEiuPoCQby8ZJYK",
+      "dex": "raydium",
+      "name": "COST / weenie",
+      "reserveUsd": 2529.2628,
+      "baseTokenAddress": "CZEB3WNZuF2Yz1z2H81RcCk8T7fsw82KB33zqamASVsg",
+      "createdAt": "2026-12-03T00:57:11Z"
+    },
+    {
+      "address": "D38a1cx2S32BfRFzRzrSog2PknsiQbpeXb8tZK5iW6Ws",
+      "dex": "meteora",
+      "name": "weenie / SOL",
+      "reserveUsd": 6.0343,
+      "baseTokenAddress": "Fdot2Woyj73V5KdZ9xD2uuSEDowWK59vFKkoopjDVufp",
+      "createdAt": "2026-12-03T00:58:17Z"
+    },
+    {
+      "address": "DYva4pQagpnv5cxcSpKhM8g1PZQzj26Wsf7aHBcJZ4px",
+      "dex": "stonkfun",
+      "name": "weenie / COST",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Fdot2Woyj73V5KdZ9xD2uuSEDowWK59vFKkoopjDVufp",
+      "createdAt": "2026-12-03T00:50:20Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

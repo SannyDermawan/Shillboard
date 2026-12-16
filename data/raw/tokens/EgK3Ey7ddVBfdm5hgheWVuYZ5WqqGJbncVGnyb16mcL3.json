@@ -1,0 +1,38 @@
+{
+  "address": "EgK3Ey7ddVBfdm5hgheWVuYZ5WqqGJbncVGnyb16mcL3",
+  "kind": "token",
+  "mint": "EgK3Ey7ddVBfdm5hgheWVuYZ5WqqGJbncVGnyb16mcL3",
+  "meta": {
+    "address": "EgK3Ey7ddVBfdm5hgheWVuYZ5WqqGJbncVGnyb16mcL3",
+    "name": "GPU Coin",
+    "symbol": "GPU",
+    "imageUrl": "https://assets.geckoterminal.com/i47dnuiyhl3d998wcygvxsl51uo6"
+  },
+  "pools": [
+    {
+      "address": "P9T4dDPG2Epj1YPtTKzoDhVgsbCzE17GHd8HYZPYjHM",
+      "dex": "meteora-damm-v2",
+      "name": "GPU / SOL",
+      "reserveUsd": 0.0055,
+      "baseTokenAddress": "EgK3Ey7ddVBfdm5hgheWVuYZ5WqqGJbncVGnyb16mcL3",
+      "createdAt": "2026-12-16T10:19:05Z"
+    },
+    {
+      "address": "FuNLjeaGF1RmqmvViC2D8LM8JP5vTFiyHKoVxNexzMGN",
+      "dex": "pumpswap",
+      "name": "GPU / SOL",
+      "reserveUsd": 0.00095,
+      "baseTokenAddress": "EgK3Ey7ddVBfdm5hgheWVuYZ5WqqGJbncVGnyb16mcL3",
+      "createdAt": "2026-12-16T10:19:05Z"
+    },
+    {
+      "address": "AasSkEZibZ34YeGisar5SpuQgziwG4XSBXubhLcF1obs",
+      "dex": "meteora-dbc",
+      "name": "GPU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EgK3Ey7ddVBfdm5hgheWVuYZ5WqqGJbncVGnyb16mcL3",
+      "createdAt": "2026-12-16T10:19:05Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

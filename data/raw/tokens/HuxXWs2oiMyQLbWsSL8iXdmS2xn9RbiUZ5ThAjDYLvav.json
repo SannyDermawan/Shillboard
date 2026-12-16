@@ -1,0 +1,38 @@
+{
+  "address": "HuxXWs2oiMyQLbWsSL8iXdmS2xn9RbiUZ5ThAjDYLvav",
+  "kind": "token",
+  "mint": "HuxXWs2oiMyQLbWsSL8iXdmS2xn9RbiUZ5ThAjDYLvav",
+  "meta": {
+    "address": "HuxXWs2oiMyQLbWsSL8iXdmS2xn9RbiUZ5ThAjDYLvav",
+    "name": "miracle",
+    "symbol": "MIRACLE",
+    "imageUrl": "https://assets.geckoterminal.com/eg4glt4a7n1m2wrhis0tt7xw1k33"
+  },
+  "pools": [
+    {
+      "address": "126khrLgXKzbE9i3Vqtg68g8sxw3Jx99bTrfoekkp4Mk",
+      "dex": "pumpswap",
+      "name": "MIRACLE / SOL",
+      "reserveUsd": 1246.5137,
+      "baseTokenAddress": "HuxXWs2oiMyQLbWsSL8iXdmS2xn9RbiUZ5ThAjDYLvav",
+      "createdAt": "2026-12-03T16:48:41Z"
+    },
+    {
+      "address": "8L9jJUkGUksi8cbZXh9EXKtygMVo4SPPNrsS3tuTbDRE",
+      "dex": "pump-fun",
+      "name": "SANTA / MIRACLE",
+      "reserveUsd": 136.1047,
+      "baseTokenAddress": "9Kn9Y4fpgSg5V77rsdfbq2RTgVuKpJuC3jt3oGA4pump",
+      "createdAt": "2026-12-03T17:00:40Z"
+    },
+    {
+      "address": "DZpSHjvZScuAsuEbcEDfzTZA9KQUvR66jsj3JiyAequ2",
+      "dex": "pump-fun",
+      "name": "MIRACLE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HuxXWs2oiMyQLbWsSL8iXdmS2xn9RbiUZ5ThAjDYLvav",
+      "createdAt": "2026-12-03T16:22:16Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

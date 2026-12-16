@@ -1,0 +1,38 @@
+{
+  "address": "4fzC85YVqAdqrstrmc42vmukNLQjXsMzf4qFCUs3pump",
+  "kind": "token",
+  "mint": "4fzC85YVqAdqrstrmc42vmukNLQjXsMzf4qFCUs3pump",
+  "meta": {
+    "address": "4fzC85YVqAdqrstrmc42vmukNLQjXsMzf4qFCUs3pump",
+    "name": "Lul Wayun",
+    "symbol": "YMCMB",
+    "imageUrl": "https://assets.geckoterminal.com/mknb654nbhrtbjos33n9esopr49r"
+  },
+  "pools": [
+    {
+      "address": "F3DrorCtH4ZQqm3Nuck1w9DDr2VkwRv4Y2eakNdEHp3U",
+      "dex": "pumpswap",
+      "name": "YMCMB / SOL",
+      "reserveUsd": 1348.1068,
+      "baseTokenAddress": "4fzC85YVqAdqrstrmc42vmukNLQjXsMzf4qFCUs3pump",
+      "createdAt": "2026-12-04T00:15:18Z"
+    },
+    {
+      "address": "7NHeCY9N4bC9Zqg3BTHffPuEgB5RoGZZz2Qx32YgZUXN",
+      "dex": "meteora-damm-v2",
+      "name": "YMCMB / SOL",
+      "reserveUsd": 4.76835509437263e-7,
+      "baseTokenAddress": "4fzC85YVqAdqrstrmc42vmukNLQjXsMzf4qFCUs3pump",
+      "createdAt": "2026-12-04T00:14:18Z"
+    },
+    {
+      "address": "6cySwPE2KZEcWxCf2aWhELyfqdEbAhhrbBLH1L7eQXMj",
+      "dex": "pump-fun",
+      "name": "YMCMB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4fzC85YVqAdqrstrmc42vmukNLQjXsMzf4qFCUs3pump",
+      "createdAt": "2026-12-04T00:13:02Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

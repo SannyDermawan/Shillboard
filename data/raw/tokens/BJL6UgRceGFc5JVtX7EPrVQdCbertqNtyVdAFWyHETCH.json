@@ -13,7 +13,7 @@
       "address": "GjTpwasQpHWQGCaCqG5V4WHfUWXxsWLD47giJ5qQVEHR",
       "dex": "pumpswap",
       "name": "OPCAT / WBTC",
-      "reserveUsd": 93114.2273,
+      "reserveUsd": 48013.2398,
       "baseTokenAddress": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
       "createdAt": "2026-12-03T21:46:48Z"
     },
@@ -21,7 +21,7 @@
       "address": "2K5T9gBuxrjqQATS7S4m6qwYqStrbvmzzSXv1UnQLpPH",
       "dex": "meteora",
       "name": "OPCAT / SOL",
-      "reserveUsd": 26565.4624,
+      "reserveUsd": 20290.9127,
       "baseTokenAddress": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
       "createdAt": "2026-12-04T21:20:06Z"
     },
@@ -29,7 +29,7 @@
       "address": "37LDSTY5gX2bz1FMiRJpiK513o6e2aj73f6henwvFj8o",
       "dex": "meteora",
       "name": "OPCAT / SOL",
-      "reserveUsd": 15593.0149,
+      "reserveUsd": 12350.6873,
       "baseTokenAddress": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
       "createdAt": "2026-12-04T23:36:12Z"
     },
@@ -93,47 +93,55 @@
       "address": "5gGtkkN754WUceHUVF8K9muSAdkhuVord3qSMZC9gAFP",
       "dex": "pump-fun",
       "name": "OP_APE / OPCAT",
-      "reserveUsd": 1831.5974,
+      "reserveUsd": 1822.1647,
       "baseTokenAddress": "5hdhPHfcWV2CCfVZ5dJrsaeLj1AibiqV8AFEBZk1pump",
       "createdAt": "2026-12-14T03:11:00Z"
     },
     {
-      "address": "7H2rZmSqKGPELgPXDva9eUjxCxXG1pGvvXiMrJYBQzEF",
-      "dex": "orca",
-      "name": "OPCAT / SOL",
-      "reserveUsd": 57.7647,
+      "address": "2oJUKKguznPCpu6pzgsHYbNLie3sb8vPbvGi93McTgf3",
+      "dex": "raydium-clmm",
+      "name": "OPCAT / USDC",
+      "reserveUsd": 1502.8666,
       "baseTokenAddress": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
-      "createdAt": "2026-12-09T16:22:41Z"
+      "createdAt": "2026-12-04T23:29:25Z"
     },
     {
       "address": "AttshQJuhfmrarpdDKT8FHRGch9gtApJeh91259thCy5",
       "dex": "meteora-dlmm-pro",
       "name": "OPCAT / USDC",
-      "reserveUsd": 32.8919,
+      "reserveUsd": 32.5208,
       "baseTokenAddress": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
       "createdAt": "2026-12-10T15:34:05Z"
-    },
-    {
-      "address": "34qNissjLpKFD1RXQX4QpN9SMUd6Byp2crh4N9K8rQhK",
-      "dex": "pumpswap",
-      "name": "OPCAT / NETWORK",
-      "reserveUsd": 3.1638,
-      "baseTokenAddress": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
-      "createdAt": "2026-12-08T00:35:05Z"
     },
     {
       "address": "APpmiPdmeddt86xqLvv45cVUKgjuKmjpUeafv2mAKSjF",
       "dex": "meteora-dlmm-pro",
       "name": "OPCAT / SOL",
-      "reserveUsd": 2.9904,
+      "reserveUsd": 2.9564,
       "baseTokenAddress": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
       "createdAt": "2026-12-08T15:54:03Z"
+    },
+    {
+      "address": "7H2rZmSqKGPELgPXDva9eUjxCxXG1pGvvXiMrJYBQzEF",
+      "dex": "orca",
+      "name": "OPCAT / SOL",
+      "reserveUsd": 2,
+      "baseTokenAddress": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
+      "createdAt": "2026-12-09T16:22:41Z"
+    },
+    {
+      "address": "34qNissjLpKFD1RXQX4QpN9SMUd6Byp2crh4N9K8rQhK",
+      "dex": "pumpswap",
+      "name": "OPCAT / NETWORK",
+      "reserveUsd": 1.603,
+      "baseTokenAddress": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
+      "createdAt": "2026-12-08T00:35:05Z"
     },
     {
       "address": "9tYBBmM8FrYXeiv3o4ci5seYGgyCrtfDQyySooSZCk9e",
       "dex": "meteora-damm-v2",
       "name": "PEPE / OPCAT",
-      "reserveUsd": 2.2634,
+      "reserveUsd": 1.2362,
       "baseTokenAddress": "21Dt6Ne2tQ8wQ5j6G2zahtF1tskJqRmtSaaSwXjyBJVz",
       "createdAt": "2026-12-10T04:34:24Z"
     },
@@ -141,7 +149,7 @@
       "address": "6JYtsoBn1axnMwVLvsTzyCM3iEqowdAvFg7nFx5vF4JT",
       "dex": "pumpswap",
       "name": "OPCAT / PUMPDOG",
-      "reserveUsd": 1.4567,
+      "reserveUsd": 0.7987,
       "baseTokenAddress": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
       "createdAt": "2026-12-08T00:53:10Z"
     },
@@ -149,17 +157,9 @@
       "address": "9VBFSntncTuhxTwTHBeFymwAnU7cV9uU96Co4cJr5Vdh",
       "dex": "pumpswap",
       "name": "OPCAT / SAFEMOON",
-      "reserveUsd": 0.9692,
+      "reserveUsd": 0.4826,
       "baseTokenAddress": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
       "createdAt": "2026-12-06T22:04:32Z"
-    },
-    {
-      "address": "HxSAnRWvb3H2E1HDDyX4Gd9VkkKa4iTBYVXggsuDQ4Bj",
-      "dex": "pumpswap",
-      "name": "Warren / OPCAT",
-      "reserveUsd": 0.6002,
-      "baseTokenAddress": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
-      "createdAt": "2026-12-13T22:41:37Z"
     },
     {
       "address": "7eEF3U9iMgH4Yk2vY7F2jkhgRN6wrEJQTg4PM43cFmPV",
@@ -170,5 +170,5 @@
       "createdAt": "2026-12-08T15:12:46Z"
     }
   ],
-  "checkedAt": 1797366290
+  "checkedAt": 1797424269
 }

@@ -1,0 +1,30 @@
+{
+  "address": "ADV4TTCA8PF3JkXtUduZVYXTcwdxacm75q9JkGQpump",
+  "kind": "token",
+  "mint": "ADV4TTCA8PF3JkXtUduZVYXTcwdxacm75q9JkGQpump",
+  "meta": {
+    "address": "ADV4TTCA8PF3JkXtUduZVYXTcwdxacm75q9JkGQpump",
+    "name": "Green Land",
+    "symbol": "Land",
+    "imageUrl": "https://assets.geckoterminal.com/s3z8si95ipshkc4oxgg03xb5ow4m"
+  },
+  "pools": [
+    {
+      "address": "2P6zvbJyYXWc8JYcL3G6JARdcmL92dis95eB2mnypz18",
+      "dex": "pumpswap",
+      "name": "Land / SOL",
+      "reserveUsd": 1099.5696,
+      "baseTokenAddress": "ADV4TTCA8PF3JkXtUduZVYXTcwdxacm75q9JkGQpump",
+      "createdAt": "2026-12-15T22:24:33Z"
+    },
+    {
+      "address": "4Z4rwKZH9ZJQ27XPsyHptKEd7hgoztM4WUi11DWBo3yj",
+      "dex": "pump-fun",
+      "name": "Land / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ADV4TTCA8PF3JkXtUduZVYXTcwdxacm75q9JkGQpump",
+      "createdAt": "2026-12-15T22:21:49Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

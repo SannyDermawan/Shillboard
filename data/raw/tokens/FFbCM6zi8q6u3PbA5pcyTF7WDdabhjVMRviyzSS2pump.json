@@ -1,0 +1,38 @@
+{
+  "address": "FFbCM6zi8q6u3PbA5pcyTF7WDdabhjVMRviyzSS2pump",
+  "kind": "token",
+  "mint": "FFbCM6zi8q6u3PbA5pcyTF7WDdabhjVMRviyzSS2pump",
+  "meta": {
+    "address": "FFbCM6zi8q6u3PbA5pcyTF7WDdabhjVMRviyzSS2pump",
+    "name": "Levers and Chests",
+    "symbol": "L&amp;C",
+    "imageUrl": "https://assets.geckoterminal.com/wtl052ajouwttyb5p87of2fgptpr"
+  },
+  "pools": [
+    {
+      "address": "G8Z6PCSjhdvdrCE4eMJm4pAQCMcw5RD1zMRuZZrHsrSA",
+      "dex": "pumpswap",
+      "name": "L&amp;C / SOL",
+      "reserveUsd": 1176.7404,
+      "baseTokenAddress": "FFbCM6zi8q6u3PbA5pcyTF7WDdabhjVMRviyzSS2pump",
+      "createdAt": "2026-12-04T01:32:26Z"
+    },
+    {
+      "address": "A6XN6VxKvhPgLkAzQPrcAZcqpouvjN6LAHwwo3BTNNvD",
+      "dex": "meteora-damm-v2",
+      "name": "L&amp;C / SOL",
+      "reserveUsd": 9.62711683444542e-7,
+      "baseTokenAddress": "FFbCM6zi8q6u3PbA5pcyTF7WDdabhjVMRviyzSS2pump",
+      "createdAt": "2026-12-04T01:32:08Z"
+    },
+    {
+      "address": "EzqhZwEMAfmZEzNk85kbfNwn6EAeAkMcxz37cZyZM6BT",
+      "dex": "pump-fun",
+      "name": "L&amp;C / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FFbCM6zi8q6u3PbA5pcyTF7WDdabhjVMRviyzSS2pump",
+      "createdAt": "2026-12-04T01:30:35Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,46 @@
+{
+  "address": "JBeB5MA17mdfrGstYDyj4LNXXvLBQ4jkLmknGuY3Bjqg",
+  "kind": "token",
+  "mint": "JBeB5MA17mdfrGstYDyj4LNXXvLBQ4jkLmknGuY3Bjqg",
+  "meta": {
+    "address": "JBeB5MA17mdfrGstYDyj4LNXXvLBQ4jkLmknGuY3Bjqg",
+    "name": "The Phoenix",
+    "symbol": "Phoenix",
+    "imageUrl": "https://assets.geckoterminal.com/1k3pny2tsk9i3io1198kd5cmw47g"
+  },
+  "pools": [
+    {
+      "address": "ArFyHH3rLJuTa9pPVLhRrHZPxqNQn3uBEpNY9HSM13TQ",
+      "dex": "pumpswap",
+      "name": "Phoenix / SOL",
+      "reserveUsd": 1386.4001,
+      "baseTokenAddress": "JBeB5MA17mdfrGstYDyj4LNXXvLBQ4jkLmknGuY3Bjqg",
+      "createdAt": "2026-12-01T10:09:16Z"
+    },
+    {
+      "address": "CPH3mhKPTX9sgAxVJuXu84DS55oEbwphYfqudYg1ZbEz",
+      "dex": "orca",
+      "name": "Phoenix / SOL",
+      "reserveUsd": 13.5261,
+      "baseTokenAddress": "JBeB5MA17mdfrGstYDyj4LNXXvLBQ4jkLmknGuY3Bjqg",
+      "createdAt": "2026-12-01T13:53:14Z"
+    },
+    {
+      "address": "Hr7dHVDPdmJVNKhpTLcsx159XK2f9N97PkAbuGrZK48q",
+      "dex": "meteora-damm-v2",
+      "name": "Phoenix / SOL",
+      "reserveUsd": 3.66757120896931e-7,
+      "baseTokenAddress": "JBeB5MA17mdfrGstYDyj4LNXXvLBQ4jkLmknGuY3Bjqg",
+      "createdAt": "2026-12-01T10:06:41Z"
+    },
+    {
+      "address": "NrKsxbMtdHBUeUvqjQLbbabjoNjgCQHPNtYD6ACvzUG",
+      "dex": "pump-fun",
+      "name": "Phoenix / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "JBeB5MA17mdfrGstYDyj4LNXXvLBQ4jkLmknGuY3Bjqg",
+      "createdAt": "2026-12-01T10:04:51Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "CB68HG7ZAT9QH64No5nG9PmptgDoT591bLcAYizvpump",
+  "kind": "token",
+  "mint": "CB68HG7ZAT9QH64No5nG9PmptgDoT591bLcAYizvpump",
+  "meta": {
+    "address": "CB68HG7ZAT9QH64No5nG9PmptgDoT591bLcAYizvpump",
+    "name": "10x",
+    "symbol": "10x",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "4pHx4jrCtHx2FqP5mVSU2fRJ2BgP9t3wRxh8vkYWbyDX",
+      "dex": "pumpswap",
+      "name": "10x / SOL",
+      "reserveUsd": 1149.1758,
+      "baseTokenAddress": "CB68HG7ZAT9QH64No5nG9PmptgDoT591bLcAYizvpump",
+      "createdAt": "2026-12-15T21:18:32Z"
+    },
+    {
+      "address": "5mDcoASrjMopzpYh7bJhDc7bdnN9ThmzvMEMtq3tAvnq",
+      "dex": "pump-fun",
+      "name": "10x / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CB68HG7ZAT9QH64No5nG9PmptgDoT591bLcAYizvpump",
+      "createdAt": "2026-12-15T21:14:03Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

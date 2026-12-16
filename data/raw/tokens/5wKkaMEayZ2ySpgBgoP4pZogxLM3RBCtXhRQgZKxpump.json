@@ -1,0 +1,30 @@
+{
+  "address": "5wKkaMEayZ2ySpgBgoP4pZogxLM3RBCtXhRQgZKxpump",
+  "kind": "token",
+  "mint": "5wKkaMEayZ2ySpgBgoP4pZogxLM3RBCtXhRQgZKxpump",
+  "meta": {
+    "address": "5wKkaMEayZ2ySpgBgoP4pZogxLM3RBCtXhRQgZKxpump",
+    "name": "Whorehouse",
+    "symbol": "Elonhouse",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "3i7jJ1p5GmPSFGb4Qvz1bZtWiLohYipcX71LJvu7gBxG",
+      "dex": "pumpswap",
+      "name": "Elonhouse / SOL",
+      "reserveUsd": 1157.8143,
+      "baseTokenAddress": "5wKkaMEayZ2ySpgBgoP4pZogxLM3RBCtXhRQgZKxpump",
+      "createdAt": "2026-12-15T20:39:53Z"
+    },
+    {
+      "address": "5UTKYkhVyn8vFxB6XtmBfsu5LP8RHoCxGym7Mh4SEevx",
+      "dex": "pump-fun",
+      "name": "Elonhouse / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5wKkaMEayZ2ySpgBgoP4pZogxLM3RBCtXhRQgZKxpump",
+      "createdAt": "2026-12-15T20:37:14Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

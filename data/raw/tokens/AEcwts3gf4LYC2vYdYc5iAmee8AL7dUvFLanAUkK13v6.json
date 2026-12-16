@@ -1,0 +1,38 @@
+{
+  "address": "AEcwts3gf4LYC2vYdYc5iAmee8AL7dUvFLanAUkK13v6",
+  "kind": "token",
+  "mint": "AEcwts3gf4LYC2vYdYc5iAmee8AL7dUvFLanAUkK13v6",
+  "meta": {
+    "address": "AEcwts3gf4LYC2vYdYc5iAmee8AL7dUvFLanAUkK13v6",
+    "name": "Bully",
+    "symbol": "BULLY",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "B2hfNoheBwKB5XKwUKnCtDyB4ypjuqfs6Tj8QFCGUvnH",
+      "dex": "pumpswap",
+      "name": "BULLY / SOL",
+      "reserveUsd": 0.0073,
+      "baseTokenAddress": "AEcwts3gf4LYC2vYdYc5iAmee8AL7dUvFLanAUkK13v6",
+      "createdAt": "2026-11-29T15:12:54Z"
+    },
+    {
+      "address": "GtE3zNpRfBAZUc446h3pTz9iATTFGBGLmfnRhiARsin9",
+      "dex": "meteora-damm-v2",
+      "name": "BULLY / SOL",
+      "reserveUsd": 5.35712042697405e-7,
+      "baseTokenAddress": "AEcwts3gf4LYC2vYdYc5iAmee8AL7dUvFLanAUkK13v6",
+      "createdAt": "2026-11-29T15:12:54Z"
+    },
+    {
+      "address": "Hkz6JbtDoZ6eyB9W3sq8NA9L7fN83zkushSH8rRFJ1Yv",
+      "dex": "meteora-dbc",
+      "name": "BULLY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AEcwts3gf4LYC2vYdYc5iAmee8AL7dUvFLanAUkK13v6",
+      "createdAt": "2026-11-29T15:12:54Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

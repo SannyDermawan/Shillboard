@@ -1,0 +1,30 @@
+{
+  "address": "BkiP4HvZw3X1nrFyx8VbsgYvcSvS3jmPRHhAcUuSDsEh",
+  "kind": "token",
+  "mint": "BkiP4HvZw3X1nrFyx8VbsgYvcSvS3jmPRHhAcUuSDsEh",
+  "meta": {
+    "address": "BkiP4HvZw3X1nrFyx8VbsgYvcSvS3jmPRHhAcUuSDsEh",
+    "name": "SPOTIFY",
+    "symbol": "SPOTIFY",
+    "imageUrl": "https://assets.geckoterminal.com/9piv4mnz516kln0acyoyr0b5q7kj"
+  },
+  "pools": [
+    {
+      "address": "BUBMBjqp1G5NDg16uXqQ69FLjmZi3reakRqng1YYkAuX",
+      "dex": "pumpswap",
+      "name": "SPOTIFY / SOL",
+      "reserveUsd": 1080.9852,
+      "baseTokenAddress": "BkiP4HvZw3X1nrFyx8VbsgYvcSvS3jmPRHhAcUuSDsEh",
+      "createdAt": "2026-12-16T01:14:45Z"
+    },
+    {
+      "address": "HjSFMyWFuRjLZbeL9VVZBe1HrZfnexhurcgRREheVacA",
+      "dex": "pump-fun",
+      "name": "SPOTIFY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BkiP4HvZw3X1nrFyx8VbsgYvcSvS3jmPRHhAcUuSDsEh",
+      "createdAt": "2026-12-16T01:11:28Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

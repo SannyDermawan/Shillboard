@@ -1,0 +1,30 @@
+{
+  "address": "4HxNizDppT1Zhjust9PUBQsFW6EER5LVU8DkvnZ8iy37",
+  "kind": "token",
+  "mint": "4HxNizDppT1Zhjust9PUBQsFW6EER5LVU8DkvnZ8iy37",
+  "meta": {
+    "address": "4HxNizDppT1Zhjust9PUBQsFW6EER5LVU8DkvnZ8iy37",
+    "name": "Quantumglow",
+    "symbol": "qGlow",
+    "imageUrl": "https://assets.geckoterminal.com/cz3api8lymwfv3i06n7xzpjl4okc"
+  },
+  "pools": [
+    {
+      "address": "BNPAwhK6zz5KDqQ6GHASTQRBfb1bdo7YZkUfPFoVdkGv",
+      "dex": "pumpswap",
+      "name": "qGlow / SOL",
+      "reserveUsd": 1946.6126,
+      "baseTokenAddress": "4HxNizDppT1Zhjust9PUBQsFW6EER5LVU8DkvnZ8iy37",
+      "createdAt": "2026-12-03T13:22:23Z"
+    },
+    {
+      "address": "38Zp5TkonwSnDA4fkK4S1gewJEZ322s4SLNJ8H4vniMm",
+      "dex": "pump-fun",
+      "name": "qGlow / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4HxNizDppT1Zhjust9PUBQsFW6EER5LVU8DkvnZ8iy37",
+      "createdAt": "2026-12-03T13:14:00Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

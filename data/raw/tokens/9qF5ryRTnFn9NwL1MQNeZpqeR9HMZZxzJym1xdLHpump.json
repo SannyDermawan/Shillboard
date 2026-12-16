@@ -1,0 +1,30 @@
+{
+  "address": "9qF5ryRTnFn9NwL1MQNeZpqeR9HMZZxzJym1xdLHpump",
+  "kind": "token",
+  "mint": "9qF5ryRTnFn9NwL1MQNeZpqeR9HMZZxzJym1xdLHpump",
+  "meta": {
+    "address": "9qF5ryRTnFn9NwL1MQNeZpqeR9HMZZxzJym1xdLHpump",
+    "name": "Sludgecoin",
+    "symbol": "SLUDGE",
+    "imageUrl": "https://assets.geckoterminal.com/grtr3as5q4is5ygahk4hr2hrtj5f"
+  },
+  "pools": [
+    {
+      "address": "HRgmMdDdxcgenRoxLAMPmfwdS4BBNzDqZfCFfW3GREYf",
+      "dex": "pumpswap",
+      "name": "SLUDGE / SOL",
+      "reserveUsd": 1310.785,
+      "baseTokenAddress": "9qF5ryRTnFn9NwL1MQNeZpqeR9HMZZxzJym1xdLHpump",
+      "createdAt": "2026-11-03T03:48:08Z"
+    },
+    {
+      "address": "9MNkQ3aCDSU3pdQFG4cfuoDZSw252xX1xjLHJ18EKo5n",
+      "dex": "pump-fun",
+      "name": "SLUDGE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9qF5ryRTnFn9NwL1MQNeZpqeR9HMZZxzJym1xdLHpump",
+      "createdAt": "2026-11-03T03:42:31Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

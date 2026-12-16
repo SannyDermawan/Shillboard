@@ -1,0 +1,30 @@
+{
+  "address": "BRtRzXQWpKDFiK5ArpA9PT9q4ZbWRVGp5TnhAFa7FmTp",
+  "kind": "token",
+  "mint": "BRtRzXQWpKDFiK5ArpA9PT9q4ZbWRVGp5TnhAFa7FmTp",
+  "meta": {
+    "address": "BRtRzXQWpKDFiK5ArpA9PT9q4ZbWRVGp5TnhAFa7FmTp",
+    "name": "Rubber Duck",
+    "symbol": "DUCK",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "7LWVMaizoS94He9tWuNK2SycgQq3qicrdTcEYunLEgMP",
+      "dex": "meteora-damm-v2",
+      "name": "DUCK / SOL",
+      "reserveUsd": 1.2779,
+      "baseTokenAddress": "BRtRzXQWpKDFiK5ArpA9PT9q4ZbWRVGp5TnhAFa7FmTp",
+      "createdAt": "2026-11-30T07:28:03Z"
+    },
+    {
+      "address": "iDfVbzJYFWUxYk3C1fgXYeTPLJWGSmNUHisM1RvyQvw",
+      "dex": "meteora-dbc",
+      "name": "DUCK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BRtRzXQWpKDFiK5ArpA9PT9q4ZbWRVGp5TnhAFa7FmTp",
+      "createdAt": "2026-11-30T07:13:30Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

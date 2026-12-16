@@ -1,0 +1,30 @@
+{
+  "address": "DdcFB5qouTAUo875n6qHeckd1rWeyFuRzNs7wtRcsMa2",
+  "kind": "token",
+  "mint": "DdcFB5qouTAUo875n6qHeckd1rWeyFuRzNs7wtRcsMa2",
+  "meta": {
+    "address": "DdcFB5qouTAUo875n6qHeckd1rWeyFuRzNs7wtRcsMa2",
+    "name": "Annoying Orange",
+    "symbol": "ORANGE",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "51sGTKW4NUYyEKp8hCJCkQoS5yzEZq5qiosW2YRsMvqX",
+      "dex": "meteora-damm-v2",
+      "name": "ORANGE / SOL",
+      "reserveUsd": 0.0072,
+      "baseTokenAddress": "DdcFB5qouTAUo875n6qHeckd1rWeyFuRzNs7wtRcsMa2",
+      "createdAt": "2026-11-30T01:00:13Z"
+    },
+    {
+      "address": "6i9U8RMQyePrgsfB6wdYzuAd8J3HCMeKi6oEtdpdzJZc",
+      "dex": "pumpswap",
+      "name": "ORANGE / SOL",
+      "reserveUsd": 0.00050846775273062,
+      "baseTokenAddress": "DdcFB5qouTAUo875n6qHeckd1rWeyFuRzNs7wtRcsMa2",
+      "createdAt": "2026-11-30T01:00:13Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

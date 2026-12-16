@@ -1,0 +1,30 @@
+{
+  "address": "2pDkdMYChGZQQMfbRhfDgorZkKwmPF6sjN4bPfxoABTC",
+  "kind": "token",
+  "mint": "2pDkdMYChGZQQMfbRhfDgorZkKwmPF6sjN4bPfxoABTC",
+  "meta": {
+    "address": "2pDkdMYChGZQQMfbRhfDgorZkKwmPF6sjN4bPfxoABTC",
+    "name": "THE F7931A CAT",
+    "symbol": "NEKO",
+    "imageUrl": "https://assets.geckoterminal.com/2wbtott71it2n6cb3gwxg7rkm8jm"
+  },
+  "pools": [
+    {
+      "address": "9NVGCvbbSRCeFTYLEMEvhPvzUycEfEoyzNfE2S2s2bm2",
+      "dex": "meteora-damm-v2",
+      "name": "NEKO / SOL",
+      "reserveUsd": 0.0000022506211761883,
+      "baseTokenAddress": "2pDkdMYChGZQQMfbRhfDgorZkKwmPF6sjN4bPfxoABTC",
+      "createdAt": "2026-10-31T06:20:14Z"
+    },
+    {
+      "address": "DiRjkibA8cPUqUgWuDe2MHHNwHLpsExMbhVb85u9KiF5",
+      "dex": "pump-fun",
+      "name": "NEKO / Bitcoin",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2pDkdMYChGZQQMfbRhfDgorZkKwmPF6sjN4bPfxoABTC",
+      "createdAt": "2026-10-31T06:11:59Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -10,20 +10,20 @@
   },
   "pools": [
     {
+      "address": "A69VPN3evwnjepnfQceZ6Bzz5zN9RtieggzfVVfFifgT",
+      "dex": "pumpswap",
+      "name": "RIZZMAS / SOL",
+      "reserveUsd": 7166.56,
+      "baseTokenAddress": "6J3ApVu8dSLg1TJjBLWSTgmnvJXcH2YyF2iDC48Fpump",
+      "createdAt": "2026-11-22T01:27:02Z"
+    },
+    {
       "address": "8i5e4LMFq9t7m1BVzfRci4Quk4gE2MxBECy5ieugMNCC",
       "dex": "pump-fun",
       "name": "RIZZMAS / SOL",
       "reserveUsd": 5913.91037797583,
       "baseTokenAddress": "6J3ApVu8dSLg1TJjBLWSTgmnvJXcH2YyF2iDC48Fpump",
       "createdAt": "2026-11-22T01:13:03Z"
-    },
-    {
-      "address": "A69VPN3evwnjepnfQceZ6Bzz5zN9RtieggzfVVfFifgT",
-      "dex": "pumpswap",
-      "name": "RIZZMAS / SOL",
-      "reserveUsd": 5597.9575,
-      "baseTokenAddress": "6J3ApVu8dSLg1TJjBLWSTgmnvJXcH2YyF2iDC48Fpump",
-      "createdAt": "2026-11-22T01:27:02Z"
     },
     {
       "address": "628Tw5BaBdNpetjiVdWUQtutHY7L9TX6VEw43ViJw3DD",
@@ -61,7 +61,7 @@
       "address": "GebfgJQcHrVZj55WEjg4ikotp9GqqGWGcuMsii4CKwzC",
       "dex": "pump-fun",
       "name": "RizzWhale / RIZZMAS",
-      "reserveUsd": 97.932,
+      "reserveUsd": 96.8388,
       "baseTokenAddress": "3LEdFsZVJLNcdD9xUwMswBbPDCUkG6uvykg8RTabpump",
       "createdAt": "2026-11-22T01:40:18Z"
     },
@@ -74,5 +74,5 @@
       "createdAt": "2026-11-22T01:28:44Z"
     }
   ],
-  "checkedAt": 1797366290
+  "checkedAt": 1797424269
 }

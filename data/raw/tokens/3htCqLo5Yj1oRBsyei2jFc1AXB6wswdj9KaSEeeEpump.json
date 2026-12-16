@@ -1,0 +1,30 @@
+{
+  "address": "3htCqLo5Yj1oRBsyei2jFc1AXB6wswdj9KaSEeeEpump",
+  "kind": "token",
+  "mint": "3htCqLo5Yj1oRBsyei2jFc1AXB6wswdj9KaSEeeEpump",
+  "meta": {
+    "address": "3htCqLo5Yj1oRBsyei2jFc1AXB6wswdj9KaSEeeEpump",
+    "name": "STICK BALL CHONK",
+    "symbol": "SBC",
+    "imageUrl": "https://assets.geckoterminal.com/knk3z1tovr3py87h2c7fbc0w1i1o"
+  },
+  "pools": [
+    {
+      "address": "CicBjfMqFWcaARGCF4BhdUB6kopRVcjV8veN9LBCo7AD",
+      "dex": "pumpswap",
+      "name": "SBC / SOL",
+      "reserveUsd": 1213.1285,
+      "baseTokenAddress": "3htCqLo5Yj1oRBsyei2jFc1AXB6wswdj9KaSEeeEpump",
+      "createdAt": "2026-12-02T11:55:17Z"
+    },
+    {
+      "address": "893utboEaC11XaDDB7DKs3PrgTAv7xQBhc1tX2fDYter",
+      "dex": "pump-fun",
+      "name": "SBC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3htCqLo5Yj1oRBsyei2jFc1AXB6wswdj9KaSEeeEpump",
+      "createdAt": "2026-12-01T20:15:07Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "8YbjB38by48i9bLEJjnGNqjF19PszHawPixmrtBZYVkQ",
+  "kind": "token",
+  "mint": "8YbjB38by48i9bLEJjnGNqjF19PszHawPixmrtBZYVkQ",
+  "meta": {
+    "address": "8YbjB38by48i9bLEJjnGNqjF19PszHawPixmrtBZYVkQ",
+    "name": "Liquidititty Pair",
+    "symbol": "LP",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "5iSpQg5VjoTxp9CivbsX81pKp81tCDqsAK47aCp8feoh",
+      "dex": "meteora-damm-v2",
+      "name": "LP / SOL",
+      "reserveUsd": 0.0000014952462211771,
+      "baseTokenAddress": "8YbjB38by48i9bLEJjnGNqjF19PszHawPixmrtBZYVkQ",
+      "createdAt": "2026-11-03T04:42:46Z"
+    },
+    {
+      "address": "7qj9zcR3VuGcNDD4TQgdM9o2qbjPrzYNvrDYCq65huNw",
+      "dex": "pump-fun",
+      "name": "LP / BTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8YbjB38by48i9bLEJjnGNqjF19PszHawPixmrtBZYVkQ",
+      "createdAt": "2026-11-03T04:38:56Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

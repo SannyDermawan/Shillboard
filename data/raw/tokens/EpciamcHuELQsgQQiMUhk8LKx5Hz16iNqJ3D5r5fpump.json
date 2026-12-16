@@ -1,0 +1,30 @@
+{
+  "address": "EpciamcHuELQsgQQiMUhk8LKx5Hz16iNqJ3D5r5fpump",
+  "kind": "token",
+  "mint": "EpciamcHuELQsgQQiMUhk8LKx5Hz16iNqJ3D5r5fpump",
+  "meta": {
+    "address": "EpciamcHuELQsgQQiMUhk8LKx5Hz16iNqJ3D5r5fpump",
+    "name": "Super Agent",
+    "symbol": "SA",
+    "imageUrl": "https://assets.geckoterminal.com/kdtjycruh30dp1m540anyvggw55x"
+  },
+  "pools": [
+    {
+      "address": "dY2j9wRyc4D7ZtgmS8cUPLBdikHuapPucySqKEXr4YB",
+      "dex": "pumpswap",
+      "name": "SA / SOL",
+      "reserveUsd": 1392.5243,
+      "baseTokenAddress": "EpciamcHuELQsgQQiMUhk8LKx5Hz16iNqJ3D5r5fpump",
+      "createdAt": "2026-11-01T12:00:02Z"
+    },
+    {
+      "address": "Eru1DXQFM7y62eVnzrWU8H3vTaBdd4GcatbaxXLFEbA8",
+      "dex": "pump-fun",
+      "name": "SA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EpciamcHuELQsgQQiMUhk8LKx5Hz16iNqJ3D5r5fpump",
+      "createdAt": "2026-11-01T12:00:02Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

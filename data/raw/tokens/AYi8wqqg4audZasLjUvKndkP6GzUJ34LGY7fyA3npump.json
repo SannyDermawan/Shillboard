@@ -1,0 +1,38 @@
+{
+  "address": "AYi8wqqg4audZasLjUvKndkP6GzUJ34LGY7fyA3npump",
+  "kind": "token",
+  "mint": "AYi8wqqg4audZasLjUvKndkP6GzUJ34LGY7fyA3npump",
+  "meta": {
+    "address": "AYi8wqqg4audZasLjUvKndkP6GzUJ34LGY7fyA3npump",
+    "name": "The Black Rug",
+    "symbol": "RUGSEM",
+    "imageUrl": "https://assets.geckoterminal.com/qtmjcfmsd9bdnkuwoy3hrfa9ko76"
+  },
+  "pools": [
+    {
+      "address": "84DveSnV36U8PjW4R1Pk5m54Zw8Ns5GEEMs7CLJwcNuz",
+      "dex": "pumpswap",
+      "name": "RUGSEM / SOL",
+      "reserveUsd": 1585.1941,
+      "baseTokenAddress": "AYi8wqqg4audZasLjUvKndkP6GzUJ34LGY7fyA3npump",
+      "createdAt": "2026-11-03T00:37:37Z"
+    },
+    {
+      "address": "EjBpPe8ivyQGVci4R59vkhAVLkDFCZxohTGvJfW5xAHn",
+      "dex": "pump-fun",
+      "name": "BABYRUGSEM / RUGSEM",
+      "reserveUsd": 305.9357,
+      "baseTokenAddress": "CPT6N5bwL4g9bjQQvn2KMJZCgeRkoQDnkhvTNdyapump",
+      "createdAt": "2026-11-03T00:45:23Z"
+    },
+    {
+      "address": "DMXN7reVbbtPpkRUphxjD5yiyw7eDnGDZeftUPxVPpTn",
+      "dex": "pump-fun",
+      "name": "RUGSEM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AYi8wqqg4audZasLjUvKndkP6GzUJ34LGY7fyA3npump",
+      "createdAt": "2026-10-28T19:42:38Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

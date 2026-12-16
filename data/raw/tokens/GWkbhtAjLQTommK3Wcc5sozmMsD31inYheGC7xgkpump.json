@@ -1,0 +1,38 @@
+{
+  "address": "GWkbhtAjLQTommK3Wcc5sozmMsD31inYheGC7xgkpump",
+  "kind": "token",
+  "mint": "GWkbhtAjLQTommK3Wcc5sozmMsD31inYheGC7xgkpump",
+  "meta": {
+    "address": "GWkbhtAjLQTommK3Wcc5sozmMsD31inYheGC7xgkpump",
+    "name": "POPCAT",
+    "symbol": "POPCAT",
+    "imageUrl": "https://assets.geckoterminal.com/l8lshnzt72c47krvlu6r62jdm1nd"
+  },
+  "pools": [
+    {
+      "address": "68DhS5MA9cSZ1gRGBHmejARRMVULgdeQT73VzN8stPq2",
+      "dex": "pumpswap",
+      "name": "POPCAT / SOL",
+      "reserveUsd": 2003.3588,
+      "baseTokenAddress": "GWkbhtAjLQTommK3Wcc5sozmMsD31inYheGC7xgkpump",
+      "createdAt": "2026-12-16T06:14:30Z"
+    },
+    {
+      "address": "CYgBmQ9D1eVnzkK9J6mPrxEUgzqEAwRYQ2HwhKbigqP",
+      "dex": "pump-fun",
+      "name": "POPDOG / POPCAT",
+      "reserveUsd": 142.3195,
+      "baseTokenAddress": "2n8bcopX7pCVavgdNp4LhvCj9z44jUfTZfsTY7sopump",
+      "createdAt": "2026-12-16T06:18:28Z"
+    },
+    {
+      "address": "EQdbaGKgoTYcgkmzLPt4J5reJ8j6aNJrSgRNJ5Nug9iY",
+      "dex": "pump-fun",
+      "name": "POPCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GWkbhtAjLQTommK3Wcc5sozmMsD31inYheGC7xgkpump",
+      "createdAt": "2026-12-16T03:50:26Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,38 @@
+{
+  "address": "5ew9k4S7w7VzH9WMinVTwpxrjboL7HW6eMYUTwNP6YVS",
+  "kind": "token",
+  "mint": "5ew9k4S7w7VzH9WMinVTwpxrjboL7HW6eMYUTwNP6YVS",
+  "meta": {
+    "address": "5ew9k4S7w7VzH9WMinVTwpxrjboL7HW6eMYUTwNP6YVS",
+    "name": "Berkshire Holdaway",
+    "symbol": "HOLD",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "9gMkZqwrZBS5TXmjvkDTc1hhNq9maPES6mP5uJnvGtP2",
+      "dex": "meteora-damm-v2",
+      "name": "HOLD / SOL",
+      "reserveUsd": 0.0336,
+      "baseTokenAddress": "5ew9k4S7w7VzH9WMinVTwpxrjboL7HW6eMYUTwNP6YVS",
+      "createdAt": "2026-12-02T05:41:56Z"
+    },
+    {
+      "address": "EMFTYVKfcdt5ASBa5Qp7PPqC3StytQVnQZNrXugH4PdR",
+      "dex": "pumpswap",
+      "name": "HOLD / SOL",
+      "reserveUsd": 0.0067,
+      "baseTokenAddress": "5ew9k4S7w7VzH9WMinVTwpxrjboL7HW6eMYUTwNP6YVS",
+      "createdAt": "2026-12-02T05:42:04Z"
+    },
+    {
+      "address": "35cABW9gyDkhgrYkDZbKsJx8nuMTAm1Ct4X1GWgiyBQv",
+      "dex": "meteora-dbc",
+      "name": "HOLD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5ew9k4S7w7VzH9WMinVTwpxrjboL7HW6eMYUTwNP6YVS",
+      "createdAt": "2026-12-02T05:41:56Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

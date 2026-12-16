@@ -1,0 +1,30 @@
+{
+  "address": "EpQsfDoT8SeRsqiY7CczBFKWd52b8w12JLZgekGnpump",
+  "kind": "token",
+  "mint": "EpQsfDoT8SeRsqiY7CczBFKWd52b8w12JLZgekGnpump",
+  "meta": {
+    "address": "EpQsfDoT8SeRsqiY7CczBFKWd52b8w12JLZgekGnpump",
+    "name": "Space Rock",
+    "symbol": "ROCK",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "3khHXtejrWiCDrWHsFLgaGaEEEj4JLn47YV56nteEBHU",
+      "dex": "pumpswap",
+      "name": "ROCK / SOL",
+      "reserveUsd": 1748.098,
+      "baseTokenAddress": "EpQsfDoT8SeRsqiY7CczBFKWd52b8w12JLZgekGnpump",
+      "createdAt": "2026-11-29T21:18:15Z"
+    },
+    {
+      "address": "3xPVNUUq4VPbaJ6hA9G4BezzTBDE2Zre74NpT5KRB5JN",
+      "dex": "pump-fun",
+      "name": "ROCK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EpQsfDoT8SeRsqiY7CczBFKWd52b8w12JLZgekGnpump",
+      "createdAt": "2026-11-29T21:15:30Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

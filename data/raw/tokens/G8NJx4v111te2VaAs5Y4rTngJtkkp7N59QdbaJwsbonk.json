@@ -1,0 +1,30 @@
+{
+  "address": "G8NJx4v111te2VaAs5Y4rTngJtkkp7N59QdbaJwsbonk",
+  "kind": "token",
+  "mint": "G8NJx4v111te2VaAs5Y4rTngJtkkp7N59QdbaJwsbonk",
+  "meta": {
+    "address": "G8NJx4v111te2VaAs5Y4rTngJtkkp7N59QdbaJwsbonk",
+    "name": "Tonic",
+    "symbol": "TONIC",
+    "imageUrl": "https://assets.geckoterminal.com/l49a83e7v4tvxv1ijr3eolrv5d5q"
+  },
+  "pools": [
+    {
+      "address": "BMHb9jBWdj4jrUN5E1jjtTyjdjp48kE3zfioFe8VrFwL",
+      "dex": "raydium",
+      "name": "Bonk / TONIC",
+      "reserveUsd": 2420.4516,
+      "baseTokenAddress": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "createdAt": "2026-12-02T03:31:05Z"
+    },
+    {
+      "address": "91AZSkw9s52KgYWiwUf9u3ytZCusa7gmgexFZiRyMMnm",
+      "dex": "letsbonk-fun",
+      "name": "TONIC / Bonk",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G8NJx4v111te2VaAs5Y4rTngJtkkp7N59QdbaJwsbonk",
+      "createdAt": "2026-12-02T02:56:48Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

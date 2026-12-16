@@ -1,0 +1,30 @@
+{
+  "address": "HADoDJ838psmzCr8B6jtHBXfgoE5rkgEZLBji4Khpump",
+  "kind": "token",
+  "mint": "HADoDJ838psmzCr8B6jtHBXfgoE5rkgEZLBji4Khpump",
+  "meta": {
+    "address": "HADoDJ838psmzCr8B6jtHBXfgoE5rkgEZLBji4Khpump",
+    "name": "DeadManRolln",
+    "symbol": "DMR",
+    "imageUrl": "https://assets.geckoterminal.com/ug6d91d7hmkbf57slm93cxu3kug3"
+  },
+  "pools": [
+    {
+      "address": "14EA4K46Y2LmzMRoar8JU66v4sVSHocmBAmGC5yBNguP",
+      "dex": "pumpswap",
+      "name": "DMR / SOL",
+      "reserveUsd": 1500.3751,
+      "baseTokenAddress": "HADoDJ838psmzCr8B6jtHBXfgoE5rkgEZLBji4Khpump",
+      "createdAt": "2026-12-15T20:51:22Z"
+    },
+    {
+      "address": "3qbJgBrqPBbE1vbnQ9erdDfUpJEThbBirkr9Nj16Ggsz",
+      "dex": "pump-fun",
+      "name": "DMR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HADoDJ838psmzCr8B6jtHBXfgoE5rkgEZLBji4Khpump",
+      "createdAt": "2026-12-15T20:50:57Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

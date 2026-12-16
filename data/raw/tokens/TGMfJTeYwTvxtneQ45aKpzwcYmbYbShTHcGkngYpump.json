@@ -1,0 +1,30 @@
+{
+  "address": "TGMfJTeYwTvxtneQ45aKpzwcYmbYbShTHcGkngYpump",
+  "kind": "token",
+  "mint": "TGMfJTeYwTvxtneQ45aKpzwcYmbYbShTHcGkngYpump",
+  "meta": {
+    "address": "TGMfJTeYwTvxtneQ45aKpzwcYmbYbShTHcGkngYpump",
+    "name": "KindnessCoin",
+    "symbol": "KIND",
+    "imageUrl": "https://assets.geckoterminal.com/71i66zb9fwjdrb78ivd7sy0dmp9q"
+  },
+  "pools": [
+    {
+      "address": "8XyDQ3f2qAqTKFEjLuU135yiwdxYhyQueMWsiFSwY7hv",
+      "dex": "pumpswap",
+      "name": "KIND / SOL",
+      "reserveUsd": 1211.6958,
+      "baseTokenAddress": "TGMfJTeYwTvxtneQ45aKpzwcYmbYbShTHcGkngYpump",
+      "createdAt": "2026-12-02T15:14:54Z"
+    },
+    {
+      "address": "J9dRuREvdsXPWqff3H4okdoufbrpw7A9Y11nD8bcjdVD",
+      "dex": "pump-fun",
+      "name": "KIND / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "TGMfJTeYwTvxtneQ45aKpzwcYmbYbShTHcGkngYpump",
+      "createdAt": "2026-12-02T15:12:15Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

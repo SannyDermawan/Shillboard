@@ -1,0 +1,46 @@
+{
+  "address": "7TiQsMTGfB4yxigJAZL928xk3sf4sDjoQZtY8Y5MN2hm",
+  "kind": "token",
+  "mint": "7TiQsMTGfB4yxigJAZL928xk3sf4sDjoQZtY8Y5MN2hm",
+  "meta": {
+    "address": "7TiQsMTGfB4yxigJAZL928xk3sf4sDjoQZtY8Y5MN2hm",
+    "name": "Safecoin",
+    "symbol": "SFC",
+    "imageUrl": "https://assets.geckoterminal.com/t8w07iz3wxcsslwbrlf4jmavr6v4"
+  },
+  "pools": [
+    {
+      "address": "3B4XVCqxosMxwUoZWrKyU2WbTFXUVjRaa8oMwKmtmuLN",
+      "dex": "raydium",
+      "name": "SFC / WBTC",
+      "reserveUsd": 2869.4319,
+      "baseTokenAddress": "7TiQsMTGfB4yxigJAZL928xk3sf4sDjoQZtY8Y5MN2hm",
+      "createdAt": "2026-12-03T06:30:15Z"
+    },
+    {
+      "address": "Dek292h7v2nTbw9fRq6RVujd9eyEyjj4Dn2W9x6BsuSp",
+      "dex": "meteora",
+      "name": "SFC / SOL",
+      "reserveUsd": 3.8645,
+      "baseTokenAddress": "7TiQsMTGfB4yxigJAZL928xk3sf4sDjoQZtY8Y5MN2hm",
+      "createdAt": "2026-12-03T06:58:46Z"
+    },
+    {
+      "address": "un7mqGuamBUQrpayQfnqFb78WHQtA3GQ5dHAZELAmdE",
+      "dex": "meteora-dlmm-pro",
+      "name": "SFC / SOL",
+      "reserveUsd": 0.2951,
+      "baseTokenAddress": "7TiQsMTGfB4yxigJAZL928xk3sf4sDjoQZtY8Y5MN2hm",
+      "createdAt": "2026-12-03T06:51:07Z"
+    },
+    {
+      "address": "HYL52aAcpupVd5QiZsoBY22GuFFAfwqxsmngEpmwWvUC",
+      "dex": "letsbonk-fun",
+      "name": "SFC / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7TiQsMTGfB4yxigJAZL928xk3sf4sDjoQZtY8Y5MN2hm",
+      "createdAt": "2026-12-03T06:29:43Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

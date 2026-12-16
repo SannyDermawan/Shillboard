@@ -1,0 +1,38 @@
+{
+  "address": "1dJGRNVBm6cvuPECu6a3k4JgTqUDCVSXQsuUXrhrzgR",
+  "kind": "token",
+  "mint": "1dJGRNVBm6cvuPECu6a3k4JgTqUDCVSXQsuUXrhrzgR",
+  "meta": {
+    "address": "1dJGRNVBm6cvuPECu6a3k4JgTqUDCVSXQsuUXrhrzgR",
+    "name": "Project Kimchi",
+    "symbol": "Kimchi",
+    "imageUrl": "https://assets.geckoterminal.com/gyyf9y4ddivkzj49bf4ztbxbh32b"
+  },
+  "pools": [
+    {
+      "address": "GFdaLk6Vo7QNbsZTKitJBUXPWi7JaxLdZhuMfgFQXFW7",
+      "dex": "meteora-damm-v2",
+      "name": "Kimchi / SOL",
+      "reserveUsd": 0.1179,
+      "baseTokenAddress": "1dJGRNVBm6cvuPECu6a3k4JgTqUDCVSXQsuUXrhrzgR",
+      "createdAt": "2026-11-29T20:10:19Z"
+    },
+    {
+      "address": "AkJ38ozYr6j5mGBnq7k94DEPjTRv8go8PicumfLN53Da",
+      "dex": "pumpswap",
+      "name": "Kimchi / SOL",
+      "reserveUsd": 0.00040368485820039,
+      "baseTokenAddress": "1dJGRNVBm6cvuPECu6a3k4JgTqUDCVSXQsuUXrhrzgR",
+      "createdAt": "2026-11-29T20:10:25Z"
+    },
+    {
+      "address": "6jx5Q41QLsbheY6BbSsf55jFmQJSw2Cfmgkviy54SFXF",
+      "dex": "meteora-dbc",
+      "name": "Kimchi / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "1dJGRNVBm6cvuPECu6a3k4JgTqUDCVSXQsuUXrhrzgR",
+      "createdAt": "2026-11-29T20:10:19Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

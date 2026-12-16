@@ -1,0 +1,38 @@
+{
+  "address": "HEz6PS8v81JtPKihqvLoh1Ex9zEEbFtCUDVHs23zpump",
+  "kind": "token",
+  "mint": "HEz6PS8v81JtPKihqvLoh1Ex9zEEbFtCUDVHs23zpump",
+  "meta": {
+    "address": "HEz6PS8v81JtPKihqvLoh1Ex9zEEbFtCUDVHs23zpump",
+    "name": "Pigger",
+    "symbol": "Pigger",
+    "imageUrl": "https://assets.geckoterminal.com/c35ctivnweosikjyaxl2wroc7d85"
+  },
+  "pools": [
+    {
+      "address": "5NLWrpTzphdu51nkiyfFtAVFEbgwiYAwTutMMxHMRank",
+      "dex": "pumpswap",
+      "name": "Pigger / SOL",
+      "reserveUsd": 3052.377,
+      "baseTokenAddress": "HEz6PS8v81JtPKihqvLoh1Ex9zEEbFtCUDVHs23zpump",
+      "createdAt": "2026-12-15T22:17:10Z"
+    },
+    {
+      "address": "3Evgp9tbRp878yXzVpbaZSNVyD9xbq6fyS9GaEfvStLD",
+      "dex": "pump-fun",
+      "name": "Anthropig / Pigger",
+      "reserveUsd": 369.7633,
+      "baseTokenAddress": "DVY5FYZ4voPh7U31y5a3Amyfpdcjnr2a5pBZj329pump",
+      "createdAt": "2026-12-15T23:57:03Z"
+    },
+    {
+      "address": "9MAYwXXWYcqoYCryCitEL826UNP7LZAjBbx6a1KEkGTG",
+      "dex": "pump-fun",
+      "name": "Pigger / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HEz6PS8v81JtPKihqvLoh1Ex9zEEbFtCUDVHs23zpump",
+      "createdAt": "2026-12-15T21:23:50Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "91QMBp6GNEfMmDg2VWH7iWkyUSpePRkdhc44W7oapump",
+  "kind": "token",
+  "mint": "91QMBp6GNEfMmDg2VWH7iWkyUSpePRkdhc44W7oapump",
+  "meta": {
+    "address": "91QMBp6GNEfMmDg2VWH7iWkyUSpePRkdhc44W7oapump",
+    "name": "Anukoon Skywulkur",
+    "symbol": "ANUKOON",
+    "imageUrl": "https://assets.geckoterminal.com/qmiqxow1xobhrfbsb77xgx9hs1xx"
+  },
+  "pools": [
+    {
+      "address": "2NWNR8yrSKS1y1TQXbbyzfCYoXarFryJMNWcyEj8Vh58",
+      "dex": "pumpswap",
+      "name": "ANUKOON / SOL",
+      "reserveUsd": 1406.433,
+      "baseTokenAddress": "91QMBp6GNEfMmDg2VWH7iWkyUSpePRkdhc44W7oapump",
+      "createdAt": "2026-11-02T02:01:20Z"
+    },
+    {
+      "address": "6ceQWcCrutdUKLsHPB2UqZbbzE1oaW9SLv4N1TkEdc1T",
+      "dex": "pump-fun",
+      "name": "ANUKOON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "91QMBp6GNEfMmDg2VWH7iWkyUSpePRkdhc44W7oapump",
+      "createdAt": "2026-11-02T02:01:20Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

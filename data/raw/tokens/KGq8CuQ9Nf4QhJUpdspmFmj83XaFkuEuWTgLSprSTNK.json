@@ -1,0 +1,38 @@
+{
+  "address": "KGq8CuQ9Nf4QhJUpdspmFmj83XaFkuEuWTgLSprSTNK",
+  "kind": "token",
+  "mint": "KGq8CuQ9Nf4QhJUpdspmFmj83XaFkuEuWTgLSprSTNK",
+  "meta": {
+    "address": "KGq8CuQ9Nf4QhJUpdspmFmj83XaFkuEuWTgLSprSTNK",
+    "name": "Community Coin",
+    "symbol": "COMMUNITY",
+    "imageUrl": "https://assets.geckoterminal.com/7129ldq1dg65uz0q2i758levxecg"
+  },
+  "pools": [
+    {
+      "address": "7YnoEAY6mDCnL9j5a9PTd3pm3BNVrRUdVFUmqKY1Ge6s",
+      "dex": "raydium",
+      "name": "COMMUNITY / STONK",
+      "reserveUsd": 3437.0749,
+      "baseTokenAddress": "KGq8CuQ9Nf4QhJUpdspmFmj83XaFkuEuWTgLSprSTNK",
+      "createdAt": "2026-12-02T17:52:57Z"
+    },
+    {
+      "address": "DpecMqFHdtDyfWZFh4XK6G3eHpD2iWXbaruqVW717eZg",
+      "dex": "meteora-damm-v2",
+      "name": "COMMUNITY / SOL",
+      "reserveUsd": 5.09245128777687e-7,
+      "baseTokenAddress": "KGq8CuQ9Nf4QhJUpdspmFmj83XaFkuEuWTgLSprSTNK",
+      "createdAt": "2026-12-02T18:33:19Z"
+    },
+    {
+      "address": "J7j7X9JPTZzJ9LHTcGiZNKuzC3NcXh1wUYn7B5Bsgbb6",
+      "dex": "raydium-launchlab",
+      "name": "COMMUNITY / STONK",
+      "reserveUsd": 0,
+      "baseTokenAddress": "KGq8CuQ9Nf4QhJUpdspmFmj83XaFkuEuWTgLSprSTNK",
+      "createdAt": "2026-12-02T16:55:56Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

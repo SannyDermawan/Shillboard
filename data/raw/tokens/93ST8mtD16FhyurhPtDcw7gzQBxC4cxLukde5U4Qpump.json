@@ -10,13 +10,21 @@
   },
   "pools": [
     {
+      "address": "59ACxLGZjJktqWqLptJ1MFD6MF7qsfCkDrNo46UFAwAS",
+      "dex": "pumpswap",
+      "name": "JokeBear / SOL",
+      "reserveUsd": 14359.9609,
+      "baseTokenAddress": "93ST8mtD16FhyurhPtDcw7gzQBxC4cxLukde5U4Qpump",
+      "createdAt": "2026-12-15T20:51:34Z"
+    },
+    {
       "address": "8hKFf1Ec1EBmVFfLnNaDEt3RJgVAcAFA6phrrBBdFMBW",
       "dex": "pump-fun",
       "name": "JokeBear / SOL",
-      "reserveUsd": 4680.7977,
+      "reserveUsd": 0,
       "baseTokenAddress": "93ST8mtD16FhyurhPtDcw7gzQBxC4cxLukde5U4Qpump",
       "createdAt": "2026-12-11T03:03:25Z"
     }
   ],
-  "checkedAt": 1797366290
+  "checkedAt": 1797424269
 }

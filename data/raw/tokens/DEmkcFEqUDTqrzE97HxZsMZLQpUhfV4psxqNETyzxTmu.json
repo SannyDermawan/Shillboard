@@ -1,0 +1,38 @@
+{
+  "address": "DEmkcFEqUDTqrzE97HxZsMZLQpUhfV4psxqNETyzxTmu",
+  "kind": "token",
+  "mint": "DEmkcFEqUDTqrzE97HxZsMZLQpUhfV4psxqNETyzxTmu",
+  "meta": {
+    "address": "DEmkcFEqUDTqrzE97HxZsMZLQpUhfV4psxqNETyzxTmu",
+    "name": "Kidmas",
+    "symbol": "KIDMAS",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "6yvEtVW214MWwF2mDp51LBryssacMMsg6t5CaefJDmrg",
+      "dex": "pumpswap",
+      "name": "KIDMAS / SOL",
+      "reserveUsd": 0.0461186658119785,
+      "baseTokenAddress": "DEmkcFEqUDTqrzE97HxZsMZLQpUhfV4psxqNETyzxTmu",
+      "createdAt": "2026-11-30T01:10:01Z"
+    },
+    {
+      "address": "FTJAr4iHJFLmXftjFyaqVuPu4P15pRphPuyhE9dUrawT",
+      "dex": "meteora-damm-v2",
+      "name": "KIDMAS / SOL",
+      "reserveUsd": 0.0217,
+      "baseTokenAddress": "DEmkcFEqUDTqrzE97HxZsMZLQpUhfV4psxqNETyzxTmu",
+      "createdAt": "2026-11-30T01:10:01Z"
+    },
+    {
+      "address": "EUZsmyyNCvro1wwHCMre5B3ShfZoMHNPt4MNGz7guCUb",
+      "dex": "meteora-dbc",
+      "name": "KIDMAS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DEmkcFEqUDTqrzE97HxZsMZLQpUhfV4psxqNETyzxTmu",
+      "createdAt": "2026-11-30T01:10:01Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

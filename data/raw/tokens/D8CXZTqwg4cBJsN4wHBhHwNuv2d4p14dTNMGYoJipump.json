@@ -1,0 +1,30 @@
+{
+  "address": "D8CXZTqwg4cBJsN4wHBhHwNuv2d4p14dTNMGYoJipump",
+  "kind": "token",
+  "mint": "D8CXZTqwg4cBJsN4wHBhHwNuv2d4p14dTNMGYoJipump",
+  "meta": {
+    "address": "D8CXZTqwg4cBJsN4wHBhHwNuv2d4p14dTNMGYoJipump",
+    "name": "Reginald",
+    "symbol": "Reggie",
+    "imageUrl": "https://assets.geckoterminal.com/sgjd5va1gsopqkfif4zahjfiukwi"
+  },
+  "pools": [
+    {
+      "address": "6ZwgUeLENqQ8yuathmvUY6wVQtaZpjDGym3jrc4AARR5",
+      "dex": "pumpswap",
+      "name": "Reggie / SOL",
+      "reserveUsd": 1144.9375,
+      "baseTokenAddress": "D8CXZTqwg4cBJsN4wHBhHwNuv2d4p14dTNMGYoJipump",
+      "createdAt": "2026-12-01T22:22:15Z"
+    },
+    {
+      "address": "AGCLU1k547K27ATSeR1FNyHbhDw5TBKckh3oPPBfTNYd",
+      "dex": "pump-fun",
+      "name": "Reggie / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "D8CXZTqwg4cBJsN4wHBhHwNuv2d4p14dTNMGYoJipump",
+      "createdAt": "2026-12-01T22:19:52Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

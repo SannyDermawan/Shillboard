@@ -1,0 +1,30 @@
+{
+  "address": "6KCWfcpUDFKutmVGbV9DvBZbHRasXG8Rwa1RHoa4pump",
+  "kind": "token",
+  "mint": "6KCWfcpUDFKutmVGbV9DvBZbHRasXG8Rwa1RHoa4pump",
+  "meta": {
+    "address": "6KCWfcpUDFKutmVGbV9DvBZbHRasXG8Rwa1RHoa4pump",
+    "name": "Normie",
+    "symbol": "Normie",
+    "imageUrl": "https://assets.geckoterminal.com/2jwsmzkljprejft124z0ywnooukg"
+  },
+  "pools": [
+    {
+      "address": "DcP9fJv3GEk71j2JqVB6B87g71ZHhLeDbwMVBQkZvYx5",
+      "dex": "pumpswap",
+      "name": "Normie / SOL",
+      "reserveUsd": 1909.1302,
+      "baseTokenAddress": "6KCWfcpUDFKutmVGbV9DvBZbHRasXG8Rwa1RHoa4pump",
+      "createdAt": "2026-11-03T00:22:14Z"
+    },
+    {
+      "address": "DmVhJ2CvWDghBYhRCbPPc7axXGRHTNmPaSYCb59RQu3x",
+      "dex": "pump-fun",
+      "name": "Normie / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6KCWfcpUDFKutmVGbV9DvBZbHRasXG8Rwa1RHoa4pump",
+      "createdAt": "2026-11-03T00:16:13Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

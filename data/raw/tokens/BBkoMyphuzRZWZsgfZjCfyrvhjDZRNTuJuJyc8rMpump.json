@@ -1,0 +1,30 @@
+{
+  "address": "BBkoMyphuzRZWZsgfZjCfyrvhjDZRNTuJuJyc8rMpump",
+  "kind": "token",
+  "mint": "BBkoMyphuzRZWZsgfZjCfyrvhjDZRNTuJuJyc8rMpump",
+  "meta": {
+    "address": "BBkoMyphuzRZWZsgfZjCfyrvhjDZRNTuJuJyc8rMpump",
+    "name": "ALFRED",
+    "symbol": "ALFRED",
+    "imageUrl": "https://assets.geckoterminal.com/1ku0rk0rvas2azo6jtus6aju2atv"
+  },
+  "pools": [
+    {
+      "address": "3qP6Gsafs2ocMLjzpPQudS7hjv55BfA6AryYDH4SF6m5",
+      "dex": "pumpswap",
+      "name": "ALFRED / SOL",
+      "reserveUsd": 1107.9348,
+      "baseTokenAddress": "BBkoMyphuzRZWZsgfZjCfyrvhjDZRNTuJuJyc8rMpump",
+      "createdAt": "2026-12-01T17:19:01Z"
+    },
+    {
+      "address": "972xaZF49W92saCh9fD8U8HGLvA8HKL5AQbAVtVoQNVQ",
+      "dex": "pump-fun",
+      "name": "ALFRED / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BBkoMyphuzRZWZsgfZjCfyrvhjDZRNTuJuJyc8rMpump",
+      "createdAt": "2026-12-01T17:15:55Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

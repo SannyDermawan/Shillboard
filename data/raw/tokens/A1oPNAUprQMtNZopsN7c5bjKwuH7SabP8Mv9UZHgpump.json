@@ -1,0 +1,30 @@
+{
+  "address": "A1oPNAUprQMtNZopsN7c5bjKwuH7SabP8Mv9UZHgpump",
+  "kind": "token",
+  "mint": "A1oPNAUprQMtNZopsN7c5bjKwuH7SabP8Mv9UZHgpump",
+  "meta": {
+    "address": "A1oPNAUprQMtNZopsN7c5bjKwuH7SabP8Mv9UZHgpump",
+    "name": "moss",
+    "symbol": "moss",
+    "imageUrl": "https://assets.geckoterminal.com/zr8hor8xkhcxbor0ukp3udb15epc"
+  },
+  "pools": [
+    {
+      "address": "AtaRJc3p4u65y5kY62yepbyWT7D2ZQqayJCZDW7kYg4L",
+      "dex": "pumpswap",
+      "name": "moss / SOL",
+      "reserveUsd": 1188.3695,
+      "baseTokenAddress": "A1oPNAUprQMtNZopsN7c5bjKwuH7SabP8Mv9UZHgpump",
+      "createdAt": "2026-12-03T02:10:25Z"
+    },
+    {
+      "address": "HmPH47jFRdSy4EvYEctJFKLUMq1wsCUpbkkA6YgnfYnb",
+      "dex": "pump-fun",
+      "name": "moss / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "A1oPNAUprQMtNZopsN7c5bjKwuH7SabP8Mv9UZHgpump",
+      "createdAt": "2026-12-03T02:01:08Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

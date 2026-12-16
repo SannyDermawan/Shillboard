@@ -1,0 +1,30 @@
+{
+  "address": "91Xo3cipjtJYinUhouLPZ5ijhG1uodZVWWvhWT97pump",
+  "kind": "token",
+  "mint": "91Xo3cipjtJYinUhouLPZ5ijhG1uodZVWWvhWT97pump",
+  "meta": {
+    "address": "91Xo3cipjtJYinUhouLPZ5ijhG1uodZVWWvhWT97pump",
+    "name": "Ur BTC Is Safe",
+    "symbol": "SAFEBTC",
+    "imageUrl": "https://assets.geckoterminal.com/g2818rw0zhh225byxhlr5ahzgf71"
+  },
+  "pools": [
+    {
+      "address": "6S4Y7XajZ1ULA12Y3nQkBwz7Qgq3Za9h4CuFqKyW9Qs9",
+      "dex": "pumpswap",
+      "name": "SAFEBTC / SOL",
+      "reserveUsd": 1273.3708,
+      "baseTokenAddress": "91Xo3cipjtJYinUhouLPZ5ijhG1uodZVWWvhWT97pump",
+      "createdAt": "2026-12-03T15:11:42Z"
+    },
+    {
+      "address": "Bcsr8KF9Kw8EjakZ1YB65SynvxiiJUciNEV7BdqX6kTW",
+      "dex": "pump-fun",
+      "name": "SAFEBTC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "91Xo3cipjtJYinUhouLPZ5ijhG1uodZVWWvhWT97pump",
+      "createdAt": "2026-12-03T08:09:22Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

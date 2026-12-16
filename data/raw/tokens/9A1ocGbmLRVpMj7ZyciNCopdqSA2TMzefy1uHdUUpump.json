@@ -1,0 +1,30 @@
+{
+  "address": "9A1ocGbmLRVpMj7ZyciNCopdqSA2TMzefy1uHdUUpump",
+  "kind": "token",
+  "mint": "9A1ocGbmLRVpMj7ZyciNCopdqSA2TMzefy1uHdUUpump",
+  "meta": {
+    "address": "9A1ocGbmLRVpMj7ZyciNCopdqSA2TMzefy1uHdUUpump",
+    "name": "Flipside Perps",
+    "symbol": "Flipside",
+    "imageUrl": "https://assets.geckoterminal.com/6aann0o9ju7h43kbr2ymlv9sdqi1"
+  },
+  "pools": [
+    {
+      "address": "6oCdMfTwSuMmRfmXvpH3RShTZKieSmtdCqfkqxEXjP5d",
+      "dex": "pumpswap",
+      "name": "Flipside / SOL",
+      "reserveUsd": 1557.3157,
+      "baseTokenAddress": "9A1ocGbmLRVpMj7ZyciNCopdqSA2TMzefy1uHdUUpump",
+      "createdAt": "2026-12-15T22:34:44Z"
+    },
+    {
+      "address": "FJcxHnBNt3Ktsrhpa5Lyq5BXuijgWh2o8N5pp8bTGHSh",
+      "dex": "pump-fun",
+      "name": "Flipside / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9A1ocGbmLRVpMj7ZyciNCopdqSA2TMzefy1uHdUUpump",
+      "createdAt": "2026-12-15T22:09:23Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

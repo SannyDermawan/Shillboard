@@ -1,0 +1,38 @@
+{
+  "address": "Dx5g7Qh1994QYyyEdCdzHepPc7q6GC7T7nrh2swppump",
+  "kind": "token",
+  "mint": "Dx5g7Qh1994QYyyEdCdzHepPc7q6GC7T7nrh2swppump",
+  "meta": {
+    "address": "Dx5g7Qh1994QYyyEdCdzHepPc7q6GC7T7nrh2swppump",
+    "name": "Academic Research Skill",
+    "symbol": "ARS",
+    "imageUrl": "https://assets.geckoterminal.com/lcbwzvnnf7ns173l8isskx5s59eq"
+  },
+  "pools": [
+    {
+      "address": "GmUXxR4TKMFiMp4UNpY7V9k9xeYKXJpYpVqxgC3YtWeF",
+      "dex": "pumpswap",
+      "name": "ARS / SOL",
+      "reserveUsd": 1172.9971,
+      "baseTokenAddress": "Dx5g7Qh1994QYyyEdCdzHepPc7q6GC7T7nrh2swppump",
+      "createdAt": "2026-12-02T13:43:08Z"
+    },
+    {
+      "address": "DX2GVn9KbtiS6Z2PtuLD26bctApJq3oXpm5RRidoD5Ed",
+      "dex": "pump-fun",
+      "name": "ACAT / ARS",
+      "reserveUsd": 103.2476,
+      "baseTokenAddress": "81299fV8v6HQUmGpL5i5CTzd5GXuWVW6SgrRbohpump",
+      "createdAt": "2026-12-02T13:32:45Z"
+    },
+    {
+      "address": "6VXLC5ngWB9u5vX4G8SRFsJLBJRaYYCrCfiuWGrAQ8gn",
+      "dex": "pump-fun",
+      "name": "ARS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Dx5g7Qh1994QYyyEdCdzHepPc7q6GC7T7nrh2swppump",
+      "createdAt": "2026-12-02T13:06:23Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

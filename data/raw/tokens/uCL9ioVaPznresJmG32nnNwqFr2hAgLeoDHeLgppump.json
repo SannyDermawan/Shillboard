@@ -1,0 +1,38 @@
+{
+  "address": "uCL9ioVaPznresJmG32nnNwqFr2hAgLeoDHeLgppump",
+  "kind": "token",
+  "mint": "uCL9ioVaPznresJmG32nnNwqFr2hAgLeoDHeLgppump",
+  "meta": {
+    "address": "uCL9ioVaPznresJmG32nnNwqFr2hAgLeoDHeLgppump",
+    "name": "Slopcoin",
+    "symbol": "SLOPCOIN",
+    "imageUrl": "https://assets.geckoterminal.com/61m2rgu7ugyl1cgvzwen2luklbx0"
+  },
+  "pools": [
+    {
+      "address": "FCJBtdi6bnAbTFkn8tfpwn2x8dTxtNXpiFzGKEFycQzd",
+      "dex": "pumpswap",
+      "name": "SLOPCOIN / SOL",
+      "reserveUsd": 2149.0549,
+      "baseTokenAddress": "uCL9ioVaPznresJmG32nnNwqFr2hAgLeoDHeLgppump",
+      "createdAt": "2026-12-04T00:22:01Z"
+    },
+    {
+      "address": "CVaF4VufBMthRaPK71zuFd5nX6tvmA7q1HW6VfzDyij4",
+      "dex": "meteora-damm-v2",
+      "name": "SLOPCOIN / SOL",
+      "reserveUsd": 6.12941635387844e-7,
+      "baseTokenAddress": "uCL9ioVaPznresJmG32nnNwqFr2hAgLeoDHeLgppump",
+      "createdAt": "2026-12-04T00:22:12Z"
+    },
+    {
+      "address": "7LqC3EMmcVjJ3gqgfBQ9aM3SZfiFGBMqtqmgLLudBbnZ",
+      "dex": "pump-fun",
+      "name": "SLOPCOIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "uCL9ioVaPznresJmG32nnNwqFr2hAgLeoDHeLgppump",
+      "createdAt": "2026-12-04T00:20:51Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

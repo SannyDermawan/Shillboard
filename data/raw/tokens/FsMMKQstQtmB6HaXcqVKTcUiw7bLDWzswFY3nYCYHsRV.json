@@ -1,0 +1,30 @@
+{
+  "address": "FsMMKQstQtmB6HaXcqVKTcUiw7bLDWzswFY3nYCYHsRV",
+  "kind": "token",
+  "mint": "FsMMKQstQtmB6HaXcqVKTcUiw7bLDWzswFY3nYCYHsRV",
+  "meta": {
+    "address": "FsMMKQstQtmB6HaXcqVKTcUiw7bLDWzswFY3nYCYHsRV",
+    "name": "MARSCOIN",
+    "symbol": "MARSCOIN",
+    "imageUrl": "https://assets.geckoterminal.com/ha7pw8clrzl1dt4ox1nx0fxppffh"
+  },
+  "pools": [
+    {
+      "address": "HMsP9NAoMC3RF15dYZci6sdeJ5jWAJecLWcwxBVQiG2j",
+      "dex": "meteora-damm-v2",
+      "name": "MARSCOIN / SOL",
+      "reserveUsd": 0.00000192513711455778,
+      "baseTokenAddress": "FsMMKQstQtmB6HaXcqVKTcUiw7bLDWzswFY3nYCYHsRV",
+      "createdAt": "2026-12-03T02:43:10Z"
+    },
+    {
+      "address": "987o7QX8pWixfVXmanWus6iPmFAau6L2AwxcGs9D6h11",
+      "dex": "stonkfun",
+      "name": "MARSCOIN / TERMINUS",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FsMMKQstQtmB6HaXcqVKTcUiw7bLDWzswFY3nYCYHsRV",
+      "createdAt": "2026-12-03T02:23:30Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

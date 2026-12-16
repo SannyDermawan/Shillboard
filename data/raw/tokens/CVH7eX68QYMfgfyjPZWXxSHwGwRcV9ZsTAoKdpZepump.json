@@ -1,0 +1,46 @@
+{
+  "address": "CVH7eX68QYMfgfyjPZWXxSHwGwRcV9ZsTAoKdpZepump",
+  "kind": "token",
+  "mint": "CVH7eX68QYMfgfyjPZWXxSHwGwRcV9ZsTAoKdpZepump",
+  "meta": {
+    "address": "CVH7eX68QYMfgfyjPZWXxSHwGwRcV9ZsTAoKdpZepump",
+    "name": "The Wallet",
+    "symbol": "Wallet",
+    "imageUrl": "https://assets.geckoterminal.com/u9pxbs4cd93p3i3skr3utlilunx8"
+  },
+  "pools": [
+    {
+      "address": "FMDwnakipozN5nUTZ1XvwaZMqrNqApgV9CZXkwQDdBW7",
+      "dex": "pumpswap",
+      "name": "Wallet / SOL",
+      "reserveUsd": 1222.0906,
+      "baseTokenAddress": "CVH7eX68QYMfgfyjPZWXxSHwGwRcV9ZsTAoKdpZepump",
+      "createdAt": "2026-11-30T03:56:19Z"
+    },
+    {
+      "address": "6g298bnGwusJN8DaEBZqP5kw1VXgJw4r2sEENkQrfDEj",
+      "dex": "pump-fun",
+      "name": "Motion / Wallet",
+      "reserveUsd": 222.5097,
+      "baseTokenAddress": "F7YnRhP9Bn6oqWDa5GZ2kAMmPEvoUzgQ6FiioNDgpump",
+      "createdAt": "2026-11-30T04:36:39Z"
+    },
+    {
+      "address": "Hi52QfPiP5bA5vV54RzsMKkke3KW71w9J693e5HPQ3ej",
+      "dex": "pump-fun",
+      "name": "KOL / Wallet",
+      "reserveUsd": 40.1723,
+      "baseTokenAddress": "DVVqHHoGKxsjpC4DieLx7KyLcGSVNf6KCa5frD4Qpump",
+      "createdAt": "2026-11-30T03:49:20Z"
+    },
+    {
+      "address": "HPcz7FB6Nq54aYx7HxHUqcyqFByLXNgwDRWUWdCRCijW",
+      "dex": "pump-fun",
+      "name": "Wallet / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CVH7eX68QYMfgfyjPZWXxSHwGwRcV9ZsTAoKdpZepump",
+      "createdAt": "2026-11-30T03:23:18Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

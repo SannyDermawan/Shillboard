@@ -1,0 +1,30 @@
+{
+  "address": "EZZ4WS7XXKgWP2btL2iTjHz4of9PT16tCDMd1LTCpump",
+  "kind": "token",
+  "mint": "EZZ4WS7XXKgWP2btL2iTjHz4of9PT16tCDMd1LTCpump",
+  "meta": {
+    "address": "EZZ4WS7XXKgWP2btL2iTjHz4of9PT16tCDMd1LTCpump",
+    "name": "AnakinCore",
+    "symbol": "ANAKINCORE",
+    "imageUrl": "https://assets.geckoterminal.com/5z14jinal4wpt4qg9j08blx7afrd"
+  },
+  "pools": [
+    {
+      "address": "82vKvkcN3qgVZVfr6Au66uA4ZJqLQa4VLzDZJsHYMi21",
+      "dex": "pumpswap",
+      "name": "ANAKINCORE / SOL",
+      "reserveUsd": 1466.561,
+      "baseTokenAddress": "EZZ4WS7XXKgWP2btL2iTjHz4of9PT16tCDMd1LTCpump",
+      "createdAt": "2026-11-01T21:36:55Z"
+    },
+    {
+      "address": "JD5TDrvG4pyEdcBTioSBhVRB7tHfisJK3zasZeRqTvHE",
+      "dex": "pump-fun",
+      "name": "ANAKINCORE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EZZ4WS7XXKgWP2btL2iTjHz4of9PT16tCDMd1LTCpump",
+      "createdAt": "2026-11-01T21:36:55Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

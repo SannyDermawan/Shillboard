@@ -1,0 +1,46 @@
+{
+  "address": "5kCcoN8Xy2tPWEYi7pGLCxym5kmh3znMT3odrhWvpump",
+  "kind": "token",
+  "mint": "5kCcoN8Xy2tPWEYi7pGLCxym5kmh3znMT3odrhWvpump",
+  "meta": {
+    "address": "5kCcoN8Xy2tPWEYi7pGLCxym5kmh3znMT3odrhWvpump",
+    "name": "Halloween Trump",
+    "symbol": "HALLOWTRUMP",
+    "imageUrl": "https://assets.geckoterminal.com/pgmt8syow9eys0e9vq72rz6gueoe"
+  },
+  "pools": [
+    {
+      "address": "9o7tBApJGWonbDuXGuob4vnvmySCYv6RpTdH8W7fj2Ff",
+      "dex": "pump-fun",
+      "name": "BABYTRUMP / HALLOWTRUMP",
+      "reserveUsd": 1468.0601,
+      "baseTokenAddress": "BabYX3JR6acHDBKzHKZCwVQbxEoep5qPYnNqzoWRk2Th",
+      "createdAt": "2026-10-31T15:51:21Z"
+    },
+    {
+      "address": "9111G7UtxiTnSWAcpeTcjLtmXQiKZeBx3dfrrcrGJeuS",
+      "dex": "pumpswap",
+      "name": "HALLOWTRUMP / SOL",
+      "reserveUsd": 1407.4458,
+      "baseTokenAddress": "5kCcoN8Xy2tPWEYi7pGLCxym5kmh3znMT3odrhWvpump",
+      "createdAt": "2026-10-31T15:45:41Z"
+    },
+    {
+      "address": "DdLaB5rzUy4eQ4NHRVuuHryBzg5sfN5L4yiod69H7cLP",
+      "dex": "pump-fun",
+      "name": "TRUMPFAUCET / HALLOWTRUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FAucKk7d47dto5YfKZXWBQpgjt92aNDrkUCmjDbMAz5P",
+      "createdAt": "2026-10-31T15:50:34Z"
+    },
+    {
+      "address": "Btd2VBmfVWMRdUeW6tYvkeXprAC7AUmgidPVg3jUCu8F",
+      "dex": "pump-fun",
+      "name": "HALLOWTRUMP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5kCcoN8Xy2tPWEYi7pGLCxym5kmh3znMT3odrhWvpump",
+      "createdAt": "2026-10-31T15:45:41Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

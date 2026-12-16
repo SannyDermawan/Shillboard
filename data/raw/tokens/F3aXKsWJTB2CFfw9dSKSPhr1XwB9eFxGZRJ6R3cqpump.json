@@ -1,0 +1,30 @@
+{
+  "address": "F3aXKsWJTB2CFfw9dSKSPhr1XwB9eFxGZRJ6R3cqpump",
+  "kind": "token",
+  "mint": "F3aXKsWJTB2CFfw9dSKSPhr1XwB9eFxGZRJ6R3cqpump",
+  "meta": {
+    "address": "F3aXKsWJTB2CFfw9dSKSPhr1XwB9eFxGZRJ6R3cqpump",
+    "name": "The Hero",
+    "symbol": "ERIC",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "AuwF8UX6t2FytiUvwPkxA7cenBfd4R7wEj31K75mvyKz",
+      "dex": "pumpswap",
+      "name": "ERIC / SOL",
+      "reserveUsd": 1086.1583,
+      "baseTokenAddress": "F3aXKsWJTB2CFfw9dSKSPhr1XwB9eFxGZRJ6R3cqpump",
+      "createdAt": "2026-12-02T15:16:06Z"
+    },
+    {
+      "address": "A1HpYRDWpaxx2NcsfyYtitn25mYGzcBzJpVdPm5tpAyN",
+      "dex": "pump-fun",
+      "name": "ERIC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F3aXKsWJTB2CFfw9dSKSPhr1XwB9eFxGZRJ6R3cqpump",
+      "createdAt": "2026-12-02T15:11:31Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "2WVN5SpEPCc43msHG9j9bpBTxcQHx3A81NyAEaXfpump",
+  "kind": "token",
+  "mint": "2WVN5SpEPCc43msHG9j9bpBTxcQHx3A81NyAEaXfpump",
+  "meta": {
+    "address": "2WVN5SpEPCc43msHG9j9bpBTxcQHx3A81NyAEaXfpump",
+    "name": "BITCOIN",
+    "symbol": "BC",
+    "imageUrl": "https://assets.geckoterminal.com/vacf1kv4fso0gdknqr9ce10or5i6"
+  },
+  "pools": [
+    {
+      "address": "DEXML3yJzG5H2n7gjJqrXh17qqfPgtsBfaQbyntRswYv",
+      "dex": "pumpswap",
+      "name": "BC / SOL",
+      "reserveUsd": 1745.2183,
+      "baseTokenAddress": "2WVN5SpEPCc43msHG9j9bpBTxcQHx3A81NyAEaXfpump",
+      "createdAt": "2026-11-02T11:40:32Z"
+    },
+    {
+      "address": "GJwxNhj3D5qVYLC9Cnqx1Qa2J8JXhSxvF4bpgpLJyigg",
+      "dex": "pump-fun",
+      "name": "BC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2WVN5SpEPCc43msHG9j9bpBTxcQHx3A81NyAEaXfpump",
+      "createdAt": "2026-11-02T11:40:32Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "HjkX6rLUAsiKYZ1hwkD4TV1bsEoXgkSjVTF4gHSmpump",
+  "kind": "token",
+  "mint": "HjkX6rLUAsiKYZ1hwkD4TV1bsEoXgkSjVTF4gHSmpump",
+  "meta": {
+    "address": "HjkX6rLUAsiKYZ1hwkD4TV1bsEoXgkSjVTF4gHSmpump",
+    "name": "Jiff Pom",
+    "symbol": "JIFFPOM",
+    "imageUrl": "https://assets.geckoterminal.com/33htaypsi7h7izsikzfq91ttn9gd"
+  },
+  "pools": [
+    {
+      "address": "ATbyCe9Lkse8Kk7Du6ZykM3ZAZgNGniEL785xxcDeAgh",
+      "dex": "pumpswap",
+      "name": "JIFFPOM / SOL",
+      "reserveUsd": 1410.3334,
+      "baseTokenAddress": "HjkX6rLUAsiKYZ1hwkD4TV1bsEoXgkSjVTF4gHSmpump",
+      "createdAt": "2026-11-03T14:31:52Z"
+    },
+    {
+      "address": "5xTbZeHaGJtfJFVMMNhVAfSF2DBEDuYwKaeiowXSK5DF",
+      "dex": "pump-fun",
+      "name": "JIFFPOM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HjkX6rLUAsiKYZ1hwkD4TV1bsEoXgkSjVTF4gHSmpump",
+      "createdAt": "2026-11-03T14:31:52Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "9FCspz9xbKrW43YDL9ubKD1mweiLV8ToZWUvPDszpump",
+  "kind": "token",
+  "mint": "9FCspz9xbKrW43YDL9ubKD1mweiLV8ToZWUvPDszpump",
+  "meta": {
+    "address": "9FCspz9xbKrW43YDL9ubKD1mweiLV8ToZWUvPDszpump",
+    "name": "Rankd",
+    "symbol": "RANKD",
+    "imageUrl": "https://assets.geckoterminal.com/8ra05cpzlelqmf7w2ltdeooediqo"
+  },
+  "pools": [
+    {
+      "address": "8K5JqvHV9uVQozWT8RadkugqhJa5XM9qTgXiD6tDuLfq",
+      "dex": "pumpswap",
+      "name": "RANKD / SOL",
+      "reserveUsd": 1257.4018,
+      "baseTokenAddress": "9FCspz9xbKrW43YDL9ubKD1mweiLV8ToZWUvPDszpump",
+      "createdAt": "2026-12-16T01:39:53Z"
+    },
+    {
+      "address": "DDJ7CBUE7u1Y7m5YkkCdzCJxjbDFfi19t88mqsrKMNfD",
+      "dex": "pump-fun",
+      "name": "RANKD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9FCspz9xbKrW43YDL9ubKD1mweiLV8ToZWUvPDszpump",
+      "createdAt": "2026-12-16T01:36:37Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

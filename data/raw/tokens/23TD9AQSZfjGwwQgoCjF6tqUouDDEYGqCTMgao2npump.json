@@ -1,0 +1,38 @@
+{
+  "address": "23TD9AQSZfjGwwQgoCjF6tqUouDDEYGqCTMgao2npump",
+  "kind": "token",
+  "mint": "23TD9AQSZfjGwwQgoCjF6tqUouDDEYGqCTMgao2npump",
+  "meta": {
+    "address": "23TD9AQSZfjGwwQgoCjF6tqUouDDEYGqCTMgao2npump",
+    "name": "THE BITCOIN BULL",
+    "symbol": "ELON",
+    "imageUrl": "https://assets.geckoterminal.com/o91d4c3khvpszhb74011dr1kvyif"
+  },
+  "pools": [
+    {
+      "address": "74bLxfZhPt8gJJyEdBQParYNLyCjzMVBguambkcG8ykg",
+      "dex": "pumpswap",
+      "name": "ELON / SOL",
+      "reserveUsd": 1315.0229,
+      "baseTokenAddress": "23TD9AQSZfjGwwQgoCjF6tqUouDDEYGqCTMgao2npump",
+      "createdAt": "2026-12-03T22:07:31Z"
+    },
+    {
+      "address": "C1hbAeNAQyKq2nGVMbtwmBaKk158Q3AJxCA9oVG53eJc",
+      "dex": "meteora-damm-v2",
+      "name": "ELON / SOL",
+      "reserveUsd": 1.38194349203696e-7,
+      "baseTokenAddress": "23TD9AQSZfjGwwQgoCjF6tqUouDDEYGqCTMgao2npump",
+      "createdAt": "2026-12-03T22:09:11Z"
+    },
+    {
+      "address": "3BLXp9ymndhQ9TNUrmvK4w2kR785qvdnYWVFinqSCgaH",
+      "dex": "pump-fun",
+      "name": "ELON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "23TD9AQSZfjGwwQgoCjF6tqUouDDEYGqCTMgao2npump",
+      "createdAt": "2026-12-03T22:04:56Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

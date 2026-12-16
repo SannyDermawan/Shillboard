@@ -1,0 +1,30 @@
+{
+  "address": "F3bMVD5uP16mCnsNYKPALBnYkz5kRrL6uanHAgdepump",
+  "kind": "token",
+  "mint": "F3bMVD5uP16mCnsNYKPALBnYkz5kRrL6uanHAgdepump",
+  "meta": {
+    "address": "F3bMVD5uP16mCnsNYKPALBnYkz5kRrL6uanHAgdepump",
+    "name": "Maxcoin",
+    "symbol": "Max",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "8v4i2i3P86wZ31sM74jHy1X9znh2pNNAqT2xdgzBcPg",
+      "dex": "pumpswap",
+      "name": "Max / SOL",
+      "reserveUsd": 1194.522,
+      "baseTokenAddress": "F3bMVD5uP16mCnsNYKPALBnYkz5kRrL6uanHAgdepump",
+      "createdAt": "2026-11-30T21:08:20Z"
+    },
+    {
+      "address": "BXjyuW9c6ePAxfpuuH2gykR3gyZEfx7K8pNgd3C38gwG",
+      "dex": "pump-fun",
+      "name": "Max / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F3bMVD5uP16mCnsNYKPALBnYkz5kRrL6uanHAgdepump",
+      "createdAt": "2026-11-30T21:05:24Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

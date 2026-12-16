@@ -1,0 +1,30 @@
+{
+  "address": "12CPvPARfPTPqo7DnHuXjxphPAp1TPdY3Rpfgtq4pump",
+  "kind": "token",
+  "mint": "12CPvPARfPTPqo7DnHuXjxphPAp1TPdY3Rpfgtq4pump",
+  "meta": {
+    "address": "12CPvPARfPTPqo7DnHuXjxphPAp1TPdY3Rpfgtq4pump",
+    "name": "AI BUBBLE",
+    "symbol": "BUBBLE",
+    "imageUrl": "https://assets.geckoterminal.com/s8a3ld2lgdpf8lyp545tgrv2mpio"
+  },
+  "pools": [
+    {
+      "address": "FtFH7jBMRNPZ7i18BcfHsLSuDhaZRDTt1K37hyZP8dDf",
+      "dex": "pumpswap",
+      "name": "BUBBLE / SOL",
+      "reserveUsd": 1223.8837,
+      "baseTokenAddress": "12CPvPARfPTPqo7DnHuXjxphPAp1TPdY3Rpfgtq4pump",
+      "createdAt": "2026-11-30T08:28:57Z"
+    },
+    {
+      "address": "7tSKYfcbVhQwBJUnR6Jm79XVwj2d1rioFz1en4yzZtJE",
+      "dex": "pump-fun",
+      "name": "BUBBLE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "12CPvPARfPTPqo7DnHuXjxphPAp1TPdY3Rpfgtq4pump",
+      "createdAt": "2026-11-30T08:21:29Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

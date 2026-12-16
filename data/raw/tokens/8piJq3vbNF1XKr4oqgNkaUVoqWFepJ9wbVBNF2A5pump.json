@@ -1,0 +1,30 @@
+{
+  "address": "8piJq3vbNF1XKr4oqgNkaUVoqWFepJ9wbVBNF2A5pump",
+  "kind": "token",
+  "mint": "8piJq3vbNF1XKr4oqgNkaUVoqWFepJ9wbVBNF2A5pump",
+  "meta": {
+    "address": "8piJq3vbNF1XKr4oqgNkaUVoqWFepJ9wbVBNF2A5pump",
+    "name": "Morph",
+    "symbol": "Morph",
+    "imageUrl": "https://assets.geckoterminal.com/16kyfyd5dlvfuf7hu41pyk3sdreb"
+  },
+  "pools": [
+    {
+      "address": "5oNNHmCViSAzW7dJEiCJQ1R9WAWWz1VZFvK6hdzbTGNu",
+      "dex": "pump-fun",
+      "name": "Morph / SOL",
+      "reserveUsd": 7807.6234,
+      "baseTokenAddress": "8piJq3vbNF1XKr4oqgNkaUVoqWFepJ9wbVBNF2A5pump",
+      "createdAt": "2026-10-31T13:07:59Z"
+    },
+    {
+      "address": "8Kr4SYCBt5HLgxEHex73ETp1NPTpYcMqKvhzyek2are2",
+      "dex": "pumpswap",
+      "name": "Morph / SOL",
+      "reserveUsd": 1681.7894,
+      "baseTokenAddress": "8piJq3vbNF1XKr4oqgNkaUVoqWFepJ9wbVBNF2A5pump",
+      "createdAt": "2026-10-31T13:12:46Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "FN6eT74D557ik6fsdXE4LWCcmurrb5SbWqwEgFMLhvst",
+  "kind": "token",
+  "mint": "FN6eT74D557ik6fsdXE4LWCcmurrb5SbWqwEgFMLhvst",
+  "meta": {
+    "address": "FN6eT74D557ik6fsdXE4LWCcmurrb5SbWqwEgFMLhvst",
+    "name": "Harvestia",
+    "symbol": "Harvestia",
+    "imageUrl": "https://assets.geckoterminal.com/zxe0cgew8kh8w69983h4kmgvtsmt"
+  },
+  "pools": [
+    {
+      "address": "2BAFwPWp8V28ubCbv5E3y8eAss5WaPy5f8mbo7zRWjs1",
+      "dex": "pumpswap",
+      "name": "Harvestia / SOL",
+      "reserveUsd": 1324.7869,
+      "baseTokenAddress": "FN6eT74D557ik6fsdXE4LWCcmurrb5SbWqwEgFMLhvst",
+      "createdAt": "2026-12-01T19:06:02Z"
+    },
+    {
+      "address": "8hGrEx31RBKBFVKtcVnvsicQaoCySoR5WHxxbhvpb2DG",
+      "dex": "pump-fun",
+      "name": "Harvestia / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FN6eT74D557ik6fsdXE4LWCcmurrb5SbWqwEgFMLhvst",
+      "createdAt": "2026-12-01T18:59:56Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

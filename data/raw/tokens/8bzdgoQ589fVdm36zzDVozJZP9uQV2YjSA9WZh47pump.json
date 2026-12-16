@@ -1,0 +1,30 @@
+{
+  "address": "8bzdgoQ589fVdm36zzDVozJZP9uQV2YjSA9WZh47pump",
+  "kind": "token",
+  "mint": "8bzdgoQ589fVdm36zzDVozJZP9uQV2YjSA9WZh47pump",
+  "meta": {
+    "address": "8bzdgoQ589fVdm36zzDVozJZP9uQV2YjSA9WZh47pump",
+    "name": "The Singularity",
+    "symbol": "Singularity",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "Db9SmFg4nUrxPRrH6198nM6JERHg77mGBedxqXwvvTyo",
+      "dex": "pumpswap",
+      "name": "Singularity / SOL",
+      "reserveUsd": 1217.3338,
+      "baseTokenAddress": "8bzdgoQ589fVdm36zzDVozJZP9uQV2YjSA9WZh47pump",
+      "createdAt": "2026-12-02T19:40:25Z"
+    },
+    {
+      "address": "545CQbxAShH7YmBoQWoRqHWUs7mytYg22j5dCciR7AZN",
+      "dex": "pump-fun",
+      "name": "Singularity / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8bzdgoQ589fVdm36zzDVozJZP9uQV2YjSA9WZh47pump",
+      "createdAt": "2026-12-02T19:35:57Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

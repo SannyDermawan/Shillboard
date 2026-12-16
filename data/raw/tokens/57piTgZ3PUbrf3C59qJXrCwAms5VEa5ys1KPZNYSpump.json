@@ -1,0 +1,30 @@
+{
+  "address": "57piTgZ3PUbrf3C59qJXrCwAms5VEa5ys1KPZNYSpump",
+  "kind": "token",
+  "mint": "57piTgZ3PUbrf3C59qJXrCwAms5VEa5ys1KPZNYSpump",
+  "meta": {
+    "address": "57piTgZ3PUbrf3C59qJXrCwAms5VEa5ys1KPZNYSpump",
+    "name": "Regretamine",
+    "symbol": "REGRETAMINE",
+    "imageUrl": "https://assets.geckoterminal.com/08v36ii3e4tdj2om2sjdleykioge"
+  },
+  "pools": [
+    {
+      "address": "Au33G9aoGoUN3VyB6F4d7bmsGRJp6KJ2P9xxZ676bTjH",
+      "dex": "pumpswap",
+      "name": "REGRETAMINE / SOL",
+      "reserveUsd": 1479.4168,
+      "baseTokenAddress": "57piTgZ3PUbrf3C59qJXrCwAms5VEa5ys1KPZNYSpump",
+      "createdAt": "2026-11-01T13:23:43Z"
+    },
+    {
+      "address": "BqomEmQYd4j6C9h1TcmJaAeivipa2qRpAnHiMwG5cv3G",
+      "dex": "pump-fun",
+      "name": "REGRETAMINE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "57piTgZ3PUbrf3C59qJXrCwAms5VEa5ys1KPZNYSpump",
+      "createdAt": "2026-11-01T13:23:43Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

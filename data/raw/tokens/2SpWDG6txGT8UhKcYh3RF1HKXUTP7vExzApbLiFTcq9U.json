@@ -1,0 +1,38 @@
+{
+  "address": "2SpWDG6txGT8UhKcYh3RF1HKXUTP7vExzApbLiFTcq9U",
+  "kind": "token",
+  "mint": "2SpWDG6txGT8UhKcYh3RF1HKXUTP7vExzApbLiFTcq9U",
+  "meta": {
+    "address": "2SpWDG6txGT8UhKcYh3RF1HKXUTP7vExzApbLiFTcq9U",
+    "name": "Toycoin",
+    "symbol": "TOYS",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "8HzjA1t2xKMndzofbdm4rH6jPUhMEgDcv1ZzGxZohJoQ",
+      "dex": "meteora-damm-v2",
+      "name": "TOYS / SOL",
+      "reserveUsd": 0.0217,
+      "baseTokenAddress": "2SpWDG6txGT8UhKcYh3RF1HKXUTP7vExzApbLiFTcq9U",
+      "createdAt": "2026-11-30T00:41:34Z"
+    },
+    {
+      "address": "A1oRBZQaAYD6bQ2RfPcZeHtFyvyVeSR3v4TanNopJdrC",
+      "dex": "pumpswap",
+      "name": "TOYS / SOL",
+      "reserveUsd": 3.74338150387843e-7,
+      "baseTokenAddress": "2SpWDG6txGT8UhKcYh3RF1HKXUTP7vExzApbLiFTcq9U",
+      "createdAt": "2026-11-30T00:41:34Z"
+    },
+    {
+      "address": "Hb7GKQhChdbVKEYgYNbFvfXyWgy3YqryM9hqSVosjnBa",
+      "dex": "meteora-dbc",
+      "name": "TOYS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2SpWDG6txGT8UhKcYh3RF1HKXUTP7vExzApbLiFTcq9U",
+      "createdAt": "2026-11-30T00:41:34Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

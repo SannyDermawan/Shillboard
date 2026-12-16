@@ -1,0 +1,30 @@
+{
+  "address": "hfB1CTyoQRSnXKDi3CkNa5TNaWLKSUhRr3mgYHRpump",
+  "kind": "token",
+  "mint": "hfB1CTyoQRSnXKDi3CkNa5TNaWLKSUhRr3mgYHRpump",
+  "meta": {
+    "address": "hfB1CTyoQRSnXKDi3CkNa5TNaWLKSUhRr3mgYHRpump",
+    "name": "FRONKS",
+    "symbol": "FRONKS",
+    "imageUrl": "https://assets.geckoterminal.com/rxy95vveune0s4dbewm6vg92sxzt"
+  },
+  "pools": [
+    {
+      "address": "J6t82v1xqHKcB2DQ2ZQ8UfFiyyBxHYEMfbLZTQYuWeVg",
+      "dex": "pumpswap",
+      "name": "FRONKS / SOL",
+      "reserveUsd": 1118.5552,
+      "baseTokenAddress": "hfB1CTyoQRSnXKDi3CkNa5TNaWLKSUhRr3mgYHRpump",
+      "createdAt": "2026-12-15T23:20:03Z"
+    },
+    {
+      "address": "J8EuoVok1x7N7NsbWfaXVJhcoiL6RJD3KbhLmVYhHeDF",
+      "dex": "pump-fun",
+      "name": "FRONKS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "hfB1CTyoQRSnXKDi3CkNa5TNaWLKSUhRr3mgYHRpump",
+      "createdAt": "2026-12-15T23:18:36Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

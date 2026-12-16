@@ -1,0 +1,38 @@
+{
+  "address": "CkDfqTfdAioiQs2yRLpLpqpYMaRCwptFonrxKvwforeW",
+  "kind": "token",
+  "mint": "CkDfqTfdAioiQs2yRLpLpqpYMaRCwptFonrxKvwforeW",
+  "meta": {
+    "address": "CkDfqTfdAioiQs2yRLpLpqpYMaRCwptFonrxKvwforeW",
+    "name": "Quantum Coin",
+    "symbol": "QTC",
+    "imageUrl": "https://assets.geckoterminal.com/m6egmcp9zznpr4zzuves7dfvb1fh"
+  },
+  "pools": [
+    {
+      "address": "BumLyk1uh49jdSZ1q6tZugMQTWisQZMbWGSgGUVr7xyS",
+      "dex": "raydium",
+      "name": "QTC / STRK",
+      "reserveUsd": 3688.9704,
+      "baseTokenAddress": "CkDfqTfdAioiQs2yRLpLpqpYMaRCwptFonrxKvwforeW",
+      "createdAt": "2026-12-03T17:33:58Z"
+    },
+    {
+      "address": "BDfUdW9Dk9pW1xatsqdobknjntMeVcsqTpxLUZWGC1sd",
+      "dex": "meteora-damm-v2",
+      "name": "QTC / SOL",
+      "reserveUsd": 5.16652133045784e-7,
+      "baseTokenAddress": "CkDfqTfdAioiQs2yRLpLpqpYMaRCwptFonrxKvwforeW",
+      "createdAt": "2026-12-03T17:41:16Z"
+    },
+    {
+      "address": "AhEYjaTQFGP4aige4kCsuucb5dTrf9F1Fjm59BsRUe38",
+      "dex": "stonkfun",
+      "name": "QTC / STRK",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CkDfqTfdAioiQs2yRLpLpqpYMaRCwptFonrxKvwforeW",
+      "createdAt": "2026-12-03T17:21:53Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

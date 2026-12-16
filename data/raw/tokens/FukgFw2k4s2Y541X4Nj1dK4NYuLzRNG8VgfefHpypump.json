@@ -1,0 +1,38 @@
+{
+  "address": "FukgFw2k4s2Y541X4Nj1dK4NYuLzRNG8VgfefHpypump",
+  "kind": "token",
+  "mint": "FukgFw2k4s2Y541X4Nj1dK4NYuLzRNG8VgfefHpypump",
+  "meta": {
+    "address": "FukgFw2k4s2Y541X4Nj1dK4NYuLzRNG8VgfefHpypump",
+    "name": "Post-quantum money",
+    "symbol": "PQM",
+    "imageUrl": "https://assets.geckoterminal.com/6vrc79zhxeo6e8w2r15n08644js2"
+  },
+  "pools": [
+    {
+      "address": "5vwrzqXq8nwNup7CuNK2AMr9M8ismPscMhiTCHzDSRLw",
+      "dex": "pumpswap",
+      "name": "PQM / SOL",
+      "reserveUsd": 1223.2833,
+      "baseTokenAddress": "FukgFw2k4s2Y541X4Nj1dK4NYuLzRNG8VgfefHpypump",
+      "createdAt": "2026-12-03T17:53:00Z"
+    },
+    {
+      "address": "J5BSEtNaGQDSXyy7Hjozuzw9vuxCrJz2i77ZPku5tf5Z",
+      "dex": "meteora-damm-v2",
+      "name": "PQM / SOL",
+      "reserveUsd": 5.46198941591792e-7,
+      "baseTokenAddress": "FukgFw2k4s2Y541X4Nj1dK4NYuLzRNG8VgfefHpypump",
+      "createdAt": "2026-12-03T17:54:04Z"
+    },
+    {
+      "address": "HdYBtZWfvVqSGdmczhJnPYA5SNJYE12sJLyiG8H1t89o",
+      "dex": "pump-fun",
+      "name": "PQM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FukgFw2k4s2Y541X4Nj1dK4NYuLzRNG8VgfefHpypump",
+      "createdAt": "2026-12-03T17:52:45Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

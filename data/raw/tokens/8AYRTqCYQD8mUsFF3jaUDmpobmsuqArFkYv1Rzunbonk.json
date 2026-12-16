@@ -1,0 +1,38 @@
+{
+  "address": "8AYRTqCYQD8mUsFF3jaUDmpobmsuqArFkYv1Rzunbonk",
+  "kind": "token",
+  "mint": "8AYRTqCYQD8mUsFF3jaUDmpobmsuqArFkYv1Rzunbonk",
+  "meta": {
+    "address": "8AYRTqCYQD8mUsFF3jaUDmpobmsuqArFkYv1Rzunbonk",
+    "name": "Barkshire",
+    "symbol": "Barkshire",
+    "imageUrl": "https://assets.geckoterminal.com/jvqvokux6xeip9elp3lo6im9yxg0"
+  },
+  "pools": [
+    {
+      "address": "GFYL968YjATTkpkCZMUULFotg55BAcbePeMzwrAzwzhs",
+      "dex": "raydium",
+      "name": "Barkshire / BRK.Bx",
+      "reserveUsd": 3463.606,
+      "baseTokenAddress": "8AYRTqCYQD8mUsFF3jaUDmpobmsuqArFkYv1Rzunbonk",
+      "createdAt": "2026-12-02T04:39:11Z"
+    },
+    {
+      "address": "Gw7ysztdrXH2NwtHtPbeXejqtKBmeZNiS98ynwwczjqJ",
+      "dex": "letsbonk-fun",
+      "name": "Barkshire / BRK.Bx",
+      "reserveUsd": 73.1145,
+      "baseTokenAddress": "8AYRTqCYQD8mUsFF3jaUDmpobmsuqArFkYv1Rzunbonk",
+      "createdAt": "2026-12-02T04:35:59Z"
+    },
+    {
+      "address": "4vaNXnPQzWoTmiF3pRYJtv7kWw3CL6GmYEoEP7BtNtiS",
+      "dex": "meteora",
+      "name": "Barkshire / SOL",
+      "reserveUsd": 47.6052,
+      "baseTokenAddress": "8AYRTqCYQD8mUsFF3jaUDmpobmsuqArFkYv1Rzunbonk",
+      "createdAt": "2026-12-02T04:41:08Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

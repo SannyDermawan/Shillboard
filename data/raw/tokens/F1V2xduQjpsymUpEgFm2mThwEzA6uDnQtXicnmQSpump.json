@@ -1,0 +1,30 @@
+{
+  "address": "F1V2xduQjpsymUpEgFm2mThwEzA6uDnQtXicnmQSpump",
+  "kind": "token",
+  "mint": "F1V2xduQjpsymUpEgFm2mThwEzA6uDnQtXicnmQSpump",
+  "meta": {
+    "address": "F1V2xduQjpsymUpEgFm2mThwEzA6uDnQtXicnmQSpump",
+    "name": "Halloween Cat",
+    "symbol": "HALLOCAT",
+    "imageUrl": "https://assets.geckoterminal.com/6u8kj8vm3seng3i9fjil692a8yre"
+  },
+  "pools": [
+    {
+      "address": "BjKAUyXv3WyGmivzjHXVNPKgGPwi3PiPitj7MvTbPn7c",
+      "dex": "pumpswap",
+      "name": "HALLOCAT / SOL",
+      "reserveUsd": 1513.2489,
+      "baseTokenAddress": "F1V2xduQjpsymUpEgFm2mThwEzA6uDnQtXicnmQSpump",
+      "createdAt": "2026-10-31T14:58:51Z"
+    },
+    {
+      "address": "7d5gef8YSz49GZu6yf1ETnSpznmPDCLMNkUNY1Fq6dDL",
+      "dex": "pump-fun",
+      "name": "HALLOCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F1V2xduQjpsymUpEgFm2mThwEzA6uDnQtXicnmQSpump",
+      "createdAt": "2026-10-31T14:58:51Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

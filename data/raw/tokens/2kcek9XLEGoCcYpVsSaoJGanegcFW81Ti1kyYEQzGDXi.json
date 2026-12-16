@@ -1,0 +1,38 @@
+{
+  "address": "2kcek9XLEGoCcYpVsSaoJGanegcFW81Ti1kyYEQzGDXi",
+  "kind": "token",
+  "mint": "2kcek9XLEGoCcYpVsSaoJGanegcFW81Ti1kyYEQzGDXi",
+  "meta": {
+    "address": "2kcek9XLEGoCcYpVsSaoJGanegcFW81Ti1kyYEQzGDXi",
+    "name": "Exit Liquidity",
+    "symbol": "Sperm",
+    "imageUrl": "https://assets.geckoterminal.com/u0z2uidihclpp5q28r0cyrsw0isf"
+  },
+  "pools": [
+    {
+      "address": "8x1DWpK1PuKYLYxpCNUPkCeNzD2jgoe2NQqPhZK1wbFG",
+      "dex": "pumpswap",
+      "name": "Sperm / SOL",
+      "reserveUsd": 1242.3861,
+      "baseTokenAddress": "2kcek9XLEGoCcYpVsSaoJGanegcFW81Ti1kyYEQzGDXi",
+      "createdAt": "2026-11-01T17:02:04Z"
+    },
+    {
+      "address": "5gdWzLoarmfhkMLkjsRaZDz6kn5dVJwSry3LucGCAg7M",
+      "dex": "pump-fun",
+      "name": "Ovum / Sperm",
+      "reserveUsd": 112.4612,
+      "baseTokenAddress": "61aiejCYRbeemNAopvThD7Ts9biHzSxRgXZM7DEopump",
+      "createdAt": "2026-11-01T17:10:38Z"
+    },
+    {
+      "address": "AH7emNfQckTtKCWzR9kvjWASTEDsbUc6SX3mS8P77RFY",
+      "dex": "pump-fun",
+      "name": "Sperm / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2kcek9XLEGoCcYpVsSaoJGanegcFW81Ti1kyYEQzGDXi",
+      "createdAt": "2026-11-01T16:51:07Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

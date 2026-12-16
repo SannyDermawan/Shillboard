@@ -1,0 +1,30 @@
+{
+  "address": "gg1zQUgUoXd8hVmkTmLooyzC1QBT1cvJDnCXHLPpump",
+  "kind": "token",
+  "mint": "gg1zQUgUoXd8hVmkTmLooyzC1QBT1cvJDnCXHLPpump",
+  "meta": {
+    "address": "gg1zQUgUoXd8hVmkTmLooyzC1QBT1cvJDnCXHLPpump",
+    "name": "Central Intelligence",
+    "symbol": "CI",
+    "imageUrl": "https://assets.geckoterminal.com/1pe9z4a495z0k3440jvblh97kge8"
+  },
+  "pools": [
+    {
+      "address": "ChnTGitFDvgFszuxoEXbg6tNvtkXEkMCaoHLiceT6CHJ",
+      "dex": "pumpswap",
+      "name": "CI / SOL",
+      "reserveUsd": 1569.2855,
+      "baseTokenAddress": "gg1zQUgUoXd8hVmkTmLooyzC1QBT1cvJDnCXHLPpump",
+      "createdAt": "2026-11-02T07:00:36Z"
+    },
+    {
+      "address": "J2tqThtaKanYgXHhoCyueE9Z8fYpju5SU9sBJJXa6gJe",
+      "dex": "pump-fun",
+      "name": "CI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "gg1zQUgUoXd8hVmkTmLooyzC1QBT1cvJDnCXHLPpump",
+      "createdAt": "2026-11-02T07:00:36Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

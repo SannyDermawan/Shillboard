@@ -1,0 +1,30 @@
+{
+  "address": "HrK7sN23EQRRp7DKhHBuW6iXGS4kf9UYWRNaqWzbpump",
+  "kind": "token",
+  "mint": "HrK7sN23EQRRp7DKhHBuW6iXGS4kf9UYWRNaqWzbpump",
+  "meta": {
+    "address": "HrK7sN23EQRRp7DKhHBuW6iXGS4kf9UYWRNaqWzbpump",
+    "name": "calloto.fun",
+    "symbol": "CALLOTO",
+    "imageUrl": "https://assets.geckoterminal.com/0349yf0ck0t0yk4nrdxh8n3vlu1v"
+  },
+  "pools": [
+    {
+      "address": "Gm4zgCLbv8pDad7b3ukir9pNehaeJzycBgDDcS9VEh1y",
+      "dex": "pumpswap",
+      "name": "CALLOTO / SOL",
+      "reserveUsd": 1364.6029,
+      "baseTokenAddress": "HrK7sN23EQRRp7DKhHBuW6iXGS4kf9UYWRNaqWzbpump",
+      "createdAt": "2026-12-16T01:16:26Z"
+    },
+    {
+      "address": "9X6QhLFL3SVFHRksdWnn19C8W36RkRmgrL2sgTEALwYJ",
+      "dex": "pump-fun",
+      "name": "CALLOTO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HrK7sN23EQRRp7DKhHBuW6iXGS4kf9UYWRNaqWzbpump",
+      "createdAt": "2026-12-16T00:43:20Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

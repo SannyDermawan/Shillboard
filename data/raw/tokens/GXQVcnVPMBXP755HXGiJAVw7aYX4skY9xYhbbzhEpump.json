@@ -1,0 +1,30 @@
+{
+  "address": "GXQVcnVPMBXP755HXGiJAVw7aYX4skY9xYhbbzhEpump",
+  "kind": "token",
+  "mint": "GXQVcnVPMBXP755HXGiJAVw7aYX4skY9xYhbbzhEpump",
+  "meta": {
+    "address": "GXQVcnVPMBXP755HXGiJAVw7aYX4skY9xYhbbzhEpump",
+    "name": "JDVance",
+    "symbol": "pwesident",
+    "imageUrl": "https://assets.geckoterminal.com/m8t1tw06n4fgtjwpiig4yc8wicbz"
+  },
+  "pools": [
+    {
+      "address": "5DGEW7D6mVV1yh795H82HpvzX3sKsyJYmm87vqbztb4G",
+      "dex": "pumpswap",
+      "name": "pwesident / SOL",
+      "reserveUsd": 1365.3492,
+      "baseTokenAddress": "GXQVcnVPMBXP755HXGiJAVw7aYX4skY9xYhbbzhEpump",
+      "createdAt": "2026-11-03T13:45:25Z"
+    },
+    {
+      "address": "BgwBou4v77ErFRE8Ft3ePehEzXmAfgeuuH3sXRJNiCoH",
+      "dex": "pump-fun",
+      "name": "pwesident / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GXQVcnVPMBXP755HXGiJAVw7aYX4skY9xYhbbzhEpump",
+      "createdAt": "2026-11-03T13:45:25Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

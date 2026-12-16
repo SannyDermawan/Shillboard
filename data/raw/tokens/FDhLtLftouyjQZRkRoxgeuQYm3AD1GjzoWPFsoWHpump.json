@@ -1,0 +1,30 @@
+{
+  "address": "FDhLtLftouyjQZRkRoxgeuQYm3AD1GjzoWPFsoWHpump",
+  "kind": "token",
+  "mint": "FDhLtLftouyjQZRkRoxgeuQYm3AD1GjzoWPFsoWHpump",
+  "meta": {
+    "address": "FDhLtLftouyjQZRkRoxgeuQYm3AD1GjzoWPFsoWHpump",
+    "name": "Quantum Boar",
+    "symbol": "QBOAR",
+    "imageUrl": "https://assets.geckoterminal.com/mosrycqronjofttbdxspy3fftue8"
+  },
+  "pools": [
+    {
+      "address": "29xTzBDP35JMMRFYzUxhb9ihk9NDFjSoXwJGiR7LRWRt",
+      "dex": "pumpswap",
+      "name": "QBOAR / SOL",
+      "reserveUsd": 1374.7501,
+      "baseTokenAddress": "FDhLtLftouyjQZRkRoxgeuQYm3AD1GjzoWPFsoWHpump",
+      "createdAt": "2026-12-03T17:24:06Z"
+    },
+    {
+      "address": "JE7F4ywAZi6fVZ6w9t7MMmau3jFpWkXJCGwtAc3zJGWB",
+      "dex": "pump-fun",
+      "name": "QBOAR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FDhLtLftouyjQZRkRoxgeuQYm3AD1GjzoWPFsoWHpump",
+      "createdAt": "2026-12-03T17:19:28Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

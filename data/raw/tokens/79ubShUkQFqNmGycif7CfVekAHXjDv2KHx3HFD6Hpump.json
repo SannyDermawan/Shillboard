@@ -1,0 +1,30 @@
+{
+  "address": "79ubShUkQFqNmGycif7CfVekAHXjDv2KHx3HFD6Hpump",
+  "kind": "token",
+  "mint": "79ubShUkQFqNmGycif7CfVekAHXjDv2KHx3HFD6Hpump",
+  "meta": {
+    "address": "79ubShUkQFqNmGycif7CfVekAHXjDv2KHx3HFD6Hpump",
+    "name": "Maxing",
+    "symbol": "Maxing",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "fyptD2Wn5eBZVXyLwJRsyrERK65TkE3LhR193GnMtRv",
+      "dex": "pumpswap",
+      "name": "Maxing / SOL",
+      "reserveUsd": 6607.7812,
+      "baseTokenAddress": "79ubShUkQFqNmGycif7CfVekAHXjDv2KHx3HFD6Hpump",
+      "createdAt": "2026-12-16T12:01:45Z"
+    },
+    {
+      "address": "FFhee1b3S8WGygHV8zTjwxy7UHK8xHsMcSaC9t2VGKX9",
+      "dex": "pump-fun",
+      "name": "Maxing / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "79ubShUkQFqNmGycif7CfVekAHXjDv2KHx3HFD6Hpump",
+      "createdAt": "2026-02-22T06:36:27Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

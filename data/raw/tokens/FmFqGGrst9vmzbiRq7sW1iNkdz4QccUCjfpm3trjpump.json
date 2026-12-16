@@ -1,0 +1,30 @@
+{
+  "address": "FmFqGGrst9vmzbiRq7sW1iNkdz4QccUCjfpm3trjpump",
+  "kind": "token",
+  "mint": "FmFqGGrst9vmzbiRq7sW1iNkdz4QccUCjfpm3trjpump",
+  "meta": {
+    "address": "FmFqGGrst9vmzbiRq7sW1iNkdz4QccUCjfpm3trjpump",
+    "name": "TikTok dog",
+    "symbol": "tok",
+    "imageUrl": "https://assets.geckoterminal.com/gwp0uhdga9u4d2njh0vhrcoe6zw3"
+  },
+  "pools": [
+    {
+      "address": "9GBccnKXNhBGY9W3yazNtjRfJz7SMpBcZhutgB75jqAW",
+      "dex": "pumpswap",
+      "name": "tok / SOL",
+      "reserveUsd": 1465.2462,
+      "baseTokenAddress": "FmFqGGrst9vmzbiRq7sW1iNkdz4QccUCjfpm3trjpump",
+      "createdAt": "2026-11-02T22:29:36Z"
+    },
+    {
+      "address": "AyCcvKmKSYNG2dCjDQ3ob157gv5Ww9md1fxd3SjSXfyk",
+      "dex": "pump-fun",
+      "name": "tok / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FmFqGGrst9vmzbiRq7sW1iNkdz4QccUCjfpm3trjpump",
+      "createdAt": "2026-11-02T22:29:36Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

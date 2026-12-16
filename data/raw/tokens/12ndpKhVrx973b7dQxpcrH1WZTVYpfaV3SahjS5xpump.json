@@ -1,0 +1,30 @@
+{
+  "address": "12ndpKhVrx973b7dQxpcrH1WZTVYpfaV3SahjS5xpump",
+  "kind": "token",
+  "mint": "12ndpKhVrx973b7dQxpcrH1WZTVYpfaV3SahjS5xpump",
+  "meta": {
+    "address": "12ndpKhVrx973b7dQxpcrH1WZTVYpfaV3SahjS5xpump",
+    "name": "RAMBO",
+    "symbol": "RAMBO",
+    "imageUrl": "https://assets.geckoterminal.com/hsdirp7ztd7xihwx6sjbopgp43w7"
+  },
+  "pools": [
+    {
+      "address": "7MLpHADJ3EJc2JsZPPnAJ8ZeyKWDR6oQUDTiQsh3nC3u",
+      "dex": "pumpswap",
+      "name": "RAMBO / SOL",
+      "reserveUsd": 1308.4392,
+      "baseTokenAddress": "12ndpKhVrx973b7dQxpcrH1WZTVYpfaV3SahjS5xpump",
+      "createdAt": "2026-11-03T14:36:35Z"
+    },
+    {
+      "address": "s2qVdi7vTQv8yEiCjH72wjqgU5HugZ6qbysm1nZvwbH",
+      "dex": "pump-fun",
+      "name": "RAMBO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "12ndpKhVrx973b7dQxpcrH1WZTVYpfaV3SahjS5xpump",
+      "createdAt": "2026-11-03T14:36:35Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

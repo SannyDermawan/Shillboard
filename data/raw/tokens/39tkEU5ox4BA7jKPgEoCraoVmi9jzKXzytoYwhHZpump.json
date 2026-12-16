@@ -1,0 +1,46 @@
+{
+  "address": "39tkEU5ox4BA7jKPgEoCraoVmi9jzKXzytoYwhHZpump",
+  "kind": "token",
+  "mint": "39tkEU5ox4BA7jKPgEoCraoVmi9jzKXzytoYwhHZpump",
+  "meta": {
+    "address": "39tkEU5ox4BA7jKPgEoCraoVmi9jzKXzytoYwhHZpump",
+    "name": "Yumecoin",
+    "symbol": "YUME",
+    "imageUrl": "https://assets.geckoterminal.com/n1vn1it1jjbuaordcyb2fo9hye1j"
+  },
+  "pools": [
+    {
+      "address": "2snsNzEPpaSLwNbDSiTCvMM48jtNAbyYgSiHv4UN2PDM",
+      "dex": "pumpswap",
+      "name": "YUME / SOL",
+      "reserveUsd": 1443.0984,
+      "baseTokenAddress": "39tkEU5ox4BA7jKPgEoCraoVmi9jzKXzytoYwhHZpump",
+      "createdAt": "2026-11-01T06:20:28Z"
+    },
+    {
+      "address": "5wurCyZ3hPedCXgVuUiZr6frV7oEYwkqUvWkEnHfBYNb",
+      "dex": "pump-fun",
+      "name": "BABYUME / YUME",
+      "reserveUsd": 9.8239,
+      "baseTokenAddress": "DaDF2SayuHyhnHWaph8X1ASJa9KLrUU1v8zxBW8rpump",
+      "createdAt": "2026-11-01T06:53:32Z"
+    },
+    {
+      "address": "68YJR3S6xsgrjPnaXUEnkQZ29VZw7cSJs1EETTsaTigb",
+      "dex": "pump-fun",
+      "name": "GENJITSU / YUME",
+      "reserveUsd": 8.1484,
+      "baseTokenAddress": "Gs1kACxfgJ7M7ZxitvprAkC27omAyRGigcJAysKdpump",
+      "createdAt": "2026-11-01T06:50:25Z"
+    },
+    {
+      "address": "D5EmiqEmh1UmLBC2tG7McJuznnU4s8fzTmDHFPi5Eedr",
+      "dex": "pump-fun",
+      "name": "YUME / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "39tkEU5ox4BA7jKPgEoCraoVmi9jzKXzytoYwhHZpump",
+      "createdAt": "2026-11-01T06:20:28Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

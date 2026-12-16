@@ -1,0 +1,30 @@
+{
+  "address": "BQ9fzb12MB6XuQdAYLSgZBG1myMY1xmoWW4Z2DFDpump",
+  "kind": "token",
+  "mint": "BQ9fzb12MB6XuQdAYLSgZBG1myMY1xmoWW4Z2DFDpump",
+  "meta": {
+    "address": "BQ9fzb12MB6XuQdAYLSgZBG1myMY1xmoWW4Z2DFDpump",
+    "name": "Fomo Campus",
+    "symbol": "CAMPUS",
+    "imageUrl": "https://assets.geckoterminal.com/zs9oh629leutey0wv4f85mujhqhm"
+  },
+  "pools": [
+    {
+      "address": "6RnHYMNrvdbZTqvThW75jUBt8FeeRLg3ML7Kfn3X39bA",
+      "dex": "pumpswap",
+      "name": "CAMPUS / SOL",
+      "reserveUsd": 1441.9286,
+      "baseTokenAddress": "BQ9fzb12MB6XuQdAYLSgZBG1myMY1xmoWW4Z2DFDpump",
+      "createdAt": "2026-11-02T22:38:48Z"
+    },
+    {
+      "address": "EX4q4mTzHYW1ruMFXERNwJMiHgBzXxHvyvo9Fs4bJc8W",
+      "dex": "pump-fun",
+      "name": "CAMPUS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BQ9fzb12MB6XuQdAYLSgZBG1myMY1xmoWW4Z2DFDpump",
+      "createdAt": "2026-11-02T22:34:48Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

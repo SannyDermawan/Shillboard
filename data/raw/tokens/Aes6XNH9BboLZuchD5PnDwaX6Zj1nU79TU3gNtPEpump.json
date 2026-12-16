@@ -1,0 +1,30 @@
+{
+  "address": "Aes6XNH9BboLZuchD5PnDwaX6Zj1nU79TU3gNtPEpump",
+  "kind": "token",
+  "mint": "Aes6XNH9BboLZuchD5PnDwaX6Zj1nU79TU3gNtPEpump",
+  "meta": {
+    "address": "Aes6XNH9BboLZuchD5PnDwaX6Zj1nU79TU3gNtPEpump",
+    "name": "Zeropad",
+    "symbol": "ZERO",
+    "imageUrl": "https://assets.geckoterminal.com/ptq265m2by9f2q8ouwkmb9st58l6"
+  },
+  "pools": [
+    {
+      "address": "DHTpJiAJMMdWQvNt6CEXP18dSo7vE1oyPSWUmBNw9ywT",
+      "dex": "pumpswap",
+      "name": "ZERO / SOL",
+      "reserveUsd": 1923.6665,
+      "baseTokenAddress": "Aes6XNH9BboLZuchD5PnDwaX6Zj1nU79TU3gNtPEpump",
+      "createdAt": "2026-11-02T21:56:41Z"
+    },
+    {
+      "address": "BmT5sT6yGoHrBLTrFQLhussdc8cpqNw1V7YfHSiPivSN",
+      "dex": "pump-fun",
+      "name": "ZERO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Aes6XNH9BboLZuchD5PnDwaX6Zj1nU79TU3gNtPEpump",
+      "createdAt": "2026-11-02T21:56:41Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

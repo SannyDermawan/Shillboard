@@ -1,0 +1,46 @@
+{
+  "address": "2arF3RFJXDRLLuQtcaaNZ3ZfQF1W1ynzGA5E4r2Zpump",
+  "kind": "token",
+  "mint": "2arF3RFJXDRLLuQtcaaNZ3ZfQF1W1ynzGA5E4r2Zpump",
+  "meta": {
+    "address": "2arF3RFJXDRLLuQtcaaNZ3ZfQF1W1ynzGA5E4r2Zpump",
+    "name": "Mercury Agent",
+    "symbol": "Mercury",
+    "imageUrl": "https://assets.geckoterminal.com/2q0ykl5gnbfr8eupfa11yb8q21fa"
+  },
+  "pools": [
+    {
+      "address": "43as4jtmVsVeTgaXpyyS3eP9MrT8zptSXgrUnPVjLRkq",
+      "dex": "pumpswap",
+      "name": "Mercury / SOL",
+      "reserveUsd": 2057.602,
+      "baseTokenAddress": "2arF3RFJXDRLLuQtcaaNZ3ZfQF1W1ynzGA5E4r2Zpump",
+      "createdAt": "2026-12-16T01:53:51Z"
+    },
+    {
+      "address": "AR2qQdXpAa2i4taz4V3hEQLpceovYoGsMA6JosTVPzkJ",
+      "dex": "pump-fun",
+      "name": "MERCURYCAT / Mercury",
+      "reserveUsd": 103.2353,
+      "baseTokenAddress": "LUf9g68s4VPBTWngnhJd2ks9U5nYrChzmEewUAHBTk3",
+      "createdAt": "2026-12-16T01:54:54Z"
+    },
+    {
+      "address": "26Hk4wuEbEcsoGmQKh1i8Qf9TyXFyzKr1ty2FPDdnBV1",
+      "dex": "pump-fun",
+      "name": "Mercury / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2arF3RFJXDRLLuQtcaaNZ3ZfQF1W1ynzGA5E4r2Zpump",
+      "createdAt": "2026-12-16T01:49:54Z"
+    },
+    {
+      "address": "HWNfZfHsiSwbYgh3MHidP3HxHGjFPYGoxYstvqciHZLo",
+      "dex": "pump-fun",
+      "name": "MERCURYDOG / Mercury",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G74tCWtNzqDke2vR6uNRHdm8Xc72Tci7ScgnRpYHybek",
+      "createdAt": "2026-12-16T01:54:13Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

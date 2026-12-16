@@ -1,0 +1,30 @@
+{
+  "address": "GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump",
+  "kind": "token",
+  "mint": "GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump",
+  "meta": {
+    "address": "GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump",
+    "name": "Solana Man",
+    "symbol": "SOLMAN",
+    "imageUrl": "https://assets.geckoterminal.com/exagx7vpsg5uc8vysno9e9l2825z"
+  },
+  "pools": [
+    {
+      "address": "FPPsdP8fRZDZxZ9swAvMikjBkzkkRBLtKzxQC9u8E52k",
+      "dex": "pumpswap",
+      "name": "SOLMAN / SOL",
+      "reserveUsd": 1413.5741,
+      "baseTokenAddress": "GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump",
+      "createdAt": "2026-12-01T01:53:20Z"
+    },
+    {
+      "address": "F5DntuLA1QkM8zJFx7CRZRZkZeeBSyuqQ3SFPSyAyXcS",
+      "dex": "pump-fun",
+      "name": "SOLMAN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump",
+      "createdAt": "2026-11-30T14:50:47Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

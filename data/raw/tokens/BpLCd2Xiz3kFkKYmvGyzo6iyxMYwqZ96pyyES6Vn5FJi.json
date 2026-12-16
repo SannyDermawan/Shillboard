@@ -1,0 +1,38 @@
+{
+  "address": "BpLCd2Xiz3kFkKYmvGyzo6iyxMYwqZ96pyyES6Vn5FJi",
+  "kind": "token",
+  "mint": "BpLCd2Xiz3kFkKYmvGyzo6iyxMYwqZ96pyyES6Vn5FJi",
+  "meta": {
+    "address": "BpLCd2Xiz3kFkKYmvGyzo6iyxMYwqZ96pyyES6Vn5FJi",
+    "name": "Tiktok Coin",
+    "symbol": "TikTok",
+    "imageUrl": "https://assets.geckoterminal.com/n0ypgphb45arqthafd0elafrbkjt"
+  },
+  "pools": [
+    {
+      "address": "Ci2vmEKy5AKi15bCPYNiU4b2QdAYEsVSSnGrzhpfUqmn",
+      "dex": "meteora-damm-v2",
+      "name": "TikTok / SOL",
+      "reserveUsd": 0.0725,
+      "baseTokenAddress": "BpLCd2Xiz3kFkKYmvGyzo6iyxMYwqZ96pyyES6Vn5FJi",
+      "createdAt": "2026-11-30T02:54:08Z"
+    },
+    {
+      "address": "oRmqM1E4J8P3pWqsLx8aQZkQhcdi8PECz6VXqWQDer2",
+      "dex": "pumpswap",
+      "name": "TikTok / SOL",
+      "reserveUsd": 0.0468114149093162,
+      "baseTokenAddress": "BpLCd2Xiz3kFkKYmvGyzo6iyxMYwqZ96pyyES6Vn5FJi",
+      "createdAt": "2026-11-30T02:54:15Z"
+    },
+    {
+      "address": "ASq2axWCQccu1NLQjtqjRYHZdarZE2xSCP6vZJxW5pZL",
+      "dex": "meteora-dbc",
+      "name": "TikTok / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BpLCd2Xiz3kFkKYmvGyzo6iyxMYwqZ96pyyES6Vn5FJi",
+      "createdAt": "2026-11-30T02:54:08Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

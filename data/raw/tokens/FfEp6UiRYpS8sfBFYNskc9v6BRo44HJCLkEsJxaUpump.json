@@ -1,0 +1,30 @@
+{
+  "address": "FfEp6UiRYpS8sfBFYNskc9v6BRo44HJCLkEsJxaUpump",
+  "kind": "token",
+  "mint": "FfEp6UiRYpS8sfBFYNskc9v6BRo44HJCLkEsJxaUpump",
+  "meta": {
+    "address": "FfEp6UiRYpS8sfBFYNskc9v6BRo44HJCLkEsJxaUpump",
+    "name": "BUFFE",
+    "symbol": "BUFFE",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "J8FEBQV8UyQw2VivzAkskGKR1VA28JmXB2KF2QoWtbLo",
+      "dex": "pumpswap",
+      "name": "BUFFE / SOL",
+      "reserveUsd": 1218.2896,
+      "baseTokenAddress": "FfEp6UiRYpS8sfBFYNskc9v6BRo44HJCLkEsJxaUpump",
+      "createdAt": "2026-12-01T23:05:25Z"
+    },
+    {
+      "address": "8UWYkWowsxwWjPapuBm6UT8BNDYkFW4fBySdzzuDGMRc",
+      "dex": "pump-fun",
+      "name": "BUFFE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FfEp6UiRYpS8sfBFYNskc9v6BRo44HJCLkEsJxaUpump",
+      "createdAt": "2026-12-01T23:02:29Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

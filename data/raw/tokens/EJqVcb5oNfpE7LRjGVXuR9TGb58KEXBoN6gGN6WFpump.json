@@ -1,0 +1,30 @@
+{
+  "address": "EJqVcb5oNfpE7LRjGVXuR9TGb58KEXBoN6gGN6WFpump",
+  "kind": "token",
+  "mint": "EJqVcb5oNfpE7LRjGVXuR9TGb58KEXBoN6gGN6WFpump",
+  "meta": {
+    "address": "EJqVcb5oNfpE7LRjGVXuR9TGb58KEXBoN6gGN6WFpump",
+    "name": "JDood",
+    "symbol": "JDood",
+    "imageUrl": "https://assets.geckoterminal.com/fj6n22uj1vdw5n3z8vnyndy6ijlk"
+  },
+  "pools": [
+    {
+      "address": "5hex2CaV6hVs7SHrZJE8o5JneeKp9CSBgZPYji2eULEk",
+      "dex": "pumpswap",
+      "name": "JDood / SOL",
+      "reserveUsd": 1116.8307,
+      "baseTokenAddress": "EJqVcb5oNfpE7LRjGVXuR9TGb58KEXBoN6gGN6WFpump",
+      "createdAt": "2026-11-30T18:22:59Z"
+    },
+    {
+      "address": "FFFS3NkJJQ1fA7wqzvsLr9HgJAoi9eQSPyTfBa4ZimAd",
+      "dex": "pump-fun",
+      "name": "JDood / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EJqVcb5oNfpE7LRjGVXuR9TGb58KEXBoN6gGN6WFpump",
+      "createdAt": "2026-11-30T18:22:26Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

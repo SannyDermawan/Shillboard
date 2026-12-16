@@ -1,0 +1,30 @@
+{
+  "address": "YKrt8jcqCF2s2AsGcFvVP4UBhw888BQzf9cRjZupump",
+  "kind": "token",
+  "mint": "YKrt8jcqCF2s2AsGcFvVP4UBhw888BQzf9cRjZupump",
+  "meta": {
+    "address": "YKrt8jcqCF2s2AsGcFvVP4UBhw888BQzf9cRjZupump",
+    "name": "GROK AMI",
+    "symbol": "AMI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "7421f8JmXStut7euWeGeoUj9z11MZEXx2UCreURu8TMm",
+      "dex": "pumpswap",
+      "name": "AMI / SOL",
+      "reserveUsd": 1251.6672,
+      "baseTokenAddress": "YKrt8jcqCF2s2AsGcFvVP4UBhw888BQzf9cRjZupump",
+      "createdAt": "2026-12-02T18:22:39Z"
+    },
+    {
+      "address": "Gvg5TYqNkZtngcJ14qaxvqGTmqvAamdH9RXUT2d3zz22",
+      "dex": "pump-fun",
+      "name": "AMI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "YKrt8jcqCF2s2AsGcFvVP4UBhw888BQzf9cRjZupump",
+      "createdAt": "2026-12-02T18:20:06Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

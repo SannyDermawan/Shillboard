@@ -1,0 +1,30 @@
+{
+  "address": "6Kk8M1wGrWxCZ2qJiSr2W52wXKW3spBUwg5yx6r9pump",
+  "kind": "token",
+  "mint": "6Kk8M1wGrWxCZ2qJiSr2W52wXKW3spBUwg5yx6r9pump",
+  "meta": {
+    "address": "6Kk8M1wGrWxCZ2qJiSr2W52wXKW3spBUwg5yx6r9pump",
+    "name": "Blue Titty Coin",
+    "symbol": "BTC",
+    "imageUrl": "https://assets.geckoterminal.com/ayx9c4u11ve47jjbwq89qxhinkfv"
+  },
+  "pools": [
+    {
+      "address": "8ZDnDByGMJ85K7LxMcMsBTybbFRUkeP4a2M7dsmCn6Mc",
+      "dex": "pumpswap",
+      "name": "BTC / SOL",
+      "reserveUsd": 1246.8104,
+      "baseTokenAddress": "6Kk8M1wGrWxCZ2qJiSr2W52wXKW3spBUwg5yx6r9pump",
+      "createdAt": "2026-11-01T05:38:45Z"
+    },
+    {
+      "address": "71yGBesDqD5HMV9ZpidpF5PAuVuvu3fY6WgqjWLpeivw",
+      "dex": "pump-fun",
+      "name": "BTC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6Kk8M1wGrWxCZ2qJiSr2W52wXKW3spBUwg5yx6r9pump",
+      "createdAt": "2026-11-01T05:38:45Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

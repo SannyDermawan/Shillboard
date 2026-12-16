@@ -1,0 +1,30 @@
+{
+  "address": "1tKidQL1Mx6r585fDDv3dA6QSMNehwBZiuS1kZ8pump",
+  "kind": "token",
+  "mint": "1tKidQL1Mx6r585fDDv3dA6QSMNehwBZiuS1kZ8pump",
+  "meta": {
+    "address": "1tKidQL1Mx6r585fDDv3dA6QSMNehwBZiuS1kZ8pump",
+    "name": "TEXR",
+    "symbol": "TEXR",
+    "imageUrl": "https://assets.geckoterminal.com/9a5mhp0qhtiwxtikt7f2rc0j34ex"
+  },
+  "pools": [
+    {
+      "address": "BxmfdL4AsQShe5X6orLMAiE45LZonUxirYX1oHd2kPRE",
+      "dex": "pumpswap",
+      "name": "TEXR / SOL",
+      "reserveUsd": 1750.4875,
+      "baseTokenAddress": "1tKidQL1Mx6r585fDDv3dA6QSMNehwBZiuS1kZ8pump",
+      "createdAt": "2026-11-02T16:50:20Z"
+    },
+    {
+      "address": "5T1a9xBkw3VSBV2RibBeSsnyWdEXRyc7FPkHgP7goHpW",
+      "dex": "pump-fun",
+      "name": "TEXR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "1tKidQL1Mx6r585fDDv3dA6QSMNehwBZiuS1kZ8pump",
+      "createdAt": "2026-11-02T16:50:20Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

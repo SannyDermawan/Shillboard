@@ -1,0 +1,30 @@
+{
+  "address": "LGmXVAFcytgjJ8nddxJ6cxwcgHuwENTBrQJJj1Gpump",
+  "kind": "token",
+  "mint": "LGmXVAFcytgjJ8nddxJ6cxwcgHuwENTBrQJJj1Gpump",
+  "meta": {
+    "address": "LGmXVAFcytgjJ8nddxJ6cxwcgHuwENTBrQJJj1Gpump",
+    "name": "Lucy",
+    "symbol": "Lucy",
+    "imageUrl": "https://assets.geckoterminal.com/wiga89qdoxw24ibskga2h3n78qrk"
+  },
+  "pools": [
+    {
+      "address": "6XptPZbUzXUozvASDwPmsQ6PK6HF4mGDiwu6qGHdg3xM",
+      "dex": "pumpswap",
+      "name": "Lucy / SOL",
+      "reserveUsd": 3360.1672,
+      "baseTokenAddress": "LGmXVAFcytgjJ8nddxJ6cxwcgHuwENTBrQJJj1Gpump",
+      "createdAt": "2026-12-15T20:39:45Z"
+    },
+    {
+      "address": "7gNRePrUYgD3gi2wuCQTNs1W9rSjRG2fetCsmUbuWKMK",
+      "dex": "pump-fun",
+      "name": "Lucy / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "LGmXVAFcytgjJ8nddxJ6cxwcgHuwENTBrQJJj1Gpump",
+      "createdAt": "2026-12-15T14:42:40Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

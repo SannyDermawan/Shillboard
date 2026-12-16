@@ -1,0 +1,30 @@
+{
+  "address": "FxANinsd5YGbFrGji9Ni1uZFJMMSyFfcVVFXiKzppump",
+  "kind": "token",
+  "mint": "FxANinsd5YGbFrGji9Ni1uZFJMMSyFfcVVFXiKzppump",
+  "meta": {
+    "address": "FxANinsd5YGbFrGji9Ni1uZFJMMSyFfcVVFXiKzppump",
+    "name": "Dogeween",
+    "symbol": "Dogeween",
+    "imageUrl": "https://assets.geckoterminal.com/umdpchtemu7akkhxd8fukzqmzidr"
+  },
+  "pools": [
+    {
+      "address": "9zMrzJwVBfTBebo5e6oEkW43fdMB9iEJVzmBxGwJx8uW",
+      "dex": "meteora-damm-v2",
+      "name": "Dogeween / SOL",
+      "reserveUsd": 5.75279293702169e-7,
+      "baseTokenAddress": "FxANinsd5YGbFrGji9Ni1uZFJMMSyFfcVVFXiKzppump",
+      "createdAt": "2026-10-31T12:10:45Z"
+    },
+    {
+      "address": "ErbVQrFRTfwFqUb388quzeSwb2oe2bvEfd1eLUWi5yqz",
+      "dex": "pump-fun",
+      "name": "Dogeween / DOGE",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FxANinsd5YGbFrGji9Ni1uZFJMMSyFfcVVFXiKzppump",
+      "createdAt": "2026-10-31T12:02:43Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

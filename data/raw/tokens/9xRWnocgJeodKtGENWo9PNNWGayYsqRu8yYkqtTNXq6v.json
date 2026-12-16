@@ -1,0 +1,38 @@
+{
+  "address": "9xRWnocgJeodKtGENWo9PNNWGayYsqRu8yYkqtTNXq6v",
+  "kind": "token",
+  "mint": "9xRWnocgJeodKtGENWo9PNNWGayYsqRu8yYkqtTNXq6v",
+  "meta": {
+    "address": "9xRWnocgJeodKtGENWo9PNNWGayYsqRu8yYkqtTNXq6v",
+    "name": "tardigrade",
+    "symbol": "tardigrade",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FUuShFvJbDyVsH5ftFv7Fyyh8FpQ216qW1JquL7qTVqz",
+      "dex": "raydium",
+      "name": "tardigrade / QTC",
+      "reserveUsd": 1556.3767,
+      "baseTokenAddress": "9xRWnocgJeodKtGENWo9PNNWGayYsqRu8yYkqtTNXq6v",
+      "createdAt": "2026-12-03T09:20:20Z"
+    },
+    {
+      "address": "9j8bYtyzayjhQw8f9q6udgia7XuxgsVCnA62yZ7PAX9G",
+      "dex": "meteora-dlmm-pro",
+      "name": "tardigrade / SOL",
+      "reserveUsd": 1.4248,
+      "baseTokenAddress": "9xRWnocgJeodKtGENWo9PNNWGayYsqRu8yYkqtTNXq6v",
+      "createdAt": "2026-12-03T11:59:03Z"
+    },
+    {
+      "address": "F3FVvhZrcBRTgJ9yx7j52ormeLza7pkiE4meRMrii9iQ",
+      "dex": "stonkfun",
+      "name": "tardigrade / QTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9xRWnocgJeodKtGENWo9PNNWGayYsqRu8yYkqtTNXq6v",
+      "createdAt": "2026-12-03T09:03:31Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

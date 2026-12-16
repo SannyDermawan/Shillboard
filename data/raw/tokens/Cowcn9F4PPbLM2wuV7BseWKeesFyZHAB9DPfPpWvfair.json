@@ -1,0 +1,38 @@
+{
+  "address": "Cowcn9F4PPbLM2wuV7BseWKeesFyZHAB9DPfPpWvfair",
+  "kind": "token",
+  "mint": "Cowcn9F4PPbLM2wuV7BseWKeesFyZHAB9DPfPpWvfair",
+  "meta": {
+    "address": "Cowcn9F4PPbLM2wuV7BseWKeesFyZHAB9DPfPpWvfair",
+    "name": "Fair Start",
+    "symbol": "FAIR",
+    "imageUrl": "https://assets.geckoterminal.com/dk1wcuuut5gkpwbkp48gcj2wmytm"
+  },
+  "pools": [
+    {
+      "address": "2x9KEovhp1bzYFGfi7p12F8766YVmarbbq9V4ntjbymp",
+      "dex": "pumpswap",
+      "name": "FAIR / SOL",
+      "reserveUsd": 14811.8761,
+      "baseTokenAddress": "Cowcn9F4PPbLM2wuV7BseWKeesFyZHAB9DPfPpWvfair",
+      "createdAt": "2026-12-16T00:08:11Z"
+    },
+    {
+      "address": "HdxQ6S5KfzCmQKWVAnK6Vibwj8EYFxvSqT6hFzjwWVq6",
+      "dex": "meteora-damm-v2",
+      "name": "MEMEVIRUS / FAIR",
+      "reserveUsd": 236.0792,
+      "baseTokenAddress": "TwEp1d7VrdUwxSMpodNg8PtFEm96ybxehiTd4kEpump",
+      "createdAt": "2026-12-16T12:42:41Z"
+    },
+    {
+      "address": "Dc6n9m6okgwSdSJLzveTPoYJnqKSjRyup6yQY85nx6hk",
+      "dex": "pump-fun",
+      "name": "FAIR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Cowcn9F4PPbLM2wuV7BseWKeesFyZHAB9DPfPpWvfair",
+      "createdAt": "2026-12-16T00:06:47Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

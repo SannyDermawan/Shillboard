@@ -10,20 +10,20 @@
   },
   "pools": [
     {
-      "address": "2FvPyBorM8gtvwiV3Yk7aQLJQ7W5mLwbEoTNB1ydWMn4",
-      "dex": "meteora-damm-v2",
-      "name": "Bobcoin / SOL",
-      "reserveUsd": 1.1208,
-      "baseTokenAddress": "LUPd5rwXAEeBpaUuCZ1sUVuZvVYJQU7uBqkEP7rpump",
-      "createdAt": "2026-12-14T16:16:19Z"
-    },
-    {
       "address": "6aRyLsfR8T7zHhdgCDrz9AhbswaF2erzp8c5FjkDzyDb",
       "dex": "meteora-dlmm-pro",
       "name": "Bobcoin / SOL",
-      "reserveUsd": 0.1345,
+      "reserveUsd": 0.133,
       "baseTokenAddress": "LUPd5rwXAEeBpaUuCZ1sUVuZvVYJQU7uBqkEP7rpump",
       "createdAt": "2026-12-14T16:15:48Z"
+    },
+    {
+      "address": "2FvPyBorM8gtvwiV3Yk7aQLJQ7W5mLwbEoTNB1ydWMn4",
+      "dex": "meteora-damm-v2",
+      "name": "Bobcoin / SOL",
+      "reserveUsd": 0.000001625134065772,
+      "baseTokenAddress": "LUPd5rwXAEeBpaUuCZ1sUVuZvVYJQU7uBqkEP7rpump",
+      "createdAt": "2026-12-14T16:16:19Z"
     },
     {
       "address": "A2PodRE2xKSGAkkdsDhNekv2DHeMe8bS4jZ4gTsmobfi",
@@ -34,5 +34,5 @@
       "createdAt": "2026-12-14T04:30:28Z"
     }
   ],
-  "checkedAt": 1797366290
+  "checkedAt": 1797424269
 }

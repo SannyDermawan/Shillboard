@@ -1,0 +1,38 @@
+{
+  "address": "2YnMjAxaFoqjpF2dgcKnetYmR5bGuF4dyxGE9PH62rJT",
+  "kind": "token",
+  "mint": "2YnMjAxaFoqjpF2dgcKnetYmR5bGuF4dyxGE9PH62rJT",
+  "meta": {
+    "address": "2YnMjAxaFoqjpF2dgcKnetYmR5bGuF4dyxGE9PH62rJT",
+    "name": "Jiew",
+    "symbol": "ดุบ่",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "2msMkxrabrEwfzCnRpqwokCGwwXKTrUAHifQHjhS8Fsd",
+      "dex": "pumpswap",
+      "name": "ดุบ่ / SOL",
+      "reserveUsd": 0.0461982059385764,
+      "baseTokenAddress": "2YnMjAxaFoqjpF2dgcKnetYmR5bGuF4dyxGE9PH62rJT",
+      "createdAt": "2026-12-02T13:08:14Z"
+    },
+    {
+      "address": "8xWtFcFgWQjGvX4HXopQ5oBw7Yi4Fhu11DMRSHr7pj2T",
+      "dex": "meteora-damm-v2",
+      "name": "ดุบ่ / SOL",
+      "reserveUsd": 0.0132,
+      "baseTokenAddress": "2YnMjAxaFoqjpF2dgcKnetYmR5bGuF4dyxGE9PH62rJT",
+      "createdAt": "2026-12-02T13:08:14Z"
+    },
+    {
+      "address": "35ygEnVZuB5XYH3BqDEMLmmKdWyyDeSqJisB6nUdftUq",
+      "dex": "meteora-dbc",
+      "name": "ดุบ่ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2YnMjAxaFoqjpF2dgcKnetYmR5bGuF4dyxGE9PH62rJT",
+      "createdAt": "2026-12-02T13:08:14Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

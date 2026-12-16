@@ -10,20 +10,20 @@
   },
   "pools": [
     {
-      "address": "6BNptAEKGETQFGQgDWiDhFqAgAmHusyqXqJnLLw74Exw",
-      "dex": "pumpswap",
-      "name": "AAPLCAT / SOL",
-      "reserveUsd": 1848.2744,
-      "baseTokenAddress": "GYKnd6jGUSQoBUnj6LdGCBtCWYDgr2Zd6QwNPcy5pump",
-      "createdAt": "2026-10-31T18:44:53Z"
-    },
-    {
       "address": "EXCz95iiovhT3Qe3VAn6Uzw73yAzVxcyUWy1NVNDZns4",
       "dex": "pump-fun",
       "name": "AAPLCAT / AAPLCAT",
       "reserveUsd": 1834.788,
       "baseTokenAddress": "2ZAeAQdTP24ijy3pvrmeAXWMKgGGiKkNYErsrpaCpump",
       "createdAt": "2026-11-01T19:30:42Z"
+    },
+    {
+      "address": "6BNptAEKGETQFGQgDWiDhFqAgAmHusyqXqJnLLw74Exw",
+      "dex": "pumpswap",
+      "name": "AAPLCAT / SOL",
+      "reserveUsd": 1821.3936,
+      "baseTokenAddress": "GYKnd6jGUSQoBUnj6LdGCBtCWYDgr2Zd6QwNPcy5pump",
+      "createdAt": "2026-10-31T18:44:53Z"
     },
     {
       "address": "5eoGc5BYiDCxzKnZYKT7kwdm6osjGu6C5MUsHwUcDZJs",
@@ -66,5 +66,5 @@
       "createdAt": "2026-10-31T18:44:53Z"
     }
   ],
-  "checkedAt": 1797366290
+  "checkedAt": 1797424269
 }

@@ -1,0 +1,54 @@
+{
+  "address": "856bcD6AntQVyGTZ3JeEmJxWCFy6RX2vD6fnUb2ybonk",
+  "kind": "token",
+  "mint": "856bcD6AntQVyGTZ3JeEmJxWCFy6RX2vD6fnUb2ybonk",
+  "meta": {
+    "address": "856bcD6AntQVyGTZ3JeEmJxWCFy6RX2vD6fnUb2ybonk",
+    "name": "One Coin To Hold Forever",
+    "symbol": "ONE",
+    "imageUrl": "https://assets.geckoterminal.com/vav5vjxadxftttiil7q01u29bz69"
+  },
+  "pools": [
+    {
+      "address": "HMeyEr4jMRxDWF76KygnzQj3Uup9B9mo8AXjrmrgBCXZ",
+      "dex": "raydium",
+      "name": "ONE / BRK.Bx",
+      "reserveUsd": 2680.0551,
+      "baseTokenAddress": "856bcD6AntQVyGTZ3JeEmJxWCFy6RX2vD6fnUb2ybonk",
+      "createdAt": "2026-12-02T04:23:59Z"
+    },
+    {
+      "address": "BVXoZBNE5RAQ63ceueU6UM386UnLfiWTz1919QgYWn4a",
+      "dex": "meteora",
+      "name": "ONE / SOL",
+      "reserveUsd": 417.735,
+      "baseTokenAddress": "856bcD6AntQVyGTZ3JeEmJxWCFy6RX2vD6fnUb2ybonk",
+      "createdAt": "2026-12-02T04:25:01Z"
+    },
+    {
+      "address": "44DmewLd8BcUbRZWEsopQqTHcKKYvo4ndiFwSeoC2519",
+      "dex": "meteora-dlmm-pro",
+      "name": "ONE / SOL",
+      "reserveUsd": 1.7933,
+      "baseTokenAddress": "856bcD6AntQVyGTZ3JeEmJxWCFy6RX2vD6fnUb2ybonk",
+      "createdAt": "2026-12-02T04:25:49Z"
+    },
+    {
+      "address": "HnNLMCVUPV6A2upTRP3AonScacYQUgiky6uVVeQpMgWc",
+      "dex": "meteora-damm-v2",
+      "name": "ONE / SOL",
+      "reserveUsd": 7.27714141918252e-8,
+      "baseTokenAddress": "856bcD6AntQVyGTZ3JeEmJxWCFy6RX2vD6fnUb2ybonk",
+      "createdAt": "2026-12-02T04:26:13Z"
+    },
+    {
+      "address": "71CPZy9ABoaYNy6wn5jY2UL5pdzTU6sVhthMTZjJ6VdS",
+      "dex": "letsbonk-fun",
+      "name": "ONE / BRK.Bx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "856bcD6AntQVyGTZ3JeEmJxWCFy6RX2vD6fnUb2ybonk",
+      "createdAt": "2026-12-02T04:23:04Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

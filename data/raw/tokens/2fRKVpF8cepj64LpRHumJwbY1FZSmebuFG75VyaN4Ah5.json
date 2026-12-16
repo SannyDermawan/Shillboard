@@ -1,0 +1,30 @@
+{
+  "address": "2fRKVpF8cepj64LpRHumJwbY1FZSmebuFG75VyaN4Ah5",
+  "kind": "token",
+  "mint": "2fRKVpF8cepj64LpRHumJwbY1FZSmebuFG75VyaN4Ah5",
+  "meta": {
+    "address": "2fRKVpF8cepj64LpRHumJwbY1FZSmebuFG75VyaN4Ah5",
+    "name": "Post Quantum Coin",
+    "symbol": "PQC",
+    "imageUrl": "https://assets.geckoterminal.com/jt2j5ibuy76iovmsg6re576aqph2"
+  },
+  "pools": [
+    {
+      "address": "BqZeFAt6RjZ4sMHXML2mU8GXLvPeLx37pk14SkggTbfj",
+      "dex": "pumpswap",
+      "name": "PQC / SOL",
+      "reserveUsd": 1784.965,
+      "baseTokenAddress": "2fRKVpF8cepj64LpRHumJwbY1FZSmebuFG75VyaN4Ah5",
+      "createdAt": "2026-12-03T16:33:31Z"
+    },
+    {
+      "address": "HPxkBWohi5RvhZCKT8PiCWR9DqYvWnyvrkRwCm6NCTLC",
+      "dex": "pump-fun",
+      "name": "PQC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2fRKVpF8cepj64LpRHumJwbY1FZSmebuFG75VyaN4Ah5",
+      "createdAt": "2026-12-03T16:32:13Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

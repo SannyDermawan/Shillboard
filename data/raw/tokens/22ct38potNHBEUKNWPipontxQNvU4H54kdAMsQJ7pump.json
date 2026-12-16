@@ -1,0 +1,38 @@
+{
+  "address": "22ct38potNHBEUKNWPipontxQNvU4H54kdAMsQJ7pump",
+  "kind": "token",
+  "mint": "22ct38potNHBEUKNWPipontxQNvU4H54kdAMsQJ7pump",
+  "meta": {
+    "address": "22ct38potNHBEUKNWPipontxQNvU4H54kdAMsQJ7pump",
+    "name": "BlockZero",
+    "symbol": "BZERO",
+    "imageUrl": "https://assets.geckoterminal.com/19pm6n0d6ns7rak43i9ke9g8vu1f"
+  },
+  "pools": [
+    {
+      "address": "8twXzZoEWXP7nqU2bqtLPfcBcm6t7bCc6V53WBNpH9Wx",
+      "dex": "pumpswap",
+      "name": "BZERO / SOL",
+      "reserveUsd": 1780.6406,
+      "baseTokenAddress": "22ct38potNHBEUKNWPipontxQNvU4H54kdAMsQJ7pump",
+      "createdAt": "2026-11-03T14:52:33Z"
+    },
+    {
+      "address": "AC2z1L3aV1QwURsWNb5AU1mjkngs5DSF8G3KQxAEDwzX",
+      "dex": "pump-fun",
+      "name": "BlockCat / BZERO",
+      "reserveUsd": 517.9219,
+      "baseTokenAddress": "276jsFWwkaXJzSk1LAJMTGMnrH19KZrbTjzQ23Krpump",
+      "createdAt": "2026-11-03T14:57:44Z"
+    },
+    {
+      "address": "5zXJTUXLeZXEPyx9Xhk5PhbfRixGGqULrpKwcmRf6jfL",
+      "dex": "pump-fun",
+      "name": "BZERO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "22ct38potNHBEUKNWPipontxQNvU4H54kdAMsQJ7pump",
+      "createdAt": "2026-11-03T14:48:04Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

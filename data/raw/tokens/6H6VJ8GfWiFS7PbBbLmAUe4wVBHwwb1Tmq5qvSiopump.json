@@ -1,0 +1,30 @@
+{
+  "address": "6H6VJ8GfWiFS7PbBbLmAUe4wVBHwwb1Tmq5qvSiopump",
+  "kind": "token",
+  "mint": "6H6VJ8GfWiFS7PbBbLmAUe4wVBHwwb1Tmq5qvSiopump",
+  "meta": {
+    "address": "6H6VJ8GfWiFS7PbBbLmAUe4wVBHwwb1Tmq5qvSiopump",
+    "name": "Schopenhauer Ibex",
+    "symbol": "Ibex",
+    "imageUrl": "https://assets.geckoterminal.com/2l0snk3msdswirnf4q7disc6iht6"
+  },
+  "pools": [
+    {
+      "address": "DpSt7GWSm8thvb6bRUYMvegZNSHr3n2tPsvGhtpMGyaq",
+      "dex": "pumpswap",
+      "name": "Ibex / SOL",
+      "reserveUsd": 1145.4714,
+      "baseTokenAddress": "6H6VJ8GfWiFS7PbBbLmAUe4wVBHwwb1Tmq5qvSiopump",
+      "createdAt": "2026-12-04T00:40:07Z"
+    },
+    {
+      "address": "7mTNWweVsyjHXFbtqNwnuADedakaZBdG4fwTpFCr2pED",
+      "dex": "pump-fun",
+      "name": "Ibex / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6H6VJ8GfWiFS7PbBbLmAUe4wVBHwwb1Tmq5qvSiopump",
+      "createdAt": "2026-12-04T00:39:29Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

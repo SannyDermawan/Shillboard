@@ -1,0 +1,38 @@
+{
+  "address": "BXs3F8jSq5JntRyU7EeZWUyfpinApRvDf6LyMADhjUvR",
+  "kind": "token",
+  "mint": "BXs3F8jSq5JntRyU7EeZWUyfpinApRvDf6LyMADhjUvR",
+  "meta": {
+    "address": "BXs3F8jSq5JntRyU7EeZWUyfpinApRvDf6LyMADhjUvR",
+    "name": "Quantum Accelerationism",
+    "symbol": "q/acc",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "C4P7w8TLtLHAqLmjPBny5LTsc7BPPA7kQ6vxKYfGi9Gn",
+      "dex": "meteora-damm-v2",
+      "name": "q/acc / SOL",
+      "reserveUsd": 306.4713,
+      "baseTokenAddress": "BXs3F8jSq5JntRyU7EeZWUyfpinApRvDf6LyMADhjUvR",
+      "createdAt": "2026-12-03T09:42:06Z"
+    },
+    {
+      "address": "Ehvm6TCFP7Sw16GAesHD7EEJX1WBE7mYMn1VzNHau5np",
+      "dex": "pumpswap",
+      "name": "q/acc / SOL",
+      "reserveUsd": 0.0112,
+      "baseTokenAddress": "BXs3F8jSq5JntRyU7EeZWUyfpinApRvDf6LyMADhjUvR",
+      "createdAt": "2026-12-03T09:42:19Z"
+    },
+    {
+      "address": "Aq12tKbN13Goj7rF4jGKEGd6bS6gwopyZX5run8yCtZX",
+      "dex": "meteora-dbc",
+      "name": "q/acc / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BXs3F8jSq5JntRyU7EeZWUyfpinApRvDf6LyMADhjUvR",
+      "createdAt": "2026-12-03T09:42:06Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "EA2NKTc3RJJN2DvRcK8MKEwYYJyVZRhLTYdUUVeApump",
+  "kind": "token",
+  "mint": "EA2NKTc3RJJN2DvRcK8MKEwYYJyVZRhLTYdUUVeApump",
+  "meta": {
+    "address": "EA2NKTc3RJJN2DvRcK8MKEwYYJyVZRhLTYdUUVeApump",
+    "name": "Gimmighoul",
+    "symbol": "Gimmighoul",
+    "imageUrl": "https://assets.geckoterminal.com/tskyyc8mitnengkwicn4eud352vo"
+  },
+  "pools": [
+    {
+      "address": "4rcN9oTjrqN3AiQd7megNBdxgGEFPEmneToewHkk85kH",
+      "dex": "meteora-damm-v2",
+      "name": "Gimmighoul / SOL",
+      "reserveUsd": 0.00000137515993982495,
+      "baseTokenAddress": "EA2NKTc3RJJN2DvRcK8MKEwYYJyVZRhLTYdUUVeApump",
+      "createdAt": "2026-10-31T18:11:08Z"
+    },
+    {
+      "address": "EmcAasicDyMBUcDBS4AqaTsMigymMvPdvmYy8XxMEQaL",
+      "dex": "pump-fun",
+      "name": "Gimmighoul / CARDS",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EA2NKTc3RJJN2DvRcK8MKEwYYJyVZRhLTYdUUVeApump",
+      "createdAt": "2026-10-31T18:04:25Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,38 @@
+{
+  "address": "5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump",
+  "kind": "token",
+  "mint": "5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump",
+  "meta": {
+    "address": "5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump",
+    "name": "Cybercat",
+    "symbol": "SONNY",
+    "imageUrl": "https://assets.geckoterminal.com/p219vzcak8152p8f1i1mbl5rk3is"
+  },
+  "pools": [
+    {
+      "address": "FAQFxcD7TX2cqngFGnETU7x3JvhA23xx792jA3RWTkXC",
+      "dex": "pumpswap",
+      "name": "SONNY / SOL",
+      "reserveUsd": 1681.2949,
+      "baseTokenAddress": "5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump",
+      "createdAt": "2026-12-16T06:18:38Z"
+    },
+    {
+      "address": "5qwzvMHGSw18NqosDjV3srx5Kz2gzfPnFRcuYCwGzmp7",
+      "dex": "meteora-damm-v2",
+      "name": "SONNY / SOL",
+      "reserveUsd": 8.62233255682902e-8,
+      "baseTokenAddress": "5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump",
+      "createdAt": "2026-12-16T09:37:21Z"
+    },
+    {
+      "address": "k8Q3arjDmRM16kvaiPzUttdX8evS1vWMoijPvodYsF4",
+      "dex": "pump-fun",
+      "name": "SONNY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump",
+      "createdAt": "2026-12-16T06:17:46Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "4VBeu6vbTNxwjkJxZni2jj2nZEmWbFtV3PJJs6qkpump",
+  "kind": "token",
+  "mint": "4VBeu6vbTNxwjkJxZni2jj2nZEmWbFtV3PJJs6qkpump",
+  "meta": {
+    "address": "4VBeu6vbTNxwjkJxZni2jj2nZEmWbFtV3PJJs6qkpump",
+    "name": "The Leader",
+    "symbol": "LEADER",
+    "imageUrl": "https://assets.geckoterminal.com/lk3km6jxhszk0o4haxpjzhi0a0mr"
+  },
+  "pools": [
+    {
+      "address": "9mRcGeosysyCWXDoaAR9tMzzZEyhphMz9EJ5GUVKG1GD",
+      "dex": "pumpswap",
+      "name": "LEADER / SOL",
+      "reserveUsd": 1259.9647,
+      "baseTokenAddress": "4VBeu6vbTNxwjkJxZni2jj2nZEmWbFtV3PJJs6qkpump",
+      "createdAt": "2026-12-02T21:25:53Z"
+    },
+    {
+      "address": "92YSVM2YNXrykWfcPDhhiEjy5PQmuiv9Tt2V5UnLxu55",
+      "dex": "pump-fun",
+      "name": "LEADER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4VBeu6vbTNxwjkJxZni2jj2nZEmWbFtV3PJJs6qkpump",
+      "createdAt": "2026-12-02T21:24:06Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "5j4TmHkLcuHAENGwfjPhDw3ArcbbA3Ed74ZsZwb8pump",
+  "kind": "token",
+  "mint": "5j4TmHkLcuHAENGwfjPhDw3ArcbbA3Ed74ZsZwb8pump",
+  "meta": {
+    "address": "5j4TmHkLcuHAENGwfjPhDw3ArcbbA3Ed74ZsZwb8pump",
+    "name": "Effective Altruism cult",
+    "symbol": "ALTRUISM",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "GRPVLkq3VRjbT8rifS4MAi4cPT8NKvcuRbKF5hpg2JBJ",
+      "dex": "pumpswap",
+      "name": "ALTRUISM / SOL",
+      "reserveUsd": 1105.9634,
+      "baseTokenAddress": "5j4TmHkLcuHAENGwfjPhDw3ArcbbA3Ed74ZsZwb8pump",
+      "createdAt": "2026-11-29T22:17:29Z"
+    },
+    {
+      "address": "5jzfaArL5RDHEJ7Sj39e3T9bVMQ1keddi3ro3dLuNetn",
+      "dex": "pump-fun",
+      "name": "ALTRUISM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5j4TmHkLcuHAENGwfjPhDw3ArcbbA3Ed74ZsZwb8pump",
+      "createdAt": "2026-11-29T22:16:35Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

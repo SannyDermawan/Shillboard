@@ -1,0 +1,30 @@
+{
+  "address": "C4uXyjQhH95AAU4EFZJWfc8VEDHBTRXZHnuSJKUk7wwc",
+  "kind": "token",
+  "mint": "C4uXyjQhH95AAU4EFZJWfc8VEDHBTRXZHnuSJKUk7wwc",
+  "meta": {
+    "address": "C4uXyjQhH95AAU4EFZJWfc8VEDHBTRXZHnuSJKUk7wwc",
+    "name": "Post-Quantum Cat",
+    "symbol": "PQC",
+    "imageUrl": "https://assets.geckoterminal.com/vuvh27205a0xycksnir9ojuzhdji"
+  },
+  "pools": [
+    {
+      "address": "EYD8ZgWNP4yMdyQaVmWcsM9fdmShSdTo6AVq5uzzcZ92",
+      "dex": "raydium",
+      "name": "PQC / SOL",
+      "reserveUsd": 7750.1031,
+      "baseTokenAddress": "C4uXyjQhH95AAU4EFZJWfc8VEDHBTRXZHnuSJKUk7wwc",
+      "createdAt": "2026-12-03T05:03:09Z"
+    },
+    {
+      "address": "3WASYCX2XUYgkzKd4JqAWz4myASesY81NGk7ajLQKhwm",
+      "dex": "raydium-launchlab",
+      "name": "PQC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "C4uXyjQhH95AAU4EFZJWfc8VEDHBTRXZHnuSJKUk7wwc",
+      "createdAt": "2026-12-03T04:16:55Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,46 @@
+{
+  "address": "9HYeQmBQ6CaPKyMCa19wcxNpyyULsurSqpLUHZ6JHR6P",
+  "kind": "token",
+  "mint": "9HYeQmBQ6CaPKyMCa19wcxNpyyULsurSqpLUHZ6JHR6P",
+  "meta": {
+    "address": "9HYeQmBQ6CaPKyMCa19wcxNpyyULsurSqpLUHZ6JHR6P",
+    "name": "Buffett Coin",
+    "symbol": "BUFFETT",
+    "imageUrl": "https://assets.geckoterminal.com/y0pcdnweqc3tu94itb2fgcqwqy9w"
+  },
+  "pools": [
+    {
+      "address": "D4zA8CBgN5TvPpp8p5vwZouCH6ozjMFZaCheQGnCkqbd",
+      "dex": "raydium",
+      "name": "BUFFETT / BRK.Bx",
+      "reserveUsd": 3706.379,
+      "baseTokenAddress": "9HYeQmBQ6CaPKyMCa19wcxNpyyULsurSqpLUHZ6JHR6P",
+      "createdAt": "2026-12-01T23:02:56Z"
+    },
+    {
+      "address": "pkyCZXHXBpduYrHvJGyKVDjz8ZYa2o41vokBqiZ3vud",
+      "dex": "meteora-damm-v2",
+      "name": "BUFFETT / SOL",
+      "reserveUsd": 1.3098,
+      "baseTokenAddress": "9HYeQmBQ6CaPKyMCa19wcxNpyyULsurSqpLUHZ6JHR6P",
+      "createdAt": "2026-12-01T23:05:30Z"
+    },
+    {
+      "address": "8KEKXJEsLpkuoGUW6ZhWSst2ip13n7mPyvMfDCWgM2yP",
+      "dex": "meteora-damm-v2",
+      "name": "BUFFETT / SOL",
+      "reserveUsd": 3.53161558280879e-7,
+      "baseTokenAddress": "9HYeQmBQ6CaPKyMCa19wcxNpyyULsurSqpLUHZ6JHR6P",
+      "createdAt": "2026-12-01T23:45:06Z"
+    },
+    {
+      "address": "5aNpoinfLCXM2Ugr1QRU32qHbZUU4zpB9hur952dCQ4o",
+      "dex": "stonkfun",
+      "name": "BUFFETT / BRK.Bx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9HYeQmBQ6CaPKyMCa19wcxNpyyULsurSqpLUHZ6JHR6P",
+      "createdAt": "2026-12-01T23:01:51Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

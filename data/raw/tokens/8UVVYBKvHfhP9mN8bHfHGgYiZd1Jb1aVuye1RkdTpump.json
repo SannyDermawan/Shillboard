@@ -1,0 +1,30 @@
+{
+  "address": "8UVVYBKvHfhP9mN8bHfHGgYiZd1Jb1aVuye1RkdTpump",
+  "kind": "token",
+  "mint": "8UVVYBKvHfhP9mN8bHfHGgYiZd1Jb1aVuye1RkdTpump",
+  "meta": {
+    "address": "8UVVYBKvHfhP9mN8bHfHGgYiZd1Jb1aVuye1RkdTpump",
+    "name": "Hallow Chan",
+    "symbol": "HALLOWCHAN",
+    "imageUrl": "https://assets.geckoterminal.com/z85mrynn0vvrryb13wckz1avscfv"
+  },
+  "pools": [
+    {
+      "address": "uLw8zSXVgbbpL7FrCiu6fnG1gZ2WPdJbxvFWct4JQWZ",
+      "dex": "pumpswap",
+      "name": "HALLOWCHAN / SOL",
+      "reserveUsd": 1675.5575,
+      "baseTokenAddress": "8UVVYBKvHfhP9mN8bHfHGgYiZd1Jb1aVuye1RkdTpump",
+      "createdAt": "2026-10-31T20:11:14Z"
+    },
+    {
+      "address": "EgNt9zUPCMoGHfgVyyfbopDh5CX7NwHiSB5fUMkifE35",
+      "dex": "pump-fun",
+      "name": "HALLOWCHAN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8UVVYBKvHfhP9mN8bHfHGgYiZd1Jb1aVuye1RkdTpump",
+      "createdAt": "2026-10-31T20:11:14Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "3HjmPpaDmaXzKq7CMGhoqQA6PB4UDUPuarRPw1kapump",
+  "kind": "token",
+  "mint": "3HjmPpaDmaXzKq7CMGhoqQA6PB4UDUPuarRPw1kapump",
+  "meta": {
+    "address": "3HjmPpaDmaXzKq7CMGhoqQA6PB4UDUPuarRPw1kapump",
+    "name": "vibe shift",
+    "symbol": "vibe",
+    "imageUrl": "https://assets.geckoterminal.com/ua9swgsn4b5ucf3qdfn9hadjifa4"
+  },
+  "pools": [
+    {
+      "address": "3m7B5J1ccp9H7pMWhruVDtsJE86kfVK3QWQDftR5LETN",
+      "dex": "pumpswap",
+      "name": "vibe / SOL",
+      "reserveUsd": 1140.5773,
+      "baseTokenAddress": "3HjmPpaDmaXzKq7CMGhoqQA6PB4UDUPuarRPw1kapump",
+      "createdAt": "2026-12-02T21:15:39Z"
+    },
+    {
+      "address": "rN3rTha85YQC2TuKWBeMHa7xG6m9BnMbb3Tp5hy5FJr",
+      "dex": "pump-fun",
+      "name": "vibe / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3HjmPpaDmaXzKq7CMGhoqQA6PB4UDUPuarRPw1kapump",
+      "createdAt": "2026-12-02T21:13:46Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

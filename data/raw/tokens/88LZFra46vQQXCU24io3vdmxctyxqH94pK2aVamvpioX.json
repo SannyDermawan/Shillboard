@@ -1,0 +1,38 @@
+{
+  "address": "88LZFra46vQQXCU24io3vdmxctyxqH94pK2aVamvpioX",
+  "kind": "token",
+  "mint": "88LZFra46vQQXCU24io3vdmxctyxqH94pK2aVamvpioX",
+  "meta": {
+    "address": "88LZFra46vQQXCU24io3vdmxctyxqH94pK2aVamvpioX",
+    "name": "Comeback",
+    "symbol": "COMEBACK",
+    "imageUrl": "https://assets.geckoterminal.com/8m1xhgv69swpvybpvevl7fly4zo9"
+  },
+  "pools": [
+    {
+      "address": "EQkvrcrxPfbEemsY7ofCkjLKgwB7d6m8RGZmBKnbxi9r",
+      "dex": "meteora-damm-v2",
+      "name": "COMEBACK / SOL",
+      "reserveUsd": 0.0222,
+      "baseTokenAddress": "88LZFra46vQQXCU24io3vdmxctyxqH94pK2aVamvpioX",
+      "createdAt": "2026-12-16T04:45:33Z"
+    },
+    {
+      "address": "3cvg31q2agMpAoksMtbsFeGLhvowKCy5vGyLGWLRKTnu",
+      "dex": "pumpswap",
+      "name": "COMEBACK / SOL",
+      "reserveUsd": 0.00007782290908,
+      "baseTokenAddress": "88LZFra46vQQXCU24io3vdmxctyxqH94pK2aVamvpioX",
+      "createdAt": "2026-12-16T04:45:33Z"
+    },
+    {
+      "address": "Dq2M8tYgW2XYFH8xv8XVNAJjwmQevbjoXoswnAHfi6S3",
+      "dex": "meteora-dbc",
+      "name": "COMEBACK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "88LZFra46vQQXCU24io3vdmxctyxqH94pK2aVamvpioX",
+      "createdAt": "2026-12-16T04:45:33Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

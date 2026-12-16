@@ -1,0 +1,30 @@
+{
+  "address": "DmvG4o5sc1so8nncDkTA4QmZD6CDTB3RWxZNw7agpump",
+  "kind": "token",
+  "mint": "DmvG4o5sc1so8nncDkTA4QmZD6CDTB3RWxZNw7agpump",
+  "meta": {
+    "address": "DmvG4o5sc1so8nncDkTA4QmZD6CDTB3RWxZNw7agpump",
+    "name": "Artificial God Inu",
+    "symbol": "AGI",
+    "imageUrl": "https://assets.geckoterminal.com/5j0koxgjdv25iznlfowuu1j2p25l"
+  },
+  "pools": [
+    {
+      "address": "7qxLYappKhJngttpwxuZMKdXjXJtnwMXwVhrY9E1LRYF",
+      "dex": "pumpswap",
+      "name": "AGI / SOL",
+      "reserveUsd": 1162.1204,
+      "baseTokenAddress": "DmvG4o5sc1so8nncDkTA4QmZD6CDTB3RWxZNw7agpump",
+      "createdAt": "2026-12-01T22:32:02Z"
+    },
+    {
+      "address": "BEQpnGSUpumQycyjskpF9onsL5kjSEADTmAkmBybyBhw",
+      "dex": "pump-fun",
+      "name": "AGI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DmvG4o5sc1so8nncDkTA4QmZD6CDTB3RWxZNw7agpump",
+      "createdAt": "2026-12-01T22:29:44Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

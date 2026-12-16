@@ -1,0 +1,38 @@
+{
+  "address": "FDnGEkWq46zQ3HX5cxttaXu781KzZSrwT1mjG6RXpump",
+  "kind": "token",
+  "mint": "FDnGEkWq46zQ3HX5cxttaXu781KzZSrwT1mjG6RXpump",
+  "meta": {
+    "address": "FDnGEkWq46zQ3HX5cxttaXu781KzZSrwT1mjG6RXpump",
+    "name": "Justice for Milton",
+    "symbol": "Milton",
+    "imageUrl": "https://assets.geckoterminal.com/3la1jz4rrxxo3ba3x4lgsjx1zcnf"
+  },
+  "pools": [
+    {
+      "address": "F7Bki49vUGt29jCeFMPPS1mVZMws8CQZ6eaq4emhBEkE",
+      "dex": "pumpswap",
+      "name": "Milton / SOL",
+      "reserveUsd": 1208.9029,
+      "baseTokenAddress": "FDnGEkWq46zQ3HX5cxttaXu781KzZSrwT1mjG6RXpump",
+      "createdAt": "2026-11-30T21:52:52Z"
+    },
+    {
+      "address": "EDdgTNzZCVxMmj5pLQnCnx8CAcwvkToLE4ivyZM2NHGe",
+      "dex": "meteora-damm-v2",
+      "name": "Milton / SOL",
+      "reserveUsd": 5.77349407890382e-7,
+      "baseTokenAddress": "FDnGEkWq46zQ3HX5cxttaXu781KzZSrwT1mjG6RXpump",
+      "createdAt": "2026-11-30T21:53:03Z"
+    },
+    {
+      "address": "GCg1u5s9kGmsgiYQ4PdUZUk6218QwUWriNo2gtyytoeF",
+      "dex": "pump-fun",
+      "name": "Milton / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FDnGEkWq46zQ3HX5cxttaXu781KzZSrwT1mjG6RXpump",
+      "createdAt": "2026-11-30T21:51:30Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

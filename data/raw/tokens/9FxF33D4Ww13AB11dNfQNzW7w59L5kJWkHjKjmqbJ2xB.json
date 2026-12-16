@@ -1,0 +1,30 @@
+{
+  "address": "9FxF33D4Ww13AB11dNfQNzW7w59L5kJWkHjKjmqbJ2xB",
+  "kind": "token",
+  "mint": "9FxF33D4Ww13AB11dNfQNzW7w59L5kJWkHjKjmqbJ2xB",
+  "meta": {
+    "address": "9FxF33D4Ww13AB11dNfQNzW7w59L5kJWkHjKjmqbJ2xB",
+    "name": "Omni Cat",
+    "symbol": "OCAT",
+    "imageUrl": "https://assets.geckoterminal.com/ee2i39414dbcudpog08b0fwjypm5"
+  },
+  "pools": [
+    {
+      "address": "GaCsFrFtVtfzmoDj4SN7BumfSKE25LBhnR8ifK1XyPUS",
+      "dex": "raydium",
+      "name": "OCAT / SOL",
+      "reserveUsd": 2312.2204,
+      "baseTokenAddress": "9FxF33D4Ww13AB11dNfQNzW7w59L5kJWkHjKjmqbJ2xB",
+      "createdAt": "2026-12-03T00:43:57Z"
+    },
+    {
+      "address": "D2NVJeJqcSB8oc3BVRVar2JLi2p2Ju5aeEFvFeBHcRV1",
+      "dex": "stonkfun",
+      "name": "OCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9FxF33D4Ww13AB11dNfQNzW7w59L5kJWkHjKjmqbJ2xB",
+      "createdAt": "2026-12-02T23:25:46Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

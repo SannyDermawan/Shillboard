@@ -1,0 +1,38 @@
+{
+  "address": "3iZB6AsWSC8X5wfc6KcT2KJbaZ6WutoY1n7y8TfVpump",
+  "kind": "token",
+  "mint": "3iZB6AsWSC8X5wfc6KcT2KJbaZ6WutoY1n7y8TfVpump",
+  "meta": {
+    "address": "3iZB6AsWSC8X5wfc6KcT2KJbaZ6WutoY1n7y8TfVpump",
+    "name": "Nomoji",
+    "symbol": "Nomoji",
+    "imageUrl": "https://assets.geckoterminal.com/scc5n8218eh6i1a785wskzyiyjml"
+  },
+  "pools": [
+    {
+      "address": "HGGEnunCMnUoVMhNk3HMzGm21LHQrAsz5yZC1sy1RSmx",
+      "dex": "pumpswap",
+      "name": "Nomoji / SOL",
+      "reserveUsd": 1196.8145,
+      "baseTokenAddress": "3iZB6AsWSC8X5wfc6KcT2KJbaZ6WutoY1n7y8TfVpump",
+      "createdAt": "2026-12-04T01:51:35Z"
+    },
+    {
+      "address": "5X73Hsg3FfAUFdTkeaaxb3EkVhz6sbwqRDkMNDdVZiwA",
+      "dex": "meteora-damm-v2",
+      "name": "Nomoji / SOL",
+      "reserveUsd": 0.00000107311785332519,
+      "baseTokenAddress": "3iZB6AsWSC8X5wfc6KcT2KJbaZ6WutoY1n7y8TfVpump",
+      "createdAt": "2026-12-04T01:47:17Z"
+    },
+    {
+      "address": "A478ZoAaYbe5aqa7GKo2cHup2vbpmyss9hGLwL2cEcMk",
+      "dex": "pump-fun",
+      "name": "Nomoji / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3iZB6AsWSC8X5wfc6KcT2KJbaZ6WutoY1n7y8TfVpump",
+      "createdAt": "2026-12-04T01:42:16Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "F8BBAk9WX3X2UM9u9Nm1nQotCkiSKcaHjmqf4HKCpump",
+  "kind": "token",
+  "mint": "F8BBAk9WX3X2UM9u9Nm1nQotCkiSKcaHjmqf4HKCpump",
+  "meta": {
+    "address": "F8BBAk9WX3X2UM9u9Nm1nQotCkiSKcaHjmqf4HKCpump",
+    "name": "Chang",
+    "symbol": "CHANG",
+    "imageUrl": "https://assets.geckoterminal.com/pl4niovn71zwpzqrfrcdt1d8wqg5"
+  },
+  "pools": [
+    {
+      "address": "Adzz4cZhWXRUTFcXN49wKYrWCUvkwcAswKTUbCkHatwD",
+      "dex": "pumpswap",
+      "name": "CHANG / SOL",
+      "reserveUsd": 1153.6376,
+      "baseTokenAddress": "F8BBAk9WX3X2UM9u9Nm1nQotCkiSKcaHjmqf4HKCpump",
+      "createdAt": "2026-12-01T22:10:13Z"
+    },
+    {
+      "address": "FrqoiyoFgX1c2hTeQZYvAL5u3avNsEk63L5UV3jvjV3",
+      "dex": "pump-fun",
+      "name": "CHANG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F8BBAk9WX3X2UM9u9Nm1nQotCkiSKcaHjmqf4HKCpump",
+      "createdAt": "2026-12-01T20:29:55Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

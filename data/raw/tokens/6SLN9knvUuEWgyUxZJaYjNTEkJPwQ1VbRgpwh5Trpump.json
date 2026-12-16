@@ -1,0 +1,38 @@
+{
+  "address": "6SLN9knvUuEWgyUxZJaYjNTEkJPwQ1VbRgpwh5Trpump",
+  "kind": "token",
+  "mint": "6SLN9knvUuEWgyUxZJaYjNTEkJPwQ1VbRgpwh5Trpump",
+  "meta": {
+    "address": "6SLN9knvUuEWgyUxZJaYjNTEkJPwQ1VbRgpwh5Trpump",
+    "name": "Quantum Capital Markets",
+    "symbol": "QCM",
+    "imageUrl": "https://assets.geckoterminal.com/w0ngacfpdimclro0h8ubw816ih9i"
+  },
+  "pools": [
+    {
+      "address": "HjubzYqdUyvxaimeXzjokoVe1Z57cfXGw1298rDVa7Jc",
+      "dex": "pumpswap",
+      "name": "QCM / SOL",
+      "reserveUsd": 1123.2975,
+      "baseTokenAddress": "6SLN9knvUuEWgyUxZJaYjNTEkJPwQ1VbRgpwh5Trpump",
+      "createdAt": "2026-12-03T16:50:28Z"
+    },
+    {
+      "address": "3khvgQUot2YH6Q5fjscXJkH5Zqckd9RiEZnMp3BWyaRK",
+      "dex": "meteora-damm-v2",
+      "name": "QCM / SOL",
+      "reserveUsd": 3.41217545189033e-7,
+      "baseTokenAddress": "6SLN9knvUuEWgyUxZJaYjNTEkJPwQ1VbRgpwh5Trpump",
+      "createdAt": "2026-12-03T16:49:55Z"
+    },
+    {
+      "address": "9o2eKcdwixkmLfLmWj7u4dD4ng9NmrqtVDtZHwvN2qBy",
+      "dex": "pump-fun",
+      "name": "QCM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6SLN9knvUuEWgyUxZJaYjNTEkJPwQ1VbRgpwh5Trpump",
+      "createdAt": "2026-12-03T16:44:15Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

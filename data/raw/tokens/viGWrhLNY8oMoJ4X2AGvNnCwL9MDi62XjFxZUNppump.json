@@ -1,0 +1,30 @@
+{
+  "address": "viGWrhLNY8oMoJ4X2AGvNnCwL9MDi62XjFxZUNppump",
+  "kind": "token",
+  "mint": "viGWrhLNY8oMoJ4X2AGvNnCwL9MDi62XjFxZUNppump",
+  "meta": {
+    "address": "viGWrhLNY8oMoJ4X2AGvNnCwL9MDi62XjFxZUNppump",
+    "name": "THRIFTY",
+    "symbol": "THRIFTY",
+    "imageUrl": "https://assets.geckoterminal.com/p5ucbpfi3jd5fobjbhvzq62lpazu"
+  },
+  "pools": [
+    {
+      "address": "DgGjXVGpSfMFtdz91Qf64YEEyYiWUqjaT7aE7JV5Lw2n",
+      "dex": "pumpswap",
+      "name": "THRIFTY / SOL",
+      "reserveUsd": 1260.5007,
+      "baseTokenAddress": "viGWrhLNY8oMoJ4X2AGvNnCwL9MDi62XjFxZUNppump",
+      "createdAt": "2026-12-02T15:18:33Z"
+    },
+    {
+      "address": "8GHtPEurFCFpQCDp7vetE5gSddsc7XjwCjkBKSAhCiCA",
+      "dex": "pump-fun",
+      "name": "THRIFTY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "viGWrhLNY8oMoJ4X2AGvNnCwL9MDi62XjFxZUNppump",
+      "createdAt": "2026-12-02T15:17:45Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

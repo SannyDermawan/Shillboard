@@ -1,0 +1,30 @@
+{
+  "address": "BJPP9Df54Gi394FFsMJFgJwoBhD1Vku7ZNvxQhYApump",
+  "kind": "token",
+  "mint": "BJPP9Df54Gi394FFsMJFgJwoBhD1Vku7ZNvxQhYApump",
+  "meta": {
+    "address": "BJPP9Df54Gi394FFsMJFgJwoBhD1Vku7ZNvxQhYApump",
+    "name": "Hacker INU",
+    "symbol": "HI",
+    "imageUrl": "https://assets.geckoterminal.com/qkmymgyq9ayeyynnt1nz98ywd8iq"
+  },
+  "pools": [
+    {
+      "address": "9JnZXkL9Hirzu9XSEXWq7mpv5WvPioZFJSgXw7CwgUzG",
+      "dex": "pumpswap",
+      "name": "HI / SOL",
+      "reserveUsd": 1784.3676,
+      "baseTokenAddress": "BJPP9Df54Gi394FFsMJFgJwoBhD1Vku7ZNvxQhYApump",
+      "createdAt": "2026-10-31T18:42:01Z"
+    },
+    {
+      "address": "42pPo1eLo14QHDcSWqHFfEz3Xu2eTYEmva7vkPmjmR4q",
+      "dex": "pump-fun",
+      "name": "HI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BJPP9Df54Gi394FFsMJFgJwoBhD1Vku7ZNvxQhYApump",
+      "createdAt": "2026-10-31T18:42:01Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

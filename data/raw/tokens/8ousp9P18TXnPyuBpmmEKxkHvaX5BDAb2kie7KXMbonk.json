@@ -1,0 +1,30 @@
+{
+  "address": "8ousp9P18TXnPyuBpmmEKxkHvaX5BDAb2kie7KXMbonk",
+  "kind": "token",
+  "mint": "8ousp9P18TXnPyuBpmmEKxkHvaX5BDAb2kie7KXMbonk",
+  "meta": {
+    "address": "8ousp9P18TXnPyuBpmmEKxkHvaX5BDAb2kie7KXMbonk",
+    "name": "CHEEMS",
+    "symbol": "CHEEMS",
+    "imageUrl": "https://assets.geckoterminal.com/rmtyh87twsb2srdijlvi4t0wx94o"
+  },
+  "pools": [
+    {
+      "address": "2hdU6AiB4LD4BKEz4GGbJgKYBHQjvEa74NSA3vUu8WW4",
+      "dex": "raydium",
+      "name": "CHEEMS / Bonk",
+      "reserveUsd": 2560.1099,
+      "baseTokenAddress": "8ousp9P18TXnPyuBpmmEKxkHvaX5BDAb2kie7KXMbonk",
+      "createdAt": "2026-12-02T04:04:01Z"
+    },
+    {
+      "address": "BQUXuH83ZWuqKvSyStHywY6DX6rt8v8DYh8YcwMSoVFX",
+      "dex": "letsbonk-fun",
+      "name": "CHEEMS / Bonk",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8ousp9P18TXnPyuBpmmEKxkHvaX5BDAb2kie7KXMbonk",
+      "createdAt": "2026-12-02T03:01:31Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

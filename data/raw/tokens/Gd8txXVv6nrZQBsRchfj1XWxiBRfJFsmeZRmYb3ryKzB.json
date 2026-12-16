@@ -1,0 +1,70 @@
+{
+  "address": "Gd8txXVv6nrZQBsRchfj1XWxiBRfJFsmeZRmYb3ryKzB",
+  "kind": "token",
+  "mint": "Gd8txXVv6nrZQBsRchfj1XWxiBRfJFsmeZRmYb3ryKzB",
+  "meta": {
+    "address": "Gd8txXVv6nrZQBsRchfj1XWxiBRfJFsmeZRmYb3ryKzB",
+    "name": "OP_CAT",
+    "symbol": "OPCAT",
+    "imageUrl": "https://assets.geckoterminal.com/arvwglwwvrju74ycx5b3e7hg2wdk"
+  },
+  "pools": [
+    {
+      "address": "8p4UyJ2JMtyoLDFW8JCQpFPPbPQJeRhiLfkPApxj5ymy",
+      "dex": "pumpswap",
+      "name": "OPCAT / WBTC",
+      "reserveUsd": 2272.8171,
+      "baseTokenAddress": "Gd8txXVv6nrZQBsRchfj1XWxiBRfJFsmeZRmYb3ryKzB",
+      "createdAt": "2026-12-03T21:08:51Z"
+    },
+    {
+      "address": "DTt2nru9viV3tt2oB5VQbsSh8Mb8FTWsbnVrBCU3cgzp",
+      "dex": "pump-fun",
+      "name": "QT CAT / OPCAT",
+      "reserveUsd": 889.118,
+      "baseTokenAddress": "GYVuWL2G7VyqdTA96qyV9JdbU35dLk6ZySXxuMaLpump",
+      "createdAt": "2026-12-03T21:39:05Z"
+    },
+    {
+      "address": "8XLcJqaKc3kyMPMLsBUjjDF6wJKPggWKCwgP16tVwkSQ",
+      "dex": "pump-fun",
+      "name": "OPDOG / OPCAT",
+      "reserveUsd": 538.827,
+      "baseTokenAddress": "EWUCJAquDufpV5q3NcCNCBqjwo1fCrA2hw4h17Rtpump",
+      "createdAt": "2026-12-03T21:16:02Z"
+    },
+    {
+      "address": "Bo82hnJqWvgUks6zzQ7EMzcniMpK2mTbfbqam1XWdG3u",
+      "dex": "pump-fun",
+      "name": "OPINU / OPCAT",
+      "reserveUsd": 172.8184,
+      "baseTokenAddress": "4syZL24pUrhQ2XZ6hm31j2poxNb9ap6FqdGnMNxbpump",
+      "createdAt": "2026-12-03T12:17:53Z"
+    },
+    {
+      "address": "FbL61ddr9LXgXLHjMHGXscuCGrEAUyu6x1YfJbaXCAzs",
+      "dex": "meteora-damm-v2",
+      "name": "OPCAT / SOL",
+      "reserveUsd": 0.00000113637124629425,
+      "baseTokenAddress": "Gd8txXVv6nrZQBsRchfj1XWxiBRfJFsmeZRmYb3ryKzB",
+      "createdAt": "2026-12-03T21:14:39Z"
+    },
+    {
+      "address": "5k4Qfykp4U75FhgWU4AjCWsCLCMR2BYnoE5rNgetv9v4",
+      "dex": "meteora-damm-v2",
+      "name": "OPCAT / SOL",
+      "reserveUsd": 1.15628585532699e-7,
+      "baseTokenAddress": "Gd8txXVv6nrZQBsRchfj1XWxiBRfJFsmeZRmYb3ryKzB",
+      "createdAt": "2026-12-03T21:17:01Z"
+    },
+    {
+      "address": "GUntps87N7NBBzrmqTS7VhHjTdVKfRWJ2tPXVgFSURDk",
+      "dex": "pump-fun",
+      "name": "OPCAT / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Gd8txXVv6nrZQBsRchfj1XWxiBRfJFsmeZRmYb3ryKzB",
+      "createdAt": "2026-12-03T12:00:56Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

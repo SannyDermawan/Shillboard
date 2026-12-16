@@ -1,0 +1,30 @@
+{
+  "address": "B9Tr78WGLN4rSy1uMEm2nWUBBYSC8ENFspmnPS8vpump",
+  "kind": "token",
+  "mint": "B9Tr78WGLN4rSy1uMEm2nWUBBYSC8ENFspmnPS8vpump",
+  "meta": {
+    "address": "B9Tr78WGLN4rSy1uMEm2nWUBBYSC8ENFspmnPS8vpump",
+    "name": "XCOIN",
+    "symbol": "XCOIN",
+    "imageUrl": "https://assets.geckoterminal.com/360dp0a5baacps3hvbarq9to73z0"
+  },
+  "pools": [
+    {
+      "address": "EY3aSKmeJn6TtvSBaR61g5m8q6zPwiekhHJEfbbTkCh",
+      "dex": "pumpswap",
+      "name": "XCOIN / SOL",
+      "reserveUsd": 1634.1981,
+      "baseTokenAddress": "B9Tr78WGLN4rSy1uMEm2nWUBBYSC8ENFspmnPS8vpump",
+      "createdAt": "2026-12-01T18:14:42Z"
+    },
+    {
+      "address": "DC4dwp4bvfhH3NcBs1j4vL5MPQv1Zd7Mh2ZEJHBzySHc",
+      "dex": "pump-fun",
+      "name": "XCOIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B9Tr78WGLN4rSy1uMEm2nWUBBYSC8ENFspmnPS8vpump",
+      "createdAt": "2026-12-01T18:11:49Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

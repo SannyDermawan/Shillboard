@@ -1,0 +1,30 @@
+{
+  "address": "bg3KnrV7wCy1e2hfgJJvJyEM3afR7Ht2sLXNRPVN9r7",
+  "kind": "token",
+  "mint": "bg3KnrV7wCy1e2hfgJJvJyEM3afR7Ht2sLXNRPVN9r7",
+  "meta": {
+    "address": "bg3KnrV7wCy1e2hfgJJvJyEM3afR7Ht2sLXNRPVN9r7",
+    "name": "Automated Income",
+    "symbol": "AI",
+    "imageUrl": "https://assets.geckoterminal.com/3l30qssflxbpaqai51js6xck03hg"
+  },
+  "pools": [
+    {
+      "address": "BScXRat66e5cDw1x1bwspm2SRcj48mDeAxuM1RD5tbzX",
+      "dex": "raydium",
+      "name": "AI / FRONTIER",
+      "reserveUsd": 3544.039,
+      "baseTokenAddress": "bg3KnrV7wCy1e2hfgJJvJyEM3afR7Ht2sLXNRPVN9r7",
+      "createdAt": "2026-12-15T21:41:21Z"
+    },
+    {
+      "address": "Hc4BnXCZRcQ6oCtTgg81g2kNpm4uRYAWySPPbt9C5JTZ",
+      "dex": "raydium-launchlab",
+      "name": "AI / FRONTIER",
+      "reserveUsd": 0,
+      "baseTokenAddress": "bg3KnrV7wCy1e2hfgJJvJyEM3afR7Ht2sLXNRPVN9r7",
+      "createdAt": "2026-12-15T21:33:06Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

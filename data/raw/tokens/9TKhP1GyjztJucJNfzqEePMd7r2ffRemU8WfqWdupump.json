@@ -10,6 +10,14 @@
   },
   "pools": [
     {
+      "address": "Hq3CVvEPkLpRN11xV5DV75TKAUMUgii35eB23bNzWgHY",
+      "dex": "pumpswap",
+      "name": "Pablo / SOL",
+      "reserveUsd": 23093.3563,
+      "baseTokenAddress": "9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump",
+      "createdAt": "2026-12-12T05:42:47Z"
+    },
+    {
       "address": "6mpiKhFom1JbCoZ3oykD6AXhH2n7vKcanmGXMdsCzDH",
       "dex": "meteora",
       "name": "Pablo / SOL",
@@ -18,12 +26,20 @@
       "createdAt": "2026-12-12T13:01:41Z"
     },
     {
-      "address": "Hq3CVvEPkLpRN11xV5DV75TKAUMUgii35eB23bNzWgHY",
-      "dex": "pumpswap",
-      "name": "Pablo / SOL",
-      "reserveUsd": 1961.5714,
-      "baseTokenAddress": "9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump",
-      "createdAt": "2026-12-12T05:42:47Z"
+      "address": "FDe4AVT8iF6m98nHefXoawfkLXUAAyKDssU6bEk2ZgdJ",
+      "dex": "pump-fun",
+      "name": "PABLOMAS / Pablo",
+      "reserveUsd": 1919.5158,
+      "baseTokenAddress": "GkRhV62qPFKX8CwHnuSb7QBx4QS3k2FDpXfoEtfqpump",
+      "createdAt": "2026-12-12T05:36:17Z"
+    },
+    {
+      "address": "5n8NdhmF4oMfQ3HiFSymmRKDx6siak716cxJyrzdBfF4",
+      "dex": "pump-fun",
+      "name": "PABLOMAS / Pablo",
+      "reserveUsd": 1583.3519,
+      "baseTokenAddress": "HGYcZsDLFm4pS8qtqAoSZZio5eYp3FatmvvCDwAtpump",
+      "createdAt": "2026-12-12T05:35:20Z"
     },
     {
       "address": "H8RtZPmAePaZNwVxPPeM7bw8wYRX9ZH2ngqmhL6E6TEk",
@@ -50,5 +66,5 @@
       "createdAt": "2026-12-12T05:28:20Z"
     }
   ],
-  "checkedAt": 1797366290
+  "checkedAt": 1797424269
 }

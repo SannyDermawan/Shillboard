@@ -1,0 +1,30 @@
+{
+  "address": "DU662CuDgBix6p5KKGyVFZCjK3g1eTMS6BVqFFZ8pump",
+  "kind": "token",
+  "mint": "DU662CuDgBix6p5KKGyVFZCjK3g1eTMS6BVqFFZ8pump",
+  "meta": {
+    "address": "DU662CuDgBix6p5KKGyVFZCjK3g1eTMS6BVqFFZ8pump",
+    "name": "JWAIL",
+    "symbol": "JWAIL",
+    "imageUrl": "https://assets.geckoterminal.com/afyx8jdjospbt8ssi67p8w3xjfbe"
+  },
+  "pools": [
+    {
+      "address": "H1Yd4neLYbq8tbGZRZ9SANoXNR1HJdHhwZjUgpLEJj5i",
+      "dex": "pumpswap",
+      "name": "JWAIL / SOL",
+      "reserveUsd": 1102.5181,
+      "baseTokenAddress": "DU662CuDgBix6p5KKGyVFZCjK3g1eTMS6BVqFFZ8pump",
+      "createdAt": "2026-12-03T19:17:46Z"
+    },
+    {
+      "address": "6YwEgzYNBTSYCdBnJYnQRcVN85jryQuBG7DMR9wGJD78",
+      "dex": "pump-fun",
+      "name": "JWAIL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DU662CuDgBix6p5KKGyVFZCjK3g1eTMS6BVqFFZ8pump",
+      "createdAt": "2026-12-03T19:15:11Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

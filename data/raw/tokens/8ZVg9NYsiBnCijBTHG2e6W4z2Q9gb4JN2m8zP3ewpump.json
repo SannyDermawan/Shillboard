@@ -1,0 +1,30 @@
+{
+  "address": "8ZVg9NYsiBnCijBTHG2e6W4z2Q9gb4JN2m8zP3ewpump",
+  "kind": "token",
+  "mint": "8ZVg9NYsiBnCijBTHG2e6W4z2Q9gb4JN2m8zP3ewpump",
+  "meta": {
+    "address": "8ZVg9NYsiBnCijBTHG2e6W4z2Q9gb4JN2m8zP3ewpump",
+    "name": "Solana Pay",
+    "symbol": "SPAY",
+    "imageUrl": "https://assets.geckoterminal.com/5ue9t7jd8ppqv5zb3sgvud9y8v6i"
+  },
+  "pools": [
+    {
+      "address": "5GsfjtvXeWdGPSQh6B1FYn9aji8j11HWY5pMx7vPvSPm",
+      "dex": "pumpswap",
+      "name": "SPAY / SOL",
+      "reserveUsd": 1266.487,
+      "baseTokenAddress": "8ZVg9NYsiBnCijBTHG2e6W4z2Q9gb4JN2m8zP3ewpump",
+      "createdAt": "2026-12-02T15:49:29Z"
+    },
+    {
+      "address": "C9niHs2hv7AJm5z4YiUpGa5TKHK9TXud62La6DPvUTJS",
+      "dex": "pump-fun",
+      "name": "SPAY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8ZVg9NYsiBnCijBTHG2e6W4z2Q9gb4JN2m8zP3ewpump",
+      "createdAt": "2026-12-02T15:46:30Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

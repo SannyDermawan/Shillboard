@@ -1,0 +1,30 @@
+{
+  "address": "CJtMhVNByRBDmtP5zEwY6JBS98w3K3LFMtzcLnuKpump",
+  "kind": "token",
+  "mint": "CJtMhVNByRBDmtP5zEwY6JBS98w3K3LFMtzcLnuKpump",
+  "meta": {
+    "address": "CJtMhVNByRBDmtP5zEwY6JBS98w3K3LFMtzcLnuKpump",
+    "name": "The Conehead Bear",
+    "symbol": "MOMOTA",
+    "imageUrl": "https://assets.geckoterminal.com/12r7gbpgybz853bimgztlughvmlb"
+  },
+  "pools": [
+    {
+      "address": "4AhEw32Bqa7xGzC8cFUoshQwekTWs1XXCrTCbiRuZvDE",
+      "dex": "pumpswap",
+      "name": "MOMOTA / SOL",
+      "reserveUsd": 1422.3422,
+      "baseTokenAddress": "CJtMhVNByRBDmtP5zEwY6JBS98w3K3LFMtzcLnuKpump",
+      "createdAt": "2026-11-03T13:17:41Z"
+    },
+    {
+      "address": "FEPqiMauLtb3g8PQVogAcfztQY9G8TpU7rAbpbuYA8fi",
+      "dex": "pump-fun",
+      "name": "MOMOTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CJtMhVNByRBDmtP5zEwY6JBS98w3K3LFMtzcLnuKpump",
+      "createdAt": "2026-11-03T13:17:41Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

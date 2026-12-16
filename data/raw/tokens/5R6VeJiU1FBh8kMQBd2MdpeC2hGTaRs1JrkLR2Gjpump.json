@@ -1,0 +1,30 @@
+{
+  "address": "5R6VeJiU1FBh8kMQBd2MdpeC2hGTaRs1JrkLR2Gjpump",
+  "kind": "token",
+  "mint": "5R6VeJiU1FBh8kMQBd2MdpeC2hGTaRs1JrkLR2Gjpump",
+  "meta": {
+    "address": "5R6VeJiU1FBh8kMQBd2MdpeC2hGTaRs1JrkLR2Gjpump",
+    "name": "YEET",
+    "symbol": "YEET",
+    "imageUrl": "https://assets.geckoterminal.com/wmm5tc7z11y77jnykbqgr8m949zl"
+  },
+  "pools": [
+    {
+      "address": "6W3KViUzy8n7rZe2WZWDkBUmgBJbeLrxNahfd1vuuBaE",
+      "dex": "pumpswap",
+      "name": "YEET / SOL",
+      "reserveUsd": 1215.9594,
+      "baseTokenAddress": "5R6VeJiU1FBh8kMQBd2MdpeC2hGTaRs1JrkLR2Gjpump",
+      "createdAt": "2026-11-30T21:23:47Z"
+    },
+    {
+      "address": "2qo4VzAhKioU86cyJRKVFnVPzZAccTwPcDDiLmj4Kvmg",
+      "dex": "pump-fun",
+      "name": "YEET / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5R6VeJiU1FBh8kMQBd2MdpeC2hGTaRs1JrkLR2Gjpump",
+      "createdAt": "2026-11-30T21:21:08Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

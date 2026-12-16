@@ -1,0 +1,38 @@
+{
+  "address": "93gE6KLJW7kyM7uGoaTBNVV2VZs9jKNzC7d8ojkopump",
+  "kind": "token",
+  "mint": "93gE6KLJW7kyM7uGoaTBNVV2VZs9jKNzC7d8ojkopump",
+  "meta": {
+    "address": "93gE6KLJW7kyM7uGoaTBNVV2VZs9jKNzC7d8ojkopump",
+    "name": "Crypto Doomsday",
+    "symbol": "12/05",
+    "imageUrl": "https://assets.geckoterminal.com/5oz18ryjdbe45poiwsucba5hn8ci"
+  },
+  "pools": [
+    {
+      "address": "Fp6gpVweNpAz7Yej6csZ5RxmG4cd7166kvtCyFVYrxqz",
+      "dex": "pumpswap",
+      "name": "12/05 / SOL",
+      "reserveUsd": 1423.0519,
+      "baseTokenAddress": "93gE6KLJW7kyM7uGoaTBNVV2VZs9jKNzC7d8ojkopump",
+      "createdAt": "2026-12-02T15:48:29Z"
+    },
+    {
+      "address": "3AJ5vAgpdF2x9aDPbN3jovAV5akXR7dSiwsYY7fFiMcw",
+      "dex": "meteora-dlmm-pro",
+      "name": "12/05 / SOL",
+      "reserveUsd": 0.1031,
+      "baseTokenAddress": "93gE6KLJW7kyM7uGoaTBNVV2VZs9jKNzC7d8ojkopump",
+      "createdAt": "2026-12-02T15:57:23Z"
+    },
+    {
+      "address": "HYrDEGjcoBqxdG1wWDacUWQ8caCMbZ6EyHDsaSctPyuZ",
+      "dex": "pump-fun",
+      "name": "12/05 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "93gE6KLJW7kyM7uGoaTBNVV2VZs9jKNzC7d8ojkopump",
+      "createdAt": "2026-12-02T15:46:45Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

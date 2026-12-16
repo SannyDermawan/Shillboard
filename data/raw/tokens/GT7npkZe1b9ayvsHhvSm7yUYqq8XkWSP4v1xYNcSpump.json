@@ -1,0 +1,38 @@
+{
+  "address": "GT7npkZe1b9ayvsHhvSm7yUYqq8XkWSP4v1xYNcSpump",
+  "kind": "token",
+  "mint": "GT7npkZe1b9ayvsHhvSm7yUYqq8XkWSP4v1xYNcSpump",
+  "meta": {
+    "address": "GT7npkZe1b9ayvsHhvSm7yUYqq8XkWSP4v1xYNcSpump",
+    "name": "CASHCAT MEME",
+    "symbol": "CASHCAT",
+    "imageUrl": "https://assets.geckoterminal.com/uinstkkq8ur2l9wb8iq5laduybbp"
+  },
+  "pools": [
+    {
+      "address": "2TpM4aQJgBm16M8JyocB3qqzRWUscGTL79Kuz2B7aAW5",
+      "dex": "pumpswap",
+      "name": "CASHCAT / SOL",
+      "reserveUsd": 1539.2204,
+      "baseTokenAddress": "GT7npkZe1b9ayvsHhvSm7yUYqq8XkWSP4v1xYNcSpump",
+      "createdAt": "2026-11-01T00:21:57Z"
+    },
+    {
+      "address": "25pC3TjzBct4osp1eRwCavdL6dZ2a3ZX6XaKBgh8vb2M",
+      "dex": "pump-fun",
+      "name": "CASHCAT / CASHCAT",
+      "reserveUsd": 480.1643,
+      "baseTokenAddress": "GyyGCdTnNGvhhC5dNsxePqih74Sz9fcR8a1or84ppump",
+      "createdAt": "2026-11-01T19:27:36Z"
+    },
+    {
+      "address": "ByjpSfWY3UcXW9sdb5Sc2CNeuqCXFeDJqto7Yq1Lt37G",
+      "dex": "pump-fun",
+      "name": "CASHCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GT7npkZe1b9ayvsHhvSm7yUYqq8XkWSP4v1xYNcSpump",
+      "createdAt": "2026-11-01T00:17:02Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

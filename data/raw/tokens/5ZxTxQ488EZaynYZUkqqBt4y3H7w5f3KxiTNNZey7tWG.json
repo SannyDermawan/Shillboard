@@ -1,0 +1,38 @@
+{
+  "address": "5ZxTxQ488EZaynYZUkqqBt4y3H7w5f3KxiTNNZey7tWG",
+  "kind": "token",
+  "mint": "5ZxTxQ488EZaynYZUkqqBt4y3H7w5f3KxiTNNZey7tWG",
+  "meta": {
+    "address": "5ZxTxQ488EZaynYZUkqqBt4y3H7w5f3KxiTNNZey7tWG",
+    "name": "Regretamine",
+    "symbol": "REGRET",
+    "imageUrl": "https://assets.geckoterminal.com/5yi7qsuzdsb0g7rc9707hcmpq5t4"
+  },
+  "pools": [
+    {
+      "address": "GeAzuZJpUrVkh9x1WYze6m1ajVifj436H7shzSXYtb2Q",
+      "dex": "pumpswap",
+      "name": "REGRET / SOL",
+      "reserveUsd": 1212.3031,
+      "baseTokenAddress": "5ZxTxQ488EZaynYZUkqqBt4y3H7w5f3KxiTNNZey7tWG",
+      "createdAt": "2026-11-01T12:51:05Z"
+    },
+    {
+      "address": "Em9CyuhDCwgk3ooZMWoEN44i9GcwfdaFYM3iRSc7e2Nk",
+      "dex": "meteora-damm-v2",
+      "name": "REGRET / SOL",
+      "reserveUsd": 0.00000141583611896502,
+      "baseTokenAddress": "5ZxTxQ488EZaynYZUkqqBt4y3H7w5f3KxiTNNZey7tWG",
+      "createdAt": "2026-11-01T12:52:11Z"
+    },
+    {
+      "address": "FSnLjUcGDMaEq58iU3U8WQw4SCVYEV6YqUFouWKDUDUi",
+      "dex": "pump-fun",
+      "name": "REGRET / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5ZxTxQ488EZaynYZUkqqBt4y3H7w5f3KxiTNNZey7tWG",
+      "createdAt": "2026-11-01T12:50:51Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "ANspdCL8PutKkyJ1wEB4q2JeTkwveHQWnwvuZCBKpump",
+  "kind": "token",
+  "mint": "ANspdCL8PutKkyJ1wEB4q2JeTkwveHQWnwvuZCBKpump",
+  "meta": {
+    "address": "ANspdCL8PutKkyJ1wEB4q2JeTkwveHQWnwvuZCBKpump",
+    "name": "Lilo",
+    "symbol": "Lilo",
+    "imageUrl": "https://assets.geckoterminal.com/s72wa52pzj7k1j5bli2yb9r3btgw"
+  },
+  "pools": [
+    {
+      "address": "Bhipqsw7i4siMTtyQGWzT1GU9yxz1grUo6BtSE4vCG5h",
+      "dex": "meteora-damm-v2",
+      "name": "Lilo / SOL",
+      "reserveUsd": 0.00000114634245998078,
+      "baseTokenAddress": "ANspdCL8PutKkyJ1wEB4q2JeTkwveHQWnwvuZCBKpump",
+      "createdAt": "2026-12-02T19:50:49Z"
+    },
+    {
+      "address": "mjWa6eyjpPv8GAAfi9FgpCKxhSMZEPHfDgFwZGoKQcS",
+      "dex": "pump-fun",
+      "name": "Lilo / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ANspdCL8PutKkyJ1wEB4q2JeTkwveHQWnwvuZCBKpump",
+      "createdAt": "2026-12-02T19:47:37Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

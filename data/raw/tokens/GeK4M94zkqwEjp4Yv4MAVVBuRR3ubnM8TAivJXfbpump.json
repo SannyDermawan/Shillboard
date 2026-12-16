@@ -10,20 +10,20 @@
   },
   "pools": [
     {
+      "address": "DzAe6b3VTw81cAnuVhh1Bm6nTddyDPKWHHjhFHfZbtZD",
+      "dex": "pumpswap",
+      "name": "PUSSY / NVDAx",
+      "reserveUsd": 2929.9813,
+      "baseTokenAddress": "GeK4M94zkqwEjp4Yv4MAVVBuRR3ubnM8TAivJXfbpump",
+      "createdAt": "2026-11-11T23:08:18Z"
+    },
+    {
       "address": "Au7Xx8CGwGpHwinVCizGUeSvMH5NLmeqQkn7Sc1cLbiN",
       "dex": "pump-fun",
       "name": "CPU / PUSSY",
       "reserveUsd": 2917.8863,
       "baseTokenAddress": "E1p1pcUZ8JS7BfMVn8UmiFZvdS1S9AutcirhBFDDpump",
       "createdAt": "2026-11-11T23:05:02Z"
-    },
-    {
-      "address": "DzAe6b3VTw81cAnuVhh1Bm6nTddyDPKWHHjhFHfZbtZD",
-      "dex": "pumpswap",
-      "name": "PUSSY / NVDAx",
-      "reserveUsd": 2411.1683,
-      "baseTokenAddress": "GeK4M94zkqwEjp4Yv4MAVVBuRR3ubnM8TAivJXfbpump",
-      "createdAt": "2026-11-11T23:08:18Z"
     },
     {
       "address": "HZzDvuavKU3nNnXPV5dmrc3VHrdDoETxLa563xQEDV1D",
@@ -82,5 +82,5 @@
       "createdAt": "2026-09-13T11:06:41Z"
     }
   ],
-  "checkedAt": 1797366290
+  "checkedAt": 1797424269
 }

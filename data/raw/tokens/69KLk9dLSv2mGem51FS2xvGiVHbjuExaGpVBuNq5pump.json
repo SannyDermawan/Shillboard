@@ -1,0 +1,30 @@
+{
+  "address": "69KLk9dLSv2mGem51FS2xvGiVHbjuExaGpVBuNq5pump",
+  "kind": "token",
+  "mint": "69KLk9dLSv2mGem51FS2xvGiVHbjuExaGpVBuNq5pump",
+  "meta": {
+    "address": "69KLk9dLSv2mGem51FS2xvGiVHbjuExaGpVBuNq5pump",
+    "name": "Kyber Inu",
+    "symbol": "KI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "7DRD4H7Dkyasc2DkU6CF6xRyHdhJ9zpjA838dj1Upk1G",
+      "dex": "pumpswap",
+      "name": "KI / SOL",
+      "reserveUsd": 1251.7914,
+      "baseTokenAddress": "69KLk9dLSv2mGem51FS2xvGiVHbjuExaGpVBuNq5pump",
+      "createdAt": "2026-12-02T15:34:09Z"
+    },
+    {
+      "address": "DkPL7UdUQQkC1CbGs2B7QmHVqc4gq4bAojLfXrxRAw9S",
+      "dex": "pump-fun",
+      "name": "KI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "69KLk9dLSv2mGem51FS2xvGiVHbjuExaGpVBuNq5pump",
+      "createdAt": "2026-12-02T15:29:35Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

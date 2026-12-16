@@ -1,0 +1,38 @@
+{
+  "address": "5h44wfzwGHFnfVhNKtMLapAJNV9iqqbUgUB2FqyWpump",
+  "kind": "token",
+  "mint": "5h44wfzwGHFnfVhNKtMLapAJNV9iqqbUgUB2FqyWpump",
+  "meta": {
+    "address": "5h44wfzwGHFnfVhNKtMLapAJNV9iqqbUgUB2FqyWpump",
+    "name": "Beaver's Mini Mart",
+    "symbol": "Beaver",
+    "imageUrl": "https://assets.geckoterminal.com/jykw024133hndm9x97npx7fy9m5u"
+  },
+  "pools": [
+    {
+      "address": "8C7sN2UXJuEqPfbjjHU5KSVJoQNEeVnx6u5SzpPTgyBc",
+      "dex": "pumpswap",
+      "name": "Beaver / SOL",
+      "reserveUsd": 1275.0308,
+      "baseTokenAddress": "5h44wfzwGHFnfVhNKtMLapAJNV9iqqbUgUB2FqyWpump",
+      "createdAt": "2026-10-31T21:57:26Z"
+    },
+    {
+      "address": "9VSYKVGQAZTrjtueUNMqSPNgb9SnAWoGSPif6BTWRiN",
+      "dex": "pump-fun",
+      "name": "MAXIMART / Beaver",
+      "reserveUsd": 79.1412,
+      "baseTokenAddress": "3GLQLvsDEzuwJuJ5PyAvpaqRyXgUGSka45r7eA84pump",
+      "createdAt": "2026-10-31T22:13:03Z"
+    },
+    {
+      "address": "5eGrtyGYkKnpdKhteZEgmmvB3MjvK9VNCXPibG5MvXm3",
+      "dex": "pump-fun",
+      "name": "Beaver / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5h44wfzwGHFnfVhNKtMLapAJNV9iqqbUgUB2FqyWpump",
+      "createdAt": "2026-10-31T21:18:10Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

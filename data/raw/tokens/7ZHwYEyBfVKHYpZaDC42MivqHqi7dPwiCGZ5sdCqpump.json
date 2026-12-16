@@ -1,0 +1,46 @@
+{
+  "address": "7ZHwYEyBfVKHYpZaDC42MivqHqi7dPwiCGZ5sdCqpump",
+  "kind": "token",
+  "mint": "7ZHwYEyBfVKHYpZaDC42MivqHqi7dPwiCGZ5sdCqpump",
+  "meta": {
+    "address": "7ZHwYEyBfVKHYpZaDC42MivqHqi7dPwiCGZ5sdCqpump",
+    "name": "Help The Orphans",
+    "symbol": "HTO",
+    "imageUrl": "https://assets.geckoterminal.com/r0u6mgcqpo3xgt3wp2b763we3pjh"
+  },
+  "pools": [
+    {
+      "address": "3pyKRzqQyjU4QM4SXg3buF9WTmW5BqAU7jifEqmntiaG",
+      "dex": "pumpswap",
+      "name": "HTO / SOL",
+      "reserveUsd": 1440.2509,
+      "baseTokenAddress": "7ZHwYEyBfVKHYpZaDC42MivqHqi7dPwiCGZ5sdCqpump",
+      "createdAt": "2026-11-02T15:34:23Z"
+    },
+    {
+      "address": "32tpRitZyYkL5Ak2yRg6chGUyXhVvxntmc4qsHgZpxih",
+      "dex": "pump-fun",
+      "name": "HTOP / HTO",
+      "reserveUsd": 1375.6308,
+      "baseTokenAddress": "HpABqTJnWUAgLS2MHRMtqXJw2hx6KJkXtz2VSCvxpump",
+      "createdAt": "2026-11-02T15:39:16Z"
+    },
+    {
+      "address": "25K5xNMDHNj5TB5f5tUSwERbTNN3nP2Mda8WdEZBWCjw",
+      "dex": "pump-fun",
+      "name": "ADOPTME / HTO",
+      "reserveUsd": 37.7645,
+      "baseTokenAddress": "73NhK8DFMcocs2PHS1MaBz46pdYsLs7MZEFNfnXEpump",
+      "createdAt": "2026-11-02T15:39:02Z"
+    },
+    {
+      "address": "AZbwwwRML7r9mkhWChD9fs2xuP2aJBriVChamiFxNszt",
+      "dex": "pump-fun",
+      "name": "HTO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7ZHwYEyBfVKHYpZaDC42MivqHqi7dPwiCGZ5sdCqpump",
+      "createdAt": "2026-11-02T15:34:04Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

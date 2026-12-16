@@ -1,0 +1,38 @@
+{
+  "address": "3MHadz6AZ6eyZ9f1ay3XRrDNrNRn5i74FHRK3ygKspMW",
+  "kind": "token",
+  "mint": "3MHadz6AZ6eyZ9f1ay3XRrDNrNRn5i74FHRK3ygKspMW",
+  "meta": {
+    "address": "3MHadz6AZ6eyZ9f1ay3XRrDNrNRn5i74FHRK3ygKspMW",
+    "name": "Moo Han",
+    "symbol": "Moohan",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "EMcVxriS8r3r7FgeB83xZAkv7RKq7ufWBdjqfKRppomu",
+      "dex": "pumpswap",
+      "name": "Moohan / SOL",
+      "reserveUsd": 0.04,
+      "baseTokenAddress": "3MHadz6AZ6eyZ9f1ay3XRrDNrNRn5i74FHRK3ygKspMW",
+      "createdAt": "2026-12-02T09:32:00Z"
+    },
+    {
+      "address": "FBywecQmUN9pdtrie8sG16jEq3zwKrM57Vg4tPBbn2WT",
+      "dex": "meteora-damm-v2",
+      "name": "Moohan / SOL",
+      "reserveUsd": 4.09510279615841e-7,
+      "baseTokenAddress": "3MHadz6AZ6eyZ9f1ay3XRrDNrNRn5i74FHRK3ygKspMW",
+      "createdAt": "2026-12-02T09:32:00Z"
+    },
+    {
+      "address": "4BsHcz8vEoJKyc8hZvKeg3nppTFKh63yy9wMTGyLkbxq",
+      "dex": "meteora-dbc",
+      "name": "Moohan / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3MHadz6AZ6eyZ9f1ay3XRrDNrNRn5i74FHRK3ygKspMW",
+      "createdAt": "2026-12-02T09:32:00Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

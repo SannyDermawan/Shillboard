@@ -1,0 +1,30 @@
+{
+  "address": "E1exzAS1DFHUpDnng27Qtza8oLgrfHCysDN8JGDpump",
+  "kind": "token",
+  "mint": "E1exzAS1DFHUpDnng27Qtza8oLgrfHCysDN8JGDpump",
+  "meta": {
+    "address": "E1exzAS1DFHUpDnng27Qtza8oLgrfHCysDN8JGDpump",
+    "name": "NASA Ghost",
+    "symbol": "Ghost",
+    "imageUrl": "https://assets.geckoterminal.com/dcl81k8hdmrrn8ft27wc1m60mo6h"
+  },
+  "pools": [
+    {
+      "address": "JCi642bd5kJCEMCy1v1wDmDw2Vovni2yAucDvh6T8C8w",
+      "dex": "pumpswap",
+      "name": "Ghost / SOL",
+      "reserveUsd": 1325.7494,
+      "baseTokenAddress": "E1exzAS1DFHUpDnng27Qtza8oLgrfHCysDN8JGDpump",
+      "createdAt": "2026-11-01T13:57:29Z"
+    },
+    {
+      "address": "6T8Jjx88owPVGYj6QG4x3SQR9qMMmq6E8vUMXqxDziCH",
+      "dex": "pump-fun",
+      "name": "Ghost / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E1exzAS1DFHUpDnng27Qtza8oLgrfHCysDN8JGDpump",
+      "createdAt": "2026-11-01T13:57:29Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

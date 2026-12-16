@@ -10,20 +10,20 @@
   },
   "pools": [
     {
-      "address": "BYEdLiTXmcwe5CpGjbak2HrAGh8UchyGy3S4ifzahbPk",
-      "dex": "pumpswap",
-      "name": "Shitcoin / SOL",
-      "reserveUsd": 3409.2738,
-      "baseTokenAddress": "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump",
-      "createdAt": "2026-12-08T14:03:55Z"
-    },
-    {
       "address": "3jDQDkJaPHnmwHKn3zmt4DxGgEiSm7m7DG3crHhQySyX",
       "dex": "pump-fun",
       "name": "h1t / Shitcoin",
       "reserveUsd": 3062.2219,
       "baseTokenAddress": "AfPhnm4d3qzjUZnz13wDvXYtZz5Ka37j4pkWtLxhTXWf",
       "createdAt": "2026-12-08T14:11:32Z"
+    },
+    {
+      "address": "BYEdLiTXmcwe5CpGjbak2HrAGh8UchyGy3S4ifzahbPk",
+      "dex": "pumpswap",
+      "name": "Shitcoin / SOL",
+      "reserveUsd": 3045.5685,
+      "baseTokenAddress": "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump",
+      "createdAt": "2026-12-08T14:03:55Z"
     },
     {
       "address": "AStpDzuvHtWE1LZw1gihU7rhCoVkTR9RC7hmoTXHdNNB",
@@ -170,5 +170,5 @@
       "createdAt": "2026-12-08T16:43:38Z"
     }
   ],
-  "checkedAt": 1797366290
+  "checkedAt": 1797424269
 }

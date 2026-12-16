@@ -1,0 +1,38 @@
+{
+  "address": "3VHH1zAvjLKDpZ9andwPx8Dq7xXbe8TfrfEu7ZeBpump",
+  "kind": "token",
+  "mint": "3VHH1zAvjLKDpZ9andwPx8Dq7xXbe8TfrfEu7ZeBpump",
+  "meta": {
+    "address": "3VHH1zAvjLKDpZ9andwPx8Dq7xXbe8TfrfEu7ZeBpump",
+    "name": "Omnibus",
+    "symbol": "OMNI",
+    "imageUrl": "https://assets.geckoterminal.com/74m4swns2mupk2zvhb3tt5ayxmte"
+  },
+  "pools": [
+    {
+      "address": "6uiPJUGuprNLjEkyvhTWC6oFvAA18GhrmLano2AVZjP1",
+      "dex": "pumpswap",
+      "name": "OMNI / SOL",
+      "reserveUsd": 3703.844,
+      "baseTokenAddress": "3VHH1zAvjLKDpZ9andwPx8Dq7xXbe8TfrfEu7ZeBpump",
+      "createdAt": "2026-12-16T00:53:05Z"
+    },
+    {
+      "address": "4LgbC2yvA7AXz3EMMkrPZvKuZTgjFgmKd4YccrkcWWS2",
+      "dex": "pump-fun",
+      "name": "USDC / OMNI",
+      "reserveUsd": 586.8062,
+      "baseTokenAddress": "AVwfffGKt7fmmCZkYYA5BdoMXH6Bwp7awFpBufyKe53o",
+      "createdAt": "2026-12-16T01:45:45Z"
+    },
+    {
+      "address": "8JhnB4W81LSvNTRqYBm9Tzm8UNyGGa7Zw1wjUthzhEwC",
+      "dex": "pump-fun",
+      "name": "OMNI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3VHH1zAvjLKDpZ9andwPx8Dq7xXbe8TfrfEu7ZeBpump",
+      "createdAt": "2026-12-16T00:42:01Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

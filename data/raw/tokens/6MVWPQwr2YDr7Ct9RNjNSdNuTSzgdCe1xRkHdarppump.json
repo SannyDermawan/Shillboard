@@ -1,0 +1,30 @@
+{
+  "address": "6MVWPQwr2YDr7Ct9RNjNSdNuTSzgdCe1xRkHdarppump",
+  "kind": "token",
+  "mint": "6MVWPQwr2YDr7Ct9RNjNSdNuTSzgdCe1xRkHdarppump",
+  "meta": {
+    "address": "6MVWPQwr2YDr7Ct9RNjNSdNuTSzgdCe1xRkHdarppump",
+    "name": "Valerie",
+    "symbol": "VALERIE",
+    "imageUrl": "https://assets.geckoterminal.com/6d5ygpsssjkl9g42t8u0nl87bdzm"
+  },
+  "pools": [
+    {
+      "address": "9vrMUDezmitziAgX6jFRJmDmW4qtonHExsS6SjHPTkZi",
+      "dex": "pump-fun",
+      "name": "VALERIE / SOL",
+      "reserveUsd": 7933.2201,
+      "baseTokenAddress": "6MVWPQwr2YDr7Ct9RNjNSdNuTSzgdCe1xRkHdarppump",
+      "createdAt": "2026-11-02T17:36:33Z"
+    },
+    {
+      "address": "H5Vyqd5XpEgLCjqZpojk3ExLYQuX3mcTXdpmUstDzjXe",
+      "dex": "pumpswap",
+      "name": "VALERIE / SOL",
+      "reserveUsd": 1376.4558,
+      "baseTokenAddress": "6MVWPQwr2YDr7Ct9RNjNSdNuTSzgdCe1xRkHdarppump",
+      "createdAt": "2026-11-02T17:38:07Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

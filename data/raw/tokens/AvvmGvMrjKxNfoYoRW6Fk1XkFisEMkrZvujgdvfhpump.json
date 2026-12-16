@@ -1,0 +1,38 @@
+{
+  "address": "AvvmGvMrjKxNfoYoRW6Fk1XkFisEMkrZvujgdvfhpump",
+  "kind": "token",
+  "mint": "AvvmGvMrjKxNfoYoRW6Fk1XkFisEMkrZvujgdvfhpump",
+  "meta": {
+    "address": "AvvmGvMrjKxNfoYoRW6Fk1XkFisEMkrZvujgdvfhpump",
+    "name": "Christmas Coin",
+    "symbol": "CHRISTMAS",
+    "imageUrl": "https://assets.geckoterminal.com/p3s1vs2t0b5d4ofj7vqwjzycupd9"
+  },
+  "pools": [
+    {
+      "address": "HTLw8C1uLXkJtC8QpSbYdzBNe157eXgzpUeRZ8JNZSen",
+      "dex": "pumpswap",
+      "name": "CHRISTMAS / SOL",
+      "reserveUsd": 1218.9579,
+      "baseTokenAddress": "AvvmGvMrjKxNfoYoRW6Fk1XkFisEMkrZvujgdvfhpump",
+      "createdAt": "2026-11-30T07:34:48Z"
+    },
+    {
+      "address": "g7Wxgik693cvVr1SZqhETvWpJxtzc2oCiM161p6oUXg",
+      "dex": "pump-fun",
+      "name": "SANTA / CHRISTMAS",
+      "reserveUsd": 30.8506,
+      "baseTokenAddress": "4Aq42F43G3xRzTLi5p8Ht7VL51W5ENmfPdps3EYejtno",
+      "createdAt": "2026-11-30T07:39:45Z"
+    },
+    {
+      "address": "FHPrMt3t8C3RXeud14S6fJMY2PFApqzQKuDdDJ2n856P",
+      "dex": "pump-fun",
+      "name": "CHRISTMAS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AvvmGvMrjKxNfoYoRW6Fk1XkFisEMkrZvujgdvfhpump",
+      "createdAt": "2026-11-30T06:55:12Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

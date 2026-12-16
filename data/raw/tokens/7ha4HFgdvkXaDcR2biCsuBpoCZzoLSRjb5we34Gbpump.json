@@ -1,0 +1,30 @@
+{
+  "address": "7ha4HFgdvkXaDcR2biCsuBpoCZzoLSRjb5we34Gbpump",
+  "kind": "token",
+  "mint": "7ha4HFgdvkXaDcR2biCsuBpoCZzoLSRjb5we34Gbpump",
+  "meta": {
+    "address": "7ha4HFgdvkXaDcR2biCsuBpoCZzoLSRjb5we34Gbpump",
+    "name": "Korosuke",
+    "symbol": "KOROSUKE",
+    "imageUrl": "https://assets.geckoterminal.com/s8elvav0oqvhaqm7hlpak3or464p"
+  },
+  "pools": [
+    {
+      "address": "8rENtt13XHjnxyr7FyF7QhSJsKaZSQHU2xjsKQNGw3vt",
+      "dex": "pumpswap",
+      "name": "KOROSUKE / SOL",
+      "reserveUsd": 1479.5013,
+      "baseTokenAddress": "7ha4HFgdvkXaDcR2biCsuBpoCZzoLSRjb5we34Gbpump",
+      "createdAt": "2026-11-02T15:34:38Z"
+    },
+    {
+      "address": "9nhRwH5WjX4fDaqqa6EuqgCjbyxUpXvD6D226orG41pG",
+      "dex": "pump-fun",
+      "name": "KOROSUKE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7ha4HFgdvkXaDcR2biCsuBpoCZzoLSRjb5we34Gbpump",
+      "createdAt": "2026-11-02T15:34:38Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

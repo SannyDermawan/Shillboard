@@ -1,0 +1,30 @@
+{
+  "address": "6fqq1K3CT9DvtHrVA58WvaBjyiYPs2R4YLBuMznJpump",
+  "kind": "token",
+  "mint": "6fqq1K3CT9DvtHrVA58WvaBjyiYPs2R4YLBuMznJpump",
+  "meta": {
+    "address": "6fqq1K3CT9DvtHrVA58WvaBjyiYPs2R4YLBuMznJpump",
+    "name": "TUNE/BAL",
+    "symbol": "TUNEBAL",
+    "imageUrl": "https://assets.geckoterminal.com/zw5tgqh8x7e5qj45bhphl9v6aba1"
+  },
+  "pools": [
+    {
+      "address": "6oy34ECLbAuPWva99cHaK2DMRdqm5K3SLhCg1pYHC1Ys",
+      "dex": "pumpswap",
+      "name": "TUNEBAL / SOL",
+      "reserveUsd": 2125.0467,
+      "baseTokenAddress": "6fqq1K3CT9DvtHrVA58WvaBjyiYPs2R4YLBuMznJpump",
+      "createdAt": "2026-11-02T15:35:05Z"
+    },
+    {
+      "address": "6pYheCbuxUB1j2JAFYamVYEJW3fQgvTEcngpAMCSwNJR",
+      "dex": "pump-fun",
+      "name": "TUNEBAL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6fqq1K3CT9DvtHrVA58WvaBjyiYPs2R4YLBuMznJpump",
+      "createdAt": "2026-11-02T15:33:58Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

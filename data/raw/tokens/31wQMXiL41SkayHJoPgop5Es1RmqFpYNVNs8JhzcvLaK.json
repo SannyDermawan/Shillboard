@@ -1,0 +1,46 @@
+{
+  "address": "31wQMXiL41SkayHJoPgop5Es1RmqFpYNVNs8JhzcvLaK",
+  "kind": "token",
+  "mint": "31wQMXiL41SkayHJoPgop5Es1RmqFpYNVNs8JhzcvLaK",
+  "meta": {
+    "address": "31wQMXiL41SkayHJoPgop5Es1RmqFpYNVNs8JhzcvLaK",
+    "name": "Schrödinger's Cat",
+    "symbol": "CAT",
+    "imageUrl": "https://assets.geckoterminal.com/dz4iu4rb7idj3g23rqmx93mbt9p6"
+  },
+  "pools": [
+    {
+      "address": "5vQ3aKo42dwPPadXqwd2PTj3NY3ZxJT7AtfDKXEhXoAB",
+      "dex": "meteora-damm-v2",
+      "name": "CAT / SOL",
+      "reserveUsd": 2153.7024,
+      "baseTokenAddress": "31wQMXiL41SkayHJoPgop5Es1RmqFpYNVNs8JhzcvLaK",
+      "createdAt": "2026-12-03T19:16:27Z"
+    },
+    {
+      "address": "8bkLF7ZdR4QtBtHeC56ex857LUfpQmua4gESvRnJCqR4",
+      "dex": "meteora-dlmm-pro",
+      "name": "CAT / SOL",
+      "reserveUsd": 4.4354,
+      "baseTokenAddress": "31wQMXiL41SkayHJoPgop5Es1RmqFpYNVNs8JhzcvLaK",
+      "createdAt": "2026-12-03T19:42:02Z"
+    },
+    {
+      "address": "E5cEreBiknCKHVGYz7HdKcs8MpQtNMcFoa3J4Zk9MYSP",
+      "dex": "meteora-damm-v2",
+      "name": "CAT / SOL",
+      "reserveUsd": 6.98632347366631e-7,
+      "baseTokenAddress": "31wQMXiL41SkayHJoPgop5Es1RmqFpYNVNs8JhzcvLaK",
+      "createdAt": "2026-12-03T19:58:16Z"
+    },
+    {
+      "address": "8Zgueho2bqh8WAjQSafitYaXw9WqX65YkUGeDnJxMhQ2",
+      "dex": "meteora-dbc",
+      "name": "CAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "31wQMXiL41SkayHJoPgop5Es1RmqFpYNVNs8JhzcvLaK",
+      "createdAt": "2026-12-03T18:26:51Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -10,21 +10,37 @@
   },
   "pools": [
     {
-      "address": "5vYb3q67ZguX1b26DZDAvPEtr8QWf5suC1pR7NB3SqB3",
-      "dex": "pump-fun",
+      "address": "EcHSKSjzYvwX9hs2aAq2gm46FecfG5Xxw1ZS8APphUaa",
+      "dex": "pumpswap",
       "name": "ORDISOL / WBTC",
-      "reserveUsd": 9120.7214,
+      "reserveUsd": 4324.1976,
       "baseTokenAddress": "7xh2su9VC4znwnLSk6KzAocUs9uedVZRU8gJwusJpump",
-      "createdAt": "2026-12-15T14:00:31Z"
+      "createdAt": "2026-12-15T15:24:18Z"
+    },
+    {
+      "address": "ELQfrvVhPY6X5Q9eSCMAExbxaBhBvmENmeL6gFhn42AN",
+      "dex": "pump-fun",
+      "name": "SCRC2k6 / ORDISOL",
+      "reserveUsd": 439.3588,
+      "baseTokenAddress": "87iz39AfubhYu5pmKUfMaWaNRfcAQDRhCmGbSRbDpump",
+      "createdAt": "2026-12-15T18:18:06Z"
     },
     {
       "address": "4a5jSTisvpMmbnDZnuJynKjXJ62QrMo26LHcNC4fZrq8",
       "dex": "meteora-damm-v2",
       "name": "ORDISOL / SOL",
-      "reserveUsd": 2.8025,
+      "reserveUsd": 2.4471,
       "baseTokenAddress": "7xh2su9VC4znwnLSk6KzAocUs9uedVZRU8gJwusJpump",
       "createdAt": "2026-12-15T14:53:55Z"
+    },
+    {
+      "address": "5vYb3q67ZguX1b26DZDAvPEtr8QWf5suC1pR7NB3SqB3",
+      "dex": "pump-fun",
+      "name": "ORDISOL / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7xh2su9VC4znwnLSk6KzAocUs9uedVZRU8gJwusJpump",
+      "createdAt": "2026-12-15T14:00:31Z"
     }
   ],
-  "checkedAt": 1797347016
+  "checkedAt": 1797424269
 }

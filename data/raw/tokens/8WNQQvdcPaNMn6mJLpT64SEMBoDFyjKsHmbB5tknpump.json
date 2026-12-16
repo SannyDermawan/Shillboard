@@ -1,0 +1,30 @@
+{
+  "address": "8WNQQvdcPaNMn6mJLpT64SEMBoDFyjKsHmbB5tknpump",
+  "kind": "token",
+  "mint": "8WNQQvdcPaNMn6mJLpT64SEMBoDFyjKsHmbB5tknpump",
+  "meta": {
+    "address": "8WNQQvdcPaNMn6mJLpT64SEMBoDFyjKsHmbB5tknpump",
+    "name": "SamsungChan",
+    "symbol": "삼성찬",
+    "imageUrl": "https://assets.geckoterminal.com/yf8e761l1ogf5l2exc53312naec7"
+  },
+  "pools": [
+    {
+      "address": "GzAciVeYU1McB97d2R36JSysrGkBVYWH86vYSxxKdupo",
+      "dex": "pumpswap",
+      "name": "삼성찬 / SOL",
+      "reserveUsd": 1877.2843,
+      "baseTokenAddress": "8WNQQvdcPaNMn6mJLpT64SEMBoDFyjKsHmbB5tknpump",
+      "createdAt": "2026-10-31T12:18:03Z"
+    },
+    {
+      "address": "F2PV4ZKcjji1n1ckfHydXNDGMCjbbqi1wGjcw3oNDrEg",
+      "dex": "pump-fun",
+      "name": "삼성찬 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8WNQQvdcPaNMn6mJLpT64SEMBoDFyjKsHmbB5tknpump",
+      "createdAt": "2026-10-31T12:18:03Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

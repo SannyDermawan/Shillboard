@@ -1,0 +1,30 @@
+{
+  "address": "kGFG69WgPVCxQPA6PZfg2LsBC7uFbBcjJNLqhc4pump",
+  "kind": "token",
+  "mint": "kGFG69WgPVCxQPA6PZfg2LsBC7uFbBcjJNLqhc4pump",
+  "meta": {
+    "address": "kGFG69WgPVCxQPA6PZfg2LsBC7uFbBcjJNLqhc4pump",
+    "name": "Grinch Monkey",
+    "symbol": "GRINKEY",
+    "imageUrl": "https://assets.geckoterminal.com/iwg60rqyohzu6za8v487a2d1hwvv"
+  },
+  "pools": [
+    {
+      "address": "1AWVtUxkyqZGjCD6n5HFAa8RLCgCCsvCX1bM6wrQ39H",
+      "dex": "pumpswap",
+      "name": "GRINKEY / SOL",
+      "reserveUsd": 1559.8548,
+      "baseTokenAddress": "kGFG69WgPVCxQPA6PZfg2LsBC7uFbBcjJNLqhc4pump",
+      "createdAt": "2026-12-01T07:01:58Z"
+    },
+    {
+      "address": "4ZkBaed1iQYmK2tv4B32ssrC8FrwRL9uWDWPoiufRiZ6",
+      "dex": "pump-fun",
+      "name": "GRINKEY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "kGFG69WgPVCxQPA6PZfg2LsBC7uFbBcjJNLqhc4pump",
+      "createdAt": "2026-12-01T06:58:14Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

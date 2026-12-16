@@ -1,0 +1,30 @@
+{
+  "address": "6DKAzQnnZ7LkjMdrdsmHMbp6Q1BHpdkrUtBj2H7Kpump",
+  "kind": "token",
+  "mint": "6DKAzQnnZ7LkjMdrdsmHMbp6Q1BHpdkrUtBj2H7Kpump",
+  "meta": {
+    "address": "6DKAzQnnZ7LkjMdrdsmHMbp6Q1BHpdkrUtBj2H7Kpump",
+    "name": "INF MONEY GLITCH",
+    "symbol": "IMG",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "7LkLNC4fQyqYi9iefYHbXSTVV8gWpWtukHEcyRJEqRJE",
+      "dex": "pumpswap",
+      "name": "IMG / SOL",
+      "reserveUsd": 1179.3487,
+      "baseTokenAddress": "6DKAzQnnZ7LkjMdrdsmHMbp6Q1BHpdkrUtBj2H7Kpump",
+      "createdAt": "2026-11-29T22:23:56Z"
+    },
+    {
+      "address": "3THn6cSj3xCcQ9VKFHqoStfbHYTjN21GEepkbikoCHBp",
+      "dex": "pump-fun",
+      "name": "IMG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6DKAzQnnZ7LkjMdrdsmHMbp6Q1BHpdkrUtBj2H7Kpump",
+      "createdAt": "2026-11-29T22:22:27Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "txGEsvd357yRyT2rXbhXFpxyoaHgcg5VMiA6QNgpump",
+  "kind": "token",
+  "mint": "txGEsvd357yRyT2rXbhXFpxyoaHgcg5VMiA6QNgpump",
+  "meta": {
+    "address": "txGEsvd357yRyT2rXbhXFpxyoaHgcg5VMiA6QNgpump",
+    "name": "Levr",
+    "symbol": "LEVR",
+    "imageUrl": "https://assets.geckoterminal.com/ae2gjign4qa413f68m6lj260zjvh"
+  },
+  "pools": [
+    {
+      "address": "FUthmauswGcSJW2eSwrTpco9Tmyhpp2sgePnxg5E4wbJ",
+      "dex": "pumpswap",
+      "name": "LEVR / SOL",
+      "reserveUsd": 1115.2315,
+      "baseTokenAddress": "txGEsvd357yRyT2rXbhXFpxyoaHgcg5VMiA6QNgpump",
+      "createdAt": "2026-10-31T20:56:07Z"
+    },
+    {
+      "address": "3Zhy4fzJEPxFhbjQK1YRoYufnsieU4KdzTRh5uKm4Qjf",
+      "dex": "pump-fun",
+      "name": "LEVR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "txGEsvd357yRyT2rXbhXFpxyoaHgcg5VMiA6QNgpump",
+      "createdAt": "2026-10-31T20:55:45Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

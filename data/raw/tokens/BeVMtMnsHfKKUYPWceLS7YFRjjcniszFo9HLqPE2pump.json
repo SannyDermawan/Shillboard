@@ -1,0 +1,30 @@
+{
+  "address": "BeVMtMnsHfKKUYPWceLS7YFRjjcniszFo9HLqPE2pump",
+  "kind": "token",
+  "mint": "BeVMtMnsHfKKUYPWceLS7YFRjjcniszFo9HLqPE2pump",
+  "meta": {
+    "address": "BeVMtMnsHfKKUYPWceLS7YFRjjcniszFo9HLqPE2pump",
+    "name": "Ava AGI",
+    "symbol": "AVA",
+    "imageUrl": "https://assets.geckoterminal.com/3ynfxbqls27q6sobzao764750bav"
+  },
+  "pools": [
+    {
+      "address": "6zFMtakgW6EEdhzcEHaJHNRX6yD59L1NZCGjegbb3vvz",
+      "dex": "pumpswap",
+      "name": "AVA / SOL",
+      "reserveUsd": 5697.0524,
+      "baseTokenAddress": "BeVMtMnsHfKKUYPWceLS7YFRjjcniszFo9HLqPE2pump",
+      "createdAt": "2026-12-16T06:30:44Z"
+    },
+    {
+      "address": "2MGK3KeobHQZDMXZH9BroLpVKwb9aixAUCP9T5mfqbdw",
+      "dex": "pump-fun",
+      "name": "AVA / SOL",
+      "reserveUsd": 4706.1863,
+      "baseTokenAddress": "BeVMtMnsHfKKUYPWceLS7YFRjjcniszFo9HLqPE2pump",
+      "createdAt": "2026-12-16T05:58:03Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

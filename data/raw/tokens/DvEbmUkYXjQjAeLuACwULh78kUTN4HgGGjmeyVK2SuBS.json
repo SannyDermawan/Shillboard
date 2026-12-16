@@ -1,0 +1,46 @@
+{
+  "address": "DvEbmUkYXjQjAeLuACwULh78kUTN4HgGGjmeyVK2SuBS",
+  "kind": "token",
+  "mint": "DvEbmUkYXjQjAeLuACwULh78kUTN4HgGGjmeyVK2SuBS",
+  "meta": {
+    "address": "DvEbmUkYXjQjAeLuACwULh78kUTN4HgGGjmeyVK2SuBS",
+    "name": "Axis",
+    "symbol": "AXIS",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "9jjN33W4bHtMt4wABAM4aq8gzDTZzM8KBc2LEaWA3txE",
+      "dex": "raydium",
+      "name": "AXIS / SOL",
+      "reserveUsd": 2410.3618,
+      "baseTokenAddress": "DvEbmUkYXjQjAeLuACwULh78kUTN4HgGGjmeyVK2SuBS",
+      "createdAt": "2026-12-03T01:14:04Z"
+    },
+    {
+      "address": "8x61UC2j8pPuoPep2M1yK93N6P3hZAWy8ddMv1VnCG9d",
+      "dex": "meteora",
+      "name": "AXIS / SOL",
+      "reserveUsd": 391.4359,
+      "baseTokenAddress": "DvEbmUkYXjQjAeLuACwULh78kUTN4HgGGjmeyVK2SuBS",
+      "createdAt": "2026-12-03T01:29:44Z"
+    },
+    {
+      "address": "FzbY8pSbnvhYty4RU4SipdBGbhEFhBX6koevWvV4YPAM",
+      "dex": "meteora-damm-v2",
+      "name": "AXIS / SOL",
+      "reserveUsd": 0.00000156464233606688,
+      "baseTokenAddress": "DvEbmUkYXjQjAeLuACwULh78kUTN4HgGGjmeyVK2SuBS",
+      "createdAt": "2026-12-03T01:14:45Z"
+    },
+    {
+      "address": "HmDkN9hPwcpmgLTdbTvYHSfrXSEpwRZ5hm1HonrdgbJ",
+      "dex": "raydium-launchlab",
+      "name": "AXIS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DvEbmUkYXjQjAeLuACwULh78kUTN4HgGGjmeyVK2SuBS",
+      "createdAt": "2026-12-03T01:11:37Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

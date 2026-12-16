@@ -1,0 +1,30 @@
+{
+  "address": "8e7rkycmmQLyAvULWA3x37N18RHo1kdQSTpPxnuhpump",
+  "kind": "token",
+  "mint": "8e7rkycmmQLyAvULWA3x37N18RHo1kdQSTpPxnuhpump",
+  "meta": {
+    "address": "8e7rkycmmQLyAvULWA3x37N18RHo1kdQSTpPxnuhpump",
+    "name": "Meme Royale",
+    "symbol": "ROYALE",
+    "imageUrl": "https://assets.geckoterminal.com/9rwegi16a4klbm14arc9rtq9gndl"
+  },
+  "pools": [
+    {
+      "address": "C1zeGqtPs96KRdXBUc3C5brQwHjBdzJ5onp47QhjgRKg",
+      "dex": "pumpswap",
+      "name": "ROYALE / SOL",
+      "reserveUsd": 1203.1678,
+      "baseTokenAddress": "8e7rkycmmQLyAvULWA3x37N18RHo1kdQSTpPxnuhpump",
+      "createdAt": "2026-10-31T17:34:05Z"
+    },
+    {
+      "address": "13DNFW47P1aaPQZiYR3HA9hJWTg2skGtDJwmZbgXtJUV",
+      "dex": "pump-fun",
+      "name": "ROYALE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8e7rkycmmQLyAvULWA3x37N18RHo1kdQSTpPxnuhpump",
+      "createdAt": "2026-10-31T17:23:48Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

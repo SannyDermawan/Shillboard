@@ -1,0 +1,38 @@
+{
+  "address": "GWJ96ggVUfZPX5ghcD5sUaAWWwqcT1cdntNGew8Jpump",
+  "kind": "token",
+  "mint": "GWJ96ggVUfZPX5ghcD5sUaAWWwqcT1cdntNGew8Jpump",
+  "meta": {
+    "address": "GWJ96ggVUfZPX5ghcD5sUaAWWwqcT1cdntNGew8Jpump",
+    "name": "The Black Bull",
+    "symbol": "Slingoor",
+    "imageUrl": "https://assets.geckoterminal.com/kyfmx7y6i1j5tfocz1fscpkvmi27"
+  },
+  "pools": [
+    {
+      "address": "4jx3FX7opNJ5DYDQ9gZvqpRJMKhLCjWtVnKK9coe8WDj",
+      "dex": "pumpswap",
+      "name": "Slingoor / SOL",
+      "reserveUsd": 1140.7617,
+      "baseTokenAddress": "GWJ96ggVUfZPX5ghcD5sUaAWWwqcT1cdntNGew8Jpump",
+      "createdAt": "2026-11-02T15:24:51Z"
+    },
+    {
+      "address": "ENu3CRsPrJyNP8DFdXVRfXM2BQogtRAm4kBCeWau2k2o",
+      "dex": "pump-fun",
+      "name": "Slingoor / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GWJ96ggVUfZPX5ghcD5sUaAWWwqcT1cdntNGew8Jpump",
+      "createdAt": "2026-11-02T15:24:51Z"
+    },
+    {
+      "address": "57sKvS9rGFMBqnxj6DC4ZAD6bx3zTuoBCCXQUhsqLthp",
+      "dex": "pump-fun",
+      "name": "WHORE / Slingoor",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4jfdb3UYZ4x5j7ontmPF6PKsf3kVSNHQA5yx23SMpump",
+      "createdAt": "2026-11-02T16:17:42Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

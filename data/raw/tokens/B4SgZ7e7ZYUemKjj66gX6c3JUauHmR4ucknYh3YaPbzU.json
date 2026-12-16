@@ -1,0 +1,30 @@
+{
+  "address": "B4SgZ7e7ZYUemKjj66gX6c3JUauHmR4ucknYh3YaPbzU",
+  "kind": "token",
+  "mint": "B4SgZ7e7ZYUemKjj66gX6c3JUauHmR4ucknYh3YaPbzU",
+  "meta": {
+    "address": "B4SgZ7e7ZYUemKjj66gX6c3JUauHmR4ucknYh3YaPbzU",
+    "name": "Audio Twin",
+    "symbol": "Twin",
+    "imageUrl": "https://assets.geckoterminal.com/j0lpm602q33chmc5yd49m4eyhsaa"
+  },
+  "pools": [
+    {
+      "address": "GDMcLkfW6To3FWoDhkABeF2FqwUcr5GBTZixDWwn9oi8",
+      "dex": "pumpswap",
+      "name": "Twin / SOL",
+      "reserveUsd": 1475.7322,
+      "baseTokenAddress": "B4SgZ7e7ZYUemKjj66gX6c3JUauHmR4ucknYh3YaPbzU",
+      "createdAt": "2026-12-02T18:40:21Z"
+    },
+    {
+      "address": "34ubuahrPiPUAdEFJGtck2MEvri42tW8fSLKANP8W2mA",
+      "dex": "pump-fun",
+      "name": "Twin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B4SgZ7e7ZYUemKjj66gX6c3JUauHmR4ucknYh3YaPbzU",
+      "createdAt": "2026-12-02T14:44:00Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

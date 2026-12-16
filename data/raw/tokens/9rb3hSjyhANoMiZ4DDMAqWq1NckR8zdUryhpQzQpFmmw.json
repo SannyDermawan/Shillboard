@@ -1,0 +1,38 @@
+{
+  "address": "9rb3hSjyhANoMiZ4DDMAqWq1NckR8zdUryhpQzQpFmmw",
+  "kind": "token",
+  "mint": "9rb3hSjyhANoMiZ4DDMAqWq1NckR8zdUryhpQzQpFmmw",
+  "meta": {
+    "address": "9rb3hSjyhANoMiZ4DDMAqWq1NckR8zdUryhpQzQpFmmw",
+    "name": "The Calloor",
+    "symbol": "CALLOOR",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "yEpA6Aa7y2QoqypmbVQLP8HkwiV7UGgjUgwu7GmK8Qv",
+      "dex": "meteora-damm-v2",
+      "name": "CALLOOR / SOL",
+      "reserveUsd": 0.0218,
+      "baseTokenAddress": "9rb3hSjyhANoMiZ4DDMAqWq1NckR8zdUryhpQzQpFmmw",
+      "createdAt": "2026-11-30T03:29:40Z"
+    },
+    {
+      "address": "CAK2svfT4ri7jBWJNUioZc1QZXjLXRBprCSCnyR2L2av",
+      "dex": "pumpswap",
+      "name": "CALLOOR / SOL",
+      "reserveUsd": 8.1998460779078e-7,
+      "baseTokenAddress": "9rb3hSjyhANoMiZ4DDMAqWq1NckR8zdUryhpQzQpFmmw",
+      "createdAt": "2026-11-30T03:29:40Z"
+    },
+    {
+      "address": "G15VoxmpUn8mhu2XoNPAvrp4ntzq1YdHBiDmp9Pz8C2g",
+      "dex": "meteora-dbc",
+      "name": "CALLOOR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9rb3hSjyhANoMiZ4DDMAqWq1NckR8zdUryhpQzQpFmmw",
+      "createdAt": "2026-11-30T03:29:40Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

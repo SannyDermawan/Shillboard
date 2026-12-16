@@ -1,0 +1,30 @@
+{
+  "address": "8cGKGiSUiwm1KDqUzqYtQnsSRCJw4WcyoyW74LHspump",
+  "kind": "token",
+  "mint": "8cGKGiSUiwm1KDqUzqYtQnsSRCJw4WcyoyW74LHspump",
+  "meta": {
+    "address": "8cGKGiSUiwm1KDqUzqYtQnsSRCJw4WcyoyW74LHspump",
+    "name": "GTAVI CITY",
+    "symbol": "VICECITY",
+    "imageUrl": "https://assets.geckoterminal.com/gqf6sfuwqbc9hfqcrgz2els8zmme"
+  },
+  "pools": [
+    {
+      "address": "38tBjK61Yn8TySZtKJ28Dxm6JWnkpxqcMAxx4S4iQ2mL",
+      "dex": "pumpswap",
+      "name": "VICECITY / SOL",
+      "reserveUsd": 1644.5562,
+      "baseTokenAddress": "8cGKGiSUiwm1KDqUzqYtQnsSRCJw4WcyoyW74LHspump",
+      "createdAt": "2026-11-02T14:00:09Z"
+    },
+    {
+      "address": "4mgMNmTFE8GhrjkgetEAPQ4BhNJ2g3r1XuvTBXbvAf8g",
+      "dex": "pump-fun",
+      "name": "VICECITY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8cGKGiSUiwm1KDqUzqYtQnsSRCJw4WcyoyW74LHspump",
+      "createdAt": "2026-11-02T14:00:09Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

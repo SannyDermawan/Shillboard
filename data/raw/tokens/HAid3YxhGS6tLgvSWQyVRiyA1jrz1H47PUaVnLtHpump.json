@@ -1,0 +1,38 @@
+{
+  "address": "HAid3YxhGS6tLgvSWQyVRiyA1jrz1H47PUaVnLtHpump",
+  "kind": "token",
+  "mint": "HAid3YxhGS6tLgvSWQyVRiyA1jrz1H47PUaVnLtHpump",
+  "meta": {
+    "address": "HAid3YxhGS6tLgvSWQyVRiyA1jrz1H47PUaVnLtHpump",
+    "name": "Post Quantum Shitcoin",
+    "symbol": "PqSC",
+    "imageUrl": "https://assets.geckoterminal.com/q0t78rapi3hkysrfurzyaogj5dgm"
+  },
+  "pools": [
+    {
+      "address": "FN2KHQ59VVgFbZYgEiHkHQsABN75LkGCX3smFokWnq4e",
+      "dex": "pumpswap",
+      "name": "PqSC / SOL",
+      "reserveUsd": 1290.1199,
+      "baseTokenAddress": "HAid3YxhGS6tLgvSWQyVRiyA1jrz1H47PUaVnLtHpump",
+      "createdAt": "2026-12-03T20:52:32Z"
+    },
+    {
+      "address": "GoBHKeUn6bWHPHSwG9yH1bgVJRowiwmaszwyAS7v3Vhk",
+      "dex": "meteora-damm-v2",
+      "name": "PqSC / SOL",
+      "reserveUsd": 2.76120391231295e-7,
+      "baseTokenAddress": "HAid3YxhGS6tLgvSWQyVRiyA1jrz1H47PUaVnLtHpump",
+      "createdAt": "2026-12-03T20:53:11Z"
+    },
+    {
+      "address": "9TAsN6zUbTsrUC9XG2N7iKLJAt5Xi4i9VEPbefgk5sRz",
+      "dex": "pump-fun",
+      "name": "PqSC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HAid3YxhGS6tLgvSWQyVRiyA1jrz1H47PUaVnLtHpump",
+      "createdAt": "2026-12-03T20:49:13Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

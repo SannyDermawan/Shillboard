@@ -1,0 +1,54 @@
+{
+  "address": "Ew9VNjbgdG4S1zGmkF2kNFpQSqB5EpbKhY9V1D1mpump",
+  "kind": "token",
+  "mint": "Ew9VNjbgdG4S1zGmkF2kNFpQSqB5EpbKhY9V1D1mpump",
+  "meta": {
+    "address": "Ew9VNjbgdG4S1zGmkF2kNFpQSqB5EpbKhY9V1D1mpump",
+    "name": "X wrapped",
+    "symbol": "Xwrapped",
+    "imageUrl": "https://assets.geckoterminal.com/5zrya45kvamw0wnojvm784fqu9lk"
+  },
+  "pools": [
+    {
+      "address": "FV64aHsbQTuyBeqq57rS8sj58zNG5Nbn5RdxCTa86nV",
+      "dex": "pumpswap",
+      "name": "Xwrapped / SOL",
+      "reserveUsd": 1484.6114,
+      "baseTokenAddress": "Ew9VNjbgdG4S1zGmkF2kNFpQSqB5EpbKhY9V1D1mpump",
+      "createdAt": "2026-12-02T17:11:37Z"
+    },
+    {
+      "address": "B7SDx7NQsxbd797je3dfKei6vXCBU5arRH83UKUv2duy",
+      "dex": "pump-fun",
+      "name": "Xwrapped / Xwrapped",
+      "reserveUsd": 1054.953,
+      "baseTokenAddress": "DjuafNTqntcmzGxGPikRxGLkbEzpzAq2jSAoddYLGGeG",
+      "createdAt": "2026-12-02T18:44:10Z"
+    },
+    {
+      "address": "7KNTNdNoguhXn5hxiewCcXDrHsQdeVHrPnhPWeKV3Zv8",
+      "dex": "pump-fun",
+      "name": "Xwrapped / Xwrapped",
+      "reserveUsd": 544.8647,
+      "baseTokenAddress": "CkRz3Yucn9AvzF3L1QQVtUuvmQugTmaQxfDWsEdrVSkH",
+      "createdAt": "2026-12-02T18:44:33Z"
+    },
+    {
+      "address": "Ash2wDt8ffo1SwGhNrjneGQwHY82derwmM8cfVp1LC37",
+      "dex": "pump-fun",
+      "name": "Xwrapped / Xwrapped",
+      "reserveUsd": 540.234,
+      "baseTokenAddress": "DwTanfNRZRNtJTd4YvCqszjjNRutChwE1eeLHMHpw33Y",
+      "createdAt": "2026-12-02T18:44:16Z"
+    },
+    {
+      "address": "E7ZiRU5QKTZKAkpxitNdQGevp476sWtn56FScJh7DVLU",
+      "dex": "pump-fun",
+      "name": "Xwrapped / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Ew9VNjbgdG4S1zGmkF2kNFpQSqB5EpbKhY9V1D1mpump",
+      "createdAt": "2026-12-02T16:52:19Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

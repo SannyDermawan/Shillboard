@@ -1,0 +1,30 @@
+{
+  "address": "DVE3ow17cFNWV7ECXWY9NKdp1BjZj9vhuEnjBZrLpump",
+  "kind": "token",
+  "mint": "DVE3ow17cFNWV7ECXWY9NKdp1BjZj9vhuEnjBZrLpump",
+  "meta": {
+    "address": "DVE3ow17cFNWV7ECXWY9NKdp1BjZj9vhuEnjBZrLpump",
+    "name": "ftxpepe",
+    "symbol": "FTXPEPE",
+    "imageUrl": "https://assets.geckoterminal.com/w9gu00evb7h2syk7kmt8irhq3end"
+  },
+  "pools": [
+    {
+      "address": "5riJyogSBBv3bJFNehop3ai16V13wdiAdiz4gVGEXkC9",
+      "dex": "pumpswap",
+      "name": "FTXPEPE / SOL",
+      "reserveUsd": 1122.9819,
+      "baseTokenAddress": "DVE3ow17cFNWV7ECXWY9NKdp1BjZj9vhuEnjBZrLpump",
+      "createdAt": "2026-12-02T18:34:32Z"
+    },
+    {
+      "address": "AyzkxsYm6vgHca5jWY5UNkbyhioxqc3gsfZkpjQpxoh7",
+      "dex": "pump-fun",
+      "name": "FTXPEPE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DVE3ow17cFNWV7ECXWY9NKdp1BjZj9vhuEnjBZrLpump",
+      "createdAt": "2026-12-02T18:29:00Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

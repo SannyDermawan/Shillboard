@@ -1,0 +1,46 @@
+{
+  "address": "92w19gtucgLnU1F697msVBVhFr4fnJ3FKHNWSut9EJwF",
+  "kind": "token",
+  "mint": "92w19gtucgLnU1F697msVBVhFr4fnJ3FKHNWSut9EJwF",
+  "meta": {
+    "address": "92w19gtucgLnU1F697msVBVhFr4fnJ3FKHNWSut9EJwF",
+    "name": "FAILCoin",
+    "symbol": "FAIL",
+    "imageUrl": "https://assets.geckoterminal.com/jvtcmvmwulw749zieau4rqsfcjfw"
+  },
+  "pools": [
+    {
+      "address": "5PJaCk8xiTA1siLS7kY3DCzQUfuoHx99afAoXpDw494T",
+      "dex": "pumpswap",
+      "name": "FAIL / SOL",
+      "reserveUsd": 1560.8611,
+      "baseTokenAddress": "92w19gtucgLnU1F697msVBVhFr4fnJ3FKHNWSut9EJwF",
+      "createdAt": "2026-12-02T19:12:57Z"
+    },
+    {
+      "address": "CvXKkA7Et573Wj83r1VPhLG9nBGSYmrUz1NHy2R18iKJ",
+      "dex": "pump-fun",
+      "name": "FAIL / FAIL",
+      "reserveUsd": 341.4617,
+      "baseTokenAddress": "8QeSvzzqiw7sk4BKfYbacUQkqiNNuz92ZrhoexQPpump",
+      "createdAt": "2026-12-02T19:31:09Z"
+    },
+    {
+      "address": "5Z5DigYNZHzGeAaQ7GBJeB1BZ9WxC3H1iAV498hzLZsp",
+      "dex": "meteora-damm-v2",
+      "name": "FAIL / SOL",
+      "reserveUsd": 0.00000128056320744643,
+      "baseTokenAddress": "92w19gtucgLnU1F697msVBVhFr4fnJ3FKHNWSut9EJwF",
+      "createdAt": "2026-12-02T19:14:22Z"
+    },
+    {
+      "address": "8uWSWKxnxtD6gC8PyuXu4d6hdZFh41AKgPwcmTjZsHAt",
+      "dex": "pump-fun",
+      "name": "FAIL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "92w19gtucgLnU1F697msVBVhFr4fnJ3FKHNWSut9EJwF",
+      "createdAt": "2026-12-02T15:55:29Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

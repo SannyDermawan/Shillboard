@@ -1,0 +1,38 @@
+{
+  "address": "4XHMfX9qrQx2zodkC4UtRLnwBPkgg4BTxSAqSb9epump",
+  "kind": "token",
+  "mint": "4XHMfX9qrQx2zodkC4UtRLnwBPkgg4BTxSAqSb9epump",
+  "meta": {
+    "address": "4XHMfX9qrQx2zodkC4UtRLnwBPkgg4BTxSAqSb9epump",
+    "name": "Winter Arc",
+    "symbol": "WINTER",
+    "imageUrl": "https://assets.geckoterminal.com/kf7vkr9rqxdzmscs3q1hck26exct"
+  },
+  "pools": [
+    {
+      "address": "ETnXmbBy9voX5yA9MmrbhPMPmJAkmm6WQ9eFTuSP8gjJ",
+      "dex": "pumpswap",
+      "name": "WINTER / SOL",
+      "reserveUsd": 1162.3856,
+      "baseTokenAddress": "4XHMfX9qrQx2zodkC4UtRLnwBPkgg4BTxSAqSb9epump",
+      "createdAt": "2026-11-30T18:08:24Z"
+    },
+    {
+      "address": "4KSQvhAJx95zTFsXY8UzS9RvhFYppopoFseSfmRRXc9Z",
+      "dex": "pump-fun",
+      "name": "IOAP / WINTER",
+      "reserveUsd": 357.5735,
+      "baseTokenAddress": "CwwZ7mD8ET4fDFdxKLxQcjceFkcjP4JVTVMZxp2Jpump",
+      "createdAt": "2026-12-01T15:20:57Z"
+    },
+    {
+      "address": "5SL5mauJzvkcXXtgw7RBhQkL7yt8MMP3TQjEpw7dCawQ",
+      "dex": "pump-fun",
+      "name": "WINTER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4XHMfX9qrQx2zodkC4UtRLnwBPkgg4BTxSAqSb9epump",
+      "createdAt": "2026-11-27T21:33:18Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,38 @@
+{
+  "address": "CH4somejo6HMscqRV5JqekHC7ZPrk7eepTGRR1jvpump",
+  "kind": "token",
+  "mint": "CH4somejo6HMscqRV5JqekHC7ZPrk7eepTGRR1jvpump",
+  "meta": {
+    "address": "CH4somejo6HMscqRV5JqekHC7ZPrk7eepTGRR1jvpump",
+    "name": "Cumcoin",
+    "symbol": "CUM",
+    "imageUrl": "https://assets.geckoterminal.com/rlvrtyrtq96c9pl3ypfm1w966yl2"
+  },
+  "pools": [
+    {
+      "address": "C6tqwJEUA1FUxLmVPKMwNotT1TXWdCQuWYB3L57vV7SK",
+      "dex": "pumpswap",
+      "name": "CUM / SOL",
+      "reserveUsd": 1442.598,
+      "baseTokenAddress": "CH4somejo6HMscqRV5JqekHC7ZPrk7eepTGRR1jvpump",
+      "createdAt": "2026-10-31T13:38:43Z"
+    },
+    {
+      "address": "8kCP5Vex8shcoCSeZZ5KsjycsN6pZvpBLRHQP5y6ywfD",
+      "dex": "pump-fun",
+      "name": "NNN / CUM",
+      "reserveUsd": 242.524,
+      "baseTokenAddress": "8pPgkUTUU8C4vWVMiTA1q4QVtARdYb8ec8feDqa4pump",
+      "createdAt": "2026-10-31T13:39:54Z"
+    },
+    {
+      "address": "BWNkpvJVuTRfosFdQeihcNqLSsjc9FNrfEcDgxBMY9r5",
+      "dex": "pump-fun",
+      "name": "CUM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CH4somejo6HMscqRV5JqekHC7ZPrk7eepTGRR1jvpump",
+      "createdAt": "2026-10-31T07:34:12Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

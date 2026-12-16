@@ -1,0 +1,30 @@
+{
+  "address": "osgn9NWdVrE5ZrdbELGvuokmbhgtYb2LywCbxa4pump",
+  "kind": "token",
+  "mint": "osgn9NWdVrE5ZrdbELGvuokmbhgtYb2LywCbxa4pump",
+  "meta": {
+    "address": "osgn9NWdVrE5ZrdbELGvuokmbhgtYb2LywCbxa4pump",
+    "name": "Buffer Frog",
+    "symbol": "BUFFER",
+    "imageUrl": "https://assets.geckoterminal.com/1zo77t7dfjj8107ieoxsg8a4w55f"
+  },
+  "pools": [
+    {
+      "address": "2DoJC1jrynNXyhYgKJjMPcbSV6xMQMv5YpdDvN4ZbPja",
+      "dex": "pumpswap",
+      "name": "BUFFER / SOL",
+      "reserveUsd": 1201.7956,
+      "baseTokenAddress": "osgn9NWdVrE5ZrdbELGvuokmbhgtYb2LywCbxa4pump",
+      "createdAt": "2026-12-01T02:18:45Z"
+    },
+    {
+      "address": "3Sfseo5GLsvHV1sgFt9Z5rnez7vp9Gks2oHouSRqWE8K",
+      "dex": "pump-fun",
+      "name": "BUFFER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "osgn9NWdVrE5ZrdbELGvuokmbhgtYb2LywCbxa4pump",
+      "createdAt": "2026-12-01T02:15:38Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

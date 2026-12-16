@@ -1,0 +1,30 @@
+{
+  "address": "41bntJSiQ8Zd2KHi6hdJ5ApT9X4uULu51G3Eh1sJpump",
+  "kind": "token",
+  "mint": "41bntJSiQ8Zd2KHi6hdJ5ApT9X4uULu51G3Eh1sJpump",
+  "meta": {
+    "address": "41bntJSiQ8Zd2KHi6hdJ5ApT9X4uULu51G3Eh1sJpump",
+    "name": "Hugo",
+    "symbol": "HUGO",
+    "imageUrl": "https://assets.geckoterminal.com/ufsi53zlbaxmzfgo4hucgzp80da5"
+  },
+  "pools": [
+    {
+      "address": "HXTQfXiBHX2izat6XD21fx8Yb8yTcPoQRUa4cd3y48Tj",
+      "dex": "pumpswap",
+      "name": "HUGO / SOL",
+      "reserveUsd": 1253.1311,
+      "baseTokenAddress": "41bntJSiQ8Zd2KHi6hdJ5ApT9X4uULu51G3Eh1sJpump",
+      "createdAt": "2026-12-15T21:46:59Z"
+    },
+    {
+      "address": "AqXPxjWwXAyRxcz24JxmjhBWGauDgWeKduae2yPz5weQ",
+      "dex": "pump-fun",
+      "name": "HUGO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "41bntJSiQ8Zd2KHi6hdJ5ApT9X4uULu51G3Eh1sJpump",
+      "createdAt": "2026-12-15T21:45:35Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

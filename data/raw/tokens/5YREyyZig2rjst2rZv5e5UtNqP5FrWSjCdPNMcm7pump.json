@@ -1,0 +1,30 @@
+{
+  "address": "5YREyyZig2rjst2rZv5e5UtNqP5FrWSjCdPNMcm7pump",
+  "kind": "token",
+  "mint": "5YREyyZig2rjst2rZv5e5UtNqP5FrWSjCdPNMcm7pump",
+  "meta": {
+    "address": "5YREyyZig2rjst2rZv5e5UtNqP5FrWSjCdPNMcm7pump",
+    "name": "Halloween Inu",
+    "symbol": "Hallowinu",
+    "imageUrl": "https://assets.geckoterminal.com/jz3j6anw45v6eugwm3tcyqj4a9q8"
+  },
+  "pools": [
+    {
+      "address": "G7eTe3oFdkyX42jLmr7UAh6ERuSJyddggthWa2mqTdos",
+      "dex": "pumpswap",
+      "name": "Hallowinu / SOL",
+      "reserveUsd": 1497.4063,
+      "baseTokenAddress": "5YREyyZig2rjst2rZv5e5UtNqP5FrWSjCdPNMcm7pump",
+      "createdAt": "2026-10-31T13:49:00Z"
+    },
+    {
+      "address": "HMkBZAPL6jbzEiZ78HBiUYs6JdhGeiGT43XFgP1fXzng",
+      "dex": "pump-fun",
+      "name": "Hallowinu / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5YREyyZig2rjst2rZv5e5UtNqP5FrWSjCdPNMcm7pump",
+      "createdAt": "2026-10-31T13:49:00Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

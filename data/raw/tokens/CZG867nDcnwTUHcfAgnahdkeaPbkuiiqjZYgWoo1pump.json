@@ -1,0 +1,46 @@
+{
+  "address": "CZG867nDcnwTUHcfAgnahdkeaPbkuiiqjZYgWoo1pump",
+  "kind": "token",
+  "mint": "CZG867nDcnwTUHcfAgnahdkeaPbkuiiqjZYgWoo1pump",
+  "meta": {
+    "address": "CZG867nDcnwTUHcfAgnahdkeaPbkuiiqjZYgWoo1pump",
+    "name": "Warren Buffett House",
+    "symbol": "WBH",
+    "imageUrl": "https://assets.geckoterminal.com/1y2w9kgfza85vwr2cjzyth3ai0qs"
+  },
+  "pools": [
+    {
+      "address": "4XGadZbSFGAYjMaBGycwBwtvtQgLgFxR6zXMqACPm7Ah",
+      "dex": "pumpswap",
+      "name": "WBH / SOL",
+      "reserveUsd": 1204.0767,
+      "baseTokenAddress": "CZG867nDcnwTUHcfAgnahdkeaPbkuiiqjZYgWoo1pump",
+      "createdAt": "2026-12-02T03:48:04Z"
+    },
+    {
+      "address": "D625qoUwCDP25H3dR6FA5zgr4WkPupEsG98bV7baNcdB",
+      "dex": "pump-fun",
+      "name": "ppp / WBH",
+      "reserveUsd": 139.1014,
+      "baseTokenAddress": "DGS7p2zzw79NAqovVKARfyEk7ovC1hTuUh25YP4npump",
+      "createdAt": "2026-12-02T03:57:15Z"
+    },
+    {
+      "address": "2JijNDxwELy3haDT9p6Yg13uVXFtrPEtPAfE3BmRshDT",
+      "dex": "meteora-damm-v2",
+      "name": "WBH / SOL",
+      "reserveUsd": 1.00354526262978e-7,
+      "baseTokenAddress": "CZG867nDcnwTUHcfAgnahdkeaPbkuiiqjZYgWoo1pump",
+      "createdAt": "2026-12-02T03:50:07Z"
+    },
+    {
+      "address": "BW5ZcVWgqxXz9Q7Rdttc5T26hKsxxsBJbRxADjY7Bffd",
+      "dex": "pump-fun",
+      "name": "WBH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CZG867nDcnwTUHcfAgnahdkeaPbkuiiqjZYgWoo1pump",
+      "createdAt": "2026-12-02T03:13:38Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "HUCoWuiKZGJtQmHzapYZ3vFEgZvbGxLLkdiqYvTzpump",
+  "kind": "token",
+  "mint": "HUCoWuiKZGJtQmHzapYZ3vFEgZvbGxLLkdiqYvTzpump",
+  "meta": {
+    "address": "HUCoWuiKZGJtQmHzapYZ3vFEgZvbGxLLkdiqYvTzpump",
+    "name": "time to go",
+    "symbol": "PUMPGO",
+    "imageUrl": "https://assets.geckoterminal.com/8k6mnaixbsrn3l0xs4n6t53r2728"
+  },
+  "pools": [
+    {
+      "address": "2P4J31u8Zom877GVVrME5T68NsseZCk3mztfqmw8V6Su",
+      "dex": "pumpswap",
+      "name": "PUMPGO / SOL",
+      "reserveUsd": 1222.6943,
+      "baseTokenAddress": "HUCoWuiKZGJtQmHzapYZ3vFEgZvbGxLLkdiqYvTzpump",
+      "createdAt": "2026-12-15T20:32:30Z"
+    },
+    {
+      "address": "26UcU23eB6hU3pq6qWoe9coDiYmUVZafTuirXs7L8KED",
+      "dex": "pump-fun",
+      "name": "PUMPGO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HUCoWuiKZGJtQmHzapYZ3vFEgZvbGxLLkdiqYvTzpump",
+      "createdAt": "2026-12-15T20:32:30Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

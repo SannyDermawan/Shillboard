@@ -1,0 +1,38 @@
+{
+  "address": "52mduMgn1zBK1ZuFaLKwqAfNgWkAB4jywU1LWLYE16vX",
+  "kind": "token",
+  "mint": "52mduMgn1zBK1ZuFaLKwqAfNgWkAB4jywU1LWLYE16vX",
+  "meta": {
+    "address": "52mduMgn1zBK1ZuFaLKwqAfNgWkAB4jywU1LWLYE16vX",
+    "name": "Useless Shit Dollar",
+    "symbol": "USD",
+    "imageUrl": "https://assets.geckoterminal.com/pwyzbglxgo4zvul9r05tq7w83n01"
+  },
+  "pools": [
+    {
+      "address": "GzSmzhBmkMAofjTYrc11oGoCpVUARebKWNbPHjxGDZ7w",
+      "dex": "meteora-damm-v2",
+      "name": "USD / SOL",
+      "reserveUsd": 0.0508,
+      "baseTokenAddress": "52mduMgn1zBK1ZuFaLKwqAfNgWkAB4jywU1LWLYE16vX",
+      "createdAt": "2026-11-29T22:53:54Z"
+    },
+    {
+      "address": "HFhojJzv892eFqoGtW78titQ73qXwS21GkhKNHUFZumK",
+      "dex": "pumpswap",
+      "name": "USD / SOL",
+      "reserveUsd": 0.0073,
+      "baseTokenAddress": "52mduMgn1zBK1ZuFaLKwqAfNgWkAB4jywU1LWLYE16vX",
+      "createdAt": "2026-11-29T22:54:06Z"
+    },
+    {
+      "address": "GshwwFAWJcyJri2FWe6sj9GY2SeUv8Q2BYAbkHR5GcDU",
+      "dex": "meteora-dbc",
+      "name": "USD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "52mduMgn1zBK1ZuFaLKwqAfNgWkAB4jywU1LWLYE16vX",
+      "createdAt": "2026-11-29T22:53:54Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

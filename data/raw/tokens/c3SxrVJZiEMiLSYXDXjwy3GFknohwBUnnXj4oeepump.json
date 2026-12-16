@@ -1,0 +1,30 @@
+{
+  "address": "c3SxrVJZiEMiLSYXDXjwy3GFknohwBUnnXj4oeepump",
+  "kind": "token",
+  "mint": "c3SxrVJZiEMiLSYXDXjwy3GFknohwBUnnXj4oeepump",
+  "meta": {
+    "address": "c3SxrVJZiEMiLSYXDXjwy3GFknohwBUnnXj4oeepump",
+    "name": "Freddiecoin",
+    "symbol": "Freddie",
+    "imageUrl": "https://assets.geckoterminal.com/f75pe2218o27nefynum4o1rzqnhx"
+  },
+  "pools": [
+    {
+      "address": "7FgqdeNHhfauBKj9mh97ktHt4F5GdJAJ2CLap2aaWx9d",
+      "dex": "pumpswap",
+      "name": "Freddie / SOL",
+      "reserveUsd": 1134.4321,
+      "baseTokenAddress": "c3SxrVJZiEMiLSYXDXjwy3GFknohwBUnnXj4oeepump",
+      "createdAt": "2026-12-02T18:55:47Z"
+    },
+    {
+      "address": "CQKQbsowgSRVMZ6p6Jr5ZVwq7gGZRnWn1wssuzP5WHzC",
+      "dex": "pump-fun",
+      "name": "Freddie / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "c3SxrVJZiEMiLSYXDXjwy3GFknohwBUnnXj4oeepump",
+      "createdAt": "2026-12-02T18:50:46Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

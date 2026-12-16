@@ -1,0 +1,30 @@
+{
+  "address": "8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump",
+  "kind": "token",
+  "mint": "8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump",
+  "meta": {
+    "address": "8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump",
+    "name": "Givemas",
+    "symbol": "GIVEMAS",
+    "imageUrl": "https://assets.geckoterminal.com/6vpf5ty68tw3n9b5laegw9vm0s33"
+  },
+  "pools": [
+    {
+      "address": "A4Ba2XQAha3GDGtEPujD8mqQqqBw8FZwCAhrVwYQFGSo",
+      "dex": "pumpswap",
+      "name": "GIVEMAS / SOL",
+      "reserveUsd": 1119.8727,
+      "baseTokenAddress": "8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump",
+      "createdAt": "2026-12-16T00:31:20Z"
+    },
+    {
+      "address": "8BKRQL4J2R8N7VJQ1xATi5QBBfE73VoisrLAiHNrDKbc",
+      "dex": "pump-fun",
+      "name": "GIVEMAS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump",
+      "createdAt": "2026-12-16T00:31:20Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

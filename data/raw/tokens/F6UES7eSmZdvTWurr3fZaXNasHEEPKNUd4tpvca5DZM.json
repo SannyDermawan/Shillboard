@@ -1,0 +1,30 @@
+{
+  "address": "F6UES7eSmZdvTWurr3fZaXNasHEEPKNUd4tpvca5DZM",
+  "kind": "token",
+  "mint": "F6UES7eSmZdvTWurr3fZaXNasHEEPKNUd4tpvca5DZM",
+  "meta": {
+    "address": "F6UES7eSmZdvTWurr3fZaXNasHEEPKNUd4tpvca5DZM",
+    "name": "iLaunch",
+    "symbol": "ILAUNCH",
+    "imageUrl": "https://assets.geckoterminal.com/81fsls0l6utwqp598lw2war0wek9"
+  },
+  "pools": [
+    {
+      "address": "FHc4ioXMngnfbN87WqhnC8SHYGSu5E4KeEsTw4c3fgT5",
+      "dex": "raydium",
+      "name": "ILAUNCH / SOL",
+      "reserveUsd": 2449.7278,
+      "baseTokenAddress": "F6UES7eSmZdvTWurr3fZaXNasHEEPKNUd4tpvca5DZM",
+      "createdAt": "2026-12-02T11:23:05Z"
+    },
+    {
+      "address": "8ab1fikyptFjkdtLdMCY4g4ffApeaJpqkzLmjiCj6shE",
+      "dex": "raydium-launchlab",
+      "name": "ILAUNCH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F6UES7eSmZdvTWurr3fZaXNasHEEPKNUd4tpvca5DZM",
+      "createdAt": "2026-12-02T10:39:29Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

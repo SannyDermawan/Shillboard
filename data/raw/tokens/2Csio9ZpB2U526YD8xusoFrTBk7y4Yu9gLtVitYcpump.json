@@ -1,0 +1,38 @@
+{
+  "address": "2Csio9ZpB2U526YD8xusoFrTBk7y4Yu9gLtVitYcpump",
+  "kind": "token",
+  "mint": "2Csio9ZpB2U526YD8xusoFrTBk7y4Yu9gLtVitYcpump",
+  "meta": {
+    "address": "2Csio9ZpB2U526YD8xusoFrTBk7y4Yu9gLtVitYcpump",
+    "name": "Donald Jew Trump",
+    "symbol": "DJT",
+    "imageUrl": "https://assets.geckoterminal.com/8tcny4ddpoyjuc55zqp5nc63tadd"
+  },
+  "pools": [
+    {
+      "address": "GEX9gL18y3UW4Wmhf9JmXomRTNWoRwo2J8j9T9oUMghr",
+      "dex": "pumpswap",
+      "name": "DJT / SOL",
+      "reserveUsd": 1484.3731,
+      "baseTokenAddress": "2Csio9ZpB2U526YD8xusoFrTBk7y4Yu9gLtVitYcpump",
+      "createdAt": "2026-11-03T14:47:21Z"
+    },
+    {
+      "address": "7Z1BWWVqSjey6S5hdLMpBk8fV4tcV67wJbhsgy24gfAE",
+      "dex": "pump-fun",
+      "name": "claudia / DJT",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8sETgKRdXwQsWjkSoZsT5cADjQkGiZt1D7PvGTjkpump",
+      "createdAt": "2026-11-03T15:10:11Z"
+    },
+    {
+      "address": "4PTT9E5Z2pfNRM68x5qESUDm3wpRmjyhKev1A7zcaWpY",
+      "dex": "pump-fun",
+      "name": "DJT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2Csio9ZpB2U526YD8xusoFrTBk7y4Yu9gLtVitYcpump",
+      "createdAt": "2026-11-03T14:47:21Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

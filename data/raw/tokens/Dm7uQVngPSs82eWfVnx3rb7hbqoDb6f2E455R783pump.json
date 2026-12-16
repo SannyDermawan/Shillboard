@@ -1,0 +1,30 @@
+{
+  "address": "Dm7uQVngPSs82eWfVnx3rb7hbqoDb6f2E455R783pump",
+  "kind": "token",
+  "mint": "Dm7uQVngPSs82eWfVnx3rb7hbqoDb6f2E455R783pump",
+  "meta": {
+    "address": "Dm7uQVngPSs82eWfVnx3rb7hbqoDb6f2E455R783pump",
+    "name": "SCARECROW",
+    "symbol": "SCARECROW",
+    "imageUrl": "https://assets.geckoterminal.com/y7pgihjdkkoqr6gonmbn4fe2yvmv"
+  },
+  "pools": [
+    {
+      "address": "2LFXmSRbEHw1Vi8trNAYeJH9nuRJPZrhBBPB1SArPoSS",
+      "dex": "pumpswap",
+      "name": "SCARECROW / SOL",
+      "reserveUsd": 2491.349,
+      "baseTokenAddress": "Dm7uQVngPSs82eWfVnx3rb7hbqoDb6f2E455R783pump",
+      "createdAt": "2026-11-01T15:00:16Z"
+    },
+    {
+      "address": "8ySu16XMMZjBakdqJF9F6EobvENKZZv7t2JPhNKHMBVF",
+      "dex": "pump-fun",
+      "name": "SCARECROW / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Dm7uQVngPSs82eWfVnx3rb7hbqoDb6f2E455R783pump",
+      "createdAt": "2026-11-01T15:00:10Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

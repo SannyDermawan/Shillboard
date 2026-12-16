@@ -1,0 +1,30 @@
+{
+  "address": "Dr24BUPzDZzxeZW9SXu6ctNU8TcHv54bEfPDbyXagaDw",
+  "kind": "token",
+  "mint": "Dr24BUPzDZzxeZW9SXu6ctNU8TcHv54bEfPDbyXagaDw",
+  "meta": {
+    "address": "Dr24BUPzDZzxeZW9SXu6ctNU8TcHv54bEfPDbyXagaDw",
+    "name": "World War Asset Reserve",
+    "symbol": "WWAR",
+    "imageUrl": "https://assets.geckoterminal.com/klfho21sr4to02ged2snzhs1na9l"
+  },
+  "pools": [
+    {
+      "address": "Aw9jS5G1ykHw9yaET1foMMDdY6xDSW3fqDJLTbrKQjvg",
+      "dex": "pumpswap",
+      "name": "WWAR / SOL",
+      "reserveUsd": 1889.8501,
+      "baseTokenAddress": "Dr24BUPzDZzxeZW9SXu6ctNU8TcHv54bEfPDbyXagaDw",
+      "createdAt": "2026-10-29T16:50:59Z"
+    },
+    {
+      "address": "D2jKMzj2oxoi7g4HnmUBeud5JWphoS5L34FQJxVHoBMF",
+      "dex": "pump-fun",
+      "name": "WWAR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Dr24BUPzDZzxeZW9SXu6ctNU8TcHv54bEfPDbyXagaDw",
+      "createdAt": "2026-10-29T16:50:59Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

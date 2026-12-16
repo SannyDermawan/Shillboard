@@ -1,0 +1,30 @@
+{
+  "address": "FpCthvebU2nzpshhVqtneNT7K6hRummUiNUaYsuTfimj",
+  "kind": "token",
+  "mint": "FpCthvebU2nzpshhVqtneNT7K6hRummUiNUaYsuTfimj",
+  "meta": {
+    "address": "FpCthvebU2nzpshhVqtneNT7K6hRummUiNUaYsuTfimj",
+    "name": "Obvious",
+    "symbol": "Obvious",
+    "imageUrl": "https://assets.geckoterminal.com/s31zx9kq0h0au6x7cxyrwepa47cc"
+  },
+  "pools": [
+    {
+      "address": "GQW5aUZpeNsJmj7scCrvzQoBWUfUjc9omZKopVKHadD7",
+      "dex": "pumpswap",
+      "name": "Obvious / SOL",
+      "reserveUsd": 1184.4854,
+      "baseTokenAddress": "FpCthvebU2nzpshhVqtneNT7K6hRummUiNUaYsuTfimj",
+      "createdAt": "2026-12-02T11:06:12Z"
+    },
+    {
+      "address": "HAMUD3crPGz18EwX6vusvdZumN8SSYwstbKVDNzKvNRn",
+      "dex": "pump-fun",
+      "name": "Obvious / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FpCthvebU2nzpshhVqtneNT7K6hRummUiNUaYsuTfimj",
+      "createdAt": "2026-12-02T10:59:41Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "8DKHFW32ApiG6xLYrTDTxkWMGxdDyASfNnSaWwCbpump",
+  "kind": "token",
+  "mint": "8DKHFW32ApiG6xLYrTDTxkWMGxdDyASfNnSaWwCbpump",
+  "meta": {
+    "address": "8DKHFW32ApiG6xLYrTDTxkWMGxdDyASfNnSaWwCbpump",
+    "name": "Superpad",
+    "symbol": "SUPER",
+    "imageUrl": "https://assets.geckoterminal.com/rv1kkc31tz2bu7hw3lbsq8tb7akn"
+  },
+  "pools": [
+    {
+      "address": "EQKaTKwihF2hYoMdwTQQo6E1xt5RVYLsoqZiUEAgUAdq",
+      "dex": "pumpswap",
+      "name": "SUPER / SOL",
+      "reserveUsd": 1426.2522,
+      "baseTokenAddress": "8DKHFW32ApiG6xLYrTDTxkWMGxdDyASfNnSaWwCbpump",
+      "createdAt": "2026-10-31T19:03:09Z"
+    },
+    {
+      "address": "5TbbfasmFZJFpVQeaP8gbTVhYpEP7RMKYZc89ovbNZBD",
+      "dex": "pump-fun",
+      "name": "SUPER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8DKHFW32ApiG6xLYrTDTxkWMGxdDyASfNnSaWwCbpump",
+      "createdAt": "2026-10-31T19:03:09Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,46 @@
+{
+  "address": "6RmPC7ia7CKHBcTFQMzyERnM3GgimrZhh3y1BQWypump",
+  "kind": "token",
+  "mint": "6RmPC7ia7CKHBcTFQMzyERnM3GgimrZhh3y1BQWypump",
+  "meta": {
+    "address": "6RmPC7ia7CKHBcTFQMzyERnM3GgimrZhh3y1BQWypump",
+    "name": "Doughbriks Coin",
+    "symbol": "DOUGHBRIKS",
+    "imageUrl": "https://assets.geckoterminal.com/v2drvm2x97a7wmkzulicvnye87wl"
+  },
+  "pools": [
+    {
+      "address": "2XKdMqCoUEdZEBtZNYBdrqCExNGzjLGkVyUdrJDFfL6A",
+      "dex": "pumpswap",
+      "name": "DOUGHBRIKS / SOL",
+      "reserveUsd": 1557.6742,
+      "baseTokenAddress": "6RmPC7ia7CKHBcTFQMzyERnM3GgimrZhh3y1BQWypump",
+      "createdAt": "2026-10-31T16:22:37Z"
+    },
+    {
+      "address": "GF1cDtaY8MW8TUcUBUVgBaDETJFr3H7w3R9omCAzQXi3",
+      "dex": "pump-fun",
+      "name": "DOUGHBRIKFAUC / DOUGHBRIKS",
+      "reserveUsd": 1221.7663,
+      "baseTokenAddress": "FAuC2hhX4UsGP34sUgEYWaK7ZQGcSvYjLFCD2Xu2gJyB",
+      "createdAt": "2026-10-31T16:29:11Z"
+    },
+    {
+      "address": "5wNa7sgqMSPiXLD6qbEqY5DQqzFQhaGUCvSuh3241r3s",
+      "dex": "pump-fun",
+      "name": "BABYDOUGHBRIK / DOUGHBRIKS",
+      "reserveUsd": 1119.0633,
+      "baseTokenAddress": "BAbYcQwJhpJ6yenchuo31bLAiPdrXxayMgTykYabmSR9",
+      "createdAt": "2026-10-31T16:29:13Z"
+    },
+    {
+      "address": "B7WgmWjm5fpmKFn4Er6636N1cbGNxhF4hUbJYZPko7e5",
+      "dex": "pump-fun",
+      "name": "DOUGHBRIKS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6RmPC7ia7CKHBcTFQMzyERnM3GgimrZhh3y1BQWypump",
+      "createdAt": "2026-10-31T16:20:14Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

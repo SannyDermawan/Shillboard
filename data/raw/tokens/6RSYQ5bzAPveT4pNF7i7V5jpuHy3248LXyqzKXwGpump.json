@@ -1,0 +1,30 @@
+{
+  "address": "6RSYQ5bzAPveT4pNF7i7V5jpuHy3248LXyqzKXwGpump",
+  "kind": "token",
+  "mint": "6RSYQ5bzAPveT4pNF7i7V5jpuHy3248LXyqzKXwGpump",
+  "meta": {
+    "address": "6RSYQ5bzAPveT4pNF7i7V5jpuHy3248LXyqzKXwGpump",
+    "name": "Krusty Krypto",
+    "symbol": "KRUSTY",
+    "imageUrl": "https://assets.geckoterminal.com/bo2oobn5fmohryambw2puq1muffn"
+  },
+  "pools": [
+    {
+      "address": "CBxBB132CGGghV2HTDvbBE2jM3SvnSUp6sReVV6Zz5HD",
+      "dex": "pumpswap",
+      "name": "KRUSTY / SOL",
+      "reserveUsd": 1817.9365,
+      "baseTokenAddress": "6RSYQ5bzAPveT4pNF7i7V5jpuHy3248LXyqzKXwGpump",
+      "createdAt": "2026-12-01T05:13:56Z"
+    },
+    {
+      "address": "4o5RDGw1ejBDJwgC5c94np8n4jseydzLnRrYFRfXkeQP",
+      "dex": "pump-fun",
+      "name": "KRUSTY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6RSYQ5bzAPveT4pNF7i7V5jpuHy3248LXyqzKXwGpump",
+      "createdAt": "2026-12-01T05:12:48Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

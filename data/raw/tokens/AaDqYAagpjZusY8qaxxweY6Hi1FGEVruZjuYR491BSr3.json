@@ -1,0 +1,46 @@
+{
+  "address": "AaDqYAagpjZusY8qaxxweY6Hi1FGEVruZjuYR491BSr3",
+  "kind": "token",
+  "mint": "AaDqYAagpjZusY8qaxxweY6Hi1FGEVruZjuYR491BSr3",
+  "meta": {
+    "address": "AaDqYAagpjZusY8qaxxweY6Hi1FGEVruZjuYR491BSr3",
+    "name": "Wolfcoin",
+    "symbol": "WOLF",
+    "imageUrl": "https://assets.geckoterminal.com/1tolimq1ywauv965h9l3z5jomis1"
+  },
+  "pools": [
+    {
+      "address": "42zBeBSVKPFZrt4NPtqKQ5NVvHwrshmP8bhxV4PFM7oD",
+      "dex": "raydium",
+      "name": "STONK / WOLF",
+      "reserveUsd": 3964.0828,
+      "baseTokenAddress": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "createdAt": "2026-12-01T21:07:39Z"
+    },
+    {
+      "address": "EqKTxeTse4uQJwkS7JCc1kcsx47iM7PypwUHBENZyZKH",
+      "dex": "meteora-dlmm-pro",
+      "name": "WOLF / SOL",
+      "reserveUsd": 0.7903,
+      "baseTokenAddress": "AaDqYAagpjZusY8qaxxweY6Hi1FGEVruZjuYR491BSr3",
+      "createdAt": "2026-12-01T21:15:15Z"
+    },
+    {
+      "address": "bgMGZLhgG6chxSrZHC73uPoKosWyrPTL7GDBHQ9mmWE",
+      "dex": "meteora-damm-v2",
+      "name": "WOLF / SOL",
+      "reserveUsd": 0.00000101645070463507,
+      "baseTokenAddress": "AaDqYAagpjZusY8qaxxweY6Hi1FGEVruZjuYR491BSr3",
+      "createdAt": "2026-12-01T21:08:25Z"
+    },
+    {
+      "address": "DdT2YaFxiAWNHhYs45bVsxbVwGCKn6hfhFyPk56KqNGz",
+      "dex": "stonkfun",
+      "name": "WOLF / STONK",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AaDqYAagpjZusY8qaxxweY6Hi1FGEVruZjuYR491BSr3",
+      "createdAt": "2026-12-01T21:04:31Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

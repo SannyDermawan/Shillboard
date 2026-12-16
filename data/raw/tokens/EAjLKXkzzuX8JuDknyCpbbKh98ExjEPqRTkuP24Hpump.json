@@ -1,0 +1,30 @@
+{
+  "address": "EAjLKXkzzuX8JuDknyCpbbKh98ExjEPqRTkuP24Hpump",
+  "kind": "token",
+  "mint": "EAjLKXkzzuX8JuDknyCpbbKh98ExjEPqRTkuP24Hpump",
+  "meta": {
+    "address": "EAjLKXkzzuX8JuDknyCpbbKh98ExjEPqRTkuP24Hpump",
+    "name": "GTA67",
+    "symbol": "GTA67",
+    "imageUrl": "https://assets.geckoterminal.com/a11l9x4gt51ukzq9mqb2i5mfcob9"
+  },
+  "pools": [
+    {
+      "address": "EndxVgZcLft7zf7TfFXu4HAFmrBQ16os36mtG482RLCL",
+      "dex": "pumpswap",
+      "name": "GTA67 / SOL",
+      "reserveUsd": 1642.3638,
+      "baseTokenAddress": "EAjLKXkzzuX8JuDknyCpbbKh98ExjEPqRTkuP24Hpump",
+      "createdAt": "2026-11-03T10:39:56Z"
+    },
+    {
+      "address": "9XwbebET4nUXujERMLTpzrKwMRnapUmkcKD9QgGApHdm",
+      "dex": "pump-fun",
+      "name": "GTA67 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EAjLKXkzzuX8JuDknyCpbbKh98ExjEPqRTkuP24Hpump",
+      "createdAt": "2026-11-03T10:39:55Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,38 @@
+{
+  "address": "GzPWjMqiAYpG4mQGYnbUeRgUGDHM6yPoMaAgpGW6pump",
+  "kind": "token",
+  "mint": "GzPWjMqiAYpG4mQGYnbUeRgUGDHM6yPoMaAgpGW6pump",
+  "meta": {
+    "address": "GzPWjMqiAYpG4mQGYnbUeRgUGDHM6yPoMaAgpGW6pump",
+    "name": "Luna",
+    "symbol": "Luna",
+    "imageUrl": "https://assets.geckoterminal.com/ulh5lbcfbb0zupmultezsagn4ss3"
+  },
+  "pools": [
+    {
+      "address": "9LFrxrgNpYvVajXozDtLaYv4HSkegBY5yn9YLNHk9C9a",
+      "dex": "pumpswap",
+      "name": "Luna / SOL",
+      "reserveUsd": 1212.3905,
+      "baseTokenAddress": "GzPWjMqiAYpG4mQGYnbUeRgUGDHM6yPoMaAgpGW6pump",
+      "createdAt": "2026-11-30T21:06:25Z"
+    },
+    {
+      "address": "7GanTiEGMM25kokabaTtdCxhD4vtTCv5ZSRZ1KMVFcJq",
+      "dex": "meteora-damm-v2",
+      "name": "Luna / SOL",
+      "reserveUsd": 4.33007945374001e-7,
+      "baseTokenAddress": "GzPWjMqiAYpG4mQGYnbUeRgUGDHM6yPoMaAgpGW6pump",
+      "createdAt": "2026-11-30T21:07:28Z"
+    },
+    {
+      "address": "GeQM11a6W2fj7aQebS5WQWuNHGcJq3nwAyr5xg9KZSmV",
+      "dex": "pump-fun",
+      "name": "Luna / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GzPWjMqiAYpG4mQGYnbUeRgUGDHM6yPoMaAgpGW6pump",
+      "createdAt": "2026-11-30T21:05:17Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "3LVgcLXi3s3f1uytudK55MMTz2dHHWqzoFsjM7ZTpump",
+  "kind": "token",
+  "mint": "3LVgcLXi3s3f1uytudK55MMTz2dHHWqzoFsjM7ZTpump",
+  "meta": {
+    "address": "3LVgcLXi3s3f1uytudK55MMTz2dHHWqzoFsjM7ZTpump",
+    "name": "Worst Case 30K",
+    "symbol": "WORST30K",
+    "imageUrl": "https://assets.geckoterminal.com/4xu99nkr642q33m567s30cxrzxk9"
+  },
+  "pools": [
+    {
+      "address": "EMLxy2nsdUQDHTnYQkpabQgaGBvCCEen7bWSdskpYQCP",
+      "dex": "pumpswap",
+      "name": "WORST30K / SOL",
+      "reserveUsd": 1317.8588,
+      "baseTokenAddress": "3LVgcLXi3s3f1uytudK55MMTz2dHHWqzoFsjM7ZTpump",
+      "createdAt": "2026-12-16T10:39:23Z"
+    },
+    {
+      "address": "4nqD2gQ3CsRYSufrRQraFTZbDFup6vpnhuRiCjDN3nUZ",
+      "dex": "pump-fun",
+      "name": "WORST30K / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3LVgcLXi3s3f1uytudK55MMTz2dHHWqzoFsjM7ZTpump",
+      "createdAt": "2026-12-16T10:37:10Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

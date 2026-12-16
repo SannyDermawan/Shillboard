@@ -1,0 +1,30 @@
+{
+  "address": "9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump",
+  "kind": "token",
+  "mint": "9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump",
+  "meta": {
+    "address": "9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump",
+    "name": "BitBalls",
+    "symbol": "BitBalls",
+    "imageUrl": "https://assets.geckoterminal.com/2igbx0fzjifczb6jujtlu9hkiwk2"
+  },
+  "pools": [
+    {
+      "address": "8QKm39V2nWb5rXUaHkyYfczfCVXXkcyXk5sXTjdUmMDv",
+      "dex": "pumpswap",
+      "name": "BitBalls / SOL",
+      "reserveUsd": 1675.1754,
+      "baseTokenAddress": "9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump",
+      "createdAt": "2026-12-15T22:14:38Z"
+    },
+    {
+      "address": "DaxtJsQ5tnR9duMVCd1XBDKHxxduoSxJ8E7xMr8JrACQ",
+      "dex": "pump-fun",
+      "name": "BitBalls / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump",
+      "createdAt": "2026-12-15T22:14:38Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

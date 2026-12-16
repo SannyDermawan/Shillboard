@@ -1,0 +1,38 @@
+{
+  "address": "2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump",
+  "kind": "token",
+  "mint": "2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump",
+  "meta": {
+    "address": "2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump",
+    "name": "QuBits",
+    "symbol": "QUBITS",
+    "imageUrl": "https://assets.geckoterminal.com/9siecrjzc85bl9whtcyfwd8lr7xg"
+  },
+  "pools": [
+    {
+      "address": "BQWYdQuzXZT1effMrw3z9iJ3EFFmSzVuTgVJEuXcH6NK",
+      "dex": "pumpswap",
+      "name": "QUBITS / SOL",
+      "reserveUsd": 1143.7524,
+      "baseTokenAddress": "2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump",
+      "createdAt": "2026-12-04T02:39:26Z"
+    },
+    {
+      "address": "3iMbxKxFahizmiLhvMc7Qs4DMyV25rhVJ7LfSnBurSzc",
+      "dex": "meteora-damm-v2",
+      "name": "QUBITS / SOL",
+      "reserveUsd": 8.71164193320805e-7,
+      "baseTokenAddress": "2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump",
+      "createdAt": "2026-12-04T02:39:41Z"
+    },
+    {
+      "address": "7ZYxoFAPybUB32ZTHjwM5X4yB6tELuj1GbzPdgu7NHf3",
+      "dex": "pump-fun",
+      "name": "QUBITS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump",
+      "createdAt": "2026-12-04T02:35:33Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

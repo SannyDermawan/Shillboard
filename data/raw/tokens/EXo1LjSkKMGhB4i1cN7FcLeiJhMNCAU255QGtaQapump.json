@@ -1,0 +1,30 @@
+{
+  "address": "EXo1LjSkKMGhB4i1cN7FcLeiJhMNCAU255QGtaQapump",
+  "kind": "token",
+  "mint": "EXo1LjSkKMGhB4i1cN7FcLeiJhMNCAU255QGtaQapump",
+  "meta": {
+    "address": "EXo1LjSkKMGhB4i1cN7FcLeiJhMNCAU255QGtaQapump",
+    "name": "BadBunny",
+    "symbol": "BadBunny",
+    "imageUrl": "https://assets.geckoterminal.com/8yg5gne16l5wulal0xbpp93r0iey"
+  },
+  "pools": [
+    {
+      "address": "6A7MQB3jENDhCTSgM8n3VxeyUArfkWuCRrhY3ZKxUWCk",
+      "dex": "pumpswap",
+      "name": "BadBunny / SOL",
+      "reserveUsd": 1164.7476,
+      "baseTokenAddress": "EXo1LjSkKMGhB4i1cN7FcLeiJhMNCAU255QGtaQapump",
+      "createdAt": "2026-12-02T15:54:53Z"
+    },
+    {
+      "address": "HwgxMeooef2HYW1EqYdeKzqZDnkNq82rRKuaRNZ6jTSm",
+      "dex": "pump-fun",
+      "name": "BadBunny / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EXo1LjSkKMGhB4i1cN7FcLeiJhMNCAU255QGtaQapump",
+      "createdAt": "2026-12-02T15:50:50Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

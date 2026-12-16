@@ -1,0 +1,30 @@
+{
+  "address": "53XHar7npoDDntpu9mkhwtBRu6x4PoRT6tjeMTMUpump",
+  "kind": "token",
+  "mint": "53XHar7npoDDntpu9mkhwtBRu6x4PoRT6tjeMTMUpump",
+  "meta": {
+    "address": "53XHar7npoDDntpu9mkhwtBRu6x4PoRT6tjeMTMUpump",
+    "name": "The paper trader",
+    "symbol": "Puffen",
+    "imageUrl": "https://assets.geckoterminal.com/npu9raa4yaku0jrftkpdzd6y1bu2"
+  },
+  "pools": [
+    {
+      "address": "DC7Q1q5S1VLUMrWsK7JrXM757oMqEJSn1pS8memTdxow",
+      "dex": "pumpswap",
+      "name": "Puffen / SOL",
+      "reserveUsd": 1385.4284,
+      "baseTokenAddress": "53XHar7npoDDntpu9mkhwtBRu6x4PoRT6tjeMTMUpump",
+      "createdAt": "2026-10-31T18:16:03Z"
+    },
+    {
+      "address": "64ruUL8PUXZQvmCa5Fz79N5jT357BLXaBWNtM1k1m2j7",
+      "dex": "pump-fun",
+      "name": "Puffen / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "53XHar7npoDDntpu9mkhwtBRu6x4PoRT6tjeMTMUpump",
+      "createdAt": "2026-10-31T18:07:04Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

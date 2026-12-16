@@ -1,0 +1,30 @@
+{
+  "address": "GE7RugdZTJ3srM6NVpeJ98D3Gee7jLjixrc2R5MSpump",
+  "kind": "token",
+  "mint": "GE7RugdZTJ3srM6NVpeJ98D3Gee7jLjixrc2R5MSpump",
+  "meta": {
+    "address": "GE7RugdZTJ3srM6NVpeJ98D3Gee7jLjixrc2R5MSpump",
+    "name": "spud the cub",
+    "symbol": "Spud",
+    "imageUrl": "https://assets.geckoterminal.com/dufxyr6efa9fgvd26d949zhid474"
+  },
+  "pools": [
+    {
+      "address": "TLywsnisoRebuDASExEA6yULocPp52kJMeKAqTMUC1L",
+      "dex": "pumpswap",
+      "name": "Spud / SOL",
+      "reserveUsd": 1731.3295,
+      "baseTokenAddress": "GE7RugdZTJ3srM6NVpeJ98D3Gee7jLjixrc2R5MSpump",
+      "createdAt": "2026-11-29T22:13:58Z"
+    },
+    {
+      "address": "2shKJW4oswhMxDTdshKTZTnVsj551W5AyRLWgW339iWW",
+      "dex": "pump-fun",
+      "name": "Spud / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GE7RugdZTJ3srM6NVpeJ98D3Gee7jLjixrc2R5MSpump",
+      "createdAt": "2026-11-29T22:05:04Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

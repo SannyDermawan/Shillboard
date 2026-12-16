@@ -1,0 +1,30 @@
+{
+  "address": "hravAN7o8UkmP1BUcJsF8wdraVcc5JJqLdTV3xU4SvQ",
+  "kind": "token",
+  "mint": "hravAN7o8UkmP1BUcJsF8wdraVcc5JJqLdTV3xU4SvQ",
+  "meta": {
+    "address": "hravAN7o8UkmP1BUcJsF8wdraVcc5JJqLdTV3xU4SvQ",
+    "name": "The Wallet",
+    "symbol": "Wallet",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "HaaZMBUqZp6YXYEV5m1k2DH1GfAM7ameRjfpVUR6XCRG",
+      "dex": "meteora-damm-v2",
+      "name": "Wallet / SOL",
+      "reserveUsd": 1.7743,
+      "baseTokenAddress": "hravAN7o8UkmP1BUcJsF8wdraVcc5JJqLdTV3xU4SvQ",
+      "createdAt": "2026-11-30T08:40:07Z"
+    },
+    {
+      "address": "DsfZVs8ixm123WpRwzaSyhjE7SAnKCFcXgoeQRd6ugEH",
+      "dex": "meteora-dbc",
+      "name": "Wallet / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "hravAN7o8UkmP1BUcJsF8wdraVcc5JJqLdTV3xU4SvQ",
+      "createdAt": "2026-11-30T08:28:10Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "HAVVjUJRZmK25BrgU2bQqk3pzvMZw4jep9EQ7mrFpump",
+  "kind": "token",
+  "mint": "HAVVjUJRZmK25BrgU2bQqk3pzvMZw4jep9EQ7mrFpump",
+  "meta": {
+    "address": "HAVVjUJRZmK25BrgU2bQqk3pzvMZw4jep9EQ7mrFpump",
+    "name": "PUMP",
+    "symbol": "PUMP",
+    "imageUrl": "https://assets.geckoterminal.com/7n3gjlw25v8grrnwlzodxcwtv8lr"
+  },
+  "pools": [
+    {
+      "address": "2vxCPq87BnmgpuNvyuPnANydm4GmGem1fiPtzipj2xRr",
+      "dex": "pumpswap",
+      "name": "PUMP / SOL",
+      "reserveUsd": 1199.1759,
+      "baseTokenAddress": "HAVVjUJRZmK25BrgU2bQqk3pzvMZw4jep9EQ7mrFpump",
+      "createdAt": "2026-11-30T16:51:30Z"
+    },
+    {
+      "address": "5iec7TJT6QTxngmhTf4fijcqtZvm63sRy9itHbKpTJL1",
+      "dex": "pump-fun",
+      "name": "PUMP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HAVVjUJRZmK25BrgU2bQqk3pzvMZw4jep9EQ7mrFpump",
+      "createdAt": "2026-11-30T16:49:40Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,38 @@
+{
+  "address": "4xFp4RHxPSqBrgmCq772fTW9jgJypm7rxrFvJv5Mpump",
+  "kind": "token",
+  "mint": "4xFp4RHxPSqBrgmCq772fTW9jgJypm7rxrFvJv5Mpump",
+  "meta": {
+    "address": "4xFp4RHxPSqBrgmCq772fTW9jgJypm7rxrFvJv5Mpump",
+    "name": "OnlyCats",
+    "symbol": "OnlyCats",
+    "imageUrl": "https://assets.geckoterminal.com/uqap9fu27ewwnvu7eao8j9x6np4p"
+  },
+  "pools": [
+    {
+      "address": "HsciLtdPwwvtv87mGsJj2w6q8QxsCSgL9gPiReGrW85A",
+      "dex": "pumpswap",
+      "name": "OnlyCats / SOL",
+      "reserveUsd": 1403.0548,
+      "baseTokenAddress": "4xFp4RHxPSqBrgmCq772fTW9jgJypm7rxrFvJv5Mpump",
+      "createdAt": "2026-10-31T19:04:53Z"
+    },
+    {
+      "address": "3u88EGfEMFYHygkU2kQzhyHXD1tR7tXkYGQAfTvZ6BTx",
+      "dex": "pump-fun",
+      "name": "Onlydogs / OnlyCats",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2z6zhJafhk3HW2Xpwi1forE4GsYrEaH2UBbKnGJjpump",
+      "createdAt": "2026-10-31T19:21:14Z"
+    },
+    {
+      "address": "3kuJf7vdyhUzcL5mdNueuBfH1SYCTRESaQY6nMUJjdTM",
+      "dex": "pump-fun",
+      "name": "OnlyCats / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4xFp4RHxPSqBrgmCq772fTW9jgJypm7rxrFvJv5Mpump",
+      "createdAt": "2026-10-31T19:04:53Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

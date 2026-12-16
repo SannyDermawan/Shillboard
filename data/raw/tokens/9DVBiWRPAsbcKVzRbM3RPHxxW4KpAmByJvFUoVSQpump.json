@@ -1,0 +1,30 @@
+{
+  "address": "9DVBiWRPAsbcKVzRbM3RPHxxW4KpAmByJvFUoVSQpump",
+  "kind": "token",
+  "mint": "9DVBiWRPAsbcKVzRbM3RPHxxW4KpAmByJvFUoVSQpump",
+  "meta": {
+    "address": "9DVBiWRPAsbcKVzRbM3RPHxxW4KpAmByJvFUoVSQpump",
+    "name": "Don't Call Patrick",
+    "symbol": "DONTCALL",
+    "imageUrl": "https://assets.geckoterminal.com/6feptgmzg9na73diznienzz1mmhy"
+  },
+  "pools": [
+    {
+      "address": "5gKgBAMPhZjBtvAyrewhxPS31tdpWri2txScwHw81tWx",
+      "dex": "pumpswap",
+      "name": "DONTCALL / SOL",
+      "reserveUsd": 1119.7294,
+      "baseTokenAddress": "9DVBiWRPAsbcKVzRbM3RPHxxW4KpAmByJvFUoVSQpump",
+      "createdAt": "2026-12-02T22:40:55Z"
+    },
+    {
+      "address": "GmtySTdvCFN6jcTTNNEDvpBahdK21KzWbQFMRDqGq9gu",
+      "dex": "pump-fun",
+      "name": "DONTCALL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9DVBiWRPAsbcKVzRbM3RPHxxW4KpAmByJvFUoVSQpump",
+      "createdAt": "2026-12-02T21:47:33Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

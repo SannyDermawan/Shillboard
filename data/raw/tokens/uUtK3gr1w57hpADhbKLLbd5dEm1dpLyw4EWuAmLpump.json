@@ -1,0 +1,30 @@
+{
+  "address": "uUtK3gr1w57hpADhbKLLbd5dEm1dpLyw4EWuAmLpump",
+  "kind": "token",
+  "mint": "uUtK3gr1w57hpADhbKLLbd5dEm1dpLyw4EWuAmLpump",
+  "meta": {
+    "address": "uUtK3gr1w57hpADhbKLLbd5dEm1dpLyw4EWuAmLpump",
+    "name": "Poll Tax⁠",
+    "symbol": "POLL",
+    "imageUrl": "https://assets.geckoterminal.com/vgqgchzta6kxb72cyh5qrdfx0zq6"
+  },
+  "pools": [
+    {
+      "address": "ETAcDkp9zGhX7dZrAewaARQX7MKuK53EzXDmN4rQ6436",
+      "dex": "pumpswap",
+      "name": "POLL / SOL",
+      "reserveUsd": 1455.3279,
+      "baseTokenAddress": "uUtK3gr1w57hpADhbKLLbd5dEm1dpLyw4EWuAmLpump",
+      "createdAt": "2026-12-15T20:51:03Z"
+    },
+    {
+      "address": "BH8PAYxiQoWWLCvFosMycTNhc1AWtLzmUW3FqjmWKhRq",
+      "dex": "pump-fun",
+      "name": "POLL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "uUtK3gr1w57hpADhbKLLbd5dEm1dpLyw4EWuAmLpump",
+      "createdAt": "2026-12-15T20:48:46Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

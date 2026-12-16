@@ -1,0 +1,54 @@
+{
+  "address": "2DgufBtBXtDs3YkoFfvodGbHWMKgHMFSNyk8nYzEpump",
+  "kind": "token",
+  "mint": "2DgufBtBXtDs3YkoFfvodGbHWMKgHMFSNyk8nYzEpump",
+  "meta": {
+    "address": "2DgufBtBXtDs3YkoFfvodGbHWMKgHMFSNyk8nYzEpump",
+    "name": "Bitcoin",
+    "symbol": "BITCOIN",
+    "imageUrl": "https://assets.geckoterminal.com/7w2j0ot0hnjij7so54s1zbaehb01"
+  },
+  "pools": [
+    {
+      "address": "9ZZaueMrTTCYPxTtWVGi9S7tifx8HdtfY1mfXHi8BMUr",
+      "dex": "pumpswap",
+      "name": "BITCOIN / SOL",
+      "reserveUsd": 1311.8801,
+      "baseTokenAddress": "2DgufBtBXtDs3YkoFfvodGbHWMKgHMFSNyk8nYzEpump",
+      "createdAt": "2026-12-03T18:26:25Z"
+    },
+    {
+      "address": "FpcTErT6oCKjmfvxfVAohv8xtPYy2iFiZLriX52EfwNp",
+      "dex": "meteora-damm-v2",
+      "name": "BITCOIN / USDC",
+      "reserveUsd": 0.00000200209103356094,
+      "baseTokenAddress": "2DgufBtBXtDs3YkoFfvodGbHWMKgHMFSNyk8nYzEpump",
+      "createdAt": "2026-12-03T18:32:04Z"
+    },
+    {
+      "address": "9FWvwLTaKzyZuBt6BNpT6LLRf8CJBzwDePH7q9AbzsrM",
+      "dex": "meteora-damm-v2",
+      "name": "BITCOIN / USDT",
+      "reserveUsd": 0.00000199614590535469,
+      "baseTokenAddress": "2DgufBtBXtDs3YkoFfvodGbHWMKgHMFSNyk8nYzEpump",
+      "createdAt": "2026-12-03T18:32:04Z"
+    },
+    {
+      "address": "721Dh9fEd1z7Wt1bKux7hR3rED6mXT79JKk5SnoJzK68",
+      "dex": "meteora-damm-v2",
+      "name": "BITCOIN / SOL",
+      "reserveUsd": 1.35232721869965e-7,
+      "baseTokenAddress": "2DgufBtBXtDs3YkoFfvodGbHWMKgHMFSNyk8nYzEpump",
+      "createdAt": "2026-12-03T18:28:25Z"
+    },
+    {
+      "address": "CsHtXq2voesbaxE7mdzCyDXsxxTAFEmtCWzEQCzBRQT",
+      "dex": "pump-fun",
+      "name": "BITCOIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2DgufBtBXtDs3YkoFfvodGbHWMKgHMFSNyk8nYzEpump",
+      "createdAt": "2026-12-03T18:26:19Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

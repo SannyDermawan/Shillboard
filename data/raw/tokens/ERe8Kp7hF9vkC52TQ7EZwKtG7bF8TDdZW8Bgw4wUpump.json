@@ -1,0 +1,30 @@
+{
+  "address": "ERe8Kp7hF9vkC52TQ7EZwKtG7bF8TDdZW8Bgw4wUpump",
+  "kind": "token",
+  "mint": "ERe8Kp7hF9vkC52TQ7EZwKtG7bF8TDdZW8Bgw4wUpump",
+  "meta": {
+    "address": "ERe8Kp7hF9vkC52TQ7EZwKtG7bF8TDdZW8Bgw4wUpump",
+    "name": "ヒナ",
+    "symbol": "HINA",
+    "imageUrl": "https://assets.geckoterminal.com/ub8fxfzqiezvfli7twsersyfu1h5"
+  },
+  "pools": [
+    {
+      "address": "Fnn3ghrW69NYDayVT78iV6oqDwKpDvfuvpEEX1YrYuHS",
+      "dex": "pumpswap",
+      "name": "HINA / SOL",
+      "reserveUsd": 1749.8043,
+      "baseTokenAddress": "ERe8Kp7hF9vkC52TQ7EZwKtG7bF8TDdZW8Bgw4wUpump",
+      "createdAt": "2026-11-01T00:45:13Z"
+    },
+    {
+      "address": "4R3FSFpeRDfCBJDZKrAemNiqEtSiNLhp9TBmrsGpwSHV",
+      "dex": "pump-fun",
+      "name": "HINA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ERe8Kp7hF9vkC52TQ7EZwKtG7bF8TDdZW8Bgw4wUpump",
+      "createdAt": "2026-11-01T00:44:44Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

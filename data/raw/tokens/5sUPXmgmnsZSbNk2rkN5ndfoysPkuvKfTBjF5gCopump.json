@@ -1,0 +1,38 @@
+{
+  "address": "5sUPXmgmnsZSbNk2rkN5ndfoysPkuvKfTBjF5gCopump",
+  "kind": "token",
+  "mint": "5sUPXmgmnsZSbNk2rkN5ndfoysPkuvKfTBjF5gCopump",
+  "meta": {
+    "address": "5sUPXmgmnsZSbNk2rkN5ndfoysPkuvKfTBjF5gCopump",
+    "name": "uncrackable coin",
+    "symbol": "uncrackable",
+    "imageUrl": "https://assets.geckoterminal.com/4kozlugy8z54fjnjjk7vxgjclb8h"
+  },
+  "pools": [
+    {
+      "address": "7c313p2x2Fub2qYjA9eZ31sijPaqq1zZLHjXp456pxm7",
+      "dex": "pumpswap",
+      "name": "uncrackable / SOL",
+      "reserveUsd": 1336.5729,
+      "baseTokenAddress": "5sUPXmgmnsZSbNk2rkN5ndfoysPkuvKfTBjF5gCopump",
+      "createdAt": "2026-11-30T23:25:36Z"
+    },
+    {
+      "address": "CYgAbwKSwzaprdhStKuDkfvmf1r2re5tgWKp6x8MxAw9",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / uncrackable",
+      "reserveUsd": 9.76670662555781e-11,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-11-30T23:24:35Z"
+    },
+    {
+      "address": "7EhWmmU39xuMvxTHriv1BeZpDaD9uAd87wiqYVUKCtkS",
+      "dex": "pump-fun",
+      "name": "uncrackable / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5sUPXmgmnsZSbNk2rkN5ndfoysPkuvKfTBjF5gCopump",
+      "createdAt": "2026-11-30T23:17:49Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

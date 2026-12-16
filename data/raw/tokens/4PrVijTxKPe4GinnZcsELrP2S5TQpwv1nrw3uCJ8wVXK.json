@@ -1,0 +1,38 @@
+{
+  "address": "4PrVijTxKPe4GinnZcsELrP2S5TQpwv1nrw3uCJ8wVXK",
+  "kind": "token",
+  "mint": "4PrVijTxKPe4GinnZcsELrP2S5TQpwv1nrw3uCJ8wVXK",
+  "meta": {
+    "address": "4PrVijTxKPe4GinnZcsELrP2S5TQpwv1nrw3uCJ8wVXK",
+    "name": "SpaceX Super Inu",
+    "symbol": "SXSI",
+    "imageUrl": "https://assets.geckoterminal.com/hb3ovbebobk0vcfqk6e8uypdpu4k"
+  },
+  "pools": [
+    {
+      "address": "58HSw5ENFzfjDvxhaiY5zQ2uVnfaCiuK1mrTBdPPSK1c",
+      "dex": "meteora-damm-v2",
+      "name": "SXSI / SOL",
+      "reserveUsd": 6.6242754745506e-7,
+      "baseTokenAddress": "4PrVijTxKPe4GinnZcsELrP2S5TQpwv1nrw3uCJ8wVXK",
+      "createdAt": "2026-11-30T18:49:31Z"
+    },
+    {
+      "address": "8K82X71FrNYCn6ibkTPqds2eUovTHuDiKzkspH5pMWsx",
+      "dex": "meteora-damm-v2",
+      "name": "SXSI / SOL",
+      "reserveUsd": 5.88946147846073e-7,
+      "baseTokenAddress": "4PrVijTxKPe4GinnZcsELrP2S5TQpwv1nrw3uCJ8wVXK",
+      "createdAt": "2026-11-30T18:46:26Z"
+    },
+    {
+      "address": "J5eNBjyFkSripL3E7GLB8N5QG4mYbJ24ayWzKK4LjwFm",
+      "dex": "pump-fun",
+      "name": "SXSI / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4PrVijTxKPe4GinnZcsELrP2S5TQpwv1nrw3uCJ8wVXK",
+      "createdAt": "2026-11-30T18:40:59Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

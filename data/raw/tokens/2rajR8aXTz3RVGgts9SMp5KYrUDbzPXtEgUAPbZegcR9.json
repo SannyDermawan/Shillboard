@@ -1,0 +1,30 @@
+{
+  "address": "2rajR8aXTz3RVGgts9SMp5KYrUDbzPXtEgUAPbZegcR9",
+  "kind": "token",
+  "mint": "2rajR8aXTz3RVGgts9SMp5KYrUDbzPXtEgUAPbZegcR9",
+  "meta": {
+    "address": "2rajR8aXTz3RVGgts9SMp5KYrUDbzPXtEgUAPbZegcR9",
+    "name": "fish + duck",
+    "symbol": "fuck",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "CUdjoGZTTZm8BXmpBfLgWsbGd5GMNBbixgjn3TLnTU4n",
+      "dex": "meteora-damm-v2",
+      "name": "fuck / SOL",
+      "reserveUsd": 1.537,
+      "baseTokenAddress": "2rajR8aXTz3RVGgts9SMp5KYrUDbzPXtEgUAPbZegcR9",
+      "createdAt": "2026-11-30T10:30:24Z"
+    },
+    {
+      "address": "4Lmdr4vz2eXefnX3LirMqnBKvZeQWopAy4cEApLeyPEH",
+      "dex": "meteora-dbc",
+      "name": "fuck / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2rajR8aXTz3RVGgts9SMp5KYrUDbzPXtEgUAPbZegcR9",
+      "createdAt": "2026-11-30T07:13:46Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "2gRc1WWhByGkoY56cFazY8qQ1LTFqTbksKe1w8cDpump",
+  "kind": "token",
+  "mint": "2gRc1WWhByGkoY56cFazY8qQ1LTFqTbksKe1w8cDpump",
+  "meta": {
+    "address": "2gRc1WWhByGkoY56cFazY8qQ1LTFqTbksKe1w8cDpump",
+    "name": "Gulfstream Residency",
+    "symbol": "Gulfstream",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "6PUnWrYrNnsj6nkpd6Y2zBS6MUZYvTHNnpaBPuov2pvd",
+      "dex": "pumpswap",
+      "name": "Gulfstream / SOL",
+      "reserveUsd": 1151.8588,
+      "baseTokenAddress": "2gRc1WWhByGkoY56cFazY8qQ1LTFqTbksKe1w8cDpump",
+      "createdAt": "2026-12-16T02:19:53Z"
+    },
+    {
+      "address": "71odsKmr4rWW5NsaV3gmvnn6Xjh1HzkJ9MLuvLZHZH3z",
+      "dex": "pump-fun",
+      "name": "Gulfstream / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2gRc1WWhByGkoY56cFazY8qQ1LTFqTbksKe1w8cDpump",
+      "createdAt": "2026-12-16T02:16:36Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

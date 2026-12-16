@@ -1,0 +1,30 @@
+{
+  "address": "HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump",
+  "kind": "token",
+  "mint": "HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump",
+  "meta": {
+    "address": "HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump",
+    "name": "Chinese Intelligence Asset",
+    "symbol": "CIA",
+    "imageUrl": "https://assets.geckoterminal.com/wtq37fir7usebx1h6nvi2mp82glw"
+  },
+  "pools": [
+    {
+      "address": "EyvSWWf4dDzd1rXJLZNsMf3jHkHoBQ6xF548mzLvtgRw",
+      "dex": "pumpswap",
+      "name": "CIA / SOL",
+      "reserveUsd": 25467.857,
+      "baseTokenAddress": "HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump",
+      "createdAt": "2026-12-15T23:01:50Z"
+    },
+    {
+      "address": "7wHtcMgzovM9m3eNASLLSTPxQY8PsAu1QEuWWYS1fKmE",
+      "dex": "pump-fun",
+      "name": "CIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump",
+      "createdAt": "2026-12-15T23:01:50Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

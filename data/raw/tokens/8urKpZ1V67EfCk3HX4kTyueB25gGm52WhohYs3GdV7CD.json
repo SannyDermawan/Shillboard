@@ -1,0 +1,46 @@
+{
+  "address": "8urKpZ1V67EfCk3HX4kTyueB25gGm52WhohYs3GdV7CD",
+  "kind": "token",
+  "mint": "8urKpZ1V67EfCk3HX4kTyueB25gGm52WhohYs3GdV7CD",
+  "meta": {
+    "address": "8urKpZ1V67EfCk3HX4kTyueB25gGm52WhohYs3GdV7CD",
+    "name": "AICOIN",
+    "symbol": "AICOIN",
+    "imageUrl": "https://assets.geckoterminal.com/8hzg005vlu4dzfwymxq44ibm0ajh"
+  },
+  "pools": [
+    {
+      "address": "8S32bU9xHNzVYhzxDFBQupQ2R7n5mbFZYyR8bM223xXj",
+      "dex": "raydium",
+      "name": "AICOIN / ANT",
+      "reserveUsd": 24871.3082,
+      "baseTokenAddress": "8urKpZ1V67EfCk3HX4kTyueB25gGm52WhohYs3GdV7CD",
+      "createdAt": "2026-12-02T21:46:18Z"
+    },
+    {
+      "address": "9K6CVMvdafnnkAWTSL582QeffJGxTPiWDaoR8Hr9weoV",
+      "dex": "meteora-damm-v2",
+      "name": "AICOIN / SOL",
+      "reserveUsd": 5.99495268595589e-7,
+      "baseTokenAddress": "8urKpZ1V67EfCk3HX4kTyueB25gGm52WhohYs3GdV7CD",
+      "createdAt": "2026-12-02T20:03:41Z"
+    },
+    {
+      "address": "HQ7eLLFnS6LBT665gd1yE5CMnXPZj4L11tg4UMxDivY7",
+      "dex": "meteora-damm-v2",
+      "name": "AICOIN / SOL",
+      "reserveUsd": 1.4465411664766e-7,
+      "baseTokenAddress": "8urKpZ1V67EfCk3HX4kTyueB25gGm52WhohYs3GdV7CD",
+      "createdAt": "2026-12-02T15:37:29Z"
+    },
+    {
+      "address": "CsvyisLW7QDq43EBBnZ6AEawT4k5Zg8DJUoDGr5AAaL2",
+      "dex": "raydium-launchlab",
+      "name": "AICOIN / ANT",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8urKpZ1V67EfCk3HX4kTyueB25gGm52WhohYs3GdV7CD",
+      "createdAt": "2026-12-02T15:15:42Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

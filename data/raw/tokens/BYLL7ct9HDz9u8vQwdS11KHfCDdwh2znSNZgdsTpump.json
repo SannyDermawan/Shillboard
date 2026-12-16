@@ -1,0 +1,30 @@
+{
+  "address": "BYLL7ct9HDz9u8vQwdS11KHfCDdwh2znSNZgdsTpump",
+  "kind": "token",
+  "mint": "BYLL7ct9HDz9u8vQwdS11KHfCDdwh2znSNZgdsTpump",
+  "meta": {
+    "address": "BYLL7ct9HDz9u8vQwdS11KHfCDdwh2znSNZgdsTpump",
+    "name": "Meeko the Raccoon",
+    "symbol": "Meeko",
+    "imageUrl": "https://assets.geckoterminal.com/z7yw904nw0bikwqzvofofmil646b"
+  },
+  "pools": [
+    {
+      "address": "6mzF6hmc7sUmiYBX9MDBMfNKzWM9YP4pXivjNzm6t2i7",
+      "dex": "pumpswap",
+      "name": "Meeko / SOL",
+      "reserveUsd": 1892.445,
+      "baseTokenAddress": "BYLL7ct9HDz9u8vQwdS11KHfCDdwh2znSNZgdsTpump",
+      "createdAt": "2026-12-15T22:27:07Z"
+    },
+    {
+      "address": "Fcvzy5z9d28tcq85EgTLvvZQm4bDrLC5g52JjUqY97Jf",
+      "dex": "pump-fun",
+      "name": "Meeko / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BYLL7ct9HDz9u8vQwdS11KHfCDdwh2znSNZgdsTpump",
+      "createdAt": "2026-08-31T06:47:43Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

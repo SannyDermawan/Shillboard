@@ -1,0 +1,30 @@
+{
+  "address": "BZXh2LcnNNyypxsdfVeFzXawqmoGoSShC5i4NEQQpump",
+  "kind": "token",
+  "mint": "BZXh2LcnNNyypxsdfVeFzXawqmoGoSShC5i4NEQQpump",
+  "meta": {
+    "address": "BZXh2LcnNNyypxsdfVeFzXawqmoGoSShC5i4NEQQpump",
+    "name": "underdog",
+    "symbol": "underdog",
+    "imageUrl": "https://assets.geckoterminal.com/b0r4kc23w3933lzsgghc4qxrww3x"
+  },
+  "pools": [
+    {
+      "address": "G3KS1jq8U6bF3cKyaJxSx88yWWzYdfYgtN4LQuZryWLi",
+      "dex": "pumpswap",
+      "name": "underdog / SOL",
+      "reserveUsd": 1197.1272,
+      "baseTokenAddress": "BZXh2LcnNNyypxsdfVeFzXawqmoGoSShC5i4NEQQpump",
+      "createdAt": "2026-11-03T13:36:34Z"
+    },
+    {
+      "address": "6c9eJQDd6SfmXz4E9LfEKWxG5yUtWdouL6whopEyn3Fq",
+      "dex": "pump-fun",
+      "name": "underdog / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BZXh2LcnNNyypxsdfVeFzXawqmoGoSShC5i4NEQQpump",
+      "createdAt": "2026-11-03T10:08:09Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "EeFcV18PqXi6YZ4tKy9M5FRj9ByczRy3dS38gq6dpump",
+  "kind": "token",
+  "mint": "EeFcV18PqXi6YZ4tKy9M5FRj9ByczRy3dS38gq6dpump",
+  "meta": {
+    "address": "EeFcV18PqXi6YZ4tKy9M5FRj9ByczRy3dS38gq6dpump",
+    "name": "Brok v2",
+    "symbol": "Brokv2",
+    "imageUrl": "https://assets.geckoterminal.com/2y7u12myxxd59iv8ntoja15003j9"
+  },
+  "pools": [
+    {
+      "address": "14khmeVBUCuLoKEuyNjui8MFoKcR7xpRENy9kDqPrwkq",
+      "dex": "pumpswap",
+      "name": "Brokv2 / SOL",
+      "reserveUsd": 5025.2447,
+      "baseTokenAddress": "EeFcV18PqXi6YZ4tKy9M5FRj9ByczRy3dS38gq6dpump",
+      "createdAt": "2026-12-15T23:54:36Z"
+    },
+    {
+      "address": "5BobRDpYZcUm4YDdWRkThFtCd9DrmvygjCf778TGzs1E",
+      "dex": "pump-fun",
+      "name": "Brokv2 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EeFcV18PqXi6YZ4tKy9M5FRj9ByczRy3dS38gq6dpump",
+      "createdAt": "2026-12-15T11:31:07Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

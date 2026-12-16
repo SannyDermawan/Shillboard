@@ -1,0 +1,38 @@
+{
+  "address": "AruTHznPTjvzwtxZteizbxaecRR43JwTou9XqSM7Ybbg",
+  "kind": "token",
+  "mint": "AruTHznPTjvzwtxZteizbxaecRR43JwTou9XqSM7Ybbg",
+  "meta": {
+    "address": "AruTHznPTjvzwtxZteizbxaecRR43JwTou9XqSM7Ybbg",
+    "name": "Jellykit",
+    "symbol": "Jellykit",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "CD1mHTof2uM9cVDf2baepz1D2Lz1LvWvXT8kgChprqk5",
+      "dex": "meteora-damm-v2",
+      "name": "Jellykit / SOL",
+      "reserveUsd": 0.0133,
+      "baseTokenAddress": "AruTHznPTjvzwtxZteizbxaecRR43JwTou9XqSM7Ybbg",
+      "createdAt": "2026-12-02T09:31:53Z"
+    },
+    {
+      "address": "E4kJorid4WK6MaUrQsjiAkKfkZtAGQKL9KzuM3sMaKoX",
+      "dex": "pumpswap",
+      "name": "Jellykit / SOL",
+      "reserveUsd": 0.0067,
+      "baseTokenAddress": "AruTHznPTjvzwtxZteizbxaecRR43JwTou9XqSM7Ybbg",
+      "createdAt": "2026-12-02T09:32:00Z"
+    },
+    {
+      "address": "6Adp4cSmZF2gAGCeWjQZaiG6WXB8aXuocug3DP6pLsvm",
+      "dex": "meteora-dbc",
+      "name": "Jellykit / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AruTHznPTjvzwtxZteizbxaecRR43JwTou9XqSM7Ybbg",
+      "createdAt": "2026-12-02T09:31:53Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

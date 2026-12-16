@@ -1,0 +1,38 @@
+{
+  "address": "8oUGdPdyxVaCSJSZpcVZuxqoyiZAmc2Z22FsDRZ3pump",
+  "kind": "token",
+  "mint": "8oUGdPdyxVaCSJSZpcVZuxqoyiZAmc2Z22FsDRZ3pump",
+  "meta": {
+    "address": "8oUGdPdyxVaCSJSZpcVZuxqoyiZAmc2Z22FsDRZ3pump",
+    "name": "Wanted",
+    "symbol": "Wanted",
+    "imageUrl": "https://assets.geckoterminal.com/m4t91lj60oih0ywbn04rt4uv0sto"
+  },
+  "pools": [
+    {
+      "address": "46jo5tmE2ZpvqQ3ndHCNEwWTbdtQvqFmcSYxGgB9262M",
+      "dex": "pumpswap",
+      "name": "Wanted / SOL",
+      "reserveUsd": 1497.4008,
+      "baseTokenAddress": "8oUGdPdyxVaCSJSZpcVZuxqoyiZAmc2Z22FsDRZ3pump",
+      "createdAt": "2026-11-03T00:50:37Z"
+    },
+    {
+      "address": "7EShxx47vEAcF2Qik5X8CrQ8Ewdnp6kb4WWnC1wcqeR8",
+      "dex": "orca",
+      "name": "Wanted / SOL",
+      "reserveUsd": 0.0577,
+      "baseTokenAddress": "8oUGdPdyxVaCSJSZpcVZuxqoyiZAmc2Z22FsDRZ3pump",
+      "createdAt": "2026-11-03T02:27:27Z"
+    },
+    {
+      "address": "J3gSM3v8zY1TCLHUs6iw58GXfEP4zPoXZDHs1v9X8opz",
+      "dex": "pump-fun",
+      "name": "Wanted / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8oUGdPdyxVaCSJSZpcVZuxqoyiZAmc2Z22FsDRZ3pump",
+      "createdAt": "2026-11-03T00:50:37Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

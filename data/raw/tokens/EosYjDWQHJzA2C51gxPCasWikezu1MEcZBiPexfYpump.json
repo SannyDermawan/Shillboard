@@ -1,0 +1,30 @@
+{
+  "address": "EosYjDWQHJzA2C51gxPCasWikezu1MEcZBiPexfYpump",
+  "kind": "token",
+  "mint": "EosYjDWQHJzA2C51gxPCasWikezu1MEcZBiPexfYpump",
+  "meta": {
+    "address": "EosYjDWQHJzA2C51gxPCasWikezu1MEcZBiPexfYpump",
+    "name": "Anthropig",
+    "symbol": "Anthropig",
+    "imageUrl": "https://assets.geckoterminal.com/5f2c9cas45jxxqhlz4et6yt4z17c"
+  },
+  "pools": [
+    {
+      "address": "2s651AAbtyWoLv4ugdnhayJjgnXnwb42wN8uzrYvTuz7",
+      "dex": "pumpswap",
+      "name": "Anthropig / SOL",
+      "reserveUsd": 1216.1299,
+      "baseTokenAddress": "EosYjDWQHJzA2C51gxPCasWikezu1MEcZBiPexfYpump",
+      "createdAt": "2026-12-15T21:38:22Z"
+    },
+    {
+      "address": "qE8vHPmERkGGNLU64v8pjsG9fkL1Ze3F4Fwhj92hcwx",
+      "dex": "pump-fun",
+      "name": "Anthropig / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EosYjDWQHJzA2C51gxPCasWikezu1MEcZBiPexfYpump",
+      "createdAt": "2026-12-15T21:38:22Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

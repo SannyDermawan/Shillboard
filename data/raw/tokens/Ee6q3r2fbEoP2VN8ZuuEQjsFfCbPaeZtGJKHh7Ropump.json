@@ -1,0 +1,30 @@
+{
+  "address": "Ee6q3r2fbEoP2VN8ZuuEQjsFfCbPaeZtGJKHh7Ropump",
+  "kind": "token",
+  "mint": "Ee6q3r2fbEoP2VN8ZuuEQjsFfCbPaeZtGJKHh7Ropump",
+  "meta": {
+    "address": "Ee6q3r2fbEoP2VN8ZuuEQjsFfCbPaeZtGJKHh7Ropump",
+    "name": "Grok Build",
+    "symbol": "Build",
+    "imageUrl": "https://assets.geckoterminal.com/gob9udnb3qbqm1g6cnf9kf8vozra"
+  },
+  "pools": [
+    {
+      "address": "7sQsru9kSbS8WycDc4af8YwtGs1VVUeKn8FhqikPJi6i",
+      "dex": "meteora-damm-v2",
+      "name": "Build / SOL",
+      "reserveUsd": 0.00000125310872128162,
+      "baseTokenAddress": "Ee6q3r2fbEoP2VN8ZuuEQjsFfCbPaeZtGJKHh7Ropump",
+      "createdAt": "2026-11-30T18:17:59Z"
+    },
+    {
+      "address": "mNFRSRsE5xmqNHBDaPAdqXkzQcFWpBbiW4W7ZV4SkTM",
+      "dex": "pump-fun",
+      "name": "Build / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Ee6q3r2fbEoP2VN8ZuuEQjsFfCbPaeZtGJKHh7Ropump",
+      "createdAt": "2026-11-30T16:05:09Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

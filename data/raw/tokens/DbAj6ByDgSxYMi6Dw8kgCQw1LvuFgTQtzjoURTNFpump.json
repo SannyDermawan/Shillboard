@@ -1,0 +1,30 @@
+{
+  "address": "DbAj6ByDgSxYMi6Dw8kgCQw1LvuFgTQtzjoURTNFpump",
+  "kind": "token",
+  "mint": "DbAj6ByDgSxYMi6Dw8kgCQw1LvuFgTQtzjoURTNFpump",
+  "meta": {
+    "address": "DbAj6ByDgSxYMi6Dw8kgCQw1LvuFgTQtzjoURTNFpump",
+    "name": "dog wif crossbow",
+    "symbol": "crossbow",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "8qJtrUat3CTUqzmSmHWKdgtCMnL2EE8rRAvXBMJrtcie",
+      "dex": "pumpswap",
+      "name": "crossbow / SOL",
+      "reserveUsd": 1259.6046,
+      "baseTokenAddress": "DbAj6ByDgSxYMi6Dw8kgCQw1LvuFgTQtzjoURTNFpump",
+      "createdAt": "2026-12-02T19:31:18Z"
+    },
+    {
+      "address": "BMsQGkkQqrKpm7BTg2bewPotekNYkH1ndDuhZBXTo5mr",
+      "dex": "pump-fun",
+      "name": "crossbow / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DbAj6ByDgSxYMi6Dw8kgCQw1LvuFgTQtzjoURTNFpump",
+      "createdAt": "2026-12-02T19:29:33Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

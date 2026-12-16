@@ -1,0 +1,30 @@
+{
+  "address": "2xP9P9q3GSuYgdN4VHij2ktFum1Ty6b9S4YGdeMapump",
+  "kind": "token",
+  "mint": "2xP9P9q3GSuYgdN4VHij2ktFum1Ty6b9S4YGdeMapump",
+  "meta": {
+    "address": "2xP9P9q3GSuYgdN4VHij2ktFum1Ty6b9S4YGdeMapump",
+    "name": "Silicon Inu",
+    "symbol": "SI",
+    "imageUrl": "https://assets.geckoterminal.com/f1981xcbd5gl950cuad6sihq9vre"
+  },
+  "pools": [
+    {
+      "address": "HTKbAYyCs2GXWRWtq8nncPwhVshYpEVqwVouYoxyyz5w",
+      "dex": "pumpswap",
+      "name": "SI / SOL",
+      "reserveUsd": 1298.6294,
+      "baseTokenAddress": "2xP9P9q3GSuYgdN4VHij2ktFum1Ty6b9S4YGdeMapump",
+      "createdAt": "2026-11-29T20:28:16Z"
+    },
+    {
+      "address": "FdHqSxFtSieS1hQ6sy9XNbHh8LQ8SU9fAUNKvYzQ2YiW",
+      "dex": "pump-fun",
+      "name": "SI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2xP9P9q3GSuYgdN4VHij2ktFum1Ty6b9S4YGdeMapump",
+      "createdAt": "2026-11-29T20:27:23Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

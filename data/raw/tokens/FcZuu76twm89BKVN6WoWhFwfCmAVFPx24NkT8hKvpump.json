@@ -1,0 +1,38 @@
+{
+  "address": "FcZuu76twm89BKVN6WoWhFwfCmAVFPx24NkT8hKvpump",
+  "kind": "token",
+  "mint": "FcZuu76twm89BKVN6WoWhFwfCmAVFPx24NkT8hKvpump",
+  "meta": {
+    "address": "FcZuu76twm89BKVN6WoWhFwfCmAVFPx24NkT8hKvpump",
+    "name": "FUN",
+    "symbol": "FUN",
+    "imageUrl": "https://assets.geckoterminal.com/c15w5opkrvnnf8jz5rtxvcabzlf6"
+  },
+  "pools": [
+    {
+      "address": "BLmGxiCQiRjFedQ3hFwNXbeRbuPRnUZ6qa8itXrXonzm",
+      "dex": "pumpswap",
+      "name": "FUN / SOL",
+      "reserveUsd": 1455.3213,
+      "baseTokenAddress": "FcZuu76twm89BKVN6WoWhFwfCmAVFPx24NkT8hKvpump",
+      "createdAt": "2026-10-31T10:10:41Z"
+    },
+    {
+      "address": "H8ty1t3rncFPxfK1hz8uTAKFSkJVkighbn43swxJr8RQ",
+      "dex": "pump-fun",
+      "name": "DOTIO / FUN",
+      "reserveUsd": 1294.5527,
+      "baseTokenAddress": "DGGwYYKCvTYPzviPWQqcJxmQeozasiT7bX9wUuCgpump",
+      "createdAt": "2026-10-31T10:16:24Z"
+    },
+    {
+      "address": "7N3yESeq2AStRab9sS84s6dY373QB3Hrr8u6g3Z3oRC7",
+      "dex": "pump-fun",
+      "name": "FUN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FcZuu76twm89BKVN6WoWhFwfCmAVFPx24NkT8hKvpump",
+      "createdAt": "2026-10-31T10:10:41Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

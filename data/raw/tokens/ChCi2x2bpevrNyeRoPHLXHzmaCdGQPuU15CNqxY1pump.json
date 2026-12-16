@@ -1,0 +1,30 @@
+{
+  "address": "ChCi2x2bpevrNyeRoPHLXHzmaCdGQPuU15CNqxY1pump",
+  "kind": "token",
+  "mint": "ChCi2x2bpevrNyeRoPHLXHzmaCdGQPuU15CNqxY1pump",
+  "meta": {
+    "address": "ChCi2x2bpevrNyeRoPHLXHzmaCdGQPuU15CNqxY1pump",
+    "name": "Zecret",
+    "symbol": "ZECRET",
+    "imageUrl": "https://assets.geckoterminal.com/yyrpnuxdo1ld57pygkf9mhmpzaet"
+  },
+  "pools": [
+    {
+      "address": "9Jm4BQSmT1kGPMBrzc4KwyFTa58TvfYhaTfpHuQe55cB",
+      "dex": "meteora-damm-v2",
+      "name": "ZECRET / SOL",
+      "reserveUsd": 0.00000161479243487416,
+      "baseTokenAddress": "ChCi2x2bpevrNyeRoPHLXHzmaCdGQPuU15CNqxY1pump",
+      "createdAt": "2026-11-01T17:31:16Z"
+    },
+    {
+      "address": "HpLZEYcjkPeJZ5kjik8Rj8Ugwx6SkBuVNMS2281uPSaW",
+      "dex": "pump-fun",
+      "name": "ZECRET / ZEC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ChCi2x2bpevrNyeRoPHLXHzmaCdGQPuU15CNqxY1pump",
+      "createdAt": "2026-11-01T17:21:48Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

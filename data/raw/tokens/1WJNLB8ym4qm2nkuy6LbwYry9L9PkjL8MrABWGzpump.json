@@ -1,0 +1,30 @@
+{
+  "address": "1WJNLB8ym4qm2nkuy6LbwYry9L9PkjL8MrABWGzpump",
+  "kind": "token",
+  "mint": "1WJNLB8ym4qm2nkuy6LbwYry9L9PkjL8MrABWGzpump",
+  "meta": {
+    "address": "1WJNLB8ym4qm2nkuy6LbwYry9L9PkjL8MrABWGzpump",
+    "name": "Chin Up Cat",
+    "symbol": "CHINUP",
+    "imageUrl": "https://assets.geckoterminal.com/9208m974mniygdx2gsi61tj9fjz5"
+  },
+  "pools": [
+    {
+      "address": "Bd23uuYGPmiVfemu6oU3y8gSrTodJwZcXJVKn9UYSynH",
+      "dex": "pumpswap",
+      "name": "CHINUP / SOL",
+      "reserveUsd": 1105.4728,
+      "baseTokenAddress": "1WJNLB8ym4qm2nkuy6LbwYry9L9PkjL8MrABWGzpump",
+      "createdAt": "2026-12-02T15:56:01Z"
+    },
+    {
+      "address": "2wTqZCmZG6ERgQGt766PeFhRMBoY8L5xpjuREkbNDntH",
+      "dex": "pump-fun",
+      "name": "CHINUP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "1WJNLB8ym4qm2nkuy6LbwYry9L9PkjL8MrABWGzpump",
+      "createdAt": "2026-12-02T15:50:38Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

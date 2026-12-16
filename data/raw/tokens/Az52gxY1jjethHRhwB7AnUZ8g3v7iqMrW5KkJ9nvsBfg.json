@@ -1,0 +1,30 @@
+{
+  "address": "Az52gxY1jjethHRhwB7AnUZ8g3v7iqMrW5KkJ9nvsBfg",
+  "kind": "token",
+  "mint": "Az52gxY1jjethHRhwB7AnUZ8g3v7iqMrW5KkJ9nvsBfg",
+  "meta": {
+    "address": "Az52gxY1jjethHRhwB7AnUZ8g3v7iqMrW5KkJ9nvsBfg",
+    "name": "DELUSIONAL OPTIMIST",
+    "symbol": "OPTIMIST",
+    "imageUrl": "https://assets.geckoterminal.com/wo6xb2vfw4qkqcq8l6rbc6c8l9p8"
+  },
+  "pools": [
+    {
+      "address": "HfJdXEjfmxdEUY5dV2Xcdzpv4pQHhEziJvYjquxPStsp",
+      "dex": "raydium",
+      "name": "STONK / OPTIMIST",
+      "reserveUsd": 4605.245,
+      "baseTokenAddress": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "createdAt": "2026-12-01T21:18:15Z"
+    },
+    {
+      "address": "CoLWm4vxxnxRQNG5yfruTqrHXZkx9zZHZ7N9Sxw5a7CH",
+      "dex": "stonkfun",
+      "name": "OPTIMIST / STONK",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Az52gxY1jjethHRhwB7AnUZ8g3v7iqMrW5KkJ9nvsBfg",
+      "createdAt": "2026-12-01T20:58:21Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

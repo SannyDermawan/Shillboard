@@ -1,0 +1,30 @@
+{
+  "address": "97kUc4H7X2pHGyUPrcXouhUY4gHiawenpEWhosKupump",
+  "kind": "token",
+  "mint": "97kUc4H7X2pHGyUPrcXouhUY4gHiawenpEWhosKupump",
+  "meta": {
+    "address": "97kUc4H7X2pHGyUPrcXouhUY4gHiawenpEWhosKupump",
+    "name": "Kobe the Shiba",
+    "symbol": "KOBE",
+    "imageUrl": "https://assets.geckoterminal.com/svuaxhm2yuoxyh3gxtfocrvt6374"
+  },
+  "pools": [
+    {
+      "address": "HtQiAGz9yYVdvoHNfWifvZAXBWkuaL5rPxgpesnSRk3N",
+      "dex": "pumpswap",
+      "name": "KOBE / SOL",
+      "reserveUsd": 1601.353,
+      "baseTokenAddress": "97kUc4H7X2pHGyUPrcXouhUY4gHiawenpEWhosKupump",
+      "createdAt": "2026-11-02T19:29:18Z"
+    },
+    {
+      "address": "B9UF1XpXg6wPBRTcipd9UHEpAkqSyPjfZav9JAdebWeD",
+      "dex": "pump-fun",
+      "name": "KOBE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "97kUc4H7X2pHGyUPrcXouhUY4gHiawenpEWhosKupump",
+      "createdAt": "2026-11-02T19:29:18Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

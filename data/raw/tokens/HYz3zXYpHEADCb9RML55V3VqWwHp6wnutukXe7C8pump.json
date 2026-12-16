@@ -1,0 +1,30 @@
+{
+  "address": "HYz3zXYpHEADCb9RML55V3VqWwHp6wnutukXe7C8pump",
+  "kind": "token",
+  "mint": "HYz3zXYpHEADCb9RML55V3VqWwHp6wnutukXe7C8pump",
+  "meta": {
+    "address": "HYz3zXYpHEADCb9RML55V3VqWwHp6wnutukXe7C8pump",
+    "name": "Star the Sheepdog",
+    "symbol": "STAR",
+    "imageUrl": "https://assets.geckoterminal.com/4oanzwbabb0wzmpykb30q4jbd3fe"
+  },
+  "pools": [
+    {
+      "address": "HvNJ6dSBkbEPKZzT4kZ5GVoiBBRqdwTz8AZyw8Kdo1MB",
+      "dex": "pumpswap",
+      "name": "STAR / SOL",
+      "reserveUsd": 1413.7603,
+      "baseTokenAddress": "HYz3zXYpHEADCb9RML55V3VqWwHp6wnutukXe7C8pump",
+      "createdAt": "2026-12-01T22:08:55Z"
+    },
+    {
+      "address": "D9vArZqTSZhKRqF9yPNYdhvdfe9SUNoeqzhLbySmJ8r6",
+      "dex": "pump-fun",
+      "name": "STAR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HYz3zXYpHEADCb9RML55V3VqWwHp6wnutukXe7C8pump",
+      "createdAt": "2026-12-01T22:07:02Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump",
+  "kind": "token",
+  "mint": "GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump",
+  "meta": {
+    "address": "GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump",
+    "name": "VaderCoin",
+    "symbol": "VADER",
+    "imageUrl": "https://assets.geckoterminal.com/nw7g2rguj4okmsg13x0u8ckwt5b5"
+  },
+  "pools": [
+    {
+      "address": "GTEMaN8BnzaGjoyDsWQP6FytGECj7zDyRq2hagbLUyq4",
+      "dex": "pumpswap",
+      "name": "VADER / SOL",
+      "reserveUsd": 1801.7817,
+      "baseTokenAddress": "GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump",
+      "createdAt": "2026-12-15T21:35:34Z"
+    },
+    {
+      "address": "AzqvWYRXH8KEJgW2jUJXgY4jn8WRqkQW9NEQyNaXihk2",
+      "dex": "pump-fun",
+      "name": "VADER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump",
+      "createdAt": "2026-12-15T21:20:23Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "9ZZHjzcrR2SxiP3pM2ZvX9VGdtaWvQ3XV7seCjSgpump",
+  "kind": "token",
+  "mint": "9ZZHjzcrR2SxiP3pM2ZvX9VGdtaWvQ3XV7seCjSgpump",
+  "meta": {
+    "address": "9ZZHjzcrR2SxiP3pM2ZvX9VGdtaWvQ3XV7seCjSgpump",
+    "name": "SpaceDrop",
+    "symbol": "SpaceDrop",
+    "imageUrl": "https://assets.geckoterminal.com/dakmfaii74tdx8kk7g4c100igt0y"
+  },
+  "pools": [
+    {
+      "address": "vWTG7JXzzEZCaZSUzHE624Ua1g6xK2aR7TGc4BahLrf",
+      "dex": "pumpswap",
+      "name": "SpaceDrop / SOL",
+      "reserveUsd": 1137.7597,
+      "baseTokenAddress": "9ZZHjzcrR2SxiP3pM2ZvX9VGdtaWvQ3XV7seCjSgpump",
+      "createdAt": "2026-12-15T23:01:01Z"
+    },
+    {
+      "address": "GNeA5KsJXvjTSfYtVFyL318Vt2uqzwzG6gMD8eX54YBK",
+      "dex": "pump-fun",
+      "name": "SpaceDrop / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9ZZHjzcrR2SxiP3pM2ZvX9VGdtaWvQ3XV7seCjSgpump",
+      "createdAt": "2026-12-15T23:00:02Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,38 @@
+{
+  "address": "AM94PuZzzNinQHms2YBQbD8tVk6TdXnvV5BTwkn27mzm",
+  "kind": "token",
+  "mint": "AM94PuZzzNinQHms2YBQbD8tVk6TdXnvV5BTwkn27mzm",
+  "meta": {
+    "address": "AM94PuZzzNinQHms2YBQbD8tVk6TdXnvV5BTwkn27mzm",
+    "name": "fish + duck",
+    "symbol": "FISHDUCK",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "2ZHkyswHAyShBQrmuiNjF3prPASSTdaS1CHWEVo46mUu",
+      "dex": "pumpswap",
+      "name": "FISHDUCK / SOL",
+      "reserveUsd": 0.0073,
+      "baseTokenAddress": "AM94PuZzzNinQHms2YBQbD8tVk6TdXnvV5BTwkn27mzm",
+      "createdAt": "2026-11-29T22:33:39Z"
+    },
+    {
+      "address": "J6MfMCq215U6ofALu2n9DWHYJk6Gf5UoBwzJB6WqeBZw",
+      "dex": "meteora-damm-v2",
+      "name": "FISHDUCK / SOL",
+      "reserveUsd": 2.95999801234048e-7,
+      "baseTokenAddress": "AM94PuZzzNinQHms2YBQbD8tVk6TdXnvV5BTwkn27mzm",
+      "createdAt": "2026-11-29T22:33:39Z"
+    },
+    {
+      "address": "FnmEHCvfL3nHZr8NQK1b7XBvKMGGgWJXBDAYqBmz7m9w",
+      "dex": "meteora-dbc",
+      "name": "FISHDUCK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AM94PuZzzNinQHms2YBQbD8tVk6TdXnvV5BTwkn27mzm",
+      "createdAt": "2026-11-29T22:33:39Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

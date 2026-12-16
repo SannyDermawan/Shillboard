@@ -1,0 +1,38 @@
+{
+  "address": "HuqjByTEHrAerRAeR9da18KaPZ9YbYCYxvLrYfrNefCh",
+  "kind": "token",
+  "mint": "HuqjByTEHrAerRAeR9da18KaPZ9YbYCYxvLrYfrNefCh",
+  "meta": {
+    "address": "HuqjByTEHrAerRAeR9da18KaPZ9YbYCYxvLrYfrNefCh",
+    "name": "CryptographyIncidentReviewGroup",
+    "symbol": "CIRG",
+    "imageUrl": "https://assets.geckoterminal.com/cfoljco7c21zeipy4g74te5kzqfu"
+  },
+  "pools": [
+    {
+      "address": "CUB7vssTEPpYDp594NTL9Udacu5STPrTm2MqoxFjua12",
+      "dex": "pumpswap",
+      "name": "CIRG / SOL",
+      "reserveUsd": 0.0460416369424531,
+      "baseTokenAddress": "HuqjByTEHrAerRAeR9da18KaPZ9YbYCYxvLrYfrNefCh",
+      "createdAt": "2026-11-29T23:40:11Z"
+    },
+    {
+      "address": "EMJapgEpHBiUUvTgTG3T6DAUZk36iRoJEaa5LkCUgTWx",
+      "dex": "meteora-damm-v2",
+      "name": "CIRG / SOL",
+      "reserveUsd": 0.0362,
+      "baseTokenAddress": "HuqjByTEHrAerRAeR9da18KaPZ9YbYCYxvLrYfrNefCh",
+      "createdAt": "2026-11-29T23:40:05Z"
+    },
+    {
+      "address": "7SB7oi83Y1nm9bo6PMaZ3ouKnGWbU8AdX77A7FX657Dh",
+      "dex": "meteora-dbc",
+      "name": "CIRG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HuqjByTEHrAerRAeR9da18KaPZ9YbYCYxvLrYfrNefCh",
+      "createdAt": "2026-11-29T23:40:05Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

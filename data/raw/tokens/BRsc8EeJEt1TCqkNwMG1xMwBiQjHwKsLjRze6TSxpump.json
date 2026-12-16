@@ -1,0 +1,30 @@
+{
+  "address": "BRsc8EeJEt1TCqkNwMG1xMwBiQjHwKsLjRze6TSxpump",
+  "kind": "token",
+  "mint": "BRsc8EeJEt1TCqkNwMG1xMwBiQjHwKsLjRze6TSxpump",
+  "meta": {
+    "address": "BRsc8EeJEt1TCqkNwMG1xMwBiQjHwKsLjRze6TSxpump",
+    "name": "forkcoin",
+    "symbol": "fork",
+    "imageUrl": "https://assets.geckoterminal.com/t1kut29wwqi90ixbkmt9bfsjuza4"
+  },
+  "pools": [
+    {
+      "address": "5XWiTsLbdnH7gviMrmbm1WNAShCLN5u5cjbbtNof181T",
+      "dex": "pumpswap",
+      "name": "fork / SOL",
+      "reserveUsd": 1360.8002,
+      "baseTokenAddress": "BRsc8EeJEt1TCqkNwMG1xMwBiQjHwKsLjRze6TSxpump",
+      "createdAt": "2026-12-15T22:09:01Z"
+    },
+    {
+      "address": "F3c225YhxMb5nYNKuFy4kkBMCqxWgoaqQ6gAHHweCYZk",
+      "dex": "pump-fun",
+      "name": "fork / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BRsc8EeJEt1TCqkNwMG1xMwBiQjHwKsLjRze6TSxpump",
+      "createdAt": "2026-12-15T22:05:45Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

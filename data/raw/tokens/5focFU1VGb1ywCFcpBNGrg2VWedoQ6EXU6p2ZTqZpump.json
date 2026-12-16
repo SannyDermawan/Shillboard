@@ -1,0 +1,38 @@
+{
+  "address": "5focFU1VGb1ywCFcpBNGrg2VWedoQ6EXU6p2ZTqZpump",
+  "kind": "token",
+  "mint": "5focFU1VGb1ywCFcpBNGrg2VWedoQ6EXU6p2ZTqZpump",
+  "meta": {
+    "address": "5focFU1VGb1ywCFcpBNGrg2VWedoQ6EXU6p2ZTqZpump",
+    "name": "むーちゃん",
+    "symbol": "MUCHAN",
+    "imageUrl": "https://assets.geckoterminal.com/dv2snuvue7fr91hft9clyp05k3xo"
+  },
+  "pools": [
+    {
+      "address": "13UF2rQNpNQJpurA3fXTN7aT5AqfVAX85d1Sgg635AeC",
+      "dex": "pumpswap",
+      "name": "MUCHAN / SOL",
+      "reserveUsd": 1617.9004,
+      "baseTokenAddress": "5focFU1VGb1ywCFcpBNGrg2VWedoQ6EXU6p2ZTqZpump",
+      "createdAt": "2026-11-02T15:02:14Z"
+    },
+    {
+      "address": "4NGV11ebNs6nWwPgyZ7WFkktDjmfA3qHGN2CjQD6G9by",
+      "dex": "pump-fun",
+      "name": "BAKENEKO / MUCHAN",
+      "reserveUsd": 9.8787,
+      "baseTokenAddress": "2WGfFKFcuKyKkw3989nNjniKHeQozJ3kyJozg5YLpump",
+      "createdAt": "2026-11-02T15:23:49Z"
+    },
+    {
+      "address": "9GfUW1kTjQrYYBHFdXw35PGi1MPbXpZvJdxFqnkpScUu",
+      "dex": "pump-fun",
+      "name": "MUCHAN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5focFU1VGb1ywCFcpBNGrg2VWedoQ6EXU6p2ZTqZpump",
+      "createdAt": "2026-11-02T15:02:14Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

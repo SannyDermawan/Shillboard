@@ -1,0 +1,38 @@
+{
+  "address": "2eV1cnurLW8Cickxw1HuPQ2F6a7jTvJAa5YBhZwLpump",
+  "kind": "token",
+  "mint": "2eV1cnurLW8Cickxw1HuPQ2F6a7jTvJAa5YBhZwLpump",
+  "meta": {
+    "address": "2eV1cnurLW8Cickxw1HuPQ2F6a7jTvJAa5YBhZwLpump",
+    "name": "Jet Dog",
+    "symbol": "jetdog",
+    "imageUrl": "https://assets.geckoterminal.com/1yhxady3ibd8rsqmz0uiq23075k8"
+  },
+  "pools": [
+    {
+      "address": "NPsYC1AygzGaAp8CdPmtmBNWh6sDRk5EcTsEXhGmd9G",
+      "dex": "pumpswap",
+      "name": "jetdog / SOL",
+      "reserveUsd": 1153.1232,
+      "baseTokenAddress": "2eV1cnurLW8Cickxw1HuPQ2F6a7jTvJAa5YBhZwLpump",
+      "createdAt": "2026-12-01T15:00:07Z"
+    },
+    {
+      "address": "BjCbDNXSaE6ifcXuy3E5EPrHTTa1pAbFyaZUF7hfNfvw",
+      "dex": "pump-fun",
+      "name": "JETCAT / jetdog",
+      "reserveUsd": 59.8946,
+      "baseTokenAddress": "Dp1AduiUveHxdsW1Vn733T3zUokDzexX3LuZAbJUpump",
+      "createdAt": "2026-11-30T13:58:18Z"
+    },
+    {
+      "address": "FLK9aoXxK9yXqRdbiKuWa7PUwZEABiPALBm9CMqE9PvV",
+      "dex": "pump-fun",
+      "name": "jetdog / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2eV1cnurLW8Cickxw1HuPQ2F6a7jTvJAa5YBhZwLpump",
+      "createdAt": "2026-11-30T13:52:39Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,46 @@
+{
+  "address": "13pDKk45nJ6bVPmKdAfyDfXPuhaQqFtHe6Dtqx1hpump",
+  "kind": "token",
+  "mint": "13pDKk45nJ6bVPmKdAfyDfXPuhaQqFtHe6Dtqx1hpump",
+  "meta": {
+    "address": "13pDKk45nJ6bVPmKdAfyDfXPuhaQqFtHe6Dtqx1hpump",
+    "name": "StableAInfra",
+    "symbol": "SI",
+    "imageUrl": "https://assets.geckoterminal.com/yt7ox6wr31bxm31dl7tk7jnx56it"
+  },
+  "pools": [
+    {
+      "address": "28pjr6SRKRz2fWvFV62U1VzcCCQ9RcGAXjGdLZ7Mcqdc",
+      "dex": "pump-fun",
+      "name": "SI / SOL",
+      "reserveUsd": 7972.2435,
+      "baseTokenAddress": "13pDKk45nJ6bVPmKdAfyDfXPuhaQqFtHe6Dtqx1hpump",
+      "createdAt": "2026-10-31T13:52:31Z"
+    },
+    {
+      "address": "55r1wd9Cm7yuDW8puw6xDnfnH5X2YWp1sYRp6452mqiu",
+      "dex": "pumpswap",
+      "name": "SI / SOL",
+      "reserveUsd": 1536.0642,
+      "baseTokenAddress": "13pDKk45nJ6bVPmKdAfyDfXPuhaQqFtHe6Dtqx1hpump",
+      "createdAt": "2026-10-31T13:54:09Z"
+    },
+    {
+      "address": "6vwRAF4nb1ctTWiwXAWk2hM79cpk6sNz5trEAccuF1Yy",
+      "dex": "pump-fun",
+      "name": "Simon / SI",
+      "reserveUsd": 906.2984,
+      "baseTokenAddress": "5YMhhKevBY8qMqfWb3wrJySGg9Yir9WX3Yn9Er7Ppump",
+      "createdAt": "2026-10-31T13:58:47Z"
+    },
+    {
+      "address": "RNWmdWtvDrw4bNrtQsVbW13zHSfT4MELahc9sxv4Qe3",
+      "dex": "pump-fun",
+      "name": "PORRIDGE / SI",
+      "reserveUsd": 853.8755,
+      "baseTokenAddress": "BmSQ47GRXDqUUfPkbc6oyS4fHXBL9jq4XhPmA149pump",
+      "createdAt": "2026-10-31T14:01:47Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

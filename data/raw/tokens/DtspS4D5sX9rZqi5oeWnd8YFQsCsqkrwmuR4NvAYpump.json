@@ -1,0 +1,38 @@
+{
+  "address": "DtspS4D5sX9rZqi5oeWnd8YFQsCsqkrwmuR4NvAYpump",
+  "kind": "token",
+  "mint": "DtspS4D5sX9rZqi5oeWnd8YFQsCsqkrwmuR4NvAYpump",
+  "meta": {
+    "address": "DtspS4D5sX9rZqi5oeWnd8YFQsCsqkrwmuR4NvAYpump",
+    "name": "selfbet",
+    "symbol": "SELFBET",
+    "imageUrl": "https://assets.geckoterminal.com/6apnwx7prh9q342ix5r92b99gafw"
+  },
+  "pools": [
+    {
+      "address": "EvLBwRmN8MH2d5PNjD5vG8ozeVkiGx4FrHvjbxxuWSE9",
+      "dex": "pumpswap",
+      "name": "SELFBET / SOL",
+      "reserveUsd": 1550.8584,
+      "baseTokenAddress": "DtspS4D5sX9rZqi5oeWnd8YFQsCsqkrwmuR4NvAYpump",
+      "createdAt": "2026-11-02T18:07:16Z"
+    },
+    {
+      "address": "GKWk2SsEMLP3fpkmcs5PUxzLcKkq9zFMH61tvbWYoSWi",
+      "dex": "pump-fun",
+      "name": "CATBET / SELFBET",
+      "reserveUsd": 44.7075,
+      "baseTokenAddress": "4Nk5J99vHoemZZrYU3NvJ567KLYwtv6zGGzSFM3Wpump",
+      "createdAt": "2026-11-02T18:16:32Z"
+    },
+    {
+      "address": "71JDJX3Bd2QBkPWLXUxDsZ3KfNUyrPBSZDv1vnWh3sYw",
+      "dex": "pump-fun",
+      "name": "SELFBET / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DtspS4D5sX9rZqi5oeWnd8YFQsCsqkrwmuR4NvAYpump",
+      "createdAt": "2026-11-02T18:07:10Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

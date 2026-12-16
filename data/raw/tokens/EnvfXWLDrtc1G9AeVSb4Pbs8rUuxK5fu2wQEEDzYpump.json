@@ -1,0 +1,30 @@
+{
+  "address": "EnvfXWLDrtc1G9AeVSb4Pbs8rUuxK5fu2wQEEDzYpump",
+  "kind": "token",
+  "mint": "EnvfXWLDrtc1G9AeVSb4Pbs8rUuxK5fu2wQEEDzYpump",
+  "meta": {
+    "address": "EnvfXWLDrtc1G9AeVSb4Pbs8rUuxK5fu2wQEEDzYpump",
+    "name": "COOKED",
+    "symbol": "COOKED",
+    "imageUrl": "https://assets.geckoterminal.com/wyymwr630512xtq6c4r21x3e010j"
+  },
+  "pools": [
+    {
+      "address": "9tNZ55joXw41N4ypehijzsZTUMR1APHRNHDC6LqdLFis",
+      "dex": "pumpswap",
+      "name": "COOKED / SOL",
+      "reserveUsd": 1333.1868,
+      "baseTokenAddress": "EnvfXWLDrtc1G9AeVSb4Pbs8rUuxK5fu2wQEEDzYpump",
+      "createdAt": "2026-11-30T17:52:42Z"
+    },
+    {
+      "address": "565HWegUAjPCdYEHNHmpHyV4doKJ2ULEaZi8UCbbdqUH",
+      "dex": "pump-fun",
+      "name": "COOKED / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EnvfXWLDrtc1G9AeVSb4Pbs8rUuxK5fu2wQEEDzYpump",
+      "createdAt": "2026-11-30T17:52:42Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

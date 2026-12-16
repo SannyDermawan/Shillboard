@@ -1,0 +1,38 @@
+{
+  "address": "35SjQ4J9LvgxifMmo1QJBEcujXdoqfeTaXHoBcTL29DQ",
+  "kind": "token",
+  "mint": "35SjQ4J9LvgxifMmo1QJBEcujXdoqfeTaXHoBcTL29DQ",
+  "meta": {
+    "address": "35SjQ4J9LvgxifMmo1QJBEcujXdoqfeTaXHoBcTL29DQ",
+    "name": "Bambi The Bison",
+    "symbol": "BAMBI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "8M8iPEUidtYmvvvVpiSQA1kWCufbt5p3TQWutCmG11vH",
+      "dex": "meteora-damm-v2",
+      "name": "BAMBI / SOL",
+      "reserveUsd": 0.0362,
+      "baseTokenAddress": "35SjQ4J9LvgxifMmo1QJBEcujXdoqfeTaXHoBcTL29DQ",
+      "createdAt": "2026-11-30T00:12:02Z"
+    },
+    {
+      "address": "9S5WD6niskjCChzm6RE6isKd4wxwh6h6DbTpnWwZzeUQ",
+      "dex": "pumpswap",
+      "name": "BAMBI / SOL",
+      "reserveUsd": 4.78033195234412e-7,
+      "baseTokenAddress": "35SjQ4J9LvgxifMmo1QJBEcujXdoqfeTaXHoBcTL29DQ",
+      "createdAt": "2026-11-30T00:12:02Z"
+    },
+    {
+      "address": "HikZYbfzkrSG4S57NMMeYTtygUhL2oksYtWan2B3pKvn",
+      "dex": "meteora-dbc",
+      "name": "BAMBI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "35SjQ4J9LvgxifMmo1QJBEcujXdoqfeTaXHoBcTL29DQ",
+      "createdAt": "2026-11-30T00:12:02Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

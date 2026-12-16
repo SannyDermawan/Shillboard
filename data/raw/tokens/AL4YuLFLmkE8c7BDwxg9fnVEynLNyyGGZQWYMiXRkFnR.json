@@ -1,0 +1,38 @@
+{
+  "address": "AL4YuLFLmkE8c7BDwxg9fnVEynLNyyGGZQWYMiXRkFnR",
+  "kind": "token",
+  "mint": "AL4YuLFLmkE8c7BDwxg9fnVEynLNyyGGZQWYMiXRkFnR",
+  "meta": {
+    "address": "AL4YuLFLmkE8c7BDwxg9fnVEynLNyyGGZQWYMiXRkFnR",
+    "name": "The last coin",
+    "symbol": "Coin",
+    "imageUrl": "https://assets.geckoterminal.com/70nd6mvxwi2nxw1her424k28s5oj"
+  },
+  "pools": [
+    {
+      "address": "2KcScwY3B35ibEeG86gEAox19WZENyukKgfiWvuneFEq",
+      "dex": "meteora-damm-v2",
+      "name": "Coin / SOL",
+      "reserveUsd": 0.0073,
+      "baseTokenAddress": "AL4YuLFLmkE8c7BDwxg9fnVEynLNyyGGZQWYMiXRkFnR",
+      "createdAt": "2026-11-30T03:59:01Z"
+    },
+    {
+      "address": "8mYULmH2q5X4aypYuSMHzwtx6o3jZwTPcsQzNN2RXz5m",
+      "dex": "pumpswap",
+      "name": "Coin / SOL",
+      "reserveUsd": 5.54410979426916e-7,
+      "baseTokenAddress": "AL4YuLFLmkE8c7BDwxg9fnVEynLNyyGGZQWYMiXRkFnR",
+      "createdAt": "2026-11-30T03:59:10Z"
+    },
+    {
+      "address": "Eyj5JuFniPQ7mAYSaYjn8QaCXiFambuBXELEfAg8j2bD",
+      "dex": "meteora-dbc",
+      "name": "Coin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AL4YuLFLmkE8c7BDwxg9fnVEynLNyyGGZQWYMiXRkFnR",
+      "createdAt": "2026-11-30T03:59:01Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

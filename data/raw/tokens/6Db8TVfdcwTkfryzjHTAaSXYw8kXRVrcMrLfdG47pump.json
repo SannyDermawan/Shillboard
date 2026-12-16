@@ -1,0 +1,30 @@
+{
+  "address": "6Db8TVfdcwTkfryzjHTAaSXYw8kXRVrcMrLfdG47pump",
+  "kind": "token",
+  "mint": "6Db8TVfdcwTkfryzjHTAaSXYw8kXRVrcMrLfdG47pump",
+  "meta": {
+    "address": "6Db8TVfdcwTkfryzjHTAaSXYw8kXRVrcMrLfdG47pump",
+    "name": "Winstoncoin",
+    "symbol": "Winston",
+    "imageUrl": "https://assets.geckoterminal.com/38v1gpkpecnovuao3vbvi5t4wfir"
+  },
+  "pools": [
+    {
+      "address": "9qFPgM7BpmQJMCwb45G3M3kvSJJcMNrXmQgudR2ov4jC",
+      "dex": "pumpswap",
+      "name": "Winston / SOL",
+      "reserveUsd": 1126.2238,
+      "baseTokenAddress": "6Db8TVfdcwTkfryzjHTAaSXYw8kXRVrcMrLfdG47pump",
+      "createdAt": "2026-12-01T16:04:41Z"
+    },
+    {
+      "address": "CcwvwwXnJ61BbUYr1pwmKKz4cxFf2QogVw4pDPzvLNiq",
+      "dex": "pump-fun",
+      "name": "Winston / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6Db8TVfdcwTkfryzjHTAaSXYw8kXRVrcMrLfdG47pump",
+      "createdAt": "2026-12-01T15:57:36Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

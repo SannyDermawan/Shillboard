@@ -1,0 +1,30 @@
+{
+  "address": "iBNEQnNPCCknSzgbemD9BR5W3MxaepeiXy3iMaMpump",
+  "kind": "token",
+  "mint": "iBNEQnNPCCknSzgbemD9BR5W3MxaepeiXy3iMaMpump",
+  "meta": {
+    "address": "iBNEQnNPCCknSzgbemD9BR5W3MxaepeiXy3iMaMpump",
+    "name": "Compute",
+    "symbol": "COMPUTE",
+    "imageUrl": "https://assets.geckoterminal.com/yka2dmz0oyt7rezg1edr070g3i94"
+  },
+  "pools": [
+    {
+      "address": "BN9kuhQ6qHn8Hn3Y5devBZ2uLbiLzK67jqr5iyz7v3Wg",
+      "dex": "pump-fun",
+      "name": "COMPUTE / SOL",
+      "reserveUsd": 7639.6609,
+      "baseTokenAddress": "iBNEQnNPCCknSzgbemD9BR5W3MxaepeiXy3iMaMpump",
+      "createdAt": "2026-10-31T11:56:23Z"
+    },
+    {
+      "address": "CBbkRL7yUEuhjT8f6btmTRquAzstLBw4b3XavHJy4nuc",
+      "dex": "pumpswap",
+      "name": "COMPUTE / SOL",
+      "reserveUsd": 1713.5511,
+      "baseTokenAddress": "iBNEQnNPCCknSzgbemD9BR5W3MxaepeiXy3iMaMpump",
+      "createdAt": "2026-10-31T11:58:38Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

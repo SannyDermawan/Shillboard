@@ -1,0 +1,30 @@
+{
+  "address": "7j6FALym1ishXWiqqRgT3xoAkjTvVKizae9Ze2Shpump",
+  "kind": "token",
+  "mint": "7j6FALym1ishXWiqqRgT3xoAkjTvVKizae9Ze2Shpump",
+  "meta": {
+    "address": "7j6FALym1ishXWiqqRgT3xoAkjTvVKizae9Ze2Shpump",
+    "name": "Baer &amp; Ghost",
+    "symbol": "BAG",
+    "imageUrl": "https://assets.geckoterminal.com/k7aen6wj1vc0dp73rs2hp43kni9q"
+  },
+  "pools": [
+    {
+      "address": "Bvy14vhBtNEhzrrsJZy1vUkwpJm9GbKoi2gH4nD1HjGe",
+      "dex": "pumpswap",
+      "name": "BAG / SOL",
+      "reserveUsd": 1614.2403,
+      "baseTokenAddress": "7j6FALym1ishXWiqqRgT3xoAkjTvVKizae9Ze2Shpump",
+      "createdAt": "2026-12-01T13:04:17Z"
+    },
+    {
+      "address": "DKy8gZatw5LJqxSmWVQKc34rVXHLKVvDFBKdnKUd41aE",
+      "dex": "pump-fun",
+      "name": "BAG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7j6FALym1ishXWiqqRgT3xoAkjTvVKizae9Ze2Shpump",
+      "createdAt": "2026-12-01T13:02:01Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

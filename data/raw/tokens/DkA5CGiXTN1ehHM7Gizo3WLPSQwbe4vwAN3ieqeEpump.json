@@ -1,0 +1,30 @@
+{
+  "address": "DkA5CGiXTN1ehHM7Gizo3WLPSQwbe4vwAN3ieqeEpump",
+  "kind": "token",
+  "mint": "DkA5CGiXTN1ehHM7Gizo3WLPSQwbe4vwAN3ieqeEpump",
+  "meta": {
+    "address": "DkA5CGiXTN1ehHM7Gizo3WLPSQwbe4vwAN3ieqeEpump",
+    "name": "The Blue Jacket",
+    "symbol": "JACKET",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "7cgNX5XVXMrwyMgUJqWW8VbjLeuoBbCzVB9xUvZEr3hj",
+      "dex": "pumpswap",
+      "name": "JACKET / SOL",
+      "reserveUsd": 1125.7213,
+      "baseTokenAddress": "DkA5CGiXTN1ehHM7Gizo3WLPSQwbe4vwAN3ieqeEpump",
+      "createdAt": "2026-12-02T15:30:56Z"
+    },
+    {
+      "address": "BLxzHEktqLYakRk7PzxupzZB2Lbeu8ar3QmPMZbQQmyg",
+      "dex": "pump-fun",
+      "name": "JACKET / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DkA5CGiXTN1ehHM7Gizo3WLPSQwbe4vwAN3ieqeEpump",
+      "createdAt": "2026-12-02T15:28:00Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

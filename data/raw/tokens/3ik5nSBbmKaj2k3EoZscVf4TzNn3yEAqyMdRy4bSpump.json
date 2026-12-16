@@ -1,0 +1,30 @@
+{
+  "address": "3ik5nSBbmKaj2k3EoZscVf4TzNn3yEAqyMdRy4bSpump",
+  "kind": "token",
+  "mint": "3ik5nSBbmKaj2k3EoZscVf4TzNn3yEAqyMdRy4bSpump",
+  "meta": {
+    "address": "3ik5nSBbmKaj2k3EoZscVf4TzNn3yEAqyMdRy4bSpump",
+    "name": "Quantum Shitcoin",
+    "symbol": "qSHIT",
+    "imageUrl": "https://assets.geckoterminal.com/vyw0g4d9frxsu3ew8bi7bh8memyf"
+  },
+  "pools": [
+    {
+      "address": "EqTbTC4owzW34wk8awdJiHCGxZua7h2At4jWEGWNeSWM",
+      "dex": "pumpswap",
+      "name": "qSHIT / SOL",
+      "reserveUsd": 1584.6166,
+      "baseTokenAddress": "3ik5nSBbmKaj2k3EoZscVf4TzNn3yEAqyMdRy4bSpump",
+      "createdAt": "2026-12-03T16:59:23Z"
+    },
+    {
+      "address": "FvYuV95Sp7SXQJwLE9cDWesU5iGE5bVqMErcC27RXkJh",
+      "dex": "pump-fun",
+      "name": "qSHIT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3ik5nSBbmKaj2k3EoZscVf4TzNn3yEAqyMdRy4bSpump",
+      "createdAt": "2026-12-03T16:51:20Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

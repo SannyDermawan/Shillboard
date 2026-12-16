@@ -1,0 +1,30 @@
+{
+  "address": "HCdrnUH4kBQLLqxnWJYFufEH6UuPboYYvBPdHGa2pump",
+  "kind": "token",
+  "mint": "HCdrnUH4kBQLLqxnWJYFufEH6UuPboYYvBPdHGa2pump",
+  "meta": {
+    "address": "HCdrnUH4kBQLLqxnWJYFufEH6UuPboYYvBPdHGa2pump",
+    "name": "Central Inuvasion Agency",
+    "symbol": "CIA",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "Fa1bD7AJGTgD5zg1kSf6B4M3FsXbskyzpqjsnj4hhNiK",
+      "dex": "pumpswap",
+      "name": "CIA / SOL",
+      "reserveUsd": 1370.3535,
+      "baseTokenAddress": "HCdrnUH4kBQLLqxnWJYFufEH6UuPboYYvBPdHGa2pump",
+      "createdAt": "2026-11-29T22:36:56Z"
+    },
+    {
+      "address": "F6bsYJFdsQWzV3jeP4gNDBwyPCfgtHcujLJ44439LJkK",
+      "dex": "pump-fun",
+      "name": "CIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HCdrnUH4kBQLLqxnWJYFufEH6UuPboYYvBPdHGa2pump",
+      "createdAt": "2026-11-29T22:32:49Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

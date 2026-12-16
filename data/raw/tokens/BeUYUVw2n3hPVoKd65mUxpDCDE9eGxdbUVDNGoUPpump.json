@@ -1,0 +1,30 @@
+{
+  "address": "BeUYUVw2n3hPVoKd65mUxpDCDE9eGxdbUVDNGoUPpump",
+  "kind": "token",
+  "mint": "BeUYUVw2n3hPVoKd65mUxpDCDE9eGxdbUVDNGoUPpump",
+  "meta": {
+    "address": "BeUYUVw2n3hPVoKd65mUxpDCDE9eGxdbUVDNGoUPpump",
+    "name": "GTAMAS",
+    "symbol": "GTAMAS",
+    "imageUrl": "https://assets.geckoterminal.com/x8hozg0ms627sxfexqicckk03kpc"
+  },
+  "pools": [
+    {
+      "address": "EEu8YVW4ukDn9f1kzRYNVc86g3XeKNjb8kqeBckS3ZDS",
+      "dex": "pumpswap",
+      "name": "GTAMAS / SOL",
+      "reserveUsd": 1436.3413,
+      "baseTokenAddress": "BeUYUVw2n3hPVoKd65mUxpDCDE9eGxdbUVDNGoUPpump",
+      "createdAt": "2026-11-03T14:35:06Z"
+    },
+    {
+      "address": "46YEQpWF8Jy1HxYrXfqYeLwZBaGZFMkuUFvwoNN812af",
+      "dex": "pump-fun",
+      "name": "GTAMAS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BeUYUVw2n3hPVoKd65mUxpDCDE9eGxdbUVDNGoUPpump",
+      "createdAt": "2026-11-03T14:35:06Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

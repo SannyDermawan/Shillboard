@@ -1,0 +1,30 @@
+{
+  "address": "34NY6RF2BiZqYJHDGZfJcAYxQC3wBUmT5xtAat4EZNPd",
+  "kind": "token",
+  "mint": "34NY6RF2BiZqYJHDGZfJcAYxQC3wBUmT5xtAat4EZNPd",
+  "meta": {
+    "address": "34NY6RF2BiZqYJHDGZfJcAYxQC3wBUmT5xtAat4EZNPd",
+    "name": "Arrow's Law",
+    "symbol": "Arrow",
+    "imageUrl": "https://assets.geckoterminal.com/1yfspet9g472iskgmdobjrqdb1v9"
+  },
+  "pools": [
+    {
+      "address": "3ZA2kxnaTAAp5Gdjo2N2AAAwhi1ZeEtv7VF7oF4SwZa4",
+      "dex": "pumpswap",
+      "name": "Arrow / SOL",
+      "reserveUsd": 1177.2017,
+      "baseTokenAddress": "34NY6RF2BiZqYJHDGZfJcAYxQC3wBUmT5xtAat4EZNPd",
+      "createdAt": "2026-11-30T19:46:27Z"
+    },
+    {
+      "address": "6n14Ru8N7DSr8A2tA35Y3udw1prJDgPfKgATMmQPjAVz",
+      "dex": "pump-fun",
+      "name": "Arrow / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "34NY6RF2BiZqYJHDGZfJcAYxQC3wBUmT5xtAat4EZNPd",
+      "createdAt": "2026-11-30T19:44:58Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "DayjoyjxCA2SVTApEW7oBFG3WMvrYZRMjAnqsetLpump",
+  "kind": "token",
+  "mint": "DayjoyjxCA2SVTApEW7oBFG3WMvrYZRMjAnqsetLpump",
+  "meta": {
+    "address": "DayjoyjxCA2SVTApEW7oBFG3WMvrYZRMjAnqsetLpump",
+    "name": "SMUGLY",
+    "symbol": "SMUGLY",
+    "imageUrl": "https://assets.geckoterminal.com/5z4ul5qz27yxxdju8dukks244t99"
+  },
+  "pools": [
+    {
+      "address": "6sgntdSpoAyw8Xmp8Dc9T3prLVi9sQiAZJm6EUNqbuwq",
+      "dex": "pumpswap",
+      "name": "SMUGLY / SOL",
+      "reserveUsd": 1530.827,
+      "baseTokenAddress": "DayjoyjxCA2SVTApEW7oBFG3WMvrYZRMjAnqsetLpump",
+      "createdAt": "2026-11-03T01:51:07Z"
+    },
+    {
+      "address": "EvTRwaBomDFNj5ARq42PGtAVpTAJvnQoR89Z67CLwHFG",
+      "dex": "pump-fun",
+      "name": "SMUGLY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DayjoyjxCA2SVTApEW7oBFG3WMvrYZRMjAnqsetLpump",
+      "createdAt": "2026-11-03T01:51:07Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

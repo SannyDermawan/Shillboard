@@ -1,0 +1,38 @@
+{
+  "address": "5sPtvdmak8h3tTQPVXK7kt1rvjHknPTqafM9Qn3XN7cp",
+  "kind": "token",
+  "mint": "5sPtvdmak8h3tTQPVXK7kt1rvjHknPTqafM9Qn3XN7cp",
+  "meta": {
+    "address": "5sPtvdmak8h3tTQPVXK7kt1rvjHknPTqafM9Qn3XN7cp",
+    "name": "freg",
+    "symbol": "freg",
+    "imageUrl": "https://assets.geckoterminal.com/rj6brd1b3f460f8thingq2xp721n"
+  },
+  "pools": [
+    {
+      "address": "4K2Mx5mxQzuyiL3LHVb8iBTtH3FeYhUAf3ovQ6QxUTrM",
+      "dex": "pumpswap",
+      "name": "freg / SOL",
+      "reserveUsd": 68494.6535,
+      "baseTokenAddress": "5sPtvdmak8h3tTQPVXK7kt1rvjHknPTqafM9Qn3XN7cp",
+      "createdAt": "2026-11-29T19:29:08Z"
+    },
+    {
+      "address": "EgTPqDjbWkQ7p8Ui2uHJ3eya8zh8wGiKZL6EWQZ6TbZe",
+      "dex": "meteora-damm-v2",
+      "name": "freg / SOL",
+      "reserveUsd": 5.91,
+      "baseTokenAddress": "5sPtvdmak8h3tTQPVXK7kt1rvjHknPTqafM9Qn3XN7cp",
+      "createdAt": "2026-11-29T19:28:57Z"
+    },
+    {
+      "address": "FWNWiZyaNmdmHqMiwouFn3jkZySvoc9jtKKdknDgjYU9",
+      "dex": "meteora-dbc",
+      "name": "freg / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5sPtvdmak8h3tTQPVXK7kt1rvjHknPTqafM9Qn3XN7cp",
+      "createdAt": "2026-11-29T19:28:57Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

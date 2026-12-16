@@ -1,0 +1,30 @@
+{
+  "address": "5L1efZj4ymwKfE4dUQf5rYVLBSL6eJL2xe9EGnHGpump",
+  "kind": "token",
+  "mint": "5L1efZj4ymwKfE4dUQf5rYVLBSL6eJL2xe9EGnHGpump",
+  "meta": {
+    "address": "5L1efZj4ymwKfE4dUQf5rYVLBSL6eJL2xe9EGnHGpump",
+    "name": "MarvinCoin",
+    "symbol": "MARVIN",
+    "imageUrl": "https://assets.geckoterminal.com/eispj0kasy1x009gecabisnt1b2t"
+  },
+  "pools": [
+    {
+      "address": "8LgBe59u9Lgbm15XxyMvsnoA7CdMDS8pjaCcueZcZm6H",
+      "dex": "pumpswap",
+      "name": "MARVIN / SOL",
+      "reserveUsd": 2150.3417,
+      "baseTokenAddress": "5L1efZj4ymwKfE4dUQf5rYVLBSL6eJL2xe9EGnHGpump",
+      "createdAt": "2026-11-01T11:27:29Z"
+    },
+    {
+      "address": "B5HkxAGMgncYVvCAdHKFzpT2R7HXWmMuDSurpbkZ4Gxv",
+      "dex": "pump-fun",
+      "name": "MARVIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5L1efZj4ymwKfE4dUQf5rYVLBSL6eJL2xe9EGnHGpump",
+      "createdAt": "2026-11-01T11:27:29Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "AxJYHwcKvYqVwEfK1x3fbVuNszTRkk14Koo2BAcepump",
+  "kind": "token",
+  "mint": "AxJYHwcKvYqVwEfK1x3fbVuNszTRkk14Koo2BAcepump",
+  "meta": {
+    "address": "AxJYHwcKvYqVwEfK1x3fbVuNszTRkk14Koo2BAcepump",
+    "name": "Rocco",
+    "symbol": "ROCCO",
+    "imageUrl": "https://assets.geckoterminal.com/4x9d6c6t9rhzxye0lazmetwopj45"
+  },
+  "pools": [
+    {
+      "address": "2MtVkgG2s7KLn71suAu4GyXMTLkXQZ94LM5Um93spARC",
+      "dex": "pumpswap",
+      "name": "ROCCO / SOL",
+      "reserveUsd": 1096.9037,
+      "baseTokenAddress": "AxJYHwcKvYqVwEfK1x3fbVuNszTRkk14Koo2BAcepump",
+      "createdAt": "2026-12-01T20:45:21Z"
+    },
+    {
+      "address": "BCeva16aM4ULhdP53WQwQrj6pzFYHRacbtcDzqDMiPij",
+      "dex": "pump-fun",
+      "name": "ROCCO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AxJYHwcKvYqVwEfK1x3fbVuNszTRkk14Koo2BAcepump",
+      "createdAt": "2026-12-01T20:43:33Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "7H69zC4jZXBqrHQYT2KZUoatSizMJpp26V7H3SAkpump",
+  "kind": "token",
+  "mint": "7H69zC4jZXBqrHQYT2KZUoatSizMJpp26V7H3SAkpump",
+  "meta": {
+    "address": "7H69zC4jZXBqrHQYT2KZUoatSizMJpp26V7H3SAkpump",
+    "name": "Garrett the Apple Cat",
+    "symbol": "Garrett",
+    "imageUrl": "https://assets.geckoterminal.com/w4xb9um22xe6rcztspgvvwbonila"
+  },
+  "pools": [
+    {
+      "address": "2ih1vZd3aL23dVa7mXEYAxynpL4tVzdKk9pZchwhviwS",
+      "dex": "pumpswap",
+      "name": "Garrett / SOL",
+      "reserveUsd": 1446.4684,
+      "baseTokenAddress": "7H69zC4jZXBqrHQYT2KZUoatSizMJpp26V7H3SAkpump",
+      "createdAt": "2026-10-31T11:04:17Z"
+    },
+    {
+      "address": "2cA6gxCa7VaG79PRdSfKhkzCGhA53vsadxu9DS6LMVBh",
+      "dex": "pump-fun",
+      "name": "Garrett / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7H69zC4jZXBqrHQYT2KZUoatSizMJpp26V7H3SAkpump",
+      "createdAt": "2026-10-31T11:04:17Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

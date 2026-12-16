@@ -1,0 +1,30 @@
+{
+  "address": "7tm91Mepbgy3XXExs9PBqabhW7vTwKs5qJDnW86iqz3H",
+  "kind": "token",
+  "mint": "7tm91Mepbgy3XXExs9PBqabhW7vTwKs5qJDnW86iqz3H",
+  "meta": {
+    "address": "7tm91Mepbgy3XXExs9PBqabhW7vTwKs5qJDnW86iqz3H",
+    "name": "Singularity Inu",
+    "symbol": "SI",
+    "imageUrl": "https://assets.geckoterminal.com/ymu1gt3m1rt2n4dzxkcs5cz1w2ku"
+  },
+  "pools": [
+    {
+      "address": "9xEpZSUFVptuP99pPjj1Hz9tWDx2Pt2HXVAgGZ9ajQts",
+      "dex": "meteora-dlmm-pro",
+      "name": "SI / SOL",
+      "reserveUsd": 0.0787,
+      "baseTokenAddress": "7tm91Mepbgy3XXExs9PBqabhW7vTwKs5qJDnW86iqz3H",
+      "createdAt": "2026-12-03T22:58:35Z"
+    },
+    {
+      "address": "2dSvb4rWTqbtsVRdLGbnHtcGuV3yMkYXjajqoDHLA7hS",
+      "dex": "pump-fun",
+      "name": "SI / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7tm91Mepbgy3XXExs9PBqabhW7vTwKs5qJDnW86iqz3H",
+      "createdAt": "2026-12-03T22:48:51Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

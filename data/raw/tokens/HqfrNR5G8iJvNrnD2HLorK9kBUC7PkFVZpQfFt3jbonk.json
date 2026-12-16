@@ -1,0 +1,30 @@
+{
+  "address": "HqfrNR5G8iJvNrnD2HLorK9kBUC7PkFVZpQfFt3jbonk",
+  "kind": "token",
+  "mint": "HqfrNR5G8iJvNrnD2HLorK9kBUC7PkFVZpQfFt3jbonk",
+  "meta": {
+    "address": "HqfrNR5G8iJvNrnD2HLorK9kBUC7PkFVZpQfFt3jbonk",
+    "name": "The Dog",
+    "symbol": "DOG",
+    "imageUrl": "https://assets.geckoterminal.com/e0i6r5sbu2xnnpehlqy76pw89ybo"
+  },
+  "pools": [
+    {
+      "address": "3LW4JwBSYDjV8BJuXdiT2DS6rkTAw2XMhkDALemWCpjk",
+      "dex": "raydium",
+      "name": "Bonk / DOG",
+      "reserveUsd": 2510.1633,
+      "baseTokenAddress": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "createdAt": "2026-12-01T14:59:33Z"
+    },
+    {
+      "address": "5ofMqCq3judx9zB9AqLpeHB47BoqeB6WZAVaGPPf7Jhq",
+      "dex": "letsbonk-fun",
+      "name": "DOG / Bonk",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HqfrNR5G8iJvNrnD2HLorK9kBUC7PkFVZpQfFt3jbonk",
+      "createdAt": "2026-12-01T14:54:30Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

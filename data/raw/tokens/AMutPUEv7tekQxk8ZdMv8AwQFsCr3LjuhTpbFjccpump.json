@@ -1,0 +1,30 @@
+{
+  "address": "AMutPUEv7tekQxk8ZdMv8AwQFsCr3LjuhTpbFjccpump",
+  "kind": "token",
+  "mint": "AMutPUEv7tekQxk8ZdMv8AwQFsCr3LjuhTpbFjccpump",
+  "meta": {
+    "address": "AMutPUEv7tekQxk8ZdMv8AwQFsCr3LjuhTpbFjccpump",
+    "name": "Anakit Skymeowker",
+    "symbol": "ANAKIT",
+    "imageUrl": "https://assets.geckoterminal.com/j54c6puhnprpekvnhk5t1pkdhkdw"
+  },
+  "pools": [
+    {
+      "address": "HjqBzHup3Du63hd26aPrZF4BFMDSEHnoxCi4tNSguFoe",
+      "dex": "pumpswap",
+      "name": "ANAKIT / SOL",
+      "reserveUsd": 1537.1172,
+      "baseTokenAddress": "AMutPUEv7tekQxk8ZdMv8AwQFsCr3LjuhTpbFjccpump",
+      "createdAt": "2026-11-03T12:36:06Z"
+    },
+    {
+      "address": "87YuTiCpTQzNV6jsxU72Vy3GTMxYYrEAikpjwNNqcCX7",
+      "dex": "pump-fun",
+      "name": "ANAKIT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AMutPUEv7tekQxk8ZdMv8AwQFsCr3LjuhTpbFjccpump",
+      "createdAt": "2026-11-03T12:36:06Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

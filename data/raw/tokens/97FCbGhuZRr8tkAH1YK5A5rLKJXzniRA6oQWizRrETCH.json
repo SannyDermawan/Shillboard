@@ -13,7 +13,7 @@
       "address": "AYvh3uiCUGTsrhgzBL6gqCRhbmLCpSqsztyc2qo8Xrhk",
       "dex": "pumpswap",
       "name": "ADAM / WBTC",
-      "reserveUsd": 30579.3193,
+      "reserveUsd": 20300.5225,
       "baseTokenAddress": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH",
       "createdAt": "2026-12-12T05:56:05Z"
     },
@@ -29,7 +29,7 @@
       "address": "TKNpsSAKiw9D6jtzkwpcQjMxSPsAKj4DFs8mRniHzVJ",
       "dex": "pump-fun",
       "name": "TBBB / ADAM",
-      "reserveUsd": 2175.9056,
+      "reserveUsd": 2159.9715,
       "baseTokenAddress": "4XpRVWkk7hH8UiBDSU1LimnNAoQsU5hMUR2QB9Xapump",
       "createdAt": "2026-12-12T06:09:29Z"
     },
@@ -69,7 +69,7 @@
       "address": "HAgrybEHSrc9oZYjAfHvNaQvXky6NgMKhCzZRMKJ3LSq",
       "dex": "meteora",
       "name": "ADAM / SOL",
-      "reserveUsd": 123.4606,
+      "reserveUsd": 90.538,
       "baseTokenAddress": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH",
       "createdAt": "2026-12-12T06:03:06Z"
     },
@@ -85,17 +85,9 @@
       "address": "ExNXzHjVwAUGH6TBEN7Lypz2YpZLy62qP41xxX5CiRnV",
       "dex": "meteora-dlmm-pro",
       "name": "ADAM / SOL",
-      "reserveUsd": 39.522,
+      "reserveUsd": 20.7402,
       "baseTokenAddress": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH",
       "createdAt": "2026-12-12T06:00:29Z"
-    },
-    {
-      "address": "MaTuxMiqmZ985rwQ8GvR4AkBd3PJdb59EGL4cXcAgXG",
-      "dex": "meteora-damm-v2",
-      "name": "PEPE / ADAM",
-      "reserveUsd": 2.4417,
-      "baseTokenAddress": "21Dt6Ne2tQ8wQ5j6G2zahtF1tskJqRmtSaaSwXjyBJVz",
-      "createdAt": "2026-12-12T14:12:42Z"
     },
     {
       "address": "XiYqdNSHngexZXm7fk6uHHgmUDKNn1ATBTGvrVGsD41",
@@ -104,6 +96,14 @@
       "reserveUsd": 2.1369,
       "baseTokenAddress": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH",
       "createdAt": "2026-12-12T05:56:23Z"
+    },
+    {
+      "address": "MaTuxMiqmZ985rwQ8GvR4AkBd3PJdb59EGL4cXcAgXG",
+      "dex": "meteora-damm-v2",
+      "name": "PEPE / ADAM",
+      "reserveUsd": 1.7136,
+      "baseTokenAddress": "21Dt6Ne2tQ8wQ5j6G2zahtF1tskJqRmtSaaSwXjyBJVz",
+      "createdAt": "2026-12-12T14:12:42Z"
     },
     {
       "address": "9XU1ZJhPcg3Ya4ErnGqc3Z1GjU2yUTMKVPPjmyCqwsQ6",
@@ -122,5 +122,5 @@
       "createdAt": "2026-12-12T04:52:17Z"
     }
   ],
-  "checkedAt": 1797347016
+  "checkedAt": 1797424269
 }

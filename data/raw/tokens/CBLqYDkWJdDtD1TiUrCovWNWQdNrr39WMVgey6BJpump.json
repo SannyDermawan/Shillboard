@@ -1,0 +1,38 @@
+{
+  "address": "CBLqYDkWJdDtD1TiUrCovWNWQdNrr39WMVgey6BJpump",
+  "kind": "token",
+  "mint": "CBLqYDkWJdDtD1TiUrCovWNWQdNrr39WMVgey6BJpump",
+  "meta": {
+    "address": "CBLqYDkWJdDtD1TiUrCovWNWQdNrr39WMVgey6BJpump",
+    "name": "Catemas",
+    "symbol": "CATEMAS",
+    "imageUrl": "https://assets.geckoterminal.com/6gv4olryx9iwcjzvfevn2jrjg3sw"
+  },
+  "pools": [
+    {
+      "address": "9cbS2tREWWaCCMGbbQdbvcdWzokZwxwaC7g3kh2K6FYA",
+      "dex": "pumpswap",
+      "name": "CATEMAS / SOL",
+      "reserveUsd": 2084.7154,
+      "baseTokenAddress": "CBLqYDkWJdDtD1TiUrCovWNWQdNrr39WMVgey6BJpump",
+      "createdAt": "2026-12-15T21:26:27Z"
+    },
+    {
+      "address": "EGPpRLPawTaqPKorQGJREWnYhCn5kGVs212dvF16c8db",
+      "dex": "pump-fun",
+      "name": "BBCATE / CATEMAS",
+      "reserveUsd": 413.2565,
+      "baseTokenAddress": "FR2hZcXBxKa6LhNvjRmP7pj6wgZTz3DqXn6CJZU6pump",
+      "createdAt": "2026-12-15T22:00:49Z"
+    },
+    {
+      "address": "DJtnr8M1w3YiX75D7te2N5D3fbuS9WGfDiFVzBkXRDKx",
+      "dex": "pump-fun",
+      "name": "CATEMAS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CBLqYDkWJdDtD1TiUrCovWNWQdNrr39WMVgey6BJpump",
+      "createdAt": "2026-12-15T21:20:50Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

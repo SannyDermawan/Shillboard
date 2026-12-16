@@ -1,0 +1,30 @@
+{
+  "address": "BfgLPhCt7kH1i3MUsNwVQqXQ1ESrdAc8eCTiGxrjpump",
+  "kind": "token",
+  "mint": "BfgLPhCt7kH1i3MUsNwVQqXQ1ESrdAc8eCTiGxrjpump",
+  "meta": {
+    "address": "BfgLPhCt7kH1i3MUsNwVQqXQ1ESrdAc8eCTiGxrjpump",
+    "name": "Doggie",
+    "symbol": "Doggie",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "AGogaRQE3RX69XbZ8TGgPmqop4M3BWy5zSDwYHWyMcHm",
+      "dex": "pumpswap",
+      "name": "Doggie / SOL",
+      "reserveUsd": 1106.4675,
+      "baseTokenAddress": "BfgLPhCt7kH1i3MUsNwVQqXQ1ESrdAc8eCTiGxrjpump",
+      "createdAt": "2026-12-15T22:19:51Z"
+    },
+    {
+      "address": "G3kqGkB3QiWS5NWdiLH53swLEWntkEVrQwSE4J7fnW7V",
+      "dex": "pump-fun",
+      "name": "Doggie / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BfgLPhCt7kH1i3MUsNwVQqXQ1ESrdAc8eCTiGxrjpump",
+      "createdAt": "2026-12-15T22:17:45Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

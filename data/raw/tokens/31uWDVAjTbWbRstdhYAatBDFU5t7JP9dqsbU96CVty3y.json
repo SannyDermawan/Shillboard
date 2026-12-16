@@ -1,0 +1,38 @@
+{
+  "address": "31uWDVAjTbWbRstdhYAatBDFU5t7JP9dqsbU96CVty3y",
+  "kind": "token",
+  "mint": "31uWDVAjTbWbRstdhYAatBDFU5t7JP9dqsbU96CVty3y",
+  "meta": {
+    "address": "31uWDVAjTbWbRstdhYAatBDFU5t7JP9dqsbU96CVty3y",
+    "name": "Inu",
+    "symbol": "Uni",
+    "imageUrl": "https://assets.geckoterminal.com/3srr273mhx7ccube85vsh38b70d8"
+  },
+  "pools": [
+    {
+      "address": "4YwWoGWBzX3eQnkQCbHxrLjh9aBgoZPbKFqcsNiLWbzb",
+      "dex": "raydium",
+      "name": "Uni / STONK",
+      "reserveUsd": 4178.2332,
+      "baseTokenAddress": "31uWDVAjTbWbRstdhYAatBDFU5t7JP9dqsbU96CVty3y",
+      "createdAt": "2026-12-01T20:22:07Z"
+    },
+    {
+      "address": "GSF5xdNfUQVEU7H866BSWgThQXRweBxktnjDWrqUyQCf",
+      "dex": "meteora-damm-v2",
+      "name": "Uni / SOL",
+      "reserveUsd": 0.00000217842715668536,
+      "baseTokenAddress": "31uWDVAjTbWbRstdhYAatBDFU5t7JP9dqsbU96CVty3y",
+      "createdAt": "2026-12-01T20:18:30Z"
+    },
+    {
+      "address": "31R1L5bBVd1zf6VBmbLzPcuRy6VGrp6M9xXvqyJi5YC8",
+      "dex": "stonkfun",
+      "name": "Uni / STONK",
+      "reserveUsd": 0,
+      "baseTokenAddress": "31uWDVAjTbWbRstdhYAatBDFU5t7JP9dqsbU96CVty3y",
+      "createdAt": "2026-12-01T20:14:08Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

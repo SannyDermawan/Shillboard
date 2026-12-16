@@ -1,0 +1,30 @@
+{
+  "address": "nE1nbYV8xFuJPafuh3Ywctc8tWk5x33p9fTtJWaZPKk",
+  "kind": "token",
+  "mint": "nE1nbYV8xFuJPafuh3Ywctc8tWk5x33p9fTtJWaZPKk",
+  "meta": {
+    "address": "nE1nbYV8xFuJPafuh3Ywctc8tWk5x33p9fTtJWaZPKk",
+    "name": "Catemas",
+    "symbol": "CATEMAS",
+    "imageUrl": "https://assets.geckoterminal.com/0qkpzjnp2uozky9265xwpc58fmba"
+  },
+  "pools": [
+    {
+      "address": "3GCjKJm5ofB7aW2TPu5gi7kWybdbBVP6uX9eJEL9sqUw",
+      "dex": "meteora-damm-v2",
+      "name": "CATEMAS / SOL",
+      "reserveUsd": 7.71961014383931e-7,
+      "baseTokenAddress": "nE1nbYV8xFuJPafuh3Ywctc8tWk5x33p9fTtJWaZPKk",
+      "createdAt": "2026-11-03T15:37:21Z"
+    },
+    {
+      "address": "4qjy4aR8pzGTaqVBsApTExF5Q7kpbyFxbS7CNbPQUk83",
+      "dex": "pump-fun",
+      "name": "CATEMAS / CATE",
+      "reserveUsd": 0,
+      "baseTokenAddress": "nE1nbYV8xFuJPafuh3Ywctc8tWk5x33p9fTtJWaZPKk",
+      "createdAt": "2026-11-03T15:33:54Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

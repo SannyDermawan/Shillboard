@@ -1,0 +1,30 @@
+{
+  "address": "Pf9yxBBpth9x3qbkJ92ixvqTNroau85QiQU3MQuQfuz",
+  "kind": "token",
+  "mint": "Pf9yxBBpth9x3qbkJ92ixvqTNroau85QiQU3MQuQfuz",
+  "meta": {
+    "address": "Pf9yxBBpth9x3qbkJ92ixvqTNroau85QiQU3MQuQfuz",
+    "name": "hornycoin",
+    "symbol": "horny",
+    "imageUrl": "https://assets.geckoterminal.com/viy16hyn3flch870w3rguasdq63v"
+  },
+  "pools": [
+    {
+      "address": "AsqKE2kygsVmsB36BrUoQuf8m7LHnPFPR2ga6Jhqp6FC",
+      "dex": "pump-fun",
+      "name": "horny / NVDAx",
+      "reserveUsd": 2521.5651,
+      "baseTokenAddress": "Pf9yxBBpth9x3qbkJ92ixvqTNroau85QiQU3MQuQfuz",
+      "createdAt": "2026-12-16T00:14:29Z"
+    },
+    {
+      "address": "J6Ww95SeR5MGaL6HeTC2JphDDGUGhKSPtX3RwGCmFnqw",
+      "dex": "meteora-damm-v2",
+      "name": "horny / SOL",
+      "reserveUsd": 2.756532575e-7,
+      "baseTokenAddress": "Pf9yxBBpth9x3qbkJ92ixvqTNroau85QiQU3MQuQfuz",
+      "createdAt": "2026-12-16T00:18:47Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

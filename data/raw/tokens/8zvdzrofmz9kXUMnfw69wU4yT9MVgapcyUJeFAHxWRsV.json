@@ -1,0 +1,38 @@
+{
+  "address": "8zvdzrofmz9kXUMnfw69wU4yT9MVgapcyUJeFAHxWRsV",
+  "kind": "token",
+  "mint": "8zvdzrofmz9kXUMnfw69wU4yT9MVgapcyUJeFAHxWRsV",
+  "meta": {
+    "address": "8zvdzrofmz9kXUMnfw69wU4yT9MVgapcyUJeFAHxWRsV",
+    "name": "Quantum Protected Coin",
+    "symbol": "QUANTUM",
+    "imageUrl": "https://assets.geckoterminal.com/v3tdnfezhsjl6yrz0oq2jo8yawxu"
+  },
+  "pools": [
+    {
+      "address": "31Szf5NH1vgLNUe9XZFiVSzqFiU4TigHpusKEnrBMWxz",
+      "dex": "pump-fun",
+      "name": "QUANTUM / hSOL",
+      "reserveUsd": 2091.2139,
+      "baseTokenAddress": "8zvdzrofmz9kXUMnfw69wU4yT9MVgapcyUJeFAHxWRsV",
+      "createdAt": "2026-12-01T14:45:11Z"
+    },
+    {
+      "address": "3AzEg7V6E38BbSNnQQzFwy2xWerhYXFHnK1MdGWXU7ro",
+      "dex": "meteora-damm-v2",
+      "name": "QUANTUM / SOL",
+      "reserveUsd": 5.88816456330176e-7,
+      "baseTokenAddress": "8zvdzrofmz9kXUMnfw69wU4yT9MVgapcyUJeFAHxWRsV",
+      "createdAt": "2026-12-01T14:48:56Z"
+    },
+    {
+      "address": "HkA7wuB3J4WEDLkFRxcS5vRhZMxENnD4YJSSrVAAKVyG",
+      "dex": "meteora-damm-v2",
+      "name": "QUANTUM / SOL",
+      "reserveUsd": 4.40224716674681e-7,
+      "baseTokenAddress": "8zvdzrofmz9kXUMnfw69wU4yT9MVgapcyUJeFAHxWRsV",
+      "createdAt": "2026-12-01T14:47:56Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

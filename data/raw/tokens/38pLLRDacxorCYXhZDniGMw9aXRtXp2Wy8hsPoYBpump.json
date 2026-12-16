@@ -1,0 +1,30 @@
+{
+  "address": "38pLLRDacxorCYXhZDniGMw9aXRtXp2Wy8hsPoYBpump",
+  "kind": "token",
+  "mint": "38pLLRDacxorCYXhZDniGMw9aXRtXp2Wy8hsPoYBpump",
+  "meta": {
+    "address": "38pLLRDacxorCYXhZDniGMw9aXRtXp2Wy8hsPoYBpump",
+    "name": "GenLayer",
+    "symbol": "GEN",
+    "imageUrl": "https://assets.geckoterminal.com/ifhvfd742hibj62qc7pj2pb9dobb"
+  },
+  "pools": [
+    {
+      "address": "H3v1QHJFTmcyZHWXTwJryg3VdvJLHevKSkMAiALMTk8y",
+      "dex": "pumpswap",
+      "name": "GEN / SOL",
+      "reserveUsd": 1103.2753,
+      "baseTokenAddress": "38pLLRDacxorCYXhZDniGMw9aXRtXp2Wy8hsPoYBpump",
+      "createdAt": "2026-12-16T05:55:30Z"
+    },
+    {
+      "address": "AmA6HtQsSHuzakS5gMgCs8XSmtWqqebXPb5rT6SzcH2L",
+      "dex": "pump-fun",
+      "name": "GEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "38pLLRDacxorCYXhZDniGMw9aXRtXp2Wy8hsPoYBpump",
+      "createdAt": "2026-12-16T05:41:29Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

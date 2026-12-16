@@ -1,0 +1,46 @@
+{
+  "address": "8XeBzEqjBpgZWCdY5WqNiN8j3qbx5WyojSAGTFHTvfui",
+  "kind": "token",
+  "mint": "8XeBzEqjBpgZWCdY5WqNiN8j3qbx5WyojSAGTFHTvfui",
+  "meta": {
+    "address": "8XeBzEqjBpgZWCdY5WqNiN8j3qbx5WyojSAGTFHTvfui",
+    "name": "Dead Internet Theory",
+    "symbol": "DIT",
+    "imageUrl": "https://assets.geckoterminal.com/w0hylvwtpt0y7q6udekbjrle0q6u"
+  },
+  "pools": [
+    {
+      "address": "F22ZrHKGjkkhq3ZrA6Gz3g1rKVqbfos9tPTeBh54yukF",
+      "dex": "pumpswap",
+      "name": "DIT / SOL",
+      "reserveUsd": 1719.1099,
+      "baseTokenAddress": "8XeBzEqjBpgZWCdY5WqNiN8j3qbx5WyojSAGTFHTvfui",
+      "createdAt": "2026-10-02T07:32:20Z"
+    },
+    {
+      "address": "J2xnCrCJNQ6Kgz6hZgDbByLwtZqq53nv69xmAKQbhaJV",
+      "dex": "meteora",
+      "name": "DIT / SOL",
+      "reserveUsd": 221.5082,
+      "baseTokenAddress": "8XeBzEqjBpgZWCdY5WqNiN8j3qbx5WyojSAGTFHTvfui",
+      "createdAt": "2026-10-02T07:41:54Z"
+    },
+    {
+      "address": "FyuMiiA1Ui1kSYXPCPi4bT1ZRpn8vxi62B4hyDTMSYeD",
+      "dex": "meteora-damm-v2",
+      "name": "DIT / USDC",
+      "reserveUsd": 0.0000139508095483565,
+      "baseTokenAddress": "8XeBzEqjBpgZWCdY5WqNiN8j3qbx5WyojSAGTFHTvfui",
+      "createdAt": "2026-10-02T07:37:49Z"
+    },
+    {
+      "address": "9rd55AGTNzJTtDKGpzJTfdfpVvSHHneikmg9WYvERWz4",
+      "dex": "pump-fun",
+      "name": "DIT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8XeBzEqjBpgZWCdY5WqNiN8j3qbx5WyojSAGTFHTvfui",
+      "createdAt": "2026-10-02T07:11:36Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

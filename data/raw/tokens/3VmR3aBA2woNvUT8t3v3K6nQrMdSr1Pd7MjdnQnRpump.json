@@ -1,0 +1,38 @@
+{
+  "address": "3VmR3aBA2woNvUT8t3v3K6nQrMdSr1Pd7MjdnQnRpump",
+  "kind": "token",
+  "mint": "3VmR3aBA2woNvUT8t3v3K6nQrMdSr1Pd7MjdnQnRpump",
+  "meta": {
+    "address": "3VmR3aBA2woNvUT8t3v3K6nQrMdSr1Pd7MjdnQnRpump",
+    "name": "Qoomer",
+    "symbol": "QOOMER",
+    "imageUrl": "https://assets.geckoterminal.com/csv6v5qckueu237na5sa765kk37m"
+  },
+  "pools": [
+    {
+      "address": "6iT3RwBPaETmGCT6KP9GzuJwULopg5iTQqNCGMtTbLSi",
+      "dex": "pumpswap",
+      "name": "QOOMER / SOL",
+      "reserveUsd": 1625.7999,
+      "baseTokenAddress": "3VmR3aBA2woNvUT8t3v3K6nQrMdSr1Pd7MjdnQnRpump",
+      "createdAt": "2026-12-01T00:33:23Z"
+    },
+    {
+      "address": "4M1H6nZYgKRqREBQ19KzNJMAUPyFACy2rQPFCKKWzhQF",
+      "dex": "meteora-dlmm-pro",
+      "name": "QOOMER / SOL",
+      "reserveUsd": 0.4681,
+      "baseTokenAddress": "3VmR3aBA2woNvUT8t3v3K6nQrMdSr1Pd7MjdnQnRpump",
+      "createdAt": "2026-12-01T00:36:55Z"
+    },
+    {
+      "address": "7sFGwXdrsmwrhJzB2XTR8C2whVu4i481X8LYQTZSGUgi",
+      "dex": "pump-fun",
+      "name": "QOOMER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3VmR3aBA2woNvUT8t3v3K6nQrMdSr1Pd7MjdnQnRpump",
+      "createdAt": "2026-12-01T00:29:44Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

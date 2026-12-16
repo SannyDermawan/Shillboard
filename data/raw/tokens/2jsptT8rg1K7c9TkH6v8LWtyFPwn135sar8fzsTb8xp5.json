@@ -1,0 +1,30 @@
+{
+  "address": "2jsptT8rg1K7c9TkH6v8LWtyFPwn135sar8fzsTb8xp5",
+  "kind": "token",
+  "mint": "2jsptT8rg1K7c9TkH6v8LWtyFPwn135sar8fzsTb8xp5",
+  "meta": {
+    "address": "2jsptT8rg1K7c9TkH6v8LWtyFPwn135sar8fzsTb8xp5",
+    "name": "LONGCAT",
+    "symbol": "LONGCAT",
+    "imageUrl": "https://assets.geckoterminal.com/dnapp5s0t4m3yq08hk8oy0qxrzp3"
+  },
+  "pools": [
+    {
+      "address": "55Vv9RWWyK9HtUFDre2Fiy8ot4CxJ3fPWSijHayoZym2",
+      "dex": "meteora-damm-v2",
+      "name": "LONGCAT / SOL",
+      "reserveUsd": 1.5307,
+      "baseTokenAddress": "2jsptT8rg1K7c9TkH6v8LWtyFPwn135sar8fzsTb8xp5",
+      "createdAt": "2026-11-30T13:24:53Z"
+    },
+    {
+      "address": "6UZhqBs2chny6SfPHSJQABaqdKXcZn1Biv7AdrAqVWnk",
+      "dex": "meteora-dbc",
+      "name": "LONGCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2jsptT8rg1K7c9TkH6v8LWtyFPwn135sar8fzsTb8xp5",
+      "createdAt": "2026-11-30T13:12:36Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

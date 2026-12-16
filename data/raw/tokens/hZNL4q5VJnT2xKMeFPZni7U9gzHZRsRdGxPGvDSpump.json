@@ -1,0 +1,38 @@
+{
+  "address": "hZNL4q5VJnT2xKMeFPZni7U9gzHZRsRdGxPGvDSpump",
+  "kind": "token",
+  "mint": "hZNL4q5VJnT2xKMeFPZni7U9gzHZRsRdGxPGvDSpump",
+  "meta": {
+    "address": "hZNL4q5VJnT2xKMeFPZni7U9gzHZRsRdGxPGvDSpump",
+    "name": "Mirumi",
+    "symbol": "Mirumi",
+    "imageUrl": "https://assets.geckoterminal.com/q9qb6rnqx04lzt863x0gw1roki7w"
+  },
+  "pools": [
+    {
+      "address": "3uV5iM9yAoYoMcCHbmiwMbP2Z8HnNCVcvxopbaZ9PBgG",
+      "dex": "pumpswap",
+      "name": "Mirumi / SOL",
+      "reserveUsd": 2607.1029,
+      "baseTokenAddress": "hZNL4q5VJnT2xKMeFPZni7U9gzHZRsRdGxPGvDSpump",
+      "createdAt": "2026-12-01T07:00:38Z"
+    },
+    {
+      "address": "5ejc6nChr4URW5ZQs9CukXHGcM7dBG64Sc4Gme3Fu53G",
+      "dex": "pump-fun",
+      "name": "LABUBU / Mirumi",
+      "reserveUsd": 483.4387,
+      "baseTokenAddress": "2XYR4oedttWmUWr7KpWjDawuFm1DKixcXtMVKndKpump",
+      "createdAt": "2026-12-01T06:47:26Z"
+    },
+    {
+      "address": "2Q58xkL4w2UjJQ515btJ9f4THPdtu5km9WF6rTVWZWV4",
+      "dex": "pump-fun",
+      "name": "Mirumi / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "hZNL4q5VJnT2xKMeFPZni7U9gzHZRsRdGxPGvDSpump",
+      "createdAt": "2026-12-01T06:39:21Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

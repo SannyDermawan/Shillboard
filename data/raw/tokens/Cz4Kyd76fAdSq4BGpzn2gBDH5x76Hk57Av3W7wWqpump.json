@@ -1,0 +1,30 @@
+{
+  "address": "Cz4Kyd76fAdSq4BGpzn2gBDH5x76Hk57Av3W7wWqpump",
+  "kind": "token",
+  "mint": "Cz4Kyd76fAdSq4BGpzn2gBDH5x76Hk57Av3W7wWqpump",
+  "meta": {
+    "address": "Cz4Kyd76fAdSq4BGpzn2gBDH5x76Hk57Av3W7wWqpump",
+    "name": "Quantum Cash",
+    "symbol": "QCash",
+    "imageUrl": "https://assets.geckoterminal.com/gckthwlat5yuzip0pg3pt7u1sbag"
+  },
+  "pools": [
+    {
+      "address": "8xDgj1K5TLCiMLtWmACU8GrR8mLkFz9zAALQHt7buXrQ",
+      "dex": "pump-fun",
+      "name": "QCash / SOL",
+      "reserveUsd": 4885.5323,
+      "baseTokenAddress": "Cz4Kyd76fAdSq4BGpzn2gBDH5x76Hk57Av3W7wWqpump",
+      "createdAt": "2026-12-03T05:01:13Z"
+    },
+    {
+      "address": "9P7Cu5pv9wuLshp5F7hXiME74BSrY6HKVjokfBKzWwKh",
+      "dex": "pumpswap",
+      "name": "QCash / SOL",
+      "reserveUsd": 1377.7683,
+      "baseTokenAddress": "Cz4Kyd76fAdSq4BGpzn2gBDH5x76Hk57Av3W7wWqpump",
+      "createdAt": "2026-12-03T05:14:25Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

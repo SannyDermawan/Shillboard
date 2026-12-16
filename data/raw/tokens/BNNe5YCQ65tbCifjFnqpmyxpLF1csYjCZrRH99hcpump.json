@@ -1,0 +1,30 @@
+{
+  "address": "BNNe5YCQ65tbCifjFnqpmyxpLF1csYjCZrRH99hcpump",
+  "kind": "token",
+  "mint": "BNNe5YCQ65tbCifjFnqpmyxpLF1csYjCZrRH99hcpump",
+  "meta": {
+    "address": "BNNe5YCQ65tbCifjFnqpmyxpLF1csYjCZrRH99hcpump",
+    "name": "forkhub.fun",
+    "symbol": "forkhub",
+    "imageUrl": "https://assets.geckoterminal.com/j3xcanwoa6l302fcw2dqrhn212ln"
+  },
+  "pools": [
+    {
+      "address": "BwZeMFgiKkTouhu4mc1okotzKUMmvGBVu5HH5yz59vZz",
+      "dex": "pumpswap",
+      "name": "forkhub / SOL",
+      "reserveUsd": 1409.3742,
+      "baseTokenAddress": "BNNe5YCQ65tbCifjFnqpmyxpLF1csYjCZrRH99hcpump",
+      "createdAt": "2026-11-02T20:50:10Z"
+    },
+    {
+      "address": "EQC6uadSTkmLaLdZTQmYCXHLVPYo8fg5MgWjU4Pqx47B",
+      "dex": "pump-fun",
+      "name": "forkhub / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BNNe5YCQ65tbCifjFnqpmyxpLF1csYjCZrRH99hcpump",
+      "createdAt": "2026-11-02T20:50:03Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

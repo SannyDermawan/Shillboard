@@ -10,20 +10,20 @@
   },
   "pools": [
     {
-      "address": "2rMnUMMGYj6FH8mSgMYsN4v59mWNaponiFB6ePQfhRFU",
-      "dex": "pumpswap",
-      "name": "Krillion / SOL",
-      "reserveUsd": 6286.1318,
-      "baseTokenAddress": "8V62jmYaDWiw9qqRqTaq3eKRnnd1ZC7hXRngv5N91MKs",
-      "createdAt": "2026-12-12T18:12:16Z"
-    },
-    {
       "address": "JCuewMTBhTnAwiF3taDW4VgEqPvo9XK6TuqaktZBugaL",
       "dex": "pump-fun",
       "name": "Krillion / SOL",
       "reserveUsd": 4840.8607,
       "baseTokenAddress": "8V62jmYaDWiw9qqRqTaq3eKRnnd1ZC7hXRngv5N91MKs",
       "createdAt": "2026-12-12T18:08:12Z"
+    },
+    {
+      "address": "2rMnUMMGYj6FH8mSgMYsN4v59mWNaponiFB6ePQfhRFU",
+      "dex": "pumpswap",
+      "name": "Krillion / SOL",
+      "reserveUsd": 3891.5817,
+      "baseTokenAddress": "8V62jmYaDWiw9qqRqTaq3eKRnnd1ZC7hXRngv5N91MKs",
+      "createdAt": "2026-12-12T18:12:16Z"
     },
     {
       "address": "4S5Z6b6zQcU6bdVjYJDCkQ3mYkiBJsmnRLkxTzH8r7t2",
@@ -109,7 +109,7 @@
       "address": "C6ihHiJyDwsaiSWGuRNFScq6hZ4jYt69CkGpwmR6mzfW",
       "dex": "pump-fun",
       "name": "Shrimp / Krillion",
-      "reserveUsd": 284.0206,
+      "reserveUsd": 280.2204,
       "baseTokenAddress": "6PJUaLaw3MtWnbSzkXYRun2gcWm14WMUn5qDHyfRpump",
       "createdAt": "2026-12-12T20:33:22Z"
     },
@@ -122,5 +122,5 @@
       "createdAt": "2026-12-12T23:54:48Z"
     }
   ],
-  "checkedAt": 1797347016
+  "checkedAt": 1797424269
 }

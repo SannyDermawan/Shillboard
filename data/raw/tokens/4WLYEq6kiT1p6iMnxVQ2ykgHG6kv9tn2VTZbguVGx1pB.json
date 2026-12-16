@@ -1,0 +1,30 @@
+{
+  "address": "4WLYEq6kiT1p6iMnxVQ2ykgHG6kv9tn2VTZbguVGx1pB",
+  "kind": "token",
+  "mint": "4WLYEq6kiT1p6iMnxVQ2ykgHG6kv9tn2VTZbguVGx1pB",
+  "meta": {
+    "address": "4WLYEq6kiT1p6iMnxVQ2ykgHG6kv9tn2VTZbguVGx1pB",
+    "name": "Calla",
+    "symbol": "CALLA",
+    "imageUrl": "https://assets.geckoterminal.com/op3q6dzkp0uyx8ax6sj1fchoge02"
+  },
+  "pools": [
+    {
+      "address": "4Kq7eQxyJdHDsXaoAaEfX2iik4oPh9aYfGWUY9bUTaN9",
+      "dex": "pumpswap",
+      "name": "CALLA / SOL",
+      "reserveUsd": 2078.9555,
+      "baseTokenAddress": "4WLYEq6kiT1p6iMnxVQ2ykgHG6kv9tn2VTZbguVGx1pB",
+      "createdAt": "2026-12-16T09:02:11Z"
+    },
+    {
+      "address": "GYv9YaQrZyDXKZwsfFkEP8mzaJwXqCFKmKjcL4ir3bt9",
+      "dex": "pump-fun",
+      "name": "CALLA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4WLYEq6kiT1p6iMnxVQ2ykgHG6kv9tn2VTZbguVGx1pB",
+      "createdAt": "2026-12-16T08:42:22Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,38 @@
+{
+  "address": "7dgqfHi5aUybKCy7uNTUW7aj35MYPC29KMbd58o3pump",
+  "kind": "token",
+  "mint": "7dgqfHi5aUybKCy7uNTUW7aj35MYPC29KMbd58o3pump",
+  "meta": {
+    "address": "7dgqfHi5aUybKCy7uNTUW7aj35MYPC29KMbd58o3pump",
+    "name": "Wolf in a world of sheep",
+    "symbol": "WOLF",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "G7YyfbJkzNJzitvxpQh7qfUKQtAHzqdKjZbRkbpdJLXq",
+      "dex": "pumpswap",
+      "name": "WOLF / SOL",
+      "reserveUsd": 1180.7729,
+      "baseTokenAddress": "7dgqfHi5aUybKCy7uNTUW7aj35MYPC29KMbd58o3pump",
+      "createdAt": "2026-12-04T00:17:33Z"
+    },
+    {
+      "address": "9rAamG2fhdbU3pF8bPKBmvQHsdtDdKxJDsSw9zEHC4Ej",
+      "dex": "meteora-damm-v2",
+      "name": "WOLF / SOL",
+      "reserveUsd": 1.36239231434757e-7,
+      "baseTokenAddress": "7dgqfHi5aUybKCy7uNTUW7aj35MYPC29KMbd58o3pump",
+      "createdAt": "2026-12-04T00:17:23Z"
+    },
+    {
+      "address": "A7QEH78BHEe8e8vTsYzJfF58AWneESdSR2zmA1AQMeHr",
+      "dex": "pump-fun",
+      "name": "WOLF / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7dgqfHi5aUybKCy7uNTUW7aj35MYPC29KMbd58o3pump",
+      "createdAt": "2026-12-04T00:10:37Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

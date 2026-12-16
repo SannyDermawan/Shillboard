@@ -1,0 +1,30 @@
+{
+  "address": "H2ruo3NwbYhS6nQ3eG1TkCEF2khqMGTqNhmNf6mepump",
+  "kind": "token",
+  "mint": "H2ruo3NwbYhS6nQ3eG1TkCEF2khqMGTqNhmNf6mepump",
+  "meta": {
+    "address": "H2ruo3NwbYhS6nQ3eG1TkCEF2khqMGTqNhmNf6mepump",
+    "name": "CAPYUS",
+    "symbol": "CAPYUS",
+    "imageUrl": "https://assets.geckoterminal.com/bp15ootpezzjzek863tvoadbpmrw"
+  },
+  "pools": [
+    {
+      "address": "3vfUF5cPSMb2rh2VYuwBFCvDm6pb1tk6tc5gc4nwuUua",
+      "dex": "pumpswap",
+      "name": "CAPYUS / SOL",
+      "reserveUsd": 1283.7002,
+      "baseTokenAddress": "H2ruo3NwbYhS6nQ3eG1TkCEF2khqMGTqNhmNf6mepump",
+      "createdAt": "2026-11-03T00:25:43Z"
+    },
+    {
+      "address": "7boZXoafAjdiiXMnFmKyKYFoa2N5hS5RUC5hF1GtzTF9",
+      "dex": "pump-fun",
+      "name": "CAPYUS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "H2ruo3NwbYhS6nQ3eG1TkCEF2khqMGTqNhmNf6mepump",
+      "createdAt": "2026-11-03T00:25:43Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "FEB24gXFQgv88RZB49dSGLR4g6yBohaYpKkRBvp9pump",
+  "kind": "token",
+  "mint": "FEB24gXFQgv88RZB49dSGLR4g6yBohaYpKkRBvp9pump",
+  "meta": {
+    "address": "FEB24gXFQgv88RZB49dSGLR4g6yBohaYpKkRBvp9pump",
+    "name": "Zerocoin",
+    "symbol": "ZERO",
+    "imageUrl": "https://assets.geckoterminal.com/guxtdyevvbj2xcsf6kh9hp2mrgor"
+  },
+  "pools": [
+    {
+      "address": "5Q1oUkU5NXCa9Y6Konz2miatwj56m4yf6NCHJJ1bvTp7",
+      "dex": "pumpswap",
+      "name": "ZERO / SOL",
+      "reserveUsd": 1368.6779,
+      "baseTokenAddress": "FEB24gXFQgv88RZB49dSGLR4g6yBohaYpKkRBvp9pump",
+      "createdAt": "2026-12-16T07:59:40Z"
+    },
+    {
+      "address": "9WWcKr4jxi8ku1KN9mrwfzvQaJ3uDEHeEauMWJ3xG79B",
+      "dex": "pump-fun",
+      "name": "ZERO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FEB24gXFQgv88RZB49dSGLR4g6yBohaYpKkRBvp9pump",
+      "createdAt": "2026-12-16T07:56:03Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

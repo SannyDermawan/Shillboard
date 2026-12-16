@@ -1,0 +1,30 @@
+{
+  "address": "CMWLpk6KXNiAcrrnEtb7zVr4hAx2pzgso7sEbrdSpump",
+  "kind": "token",
+  "mint": "CMWLpk6KXNiAcrrnEtb7zVr4hAx2pzgso7sEbrdSpump",
+  "meta": {
+    "address": "CMWLpk6KXNiAcrrnEtb7zVr4hAx2pzgso7sEbrdSpump",
+    "name": "LIBSOL",
+    "symbol": "LIBSOL",
+    "imageUrl": "https://assets.geckoterminal.com/80ropudliuuo64tdfdgrvqnc0naf"
+  },
+  "pools": [
+    {
+      "address": "wBbSSEQGdJ477KE78xrcnQ2JUc9z4LJcZd1WiqsWyxs",
+      "dex": "pumpswap",
+      "name": "LIBSOL / SOL",
+      "reserveUsd": 1245.5522,
+      "baseTokenAddress": "CMWLpk6KXNiAcrrnEtb7zVr4hAx2pzgso7sEbrdSpump",
+      "createdAt": "2026-12-02T22:07:11Z"
+    },
+    {
+      "address": "2HrRk2W86tSXdf9MyxFX6h9UHkn5CoPTHpb6fTaVwgdm",
+      "dex": "pump-fun",
+      "name": "LIBSOL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CMWLpk6KXNiAcrrnEtb7zVr4hAx2pzgso7sEbrdSpump",
+      "createdAt": "2026-12-02T22:05:28Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

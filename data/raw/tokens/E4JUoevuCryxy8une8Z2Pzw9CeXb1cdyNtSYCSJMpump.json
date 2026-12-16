@@ -1,0 +1,38 @@
+{
+  "address": "E4JUoevuCryxy8une8Z2Pzw9CeXb1cdyNtSYCSJMpump",
+  "kind": "token",
+  "mint": "E4JUoevuCryxy8une8Z2Pzw9CeXb1cdyNtSYCSJMpump",
+  "meta": {
+    "address": "E4JUoevuCryxy8une8Z2Pzw9CeXb1cdyNtSYCSJMpump",
+    "name": "oh shit coin",
+    "symbol": "SHIT",
+    "imageUrl": "https://assets.geckoterminal.com/b5bwkin2rye29ma6y7w86316rkjv"
+  },
+  "pools": [
+    {
+      "address": "9Ks4i94iu1DV76px2q86D2MMujbcdXr4HXuG8jZqm6Hu",
+      "dex": "pumpswap",
+      "name": "SHIT / SOL",
+      "reserveUsd": 1245.2944,
+      "baseTokenAddress": "E4JUoevuCryxy8une8Z2Pzw9CeXb1cdyNtSYCSJMpump",
+      "createdAt": "2026-11-30T17:12:17Z"
+    },
+    {
+      "address": "DBz4k8CzVAGyKGfXpHKk9s3ryUPVbutJjngs5gi5JK1u",
+      "dex": "pump-fun",
+      "name": "shir / SHIT",
+      "reserveUsd": 784.7531,
+      "baseTokenAddress": "8zpe788G99kbg1eQD1BuaGLKyobULzWtWb1nog6jpump",
+      "createdAt": "2026-11-30T17:26:15Z"
+    },
+    {
+      "address": "8vNpL77U6bWJRdhFZYitjmD5HYD1YadCP3iDf8SJPpYC",
+      "dex": "pump-fun",
+      "name": "SHIT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E4JUoevuCryxy8une8Z2Pzw9CeXb1cdyNtSYCSJMpump",
+      "createdAt": "2026-11-30T17:10:49Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

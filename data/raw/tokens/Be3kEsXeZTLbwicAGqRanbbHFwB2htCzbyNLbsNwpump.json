@@ -1,0 +1,30 @@
+{
+  "address": "Be3kEsXeZTLbwicAGqRanbbHFwB2htCzbyNLbsNwpump",
+  "kind": "token",
+  "mint": "Be3kEsXeZTLbwicAGqRanbbHFwB2htCzbyNLbsNwpump",
+  "meta": {
+    "address": "Be3kEsXeZTLbwicAGqRanbbHFwB2htCzbyNLbsNwpump",
+    "name": "Neko",
+    "symbol": "Neko",
+    "imageUrl": "https://assets.geckoterminal.com/xw86agvgqximlnaxy0gw2bz41xjh"
+  },
+  "pools": [
+    {
+      "address": "5UsSehtfD6N3DwLHoeiA4saTkzfAFQ7Ms5rDMdHuYAMc",
+      "dex": "meteora-damm-v2",
+      "name": "Neko / SOL",
+      "reserveUsd": 1.6552,
+      "baseTokenAddress": "Be3kEsXeZTLbwicAGqRanbbHFwB2htCzbyNLbsNwpump",
+      "createdAt": "2026-12-16T10:27:45Z"
+    },
+    {
+      "address": "DkdP7UbdT3MrsdsS6KRwZiqtDQE5dX7NLzSkqGScs8QC",
+      "dex": "pump-fun",
+      "name": "Neko / Achi",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Be3kEsXeZTLbwicAGqRanbbHFwB2htCzbyNLbsNwpump",
+      "createdAt": "2026-12-16T08:02:04Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

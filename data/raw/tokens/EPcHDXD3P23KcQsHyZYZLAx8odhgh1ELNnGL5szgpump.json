@@ -1,0 +1,30 @@
+{
+  "address": "EPcHDXD3P23KcQsHyZYZLAx8odhgh1ELNnGL5szgpump",
+  "kind": "token",
+  "mint": "EPcHDXD3P23KcQsHyZYZLAx8odhgh1ELNnGL5szgpump",
+  "meta": {
+    "address": "EPcHDXD3P23KcQsHyZYZLAx8odhgh1ELNnGL5szgpump",
+    "name": "Bert The Turtle",
+    "symbol": "Bert",
+    "imageUrl": "https://assets.geckoterminal.com/zaivjt9456izd5hlv0jsowawpwvw"
+  },
+  "pools": [
+    {
+      "address": "BW3HVgEZzScSkWJAHWCmZXQR6MhZkvF5KN6XHTMjRKxZ",
+      "dex": "pumpswap",
+      "name": "Bert / SOL",
+      "reserveUsd": 1449.4202,
+      "baseTokenAddress": "EPcHDXD3P23KcQsHyZYZLAx8odhgh1ELNnGL5szgpump",
+      "createdAt": "2026-11-02T09:24:16Z"
+    },
+    {
+      "address": "BUwpTTxhrQMUhTjuFc856BR5PSW2xeQeeg371ZGEM5kQ",
+      "dex": "pump-fun",
+      "name": "Bert / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EPcHDXD3P23KcQsHyZYZLAx8odhgh1ELNnGL5szgpump",
+      "createdAt": "2026-11-02T09:24:16Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

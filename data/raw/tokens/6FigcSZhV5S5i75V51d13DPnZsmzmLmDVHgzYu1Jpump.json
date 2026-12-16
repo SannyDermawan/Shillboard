@@ -1,0 +1,38 @@
+{
+  "address": "6FigcSZhV5S5i75V51d13DPnZsmzmLmDVHgzYu1Jpump",
+  "kind": "token",
+  "mint": "6FigcSZhV5S5i75V51d13DPnZsmzmLmDVHgzYu1Jpump",
+  "meta": {
+    "address": "6FigcSZhV5S5i75V51d13DPnZsmzmLmDVHgzYu1Jpump",
+    "name": "Decembear",
+    "symbol": "Decembear",
+    "imageUrl": "https://assets.geckoterminal.com/7mn1jqlcpy12e3kn1maf40tr9520"
+  },
+  "pools": [
+    {
+      "address": "BSwHVrzPZYxuD4tddcy8S65RPb6GRx1CrfCciPJiAmet",
+      "dex": "pumpswap",
+      "name": "Decembear / SOL",
+      "reserveUsd": 1406.6534,
+      "baseTokenAddress": "6FigcSZhV5S5i75V51d13DPnZsmzmLmDVHgzYu1Jpump",
+      "createdAt": "2026-11-30T13:58:27Z"
+    },
+    {
+      "address": "ADmWbqh3PKs1ScLXKdP2KbqJHWcZJ3YjQKPqKTppoXYe",
+      "dex": "pump-fun",
+      "name": "INUVEMBER / Decembear",
+      "reserveUsd": 730.4205,
+      "baseTokenAddress": "27saMBEgmRp2Y7oy1WDwKahUDWXBDq6PigCZLqKSpump",
+      "createdAt": "2026-11-30T14:02:01Z"
+    },
+    {
+      "address": "8QnXDsiq1VDZ8cgJkn8SRUgeivWVJHB7xV6SmJ54cGKM",
+      "dex": "pump-fun",
+      "name": "Decembear / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6FigcSZhV5S5i75V51d13DPnZsmzmLmDVHgzYu1Jpump",
+      "createdAt": "2026-11-30T13:46:00Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "44auxKNMVzMeSHVUPyS7W7eBMUp7xHUqjyzwveX1pump",
+  "kind": "token",
+  "mint": "44auxKNMVzMeSHVUPyS7W7eBMUp7xHUqjyzwveX1pump",
+  "meta": {
+    "address": "44auxKNMVzMeSHVUPyS7W7eBMUp7xHUqjyzwveX1pump",
+    "name": "Speedy 1s",
+    "symbol": "S1s",
+    "imageUrl": "https://assets.geckoterminal.com/pvrjiy0qs50a9wrk4rry7plkfucf"
+  },
+  "pools": [
+    {
+      "address": "GyfEipcN4VS4yPgTpRF5WN4kpKgdCxEu4YZvvMRhJcPR",
+      "dex": "pumpswap",
+      "name": "S1s / SOL",
+      "reserveUsd": 1234.136,
+      "baseTokenAddress": "44auxKNMVzMeSHVUPyS7W7eBMUp7xHUqjyzwveX1pump",
+      "createdAt": "2026-12-02T16:13:03Z"
+    },
+    {
+      "address": "2xEGfHr8Y53zSy23cWViEf88hQWjb1dwfutQGkqhqCaM",
+      "dex": "pump-fun",
+      "name": "S1s / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "44auxKNMVzMeSHVUPyS7W7eBMUp7xHUqjyzwveX1pump",
+      "createdAt": "2026-12-02T16:11:20Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,38 @@
+{
+  "address": "BxvoRs6MuKg69QCLNtBMustaQ4WB6CPL2U7gG5zSpump",
+  "kind": "token",
+  "mint": "BxvoRs6MuKg69QCLNtBMustaQ4WB6CPL2U7gG5zSpump",
+  "meta": {
+    "address": "BxvoRs6MuKg69QCLNtBMustaQ4WB6CPL2U7gG5zSpump",
+    "name": "Movember",
+    "symbol": "Movember",
+    "imageUrl": "https://assets.geckoterminal.com/9ufsxdezvccl0dz0xohgue8mdpx9"
+  },
+  "pools": [
+    {
+      "address": "ExM7cWr7R5VyPfSwaspjB3QbaugfFX6g9yfodpcCcPnv",
+      "dex": "pumpswap",
+      "name": "Movember / SOL",
+      "reserveUsd": 1888.5208,
+      "baseTokenAddress": "BxvoRs6MuKg69QCLNtBMustaQ4WB6CPL2U7gG5zSpump",
+      "createdAt": "2026-11-01T00:47:12Z"
+    },
+    {
+      "address": "2bez9uC8hBLL5mM9Xxv6XbLoepwcoaBsN9wWa9Mnfxb1",
+      "dex": "pump-fun",
+      "name": "BSE / Movember",
+      "reserveUsd": 857.5242,
+      "baseTokenAddress": "EfPzw9qizkB1WMNTKuRgKbHN8dGP8qMqM94vYwkWpump",
+      "createdAt": "2026-11-01T00:49:55Z"
+    },
+    {
+      "address": "9RWREQjv77X519yiCa5BMALUsrLuXkuHC6hKGuchg2dv",
+      "dex": "pump-fun",
+      "name": "Movember / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BxvoRs6MuKg69QCLNtBMustaQ4WB6CPL2U7gG5zSpump",
+      "createdAt": "2026-11-01T00:28:29Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

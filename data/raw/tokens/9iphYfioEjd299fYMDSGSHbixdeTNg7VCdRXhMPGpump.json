@@ -1,0 +1,46 @@
+{
+  "address": "9iphYfioEjd299fYMDSGSHbixdeTNg7VCdRXhMPGpump",
+  "kind": "token",
+  "mint": "9iphYfioEjd299fYMDSGSHbixdeTNg7VCdRXhMPGpump",
+  "meta": {
+    "address": "9iphYfioEjd299fYMDSGSHbixdeTNg7VCdRXhMPGpump",
+    "name": "David Dubrik",
+    "symbol": "Dubrik",
+    "imageUrl": "https://assets.geckoterminal.com/ys8bfevoalw5sra02vjo8tyulom3"
+  },
+  "pools": [
+    {
+      "address": "CFZwZ5beFuh1A9N5kbD81sbpJ1ndAdgrzbpbV4drGYBG",
+      "dex": "pump-fun",
+      "name": "BABYDUBRIK / Dubrik",
+      "reserveUsd": 1581.0393,
+      "baseTokenAddress": "BabyhVWgN6zESPQh1ytsefJPVFLWQh3gUYGCfEShu5e5",
+      "createdAt": "2026-10-31T16:52:19Z"
+    },
+    {
+      "address": "5yAb4F8cDGDF7wrT4FUGYyCbxxfFkrPFkHYqz3R5UFsR",
+      "dex": "pumpswap",
+      "name": "Dubrik / SOL",
+      "reserveUsd": 1440.4658,
+      "baseTokenAddress": "9iphYfioEjd299fYMDSGSHbixdeTNg7VCdRXhMPGpump",
+      "createdAt": "2026-10-31T16:48:01Z"
+    },
+    {
+      "address": "FDrF3m9vxr3CQAmDEgZwikq7uAnoFc9aT7hta24ScLTH",
+      "dex": "pump-fun",
+      "name": "Dubrik / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9iphYfioEjd299fYMDSGSHbixdeTNg7VCdRXhMPGpump",
+      "createdAt": "2026-10-31T16:48:01Z"
+    },
+    {
+      "address": "8zTQoRkB3E7D8oM4LCupnjGuYHM1n13e7vy5YXj456Qh",
+      "dex": "pump-fun",
+      "name": "DUBRIKFAUCET / Dubrik",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FAuc66db8SvZAhsu4FCY2unghzaMq7nac26JED3Lxp5h",
+      "createdAt": "2026-10-31T16:52:16Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

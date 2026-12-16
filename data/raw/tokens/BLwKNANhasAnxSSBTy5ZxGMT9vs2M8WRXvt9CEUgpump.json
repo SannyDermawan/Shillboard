@@ -1,0 +1,30 @@
+{
+  "address": "BLwKNANhasAnxSSBTy5ZxGMT9vs2M8WRXvt9CEUgpump",
+  "kind": "token",
+  "mint": "BLwKNANhasAnxSSBTy5ZxGMT9vs2M8WRXvt9CEUgpump",
+  "meta": {
+    "address": "BLwKNANhasAnxSSBTy5ZxGMT9vs2M8WRXvt9CEUgpump",
+    "name": "Holdmas",
+    "symbol": "HOLDMAS",
+    "imageUrl": "https://assets.geckoterminal.com/bxy4ugge1xrhzjovfzmooae0vfhh"
+  },
+  "pools": [
+    {
+      "address": "7fe3RndR8p7FhWn4pVKNBU2T59S5oL8BB7qxVhqJdNov",
+      "dex": "pumpswap",
+      "name": "HOLDMAS / SOL",
+      "reserveUsd": 1264.7069,
+      "baseTokenAddress": "BLwKNANhasAnxSSBTy5ZxGMT9vs2M8WRXvt9CEUgpump",
+      "createdAt": "2026-11-30T04:34:32Z"
+    },
+    {
+      "address": "EXtfbGmEoKo7DgxhdRYJcZrasQiqjBywXpLms5BQYoex",
+      "dex": "pump-fun",
+      "name": "HOLDMAS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BLwKNANhasAnxSSBTy5ZxGMT9vs2M8WRXvt9CEUgpump",
+      "createdAt": "2026-11-30T03:55:54Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

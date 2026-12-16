@@ -1,0 +1,38 @@
+{
+  "address": "2YLm4wDwzPCghfpwno7dPv6UiWfx3BX4bqzSsbVjdgs9",
+  "kind": "token",
+  "mint": "2YLm4wDwzPCghfpwno7dPv6UiWfx3BX4bqzSsbVjdgs9",
+  "meta": {
+    "address": "2YLm4wDwzPCghfpwno7dPv6UiWfx3BX4bqzSsbVjdgs9",
+    "name": "crackcoin",
+    "symbol": "crackcoin",
+    "imageUrl": "https://assets.geckoterminal.com/x80z1u5zfg1stvhufv8gjohx2dhe"
+  },
+  "pools": [
+    {
+      "address": "GNVMmcKBUyEu639sZdNT8F87jBNpFqSV1GFAqe7QY6dC",
+      "dex": "pumpswap",
+      "name": "crackcoin / SOL",
+      "reserveUsd": 1212.1189,
+      "baseTokenAddress": "2YLm4wDwzPCghfpwno7dPv6UiWfx3BX4bqzSsbVjdgs9",
+      "createdAt": "2026-11-29T23:16:47Z"
+    },
+    {
+      "address": "DiNd68XNxRMxLtSxKm4zPGo9NGemuhGkvZSQugFA9TF4",
+      "dex": "meteora-damm-v2",
+      "name": "crackcoin / SOL",
+      "reserveUsd": 8.58336425575281e-7,
+      "baseTokenAddress": "2YLm4wDwzPCghfpwno7dPv6UiWfx3BX4bqzSsbVjdgs9",
+      "createdAt": "2026-11-29T23:17:49Z"
+    },
+    {
+      "address": "Yi3NghAtEAURPHjn7ex26pMYqZnsGhgboGFxUYk8qHP",
+      "dex": "pump-fun",
+      "name": "crackcoin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2YLm4wDwzPCghfpwno7dPv6UiWfx3BX4bqzSsbVjdgs9",
+      "createdAt": "2026-11-29T23:02:56Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "EHyFok5FzFEbg4zhzhTEznemGobweEVmKuadkCqEYohD",
+  "kind": "token",
+  "mint": "EHyFok5FzFEbg4zhzhTEznemGobweEVmKuadkCqEYohD",
+  "meta": {
+    "address": "EHyFok5FzFEbg4zhzhTEznemGobweEVmKuadkCqEYohD",
+    "name": "Soljak",
+    "symbol": "SOLJAK",
+    "imageUrl": "https://assets.geckoterminal.com/g7wv8oi4nhbucoh5rxbwm2yk9fp9"
+  },
+  "pools": [
+    {
+      "address": "BJ8z2s3swbLnuYVU3ikmU9Dy7vHDpNHEvamgaXyFNSeC",
+      "dex": "pumpswap",
+      "name": "SOLJAK / SOL",
+      "reserveUsd": 1441.2303,
+      "baseTokenAddress": "EHyFok5FzFEbg4zhzhTEznemGobweEVmKuadkCqEYohD",
+      "createdAt": "2026-11-29T21:15:26Z"
+    },
+    {
+      "address": "HRE8iWRgiF7AxDwwvPwd1cDke23phmubGY3c663qCtDF",
+      "dex": "pump-fun",
+      "name": "SOLJAK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EHyFok5FzFEbg4zhzhTEznemGobweEVmKuadkCqEYohD",
+      "createdAt": "2026-11-29T21:10:11Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

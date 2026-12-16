@@ -1,0 +1,30 @@
+{
+  "address": "EWmfdf4YPREJufPnxydUeYQMLiHW7NwX3EFd2xE5nSrP",
+  "kind": "token",
+  "mint": "EWmfdf4YPREJufPnxydUeYQMLiHW7NwX3EFd2xE5nSrP",
+  "meta": {
+    "address": "EWmfdf4YPREJufPnxydUeYQMLiHW7NwX3EFd2xE5nSrP",
+    "name": "AIWRLD",
+    "symbol": "AIWRLD",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "SgjtqgSYLb6zfhAATN9c4DQLDCBvP1nK1TN69XeqqJ1",
+      "dex": "pumpswap",
+      "name": "AIWRLD / SOL",
+      "reserveUsd": 1192.8312,
+      "baseTokenAddress": "EWmfdf4YPREJufPnxydUeYQMLiHW7NwX3EFd2xE5nSrP",
+      "createdAt": "2026-12-01T13:22:51Z"
+    },
+    {
+      "address": "FqU8a93ZGJAfCwjmfAZNExv8WNZz9XvDtsEQpeQwSZYo",
+      "dex": "pump-fun",
+      "name": "AIWRLD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EWmfdf4YPREJufPnxydUeYQMLiHW7NwX3EFd2xE5nSrP",
+      "createdAt": "2026-12-01T12:30:30Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

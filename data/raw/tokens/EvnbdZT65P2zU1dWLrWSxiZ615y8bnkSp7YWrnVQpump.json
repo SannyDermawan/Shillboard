@@ -1,0 +1,38 @@
+{
+  "address": "EvnbdZT65P2zU1dWLrWSxiZ615y8bnkSp7YWrnVQpump",
+  "kind": "token",
+  "mint": "EvnbdZT65P2zU1dWLrWSxiZ615y8bnkSp7YWrnVQpump",
+  "meta": {
+    "address": "EvnbdZT65P2zU1dWLrWSxiZ615y8bnkSp7YWrnVQpump",
+    "name": "PERIJOVE",
+    "symbol": "PJ.2.1",
+    "imageUrl": "https://assets.geckoterminal.com/rvnsgnxbymftesb6l7glmbgdp0xs"
+  },
+  "pools": [
+    {
+      "address": "89SBxUToLNADYgVS1L9WNYAnnfvxJkgja3U9e1VRBhPn",
+      "dex": "pumpswap",
+      "name": "PJ.2.1 / SOL",
+      "reserveUsd": 10455.1173,
+      "baseTokenAddress": "EvnbdZT65P2zU1dWLrWSxiZ615y8bnkSp7YWrnVQpump",
+      "createdAt": "2026-12-04T02:54:06Z"
+    },
+    {
+      "address": "F4uYm5i3ZgPnGPH3xmgnq1AsnEMwqoFYfndKNFmpWqZb",
+      "dex": "meteora",
+      "name": "PJ.2.1 / SOL",
+      "reserveUsd": 120.6071,
+      "baseTokenAddress": "EvnbdZT65P2zU1dWLrWSxiZ615y8bnkSp7YWrnVQpump",
+      "createdAt": "2026-12-07T22:20:25Z"
+    },
+    {
+      "address": "H4pf8NsegpfNhrUw4r9Ted7m48gU3sohtWMi1jc78Lat",
+      "dex": "pump-fun",
+      "name": "PJ.2.1 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EvnbdZT65P2zU1dWLrWSxiZ615y8bnkSp7YWrnVQpump",
+      "createdAt": "2026-12-02T12:44:46Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

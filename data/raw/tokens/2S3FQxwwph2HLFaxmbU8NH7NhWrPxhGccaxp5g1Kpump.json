@@ -1,0 +1,30 @@
+{
+  "address": "2S3FQxwwph2HLFaxmbU8NH7NhWrPxhGccaxp5g1Kpump",
+  "kind": "token",
+  "mint": "2S3FQxwwph2HLFaxmbU8NH7NhWrPxhGccaxp5g1Kpump",
+  "meta": {
+    "address": "2S3FQxwwph2HLFaxmbU8NH7NhWrPxhGccaxp5g1Kpump",
+    "name": "GATES",
+    "symbol": "GATES",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "4xVrLcruQL5xP3THEMbJmqxhoktw81tNHoFk7efaQeBd",
+      "dex": "pumpswap",
+      "name": "GATES / SOL",
+      "reserveUsd": 1337.5698,
+      "baseTokenAddress": "2S3FQxwwph2HLFaxmbU8NH7NhWrPxhGccaxp5g1Kpump",
+      "createdAt": "2026-11-29T23:35:57Z"
+    },
+    {
+      "address": "GDr8nA1M5HEP1ZJbeAWvXdyGkUDBRaAL6RCsHmyffnyf",
+      "dex": "pump-fun",
+      "name": "GATES / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2S3FQxwwph2HLFaxmbU8NH7NhWrPxhGccaxp5g1Kpump",
+      "createdAt": "2026-11-29T23:34:33Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

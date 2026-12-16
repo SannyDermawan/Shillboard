@@ -1,0 +1,38 @@
+{
+  "address": "CDJjWMg3kLBimVRZZWswDb4WPTs4k1f1DyFMkaNqbonk",
+  "kind": "token",
+  "mint": "CDJjWMg3kLBimVRZZWswDb4WPTs4k1f1DyFMkaNqbonk",
+  "meta": {
+    "address": "CDJjWMg3kLBimVRZZWswDb4WPTs4k1f1DyFMkaNqbonk",
+    "name": "Inu",
+    "symbol": "Inu",
+    "imageUrl": "https://assets.geckoterminal.com/fyspm4jz0rxmer3vyhz3f161wu16"
+  },
+  "pools": [
+    {
+      "address": "Ee5fqzW7a8evEVGRkJwquWVN4pHwe9JCEtWiTWYMCviu",
+      "dex": "raydium",
+      "name": "Inu / SOL",
+      "reserveUsd": 3473.1632,
+      "baseTokenAddress": "CDJjWMg3kLBimVRZZWswDb4WPTs4k1f1DyFMkaNqbonk",
+      "createdAt": "2026-12-02T02:54:11Z"
+    },
+    {
+      "address": "B1Gy65aXq9B45fJtfEeeANcZaNEbFyqQxPoWC1ZbpxQA",
+      "dex": "meteora-damm-v2",
+      "name": "Inu / SOL",
+      "reserveUsd": 0.00000144452293605024,
+      "baseTokenAddress": "CDJjWMg3kLBimVRZZWswDb4WPTs4k1f1DyFMkaNqbonk",
+      "createdAt": "2026-12-02T03:17:41Z"
+    },
+    {
+      "address": "8bvVHCwQ8M8bCGNCebRrpku6czz8iBg1rErMBgaaZfGu",
+      "dex": "letsbonk-fun",
+      "name": "Inu / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CDJjWMg3kLBimVRZZWswDb4WPTs4k1f1DyFMkaNqbonk",
+      "createdAt": "2026-12-02T02:51:49Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

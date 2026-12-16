@@ -1,0 +1,54 @@
+{
+  "address": "7Qj124eExoFQtLbQj3WDCwaP4gUReqMQpFWGnkRwpump",
+  "kind": "token",
+  "mint": "7Qj124eExoFQtLbQj3WDCwaP4gUReqMQpFWGnkRwpump",
+  "meta": {
+    "address": "7Qj124eExoFQtLbQj3WDCwaP4gUReqMQpFWGnkRwpump",
+    "name": "Post Quantum Badger",
+    "symbol": "PQB",
+    "imageUrl": "https://assets.geckoterminal.com/247mupgtqnzrkf5afjjv13kdhpid"
+  },
+  "pools": [
+    {
+      "address": "CPVpLTqQhuvsRYfhASFj9s48kYCo8ftqzpU676pSUQWv",
+      "dex": "pumpswap",
+      "name": "PQB / SOL",
+      "reserveUsd": 1144.0485,
+      "baseTokenAddress": "7Qj124eExoFQtLbQj3WDCwaP4gUReqMQpFWGnkRwpump",
+      "createdAt": "2026-12-03T18:22:58Z"
+    },
+    {
+      "address": "DKRRzx2L11o2MSrQ69WCw64EnRLwfsjBXa8yHrXwzk8G",
+      "dex": "meteora-damm-v2",
+      "name": "PQB / USDC",
+      "reserveUsd": 0.00000100122647070365,
+      "baseTokenAddress": "7Qj124eExoFQtLbQj3WDCwaP4gUReqMQpFWGnkRwpump",
+      "createdAt": "2026-12-03T18:28:25Z"
+    },
+    {
+      "address": "BafzH5dmJRfY9jztbw74jvnyZBMfVkC6sozcpcearPf9",
+      "dex": "meteora-damm-v2",
+      "name": "PQB / USDT",
+      "reserveUsd": 9.983579626126e-7,
+      "baseTokenAddress": "7Qj124eExoFQtLbQj3WDCwaP4gUReqMQpFWGnkRwpump",
+      "createdAt": "2026-12-03T18:28:25Z"
+    },
+    {
+      "address": "28qziJoBmbKMDgetxgy3WuUZUbPk8oV4kFovA3guTjB1",
+      "dex": "meteora-damm-v2",
+      "name": "PQB / SOL",
+      "reserveUsd": 6.75934622122973e-8,
+      "baseTokenAddress": "7Qj124eExoFQtLbQj3WDCwaP4gUReqMQpFWGnkRwpump",
+      "createdAt": "2026-12-03T18:28:25Z"
+    },
+    {
+      "address": "EbzRwxyMgboEYrAp3JNMWrQi3ZR8QtR8yig31UZCVm5U",
+      "dex": "pump-fun",
+      "name": "PQB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7Qj124eExoFQtLbQj3WDCwaP4gUReqMQpFWGnkRwpump",
+      "createdAt": "2026-12-03T18:20:45Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

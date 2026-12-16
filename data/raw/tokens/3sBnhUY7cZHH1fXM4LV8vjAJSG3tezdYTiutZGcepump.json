@@ -1,0 +1,38 @@
+{
+  "address": "3sBnhUY7cZHH1fXM4LV8vjAJSG3tezdYTiutZGcepump",
+  "kind": "token",
+  "mint": "3sBnhUY7cZHH1fXM4LV8vjAJSG3tezdYTiutZGcepump",
+  "meta": {
+    "address": "3sBnhUY7cZHH1fXM4LV8vjAJSG3tezdYTiutZGcepump",
+    "name": "WetWare",
+    "symbol": "WET",
+    "imageUrl": "https://assets.geckoterminal.com/fweueqo356chqhamab5fr3cwm5a9"
+  },
+  "pools": [
+    {
+      "address": "7M6yVJgMhQ1je1FRFKig8iKDBFTBWKUtmGg37zogaCZ6",
+      "dex": "pumpswap",
+      "name": "WET / SOL",
+      "reserveUsd": 1406.5565,
+      "baseTokenAddress": "3sBnhUY7cZHH1fXM4LV8vjAJSG3tezdYTiutZGcepump",
+      "createdAt": "2026-12-16T04:23:04Z"
+    },
+    {
+      "address": "9ShhLMkqUvmecWh4uRLuPWSgLLLAMYg2ZARSkiqobwCs",
+      "dex": "pump-fun",
+      "name": "WCAT / WET",
+      "reserveUsd": 483.7512,
+      "baseTokenAddress": "GrkR41VkcJgACvv9UWCLA3GeTto1tpP5A2PYjsZ6pump",
+      "createdAt": "2026-12-16T04:24:08Z"
+    },
+    {
+      "address": "9YVSXYJNrekvWs67k8gX79jhDSj2YiqQT2tArAi6ns3G",
+      "dex": "pump-fun",
+      "name": "WET / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3sBnhUY7cZHH1fXM4LV8vjAJSG3tezdYTiutZGcepump",
+      "createdAt": "2026-12-16T04:19:51Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

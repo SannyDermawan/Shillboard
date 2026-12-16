@@ -10,14 +10,6 @@
   },
   "pools": [
     {
-      "address": "B753fJWgRF2kXf8gDFNRTCZhbfEsnZDMhtD5JURkr7L8",
-      "dex": "pumpswap",
-      "name": "SHEEP / SOL",
-      "reserveUsd": 1949.5428,
-      "baseTokenAddress": "GKnRLKTbkh4Y3jSSqZK5ng61Xh6piu912G1TjFWmpump",
-      "createdAt": "2026-12-01T20:55:01Z"
-    },
-    {
       "address": "EUcwNDmREdYEdvWNUabFhQ66eESaWL1R6dtLb8ArCxp6",
       "dex": "pump-fun",
       "name": "LOL / SHEEP",
@@ -40,6 +32,14 @@
       "reserveUsd": 1634.6763,
       "baseTokenAddress": "2Y7pStw2kmHtGanJkYu4NdgspgbC4ztaW78fE6B6pump",
       "createdAt": "2026-12-01T21:03:07Z"
+    },
+    {
+      "address": "B753fJWgRF2kXf8gDFNRTCZhbfEsnZDMhtD5JURkr7L8",
+      "dex": "pumpswap",
+      "name": "SHEEP / SOL",
+      "reserveUsd": 1605.2513,
+      "baseTokenAddress": "GKnRLKTbkh4Y3jSSqZK5ng61Xh6piu912G1TjFWmpump",
+      "createdAt": "2026-12-01T20:55:01Z"
     },
     {
       "address": "Dw13AdZZGv7ocdTtVjKUDpja3UQeaeVa7Fy14cx6P2HW",
@@ -162,13 +162,13 @@
       "createdAt": "2026-12-01T21:05:27Z"
     },
     {
-      "address": "AnjVmiHTDHCCf9xS8VoBDwRMoAyjeUB9xWbfouNsFJHT",
+      "address": "EeUxEjUARFTbcCTxQpXoVyrVqNzgQcYbqVjJzivUwiW7",
       "dex": "pump-fun",
-      "name": "Shepard / SHEEP",
-      "reserveUsd": 29.0649,
-      "baseTokenAddress": "Emp1yuDhQBJapNCeTzJ2CDu9Th4cyBFD79B5vitVgDJk",
-      "createdAt": "2026-12-01T20:56:25Z"
+      "name": "scrt / SHEEP",
+      "reserveUsd": 1044.8136,
+      "baseTokenAddress": "6ZjpHkSueubjnVXR4Bv3v9dVxDQwtfTLMttW2Qiopump",
+      "createdAt": "2026-12-01T21:23:20Z"
     }
   ],
-  "checkedAt": 1797366290
+  "checkedAt": 1797424269
 }

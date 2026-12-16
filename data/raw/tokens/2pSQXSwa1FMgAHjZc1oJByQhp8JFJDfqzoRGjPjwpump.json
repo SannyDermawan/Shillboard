@@ -1,0 +1,62 @@
+{
+  "address": "2pSQXSwa1FMgAHjZc1oJByQhp8JFJDfqzoRGjPjwpump",
+  "kind": "token",
+  "mint": "2pSQXSwa1FMgAHjZc1oJByQhp8JFJDfqzoRGjPjwpump",
+  "meta": {
+    "address": "2pSQXSwa1FMgAHjZc1oJByQhp8JFJDfqzoRGjPjwpump",
+    "name": "Max",
+    "symbol": "MAX",
+    "imageUrl": "https://assets.geckoterminal.com/t5s5zkqju6pyptdocwufymsfvjmp"
+  },
+  "pools": [
+    {
+      "address": "Hr5edLquKFo9w7hwFf1HCR31VsXp8KokLPPK3Hdvnvhe",
+      "dex": "pumpswap",
+      "name": "MAX / METAx",
+      "reserveUsd": 3003.5373,
+      "baseTokenAddress": "2pSQXSwa1FMgAHjZc1oJByQhp8JFJDfqzoRGjPjwpump",
+      "createdAt": "2026-10-31T16:09:18Z"
+    },
+    {
+      "address": "B71E8kKjVUPVUNmTCKAreyY9hrpvWuvwpTo2Xn2rsbb2",
+      "dex": "pump-fun",
+      "name": "MAXFAUCET / MAX",
+      "reserveUsd": 1306.6855,
+      "baseTokenAddress": "FAUc3eaHt56PsRLxx3jz4MrdqhhWrpbWjPf1rXy9ZeMm",
+      "createdAt": "2026-10-31T16:13:34Z"
+    },
+    {
+      "address": "EXXuu2XADJdmV7SiLxR465RUp5d6CjZt3bGsGdxQ2etD",
+      "dex": "pump-fun",
+      "name": "BABYMAX / MAX",
+      "reserveUsd": 1258.8001,
+      "baseTokenAddress": "BabYipVpeuFhtC24JjH55hxEnxNUt3ikREMy6MMF9SV4",
+      "createdAt": "2026-10-31T16:13:40Z"
+    },
+    {
+      "address": "7t88L311Uarf13hZMNDeuH2YmQk28JNGW6RhaGAisc6E",
+      "dex": "orca",
+      "name": "MAX / USDC",
+      "reserveUsd": 15.947,
+      "baseTokenAddress": "2pSQXSwa1FMgAHjZc1oJByQhp8JFJDfqzoRGjPjwpump",
+      "createdAt": "2026-10-31T16:41:18Z"
+    },
+    {
+      "address": "GJCgAHUi9LD7WTmRcqQtZEogkivUq6aZ3PFy8j13oifr",
+      "dex": "meteora-damm-v2",
+      "name": "MAX / SOL",
+      "reserveUsd": 0.00000155549480332245,
+      "baseTokenAddress": "2pSQXSwa1FMgAHjZc1oJByQhp8JFJDfqzoRGjPjwpump",
+      "createdAt": "2026-10-31T16:14:37Z"
+    },
+    {
+      "address": "37Qbabpdh78Z3H5tnntEPFKMbxBQtjQrCBXWWJC2147X",
+      "dex": "pump-fun",
+      "name": "MAX / METAx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2pSQXSwa1FMgAHjZc1oJByQhp8JFJDfqzoRGjPjwpump",
+      "createdAt": "2026-10-31T16:05:58Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

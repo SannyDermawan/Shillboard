@@ -1,0 +1,30 @@
+{
+  "address": "GJLKtW15jjnzZyZzbLvZmT4H9ioxhcMRJu9KutHDpump",
+  "kind": "token",
+  "mint": "GJLKtW15jjnzZyZzbLvZmT4H9ioxhcMRJu9KutHDpump",
+  "meta": {
+    "address": "GJLKtW15jjnzZyZzbLvZmT4H9ioxhcMRJu9KutHDpump",
+    "name": "Neuralink Coin",
+    "symbol": "NEURALINK",
+    "imageUrl": "https://assets.geckoterminal.com/e06jm7e5pqfmgjbuchxzhairk15r"
+  },
+  "pools": [
+    {
+      "address": "9w8nqwTtdwiWGGotFLSMTNoSLoPKKaLS7M6PGsyKVnFN",
+      "dex": "pumpswap",
+      "name": "NEURALINK / SOL",
+      "reserveUsd": 1151.3841,
+      "baseTokenAddress": "GJLKtW15jjnzZyZzbLvZmT4H9ioxhcMRJu9KutHDpump",
+      "createdAt": "2026-12-16T03:55:03Z"
+    },
+    {
+      "address": "DMty75L1LphkCqP9ZTREVpWupTy5xdURv5p2jaMcHXYC",
+      "dex": "pump-fun",
+      "name": "NEURALINK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GJLKtW15jjnzZyZzbLvZmT4H9ioxhcMRJu9KutHDpump",
+      "createdAt": "2026-12-16T03:55:03Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

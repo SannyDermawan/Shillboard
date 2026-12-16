@@ -1,0 +1,30 @@
+{
+  "address": "EajySrRw5GCfRCRVPdPQDPXhfvsF3XeTegnQtBDMpump",
+  "kind": "token",
+  "mint": "EajySrRw5GCfRCRVPdPQDPXhfvsF3XeTegnQtBDMpump",
+  "meta": {
+    "address": "EajySrRw5GCfRCRVPdPQDPXhfvsF3XeTegnQtBDMpump",
+    "name": "Flying Shrooms Goat",
+    "symbol": "FSG",
+    "imageUrl": "https://assets.geckoterminal.com/p1ai2qtf3iii5516ra1unao6ok94"
+  },
+  "pools": [
+    {
+      "address": "7dEnw3Ho317McCzuYJ4N4MrqdC5xDzhGbC7rFPXMBPUF",
+      "dex": "pumpswap",
+      "name": "FSG / SOL",
+      "reserveUsd": 1165.1207,
+      "baseTokenAddress": "EajySrRw5GCfRCRVPdPQDPXhfvsF3XeTegnQtBDMpump",
+      "createdAt": "2026-12-01T21:00:54Z"
+    },
+    {
+      "address": "D5ZhraoKEtpbDxou66TFuM7bXpeSrrpXHRWa3yAjcniV",
+      "dex": "pump-fun",
+      "name": "FSG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EajySrRw5GCfRCRVPdPQDPXhfvsF3XeTegnQtBDMpump",
+      "createdAt": "2026-12-01T17:22:33Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

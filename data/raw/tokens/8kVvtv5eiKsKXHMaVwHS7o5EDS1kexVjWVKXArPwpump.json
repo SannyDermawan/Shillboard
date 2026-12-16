@@ -1,0 +1,38 @@
+{
+  "address": "8kVvtv5eiKsKXHMaVwHS7o5EDS1kexVjWVKXArPwpump",
+  "kind": "token",
+  "mint": "8kVvtv5eiKsKXHMaVwHS7o5EDS1kexVjWVKXArPwpump",
+  "meta": {
+    "address": "8kVvtv5eiKsKXHMaVwHS7o5EDS1kexVjWVKXArPwpump",
+    "name": "Be like Becky",
+    "symbol": "BECKY",
+    "imageUrl": "https://assets.geckoterminal.com/07gipoipupqrf1t8xou5mzhaskg5"
+  },
+  "pools": [
+    {
+      "address": "6BVePvzAyNphUVHqtHPVB2VymuYMb5bJzngCdNh9a1SN",
+      "dex": "pumpswap",
+      "name": "BECKY / SOL",
+      "reserveUsd": 2209.4445,
+      "baseTokenAddress": "8kVvtv5eiKsKXHMaVwHS7o5EDS1kexVjWVKXArPwpump",
+      "createdAt": "2026-12-01T17:36:32Z"
+    },
+    {
+      "address": "4rmBy6yKd8g27ZSQzZebZuLhLRVUykuk7Mrs3yzoEU9Q",
+      "dex": "pump-fun",
+      "name": "in / BECKY",
+      "reserveUsd": 591.2442,
+      "baseTokenAddress": "EWUwDr2vzX1ioqDjszYHZegrXmPmQmxJyxqcr6bHpump",
+      "createdAt": "2026-12-01T17:43:10Z"
+    },
+    {
+      "address": "GLocJgv3k6y9qGiABkXXebHb81EEHbGoaMS7QXKnZFmT",
+      "dex": "pump-fun",
+      "name": "BECKY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8kVvtv5eiKsKXHMaVwHS7o5EDS1kexVjWVKXArPwpump",
+      "createdAt": "2026-12-01T15:35:19Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "6jUAqc62fsc1uA671K2WCEiScZmvm78o3rRsUModpump",
+  "kind": "token",
+  "mint": "6jUAqc62fsc1uA671K2WCEiScZmvm78o3rRsUModpump",
+  "meta": {
+    "address": "6jUAqc62fsc1uA671K2WCEiScZmvm78o3rRsUModpump",
+    "name": "Mighty White Yak",
+    "symbol": "牦牛",
+    "imageUrl": "https://assets.geckoterminal.com/js0qaqkzbvcasokk4z79ubsjj7f3"
+  },
+  "pools": [
+    {
+      "address": "HHDR3Eb9rSBm8dHkdpFHKAaq43fq6x5sDjDrspZMsH6r",
+      "dex": "pumpswap",
+      "name": "牦牛 / SOL",
+      "reserveUsd": 1900.9808,
+      "baseTokenAddress": "6jUAqc62fsc1uA671K2WCEiScZmvm78o3rRsUModpump",
+      "createdAt": "2026-11-01T10:31:51Z"
+    },
+    {
+      "address": "DVo7khxajY6H3KjJdwqup8hY4mHq54ouCc1eUFiERikz",
+      "dex": "pump-fun",
+      "name": "牦牛 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6jUAqc62fsc1uA671K2WCEiScZmvm78o3rRsUModpump",
+      "createdAt": "2026-11-01T09:53:48Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

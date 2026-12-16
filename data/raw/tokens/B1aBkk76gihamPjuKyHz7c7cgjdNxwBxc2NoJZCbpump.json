@@ -1,0 +1,30 @@
+{
+  "address": "B1aBkk76gihamPjuKyHz7c7cgjdNxwBxc2NoJZCbpump",
+  "kind": "token",
+  "mint": "B1aBkk76gihamPjuKyHz7c7cgjdNxwBxc2NoJZCbpump",
+  "meta": {
+    "address": "B1aBkk76gihamPjuKyHz7c7cgjdNxwBxc2NoJZCbpump",
+    "name": "Hen One",
+    "symbol": "HEN",
+    "imageUrl": "https://assets.geckoterminal.com/vpmdet0hz9dbyipb6c8z89szsqbd"
+  },
+  "pools": [
+    {
+      "address": "8B8cA1BGbeSRPwyUbWWy6w4to2eW7ZdNLXyQVWwe3gEU",
+      "dex": "pumpswap",
+      "name": "HEN / SOL",
+      "reserveUsd": 1445.2599,
+      "baseTokenAddress": "B1aBkk76gihamPjuKyHz7c7cgjdNxwBxc2NoJZCbpump",
+      "createdAt": "2026-11-01T19:47:59Z"
+    },
+    {
+      "address": "G2ZAi2FXsRCGCVgYXdrGEbfJN4SMJFzNhXqzGiYq5Btz",
+      "dex": "pump-fun",
+      "name": "HEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B1aBkk76gihamPjuKyHz7c7cgjdNxwBxc2NoJZCbpump",
+      "createdAt": "2026-11-01T19:47:55Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

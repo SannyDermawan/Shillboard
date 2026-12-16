@@ -1,0 +1,30 @@
+{
+  "address": "EDBJYiGtwjLNQ4T9HH5MKmnCQjxVfFZszYLy6RfUpump",
+  "kind": "token",
+  "mint": "EDBJYiGtwjLNQ4T9HH5MKmnCQjxVfFZszYLy6RfUpump",
+  "meta": {
+    "address": "EDBJYiGtwjLNQ4T9HH5MKmnCQjxVfFZszYLy6RfUpump",
+    "name": "Spiderman Coin",
+    "symbol": "Spiderman",
+    "imageUrl": "https://assets.geckoterminal.com/rqkra7ab1l8cnzk4kg98gluxo9ou"
+  },
+  "pools": [
+    {
+      "address": "9FRgWtUT1ugxkZkiUcmMh2VJn7GueNZiWd1T6yYxwzZc",
+      "dex": "pumpswap",
+      "name": "Spiderman / SOL",
+      "reserveUsd": 1349.3594,
+      "baseTokenAddress": "EDBJYiGtwjLNQ4T9HH5MKmnCQjxVfFZszYLy6RfUpump",
+      "createdAt": "2026-12-01T00:09:50Z"
+    },
+    {
+      "address": "DYYNrYFHV49WzMEUxwkji7Wt3JSRGkNEzq6ytHVRhjHZ",
+      "dex": "pump-fun",
+      "name": "Spiderman / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EDBJYiGtwjLNQ4T9HH5MKmnCQjxVfFZszYLy6RfUpump",
+      "createdAt": "2026-11-30T23:21:59Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

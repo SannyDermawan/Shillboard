@@ -1,0 +1,38 @@
+{
+  "address": "2EWn5QxVawzPfFtmWe5jDKyFGA7k4TpNFHFwB3ztpump",
+  "kind": "token",
+  "mint": "2EWn5QxVawzPfFtmWe5jDKyFGA7k4TpNFHFwB3ztpump",
+  "meta": {
+    "address": "2EWn5QxVawzPfFtmWe5jDKyFGA7k4TpNFHFwB3ztpump",
+    "name": "Pinkjak",
+    "symbol": "PINKJAK",
+    "imageUrl": "https://assets.geckoterminal.com/fazgvki5nexreiz23ep1brqrwbrs"
+  },
+  "pools": [
+    {
+      "address": "ArBwiFkxWCFHygFNKXWzaLrgJjwgQN64o3Q2Sk9V2UAq",
+      "dex": "pumpswap",
+      "name": "PINKJAK / SOL",
+      "reserveUsd": 1645.4758,
+      "baseTokenAddress": "2EWn5QxVawzPfFtmWe5jDKyFGA7k4TpNFHFwB3ztpump",
+      "createdAt": "2026-11-29T20:57:43Z"
+    },
+    {
+      "address": "oysAtYkWzu4PzpQvNdHF3W3AcoQRpkPVH4AR8zKkMYJ",
+      "dex": "meteora-dlmm-pro",
+      "name": "PINKJAK / SOL",
+      "reserveUsd": 0.5869,
+      "baseTokenAddress": "2EWn5QxVawzPfFtmWe5jDKyFGA7k4TpNFHFwB3ztpump",
+      "createdAt": "2026-11-29T21:13:55Z"
+    },
+    {
+      "address": "9aJFTaYyQ7CDM4pLrzK5eiwwQRFTWwZCUpTfB1rku2in",
+      "dex": "pump-fun",
+      "name": "PINKJAK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2EWn5QxVawzPfFtmWe5jDKyFGA7k4TpNFHFwB3ztpump",
+      "createdAt": "2026-11-29T20:56:36Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

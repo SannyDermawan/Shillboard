@@ -1,0 +1,30 @@
+{
+  "address": "EM6awuXD9bFZfbchFFioeNpHyKur9bmD5kj3svHpump",
+  "kind": "token",
+  "mint": "EM6awuXD9bFZfbchFFioeNpHyKur9bmD5kj3svHpump",
+  "meta": {
+    "address": "EM6awuXD9bFZfbchFFioeNpHyKur9bmD5kj3svHpump",
+    "name": "Mr Veto",
+    "symbol": "VETO",
+    "imageUrl": "https://assets.geckoterminal.com/e5z0qn70xomlb3bzbcowrbosdyfz"
+  },
+  "pools": [
+    {
+      "address": "Ei1qF1X8jveEKRQ3QxWANzzNExkyYyCU3S1PQsLwtdKK",
+      "dex": "pumpswap",
+      "name": "VETO / SOL",
+      "reserveUsd": 1554.9525,
+      "baseTokenAddress": "EM6awuXD9bFZfbchFFioeNpHyKur9bmD5kj3svHpump",
+      "createdAt": "2026-11-01T15:56:35Z"
+    },
+    {
+      "address": "CHsUAayNSjZqnoyr83LEdQufVnVJ7nMHHP1BrWZWJ2sc",
+      "dex": "pump-fun",
+      "name": "VETO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EM6awuXD9bFZfbchFFioeNpHyKur9bmD5kj3svHpump",
+      "createdAt": "2026-11-01T15:56:35Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,38 @@
+{
+  "address": "AWvn422xkjcAsccXtc8rf1Ljx3BKMeDtsiKL61oyb9XL",
+  "kind": "token",
+  "mint": "AWvn422xkjcAsccXtc8rf1Ljx3BKMeDtsiKL61oyb9XL",
+  "meta": {
+    "address": "AWvn422xkjcAsccXtc8rf1Ljx3BKMeDtsiKL61oyb9XL",
+    "name": "spud the cub",
+    "symbol": "Spud",
+    "imageUrl": "https://assets.geckoterminal.com/xoni66xxkt9ut4bgllzm929ve5c5"
+  },
+  "pools": [
+    {
+      "address": "7u3FzJiH6cgxQiPdCVM1RpLuJPEQSh9oc82tHH9HzrGj",
+      "dex": "pumpswap",
+      "name": "Spud / SOL",
+      "reserveUsd": 25986.0175,
+      "baseTokenAddress": "AWvn422xkjcAsccXtc8rf1Ljx3BKMeDtsiKL61oyb9XL",
+      "createdAt": "2026-11-29T22:09:25Z"
+    },
+    {
+      "address": "5oFMUfnTcvm3hhzSX81LRe9y1NVnJnjaYjAPoTdNqmP6",
+      "dex": "meteora-damm-v2",
+      "name": "Spud / SOL",
+      "reserveUsd": 1.6202,
+      "baseTokenAddress": "AWvn422xkjcAsccXtc8rf1Ljx3BKMeDtsiKL61oyb9XL",
+      "createdAt": "2026-11-29T22:09:15Z"
+    },
+    {
+      "address": "C1vDBy1Q37BCi8dYEf8JuEpzaZp7JWydGRQ9mWhCYdTf",
+      "dex": "meteora-dbc",
+      "name": "Spud / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AWvn422xkjcAsccXtc8rf1Ljx3BKMeDtsiKL61oyb9XL",
+      "createdAt": "2026-11-29T22:09:15Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

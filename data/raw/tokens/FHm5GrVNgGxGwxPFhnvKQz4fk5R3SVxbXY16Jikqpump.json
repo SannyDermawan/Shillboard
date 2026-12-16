@@ -1,0 +1,30 @@
+{
+  "address": "FHm5GrVNgGxGwxPFhnvKQz4fk5R3SVxbXY16Jikqpump",
+  "kind": "token",
+  "mint": "FHm5GrVNgGxGwxPFhnvKQz4fk5R3SVxbXY16Jikqpump",
+  "meta": {
+    "address": "FHm5GrVNgGxGwxPFhnvKQz4fk5R3SVxbXY16Jikqpump",
+    "name": "Ragna World",
+    "symbol": "RO",
+    "imageUrl": "https://assets.geckoterminal.com/w7sjvlsaxxodd2qx1j83zrekenm7"
+  },
+  "pools": [
+    {
+      "address": "765dmyH6cXbfFuoQjpcC9HTscTLPT71QUmdKwntPhKHA",
+      "dex": "pumpswap",
+      "name": "RO / SOL",
+      "reserveUsd": 1281.8127,
+      "baseTokenAddress": "FHm5GrVNgGxGwxPFhnvKQz4fk5R3SVxbXY16Jikqpump",
+      "createdAt": "2026-12-02T19:05:24Z"
+    },
+    {
+      "address": "HoA6GEGQtrM989xnKA6h1bXYzbJRwdQKJYftXyaziidJ",
+      "dex": "pump-fun",
+      "name": "RO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FHm5GrVNgGxGwxPFhnvKQz4fk5R3SVxbXY16Jikqpump",
+      "createdAt": "2026-12-02T18:53:03Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

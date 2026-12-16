@@ -1,0 +1,30 @@
+{
+  "address": "7ohrTMvMus53asker4tj6YX5P8Gw1AjHHDiLcRuspump",
+  "kind": "token",
+  "mint": "7ohrTMvMus53asker4tj6YX5P8Gw1AjHHDiLcRuspump",
+  "meta": {
+    "address": "7ohrTMvMus53asker4tj6YX5P8Gw1AjHHDiLcRuspump",
+    "name": "S3ND",
+    "symbol": "S3ND",
+    "imageUrl": "https://assets.geckoterminal.com/vo3trhjmi56k9fyrdctifqvx6zv9"
+  },
+  "pools": [
+    {
+      "address": "hJ32vVpsvRSqua2ncsGWC3YGKdGXn3fgFjiV4eaGs8i",
+      "dex": "pump-fun",
+      "name": "S3ND / USDC",
+      "reserveUsd": 3284.9637,
+      "baseTokenAddress": "7ohrTMvMus53asker4tj6YX5P8Gw1AjHHDiLcRuspump",
+      "createdAt": "2026-12-03T03:44:59Z"
+    },
+    {
+      "address": "CDcxHnpoRQybvdMCAjQiq9RYaWJCCjwBTAqQ2Y7waDkz",
+      "dex": "meteora",
+      "name": "S3ND / SOL",
+      "reserveUsd": 41.722,
+      "baseTokenAddress": "7ohrTMvMus53asker4tj6YX5P8Gw1AjHHDiLcRuspump",
+      "createdAt": "2026-12-03T03:55:44Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

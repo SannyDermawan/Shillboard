@@ -1,0 +1,38 @@
+{
+  "address": "Bf1HoJCgmZf14QgZSxJU7Ex9XNQPnGS9d3wQcxV46eJx",
+  "kind": "token",
+  "mint": "Bf1HoJCgmZf14QgZSxJU7Ex9XNQPnGS9d3wQcxV46eJx",
+  "meta": {
+    "address": "Bf1HoJCgmZf14QgZSxJU7Ex9XNQPnGS9d3wQcxV46eJx",
+    "name": "Buffet",
+    "symbol": "BUFFET",
+    "imageUrl": "https://assets.geckoterminal.com/qn143nfukc9vv9sqxoeroi5rmj0j"
+  },
+  "pools": [
+    {
+      "address": "4udvkZvCpp69oWv75FJn7iDNJzJ6orykC6pUbF3YRnPx",
+      "dex": "pumpswap",
+      "name": "BUFFET / SOL",
+      "reserveUsd": 1096.0243,
+      "baseTokenAddress": "Bf1HoJCgmZf14QgZSxJU7Ex9XNQPnGS9d3wQcxV46eJx",
+      "createdAt": "2026-12-02T07:07:04Z"
+    },
+    {
+      "address": "C1gGhDbtmbkHoCQnRN9boDLXk4HnUiRbmEtyrXa8VP3R",
+      "dex": "pump-fun",
+      "name": "ppp / BUFFET",
+      "reserveUsd": 398.1087,
+      "baseTokenAddress": "Dfw5Hc1MBET6tW3uPinGwMSgzyuRHjyvjeov14wYpump",
+      "createdAt": "2026-12-02T07:07:43Z"
+    },
+    {
+      "address": "CHe6xuf1a8iMAkBZuKCHA25tScTqYKYqYEm1xyHCDYQv",
+      "dex": "pump-fun",
+      "name": "BUFFET / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Bf1HoJCgmZf14QgZSxJU7Ex9XNQPnGS9d3wQcxV46eJx",
+      "createdAt": "2026-12-02T06:58:28Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,38 @@
+{
+  "address": "36G1errcpP8EP7EiK7posF8ougErnCYqKWpjj5TbU9jT",
+  "kind": "token",
+  "mint": "36G1errcpP8EP7EiK7posF8ougErnCYqKWpjj5TbU9jT",
+  "meta": {
+    "address": "36G1errcpP8EP7EiK7posF8ougErnCYqKWpjj5TbU9jT",
+    "name": "SKYDOGEcoin",
+    "symbol": "SKYDOGE",
+    "imageUrl": "https://assets.geckoterminal.com/ak0g3bfoogej1pwwq04kqy3fiie7"
+  },
+  "pools": [
+    {
+      "address": "6MsBfgcD8o6dmzvUk7v64ycexbmAYNaxLkJWovwm2iMK",
+      "dex": "meteora-damm-v2",
+      "name": "SKYDOGE / SOL",
+      "reserveUsd": 0.4513,
+      "baseTokenAddress": "36G1errcpP8EP7EiK7posF8ougErnCYqKWpjj5TbU9jT",
+      "createdAt": "2026-12-02T13:10:04Z"
+    },
+    {
+      "address": "GEoV4NZb3HcgAp9fWRoBQaTvnVHVgtC4A11AXhvCKcVB",
+      "dex": "pumpswap",
+      "name": "SKYDOGE / SOL",
+      "reserveUsd": 0.0133,
+      "baseTokenAddress": "36G1errcpP8EP7EiK7posF8ougErnCYqKWpjj5TbU9jT",
+      "createdAt": "2026-12-02T13:10:14Z"
+    },
+    {
+      "address": "H1YST9tgXmubeG7TVND6YS42jsSH67NNPry2MdABfbr1",
+      "dex": "meteora-dbc",
+      "name": "SKYDOGE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "36G1errcpP8EP7EiK7posF8ougErnCYqKWpjj5TbU9jT",
+      "createdAt": "2026-12-02T13:10:04Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

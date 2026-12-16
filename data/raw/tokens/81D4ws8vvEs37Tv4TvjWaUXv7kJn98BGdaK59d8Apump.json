@@ -1,0 +1,38 @@
+{
+  "address": "81D4ws8vvEs37Tv4TvjWaUXv7kJn98BGdaK59d8Apump",
+  "kind": "token",
+  "mint": "81D4ws8vvEs37Tv4TvjWaUXv7kJn98BGdaK59d8Apump",
+  "meta": {
+    "address": "81D4ws8vvEs37Tv4TvjWaUXv7kJn98BGdaK59d8Apump",
+    "name": "Anonymous Ant",
+    "symbol": "zANT",
+    "imageUrl": "https://assets.geckoterminal.com/8t5a0qe90ybwn5z2hmprwr9qd53j"
+  },
+  "pools": [
+    {
+      "address": "31SGwMCwtxgBBRSHBC7dpaYZHnq5p27kPTVFnxJN3Cwu",
+      "dex": "pumpswap",
+      "name": "zANT / SOL",
+      "reserveUsd": 1424.2449,
+      "baseTokenAddress": "81D4ws8vvEs37Tv4TvjWaUXv7kJn98BGdaK59d8Apump",
+      "createdAt": "2026-11-03T10:29:36Z"
+    },
+    {
+      "address": "86TruUAjE2QCxNqkCWTRhsC7cEVr2bfemP2RuJCfKVRA",
+      "dex": "pump-fun",
+      "name": "BABYZANT / zANT",
+      "reserveUsd": 113.2829,
+      "baseTokenAddress": "HGGp6DTNpdiL6BLeWhU8bECUgzL7MwamBorUBWP2pump",
+      "createdAt": "2026-11-03T10:49:52Z"
+    },
+    {
+      "address": "FZE4SsMg8eEn43N7GVFms7ufPQZFUFgvY4WdVEYp47Uf",
+      "dex": "pump-fun",
+      "name": "zANT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "81D4ws8vvEs37Tv4TvjWaUXv7kJn98BGdaK59d8Apump",
+      "createdAt": "2026-11-03T10:22:37Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

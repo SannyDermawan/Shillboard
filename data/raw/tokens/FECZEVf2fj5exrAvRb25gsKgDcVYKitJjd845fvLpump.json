@@ -1,0 +1,30 @@
+{
+  "address": "FECZEVf2fj5exrAvRb25gsKgDcVYKitJjd845fvLpump",
+  "kind": "token",
+  "mint": "FECZEVf2fj5exrAvRb25gsKgDcVYKitJjd845fvLpump",
+  "meta": {
+    "address": "FECZEVf2fj5exrAvRb25gsKgDcVYKitJjd845fvLpump",
+    "name": "Singularity Accelerationism",
+    "symbol": "s/acc",
+    "imageUrl": "https://assets.geckoterminal.com/zh6f71t338db87ki4q655gwjorao"
+  },
+  "pools": [
+    {
+      "address": "6r37hH9FW5YPAyczfMysDPMoQbnfNBKttfryycgxeKm6",
+      "dex": "pump-fun",
+      "name": "s/acc / SPCX",
+      "reserveUsd": 2715.7968,
+      "baseTokenAddress": "FECZEVf2fj5exrAvRb25gsKgDcVYKitJjd845fvLpump",
+      "createdAt": "2026-12-03T23:01:09Z"
+    },
+    {
+      "address": "HBVHuNRo5hQ8TZmJBBqEpB1G2sAXqq94Tdor7t7c6SWS",
+      "dex": "meteora-damm-v2",
+      "name": "s/acc / SOL",
+      "reserveUsd": 1.95294446385285e-7,
+      "baseTokenAddress": "FECZEVf2fj5exrAvRb25gsKgDcVYKitJjd845fvLpump",
+      "createdAt": "2026-12-04T00:19:26Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

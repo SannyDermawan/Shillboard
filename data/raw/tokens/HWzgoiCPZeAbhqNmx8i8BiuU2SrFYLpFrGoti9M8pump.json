@@ -1,0 +1,38 @@
+{
+  "address": "HWzgoiCPZeAbhqNmx8i8BiuU2SrFYLpFrGoti9M8pump",
+  "kind": "token",
+  "mint": "HWzgoiCPZeAbhqNmx8i8BiuU2SrFYLpFrGoti9M8pump",
+  "meta": {
+    "address": "HWzgoiCPZeAbhqNmx8i8BiuU2SrFYLpFrGoti9M8pump",
+    "name": "Jobless Coin",
+    "symbol": "JOBLESS",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "B346RfyBgGaSS8Fa6mLkqboJkLAw22TzXQVo8L2wkX3d",
+      "dex": "pumpswap",
+      "name": "JOBLESS / SOL",
+      "reserveUsd": 1123.4357,
+      "baseTokenAddress": "HWzgoiCPZeAbhqNmx8i8BiuU2SrFYLpFrGoti9M8pump",
+      "createdAt": "2026-12-15T21:26:01Z"
+    },
+    {
+      "address": "E9yiPmK5MGwnkUPbbEHF6CQatv8bx3daTLMcocCxhMqk",
+      "dex": "meteora-dlmm-pro",
+      "name": "JOBLESS / SOL",
+      "reserveUsd": 0.2819,
+      "baseTokenAddress": "HWzgoiCPZeAbhqNmx8i8BiuU2SrFYLpFrGoti9M8pump",
+      "createdAt": "2026-12-15T21:46:43Z"
+    },
+    {
+      "address": "59vHFoiCsj1kb6WLr72WKNApLXSJkDN2SnPKzY2Eg5U9",
+      "dex": "pump-fun",
+      "name": "JOBLESS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HWzgoiCPZeAbhqNmx8i8BiuU2SrFYLpFrGoti9M8pump",
+      "createdAt": "2026-12-15T21:23:38Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

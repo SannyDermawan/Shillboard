@@ -1,0 +1,38 @@
+{
+  "address": "EapK388wnmfcKfvEc7kYdApRWj8bVEbASJJtXQS583LF",
+  "kind": "token",
+  "mint": "EapK388wnmfcKfvEc7kYdApRWj8bVEbASJJtXQS583LF",
+  "meta": {
+    "address": "EapK388wnmfcKfvEc7kYdApRWj8bVEbASJJtXQS583LF",
+    "name": "Sol Bro",
+    "symbol": "SOLBRO",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "7sr7L9mo2NpkGgpa3r9wGQDu7n6AMwCdpX7M9atiNcVG",
+      "dex": "meteora-damm-v2",
+      "name": "SOLBRO / SOL",
+      "reserveUsd": 0.0439,
+      "baseTokenAddress": "EapK388wnmfcKfvEc7kYdApRWj8bVEbASJJtXQS583LF",
+      "createdAt": "2026-11-29T20:48:40Z"
+    },
+    {
+      "address": "AXj9gAXpKNtaATFjFAfUSYst49LJGmBD25iad6dEQaRH",
+      "dex": "pumpswap",
+      "name": "SOLBRO / SOL",
+      "reserveUsd": 5.58602147765365e-7,
+      "baseTokenAddress": "EapK388wnmfcKfvEc7kYdApRWj8bVEbASJJtXQS583LF",
+      "createdAt": "2026-11-29T20:48:40Z"
+    },
+    {
+      "address": "8reiXwsfZQ7xT2AbynmZeSXmUxGFXwugCz1Yq47ZWHzj",
+      "dex": "meteora-dbc",
+      "name": "SOLBRO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EapK388wnmfcKfvEc7kYdApRWj8bVEbASJJtXQS583LF",
+      "createdAt": "2026-11-29T20:48:40Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

@@ -1,0 +1,30 @@
+{
+  "address": "8JYp1NkAfReWHjW3UGnGuGhib7ZAUpnMHoEZ1kkEpump",
+  "kind": "token",
+  "mint": "8JYp1NkAfReWHjW3UGnGuGhib7ZAUpnMHoEZ1kkEpump",
+  "meta": {
+    "address": "8JYp1NkAfReWHjW3UGnGuGhib7ZAUpnMHoEZ1kkEpump",
+    "name": "Gallery of Babel",
+    "symbol": "BABEL",
+    "imageUrl": "https://assets.geckoterminal.com/p479xt7bom2rowfsqttltw5400j9"
+  },
+  "pools": [
+    {
+      "address": "AhDSzswy12pedWxi3PRFPntdxUyuQGY5xAVvs7c6vjcY",
+      "dex": "pumpswap",
+      "name": "BABEL / SOL",
+      "reserveUsd": 1374.055,
+      "baseTokenAddress": "8JYp1NkAfReWHjW3UGnGuGhib7ZAUpnMHoEZ1kkEpump",
+      "createdAt": "2026-11-02T12:55:05Z"
+    },
+    {
+      "address": "2a4A47GKTeQcsPfPWb4FZsMDk9n5QqwtknrKxJSYQeka",
+      "dex": "pump-fun",
+      "name": "BABEL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8JYp1NkAfReWHjW3UGnGuGhib7ZAUpnMHoEZ1kkEpump",
+      "createdAt": "2026-11-02T12:12:01Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

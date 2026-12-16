@@ -1,0 +1,38 @@
+{
+  "address": "CZKNVJvRNzWMkHSLLtPRrXiCaxAZZjtKTKtork31qD56",
+  "kind": "token",
+  "mint": "CZKNVJvRNzWMkHSLLtPRrXiCaxAZZjtKTKtork31qD56",
+  "meta": {
+    "address": "CZKNVJvRNzWMkHSLLtPRrXiCaxAZZjtKTKtork31qD56",
+    "name": "NVDA Doge",
+    "symbol": "NVDGE",
+    "imageUrl": "https://assets.geckoterminal.com/si47wv1oqgwxo9rn5bmxr3f4r3xv"
+  },
+  "pools": [
+    {
+      "address": "GYALeZQgZtx81QGcG7zrTVSKVttBUX9KL14bSNAnjJa1",
+      "dex": "raydium",
+      "name": "NVDGE / NVDAx",
+      "reserveUsd": 2320.1433,
+      "baseTokenAddress": "CZKNVJvRNzWMkHSLLtPRrXiCaxAZZjtKTKtork31qD56",
+      "createdAt": "2026-12-02T20:45:48Z"
+    },
+    {
+      "address": "83aU79enLdWvX6NXtXTDJKMYEG8qE87E7v7b4sY94mti",
+      "dex": "meteora-damm-v2",
+      "name": "NVDGE / SOL",
+      "reserveUsd": 7.50566418255091e-7,
+      "baseTokenAddress": "CZKNVJvRNzWMkHSLLtPRrXiCaxAZZjtKTKtork31qD56",
+      "createdAt": "2026-12-02T20:52:46Z"
+    },
+    {
+      "address": "H8rboX1uTRiPefoUSNkqmdMDJnuYjGTpzvWcn98hshM4",
+      "dex": "stonkfun",
+      "name": "NVDGE / NVDAx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CZKNVJvRNzWMkHSLLtPRrXiCaxAZZjtKTKtork31qD56",
+      "createdAt": "2026-12-02T20:45:10Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

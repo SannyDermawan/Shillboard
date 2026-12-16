@@ -1,0 +1,38 @@
+{
+  "address": "8WDDSuayeNKR4muAs4ytZgwegWfF5t5hMBTk2Pasbonk",
+  "kind": "token",
+  "mint": "8WDDSuayeNKR4muAs4ytZgwegWfF5t5hMBTk2Pasbonk",
+  "meta": {
+    "address": "8WDDSuayeNKR4muAs4ytZgwegWfF5t5hMBTk2Pasbonk",
+    "name": "Lucky Dog Holding",
+    "symbol": "LUCKYDOG",
+    "imageUrl": "https://assets.geckoterminal.com/7n8o3st40yb8lu8be8hj7n7b5hb2"
+  },
+  "pools": [
+    {
+      "address": "G91ETYfrL8RUhVqFeMoNKyW67F8qK5DxvwyaEm9JjRWP",
+      "dex": "raydium",
+      "name": "LUCKYDOG / Bonk",
+      "reserveUsd": 2848.604,
+      "baseTokenAddress": "8WDDSuayeNKR4muAs4ytZgwegWfF5t5hMBTk2Pasbonk",
+      "createdAt": "2026-12-02T02:56:40Z"
+    },
+    {
+      "address": "8bm8sADUjwsVp5efC3FHC2TFuYND1evgkFGxARH2d3wK",
+      "dex": "meteora-dlmm-pro",
+      "name": "LUCKYDOG / SOL",
+      "reserveUsd": 3.8824,
+      "baseTokenAddress": "8WDDSuayeNKR4muAs4ytZgwegWfF5t5hMBTk2Pasbonk",
+      "createdAt": "2026-12-02T03:18:00Z"
+    },
+    {
+      "address": "Cfmrq1Vk96dTyBSa6BmGGUp29K93be32QMYCZNqnhcJJ",
+      "dex": "letsbonk-fun",
+      "name": "LUCKYDOG / Bonk",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8WDDSuayeNKR4muAs4ytZgwegWfF5t5hMBTk2Pasbonk",
+      "createdAt": "2026-12-02T02:36:53Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}

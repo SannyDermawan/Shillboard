@@ -1,0 +1,30 @@
+{
+  "address": "GEHj3yYtnnS2Fv3GSkjb3FEQzSZuehHqyEbKc45vpump",
+  "kind": "token",
+  "mint": "GEHj3yYtnnS2Fv3GSkjb3FEQzSZuehHqyEbKc45vpump",
+  "meta": {
+    "address": "GEHj3yYtnnS2Fv3GSkjb3FEQzSZuehHqyEbKc45vpump",
+    "name": "Project Kimchi Orangie",
+    "symbol": "KO",
+    "imageUrl": "https://assets.geckoterminal.com/i2i83ufjc3gsctmpntn30wuubi59"
+  },
+  "pools": [
+    {
+      "address": "G8kvWDoQ3Z7jLX9xbYrSHwBJLndAMpeezHBrSriBsfYm",
+      "dex": "pump-fun",
+      "name": "KO / SOL",
+      "reserveUsd": 7852.5916,
+      "baseTokenAddress": "GEHj3yYtnnS2Fv3GSkjb3FEQzSZuehHqyEbKc45vpump",
+      "createdAt": "2026-11-01T11:14:05Z"
+    },
+    {
+      "address": "ESBRLxu6YiU2XK71SEfcDQymi3EEMXzqZKQfMrKPiXv",
+      "dex": "pumpswap",
+      "name": "KO / SOL",
+      "reserveUsd": 1448.0008,
+      "baseTokenAddress": "GEHj3yYtnnS2Fv3GSkjb3FEQzSZuehHqyEbKc45vpump",
+      "createdAt": "2026-11-01T11:55:57Z"
+    }
+  ],
+  "checkedAt": 1797424269
+}
