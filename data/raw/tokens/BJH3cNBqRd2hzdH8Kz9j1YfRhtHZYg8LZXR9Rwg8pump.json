@@ -1,0 +1,30 @@
+{
+  "address": "BJH3cNBqRd2hzdH8Kz9j1YfRhtHZYg8LZXR9Rwg8pump",
+  "kind": "token",
+  "mint": "BJH3cNBqRd2hzdH8Kz9j1YfRhtHZYg8LZXR9Rwg8pump",
+  "meta": {
+    "address": "BJH3cNBqRd2hzdH8Kz9j1YfRhtHZYg8LZXR9Rwg8pump",
+    "name": "GOONCOIN",
+    "symbol": "GOON",
+    "imageUrl": "https://assets.geckoterminal.com/vjz2jpz9fna6ljtimdnctwcihsh2"
+  },
+  "pools": [
+    {
+      "address": "CwWyfbMFkCLTJTvYczyYfADDzesmSjeUdjixrr56dV4e",
+      "dex": "pumpswap",
+      "name": "GOON / SOL",
+      "reserveUsd": 1251.4048,
+      "baseTokenAddress": "BJH3cNBqRd2hzdH8Kz9j1YfRhtHZYg8LZXR9Rwg8pump",
+      "createdAt": "2026-11-26T16:01:01Z"
+    },
+    {
+      "address": "31gxKcTBZSzHiXwk7X2uezj3YgYsJir9M7sHjMsHjDwS",
+      "dex": "pump-fun",
+      "name": "GOON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BJH3cNBqRd2hzdH8Kz9j1YfRhtHZYg8LZXR9Rwg8pump",
+      "createdAt": "2026-11-26T15:54:59Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

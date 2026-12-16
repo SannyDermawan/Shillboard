@@ -1,0 +1,38 @@
+{
+  "address": "3c5xbyTvKU8DFrhDrckDNMXtcjbKqyiBQd3WNYNmpump",
+  "kind": "token",
+  "mint": "3c5xbyTvKU8DFrhDrckDNMXtcjbKqyiBQd3WNYNmpump",
+  "meta": {
+    "address": "3c5xbyTvKU8DFrhDrckDNMXtcjbKqyiBQd3WNYNmpump",
+    "name": "The Entertainer",
+    "symbol": "RASMR",
+    "imageUrl": "https://assets.geckoterminal.com/00il1p3n985pcblx028yve8qkwoy"
+  },
+  "pools": [
+    {
+      "address": "DzJxChaBthTzrnZMHcRz2oNph5tmoL9XsxDtbPAia42e",
+      "dex": "pumpswap",
+      "name": "RASMR / SOL",
+      "reserveUsd": 1496.5894,
+      "baseTokenAddress": "3c5xbyTvKU8DFrhDrckDNMXtcjbKqyiBQd3WNYNmpump",
+      "createdAt": "2026-11-26T02:39:21Z"
+    },
+    {
+      "address": "9Kx7SMNGnoHhZS6bUURbDDvJRtGLkC4yUY3myexdPdcj",
+      "dex": "meteora-damm-v2",
+      "name": "RASMR / SOL",
+      "reserveUsd": 5.68866417932672e-7,
+      "baseTokenAddress": "3c5xbyTvKU8DFrhDrckDNMXtcjbKqyiBQd3WNYNmpump",
+      "createdAt": "2026-11-26T00:39:18Z"
+    },
+    {
+      "address": "8vUjSCivfVgvTNmPmzHCTH7jAyQhoXikSnvga8wUGU2K",
+      "dex": "pump-fun",
+      "name": "RASMR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3c5xbyTvKU8DFrhDrckDNMXtcjbKqyiBQd3WNYNmpump",
+      "createdAt": "2026-11-26T00:36:30Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

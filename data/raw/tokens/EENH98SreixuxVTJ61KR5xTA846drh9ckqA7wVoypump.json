@@ -1,0 +1,30 @@
+{
+  "address": "EENH98SreixuxVTJ61KR5xTA846drh9ckqA7wVoypump",
+  "kind": "token",
+  "mint": "EENH98SreixuxVTJ61KR5xTA846drh9ckqA7wVoypump",
+  "meta": {
+    "address": "EENH98SreixuxVTJ61KR5xTA846drh9ckqA7wVoypump",
+    "name": "bitcoin inu",
+    "symbol": "BI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "7UR2UgS8PZmD4Hy6R9B2TD31bmoFDevei72XbzV4ao7W",
+      "dex": "pumpswap",
+      "name": "BI / SOL",
+      "reserveUsd": 1362.3332,
+      "baseTokenAddress": "EENH98SreixuxVTJ61KR5xTA846drh9ckqA7wVoypump",
+      "createdAt": "2026-11-26T00:14:21Z"
+    },
+    {
+      "address": "APQUooSr7abNX4WUGaGUiVtoCFsGV2XWartZWB1Jmsdp",
+      "dex": "pump-fun",
+      "name": "BI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EENH98SreixuxVTJ61KR5xTA846drh9ckqA7wVoypump",
+      "createdAt": "2026-11-26T00:12:34Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

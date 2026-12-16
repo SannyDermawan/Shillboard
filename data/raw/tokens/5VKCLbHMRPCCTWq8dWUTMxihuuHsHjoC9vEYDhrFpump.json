@@ -1,0 +1,38 @@
+{
+  "address": "5VKCLbHMRPCCTWq8dWUTMxihuuHsHjoC9vEYDhrFpump",
+  "kind": "token",
+  "mint": "5VKCLbHMRPCCTWq8dWUTMxihuuHsHjoC9vEYDhrFpump",
+  "meta": {
+    "address": "5VKCLbHMRPCCTWq8dWUTMxihuuHsHjoC9vEYDhrFpump",
+    "name": "EXEN",
+    "symbol": "EXEN",
+    "imageUrl": "https://assets.geckoterminal.com/7diw45srk8zbb4gwru1bqjk2a438"
+  },
+  "pools": [
+    {
+      "address": "DSE77dnhUQvEJtSXjzXZ912yXRA7f7SL7M4CZE5vdSQt",
+      "dex": "pumpswap",
+      "name": "EXEN / SOL",
+      "reserveUsd": 1490.5967,
+      "baseTokenAddress": "5VKCLbHMRPCCTWq8dWUTMxihuuHsHjoC9vEYDhrFpump",
+      "createdAt": "2026-11-27T06:35:00Z"
+    },
+    {
+      "address": "CiLim7zWUyoFHCCSyDaqXJPMSqgpqdG7xKqrDTFQH5my",
+      "dex": "pump-fun",
+      "name": "EXEN / EXEN",
+      "reserveUsd": 40.0888,
+      "baseTokenAddress": "BEsPtdCfaxzcd5tMBPHX11kz73r5bN1xqesdLFjGpump",
+      "createdAt": "2026-11-27T06:35:57Z"
+    },
+    {
+      "address": "Ben9rBPYXyhSn5sxYQuxJXV8jdN7qYdZUcqZgV46kKJ8",
+      "dex": "pump-fun",
+      "name": "EXEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5VKCLbHMRPCCTWq8dWUTMxihuuHsHjoC9vEYDhrFpump",
+      "createdAt": "2026-11-27T06:28:18Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

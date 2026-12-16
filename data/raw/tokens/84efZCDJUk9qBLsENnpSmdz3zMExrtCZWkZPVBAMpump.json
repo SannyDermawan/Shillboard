@@ -1,0 +1,38 @@
+{
+  "address": "84efZCDJUk9qBLsENnpSmdz3zMExrtCZWkZPVBAMpump",
+  "kind": "token",
+  "mint": "84efZCDJUk9qBLsENnpSmdz3zMExrtCZWkZPVBAMpump",
+  "meta": {
+    "address": "84efZCDJUk9qBLsENnpSmdz3zMExrtCZWkZPVBAMpump",
+    "name": "Compucoin",
+    "symbol": "COMPUCOIN",
+    "imageUrl": "https://assets.geckoterminal.com/du3zmz9d0fv83km4h7e04msi99yf"
+  },
+  "pools": [
+    {
+      "address": "7DmUbPCV91vZzN5jok6eGB4Kgra9yCUX64FLNFCZ7CCN",
+      "dex": "pumpswap",
+      "name": "COMPUCOIN / SOL",
+      "reserveUsd": 1223.8677,
+      "baseTokenAddress": "84efZCDJUk9qBLsENnpSmdz3zMExrtCZWkZPVBAMpump",
+      "createdAt": "2026-11-26T14:49:07Z"
+    },
+    {
+      "address": "627Son4fTfMkx4JSFeEcyuJBiSGEPUQommELfVjsAGoY",
+      "dex": "pump-fun",
+      "name": "NAKAMOTO / COMPUCOIN",
+      "reserveUsd": 336.265,
+      "baseTokenAddress": "2cMTEyuGF7p1tHT6bBytaVa3VxXLRgqEH6CdhkgCpump",
+      "createdAt": "2026-11-26T14:50:41Z"
+    },
+    {
+      "address": "HsQ79KxszLsb4WVMAFXpyB3Eyw5XAUvKhiasDbm5HEQg",
+      "dex": "pump-fun",
+      "name": "COMPUCOIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "84efZCDJUk9qBLsENnpSmdz3zMExrtCZWkZPVBAMpump",
+      "createdAt": "2026-11-26T14:39:11Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

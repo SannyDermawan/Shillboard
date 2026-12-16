@@ -1,0 +1,30 @@
+{
+  "address": "LF5UNAU5icNiPCnYMBCGjV61oxusj6q3aJ21d5Zpump",
+  "kind": "token",
+  "mint": "LF5UNAU5icNiPCnYMBCGjV61oxusj6q3aJ21d5Zpump",
+  "meta": {
+    "address": "LF5UNAU5icNiPCnYMBCGjV61oxusj6q3aJ21d5Zpump",
+    "name": "Effective Altruists",
+    "symbol": "e/alt",
+    "imageUrl": "https://assets.geckoterminal.com/x4s3mo27mlo2dzd5jul285h8vegq"
+  },
+  "pools": [
+    {
+      "address": "DNPnYPZy3VYNX8gWokQrASj7Km6o19z5xKcbri3Dg5sQ",
+      "dex": "pumpswap",
+      "name": "e/alt / SOL",
+      "reserveUsd": 1431.9977,
+      "baseTokenAddress": "LF5UNAU5icNiPCnYMBCGjV61oxusj6q3aJ21d5Zpump",
+      "createdAt": "2026-12-16T18:47:00Z"
+    },
+    {
+      "address": "9BAHcopRGb7uZgrQ3Hzv2TRRKxQNCtf8eDeCTBiSzTEN",
+      "dex": "pump-fun",
+      "name": "e/alt / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "LF5UNAU5icNiPCnYMBCGjV61oxusj6q3aJ21d5Zpump",
+      "createdAt": "2026-12-16T18:12:33Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

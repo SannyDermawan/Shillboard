@@ -1,0 +1,30 @@
+{
+  "address": "73jPFwiPxxp2vdiR9ziHaWShQ82w59S1gbgaNue6pump",
+  "kind": "token",
+  "mint": "73jPFwiPxxp2vdiR9ziHaWShQ82w59S1gbgaNue6pump",
+  "meta": {
+    "address": "73jPFwiPxxp2vdiR9ziHaWShQ82w59S1gbgaNue6pump",
+    "name": "The CashCat",
+    "symbol": "Nala",
+    "imageUrl": "https://assets.geckoterminal.com/kqell8245cn02nwoa02pt5gw5tya"
+  },
+  "pools": [
+    {
+      "address": "Aeb2xapKZjUN7NeKsMeAAnmi6wL5wBhLhfssw1dVCUJr",
+      "dex": "pumpswap",
+      "name": "Nala / SOL",
+      "reserveUsd": 1203.4302,
+      "baseTokenAddress": "73jPFwiPxxp2vdiR9ziHaWShQ82w59S1gbgaNue6pump",
+      "createdAt": "2026-11-27T22:40:44Z"
+    },
+    {
+      "address": "GypLHgr5ukH5DPvC7K6PsJeq8tCo2Vy4j3wYUqrAc1XK",
+      "dex": "pump-fun",
+      "name": "Nala / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "73jPFwiPxxp2vdiR9ziHaWShQ82w59S1gbgaNue6pump",
+      "createdAt": "2026-11-27T22:38:26Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

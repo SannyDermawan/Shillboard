@@ -1,0 +1,54 @@
+{
+  "address": "HnzCXaL7eyPbTsZ9GyfmaLwy1fweK5HPhizEVwcEpump",
+  "kind": "token",
+  "mint": "HnzCXaL7eyPbTsZ9GyfmaLwy1fweK5HPhizEVwcEpump",
+  "meta": {
+    "address": "HnzCXaL7eyPbTsZ9GyfmaLwy1fweK5HPhizEVwcEpump",
+    "name": "Karen Language Model",
+    "symbol": "KLM",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "DZsHGfVmVU9CE7ZusgtYiUzXE8nswvrFggVXUyPFA3Hf",
+      "dex": "pumpswap",
+      "name": "KLM / SOL",
+      "reserveUsd": 1211.9319,
+      "baseTokenAddress": "HnzCXaL7eyPbTsZ9GyfmaLwy1fweK5HPhizEVwcEpump",
+      "createdAt": "2026-11-28T20:39:03Z"
+    },
+    {
+      "address": "BREArdaRSz4Ht8oucpNyZKbRFnk79bWJ8G2P5hcuXyXH",
+      "dex": "meteora",
+      "name": "KLM / SOL",
+      "reserveUsd": 96.0914,
+      "baseTokenAddress": "HnzCXaL7eyPbTsZ9GyfmaLwy1fweK5HPhizEVwcEpump",
+      "createdAt": "2026-11-28T20:43:56Z"
+    },
+    {
+      "address": "68GDYMDcoRkRSBgTr1DFckLi7VwJnxGCoYYyZga19jPj",
+      "dex": "meteora-damm-v2",
+      "name": "KLM / SOL",
+      "reserveUsd": 2.80966080110611e-7,
+      "baseTokenAddress": "HnzCXaL7eyPbTsZ9GyfmaLwy1fweK5HPhizEVwcEpump",
+      "createdAt": "2026-11-28T20:42:48Z"
+    },
+    {
+      "address": "4GrTabq79WNYJaRatsJk3iHn9EfW1DnW9u6YFKLcQUtx",
+      "dex": "pump-fun",
+      "name": "KLM / KLM",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HxR2UqgiM6nXwsFJunLgvbVLne7nEQcvPLzxtspTpump",
+      "createdAt": "2026-11-28T20:39:24Z"
+    },
+    {
+      "address": "9XmjXEU3pscvCej5GDV3mKGQxdEp12jgZPAyTmJyNABx",
+      "dex": "pump-fun",
+      "name": "KLM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HnzCXaL7eyPbTsZ9GyfmaLwy1fweK5HPhizEVwcEpump",
+      "createdAt": "2026-11-28T20:37:05Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

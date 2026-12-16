@@ -1,0 +1,30 @@
+{
+  "address": "4Df4YDXEYeCtEnMN6AM8sjKgoYmrgEgScPEnBeYvpump",
+  "kind": "token",
+  "mint": "4Df4YDXEYeCtEnMN6AM8sjKgoYmrgEgScPEnBeYvpump",
+  "meta": {
+    "address": "4Df4YDXEYeCtEnMN6AM8sjKgoYmrgEgScPEnBeYvpump",
+    "name": "Ricecoin",
+    "symbol": "RICE",
+    "imageUrl": "https://assets.geckoterminal.com/sn61esvji3d98tsxfq8wsy6it0lo"
+  },
+  "pools": [
+    {
+      "address": "BRueMogroaVhP8EPxfBDrLmAjCJKe31ch66tqmFJTYCZ",
+      "dex": "pumpswap",
+      "name": "RICE / SOL",
+      "reserveUsd": 1354.6699,
+      "baseTokenAddress": "4Df4YDXEYeCtEnMN6AM8sjKgoYmrgEgScPEnBeYvpump",
+      "createdAt": "2026-11-27T04:40:19Z"
+    },
+    {
+      "address": "62FzzDW14tX3EcuuHzSmABonroDkJqnSjrvQXsoYEGKY",
+      "dex": "pump-fun",
+      "name": "RICE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4Df4YDXEYeCtEnMN6AM8sjKgoYmrgEgScPEnBeYvpump",
+      "createdAt": "2026-11-27T04:17:59Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

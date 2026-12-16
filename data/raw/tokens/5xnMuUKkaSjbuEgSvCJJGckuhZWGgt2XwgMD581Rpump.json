@@ -1,0 +1,30 @@
+{
+  "address": "5xnMuUKkaSjbuEgSvCJJGckuhZWGgt2XwgMD581Rpump",
+  "kind": "token",
+  "mint": "5xnMuUKkaSjbuEgSvCJJGckuhZWGgt2XwgMD581Rpump",
+  "meta": {
+    "address": "5xnMuUKkaSjbuEgSvCJJGckuhZWGgt2XwgMD581Rpump",
+    "name": "Big Titty Coin",
+    "symbol": "BTC",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "3n6fdZC7p8SYuVWas2KLDVzKBU5fMcn78SXJhTbrh1En",
+      "dex": "pumpswap",
+      "name": "BTC / SOL",
+      "reserveUsd": 1179.708,
+      "baseTokenAddress": "5xnMuUKkaSjbuEgSvCJJGckuhZWGgt2XwgMD581Rpump",
+      "createdAt": "2026-11-29T19:20:50Z"
+    },
+    {
+      "address": "P5HMuriPPejaHRYjyrw2p7ZySHL4fSngHqwdXQy4n2X",
+      "dex": "pump-fun",
+      "name": "BTC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5xnMuUKkaSjbuEgSvCJJGckuhZWGgt2XwgMD581Rpump",
+      "createdAt": "2026-11-29T19:18:53Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

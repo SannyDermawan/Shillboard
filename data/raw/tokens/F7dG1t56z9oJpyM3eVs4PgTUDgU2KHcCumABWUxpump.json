@@ -1,0 +1,30 @@
+{
+  "address": "F7dG1t56z9oJpyM3eVs4PgTUDgU2KHcCumABWUxpump",
+  "kind": "token",
+  "mint": "F7dG1t56z9oJpyM3eVs4PgTUDgU2KHcCumABWUxpump",
+  "meta": {
+    "address": "F7dG1t56z9oJpyM3eVs4PgTUDgU2KHcCumABWUxpump",
+    "name": "Sundance",
+    "symbol": "SUNDANCE",
+    "imageUrl": "https://assets.geckoterminal.com/37tmxz0b3w4wl4emdfbj3chkwwuq"
+  },
+  "pools": [
+    {
+      "address": "vuKDhqrVuPbRzHb2pjEJPJT1omDCuES7tY4QqJXK7qJ",
+      "dex": "pumpswap",
+      "name": "SUNDANCE / SOL",
+      "reserveUsd": 1299.4518,
+      "baseTokenAddress": "F7dG1t56z9oJpyM3eVs4PgTUDgU2KHcCumABWUxpump",
+      "createdAt": "2026-11-26T19:45:32Z"
+    },
+    {
+      "address": "9DGTX2MHPykPU91k5jJgcuFgTtQAk2j5XHhC28iRxGuC",
+      "dex": "pump-fun",
+      "name": "SUNDANCE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F7dG1t56z9oJpyM3eVs4PgTUDgU2KHcCumABWUxpump",
+      "createdAt": "2026-11-26T19:08:21Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

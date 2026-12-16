@@ -1,0 +1,38 @@
+{
+  "address": "HnYB3JTf5WsK1MFwXpTeLjbQ7dNCCLQqt1jPbAcRpump",
+  "kind": "token",
+  "mint": "HnYB3JTf5WsK1MFwXpTeLjbQ7dNCCLQqt1jPbAcRpump",
+  "meta": {
+    "address": "HnYB3JTf5WsK1MFwXpTeLjbQ7dNCCLQqt1jPbAcRpump",
+    "name": "Anonymous Cat",
+    "symbol": "zCAT",
+    "imageUrl": "https://assets.geckoterminal.com/0478ai8v5rz913jxbm3mnqz9qw3j"
+  },
+  "pools": [
+    {
+      "address": "5aYVpARbtwNjsURX23vfMfLrnnw43EZSbHZPcMy8Tjtx",
+      "dex": "pumpswap",
+      "name": "zCAT / SOL",
+      "reserveUsd": 1509.4799,
+      "baseTokenAddress": "HnYB3JTf5WsK1MFwXpTeLjbQ7dNCCLQqt1jPbAcRpump",
+      "createdAt": "2026-11-28T16:51:06Z"
+    },
+    {
+      "address": "9QWtytH5hTtaoy9b63XPc92SrgzWZ5FdCPbGMxxxu1d7",
+      "dex": "meteora-damm-v2",
+      "name": "zCAT / SOL",
+      "reserveUsd": 8.47744709921286e-7,
+      "baseTokenAddress": "HnYB3JTf5WsK1MFwXpTeLjbQ7dNCCLQqt1jPbAcRpump",
+      "createdAt": "2026-11-28T16:54:04Z"
+    },
+    {
+      "address": "AVL2Aauyaq2Xasa9kV213wzV6Bx8bcZWLNVmf1w1kdYY",
+      "dex": "pump-fun",
+      "name": "zCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HnYB3JTf5WsK1MFwXpTeLjbQ7dNCCLQqt1jPbAcRpump",
+      "createdAt": "2026-11-28T16:48:29Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

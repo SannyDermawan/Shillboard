@@ -1,0 +1,30 @@
+{
+  "address": "HJ45Mi2MQGiEvtciaTceAEoaEEeopYcM9vtH529pump",
+  "kind": "token",
+  "mint": "HJ45Mi2MQGiEvtciaTceAEoaEEeopYcM9vtH529pump",
+  "meta": {
+    "address": "HJ45Mi2MQGiEvtciaTceAEoaEEeopYcM9vtH529pump",
+    "name": "Spanish or Duomsday",
+    "symbol": "DUOMSDAY",
+    "imageUrl": "https://assets.geckoterminal.com/756oephvs9gtziuwt8r2vjx66ivg"
+  },
+  "pools": [
+    {
+      "address": "2yCJcPkWq7oTCZ5eDRCnshaDXXQ64jxxndeAf53MxVFu",
+      "dex": "pumpswap",
+      "name": "DUOMSDAY / SOL",
+      "reserveUsd": 7623.104,
+      "baseTokenAddress": "HJ45Mi2MQGiEvtciaTceAEoaEEeopYcM9vtH529pump",
+      "createdAt": "2026-12-16T15:03:38Z"
+    },
+    {
+      "address": "DNipKeb3HrtV21G3iyAnbLMJ6SVqN8UgfBLy4kBg6kjf",
+      "dex": "pump-fun",
+      "name": "DUOMSDAY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HJ45Mi2MQGiEvtciaTceAEoaEEeopYcM9vtH529pump",
+      "createdAt": "2026-12-16T14:54:02Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

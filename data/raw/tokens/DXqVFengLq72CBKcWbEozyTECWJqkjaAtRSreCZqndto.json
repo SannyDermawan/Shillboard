@@ -1,0 +1,38 @@
+{
+  "address": "DXqVFengLq72CBKcWbEozyTECWJqkjaAtRSreCZqndto",
+  "kind": "token",
+  "mint": "DXqVFengLq72CBKcWbEozyTECWJqkjaAtRSreCZqndto",
+  "meta": {
+    "address": "DXqVFengLq72CBKcWbEozyTECWJqkjaAtRSreCZqndto",
+    "name": "Nemu",
+    "symbol": "NEMU",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "HtxfJdSRfdaEN374rhXKU89MNHNV7A3QDFDwTPcSSqpi",
+      "dex": "pumpswap",
+      "name": "NEMU / SOL",
+      "reserveUsd": 0.0759779342752156,
+      "baseTokenAddress": "DXqVFengLq72CBKcWbEozyTECWJqkjaAtRSreCZqndto",
+      "createdAt": "2026-11-29T12:28:06Z"
+    },
+    {
+      "address": "2Ve8SpLPTXq7ihtjY3MxtV9tSbE2j1e4rjfWrvaS5wdX",
+      "dex": "meteora-damm-v2",
+      "name": "NEMU / SOL",
+      "reserveUsd": 0.0073,
+      "baseTokenAddress": "DXqVFengLq72CBKcWbEozyTECWJqkjaAtRSreCZqndto",
+      "createdAt": "2026-11-29T12:28:06Z"
+    },
+    {
+      "address": "HqmgPTJ6wpNtgTXMunAtwN3JE9SL3cmtkE9j9ESa7Dk3",
+      "dex": "meteora-dbc",
+      "name": "NEMU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DXqVFengLq72CBKcWbEozyTECWJqkjaAtRSreCZqndto",
+      "createdAt": "2026-11-29T12:28:06Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,30 @@
+{
+  "address": "FE7zN2fJJppwrU71mQfuXmjgKmcGfVuCpMYrhwAhpump",
+  "kind": "token",
+  "mint": "FE7zN2fJJppwrU71mQfuXmjgKmcGfVuCpMYrhwAhpump",
+  "meta": {
+    "address": "FE7zN2fJJppwrU71mQfuXmjgKmcGfVuCpMYrhwAhpump",
+    "name": "The Turkey",
+    "symbol": "TURKEY",
+    "imageUrl": "https://assets.geckoterminal.com/zr037mhaxumo87cjzkutorxem5l8"
+  },
+  "pools": [
+    {
+      "address": "9qW5EtmzZ3QHk6fFahxmJb3xFKXp9xk7APBAS2vLUeLh",
+      "dex": "pumpswap",
+      "name": "TURKEY / SOL",
+      "reserveUsd": 1206.0008,
+      "baseTokenAddress": "FE7zN2fJJppwrU71mQfuXmjgKmcGfVuCpMYrhwAhpump",
+      "createdAt": "2026-11-25T22:51:48Z"
+    },
+    {
+      "address": "FX34r58TXM8hpWT771ecaWDBuNiTP5rBhUiwVKqgZpt6",
+      "dex": "pump-fun",
+      "name": "TURKEY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FE7zN2fJJppwrU71mQfuXmjgKmcGfVuCpMYrhwAhpump",
+      "createdAt": "2026-11-25T22:14:12Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

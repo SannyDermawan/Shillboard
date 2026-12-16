@@ -1,0 +1,30 @@
+{
+  "address": "FubTLBcy3LZJro14qVvXW7v8mEyug4MedaPdLrNTpump",
+  "kind": "token",
+  "mint": "FubTLBcy3LZJro14qVvXW7v8mEyug4MedaPdLrNTpump",
+  "meta": {
+    "address": "FubTLBcy3LZJro14qVvXW7v8mEyug4MedaPdLrNTpump",
+    "name": "Grindr Mascot",
+    "symbol": "RASMR",
+    "imageUrl": "https://assets.geckoterminal.com/kdb4aq2gv6dtbgpxuqxmjy4tirrj"
+  },
+  "pools": [
+    {
+      "address": "2nYZnF3TU1tWnUBAVtmAUZQHXiinCjMMD7H5bJZN7Bop",
+      "dex": "meteora-damm-v2",
+      "name": "RASMR / SOL",
+      "reserveUsd": 6.39629455926015e-7,
+      "baseTokenAddress": "FubTLBcy3LZJro14qVvXW7v8mEyug4MedaPdLrNTpump",
+      "createdAt": "2026-11-26T01:27:54Z"
+    },
+    {
+      "address": "ELsPwks6u1QhCiYG5KAdJJnYmFKERMWgkLvh7iPrzUvW",
+      "dex": "pump-fun",
+      "name": "RASMR / GRND",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FubTLBcy3LZJro14qVvXW7v8mEyug4MedaPdLrNTpump",
+      "createdAt": "2026-11-26T00:24:39Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

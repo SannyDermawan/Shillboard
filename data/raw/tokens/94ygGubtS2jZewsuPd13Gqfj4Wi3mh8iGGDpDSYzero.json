@@ -1,0 +1,46 @@
+{
+  "address": "94ygGubtS2jZewsuPd13Gqfj4Wi3mh8iGGDpDSYzero",
+  "kind": "token",
+  "mint": "94ygGubtS2jZewsuPd13Gqfj4Wi3mh8iGGDpDSYzero",
+  "meta": {
+    "address": "94ygGubtS2jZewsuPd13Gqfj4Wi3mh8iGGDpDSYzero",
+    "name": "Z3RO Terminal",
+    "symbol": "Z3RO",
+    "imageUrl": "https://assets.geckoterminal.com/kdhjtqqkokh4d5tgduv907i016yn"
+  },
+  "pools": [
+    {
+      "address": "8TMykJCMEzLfKmMkTSwqwJm9wcBaUfooAuvMMsmg5ERJ",
+      "dex": "pumpswap",
+      "name": "Z3RO / SOL",
+      "reserveUsd": 2140.2979,
+      "baseTokenAddress": "94ygGubtS2jZewsuPd13Gqfj4Wi3mh8iGGDpDSYzero",
+      "createdAt": "2026-11-25T14:39:14Z"
+    },
+    {
+      "address": "A3JNeKpiuHkRLoZPrGGFKAv6z4pkMrM65vY39xDTnd5J",
+      "dex": "meteora",
+      "name": "Z3RO / SOL",
+      "reserveUsd": 291.0927,
+      "baseTokenAddress": "94ygGubtS2jZewsuPd13Gqfj4Wi3mh8iGGDpDSYzero",
+      "createdAt": "2026-11-25T14:55:29Z"
+    },
+    {
+      "address": "5NcChh6Qetcb1kLmMPqCiatoCBW7U6xzhMwhtfRBz24W",
+      "dex": "pump-fun",
+      "name": "ZTDOG / Z3RO",
+      "reserveUsd": 104.9598,
+      "baseTokenAddress": "BL66ixFidBsu3Q2H6BHCCdiyEGFXLrydRgV4kEPQpump",
+      "createdAt": "2026-11-25T14:54:49Z"
+    },
+    {
+      "address": "2EF6qx5a2mRytRV2kpcMPv2bfbSjp5fTkXSRnNX8MHxt",
+      "dex": "pump-fun",
+      "name": "Z3RO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "94ygGubtS2jZewsuPd13Gqfj4Wi3mh8iGGDpDSYzero",
+      "createdAt": "2026-11-24T18:15:31Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

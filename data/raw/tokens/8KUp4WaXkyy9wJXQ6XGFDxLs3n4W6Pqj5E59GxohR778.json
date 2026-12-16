@@ -1,0 +1,38 @@
+{
+  "address": "8KUp4WaXkyy9wJXQ6XGFDxLs3n4W6Pqj5E59GxohR778",
+  "kind": "token",
+  "mint": "8KUp4WaXkyy9wJXQ6XGFDxLs3n4W6Pqj5E59GxohR778",
+  "meta": {
+    "address": "8KUp4WaXkyy9wJXQ6XGFDxLs3n4W6Pqj5E59GxohR778",
+    "name": "Fantasy Index 6900",
+    "symbol": "FIX6900",
+    "imageUrl": "https://assets.geckoterminal.com/7gqn7jqkx1y018xw14gexddw0m33"
+  },
+  "pools": [
+    {
+      "address": "6TEmfekru8wdMaMYmiqtckkENixbDugu4R7oTc9yUFwh",
+      "dex": "pumpswap",
+      "name": "FIX6900 / SOL",
+      "reserveUsd": 0.0460889912311765,
+      "baseTokenAddress": "8KUp4WaXkyy9wJXQ6XGFDxLs3n4W6Pqj5E59GxohR778",
+      "createdAt": "2026-11-28T23:55:50Z"
+    },
+    {
+      "address": "5k7NFiMM5kuZtzWZ15zLKbUp2joBaem1iq8JG7juXDcX",
+      "dex": "meteora-damm-v2",
+      "name": "FIX6900 / SOL",
+      "reserveUsd": 0.0361,
+      "baseTokenAddress": "8KUp4WaXkyy9wJXQ6XGFDxLs3n4W6Pqj5E59GxohR778",
+      "createdAt": "2026-11-28T23:55:38Z"
+    },
+    {
+      "address": "6qPD2X2EpbgjeBua3X7bN2BLEEQHAeeqZmWHwaqEFUW9",
+      "dex": "meteora-dbc",
+      "name": "FIX6900 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8KUp4WaXkyy9wJXQ6XGFDxLs3n4W6Pqj5E59GxohR778",
+      "createdAt": "2026-11-28T23:55:38Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

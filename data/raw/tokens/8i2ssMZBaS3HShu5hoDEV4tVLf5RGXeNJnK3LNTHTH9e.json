@@ -1,0 +1,38 @@
+{
+  "address": "8i2ssMZBaS3HShu5hoDEV4tVLf5RGXeNJnK3LNTHTH9e",
+  "kind": "token",
+  "mint": "8i2ssMZBaS3HShu5hoDEV4tVLf5RGXeNJnK3LNTHTH9e",
+  "meta": {
+    "address": "8i2ssMZBaS3HShu5hoDEV4tVLf5RGXeNJnK3LNTHTH9e",
+    "name": "Commodities",
+    "symbol": "COMM",
+    "imageUrl": "https://assets.geckoterminal.com/7m1a6ifv6p91p6l8ghu2enky4ajh"
+  },
+  "pools": [
+    {
+      "address": "D68Dez4Zyi5agvSiTfgEX6jsBpkMVScTSp63ULUixJ5y",
+      "dex": "raydium",
+      "name": "COMM / SOL",
+      "reserveUsd": 2391.1852,
+      "baseTokenAddress": "8i2ssMZBaS3HShu5hoDEV4tVLf5RGXeNJnK3LNTHTH9e",
+      "createdAt": "2026-11-28T08:28:30Z"
+    },
+    {
+      "address": "GjBWpghpTZesFLbF8bn2NnLRbiKgVw5NzouhRuyxgqQ",
+      "dex": "meteora-damm-v2",
+      "name": "COMM / SOL",
+      "reserveUsd": 0.00000656725898441327,
+      "baseTokenAddress": "8i2ssMZBaS3HShu5hoDEV4tVLf5RGXeNJnK3LNTHTH9e",
+      "createdAt": "2026-11-28T09:09:18Z"
+    },
+    {
+      "address": "Dcw3oQjVaAdjo4CPFjBgft1qick3WP55CGdP6nfT33Jg",
+      "dex": "raydium-launchlab",
+      "name": "COMM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8i2ssMZBaS3HShu5hoDEV4tVLf5RGXeNJnK3LNTHTH9e",
+      "createdAt": "2026-11-28T08:02:34Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

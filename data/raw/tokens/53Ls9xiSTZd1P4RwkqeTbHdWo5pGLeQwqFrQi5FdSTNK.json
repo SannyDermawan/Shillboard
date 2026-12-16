@@ -1,0 +1,38 @@
+{
+  "address": "53Ls9xiSTZd1P4RwkqeTbHdWo5pGLeQwqFrQi5FdSTNK",
+  "kind": "token",
+  "mint": "53Ls9xiSTZd1P4RwkqeTbHdWo5pGLeQwqFrQi5FdSTNK",
+  "meta": {
+    "address": "53Ls9xiSTZd1P4RwkqeTbHdWo5pGLeQwqFrQi5FdSTNK",
+    "name": "Shielded Cat",
+    "symbol": "🛡️",
+    "imageUrl": "https://assets.geckoterminal.com/0ipxam0lf0eglkwudm2n4mchl28a"
+  },
+  "pools": [
+    {
+      "address": "6Kvf3ytZmCdPNsR99AtCgCGW3Gi2fiQViRUCP7imMkki",
+      "dex": "raydium",
+      "name": "QUANTUM / 🛡️",
+      "reserveUsd": 2799.8185,
+      "baseTokenAddress": "QNTMzcEgmsTDz4wT7WPqRunJur6qWXUg4xDE2HWgC9M",
+      "createdAt": "2026-12-16T20:24:33Z"
+    },
+    {
+      "address": "67aVB1vU1j38PPfhHP4xBP6gc6cAZz9sSCoQL5QtR6P6",
+      "dex": "meteora-damm-v2",
+      "name": "🛡️ / SOL",
+      "reserveUsd": 0.7106,
+      "baseTokenAddress": "53Ls9xiSTZd1P4RwkqeTbHdWo5pGLeQwqFrQi5FdSTNK",
+      "createdAt": "2026-12-16T20:14:34Z"
+    },
+    {
+      "address": "128q7S4tzeNb9hve4WgL2EDYqu2qiv1pU1kVkC5LVEd6",
+      "dex": "raydium-launchlab",
+      "name": "🛡️ / QUANTUM",
+      "reserveUsd": 0,
+      "baseTokenAddress": "53Ls9xiSTZd1P4RwkqeTbHdWo5pGLeQwqFrQi5FdSTNK",
+      "createdAt": "2026-12-16T20:14:00Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

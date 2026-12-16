@@ -1,0 +1,38 @@
+{
+  "address": "9CjchS3xVLseMF3tJHFfxogEbM9BfG8hhne2hjD6rhCZ",
+  "kind": "token",
+  "mint": "9CjchS3xVLseMF3tJHFfxogEbM9BfG8hhne2hjD6rhCZ",
+  "meta": {
+    "address": "9CjchS3xVLseMF3tJHFfxogEbM9BfG8hhne2hjD6rhCZ",
+    "name": "just a binance hat",
+    "symbol": "HAT",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "HdhEzGC2ffvHh7SRCt5MuWRVorvPydANtUGAxj4MFo95",
+      "dex": "meteora-damm-v2",
+      "name": "HAT / SOL",
+      "reserveUsd": 0.0734,
+      "baseTokenAddress": "9CjchS3xVLseMF3tJHFfxogEbM9BfG8hhne2hjD6rhCZ",
+      "createdAt": "2026-11-29T09:33:26Z"
+    },
+    {
+      "address": "HAEeXtokC4cHVgURAkxfnkLrfgZpzgFDMhTax4QFxm5y",
+      "dex": "pumpswap",
+      "name": "HAT / SOL",
+      "reserveUsd": 0.0073,
+      "baseTokenAddress": "9CjchS3xVLseMF3tJHFfxogEbM9BfG8hhne2hjD6rhCZ",
+      "createdAt": "2026-11-29T09:33:26Z"
+    },
+    {
+      "address": "CC3uykFMhwuLLBHZfeXQfzsN6Rxe1HJRGrbNHj17JyFS",
+      "dex": "meteora-dbc",
+      "name": "HAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9CjchS3xVLseMF3tJHFfxogEbM9BfG8hhne2hjD6rhCZ",
+      "createdAt": "2026-11-29T09:33:26Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

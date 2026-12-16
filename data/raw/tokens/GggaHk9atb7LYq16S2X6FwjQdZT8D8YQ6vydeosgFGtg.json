@@ -1,0 +1,38 @@
+{
+  "address": "GggaHk9atb7LYq16S2X6FwjQdZT8D8YQ6vydeosgFGtg",
+  "kind": "token",
+  "mint": "GggaHk9atb7LYq16S2X6FwjQdZT8D8YQ6vydeosgFGtg",
+  "meta": {
+    "address": "GggaHk9atb7LYq16S2X6FwjQdZT8D8YQ6vydeosgFGtg",
+    "name": "Crime Inu",
+    "symbol": "CI",
+    "imageUrl": "https://assets.geckoterminal.com/ztr75m0nz60y89mp7hdlv62y9vfy"
+  },
+  "pools": [
+    {
+      "address": "CYv5vfuQZBzF2XNAbpsNAAMpEPcZhFTxQNDPrkDbP1iH",
+      "dex": "pumpswap",
+      "name": "CI / SOL",
+      "reserveUsd": 1202.6101,
+      "baseTokenAddress": "GggaHk9atb7LYq16S2X6FwjQdZT8D8YQ6vydeosgFGtg",
+      "createdAt": "2026-11-28T08:28:13Z"
+    },
+    {
+      "address": "27TARMoaeHZB3ozyqRRpAFMdpAYY4akWhtLkHn4VwmTk",
+      "dex": "pump-fun",
+      "name": "SC / CI",
+      "reserveUsd": 405.725,
+      "baseTokenAddress": "BaKnLCnTboysNHXnWzvQZEEp8DvfmTW4eKcaeBmgpump",
+      "createdAt": "2026-11-28T08:38:07Z"
+    },
+    {
+      "address": "8arMiT8qbd4RmacxUVYMQBsFQCww4tz1qBuNDs3H1H14",
+      "dex": "pump-fun",
+      "name": "CI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GggaHk9atb7LYq16S2X6FwjQdZT8D8YQ6vydeosgFGtg",
+      "createdAt": "2026-11-28T07:49:06Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,30 @@
+{
+  "address": "45sVa4QGxQSjPUi4KcFETNTPY9UXFnMLGAZ3Tqwhpump",
+  "kind": "token",
+  "mint": "45sVa4QGxQSjPUi4KcFETNTPY9UXFnMLGAZ3Tqwhpump",
+  "meta": {
+    "address": "45sVa4QGxQSjPUi4KcFETNTPY9UXFnMLGAZ3Tqwhpump",
+    "name": "ASMLcompany",
+    "symbol": "ASML",
+    "imageUrl": "https://assets.geckoterminal.com/fzjeq9dpy317el91epscrfz3fcox"
+  },
+  "pools": [
+    {
+      "address": "8gR2YfN64NbC7GATuTR4ZXkzyWjzTBfcgmpwvLEPr6ea",
+      "dex": "pumpswap",
+      "name": "ASML / SOL",
+      "reserveUsd": 1076.6958,
+      "baseTokenAddress": "45sVa4QGxQSjPUi4KcFETNTPY9UXFnMLGAZ3Tqwhpump",
+      "createdAt": "2026-12-16T12:52:32Z"
+    },
+    {
+      "address": "825JaQzvU7RPTNAxDQDwV7Jia69okGBuuaUpp27jMuyj",
+      "dex": "pump-fun",
+      "name": "ASML / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "45sVa4QGxQSjPUi4KcFETNTPY9UXFnMLGAZ3Tqwhpump",
+      "createdAt": "2026-12-16T07:18:54Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

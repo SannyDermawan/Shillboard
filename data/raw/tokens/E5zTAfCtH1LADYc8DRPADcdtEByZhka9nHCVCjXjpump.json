@@ -1,0 +1,38 @@
+{
+  "address": "E5zTAfCtH1LADYc8DRPADcdtEByZhka9nHCVCjXjpump",
+  "kind": "token",
+  "mint": "E5zTAfCtH1LADYc8DRPADcdtEByZhka9nHCVCjXjpump",
+  "meta": {
+    "address": "E5zTAfCtH1LADYc8DRPADcdtEByZhka9nHCVCjXjpump",
+    "name": "Loot",
+    "symbol": "LOOT",
+    "imageUrl": "https://assets.geckoterminal.com/icgj92zlmpome21r6aliaw4ptzh2"
+  },
+  "pools": [
+    {
+      "address": "Ee8NkJZ5n5YMby2r1rD4ARmKXpnct4LKVPQBwzzjVE9X",
+      "dex": "pumpswap",
+      "name": "LOOT / SOL",
+      "reserveUsd": 14155.091,
+      "baseTokenAddress": "E5zTAfCtH1LADYc8DRPADcdtEByZhka9nHCVCjXjpump",
+      "createdAt": "2026-12-16T19:35:12Z"
+    },
+    {
+      "address": "5XDSdU2ksDtQGhpqUnHP7DqSYwumqgjnrJECX4bR4fj3",
+      "dex": "meteora-dlmm-pro",
+      "name": "LOOT / SOL",
+      "reserveUsd": 6.4479,
+      "baseTokenAddress": "E5zTAfCtH1LADYc8DRPADcdtEByZhka9nHCVCjXjpump",
+      "createdAt": "2026-12-16T20:23:48Z"
+    },
+    {
+      "address": "4CJxmvbTLuJ4pKHQZYDHAn5Ht2CK3qUJdfF7b46KivQF",
+      "dex": "pump-fun",
+      "name": "LOOT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E5zTAfCtH1LADYc8DRPADcdtEByZhka9nHCVCjXjpump",
+      "createdAt": "2026-12-16T19:16:52Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

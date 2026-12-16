@@ -1,0 +1,30 @@
+{
+  "address": "5ku8vp7KXxAfCDiucGGanQeTuaQCCAdEDD5cQfbaUD4i",
+  "kind": "token",
+  "mint": "5ku8vp7KXxAfCDiucGGanQeTuaQCCAdEDD5cQfbaUD4i",
+  "meta": {
+    "address": "5ku8vp7KXxAfCDiucGGanQeTuaQCCAdEDD5cQfbaUD4i",
+    "name": "Samaya AI",
+    "symbol": "SMYA",
+    "imageUrl": "https://assets.geckoterminal.com/indciddixg4zdwmexsnulo9swqd6"
+  },
+  "pools": [
+    {
+      "address": "ACK1FnEqZXwmuUXmNHnKc9sHJCr3X6zHJM9UBtqVTi5p",
+      "dex": "pumpswap",
+      "name": "SMYA / SOL",
+      "reserveUsd": 1533.3361,
+      "baseTokenAddress": "5ku8vp7KXxAfCDiucGGanQeTuaQCCAdEDD5cQfbaUD4i",
+      "createdAt": "2026-11-29T19:05:08Z"
+    },
+    {
+      "address": "D6kLVrxyyT8Tw25NTWRg4Gd25C4EhwXYPwHBJYQ1h46D",
+      "dex": "pump-fun",
+      "name": "SMYA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5ku8vp7KXxAfCDiucGGanQeTuaQCCAdEDD5cQfbaUD4i",
+      "createdAt": "2026-11-29T16:02:52Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

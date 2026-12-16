@@ -1,0 +1,38 @@
+{
+  "address": "yPe7gBSiGXh5cvY73pnFM2VpAbVYwhW8FpXKwvipump",
+  "kind": "token",
+  "mint": "yPe7gBSiGXh5cvY73pnFM2VpAbVYwhW8FpXKwvipump",
+  "meta": {
+    "address": "yPe7gBSiGXh5cvY73pnFM2VpAbVYwhW8FpXKwvipump",
+    "name": "Magic Internet Money",
+    "symbol": "MIM",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "BbFT2ZvBYsbNexbeoFMSbiCnWi2Jj9Uivvr71L87rYkQ",
+      "dex": "pumpswap",
+      "name": "MIM / SOL",
+      "reserveUsd": 1369.8411,
+      "baseTokenAddress": "yPe7gBSiGXh5cvY73pnFM2VpAbVYwhW8FpXKwvipump",
+      "createdAt": "2026-11-26T18:20:34Z"
+    },
+    {
+      "address": "AoZm9Pdeo9eEGH6R2TRNhCdaHGUbKB74vEWHjcnwk8eu",
+      "dex": "meteora-damm-v2",
+      "name": "MIM / SOL",
+      "reserveUsd": 2.13978236938873e-7,
+      "baseTokenAddress": "yPe7gBSiGXh5cvY73pnFM2VpAbVYwhW8FpXKwvipump",
+      "createdAt": "2026-11-26T18:23:49Z"
+    },
+    {
+      "address": "8Wf1GyuPF843dcPr4pqvV2jCm6NVf4Csc1WB9oehXbMu",
+      "dex": "pump-fun",
+      "name": "MIM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "yPe7gBSiGXh5cvY73pnFM2VpAbVYwhW8FpXKwvipump",
+      "createdAt": "2026-11-26T18:18:03Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

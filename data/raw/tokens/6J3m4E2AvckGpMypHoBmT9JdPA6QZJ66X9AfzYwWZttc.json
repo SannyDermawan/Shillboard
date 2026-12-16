@@ -1,0 +1,54 @@
+{
+  "address": "6J3m4E2AvckGpMypHoBmT9JdPA6QZJ66X9AfzYwWZttc",
+  "kind": "token",
+  "mint": "6J3m4E2AvckGpMypHoBmT9JdPA6QZJ66X9AfzYwWZttc",
+  "meta": {
+    "address": "6J3m4E2AvckGpMypHoBmT9JdPA6QZJ66X9AfzYwWZttc",
+    "name": "1 grain of rice",
+    "symbol": "rice",
+    "imageUrl": "https://assets.geckoterminal.com/riz7j870eey8iprbs4s26bowxid9"
+  },
+  "pools": [
+    {
+      "address": "DApZA6CWaTLdUS4DtHDx6hRkWFwDXXTi7V6JHukCFE19",
+      "dex": "raydium",
+      "name": "rice / SOL",
+      "reserveUsd": 2970.6966,
+      "baseTokenAddress": "6J3m4E2AvckGpMypHoBmT9JdPA6QZJ66X9AfzYwWZttc",
+      "createdAt": "2026-11-27T17:11:53Z"
+    },
+    {
+      "address": "F2JtnsdLgdPtSYxbCK6bFrPnMSUBGbNwMxGT7M2dc4a6",
+      "dex": "meteora",
+      "name": "rice / SOL",
+      "reserveUsd": 118.3627,
+      "baseTokenAddress": "6J3m4E2AvckGpMypHoBmT9JdPA6QZJ66X9AfzYwWZttc",
+      "createdAt": "2026-11-27T17:35:20Z"
+    },
+    {
+      "address": "BaRNZ9TE6rMxxeMSzhZM3fNDQBEDNJ9dBYuTq3K1ez2f",
+      "dex": "meteora-damm-v2",
+      "name": "rice / SOL",
+      "reserveUsd": 0.00000446889150104599,
+      "baseTokenAddress": "6J3m4E2AvckGpMypHoBmT9JdPA6QZJ66X9AfzYwWZttc",
+      "createdAt": "2026-11-27T17:33:41Z"
+    },
+    {
+      "address": "5xSaPUztxkgpAxYnv8HwuQ5gVnbsEugyeuFKNuYHTswB",
+      "dex": "meteora-damm-v2",
+      "name": "rice / SOL",
+      "reserveUsd": 0.00000362520358195761,
+      "baseTokenAddress": "6J3m4E2AvckGpMypHoBmT9JdPA6QZJ66X9AfzYwWZttc",
+      "createdAt": "2026-11-27T20:36:30Z"
+    },
+    {
+      "address": "6qSEvEwARFcRNMruwx2y4mmizjigQfhkWJ2fG2d2crZd",
+      "dex": "raydium-launchlab",
+      "name": "rice / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6J3m4E2AvckGpMypHoBmT9JdPA6QZJ66X9AfzYwWZttc",
+      "createdAt": "2026-11-27T16:46:58Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

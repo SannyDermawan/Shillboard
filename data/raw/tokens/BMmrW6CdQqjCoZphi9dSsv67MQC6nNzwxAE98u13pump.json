@@ -1,0 +1,30 @@
+{
+  "address": "BMmrW6CdQqjCoZphi9dSsv67MQC6nNzwxAE98u13pump",
+  "kind": "token",
+  "mint": "BMmrW6CdQqjCoZphi9dSsv67MQC6nNzwxAE98u13pump",
+  "meta": {
+    "address": "BMmrW6CdQqjCoZphi9dSsv67MQC6nNzwxAE98u13pump",
+    "name": "Rodrigo Cat",
+    "symbol": "Rodrigo",
+    "imageUrl": "https://assets.geckoterminal.com/rhklqcd7env6j3pk9v0pk06e9764"
+  },
+  "pools": [
+    {
+      "address": "4vnJoC1v4dt3LxJfSuP2BThXhwTBwtHrYT7McHB6pfiY",
+      "dex": "pumpswap",
+      "name": "Rodrigo / SOL",
+      "reserveUsd": 1256.2375,
+      "baseTokenAddress": "BMmrW6CdQqjCoZphi9dSsv67MQC6nNzwxAE98u13pump",
+      "createdAt": "2026-11-27T00:56:01Z"
+    },
+    {
+      "address": "DKrRk9rFdpojaNLY12uimWYV1K82ijbiLFFQ1oKLgaBH",
+      "dex": "pump-fun",
+      "name": "Rodrigo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BMmrW6CdQqjCoZphi9dSsv67MQC6nNzwxAE98u13pump",
+      "createdAt": "2026-11-27T00:54:58Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

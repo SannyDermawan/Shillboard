@@ -1,0 +1,30 @@
+{
+  "address": "3iBZtZZHftmrHKzHYXKHcmU7goePYsGZNVrD9FTEpump",
+  "kind": "token",
+  "mint": "3iBZtZZHftmrHKzHYXKHcmU7goePYsGZNVrD9FTEpump",
+  "meta": {
+    "address": "3iBZtZZHftmrHKzHYXKHcmU7goePYsGZNVrD9FTEpump",
+    "name": "inufrastruc",
+    "symbol": "INUFRASTRUC",
+    "imageUrl": "https://assets.geckoterminal.com/dvgkxcu58wtexy16609hpsfnv5b0"
+  },
+  "pools": [
+    {
+      "address": "4goP6dsdMLQ867GAq2xmPYVFbzX7MGKA8iFZY94w1Twb",
+      "dex": "pumpswap",
+      "name": "INUFRASTRUC / SOL",
+      "reserveUsd": 1444.0927,
+      "baseTokenAddress": "3iBZtZZHftmrHKzHYXKHcmU7goePYsGZNVrD9FTEpump",
+      "createdAt": "2026-11-25T15:32:50Z"
+    },
+    {
+      "address": "GibH5dThi2iAZJJeDAAxut1JCpHzUskkns26aJj26swC",
+      "dex": "pump-fun",
+      "name": "INUFRASTRUC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3iBZtZZHftmrHKzHYXKHcmU7goePYsGZNVrD9FTEpump",
+      "createdAt": "2026-11-25T15:31:36Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,30 @@
+{
+  "address": "2L7j2Zu15RSQW8vg63XzUPHtcit2dA1v17UTzZzapump",
+  "kind": "token",
+  "mint": "2L7j2Zu15RSQW8vg63XzUPHtcit2dA1v17UTzZzapump",
+  "meta": {
+    "address": "2L7j2Zu15RSQW8vg63XzUPHtcit2dA1v17UTzZzapump",
+    "name": "They will call us lucky",
+    "symbol": "LUCKY",
+    "imageUrl": "https://assets.geckoterminal.com/r7qj9wqbpjkgb930hi614a2yo7vb"
+  },
+  "pools": [
+    {
+      "address": "8DdzTaRYhVRPU3BCaTRFn9vejFFzQ8UUqqPcRN2aq2DM",
+      "dex": "pumpswap",
+      "name": "LUCKY / SOL",
+      "reserveUsd": 5761.177,
+      "baseTokenAddress": "2L7j2Zu15RSQW8vg63XzUPHtcit2dA1v17UTzZzapump",
+      "createdAt": "2026-02-09T21:34:33Z"
+    },
+    {
+      "address": "Ex2hhhS6miN31sNQMiA9yKgzGExTHUuxBAQJeycKZiE1",
+      "dex": "pump-fun",
+      "name": "LUCKY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2L7j2Zu15RSQW8vg63XzUPHtcit2dA1v17UTzZzapump",
+      "createdAt": "2026-01-24T02:02:57Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

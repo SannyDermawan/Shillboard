@@ -1,0 +1,30 @@
+{
+  "address": "9rpPQ3SoRHT9rGMz5C46BhWYVeco46RDMune2oavpump",
+  "kind": "token",
+  "mint": "9rpPQ3SoRHT9rGMz5C46BhWYVeco46RDMune2oavpump",
+  "meta": {
+    "address": "9rpPQ3SoRHT9rGMz5C46BhWYVeco46RDMune2oavpump",
+    "name": "Ani",
+    "symbol": "Ani",
+    "imageUrl": "https://assets.geckoterminal.com/hcwpxuz1o42qq2s7t8oxkred1fjy"
+  },
+  "pools": [
+    {
+      "address": "85aqPC43CgqaX99ksT2LdhcNMNY5eZRE3xySWXAhAPgk",
+      "dex": "pumpswap",
+      "name": "Ani / SOL",
+      "reserveUsd": 1197.0686,
+      "baseTokenAddress": "9rpPQ3SoRHT9rGMz5C46BhWYVeco46RDMune2oavpump",
+      "createdAt": "2026-11-29T16:04:13Z"
+    },
+    {
+      "address": "4kan3N2JFya8YR41smkgiBHFXjAmDv6NbiAUPzsnJYHj",
+      "dex": "pump-fun",
+      "name": "Ani / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9rpPQ3SoRHT9rGMz5C46BhWYVeco46RDMune2oavpump",
+      "createdAt": "2026-11-29T15:48:06Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

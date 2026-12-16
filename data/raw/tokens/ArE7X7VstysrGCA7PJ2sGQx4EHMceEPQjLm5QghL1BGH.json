@@ -1,0 +1,38 @@
+{
+  "address": "ArE7X7VstysrGCA7PJ2sGQx4EHMceEPQjLm5QghL1BGH",
+  "kind": "token",
+  "mint": "ArE7X7VstysrGCA7PJ2sGQx4EHMceEPQjLm5QghL1BGH",
+  "meta": {
+    "address": "ArE7X7VstysrGCA7PJ2sGQx4EHMceEPQjLm5QghL1BGH",
+    "name": "JaoJiu",
+    "symbol": "JaoJiu",
+    "imageUrl": "https://assets.geckoterminal.com/t7c80v6hj8jxcxxybad8v9nnvv31"
+  },
+  "pools": [
+    {
+      "address": "74qmXaiUQ2VNBfaEH1QoszmSUEUtgzTgdvFgxmKEJiMw",
+      "dex": "meteora-damm-v2",
+      "name": "JaoJiu / SOL",
+      "reserveUsd": 0.0585,
+      "baseTokenAddress": "ArE7X7VstysrGCA7PJ2sGQx4EHMceEPQjLm5QghL1BGH",
+      "createdAt": "2026-11-25T11:16:44Z"
+    },
+    {
+      "address": "58KKqcaZustbNQX7YjhutShya3TP3xnK1M51qB9Mge7",
+      "dex": "pumpswap",
+      "name": "JaoJiu / SOL",
+      "reserveUsd": 0.0365,
+      "baseTokenAddress": "ArE7X7VstysrGCA7PJ2sGQx4EHMceEPQjLm5QghL1BGH",
+      "createdAt": "2026-11-25T11:17:01Z"
+    },
+    {
+      "address": "692bdoaYT6qXxw9kCDUXikdZbsF31w1uvGZagWRS4Cve",
+      "dex": "meteora-dbc",
+      "name": "JaoJiu / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ArE7X7VstysrGCA7PJ2sGQx4EHMceEPQjLm5QghL1BGH",
+      "createdAt": "2026-11-25T11:16:44Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

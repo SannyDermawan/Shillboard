@@ -1,0 +1,38 @@
+{
+  "address": "4GfXczTSrkhZHEX5gkaQtTaWcLMWSxyWu3TERPqsbbyS",
+  "kind": "token",
+  "mint": "4GfXczTSrkhZHEX5gkaQtTaWcLMWSxyWu3TERPqsbbyS",
+  "meta": {
+    "address": "4GfXczTSrkhZHEX5gkaQtTaWcLMWSxyWu3TERPqsbbyS",
+    "name": "LambDogCoin",
+    "symbol": "LAMBDOG",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "b65fzoUhA4JJXwkAFpyD1QmzqGHeJYoQH8iShhAAEhP",
+      "dex": "pumpswap",
+      "name": "LAMBDOG / SOL",
+      "reserveUsd": 0.0462904771043571,
+      "baseTokenAddress": "4GfXczTSrkhZHEX5gkaQtTaWcLMWSxyWu3TERPqsbbyS",
+      "createdAt": "2026-11-29T08:14:03Z"
+    },
+    {
+      "address": "GqZ3B8dGMQT25uqwdeHPrRCQaSUHh95ZmhADvUQmANur",
+      "dex": "meteora-damm-v2",
+      "name": "LAMBDOG / SOL",
+      "reserveUsd": 0.0365,
+      "baseTokenAddress": "4GfXczTSrkhZHEX5gkaQtTaWcLMWSxyWu3TERPqsbbyS",
+      "createdAt": "2026-11-29T08:14:03Z"
+    },
+    {
+      "address": "9peP95HPXmd3VNzCm4tWbEsib91dg1iSWd6yiuZ4Naex",
+      "dex": "meteora-dbc",
+      "name": "LAMBDOG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4GfXczTSrkhZHEX5gkaQtTaWcLMWSxyWu3TERPqsbbyS",
+      "createdAt": "2026-11-29T08:14:03Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

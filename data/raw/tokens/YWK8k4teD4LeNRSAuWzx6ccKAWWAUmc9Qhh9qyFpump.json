@@ -1,0 +1,30 @@
+{
+  "address": "YWK8k4teD4LeNRSAuWzx6ccKAWWAUmc9Qhh9qyFpump",
+  "kind": "token",
+  "mint": "YWK8k4teD4LeNRSAuWzx6ccKAWWAUmc9Qhh9qyFpump",
+  "meta": {
+    "address": "YWK8k4teD4LeNRSAuWzx6ccKAWWAUmc9Qhh9qyFpump",
+    "name": "h3lix",
+    "symbol": "H3LIX",
+    "imageUrl": "https://assets.geckoterminal.com/wn4hfppeudperoomzr8zpsqx0oc5"
+  },
+  "pools": [
+    {
+      "address": "4kVNXG6ZFxtcJ8TCgAibGEEaspkmbVRSrTkpi7ch8uqN",
+      "dex": "pumpswap",
+      "name": "H3LIX / SOL",
+      "reserveUsd": 1206.0279,
+      "baseTokenAddress": "YWK8k4teD4LeNRSAuWzx6ccKAWWAUmc9Qhh9qyFpump",
+      "createdAt": "2026-11-26T19:38:59Z"
+    },
+    {
+      "address": "Enke1i9p4y1crHRGWHwxB2oNH84ASjYvyiSeXFkpsfVb",
+      "dex": "pump-fun",
+      "name": "H3LIX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "YWK8k4teD4LeNRSAuWzx6ccKAWWAUmc9Qhh9qyFpump",
+      "createdAt": "2026-11-26T19:24:17Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

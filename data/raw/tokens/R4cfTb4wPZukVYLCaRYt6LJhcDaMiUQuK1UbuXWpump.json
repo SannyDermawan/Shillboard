@@ -1,0 +1,30 @@
+{
+  "address": "R4cfTb4wPZukVYLCaRYt6LJhcDaMiUQuK1UbuXWpump",
+  "kind": "token",
+  "mint": "R4cfTb4wPZukVYLCaRYt6LJhcDaMiUQuK1UbuXWpump",
+  "meta": {
+    "address": "R4cfTb4wPZukVYLCaRYt6LJhcDaMiUQuK1UbuXWpump",
+    "name": "deg",
+    "symbol": "deg",
+    "imageUrl": "https://assets.geckoterminal.com/1cmnbd84juibskq2vk8p83g2h2qs"
+  },
+  "pools": [
+    {
+      "address": "AGvQvNQWXQ4LEkKVNeTxu1ngegd8UngRuucnJ4c58tF9",
+      "dex": "pumpswap",
+      "name": "deg / SOL",
+      "reserveUsd": 8630.6621,
+      "baseTokenAddress": "R4cfTb4wPZukVYLCaRYt6LJhcDaMiUQuK1UbuXWpump",
+      "createdAt": "2026-12-16T19:08:35Z"
+    },
+    {
+      "address": "BMr8MaUPxSNBJdu7jBdanY6xNFg7Sx9ZNVSGMzn838yy",
+      "dex": "pump-fun",
+      "name": "deg / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "R4cfTb4wPZukVYLCaRYt6LJhcDaMiUQuK1UbuXWpump",
+      "createdAt": "2026-12-16T18:47:16Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

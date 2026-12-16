@@ -1,0 +1,30 @@
+{
+  "address": "FaKHdzemCU2wr5fP6hAvsHsUxqTu9rXBSD13Lc4spump",
+  "kind": "token",
+  "mint": "FaKHdzemCU2wr5fP6hAvsHsUxqTu9rXBSD13Lc4spump",
+  "meta": {
+    "address": "FaKHdzemCU2wr5fP6hAvsHsUxqTu9rXBSD13Lc4spump",
+    "name": "Dojocoin",
+    "symbol": "Dojo",
+    "imageUrl": "https://assets.geckoterminal.com/l0e61e0e2zb54yb54vae6sv7boxr"
+  },
+  "pools": [
+    {
+      "address": "1mgtyrPY5Xv7B4UuphFJqRmLvEE41PiQVDGT6RoQj2N",
+      "dex": "pumpswap",
+      "name": "Dojo / SOL",
+      "reserveUsd": 1446.9707,
+      "baseTokenAddress": "FaKHdzemCU2wr5fP6hAvsHsUxqTu9rXBSD13Lc4spump",
+      "createdAt": "2026-11-28T19:35:19Z"
+    },
+    {
+      "address": "4VQtYvEEdxDfmdnc2a7fPEc66WsxUqK2ErRpRaAtrdFf",
+      "dex": "pump-fun",
+      "name": "Dojo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FaKHdzemCU2wr5fP6hAvsHsUxqTu9rXBSD13Lc4spump",
+      "createdAt": "2026-11-28T19:34:56Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

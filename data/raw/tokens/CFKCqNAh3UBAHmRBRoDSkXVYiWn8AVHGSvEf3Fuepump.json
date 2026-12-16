@@ -1,0 +1,30 @@
+{
+  "address": "CFKCqNAh3UBAHmRBRoDSkXVYiWn8AVHGSvEf3Fuepump",
+  "kind": "token",
+  "mint": "CFKCqNAh3UBAHmRBRoDSkXVYiWn8AVHGSvEf3Fuepump",
+  "meta": {
+    "address": "CFKCqNAh3UBAHmRBRoDSkXVYiWn8AVHGSvEf3Fuepump",
+    "name": "The Greedy Cat",
+    "symbol": "HAKIMI",
+    "imageUrl": "https://assets.geckoterminal.com/87p92u1cyxhw6gvhfjllgz6q8et8"
+  },
+  "pools": [
+    {
+      "address": "GoGECkepCNrZgvmJbJEwzbXcBYfwKRrzqxqynrXbLWBM",
+      "dex": "pumpswap",
+      "name": "HAKIMI / SOL",
+      "reserveUsd": 2493.8579,
+      "baseTokenAddress": "CFKCqNAh3UBAHmRBRoDSkXVYiWn8AVHGSvEf3Fuepump",
+      "createdAt": "2026-11-29T09:12:35Z"
+    },
+    {
+      "address": "CW9icW8zj64Kc4G3fLvB8oDMKXmBmDPGgafRZ8C3bgfm",
+      "dex": "pump-fun",
+      "name": "HAKIMI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CFKCqNAh3UBAHmRBRoDSkXVYiWn8AVHGSvEf3Fuepump",
+      "createdAt": "2026-11-29T09:09:36Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

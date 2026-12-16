@@ -1,0 +1,30 @@
+{
+  "address": "9KAumc9STacAtzAGRYmxqNPXKJgqZty1YuBZ7u7QaVrV",
+  "kind": "token",
+  "mint": "9KAumc9STacAtzAGRYmxqNPXKJgqZty1YuBZ7u7QaVrV",
+  "meta": {
+    "address": "9KAumc9STacAtzAGRYmxqNPXKJgqZty1YuBZ7u7QaVrV",
+    "name": "Anthropic | Official Team",
+    "symbol": "Anthropic",
+    "imageUrl": "https://assets.geckoterminal.com/s1io98bl0rwhy3xplud8fiaqxn6p"
+  },
+  "pools": [
+    {
+      "address": "5ZkKwkKy5bp4AW3DHhuUdKxtVEc6oWX4oRNezgqSerym",
+      "dex": "pumpswap",
+      "name": "Anthropic / SOL",
+      "reserveUsd": 1067.0119,
+      "baseTokenAddress": "9KAumc9STacAtzAGRYmxqNPXKJgqZty1YuBZ7u7QaVrV",
+      "createdAt": "2026-12-16T15:37:31Z"
+    },
+    {
+      "address": "8VoUfSFBjEtieS4reuaqLfXcniLcvVc3Hba5V8Y6chMZ",
+      "dex": "pump-fun",
+      "name": "Anthropic / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9KAumc9STacAtzAGRYmxqNPXKJgqZty1YuBZ7u7QaVrV",
+      "createdAt": "2026-12-16T15:34:28Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,30 @@
+{
+  "address": "Ckx9KwPxeajJujfLuzmwGicHuQL8nwfELBKUQr4Npump",
+  "kind": "token",
+  "mint": "Ckx9KwPxeajJujfLuzmwGicHuQL8nwfELBKUQr4Npump",
+  "meta": {
+    "address": "Ckx9KwPxeajJujfLuzmwGicHuQL8nwfELBKUQr4Npump",
+    "name": "Sloppy Joe",
+    "symbol": "Joe",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "Am4jLQpqvSxSP8GzkeeMBAEGoorCnfijr1czdD9b8jA4",
+      "dex": "pumpswap",
+      "name": "Joe / SOL",
+      "reserveUsd": 1121.174,
+      "baseTokenAddress": "Ckx9KwPxeajJujfLuzmwGicHuQL8nwfELBKUQr4Npump",
+      "createdAt": "2026-11-28T00:22:55Z"
+    },
+    {
+      "address": "8cERYxuJKNqtDe2USmXUWjJFHgHWcKLbhJ2VXH1Tp854",
+      "dex": "pump-fun",
+      "name": "Joe / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Ckx9KwPxeajJujfLuzmwGicHuQL8nwfELBKUQr4Npump",
+      "createdAt": "2026-11-28T00:21:03Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

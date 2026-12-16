@@ -1,0 +1,30 @@
+{
+  "address": "B4nbyiK11LioXpcs7htExSZb1ZmPnNe8ieC4hpvmpump",
+  "kind": "token",
+  "mint": "B4nbyiK11LioXpcs7htExSZb1ZmPnNe8ieC4hpvmpump",
+  "meta": {
+    "address": "B4nbyiK11LioXpcs7htExSZb1ZmPnNe8ieC4hpvmpump",
+    "name": "Ask The Hound",
+    "symbol": "ATH",
+    "imageUrl": "https://assets.geckoterminal.com/8ksmc4wy736f0fvc8m6mulgbbyhh"
+  },
+  "pools": [
+    {
+      "address": "8RZLMcwt3YJpQkjxxMyhFn8vAAQ9czHmQvrH6NnwsHRv",
+      "dex": "pumpswap",
+      "name": "ATH / SOL",
+      "reserveUsd": 1426.3042,
+      "baseTokenAddress": "B4nbyiK11LioXpcs7htExSZb1ZmPnNe8ieC4hpvmpump",
+      "createdAt": "2026-11-26T07:33:43Z"
+    },
+    {
+      "address": "Hdabm4xNerj4MoYxGYLGJXZS6sEXb3BfARvgo257YCcN",
+      "dex": "pump-fun",
+      "name": "ATH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B4nbyiK11LioXpcs7htExSZb1ZmPnNe8ieC4hpvmpump",
+      "createdAt": "2026-11-26T07:08:52Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

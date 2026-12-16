@@ -1,0 +1,38 @@
+{
+  "address": "Cp9EqyELFZbbanJb1nf8PSWqx8DH3zfgMMxPkzKGL1SQ",
+  "kind": "token",
+  "mint": "Cp9EqyELFZbbanJb1nf8PSWqx8DH3zfgMMxPkzKGL1SQ",
+  "meta": {
+    "address": "Cp9EqyELFZbbanJb1nf8PSWqx8DH3zfgMMxPkzKGL1SQ",
+    "name": "羊来",
+    "symbol": "羊来",
+    "imageUrl": "https://assets.geckoterminal.com/9d0sx6enk4q68at1ecm323mubw5w"
+  },
+  "pools": [
+    {
+      "address": "3rDAxDMKH3UNTxLAg81SxYUYUZsFcZJn8LkVEijTS1Me",
+      "dex": "meteora-damm-v2",
+      "name": "羊来 / SOL",
+      "reserveUsd": 0.0882,
+      "baseTokenAddress": "Cp9EqyELFZbbanJb1nf8PSWqx8DH3zfgMMxPkzKGL1SQ",
+      "createdAt": "2026-11-29T12:27:56Z"
+    },
+    {
+      "address": "4qbw4zT3yHRHQHRgykC1SnnyPMDy3tJpyUfiWRnDMKFS",
+      "dex": "pumpswap",
+      "name": "羊来 / SOL",
+      "reserveUsd": 0.000379929475080817,
+      "baseTokenAddress": "Cp9EqyELFZbbanJb1nf8PSWqx8DH3zfgMMxPkzKGL1SQ",
+      "createdAt": "2026-11-29T12:28:07Z"
+    },
+    {
+      "address": "ANtLZAmxDiFEC61oxoxjEqTZem2fT1DByDA3z3sg9j8X",
+      "dex": "meteora-dbc",
+      "name": "羊来 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Cp9EqyELFZbbanJb1nf8PSWqx8DH3zfgMMxPkzKGL1SQ",
+      "createdAt": "2026-11-29T12:27:56Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

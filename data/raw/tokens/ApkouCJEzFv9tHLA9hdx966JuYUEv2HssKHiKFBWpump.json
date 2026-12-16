@@ -1,0 +1,38 @@
+{
+  "address": "ApkouCJEzFv9tHLA9hdx966JuYUEv2HssKHiKFBWpump",
+  "kind": "token",
+  "mint": "ApkouCJEzFv9tHLA9hdx966JuYUEv2HssKHiKFBWpump",
+  "meta": {
+    "address": "ApkouCJEzFv9tHLA9hdx966JuYUEv2HssKHiKFBWpump",
+    "name": "JPYC-chan",
+    "symbol": "JPYC-chan",
+    "imageUrl": "https://assets.geckoterminal.com/2zk7kkzfehevaq715327mbchxfya"
+  },
+  "pools": [
+    {
+      "address": "4dLCMQMzymC9637jyJriWuiazTQscLzUFbd9T2sNygzH",
+      "dex": "pumpswap",
+      "name": "JPYC-chan / SOL",
+      "reserveUsd": 1458.2732,
+      "baseTokenAddress": "ApkouCJEzFv9tHLA9hdx966JuYUEv2HssKHiKFBWpump",
+      "createdAt": "2026-11-25T17:26:27Z"
+    },
+    {
+      "address": "ConQUMBKABirreeE3ovsHdemosvSVVfxXKii8LAr9Vho",
+      "dex": "pump-fun",
+      "name": "AMRC-chan / JPYC-chan",
+      "reserveUsd": 297.024,
+      "baseTokenAddress": "5oXme2jQiCrtNB4HZ1cuawfYQYbUiTMHE4w2EFjypump",
+      "createdAt": "2026-11-25T17:30:37Z"
+    },
+    {
+      "address": "6ngBH3p2zcNyoVobF4EtwC2ejTmRZNi6iT8poj8XvrBT",
+      "dex": "pump-fun",
+      "name": "JPYC-chan / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ApkouCJEzFv9tHLA9hdx966JuYUEv2HssKHiKFBWpump",
+      "createdAt": "2026-11-25T17:23:06Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,30 @@
+{
+  "address": "918ZAWmgRaTxCyrWp1oGgtFrfbxzEaz1sE1toGHgpump",
+  "kind": "token",
+  "mint": "918ZAWmgRaTxCyrWp1oGgtFrfbxzEaz1sE1toGHgpump",
+  "meta": {
+    "address": "918ZAWmgRaTxCyrWp1oGgtFrfbxzEaz1sE1toGHgpump",
+    "name": "Apollocoin",
+    "symbol": "Apollo",
+    "imageUrl": "https://assets.geckoterminal.com/i2pyf8fjschsdjr6w0foonmpe48o"
+  },
+  "pools": [
+    {
+      "address": "2xRmNXTJcWwF5WRvVdKKCxVFsd9VvbnJAdch7o5CjRcS",
+      "dex": "pumpswap",
+      "name": "Apollo / SOL",
+      "reserveUsd": 1229.8164,
+      "baseTokenAddress": "918ZAWmgRaTxCyrWp1oGgtFrfbxzEaz1sE1toGHgpump",
+      "createdAt": "2026-12-16T17:29:42Z"
+    },
+    {
+      "address": "BTz8ubuzhAym4LREB8cDjXKA2aTRY8fKBE2TY6SqRQ3g",
+      "dex": "pump-fun",
+      "name": "Apollo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "918ZAWmgRaTxCyrWp1oGgtFrfbxzEaz1sE1toGHgpump",
+      "createdAt": "2026-12-16T17:28:23Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

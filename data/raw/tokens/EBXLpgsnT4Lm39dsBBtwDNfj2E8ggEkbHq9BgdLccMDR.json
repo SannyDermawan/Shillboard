@@ -1,0 +1,46 @@
+{
+  "address": "EBXLpgsnT4Lm39dsBBtwDNfj2E8ggEkbHq9BgdLccMDR",
+  "kind": "token",
+  "mint": "EBXLpgsnT4Lm39dsBBtwDNfj2E8ggEkbHq9BgdLccMDR",
+  "meta": {
+    "address": "EBXLpgsnT4Lm39dsBBtwDNfj2E8ggEkbHq9BgdLccMDR",
+    "name": "Midoor",
+    "symbol": "Midoor",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "6KJTxXiUZMrJJsTtbwHA7VJVUmvJTaT9sXbgFF6duV56",
+      "dex": "pumpswap",
+      "name": "Midoor / SOL",
+      "reserveUsd": 1099.4481,
+      "baseTokenAddress": "EBXLpgsnT4Lm39dsBBtwDNfj2E8ggEkbHq9BgdLccMDR",
+      "createdAt": "2026-11-27T08:12:55Z"
+    },
+    {
+      "address": "Ge82ahct7wt5otdWSAEnSSs48xVvwQYnZGWxrm2wTbSP",
+      "dex": "pump-fun",
+      "name": "Midoor / Midoor",
+      "reserveUsd": 251.7298,
+      "baseTokenAddress": "BfBjraPGZns5cc3gFx7HQva9vSAQzBBjWPvZc49Wpump",
+      "createdAt": "2026-11-27T08:13:28Z"
+    },
+    {
+      "address": "GHnqFsSQrsGBWh8qrNWJvTxqAsMYa5QBeVRx5aRW79Kv",
+      "dex": "pump-fun",
+      "name": "Midoor Cat / Midoor",
+      "reserveUsd": 57.9659,
+      "baseTokenAddress": "8RFdUgBiD6CDon6uBwRE3AeQSnTjemrk5tRitLwYpump",
+      "createdAt": "2026-11-27T08:11:49Z"
+    },
+    {
+      "address": "GmMUbXkce7ZCJsTaWy3GFQPQYGYRfBX2fb2VViWo3nU6",
+      "dex": "pump-fun",
+      "name": "Midoor / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EBXLpgsnT4Lm39dsBBtwDNfj2E8ggEkbHq9BgdLccMDR",
+      "createdAt": "2026-11-27T08:03:42Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

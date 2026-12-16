@@ -1,0 +1,30 @@
+{
+  "address": "GTA6fheR7VzZCG4afZeThwBqZkT5TkmwNejGPUvqKDHV",
+  "kind": "token",
+  "mint": "GTA6fheR7VzZCG4afZeThwBqZkT5TkmwNejGPUvqKDHV",
+  "meta": {
+    "address": "GTA6fheR7VzZCG4afZeThwBqZkT5TkmwNejGPUvqKDHV",
+    "name": "Leonida Empire",
+    "symbol": "LEMPIRE",
+    "imageUrl": "https://assets.geckoterminal.com/dveo0kwf3rf2ozu69b6wjg5ubahv"
+  },
+  "pools": [
+    {
+      "address": "31qmu7Li3cNJmgf1VuQzRetgixgaMNqcNDRvSD9fGPXW",
+      "dex": "pumpswap",
+      "name": "LEMPIRE / SOL",
+      "reserveUsd": 1187.6215,
+      "baseTokenAddress": "GTA6fheR7VzZCG4afZeThwBqZkT5TkmwNejGPUvqKDHV",
+      "createdAt": "2026-11-26T12:24:43Z"
+    },
+    {
+      "address": "EXM4KiDn4n3HgFUgfoTjRZkrgu3w3dnsZoMkrGZfPJQ6",
+      "dex": "pump-fun",
+      "name": "LEMPIRE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GTA6fheR7VzZCG4afZeThwBqZkT5TkmwNejGPUvqKDHV",
+      "createdAt": "2026-11-26T12:01:52Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

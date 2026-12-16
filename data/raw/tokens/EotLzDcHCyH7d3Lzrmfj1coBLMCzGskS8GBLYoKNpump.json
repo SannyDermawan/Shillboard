@@ -1,0 +1,38 @@
+{
+  "address": "EotLzDcHCyH7d3Lzrmfj1coBLMCzGskS8GBLYoKNpump",
+  "kind": "token",
+  "mint": "EotLzDcHCyH7d3Lzrmfj1coBLMCzGskS8GBLYoKNpump",
+  "meta": {
+    "address": "EotLzDcHCyH7d3Lzrmfj1coBLMCzGskS8GBLYoKNpump",
+    "name": "Jalopy",
+    "symbol": "JALOPY",
+    "imageUrl": "https://assets.geckoterminal.com/buu6ps9zdfvh8z3w8f3omhlo34tq"
+  },
+  "pools": [
+    {
+      "address": "BLThrV4wzzu3rCymzW1c4GAm4DmWbkdL3o4HiSRX5SpR",
+      "dex": "pump-fun",
+      "name": "JALOPY / SOL",
+      "reserveUsd": 5543.7202,
+      "baseTokenAddress": "EotLzDcHCyH7d3Lzrmfj1coBLMCzGskS8GBLYoKNpump",
+      "createdAt": "2026-11-25T21:21:30Z"
+    },
+    {
+      "address": "5xMKJ6FbadHuUAVDETPU6UtnEVYWjRwX5cr8Une4L5uv",
+      "dex": "pumpswap",
+      "name": "JALOPY / SOL",
+      "reserveUsd": 1411.8033,
+      "baseTokenAddress": "EotLzDcHCyH7d3Lzrmfj1coBLMCzGskS8GBLYoKNpump",
+      "createdAt": "2026-11-25T21:22:56Z"
+    },
+    {
+      "address": "FvHsXgfLADAnTB7CLAr59RQ63s8Npdu2q5CxJcdwvSs8",
+      "dex": "meteora-damm-v2",
+      "name": "JALOPY / SOL",
+      "reserveUsd": 1.42751855593206e-7,
+      "baseTokenAddress": "EotLzDcHCyH7d3Lzrmfj1coBLMCzGskS8GBLYoKNpump",
+      "createdAt": "2026-11-25T21:28:15Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

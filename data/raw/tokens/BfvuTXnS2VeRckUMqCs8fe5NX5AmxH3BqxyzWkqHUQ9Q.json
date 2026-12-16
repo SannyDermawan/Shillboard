@@ -1,0 +1,54 @@
+{
+  "address": "BfvuTXnS2VeRckUMqCs8fe5NX5AmxH3BqxyzWkqHUQ9Q",
+  "kind": "token",
+  "mint": "BfvuTXnS2VeRckUMqCs8fe5NX5AmxH3BqxyzWkqHUQ9Q",
+  "meta": {
+    "address": "BfvuTXnS2VeRckUMqCs8fe5NX5AmxH3BqxyzWkqHUQ9Q",
+    "name": "Coinmas",
+    "symbol": "Coinmas",
+    "imageUrl": "https://assets.geckoterminal.com/oj310er7m1qqnngh95ubcuhjsw4s"
+  },
+  "pools": [
+    {
+      "address": "2hEGAfcAe13yHbCUTcLV5GH9vXuD64sFK2zRFNJe1hdo",
+      "dex": "pumpswap",
+      "name": "Coinmas / SOL",
+      "reserveUsd": 1510.6065,
+      "baseTokenAddress": "BfvuTXnS2VeRckUMqCs8fe5NX5AmxH3BqxyzWkqHUQ9Q",
+      "createdAt": "2026-11-28T00:42:43Z"
+    },
+    {
+      "address": "5eFzZZ29M3Cv4XV2Bdn4DgcrznfrGhw7iLhqVvkENTK8",
+      "dex": "pump-fun",
+      "name": "BTCMAS / Coinmas",
+      "reserveUsd": 629.3454,
+      "baseTokenAddress": "GzHMryxjMZf6DAnUmF8MB8h64WoFmcc83zkCuHnPiHR5",
+      "createdAt": "2026-11-28T00:42:22Z"
+    },
+    {
+      "address": "2SeDyPxu2wjUsm5NDvYuSxsouXgz7HRHcKTwPU6myN9G",
+      "dex": "pump-fun",
+      "name": "Bullmas / Coinmas",
+      "reserveUsd": 103.3934,
+      "baseTokenAddress": "B7Aia9dmcDCtKFvL7Nd8WKdTHyzhuXaw7gZNUn6ud8aL",
+      "createdAt": "2026-11-28T00:41:10Z"
+    },
+    {
+      "address": "HkpNNGvHw6hxe7pKJ9Tjb4ZwkzcFuBpNZNvBWtmQav6z",
+      "dex": "pump-fun",
+      "name": "SOLMAS / Coinmas",
+      "reserveUsd": 86.2225,
+      "baseTokenAddress": "8BAszMVqGzSZhLEvadSiBMKeCJsEj79jNjCAoWnyYKUH",
+      "createdAt": "2026-11-28T00:45:35Z"
+    },
+    {
+      "address": "8ePSiRtpB63jbWcGD4myo8r34JZZsXyTfyrafKzRdgy6",
+      "dex": "pump-fun",
+      "name": "Coinmas / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BfvuTXnS2VeRckUMqCs8fe5NX5AmxH3BqxyzWkqHUQ9Q",
+      "createdAt": "2026-11-28T00:37:11Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,30 @@
+{
+  "address": "1BPGR6WMJQE78f6hhAdkHuF5Dc72GCzNt3QLBpHpump",
+  "kind": "token",
+  "mint": "1BPGR6WMJQE78f6hhAdkHuF5Dc72GCzNt3QLBpHpump",
+  "meta": {
+    "address": "1BPGR6WMJQE78f6hhAdkHuF5Dc72GCzNt3QLBpHpump",
+    "name": "rigby cat",
+    "symbol": "Rigby",
+    "imageUrl": "https://assets.geckoterminal.com/gyv3zvabr4wxt74kssccj70uount"
+  },
+  "pools": [
+    {
+      "address": "AYWeh8rtWUCnL2Wx4PmJ7p7oGQvSMsNfcY2kt4Hr4eZD",
+      "dex": "pumpswap",
+      "name": "Rigby / SOL",
+      "reserveUsd": 1425.1082,
+      "baseTokenAddress": "1BPGR6WMJQE78f6hhAdkHuF5Dc72GCzNt3QLBpHpump",
+      "createdAt": "2026-11-25T15:34:24Z"
+    },
+    {
+      "address": "GPY5hkVgPX98yj1Tg8kvkSHvmxANSt3Xrf5UC23M2pwF",
+      "dex": "pump-fun",
+      "name": "Rigby / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "1BPGR6WMJQE78f6hhAdkHuF5Dc72GCzNt3QLBpHpump",
+      "createdAt": "2026-11-25T15:30:43Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,30 @@
+{
+  "address": "i55ZCTBHhTAXBuY4KVALn38um97npqS7UETspZ6pump",
+  "kind": "token",
+  "mint": "i55ZCTBHhTAXBuY4KVALn38um97npqS7UETspZ6pump",
+  "meta": {
+    "address": "i55ZCTBHhTAXBuY4KVALn38um97npqS7UETspZ6pump",
+    "name": "Diarrheacoin",
+    "symbol": "Diarrhea",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "39n2tDEho4WhFqYJTtGxaCHZ3rNNdZGXqjBSWP8R7F2h",
+      "dex": "pumpswap",
+      "name": "Diarrhea / SOL",
+      "reserveUsd": 1244.7846,
+      "baseTokenAddress": "i55ZCTBHhTAXBuY4KVALn38um97npqS7UETspZ6pump",
+      "createdAt": "2026-11-28T23:16:39Z"
+    },
+    {
+      "address": "AzrNP2V1zvqMNbThUtfkh7pjMd9dWzU5szD2EQ2TeP1E",
+      "dex": "pump-fun",
+      "name": "Diarrhea / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "i55ZCTBHhTAXBuY4KVALn38um97npqS7UETspZ6pump",
+      "createdAt": "2026-11-28T23:15:35Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

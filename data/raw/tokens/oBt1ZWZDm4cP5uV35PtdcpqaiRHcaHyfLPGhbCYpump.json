@@ -1,0 +1,30 @@
+{
+  "address": "oBt1ZWZDm4cP5uV35PtdcpqaiRHcaHyfLPGhbCYpump",
+  "kind": "token",
+  "mint": "oBt1ZWZDm4cP5uV35PtdcpqaiRHcaHyfLPGhbCYpump",
+  "meta": {
+    "address": "oBt1ZWZDm4cP5uV35PtdcpqaiRHcaHyfLPGhbCYpump",
+    "name": "ON PAPER",
+    "symbol": "ONPAPER",
+    "imageUrl": "https://assets.geckoterminal.com/be4tkvko95519zhhe973qqn92w6b"
+  },
+  "pools": [
+    {
+      "address": "GGHz3QZwbaEqvP7PfCSMVunMoFKCc3i6gBzznjopMsXT",
+      "dex": "pumpswap",
+      "name": "ONPAPER / SOL",
+      "reserveUsd": 1313.2507,
+      "baseTokenAddress": "oBt1ZWZDm4cP5uV35PtdcpqaiRHcaHyfLPGhbCYpump",
+      "createdAt": "2026-12-16T14:01:36Z"
+    },
+    {
+      "address": "DKq4asqxUt76SHmurvkhUefvcJkqULEnK9FmptRZGGdM",
+      "dex": "pump-fun",
+      "name": "ONPAPER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "oBt1ZWZDm4cP5uV35PtdcpqaiRHcaHyfLPGhbCYpump",
+      "createdAt": "2026-12-16T13:48:59Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

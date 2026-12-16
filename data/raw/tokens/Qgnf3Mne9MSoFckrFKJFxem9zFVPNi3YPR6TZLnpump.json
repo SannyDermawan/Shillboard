@@ -1,0 +1,30 @@
+{
+  "address": "Qgnf3Mne9MSoFckrFKJFxem9zFVPNi3YPR6TZLnpump",
+  "kind": "token",
+  "mint": "Qgnf3Mne9MSoFckrFKJFxem9zFVPNi3YPR6TZLnpump",
+  "meta": {
+    "address": "Qgnf3Mne9MSoFckrFKJFxem9zFVPNi3YPR6TZLnpump",
+    "name": "Pixel Rainbow",
+    "symbol": "Pixel",
+    "imageUrl": "https://assets.geckoterminal.com/cqr8psm68zrszsu0o9j7ntha7olb"
+  },
+  "pools": [
+    {
+      "address": "7ZZU8Jn8ZD3WpxRFPEGXJcpyvzHPS2r8mKvyD3pDd5bt",
+      "dex": "pumpswap",
+      "name": "Pixel / SOL",
+      "reserveUsd": 2029.6306,
+      "baseTokenAddress": "Qgnf3Mne9MSoFckrFKJFxem9zFVPNi3YPR6TZLnpump",
+      "createdAt": "2026-12-16T14:46:44Z"
+    },
+    {
+      "address": "D73d5YTKYRQ8kcaJwFf9qyLsjeFpDBFpmENEiXPHy2Yd",
+      "dex": "pump-fun",
+      "name": "Pixel / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Qgnf3Mne9MSoFckrFKJFxem9zFVPNi3YPR6TZLnpump",
+      "createdAt": "2026-12-16T13:55:21Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

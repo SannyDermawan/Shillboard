@@ -1,0 +1,30 @@
+{
+  "address": "BNwr9VzBNPyW8D21A9RB8GQh6GNjDbeSCMEsn5Expump",
+  "kind": "token",
+  "mint": "BNwr9VzBNPyW8D21A9RB8GQh6GNjDbeSCMEsn5Expump",
+  "meta": {
+    "address": "BNwr9VzBNPyW8D21A9RB8GQh6GNjDbeSCMEsn5Expump",
+    "name": "The Quant",
+    "symbol": "BRECKIE",
+    "imageUrl": "https://assets.geckoterminal.com/kpt1vlglea028mmxolb4xhpyy4fo"
+  },
+  "pools": [
+    {
+      "address": "AL1qwej1Q2zKYwT2ZBsYiCesVAcarb3oDHHsQFm2jgV",
+      "dex": "pumpswap",
+      "name": "BRECKIE / SOL",
+      "reserveUsd": 1040.4092,
+      "baseTokenAddress": "BNwr9VzBNPyW8D21A9RB8GQh6GNjDbeSCMEsn5Expump",
+      "createdAt": "2026-12-16T21:10:28Z"
+    },
+    {
+      "address": "5p6ceBvY7fnULkehsWV55wzm6Vtq9kgdvigkPQCkvbNc",
+      "dex": "pump-fun",
+      "name": "BRECKIE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BNwr9VzBNPyW8D21A9RB8GQh6GNjDbeSCMEsn5Expump",
+      "createdAt": "2026-12-16T21:08:36Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

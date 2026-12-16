@@ -1,0 +1,30 @@
+{
+  "address": "84FJJ9DZKoB2jECtYV9qK5MSKcRvdJQ3j74fG3Jtpump",
+  "kind": "token",
+  "mint": "84FJJ9DZKoB2jECtYV9qK5MSKcRvdJQ3j74fG3Jtpump",
+  "meta": {
+    "address": "84FJJ9DZKoB2jECtYV9qK5MSKcRvdJQ3j74fG3Jtpump",
+    "name": "Rice Inu",
+    "symbol": "RI",
+    "imageUrl": "https://assets.geckoterminal.com/61pgghyrch4qniezu09j4ou9edqf"
+  },
+  "pools": [
+    {
+      "address": "5EUnPxS3Jh1kV5H7xrw6KyGQznedKhfY2F5smRFVBqHc",
+      "dex": "pump-fun",
+      "name": "RI / SOL",
+      "reserveUsd": 6129.7054,
+      "baseTokenAddress": "84FJJ9DZKoB2jECtYV9qK5MSKcRvdJQ3j74fG3Jtpump",
+      "createdAt": "2026-11-27T16:47:40Z"
+    },
+    {
+      "address": "3Ey7YgG99ao1znFqCGnwNwKsK6bD2iCLdWqqDGnQpoRC",
+      "dex": "pumpswap",
+      "name": "RI / SOL",
+      "reserveUsd": 1480.9111,
+      "baseTokenAddress": "84FJJ9DZKoB2jECtYV9qK5MSKcRvdJQ3j74fG3Jtpump",
+      "createdAt": "2026-11-27T16:52:21Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

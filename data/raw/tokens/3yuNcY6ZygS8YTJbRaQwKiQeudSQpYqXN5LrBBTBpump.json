@@ -1,0 +1,30 @@
+{
+  "address": "3yuNcY6ZygS8YTJbRaQwKiQeudSQpYqXN5LrBBTBpump",
+  "kind": "token",
+  "mint": "3yuNcY6ZygS8YTJbRaQwKiQeudSQpYqXN5LrBBTBpump",
+  "meta": {
+    "address": "3yuNcY6ZygS8YTJbRaQwKiQeudSQpYqXN5LrBBTBpump",
+    "name": "scamcoin",
+    "symbol": "scam",
+    "imageUrl": "https://assets.geckoterminal.com/zqtt4jwrx9p8sucoxi0phjw0xalm"
+  },
+  "pools": [
+    {
+      "address": "CDEhtn7xEoDJpvFA9Jk2ym5eNP4zRuPvSZPHfMgREH3J",
+      "dex": "pumpswap",
+      "name": "scam / SOL",
+      "reserveUsd": 1309.7921,
+      "baseTokenAddress": "3yuNcY6ZygS8YTJbRaQwKiQeudSQpYqXN5LrBBTBpump",
+      "createdAt": "2026-11-28T15:20:19Z"
+    },
+    {
+      "address": "EmKagYvdezKUGgUfJhTgvSPZy3Ar7A97KxQfSQsptbws",
+      "dex": "pump-fun",
+      "name": "scam / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3yuNcY6ZygS8YTJbRaQwKiQeudSQpYqXN5LrBBTBpump",
+      "createdAt": "2026-11-28T15:18:44Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

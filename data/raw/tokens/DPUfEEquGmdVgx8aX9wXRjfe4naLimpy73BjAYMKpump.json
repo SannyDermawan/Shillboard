@@ -1,0 +1,30 @@
+{
+  "address": "DPUfEEquGmdVgx8aX9wXRjfe4naLimpy73BjAYMKpump",
+  "kind": "token",
+  "mint": "DPUfEEquGmdVgx8aX9wXRjfe4naLimpy73BjAYMKpump",
+  "meta": {
+    "address": "DPUfEEquGmdVgx8aX9wXRjfe4naLimpy73BjAYMKpump",
+    "name": "Cats",
+    "symbol": "Cats",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FqLGqN5BkHTwUUHsjnjLS1UzvuxXqf9ByJbCf6rgJumE",
+      "dex": "pump-fun",
+      "name": "Cats / SOL",
+      "reserveUsd": 6024.1182,
+      "baseTokenAddress": "DPUfEEquGmdVgx8aX9wXRjfe4naLimpy73BjAYMKpump",
+      "createdAt": "2026-11-28T00:10:11Z"
+    },
+    {
+      "address": "3Do92bbga1wfAwRdEWgPBGACrBvUFyzPUoKoR2Pe8th6",
+      "dex": "pumpswap",
+      "name": "Cats / SOL",
+      "reserveUsd": 1245.9548,
+      "baseTokenAddress": "DPUfEEquGmdVgx8aX9wXRjfe4naLimpy73BjAYMKpump",
+      "createdAt": "2026-11-28T00:11:22Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

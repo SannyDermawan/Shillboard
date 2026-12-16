@@ -1,0 +1,38 @@
+{
+  "address": "2yPaim7KsSHv1RMbJ4NcBX1uH1P7xPeBDoGX6YdSJ6VA",
+  "kind": "token",
+  "mint": "2yPaim7KsSHv1RMbJ4NcBX1uH1P7xPeBDoGX6YdSJ6VA",
+  "meta": {
+    "address": "2yPaim7KsSHv1RMbJ4NcBX1uH1P7xPeBDoGX6YdSJ6VA",
+    "name": "Ginger The Elephant",
+    "symbol": "GINGER",
+    "imageUrl": "https://assets.geckoterminal.com/qqwc4pyytvu0e35jrha1jnht2xjt"
+  },
+  "pools": [
+    {
+      "address": "DByaPe1Ch4suqc7ACTu3m67bqVxUhTweQ4m1B238cees",
+      "dex": "meteora-damm-v2",
+      "name": "GINGER / SOL",
+      "reserveUsd": 1.3689,
+      "baseTokenAddress": "2yPaim7KsSHv1RMbJ4NcBX1uH1P7xPeBDoGX6YdSJ6VA",
+      "createdAt": "2026-11-29T16:52:35Z"
+    },
+    {
+      "address": "4Ztc4JLkUPoqbFop1VXcpTjxQKJuqRwEoTQ5vyJkotYA",
+      "dex": "pumpswap",
+      "name": "GINGER / SOL",
+      "reserveUsd": 0.0146,
+      "baseTokenAddress": "2yPaim7KsSHv1RMbJ4NcBX1uH1P7xPeBDoGX6YdSJ6VA",
+      "createdAt": "2026-11-29T16:53:01Z"
+    },
+    {
+      "address": "GvMMEUrYyHs5xURkCp31ULSmKfeax7CHNVN5hiVG5U8n",
+      "dex": "meteora-dbc",
+      "name": "GINGER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2yPaim7KsSHv1RMbJ4NcBX1uH1P7xPeBDoGX6YdSJ6VA",
+      "createdAt": "2026-11-29T16:52:35Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

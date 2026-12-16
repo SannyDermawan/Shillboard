@@ -1,0 +1,30 @@
+{
+  "address": "2qzyKjvxVCPJ4zxcTXf4BK6cQ64dXBQgVE4Mq9RNpump",
+  "kind": "token",
+  "mint": "2qzyKjvxVCPJ4zxcTXf4BK6cQ64dXBQgVE4Mq9RNpump",
+  "meta": {
+    "address": "2qzyKjvxVCPJ4zxcTXf4BK6cQ64dXBQgVE4Mq9RNpump",
+    "name": "Pompom Wif Hat",
+    "symbol": "POMWIF",
+    "imageUrl": "https://assets.geckoterminal.com/vpb7om74lvmg9j0e1fankdajh3rk"
+  },
+  "pools": [
+    {
+      "address": "HUh1C9nNKbdaabhD3F6bdZqLuaq9TWjhzAzFwmktbseL",
+      "dex": "pumpswap",
+      "name": "POMWIF / SOL",
+      "reserveUsd": 1405.486,
+      "baseTokenAddress": "2qzyKjvxVCPJ4zxcTXf4BK6cQ64dXBQgVE4Mq9RNpump",
+      "createdAt": "2026-11-25T18:40:21Z"
+    },
+    {
+      "address": "9CiMouhePpwnnnYempYp4cL41piUvPdyEACEnAKn59xh",
+      "dex": "pump-fun",
+      "name": "POMWIF / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2qzyKjvxVCPJ4zxcTXf4BK6cQ64dXBQgVE4Mq9RNpump",
+      "createdAt": "2026-11-25T18:40:21Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

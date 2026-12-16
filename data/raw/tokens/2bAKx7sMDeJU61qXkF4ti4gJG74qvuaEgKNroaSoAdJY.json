@@ -1,0 +1,38 @@
+{
+  "address": "2bAKx7sMDeJU61qXkF4ti4gJG74qvuaEgKNroaSoAdJY",
+  "kind": "token",
+  "mint": "2bAKx7sMDeJU61qXkF4ti4gJG74qvuaEgKNroaSoAdJY",
+  "meta": {
+    "address": "2bAKx7sMDeJU61qXkF4ti4gJG74qvuaEgKNroaSoAdJY",
+    "name": "Linglong",
+    "symbol": "LINGLONG",
+    "imageUrl": "https://assets.geckoterminal.com/p4tx1g865wyz5u7ae9aj2h0gzylx"
+  },
+  "pools": [
+    {
+      "address": "HK9FEP9KRzB82qfND7dJt1dP4dL4mr1PsnPxK4DE2o2w",
+      "dex": "pumpswap",
+      "name": "LINGLONG / SOL",
+      "reserveUsd": 36354.8749,
+      "baseTokenAddress": "2bAKx7sMDeJU61qXkF4ti4gJG74qvuaEgKNroaSoAdJY",
+      "createdAt": "2026-11-29T09:08:15Z"
+    },
+    {
+      "address": "GhBNYjPRkNLmuasry5FmyALgQSwog5uH2WuQpAyUsDDR",
+      "dex": "meteora-damm-v2",
+      "name": "LINGLONG / SOL",
+      "reserveUsd": 0.00000126225163330946,
+      "baseTokenAddress": "2bAKx7sMDeJU61qXkF4ti4gJG74qvuaEgKNroaSoAdJY",
+      "createdAt": "2026-11-29T09:08:15Z"
+    },
+    {
+      "address": "A2s5unhmFcBvNma2kwGb97KnRKDXGpAqbjbWtsHL1S5a",
+      "dex": "meteora-dbc",
+      "name": "LINGLONG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2bAKx7sMDeJU61qXkF4ti4gJG74qvuaEgKNroaSoAdJY",
+      "createdAt": "2026-11-29T09:08:15Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

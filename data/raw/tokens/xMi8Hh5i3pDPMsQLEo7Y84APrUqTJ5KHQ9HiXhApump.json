@@ -1,0 +1,38 @@
+{
+  "address": "xMi8Hh5i3pDPMsQLEo7Y84APrUqTJ5KHQ9HiXhApump",
+  "kind": "token",
+  "mint": "xMi8Hh5i3pDPMsQLEo7Y84APrUqTJ5KHQ9HiXhApump",
+  "meta": {
+    "address": "xMi8Hh5i3pDPMsQLEo7Y84APrUqTJ5KHQ9HiXhApump",
+    "name": "Knoware",
+    "symbol": "Knoware",
+    "imageUrl": "https://assets.geckoterminal.com/c7li041pwybytcgghlwrrqqkj22g"
+  },
+  "pools": [
+    {
+      "address": "BhbBTnidFQFyL8G8qVYcU8crDLe6byWJmSFynLGTNAwF",
+      "dex": "pumpswap",
+      "name": "Knoware / SOL",
+      "reserveUsd": 1086.5113,
+      "baseTokenAddress": "xMi8Hh5i3pDPMsQLEo7Y84APrUqTJ5KHQ9HiXhApump",
+      "createdAt": "2026-11-27T18:01:51Z"
+    },
+    {
+      "address": "5dRSDdQogCiqfdZj5FT1vrnTLgUAcwwdqWBgyN47VmnD",
+      "dex": "pump-fun",
+      "name": "Knoware / Knoware",
+      "reserveUsd": 221.6201,
+      "baseTokenAddress": "5vyY1atB46AN4Zcz2eU5Hb7mjCGKuUkXsj2iVP8Tpump",
+      "createdAt": "2026-11-27T18:02:23Z"
+    },
+    {
+      "address": "CbTPRgopwmaCNGoc6xYWr9v7oi1LYbf19es4XSJjw6po",
+      "dex": "pump-fun",
+      "name": "Knoware / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "xMi8Hh5i3pDPMsQLEo7Y84APrUqTJ5KHQ9HiXhApump",
+      "createdAt": "2026-11-27T17:46:33Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

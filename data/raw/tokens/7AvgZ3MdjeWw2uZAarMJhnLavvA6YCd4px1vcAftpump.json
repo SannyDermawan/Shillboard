@@ -1,0 +1,30 @@
+{
+  "address": "7AvgZ3MdjeWw2uZAarMJhnLavvA6YCd4px1vcAftpump",
+  "kind": "token",
+  "mint": "7AvgZ3MdjeWw2uZAarMJhnLavvA6YCd4px1vcAftpump",
+  "meta": {
+    "address": "7AvgZ3MdjeWw2uZAarMJhnLavvA6YCd4px1vcAftpump",
+    "name": "Pina",
+    "symbol": "PINA",
+    "imageUrl": "https://assets.geckoterminal.com/laho4j3958zkng0uyj0a6tanunls"
+  },
+  "pools": [
+    {
+      "address": "61x28vZmwEMYK5ZCE5DR1FaDTSi2HVxQjtzp42k1oULj",
+      "dex": "pumpswap",
+      "name": "PINA / SOL",
+      "reserveUsd": 3802.9212,
+      "baseTokenAddress": "7AvgZ3MdjeWw2uZAarMJhnLavvA6YCd4px1vcAftpump",
+      "createdAt": "2026-12-11T20:05:33Z"
+    },
+    {
+      "address": "9JEtJt5doeXnTkHhs4xaoFVuz5NKbugLi8zWPqSiwELq",
+      "dex": "pump-fun",
+      "name": "PINA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7AvgZ3MdjeWw2uZAarMJhnLavvA6YCd4px1vcAftpump",
+      "createdAt": "2026-12-11T20:05:33Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

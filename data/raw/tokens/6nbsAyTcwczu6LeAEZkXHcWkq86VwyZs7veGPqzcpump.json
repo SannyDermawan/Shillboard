@@ -1,0 +1,30 @@
+{
+  "address": "6nbsAyTcwczu6LeAEZkXHcWkq86VwyZs7veGPqzcpump",
+  "kind": "token",
+  "mint": "6nbsAyTcwczu6LeAEZkXHcWkq86VwyZs7veGPqzcpump",
+  "meta": {
+    "address": "6nbsAyTcwczu6LeAEZkXHcWkq86VwyZs7veGPqzcpump",
+    "name": "1 share and a dream",
+    "symbol": "SPCX",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "H6GnBay6X2v7vrgfHbA2c3QpFqH6c94Bq1Qtsn4AgHzp",
+      "dex": "pumpswap",
+      "name": "SPCX / SOL",
+      "reserveUsd": 1369.6752,
+      "baseTokenAddress": "6nbsAyTcwczu6LeAEZkXHcWkq86VwyZs7veGPqzcpump",
+      "createdAt": "2026-11-25T22:14:51Z"
+    },
+    {
+      "address": "aY5z9EDNrForhNB5XuHxbArZUqN326A1hQhQ7nJPge4",
+      "dex": "pump-fun",
+      "name": "SPCX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6nbsAyTcwczu6LeAEZkXHcWkq86VwyZs7veGPqzcpump",
+      "createdAt": "2026-11-25T22:12:29Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,38 @@
+{
+  "address": "8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump",
+  "kind": "token",
+  "mint": "8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump",
+  "meta": {
+    "address": "8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump",
+    "name": "Tetsuo Coin",
+    "symbol": "TETSUO",
+    "imageUrl": "https://assets.geckoterminal.com/py229mbcw6yn6xsu4g6njc8xdjto"
+  },
+  "pools": [
+    {
+      "address": "8YA3n36JydkhDytAWMnhPktHVqg5n7CgFer8d9QJjaz8",
+      "dex": "meteora-dlmm-pro",
+      "name": "TETSUO / SOL",
+      "reserveUsd": 4.3472,
+      "baseTokenAddress": "8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump",
+      "createdAt": "2026-12-16T13:29:52Z"
+    },
+    {
+      "address": "CMwgrEyFHKMSkgjnPYVkmSdZnyH83QQfLysZJtukXVXK",
+      "dex": "meteora-damm-v2",
+      "name": "TETSUO / SOL",
+      "reserveUsd": 1.6837,
+      "baseTokenAddress": "8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump",
+      "createdAt": "2026-12-16T12:44:09Z"
+    },
+    {
+      "address": "ej8oHRCCmVNeouagGX4XVmfH6vnK1sGcYkrBTXtrdA6",
+      "dex": "pump-fun",
+      "name": "TETSUO / AgenC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump",
+      "createdAt": "2026-12-16T12:42:32Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

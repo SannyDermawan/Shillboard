@@ -1,0 +1,38 @@
+{
+  "address": "26xF5bMX9xPiokPdvwL949MzX4DtiAHXth9RGZN1VvnQ",
+  "kind": "token",
+  "mint": "26xF5bMX9xPiokPdvwL949MzX4DtiAHXth9RGZN1VvnQ",
+  "meta": {
+    "address": "26xF5bMX9xPiokPdvwL949MzX4DtiAHXth9RGZN1VvnQ",
+    "name": "I'll Be Rich Later",
+    "symbol": "IBRL",
+    "imageUrl": "https://assets.geckoterminal.com/o4eat2tfc7poemcx9w2tp7zbfytc"
+  },
+  "pools": [
+    {
+      "address": "CQSmsXmoyUttCAfdqhcbWd5HY4vAvGssH1aDZ3Lm6Zdm",
+      "dex": "pumpswap",
+      "name": "IBRL / SOL",
+      "reserveUsd": 0.097504115867525,
+      "baseTokenAddress": "26xF5bMX9xPiokPdvwL949MzX4DtiAHXth9RGZN1VvnQ",
+      "createdAt": "2026-11-29T14:06:25Z"
+    },
+    {
+      "address": "iY82uyCe76bhG4HdQ3RxxgfnKq1EEQGSwz9cs7yk7Bd",
+      "dex": "meteora-damm-v2",
+      "name": "IBRL / SOL",
+      "reserveUsd": 0.095,
+      "baseTokenAddress": "26xF5bMX9xPiokPdvwL949MzX4DtiAHXth9RGZN1VvnQ",
+      "createdAt": "2026-11-29T14:06:12Z"
+    },
+    {
+      "address": "Du1TEd5mEaHFwX5mW8CgaSDsRMSsPMMzJZ7HqBFNsV2z",
+      "dex": "meteora-dbc",
+      "name": "IBRL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "26xF5bMX9xPiokPdvwL949MzX4DtiAHXth9RGZN1VvnQ",
+      "createdAt": "2026-11-29T14:06:12Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

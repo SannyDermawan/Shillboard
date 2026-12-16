@@ -1,0 +1,38 @@
+{
+  "address": "3V6XbquToUPmdoYZk5EJJkbHHhiQVUBmUJYXJqnAF98b",
+  "kind": "token",
+  "mint": "3V6XbquToUPmdoYZk5EJJkbHHhiQVUBmUJYXJqnAF98b",
+  "meta": {
+    "address": "3V6XbquToUPmdoYZk5EJJkbHHhiQVUBmUJYXJqnAF98b",
+    "name": "MemeStrategy",
+    "symbol": "迷策略",
+    "imageUrl": "https://assets.geckoterminal.com/a30ret4ffcowi2lsytbknpt56xim"
+  },
+  "pools": [
+    {
+      "address": "2kGEsuUwuK9L1kdASze2vauNXsvdsXASFt4bipGysQLR",
+      "dex": "pumpswap",
+      "name": "迷策略 / SOL",
+      "reserveUsd": 0.6784,
+      "baseTokenAddress": "3V6XbquToUPmdoYZk5EJJkbHHhiQVUBmUJYXJqnAF98b",
+      "createdAt": "2026-11-29T06:36:20Z"
+    },
+    {
+      "address": "8HmiUi4WCpBuTDX4yKRwkvwju6QUWaMJ93BtVyy9k4uB",
+      "dex": "meteora-damm-v2",
+      "name": "迷策略 / SOL",
+      "reserveUsd": 0.0293,
+      "baseTokenAddress": "3V6XbquToUPmdoYZk5EJJkbHHhiQVUBmUJYXJqnAF98b",
+      "createdAt": "2026-11-29T06:36:13Z"
+    },
+    {
+      "address": "DnCb9DBH8Nqv8Q2kJxxE3eirDbP7LNiR3RxEKufwuN5Q",
+      "dex": "meteora-dbc",
+      "name": "迷策略 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3V6XbquToUPmdoYZk5EJJkbHHhiQVUBmUJYXJqnAF98b",
+      "createdAt": "2026-11-29T06:36:13Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

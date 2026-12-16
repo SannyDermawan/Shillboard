@@ -1,0 +1,38 @@
+{
+  "address": "4w2236Tr9FMpgpn33rhyGqaqerNVSsCbPqpFYHa2XFr2",
+  "kind": "token",
+  "mint": "4w2236Tr9FMpgpn33rhyGqaqerNVSsCbPqpFYHa2XFr2",
+  "meta": {
+    "address": "4w2236Tr9FMpgpn33rhyGqaqerNVSsCbPqpFYHa2XFr2",
+    "name": "Ani",
+    "symbol": "Ani",
+    "imageUrl": "https://assets.geckoterminal.com/dslktqq7k43k58wve18cjapad3nd"
+  },
+  "pools": [
+    {
+      "address": "DpryBKtQazjftZSZ5NNgK23p9Fp8jBCFBsdVQpzm5nti",
+      "dex": "meteora-damm-v2",
+      "name": "Ani / SOL",
+      "reserveUsd": 0.0586,
+      "baseTokenAddress": "4w2236Tr9FMpgpn33rhyGqaqerNVSsCbPqpFYHa2XFr2",
+      "createdAt": "2026-11-29T15:51:28Z"
+    },
+    {
+      "address": "7HB1a1tojknSkpoygq7RSvAPDpeNDtJNfRkJh5R7pU4h",
+      "dex": "meteora-dbc",
+      "name": "Ani / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4w2236Tr9FMpgpn33rhyGqaqerNVSsCbPqpFYHa2XFr2",
+      "createdAt": "2026-11-29T15:51:28Z"
+    },
+    {
+      "address": "3ssQvn5rpQWkPB5UTVdPpKAz7AyFAWaGhuwgdb88GTcN",
+      "dex": "pumpswap",
+      "name": "Ani / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4w2236Tr9FMpgpn33rhyGqaqerNVSsCbPqpFYHa2XFr2",
+      "createdAt": "2026-11-29T15:51:39Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

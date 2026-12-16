@@ -1,0 +1,30 @@
+{
+  "address": "GHZ3crguwug4zVYQCm4JCiiMU3Psp4yudFw1jSNUpump",
+  "kind": "token",
+  "mint": "GHZ3crguwug4zVYQCm4JCiiMU3Psp4yudFw1jSNUpump",
+  "meta": {
+    "address": "GHZ3crguwug4zVYQCm4JCiiMU3Psp4yudFw1jSNUpump",
+    "name": "h/monhook token",
+    "symbol": "H/MONHOOK",
+    "imageUrl": "https://assets.geckoterminal.com/944a6ne0mptspz9ks2au69zdwya8"
+  },
+  "pools": [
+    {
+      "address": "Dyh16oG4x1XMZiRNTJvU8Y7UWgW4BhAyNTTJ4FKgoqvo",
+      "dex": "pumpswap",
+      "name": "H/MONHOOK / SOL",
+      "reserveUsd": 1309.9328,
+      "baseTokenAddress": "GHZ3crguwug4zVYQCm4JCiiMU3Psp4yudFw1jSNUpump",
+      "createdAt": "2026-11-26T20:19:31Z"
+    },
+    {
+      "address": "6hCjpYGG54RNQFQxM8Prg8Sxysv2KpHQXbWexbirho1b",
+      "dex": "pump-fun",
+      "name": "H/MONHOOK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GHZ3crguwug4zVYQCm4JCiiMU3Psp4yudFw1jSNUpump",
+      "createdAt": "2026-11-26T19:41:41Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,30 @@
+{
+  "address": "rM1LajNWfk2YnwdE8j3ADokL7htZ8CzikeJTHo4pump",
+  "kind": "token",
+  "mint": "rM1LajNWfk2YnwdE8j3ADokL7htZ8CzikeJTHo4pump",
+  "meta": {
+    "address": "rM1LajNWfk2YnwdE8j3ADokL7htZ8CzikeJTHo4pump",
+    "name": "Memes AI",
+    "symbol": "MemesAI",
+    "imageUrl": "https://assets.geckoterminal.com/6to426z2d6td3eqdzz7y2xk9sqsh"
+  },
+  "pools": [
+    {
+      "address": "BHhriX4DvAgyUHf8PasRLs9rgCs5mumLXJrswYUjq25X",
+      "dex": "pumpswap",
+      "name": "MemesAI / SOL",
+      "reserveUsd": 1508.3382,
+      "baseTokenAddress": "rM1LajNWfk2YnwdE8j3ADokL7htZ8CzikeJTHo4pump",
+      "createdAt": "2026-11-25T17:24:41Z"
+    },
+    {
+      "address": "CWFXgakwYoZbiBn2sPTdJarThTdZsJaKJGDZ6ZbzdyRY",
+      "dex": "pump-fun",
+      "name": "MemesAI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "rM1LajNWfk2YnwdE8j3ADokL7htZ8CzikeJTHo4pump",
+      "createdAt": "2026-11-25T17:21:18Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

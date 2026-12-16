@@ -1,0 +1,30 @@
+{
+  "address": "BKMyFzciBErUTmjiJvBWfDSHmH3CeND4dPnKx14ypump",
+  "kind": "token",
+  "mint": "BKMyFzciBErUTmjiJvBWfDSHmH3CeND4dPnKx14ypump",
+  "meta": {
+    "address": "BKMyFzciBErUTmjiJvBWfDSHmH3CeND4dPnKx14ypump",
+    "name": "AgenQ",
+    "symbol": "AGENQ",
+    "imageUrl": "https://assets.geckoterminal.com/u5dcaay9vmzbpft31nrlq3ed1fab"
+  },
+  "pools": [
+    {
+      "address": "JECJZVqdWD865dwUE9dzmUwj4FsgRDvNCMFki1kcSW5m",
+      "dex": "meteora-damm-v2",
+      "name": "AGENQ / SOL",
+      "reserveUsd": 1.5971,
+      "baseTokenAddress": "BKMyFzciBErUTmjiJvBWfDSHmH3CeND4dPnKx14ypump",
+      "createdAt": "2026-12-16T13:31:32Z"
+    },
+    {
+      "address": "GP7mMZDSLX99twYu6pH6tpA2sk5HnH5joYocBtZh3wjh",
+      "dex": "pump-fun",
+      "name": "AGENQ / AgenC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BKMyFzciBErUTmjiJvBWfDSHmH3CeND4dPnKx14ypump",
+      "createdAt": "2026-12-16T13:08:04Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

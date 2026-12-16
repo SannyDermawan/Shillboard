@@ -1,0 +1,30 @@
+{
+  "address": "8VcLB6pfw6QTgZYR1JuZtB5jpwhLmjxUqMR5j9vqpump",
+  "kind": "token",
+  "mint": "8VcLB6pfw6QTgZYR1JuZtB5jpwhLmjxUqMR5j9vqpump",
+  "meta": {
+    "address": "8VcLB6pfw6QTgZYR1JuZtB5jpwhLmjxUqMR5j9vqpump",
+    "name": "the future",
+    "symbol": "FUTURE",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "9LuaG3KyVYvGZtVhZQq14k9SpzNkVoAhnneTom9oyuEB",
+      "dex": "pumpswap",
+      "name": "FUTURE / SOL",
+      "reserveUsd": 1187.2334,
+      "baseTokenAddress": "8VcLB6pfw6QTgZYR1JuZtB5jpwhLmjxUqMR5j9vqpump",
+      "createdAt": "2026-11-27T00:29:03Z"
+    },
+    {
+      "address": "Ea4gRSbd67q24FZgZzKsd6WCm2nJSAPFVAj6whXPmPXi",
+      "dex": "pump-fun",
+      "name": "FUTURE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8VcLB6pfw6QTgZYR1JuZtB5jpwhLmjxUqMR5j9vqpump",
+      "createdAt": "2026-11-27T00:27:52Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

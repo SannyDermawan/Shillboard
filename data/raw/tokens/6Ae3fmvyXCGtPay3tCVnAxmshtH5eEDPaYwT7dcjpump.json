@@ -1,0 +1,30 @@
+{
+  "address": "6Ae3fmvyXCGtPay3tCVnAxmshtH5eEDPaYwT7dcjpump",
+  "kind": "token",
+  "mint": "6Ae3fmvyXCGtPay3tCVnAxmshtH5eEDPaYwT7dcjpump",
+  "meta": {
+    "address": "6Ae3fmvyXCGtPay3tCVnAxmshtH5eEDPaYwT7dcjpump",
+    "name": "orders.fun",
+    "symbol": "ORDERS",
+    "imageUrl": "https://assets.geckoterminal.com/gb3tl1nwwpblnnpshagu0ci9toyq"
+  },
+  "pools": [
+    {
+      "address": "AapJyB9cAbLXP1e5wppaVgUQCeYmRQYefmC7MPDZSsXT",
+      "dex": "pumpswap",
+      "name": "ORDERS / SOL",
+      "reserveUsd": 1286.7559,
+      "baseTokenAddress": "6Ae3fmvyXCGtPay3tCVnAxmshtH5eEDPaYwT7dcjpump",
+      "createdAt": "2026-12-16T19:18:46Z"
+    },
+    {
+      "address": "AgGXJDqMwx4zLHxrvbNWtSqy7gbYfGaQGwxLyNCXQCPS",
+      "dex": "pump-fun",
+      "name": "ORDERS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6Ae3fmvyXCGtPay3tCVnAxmshtH5eEDPaYwT7dcjpump",
+      "createdAt": "2026-12-16T19:17:33Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

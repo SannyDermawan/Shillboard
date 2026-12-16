@@ -1,0 +1,30 @@
+{
+  "address": "B9mJvhSCwy4G6WXf64As5bXFPggvUN9Ni8HEXF1jpump",
+  "kind": "token",
+  "mint": "B9mJvhSCwy4G6WXf64As5bXFPggvUN9Ni8HEXF1jpump",
+  "meta": {
+    "address": "B9mJvhSCwy4G6WXf64As5bXFPggvUN9Ni8HEXF1jpump",
+    "name": "Grokball",
+    "symbol": "Grokball",
+    "imageUrl": "https://assets.geckoterminal.com/sar04un3trj36putm9eiuoalhjwg"
+  },
+  "pools": [
+    {
+      "address": "G1iWnmhmBysDvejxmsKb4xchz1AK1nNfUthoSeomxZSF",
+      "dex": "pump-fun",
+      "name": "Grokball / SPCX",
+      "reserveUsd": 2648.7529,
+      "baseTokenAddress": "B9mJvhSCwy4G6WXf64As5bXFPggvUN9Ni8HEXF1jpump",
+      "createdAt": "2026-11-28T16:54:30Z"
+    },
+    {
+      "address": "H7HmeeocAHnKVGXukCxdjkaQ83W9v6cY6irtcsP5KqxM",
+      "dex": "meteora-damm-v2",
+      "name": "Grokball / SOL",
+      "reserveUsd": 1.4091594074264e-7,
+      "baseTokenAddress": "B9mJvhSCwy4G6WXf64As5bXFPggvUN9Ni8HEXF1jpump",
+      "createdAt": "2026-11-28T17:02:21Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

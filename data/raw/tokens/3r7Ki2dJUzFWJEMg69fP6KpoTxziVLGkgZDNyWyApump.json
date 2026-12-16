@@ -1,0 +1,38 @@
+{
+  "address": "3r7Ki2dJUzFWJEMg69fP6KpoTxziVLGkgZDNyWyApump",
+  "kind": "token",
+  "mint": "3r7Ki2dJUzFWJEMg69fP6KpoTxziVLGkgZDNyWyApump",
+  "meta": {
+    "address": "3r7Ki2dJUzFWJEMg69fP6KpoTxziVLGkgZDNyWyApump",
+    "name": "The Mooner",
+    "symbol": "SPEED",
+    "imageUrl": "https://assets.geckoterminal.com/7if5vvunhj1fham9mqwdfquqbqkx"
+  },
+  "pools": [
+    {
+      "address": "6gj7CCLdY35CVM9fGGr8rwCuNwotC86aQuBBdh5aP6sY",
+      "dex": "pumpswap",
+      "name": "SPEED / SOL",
+      "reserveUsd": 3222.9667,
+      "baseTokenAddress": "3r7Ki2dJUzFWJEMg69fP6KpoTxziVLGkgZDNyWyApump",
+      "createdAt": "2026-11-26T00:48:55Z"
+    },
+    {
+      "address": "2sspf2kPCySe6z1FEWCHRftoGAJYVBQsZGptER2uPvJ5",
+      "dex": "meteora-damm-v2",
+      "name": "SPEED / SOL",
+      "reserveUsd": 6.39979019284732e-7,
+      "baseTokenAddress": "3r7Ki2dJUzFWJEMg69fP6KpoTxziVLGkgZDNyWyApump",
+      "createdAt": "2026-11-26T00:50:29Z"
+    },
+    {
+      "address": "9pEGjpGLdn2jB5PUSiN3DWqh12gRHdTJwMSC2Lh6fPdK",
+      "dex": "pump-fun",
+      "name": "SPEED / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3r7Ki2dJUzFWJEMg69fP6KpoTxziVLGkgZDNyWyApump",
+      "createdAt": "2026-11-26T00:45:17Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

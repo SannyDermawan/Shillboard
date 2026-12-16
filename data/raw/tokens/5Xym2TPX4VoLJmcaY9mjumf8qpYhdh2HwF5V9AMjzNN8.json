@@ -1,0 +1,54 @@
+{
+  "address": "5Xym2TPX4VoLJmcaY9mjumf8qpYhdh2HwF5V9AMjzNN8",
+  "kind": "token",
+  "mint": "5Xym2TPX4VoLJmcaY9mjumf8qpYhdh2HwF5V9AMjzNN8",
+  "meta": {
+    "address": "5Xym2TPX4VoLJmcaY9mjumf8qpYhdh2HwF5V9AMjzNN8",
+    "name": "Repobit",
+    "symbol": "REPO",
+    "imageUrl": "https://assets.geckoterminal.com/wujyiv1e3tg7l3z1ow9surv6imdy"
+  },
+  "pools": [
+    {
+      "address": "H7LrCetxMTUQYZFGu6ec78oftUiPc1zgkHJ49uVZA9z4",
+      "dex": "pumpswap",
+      "name": "REPO / WBTC",
+      "reserveUsd": 13280.7953,
+      "baseTokenAddress": "5Xym2TPX4VoLJmcaY9mjumf8qpYhdh2HwF5V9AMjzNN8",
+      "createdAt": "2026-12-16T19:24:16Z"
+    },
+    {
+      "address": "9E66CogrAonuWstGH5qpKr87tNVpBZwi19irtueNjT6v",
+      "dex": "pump-fun",
+      "name": "RepoCat / REPO",
+      "reserveUsd": 1168.2958,
+      "baseTokenAddress": "2PyUXZgvZRUgvxGuiWvQRjdqgJRdS12HbgMpQ6gNpump",
+      "createdAt": "2026-12-16T19:28:57Z"
+    },
+    {
+      "address": "GMhNSu1tmZaPwdgDYWvDsWPhErZB3oysUDRfx1mP9wcN",
+      "dex": "meteora-damm-v2",
+      "name": "REPO / SOL",
+      "reserveUsd": 2.86753725085689e-7,
+      "baseTokenAddress": "5Xym2TPX4VoLJmcaY9mjumf8qpYhdh2HwF5V9AMjzNN8",
+      "createdAt": "2026-12-16T20:19:54Z"
+    },
+    {
+      "address": "7YscWy1tRomGdrAtVrUdeVwwJqWZmpDQJinKAmNLXNpu",
+      "dex": "meteora-damm-v2",
+      "name": "REPO / SOL",
+      "reserveUsd": 1.08242689005684e-7,
+      "baseTokenAddress": "5Xym2TPX4VoLJmcaY9mjumf8qpYhdh2HwF5V9AMjzNN8",
+      "createdAt": "2026-12-16T19:45:53Z"
+    },
+    {
+      "address": "6ncAaUMzPQEY6Db61zC5UAXNcdL1LazHRcL7ZRXnG7tP",
+      "dex": "pump-fun",
+      "name": "REPO / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5Xym2TPX4VoLJmcaY9mjumf8qpYhdh2HwF5V9AMjzNN8",
+      "createdAt": "2026-12-16T18:49:08Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

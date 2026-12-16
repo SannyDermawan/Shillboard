@@ -1,0 +1,38 @@
+{
+  "address": "FVWXgqKp1sD5YtNL2LtYEyN52tPX1RrYSsNugvvfLoat",
+  "kind": "token",
+  "mint": "FVWXgqKp1sD5YtNL2LtYEyN52tPX1RrYSsNugvvfLoat",
+  "meta": {
+    "address": "FVWXgqKp1sD5YtNL2LtYEyN52tPX1RrYSsNugvvfLoat",
+    "name": "FedoraBandit",
+    "symbol": "FEDORA",
+    "imageUrl": "https://assets.geckoterminal.com/mf1259hc7rkghsbu4ux5r4ryozvz"
+  },
+  "pools": [
+    {
+      "address": "69bFbXmMi1D24xXPiEyrzY7uLfLLh84azSLnoMcZUmoo",
+      "dex": "raydium",
+      "name": "wXMR / FEDORA",
+      "reserveUsd": 18484.4942,
+      "baseTokenAddress": "WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp",
+      "createdAt": "2026-11-26T04:18:44Z"
+    },
+    {
+      "address": "Die5Uet9tLJ6AyT63sWf7f6J5V4VY6XGzanF4APyL5AT",
+      "dex": "meteora-damm-v2",
+      "name": "FEDORA / SOL",
+      "reserveUsd": 0.0000015660138630304,
+      "baseTokenAddress": "FVWXgqKp1sD5YtNL2LtYEyN52tPX1RrYSsNugvvfLoat",
+      "createdAt": "2026-11-26T04:00:41Z"
+    },
+    {
+      "address": "Cr6JJRPu8cRpXhWe5AP9nHB7pDYL6xdGGQri3TxdjnxT",
+      "dex": "raydium-launchlab",
+      "name": "FEDORA / wXMR",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FVWXgqKp1sD5YtNL2LtYEyN52tPX1RrYSsNugvvfLoat",
+      "createdAt": "2026-11-25T23:47:47Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

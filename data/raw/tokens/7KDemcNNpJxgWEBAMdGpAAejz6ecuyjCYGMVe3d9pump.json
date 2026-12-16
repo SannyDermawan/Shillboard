@@ -1,0 +1,30 @@
+{
+  "address": "7KDemcNNpJxgWEBAMdGpAAejz6ecuyjCYGMVe3d9pump",
+  "kind": "token",
+  "mint": "7KDemcNNpJxgWEBAMdGpAAejz6ecuyjCYGMVe3d9pump",
+  "meta": {
+    "address": "7KDemcNNpJxgWEBAMdGpAAejz6ecuyjCYGMVe3d9pump",
+    "name": "Buttercup",
+    "symbol": "Buttercup",
+    "imageUrl": "https://assets.geckoterminal.com/1co6kvqnwgqygznkn1yla8yim0xp"
+  },
+  "pools": [
+    {
+      "address": "GNMprxA85kcTy3MoJCCBjAss6gVJ6LR72BJMrShX3iwR",
+      "dex": "pumpswap",
+      "name": "Buttercup / SOL",
+      "reserveUsd": 1498.3037,
+      "baseTokenAddress": "7KDemcNNpJxgWEBAMdGpAAejz6ecuyjCYGMVe3d9pump",
+      "createdAt": "2026-11-27T01:13:18Z"
+    },
+    {
+      "address": "8ER7ByeAaECMJnwH9t4a6zb1iuUUikdiodQw3LAogtEy",
+      "dex": "pump-fun",
+      "name": "Buttercup / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7KDemcNNpJxgWEBAMdGpAAejz6ecuyjCYGMVe3d9pump",
+      "createdAt": "2026-11-27T01:12:04Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

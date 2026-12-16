@@ -1,0 +1,38 @@
+{
+  "address": "HtQ7fr1ZsWGARKwrdqeSctHXoatHxt9vXbP8AZFHAqTK",
+  "kind": "token",
+  "mint": "HtQ7fr1ZsWGARKwrdqeSctHXoatHxt9vXbP8AZFHAqTK",
+  "meta": {
+    "address": "HtQ7fr1ZsWGARKwrdqeSctHXoatHxt9vXbP8AZFHAqTK",
+    "name": "QuantBot",
+    "symbol": "QUANT",
+    "imageUrl": "https://assets.geckoterminal.com/ckem11l9a5e2crwk318festdbx7i"
+  },
+  "pools": [
+    {
+      "address": "9oSvWs9YokR4RxSANsnFtDuPHjUQfcy1zUTWb94yk689",
+      "dex": "meteora-damm-v2",
+      "name": "QUANT / SOL",
+      "reserveUsd": 0.2196,
+      "baseTokenAddress": "HtQ7fr1ZsWGARKwrdqeSctHXoatHxt9vXbP8AZFHAqTK",
+      "createdAt": "2026-11-28T23:33:15Z"
+    },
+    {
+      "address": "6rrhBeQX5FR5bzRTVAuzHT9c6sqVvnd2KDgbUBNY32QM",
+      "dex": "pumpswap",
+      "name": "QUANT / SOL",
+      "reserveUsd": 0.00000538055545600327,
+      "baseTokenAddress": "HtQ7fr1ZsWGARKwrdqeSctHXoatHxt9vXbP8AZFHAqTK",
+      "createdAt": "2026-11-28T23:33:30Z"
+    },
+    {
+      "address": "9ZPmWUdCFjYRaeEtyduMb4UFQXqADaUvqTHeZ83i7sUj",
+      "dex": "meteora-dbc",
+      "name": "QUANT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HtQ7fr1ZsWGARKwrdqeSctHXoatHxt9vXbP8AZFHAqTK",
+      "createdAt": "2026-11-28T23:33:15Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

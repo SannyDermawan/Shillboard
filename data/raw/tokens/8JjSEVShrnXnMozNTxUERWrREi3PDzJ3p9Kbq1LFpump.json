@@ -1,0 +1,30 @@
+{
+  "address": "8JjSEVShrnXnMozNTxUERWrREi3PDzJ3p9Kbq1LFpump",
+  "kind": "token",
+  "mint": "8JjSEVShrnXnMozNTxUERWrREi3PDzJ3p9Kbq1LFpump",
+  "meta": {
+    "address": "8JjSEVShrnXnMozNTxUERWrREi3PDzJ3p9Kbq1LFpump",
+    "name": "Burn App",
+    "symbol": "Burn",
+    "imageUrl": "https://assets.geckoterminal.com/j9f0eomv1pb4y2uap4r1b0dduqqj"
+  },
+  "pools": [
+    {
+      "address": "3LucjkZBpeSePkXEczSYZhWnkK2izKxJVf7pFpYMa5Bf",
+      "dex": "pumpswap",
+      "name": "Burn / SOL",
+      "reserveUsd": 1241.1544,
+      "baseTokenAddress": "8JjSEVShrnXnMozNTxUERWrREi3PDzJ3p9Kbq1LFpump",
+      "createdAt": "2026-11-29T14:48:03Z"
+    },
+    {
+      "address": "Hnz65bXnLEdpFfSC5S6v1eiP9ddjE1Mt44KynxRphgiR",
+      "dex": "pump-fun",
+      "name": "Burn / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8JjSEVShrnXnMozNTxUERWrREi3PDzJ3p9Kbq1LFpump",
+      "createdAt": "2026-11-29T14:46:52Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

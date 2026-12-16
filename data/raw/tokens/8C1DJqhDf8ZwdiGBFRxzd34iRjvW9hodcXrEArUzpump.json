@@ -1,0 +1,30 @@
+{
+  "address": "8C1DJqhDf8ZwdiGBFRxzd34iRjvW9hodcXrEArUzpump",
+  "kind": "token",
+  "mint": "8C1DJqhDf8ZwdiGBFRxzd34iRjvW9hodcXrEArUzpump",
+  "meta": {
+    "address": "8C1DJqhDf8ZwdiGBFRxzd34iRjvW9hodcXrEArUzpump",
+    "name": "poichonk",
+    "symbol": "POICHONK",
+    "imageUrl": "https://assets.geckoterminal.com/0z6kdssvzb0fo00wjleuwu6vclwe"
+  },
+  "pools": [
+    {
+      "address": "5EyoZv21URthVKavmTuJormhtBBTh1XnJGNrYaQ43AiF",
+      "dex": "pumpswap",
+      "name": "POICHONK / SOL",
+      "reserveUsd": 1084.4823,
+      "baseTokenAddress": "8C1DJqhDf8ZwdiGBFRxzd34iRjvW9hodcXrEArUzpump",
+      "createdAt": "2026-12-16T17:13:26Z"
+    },
+    {
+      "address": "22NxaBZ8Tbj646Nn8x5oDwUAeVbJaW9L8dKCe9VhGcRF",
+      "dex": "pump-fun",
+      "name": "POICHONK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8C1DJqhDf8ZwdiGBFRxzd34iRjvW9hodcXrEArUzpump",
+      "createdAt": "2026-12-16T17:12:08Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

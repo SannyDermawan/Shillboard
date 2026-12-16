@@ -1,0 +1,38 @@
+{
+  "address": "AozwTUUPHuRDgJk7DtG5RoPz3Ubnhsbdw4p51hBbpump",
+  "kind": "token",
+  "mint": "AozwTUUPHuRDgJk7DtG5RoPz3Ubnhsbdw4p51hBbpump",
+  "meta": {
+    "address": "AozwTUUPHuRDgJk7DtG5RoPz3Ubnhsbdw4p51hBbpump",
+    "name": "Paidnon",
+    "symbol": "Paidnon",
+    "imageUrl": "https://assets.geckoterminal.com/15af6mw8cqdkrbgrrvrbrlesnyf2"
+  },
+  "pools": [
+    {
+      "address": "FV9VLZQjGmg5ibCSPD6evk81fJRXE29VBTTSn6iECBsm",
+      "dex": "meteora-damm-v2",
+      "name": "Paidnon / SOL",
+      "reserveUsd": 8.48622224433685e-7,
+      "baseTokenAddress": "AozwTUUPHuRDgJk7DtG5RoPz3Ubnhsbdw4p51hBbpump",
+      "createdAt": "2026-11-28T14:53:59Z"
+    },
+    {
+      "address": "HK7U2VbvRhEvpdhFF4DZxqYr5RE5wXLj5CptN9P7qpNq",
+      "dex": "meteora-damm-v2",
+      "name": "Paidnon / SOL",
+      "reserveUsd": 6.50113831667114e-7,
+      "baseTokenAddress": "AozwTUUPHuRDgJk7DtG5RoPz3Ubnhsbdw4p51hBbpump",
+      "createdAt": "2026-11-28T14:43:37Z"
+    },
+    {
+      "address": "Dd4b6i8mydLmKM1GcuvKVj9LRcroGgbqpGNgSxhz7vhe",
+      "dex": "pump-fun",
+      "name": "Paidnon / hSOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AozwTUUPHuRDgJk7DtG5RoPz3Ubnhsbdw4p51hBbpump",
+      "createdAt": "2026-11-28T14:37:59Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

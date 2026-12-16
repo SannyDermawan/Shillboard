@@ -1,0 +1,30 @@
+{
+  "address": "5gBCc4MYQjA9nvyRDZQKdSxLeyKGjTVGhPaMkD13pump",
+  "kind": "token",
+  "mint": "5gBCc4MYQjA9nvyRDZQKdSxLeyKGjTVGhPaMkD13pump",
+  "meta": {
+    "address": "5gBCc4MYQjA9nvyRDZQKdSxLeyKGjTVGhPaMkD13pump",
+    "name": "Dodo la grenouille",
+    "symbol": "DODO",
+    "imageUrl": "https://assets.geckoterminal.com/4djho6ti9rrov49yd4497dli1fdr"
+  },
+  "pools": [
+    {
+      "address": "4uBUSMJqHZmNwSYtPikmaH7QamTd8QFvmasQhiA9h2oy",
+      "dex": "pumpswap",
+      "name": "DODO / SOL",
+      "reserveUsd": 1259.4392,
+      "baseTokenAddress": "5gBCc4MYQjA9nvyRDZQKdSxLeyKGjTVGhPaMkD13pump",
+      "createdAt": "2026-11-28T11:32:53Z"
+    },
+    {
+      "address": "3tB126giQLx1cgAEpqJfNRGq8keWrvJPhd1xU2CCzksV",
+      "dex": "pump-fun",
+      "name": "DODO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5gBCc4MYQjA9nvyRDZQKdSxLeyKGjTVGhPaMkD13pump",
+      "createdAt": "2026-11-28T11:28:55Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

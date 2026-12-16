@@ -1,0 +1,38 @@
+{
+  "address": "CvRCkr2rogXmAMa8ze1KwSzo4iwqhqdpvWJtuXYYfH2N",
+  "kind": "token",
+  "mint": "CvRCkr2rogXmAMa8ze1KwSzo4iwqhqdpvWJtuXYYfH2N",
+  "meta": {
+    "address": "CvRCkr2rogXmAMa8ze1KwSzo4iwqhqdpvWJtuXYYfH2N",
+    "name": "Artcoin",
+    "symbol": "Artcoin",
+    "imageUrl": "https://assets.geckoterminal.com/1g2x8pquui7bzzq7n6xva9sfvsb4"
+  },
+  "pools": [
+    {
+      "address": "CUMPbBHeTcb7ZYYgssJyF2WJp8NsZkmt5fvs5zjKra12",
+      "dex": "pumpswap",
+      "name": "Artcoin / SOL",
+      "reserveUsd": 22094.0641,
+      "baseTokenAddress": "CvRCkr2rogXmAMa8ze1KwSzo4iwqhqdpvWJtuXYYfH2N",
+      "createdAt": "2026-11-28T18:50:03Z"
+    },
+    {
+      "address": "5RsyJVEo6hvZjbExDmwGL2r2wJB2FbZXfgAFnk6ZEsHt",
+      "dex": "meteora-damm-v2",
+      "name": "Artcoin / SOL",
+      "reserveUsd": 1.8599,
+      "baseTokenAddress": "CvRCkr2rogXmAMa8ze1KwSzo4iwqhqdpvWJtuXYYfH2N",
+      "createdAt": "2026-11-28T18:49:51Z"
+    },
+    {
+      "address": "9d6bgx7ructJSpP9F6S2BjUynV51uUoABv6UHLCQY8D1",
+      "dex": "meteora-dbc",
+      "name": "Artcoin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CvRCkr2rogXmAMa8ze1KwSzo4iwqhqdpvWJtuXYYfH2N",
+      "createdAt": "2026-11-28T18:49:51Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

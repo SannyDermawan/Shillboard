@@ -1,0 +1,38 @@
+{
+  "address": "4xpEGAstfpehUKJgEgLDDxRxEdnTrgSzDDiy88c9P4RF",
+  "kind": "token",
+  "mint": "4xpEGAstfpehUKJgEgLDDxRxEdnTrgSzDDiy88c9P4RF",
+  "meta": {
+    "address": "4xpEGAstfpehUKJgEgLDDxRxEdnTrgSzDDiy88c9P4RF",
+    "name": "Cashr",
+    "symbol": "CASHR",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "4Nqjt4C8z4vYuYNFLhDoTpDornANf9jhEbjpNTMKShRX",
+      "dex": "meteora-damm-v2",
+      "name": "CASHR / SOL",
+      "reserveUsd": 0.0148,
+      "baseTokenAddress": "4xpEGAstfpehUKJgEgLDDxRxEdnTrgSzDDiy88c9P4RF",
+      "createdAt": "2026-11-29T00:45:14Z"
+    },
+    {
+      "address": "D9j1gsg5ENQiPZuLjfuSYJGvzkX4AXnjiPfiJ5yduuf6",
+      "dex": "pumpswap",
+      "name": "CASHR / SOL",
+      "reserveUsd": 0.00000731025890706833,
+      "baseTokenAddress": "4xpEGAstfpehUKJgEgLDDxRxEdnTrgSzDDiy88c9P4RF",
+      "createdAt": "2026-11-29T00:45:14Z"
+    },
+    {
+      "address": "86SeEz6vFh5q1zYPuk34ZwUXieojyAtuzpX7JJwEw3b9",
+      "dex": "meteora-dbc",
+      "name": "CASHR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4xpEGAstfpehUKJgEgLDDxRxEdnTrgSzDDiy88c9P4RF",
+      "createdAt": "2026-11-29T00:45:14Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,46 @@
+{
+  "address": "a9tpCY1WLMybZAdWJ5u91TAdAiBrWRvBbDDEg1ypump",
+  "kind": "token",
+  "mint": "a9tpCY1WLMybZAdWJ5u91TAdAiBrWRvBbDDEg1ypump",
+  "meta": {
+    "address": "a9tpCY1WLMybZAdWJ5u91TAdAiBrWRvBbDDEg1ypump",
+    "name": "Aries",
+    "symbol": "Aries",
+    "imageUrl": "https://assets.geckoterminal.com/jk8fvho4qcwg1i0x2u7j9b3y6spk"
+  },
+  "pools": [
+    {
+      "address": "71XjN6iGfpoJ7bceABtH5jsDQCVwSVg7Zuc7GNL8U1wb",
+      "dex": "pumpswap",
+      "name": "Aries / SOL",
+      "reserveUsd": 1292.8548,
+      "baseTokenAddress": "a9tpCY1WLMybZAdWJ5u91TAdAiBrWRvBbDDEg1ypump",
+      "createdAt": "2026-11-26T16:13:34Z"
+    },
+    {
+      "address": "FfbV9AH4j1vdYeQtGoNattpCDjDq9f8HympG4qf9cXQA",
+      "dex": "pump-fun",
+      "name": "Meow / Aries",
+      "reserveUsd": 214.4371,
+      "baseTokenAddress": "BbtvdgQxVcYLmJAUyr1a5WnG99eGLhpqgRKLYZSKpump",
+      "createdAt": "2026-11-26T16:42:06Z"
+    },
+    {
+      "address": "GkmgzztztBEEGJhi1SmxR1MRiVCTs6r4UAtq6PwHyTMz",
+      "dex": "pump-fun",
+      "name": "Hush / Aries",
+      "reserveUsd": 192.0101,
+      "baseTokenAddress": "3hY5AQsNbkK4muLUHBeJC6HfUakZhKBRX2oNjtEHpump",
+      "createdAt": "2026-11-26T16:40:55Z"
+    },
+    {
+      "address": "C7AozvqBpgzSjvog6ghgq6UWkf5YLUNWJH8Q79ATUepz",
+      "dex": "pump-fun",
+      "name": "Aries / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "a9tpCY1WLMybZAdWJ5u91TAdAiBrWRvBbDDEg1ypump",
+      "createdAt": "2026-11-26T15:52:37Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

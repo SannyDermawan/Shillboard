@@ -1,0 +1,38 @@
+{
+  "address": "9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump",
+  "kind": "token",
+  "mint": "9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump",
+  "meta": {
+    "address": "9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump",
+    "name": "Doomed Cat",
+    "symbol": "CAT",
+    "imageUrl": "https://assets.geckoterminal.com/p9brs2xv7rtg9et43rxvljivdpqz"
+  },
+  "pools": [
+    {
+      "address": "AtTiQi8VvKwHQmf4AU3WkzC2YXM1JCc2FQVbCao7FXng",
+      "dex": "pumpswap",
+      "name": "CAT / SOL",
+      "reserveUsd": 1131.7939,
+      "baseTokenAddress": "9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump",
+      "createdAt": "2026-11-29T04:20:05Z"
+    },
+    {
+      "address": "Gu5wqMUuPzmqXA2pjJd1XkK1tYkcFtKPJguKYLGz5ACQ",
+      "dex": "pump-fun",
+      "name": "DI / CAT",
+      "reserveUsd": 52.5577,
+      "baseTokenAddress": "BMCdAaS6rhyPbWvmKwgvg4gzwHyvWvmXV5tdzSWgpump",
+      "createdAt": "2026-11-29T03:51:42Z"
+    },
+    {
+      "address": "7T885C4YMYXE164SxyomESk5Z3dTSCA7yCu9JcvPQ9U7",
+      "dex": "pump-fun",
+      "name": "CAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump",
+      "createdAt": "2026-11-29T03:45:39Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

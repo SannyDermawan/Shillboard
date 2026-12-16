@@ -1,0 +1,38 @@
+{
+  "address": "4dM5tf7KaNjLQd7APYbk7PLArXDoVCJ6TGP9YuWSMg6R",
+  "kind": "token",
+  "mint": "4dM5tf7KaNjLQd7APYbk7PLArXDoVCJ6TGP9YuWSMg6R",
+  "meta": {
+    "address": "4dM5tf7KaNjLQd7APYbk7PLArXDoVCJ6TGP9YuWSMg6R",
+    "name": "Blockfly",
+    "symbol": "BLOCKFLY",
+    "imageUrl": "https://assets.geckoterminal.com/hdkkmkz5e9b0cry013i0sw2hlaqg"
+  },
+  "pools": [
+    {
+      "address": "7CKmsXaEjYESuuwfWNCR6y19uHi2mifcNpDLqqzuTuDr",
+      "dex": "meteora-damm-v2",
+      "name": "BLOCKFLY / SOL",
+      "reserveUsd": 0.5302,
+      "baseTokenAddress": "4dM5tf7KaNjLQd7APYbk7PLArXDoVCJ6TGP9YuWSMg6R",
+      "createdAt": "2026-12-16T15:18:57Z"
+    },
+    {
+      "address": "ECXkafAjft44goxwgwA6jS4hCuG3e543hLkSXpwcS3d3",
+      "dex": "pumpswap",
+      "name": "BLOCKFLY / SOL",
+      "reserveUsd": 0.0054,
+      "baseTokenAddress": "4dM5tf7KaNjLQd7APYbk7PLArXDoVCJ6TGP9YuWSMg6R",
+      "createdAt": "2026-12-16T15:19:33Z"
+    },
+    {
+      "address": "2H2MazadjXaWwjX9PhxuR2fEUX3Qzrz1W6iKb1xfiU7H",
+      "dex": "meteora-dbc",
+      "name": "BLOCKFLY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4dM5tf7KaNjLQd7APYbk7PLArXDoVCJ6TGP9YuWSMg6R",
+      "createdAt": "2026-12-16T15:18:57Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

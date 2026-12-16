@@ -1,0 +1,30 @@
+{
+  "address": "Fz5WCtMLJ7QQPKPZ7rgP6Hzac1EbRmRYgjkyTpdSpump",
+  "kind": "token",
+  "mint": "Fz5WCtMLJ7QQPKPZ7rgP6Hzac1EbRmRYgjkyTpdSpump",
+  "meta": {
+    "address": "Fz5WCtMLJ7QQPKPZ7rgP6Hzac1EbRmRYgjkyTpdSpump",
+    "name": "Blubification",
+    "symbol": "Blub",
+    "imageUrl": "https://assets.geckoterminal.com/8g9lmttvvwjli4dps7ljeiozltqb"
+  },
+  "pools": [
+    {
+      "address": "9QqAjKo8PLMMwats54hq14kMSkjjfGvNghWGRc22RwSA",
+      "dex": "pumpswap",
+      "name": "Blub / SOL",
+      "reserveUsd": 1500.8743,
+      "baseTokenAddress": "Fz5WCtMLJ7QQPKPZ7rgP6Hzac1EbRmRYgjkyTpdSpump",
+      "createdAt": "2026-11-25T15:02:09Z"
+    },
+    {
+      "address": "3uuj9TBJ3suNhjWdMpm4oZa7HPgwP3UaBD8Kbvv6Pr3E",
+      "dex": "pump-fun",
+      "name": "Blub / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Fz5WCtMLJ7QQPKPZ7rgP6Hzac1EbRmRYgjkyTpdSpump",
+      "createdAt": "2026-11-25T14:59:18Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

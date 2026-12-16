@@ -1,0 +1,38 @@
+{
+  "address": "2NpvDagg63GRtVfBN4Qd9mJNSkkmZEi17vnim25eoA14",
+  "kind": "token",
+  "mint": "2NpvDagg63GRtVfBN4Qd9mJNSkkmZEi17vnim25eoA14",
+  "meta": {
+    "address": "2NpvDagg63GRtVfBN4Qd9mJNSkkmZEi17vnim25eoA14",
+    "name": "cyber",
+    "symbol": "CYBER",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "7ntRmuPGW1ahbMSSmEotQRXBBGwCvG53VyVYh4Fkw8Z8",
+      "dex": "pumpswap",
+      "name": "CYBER / SOL",
+      "reserveUsd": 0.0942378437840602,
+      "baseTokenAddress": "2NpvDagg63GRtVfBN4Qd9mJNSkkmZEi17vnim25eoA14",
+      "createdAt": "2026-11-29T07:45:46Z"
+    },
+    {
+      "address": "Ht15r4ehpcVgDnznMDSQnCXnQR4KsxgQhNZVxgEinVKs",
+      "dex": "meteora-damm-v2",
+      "name": "CYBER / SOL",
+      "reserveUsd": 0.0073,
+      "baseTokenAddress": "2NpvDagg63GRtVfBN4Qd9mJNSkkmZEi17vnim25eoA14",
+      "createdAt": "2026-11-29T07:45:46Z"
+    },
+    {
+      "address": "8PS2ekLaGbrHKdLQAjuiWSygyFDg8EHJu3VgvFBfRX3Z",
+      "dex": "meteora-dbc",
+      "name": "CYBER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2NpvDagg63GRtVfBN4Qd9mJNSkkmZEi17vnim25eoA14",
+      "createdAt": "2026-11-29T07:45:46Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,46 @@
+{
+  "address": "3E3GsKNSA7a3Q9USa8PRHwqoh9DmDfxEZFqFuwy9pump",
+  "kind": "token",
+  "mint": "3E3GsKNSA7a3Q9USa8PRHwqoh9DmDfxEZFqFuwy9pump",
+  "meta": {
+    "address": "3E3GsKNSA7a3Q9USa8PRHwqoh9DmDfxEZFqFuwy9pump",
+    "name": "VIBECAT",
+    "symbol": "VIBECAT",
+    "imageUrl": "https://assets.geckoterminal.com/ljhq585licj4vhk2cov4hbzeluho"
+  },
+  "pools": [
+    {
+      "address": "9SY2zVpLJmhYERsdjT7uRGJ2nkVDoB7aMXTReMLU1ghY",
+      "dex": "pumpswap",
+      "name": "VIBECAT / SOL",
+      "reserveUsd": 2152.0859,
+      "baseTokenAddress": "3E3GsKNSA7a3Q9USa8PRHwqoh9DmDfxEZFqFuwy9pump",
+      "createdAt": "2026-12-16T18:30:55Z"
+    },
+    {
+      "address": "DV6sRi3ce39K4KKVCRGMf87LWBGcRGYkMiKRdRmQC5Dr",
+      "dex": "meteora",
+      "name": "VIBECAT / SOL",
+      "reserveUsd": 210.8071,
+      "baseTokenAddress": "3E3GsKNSA7a3Q9USa8PRHwqoh9DmDfxEZFqFuwy9pump",
+      "createdAt": "2026-12-16T18:45:12Z"
+    },
+    {
+      "address": "DSD81N6DpUdXQKGqh25oyHCD9uZwtuAG2HfWtHF4arm6",
+      "dex": "meteora-damm-v2",
+      "name": "VIBECAT / REI",
+      "reserveUsd": 102.0099,
+      "baseTokenAddress": "3E3GsKNSA7a3Q9USa8PRHwqoh9DmDfxEZFqFuwy9pump",
+      "createdAt": "2026-12-16T18:45:05Z"
+    },
+    {
+      "address": "BJpNE3MqAWg1D89xEZ8zRCYNoXXLzBJLZacAaRWv3ra7",
+      "dex": "pump-fun",
+      "name": "VIBECAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3E3GsKNSA7a3Q9USa8PRHwqoh9DmDfxEZFqFuwy9pump",
+      "createdAt": "2026-12-16T18:14:58Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

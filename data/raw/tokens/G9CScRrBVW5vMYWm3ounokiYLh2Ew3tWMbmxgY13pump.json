@@ -1,0 +1,30 @@
+{
+  "address": "G9CScRrBVW5vMYWm3ounokiYLh2Ew3tWMbmxgY13pump",
+  "kind": "token",
+  "mint": "G9CScRrBVW5vMYWm3ounokiYLh2Ew3tWMbmxgY13pump",
+  "meta": {
+    "address": "G9CScRrBVW5vMYWm3ounokiYLh2Ew3tWMbmxgY13pump",
+    "name": "Togi Coin",
+    "symbol": "TOGI",
+    "imageUrl": "https://assets.geckoterminal.com/9pt4hjmd6vxblhpdtlnakkeit3hy"
+  },
+  "pools": [
+    {
+      "address": "7KXCaMpNTUJEJqgRmTNzpJyiPBXwkKu3UrBCkw8toBnh",
+      "dex": "pumpswap",
+      "name": "TOGI / SOL",
+      "reserveUsd": 1558.3117,
+      "baseTokenAddress": "G9CScRrBVW5vMYWm3ounokiYLh2Ew3tWMbmxgY13pump",
+      "createdAt": "2026-11-26T23:37:02Z"
+    },
+    {
+      "address": "J4qRpa5k16Y12iCzvU5Bje4nu8c9JQjAcF8N5xpmKeRJ",
+      "dex": "pump-fun",
+      "name": "TOGI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G9CScRrBVW5vMYWm3ounokiYLh2Ew3tWMbmxgY13pump",
+      "createdAt": "2026-11-26T23:35:57Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

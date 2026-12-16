@@ -1,0 +1,30 @@
+{
+  "address": "8uo51sWRQGAZLM7cQy8jGg2sVCCYz7MeHf4cYLdrYrcB",
+  "kind": "token",
+  "mint": "8uo51sWRQGAZLM7cQy8jGg2sVCCYz7MeHf4cYLdrYrcB",
+  "meta": {
+    "address": "8uo51sWRQGAZLM7cQy8jGg2sVCCYz7MeHf4cYLdrYrcB",
+    "name": "Cogecoin",
+    "symbol": "MOSAIC",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "ChRjp51WmkAR1USigtL9FZzoPaQscr4L7eLZBWPJfvxe",
+      "dex": "meteora-damm-v2",
+      "name": "MOSAIC / SOL",
+      "reserveUsd": 0.4105,
+      "baseTokenAddress": "8uo51sWRQGAZLM7cQy8jGg2sVCCYz7MeHf4cYLdrYrcB",
+      "createdAt": "2026-11-29T15:35:51Z"
+    },
+    {
+      "address": "EnWPLD13X7Zr6pHqs369k2uHxKCufWpiWBn6erLjGe2w",
+      "dex": "pumpswap",
+      "name": "MOSAIC / SOL",
+      "reserveUsd": 0.0461246854934435,
+      "baseTokenAddress": "8uo51sWRQGAZLM7cQy8jGg2sVCCYz7MeHf4cYLdrYrcB",
+      "createdAt": "2026-11-29T15:35:51Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

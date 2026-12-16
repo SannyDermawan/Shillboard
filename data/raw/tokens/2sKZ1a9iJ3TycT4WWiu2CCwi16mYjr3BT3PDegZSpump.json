@@ -1,0 +1,46 @@
+{
+  "address": "2sKZ1a9iJ3TycT4WWiu2CCwi16mYjr3BT3PDegZSpump",
+  "kind": "token",
+  "mint": "2sKZ1a9iJ3TycT4WWiu2CCwi16mYjr3BT3PDegZSpump",
+  "meta": {
+    "address": "2sKZ1a9iJ3TycT4WWiu2CCwi16mYjr3BT3PDegZSpump",
+    "name": "Nancy the Bedlington Terrier",
+    "symbol": "NANCY",
+    "imageUrl": "https://assets.geckoterminal.com/ny5cg2c8jja2w8jyeho4wspr67ic"
+  },
+  "pools": [
+    {
+      "address": "4knNZnJeRh3VT8szhqDRCmhtiq17RMc2Qm5izKzDnbxq",
+      "dex": "pumpswap",
+      "name": "NANCY / SOL",
+      "reserveUsd": 1462.146,
+      "baseTokenAddress": "2sKZ1a9iJ3TycT4WWiu2CCwi16mYjr3BT3PDegZSpump",
+      "createdAt": "2026-11-28T03:46:40Z"
+    },
+    {
+      "address": "4rPPptucGGuL8wJzT17vnwVGZUg44mRyorW5tjfeftuR",
+      "dex": "pump-fun",
+      "name": "NI / NANCY",
+      "reserveUsd": 688.5681,
+      "baseTokenAddress": "HErEbbjjFSVeF98QiACBh1VHrWrfjyhqoUtAbUDkpump",
+      "createdAt": "2026-11-28T03:57:42Z"
+    },
+    {
+      "address": "8LM9FtJtPDGeNsKNRDnSjpvQZ6DcrQsH37UPcQ4eh3N",
+      "dex": "pump-fun",
+      "name": "SHITTY / NANCY",
+      "reserveUsd": 222.934,
+      "baseTokenAddress": "F4Ev1fn2dzX2gabvLWFzFqKf1wFesZaN1YzLDLffpump",
+      "createdAt": "2026-11-28T03:48:56Z"
+    },
+    {
+      "address": "8AsHRdgrb8NGiAGVubPU8TbYC8WQqj9nriBdMkZbzBZ4",
+      "dex": "pump-fun",
+      "name": "NANCY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2sKZ1a9iJ3TycT4WWiu2CCwi16mYjr3BT3PDegZSpump",
+      "createdAt": "2026-11-28T03:33:27Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

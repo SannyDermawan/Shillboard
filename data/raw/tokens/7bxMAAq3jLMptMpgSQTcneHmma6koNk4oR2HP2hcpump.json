@@ -1,0 +1,30 @@
+{
+  "address": "7bxMAAq3jLMptMpgSQTcneHmma6koNk4oR2HP2hcpump",
+  "kind": "token",
+  "mint": "7bxMAAq3jLMptMpgSQTcneHmma6koNk4oR2HP2hcpump",
+  "meta": {
+    "address": "7bxMAAq3jLMptMpgSQTcneHmma6koNk4oR2HP2hcpump",
+    "name": "Ani",
+    "symbol": "Ani",
+    "imageUrl": "https://assets.geckoterminal.com/hei21th5357o04d8xaehvubnbux5"
+  },
+  "pools": [
+    {
+      "address": "BEtMW6Zinh6BfunRsPuBifEqHKzF47fA4toDxZNG82GQ",
+      "dex": "pump-fun",
+      "name": "Ani / SOL",
+      "reserveUsd": 1206.8439,
+      "baseTokenAddress": "7bxMAAq3jLMptMpgSQTcneHmma6koNk4oR2HP2hcpump",
+      "createdAt": "2026-11-29T15:46:54Z"
+    },
+    {
+      "address": "Fkr2SFq3Mt4g6z6n6AhD3n36QTK6m2yomNKzgCGmoS49",
+      "dex": "meteora-damm-v2",
+      "name": "Ani / SOL",
+      "reserveUsd": 6.31967834852768e-7,
+      "baseTokenAddress": "7bxMAAq3jLMptMpgSQTcneHmma6koNk4oR2HP2hcpump",
+      "createdAt": "2026-11-29T16:24:04Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

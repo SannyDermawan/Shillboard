@@ -1,0 +1,30 @@
+{
+  "address": "7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump",
+  "kind": "token",
+  "mint": "7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump",
+  "meta": {
+    "address": "7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump",
+    "name": "GPT Astra 6.3",
+    "symbol": "ASSTRA",
+    "imageUrl": "https://assets.geckoterminal.com/e915tk17kefj0sg1jejj5ibhngxi"
+  },
+  "pools": [
+    {
+      "address": "6FTpkrZVYkkdrUqAsJoHJSkALbNbeFFEBT6EspCCDfTF",
+      "dex": "pump-fun",
+      "name": "ASSTRA / SOL",
+      "reserveUsd": 4598.8419,
+      "baseTokenAddress": "7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump",
+      "createdAt": "2026-12-16T17:22:58Z"
+    },
+    {
+      "address": "Fpxo3pJRVznZz5HLExX7Jg71fTDYv4zyqa8dYVk4Svwy",
+      "dex": "pumpswap",
+      "name": "ASSTRA / SOL",
+      "reserveUsd": 1172.3027,
+      "baseTokenAddress": "7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump",
+      "createdAt": "2026-12-16T17:25:19Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,38 @@
+{
+  "address": "E3U7MYWeSsu7nMh7YYAnc4DV3cDNxd7pR7Q71cdSog7s",
+  "kind": "token",
+  "mint": "E3U7MYWeSsu7nMh7YYAnc4DV3cDNxd7pR7Q71cdSog7s",
+  "meta": {
+    "address": "E3U7MYWeSsu7nMh7YYAnc4DV3cDNxd7pR7Q71cdSog7s",
+    "name": "Shrimp In A KOL's World",
+    "symbol": "SHRIMP",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "6nat9QSSguxKSgkkQAQMYiXMCJ1Ja6x4LeDJBRa1sRFw",
+      "dex": "meteora-damm-v2",
+      "name": "SHRIMP / SOL",
+      "reserveUsd": 0.0073,
+      "baseTokenAddress": "E3U7MYWeSsu7nMh7YYAnc4DV3cDNxd7pR7Q71cdSog7s",
+      "createdAt": "2026-11-29T02:03:10Z"
+    },
+    {
+      "address": "Cw9rwmUdffG7ApYoeJjJNycCjk7SET6fGjj3cL3ZR4oV",
+      "dex": "pumpswap",
+      "name": "SHRIMP / SOL",
+      "reserveUsd": 4.84588038785849e-7,
+      "baseTokenAddress": "E3U7MYWeSsu7nMh7YYAnc4DV3cDNxd7pR7Q71cdSog7s",
+      "createdAt": "2026-11-29T02:03:10Z"
+    },
+    {
+      "address": "6Lvm1CwSMDu3e1hKZks2SqCR6EsVw6fYSHWTFwT5ni34",
+      "dex": "meteora-dbc",
+      "name": "SHRIMP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E3U7MYWeSsu7nMh7YYAnc4DV3cDNxd7pR7Q71cdSog7s",
+      "createdAt": "2026-11-29T02:03:10Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

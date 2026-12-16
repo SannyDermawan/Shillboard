@@ -1,0 +1,38 @@
+{
+  "address": "9SSH6JPimGSGe4XY9AiAezYVV6BecQrbwy4cwhscpump",
+  "kind": "token",
+  "mint": "9SSH6JPimGSGe4XY9AiAezYVV6BecQrbwy4cwhscpump",
+  "meta": {
+    "address": "9SSH6JPimGSGe4XY9AiAezYVV6BecQrbwy4cwhscpump",
+    "name": "PUMPDOG",
+    "symbol": "PUMPDOG",
+    "imageUrl": "https://assets.geckoterminal.com/pxnyg5c8wk2hf2szzrz9ck1pq8pd"
+  },
+  "pools": [
+    {
+      "address": "AKsaMCf4M2UnHEo3ZEG9iSLGqwxD9maL5W6AMb3yF1sF",
+      "dex": "pumpswap",
+      "name": "PUMPDOG / SOL",
+      "reserveUsd": 1369.7856,
+      "baseTokenAddress": "9SSH6JPimGSGe4XY9AiAezYVV6BecQrbwy4cwhscpump",
+      "createdAt": "2026-12-16T19:16:38Z"
+    },
+    {
+      "address": "4Zvq3Lofkqwg3hBbAzCXjQsTUioa5zF1YhK5snKVHS9N",
+      "dex": "orca",
+      "name": "PUMPDOG / SOL",
+      "reserveUsd": 106.7771,
+      "baseTokenAddress": "9SSH6JPimGSGe4XY9AiAezYVV6BecQrbwy4cwhscpump",
+      "createdAt": "2026-12-16T20:19:26Z"
+    },
+    {
+      "address": "7QSQ6JF14bQJYh8GzqFu5J22v2NpCwi44feFqiEUQU3i",
+      "dex": "pump-fun",
+      "name": "PUMPDOG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9SSH6JPimGSGe4XY9AiAezYVV6BecQrbwy4cwhscpump",
+      "createdAt": "2026-12-16T19:12:04Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

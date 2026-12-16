@@ -1,0 +1,30 @@
+{
+  "address": "FtHZrfA6hDizTvJdN9R6qgtETvYqXpnsnqFC7ZSgpump",
+  "kind": "token",
+  "mint": "FtHZrfA6hDizTvJdN9R6qgtETvYqXpnsnqFC7ZSgpump",
+  "meta": {
+    "address": "FtHZrfA6hDizTvJdN9R6qgtETvYqXpnsnqFC7ZSgpump",
+    "name": "Daisy",
+    "symbol": "Daisy",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "Bkr14ss7EoVP92eqdJeA8T5DWG9MQAuz31bWNfLdBJyr",
+      "dex": "pumpswap",
+      "name": "Daisy / SOL",
+      "reserveUsd": 1530.4229,
+      "baseTokenAddress": "FtHZrfA6hDizTvJdN9R6qgtETvYqXpnsnqFC7ZSgpump",
+      "createdAt": "2026-11-29T17:47:42Z"
+    },
+    {
+      "address": "BP5P1VvuLdGUNwFM3DUG2rrodrSJJvE28g9QcvphvmdW",
+      "dex": "pump-fun",
+      "name": "Daisy / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FtHZrfA6hDizTvJdN9R6qgtETvYqXpnsnqFC7ZSgpump",
+      "createdAt": "2026-11-29T17:46:46Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

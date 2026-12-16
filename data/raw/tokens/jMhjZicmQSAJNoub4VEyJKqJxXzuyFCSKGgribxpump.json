@@ -1,0 +1,30 @@
+{
+  "address": "jMhjZicmQSAJNoub4VEyJKqJxXzuyFCSKGgribxpump",
+  "kind": "token",
+  "mint": "jMhjZicmQSAJNoub4VEyJKqJxXzuyFCSKGgribxpump",
+  "meta": {
+    "address": "jMhjZicmQSAJNoub4VEyJKqJxXzuyFCSKGgribxpump",
+    "name": "Muffin",
+    "symbol": "Muffin",
+    "imageUrl": "https://assets.geckoterminal.com/ee11fdupoq4a20v0k12rthxwgcp5"
+  },
+  "pools": [
+    {
+      "address": "HozdJ5LVJFabkRB74taaqnMyB8RbpN49zNMUe3LGL56n",
+      "dex": "pumpswap",
+      "name": "Muffin / SOL",
+      "reserveUsd": 1529.9997,
+      "baseTokenAddress": "jMhjZicmQSAJNoub4VEyJKqJxXzuyFCSKGgribxpump",
+      "createdAt": "2026-11-27T10:08:45Z"
+    },
+    {
+      "address": "3gyr9bMqn21TFeU43cbnqfLGfjNTk8k3aiQCaqRoL973",
+      "dex": "pump-fun",
+      "name": "Muffin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "jMhjZicmQSAJNoub4VEyJKqJxXzuyFCSKGgribxpump",
+      "createdAt": "2026-11-27T10:06:20Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

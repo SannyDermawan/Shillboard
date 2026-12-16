@@ -1,0 +1,30 @@
+{
+  "address": "CDoaBf2yyMaeLMhqZgwu3RPSovAf33n2VJDvRagzjef1",
+  "kind": "token",
+  "mint": "CDoaBf2yyMaeLMhqZgwu3RPSovAf33n2VJDvRagzjef1",
+  "meta": {
+    "address": "CDoaBf2yyMaeLMhqZgwu3RPSovAf33n2VJDvRagzjef1",
+    "name": "GANTRY",
+    "symbol": "GANTRY",
+    "imageUrl": "https://assets.geckoterminal.com/s0z3yw5mmswr5utxz5a140h7ml0w"
+  },
+  "pools": [
+    {
+      "address": "7ZnR9p65qVmGKmjAviowVwqZys5x8y5bjPkvVgjjfTc8",
+      "dex": "raydium",
+      "name": "GANTRY / SOL",
+      "reserveUsd": 3022.2489,
+      "baseTokenAddress": "CDoaBf2yyMaeLMhqZgwu3RPSovAf33n2VJDvRagzjef1",
+      "createdAt": "2026-11-25T15:28:29Z"
+    },
+    {
+      "address": "CpJja4S5HXHh6MNaV5Cz1cam98UEktQdTLhjh4ccB9n6",
+      "dex": "raydium-launchlab",
+      "name": "GANTRY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CDoaBf2yyMaeLMhqZgwu3RPSovAf33n2VJDvRagzjef1",
+      "createdAt": "2026-11-25T15:16:43Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

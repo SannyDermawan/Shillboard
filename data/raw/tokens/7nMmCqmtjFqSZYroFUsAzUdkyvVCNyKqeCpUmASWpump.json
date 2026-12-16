@@ -1,0 +1,30 @@
+{
+  "address": "7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump",
+  "kind": "token",
+  "mint": "7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump",
+  "meta": {
+    "address": "7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump",
+    "name": "Brok AgenC",
+    "symbol": "BrokAgenC",
+    "imageUrl": "https://assets.geckoterminal.com/lsv3y6gdh14drv2c2nwwfqwlf4uv"
+  },
+  "pools": [
+    {
+      "address": "GuG3MYDHSeLtEzKgKLpL7Ag37174nY51yFs2LGAeHff3",
+      "dex": "pumpswap",
+      "name": "BrokAgenC / SOL",
+      "reserveUsd": 23257.3664,
+      "baseTokenAddress": "7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump",
+      "createdAt": "2026-12-16T21:28:27Z"
+    },
+    {
+      "address": "3QEW5LDvb8Ss8dcxHRRaetuZki46Cd6ZMttQNoQWeGq6",
+      "dex": "pump-fun",
+      "name": "BrokAgenC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump",
+      "createdAt": "2026-12-16T21:28:27Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

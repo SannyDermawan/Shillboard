@@ -1,0 +1,38 @@
+{
+  "address": "8R2cKbYBMHV1tRKtyh896iVbsfygeqHxeyvGBcDVpump",
+  "kind": "token",
+  "mint": "8R2cKbYBMHV1tRKtyh896iVbsfygeqHxeyvGBcDVpump",
+  "meta": {
+    "address": "8R2cKbYBMHV1tRKtyh896iVbsfygeqHxeyvGBcDVpump",
+    "name": "Shiba Inu",
+    "symbol": "SI",
+    "imageUrl": "https://assets.geckoterminal.com/i0hjaisn0qack11cymgda20h5fwp"
+  },
+  "pools": [
+    {
+      "address": "KordFFmSDjoGR7zw4bvyUywSUBYQr3YZ4zCkibXrAT5",
+      "dex": "pumpswap",
+      "name": "SI / SOL",
+      "reserveUsd": 1278.8383,
+      "baseTokenAddress": "8R2cKbYBMHV1tRKtyh896iVbsfygeqHxeyvGBcDVpump",
+      "createdAt": "2026-11-29T16:20:20Z"
+    },
+    {
+      "address": "FFA4fX1ehaNJGT5awmA1erksqjHauqYPWjfdhoz8zBXR",
+      "dex": "meteora-damm-v2",
+      "name": "SI / SOL",
+      "reserveUsd": 4.9154621734683e-7,
+      "baseTokenAddress": "8R2cKbYBMHV1tRKtyh896iVbsfygeqHxeyvGBcDVpump",
+      "createdAt": "2026-11-29T16:23:51Z"
+    },
+    {
+      "address": "12SrkS5D1YCYjMPYKCxpZsgr72fHAbVQLfHL7dELErtQ",
+      "dex": "pump-fun",
+      "name": "SI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8R2cKbYBMHV1tRKtyh896iVbsfygeqHxeyvGBcDVpump",
+      "createdAt": "2026-11-29T16:18:40Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

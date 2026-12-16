@@ -1,0 +1,38 @@
+{
+  "address": "7pw9y8GjPdcxgzxMr89eVCdQM98Rd5nHNuh4YvK8Hgwt",
+  "kind": "token",
+  "mint": "7pw9y8GjPdcxgzxMr89eVCdQM98Rd5nHNuh4YvK8Hgwt",
+  "meta": {
+    "address": "7pw9y8GjPdcxgzxMr89eVCdQM98Rd5nHNuh4YvK8Hgwt",
+    "name": "面具之下 人人都可以是赛伊德",
+    "symbol": "赛伊德",
+    "imageUrl": "https://assets.geckoterminal.com/5c7n59g2ycg8jzay4vjebl8394j8"
+  },
+  "pools": [
+    {
+      "address": "4rmGmDVwUEweuGXneErDo2EvnHVWF2sm6uDBah1m17aY",
+      "dex": "meteora-damm-v2",
+      "name": "赛伊德 / SOL",
+      "reserveUsd": 1.4903,
+      "baseTokenAddress": "7pw9y8GjPdcxgzxMr89eVCdQM98Rd5nHNuh4YvK8Hgwt",
+      "createdAt": "2026-11-28T13:15:58Z"
+    },
+    {
+      "address": "81Riyyc5sD7eytfaTQAcoCmR69QRjL4DArYqGDjeWarY",
+      "dex": "pumpswap",
+      "name": "赛伊德 / SOL",
+      "reserveUsd": 0.00000309468041988126,
+      "baseTokenAddress": "7pw9y8GjPdcxgzxMr89eVCdQM98Rd5nHNuh4YvK8Hgwt",
+      "createdAt": "2026-11-28T13:16:47Z"
+    },
+    {
+      "address": "Bs6tASrGdXUwHxWCMDmTWcn6uSDGD3dhLdV8ui82bz6P",
+      "dex": "meteora-dbc",
+      "name": "赛伊德 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7pw9y8GjPdcxgzxMr89eVCdQM98Rd5nHNuh4YvK8Hgwt",
+      "createdAt": "2026-11-28T13:15:58Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,38 @@
+{
+  "address": "CHw8eRcbeLHkZW3DFFZoU6L4VWs7ncJ7YaW1THGLLcw1",
+  "kind": "token",
+  "mint": "CHw8eRcbeLHkZW3DFFZoU6L4VWs7ncJ7YaW1THGLLcw1",
+  "meta": {
+    "address": "CHw8eRcbeLHkZW3DFFZoU6L4VWs7ncJ7YaW1THGLLcw1",
+    "name": "Elon Index 6900",
+    "symbol": "ELON6900",
+    "imageUrl": "https://assets.geckoterminal.com/r55tbhmj0e9gud6uim6g23fcwv0s"
+  },
+  "pools": [
+    {
+      "address": "59VusreYpdmr8YR7cyQz18ovcuRunnn3U4wsoVMTx1Lt",
+      "dex": "pumpswap",
+      "name": "ELON6900 / SOL",
+      "reserveUsd": 22906.2058,
+      "baseTokenAddress": "CHw8eRcbeLHkZW3DFFZoU6L4VWs7ncJ7YaW1THGLLcw1",
+      "createdAt": "2026-11-29T13:42:00Z"
+    },
+    {
+      "address": "77VmcEhJYFyqZb2a5VPu85ydtE9UjsM9D5hcYc3hh5SZ",
+      "dex": "meteora-damm-v2",
+      "name": "ELON6900 / SOL",
+      "reserveUsd": 1.1567,
+      "baseTokenAddress": "CHw8eRcbeLHkZW3DFFZoU6L4VWs7ncJ7YaW1THGLLcw1",
+      "createdAt": "2026-11-29T13:41:41Z"
+    },
+    {
+      "address": "Ee2sFvATN1ckoGDtQjN3A8rwPdRtr7h9R1kLaVYvqaFH",
+      "dex": "meteora-dbc",
+      "name": "ELON6900 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CHw8eRcbeLHkZW3DFFZoU6L4VWs7ncJ7YaW1THGLLcw1",
+      "createdAt": "2026-11-29T13:41:41Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

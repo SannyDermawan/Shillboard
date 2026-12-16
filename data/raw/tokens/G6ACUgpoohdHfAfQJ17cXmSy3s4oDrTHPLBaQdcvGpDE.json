@@ -1,0 +1,38 @@
+{
+  "address": "G6ACUgpoohdHfAfQJ17cXmSy3s4oDrTHPLBaQdcvGpDE",
+  "kind": "token",
+  "mint": "G6ACUgpoohdHfAfQJ17cXmSy3s4oDrTHPLBaQdcvGpDE",
+  "meta": {
+    "address": "G6ACUgpoohdHfAfQJ17cXmSy3s4oDrTHPLBaQdcvGpDE",
+    "name": "MOSAICcoin",
+    "symbol": "MOSAIC",
+    "imageUrl": "https://assets.geckoterminal.com/2f3e98k5h6omxkycmwaienl7q1wd"
+  },
+  "pools": [
+    {
+      "address": "8Qcx1g8ULj9wN14BPW149Y4tz8qyBxBARH2534yCHnfp",
+      "dex": "pumpswap",
+      "name": "MOSAIC / SOL",
+      "reserveUsd": 1681.7695,
+      "baseTokenAddress": "G6ACUgpoohdHfAfQJ17cXmSy3s4oDrTHPLBaQdcvGpDE",
+      "createdAt": "2026-11-29T15:32:23Z"
+    },
+    {
+      "address": "ATf9vw7LtHgWhjb7ydYq36feyMCqb4t2dHaGP572KQKG",
+      "dex": "pump-fun",
+      "name": "BBYMOSAIC / MOSAIC",
+      "reserveUsd": 779.8601,
+      "baseTokenAddress": "5keEGtvnNDmWX5ofWzQHXqR7acSRo25NDntPeRGLpump",
+      "createdAt": "2026-11-29T15:33:00Z"
+    },
+    {
+      "address": "GScvAqS6wKG1o8xrjnBN8ASDMWJ2rKpofxnMB8WYgCqi",
+      "dex": "pump-fun",
+      "name": "MOSAIC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G6ACUgpoohdHfAfQJ17cXmSy3s4oDrTHPLBaQdcvGpDE",
+      "createdAt": "2026-11-29T15:28:50Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

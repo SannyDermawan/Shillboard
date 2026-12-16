@@ -1,0 +1,38 @@
+{
+  "address": "8xEhHDvZ1UuAkoqJRut5x5i7kX75WaoQeQqB9Rahpump",
+  "kind": "token",
+  "mint": "8xEhHDvZ1UuAkoqJRut5x5i7kX75WaoQeQqB9Rahpump",
+  "meta": {
+    "address": "8xEhHDvZ1UuAkoqJRut5x5i7kX75WaoQeQqB9Rahpump",
+    "name": "Free SBF",
+    "symbol": "SBF",
+    "imageUrl": "https://assets.geckoterminal.com/961of8as2omlm1meuclgd9rhemmw"
+  },
+  "pools": [
+    {
+      "address": "Gxzpb9GuiqPTaGHRCqxT4NzEFRhxDKwEBtiC4X9skqJM",
+      "dex": "pumpswap",
+      "name": "SBF / SOL",
+      "reserveUsd": 1281.5753,
+      "baseTokenAddress": "8xEhHDvZ1UuAkoqJRut5x5i7kX75WaoQeQqB9Rahpump",
+      "createdAt": "2026-11-27T18:33:24Z"
+    },
+    {
+      "address": "FknX48vYDNhHkC8rszWK9rbRQYCYaLq7fSdawC5kkiLh",
+      "dex": "hadron",
+      "name": "SBF / SOL",
+      "reserveUsd": 1.2615,
+      "baseTokenAddress": "8xEhHDvZ1UuAkoqJRut5x5i7kX75WaoQeQqB9Rahpump",
+      "createdAt": "2026-11-27T18:39:13Z"
+    },
+    {
+      "address": "8JNgkEW38w2m1ZPd3nPZd6UfV25TwDdvs1sz27YyG3wh",
+      "dex": "pump-fun",
+      "name": "SBF / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8xEhHDvZ1UuAkoqJRut5x5i7kX75WaoQeQqB9Rahpump",
+      "createdAt": "2026-11-27T18:31:48Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

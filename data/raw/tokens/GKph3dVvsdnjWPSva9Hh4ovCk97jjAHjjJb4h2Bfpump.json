@@ -1,0 +1,30 @@
+{
+  "address": "GKph3dVvsdnjWPSva9Hh4ovCk97jjAHjjJb4h2Bfpump",
+  "kind": "token",
+  "mint": "GKph3dVvsdnjWPSva9Hh4ovCk97jjAHjjJb4h2Bfpump",
+  "meta": {
+    "address": "GKph3dVvsdnjWPSva9Hh4ovCk97jjAHjjJb4h2Bfpump",
+    "name": "Hyperstitioning",
+    "symbol": "HYPERSTITIONI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "CE9fqiCBm8S3oZhzQmxqF1bsWRX7nuKHs3dXAug7Spei",
+      "dex": "pumpswap",
+      "name": "HYPERSTITIONI / SOL",
+      "reserveUsd": 1493.2078,
+      "baseTokenAddress": "GKph3dVvsdnjWPSva9Hh4ovCk97jjAHjjJb4h2Bfpump",
+      "createdAt": "2026-11-25T17:16:58Z"
+    },
+    {
+      "address": "EyetKFtJrSmtvdC5ZqZ4ph5Vnayqenn4yRbEhyLpeV8s",
+      "dex": "pump-fun",
+      "name": "HYPERSTITIONI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GKph3dVvsdnjWPSva9Hh4ovCk97jjAHjjJb4h2Bfpump",
+      "createdAt": "2026-11-25T17:15:53Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

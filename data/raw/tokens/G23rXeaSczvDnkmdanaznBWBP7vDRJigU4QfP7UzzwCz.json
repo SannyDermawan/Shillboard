@@ -1,0 +1,38 @@
+{
+  "address": "G23rXeaSczvDnkmdanaznBWBP7vDRJigU4QfP7UzzwCz",
+  "kind": "token",
+  "mint": "G23rXeaSczvDnkmdanaznBWBP7vDRJigU4QfP7UzzwCz",
+  "meta": {
+    "address": "G23rXeaSczvDnkmdanaznBWBP7vDRJigU4QfP7UzzwCz",
+    "name": "Zerocoin",
+    "symbol": "ZERO",
+    "imageUrl": "https://assets.geckoterminal.com/zeajqnp15wuipvfk09yy4hfjydgn"
+  },
+  "pools": [
+    {
+      "address": "A7CfnEcKcNvQKXyDkUa5YxUtPmG9SUNHKHWrCxJiYNnp",
+      "dex": "pumpswap",
+      "name": "ZERO / SOL",
+      "reserveUsd": 1506.442,
+      "baseTokenAddress": "G23rXeaSczvDnkmdanaznBWBP7vDRJigU4QfP7UzzwCz",
+      "createdAt": "2026-11-27T19:46:07Z"
+    },
+    {
+      "address": "B4x9SEd8q359sBNydjwVr2MGpg5gtzZSNQpzY4aKvnN4",
+      "dex": "meteora-damm-v2",
+      "name": "ZERO / SOL",
+      "reserveUsd": 0.00000107233322434064,
+      "baseTokenAddress": "G23rXeaSczvDnkmdanaznBWBP7vDRJigU4QfP7UzzwCz",
+      "createdAt": "2026-11-27T19:41:14Z"
+    },
+    {
+      "address": "GYip98pNnEqoNGKD9pdgSF6TEcmvA5WNTxyJQjfs4aoS",
+      "dex": "pump-fun",
+      "name": "ZERO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G23rXeaSczvDnkmdanaznBWBP7vDRJigU4QfP7UzzwCz",
+      "createdAt": "2026-11-27T19:39:00Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

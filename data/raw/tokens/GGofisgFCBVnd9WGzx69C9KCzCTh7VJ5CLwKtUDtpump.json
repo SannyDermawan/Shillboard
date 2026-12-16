@@ -1,0 +1,30 @@
+{
+  "address": "GGofisgFCBVnd9WGzx69C9KCzCTh7VJ5CLwKtUDtpump",
+  "kind": "token",
+  "mint": "GGofisgFCBVnd9WGzx69C9KCzCTh7VJ5CLwKtUDtpump",
+  "meta": {
+    "address": "GGofisgFCBVnd9WGzx69C9KCzCTh7VJ5CLwKtUDtpump",
+    "name": "Loki",
+    "symbol": "LOKI",
+    "imageUrl": "https://assets.geckoterminal.com/zcuy4tpchbwby2f0eg4gzv7ojrlk"
+  },
+  "pools": [
+    {
+      "address": "134tkQrYr2hnPQSKVgRxQKpbVHZod4Lcwqna6JnaX8PP",
+      "dex": "pumpswap",
+      "name": "LOKI / SOL",
+      "reserveUsd": 1268.7481,
+      "baseTokenAddress": "GGofisgFCBVnd9WGzx69C9KCzCTh7VJ5CLwKtUDtpump",
+      "createdAt": "2026-11-26T02:30:07Z"
+    },
+    {
+      "address": "FqYQTf8VQqVcQma2CeYFoYFyrcB4CBcF5iBKvt26xrtW",
+      "dex": "pump-fun",
+      "name": "LOKI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GGofisgFCBVnd9WGzx69C9KCzCTh7VJ5CLwKtUDtpump",
+      "createdAt": "2026-11-26T02:20:15Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

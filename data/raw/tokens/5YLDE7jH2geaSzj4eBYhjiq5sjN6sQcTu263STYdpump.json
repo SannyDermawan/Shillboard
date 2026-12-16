@@ -1,0 +1,30 @@
+{
+  "address": "5YLDE7jH2geaSzj4eBYhjiq5sjN6sQcTu263STYdpump",
+  "kind": "token",
+  "mint": "5YLDE7jH2geaSzj4eBYhjiq5sjN6sQcTu263STYdpump",
+  "meta": {
+    "address": "5YLDE7jH2geaSzj4eBYhjiq5sjN6sQcTu263STYdpump",
+    "name": "N3ON COIN",
+    "symbol": "N3ON",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "Fpdv3qYHxuu31JiG6ajgPTWJFkSnPzBoAVdc1QcmyuJB",
+      "dex": "pumpswap",
+      "name": "N3ON / SOL",
+      "reserveUsd": 1495.2451,
+      "baseTokenAddress": "5YLDE7jH2geaSzj4eBYhjiq5sjN6sQcTu263STYdpump",
+      "createdAt": "2026-11-26T23:20:22Z"
+    },
+    {
+      "address": "HQGVM9hmCg5AqNsSRNveMu5V4YkHYYcE9B5AcQ5L1RJi",
+      "dex": "pump-fun",
+      "name": "N3ON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5YLDE7jH2geaSzj4eBYhjiq5sjN6sQcTu263STYdpump",
+      "createdAt": "2026-11-26T23:19:07Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

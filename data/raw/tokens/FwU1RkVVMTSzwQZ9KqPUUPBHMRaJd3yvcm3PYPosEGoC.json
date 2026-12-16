@@ -1,0 +1,46 @@
+{
+  "address": "FwU1RkVVMTSzwQZ9KqPUUPBHMRaJd3yvcm3PYPosEGoC",
+  "kind": "token",
+  "mint": "FwU1RkVVMTSzwQZ9KqPUUPBHMRaJd3yvcm3PYPosEGoC",
+  "meta": {
+    "address": "FwU1RkVVMTSzwQZ9KqPUUPBHMRaJd3yvcm3PYPosEGoC",
+    "name": "TagCat",
+    "symbol": "TagCat",
+    "imageUrl": "https://assets.geckoterminal.com/jw0ysa6pw58mvvzbo7fqkyivx8bh"
+  },
+  "pools": [
+    {
+      "address": "59Mg3nf9u1FcDaTykcgAFRa5UGyRPa9SBhqaaGPMyRBS",
+      "dex": "pumpswap",
+      "name": "TagCat / SOL",
+      "reserveUsd": 1091.9324,
+      "baseTokenAddress": "FwU1RkVVMTSzwQZ9KqPUUPBHMRaJd3yvcm3PYPosEGoC",
+      "createdAt": "2026-11-26T19:50:08Z"
+    },
+    {
+      "address": "FLjLM7Uxgqc1fqq16x2wPjBQphhDi9HwAZzF3Cc8Y5ro",
+      "dex": "pump-fun",
+      "name": "Eo / TagCat",
+      "reserveUsd": 380.4747,
+      "baseTokenAddress": "46CcEEhvmWAnk6eLtSdEtpB7XZbpeMkU2V7vJS82pump",
+      "createdAt": "2026-11-26T19:55:50Z"
+    },
+    {
+      "address": "4bN6qWHY3Yb5XwbmEZHGSo8nLPkXynj9hS8h9Fn4Eoqm",
+      "dex": "pump-fun",
+      "name": "$TAGDOG / TagCat",
+      "reserveUsd": 67.4799,
+      "baseTokenAddress": "5aCtuiPAB1sThZXhe67UiJggcP4EWZLVed99B6nbpump",
+      "createdAt": "2026-11-26T19:58:14Z"
+    },
+    {
+      "address": "FhresEfwzWFHZT3D9tkvqSxjXAiLMMDhRB6rz9sDHzvL",
+      "dex": "pump-fun",
+      "name": "TagCat / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FwU1RkVVMTSzwQZ9KqPUUPBHMRaJd3yvcm3PYPosEGoC",
+      "createdAt": "2026-11-26T19:43:48Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

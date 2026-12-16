@@ -1,0 +1,38 @@
+{
+  "address": "9BAwZLtzdqKNGvfVLtvkneeJRcpwseTfsq7dL1tPpump",
+  "kind": "token",
+  "mint": "9BAwZLtzdqKNGvfVLtvkneeJRcpwseTfsq7dL1tPpump",
+  "meta": {
+    "address": "9BAwZLtzdqKNGvfVLtvkneeJRcpwseTfsq7dL1tPpump",
+    "name": "Commodity Markets",
+    "symbol": "CM",
+    "imageUrl": "https://assets.geckoterminal.com/901g50pmpgobs7m9jgz75hc8mxd0"
+  },
+  "pools": [
+    {
+      "address": "FvkH62TmSBtxABJD8QsLr6i4o6FbrHEwpz49MXsUUnSk",
+      "dex": "pumpswap",
+      "name": "CM / SOL",
+      "reserveUsd": 1167.6817,
+      "baseTokenAddress": "9BAwZLtzdqKNGvfVLtvkneeJRcpwseTfsq7dL1tPpump",
+      "createdAt": "2026-11-27T21:35:19Z"
+    },
+    {
+      "address": "GTysZA7Xo9jxDYFuyLvaodciL4WZuHbxmER585VLsS6c",
+      "dex": "pump-fun",
+      "name": "Pumpfamli / CM",
+      "reserveUsd": 863.5917,
+      "baseTokenAddress": "53wKmNrxbfCArM9c2mtaRNALBL16fuRWR1RsitK6pump",
+      "createdAt": "2026-11-27T21:38:16Z"
+    },
+    {
+      "address": "Fbm9g4ptLqudJchLv3vxHnUPt8yeUFVzYGgbGP9fjV7Z",
+      "dex": "pump-fun",
+      "name": "CM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9BAwZLtzdqKNGvfVLtvkneeJRcpwseTfsq7dL1tPpump",
+      "createdAt": "2026-11-27T21:27:24Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,38 @@
+{
+  "address": "ETNQL1Hth6Y97zvqPhVHeDoCYnRrjPJFCY52Wr97vMFQ",
+  "kind": "token",
+  "mint": "ETNQL1Hth6Y97zvqPhVHeDoCYnRrjPJFCY52Wr97vMFQ",
+  "meta": {
+    "address": "ETNQL1Hth6Y97zvqPhVHeDoCYnRrjPJFCY52Wr97vMFQ",
+    "name": "Karen Language Model",
+    "symbol": "KLM",
+    "imageUrl": "https://assets.geckoterminal.com/apxsm66ehjy59ctxymt91nth44by"
+  },
+  "pools": [
+    {
+      "address": "epxX3rNiapyVw9tP6b2jwXM26t8JUB2L6egnu8N32ia",
+      "dex": "meteora-damm-v2",
+      "name": "KLM / SOL",
+      "reserveUsd": 1.2271,
+      "baseTokenAddress": "ETNQL1Hth6Y97zvqPhVHeDoCYnRrjPJFCY52Wr97vMFQ",
+      "createdAt": "2026-11-28T20:44:57Z"
+    },
+    {
+      "address": "BVJoc87smNYXxpCuzx7uefxYCbmTbs5or1dmiHLQ8uWA",
+      "dex": "pumpswap",
+      "name": "KLM / SOL",
+      "reserveUsd": 0.00296564493210741,
+      "baseTokenAddress": "ETNQL1Hth6Y97zvqPhVHeDoCYnRrjPJFCY52Wr97vMFQ",
+      "createdAt": "2026-11-28T20:45:08Z"
+    },
+    {
+      "address": "93rFbzFY2Qm7N3duSEZ1ejFepCfJXz6yFNi4arxkANjL",
+      "dex": "meteora-dbc",
+      "name": "KLM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ETNQL1Hth6Y97zvqPhVHeDoCYnRrjPJFCY52Wr97vMFQ",
+      "createdAt": "2026-11-28T20:44:57Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

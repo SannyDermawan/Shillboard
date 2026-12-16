@@ -1,0 +1,38 @@
+{
+  "address": "ANX6HY9pJMMpbvDVcZsAqeRLKf1mpSn66DELevyipump",
+  "kind": "token",
+  "mint": "ANX6HY9pJMMpbvDVcZsAqeRLKf1mpSn66DELevyipump",
+  "meta": {
+    "address": "ANX6HY9pJMMpbvDVcZsAqeRLKf1mpSn66DELevyipump",
+    "name": "SANTA INU",
+    "symbol": "SANTA",
+    "imageUrl": "https://assets.geckoterminal.com/lr88c6c2eh3b6b237ipuzbfo18lf"
+  },
+  "pools": [
+    {
+      "address": "9dzuHufSGGt6X9nJ39mNByNouhGJbeZJTnh1PzRj73kL",
+      "dex": "pumpswap",
+      "name": "SANTA / SOL",
+      "reserveUsd": 2790.9086,
+      "baseTokenAddress": "ANX6HY9pJMMpbvDVcZsAqeRLKf1mpSn66DELevyipump",
+      "createdAt": "2026-12-16T17:19:33Z"
+    },
+    {
+      "address": "F3vWGue7dMgLdswwb7p3neV6MUMwUQSU7CsucJA6t4k",
+      "dex": "meteora",
+      "name": "SANTA / SOL",
+      "reserveUsd": 117.9446,
+      "baseTokenAddress": "ANX6HY9pJMMpbvDVcZsAqeRLKf1mpSn66DELevyipump",
+      "createdAt": "2026-12-16T19:04:10Z"
+    },
+    {
+      "address": "6zYdfuvhFSSiEbaxDv4N9yJra5TkZdj5Ky5FWsRcFM3Z",
+      "dex": "pump-fun",
+      "name": "SANTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ANX6HY9pJMMpbvDVcZsAqeRLKf1mpSn66DELevyipump",
+      "createdAt": "2026-12-16T17:19:14Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

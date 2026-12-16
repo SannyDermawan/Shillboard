@@ -1,0 +1,30 @@
+{
+  "address": "Crx6zQNJhkN4wJpUsUTnTKyYXEP5ChcSeoULzfQiMz3q",
+  "kind": "token",
+  "mint": "Crx6zQNJhkN4wJpUsUTnTKyYXEP5ChcSeoULzfQiMz3q",
+  "meta": {
+    "address": "Crx6zQNJhkN4wJpUsUTnTKyYXEP5ChcSeoULzfQiMz3q",
+    "name": "smol cat",
+    "symbol": "smol",
+    "imageUrl": "https://assets.geckoterminal.com/xdrlbogen5sgylbm4s82822zdkj7"
+  },
+  "pools": [
+    {
+      "address": "BbdGL1bLGTt1GJWskKp4LAxX7uChZ6cFvAC6S7WdL5jy",
+      "dex": "raydium",
+      "name": "smol / SOL",
+      "reserveUsd": 2097.6695,
+      "baseTokenAddress": "Crx6zQNJhkN4wJpUsUTnTKyYXEP5ChcSeoULzfQiMz3q",
+      "createdAt": "2026-11-28T12:24:14Z"
+    },
+    {
+      "address": "Hn4UEo7N4nfpTu764HhHb4eYeMv319hChJqngnyaKyU2",
+      "dex": "raydium-launchlab",
+      "name": "smol / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Crx6zQNJhkN4wJpUsUTnTKyYXEP5ChcSeoULzfQiMz3q",
+      "createdAt": "2026-11-28T11:15:57Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

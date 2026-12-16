@@ -1,0 +1,30 @@
+{
+  "address": "CTeAE4RMAC2gNMvoAVR7Vnm9VZ4NZv5amaGj29zFpump",
+  "kind": "token",
+  "mint": "CTeAE4RMAC2gNMvoAVR7Vnm9VZ4NZv5amaGj29zFpump",
+  "meta": {
+    "address": "CTeAE4RMAC2gNMvoAVR7Vnm9VZ4NZv5amaGj29zFpump",
+    "name": "Super Bowl Coin",
+    "symbol": "SBC",
+    "imageUrl": "https://assets.geckoterminal.com/245sx17v5gm8j78bj68j0s4mlsed"
+  },
+  "pools": [
+    {
+      "address": "GEVBRq3NGEh8hwBnU5AnFC6WQqoNhMJmTC7vZS1GpE7R",
+      "dex": "pumpswap",
+      "name": "SBC / SOL",
+      "reserveUsd": 1241.1023,
+      "baseTokenAddress": "CTeAE4RMAC2gNMvoAVR7Vnm9VZ4NZv5amaGj29zFpump",
+      "createdAt": "2026-12-16T17:34:49Z"
+    },
+    {
+      "address": "52zwFaHrhVBJwqMSd9TRfoHAgwtXha2L6LLK4wyKbfWX",
+      "dex": "pump-fun",
+      "name": "SBC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CTeAE4RMAC2gNMvoAVR7Vnm9VZ4NZv5amaGj29zFpump",
+      "createdAt": "2026-12-16T17:33:07Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

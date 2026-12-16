@@ -1,0 +1,54 @@
+{
+  "address": "9UxbJuvvwN7c53jihu4Ese82EdGoCJ6DcdSuNZkhpump",
+  "kind": "token",
+  "mint": "9UxbJuvvwN7c53jihu4Ese82EdGoCJ6DcdSuNZkhpump",
+  "meta": {
+    "address": "9UxbJuvvwN7c53jihu4Ese82EdGoCJ6DcdSuNZkhpump",
+    "name": "Poppy",
+    "symbol": "POPPY",
+    "imageUrl": "https://assets.geckoterminal.com/1iv1v8xjp3rcf3mu0hr5vai8s7d4"
+  },
+  "pools": [
+    {
+      "address": "PPBepJSzhMUdC1gtYwVQ3zYLRoSZiefB5HqMscriPpq",
+      "dex": "pumpswap",
+      "name": "POPPY / SOL",
+      "reserveUsd": 1314.5073,
+      "baseTokenAddress": "9UxbJuvvwN7c53jihu4Ese82EdGoCJ6DcdSuNZkhpump",
+      "createdAt": "2026-11-26T05:45:22Z"
+    },
+    {
+      "address": "GSBnTkb5YkYb3MLDA4nsEagN5gsq3QjeMM3sHaePNFBy",
+      "dex": "pump-fun",
+      "name": "POPPY / POPPY",
+      "reserveUsd": 151.1314,
+      "baseTokenAddress": "8piY8FTzTwiptkZcwCVeeqmnQUcAi7bFedomENeMq8fr",
+      "createdAt": "2026-11-26T05:44:50Z"
+    },
+    {
+      "address": "DBiGhaCtVjD1kJxvxjHuM54DX4FkHsPztarNDMt6jaU3",
+      "dex": "pump-fun",
+      "name": "POPPY / POPPY",
+      "reserveUsd": 91.6581,
+      "baseTokenAddress": "BT8rWEc4cStayz7AvVu3x5VFth1F9idv69tWFNw3xPCQ",
+      "createdAt": "2026-11-26T05:45:44Z"
+    },
+    {
+      "address": "oHn6VWTJgqTVNZM51Rd1Qwen2Krq8qqNsW7zKqHVSwu",
+      "dex": "meteora",
+      "name": "POPPY / SOL",
+      "reserveUsd": 9.5901,
+      "baseTokenAddress": "9UxbJuvvwN7c53jihu4Ese82EdGoCJ6DcdSuNZkhpump",
+      "createdAt": "2026-11-26T05:48:49Z"
+    },
+    {
+      "address": "GMDSZK24QA9LTXuwjnwDDSx57XTpUch2YePqSpuy24NC",
+      "dex": "pump-fun",
+      "name": "POPPY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9UxbJuvvwN7c53jihu4Ese82EdGoCJ6DcdSuNZkhpump",
+      "createdAt": "2026-11-26T05:38:52Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

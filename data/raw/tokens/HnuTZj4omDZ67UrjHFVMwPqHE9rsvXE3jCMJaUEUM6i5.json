@@ -1,0 +1,38 @@
+{
+  "address": "HnuTZj4omDZ67UrjHFVMwPqHE9rsvXE3jCMJaUEUM6i5",
+  "kind": "token",
+  "mint": "HnuTZj4omDZ67UrjHFVMwPqHE9rsvXE3jCMJaUEUM6i5",
+  "meta": {
+    "address": "HnuTZj4omDZ67UrjHFVMwPqHE9rsvXE3jCMJaUEUM6i5",
+    "name": "proofofmath.fun",
+    "symbol": "P=NP",
+    "imageUrl": "https://assets.geckoterminal.com/hkkyysvt4zt6f0s3tycuxj3qqtja"
+  },
+  "pools": [
+    {
+      "address": "FAQsZZTEDfHegBUsW7AyEiRusYJvkwJ4ZpwAkNKhkfrY",
+      "dex": "meteora-damm-v2",
+      "name": "P=NP / SOL",
+      "reserveUsd": 1.485,
+      "baseTokenAddress": "HnuTZj4omDZ67UrjHFVMwPqHE9rsvXE3jCMJaUEUM6i5",
+      "createdAt": "2026-11-28T16:47:52Z"
+    },
+    {
+      "address": "AL8XY8eddzTQeDHWsBBkLRduTrWkzbzo8cWhyJTAmkpg",
+      "dex": "pumpswap",
+      "name": "P=NP / SOL",
+      "reserveUsd": 0.04624,
+      "baseTokenAddress": "HnuTZj4omDZ67UrjHFVMwPqHE9rsvXE3jCMJaUEUM6i5",
+      "createdAt": "2026-11-28T16:48:05Z"
+    },
+    {
+      "address": "zyo64GjhACCQj7NWzLiYpyFAYPUvkTVZjhcdpsvrTu5",
+      "dex": "meteora-dbc",
+      "name": "P=NP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HnuTZj4omDZ67UrjHFVMwPqHE9rsvXE3jCMJaUEUM6i5",
+      "createdAt": "2026-11-28T16:47:52Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

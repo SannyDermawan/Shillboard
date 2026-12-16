@@ -1,0 +1,30 @@
+{
+  "address": "BAyzxtgJV82un3DLaWMUC9vwinpt5xofCbiEaij9pump",
+  "kind": "token",
+  "mint": "BAyzxtgJV82un3DLaWMUC9vwinpt5xofCbiEaij9pump",
+  "meta": {
+    "address": "BAyzxtgJV82un3DLaWMUC9vwinpt5xofCbiEaij9pump",
+    "name": "Anna's Archive",
+    "symbol": "Anna",
+    "imageUrl": "https://assets.geckoterminal.com/v2an8nt83z0c0l5mpo1vtmept4ei"
+  },
+  "pools": [
+    {
+      "address": "H7Hwq6UmZdc9nxFXLxUX7M8X6dVfVseajkVbvnLwCNzr",
+      "dex": "pumpswap",
+      "name": "Anna / SOL",
+      "reserveUsd": 11395.308,
+      "baseTokenAddress": "BAyzxtgJV82un3DLaWMUC9vwinpt5xofCbiEaij9pump",
+      "createdAt": "2026-12-16T21:02:48Z"
+    },
+    {
+      "address": "9xxWHigqHQRCW8KpeRjkJ3K5W57yxDjBViiBQhYx1Kyn",
+      "dex": "pump-fun",
+      "name": "Anna / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BAyzxtgJV82un3DLaWMUC9vwinpt5xofCbiEaij9pump",
+      "createdAt": "2026-12-16T20:29:23Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

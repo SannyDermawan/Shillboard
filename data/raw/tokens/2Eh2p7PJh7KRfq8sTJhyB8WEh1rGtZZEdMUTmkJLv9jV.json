@@ -1,0 +1,38 @@
+{
+  "address": "2Eh2p7PJh7KRfq8sTJhyB8WEh1rGtZZEdMUTmkJLv9jV",
+  "kind": "token",
+  "mint": "2Eh2p7PJh7KRfq8sTJhyB8WEh1rGtZZEdMUTmkJLv9jV",
+  "meta": {
+    "address": "2Eh2p7PJh7KRfq8sTJhyB8WEh1rGtZZEdMUTmkJLv9jV",
+    "name": "Eidos Foundation",
+    "symbol": "EIDOS",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "kk4gHpvsmfPA9Vz5FZEqMHxrRzo1uNdwaGN72nNztCn",
+      "dex": "meteora-damm-v2",
+      "name": "EIDOS / SOL",
+      "reserveUsd": 0.0365,
+      "baseTokenAddress": "2Eh2p7PJh7KRfq8sTJhyB8WEh1rGtZZEdMUTmkJLv9jV",
+      "createdAt": "2026-11-29T05:28:12Z"
+    },
+    {
+      "address": "9uS8S26rGEPbjCB3iZmmVyDhoM5MAoka7njsgBsVBubF",
+      "dex": "meteora-dbc",
+      "name": "EIDOS / SOL",
+      "reserveUsd": 0.0294,
+      "baseTokenAddress": "2Eh2p7PJh7KRfq8sTJhyB8WEh1rGtZZEdMUTmkJLv9jV",
+      "createdAt": "2026-11-29T05:28:12Z"
+    },
+    {
+      "address": "4QA3rLaA3L3NskPyj3dfnk33WneKHAVBetzJEoyQfwKv",
+      "dex": "pumpswap",
+      "name": "EIDOS / SOL",
+      "reserveUsd": 4.78390841599746e-7,
+      "baseTokenAddress": "2Eh2p7PJh7KRfq8sTJhyB8WEh1rGtZZEdMUTmkJLv9jV",
+      "createdAt": "2026-11-29T05:28:12Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

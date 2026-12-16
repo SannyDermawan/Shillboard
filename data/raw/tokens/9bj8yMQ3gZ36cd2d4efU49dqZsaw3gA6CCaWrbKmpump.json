@@ -1,0 +1,30 @@
+{
+  "address": "9bj8yMQ3gZ36cd2d4efU49dqZsaw3gA6CCaWrbKmpump",
+  "kind": "token",
+  "mint": "9bj8yMQ3gZ36cd2d4efU49dqZsaw3gA6CCaWrbKmpump",
+  "meta": {
+    "address": "9bj8yMQ3gZ36cd2d4efU49dqZsaw3gA6CCaWrbKmpump",
+    "name": "Oro",
+    "symbol": "Oro",
+    "imageUrl": "https://assets.geckoterminal.com/nogdm7wcty4958urfvetpmumv99g"
+  },
+  "pools": [
+    {
+      "address": "H7UquinmAphiUWZrWobwnVNqzuTY67uG3Reyr6x7ymam",
+      "dex": "pumpswap",
+      "name": "Oro / SOL",
+      "reserveUsd": 1285.2344,
+      "baseTokenAddress": "9bj8yMQ3gZ36cd2d4efU49dqZsaw3gA6CCaWrbKmpump",
+      "createdAt": "2026-11-26T09:55:09Z"
+    },
+    {
+      "address": "E9XoktE4iqFxSa4qsNyLXjXE8232rj1NwV1fhnaruPGR",
+      "dex": "pump-fun",
+      "name": "Oro / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9bj8yMQ3gZ36cd2d4efU49dqZsaw3gA6CCaWrbKmpump",
+      "createdAt": "2026-11-26T09:41:18Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

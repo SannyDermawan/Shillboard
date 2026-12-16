@@ -1,0 +1,30 @@
+{
+  "address": "Ba6SBoff1VuWJUtqUdYPJsgmufv7zcNbCkBRMMRvpump",
+  "kind": "token",
+  "mint": "Ba6SBoff1VuWJUtqUdYPJsgmufv7zcNbCkBRMMRvpump",
+  "meta": {
+    "address": "Ba6SBoff1VuWJUtqUdYPJsgmufv7zcNbCkBRMMRvpump",
+    "name": "SHIB Army",
+    "symbol": "Army",
+    "imageUrl": "https://assets.geckoterminal.com/b9tzohzty6rkyypvqhbf0lv94wlt"
+  },
+  "pools": [
+    {
+      "address": "CCTzihBhnNEQpXNZUnqrsEvQ6QAnLt3eXMUuAhvnqYPy",
+      "dex": "pumpswap",
+      "name": "Army / SOL",
+      "reserveUsd": 1493.5889,
+      "baseTokenAddress": "Ba6SBoff1VuWJUtqUdYPJsgmufv7zcNbCkBRMMRvpump",
+      "createdAt": "2026-11-27T19:43:06Z"
+    },
+    {
+      "address": "CC2SXT3hHJJDqZPN4pkwDfgfpG6UPSosVJHvkmp3Zq5n",
+      "dex": "pump-fun",
+      "name": "Army / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Ba6SBoff1VuWJUtqUdYPJsgmufv7zcNbCkBRMMRvpump",
+      "createdAt": "2026-11-27T19:41:02Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

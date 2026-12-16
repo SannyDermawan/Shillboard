@@ -1,0 +1,38 @@
+{
+  "address": "G43T82ThfSdVf2XBNXHBLjthWwNMCx4W9LzfwfsWpump",
+  "kind": "token",
+  "mint": "G43T82ThfSdVf2XBNXHBLjthWwNMCx4W9LzfwfsWpump",
+  "meta": {
+    "address": "G43T82ThfSdVf2XBNXHBLjthWwNMCx4W9LzfwfsWpump",
+    "name": "1 SOL &amp; a dream",
+    "symbol": "1SOL",
+    "imageUrl": "https://assets.geckoterminal.com/vva9rfbc14q61ss7njirec63zew3"
+  },
+  "pools": [
+    {
+      "address": "7jPK18cUqhyb2yTqaVyjX2pxn53HM7pTaBXDmrgWWbtG",
+      "dex": "pumpswap",
+      "name": "1SOL / SOL",
+      "reserveUsd": 1212.1846,
+      "baseTokenAddress": "G43T82ThfSdVf2XBNXHBLjthWwNMCx4W9LzfwfsWpump",
+      "createdAt": "2026-11-27T21:30:16Z"
+    },
+    {
+      "address": "A7oTVL88ZxyfaKTfeKy7UVk7V64MDJA8nZHeWmnipD5o",
+      "dex": "pump-fun",
+      "name": "1 / 1SOL",
+      "reserveUsd": 71.3097,
+      "baseTokenAddress": "G8EfPpbjkT4ZX48ooPqzBLsHHzfJBckJ6s7pPADopump",
+      "createdAt": "2026-11-27T21:27:58Z"
+    },
+    {
+      "address": "9PnT85oji3akBASvP3BVnxaxLPh1Q9mGjR6EEQm8RpcU",
+      "dex": "pump-fun",
+      "name": "1SOL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G43T82ThfSdVf2XBNXHBLjthWwNMCx4W9LzfwfsWpump",
+      "createdAt": "2026-11-27T21:18:05Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,30 @@
+{
+  "address": "8buA8qeHPwnQT1ct1WCp6GdQzcV89ygs2gmrLLLKpump",
+  "kind": "token",
+  "mint": "8buA8qeHPwnQT1ct1WCp6GdQzcV89ygs2gmrLLLKpump",
+  "meta": {
+    "address": "8buA8qeHPwnQT1ct1WCp6GdQzcV89ygs2gmrLLLKpump",
+    "name": "ELONGIVING",
+    "symbol": "ELONGIVING",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "P7p1Ex5Yj5Zt94FHvDd2Ku1FHpCiSrcpjHzBKnXSVAK",
+      "dex": "pumpswap",
+      "name": "ELONGIVING / SOL",
+      "reserveUsd": 1296.3478,
+      "baseTokenAddress": "8buA8qeHPwnQT1ct1WCp6GdQzcV89ygs2gmrLLLKpump",
+      "createdAt": "2026-11-27T22:09:37Z"
+    },
+    {
+      "address": "5URqdiBLSpq1dJ63psyu4tdRUandAzmJSSxU1bbW2PzB",
+      "dex": "pump-fun",
+      "name": "ELONGIVING / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8buA8qeHPwnQT1ct1WCp6GdQzcV89ygs2gmrLLLKpump",
+      "createdAt": "2026-11-27T22:08:16Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

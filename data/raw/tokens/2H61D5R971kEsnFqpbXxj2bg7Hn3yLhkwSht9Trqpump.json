@@ -1,0 +1,30 @@
+{
+  "address": "2H61D5R971kEsnFqpbXxj2bg7Hn3yLhkwSht9Trqpump",
+  "kind": "token",
+  "mint": "2H61D5R971kEsnFqpbXxj2bg7Hn3yLhkwSht9Trqpump",
+  "meta": {
+    "address": "2H61D5R971kEsnFqpbXxj2bg7Hn3yLhkwSht9Trqpump",
+    "name": "The Chip Heist",
+    "symbol": "CHIP",
+    "imageUrl": "https://assets.geckoterminal.com/rdhp0yeno5ls85c3bxsp2tjl7a1y"
+  },
+  "pools": [
+    {
+      "address": "5cryxVM1MGqkopUf9ybmrYt3GPTGVKWTDzKUzPLra5gG",
+      "dex": "pumpswap",
+      "name": "CHIP / SOL",
+      "reserveUsd": 1115.1584,
+      "baseTokenAddress": "2H61D5R971kEsnFqpbXxj2bg7Hn3yLhkwSht9Trqpump",
+      "createdAt": "2026-12-16T16:00:47Z"
+    },
+    {
+      "address": "9neQN6Ft54abeBLPs4RoV98qdgMWXWVLoURTsEx8d8Vm",
+      "dex": "pump-fun",
+      "name": "CHIP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2H61D5R971kEsnFqpbXxj2bg7Hn3yLhkwSht9Trqpump",
+      "createdAt": "2026-12-16T15:59:10Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

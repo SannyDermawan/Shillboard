@@ -1,0 +1,38 @@
+{
+  "address": "DCraXSKVqsFXgKJy564mf7JyyzaWuKVR5j6enqDawBHJ",
+  "kind": "token",
+  "mint": "DCraXSKVqsFXgKJy564mf7JyyzaWuKVR5j6enqDawBHJ",
+  "meta": {
+    "address": "DCraXSKVqsFXgKJy564mf7JyyzaWuKVR5j6enqDawBHJ",
+    "name": "United States Dog Coin",
+    "symbol": "USDC",
+    "imageUrl": "https://assets.geckoterminal.com/cepxmil4f922h8gub9n4comajste"
+  },
+  "pools": [
+    {
+      "address": "4h4VVJoAYRgnRTGsnVUfuo6Wdaq7zys4gpQXYjhsfZo8",
+      "dex": "meteora-damm-v2",
+      "name": "USDC / SOL",
+      "reserveUsd": 1.7713,
+      "baseTokenAddress": "DCraXSKVqsFXgKJy564mf7JyyzaWuKVR5j6enqDawBHJ",
+      "createdAt": "2026-11-29T05:15:59Z"
+    },
+    {
+      "address": "6uVCkPAY7mVpHHMeQQGz7YreqmY4Tou6KCpTuYJCFt9P",
+      "dex": "pumpswap",
+      "name": "USDC / SOL",
+      "reserveUsd": 0.0462546851081015,
+      "baseTokenAddress": "DCraXSKVqsFXgKJy564mf7JyyzaWuKVR5j6enqDawBHJ",
+      "createdAt": "2026-11-29T05:16:09Z"
+    },
+    {
+      "address": "4W8K4BJRjqt9zsjQPKptSTdvTKPyPuvEzWeC76M22FWc",
+      "dex": "meteora-dbc",
+      "name": "USDC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DCraXSKVqsFXgKJy564mf7JyyzaWuKVR5j6enqDawBHJ",
+      "createdAt": "2026-11-29T05:15:59Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

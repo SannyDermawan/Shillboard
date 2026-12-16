@@ -1,0 +1,30 @@
+{
+  "address": "A6nk7RGBvp8Lqwk5grMs6n8K4sbmd3mvVY6XNQ8Apump",
+  "kind": "token",
+  "mint": "A6nk7RGBvp8Lqwk5grMs6n8K4sbmd3mvVY6XNQ8Apump",
+  "meta": {
+    "address": "A6nk7RGBvp8Lqwk5grMs6n8K4sbmd3mvVY6XNQ8Apump",
+    "name": "Pumpchicular",
+    "symbol": "PUMPCHICULAR",
+    "imageUrl": "https://assets.geckoterminal.com/7h299hxlyedxxyyr7kqc0ww7kzp2"
+  },
+  "pools": [
+    {
+      "address": "FqSNX3HYnq7jJkgvJSVFn5RV9zBBJQmDw7ZPZ5VMLUGd",
+      "dex": "pumpswap",
+      "name": "PUMPCHICULAR / SOL",
+      "reserveUsd": 1128.4185,
+      "baseTokenAddress": "A6nk7RGBvp8Lqwk5grMs6n8K4sbmd3mvVY6XNQ8Apump",
+      "createdAt": "2026-12-16T20:22:03Z"
+    },
+    {
+      "address": "F92rPtuESfg7wVwnWqYpYM3KtcnKjyQbsxXzbYFHn2dY",
+      "dex": "pump-fun",
+      "name": "PUMPCHICULAR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "A6nk7RGBvp8Lqwk5grMs6n8K4sbmd3mvVY6XNQ8Apump",
+      "createdAt": "2026-12-16T20:21:48Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

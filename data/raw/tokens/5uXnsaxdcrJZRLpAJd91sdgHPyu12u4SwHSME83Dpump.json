@@ -1,0 +1,30 @@
+{
+  "address": "5uXnsaxdcrJZRLpAJd91sdgHPyu12u4SwHSME83Dpump",
+  "kind": "token",
+  "mint": "5uXnsaxdcrJZRLpAJd91sdgHPyu12u4SwHSME83Dpump",
+  "meta": {
+    "address": "5uXnsaxdcrJZRLpAJd91sdgHPyu12u4SwHSME83Dpump",
+    "name": "Rocket Inu",
+    "symbol": "RI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "2cVkrF4phkTKLKpJrm2oPPhbvuMDYL25yjvNcRev5cuC",
+      "dex": "pumpswap",
+      "name": "RI / SOL",
+      "reserveUsd": 1484.4134,
+      "baseTokenAddress": "5uXnsaxdcrJZRLpAJd91sdgHPyu12u4SwHSME83Dpump",
+      "createdAt": "2026-11-25T23:53:25Z"
+    },
+    {
+      "address": "EFKme1mFtt7gGCkCbbGicMDhynHouMmwFaDUPUyFCgSQ",
+      "dex": "pump-fun",
+      "name": "RI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5uXnsaxdcrJZRLpAJd91sdgHPyu12u4SwHSME83Dpump",
+      "createdAt": "2026-11-25T23:49:18Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

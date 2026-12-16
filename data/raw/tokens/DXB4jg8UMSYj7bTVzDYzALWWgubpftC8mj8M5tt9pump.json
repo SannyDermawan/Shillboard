@@ -1,0 +1,38 @@
+{
+  "address": "DXB4jg8UMSYj7bTVzDYzALWWgubpftC8mj8M5tt9pump",
+  "kind": "token",
+  "mint": "DXB4jg8UMSYj7bTVzDYzALWWgubpftC8mj8M5tt9pump",
+  "meta": {
+    "address": "DXB4jg8UMSYj7bTVzDYzALWWgubpftC8mj8M5tt9pump",
+    "name": "Elon Musk Metacoin",
+    "symbol": "Rocketman",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "CQorNfSZNSpbjk1Q4oL3edTHYEHVPDtQ6kXoSvoBVQra",
+      "dex": "pumpswap",
+      "name": "Rocketman / SOL",
+      "reserveUsd": 1386.8871,
+      "baseTokenAddress": "DXB4jg8UMSYj7bTVzDYzALWWgubpftC8mj8M5tt9pump",
+      "createdAt": "2026-11-25T19:00:29Z"
+    },
+    {
+      "address": "9y8Q561eKQ9HTR5h6s6BNy176gEJeeXgMhRXv4M5kuNU",
+      "dex": "pump-fun",
+      "name": "Spacemen / Rocketman",
+      "reserveUsd": 13.5935,
+      "baseTokenAddress": "JAJwRjtY6stknAAB3pr4ZE9VYacUCDn7tQ2pFFUGpump",
+      "createdAt": "2026-11-25T19:17:18Z"
+    },
+    {
+      "address": "G2ydAoxCBCHckVq18FfUyPnbTALskee7nKFDYzgfdmy3",
+      "dex": "pump-fun",
+      "name": "Rocketman / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DXB4jg8UMSYj7bTVzDYzALWWgubpftC8mj8M5tt9pump",
+      "createdAt": "2026-11-25T18:57:05Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

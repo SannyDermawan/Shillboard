@@ -1,0 +1,30 @@
+{
+  "address": "EXgZD9uMHj2Zbsi4BA8kxytYEjsfDW9HtzxGhCZppump",
+  "kind": "token",
+  "mint": "EXgZD9uMHj2Zbsi4BA8kxytYEjsfDW9HtzxGhCZppump",
+  "meta": {
+    "address": "EXgZD9uMHj2Zbsi4BA8kxytYEjsfDW9HtzxGhCZppump",
+    "name": "Rocker the Coonhound",
+    "symbol": "ROCKER",
+    "imageUrl": "https://assets.geckoterminal.com/zp0g0wwyx0ny9b24zhy7vbrnjolr"
+  },
+  "pools": [
+    {
+      "address": "5tsFD43JL9f1PWTz8uHJS4s7pLPui9W8K5cBuWhdZmvf",
+      "dex": "pumpswap",
+      "name": "ROCKER / SOL",
+      "reserveUsd": 2224.982,
+      "baseTokenAddress": "EXgZD9uMHj2Zbsi4BA8kxytYEjsfDW9HtzxGhCZppump",
+      "createdAt": "2026-11-26T19:10:37Z"
+    },
+    {
+      "address": "AVbny5xU7BsSs1ETftNXnuxHS4xKssMicn9EFdN4vwJb",
+      "dex": "pump-fun",
+      "name": "ROCKER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EXgZD9uMHj2Zbsi4BA8kxytYEjsfDW9HtzxGhCZppump",
+      "createdAt": "2026-11-26T19:08:46Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

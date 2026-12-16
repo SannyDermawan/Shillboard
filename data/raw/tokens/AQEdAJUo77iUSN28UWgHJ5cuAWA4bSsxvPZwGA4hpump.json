@@ -1,0 +1,38 @@
+{
+  "address": "AQEdAJUo77iUSN28UWgHJ5cuAWA4bSsxvPZwGA4hpump",
+  "kind": "token",
+  "mint": "AQEdAJUo77iUSN28UWgHJ5cuAWA4bSsxvPZwGA4hpump",
+  "meta": {
+    "address": "AQEdAJUo77iUSN28UWgHJ5cuAWA4bSsxvPZwGA4hpump",
+    "name": "Just A Chill Reindeer",
+    "symbol": "Rudolph",
+    "imageUrl": "https://assets.geckoterminal.com/mlw2yzm71txshnaakruo4ridly9j"
+  },
+  "pools": [
+    {
+      "address": "4K6BsyMCXsqbGwysLRtrd79EMpUs9PTiNHjfiZ9awZHt",
+      "dex": "pumpswap",
+      "name": "Rudolph / SOL",
+      "reserveUsd": 1271.1519,
+      "baseTokenAddress": "AQEdAJUo77iUSN28UWgHJ5cuAWA4bSsxvPZwGA4hpump",
+      "createdAt": "2026-12-16T20:32:17Z"
+    },
+    {
+      "address": "2D1116rZPA7MJjG3FG8ZQ3FzMWFsVYj26hYAyjbxeXVc",
+      "dex": "pump-fun",
+      "name": "PIX / Rudolph",
+      "reserveUsd": 961.4225,
+      "baseTokenAddress": "3d4ooQPpdxzmqoYZuHX58JfkB4HPCzsA8NQC9oqypump",
+      "createdAt": "2026-12-16T20:37:17Z"
+    },
+    {
+      "address": "4vT6EMMiQwRBAgditGmUAYutwWoAuPhUgtx5oSSxemyY",
+      "dex": "pump-fun",
+      "name": "Rudolph / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AQEdAJUo77iUSN28UWgHJ5cuAWA4bSsxvPZwGA4hpump",
+      "createdAt": "2026-12-16T20:31:46Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

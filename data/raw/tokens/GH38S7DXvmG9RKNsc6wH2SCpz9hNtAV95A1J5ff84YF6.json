@@ -1,0 +1,38 @@
+{
+  "address": "GH38S7DXvmG9RKNsc6wH2SCpz9hNtAV95A1J5ff84YF6",
+  "kind": "token",
+  "mint": "GH38S7DXvmG9RKNsc6wH2SCpz9hNtAV95A1J5ff84YF6",
+  "meta": {
+    "address": "GH38S7DXvmG9RKNsc6wH2SCpz9hNtAV95A1J5ff84YF6",
+    "name": "holdyy fun",
+    "symbol": "HOLDY",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "CRS71z47kFSPVrWs996nrBpCaYWDVzCWvyZKg4xJdV9y",
+      "dex": "pumpswap",
+      "name": "HOLDY / SOL",
+      "reserveUsd": 0.0461864687335483,
+      "baseTokenAddress": "GH38S7DXvmG9RKNsc6wH2SCpz9hNtAV95A1J5ff84YF6",
+      "createdAt": "2026-11-29T04:29:41Z"
+    },
+    {
+      "address": "BYrGSTaiKX31PDdQJKGGnFdL8WNVb1ouFLLJM5Jc5Bb2",
+      "dex": "meteora-damm-v2",
+      "name": "HOLDY / SOL",
+      "reserveUsd": 0.0367,
+      "baseTokenAddress": "GH38S7DXvmG9RKNsc6wH2SCpz9hNtAV95A1J5ff84YF6",
+      "createdAt": "2026-11-29T04:29:41Z"
+    },
+    {
+      "address": "7W1Y7Ni9KnnRjmsQyb3vAVqSmYavNBkQ2uVT5Cqqs7Ro",
+      "dex": "meteora-dbc",
+      "name": "HOLDY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GH38S7DXvmG9RKNsc6wH2SCpz9hNtAV95A1J5ff84YF6",
+      "createdAt": "2026-11-29T04:29:41Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

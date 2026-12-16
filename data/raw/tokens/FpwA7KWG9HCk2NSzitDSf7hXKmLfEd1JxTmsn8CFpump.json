@@ -1,0 +1,30 @@
+{
+  "address": "FpwA7KWG9HCk2NSzitDSf7hXKmLfEd1JxTmsn8CFpump",
+  "kind": "token",
+  "mint": "FpwA7KWG9HCk2NSzitDSf7hXKmLfEd1JxTmsn8CFpump",
+  "meta": {
+    "address": "FpwA7KWG9HCk2NSzitDSf7hXKmLfEd1JxTmsn8CFpump",
+    "name": "XTurkey",
+    "symbol": "XTURKEY",
+    "imageUrl": "https://assets.geckoterminal.com/0o6y66ff17tnuzge0btl014htvav"
+  },
+  "pools": [
+    {
+      "address": "FKsoJxyVzu4a3m2eQk26p1P6hqcnm5Q6MBzkDni6Z4a9",
+      "dex": "pumpswap",
+      "name": "XTURKEY / SOL",
+      "reserveUsd": 1255.5532,
+      "baseTokenAddress": "FpwA7KWG9HCk2NSzitDSf7hXKmLfEd1JxTmsn8CFpump",
+      "createdAt": "2026-11-26T15:41:27Z"
+    },
+    {
+      "address": "GH4iLFcck8zGAG46TUfffdHYkJKvVCq1FjEymahJFJct",
+      "dex": "pump-fun",
+      "name": "XTURKEY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FpwA7KWG9HCk2NSzitDSf7hXKmLfEd1JxTmsn8CFpump",
+      "createdAt": "2026-11-26T15:36:45Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

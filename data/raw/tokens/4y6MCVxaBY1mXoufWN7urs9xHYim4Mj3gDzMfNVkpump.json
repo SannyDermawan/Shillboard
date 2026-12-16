@@ -1,0 +1,30 @@
+{
+  "address": "4y6MCVxaBY1mXoufWN7urs9xHYim4Mj3gDzMfNVkpump",
+  "kind": "token",
+  "mint": "4y6MCVxaBY1mXoufWN7urs9xHYim4Mj3gDzMfNVkpump",
+  "meta": {
+    "address": "4y6MCVxaBY1mXoufWN7urs9xHYim4Mj3gDzMfNVkpump",
+    "name": "Dawkoin",
+    "symbol": "DAWKOIN",
+    "imageUrl": "https://assets.geckoterminal.com/53ia2qeuwty3p7xkcuxyn32ndiwt"
+  },
+  "pools": [
+    {
+      "address": "AN1Ck4BcKFWc8L1RzqzDvyTe5CFFzmofPNN9ju4TGtNz",
+      "dex": "pumpswap",
+      "name": "DAWKOIN / SOL",
+      "reserveUsd": 1240.8637,
+      "baseTokenAddress": "4y6MCVxaBY1mXoufWN7urs9xHYim4Mj3gDzMfNVkpump",
+      "createdAt": "2026-11-28T02:04:56Z"
+    },
+    {
+      "address": "2komg3Y3eopLfZpbtZCQ5pGiBj3ahRAoa7YtpHutj9Ve",
+      "dex": "pump-fun",
+      "name": "DAWKOIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4y6MCVxaBY1mXoufWN7urs9xHYim4Mj3gDzMfNVkpump",
+      "createdAt": "2026-11-28T02:02:33Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

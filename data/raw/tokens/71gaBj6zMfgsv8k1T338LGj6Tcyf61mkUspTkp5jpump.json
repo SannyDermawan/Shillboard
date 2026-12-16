@@ -1,0 +1,30 @@
+{
+  "address": "71gaBj6zMfgsv8k1T338LGj6Tcyf61mkUspTkp5jpump",
+  "kind": "token",
+  "mint": "71gaBj6zMfgsv8k1T338LGj6Tcyf61mkUspTkp5jpump",
+  "meta": {
+    "address": "71gaBj6zMfgsv8k1T338LGj6Tcyf61mkUspTkp5jpump",
+    "name": "freedom",
+    "symbol": "freedom",
+    "imageUrl": "https://assets.geckoterminal.com/1fnjn57i9jwziga9ra39npu2ena8"
+  },
+  "pools": [
+    {
+      "address": "FXuri3sqe93S233qfq2k5Nz84nDrhihZNkWVkTKMed3J",
+      "dex": "pump-fun",
+      "name": "freedom / SOL",
+      "reserveUsd": 5989.6281,
+      "baseTokenAddress": "71gaBj6zMfgsv8k1T338LGj6Tcyf61mkUspTkp5jpump",
+      "createdAt": "2026-11-26T17:11:12Z"
+    },
+    {
+      "address": "3gHRza3rxUKudtatNhV9WGsw9mFcLuC9RDkTL6QBagm8",
+      "dex": "pumpswap",
+      "name": "freedom / SOL",
+      "reserveUsd": 1420.3835,
+      "baseTokenAddress": "71gaBj6zMfgsv8k1T338LGj6Tcyf61mkUspTkp5jpump",
+      "createdAt": "2026-11-26T17:12:09Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

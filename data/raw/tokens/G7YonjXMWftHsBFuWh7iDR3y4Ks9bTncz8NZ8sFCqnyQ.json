@@ -1,0 +1,38 @@
+{
+  "address": "G7YonjXMWftHsBFuWh7iDR3y4Ks9bTncz8NZ8sFCqnyQ",
+  "kind": "token",
+  "mint": "G7YonjXMWftHsBFuWh7iDR3y4Ks9bTncz8NZ8sFCqnyQ",
+  "meta": {
+    "address": "G7YonjXMWftHsBFuWh7iDR3y4Ks9bTncz8NZ8sFCqnyQ",
+    "name": "用1$重新开始",
+    "symbol": "1$",
+    "imageUrl": "https://assets.geckoterminal.com/v52fe3e88wc2vhiothrhgotjkdgd"
+  },
+  "pools": [
+    {
+      "address": "HCp9E9NvmzKTwuXrEqpcpEy8vhYgXLT94BDApze3rgMQ",
+      "dex": "meteora-damm-v2",
+      "name": "1$ / SOL",
+      "reserveUsd": 2.1946,
+      "baseTokenAddress": "G7YonjXMWftHsBFuWh7iDR3y4Ks9bTncz8NZ8sFCqnyQ",
+      "createdAt": "2026-11-29T13:12:29Z"
+    },
+    {
+      "address": "8Fev3FT38HoZTp1t4QSWGsJZupufKACEsnqcMqCmz9PX",
+      "dex": "pumpswap",
+      "name": "1$ / SOL",
+      "reserveUsd": 0.0073,
+      "baseTokenAddress": "G7YonjXMWftHsBFuWh7iDR3y4Ks9bTncz8NZ8sFCqnyQ",
+      "createdAt": "2026-11-29T13:13:01Z"
+    },
+    {
+      "address": "onE6ksgAv2fao2LkC26G8a4XDfwojSgxR4QMTxg419y",
+      "dex": "meteora-dbc",
+      "name": "1$ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G7YonjXMWftHsBFuWh7iDR3y4Ks9bTncz8NZ8sFCqnyQ",
+      "createdAt": "2026-11-29T13:12:29Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

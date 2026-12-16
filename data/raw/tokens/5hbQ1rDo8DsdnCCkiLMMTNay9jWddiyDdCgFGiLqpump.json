@@ -1,0 +1,30 @@
+{
+  "address": "5hbQ1rDo8DsdnCCkiLMMTNay9jWddiyDdCgFGiLqpump",
+  "kind": "token",
+  "mint": "5hbQ1rDo8DsdnCCkiLMMTNay9jWddiyDdCgFGiLqpump",
+  "meta": {
+    "address": "5hbQ1rDo8DsdnCCkiLMMTNay9jWddiyDdCgFGiLqpump",
+    "name": "Private inu",
+    "symbol": "PI",
+    "imageUrl": "https://assets.geckoterminal.com/vjvil6ynd407f2mlsvws1c1yuium"
+  },
+  "pools": [
+    {
+      "address": "4nTa4jkWpK74rhm1gQbF9Lnf76vHsAdFndb6kUwcnBc1",
+      "dex": "pump-fun",
+      "name": "PI / OPENAI",
+      "reserveUsd": 2889.8377,
+      "baseTokenAddress": "5hbQ1rDo8DsdnCCkiLMMTNay9jWddiyDdCgFGiLqpump",
+      "createdAt": "2026-11-25T17:12:37Z"
+    },
+    {
+      "address": "CWns5y8wkqQ9ge1VZj5TJbqXdodM6nVAiYwBXHVv1gqJ",
+      "dex": "meteora-damm-v2",
+      "name": "PI / SOL",
+      "reserveUsd": 7.02571411954823e-7,
+      "baseTokenAddress": "5hbQ1rDo8DsdnCCkiLMMTNay9jWddiyDdCgFGiLqpump",
+      "createdAt": "2026-11-25T17:19:14Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

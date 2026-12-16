@@ -1,0 +1,38 @@
+{
+  "address": "6GZsSFezmAj4JNvnf3jRXboc4CaiCamJ36n6e1a5pump",
+  "kind": "token",
+  "mint": "6GZsSFezmAj4JNvnf3jRXboc4CaiCamJ36n6e1a5pump",
+  "meta": {
+    "address": "6GZsSFezmAj4JNvnf3jRXboc4CaiCamJ36n6e1a5pump",
+    "name": "The Blackout Savior",
+    "symbol": "Phrog",
+    "imageUrl": "https://assets.geckoterminal.com/g8t9mrb5iqeid7y8m846msjojox2"
+  },
+  "pools": [
+    {
+      "address": "D6DFcZ95BJsWyRG2MYjDD7Hvh3s77fLNq94JnHf9JuFU",
+      "dex": "pumpswap",
+      "name": "Phrog / SOL",
+      "reserveUsd": 1146.8627,
+      "baseTokenAddress": "6GZsSFezmAj4JNvnf3jRXboc4CaiCamJ36n6e1a5pump",
+      "createdAt": "2026-11-29T05:41:43Z"
+    },
+    {
+      "address": "4GWjacFJ9ps5xhb7yqRB7UUcqc6HEG87Ezd4jviCpmwH",
+      "dex": "pump-fun",
+      "name": "Dhog / Phrog",
+      "reserveUsd": 374.7824,
+      "baseTokenAddress": "7x5r3yWNLtBwFFRe5BH3NfAMeDioJVaB3PJ3jTUEpump",
+      "createdAt": "2026-11-29T05:37:18Z"
+    },
+    {
+      "address": "3N92Qfk9pZtbFCgv82XHx5tNhpUqY7x8zGrHFTbuVcJV",
+      "dex": "pump-fun",
+      "name": "Phrog / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6GZsSFezmAj4JNvnf3jRXboc4CaiCamJ36n6e1a5pump",
+      "createdAt": "2026-11-29T05:24:39Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

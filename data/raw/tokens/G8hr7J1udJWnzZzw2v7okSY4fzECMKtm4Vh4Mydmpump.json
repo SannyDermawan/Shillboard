@@ -1,0 +1,30 @@
+{
+  "address": "G8hr7J1udJWnzZzw2v7okSY4fzECMKtm4Vh4Mydmpump",
+  "kind": "token",
+  "mint": "G8hr7J1udJWnzZzw2v7okSY4fzECMKtm4Vh4Mydmpump",
+  "meta": {
+    "address": "G8hr7J1udJWnzZzw2v7okSY4fzECMKtm4Vh4Mydmpump",
+    "name": "Fartball",
+    "symbol": "FARTBALL",
+    "imageUrl": "https://assets.geckoterminal.com/gvpnmjgypuy0irw7l76md3zytmt5"
+  },
+  "pools": [
+    {
+      "address": "7xGowSwAdhxJCfKepaG4bJc2XP9AA2m8SD4MbxZHmy69",
+      "dex": "pumpswap",
+      "name": "FARTBALL / SOL",
+      "reserveUsd": 1228.582,
+      "baseTokenAddress": "G8hr7J1udJWnzZzw2v7okSY4fzECMKtm4Vh4Mydmpump",
+      "createdAt": "2026-11-28T00:40:55Z"
+    },
+    {
+      "address": "3xHQUWzRN1bR4QEwFcghHPQPa8B31dq8fs7vdCN6kyzb",
+      "dex": "pump-fun",
+      "name": "FARTBALL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G8hr7J1udJWnzZzw2v7okSY4fzECMKtm4Vh4Mydmpump",
+      "createdAt": "2026-11-28T00:16:53Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,38 @@
+{
+  "address": "3ycbjRrp3GWn1TvRGqSpyNyjdgrfzVspSYBzXhAzpump",
+  "kind": "token",
+  "mint": "3ycbjRrp3GWn1TvRGqSpyNyjdgrfzVspSYBzXhAzpump",
+  "meta": {
+    "address": "3ycbjRrp3GWn1TvRGqSpyNyjdgrfzVspSYBzXhAzpump",
+    "name": "Same Coin",
+    "symbol": "SAME",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "5vBvk8cEPKVfJV2qPyS7sviquXHmxuyfEMpPNqFcNpEg",
+      "dex": "pumpswap",
+      "name": "SAME / SOL",
+      "reserveUsd": 1461.1439,
+      "baseTokenAddress": "3ycbjRrp3GWn1TvRGqSpyNyjdgrfzVspSYBzXhAzpump",
+      "createdAt": "2026-11-27T22:22:06Z"
+    },
+    {
+      "address": "DcEkGdrRuf95LBVnuQ9PFuG4kchUz3yV19S8TEPBUsoo",
+      "dex": "meteora-damm-v2",
+      "name": "SAME / LPPP",
+      "reserveUsd": 9.84809499307481e-11,
+      "baseTokenAddress": "3ycbjRrp3GWn1TvRGqSpyNyjdgrfzVspSYBzXhAzpump",
+      "createdAt": "2026-11-27T22:21:50Z"
+    },
+    {
+      "address": "Fq1TMjwttQSVJ9Ls5ZuLYz2HmnPBazZWJ68hAxV8nDTA",
+      "dex": "pump-fun",
+      "name": "SAME / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3ycbjRrp3GWn1TvRGqSpyNyjdgrfzVspSYBzXhAzpump",
+      "createdAt": "2026-11-27T22:19:50Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

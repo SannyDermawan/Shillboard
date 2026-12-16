@@ -1,0 +1,30 @@
+{
+  "address": "FY7iRvyBRXDVMVDMhYgq7bwTeNRxqKrjcNAKvnyWpump",
+  "kind": "token",
+  "mint": "FY7iRvyBRXDVMVDMhYgq7bwTeNRxqKrjcNAKvnyWpump",
+  "meta": {
+    "address": "FY7iRvyBRXDVMVDMhYgq7bwTeNRxqKrjcNAKvnyWpump",
+    "name": "Pongpong",
+    "symbol": "PONGPONG",
+    "imageUrl": "https://assets.geckoterminal.com/66kncnuwonhpeb8h79dhw7p70qou"
+  },
+  "pools": [
+    {
+      "address": "DQZU9DT68nsPm34cyAhxmXGp4hhMbhF4qH8GoFck8SJM",
+      "dex": "pumpswap",
+      "name": "PONGPONG / SOL",
+      "reserveUsd": 1648.8138,
+      "baseTokenAddress": "FY7iRvyBRXDVMVDMhYgq7bwTeNRxqKrjcNAKvnyWpump",
+      "createdAt": "2026-11-28T22:55:37Z"
+    },
+    {
+      "address": "3ubAYWfAApukPzBjHpkp2BCT7bVLLuc4W1QkdjGhndFK",
+      "dex": "pump-fun",
+      "name": "PONGPONG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FY7iRvyBRXDVMVDMhYgq7bwTeNRxqKrjcNAKvnyWpump",
+      "createdAt": "2026-11-28T22:53:41Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

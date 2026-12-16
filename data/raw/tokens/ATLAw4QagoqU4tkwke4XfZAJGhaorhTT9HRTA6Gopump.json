@@ -1,0 +1,30 @@
+{
+  "address": "ATLAw4QagoqU4tkwke4XfZAJGhaorhTT9HRTA6Gopump",
+  "kind": "token",
+  "mint": "ATLAw4QagoqU4tkwke4XfZAJGhaorhTT9HRTA6Gopump",
+  "meta": {
+    "address": "ATLAw4QagoqU4tkwke4XfZAJGhaorhTT9HRTA6Gopump",
+    "name": "PumpMen Cult",
+    "symbol": "PUMPMEN",
+    "imageUrl": "https://assets.geckoterminal.com/i0pu1dgvkpjcms9jys1st20326fv"
+  },
+  "pools": [
+    {
+      "address": "6tX8aRYL6JwZ651V5YfmJ4GvGBNLQVtsoTZxrX7dx6ze",
+      "dex": "pumpswap",
+      "name": "PUMPMEN / SOL",
+      "reserveUsd": 1100.3386,
+      "baseTokenAddress": "ATLAw4QagoqU4tkwke4XfZAJGhaorhTT9HRTA6Gopump",
+      "createdAt": "2026-12-16T16:29:28Z"
+    },
+    {
+      "address": "ChKku9W2cuGC8JsqC4cVUrKeZFe6Nrtjo3EkCLA4Qaq3",
+      "dex": "pump-fun",
+      "name": "PUMPMEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ATLAw4QagoqU4tkwke4XfZAJGhaorhTT9HRTA6Gopump",
+      "createdAt": "2026-12-16T16:28:12Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

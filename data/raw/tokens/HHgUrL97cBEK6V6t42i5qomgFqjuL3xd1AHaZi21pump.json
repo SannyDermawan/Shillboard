@@ -1,0 +1,38 @@
+{
+  "address": "HHgUrL97cBEK6V6t42i5qomgFqjuL3xd1AHaZi21pump",
+  "kind": "token",
+  "mint": "HHgUrL97cBEK6V6t42i5qomgFqjuL3xd1AHaZi21pump",
+  "meta": {
+    "address": "HHgUrL97cBEK6V6t42i5qomgFqjuL3xd1AHaZi21pump",
+    "name": "Pigeon Intelligence",
+    "symbol": "PI",
+    "imageUrl": "https://assets.geckoterminal.com/zf1m5xz99650pu6o82wbc44kkl7r"
+  },
+  "pools": [
+    {
+      "address": "BfconFmhKHKQvgV3xbbk9judC7Ekja91LhRMgD34xFD1",
+      "dex": "pumpswap",
+      "name": "PI / SOL",
+      "reserveUsd": 1229.8767,
+      "baseTokenAddress": "HHgUrL97cBEK6V6t42i5qomgFqjuL3xd1AHaZi21pump",
+      "createdAt": "2026-11-25T21:16:38Z"
+    },
+    {
+      "address": "FV1EiDCBeMudpDD8nCArH1C88ogCX2jx1QhUm2wS5rj1",
+      "dex": "meteora-damm-v2",
+      "name": "PI / SOL",
+      "reserveUsd": 7.12209646997038e-8,
+      "baseTokenAddress": "HHgUrL97cBEK6V6t42i5qomgFqjuL3xd1AHaZi21pump",
+      "createdAt": "2026-11-25T21:16:38Z"
+    },
+    {
+      "address": "HXFCj4oqYDtB1FNQxiFK237vTC2cEeaLN4yHJSg8N4Yc",
+      "dex": "pump-fun",
+      "name": "PI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HHgUrL97cBEK6V6t42i5qomgFqjuL3xd1AHaZi21pump",
+      "createdAt": "2026-11-25T21:14:15Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

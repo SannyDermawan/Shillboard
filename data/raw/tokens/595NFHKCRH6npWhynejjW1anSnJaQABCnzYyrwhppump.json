@@ -1,0 +1,30 @@
+{
+  "address": "595NFHKCRH6npWhynejjW1anSnJaQABCnzYyrwhppump",
+  "kind": "token",
+  "mint": "595NFHKCRH6npWhynejjW1anSnJaQABCnzYyrwhppump",
+  "meta": {
+    "address": "595NFHKCRH6npWhynejjW1anSnJaQABCnzYyrwhppump",
+    "name": "UndoCat",
+    "symbol": "UndoCat",
+    "imageUrl": "https://assets.geckoterminal.com/rpjh57k48cc15ifq7pgs08mlv6tm"
+  },
+  "pools": [
+    {
+      "address": "AebsWiXZE3QyXrXsH4UcjU2mXP5aAeyfjVEWADrcxTVL",
+      "dex": "pumpswap",
+      "name": "UndoCat / SOL",
+      "reserveUsd": 1178.3315,
+      "baseTokenAddress": "595NFHKCRH6npWhynejjW1anSnJaQABCnzYyrwhppump",
+      "createdAt": "2026-11-28T18:26:25Z"
+    },
+    {
+      "address": "C4UWwdHkn5zC5pbMpBteLdvADg2dBVsSZt5rHFW1N3Bp",
+      "dex": "pump-fun",
+      "name": "UndoCat / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "595NFHKCRH6npWhynejjW1anSnJaQABCnzYyrwhppump",
+      "createdAt": "2026-11-28T18:26:20Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,30 @@
+{
+  "address": "3wBf3h6uxqAsb2RizqQudNGK1VAUKew2H9GpQtHDpump",
+  "kind": "token",
+  "mint": "3wBf3h6uxqAsb2RizqQudNGK1VAUKew2H9GpQtHDpump",
+  "meta": {
+    "address": "3wBf3h6uxqAsb2RizqQudNGK1VAUKew2H9GpQtHDpump",
+    "name": "Corn Sugar",
+    "symbol": "CORNSUGAR",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "4THKsUEeUF9gJp6UhsCvhXBPuyyftCyrgS83xwtFvxV3",
+      "dex": "pumpswap",
+      "name": "CORNSUGAR / SOL",
+      "reserveUsd": 1268.994,
+      "baseTokenAddress": "3wBf3h6uxqAsb2RizqQudNGK1VAUKew2H9GpQtHDpump",
+      "createdAt": "2026-11-27T02:14:18Z"
+    },
+    {
+      "address": "2xyRH5L9Tir1BSKYdZvpNRNF2wND96YAnqg6uZVZhrUM",
+      "dex": "pump-fun",
+      "name": "CORNSUGAR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3wBf3h6uxqAsb2RizqQudNGK1VAUKew2H9GpQtHDpump",
+      "createdAt": "2026-11-27T02:12:45Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

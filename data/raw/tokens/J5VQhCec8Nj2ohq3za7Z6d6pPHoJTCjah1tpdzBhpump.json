@@ -1,0 +1,30 @@
+{
+  "address": "J5VQhCec8Nj2ohq3za7Z6d6pPHoJTCjah1tpdzBhpump",
+  "kind": "token",
+  "mint": "J5VQhCec8Nj2ohq3za7Z6d6pPHoJTCjah1tpdzBhpump",
+  "meta": {
+    "address": "J5VQhCec8Nj2ohq3za7Z6d6pPHoJTCjah1tpdzBhpump",
+    "name": "Trustless Coin",
+    "symbol": "Trustless",
+    "imageUrl": "https://assets.geckoterminal.com/2fadwcjv03vvgp2nqvpi3m3yl8jz"
+  },
+  "pools": [
+    {
+      "address": "F4gJ4euTJ8AS5XceEcrGDH1xQtgSpXzphomYQgcxHc49",
+      "dex": "pumpswap",
+      "name": "Trustless / SOL",
+      "reserveUsd": 1170.775,
+      "baseTokenAddress": "J5VQhCec8Nj2ohq3za7Z6d6pPHoJTCjah1tpdzBhpump",
+      "createdAt": "2026-12-16T16:45:02Z"
+    },
+    {
+      "address": "4ARfmER7p4BZS3VgxccERr4wNcUhWcLAYiPjwEh9WSXb",
+      "dex": "pump-fun",
+      "name": "Trustless / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J5VQhCec8Nj2ohq3za7Z6d6pPHoJTCjah1tpdzBhpump",
+      "createdAt": "2026-12-16T16:43:35Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,30 @@
+{
+  "address": "CMVFqJZDn5JpWeyF8Tt1S12SMy2SFGZ2pbyEe8rXpump",
+  "kind": "token",
+  "mint": "CMVFqJZDn5JpWeyF8Tt1S12SMy2SFGZ2pbyEe8rXpump",
+  "meta": {
+    "address": "CMVFqJZDn5JpWeyF8Tt1S12SMy2SFGZ2pbyEe8rXpump",
+    "name": "TRUSTJOKE",
+    "symbol": "TRUSTJOKE",
+    "imageUrl": "https://assets.geckoterminal.com/t0baqqaefckfpwmnkentk6715opd"
+  },
+  "pools": [
+    {
+      "address": "6Ek4WwtEaZ7cmaoKgbCimKyUfYk5Eryi53EWyUA1GVP1",
+      "dex": "pumpswap",
+      "name": "TRUSTJOKE / SOL",
+      "reserveUsd": 1244.0603,
+      "baseTokenAddress": "CMVFqJZDn5JpWeyF8Tt1S12SMy2SFGZ2pbyEe8rXpump",
+      "createdAt": "2026-11-25T22:00:54Z"
+    },
+    {
+      "address": "6aDC19vtPecrXDzoaM2VLWXJnsVRBy3fjXwi1vJk8Mw5",
+      "dex": "pump-fun",
+      "name": "TRUSTJOKE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CMVFqJZDn5JpWeyF8Tt1S12SMy2SFGZ2pbyEe8rXpump",
+      "createdAt": "2026-11-25T21:59:21Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

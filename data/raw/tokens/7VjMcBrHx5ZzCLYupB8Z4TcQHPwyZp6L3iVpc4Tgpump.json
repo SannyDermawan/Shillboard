@@ -1,0 +1,30 @@
+{
+  "address": "7VjMcBrHx5ZzCLYupB8Z4TcQHPwyZp6L3iVpc4Tgpump",
+  "kind": "token",
+  "mint": "7VjMcBrHx5ZzCLYupB8Z4TcQHPwyZp6L3iVpc4Tgpump",
+  "meta": {
+    "address": "7VjMcBrHx5ZzCLYupB8Z4TcQHPwyZp6L3iVpc4Tgpump",
+    "name": "SpaceChip",
+    "symbol": "SpaceChip",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "2EqRAMxYEZjiQ24DxJ2LjxMpQfSxcb4G6sCe86TEozz4",
+      "dex": "pumpswap",
+      "name": "SpaceChip / SOL",
+      "reserveUsd": 1102.6425,
+      "baseTokenAddress": "7VjMcBrHx5ZzCLYupB8Z4TcQHPwyZp6L3iVpc4Tgpump",
+      "createdAt": "2026-12-16T20:54:17Z"
+    },
+    {
+      "address": "DnYpRxis5MRsVrGmZwmqTQNTcBtB3o2ynmrwf5JGUjq3",
+      "dex": "pump-fun",
+      "name": "SpaceChip / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7VjMcBrHx5ZzCLYupB8Z4TcQHPwyZp6L3iVpc4Tgpump",
+      "createdAt": "2026-12-16T20:53:01Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

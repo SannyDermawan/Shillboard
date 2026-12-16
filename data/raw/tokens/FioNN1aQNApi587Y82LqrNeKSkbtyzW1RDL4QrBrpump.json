@@ -1,0 +1,30 @@
+{
+  "address": "FioNN1aQNApi587Y82LqrNeKSkbtyzW1RDL4QrBrpump",
+  "kind": "token",
+  "mint": "FioNN1aQNApi587Y82LqrNeKSkbtyzW1RDL4QrBrpump",
+  "meta": {
+    "address": "FioNN1aQNApi587Y82LqrNeKSkbtyzW1RDL4QrBrpump",
+    "name": "dog wif santahat",
+    "symbol": "santahat",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "9xn2dotYeSbW9BorQcAGj8va86RagGTstngY5rKHb8Fp",
+      "dex": "pumpswap",
+      "name": "santahat / SOL",
+      "reserveUsd": 1407.6947,
+      "baseTokenAddress": "FioNN1aQNApi587Y82LqrNeKSkbtyzW1RDL4QrBrpump",
+      "createdAt": "2026-11-29T18:44:40Z"
+    },
+    {
+      "address": "bgXWpKUMS3DaJbeFXRqj5kR8wwVrXE6raxbdvJ7BSLL",
+      "dex": "pump-fun",
+      "name": "santahat / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FioNN1aQNApi587Y82LqrNeKSkbtyzW1RDL4QrBrpump",
+      "createdAt": "2026-11-29T18:43:39Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

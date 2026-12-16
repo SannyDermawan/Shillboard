@@ -1,0 +1,30 @@
+{
+  "address": "9p61PNUZryWrfhUE7cH7rfu7wBP24TJxzvkgX4d7pump",
+  "kind": "token",
+  "mint": "9p61PNUZryWrfhUE7cH7rfu7wBP24TJxzvkgX4d7pump",
+  "meta": {
+    "address": "9p61PNUZryWrfhUE7cH7rfu7wBP24TJxzvkgX4d7pump",
+    "name": "Pb Inu",
+    "symbol": "PI",
+    "imageUrl": "https://assets.geckoterminal.com/tlm2b0lsuurnwohfggtjw9r2c42e"
+  },
+  "pools": [
+    {
+      "address": "eqUmzyGTkttSiV5975TVgfTEWQxMzc7kuEkbzZ6qyau",
+      "dex": "pumpswap",
+      "name": "PI / SOL",
+      "reserveUsd": 1590.1578,
+      "baseTokenAddress": "9p61PNUZryWrfhUE7cH7rfu7wBP24TJxzvkgX4d7pump",
+      "createdAt": "2026-11-26T02:31:22Z"
+    },
+    {
+      "address": "Bw6MtvEtSEKdanVqMgGkAa2bnuCqJVVaZSAfoY1RC4Ck",
+      "dex": "pump-fun",
+      "name": "PI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9p61PNUZryWrfhUE7cH7rfu7wBP24TJxzvkgX4d7pump",
+      "createdAt": "2026-11-26T02:29:36Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

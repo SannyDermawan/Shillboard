@@ -1,0 +1,38 @@
+{
+  "address": "FL56MXZUBytpVy4WgjBzeJ1hTjVpVA72TQhHtoiTpump",
+  "kind": "token",
+  "mint": "FL56MXZUBytpVy4WgjBzeJ1hTjVpVA72TQhHtoiTpump",
+  "meta": {
+    "address": "FL56MXZUBytpVy4WgjBzeJ1hTjVpVA72TQhHtoiTpump",
+    "name": "RIP Dan Carney",
+    "symbol": "DAN",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "DXHnBgrA9DUs2gcQdcCH8e4qES2sLvLTKM4VAiH28noZ",
+      "dex": "pump-fun",
+      "name": "DAN / SOL",
+      "reserveUsd": 6133.6561,
+      "baseTokenAddress": "FL56MXZUBytpVy4WgjBzeJ1hTjVpVA72TQhHtoiTpump",
+      "createdAt": "2026-11-27T18:00:55Z"
+    },
+    {
+      "address": "3bHF3mpmjDT85JkfbLaK72w3QEqY7mXJzGR6w6PrGJsD",
+      "dex": "pumpswap",
+      "name": "DAN / SOL",
+      "reserveUsd": 1576.016,
+      "baseTokenAddress": "FL56MXZUBytpVy4WgjBzeJ1hTjVpVA72TQhHtoiTpump",
+      "createdAt": "2026-11-27T18:04:01Z"
+    },
+    {
+      "address": "5TQR8XNs2TiqSZmrXVXAYTufquuuMP6qJ46axhTveHx7",
+      "dex": "pump-fun",
+      "name": "DAN / DAN",
+      "reserveUsd": 0,
+      "baseTokenAddress": "H1LTysVvfj7puiiojnpSXdbM3FD8u7K9xKFJQxKLpump",
+      "createdAt": "2026-11-27T18:04:16Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,38 @@
+{
+  "address": "J6EpsVPdRg6Ykd4LGHQc6uiQGQFibZ39BMFXqBfKhQEh",
+  "kind": "token",
+  "mint": "J6EpsVPdRg6Ykd4LGHQc6uiQGQFibZ39BMFXqBfKhQEh",
+  "meta": {
+    "address": "J6EpsVPdRg6Ykd4LGHQc6uiQGQFibZ39BMFXqBfKhQEh",
+    "name": "Groktimus",
+    "symbol": "GROKTIMUS",
+    "imageUrl": "https://assets.geckoterminal.com/p3d6u30d5srxbs1dspxn8a973x2q"
+  },
+  "pools": [
+    {
+      "address": "CFCr8FtjuDABh7Y2NhsvPJCLv8iQcrH7MQDsr9daXANk",
+      "dex": "meteora-damm-v2",
+      "name": "GROKTIMUS / SOL",
+      "reserveUsd": 0.0737,
+      "baseTokenAddress": "J6EpsVPdRg6Ykd4LGHQc6uiQGQFibZ39BMFXqBfKhQEh",
+      "createdAt": "2026-11-29T18:31:33Z"
+    },
+    {
+      "address": "9zA52sRUCrQXPAuTcuLZ5VfXS4ts2cXECiDQLj2ZmJUu",
+      "dex": "pumpswap",
+      "name": "GROKTIMUS / SOL",
+      "reserveUsd": 0.0459893773345812,
+      "baseTokenAddress": "J6EpsVPdRg6Ykd4LGHQc6uiQGQFibZ39BMFXqBfKhQEh",
+      "createdAt": "2026-11-29T18:32:01Z"
+    },
+    {
+      "address": "7v8AnduohLF1VRN2u8x222662fCoSLXaunk56cukE95s",
+      "dex": "meteora-dbc",
+      "name": "GROKTIMUS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J6EpsVPdRg6Ykd4LGHQc6uiQGQFibZ39BMFXqBfKhQEh",
+      "createdAt": "2026-11-29T18:31:33Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

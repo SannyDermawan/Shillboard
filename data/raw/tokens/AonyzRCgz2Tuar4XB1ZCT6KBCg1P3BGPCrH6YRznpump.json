@@ -1,0 +1,30 @@
+{
+  "address": "AonyzRCgz2Tuar4XB1ZCT6KBCg1P3BGPCrH6YRznpump",
+  "kind": "token",
+  "mint": "AonyzRCgz2Tuar4XB1ZCT6KBCg1P3BGPCrH6YRznpump",
+  "meta": {
+    "address": "AonyzRCgz2Tuar4XB1ZCT6KBCg1P3BGPCrH6YRznpump",
+    "name": "Ran-ran",
+    "symbol": "RANRAN",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "6ksqXEmhL8mekBiW5x1fZiW4HxGsGiCotzCpu4ygr8GJ",
+      "dex": "pumpswap",
+      "name": "RANRAN / SOL",
+      "reserveUsd": 1722.0072,
+      "baseTokenAddress": "AonyzRCgz2Tuar4XB1ZCT6KBCg1P3BGPCrH6YRznpump",
+      "createdAt": "2026-11-29T19:04:03Z"
+    },
+    {
+      "address": "7GL56TDJqJNxRa7gSaGjn4fYGLHigaNAacPDpYx16f7n",
+      "dex": "pump-fun",
+      "name": "RANRAN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AonyzRCgz2Tuar4XB1ZCT6KBCg1P3BGPCrH6YRznpump",
+      "createdAt": "2026-11-29T19:01:18Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

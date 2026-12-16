@@ -1,0 +1,38 @@
+{
+  "address": "JAsaeqSfSqbp4PaeqzPvkBjeFQonbimjHw7qRLGRLYKv",
+  "kind": "token",
+  "mint": "JAsaeqSfSqbp4PaeqzPvkBjeFQonbimjHw7qRLGRLYKv",
+  "meta": {
+    "address": "JAsaeqSfSqbp4PaeqzPvkBjeFQonbimjHw7qRLGRLYKv",
+    "name": "Graphic Process Unit",
+    "symbol": "GPU",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "D2BtdL8iiWPh8GrMrjtLkbCoQX4563fazUcNFYv8Keat",
+      "dex": "meteora-damm-v2",
+      "name": "GPU / SOL",
+      "reserveUsd": 0.0636,
+      "baseTokenAddress": "JAsaeqSfSqbp4PaeqzPvkBjeFQonbimjHw7qRLGRLYKv",
+      "createdAt": "2026-11-28T11:05:31Z"
+    },
+    {
+      "address": "3aU68qQ4QPMTVPHc7ASfPoS9yuRHKqCtppGpXjxykwJa",
+      "dex": "pumpswap",
+      "name": "GPU / SOL",
+      "reserveUsd": 0.0071,
+      "baseTokenAddress": "JAsaeqSfSqbp4PaeqzPvkBjeFQonbimjHw7qRLGRLYKv",
+      "createdAt": "2026-11-28T11:05:31Z"
+    },
+    {
+      "address": "A5s9ef6S6La2EWFZdN8fff4qmNsHfx25kz7FHkegeuTV",
+      "dex": "meteora-dbc",
+      "name": "GPU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "JAsaeqSfSqbp4PaeqzPvkBjeFQonbimjHw7qRLGRLYKv",
+      "createdAt": "2026-11-28T11:05:31Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

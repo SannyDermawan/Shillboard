@@ -1,0 +1,38 @@
+{
+  "address": "DHHYqUoCVt6nRhdfAb6YoEnEKGtqmMo6kVbDQrszbonk",
+  "kind": "token",
+  "mint": "DHHYqUoCVt6nRhdfAb6YoEnEKGtqmMo6kVbDQrszbonk",
+  "meta": {
+    "address": "DHHYqUoCVt6nRhdfAb6YoEnEKGtqmMo6kVbDQrszbonk",
+    "name": "Bap Cat",
+    "symbol": "BAP",
+    "imageUrl": "https://assets.geckoterminal.com/l85sw1hgj2veor0wmva9f6d9s98e"
+  },
+  "pools": [
+    {
+      "address": "8sDoL5rZrKyUVBRuwCGsBZgUMKSUCLqnQkMcV7nKa85N",
+      "dex": "raydium",
+      "name": "BAP / Bonk",
+      "reserveUsd": 2811.1101,
+      "baseTokenAddress": "DHHYqUoCVt6nRhdfAb6YoEnEKGtqmMo6kVbDQrszbonk",
+      "createdAt": "2026-11-25T15:18:46Z"
+    },
+    {
+      "address": "2zHKxsRngnUoNn4QrXj5EbSgqpefVe1tTG7AfzuKvdUC",
+      "dex": "meteora-damm-v2",
+      "name": "BAP / SOL",
+      "reserveUsd": 4.04477628861194e-7,
+      "baseTokenAddress": "DHHYqUoCVt6nRhdfAb6YoEnEKGtqmMo6kVbDQrszbonk",
+      "createdAt": "2026-11-25T15:16:00Z"
+    },
+    {
+      "address": "CDDaKKZ7g6diEcgThgeTqyJ7aN9JRsiTRtY43DZT4Pis",
+      "dex": "letsbonk-fun",
+      "name": "BAP / Bonk",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DHHYqUoCVt6nRhdfAb6YoEnEKGtqmMo6kVbDQrszbonk",
+      "createdAt": "2026-11-25T15:08:05Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

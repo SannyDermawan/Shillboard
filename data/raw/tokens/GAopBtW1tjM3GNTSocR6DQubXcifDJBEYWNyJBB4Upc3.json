@@ -1,0 +1,30 @@
+{
+  "address": "GAopBtW1tjM3GNTSocR6DQubXcifDJBEYWNyJBB4Upc3",
+  "kind": "token",
+  "mint": "GAopBtW1tjM3GNTSocR6DQubXcifDJBEYWNyJBB4Upc3",
+  "meta": {
+    "address": "GAopBtW1tjM3GNTSocR6DQubXcifDJBEYWNyJBB4Upc3",
+    "name": "Keecoin",
+    "symbol": "KEE",
+    "imageUrl": "https://assets.geckoterminal.com/4pmxu7frcwuf5wlog9fodlsa3tkx"
+  },
+  "pools": [
+    {
+      "address": "2GRjGM7gETFuZqsExWjwvcr94c4fcJMbiGCXdZzKs7az",
+      "dex": "pumpswap",
+      "name": "KEE / SOL",
+      "reserveUsd": 1508.7687,
+      "baseTokenAddress": "GAopBtW1tjM3GNTSocR6DQubXcifDJBEYWNyJBB4Upc3",
+      "createdAt": "2026-11-27T17:52:35Z"
+    },
+    {
+      "address": "6kSFeD7b89PjnKUqfBD8Y1cBChVLdnXSFXPkukEubuM1",
+      "dex": "pump-fun",
+      "name": "KEE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GAopBtW1tjM3GNTSocR6DQubXcifDJBEYWNyJBB4Upc3",
+      "createdAt": "2026-11-27T17:45:45Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

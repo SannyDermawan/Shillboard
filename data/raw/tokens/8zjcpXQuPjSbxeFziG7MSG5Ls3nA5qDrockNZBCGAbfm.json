@@ -1,0 +1,38 @@
+{
+  "address": "8zjcpXQuPjSbxeFziG7MSG5Ls3nA5qDrockNZBCGAbfm",
+  "kind": "token",
+  "mint": "8zjcpXQuPjSbxeFziG7MSG5Ls3nA5qDrockNZBCGAbfm",
+  "meta": {
+    "address": "8zjcpXQuPjSbxeFziG7MSG5Ls3nA5qDrockNZBCGAbfm",
+    "name": "Cooked Dog",
+    "symbol": "COOKED",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "2KHMbnxxxJUEb7fpLFvxSyG27Xh63tFrnyC988GKSf71",
+      "dex": "meteora-damm-v2",
+      "name": "COOKED / SOL",
+      "reserveUsd": 0.0221,
+      "baseTokenAddress": "8zjcpXQuPjSbxeFziG7MSG5Ls3nA5qDrockNZBCGAbfm",
+      "createdAt": "2026-11-29T00:20:25Z"
+    },
+    {
+      "address": "64PKH82vUqRE3X1dnRWYtSZ8xzTFYhLub64ca1cKVedS",
+      "dex": "pumpswap",
+      "name": "COOKED / SOL",
+      "reserveUsd": 0.00000655300391232427,
+      "baseTokenAddress": "8zjcpXQuPjSbxeFziG7MSG5Ls3nA5qDrockNZBCGAbfm",
+      "createdAt": "2026-11-29T00:20:25Z"
+    },
+    {
+      "address": "5tbGPczqJ8TYxanqh8PzT9sf7fqQYVsNegXY5WuugfN1",
+      "dex": "meteora-dbc",
+      "name": "COOKED / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8zjcpXQuPjSbxeFziG7MSG5Ls3nA5qDrockNZBCGAbfm",
+      "createdAt": "2026-11-29T00:20:25Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

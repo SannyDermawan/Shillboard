@@ -1,0 +1,30 @@
+{
+  "address": "F18rVSctsEyWGH7jyvwhuE88tYe2QmoJ3qvtbji6pump",
+  "kind": "token",
+  "mint": "F18rVSctsEyWGH7jyvwhuE88tYe2QmoJ3qvtbji6pump",
+  "meta": {
+    "address": "F18rVSctsEyWGH7jyvwhuE88tYe2QmoJ3qvtbji6pump",
+    "name": "agorIA",
+    "symbol": "AGORIA",
+    "imageUrl": "https://assets.geckoterminal.com/os6nqoqrusoo0hyfay82v551e1hk"
+  },
+  "pools": [
+    {
+      "address": "DqUs5ehhWDBHtTpLQSqUGLPkMbcmzZfBwrhJp7YUAiRf",
+      "dex": "pumpswap",
+      "name": "AGORIA / SOL",
+      "reserveUsd": 1262.0649,
+      "baseTokenAddress": "F18rVSctsEyWGH7jyvwhuE88tYe2QmoJ3qvtbji6pump",
+      "createdAt": "2026-12-16T20:51:45Z"
+    },
+    {
+      "address": "3HwVjSazDuTn5LDdXQaJJAUbvL3w7tUtFSQ7VNA7QxHe",
+      "dex": "pump-fun",
+      "name": "AGORIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F18rVSctsEyWGH7jyvwhuE88tYe2QmoJ3qvtbji6pump",
+      "createdAt": "2026-12-16T20:50:25Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

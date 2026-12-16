@@ -1,0 +1,30 @@
+{
+  "address": "6AWUL3phvLqjLuHTNvHJD1N35u6dGqdfGtoiDKEapump",
+  "kind": "token",
+  "mint": "6AWUL3phvLqjLuHTNvHJD1N35u6dGqdfGtoiDKEapump",
+  "meta": {
+    "address": "6AWUL3phvLqjLuHTNvHJD1N35u6dGqdfGtoiDKEapump",
+    "name": "RiskOnPod",
+    "symbol": "RiskOn",
+    "imageUrl": "https://assets.geckoterminal.com/eio9txckzuhhvhrdisxgunexr0du"
+  },
+  "pools": [
+    {
+      "address": "3m2J3bcm74cCj7ntqJjE72g5LEFH2HRuH5vNzLUbiZtF",
+      "dex": "pumpswap",
+      "name": "RiskOn / SOL",
+      "reserveUsd": 1923.6473,
+      "baseTokenAddress": "6AWUL3phvLqjLuHTNvHJD1N35u6dGqdfGtoiDKEapump",
+      "createdAt": "2026-12-16T16:31:48Z"
+    },
+    {
+      "address": "FvxWGQoL1WHMqXrfS1AJhCTXdxKVnbW78sUY5fcQXRD8",
+      "dex": "pump-fun",
+      "name": "RiskOn / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6AWUL3phvLqjLuHTNvHJD1N35u6dGqdfGtoiDKEapump",
+      "createdAt": "2026-07-06T15:27:56Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

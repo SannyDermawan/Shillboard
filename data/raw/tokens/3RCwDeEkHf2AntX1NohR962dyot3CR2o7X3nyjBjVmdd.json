@@ -1,0 +1,38 @@
+{
+  "address": "3RCwDeEkHf2AntX1NohR962dyot3CR2o7X3nyjBjVmdd",
+  "kind": "token",
+  "mint": "3RCwDeEkHf2AntX1NohR962dyot3CR2o7X3nyjBjVmdd",
+  "meta": {
+    "address": "3RCwDeEkHf2AntX1NohR962dyot3CR2o7X3nyjBjVmdd",
+    "name": "Linglong",
+    "symbol": "凌龙",
+    "imageUrl": "https://assets.geckoterminal.com/1nfz3a2joyc0uq923qgqtjxblfwu"
+  },
+  "pools": [
+    {
+      "address": "ASNKkVKNnkKCSbNkMqZsPzLmLNXEzasDMH796Fr51iF1",
+      "dex": "meteora-damm-v2",
+      "name": "凌龙 / SOL",
+      "reserveUsd": 2.503,
+      "baseTokenAddress": "3RCwDeEkHf2AntX1NohR962dyot3CR2o7X3nyjBjVmdd",
+      "createdAt": "2026-11-29T09:33:58Z"
+    },
+    {
+      "address": "F6cMP8KCTrZBSsN45WJkLh5SAYdAv9UBmZfgVuHBKPpq",
+      "dex": "pumpswap",
+      "name": "凌龙 / SOL",
+      "reserveUsd": 0.00000118711796806923,
+      "baseTokenAddress": "3RCwDeEkHf2AntX1NohR962dyot3CR2o7X3nyjBjVmdd",
+      "createdAt": "2026-11-29T09:34:05Z"
+    },
+    {
+      "address": "BPQzTwiLj9fEwt3YrRKJFgP1jnDiZR5SqozHQ59HHs3s",
+      "dex": "meteora-dbc",
+      "name": "凌龙 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3RCwDeEkHf2AntX1NohR962dyot3CR2o7X3nyjBjVmdd",
+      "createdAt": "2026-11-29T09:33:58Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

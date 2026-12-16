@@ -1,0 +1,38 @@
+{
+  "address": "AhAVs3hJVH9Zs4KRpvSEzZa2PJSuKcvYq164c1vupump",
+  "kind": "token",
+  "mint": "AhAVs3hJVH9Zs4KRpvSEzZa2PJSuKcvYq164c1vupump",
+  "meta": {
+    "address": "AhAVs3hJVH9Zs4KRpvSEzZa2PJSuKcvYq164c1vupump",
+    "name": "Goobape",
+    "symbol": "GOOB",
+    "imageUrl": "https://assets.geckoterminal.com/rqwa4xp8l926u6kp1nu6uc93s421"
+  },
+  "pools": [
+    {
+      "address": "4T4wUwRKAqf4RCig26GrHmEPX7oek5Ht62fUn6cr2KcZ",
+      "dex": "pumpswap",
+      "name": "GOOB / SOL",
+      "reserveUsd": 1621.4481,
+      "baseTokenAddress": "AhAVs3hJVH9Zs4KRpvSEzZa2PJSuKcvYq164c1vupump",
+      "createdAt": "2026-11-26T16:25:13Z"
+    },
+    {
+      "address": "HtojS27itw7pcB1Z3WuhxpKpj8hJBgcUs8ddAfGnVXFs",
+      "dex": "meteora-damm-v2",
+      "name": "GOOB / SOL",
+      "reserveUsd": 2.12640471431892e-7,
+      "baseTokenAddress": "AhAVs3hJVH9Zs4KRpvSEzZa2PJSuKcvYq164c1vupump",
+      "createdAt": "2026-11-26T16:30:29Z"
+    },
+    {
+      "address": "7ZwTo9Bs5SPWDdUSUk4YGBe4SbKprXMmZgE5ohtBvdnF",
+      "dex": "pump-fun",
+      "name": "GOOB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AhAVs3hJVH9Zs4KRpvSEzZa2PJSuKcvYq164c1vupump",
+      "createdAt": "2026-11-25T19:45:13Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

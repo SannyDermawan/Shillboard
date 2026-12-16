@@ -1,0 +1,30 @@
+{
+  "address": "3pZcyg32GawT8rmSXtxYaCAWeqewXr13p65u3swmpump",
+  "kind": "token",
+  "mint": "3pZcyg32GawT8rmSXtxYaCAWeqewXr13p65u3swmpump",
+  "meta": {
+    "address": "3pZcyg32GawT8rmSXtxYaCAWeqewXr13p65u3swmpump",
+    "name": "Don't Tread On Me",
+    "symbol": "PUP",
+    "imageUrl": "https://assets.geckoterminal.com/kw8jhmthqgvff9uhx9qs801k3ntn"
+  },
+  "pools": [
+    {
+      "address": "7cnQHaJYAQsiHX6EHAMf8eFuy12C9oyvhXnnHhpCzGQy",
+      "dex": "pumpswap",
+      "name": "PUP / SOL",
+      "reserveUsd": 1238.9783,
+      "baseTokenAddress": "3pZcyg32GawT8rmSXtxYaCAWeqewXr13p65u3swmpump",
+      "createdAt": "2026-12-16T15:40:09Z"
+    },
+    {
+      "address": "GveYZkbMGuTwbqFkYAnK7UFEJBVQem1KtTz6pgBxfXzy",
+      "dex": "pump-fun",
+      "name": "PUP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3pZcyg32GawT8rmSXtxYaCAWeqewXr13p65u3swmpump",
+      "createdAt": "2026-12-16T15:37:43Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

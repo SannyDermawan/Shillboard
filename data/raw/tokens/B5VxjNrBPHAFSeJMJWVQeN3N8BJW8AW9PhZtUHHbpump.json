@@ -1,0 +1,30 @@
+{
+  "address": "B5VxjNrBPHAFSeJMJWVQeN3N8BJW8AW9PhZtUHHbpump",
+  "kind": "token",
+  "mint": "B5VxjNrBPHAFSeJMJWVQeN3N8BJW8AW9PhZtUHHbpump",
+  "meta": {
+    "address": "B5VxjNrBPHAFSeJMJWVQeN3N8BJW8AW9PhZtUHHbpump",
+    "name": "Kurocoin",
+    "symbol": "KURO",
+    "imageUrl": "https://assets.geckoterminal.com/yik368335x1exudc689q5itw17hu"
+  },
+  "pools": [
+    {
+      "address": "4Cn9ikzyGwbgcy7Q169DNwPTLpkqDhv3gy3sVeKVFTSy",
+      "dex": "pumpswap",
+      "name": "KURO / SOL",
+      "reserveUsd": 1262.932,
+      "baseTokenAddress": "B5VxjNrBPHAFSeJMJWVQeN3N8BJW8AW9PhZtUHHbpump",
+      "createdAt": "2026-11-29T17:03:58Z"
+    },
+    {
+      "address": "GRu1sUuwisEzaVH7Sd5DPEMMriUN3JwqoTiT9QU5efAU",
+      "dex": "pump-fun",
+      "name": "KURO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B5VxjNrBPHAFSeJMJWVQeN3N8BJW8AW9PhZtUHHbpump",
+      "createdAt": "2026-11-29T17:03:37Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,30 @@
+{
+  "address": "DTLJXMxGdD1tMhKXurxbS7aqX3j79YkCkGQsQu5Zpump",
+  "kind": "token",
+  "mint": "DTLJXMxGdD1tMhKXurxbS7aqX3j79YkCkGQsQu5Zpump",
+  "meta": {
+    "address": "DTLJXMxGdD1tMhKXurxbS7aqX3j79YkCkGQsQu5Zpump",
+    "name": "xmas coin",
+    "symbol": "xmascoin",
+    "imageUrl": "https://assets.geckoterminal.com/ruuqwnegyi8cfk77xkz2pdxe8fnt"
+  },
+  "pools": [
+    {
+      "address": "C2JV9WD4GhJKnxYXPfopVzdrmzZT1BdsVpTXEe7BQNH6",
+      "dex": "pumpswap",
+      "name": "xmascoin / SOL",
+      "reserveUsd": 1240.1125,
+      "baseTokenAddress": "DTLJXMxGdD1tMhKXurxbS7aqX3j79YkCkGQsQu5Zpump",
+      "createdAt": "2026-11-26T08:04:44Z"
+    },
+    {
+      "address": "3M5RxcJxGgN7P8u3AfZh1z2HLe2QqptqFcEDyGYLAana",
+      "dex": "pump-fun",
+      "name": "xmascoin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DTLJXMxGdD1tMhKXurxbS7aqX3j79YkCkGQsQu5Zpump",
+      "createdAt": "2026-11-24T12:09:44Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

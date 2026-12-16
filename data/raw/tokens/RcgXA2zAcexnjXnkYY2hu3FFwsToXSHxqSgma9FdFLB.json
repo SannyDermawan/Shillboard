@@ -1,0 +1,38 @@
+{
+  "address": "RcgXA2zAcexnjXnkYY2hu3FFwsToXSHxqSgma9FdFLB",
+  "kind": "token",
+  "mint": "RcgXA2zAcexnjXnkYY2hu3FFwsToXSHxqSgma9FdFLB",
+  "meta": {
+    "address": "RcgXA2zAcexnjXnkYY2hu3FFwsToXSHxqSgma9FdFLB",
+    "name": "Bedlington Terrier Coin",
+    "symbol": "BEDLINGTON",
+    "imageUrl": "https://assets.geckoterminal.com/uagafwu3lmisrceyvrotpffoiqbm"
+  },
+  "pools": [
+    {
+      "address": "5SEC617vVr5UUXF1H1ZUnGjM9YVRjhcsva71bVYxGSWf",
+      "dex": "pumpswap",
+      "name": "BEDLINGTON / SOL",
+      "reserveUsd": 29349.8103,
+      "baseTokenAddress": "RcgXA2zAcexnjXnkYY2hu3FFwsToXSHxqSgma9FdFLB",
+      "createdAt": "2026-11-29T08:24:16Z"
+    },
+    {
+      "address": "9h8suoQyazpgGuk2JnsampfzpdpSxCaqHizmPKPryjbz",
+      "dex": "meteora-damm-v2",
+      "name": "BEDLINGTON / SOL",
+      "reserveUsd": 0.00000148284115693526,
+      "baseTokenAddress": "RcgXA2zAcexnjXnkYY2hu3FFwsToXSHxqSgma9FdFLB",
+      "createdAt": "2026-11-29T08:24:16Z"
+    },
+    {
+      "address": "CGHafAJPbN1Sfn4yWb917JQLstAtdz1UyERwKjGJQ7ut",
+      "dex": "meteora-dbc",
+      "name": "BEDLINGTON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "RcgXA2zAcexnjXnkYY2hu3FFwsToXSHxqSgma9FdFLB",
+      "createdAt": "2026-11-29T08:24:16Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

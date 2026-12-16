@@ -1,0 +1,46 @@
+{
+  "address": "CX1Tq8FAZcPaueyVJV9Trc6RKjoz6riRBQ41bGCKpump",
+  "kind": "token",
+  "mint": "CX1Tq8FAZcPaueyVJV9Trc6RKjoz6riRBQ41bGCKpump",
+  "meta": {
+    "address": "CX1Tq8FAZcPaueyVJV9Trc6RKjoz6riRBQ41bGCKpump",
+    "name": "Keecoin",
+    "symbol": "KEE",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "Eh8tawwj9kZ2Y33NQZ6P9WoVwFWMU4isPtP4MuTw6mhA",
+      "dex": "pump-fun",
+      "name": "GRUB / KEE",
+      "reserveUsd": 1372.2796,
+      "baseTokenAddress": "FFicLVyr5SjbUZ5VBxbw3EyGrCb9nzuzwyAQz3P6pump",
+      "createdAt": "2026-11-27T18:00:51Z"
+    },
+    {
+      "address": "GmkjZ4aUG5ywXatmh5YfV5NjUx7etgWJ818qUMm9azBn",
+      "dex": "pumpswap",
+      "name": "KEE / SOL",
+      "reserveUsd": 1126.6731,
+      "baseTokenAddress": "CX1Tq8FAZcPaueyVJV9Trc6RKjoz6riRBQ41bGCKpump",
+      "createdAt": "2026-11-27T17:49:48Z"
+    },
+    {
+      "address": "72QL9ccN9JesVm6acYfiaMHWtwn56p1WZX8NvhyUHfdg",
+      "dex": "pump-fun",
+      "name": "KEE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CX1Tq8FAZcPaueyVJV9Trc6RKjoz6riRBQ41bGCKpump",
+      "createdAt": "2026-11-27T17:47:09Z"
+    },
+    {
+      "address": "8qTFNkfzM4PeaRuqjskFJtor83vX3s7ZuuE3227RpMxi",
+      "dex": "pump-fun",
+      "name": "KEE / KEE",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HA3KKgvkKpA5KPk6ZbXhumdeePD82oiSJDxUYaUxpump",
+      "createdAt": "2026-11-27T17:50:17Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

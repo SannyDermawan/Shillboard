@@ -1,0 +1,38 @@
+{
+  "address": "7fU9aJT4bexDiEmQbuptJFrm6vUqMk65QdmcUYBYwexg",
+  "kind": "token",
+  "mint": "7fU9aJT4bexDiEmQbuptJFrm6vUqMk65QdmcUYBYwexg",
+  "meta": {
+    "address": "7fU9aJT4bexDiEmQbuptJFrm6vUqMk65QdmcUYBYwexg",
+    "name": "Fomofamily | Official Team",
+    "symbol": "fomo",
+    "imageUrl": "https://assets.geckoterminal.com/ykgigb4ido6xcnz5dhjz4dp05i2k"
+  },
+  "pools": [
+    {
+      "address": "GfkRBT8K2Bh2zsZUz9rTkb35P8jTR3Pg8r45RT1WU4SX",
+      "dex": "meteora-damm-v2",
+      "name": "fomo / SOL",
+      "reserveUsd": 0.0217,
+      "baseTokenAddress": "7fU9aJT4bexDiEmQbuptJFrm6vUqMk65QdmcUYBYwexg",
+      "createdAt": "2026-12-16T13:15:16Z"
+    },
+    {
+      "address": "CAtXeLw7EJ2kNSP2d7foDkkTetquHKMe9BvfdGo14PFw",
+      "dex": "pumpswap",
+      "name": "fomo / SOL",
+      "reserveUsd": 0.0108,
+      "baseTokenAddress": "7fU9aJT4bexDiEmQbuptJFrm6vUqMk65QdmcUYBYwexg",
+      "createdAt": "2026-12-16T13:15:25Z"
+    },
+    {
+      "address": "9w8Ld3i2Ves2X6gmEniD8Hdr7gGUB4gm3AFhdmG1cack",
+      "dex": "meteora-dbc",
+      "name": "fomo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7fU9aJT4bexDiEmQbuptJFrm6vUqMk65QdmcUYBYwexg",
+      "createdAt": "2026-12-16T13:15:16Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

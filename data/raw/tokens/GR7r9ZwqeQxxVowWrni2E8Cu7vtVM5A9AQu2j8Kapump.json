@@ -1,0 +1,38 @@
+{
+  "address": "GR7r9ZwqeQxxVowWrni2E8Cu7vtVM5A9AQu2j8Kapump",
+  "kind": "token",
+  "mint": "GR7r9ZwqeQxxVowWrni2E8Cu7vtVM5A9AQu2j8Kapump",
+  "meta": {
+    "address": "GR7r9ZwqeQxxVowWrni2E8Cu7vtVM5A9AQu2j8Kapump",
+    "name": "Ericcoin",
+    "symbol": "ERIC",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "H8nSCZ4RD9nEJ7a1mL7ZKJPbEmgV4th9nAH9wMdZ9HPx",
+      "dex": "pumpswap",
+      "name": "ERIC / SOL",
+      "reserveUsd": 1548.8789,
+      "baseTokenAddress": "GR7r9ZwqeQxxVowWrni2E8Cu7vtVM5A9AQu2j8Kapump",
+      "createdAt": "2026-11-26T17:40:48Z"
+    },
+    {
+      "address": "2NSHwHb9yUP5erjuV9c6XQ55u79mw6KBDk1AC2FCwxJf",
+      "dex": "meteora-damm-v2",
+      "name": "ERIC / SOL",
+      "reserveUsd": 2.14110254312366e-7,
+      "baseTokenAddress": "GR7r9ZwqeQxxVowWrni2E8Cu7vtVM5A9AQu2j8Kapump",
+      "createdAt": "2026-11-26T17:53:31Z"
+    },
+    {
+      "address": "3egLsJyuiQ7fEJUrekxYyW6xifmqcjHg7BjfZ53gEt3V",
+      "dex": "pump-fun",
+      "name": "ERIC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GR7r9ZwqeQxxVowWrni2E8Cu7vtVM5A9AQu2j8Kapump",
+      "createdAt": "2026-11-26T17:38:57Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

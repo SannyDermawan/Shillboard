@@ -1,0 +1,38 @@
+{
+  "address": "4wRjCY4UgcReAJNdSPgTqnZUYC4XkKuK9MxKcVaZKTaa",
+  "kind": "token",
+  "mint": "4wRjCY4UgcReAJNdSPgTqnZUYC4XkKuK9MxKcVaZKTaa",
+  "meta": {
+    "address": "4wRjCY4UgcReAJNdSPgTqnZUYC4XkKuK9MxKcVaZKTaa",
+    "name": "ChonCoin",
+    "symbol": "CHON",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "74Ho9o5jRqe3ZeEd4CV6KYKXAGxyDobWLDh74mchDeTU",
+      "dex": "pumpswap",
+      "name": "CHON / SOL",
+      "reserveUsd": 0.0739340336009351,
+      "baseTokenAddress": "4wRjCY4UgcReAJNdSPgTqnZUYC4XkKuK9MxKcVaZKTaa",
+      "createdAt": "2026-11-28T13:19:37Z"
+    },
+    {
+      "address": "Fq69f3mqQggPGGHtokNjtjSLK3obC6osNdDYc3HxvwKz",
+      "dex": "meteora-damm-v2",
+      "name": "CHON / SOL",
+      "reserveUsd": 0.0141,
+      "baseTokenAddress": "4wRjCY4UgcReAJNdSPgTqnZUYC4XkKuK9MxKcVaZKTaa",
+      "createdAt": "2026-11-28T13:19:37Z"
+    },
+    {
+      "address": "4sdthrNNM1xUyic7yBCcCwEgvHpMtSopvwEYzA4NKxSS",
+      "dex": "meteora-dbc",
+      "name": "CHON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4wRjCY4UgcReAJNdSPgTqnZUYC4XkKuK9MxKcVaZKTaa",
+      "createdAt": "2026-11-28T13:19:37Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

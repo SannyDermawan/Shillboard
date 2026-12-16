@@ -1,0 +1,30 @@
+{
+  "address": "hAmswnT9EBzM7tk6mWMoLn1dUf7MDGHV1zUQG7CSg3P",
+  "kind": "token",
+  "mint": "hAmswnT9EBzM7tk6mWMoLn1dUf7MDGHV1zUQG7CSg3P",
+  "meta": {
+    "address": "hAmswnT9EBzM7tk6mWMoLn1dUf7MDGHV1zUQG7CSg3P",
+    "name": "SpaceX",
+    "symbol": "SpaceX",
+    "imageUrl": "https://assets.geckoterminal.com/yt4esykl6rjatozk7flxgn0xl4qt"
+  },
+  "pools": [
+    {
+      "address": "BwnMDxsZRGuSsYxTb5NFz711f8E6nEDprwzMPxTrPiyP",
+      "dex": "pumpswap",
+      "name": "SpaceX / SOL",
+      "reserveUsd": 1408.274,
+      "baseTokenAddress": "hAmswnT9EBzM7tk6mWMoLn1dUf7MDGHV1zUQG7CSg3P",
+      "createdAt": "2026-11-28T21:39:33Z"
+    },
+    {
+      "address": "BRRsBgenutFexC8sDsV2K7DTWSLP9vaFZ4y4mhatP3YJ",
+      "dex": "pump-fun",
+      "name": "SpaceX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "hAmswnT9EBzM7tk6mWMoLn1dUf7MDGHV1zUQG7CSg3P",
+      "createdAt": "2026-11-28T19:31:25Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

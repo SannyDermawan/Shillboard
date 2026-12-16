@@ -1,0 +1,30 @@
+{
+  "address": "EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump",
+  "kind": "token",
+  "mint": "EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump",
+  "meta": {
+    "address": "EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump",
+    "name": "Llamport",
+    "symbol": "LLM",
+    "imageUrl": "https://assets.geckoterminal.com/riezdr3oce7zjg46alyz3xz05wo3"
+  },
+  "pools": [
+    {
+      "address": "9XNYAZoDnh3gz4AzaUxNSkckXqnN5W3RVJjXtYFd9GHo",
+      "dex": "pumpswap",
+      "name": "LLM / SOL",
+      "reserveUsd": 1626.5438,
+      "baseTokenAddress": "EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump",
+      "createdAt": "2026-12-16T20:33:24Z"
+    },
+    {
+      "address": "4apRGamiJc3SDpeqXvy2NNpveKh9ToBTcnnCQE3WCMeh",
+      "dex": "pump-fun",
+      "name": "LLM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump",
+      "createdAt": "2026-12-16T19:46:39Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

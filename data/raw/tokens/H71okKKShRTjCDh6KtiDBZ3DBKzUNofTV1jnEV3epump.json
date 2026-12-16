@@ -1,0 +1,30 @@
+{
+  "address": "H71okKKShRTjCDh6KtiDBZ3DBKzUNofTV1jnEV3epump",
+  "kind": "token",
+  "mint": "H71okKKShRTjCDh6KtiDBZ3DBKzUNofTV1jnEV3epump",
+  "meta": {
+    "address": "H71okKKShRTjCDh6KtiDBZ3DBKzUNofTV1jnEV3epump",
+    "name": "RUSSIACOIN",
+    "symbol": "RUSSIA",
+    "imageUrl": "https://assets.geckoterminal.com/r5hiszkmjqj47nxke3whglyypdtv"
+  },
+  "pools": [
+    {
+      "address": "HiXhq2TRQB9wFnim9qhEPtFWXxeExnv4JkSotvP3zatA",
+      "dex": "pumpswap",
+      "name": "RUSSIA / SOL",
+      "reserveUsd": 1147.7616,
+      "baseTokenAddress": "H71okKKShRTjCDh6KtiDBZ3DBKzUNofTV1jnEV3epump",
+      "createdAt": "2026-11-27T17:39:57Z"
+    },
+    {
+      "address": "6ASNE5Ndu8y4tNfjm3BQTwkLczQBrkUHJoE9PdPd1Xyx",
+      "dex": "pump-fun",
+      "name": "RUSSIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "H71okKKShRTjCDh6KtiDBZ3DBKzUNofTV1jnEV3epump",
+      "createdAt": "2026-11-27T17:38:49Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

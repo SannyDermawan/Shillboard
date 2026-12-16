@@ -1,0 +1,38 @@
+{
+  "address": "UfFrQhz5ZLpFpysCAHZhSFoS5zaXXkMivo6m9VzTTtR",
+  "kind": "token",
+  "mint": "UfFrQhz5ZLpFpysCAHZhSFoS5zaXXkMivo6m9VzTTtR",
+  "meta": {
+    "address": "UfFrQhz5ZLpFpysCAHZhSFoS5zaXXkMivo6m9VzTTtR",
+    "name": "Bap Cat",
+    "symbol": "BAP",
+    "imageUrl": "https://assets.geckoterminal.com/w47qv0bpjfd3qvaeuueipus4d30u"
+  },
+  "pools": [
+    {
+      "address": "AMnvPu2g77KD33YKYP8uYGQkCsRHZFeM4bkUuWf4UQ5H",
+      "dex": "meteora-damm-v2",
+      "name": "BAP / SOL",
+      "reserveUsd": 0.6127,
+      "baseTokenAddress": "UfFrQhz5ZLpFpysCAHZhSFoS5zaXXkMivo6m9VzTTtR",
+      "createdAt": "2026-11-25T15:19:22Z"
+    },
+    {
+      "address": "4BvzDS4tJdbfN9nfhkdgHHSLimVz2i995xcbZsNSHeap",
+      "dex": "pumpswap",
+      "name": "BAP / SOL",
+      "reserveUsd": 0.00000144378559822468,
+      "baseTokenAddress": "UfFrQhz5ZLpFpysCAHZhSFoS5zaXXkMivo6m9VzTTtR",
+      "createdAt": "2026-11-25T15:19:35Z"
+    },
+    {
+      "address": "Fwa3y45qZJBPiECZ6W1y3utpsfkGhsFDhdrdThrFcYKn",
+      "dex": "meteora-dbc",
+      "name": "BAP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "UfFrQhz5ZLpFpysCAHZhSFoS5zaXXkMivo6m9VzTTtR",
+      "createdAt": "2026-11-25T15:19:22Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

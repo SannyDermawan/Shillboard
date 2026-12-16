@@ -1,0 +1,30 @@
+{
+  "address": "FedthwmQPX42brhFscayMhMfHeTnfeK5wSgiWeGKpump",
+  "kind": "token",
+  "mint": "FedthwmQPX42brhFscayMhMfHeTnfeK5wSgiWeGKpump",
+  "meta": {
+    "address": "FedthwmQPX42brhFscayMhMfHeTnfeK5wSgiWeGKpump",
+    "name": "Official Jesus Christ",
+    "symbol": "Jesus",
+    "imageUrl": "https://assets.geckoterminal.com/u1irldpzqp3jqb2zg1vz4nqamkhh"
+  },
+  "pools": [
+    {
+      "address": "276Y1tcmUHGBx1c1kYDGLsU7A3PaPF2mFkeL3zeNaQfN",
+      "dex": "pumpswap",
+      "name": "Jesus / SOL",
+      "reserveUsd": 1526.5065,
+      "baseTokenAddress": "FedthwmQPX42brhFscayMhMfHeTnfeK5wSgiWeGKpump",
+      "createdAt": "2026-11-26T07:32:55Z"
+    },
+    {
+      "address": "FxsV6u4AEmZD5rFNwYx5KEpDRPmB38ai4NyGoys5zt7T",
+      "dex": "pump-fun",
+      "name": "Jesus / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FedthwmQPX42brhFscayMhMfHeTnfeK5wSgiWeGKpump",
+      "createdAt": "2026-11-26T07:23:34Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

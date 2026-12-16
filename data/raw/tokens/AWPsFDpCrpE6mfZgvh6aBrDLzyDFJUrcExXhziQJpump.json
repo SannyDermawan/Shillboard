@@ -1,0 +1,38 @@
+{
+  "address": "AWPsFDpCrpE6mfZgvh6aBrDLzyDFJUrcExXhziQJpump",
+  "kind": "token",
+  "mint": "AWPsFDpCrpE6mfZgvh6aBrDLzyDFJUrcExXhziQJpump",
+  "meta": {
+    "address": "AWPsFDpCrpE6mfZgvh6aBrDLzyDFJUrcExXhziQJpump",
+    "name": "buy the dip",
+    "symbol": "DIP",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "4FnN2FPMsvwpNS3iVAZ5YcgtvYNx85TZSszyv5aREGuU",
+      "dex": "pump-fun",
+      "name": "DIP / SOL",
+      "reserveUsd": 5534.3184,
+      "baseTokenAddress": "AWPsFDpCrpE6mfZgvh6aBrDLzyDFJUrcExXhziQJpump",
+      "createdAt": "2026-11-28T21:04:15Z"
+    },
+    {
+      "address": "2UUac4UfSFHGTbomtRj22sFRUqgs8YJW68eFPHXm9jH7",
+      "dex": "pumpswap",
+      "name": "DIP / SOL",
+      "reserveUsd": 1443.8402,
+      "baseTokenAddress": "AWPsFDpCrpE6mfZgvh6aBrDLzyDFJUrcExXhziQJpump",
+      "createdAt": "2026-11-28T21:06:08Z"
+    },
+    {
+      "address": "CQu7G1Au2GsrM5r772MyW5WeDQdTEZek6L3Smks8TxL6",
+      "dex": "meteora-damm-v2",
+      "name": "DIP / SOL",
+      "reserveUsd": 4.95356462650871e-7,
+      "baseTokenAddress": "AWPsFDpCrpE6mfZgvh6aBrDLzyDFJUrcExXhziQJpump",
+      "createdAt": "2026-11-28T21:08:03Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

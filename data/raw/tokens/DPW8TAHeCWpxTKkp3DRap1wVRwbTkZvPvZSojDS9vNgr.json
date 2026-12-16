@@ -1,0 +1,38 @@
+{
+  "address": "DPW8TAHeCWpxTKkp3DRap1wVRwbTkZvPvZSojDS9vNgr",
+  "kind": "token",
+  "mint": "DPW8TAHeCWpxTKkp3DRap1wVRwbTkZvPvZSojDS9vNgr",
+  "meta": {
+    "address": "DPW8TAHeCWpxTKkp3DRap1wVRwbTkZvPvZSojDS9vNgr",
+    "name": "we will win",
+    "symbol": "WWW",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "yexXMTMGUgjE9dy8ixzHj9bTQVpcWDnuZ11gLTQ6D6E",
+      "dex": "meteora-damm-v2",
+      "name": "WWW / SOL",
+      "reserveUsd": 0.00278520280327864,
+      "baseTokenAddress": "DPW8TAHeCWpxTKkp3DRap1wVRwbTkZvPvZSojDS9vNgr",
+      "createdAt": "2026-11-29T06:05:54Z"
+    },
+    {
+      "address": "Amw3CjgtEJSi4TZc9ydpKcqLfCtCQJxpCV5PqmjXaZVs",
+      "dex": "pumpswap",
+      "name": "WWW / SOL",
+      "reserveUsd": 0.000124402022044313,
+      "baseTokenAddress": "DPW8TAHeCWpxTKkp3DRap1wVRwbTkZvPvZSojDS9vNgr",
+      "createdAt": "2026-11-29T06:05:54Z"
+    },
+    {
+      "address": "HnzCkKkMaunz42WaHzFHMumaNbzhMD3nc3dWJsDQ3Bqx",
+      "dex": "meteora-dbc",
+      "name": "WWW / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DPW8TAHeCWpxTKkp3DRap1wVRwbTkZvPvZSojDS9vNgr",
+      "createdAt": "2026-11-29T06:05:54Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

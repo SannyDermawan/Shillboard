@@ -1,0 +1,46 @@
+{
+  "address": "8p5r57jYPKWZa3oWENFMvxbHytebHmeavqwxJ1R7P8Z1",
+  "kind": "token",
+  "mint": "8p5r57jYPKWZa3oWENFMvxbHytebHmeavqwxJ1R7P8Z1",
+  "meta": {
+    "address": "8p5r57jYPKWZa3oWENFMvxbHytebHmeavqwxJ1R7P8Z1",
+    "name": "P≠NP",
+    "symbol": "PNP",
+    "imageUrl": "https://assets.geckoterminal.com/assqhftmdtjvhchh1ieooni7d1u8"
+  },
+  "pools": [
+    {
+      "address": "DsGAYcpuDf5Q2Tu6CGB9xxiUi9j78H6YJSfiV91CZhuv",
+      "dex": "meteora-damm-v2",
+      "name": "PNP / USDC",
+      "reserveUsd": 2761.7905,
+      "baseTokenAddress": "8p5r57jYPKWZa3oWENFMvxbHytebHmeavqwxJ1R7P8Z1",
+      "createdAt": "2026-11-26T03:19:52Z"
+    },
+    {
+      "address": "8oUTxR3QQnM6pFuxtZTAnHFFUYxPYUDfcvCaEBYT2qfe",
+      "dex": "meteora",
+      "name": "PNP / SOL",
+      "reserveUsd": 706.5945,
+      "baseTokenAddress": "8p5r57jYPKWZa3oWENFMvxbHytebHmeavqwxJ1R7P8Z1",
+      "createdAt": "2026-11-26T03:30:44Z"
+    },
+    {
+      "address": "D8Sd73En5qDd6dn2wB3vB8yUgFGrQvCPZqqdXaUV4Q3m",
+      "dex": "meteora-damm-v2",
+      "name": "PNP / SOL",
+      "reserveUsd": 0.0000137856746013544,
+      "baseTokenAddress": "8p5r57jYPKWZa3oWENFMvxbHytebHmeavqwxJ1R7P8Z1",
+      "createdAt": "2026-11-26T03:21:05Z"
+    },
+    {
+      "address": "AyRKvschj67ygf2ppo9jRE4Nv9buVPvrtpxN8NACuQmz",
+      "dex": "meteora-dbc",
+      "name": "PNP / USDC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8p5r57jYPKWZa3oWENFMvxbHytebHmeavqwxJ1R7P8Z1",
+      "createdAt": "2026-11-26T01:39:21Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,38 @@
+{
+  "address": "28B7EfTA2epmB2XVXHeBeRSL8cBEe9H3ua6GKeWypump",
+  "kind": "token",
+  "mint": "28B7EfTA2epmB2XVXHeBeRSL8cBEe9H3ua6GKeWypump",
+  "meta": {
+    "address": "28B7EfTA2epmB2XVXHeBeRSL8cBEe9H3ua6GKeWypump",
+    "name": "Bitcoin2",
+    "symbol": "BTC2",
+    "imageUrl": "https://assets.geckoterminal.com/090gl1pz53ppihbweid9ee3le9tm"
+  },
+  "pools": [
+    {
+      "address": "3SUx1QKakzMJVs7S2toUCfHrNw5Zz2BxzFXwXSRKSGPz",
+      "dex": "pumpswap",
+      "name": "BTC2 / SOL",
+      "reserveUsd": 1378.1145,
+      "baseTokenAddress": "28B7EfTA2epmB2XVXHeBeRSL8cBEe9H3ua6GKeWypump",
+      "createdAt": "2026-11-25T19:05:43Z"
+    },
+    {
+      "address": "HCBQEpRM8Go94UZYuMtEfwvrRDrevq3Zmz3dKE7pvesY",
+      "dex": "pump-fun",
+      "name": "Bitcoinu / BTC2",
+      "reserveUsd": 36.3275,
+      "baseTokenAddress": "3ELPqNWRZ5MurAK4YSFVSYXt7JDhrjCKi1ZPWVp9pump",
+      "createdAt": "2026-11-25T19:12:30Z"
+    },
+    {
+      "address": "8KfDQJwswERa9yJbygQomYWNChG2nR2q9dw6LY5DV5uy",
+      "dex": "pump-fun",
+      "name": "BTC2 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "28B7EfTA2epmB2XVXHeBeRSL8cBEe9H3ua6GKeWypump",
+      "createdAt": "2026-11-25T18:55:19Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

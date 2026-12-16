@@ -1,0 +1,30 @@
+{
+  "address": "A2fkVTksJh7xLhmAcf8ST97va5TYN3Skvk42TBcUpump",
+  "kind": "token",
+  "mint": "A2fkVTksJh7xLhmAcf8ST97va5TYN3Skvk42TBcUpump",
+  "meta": {
+    "address": "A2fkVTksJh7xLhmAcf8ST97va5TYN3Skvk42TBcUpump",
+    "name": "buy and do nothing",
+    "symbol": "NOTHING",
+    "imageUrl": "https://assets.geckoterminal.com/9tb43u0ai49i2jzl06noqrjiqkwm"
+  },
+  "pools": [
+    {
+      "address": "Gq7EayTjAbyaM9vee6TXnzNkkVG5mCUsBbPVi16TEpSv",
+      "dex": "pumpswap",
+      "name": "NOTHING / SOL",
+      "reserveUsd": 1272.8551,
+      "baseTokenAddress": "A2fkVTksJh7xLhmAcf8ST97va5TYN3Skvk42TBcUpump",
+      "createdAt": "2026-11-27T17:24:48Z"
+    },
+    {
+      "address": "2EpwBgrG1K8ZQL2eCa9ei7MgQWjH5NERQj7kheXYieUP",
+      "dex": "pump-fun",
+      "name": "NOTHING / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "A2fkVTksJh7xLhmAcf8ST97va5TYN3Skvk42TBcUpump",
+      "createdAt": "2026-11-27T17:22:49Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

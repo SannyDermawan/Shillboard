@@ -1,0 +1,30 @@
+{
+  "address": "6TTqyqyUtC1WoytWtzmgJkBoBD4LLNduUZHVbWSME7sA",
+  "kind": "token",
+  "mint": "6TTqyqyUtC1WoytWtzmgJkBoBD4LLNduUZHVbWSME7sA",
+  "meta": {
+    "address": "6TTqyqyUtC1WoytWtzmgJkBoBD4LLNduUZHVbWSME7sA",
+    "name": "Ginger The Elephant",
+    "symbol": "GINGER",
+    "imageUrl": "https://assets.geckoterminal.com/oemienvk2p8u3yb88jr70z4chspo"
+  },
+  "pools": [
+    {
+      "address": "FmNRzKRhTPcCZ3aQdkpPFY9iBHKMTdJcULVsbuvMypcg",
+      "dex": "pumpswap",
+      "name": "GINGER / SOL",
+      "reserveUsd": 1599.93,
+      "baseTokenAddress": "6TTqyqyUtC1WoytWtzmgJkBoBD4LLNduUZHVbWSME7sA",
+      "createdAt": "2026-11-29T16:53:26Z"
+    },
+    {
+      "address": "CArk5abpthLHeYj8ZUuL3vsUXBTFgLh7cC7rV1v2BjQy",
+      "dex": "pump-fun",
+      "name": "GINGER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6TTqyqyUtC1WoytWtzmgJkBoBD4LLNduUZHVbWSME7sA",
+      "createdAt": "2026-11-29T16:39:32Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

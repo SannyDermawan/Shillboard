@@ -1,0 +1,30 @@
+{
+  "address": "GKtQhhU6bVotBgw49TX7aZaBZZfwTShHjrv6eyeMpump",
+  "kind": "token",
+  "mint": "GKtQhhU6bVotBgw49TX7aZaBZZfwTShHjrv6eyeMpump",
+  "meta": {
+    "address": "GKtQhhU6bVotBgw49TX7aZaBZZfwTShHjrv6eyeMpump",
+    "name": "P = NP",
+    "symbol": "P=NP",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "GRsVVA4tDA7dTf6Rab1ALb1gY2CNUSW1tJsct5jjJJWV",
+      "dex": "pumpswap",
+      "name": "P=NP / SOL",
+      "reserveUsd": 1383.263,
+      "baseTokenAddress": "GKtQhhU6bVotBgw49TX7aZaBZZfwTShHjrv6eyeMpump",
+      "createdAt": "2026-11-25T21:31:41Z"
+    },
+    {
+      "address": "Ho4qbXSTaZvcBPPzZ19zzjnS1xpwDsqfAMv4KvWCyayY",
+      "dex": "pump-fun",
+      "name": "P=NP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GKtQhhU6bVotBgw49TX7aZaBZZfwTShHjrv6eyeMpump",
+      "createdAt": "2026-11-25T21:27:52Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

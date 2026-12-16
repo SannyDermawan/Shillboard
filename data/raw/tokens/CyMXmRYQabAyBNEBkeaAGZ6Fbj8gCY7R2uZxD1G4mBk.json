@@ -1,0 +1,54 @@
+{
+  "address": "CyMXmRYQabAyBNEBkeaAGZ6Fbj8gCY7R2uZxD1G4mBk",
+  "kind": "token",
+  "mint": "CyMXmRYQabAyBNEBkeaAGZ6Fbj8gCY7R2uZxD1G4mBk",
+  "meta": {
+    "address": "CyMXmRYQabAyBNEBkeaAGZ6Fbj8gCY7R2uZxD1G4mBk",
+    "name": "1 grain of rice",
+    "symbol": "rice",
+    "imageUrl": "https://assets.geckoterminal.com/2h2il8dpdlakhle4f063thihbd6y"
+  },
+  "pools": [
+    {
+      "address": "6qdKNeLqtJmGF95Dx2PK6h2Z2pWVL3mxE59CJdQ5qyH8",
+      "dex": "pumpswap",
+      "name": "rice / SOL",
+      "reserveUsd": 1141.5194,
+      "baseTokenAddress": "CyMXmRYQabAyBNEBkeaAGZ6Fbj8gCY7R2uZxD1G4mBk",
+      "createdAt": "2026-11-27T10:21:34Z"
+    },
+    {
+      "address": "E8nYSRCoUtjc77x3qmCpaS7wkjMASpuw2anTfxBxXLM7",
+      "dex": "pump-fun",
+      "name": "Farmer / rice",
+      "reserveUsd": 743.6086,
+      "baseTokenAddress": "79b3hm1hYRWgU6w1Qc1tRxsXyBdmWV6aYWxYPTLTpump",
+      "createdAt": "2026-11-27T17:35:08Z"
+    },
+    {
+      "address": "42wPcK8C6ZfSiGpiS1g1S2KUNptEKQpeMXHtygFyh6a4",
+      "dex": "pump-fun",
+      "name": "UncleBen's / rice",
+      "reserveUsd": 432.4689,
+      "baseTokenAddress": "wdTQeGvTW2gaeX94ojMj2N6gcTA5iUAHtvq2ApGrjCv",
+      "createdAt": "2026-11-27T10:21:33Z"
+    },
+    {
+      "address": "4xiBdBRXzVDiGa218yQ72p94RD8nuium3onvgUo8JzwW",
+      "dex": "pump-fun",
+      "name": "RI / rice",
+      "reserveUsd": 382.8176,
+      "baseTokenAddress": "3kKWpVbSJFSeGaENvunGNhAiTYbsWPe2Dzwuh9bapump",
+      "createdAt": "2026-11-27T18:25:29Z"
+    },
+    {
+      "address": "HMWBwDQ9hunatdn2kqA42fCfaKgFgdoMQ1EjZGgPPiwf",
+      "dex": "pump-fun",
+      "name": "rice / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CyMXmRYQabAyBNEBkeaAGZ6Fbj8gCY7R2uZxD1G4mBk",
+      "createdAt": "2026-11-27T09:36:14Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

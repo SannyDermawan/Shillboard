@@ -1,0 +1,30 @@
+{
+  "address": "ACGSV7aC9whDCcjvRij7T1vGAtrRAqzEr7x7TqrUpump",
+  "kind": "token",
+  "mint": "ACGSV7aC9whDCcjvRij7T1vGAtrRAqzEr7x7TqrUpump",
+  "meta": {
+    "address": "ACGSV7aC9whDCcjvRij7T1vGAtrRAqzEr7x7TqrUpump",
+    "name": "Eve Singularity",
+    "symbol": "EVE",
+    "imageUrl": "https://assets.geckoterminal.com/9qbfsuxhdslowucwpvk6o6twxz1z"
+  },
+  "pools": [
+    {
+      "address": "3wYShtMdvdbEVS4XDYLuQgzM2str2D7HhKximcdZ9Y3u",
+      "dex": "pumpswap",
+      "name": "EVE / SOL",
+      "reserveUsd": 1177.8607,
+      "baseTokenAddress": "ACGSV7aC9whDCcjvRij7T1vGAtrRAqzEr7x7TqrUpump",
+      "createdAt": "2026-12-16T16:25:55Z"
+    },
+    {
+      "address": "8mUxQbTiUhZ8RFx79FbyTZQtXPRqB8gV1SQuTeffcDpW",
+      "dex": "pump-fun",
+      "name": "EVE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ACGSV7aC9whDCcjvRij7T1vGAtrRAqzEr7x7TqrUpump",
+      "createdAt": "2026-12-16T16:25:55Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

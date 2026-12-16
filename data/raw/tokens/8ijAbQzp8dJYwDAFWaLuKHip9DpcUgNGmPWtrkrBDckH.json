@@ -1,0 +1,38 @@
+{
+  "address": "8ijAbQzp8dJYwDAFWaLuKHip9DpcUgNGmPWtrkrBDckH",
+  "kind": "token",
+  "mint": "8ijAbQzp8dJYwDAFWaLuKHip9DpcUgNGmPWtrkrBDckH",
+  "meta": {
+    "address": "8ijAbQzp8dJYwDAFWaLuKHip9DpcUgNGmPWtrkrBDckH",
+    "name": "Nala",
+    "symbol": "NALA",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "CjaJBNStbjr1u3DmjcJSg5yayz1TscFH5QLFsaTHqiRP",
+      "dex": "meteora-damm-v2",
+      "name": "NALA / SOL",
+      "reserveUsd": 0.2145,
+      "baseTokenAddress": "8ijAbQzp8dJYwDAFWaLuKHip9DpcUgNGmPWtrkrBDckH",
+      "createdAt": "2026-11-28T12:10:40Z"
+    },
+    {
+      "address": "3xjcB5Uj1eja2z4kXjLyA7EvCXifnR8eRsbj3J5q1JeA",
+      "dex": "pumpswap",
+      "name": "NALA / SOL",
+      "reserveUsd": 0.0461421630230221,
+      "baseTokenAddress": "8ijAbQzp8dJYwDAFWaLuKHip9DpcUgNGmPWtrkrBDckH",
+      "createdAt": "2026-11-28T12:10:40Z"
+    },
+    {
+      "address": "9o3ko8qqJhAxkD76qZBLX4jwjkYqvHTXUngiGRoCGebi",
+      "dex": "meteora-dbc",
+      "name": "NALA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8ijAbQzp8dJYwDAFWaLuKHip9DpcUgNGmPWtrkrBDckH",
+      "createdAt": "2026-11-28T12:10:40Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

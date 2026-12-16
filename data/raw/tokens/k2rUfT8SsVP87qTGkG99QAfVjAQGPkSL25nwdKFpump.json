@@ -1,0 +1,30 @@
+{
+  "address": "k2rUfT8SsVP87qTGkG99QAfVjAQGPkSL25nwdKFpump",
+  "kind": "token",
+  "mint": "k2rUfT8SsVP87qTGkG99QAfVjAQGPkSL25nwdKFpump",
+  "meta": {
+    "address": "k2rUfT8SsVP87qTGkG99QAfVjAQGPkSL25nwdKFpump",
+    "name": "housecoin",
+    "symbol": "house",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FQceQCxSFZ2xhigX7FLfPysVdZcS7zqYsGvcgyj8pNsH",
+      "dex": "pumpswap",
+      "name": "house / SOL",
+      "reserveUsd": 1294.9673,
+      "baseTokenAddress": "k2rUfT8SsVP87qTGkG99QAfVjAQGPkSL25nwdKFpump",
+      "createdAt": "2026-11-28T21:45:51Z"
+    },
+    {
+      "address": "GtkC85PYkKA13w2bt9dBQrCoteTCNojXS84q23jqap1Y",
+      "dex": "pump-fun",
+      "name": "house / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "k2rUfT8SsVP87qTGkG99QAfVjAQGPkSL25nwdKFpump",
+      "createdAt": "2026-11-28T21:44:15Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

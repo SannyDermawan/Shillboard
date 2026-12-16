@@ -1,0 +1,38 @@
+{
+  "address": "CmwDDaWR6VTqdRvUoYAxVX9Yzjx1vSAqVsDjdcxQpump",
+  "kind": "token",
+  "mint": "CmwDDaWR6VTqdRvUoYAxVX9Yzjx1vSAqVsDjdcxQpump",
+  "meta": {
+    "address": "CmwDDaWR6VTqdRvUoYAxVX9Yzjx1vSAqVsDjdcxQpump",
+    "name": "Gooncoin",
+    "symbol": "GOON",
+    "imageUrl": "https://assets.geckoterminal.com/ez9x7yrk86498qp9hly8gvsrxzd9"
+  },
+  "pools": [
+    {
+      "address": "FtUmm4KoqNDYGDZ25q2siC48Ty49gvfxco5xm4XuZVMV",
+      "dex": "pumpswap",
+      "name": "GOON / NVDAx",
+      "reserveUsd": 2298.5812,
+      "baseTokenAddress": "CmwDDaWR6VTqdRvUoYAxVX9Yzjx1vSAqVsDjdcxQpump",
+      "createdAt": "2026-11-26T19:31:33Z"
+    },
+    {
+      "address": "HUQn893tnj71uNP9VktcSTqvRxeHv5SctguzCzXzcgwp",
+      "dex": "meteora-damm-v2",
+      "name": "GOON / SOL",
+      "reserveUsd": 2.13865907516742e-7,
+      "baseTokenAddress": "CmwDDaWR6VTqdRvUoYAxVX9Yzjx1vSAqVsDjdcxQpump",
+      "createdAt": "2026-11-26T19:35:43Z"
+    },
+    {
+      "address": "9euRQKTAFNFoLEpzg2fXVZK8U2ZPGjxC2jyUdY6HhYyU",
+      "dex": "pump-fun",
+      "name": "GOON / NVDAx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CmwDDaWR6VTqdRvUoYAxVX9Yzjx1vSAqVsDjdcxQpump",
+      "createdAt": "2026-11-26T19:29:40Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

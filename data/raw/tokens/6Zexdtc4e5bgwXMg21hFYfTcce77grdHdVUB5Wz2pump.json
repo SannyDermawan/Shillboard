@@ -1,0 +1,54 @@
+{
+  "address": "6Zexdtc4e5bgwXMg21hFYfTcce77grdHdVUB5Wz2pump",
+  "kind": "token",
+  "mint": "6Zexdtc4e5bgwXMg21hFYfTcce77grdHdVUB5Wz2pump",
+  "meta": {
+    "address": "6Zexdtc4e5bgwXMg21hFYfTcce77grdHdVUB5Wz2pump",
+    "name": "fomo Day",
+    "symbol": "fomoDay",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "F3wC6hurYqFZmjz7wnW4GqavFiYjPq456jBjssovS36F",
+      "dex": "pumpswap",
+      "name": "fomoDay / SOL",
+      "reserveUsd": 1291.0966,
+      "baseTokenAddress": "6Zexdtc4e5bgwXMg21hFYfTcce77grdHdVUB5Wz2pump",
+      "createdAt": "2026-11-27T01:39:17Z"
+    },
+    {
+      "address": "GXfRvSs5TGHKtjSiNESMSeNEXmVnpgj7dr5CDXqnV5HK",
+      "dex": "meteora-damm-v2",
+      "name": "fomoDay / USDC",
+      "reserveUsd": 0.000006007130038,
+      "baseTokenAddress": "6Zexdtc4e5bgwXMg21hFYfTcce77grdHdVUB5Wz2pump",
+      "createdAt": "2026-11-27T01:39:24Z"
+    },
+    {
+      "address": "7qC7axya9YDFGmqNyMA5P4YF2vE8Pt514kFz3dGGdsFQ",
+      "dex": "meteora-damm-v2",
+      "name": "fomoDay / USDT",
+      "reserveUsd": 0.00000600260484594645,
+      "baseTokenAddress": "6Zexdtc4e5bgwXMg21hFYfTcce77grdHdVUB5Wz2pump",
+      "createdAt": "2026-11-27T01:39:31Z"
+    },
+    {
+      "address": "GU93azsgHW3hdePZb1n21umgTYn6s4iV7JgSnqauQkpA",
+      "dex": "meteora-damm-v2",
+      "name": "fomoDay / SOL",
+      "reserveUsd": 6.51922414394209e-7,
+      "baseTokenAddress": "6Zexdtc4e5bgwXMg21hFYfTcce77grdHdVUB5Wz2pump",
+      "createdAt": "2026-11-27T01:39:40Z"
+    },
+    {
+      "address": "HoyWtT5k2pkahn47JZVZUgWQcphzFQJLiuxfEkPNygKz",
+      "dex": "pump-fun",
+      "name": "fomoDay / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6Zexdtc4e5bgwXMg21hFYfTcce77grdHdVUB5Wz2pump",
+      "createdAt": "2026-11-27T01:38:12Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

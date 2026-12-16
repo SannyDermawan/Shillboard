@@ -1,0 +1,30 @@
+{
+  "address": "4ykJMR3txJYxrbbG6SxPFvGSgX2iF5UiieXYJD4Npump",
+  "kind": "token",
+  "mint": "4ykJMR3txJYxrbbG6SxPFvGSgX2iF5UiieXYJD4Npump",
+  "meta": {
+    "address": "4ykJMR3txJYxrbbG6SxPFvGSgX2iF5UiieXYJD4Npump",
+    "name": "Hamsanity",
+    "symbol": "HSANE",
+    "imageUrl": "https://assets.geckoterminal.com/0c66lyjd0e3x0food7uxuu14r6vz"
+  },
+  "pools": [
+    {
+      "address": "8KRtyiiJKtMebZxRgNNjnTuZPJ7ovGKdzddcwgaCPcpz",
+      "dex": "pumpswap",
+      "name": "HSANE / SOL",
+      "reserveUsd": 1626.9544,
+      "baseTokenAddress": "4ykJMR3txJYxrbbG6SxPFvGSgX2iF5UiieXYJD4Npump",
+      "createdAt": "2026-11-26T17:13:06Z"
+    },
+    {
+      "address": "5DpDG2i3Vi5ABod56K43CSC8FF8S94XYYdDi2pwcEZeQ",
+      "dex": "pump-fun",
+      "name": "HSANE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4ykJMR3txJYxrbbG6SxPFvGSgX2iF5UiieXYJD4Npump",
+      "createdAt": "2026-11-26T17:10:07Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

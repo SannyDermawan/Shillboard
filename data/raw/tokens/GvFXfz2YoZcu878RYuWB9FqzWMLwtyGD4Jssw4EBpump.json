@@ -1,0 +1,46 @@
+{
+  "address": "GvFXfz2YoZcu878RYuWB9FqzWMLwtyGD4Jssw4EBpump",
+  "kind": "token",
+  "mint": "GvFXfz2YoZcu878RYuWB9FqzWMLwtyGD4Jssw4EBpump",
+  "meta": {
+    "address": "GvFXfz2YoZcu878RYuWB9FqzWMLwtyGD4Jssw4EBpump",
+    "name": "Republic Pad",
+    "symbol": "Republic",
+    "imageUrl": "https://assets.geckoterminal.com/b6uxpmcek6wss8j0mjsjyrx6i5ki"
+  },
+  "pools": [
+    {
+      "address": "9Ghf85beuJTmKSMUu7QA6BNs3ntd9KhuVQUMvmEhxfyw",
+      "dex": "pumpswap",
+      "name": "Republic / SOL",
+      "reserveUsd": 1112.0611,
+      "baseTokenAddress": "GvFXfz2YoZcu878RYuWB9FqzWMLwtyGD4Jssw4EBpump",
+      "createdAt": "2026-11-27T12:42:23Z"
+    },
+    {
+      "address": "EQVL7Kmp9ThpA4HK4EU89ypuaAX3cce7KUkmcTzQiUFu",
+      "dex": "pump-fun",
+      "name": "Republican / Republic",
+      "reserveUsd": 590.0093,
+      "baseTokenAddress": "CAK46YyRxyyEd27UrrVhr8Fo4NGuUyWPkyERAQs6pump",
+      "createdAt": "2026-11-27T12:43:00Z"
+    },
+    {
+      "address": "6z3316DdMZMWn5ij4BsMrPMnaQTNLn6nXd5tnpy3sKeg",
+      "dex": "meteora-damm-v2",
+      "name": "Republic / SOL",
+      "reserveUsd": 7.2894997246838e-7,
+      "baseTokenAddress": "GvFXfz2YoZcu878RYuWB9FqzWMLwtyGD4Jssw4EBpump",
+      "createdAt": "2026-11-27T12:36:33Z"
+    },
+    {
+      "address": "3YRHrqJDsB3NvYX9MPGm3TfJfJvsPV7NwxBxFPXU7Auo",
+      "dex": "pump-fun",
+      "name": "Republic / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GvFXfz2YoZcu878RYuWB9FqzWMLwtyGD4Jssw4EBpump",
+      "createdAt": "2026-11-27T12:29:07Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

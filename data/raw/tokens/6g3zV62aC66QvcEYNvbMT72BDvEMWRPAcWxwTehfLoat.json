@@ -1,0 +1,30 @@
+{
+  "address": "6g3zV62aC66QvcEYNvbMT72BDvEMWRPAcWxwTehfLoat",
+  "kind": "token",
+  "mint": "6g3zV62aC66QvcEYNvbMT72BDvEMWRPAcWxwTehfLoat",
+  "meta": {
+    "address": "6g3zV62aC66QvcEYNvbMT72BDvEMWRPAcWxwTehfLoat",
+    "name": "FloatEx",
+    "symbol": "FLTX",
+    "imageUrl": "https://assets.geckoterminal.com/yz4tm77os7rquhgl2nxtmqo39tz3"
+  },
+  "pools": [
+    {
+      "address": "2GwA74WEYWzNw37k9sNn5Ran6W8ZvC4P86AYNGHiUNYF",
+      "dex": "pumpswap",
+      "name": "FLTX / SPYx",
+      "reserveUsd": 2271.8381,
+      "baseTokenAddress": "6g3zV62aC66QvcEYNvbMT72BDvEMWRPAcWxwTehfLoat",
+      "createdAt": "2026-11-25T19:35:30Z"
+    },
+    {
+      "address": "DJg98zzrBm6Dmzyq8XvBrehDzXyLhJcPr13fBZfDXnuj",
+      "dex": "pump-fun",
+      "name": "FLTX / SPYx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6g3zV62aC66QvcEYNvbMT72BDvEMWRPAcWxwTehfLoat",
+      "createdAt": "2026-11-25T18:25:00Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,30 @@
+{
+  "address": "HpN63T13XBcp2xmM6yRkGPB5HMwxtXTghCQjooS8pump",
+  "kind": "token",
+  "mint": "HpN63T13XBcp2xmM6yRkGPB5HMwxtXTghCQjooS8pump",
+  "meta": {
+    "address": "HpN63T13XBcp2xmM6yRkGPB5HMwxtXTghCQjooS8pump",
+    "name": "Memes Corporation",
+    "symbol": "MEMES",
+    "imageUrl": "https://assets.geckoterminal.com/domvi8jmlqnh2198ub3zyzl4lxbi"
+  },
+  "pools": [
+    {
+      "address": "CCYm9VLK4GzrF2qVdHrBqAcPUvMq4cEkJ4pdapoyrDbK",
+      "dex": "pumpswap",
+      "name": "MEMES / SOL",
+      "reserveUsd": 1300.8483,
+      "baseTokenAddress": "HpN63T13XBcp2xmM6yRkGPB5HMwxtXTghCQjooS8pump",
+      "createdAt": "2026-11-28T04:43:44Z"
+    },
+    {
+      "address": "8LhbvSHhvvbGNvTx5U6zVzQVZ3gviLAsatqvgCd43QLR",
+      "dex": "pump-fun",
+      "name": "MEMES / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HpN63T13XBcp2xmM6yRkGPB5HMwxtXTghCQjooS8pump",
+      "createdAt": "2026-11-28T04:39:16Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

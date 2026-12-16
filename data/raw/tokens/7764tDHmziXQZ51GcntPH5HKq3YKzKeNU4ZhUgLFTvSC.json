@@ -1,0 +1,38 @@
+{
+  "address": "7764tDHmziXQZ51GcntPH5HKq3YKzKeNU4ZhUgLFTvSC",
+  "kind": "token",
+  "mint": "7764tDHmziXQZ51GcntPH5HKq3YKzKeNU4ZhUgLFTvSC",
+  "meta": {
+    "address": "7764tDHmziXQZ51GcntPH5HKq3YKzKeNU4ZhUgLFTvSC",
+    "name": "SpaceXCoin",
+    "symbol": "SpaceXCoin",
+    "imageUrl": "https://assets.geckoterminal.com/j3ff5fyenan1ucr5ckyniqd5h66q"
+  },
+  "pools": [
+    {
+      "address": "5WF9zyKSvBoxggx1XqvZasWrNUuPHF1mQXhauhFziwEX",
+      "dex": "meteora-damm-v2",
+      "name": "SpaceXCoin / SOL",
+      "reserveUsd": 2.4689,
+      "baseTokenAddress": "7764tDHmziXQZ51GcntPH5HKq3YKzKeNU4ZhUgLFTvSC",
+      "createdAt": "2026-11-27T04:15:02Z"
+    },
+    {
+      "address": "7MNK6qxFsxxFg6JMSE3oGpfvHeVSfsUkAuteQt8HZEve",
+      "dex": "pumpswap",
+      "name": "SpaceXCoin / SOL",
+      "reserveUsd": 0.0071,
+      "baseTokenAddress": "7764tDHmziXQZ51GcntPH5HKq3YKzKeNU4ZhUgLFTvSC",
+      "createdAt": "2026-11-27T04:15:09Z"
+    },
+    {
+      "address": "EeZmZimzrgViyfJyjvNXfnyDwPnmMttkuEcsGmFEsW3A",
+      "dex": "meteora-dbc",
+      "name": "SpaceXCoin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7764tDHmziXQZ51GcntPH5HKq3YKzKeNU4ZhUgLFTvSC",
+      "createdAt": "2026-11-27T04:15:02Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

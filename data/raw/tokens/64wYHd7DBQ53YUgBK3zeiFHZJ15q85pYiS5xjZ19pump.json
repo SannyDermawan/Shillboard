@@ -1,0 +1,38 @@
+{
+  "address": "64wYHd7DBQ53YUgBK3zeiFHZJ15q85pYiS5xjZ19pump",
+  "kind": "token",
+  "mint": "64wYHd7DBQ53YUgBK3zeiFHZJ15q85pYiS5xjZ19pump",
+  "meta": {
+    "address": "64wYHd7DBQ53YUgBK3zeiFHZJ15q85pYiS5xjZ19pump",
+    "name": "Ryan Anthony Brewer",
+    "symbol": "RAPEKING",
+    "imageUrl": "https://assets.geckoterminal.com/wv645frj0ut6z1dfop1j9q03dt6m"
+  },
+  "pools": [
+    {
+      "address": "8AfAphwxyofC7Y8F5RrkfPFyrKsQafDo9NRguPH43WLT",
+      "dex": "pumpswap",
+      "name": "RAPEKING / SOL",
+      "reserveUsd": 1373.6002,
+      "baseTokenAddress": "64wYHd7DBQ53YUgBK3zeiFHZJ15q85pYiS5xjZ19pump",
+      "createdAt": "2026-11-27T16:22:00Z"
+    },
+    {
+      "address": "7SpabeydFxmiz2W8pKFMdcn4Fe7qUoqc23LtX9qpGnq4",
+      "dex": "hadron",
+      "name": "RAPEKING / SOL",
+      "reserveUsd": 0.5045,
+      "baseTokenAddress": "64wYHd7DBQ53YUgBK3zeiFHZJ15q85pYiS5xjZ19pump",
+      "createdAt": "2026-11-27T16:29:50Z"
+    },
+    {
+      "address": "Fy4EqhhTpBu2yNJCenkGEqq1tytRDCbHjYYcDseMh1BS",
+      "dex": "pump-fun",
+      "name": "RAPEKING / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "64wYHd7DBQ53YUgBK3zeiFHZJ15q85pYiS5xjZ19pump",
+      "createdAt": "2026-11-27T16:18:27Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

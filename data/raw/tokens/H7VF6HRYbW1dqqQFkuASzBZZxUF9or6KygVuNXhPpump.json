@@ -1,0 +1,38 @@
+{
+  "address": "H7VF6HRYbW1dqqQFkuASzBZZxUF9or6KygVuNXhPpump",
+  "kind": "token",
+  "mint": "H7VF6HRYbW1dqqQFkuASzBZZxUF9or6KygVuNXhPpump",
+  "meta": {
+    "address": "H7VF6HRYbW1dqqQFkuASzBZZxUF9or6KygVuNXhPpump",
+    "name": "Thanksgiving Is Cooked",
+    "symbol": "COOKED",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "2kdHx8mjndvn7W6iibZEfiw7WzNNVpaGDS1yLNtgj6Dx",
+      "dex": "pumpswap",
+      "name": "COOKED / SOL",
+      "reserveUsd": 1405.609,
+      "baseTokenAddress": "H7VF6HRYbW1dqqQFkuASzBZZxUF9or6KygVuNXhPpump",
+      "createdAt": "2026-11-26T18:39:58Z"
+    },
+    {
+      "address": "CsbXi5QnPimG6bxoGH4xo1jkjQy1Ui7T3ggHM89hDkQ3",
+      "dex": "meteora-damm-v2",
+      "name": "COOKED / SOL",
+      "reserveUsd": 3.56917904152078e-7,
+      "baseTokenAddress": "H7VF6HRYbW1dqqQFkuASzBZZxUF9or6KygVuNXhPpump",
+      "createdAt": "2026-11-26T18:45:36Z"
+    },
+    {
+      "address": "J8JgnMuLe3oRvmdusog3baQUMGJ2zankctEWXd14GfwK",
+      "dex": "pump-fun",
+      "name": "COOKED / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "H7VF6HRYbW1dqqQFkuASzBZZxUF9or6KygVuNXhPpump",
+      "createdAt": "2026-11-26T18:38:53Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

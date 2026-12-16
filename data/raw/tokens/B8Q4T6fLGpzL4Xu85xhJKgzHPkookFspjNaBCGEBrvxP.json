@@ -1,0 +1,38 @@
+{
+  "address": "B8Q4T6fLGpzL4Xu85xhJKgzHPkookFspjNaBCGEBrvxP",
+  "kind": "token",
+  "mint": "B8Q4T6fLGpzL4Xu85xhJKgzHPkookFspjNaBCGEBrvxP",
+  "meta": {
+    "address": "B8Q4T6fLGpzL4Xu85xhJKgzHPkookFspjNaBCGEBrvxP",
+    "name": "Take a Chance",
+    "symbol": "CHANCE",
+    "imageUrl": "https://assets.geckoterminal.com/7dd9y39rhgzs0f7kdzfw6dkz5eyx"
+  },
+  "pools": [
+    {
+      "address": "5jNRMmxEd81hQyjneEppRbTcSLnHVAheduheYrGeRNUy",
+      "dex": "meteora-damm-v2",
+      "name": "CHANCE / SOL",
+      "reserveUsd": 2.2618,
+      "baseTokenAddress": "B8Q4T6fLGpzL4Xu85xhJKgzHPkookFspjNaBCGEBrvxP",
+      "createdAt": "2026-11-29T05:52:17Z"
+    },
+    {
+      "address": "4MEs46zTktvdADAFEtRWkS8epfXU2UkKNgpmRjEdXmHF",
+      "dex": "pumpswap",
+      "name": "CHANCE / SOL",
+      "reserveUsd": 0.0146,
+      "baseTokenAddress": "B8Q4T6fLGpzL4Xu85xhJKgzHPkookFspjNaBCGEBrvxP",
+      "createdAt": "2026-11-29T05:52:24Z"
+    },
+    {
+      "address": "BBrZdFv2y79Kf9svUyf3TYbkkbkqemguc647SY6BfuhU",
+      "dex": "meteora-dbc",
+      "name": "CHANCE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B8Q4T6fLGpzL4Xu85xhJKgzHPkookFspjNaBCGEBrvxP",
+      "createdAt": "2026-11-29T05:52:17Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

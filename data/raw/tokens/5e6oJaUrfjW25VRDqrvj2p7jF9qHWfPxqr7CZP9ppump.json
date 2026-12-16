@@ -1,0 +1,30 @@
+{
+  "address": "5e6oJaUrfjW25VRDqrvj2p7jF9qHWfPxqr7CZP9ppump",
+  "kind": "token",
+  "mint": "5e6oJaUrfjW25VRDqrvj2p7jF9qHWfPxqr7CZP9ppump",
+  "meta": {
+    "address": "5e6oJaUrfjW25VRDqrvj2p7jF9qHWfPxqr7CZP9ppump",
+    "name": "Dollar Cat",
+    "symbol": "DCAT",
+    "imageUrl": "https://assets.geckoterminal.com/dm4qhq8gsxaxkrv5cy81u89tw6tm"
+  },
+  "pools": [
+    {
+      "address": "HrpdSGdgi3XBX7MUcMzjTEaMAjazDLKx3sS7Am1Vm1dU",
+      "dex": "pumpswap",
+      "name": "DCAT / SOL",
+      "reserveUsd": 1195.2555,
+      "baseTokenAddress": "5e6oJaUrfjW25VRDqrvj2p7jF9qHWfPxqr7CZP9ppump",
+      "createdAt": "2026-11-27T21:31:43Z"
+    },
+    {
+      "address": "EF9PC8nJyd8mt1vKGcWVZ5Z9NjY5gQPQxvZaeb1B3Jdo",
+      "dex": "pump-fun",
+      "name": "DCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5e6oJaUrfjW25VRDqrvj2p7jF9qHWfPxqr7CZP9ppump",
+      "createdAt": "2026-11-27T21:28:56Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

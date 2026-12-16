@@ -1,0 +1,30 @@
+{
+  "address": "58Xf9N3n1p5Fw6Etxu5L9YrSkFvGaqLCyU4qri1Wpump",
+  "kind": "token",
+  "mint": "58Xf9N3n1p5Fw6Etxu5L9YrSkFvGaqLCyU4qri1Wpump",
+  "meta": {
+    "address": "58Xf9N3n1p5Fw6Etxu5L9YrSkFvGaqLCyU4qri1Wpump",
+    "name": "Sidelot",
+    "symbol": "OTC",
+    "imageUrl": "https://assets.geckoterminal.com/jjlc14tkqqj95gmhxjmawj3rxsa8"
+  },
+  "pools": [
+    {
+      "address": "DoQxAgEkfUbxNAaNswE2xu98HjUQfjg4n79MigWhUZDw",
+      "dex": "meteora-damm-v2",
+      "name": "OTC / SOL",
+      "reserveUsd": 0.00000348639705289071,
+      "baseTokenAddress": "58Xf9N3n1p5Fw6Etxu5L9YrSkFvGaqLCyU4qri1Wpump",
+      "createdAt": "2026-11-25T22:26:05Z"
+    },
+    {
+      "address": "9xNkwQ3yYg7FuC3VyRVtRA32LLnoFNQkDEjMcGxrbbi7",
+      "dex": "pump-fun",
+      "name": "OTC / hSOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "58Xf9N3n1p5Fw6Etxu5L9YrSkFvGaqLCyU4qri1Wpump",
+      "createdAt": "2026-11-25T21:39:30Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

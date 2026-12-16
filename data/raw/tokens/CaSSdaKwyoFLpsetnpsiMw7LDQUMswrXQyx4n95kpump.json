@@ -1,0 +1,30 @@
+{
+  "address": "CaSSdaKwyoFLpsetnpsiMw7LDQUMswrXQyx4n95kpump",
+  "kind": "token",
+  "mint": "CaSSdaKwyoFLpsetnpsiMw7LDQUMswrXQyx4n95kpump",
+  "meta": {
+    "address": "CaSSdaKwyoFLpsetnpsiMw7LDQUMswrXQyx4n95kpump",
+    "name": "DeepMind Gemini",
+    "symbol": "Genmini",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "GXsWsBcx5jMLpCkJBUhjrCXS4xB5H58kawecKvmer7jv",
+      "dex": "pumpswap",
+      "name": "Genmini / SOL",
+      "reserveUsd": 1328.2906,
+      "baseTokenAddress": "CaSSdaKwyoFLpsetnpsiMw7LDQUMswrXQyx4n95kpump",
+      "createdAt": "2026-11-29T14:56:35Z"
+    },
+    {
+      "address": "FnHM9RMn5MPKz58zTpg9k2wEnAFmrHc94KMs1T5brXc8",
+      "dex": "pump-fun",
+      "name": "Genmini / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CaSSdaKwyoFLpsetnpsiMw7LDQUMswrXQyx4n95kpump",
+      "createdAt": "2026-11-29T14:54:54Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

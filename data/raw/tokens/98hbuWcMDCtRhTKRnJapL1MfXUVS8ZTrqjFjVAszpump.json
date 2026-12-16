@@ -1,0 +1,30 @@
+{
+  "address": "98hbuWcMDCtRhTKRnJapL1MfXUVS8ZTrqjFjVAszpump",
+  "kind": "token",
+  "mint": "98hbuWcMDCtRhTKRnJapL1MfXUVS8ZTrqjFjVAszpump",
+  "meta": {
+    "address": "98hbuWcMDCtRhTKRnJapL1MfXUVS8ZTrqjFjVAszpump",
+    "name": "Apple Inu",
+    "symbol": "AI",
+    "imageUrl": "https://assets.geckoterminal.com/l2ql2g0fe05irh6nu8y9q2gjrtfg"
+  },
+  "pools": [
+    {
+      "address": "5MTMbJxZuff7hcqdkEtvZEjyEf5s4gE8SMmKscHpJ6hD",
+      "dex": "pumpswap",
+      "name": "AI / SOL",
+      "reserveUsd": 1158.9408,
+      "baseTokenAddress": "98hbuWcMDCtRhTKRnJapL1MfXUVS8ZTrqjFjVAszpump",
+      "createdAt": "2026-11-27T18:27:30Z"
+    },
+    {
+      "address": "8FN2T79QK3f3N3vXApH9NUksAKi575Y72Rgi9Tb6LVar",
+      "dex": "pump-fun",
+      "name": "AI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "98hbuWcMDCtRhTKRnJapL1MfXUVS8ZTrqjFjVAszpump",
+      "createdAt": "2026-11-27T18:26:23Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

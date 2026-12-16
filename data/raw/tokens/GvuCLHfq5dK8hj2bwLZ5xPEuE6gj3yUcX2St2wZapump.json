@@ -1,0 +1,30 @@
+{
+  "address": "GvuCLHfq5dK8hj2bwLZ5xPEuE6gj3yUcX2St2wZapump",
+  "kind": "token",
+  "mint": "GvuCLHfq5dK8hj2bwLZ5xPEuE6gj3yUcX2St2wZapump",
+  "meta": {
+    "address": "GvuCLHfq5dK8hj2bwLZ5xPEuE6gj3yUcX2St2wZapump",
+    "name": "DOGE SMILE",
+    "symbol": "SMILE",
+    "imageUrl": "https://assets.geckoterminal.com/ep26svgcfb8zyvmlys1l2t9qp5cz"
+  },
+  "pools": [
+    {
+      "address": "DsSWvkYrX3CKtyuMURpEvEpGazHQhJNXQ5cDp4odiVNx",
+      "dex": "pumpswap",
+      "name": "SMILE / SOL",
+      "reserveUsd": 1329.0705,
+      "baseTokenAddress": "GvuCLHfq5dK8hj2bwLZ5xPEuE6gj3yUcX2St2wZapump",
+      "createdAt": "2026-11-27T02:24:40Z"
+    },
+    {
+      "address": "4RTonJcXJVShR8mXS4soPm3PoKWecgr4xwWwotuv2h25",
+      "dex": "pump-fun",
+      "name": "SMILE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GvuCLHfq5dK8hj2bwLZ5xPEuE6gj3yUcX2St2wZapump",
+      "createdAt": "2026-11-27T02:21:12Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

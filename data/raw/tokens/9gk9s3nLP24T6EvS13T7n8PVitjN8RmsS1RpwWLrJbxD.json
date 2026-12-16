@@ -1,0 +1,30 @@
+{
+  "address": "9gk9s3nLP24T6EvS13T7n8PVitjN8RmsS1RpwWLrJbxD",
+  "kind": "token",
+  "mint": "9gk9s3nLP24T6EvS13T7n8PVitjN8RmsS1RpwWLrJbxD",
+  "meta": {
+    "address": "9gk9s3nLP24T6EvS13T7n8PVitjN8RmsS1RpwWLrJbxD",
+    "name": "Pumpfun Pills",
+    "symbol": "PFP",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "59jsp5s7z9hpNDouxaoDFwSgNYUebVNcvRJSPxCX2pHC",
+      "dex": "pumpswap",
+      "name": "PFP / SOL",
+      "reserveUsd": 28220.6483,
+      "baseTokenAddress": "9gk9s3nLP24T6EvS13T7n8PVitjN8RmsS1RpwWLrJbxD",
+      "createdAt": "2026-11-25T12:58:03Z"
+    },
+    {
+      "address": "4HCJa5HyD6RFmHo9GeG9AACk9RhrgZsufsZp3CJCfqdC",
+      "dex": "meteora-damm-v2",
+      "name": "PFP / SOL",
+      "reserveUsd": 0.0441,
+      "baseTokenAddress": "9gk9s3nLP24T6EvS13T7n8PVitjN8RmsS1RpwWLrJbxD",
+      "createdAt": "2026-11-25T12:58:03Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

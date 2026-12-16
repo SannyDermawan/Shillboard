@@ -1,0 +1,30 @@
+{
+  "address": "Gu9u7pc4BPXS9kyGo3pz2kvTKteVkCoC6HZEERZppump",
+  "kind": "token",
+  "mint": "Gu9u7pc4BPXS9kyGo3pz2kvTKteVkCoC6HZEERZppump",
+  "meta": {
+    "address": "Gu9u7pc4BPXS9kyGo3pz2kvTKteVkCoC6HZEERZppump",
+    "name": "North Korean captcha",
+    "symbol": "FKim",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "2u6ziumVP4PvWuVgyy7cCEJmUWtuxndvpNbngyev42Nv",
+      "dex": "pumpswap",
+      "name": "FKim / SOL",
+      "reserveUsd": 1280.4808,
+      "baseTokenAddress": "Gu9u7pc4BPXS9kyGo3pz2kvTKteVkCoC6HZEERZppump",
+      "createdAt": "2026-11-26T23:32:43Z"
+    },
+    {
+      "address": "5qVcR81peFGeeE1HSWk371mMyZyyQueX34GbGn4gjZPH",
+      "dex": "pump-fun",
+      "name": "FKim / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Gu9u7pc4BPXS9kyGo3pz2kvTKteVkCoC6HZEERZppump",
+      "createdAt": "2026-11-26T23:31:53Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

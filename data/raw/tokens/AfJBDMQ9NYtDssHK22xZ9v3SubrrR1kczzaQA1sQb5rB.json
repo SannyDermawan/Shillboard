@@ -1,0 +1,30 @@
+{
+  "address": "AfJBDMQ9NYtDssHK22xZ9v3SubrrR1kczzaQA1sQb5rB",
+  "kind": "token",
+  "mint": "AfJBDMQ9NYtDssHK22xZ9v3SubrrR1kczzaQA1sQb5rB",
+  "meta": {
+    "address": "AfJBDMQ9NYtDssHK22xZ9v3SubrrR1kczzaQA1sQb5rB",
+    "name": "pnp-lean",
+    "symbol": "pnp-lean",
+    "imageUrl": "https://assets.geckoterminal.com/aal6e15idnyr50yykhazxaw1maxk"
+  },
+  "pools": [
+    {
+      "address": "5KgH19EwzKb2LAV5gRD9psXVkT7aMQ4MvGrR1QuBj5G8",
+      "dex": "pumpswap",
+      "name": "pnp-lean / SOL",
+      "reserveUsd": 1428.5583,
+      "baseTokenAddress": "AfJBDMQ9NYtDssHK22xZ9v3SubrrR1kczzaQA1sQb5rB",
+      "createdAt": "2026-11-26T09:08:07Z"
+    },
+    {
+      "address": "9w34x9j1j3JDdbDD6SPfC6CDf8VCg3dA64knKC393yCi",
+      "dex": "pump-fun",
+      "name": "pnp-lean / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AfJBDMQ9NYtDssHK22xZ9v3SubrrR1kczzaQA1sQb5rB",
+      "createdAt": "2026-11-26T09:01:04Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

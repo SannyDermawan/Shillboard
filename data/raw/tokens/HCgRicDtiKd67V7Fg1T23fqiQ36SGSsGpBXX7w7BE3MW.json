@@ -1,0 +1,46 @@
+{
+  "address": "HCgRicDtiKd67V7Fg1T23fqiQ36SGSsGpBXX7w7BE3MW",
+  "kind": "token",
+  "mint": "HCgRicDtiKd67V7Fg1T23fqiQ36SGSsGpBXX7w7BE3MW",
+  "meta": {
+    "address": "HCgRicDtiKd67V7Fg1T23fqiQ36SGSsGpBXX7w7BE3MW",
+    "name": "Irochancoin",
+    "symbol": "Irochan",
+    "imageUrl": "https://assets.geckoterminal.com/va9ze75x03sykucxcc3q75w5xe8j"
+  },
+  "pools": [
+    {
+      "address": "4sYMYnSe7HDoHQhrdYjwquyFcCYwrWXW5Rvs9x5uZmVc",
+      "dex": "pumpswap",
+      "name": "Irochan / SOL",
+      "reserveUsd": 1158.188,
+      "baseTokenAddress": "HCgRicDtiKd67V7Fg1T23fqiQ36SGSsGpBXX7w7BE3MW",
+      "createdAt": "2026-11-26T14:07:34Z"
+    },
+    {
+      "address": "5gmojk9uc9zg5mTYyaYYkjCpRK2XPjzmKs5wPUNRj3Ve",
+      "dex": "pump-fun",
+      "name": "OGDOGE / Irochan",
+      "reserveUsd": 384.5484,
+      "baseTokenAddress": "BYUf39H75PL2rUDJvT2PJxvcfe3WonZHVEk58qQ5pump",
+      "createdAt": "2026-11-26T14:11:42Z"
+    },
+    {
+      "address": "Aj83FTX6LU9Lh3yvSuN5bB5Lab2KwsPjv5y2FW72RoSd",
+      "dex": "meteora-damm-v2",
+      "name": "Irochan / SOL",
+      "reserveUsd": 7.77968585511235e-7,
+      "baseTokenAddress": "HCgRicDtiKd67V7Fg1T23fqiQ36SGSsGpBXX7w7BE3MW",
+      "createdAt": "2026-11-26T14:05:52Z"
+    },
+    {
+      "address": "74G12n8vVjkT7MqGxtNA4v5geEPq4EW8kM4n23tmz7EM",
+      "dex": "pump-fun",
+      "name": "Irochan / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HCgRicDtiKd67V7Fg1T23fqiQ36SGSsGpBXX7w7BE3MW",
+      "createdAt": "2026-11-26T14:02:06Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

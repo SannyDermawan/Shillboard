@@ -1,0 +1,46 @@
+{
+  "address": "8vVR5M2xVgKx5x2aDSZXVpsjSzNiwcvGzcUMSQ7ppump",
+  "kind": "token",
+  "mint": "8vVR5M2xVgKx5x2aDSZXVpsjSzNiwcvGzcUMSQ7ppump",
+  "meta": {
+    "address": "8vVR5M2xVgKx5x2aDSZXVpsjSzNiwcvGzcUMSQ7ppump",
+    "name": "Pear",
+    "symbol": "PEAR",
+    "imageUrl": "https://assets.geckoterminal.com/e2r9exi7do9xjo1xb1kustx5arxs"
+  },
+  "pools": [
+    {
+      "address": "BM41655iNopt8zLqLgZzs9s77StnmUfEQQK3vPH1SC8R",
+      "dex": "pumpswap",
+      "name": "PEAR / SOL",
+      "reserveUsd": 1183.5968,
+      "baseTokenAddress": "8vVR5M2xVgKx5x2aDSZXVpsjSzNiwcvGzcUMSQ7ppump",
+      "createdAt": "2026-11-26T19:16:19Z"
+    },
+    {
+      "address": "6vfX5HkVvZiThWZqSEgTFu4vx7XMrh4bHvLHmsBS4Fhd",
+      "dex": "pump-fun",
+      "name": "DASS / PEAR",
+      "reserveUsd": 472.1362,
+      "baseTokenAddress": "2GeD3FhiuBZHHMS9nWCSiaGvLo6hdm9wC62TLUCuYgsn",
+      "createdAt": "2026-11-26T18:57:56Z"
+    },
+    {
+      "address": "DWHPRSqUhQcmi7ZpHuC9t19R1SDJ9uLqkjaw1CHR1PxW",
+      "dex": "pump-fun",
+      "name": "PCAT / PEAR",
+      "reserveUsd": 139.4537,
+      "baseTokenAddress": "5y42QaT9pFbSq1RQsPPQT6QEYNT1WUuPNPmBKmmxg9Wm",
+      "createdAt": "2026-11-26T18:56:26Z"
+    },
+    {
+      "address": "5pqWvS85MCmDLM9Qt7GV3GDxhV6Bk4VNJ7kDTFQZT9Nk",
+      "dex": "pump-fun",
+      "name": "PEAR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8vVR5M2xVgKx5x2aDSZXVpsjSzNiwcvGzcUMSQ7ppump",
+      "createdAt": "2026-11-26T18:45:21Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

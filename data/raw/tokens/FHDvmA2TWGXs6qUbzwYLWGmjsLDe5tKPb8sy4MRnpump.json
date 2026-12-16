@@ -1,0 +1,30 @@
+{
+  "address": "FHDvmA2TWGXs6qUbzwYLWGmjsLDe5tKPb8sy4MRnpump",
+  "kind": "token",
+  "mint": "FHDvmA2TWGXs6qUbzwYLWGmjsLDe5tKPb8sy4MRnpump",
+  "meta": {
+    "address": "FHDvmA2TWGXs6qUbzwYLWGmjsLDe5tKPb8sy4MRnpump",
+    "name": "Loth-cat",
+    "symbol": "LOTH-CAT",
+    "imageUrl": "https://assets.geckoterminal.com/ly1mb1vz9n1hpnr46q4nywa418fd"
+  },
+  "pools": [
+    {
+      "address": "4msbDpgSTZn8ZyKXRexbodfzmwEu7wtJeZDEneM6QvQ1",
+      "dex": "pumpswap",
+      "name": "LOTH-CAT / SOL",
+      "reserveUsd": 1188.9463,
+      "baseTokenAddress": "FHDvmA2TWGXs6qUbzwYLWGmjsLDe5tKPb8sy4MRnpump",
+      "createdAt": "2026-12-16T19:03:16Z"
+    },
+    {
+      "address": "gd3aDPCNax7nSpv6ryrv9rM7BqDvqm2eHKvxXMRUiyK",
+      "dex": "pump-fun",
+      "name": "LOTH-CAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FHDvmA2TWGXs6qUbzwYLWGmjsLDe5tKPb8sy4MRnpump",
+      "createdAt": "2026-12-16T19:01:46Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

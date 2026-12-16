@@ -1,0 +1,30 @@
+{
+  "address": "5TVRw5ggxHd8asB7zJrab2MpPzANe1HUSDCwanS1pump",
+  "kind": "token",
+  "mint": "5TVRw5ggxHd8asB7zJrab2MpPzANe1HUSDCwanS1pump",
+  "meta": {
+    "address": "5TVRw5ggxHd8asB7zJrab2MpPzANe1HUSDCwanS1pump",
+    "name": "Shiba Wif Hat",
+    "symbol": "Wif",
+    "imageUrl": "https://assets.geckoterminal.com/tpkx7a4qqv3z6dujrfl30gi4e3cg"
+  },
+  "pools": [
+    {
+      "address": "DMkvXgFCANBNckjeq85dxVsyRJ1oaxDRK6srizDvW8C8",
+      "dex": "pumpswap",
+      "name": "Wif / SOL",
+      "reserveUsd": 1370.605,
+      "baseTokenAddress": "5TVRw5ggxHd8asB7zJrab2MpPzANe1HUSDCwanS1pump",
+      "createdAt": "2026-12-16T13:27:17Z"
+    },
+    {
+      "address": "HPw6iLAmmyBcU3YJKsxnsMLuryYFkegTDf3R89afC7u5",
+      "dex": "pump-fun",
+      "name": "Wif / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5TVRw5ggxHd8asB7zJrab2MpPzANe1HUSDCwanS1pump",
+      "createdAt": "2026-12-16T13:25:06Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

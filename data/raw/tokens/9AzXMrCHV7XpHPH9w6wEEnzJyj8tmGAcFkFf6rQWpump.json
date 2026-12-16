@@ -1,0 +1,30 @@
+{
+  "address": "9AzXMrCHV7XpHPH9w6wEEnzJyj8tmGAcFkFf6rQWpump",
+  "kind": "token",
+  "mint": "9AzXMrCHV7XpHPH9w6wEEnzJyj8tmGAcFkFf6rQWpump",
+  "meta": {
+    "address": "9AzXMrCHV7XpHPH9w6wEEnzJyj8tmGAcFkFf6rQWpump",
+    "name": "redex",
+    "symbol": "REDEX",
+    "imageUrl": "https://assets.geckoterminal.com/n5jg0oqly9oiejf2rer1k32nvq2q"
+  },
+  "pools": [
+    {
+      "address": "qqeCsLN57CoycnT7wu7T7XmnvEChMTZUi7uijxTT12e",
+      "dex": "pumpswap",
+      "name": "REDEX / SOL",
+      "reserveUsd": 1195.1363,
+      "baseTokenAddress": "9AzXMrCHV7XpHPH9w6wEEnzJyj8tmGAcFkFf6rQWpump",
+      "createdAt": "2026-11-29T19:06:47Z"
+    },
+    {
+      "address": "9a7JGeCrWnHYHzp16UH4Fp15kDFih7jaj3iXpPiEZLDA",
+      "dex": "pump-fun",
+      "name": "REDEX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9AzXMrCHV7XpHPH9w6wEEnzJyj8tmGAcFkFf6rQWpump",
+      "createdAt": "2026-11-29T18:58:50Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

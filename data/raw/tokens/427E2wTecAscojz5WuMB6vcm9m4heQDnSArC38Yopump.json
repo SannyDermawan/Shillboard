@@ -1,0 +1,30 @@
+{
+  "address": "427E2wTecAscojz5WuMB6vcm9m4heQDnSArC38Yopump",
+  "kind": "token",
+  "mint": "427E2wTecAscojz5WuMB6vcm9m4heQDnSArC38Yopump",
+  "meta": {
+    "address": "427E2wTecAscojz5WuMB6vcm9m4heQDnSArC38Yopump",
+    "name": "Doomscrolling Monkey",
+    "symbol": "Doomscroll",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "YzZhre7cifaXvoVXhwr8ngUzs8tAwVj6acfpdSuc57G",
+      "dex": "pumpswap",
+      "name": "Doomscroll / SOL",
+      "reserveUsd": 1506.4019,
+      "baseTokenAddress": "427E2wTecAscojz5WuMB6vcm9m4heQDnSArC38Yopump",
+      "createdAt": "2026-11-27T00:53:43Z"
+    },
+    {
+      "address": "BRmty8aGP7LVcriRXnm5xY3AiP6EezzGvMq6SyGTErBF",
+      "dex": "pump-fun",
+      "name": "Doomscroll / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "427E2wTecAscojz5WuMB6vcm9m4heQDnSArC38Yopump",
+      "createdAt": "2026-11-27T00:51:53Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

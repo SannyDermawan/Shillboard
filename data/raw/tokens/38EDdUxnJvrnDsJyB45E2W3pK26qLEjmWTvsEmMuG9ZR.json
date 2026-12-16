@@ -1,0 +1,38 @@
+{
+  "address": "38EDdUxnJvrnDsJyB45E2W3pK26qLEjmWTvsEmMuG9ZR",
+  "kind": "token",
+  "mint": "38EDdUxnJvrnDsJyB45E2W3pK26qLEjmWTvsEmMuG9ZR",
+  "meta": {
+    "address": "38EDdUxnJvrnDsJyB45E2W3pK26qLEjmWTvsEmMuG9ZR",
+    "name": "OUROBOROS",
+    "symbol": "OUROBOROS",
+    "imageUrl": "https://assets.geckoterminal.com/du0vjuhxta2n3v95qqdvy1akbca7"
+  },
+  "pools": [
+    {
+      "address": "2SHPxaj6vZmf9nWzfgsGnoHGp2MfNyEVyt7s9qYvkUHY",
+      "dex": "raydium",
+      "name": "hSOL / OUROBOROS",
+      "reserveUsd": 5499.4855,
+      "baseTokenAddress": "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+      "createdAt": "2026-11-25T11:57:37Z"
+    },
+    {
+      "address": "4uBLAkWvum4bdMS6HUUCdNQ9i14b18Rvn91bpDWcehYg",
+      "dex": "meteora-damm-v2",
+      "name": "OUROBOROS / SOL",
+      "reserveUsd": 1.344790616036e-7,
+      "baseTokenAddress": "38EDdUxnJvrnDsJyB45E2W3pK26qLEjmWTvsEmMuG9ZR",
+      "createdAt": "2026-11-25T11:58:33Z"
+    },
+    {
+      "address": "DeLUR6tp49kFPGRvWzC1ES7CqbTttHrrpou6L5HGRvNT",
+      "dex": "raydium-launchlab",
+      "name": "OUROBOROS / hSOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "38EDdUxnJvrnDsJyB45E2W3pK26qLEjmWTvsEmMuG9ZR",
+      "createdAt": "2026-11-25T11:55:15Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

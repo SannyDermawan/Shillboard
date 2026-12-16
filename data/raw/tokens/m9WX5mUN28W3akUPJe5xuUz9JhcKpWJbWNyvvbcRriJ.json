@@ -1,0 +1,38 @@
+{
+  "address": "m9WX5mUN28W3akUPJe5xuUz9JhcKpWJbWNyvvbcRriJ",
+  "kind": "token",
+  "mint": "m9WX5mUN28W3akUPJe5xuUz9JhcKpWJbWNyvvbcRriJ",
+  "meta": {
+    "address": "m9WX5mUN28W3akUPJe5xuUz9JhcKpWJbWNyvvbcRriJ",
+    "name": "Mars The Hippo",
+    "symbol": "MARS",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "4eYukw7LvYzVYN3NXJEqLFNRBVSWqHwmz9bymq1NKZUT",
+      "dex": "meteora-damm-v2",
+      "name": "MARS / SOL",
+      "reserveUsd": 0.1487,
+      "baseTokenAddress": "m9WX5mUN28W3akUPJe5xuUz9JhcKpWJbWNyvvbcRriJ",
+      "createdAt": "2026-11-28T13:57:06Z"
+    },
+    {
+      "address": "DUnb7WMBbo5PaB5F4Tr4dKRypf5TojA4ZMXTAvJncHtZ",
+      "dex": "pumpswap",
+      "name": "MARS / SOL",
+      "reserveUsd": 0.0000019786763173574,
+      "baseTokenAddress": "m9WX5mUN28W3akUPJe5xuUz9JhcKpWJbWNyvvbcRriJ",
+      "createdAt": "2026-11-28T13:57:06Z"
+    },
+    {
+      "address": "7ayK4ENikLD2J1gab9d6DZ56MCzmQZVE2hzWf1aMXEpq",
+      "dex": "meteora-dbc",
+      "name": "MARS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "m9WX5mUN28W3akUPJe5xuUz9JhcKpWJbWNyvvbcRriJ",
+      "createdAt": "2026-11-28T13:57:06Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

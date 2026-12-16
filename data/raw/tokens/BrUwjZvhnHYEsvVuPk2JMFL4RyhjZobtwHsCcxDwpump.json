@@ -1,0 +1,46 @@
+{
+  "address": "BrUwjZvhnHYEsvVuPk2JMFL4RyhjZobtwHsCcxDwpump",
+  "kind": "token",
+  "mint": "BrUwjZvhnHYEsvVuPk2JMFL4RyhjZobtwHsCcxDwpump",
+  "meta": {
+    "address": "BrUwjZvhnHYEsvVuPk2JMFL4RyhjZobtwHsCcxDwpump",
+    "name": "AgenB",
+    "symbol": "AgenB",
+    "imageUrl": "https://assets.geckoterminal.com/mil6w562gbglqz1fpld270sh8ls1"
+  },
+  "pools": [
+    {
+      "address": "7pJKKfG3Qb9rfpg3s6fDnuDBxUhS4ZzePUsRWR3uyNMV",
+      "dex": "pumpswap",
+      "name": "AgenB / SOL",
+      "reserveUsd": 1401.9229,
+      "baseTokenAddress": "BrUwjZvhnHYEsvVuPk2JMFL4RyhjZobtwHsCcxDwpump",
+      "createdAt": "2026-12-16T16:02:27Z"
+    },
+    {
+      "address": "8Ldgiujxf9wjysBeM6MfqQnShcfinoR4NyxmV2kie6Tc",
+      "dex": "pump-fun",
+      "name": "bcat / AgenB",
+      "reserveUsd": 224.6623,
+      "baseTokenAddress": "DYGTSHZRPrbZN1fZjtDDHWxMiEGx1ckD9nbomx3Jpump",
+      "createdAt": "2026-12-16T16:03:57Z"
+    },
+    {
+      "address": "C3pR5iXzDbcSBH8a11GtZYNxVha4ZNrgTDKqX1HWSJnv",
+      "dex": "pump-fun",
+      "name": "BEE / AgenB",
+      "reserveUsd": 130.8001,
+      "baseTokenAddress": "3wV89isM4znoDGKjFF3iAJDeToYrVs1EfsPZXek9pump",
+      "createdAt": "2026-12-16T16:14:56Z"
+    },
+    {
+      "address": "5TxWCWNaVkurWbgqrr2UmbDVF1M4ysJ9KUF1PUCKMCCU",
+      "dex": "pump-fun",
+      "name": "AgenB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BrUwjZvhnHYEsvVuPk2JMFL4RyhjZobtwHsCcxDwpump",
+      "createdAt": "2026-12-16T15:06:31Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

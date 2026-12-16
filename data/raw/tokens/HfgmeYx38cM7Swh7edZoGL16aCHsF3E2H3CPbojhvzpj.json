@@ -1,0 +1,38 @@
+{
+  "address": "HfgmeYx38cM7Swh7edZoGL16aCHsF3E2H3CPbojhvzpj",
+  "kind": "token",
+  "mint": "HfgmeYx38cM7Swh7edZoGL16aCHsF3E2H3CPbojhvzpj",
+  "meta": {
+    "address": "HfgmeYx38cM7Swh7edZoGL16aCHsF3E2H3CPbojhvzpj",
+    "name": "Flare",
+    "symbol": "FLARE",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "28hNV6XYH3242L2VKXd8KXTsjSPerfdcDQWabhCRj4a7",
+      "dex": "meteora-damm-v2",
+      "name": "FLARE / SOL",
+      "reserveUsd": 0.0369,
+      "baseTokenAddress": "HfgmeYx38cM7Swh7edZoGL16aCHsF3E2H3CPbojhvzpj",
+      "createdAt": "2026-11-28T20:47:31Z"
+    },
+    {
+      "address": "4hLxvBdYByo5YHAka1RQjw3PmAcC2spyZYBVhSr3xbHM",
+      "dex": "pumpswap",
+      "name": "FLARE / SOL",
+      "reserveUsd": 0.000741015146649743,
+      "baseTokenAddress": "HfgmeYx38cM7Swh7edZoGL16aCHsF3E2H3CPbojhvzpj",
+      "createdAt": "2026-11-28T20:47:31Z"
+    },
+    {
+      "address": "3GovVBToXhDssQRZYahuoKTBumWfZGHhNSFQ8xKDTmV5",
+      "dex": "meteora-dbc",
+      "name": "FLARE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HfgmeYx38cM7Swh7edZoGL16aCHsF3E2H3CPbojhvzpj",
+      "createdAt": "2026-11-28T20:47:31Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

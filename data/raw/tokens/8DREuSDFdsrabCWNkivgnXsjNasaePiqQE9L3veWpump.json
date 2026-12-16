@@ -1,0 +1,30 @@
+{
+  "address": "8DREuSDFdsrabCWNkivgnXsjNasaePiqQE9L3veWpump",
+  "kind": "token",
+  "mint": "8DREuSDFdsrabCWNkivgnXsjNasaePiqQE9L3veWpump",
+  "meta": {
+    "address": "8DREuSDFdsrabCWNkivgnXsjNasaePiqQE9L3veWpump",
+    "name": "Jensen’s Egg",
+    "symbol": "JGG",
+    "imageUrl": "https://assets.geckoterminal.com/nqvdezb2dlt4pcp8kzr2oio5yku6"
+  },
+  "pools": [
+    {
+      "address": "211hrr5SRDE6EXDcLNAgmUmocq7B4tCngWWnSAXmPZ2G",
+      "dex": "pumpswap",
+      "name": "JGG / SOL",
+      "reserveUsd": 1403.8607,
+      "baseTokenAddress": "8DREuSDFdsrabCWNkivgnXsjNasaePiqQE9L3veWpump",
+      "createdAt": "2026-11-25T17:45:41Z"
+    },
+    {
+      "address": "B6hctJhEmtQsafdQj1FWDv3LS5jDtFDv6Fo92CrV5Nqe",
+      "dex": "pump-fun",
+      "name": "JGG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8DREuSDFdsrabCWNkivgnXsjNasaePiqQE9L3veWpump",
+      "createdAt": "2026-11-25T17:44:22Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

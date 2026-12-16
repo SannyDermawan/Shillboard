@@ -1,0 +1,38 @@
+{
+  "address": "2WigEPrNDGZLPTXwKB2aU3W7FrrAb19gYoBwDQbCiJKp",
+  "kind": "token",
+  "mint": "2WigEPrNDGZLPTXwKB2aU3W7FrrAb19gYoBwDQbCiJKp",
+  "meta": {
+    "address": "2WigEPrNDGZLPTXwKB2aU3W7FrrAb19gYoBwDQbCiJKp",
+    "name": "Fortnite Book 2",
+    "symbol": "FNB2",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FNwT5XxGzFWNMFmKpDZc8W8XfL8feJJptv759fojx7KG",
+      "dex": "pumpswap",
+      "name": "FNB2 / SOL",
+      "reserveUsd": 40475.8806,
+      "baseTokenAddress": "2WigEPrNDGZLPTXwKB2aU3W7FrrAb19gYoBwDQbCiJKp",
+      "createdAt": "2026-11-29T01:45:14Z"
+    },
+    {
+      "address": "5ut6mnGhYSuM6ja8jRQ6sZGGd3TAp6f9tPWdxyrWVQnD",
+      "dex": "meteora-damm-v2",
+      "name": "FNB2 / SOL",
+      "reserveUsd": 0.0883,
+      "baseTokenAddress": "2WigEPrNDGZLPTXwKB2aU3W7FrrAb19gYoBwDQbCiJKp",
+      "createdAt": "2026-11-29T01:45:14Z"
+    },
+    {
+      "address": "2fKYZefGGFUWUm4hCxwm53CCJi24EbHUHMV5Rv5SJHQu",
+      "dex": "meteora-dbc",
+      "name": "FNB2 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2WigEPrNDGZLPTXwKB2aU3W7FrrAb19gYoBwDQbCiJKp",
+      "createdAt": "2026-11-29T01:45:14Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

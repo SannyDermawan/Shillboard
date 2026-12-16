@@ -1,0 +1,30 @@
+{
+  "address": "3f8P15vPP7WvWgQU7uJr8tc4MPkGcU6UvuBf8xsJpump",
+  "kind": "token",
+  "mint": "3f8P15vPP7WvWgQU7uJr8tc4MPkGcU6UvuBf8xsJpump",
+  "meta": {
+    "address": "3f8P15vPP7WvWgQU7uJr8tc4MPkGcU6UvuBf8xsJpump",
+    "name": "Solholder",
+    "symbol": "Solholder",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "7ALETnThmBJJ4htwGgxnUrn94npRN9M7aVyxFWjJdAqw",
+      "dex": "pumpswap",
+      "name": "Solholder / SOL",
+      "reserveUsd": 1481.0559,
+      "baseTokenAddress": "3f8P15vPP7WvWgQU7uJr8tc4MPkGcU6UvuBf8xsJpump",
+      "createdAt": "2026-11-26T15:27:49Z"
+    },
+    {
+      "address": "3U8FBhq4PfeWpxzUMFBLxLwwE165SkERB5zjs9EzJN2v",
+      "dex": "pump-fun",
+      "name": "Solholder / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3f8P15vPP7WvWgQU7uJr8tc4MPkGcU6UvuBf8xsJpump",
+      "createdAt": "2026-11-26T15:25:23Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

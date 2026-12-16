@@ -1,0 +1,38 @@
+{
+  "address": "EC1K3jCNYhv2RN5496KU2h3L2h58qYopYQeg9uNBpump",
+  "kind": "token",
+  "mint": "EC1K3jCNYhv2RN5496KU2h3L2h58qYopYQeg9uNBpump",
+  "meta": {
+    "address": "EC1K3jCNYhv2RN5496KU2h3L2h58qYopYQeg9uNBpump",
+    "name": "Commodity Inu",
+    "symbol": "CI",
+    "imageUrl": "https://assets.geckoterminal.com/hl25hm4eqsopxrdpr3yr244hvqp6"
+  },
+  "pools": [
+    {
+      "address": "3KQfZrF97pZrhbKQZuuSNKNDSrFZqbbVfKT9sNHuP65P",
+      "dex": "pumpswap",
+      "name": "CI / SOL",
+      "reserveUsd": 1214.0601,
+      "baseTokenAddress": "EC1K3jCNYhv2RN5496KU2h3L2h58qYopYQeg9uNBpump",
+      "createdAt": "2026-11-25T17:10:00Z"
+    },
+    {
+      "address": "BcZkoNoQx2wrRSwYPcJSLKhhUYhUUcMx5ooXKhv7TgKF",
+      "dex": "pump-fun",
+      "name": "CRUDE INU / CI",
+      "reserveUsd": 586.0001,
+      "baseTokenAddress": "F9orZKehzErRZPAR2VXitbAg3Xrhd3mrZB6vVMxLpump",
+      "createdAt": "2026-11-25T17:07:42Z"
+    },
+    {
+      "address": "Ck8VKMGeDqcEDBTLdbv1G64es7didFrijHg7z4CEGH6B",
+      "dex": "pump-fun",
+      "name": "CI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EC1K3jCNYhv2RN5496KU2h3L2h58qYopYQeg9uNBpump",
+      "createdAt": "2026-11-25T17:01:37Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,30 @@
+{
+  "address": "5mw3x8ezNwwtZR4J7oxUZ3uzErFcSEUmoqXwWVs1pump",
+  "kind": "token",
+  "mint": "5mw3x8ezNwwtZR4J7oxUZ3uzErFcSEUmoqXwWVs1pump",
+  "meta": {
+    "address": "5mw3x8ezNwwtZR4J7oxUZ3uzErFcSEUmoqXwWVs1pump",
+    "name": "crime is legal",
+    "symbol": "CRIME",
+    "imageUrl": "https://assets.geckoterminal.com/3h49wdb5sthywv99gt3q9q0k1w1c"
+  },
+  "pools": [
+    {
+      "address": "7wHkcvZJk5e43111mhp3UDH8CNbi9MjiHUzhZRXP5NB1",
+      "dex": "pumpswap",
+      "name": "CRIME / SOL",
+      "reserveUsd": 2042.884,
+      "baseTokenAddress": "5mw3x8ezNwwtZR4J7oxUZ3uzErFcSEUmoqXwWVs1pump",
+      "createdAt": "2026-11-28T04:50:44Z"
+    },
+    {
+      "address": "8Fh1LEZFuAdouqVDebdkUNQ1PEnzgLRsmuU9Se5skDud",
+      "dex": "pump-fun",
+      "name": "CRIME / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5mw3x8ezNwwtZR4J7oxUZ3uzErFcSEUmoqXwWVs1pump",
+      "createdAt": "2026-11-28T04:45:20Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

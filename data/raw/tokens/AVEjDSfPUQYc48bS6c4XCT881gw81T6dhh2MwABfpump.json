@@ -1,0 +1,30 @@
+{
+  "address": "AVEjDSfPUQYc48bS6c4XCT881gw81T6dhh2MwABfpump",
+  "kind": "token",
+  "mint": "AVEjDSfPUQYc48bS6c4XCT881gw81T6dhh2MwABfpump",
+  "meta": {
+    "address": "AVEjDSfPUQYc48bS6c4XCT881gw81T6dhh2MwABfpump",
+    "name": "チャッピー",
+    "symbol": "CHAPPY",
+    "imageUrl": "https://assets.geckoterminal.com/ss2cg92vi2dzqz46u6mxhvv5nvon"
+  },
+  "pools": [
+    {
+      "address": "5ADTnV8VpL3gJs2KhmtHqkqs8BxP3kqkW2jfZxkj2MNf",
+      "dex": "pumpswap",
+      "name": "CHAPPY / SOL",
+      "reserveUsd": 1218.2757,
+      "baseTokenAddress": "AVEjDSfPUQYc48bS6c4XCT881gw81T6dhh2MwABfpump",
+      "createdAt": "2026-11-26T04:25:52Z"
+    },
+    {
+      "address": "6LWCrytMScszeHZDaD1rRWsYdLsMjhpNk8dGZ7bFBqsh",
+      "dex": "pump-fun",
+      "name": "CHAPPY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AVEjDSfPUQYc48bS6c4XCT881gw81T6dhh2MwABfpump",
+      "createdAt": "2026-11-26T04:19:23Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

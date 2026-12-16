@@ -1,0 +1,30 @@
+{
+  "address": "GWxRPk42vzpsf1Ys4gaam9thiGjaGRoV9DzZWjQ9pump",
+  "kind": "token",
+  "mint": "GWxRPk42vzpsf1Ys4gaam9thiGjaGRoV9DzZWjQ9pump",
+  "meta": {
+    "address": "GWxRPk42vzpsf1Ys4gaam9thiGjaGRoV9DzZWjQ9pump",
+    "name": "VCAT",
+    "symbol": "VCAT",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "2KUJoKmPeHozB5xVi44gPCGEdJ54JdpB5cxrhNAf2v9v",
+      "dex": "pumpswap",
+      "name": "VCAT / SOL",
+      "reserveUsd": 1457.2585,
+      "baseTokenAddress": "GWxRPk42vzpsf1Ys4gaam9thiGjaGRoV9DzZWjQ9pump",
+      "createdAt": "2026-11-26T00:01:32Z"
+    },
+    {
+      "address": "6JU6QFiEpzvCjgAYDZbeBTk35AxYuUgkQ6hoSE8JQYTS",
+      "dex": "pump-fun",
+      "name": "VCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GWxRPk42vzpsf1Ys4gaam9thiGjaGRoV9DzZWjQ9pump",
+      "createdAt": "2026-11-26T00:01:07Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

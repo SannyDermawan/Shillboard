@@ -1,0 +1,30 @@
+{
+  "address": "2h5o91d8DfkYAmH2cvMi6oSEFUfa6m5MgBxgpoBgpump",
+  "kind": "token",
+  "mint": "2h5o91d8DfkYAmH2cvMi6oSEFUfa6m5MgBxgpoBgpump",
+  "meta": {
+    "address": "2h5o91d8DfkYAmH2cvMi6oSEFUfa6m5MgBxgpoBgpump",
+    "name": "SpaceChip",
+    "symbol": "SpaceChip",
+    "imageUrl": "https://assets.geckoterminal.com/oxljmxt4lhwqrjmiye957rzz2496"
+  },
+  "pools": [
+    {
+      "address": "HxE6bkPJbkACsGyvAhD2dzqrEjPGh2uQLiedpaV1SCWY",
+      "dex": "meteora-damm-v2",
+      "name": "SpaceChip / SOL",
+      "reserveUsd": 177.1121,
+      "baseTokenAddress": "2h5o91d8DfkYAmH2cvMi6oSEFUfa6m5MgBxgpoBgpump",
+      "createdAt": "2026-12-16T21:06:21Z"
+    },
+    {
+      "address": "5WELaULeQtqWnX6BJRjvnUDRqAAuxwhuxuFEhbf5JhCn",
+      "dex": "pump-fun",
+      "name": "SpaceChip / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2h5o91d8DfkYAmH2cvMi6oSEFUfa6m5MgBxgpoBgpump",
+      "createdAt": "2026-12-16T20:52:50Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

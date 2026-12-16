@@ -1,0 +1,30 @@
+{
+  "address": "9gfbBKFTqP9emq88j8i7KAvPJ8eWF4kwFwcjm1Vpump",
+  "kind": "token",
+  "mint": "9gfbBKFTqP9emq88j8i7KAvPJ8eWF4kwFwcjm1Vpump",
+  "meta": {
+    "address": "9gfbBKFTqP9emq88j8i7KAvPJ8eWF4kwFwcjm1Vpump",
+    "name": "Piplup",
+    "symbol": "Piplup",
+    "imageUrl": "https://assets.geckoterminal.com/vwlzqm0mxvleguzj4gf8yktpqwtr"
+  },
+  "pools": [
+    {
+      "address": "GMXZTsocN4mCyPFgnrm9BKjHMxXstHGL2ttfPXsjNgTp",
+      "dex": "pumpswap",
+      "name": "Piplup / SOL",
+      "reserveUsd": 1241.8909,
+      "baseTokenAddress": "9gfbBKFTqP9emq88j8i7KAvPJ8eWF4kwFwcjm1Vpump",
+      "createdAt": "2026-11-25T20:11:34Z"
+    },
+    {
+      "address": "HDrQVwB7KUiGsHdBkmwYeNTjYhcXRmR2v5JfAebZ9zP7",
+      "dex": "pump-fun",
+      "name": "Piplup / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9gfbBKFTqP9emq88j8i7KAvPJ8eWF4kwFwcjm1Vpump",
+      "createdAt": "2026-11-25T20:05:29Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

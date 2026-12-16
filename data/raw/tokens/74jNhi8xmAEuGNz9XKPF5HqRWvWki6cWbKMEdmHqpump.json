@@ -1,0 +1,54 @@
+{
+  "address": "74jNhi8xmAEuGNz9XKPF5HqRWvWki6cWbKMEdmHqpump",
+  "kind": "token",
+  "mint": "74jNhi8xmAEuGNz9XKPF5HqRWvWki6cWbKMEdmHqpump",
+  "meta": {
+    "address": "74jNhi8xmAEuGNz9XKPF5HqRWvWki6cWbKMEdmHqpump",
+    "name": "Nasdaqistan",
+    "symbol": "NASDAQISTAN",
+    "imageUrl": "https://assets.geckoterminal.com/fer8u3rxq0y7ukox63my4d2pnbx8"
+  },
+  "pools": [
+    {
+      "address": "GHPNvkkNUpqK8tH314c4hCRbbZKLX4Bapz76Q7fnkY79",
+      "dex": "meteora-damm-v2",
+      "name": "NASDAQISTAN / SOL",
+      "reserveUsd": 46.2909,
+      "baseTokenAddress": "74jNhi8xmAEuGNz9XKPF5HqRWvWki6cWbKMEdmHqpump",
+      "createdAt": "2026-11-27T23:24:32Z"
+    },
+    {
+      "address": "2ya8FGiRemmY3ddUqsGJr3QXpM1TmS3nAzzRZ9pRdS5L",
+      "dex": "meteora-damm-v2",
+      "name": "NASDAQISTAN / USDT",
+      "reserveUsd": 0.00000100197203576314,
+      "baseTokenAddress": "74jNhi8xmAEuGNz9XKPF5HqRWvWki6cWbKMEdmHqpump",
+      "createdAt": "2026-11-28T00:03:12Z"
+    },
+    {
+      "address": "D9vizZ4VfFt9SmqSxCH4D3KhoN7LnQJUqJHUm92FXJEM",
+      "dex": "meteora-damm-v2",
+      "name": "NASDAQISTAN / USDC",
+      "reserveUsd": 0.00000100106252917728,
+      "baseTokenAddress": "74jNhi8xmAEuGNz9XKPF5HqRWvWki6cWbKMEdmHqpump",
+      "createdAt": "2026-11-28T00:03:12Z"
+    },
+    {
+      "address": "5bDoZGXDeGnv7MkDKasimVTuahdsimb8AoKWCSpHw2Df",
+      "dex": "meteora-damm-v2",
+      "name": "NASDAQISTAN / SOL",
+      "reserveUsd": 7.80238755902881e-7,
+      "baseTokenAddress": "74jNhi8xmAEuGNz9XKPF5HqRWvWki6cWbKMEdmHqpump",
+      "createdAt": "2026-11-27T23:29:42Z"
+    },
+    {
+      "address": "A72MQ6yeChHi9Bw2XTpQgk1UFfokxELS4yftndMG7Wa2",
+      "dex": "pump-fun",
+      "name": "NASDAQISTAN / SQQQ",
+      "reserveUsd": 0,
+      "baseTokenAddress": "74jNhi8xmAEuGNz9XKPF5HqRWvWki6cWbKMEdmHqpump",
+      "createdAt": "2026-11-27T23:08:10Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

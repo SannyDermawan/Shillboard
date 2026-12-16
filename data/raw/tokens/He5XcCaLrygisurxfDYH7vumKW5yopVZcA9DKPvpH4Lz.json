@@ -1,0 +1,46 @@
+{
+  "address": "He5XcCaLrygisurxfDYH7vumKW5yopVZcA9DKPvpH4Lz",
+  "kind": "token",
+  "mint": "He5XcCaLrygisurxfDYH7vumKW5yopVZcA9DKPvpH4Lz",
+  "meta": {
+    "address": "He5XcCaLrygisurxfDYH7vumKW5yopVZcA9DKPvpH4Lz",
+    "name": "Shielded Cat",
+    "symbol": "SCAT",
+    "imageUrl": "https://assets.geckoterminal.com/s19ljeusg487ckrblgedws82ht5a"
+  },
+  "pools": [
+    {
+      "address": "7aQ3uqa5stLSpGtah9rjUj4DEyZ6ToQrXc3RwAFJYoHb",
+      "dex": "raydium",
+      "name": "ZEC / SCAT",
+      "reserveUsd": 10375.2774,
+      "baseTokenAddress": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "createdAt": "2026-09-20T22:14:49Z"
+    },
+    {
+      "address": "2dQzPwnTFt2qwZBu2eWM7iE1aiU71PyNruSABUhJVdfx",
+      "dex": "meteora",
+      "name": "SCAT / SOL",
+      "reserveUsd": 112.9832,
+      "baseTokenAddress": "He5XcCaLrygisurxfDYH7vumKW5yopVZcA9DKPvpH4Lz",
+      "createdAt": "2026-09-20T22:52:06Z"
+    },
+    {
+      "address": "A3saFzAgwoYvtJBGz38c8aeWJaLMtbvgaHzzPtjihjp5",
+      "dex": "meteora",
+      "name": "SCAT / SOL",
+      "reserveUsd": 71.5498,
+      "baseTokenAddress": "He5XcCaLrygisurxfDYH7vumKW5yopVZcA9DKPvpH4Lz",
+      "createdAt": "2026-09-20T23:22:21Z"
+    },
+    {
+      "address": "AtWq9o2uwfYAaRUS7qKGtLXudjqK6B4HYMYiV84yEg75",
+      "dex": "meteora-damm-v2",
+      "name": "SCAT / SOL",
+      "reserveUsd": 0.00000476090567654088,
+      "baseTokenAddress": "He5XcCaLrygisurxfDYH7vumKW5yopVZcA9DKPvpH4Lz",
+      "createdAt": "2026-09-20T22:29:41Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,30 @@
+{
+  "address": "GjmXaGCZBZgQPXPGvfAtwRQX3iW9GW3EUdy3uZzypump",
+  "kind": "token",
+  "mint": "GjmXaGCZBZgQPXPGvfAtwRQX3iW9GW3EUdy3uZzypump",
+  "meta": {
+    "address": "GjmXaGCZBZgQPXPGvfAtwRQX3iW9GW3EUdy3uZzypump",
+    "name": "CATEMAS",
+    "symbol": "CATEMAS",
+    "imageUrl": "https://assets.geckoterminal.com/csxyfd9ejvcz7jlr52sio6yz12gi"
+  },
+  "pools": [
+    {
+      "address": "CJvsTgqkgpbvwQg34K7RGSh3RMtofj9mkjfCzRyfdSEg",
+      "dex": "pumpswap",
+      "name": "CATEMAS / SOL",
+      "reserveUsd": 1906.4487,
+      "baseTokenAddress": "GjmXaGCZBZgQPXPGvfAtwRQX3iW9GW3EUdy3uZzypump",
+      "createdAt": "2026-12-16T20:33:17Z"
+    },
+    {
+      "address": "DjEiZGM8dR1AELNMConqM7o9QPLHJpYAXC5a7TRXA5dV",
+      "dex": "pump-fun",
+      "name": "CATEMAS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GjmXaGCZBZgQPXPGvfAtwRQX3iW9GW3EUdy3uZzypump",
+      "createdAt": "2026-12-16T19:25:12Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

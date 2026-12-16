@@ -1,0 +1,30 @@
+{
+  "address": "6wu8aTDFEvb5gZdNJFy7eeV6VWpZH8xfykagKdgGpump",
+  "kind": "token",
+  "mint": "6wu8aTDFEvb5gZdNJFy7eeV6VWpZH8xfykagKdgGpump",
+  "meta": {
+    "address": "6wu8aTDFEvb5gZdNJFy7eeV6VWpZH8xfykagKdgGpump",
+    "name": "avalanche",
+    "symbol": "avalanche",
+    "imageUrl": "https://assets.geckoterminal.com/pxeapv2azjn4cuycb74jkmq5vpty"
+  },
+  "pools": [
+    {
+      "address": "BUXtzevkc7TyKoE9h9ejnNapB1F245179C95k2gLidvV",
+      "dex": "pumpswap",
+      "name": "avalanche / SOL",
+      "reserveUsd": 1473.4976,
+      "baseTokenAddress": "6wu8aTDFEvb5gZdNJFy7eeV6VWpZH8xfykagKdgGpump",
+      "createdAt": "2026-11-27T02:23:59Z"
+    },
+    {
+      "address": "5zf1H9dkirCEB75sD83vsexewLFBc6jUX7rrQqRRLUwA",
+      "dex": "pump-fun",
+      "name": "avalanche / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6wu8aTDFEvb5gZdNJFy7eeV6VWpZH8xfykagKdgGpump",
+      "createdAt": "2026-11-27T02:18:24Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

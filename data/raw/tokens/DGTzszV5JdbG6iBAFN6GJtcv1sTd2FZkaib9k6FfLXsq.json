@@ -1,0 +1,30 @@
+{
+  "address": "DGTzszV5JdbG6iBAFN6GJtcv1sTd2FZkaib9k6FfLXsq",
+  "kind": "token",
+  "mint": "DGTzszV5JdbG6iBAFN6GJtcv1sTd2FZkaib9k6FfLXsq",
+  "meta": {
+    "address": "DGTzszV5JdbG6iBAFN6GJtcv1sTd2FZkaib9k6FfLXsq",
+    "name": "KyunCoin",
+    "symbol": "Kyun",
+    "imageUrl": "https://assets.geckoterminal.com/sr7q5xywro9f2yt71h25uujaap0l"
+  },
+  "pools": [
+    {
+      "address": "Dgxm7N1EPtqut3BHzGYx6CrXVYQzmvopNsv2wncq1eNy",
+      "dex": "pumpswap",
+      "name": "Kyun / SOL",
+      "reserveUsd": 1260.6034,
+      "baseTokenAddress": "DGTzszV5JdbG6iBAFN6GJtcv1sTd2FZkaib9k6FfLXsq",
+      "createdAt": "2026-11-28T13:12:34Z"
+    },
+    {
+      "address": "7FYCN57wssSJPZtBu8WC325CrVdMHoWPh2QuSBSMMCkX",
+      "dex": "pump-fun",
+      "name": "Kyun / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DGTzszV5JdbG6iBAFN6GJtcv1sTd2FZkaib9k6FfLXsq",
+      "createdAt": "2026-11-28T13:10:19Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

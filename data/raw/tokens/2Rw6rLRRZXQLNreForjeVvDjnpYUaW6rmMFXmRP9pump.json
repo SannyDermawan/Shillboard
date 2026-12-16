@@ -1,0 +1,38 @@
+{
+  "address": "2Rw6rLRRZXQLNreForjeVvDjnpYUaW6rmMFXmRP9pump",
+  "kind": "token",
+  "mint": "2Rw6rLRRZXQLNreForjeVvDjnpYUaW6rmMFXmRP9pump",
+  "meta": {
+    "address": "2Rw6rLRRZXQLNreForjeVvDjnpYUaW6rmMFXmRP9pump",
+    "name": "Swarm",
+    "symbol": "SWARM",
+    "imageUrl": "https://assets.geckoterminal.com/ove5hlaq25oayuxsjr0s1j4do6hv"
+  },
+  "pools": [
+    {
+      "address": "HvxtByNUDvhLe67bvbqYFYk9syUuGdxa7oH2KJmkRLNy",
+      "dex": "pumpswap",
+      "name": "SWARM / SOL",
+      "reserveUsd": 1459.1012,
+      "baseTokenAddress": "2Rw6rLRRZXQLNreForjeVvDjnpYUaW6rmMFXmRP9pump",
+      "createdAt": "2026-11-25T11:57:41Z"
+    },
+    {
+      "address": "jJpEQFHiMvrkR9pK3u2RGViXXtzsJakVXSQcLB133Re",
+      "dex": "pump-fun",
+      "name": "sBRAIN / SWARM",
+      "reserveUsd": 62.277,
+      "baseTokenAddress": "7HgEuv4knb3nMAWyVEKdC2WqGYVDtUBGhZxDBjf5pump",
+      "createdAt": "2026-11-25T12:00:58Z"
+    },
+    {
+      "address": "RCzV5kRa6p6shHVfnyqmYb9JMHwnwvpp2GjZGkwz9at",
+      "dex": "pump-fun",
+      "name": "SWARM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2Rw6rLRRZXQLNreForjeVvDjnpYUaW6rmMFXmRP9pump",
+      "createdAt": "2026-11-25T11:31:55Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

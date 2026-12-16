@@ -1,0 +1,38 @@
+{
+  "address": "DynrR2MX8QVEJiFj2R2buHnf5Do8Ua1aEYjTbSq6g7AZ",
+  "kind": "token",
+  "mint": "DynrR2MX8QVEJiFj2R2buHnf5Do8Ua1aEYjTbSq6g7AZ",
+  "meta": {
+    "address": "DynrR2MX8QVEJiFj2R2buHnf5Do8Ua1aEYjTbSq6g7AZ",
+    "name": "Bully",
+    "symbol": "Bully",
+    "imageUrl": "https://assets.geckoterminal.com/17outpn9vsrdcvc48srxak9z5e7h"
+  },
+  "pools": [
+    {
+      "address": "DYfHD28H2FESu3REHJzrZ685ty9kzNoiehTjvXAzHsVz",
+      "dex": "meteora-damm-v2",
+      "name": "Bully / SOL",
+      "reserveUsd": 0.0217,
+      "baseTokenAddress": "DynrR2MX8QVEJiFj2R2buHnf5Do8Ua1aEYjTbSq6g7AZ",
+      "createdAt": "2026-11-29T15:02:26Z"
+    },
+    {
+      "address": "C4VbLDisvcMaeeDouBPWKBf3bjwnrNfHddmsza46HmjU",
+      "dex": "pumpswap",
+      "name": "Bully / SOL",
+      "reserveUsd": 0.0073,
+      "baseTokenAddress": "DynrR2MX8QVEJiFj2R2buHnf5Do8Ua1aEYjTbSq6g7AZ",
+      "createdAt": "2026-11-29T15:02:42Z"
+    },
+    {
+      "address": "9JCn6qLtdCHPtNddY7coZNPjBuB9BroV7Lt4ftC28cP2",
+      "dex": "meteora-dbc",
+      "name": "Bully / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DynrR2MX8QVEJiFj2R2buHnf5Do8Ua1aEYjTbSq6g7AZ",
+      "createdAt": "2026-11-29T15:02:26Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

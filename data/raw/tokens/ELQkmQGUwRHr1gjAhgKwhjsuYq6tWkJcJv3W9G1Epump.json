@@ -1,0 +1,46 @@
+{
+  "address": "ELQkmQGUwRHr1gjAhgKwhjsuYq6tWkJcJv3W9G1Epump",
+  "kind": "token",
+  "mint": "ELQkmQGUwRHr1gjAhgKwhjsuYq6tWkJcJv3W9G1Epump",
+  "meta": {
+    "address": "ELQkmQGUwRHr1gjAhgKwhjsuYq6tWkJcJv3W9G1Epump",
+    "name": "Loom",
+    "symbol": "LOOM",
+    "imageUrl": "https://assets.geckoterminal.com/z3oma9197jkfuw5aaijs6l2mtxu0"
+  },
+  "pools": [
+    {
+      "address": "BbuA7CUFYGu4YGiFqgWA7MG1jtgT6iGELgXZhXi1szMo",
+      "dex": "pump-fun",
+      "name": "LOOM / SOL",
+      "reserveUsd": 5970.7385,
+      "baseTokenAddress": "ELQkmQGUwRHr1gjAhgKwhjsuYq6tWkJcJv3W9G1Epump",
+      "createdAt": "2026-11-27T03:34:17Z"
+    },
+    {
+      "address": "6E9rFnmw7TRDwCuSPJeBknL7LEtdKPWLgkWQbCryVHPp",
+      "dex": "pumpswap",
+      "name": "LOOM / SOL",
+      "reserveUsd": 1356.4971,
+      "baseTokenAddress": "ELQkmQGUwRHr1gjAhgKwhjsuYq6tWkJcJv3W9G1Epump",
+      "createdAt": "2026-11-27T03:40:23Z"
+    },
+    {
+      "address": "5taNu1CdR2dKFViJgQYZTexKuZo7Gs3nq8c7foHva9GA",
+      "dex": "pump-fun",
+      "name": "LOOMCAT / LOOM",
+      "reserveUsd": 697.7645,
+      "baseTokenAddress": "B4MUfBYFW6SshLG4MuKVjYMy2vzDCjUkyDnVqihbpump",
+      "createdAt": "2026-11-27T03:45:13Z"
+    },
+    {
+      "address": "GgX9DZdouiyxNSy53xMim6AK9pWcbwaxvagTqvEr6ri6",
+      "dex": "meteora-damm-v2",
+      "name": "LOOM / SOL",
+      "reserveUsd": 0.00000124578261048909,
+      "baseTokenAddress": "ELQkmQGUwRHr1gjAhgKwhjsuYq6tWkJcJv3W9G1Epump",
+      "createdAt": "2026-11-27T03:39:33Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

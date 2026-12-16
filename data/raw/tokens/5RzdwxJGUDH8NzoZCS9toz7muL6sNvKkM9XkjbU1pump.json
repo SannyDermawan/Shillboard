@@ -1,0 +1,30 @@
+{
+  "address": "5RzdwxJGUDH8NzoZCS9toz7muL6sNvKkM9XkjbU1pump",
+  "kind": "token",
+  "mint": "5RzdwxJGUDH8NzoZCS9toz7muL6sNvKkM9XkjbU1pump",
+  "meta": {
+    "address": "5RzdwxJGUDH8NzoZCS9toz7muL6sNvKkM9XkjbU1pump",
+    "name": "Tesla Robotaxi",
+    "symbol": "TESLAROBOTAXI",
+    "imageUrl": "https://assets.geckoterminal.com/k1xli0v1aa471f1bofiugm574r0b"
+  },
+  "pools": [
+    {
+      "address": "EofTvuXGVuKeGvmKYGiM4Af2Xry9WSiUHytpAoTHD4yB",
+      "dex": "pumpswap",
+      "name": "TESLAROBOTAXI / SOL",
+      "reserveUsd": 1523.0864,
+      "baseTokenAddress": "5RzdwxJGUDH8NzoZCS9toz7muL6sNvKkM9XkjbU1pump",
+      "createdAt": "2026-11-25T18:53:21Z"
+    },
+    {
+      "address": "57TJMBKwoYjsaHihwxcmwWqCyrZUCQ6Z94sgNiiyrix9",
+      "dex": "pump-fun",
+      "name": "TESLAROBOTAXI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5RzdwxJGUDH8NzoZCS9toz7muL6sNvKkM9XkjbU1pump",
+      "createdAt": "2026-11-25T18:49:02Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

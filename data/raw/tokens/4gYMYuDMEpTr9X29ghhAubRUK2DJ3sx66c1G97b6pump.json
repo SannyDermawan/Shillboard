@@ -1,0 +1,30 @@
+{
+  "address": "4gYMYuDMEpTr9X29ghhAubRUK2DJ3sx66c1G97b6pump",
+  "kind": "token",
+  "mint": "4gYMYuDMEpTr9X29ghhAubRUK2DJ3sx66c1G97b6pump",
+  "meta": {
+    "address": "4gYMYuDMEpTr9X29ghhAubRUK2DJ3sx66c1G97b6pump",
+    "name": "ni hao potate",
+    "symbol": "NIHATO",
+    "imageUrl": "https://assets.geckoterminal.com/ylasvbegf1d9x8rtxcohrl1rhz5i"
+  },
+  "pools": [
+    {
+      "address": "A8vVofMcT1i5sZwFo1TfJuRi7cvavopV7Kb4iEvCgyZv",
+      "dex": "pumpswap",
+      "name": "NIHATO / SOL",
+      "reserveUsd": 1406.5925,
+      "baseTokenAddress": "4gYMYuDMEpTr9X29ghhAubRUK2DJ3sx66c1G97b6pump",
+      "createdAt": "2026-11-28T19:40:02Z"
+    },
+    {
+      "address": "5sFUPv556rJATPHhMmVjmGmX1Z8GBHCWK5BiQyscdxK8",
+      "dex": "pump-fun",
+      "name": "NIHATO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4gYMYuDMEpTr9X29ghhAubRUK2DJ3sx66c1G97b6pump",
+      "createdAt": "2026-11-28T19:38:33Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,38 @@
+{
+  "address": "BZJoKnd1fSrGrueoQsHwBy4UdRpd2WkJdboJJzXVpump",
+  "kind": "token",
+  "mint": "BZJoKnd1fSrGrueoQsHwBy4UdRpd2WkJdboJJzXVpump",
+  "meta": {
+    "address": "BZJoKnd1fSrGrueoQsHwBy4UdRpd2WkJdboJJzXVpump",
+    "name": "Thanksgiving",
+    "symbol": "THANKS",
+    "imageUrl": "https://assets.geckoterminal.com/wvheyddbfzqpej0uyns5bqzje147"
+  },
+  "pools": [
+    {
+      "address": "7CD9Gx9BLRMMvYWbexEbWUuCHUR3BFkctVrjP95SFcyP",
+      "dex": "pumpswap",
+      "name": "THANKS / SOL",
+      "reserveUsd": 1159.8644,
+      "baseTokenAddress": "BZJoKnd1fSrGrueoQsHwBy4UdRpd2WkJdboJJzXVpump",
+      "createdAt": "2026-11-26T20:07:55Z"
+    },
+    {
+      "address": "9L9zQv2S7gzjQN5h6vpKd4uDe4RB3TLf1LJ5dgfCJPrM",
+      "dex": "meteora-damm-v2",
+      "name": "THANKS / SOL",
+      "reserveUsd": 1.43051825626924e-7,
+      "baseTokenAddress": "BZJoKnd1fSrGrueoQsHwBy4UdRpd2WkJdboJJzXVpump",
+      "createdAt": "2026-11-26T20:18:45Z"
+    },
+    {
+      "address": "2SxqvLVnbVESdvJ55i2kpdmwFFP1dmRLZbpVRKtDCee2",
+      "dex": "pump-fun",
+      "name": "THANKS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BZJoKnd1fSrGrueoQsHwBy4UdRpd2WkJdboJJzXVpump",
+      "createdAt": "2026-11-26T20:07:21Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,30 @@
+{
+  "address": "CcRcm4AeWGoxUispEJGNSDyRtnMbz9eRGosNC88Xpump",
+  "kind": "token",
+  "mint": "CcRcm4AeWGoxUispEJGNSDyRtnMbz9eRGosNC88Xpump",
+  "meta": {
+    "address": "CcRcm4AeWGoxUispEJGNSDyRtnMbz9eRGosNC88Xpump",
+    "name": "Innocent",
+    "symbol": "Innocent",
+    "imageUrl": "https://assets.geckoterminal.com/w9i909cl3ixo5kcnif90qidwuq17"
+  },
+  "pools": [
+    {
+      "address": "9xdXCMm4LX4uk4cYjaDXxgqvNoNX8sNvDta6P5NxaQEf",
+      "dex": "pumpswap",
+      "name": "Innocent / SOL",
+      "reserveUsd": 1237.8363,
+      "baseTokenAddress": "CcRcm4AeWGoxUispEJGNSDyRtnMbz9eRGosNC88Xpump",
+      "createdAt": "2026-11-25T15:57:13Z"
+    },
+    {
+      "address": "A8jXTSGUu7PFxi9z2mARqoYVG4jSN7Vt3dVpVWLc5bEs",
+      "dex": "pump-fun",
+      "name": "Innocent / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CcRcm4AeWGoxUispEJGNSDyRtnMbz9eRGosNC88Xpump",
+      "createdAt": "2026-11-25T15:55:59Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

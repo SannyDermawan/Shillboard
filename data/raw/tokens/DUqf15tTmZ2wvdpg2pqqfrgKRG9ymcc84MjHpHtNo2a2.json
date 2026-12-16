@@ -1,0 +1,38 @@
+{
+  "address": "DUqf15tTmZ2wvdpg2pqqfrgKRG9ymcc84MjHpHtNo2a2",
+  "kind": "token",
+  "mint": "DUqf15tTmZ2wvdpg2pqqfrgKRG9ymcc84MjHpHtNo2a2",
+  "meta": {
+    "address": "DUqf15tTmZ2wvdpg2pqqfrgKRG9ymcc84MjHpHtNo2a2",
+    "name": "Wrld",
+    "symbol": "WRLD",
+    "imageUrl": "https://assets.geckoterminal.com/80pbvlerm42q9lxxs9zipebz6w54"
+  },
+  "pools": [
+    {
+      "address": "24u3yVqiPGoVmJsEmDho45y9Q7ptMNZPPZwYwNsFVhCC",
+      "dex": "raydium",
+      "name": "WRLD / SOL",
+      "reserveUsd": 2195.7643,
+      "baseTokenAddress": "DUqf15tTmZ2wvdpg2pqqfrgKRG9ymcc84MjHpHtNo2a2",
+      "createdAt": "2026-11-29T10:12:19Z"
+    },
+    {
+      "address": "BXsk3G5BpXQ7qjmjBrJjhnuy5CeS6nJoFQexfhv6z6Jk",
+      "dex": "raydium-launchlab",
+      "name": "WRLD / SOL",
+      "reserveUsd": 125.88,
+      "baseTokenAddress": "DUqf15tTmZ2wvdpg2pqqfrgKRG9ymcc84MjHpHtNo2a2",
+      "createdAt": "2026-11-29T09:52:20Z"
+    },
+    {
+      "address": "2LjFU8zDNK9NNYXZU2av5Qk55BjhM8LaBxEMZtwzqMWJ",
+      "dex": "meteora-damm-v2",
+      "name": "WRLD / SOL",
+      "reserveUsd": 3.53266538192697e-7,
+      "baseTokenAddress": "DUqf15tTmZ2wvdpg2pqqfrgKRG9ymcc84MjHpHtNo2a2",
+      "createdAt": "2026-11-29T09:55:13Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

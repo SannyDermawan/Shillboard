@@ -1,0 +1,38 @@
+{
+  "address": "6WWroC3xDeLWxmNiZ99uuPsBeJofG8CHqPS33746k8Dm",
+  "kind": "token",
+  "mint": "6WWroC3xDeLWxmNiZ99uuPsBeJofG8CHqPS33746k8Dm",
+  "meta": {
+    "address": "6WWroC3xDeLWxmNiZ99uuPsBeJofG8CHqPS33746k8Dm",
+    "name": "Everything",
+    "symbol": "Everything",
+    "imageUrl": "https://assets.geckoterminal.com/ftq4dx7ehn4w5e6kctue3sr9jj3b"
+  },
+  "pools": [
+    {
+      "address": "5P7mTUxo8AWXHsXxEvq4uvVSjEcyqLyo2DLFpo3nfQHp",
+      "dex": "meteora-damm-v2",
+      "name": "Everything / SOL",
+      "reserveUsd": 0.4262,
+      "baseTokenAddress": "6WWroC3xDeLWxmNiZ99uuPsBeJofG8CHqPS33746k8Dm",
+      "createdAt": "2026-11-29T15:03:07Z"
+    },
+    {
+      "address": "Guw1fxkRqgQUL7kXcafCGAw2uNjcTNQuQfeNWrktmG6k",
+      "dex": "pumpswap",
+      "name": "Everything / SOL",
+      "reserveUsd": 0.000887843816205322,
+      "baseTokenAddress": "6WWroC3xDeLWxmNiZ99uuPsBeJofG8CHqPS33746k8Dm",
+      "createdAt": "2026-11-29T15:03:13Z"
+    },
+    {
+      "address": "3ugNbC14Zmv1saz6Y2XfRpAPpQztvLZyoF75YBjWSdR4",
+      "dex": "meteora-dbc",
+      "name": "Everything / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6WWroC3xDeLWxmNiZ99uuPsBeJofG8CHqPS33746k8Dm",
+      "createdAt": "2026-11-29T15:03:07Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

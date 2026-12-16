@@ -1,0 +1,30 @@
+{
+  "address": "B3DuyhvkfdMwtKKCj1rUDymUWXMnxkyKkU1P6UUupump",
+  "kind": "token",
+  "mint": "B3DuyhvkfdMwtKKCj1rUDymUWXMnxkyKkU1P6UUupump",
+  "meta": {
+    "address": "B3DuyhvkfdMwtKKCj1rUDymUWXMnxkyKkU1P6UUupump",
+    "name": "Venice Dino",
+    "symbol": "vDino",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "BBK2kq6ncusEVBvhBjX3P1StgtF8nspKbWgn8KThp9re",
+      "dex": "pumpswap",
+      "name": "vDino / SOL",
+      "reserveUsd": 1429.1055,
+      "baseTokenAddress": "B3DuyhvkfdMwtKKCj1rUDymUWXMnxkyKkU1P6UUupump",
+      "createdAt": "2026-11-26T19:16:25Z"
+    },
+    {
+      "address": "5bZWzeX343aRKhM6TmjUm2jWs14YhAMkVH2kfYZBbt67",
+      "dex": "pump-fun",
+      "name": "vDino / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B3DuyhvkfdMwtKKCj1rUDymUWXMnxkyKkU1P6UUupump",
+      "createdAt": "2026-11-26T19:14:34Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

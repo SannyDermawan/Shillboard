@@ -1,0 +1,30 @@
+{
+  "address": "9MxbKDD2EdbpARjqD62KUTiHUyeU3468eTJXVrW1pump",
+  "kind": "token",
+  "mint": "9MxbKDD2EdbpARjqD62KUTiHUyeU3468eTJXVrW1pump",
+  "meta": {
+    "address": "9MxbKDD2EdbpARjqD62KUTiHUyeU3468eTJXVrW1pump",
+    "name": "Berentstein The Bear",
+    "symbol": "Berentstei",
+    "imageUrl": "https://assets.geckoterminal.com/dcxfgxzpfqlssz80w32ma2ncbq70"
+  },
+  "pools": [
+    {
+      "address": "3aadnAFEKHoNNskmU47boL5aQhEV74TdgmoEABRS9j3s",
+      "dex": "pumpswap",
+      "name": "Berentstei / SOL",
+      "reserveUsd": 1830.1345,
+      "baseTokenAddress": "9MxbKDD2EdbpARjqD62KUTiHUyeU3468eTJXVrW1pump",
+      "createdAt": "2026-12-16T21:29:26Z"
+    },
+    {
+      "address": "AVPGCTpj8Zy4d3jnworpEEnt9Y6Qgme84iYKoNpsmF9C",
+      "dex": "pump-fun",
+      "name": "Berentstei / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9MxbKDD2EdbpARjqD62KUTiHUyeU3468eTJXVrW1pump",
+      "createdAt": "2026-12-16T21:18:53Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

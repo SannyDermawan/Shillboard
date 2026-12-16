@@ -1,0 +1,30 @@
+{
+  "address": "6AAWxgux3XP8s1uK6cFkQs2ML9BdkZd4XshATwo6pump",
+  "kind": "token",
+  "mint": "6AAWxgux3XP8s1uK6cFkQs2ML9BdkZd4XshATwo6pump",
+  "meta": {
+    "address": "6AAWxgux3XP8s1uK6cFkQs2ML9BdkZd4XshATwo6pump",
+    "name": "Earth",
+    "symbol": "Earth",
+    "imageUrl": "https://assets.geckoterminal.com/3ul8qz3zny1zq5puebqz0c4m4fut"
+  },
+  "pools": [
+    {
+      "address": "8Ud55Gdv1fNKPgSF9eHGBPsJjNrNM7iXgFWe8oFcRxuE",
+      "dex": "pumpswap",
+      "name": "Earth / SOL",
+      "reserveUsd": 1039.5706,
+      "baseTokenAddress": "6AAWxgux3XP8s1uK6cFkQs2ML9BdkZd4XshATwo6pump",
+      "createdAt": "2026-12-16T14:48:10Z"
+    },
+    {
+      "address": "9b8HfV5ZKDzcrioMDwvtKD7jpsxY1vD3g1o2SnvQ2NCZ",
+      "dex": "pump-fun",
+      "name": "Earth / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6AAWxgux3XP8s1uK6cFkQs2ML9BdkZd4XshATwo6pump",
+      "createdAt": "2026-12-16T14:44:22Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,38 @@
+{
+  "address": "CC5UiToi1jJrTRiBokNTC5DRfG5itpCnuf1Ngwf2Dma1",
+  "kind": "token",
+  "mint": "CC5UiToi1jJrTRiBokNTC5DRfG5itpCnuf1Ngwf2Dma1",
+  "meta": {
+    "address": "CC5UiToi1jJrTRiBokNTC5DRfG5itpCnuf1Ngwf2Dma1",
+    "name": "MOODENG",
+    "symbol": "MOODENG",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "J6uSJW1EAXJZQQxxbeKhDm5QKuvM8qjfcao33GhYoeiW",
+      "dex": "meteora-damm-v2",
+      "name": "MOODENG / SOL",
+      "reserveUsd": 1.4411,
+      "baseTokenAddress": "CC5UiToi1jJrTRiBokNTC5DRfG5itpCnuf1Ngwf2Dma1",
+      "createdAt": "2026-11-29T12:46:07Z"
+    },
+    {
+      "address": "5eGRtMaKSXTbcvbpjGZ5dQkVcUSeiFZrVXJkCyUbNMUK",
+      "dex": "pumpswap",
+      "name": "MOODENG / SOL",
+      "reserveUsd": 0.04605,
+      "baseTokenAddress": "CC5UiToi1jJrTRiBokNTC5DRfG5itpCnuf1Ngwf2Dma1",
+      "createdAt": "2026-11-29T12:46:15Z"
+    },
+    {
+      "address": "5UP1jWT9osBVwQWuiALwnyUYG5Atv84YB1ZHm4F9j3rf",
+      "dex": "meteora-dbc",
+      "name": "MOODENG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CC5UiToi1jJrTRiBokNTC5DRfG5itpCnuf1Ngwf2Dma1",
+      "createdAt": "2026-11-29T12:46:07Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

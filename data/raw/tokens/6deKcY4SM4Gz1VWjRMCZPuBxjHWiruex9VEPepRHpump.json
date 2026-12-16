@@ -1,0 +1,30 @@
+{
+  "address": "6deKcY4SM4Gz1VWjRMCZPuBxjHWiruex9VEPepRHpump",
+  "kind": "token",
+  "mint": "6deKcY4SM4Gz1VWjRMCZPuBxjHWiruex9VEPepRHpump",
+  "meta": {
+    "address": "6deKcY4SM4Gz1VWjRMCZPuBxjHWiruex9VEPepRHpump",
+    "name": "Grand Theft Auto VII",
+    "symbol": "GTAVII",
+    "imageUrl": "https://assets.geckoterminal.com/ehxzeg83n3bgj2r8w39uubf4zn91"
+  },
+  "pools": [
+    {
+      "address": "Dqn4rBjC5j1gFjwaqySfQKXayJeCrgT8tSQqf5HzFPyS",
+      "dex": "pumpswap",
+      "name": "GTAVII / SOL",
+      "reserveUsd": 1467.139,
+      "baseTokenAddress": "6deKcY4SM4Gz1VWjRMCZPuBxjHWiruex9VEPepRHpump",
+      "createdAt": "2026-11-26T13:51:28Z"
+    },
+    {
+      "address": "GhzTdxVcETVt3fKNcnoFfvBEW9LTuzte8B7EYMeJrSL2",
+      "dex": "pump-fun",
+      "name": "GTAVII / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6deKcY4SM4Gz1VWjRMCZPuBxjHWiruex9VEPepRHpump",
+      "createdAt": "2026-11-26T13:38:02Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

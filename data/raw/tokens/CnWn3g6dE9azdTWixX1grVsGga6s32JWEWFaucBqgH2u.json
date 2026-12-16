@@ -1,0 +1,38 @@
+{
+  "address": "CnWn3g6dE9azdTWixX1grVsGga6s32JWEWFaucBqgH2u",
+  "kind": "token",
+  "mint": "CnWn3g6dE9azdTWixX1grVsGga6s32JWEWFaucBqgH2u",
+  "meta": {
+    "address": "CnWn3g6dE9azdTWixX1grVsGga6s32JWEWFaucBqgH2u",
+    "name": "jelly",
+    "symbol": "jelly",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FxsxdZqWFhXsaxDHzcxQ6kKqMR1upFJWdkebQQdzoBiW",
+      "dex": "meteora-damm-v2",
+      "name": "jelly / SOL",
+      "reserveUsd": 1.3114,
+      "baseTokenAddress": "CnWn3g6dE9azdTWixX1grVsGga6s32JWEWFaucBqgH2u",
+      "createdAt": "2026-11-29T09:23:04Z"
+    },
+    {
+      "address": "F3qyBHQkFSRPsG7bUGLCQs6GsH6bNXw7v46CvqhYz27z",
+      "dex": "pumpswap",
+      "name": "jelly / SOL",
+      "reserveUsd": 0.0074,
+      "baseTokenAddress": "CnWn3g6dE9azdTWixX1grVsGga6s32JWEWFaucBqgH2u",
+      "createdAt": "2026-11-29T09:23:11Z"
+    },
+    {
+      "address": "8xZFs3Bf17cbUQVW2BQ8JJmdqVBZq1cPd5Z15wJVuxXv",
+      "dex": "meteora-dbc",
+      "name": "jelly / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CnWn3g6dE9azdTWixX1grVsGga6s32JWEWFaucBqgH2u",
+      "createdAt": "2026-11-29T09:23:04Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

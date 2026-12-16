@@ -1,0 +1,38 @@
+{
+  "address": "FYk4c9w7eJK6q1zvkiH8iL4Kc1SmQpP8r4Un2xnDP3xF",
+  "kind": "token",
+  "mint": "FYk4c9w7eJK6q1zvkiH8iL4Kc1SmQpP8r4Un2xnDP3xF",
+  "meta": {
+    "address": "FYk4c9w7eJK6q1zvkiH8iL4Kc1SmQpP8r4Un2xnDP3xF",
+    "name": "Watchcoin",
+    "symbol": "WATCH",
+    "imageUrl": "https://assets.geckoterminal.com/995hmf50p8lsct33tyfx1hvklh5y"
+  },
+  "pools": [
+    {
+      "address": "HJ3z59Y1EJwG2CWJMKCmzFvmFnhHLYaMg1YX62MagAPd",
+      "dex": "pumpswap",
+      "name": "WATCH / SOL",
+      "reserveUsd": 29772.3893,
+      "baseTokenAddress": "FYk4c9w7eJK6q1zvkiH8iL4Kc1SmQpP8r4Un2xnDP3xF",
+      "createdAt": "2026-12-16T14:28:31Z"
+    },
+    {
+      "address": "CX4xmd9UjpDJnbtpsfJCnDfVth57xf451MXp51BEazVU",
+      "dex": "meteora-damm-v2",
+      "name": "WATCH / SOL",
+      "reserveUsd": 1.2506,
+      "baseTokenAddress": "FYk4c9w7eJK6q1zvkiH8iL4Kc1SmQpP8r4Un2xnDP3xF",
+      "createdAt": "2026-12-16T14:28:22Z"
+    },
+    {
+      "address": "CCYWMr7tRe2KnmVR2jVoRwvghj3KUi29RMnHMb2VFymE",
+      "dex": "meteora-dbc",
+      "name": "WATCH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FYk4c9w7eJK6q1zvkiH8iL4Kc1SmQpP8r4Un2xnDP3xF",
+      "createdAt": "2026-12-16T14:28:22Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

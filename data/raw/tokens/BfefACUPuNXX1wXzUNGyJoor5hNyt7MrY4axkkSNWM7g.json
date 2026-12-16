@@ -1,0 +1,38 @@
+{
+  "address": "BfefACUPuNXX1wXzUNGyJoor5hNyt7MrY4axkkSNWM7g",
+  "kind": "token",
+  "mint": "BfefACUPuNXX1wXzUNGyJoor5hNyt7MrY4axkkSNWM7g",
+  "meta": {
+    "address": "BfefACUPuNXX1wXzUNGyJoor5hNyt7MrY4axkkSNWM7g",
+    "name": "Bedlington Terrier Coin",
+    "symbol": "BTC",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "63j21jj1wEAkzAE93vXxK4otpXuFTPFR43zHhHf3HA9W",
+      "dex": "meteora-damm-v2",
+      "name": "BTC / SOL",
+      "reserveUsd": 0.0513,
+      "baseTokenAddress": "BfefACUPuNXX1wXzUNGyJoor5hNyt7MrY4axkkSNWM7g",
+      "createdAt": "2026-11-29T08:30:01Z"
+    },
+    {
+      "address": "82hj9BNAJvHdS2sZGFgztk68nPVFH3YGcKehTK3FdRRe",
+      "dex": "pumpswap",
+      "name": "BTC / SOL",
+      "reserveUsd": 0.0013345488987446,
+      "baseTokenAddress": "BfefACUPuNXX1wXzUNGyJoor5hNyt7MrY4axkkSNWM7g",
+      "createdAt": "2026-11-29T08:30:10Z"
+    },
+    {
+      "address": "4qG91yk7b2cVwjqyu6j5E8qbFkHjAo7KsKgrSXgMc6mq",
+      "dex": "meteora-dbc",
+      "name": "BTC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BfefACUPuNXX1wXzUNGyJoor5hNyt7MrY4axkkSNWM7g",
+      "createdAt": "2026-11-29T08:30:10Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

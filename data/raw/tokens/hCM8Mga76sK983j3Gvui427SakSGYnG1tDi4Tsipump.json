@@ -1,0 +1,30 @@
+{
+  "address": "hCM8Mga76sK983j3Gvui427SakSGYnG1tDi4Tsipump",
+  "kind": "token",
+  "mint": "hCM8Mga76sK983j3Gvui427SakSGYnG1tDi4Tsipump",
+  "meta": {
+    "address": "hCM8Mga76sK983j3Gvui427SakSGYnG1tDi4Tsipump",
+    "name": "Universal Basic Income",
+    "symbol": "UBI",
+    "imageUrl": "https://assets.geckoterminal.com/kk8t4bljvakxhd7p7fygxcvmu6kk"
+  },
+  "pools": [
+    {
+      "address": "GhNdWVcdijZemBv5YXNCYfFfYQko9G6chsPc3EHMdvDS",
+      "dex": "meteora-damm-v2",
+      "name": "UBI / SOL",
+      "reserveUsd": 0.782,
+      "baseTokenAddress": "hCM8Mga76sK983j3Gvui427SakSGYnG1tDi4Tsipump",
+      "createdAt": "2026-11-25T20:51:48Z"
+    },
+    {
+      "address": "APLdh8jQTHCjDqX1zP1FSp2u61AwdkvQxpxXm7wC992K",
+      "dex": "pump-fun",
+      "name": "UBI / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "hCM8Mga76sK983j3Gvui427SakSGYnG1tDi4Tsipump",
+      "createdAt": "2026-11-25T20:40:09Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,30 @@
+{
+  "address": "98jBqGE4yXXXQF6sxv3tNKFAFUTnPs9pBbv3iDaZstdy",
+  "kind": "token",
+  "mint": "98jBqGE4yXXXQF6sxv3tNKFAFUTnPs9pBbv3iDaZstdy",
+  "meta": {
+    "address": "98jBqGE4yXXXQF6sxv3tNKFAFUTnPs9pBbv3iDaZstdy",
+    "name": "Steady",
+    "symbol": "STEADY",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "bjvfQW3PhQizLib6RZzPUTj12PtJZt64AMbc6QUM7Hr",
+      "dex": "raydium",
+      "name": "STEADY / SOL",
+      "reserveUsd": 3530.5404,
+      "baseTokenAddress": "98jBqGE4yXXXQF6sxv3tNKFAFUTnPs9pBbv3iDaZstdy",
+      "createdAt": "2026-11-27T23:46:03Z"
+    },
+    {
+      "address": "DgHBSUdgYTLZGECUr4Wf1vxctMJ1VQ3pdDDX3rd87w86",
+      "dex": "raydium-launchlab",
+      "name": "STEADY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "98jBqGE4yXXXQF6sxv3tNKFAFUTnPs9pBbv3iDaZstdy",
+      "createdAt": "2026-11-27T23:45:42Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

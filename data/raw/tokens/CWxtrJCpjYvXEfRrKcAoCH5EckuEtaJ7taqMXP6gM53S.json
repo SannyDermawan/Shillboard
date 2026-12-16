@@ -1,0 +1,30 @@
+{
+  "address": "CWxtrJCpjYvXEfRrKcAoCH5EckuEtaJ7taqMXP6gM53S",
+  "kind": "token",
+  "mint": "CWxtrJCpjYvXEfRrKcAoCH5EckuEtaJ7taqMXP6gM53S",
+  "meta": {
+    "address": "CWxtrJCpjYvXEfRrKcAoCH5EckuEtaJ7taqMXP6gM53S",
+    "name": "Memeland",
+    "symbol": "Memeland",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "ErCcdoy38t6pqzUpjeaqXomFCHrPcMQdqihz7owkMNs5",
+      "dex": "raydium",
+      "name": "Memeland / SOL",
+      "reserveUsd": 15120.3598,
+      "baseTokenAddress": "CWxtrJCpjYvXEfRrKcAoCH5EckuEtaJ7taqMXP6gM53S",
+      "createdAt": "2026-12-16T21:28:55Z"
+    },
+    {
+      "address": "GoeuQYAtmnrCCLx7SwY1LDJcZwcB3nz6Fh9dzCSAFxN4",
+      "dex": "raydium-launchlab",
+      "name": "Memeland / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CWxtrJCpjYvXEfRrKcAoCH5EckuEtaJ7taqMXP6gM53S",
+      "createdAt": "2026-12-16T21:28:51Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

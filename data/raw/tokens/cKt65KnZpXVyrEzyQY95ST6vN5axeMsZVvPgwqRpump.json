@@ -1,0 +1,30 @@
+{
+  "address": "cKt65KnZpXVyrEzyQY95ST6vN5axeMsZVvPgwqRpump",
+  "kind": "token",
+  "mint": "cKt65KnZpXVyrEzyQY95ST6vN5axeMsZVvPgwqRpump",
+  "meta": {
+    "address": "cKt65KnZpXVyrEzyQY95ST6vN5axeMsZVvPgwqRpump",
+    "name": "Bearproof",
+    "symbol": "Bull",
+    "imageUrl": "https://assets.geckoterminal.com/fcqxh74jk3ve9yfx3k8wsvffdtfk"
+  },
+  "pools": [
+    {
+      "address": "64We2zq62cAvUixPzGAsFqdS2EYwuT5EbGudQ4z96vhc",
+      "dex": "pumpswap",
+      "name": "Bull / SOL",
+      "reserveUsd": 1136.914,
+      "baseTokenAddress": "cKt65KnZpXVyrEzyQY95ST6vN5axeMsZVvPgwqRpump",
+      "createdAt": "2026-11-27T21:26:44Z"
+    },
+    {
+      "address": "4WMcaMWv7382vRo3VZYuVeR3ccbyMAA6zPxeH1veFiJG",
+      "dex": "pump-fun",
+      "name": "Bull / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "cKt65KnZpXVyrEzyQY95ST6vN5axeMsZVvPgwqRpump",
+      "createdAt": "2026-11-27T21:25:23Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

@@ -1,0 +1,30 @@
+{
+  "address": "G12Wsg7AJD28fVL3XB6JUh2T3jHVXpyeoanA3ADtpump",
+  "kind": "token",
+  "mint": "G12Wsg7AJD28fVL3XB6JUh2T3jHVXpyeoanA3ADtpump",
+  "meta": {
+    "address": "G12Wsg7AJD28fVL3XB6JUh2T3jHVXpyeoanA3ADtpump",
+    "name": "Adog",
+    "symbol": "Adog",
+    "imageUrl": "https://assets.geckoterminal.com/un732n2y4lljrgq4cs9xobvd72td"
+  },
+  "pools": [
+    {
+      "address": "F4kJ2ubfbiDy7brgDYnsgGxURpi5ZheAJF2eR4xe6Gk4",
+      "dex": "pumpswap",
+      "name": "Adog / SOL",
+      "reserveUsd": 1500.4384,
+      "baseTokenAddress": "G12Wsg7AJD28fVL3XB6JUh2T3jHVXpyeoanA3ADtpump",
+      "createdAt": "2026-11-26T21:56:57Z"
+    },
+    {
+      "address": "5jKL5YSd5susUYoRSaGwqvgejHLCmwSBu94rb96hZ6XP",
+      "dex": "pump-fun",
+      "name": "Adog / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G12Wsg7AJD28fVL3XB6JUh2T3jHVXpyeoanA3ADtpump",
+      "createdAt": "2026-11-26T21:53:32Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

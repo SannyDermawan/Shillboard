@@ -1,0 +1,30 @@
+{
+  "address": "89zj4ABVUvjcCymksrqgGXGBk6VtTH6KVSHmQBGSpump",
+  "kind": "token",
+  "mint": "89zj4ABVUvjcCymksrqgGXGBk6VtTH6KVSHmQBGSpump",
+  "meta": {
+    "address": "89zj4ABVUvjcCymksrqgGXGBk6VtTH6KVSHmQBGSpump",
+    "name": "Solature",
+    "symbol": "SOLATURE",
+    "imageUrl": "https://assets.geckoterminal.com/r3aa0c8lw3ssq7j5eq3lnbi8i978"
+  },
+  "pools": [
+    {
+      "address": "3SGqjwQdbjMVdygEm6Uf6YurgQ8NaidRf3vy8exj2zWZ",
+      "dex": "pumpswap",
+      "name": "SOLATURE / SOL",
+      "reserveUsd": 1300.432,
+      "baseTokenAddress": "89zj4ABVUvjcCymksrqgGXGBk6VtTH6KVSHmQBGSpump",
+      "createdAt": "2026-11-25T15:42:02Z"
+    },
+    {
+      "address": "54igkKrYce2FT2TNnp8CKjtHbkj4tbrRxKqhptNx3wyx",
+      "dex": "pump-fun",
+      "name": "SOLATURE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "89zj4ABVUvjcCymksrqgGXGBk6VtTH6KVSHmQBGSpump",
+      "createdAt": "2026-11-25T15:40:29Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

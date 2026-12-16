@@ -1,0 +1,30 @@
+{
+  "address": "Ch1T9kkwxFexdxvjkAWHdiZpqkQPMxJ3i2Ffkbcx4nN",
+  "kind": "token",
+  "mint": "Ch1T9kkwxFexdxvjkAWHdiZpqkQPMxJ3i2Ffkbcx4nN",
+  "meta": {
+    "address": "Ch1T9kkwxFexdxvjkAWHdiZpqkQPMxJ3i2Ffkbcx4nN",
+    "name": "Froggies Token",
+    "symbol": "FRGST",
+    "imageUrl": "https://assets.geckoterminal.com/ui8zliha0txq27gaolp5fbmzngzz"
+  },
+  "pools": [
+    {
+      "address": "AeN6cyThHgxqU1NBjoZvM2zu8UV89STypVQMjXrN6svx",
+      "dex": "pump-fun",
+      "name": "FRGST / SOL",
+      "reserveUsd": 1291.4682,
+      "baseTokenAddress": "Ch1T9kkwxFexdxvjkAWHdiZpqkQPMxJ3i2Ffkbcx4nN",
+      "createdAt": "2026-11-27T13:34:26Z"
+    },
+    {
+      "address": "6JrXksXqCBvr2c8go4fp6bwU4AgXjisZ7ansRwcRL7rF",
+      "dex": "meteora-damm-v2",
+      "name": "FRGST / SOL",
+      "reserveUsd": 4.29122972139273e-7,
+      "baseTokenAddress": "Ch1T9kkwxFexdxvjkAWHdiZpqkQPMxJ3i2Ffkbcx4nN",
+      "createdAt": "2026-11-27T13:39:03Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

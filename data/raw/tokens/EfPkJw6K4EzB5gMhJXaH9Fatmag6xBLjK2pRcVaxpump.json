@@ -1,0 +1,30 @@
+{
+  "address": "EfPkJw6K4EzB5gMhJXaH9Fatmag6xBLjK2pRcVaxpump",
+  "kind": "token",
+  "mint": "EfPkJw6K4EzB5gMhJXaH9Fatmag6xBLjK2pRcVaxpump",
+  "meta": {
+    "address": "EfPkJw6K4EzB5gMhJXaH9Fatmag6xBLjK2pRcVaxpump",
+    "name": "Privacy Helius LaunchPad",
+    "symbol": "onRing",
+    "imageUrl": "https://assets.geckoterminal.com/wvcts5rl8o19r5vuy6gpm53pgm37"
+  },
+  "pools": [
+    {
+      "address": "HD8Q8zvrK6b6e61EgPKko8TPXiDy4mxDU1sfNnJv4Wx1",
+      "dex": "pump-fun",
+      "name": "onRing / hSOL",
+      "reserveUsd": 2202.0643,
+      "baseTokenAddress": "EfPkJw6K4EzB5gMhJXaH9Fatmag6xBLjK2pRcVaxpump",
+      "createdAt": "2026-11-26T19:58:04Z"
+    },
+    {
+      "address": "4iiN6J95kKQrXPsFPkDpHxVQFapowjwbz9C5vngMyevW",
+      "dex": "meteora-damm-v2",
+      "name": "onRing / SOL",
+      "reserveUsd": 7.15438955457979e-8,
+      "baseTokenAddress": "EfPkJw6K4EzB5gMhJXaH9Fatmag6xBLjK2pRcVaxpump",
+      "createdAt": "2026-11-26T20:18:45Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

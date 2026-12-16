@@ -1,0 +1,30 @@
+{
+  "address": "5cL9dwoiVcXwUYg7oER6fCvbSuwr52bo7Fs4eEu4pump",
+  "kind": "token",
+  "mint": "5cL9dwoiVcXwUYg7oER6fCvbSuwr52bo7Fs4eEu4pump",
+  "meta": {
+    "address": "5cL9dwoiVcXwUYg7oER6fCvbSuwr52bo7Fs4eEu4pump",
+    "name": "There's our little investor",
+    "symbol": "Investor",
+    "imageUrl": "https://assets.geckoterminal.com/3tsp074uplru2krhitbn2mswwl01"
+  },
+  "pools": [
+    {
+      "address": "2q5ckZdRY99nwHBFPBCj1MEoLCokiXpEgfA3sS79vSuB",
+      "dex": "pumpswap",
+      "name": "Investor / SOL",
+      "reserveUsd": 1199.2278,
+      "baseTokenAddress": "5cL9dwoiVcXwUYg7oER6fCvbSuwr52bo7Fs4eEu4pump",
+      "createdAt": "2026-11-26T16:47:50Z"
+    },
+    {
+      "address": "Dy7pcx3n5ubCW4swa5mg5CqHXB4xLUnacuGebkr4xugh",
+      "dex": "pump-fun",
+      "name": "Investor / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5cL9dwoiVcXwUYg7oER6fCvbSuwr52bo7Fs4eEu4pump",
+      "createdAt": "2026-11-26T16:45:53Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

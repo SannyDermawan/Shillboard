@@ -1,0 +1,30 @@
+{
+  "address": "DRQzbt6hJMX9oitM848kcxvGrRf3xA8y7LSK2grqpump",
+  "kind": "token",
+  "mint": "DRQzbt6hJMX9oitM848kcxvGrRf3xA8y7LSK2grqpump",
+  "meta": {
+    "address": "DRQzbt6hJMX9oitM848kcxvGrRf3xA8y7LSK2grqpump",
+    "name": "Normal Computing",
+    "symbol": "NORMAL",
+    "imageUrl": "https://assets.geckoterminal.com/m49on83vluur6bnbcf1e4a4tpbx4"
+  },
+  "pools": [
+    {
+      "address": "6j9VrhFZcUgRCE28BZScKRucuvm9jguEepccNgn6sV8q",
+      "dex": "pumpswap",
+      "name": "NORMAL / SOL",
+      "reserveUsd": 1584.9634,
+      "baseTokenAddress": "DRQzbt6hJMX9oitM848kcxvGrRf3xA8y7LSK2grqpump",
+      "createdAt": "2026-12-16T15:34:57Z"
+    },
+    {
+      "address": "7nHShTEYUZpV9mikjBRD6jRhGFB1X9vjGfkaByDGky3d",
+      "dex": "pump-fun",
+      "name": "NORMAL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DRQzbt6hJMX9oitM848kcxvGrRf3xA8y7LSK2grqpump",
+      "createdAt": "2026-12-16T15:23:37Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

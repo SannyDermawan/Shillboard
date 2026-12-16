@@ -1,0 +1,30 @@
+{
+  "address": "66kC7bbnwqCWkPSwCBeumc7vHdyVShh84sBBqjPjpump",
+  "kind": "token",
+  "mint": "66kC7bbnwqCWkPSwCBeumc7vHdyVShh84sBBqjPjpump",
+  "meta": {
+    "address": "66kC7bbnwqCWkPSwCBeumc7vHdyVShh84sBBqjPjpump",
+    "name": "Lecun",
+    "symbol": "LECUN",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "8GQPEXuVRAMQtutg5ZuehWCFeWUjJUXTZ9wWGfbfn2R3",
+      "dex": "pumpswap",
+      "name": "LECUN / SOL",
+      "reserveUsd": 1437.0363,
+      "baseTokenAddress": "66kC7bbnwqCWkPSwCBeumc7vHdyVShh84sBBqjPjpump",
+      "createdAt": "2026-11-28T22:48:55Z"
+    },
+    {
+      "address": "8W1TMKiuVDBT9LqoUtQheR5V8vPFwjaETuJi2WFeD233",
+      "dex": "pump-fun",
+      "name": "LECUN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "66kC7bbnwqCWkPSwCBeumc7vHdyVShh84sBBqjPjpump",
+      "createdAt": "2026-11-28T22:48:22Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

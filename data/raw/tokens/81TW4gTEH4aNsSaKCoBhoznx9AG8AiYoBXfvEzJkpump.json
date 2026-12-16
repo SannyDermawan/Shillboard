@@ -1,0 +1,70 @@
+{
+  "address": "81TW4gTEH4aNsSaKCoBhoznx9AG8AiYoBXfvEzJkpump",
+  "kind": "token",
+  "mint": "81TW4gTEH4aNsSaKCoBhoznx9AG8AiYoBXfvEzJkpump",
+  "meta": {
+    "address": "81TW4gTEH4aNsSaKCoBhoznx9AG8AiYoBXfvEzJkpump",
+    "name": "Togi Coin",
+    "symbol": "TOGI",
+    "imageUrl": "https://assets.geckoterminal.com/21qyd9d9dwgi8hr9287sgqk9o85c"
+  },
+  "pools": [
+    {
+      "address": "FsX8NrbB5BhgZTMd4Pfvwb4PALCMa7n74vGGFvcHgGBC",
+      "dex": "pumpswap",
+      "name": "TOGI / SOL",
+      "reserveUsd": 2527.2385,
+      "baseTokenAddress": "81TW4gTEH4aNsSaKCoBhoznx9AG8AiYoBXfvEzJkpump",
+      "createdAt": "2026-11-26T23:33:55Z"
+    },
+    {
+      "address": "4zHh7u3NwigRFTVmQkCoBWugb3k9LaTNLP3iMCdenV7X",
+      "dex": "pump-fun",
+      "name": "DADSVETTE / TOGI",
+      "reserveUsd": 397.0198,
+      "baseTokenAddress": "HmU1JeCcsJQv5ufWqBjiYo8N2YnahGoMVspJCPKCpump",
+      "createdAt": "2026-11-26T23:57:03Z"
+    },
+    {
+      "address": "9EF5Zrgdt7MPB31WGCV4irD4EyMRBhnEdege1vPyonvG",
+      "dex": "pump-fun",
+      "name": "TSCS / TOGI",
+      "reserveUsd": 383.4908,
+      "baseTokenAddress": "8vAoRAZjB5PgQfiLCYAEvUhQk1DLsLR2Dir34oL5pump",
+      "createdAt": "2026-11-26T23:49:46Z"
+    },
+    {
+      "address": "3qMDRd4ssKo8oSg2GAht45fN7fdMLzr7RokbEW99iKY4",
+      "dex": "pump-fun",
+      "name": "TOGI / TOGI",
+      "reserveUsd": 302.7507,
+      "baseTokenAddress": "EfXRfodS7yuaSvhyTdHwDJUiT5Bsama6kXihw5iapump",
+      "createdAt": "2026-11-26T23:52:22Z"
+    },
+    {
+      "address": "CLjyfDdfVi9KFD4UEixM2UoMzvgXwjmyxT3LwxsSKYRp",
+      "dex": "meteora",
+      "name": "TOGI / SOL",
+      "reserveUsd": 26.2526,
+      "baseTokenAddress": "81TW4gTEH4aNsSaKCoBhoznx9AG8AiYoBXfvEzJkpump",
+      "createdAt": "2026-11-26T23:39:38Z"
+    },
+    {
+      "address": "6EPmXQeGRBrezs7iDLiCNvzNW2Tf1xPQ38HwGrDzph4y",
+      "dex": "meteora-dlmm-pro",
+      "name": "TOGI / SOL",
+      "reserveUsd": 3.7037,
+      "baseTokenAddress": "81TW4gTEH4aNsSaKCoBhoznx9AG8AiYoBXfvEzJkpump",
+      "createdAt": "2026-11-26T23:36:18Z"
+    },
+    {
+      "address": "ALfbA4mUXePZDSwAaF2u4UZpqNmyzNQasyauEqRUmxNv",
+      "dex": "pump-fun",
+      "name": "TOGI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "81TW4gTEH4aNsSaKCoBhoznx9AG8AiYoBXfvEzJkpump",
+      "createdAt": "2026-11-26T23:27:10Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

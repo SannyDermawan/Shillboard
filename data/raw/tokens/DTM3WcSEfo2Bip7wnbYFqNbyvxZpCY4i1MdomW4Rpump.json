@@ -1,0 +1,38 @@
+{
+  "address": "DTM3WcSEfo2Bip7wnbYFqNbyvxZpCY4i1MdomW4Rpump",
+  "kind": "token",
+  "mint": "DTM3WcSEfo2Bip7wnbYFqNbyvxZpCY4i1MdomW4Rpump",
+  "meta": {
+    "address": "DTM3WcSEfo2Bip7wnbYFqNbyvxZpCY4i1MdomW4Rpump",
+    "name": "West Nile",
+    "symbol": "WN",
+    "imageUrl": "https://assets.geckoterminal.com/o1pxcoqcxtmax76wn2p7aliqo2uh"
+  },
+  "pools": [
+    {
+      "address": "B7BkVHeivvUD7swV9proA5MJjZTuouxJ4ApiwQAXf58U",
+      "dex": "pumpswap",
+      "name": "WN / SOL",
+      "reserveUsd": 1312.3913,
+      "baseTokenAddress": "DTM3WcSEfo2Bip7wnbYFqNbyvxZpCY4i1MdomW4Rpump",
+      "createdAt": "2026-11-27T18:02:37Z"
+    },
+    {
+      "address": "GFU1Aqs4ephx8XEpEwpDbNzX4YEL9zTC6yetgVSk4qqd",
+      "dex": "pump-fun",
+      "name": "WN / WN",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4U5Tr3oq8N3DX1awf91QwieQbPgBJXkgJ8JJpqJwpump",
+      "createdAt": "2026-11-27T18:03:04Z"
+    },
+    {
+      "address": "4bPugr5eTrPe7fxrZUSe9XPsGyMDcabphKyNCmUavbsg",
+      "dex": "pump-fun",
+      "name": "WN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DTM3WcSEfo2Bip7wnbYFqNbyvxZpCY4i1MdomW4Rpump",
+      "createdAt": "2026-11-27T18:01:24Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

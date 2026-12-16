@@ -1,0 +1,30 @@
+{
+  "address": "99pk7cSQKy42s7fnsNq6E3pCZPLTJCjPM6WeQo98pump",
+  "kind": "token",
+  "mint": "99pk7cSQKy42s7fnsNq6E3pCZPLTJCjPM6WeQo98pump",
+  "meta": {
+    "address": "99pk7cSQKy42s7fnsNq6E3pCZPLTJCjPM6WeQo98pump",
+    "name": "Rolana",
+    "symbol": "Rolana",
+    "imageUrl": "https://assets.geckoterminal.com/8npj1c2gvpwq8vcc4fy3jvidfkgm"
+  },
+  "pools": [
+    {
+      "address": "FwhtsrRMhGcPnU4iEktjhKjFcexXF15m6ssfnaSmddck",
+      "dex": "meteora",
+      "name": "Rolana / SOL",
+      "reserveUsd": 262.7405,
+      "baseTokenAddress": "99pk7cSQKy42s7fnsNq6E3pCZPLTJCjPM6WeQo98pump",
+      "createdAt": "2026-11-27T04:09:20Z"
+    },
+    {
+      "address": "DZZs3BgfAvD9LXfbEUxWNeobMNSxW3H9L9hgeiiHaxnW",
+      "dex": "pump-fun",
+      "name": "Rolana / RBLX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "99pk7cSQKy42s7fnsNq6E3pCZPLTJCjPM6WeQo98pump",
+      "createdAt": "2026-11-27T03:39:44Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

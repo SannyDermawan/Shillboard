@@ -1,0 +1,30 @@
+{
+  "address": "2dVHJL9KcrwaBEeNTs4bYVNgLjLvE29GLtWCfL92pump",
+  "kind": "token",
+  "mint": "2dVHJL9KcrwaBEeNTs4bYVNgLjLvE29GLtWCfL92pump",
+  "meta": {
+    "address": "2dVHJL9KcrwaBEeNTs4bYVNgLjLvE29GLtWCfL92pump",
+    "name": "put the fries in the bag",
+    "symbol": "fries",
+    "imageUrl": "https://assets.geckoterminal.com/k1vtmgddb0izyzg7kedevw5ku1gt"
+  },
+  "pools": [
+    {
+      "address": "9SZ8mUZimfcMqLnNhp8F6NmRiFcYBnFPEZD1TpRTqjqh",
+      "dex": "pump-fun",
+      "name": "fries / MCDx",
+      "reserveUsd": 2618.7861,
+      "baseTokenAddress": "2dVHJL9KcrwaBEeNTs4bYVNgLjLvE29GLtWCfL92pump",
+      "createdAt": "2026-11-25T16:03:47Z"
+    },
+    {
+      "address": "EKjDdxijNTbwNtZ4WRtgDT68PfFAMGx5PkQ3Ad1tmvvG",
+      "dex": "meteora-damm-v2",
+      "name": "fries / SOL",
+      "reserveUsd": 1.35576753219827e-7,
+      "baseTokenAddress": "2dVHJL9KcrwaBEeNTs4bYVNgLjLvE29GLtWCfL92pump",
+      "createdAt": "2026-11-25T16:13:20Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

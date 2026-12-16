@@ -1,0 +1,30 @@
+{
+  "address": "8MSanNQ42P9r3KPTtGhtTGYh4mokALj6Tp9ZDXfopump",
+  "kind": "token",
+  "mint": "8MSanNQ42P9r3KPTtGhtTGYh4mokALj6Tp9ZDXfopump",
+  "meta": {
+    "address": "8MSanNQ42P9r3KPTtGhtTGYh4mokALj6Tp9ZDXfopump",
+    "name": "bascat",
+    "symbol": "BASCAT",
+    "imageUrl": "https://assets.geckoterminal.com/fs7rgfqbrox1v621awqoca2346ux"
+  },
+  "pools": [
+    {
+      "address": "GVw5C8SbXqA9QvMPpMbt3v1NdMEi5ATeNwNZDeTDPPA8",
+      "dex": "pumpswap",
+      "name": "BASCAT / SOL",
+      "reserveUsd": 1119.1623,
+      "baseTokenAddress": "8MSanNQ42P9r3KPTtGhtTGYh4mokALj6Tp9ZDXfopump",
+      "createdAt": "2026-11-27T16:26:44Z"
+    },
+    {
+      "address": "8bW8VcBQEAwNUfjFXqar3N8xmLeqNiTgiyNCGDpWxN27",
+      "dex": "pump-fun",
+      "name": "BASCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8MSanNQ42P9r3KPTtGhtTGYh4mokALj6Tp9ZDXfopump",
+      "createdAt": "2026-11-27T16:20:33Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

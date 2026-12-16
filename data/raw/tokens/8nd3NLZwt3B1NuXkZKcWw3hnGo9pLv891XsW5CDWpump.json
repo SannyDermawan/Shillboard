@@ -1,0 +1,38 @@
+{
+  "address": "8nd3NLZwt3B1NuXkZKcWw3hnGo9pLv891XsW5CDWpump",
+  "kind": "token",
+  "mint": "8nd3NLZwt3B1NuXkZKcWw3hnGo9pLv891XsW5CDWpump",
+  "meta": {
+    "address": "8nd3NLZwt3B1NuXkZKcWw3hnGo9pLv891XsW5CDWpump",
+    "name": "Kettle Charity",
+    "symbol": "KETTLE",
+    "imageUrl": "https://assets.geckoterminal.com/j2vz46hen95bdapb283utr3caj9o"
+  },
+  "pools": [
+    {
+      "address": "8zwsGxgK7hg18n9iaJPTv78NRA8huxti1QL4k8YWM4Yv",
+      "dex": "pumpswap",
+      "name": "KETTLE / SOL",
+      "reserveUsd": 1371.5527,
+      "baseTokenAddress": "8nd3NLZwt3B1NuXkZKcWw3hnGo9pLv891XsW5CDWpump",
+      "createdAt": "2026-11-27T19:03:36Z"
+    },
+    {
+      "address": "ApfdvaspDqsCSXHCWj6nNZC2mQZmqb73cLuFU83MPT9p",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / KETTLE",
+      "reserveUsd": 1.47843267796712e-10,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-11-27T19:03:30Z"
+    },
+    {
+      "address": "GrUppwnsZfLKSRaTqSsVy85AmwpMCFiHezBCC2zM2PzD",
+      "dex": "pump-fun",
+      "name": "KETTLE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8nd3NLZwt3B1NuXkZKcWw3hnGo9pLv891XsW5CDWpump",
+      "createdAt": "2026-11-27T19:02:31Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

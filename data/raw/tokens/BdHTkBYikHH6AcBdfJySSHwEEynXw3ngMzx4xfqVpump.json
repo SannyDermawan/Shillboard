@@ -1,0 +1,70 @@
+{
+  "address": "BdHTkBYikHH6AcBdfJySSHwEEynXw3ngMzx4xfqVpump",
+  "kind": "token",
+  "mint": "BdHTkBYikHH6AcBdfJySSHwEEynXw3ngMzx4xfqVpump",
+  "meta": {
+    "address": "BdHTkBYikHH6AcBdfJySSHwEEynXw3ngMzx4xfqVpump",
+    "name": "RiskOnPod",
+    "symbol": "RiskOn",
+    "imageUrl": "https://assets.geckoterminal.com/yqhi7i9or6g65tuauk4ru62tblkj"
+  },
+  "pools": [
+    {
+      "address": "DWtdzBqHAeHpNP37RHCQDnD4yoBCmhQQ6iARyp52pRkL",
+      "dex": "pumpswap",
+      "name": "RiskOn / SOL",
+      "reserveUsd": 2679.4447,
+      "baseTokenAddress": "BdHTkBYikHH6AcBdfJySSHwEEynXw3ngMzx4xfqVpump",
+      "createdAt": "2026-12-16T16:38:37Z"
+    },
+    {
+      "address": "DWsSXgHBc2iv1sPAjfRGGj1VDhJPaqAvn7q5eDg9Fsho",
+      "dex": "pump-fun",
+      "name": "RiskIT / RiskOn",
+      "reserveUsd": 664.9178,
+      "baseTokenAddress": "DdCqHN74ZqAk2FofxRyaK2kEE21NdsfSrzWzWYaHpump",
+      "createdAt": "2026-12-16T16:50:29Z"
+    },
+    {
+      "address": "GidqBEFwMWfyU2udZdbELhWhpMR6cPSkG34rnVn6eWgt",
+      "dex": "pump-fun",
+      "name": "podcat / RiskOn",
+      "reserveUsd": 54.2791,
+      "baseTokenAddress": "6Pf2i91ayACjpEhYt3A2HGkHciMdo1SbDT1UHfRWpump",
+      "createdAt": "2026-12-16T16:57:18Z"
+    },
+    {
+      "address": "5hC4jwiXnoN9ffEzxf7fLFaK7imJnSW1v7sfWmjCQDmR",
+      "dex": "pump-fun",
+      "name": "PodInu / RiskOn",
+      "reserveUsd": 38.168,
+      "baseTokenAddress": "H4WbmiDPfuFvz86hJS9ttqBZ4Ya98RFsLVYEoimXpump",
+      "createdAt": "2026-12-16T16:58:30Z"
+    },
+    {
+      "address": "9VFGbxWzGYce3guQNc3UWoyBdgjp3ZCmtHKppqaXX4jT",
+      "dex": "meteora",
+      "name": "RiskOn / SOL",
+      "reserveUsd": 30.9716,
+      "baseTokenAddress": "BdHTkBYikHH6AcBdfJySSHwEEynXw3ngMzx4xfqVpump",
+      "createdAt": "2026-12-16T16:40:33Z"
+    },
+    {
+      "address": "7XwKrMsm55UuaXBHfqB4MaArdpFFCNGvboZw75cWkbHo",
+      "dex": "meteora-dlmm-pro",
+      "name": "RiskOn / SOL",
+      "reserveUsd": 0.5901,
+      "baseTokenAddress": "BdHTkBYikHH6AcBdfJySSHwEEynXw3ngMzx4xfqVpump",
+      "createdAt": "2026-12-16T16:53:14Z"
+    },
+    {
+      "address": "AHzGKqRQQbezTR6X4mArqdpv8ftWJeAzarm3MuuRjp6S",
+      "dex": "pump-fun",
+      "name": "RiskOn / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BdHTkBYikHH6AcBdfJySSHwEEynXw3ngMzx4xfqVpump",
+      "createdAt": "2026-12-16T16:15:19Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

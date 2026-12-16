@@ -1,0 +1,30 @@
+{
+  "address": "6JPbxjK1p3BjbtUuAtNvTNvyC6TgiTvK7iB5pfNMpump",
+  "kind": "token",
+  "mint": "6JPbxjK1p3BjbtUuAtNvTNvyC6TgiTvK7iB5pfNMpump",
+  "meta": {
+    "address": "6JPbxjK1p3BjbtUuAtNvTNvyC6TgiTvK7iB5pfNMpump",
+    "name": "Super Inu",
+    "symbol": "SI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FzndMhHmCyeNvSBAWh5bHsGZ8aatkDuDdir4jY5oL3WW",
+      "dex": "pumpswap",
+      "name": "SI / SOL",
+      "reserveUsd": 1180.9082,
+      "baseTokenAddress": "6JPbxjK1p3BjbtUuAtNvTNvyC6TgiTvK7iB5pfNMpump",
+      "createdAt": "2026-11-28T19:06:27Z"
+    },
+    {
+      "address": "5B8FRBLgC5Y2Utz25vMLFCyK1USba8LE6VAy1oXfzXJv",
+      "dex": "pump-fun",
+      "name": "SI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6JPbxjK1p3BjbtUuAtNvTNvyC6TgiTvK7iB5pfNMpump",
+      "createdAt": "2026-11-28T19:05:14Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

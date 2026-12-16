@@ -1,0 +1,30 @@
+{
+  "address": "AiGZ7hyL27wsqnYW5h9Q2jx9zDuHBS8o7Zuq85Rqpump",
+  "kind": "token",
+  "mint": "AiGZ7hyL27wsqnYW5h9Q2jx9zDuHBS8o7Zuq85Rqpump",
+  "meta": {
+    "address": "AiGZ7hyL27wsqnYW5h9Q2jx9zDuHBS8o7Zuq85Rqpump",
+    "name": "The Pawstor",
+    "symbol": "HARRY",
+    "imageUrl": "https://assets.geckoterminal.com/bilzn0w7jdgur7um7oi3ry80t5td"
+  },
+  "pools": [
+    {
+      "address": "82ykxx58RQMZndKKTy1wFHLenxdRrCqkj856EqL7D8oL",
+      "dex": "pumpswap",
+      "name": "HARRY / SOL",
+      "reserveUsd": 1284.364,
+      "baseTokenAddress": "AiGZ7hyL27wsqnYW5h9Q2jx9zDuHBS8o7Zuq85Rqpump",
+      "createdAt": "2026-11-27T19:17:06Z"
+    },
+    {
+      "address": "9Z4Va1DiLyaQyXywybgE1bmoXVc4t9aeEP6zf91fRHBw",
+      "dex": "pump-fun",
+      "name": "HARRY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AiGZ7hyL27wsqnYW5h9Q2jx9zDuHBS8o7Zuq85Rqpump",
+      "createdAt": "2026-11-27T19:15:28Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

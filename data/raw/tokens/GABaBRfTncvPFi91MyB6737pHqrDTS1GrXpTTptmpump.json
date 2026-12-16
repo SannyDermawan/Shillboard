@@ -1,0 +1,46 @@
+{
+  "address": "GABaBRfTncvPFi91MyB6737pHqrDTS1GrXpTTptmpump",
+  "kind": "token",
+  "mint": "GABaBRfTncvPFi91MyB6737pHqrDTS1GrXpTTptmpump",
+  "meta": {
+    "address": "GABaBRfTncvPFi91MyB6737pHqrDTS1GrXpTTptmpump",
+    "name": "Hypeball",
+    "symbol": "Hypeball",
+    "imageUrl": "https://assets.geckoterminal.com/93kq24xneakahr13aagdr9m75now"
+  },
+  "pools": [
+    {
+      "address": "H3HMJc6Sy91i1NKF8UmSHrjHqyzjRVYVHSrFed71fc5F",
+      "dex": "pumpswap",
+      "name": "Hypeball / SOL",
+      "reserveUsd": 1367.2209,
+      "baseTokenAddress": "GABaBRfTncvPFi91MyB6737pHqrDTS1GrXpTTptmpump",
+      "createdAt": "2026-11-28T02:27:44Z"
+    },
+    {
+      "address": "C2yrVXDBqfwpEWkwNYc1CLFKBpHw3MH3M3LoPNTSYzji",
+      "dex": "pump-fun",
+      "name": "HYPEINU / Hypeball",
+      "reserveUsd": 540.8867,
+      "baseTokenAddress": "GLhXErWTaZg9SiUpBnGUU6dS6QSu36815fDCG3hXpump",
+      "createdAt": "2026-11-28T02:34:54Z"
+    },
+    {
+      "address": "DDXShXnkTtWhUXCQqRW3RsD4M1YehbwzuwNLqqXKq9k4",
+      "dex": "pump-fun",
+      "name": "HYPECAT / Hypeball",
+      "reserveUsd": 106.6195,
+      "baseTokenAddress": "EcsEzFxFGp8GXncr4DCuXRyXpXeah1zW64SSjapqpump",
+      "createdAt": "2026-11-28T02:28:42Z"
+    },
+    {
+      "address": "4ADpVqUEU93Tvi8xaLYytSQzBmps99AHNAKUFtuev8g7",
+      "dex": "pump-fun",
+      "name": "Hypeball / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GABaBRfTncvPFi91MyB6737pHqrDTS1GrXpTTptmpump",
+      "createdAt": "2026-11-28T02:23:47Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

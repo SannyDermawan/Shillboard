@@ -1,0 +1,30 @@
+{
+  "address": "HPyWdAAyP6d4zt1wjbpZP5ELAYLmwjAi5Ga8GWeANbiw",
+  "kind": "token",
+  "mint": "HPyWdAAyP6d4zt1wjbpZP5ELAYLmwjAi5Ga8GWeANbiw",
+  "meta": {
+    "address": "HPyWdAAyP6d4zt1wjbpZP5ELAYLmwjAi5Ga8GWeANbiw",
+    "name": "Cogecoin",
+    "symbol": "MOSAIC",
+    "imageUrl": "https://assets.geckoterminal.com/02zzyvntt5hvp4esdfkyr95jmul3"
+  },
+  "pools": [
+    {
+      "address": "4wuXfwvkCgnwvK7ndK3mZjnji8diHGobr7geiA1GxUJb",
+      "dex": "pump-fun",
+      "name": "MOSAIC / SOL",
+      "reserveUsd": 6113.1105,
+      "baseTokenAddress": "HPyWdAAyP6d4zt1wjbpZP5ELAYLmwjAi5Ga8GWeANbiw",
+      "createdAt": "2026-11-29T15:28:38Z"
+    },
+    {
+      "address": "36sYxQiQYfaey3CGuM2jZEvA7CTMwr4CqL5yERPwnNJj",
+      "dex": "pumpswap",
+      "name": "MOSAIC / SOL",
+      "reserveUsd": 1307.5376,
+      "baseTokenAddress": "HPyWdAAyP6d4zt1wjbpZP5ELAYLmwjAi5Ga8GWeANbiw",
+      "createdAt": "2026-11-29T15:34:58Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

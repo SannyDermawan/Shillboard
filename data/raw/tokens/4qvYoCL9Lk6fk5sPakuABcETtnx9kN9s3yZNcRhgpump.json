@@ -1,0 +1,30 @@
+{
+  "address": "4qvYoCL9Lk6fk5sPakuABcETtnx9kN9s3yZNcRhgpump",
+  "kind": "token",
+  "mint": "4qvYoCL9Lk6fk5sPakuABcETtnx9kN9s3yZNcRhgpump",
+  "meta": {
+    "address": "4qvYoCL9Lk6fk5sPakuABcETtnx9kN9s3yZNcRhgpump",
+    "name": "Encrypted Dog",
+    "symbol": "zDOG",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "7hQq3tRtS36GpkQvunf2nKL1zZUXUWu9QmapcfiNghPn",
+      "dex": "pumpswap",
+      "name": "zDOG / SOL",
+      "reserveUsd": 1064.6646,
+      "baseTokenAddress": "4qvYoCL9Lk6fk5sPakuABcETtnx9kN9s3yZNcRhgpump",
+      "createdAt": "2026-11-26T21:54:57Z"
+    },
+    {
+      "address": "4fdjrYr8QAZRGBxAA8o4KPc8MY2S4ukS7dNA3mqAuPWE",
+      "dex": "pump-fun",
+      "name": "zDOG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4qvYoCL9Lk6fk5sPakuABcETtnx9kN9s3yZNcRhgpump",
+      "createdAt": "2026-11-26T21:53:04Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

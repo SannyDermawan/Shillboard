@@ -1,0 +1,30 @@
+{
+  "address": "6L9zCPKe4cpk4UxaJ9Lk9XexLBqg8ATNTpBaASgUpump",
+  "kind": "token",
+  "mint": "6L9zCPKe4cpk4UxaJ9Lk9XexLBqg8ATNTpBaASgUpump",
+  "meta": {
+    "address": "6L9zCPKe4cpk4UxaJ9Lk9XexLBqg8ATNTpBaASgUpump",
+    "name": "Lochlan",
+    "symbol": "LOCHLAN",
+    "imageUrl": "https://assets.geckoterminal.com/ggilu02cmlbobarq0x45nbrzt2hp"
+  },
+  "pools": [
+    {
+      "address": "G7rW5XD6rU4Np1KZKARqeGsTeyQAmWPPfyoguUF3SGHw",
+      "dex": "pumpswap",
+      "name": "LOCHLAN / SOL",
+      "reserveUsd": 1075.842,
+      "baseTokenAddress": "6L9zCPKe4cpk4UxaJ9Lk9XexLBqg8ATNTpBaASgUpump",
+      "createdAt": "2026-12-16T15:04:10Z"
+    },
+    {
+      "address": "4NELqfgo3W7e7oaUjZaoqMg5vbDEm9mpzmMN15WEFRPN",
+      "dex": "pump-fun",
+      "name": "LOCHLAN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6L9zCPKe4cpk4UxaJ9Lk9XexLBqg8ATNTpBaASgUpump",
+      "createdAt": "2026-12-16T15:01:35Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

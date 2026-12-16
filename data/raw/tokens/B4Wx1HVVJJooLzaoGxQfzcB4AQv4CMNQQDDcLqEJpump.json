@@ -1,0 +1,30 @@
+{
+  "address": "B4Wx1HVVJJooLzaoGxQfzcB4AQv4CMNQQDDcLqEJpump",
+  "kind": "token",
+  "mint": "B4Wx1HVVJJooLzaoGxQfzcB4AQv4CMNQQDDcLqEJpump",
+  "meta": {
+    "address": "B4Wx1HVVJJooLzaoGxQfzcB4AQv4CMNQQDDcLqEJpump",
+    "name": "Tokenized Movement",
+    "symbol": "Movement",
+    "imageUrl": "https://assets.geckoterminal.com/y1r5s4wjk2qus4qo1zkasn80uaqx"
+  },
+  "pools": [
+    {
+      "address": "96iwgcwQiK1cA52fnKwzcdCeziWaseaPY2nkLu98WRgS",
+      "dex": "pumpswap",
+      "name": "Movement / SOL",
+      "reserveUsd": 1611.2656,
+      "baseTokenAddress": "B4Wx1HVVJJooLzaoGxQfzcB4AQv4CMNQQDDcLqEJpump",
+      "createdAt": "2026-11-28T19:48:13Z"
+    },
+    {
+      "address": "EoRGj1HVnXRuuFP4fVe4zFb8PP91RjrD3PExQoFHg8Xm",
+      "dex": "pump-fun",
+      "name": "Movement / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B4Wx1HVVJJooLzaoGxQfzcB4AQv4CMNQQDDcLqEJpump",
+      "createdAt": "2026-11-28T19:46:11Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

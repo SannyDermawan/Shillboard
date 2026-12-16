@@ -1,0 +1,38 @@
+{
+  "address": "HbiEW6tm7Gz2X3UCnzC2PzE1b2zaxV7kFQRf9etePHo6",
+  "kind": "token",
+  "mint": "HbiEW6tm7Gz2X3UCnzC2PzE1b2zaxV7kFQRf9etePHo6",
+  "meta": {
+    "address": "HbiEW6tm7Gz2X3UCnzC2PzE1b2zaxV7kFQRf9etePHo6",
+    "name": "All Inu",
+    "symbol": "AI",
+    "imageUrl": "https://assets.geckoterminal.com/ucpi6ld7tlo85t2bxpgts6lugkv6"
+  },
+  "pools": [
+    {
+      "address": "9RGgzjcNPvyGZwR4LAnDkuGTTUedjsfDPQ682WJsBijH",
+      "dex": "meteora-damm-v2",
+      "name": "AI / SOL",
+      "reserveUsd": 1.3584,
+      "baseTokenAddress": "HbiEW6tm7Gz2X3UCnzC2PzE1b2zaxV7kFQRf9etePHo6",
+      "createdAt": "2026-11-29T02:11:53Z"
+    },
+    {
+      "address": "93gDnPyY5CQPP7ZTnf2nEN4MvKArX35pszUQ8b8USQHu",
+      "dex": "pumpswap",
+      "name": "AI / SOL",
+      "reserveUsd": 0.0462990316897928,
+      "baseTokenAddress": "HbiEW6tm7Gz2X3UCnzC2PzE1b2zaxV7kFQRf9etePHo6",
+      "createdAt": "2026-11-29T02:12:03Z"
+    },
+    {
+      "address": "9wok7Sgzyu3DhNRgksp1dk5bKU4P2FxwTQYMxoc4r2pn",
+      "dex": "meteora-dbc",
+      "name": "AI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HbiEW6tm7Gz2X3UCnzC2PzE1b2zaxV7kFQRf9etePHo6",
+      "createdAt": "2026-11-29T02:11:53Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

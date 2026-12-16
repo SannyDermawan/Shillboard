@@ -1,0 +1,38 @@
+{
+  "address": "DGC4Dkk8DK8KhMwqMkWrKRU7aU2VkefeDfpX9DeFgm2R",
+  "kind": "token",
+  "mint": "DGC4Dkk8DK8KhMwqMkWrKRU7aU2VkefeDfpX9DeFgm2R",
+  "meta": {
+    "address": "DGC4Dkk8DK8KhMwqMkWrKRU7aU2VkefeDfpX9DeFgm2R",
+    "name": "all finance",
+    "symbol": "全金融",
+    "imageUrl": "https://assets.geckoterminal.com/yvflp0ukojffcdtu2ppa26sh18jo"
+  },
+  "pools": [
+    {
+      "address": "Jgsmctd7UoqXnTJ2A1ueXMvq1DRCdQ5bVhTRXVBoXuN",
+      "dex": "meteora-damm-v2",
+      "name": "全金融 / SOL",
+      "reserveUsd": 1.7259,
+      "baseTokenAddress": "DGC4Dkk8DK8KhMwqMkWrKRU7aU2VkefeDfpX9DeFgm2R",
+      "createdAt": "2026-11-29T06:40:09Z"
+    },
+    {
+      "address": "9F7xscFZcX1UkdpKk5TwXByhdE4e9ftnMezoQW5jQRaA",
+      "dex": "pumpswap",
+      "name": "全金融 / SOL",
+      "reserveUsd": 0.0585,
+      "baseTokenAddress": "DGC4Dkk8DK8KhMwqMkWrKRU7aU2VkefeDfpX9DeFgm2R",
+      "createdAt": "2026-11-29T06:40:15Z"
+    },
+    {
+      "address": "5CcQZZs1ej2XiHudLcwzdJFmGPrzqi39NYs2hVzsEosm",
+      "dex": "meteora-dbc",
+      "name": "全金融 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DGC4Dkk8DK8KhMwqMkWrKRU7aU2VkefeDfpX9DeFgm2R",
+      "createdAt": "2026-11-29T06:40:09Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

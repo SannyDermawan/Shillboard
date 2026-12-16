@@ -1,0 +1,38 @@
+{
+  "address": "CvqAJwbvPCZ6NHgAr4a2gr9YZWehYMwx73imJbbxFFY3",
+  "kind": "token",
+  "mint": "CvqAJwbvPCZ6NHgAr4a2gr9YZWehYMwx73imJbbxFFY3",
+  "meta": {
+    "address": "CvqAJwbvPCZ6NHgAr4a2gr9YZWehYMwx73imJbbxFFY3",
+    "name": "Dr. Groktimus",
+    "symbol": "Groktimus",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "B2ViGQGDQKXnmSWRacK2FJuS7kD796dKqYgezAnz7pxk",
+      "dex": "meteora-damm-v2",
+      "name": "Groktimus / SOL",
+      "reserveUsd": 2.1898,
+      "baseTokenAddress": "CvqAJwbvPCZ6NHgAr4a2gr9YZWehYMwx73imJbbxFFY3",
+      "createdAt": "2026-11-29T18:03:51Z"
+    },
+    {
+      "address": "CAtzVMrANykkSrtcRQDkvn5ir3iBbPsTL7HP61QrWPzF",
+      "dex": "pumpswap",
+      "name": "Groktimus / SOL",
+      "reserveUsd": 0.046055661306932,
+      "baseTokenAddress": "CvqAJwbvPCZ6NHgAr4a2gr9YZWehYMwx73imJbbxFFY3",
+      "createdAt": "2026-11-29T18:04:03Z"
+    },
+    {
+      "address": "2Nick6aZvM71dFWnH4CB1FiGydZKTWLPh7BTagzvpoH8",
+      "dex": "meteora-dbc",
+      "name": "Groktimus / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CvqAJwbvPCZ6NHgAr4a2gr9YZWehYMwx73imJbbxFFY3",
+      "createdAt": "2026-11-29T18:03:51Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

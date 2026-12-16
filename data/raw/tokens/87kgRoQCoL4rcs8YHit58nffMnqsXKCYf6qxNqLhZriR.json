@@ -1,0 +1,38 @@
+{
+  "address": "87kgRoQCoL4rcs8YHit58nffMnqsXKCYf6qxNqLhZriR",
+  "kind": "token",
+  "mint": "87kgRoQCoL4rcs8YHit58nffMnqsXKCYf6qxNqLhZriR",
+  "meta": {
+    "address": "87kgRoQCoL4rcs8YHit58nffMnqsXKCYf6qxNqLhZriR",
+    "name": "capy",
+    "symbol": "CAPY",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "9NQZEhRY4p9cyXqCuj1qyLkwTS7f9vEdF6kR26a88TFb",
+      "dex": "pumpswap",
+      "name": "CAPY / SOL",
+      "reserveUsd": 0.0461580389272344,
+      "baseTokenAddress": "87kgRoQCoL4rcs8YHit58nffMnqsXKCYf6qxNqLhZriR",
+      "createdAt": "2026-11-29T17:19:18Z"
+    },
+    {
+      "address": "2whQh7a3zJKdCXRCxCBz7naYLyeis9fpKyoaU3actLTj",
+      "dex": "meteora-damm-v2",
+      "name": "CAPY / SOL",
+      "reserveUsd": 0.0366,
+      "baseTokenAddress": "87kgRoQCoL4rcs8YHit58nffMnqsXKCYf6qxNqLhZriR",
+      "createdAt": "2026-11-29T17:19:18Z"
+    },
+    {
+      "address": "8gc7oi1abaKMVWnNdbFV6L8ekDeqsRxgLTAticJggerY",
+      "dex": "meteora-dbc",
+      "name": "CAPY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "87kgRoQCoL4rcs8YHit58nffMnqsXKCYf6qxNqLhZriR",
+      "createdAt": "2026-11-29T17:19:18Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

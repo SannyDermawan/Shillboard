@@ -1,0 +1,38 @@
+{
+  "address": "HvAdoMiGKFWjKXbEgmWEA39MiMtBajMY263ixQ6i498i",
+  "kind": "token",
+  "mint": "HvAdoMiGKFWjKXbEgmWEA39MiMtBajMY263ixQ6i498i",
+  "meta": {
+    "address": "HvAdoMiGKFWjKXbEgmWEA39MiMtBajMY263ixQ6i498i",
+    "name": "Frank Swine-atra",
+    "symbol": "FRANK",
+    "imageUrl": "https://assets.geckoterminal.com/h029jm8jc8iwzwi91lv5q92p9fim"
+  },
+  "pools": [
+    {
+      "address": "AXkaN5tfjPe2y1tuhLQ8AbuuqDU4o6f2ANKNEuuJx2kK",
+      "dex": "pumpswap",
+      "name": "FRANK / SOL",
+      "reserveUsd": 1264.0569,
+      "baseTokenAddress": "HvAdoMiGKFWjKXbEgmWEA39MiMtBajMY263ixQ6i498i",
+      "createdAt": "2026-11-25T14:38:02Z"
+    },
+    {
+      "address": "44mjjQQSPTckTMyunUiVnigkxTXTLaJGATYcfXyWVLuu",
+      "dex": "meteora-damm-v2",
+      "name": "FRANK / SOL",
+      "reserveUsd": 0.4327,
+      "baseTokenAddress": "HvAdoMiGKFWjKXbEgmWEA39MiMtBajMY263ixQ6i498i",
+      "createdAt": "2026-11-25T14:41:30Z"
+    },
+    {
+      "address": "FLpQYMhoEDn9aXf9RubJgcLTDnc5oQ7zgJyDnCqx8jrP",
+      "dex": "pump-fun",
+      "name": "FRANK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HvAdoMiGKFWjKXbEgmWEA39MiMtBajMY263ixQ6i498i",
+      "createdAt": "2026-11-25T14:12:14Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

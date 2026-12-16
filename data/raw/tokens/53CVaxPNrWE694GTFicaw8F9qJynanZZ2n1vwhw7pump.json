@@ -1,0 +1,38 @@
+{
+  "address": "53CVaxPNrWE694GTFicaw8F9qJynanZZ2n1vwhw7pump",
+  "kind": "token",
+  "mint": "53CVaxPNrWE694GTFicaw8F9qJynanZZ2n1vwhw7pump",
+  "meta": {
+    "address": "53CVaxPNrWE694GTFicaw8F9qJynanZZ2n1vwhw7pump",
+    "name": "The Orange Pill",
+    "symbol": "ORANGE",
+    "imageUrl": "https://assets.geckoterminal.com/fh8rtldj9tlfpx5cbxjaqmszaw6c"
+  },
+  "pools": [
+    {
+      "address": "GtMmi6sYDcozTuNsBKyWoDW91n1NintbRJtZgN3mnA4V",
+      "dex": "pump-fun",
+      "name": "test / ORANGE",
+      "reserveUsd": 1486.0813,
+      "baseTokenAddress": "6NxErm6r1H12qaPjjJyYiVsjg57W3zuL7VJQq76rpump",
+      "createdAt": "2026-11-28T19:28:48Z"
+    },
+    {
+      "address": "Gv4Ucqs6UiEfHvAcid8JXGSwiiyxCRTuJZgxSee3As1Q",
+      "dex": "pumpswap",
+      "name": "ORANGE / SOL",
+      "reserveUsd": 1267.4853,
+      "baseTokenAddress": "53CVaxPNrWE694GTFicaw8F9qJynanZZ2n1vwhw7pump",
+      "createdAt": "2026-11-28T19:23:35Z"
+    },
+    {
+      "address": "8gD7XDpeMY2iwmueiq2YVowiMyjA5kA3AoTeUB52YaNP",
+      "dex": "pump-fun",
+      "name": "ORANGE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "53CVaxPNrWE694GTFicaw8F9qJynanZZ2n1vwhw7pump",
+      "createdAt": "2026-11-28T19:21:41Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

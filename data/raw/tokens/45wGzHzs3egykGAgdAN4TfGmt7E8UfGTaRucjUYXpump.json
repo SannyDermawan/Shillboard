@@ -1,0 +1,30 @@
+{
+  "address": "45wGzHzs3egykGAgdAN4TfGmt7E8UfGTaRucjUYXpump",
+  "kind": "token",
+  "mint": "45wGzHzs3egykGAgdAN4TfGmt7E8UfGTaRucjUYXpump",
+  "meta": {
+    "address": "45wGzHzs3egykGAgdAN4TfGmt7E8UfGTaRucjUYXpump",
+    "name": "nefelibata",
+    "symbol": "NEFELIBATA",
+    "imageUrl": "https://assets.geckoterminal.com/27qpgx8q2ym85lry40k3nyjs7wy0"
+  },
+  "pools": [
+    {
+      "address": "25GE87ygApNjdMmvy7B9D3tmyYQbpECvbnKmCjSEeGNN",
+      "dex": "pumpswap",
+      "name": "NEFELIBATA / SOL",
+      "reserveUsd": 1498.6709,
+      "baseTokenAddress": "45wGzHzs3egykGAgdAN4TfGmt7E8UfGTaRucjUYXpump",
+      "createdAt": "2026-11-26T00:03:42Z"
+    },
+    {
+      "address": "63ZmmbtiDGguX4atpcu34LNzoQjgPQeCgBw1vLu8VAEA",
+      "dex": "pump-fun",
+      "name": "NEFELIBATA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "45wGzHzs3egykGAgdAN4TfGmt7E8UfGTaRucjUYXpump",
+      "createdAt": "2026-11-25T23:53:00Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

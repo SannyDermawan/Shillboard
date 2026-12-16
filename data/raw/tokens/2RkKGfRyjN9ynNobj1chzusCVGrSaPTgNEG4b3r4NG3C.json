@@ -1,0 +1,46 @@
+{
+  "address": "2RkKGfRyjN9ynNobj1chzusCVGrSaPTgNEG4b3r4NG3C",
+  "kind": "token",
+  "mint": "2RkKGfRyjN9ynNobj1chzusCVGrSaPTgNEG4b3r4NG3C",
+  "meta": {
+    "address": "2RkKGfRyjN9ynNobj1chzusCVGrSaPTgNEG4b3r4NG3C",
+    "name": "OpenNeon",
+    "symbol": "OpenNeon",
+    "imageUrl": "https://assets.geckoterminal.com/x0jbcikn822p2p8bpt0gxu29t462"
+  },
+  "pools": [
+    {
+      "address": "4Z6MhiqbprxBsryszCFv7ULfxpToMJ1GbsZEP6ysxwpZ",
+      "dex": "pumpswap",
+      "name": "OpenNeon / SOL",
+      "reserveUsd": 3977.119,
+      "baseTokenAddress": "2RkKGfRyjN9ynNobj1chzusCVGrSaPTgNEG4b3r4NG3C",
+      "createdAt": "2026-12-16T20:39:25Z"
+    },
+    {
+      "address": "FWsPXH9Hy22DuVmQ3TUKvyC8PSUucWcsoqKeFReT6hys",
+      "dex": "meteora-damm-v2",
+      "name": "OpenNeon / SOL",
+      "reserveUsd": 0.4602,
+      "baseTokenAddress": "2RkKGfRyjN9ynNobj1chzusCVGrSaPTgNEG4b3r4NG3C",
+      "createdAt": "2026-12-16T20:41:55Z"
+    },
+    {
+      "address": "8yAp7aPUrE7K94r6RsDEYWbNaWBcdUvfeUwBmswZcfaZ",
+      "dex": "meteora-dlmm-pro",
+      "name": "OpenNeon / SOL",
+      "reserveUsd": 0.0108,
+      "baseTokenAddress": "2RkKGfRyjN9ynNobj1chzusCVGrSaPTgNEG4b3r4NG3C",
+      "createdAt": "2026-12-16T20:41:30Z"
+    },
+    {
+      "address": "8hpFemc5EdKcKF2Hu5n7DxrnuWfffaesaXGJru3tKhVg",
+      "dex": "pump-fun",
+      "name": "OpenNeon / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2RkKGfRyjN9ynNobj1chzusCVGrSaPTgNEG4b3r4NG3C",
+      "createdAt": "2026-12-16T20:29:20Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

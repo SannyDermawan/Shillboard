@@ -1,0 +1,30 @@
+{
+  "address": "BvocVg1sxM3Udg6cDeXgDiBzUDJWCFibBqJeiQuypump",
+  "kind": "token",
+  "mint": "BvocVg1sxM3Udg6cDeXgDiBzUDJWCFibBqJeiQuypump",
+  "meta": {
+    "address": "BvocVg1sxM3Udg6cDeXgDiBzUDJWCFibBqJeiQuypump",
+    "name": "Open Inu",
+    "symbol": "OI",
+    "imageUrl": "https://assets.geckoterminal.com/6pmsh2fkhjs8sxiw34b0r12k3ar3"
+  },
+  "pools": [
+    {
+      "address": "2a5ZFaw9ZkzS8jfzYkBoSzkTSfrsArUAyWqAHk23T8XB",
+      "dex": "pumpswap",
+      "name": "OI / SOL",
+      "reserveUsd": 1556.4634,
+      "baseTokenAddress": "BvocVg1sxM3Udg6cDeXgDiBzUDJWCFibBqJeiQuypump",
+      "createdAt": "2026-11-25T17:24:47Z"
+    },
+    {
+      "address": "CT6EsKsRva49pStDkzsfEhKCW2yUgpn63JMkAhPkfiP5",
+      "dex": "pump-fun",
+      "name": "OI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BvocVg1sxM3Udg6cDeXgDiBzUDJWCFibBqJeiQuypump",
+      "createdAt": "2026-11-25T17:23:55Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

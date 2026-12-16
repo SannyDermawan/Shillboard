@@ -1,0 +1,30 @@
+{
+  "address": "GQNDaQGtx9fUdFTvnmvPNc65GTaEcYQTjastSGZWpump",
+  "kind": "token",
+  "mint": "GQNDaQGtx9fUdFTvnmvPNc65GTaEcYQTjastSGZWpump",
+  "meta": {
+    "address": "GQNDaQGtx9fUdFTvnmvPNc65GTaEcYQTjastSGZWpump",
+    "name": "The Second",
+    "symbol": "AI-02",
+    "imageUrl": "https://assets.geckoterminal.com/2ig9uu4agbkrtdh94nkve2c31vef"
+  },
+  "pools": [
+    {
+      "address": "BwYNsQJPQh8VBRS1agjyXr61S39wwzT59Le6SFjeH9WP",
+      "dex": "meteora-damm-v2",
+      "name": "AI-02 / SOL",
+      "reserveUsd": 3.6651,
+      "baseTokenAddress": "GQNDaQGtx9fUdFTvnmvPNc65GTaEcYQTjastSGZWpump",
+      "createdAt": "2026-12-16T13:46:27Z"
+    },
+    {
+      "address": "6Q4NY9MnJkYweoTt91ZupgqzyU3ED3a4TqWP4RtntaKj",
+      "dex": "pump-fun",
+      "name": "AI-02 / AgenC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GQNDaQGtx9fUdFTvnmvPNc65GTaEcYQTjastSGZWpump",
+      "createdAt": "2026-12-16T13:39:37Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

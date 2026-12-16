@@ -1,0 +1,30 @@
+{
+  "address": "3qineFvZCaTzxiRvAo9ZAPJeA8gRTEEjVo48iaScpump",
+  "kind": "token",
+  "mint": "3qineFvZCaTzxiRvAo9ZAPJeA8gRTEEjVo48iaScpump",
+  "meta": {
+    "address": "3qineFvZCaTzxiRvAo9ZAPJeA8gRTEEjVo48iaScpump",
+    "name": "Social Coin",
+    "symbol": "SOCIAL",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "CmnhJvpNfoRUzY86Wi5ap1H9GVaXpAeH4yAS6sRWkYrm",
+      "dex": "pumpswap",
+      "name": "SOCIAL / SOL",
+      "reserveUsd": 1765.9241,
+      "baseTokenAddress": "3qineFvZCaTzxiRvAo9ZAPJeA8gRTEEjVo48iaScpump",
+      "createdAt": "2026-11-25T19:44:21Z"
+    },
+    {
+      "address": "tmwJKVJWM5nDgetxyv29SmDFK7iRYgZEZW7Gxu7rtuU",
+      "dex": "pump-fun",
+      "name": "SOCIAL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3qineFvZCaTzxiRvAo9ZAPJeA8gRTEEjVo48iaScpump",
+      "createdAt": "2026-11-25T19:42:50Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

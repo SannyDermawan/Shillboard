@@ -1,0 +1,30 @@
+{
+  "address": "EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump",
+  "kind": "token",
+  "mint": "EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump",
+  "meta": {
+    "address": "EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump",
+    "name": "Agen Inu",
+    "symbol": "AI",
+    "imageUrl": "https://assets.geckoterminal.com/j2mf2w1guhrb2qudov9mok28kxn3"
+  },
+  "pools": [
+    {
+      "address": "HRWV3YToPFJkMrVrFbZ8DXSpHz1BM8ZZtQgaKVUyXK3g",
+      "dex": "pumpswap",
+      "name": "AI / SOL",
+      "reserveUsd": 1214.8403,
+      "baseTokenAddress": "EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump",
+      "createdAt": "2026-12-16T19:01:36Z"
+    },
+    {
+      "address": "4zgvEidqYuK8JLduLjDoMU1etDpZVcZP3xGXgKNtcpeE",
+      "dex": "pump-fun",
+      "name": "AI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump",
+      "createdAt": "2026-12-16T19:01:36Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}

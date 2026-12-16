@@ -1,0 +1,30 @@
+{
+  "address": "7mMuVizXz6h1oewAeFkAUwBNT1CJhkfxBbgAV3pWpump",
+  "kind": "token",
+  "mint": "7mMuVizXz6h1oewAeFkAUwBNT1CJhkfxBbgAV3pWpump",
+  "meta": {
+    "address": "7mMuVizXz6h1oewAeFkAUwBNT1CJhkfxBbgAV3pWpump",
+    "name": "Mixie",
+    "symbol": "MIX",
+    "imageUrl": "https://assets.geckoterminal.com/ocdstxfi1yu2nnarsvutrq528f7m"
+  },
+  "pools": [
+    {
+      "address": "G9H6RusSuLuxj9xeNyDFdG3KVZaKBcbNZzP3evXW7EBU",
+      "dex": "pumpswap",
+      "name": "MIX / SOL",
+      "reserveUsd": 6614.1893,
+      "baseTokenAddress": "7mMuVizXz6h1oewAeFkAUwBNT1CJhkfxBbgAV3pWpump",
+      "createdAt": "2026-12-16T19:11:29Z"
+    },
+    {
+      "address": "9xTYpCexrdovruecSbR1UbPLo7x7K7ubBrhMpsLTWS8y",
+      "dex": "pump-fun",
+      "name": "MIX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7mMuVizXz6h1oewAeFkAUwBNT1CJhkfxBbgAV3pWpump",
+      "createdAt": "2026-12-16T19:03:26Z"
+    }
+  ],
+  "checkedAt": 1797457776
+}
