@@ -1,0 +1,30 @@
+{
+  "address": "CDMbeCvHyAiypmiqHN6a1N59MeXizQooKfEJMPZzpump",
+  "kind": "token",
+  "mint": "CDMbeCvHyAiypmiqHN6a1N59MeXizQooKfEJMPZzpump",
+  "meta": {
+    "address": "CDMbeCvHyAiypmiqHN6a1N59MeXizQooKfEJMPZzpump",
+    "name": "Mission Failed",
+    "symbol": "FAILED",
+    "imageUrl": "https://assets.geckoterminal.com/e6jdhlrahhav8ab0zsiwqn9fnnoz"
+  },
+  "pools": [
+    {
+      "address": "6bgnFcTsPVHchE2utJrtEy7VYngNUUdH3Yvp5QZedHah",
+      "dex": "meteora-damm-v2",
+      "name": "FAILED / SOL",
+      "reserveUsd": 2.214699540317e-7,
+      "baseTokenAddress": "CDMbeCvHyAiypmiqHN6a1N59MeXizQooKfEJMPZzpump",
+      "createdAt": "2026-11-17T12:16:02Z"
+    },
+    {
+      "address": "49Bd2tBmkTabPsqHBCoBC65gkLqCXDk2T1NPXNb1ewtj",
+      "dex": "pump-fun",
+      "name": "FAILED / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CDMbeCvHyAiypmiqHN6a1N59MeXizQooKfEJMPZzpump",
+      "createdAt": "2026-11-17T09:17:01Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

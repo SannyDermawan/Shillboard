@@ -1,0 +1,30 @@
+{
+  "address": "2QJjqdpNXonXPLtd2RDuHVQQXgwa736cqBJVGAxEfmWH",
+  "kind": "token",
+  "mint": "2QJjqdpNXonXPLtd2RDuHVQQXgwa736cqBJVGAxEfmWH",
+  "meta": {
+    "address": "2QJjqdpNXonXPLtd2RDuHVQQXgwa736cqBJVGAxEfmWH",
+    "name": "mihao",
+    "symbol": "mihao",
+    "imageUrl": "https://assets.geckoterminal.com/68xvvl1hyqfba537goxv6ptzbthq"
+  },
+  "pools": [
+    {
+      "address": "P67LFbUAn1xtmkmuX4TbG8rhksJFmS74c7QaxcVCbyL",
+      "dex": "meteora-damm-v2",
+      "name": "mihao / SOL",
+      "reserveUsd": 1.1657,
+      "baseTokenAddress": "2QJjqdpNXonXPLtd2RDuHVQQXgwa736cqBJVGAxEfmWH",
+      "createdAt": "2026-11-18T04:04:22Z"
+    },
+    {
+      "address": "GM35uF1Wd39TzibNimCUm6ZdV4GtuBY8AA2MJwRnwRri",
+      "dex": "meteora-dbc",
+      "name": "mihao / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2QJjqdpNXonXPLtd2RDuHVQQXgwa736cqBJVGAxEfmWH",
+      "createdAt": "2026-11-18T03:56:20Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

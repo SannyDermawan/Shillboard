@@ -1,0 +1,30 @@
+{
+  "address": "EGyNbGXUGf1V7it2d9tvbUhVKKo65Z6XqGqL4pL8pump",
+  "kind": "token",
+  "mint": "EGyNbGXUGf1V7it2d9tvbUhVKKo65Z6XqGqL4pL8pump",
+  "meta": {
+    "address": "EGyNbGXUGf1V7it2d9tvbUhVKKo65Z6XqGqL4pL8pump",
+    "name": "Pumpers World",
+    "symbol": "PUMPERS",
+    "imageUrl": "https://assets.geckoterminal.com/its6nywadirysqvlik8924rfh6wf"
+  },
+  "pools": [
+    {
+      "address": "9XFVAVZ5RiY6KyBq6XZL16ztki5SafH7JrSLYCiHm2LR",
+      "dex": "pumpswap",
+      "name": "PUMPERS / SOL",
+      "reserveUsd": 26792.5992,
+      "baseTokenAddress": "EGyNbGXUGf1V7it2d9tvbUhVKKo65Z6XqGqL4pL8pump",
+      "createdAt": "2026-12-17T18:12:43Z"
+    },
+    {
+      "address": "x2MnDWPPvGqRLb68iDTs5GPXGqG9v8pBmCGk62x5xoX",
+      "dex": "pump-fun",
+      "name": "PUMPERS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EGyNbGXUGf1V7it2d9tvbUhVKKo65Z6XqGqL4pL8pump",
+      "createdAt": "2026-12-17T18:09:49Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

@@ -1,0 +1,30 @@
+{
+  "address": "7y9UHqagHxmtBjqHrnp7dNapR5M6HMk728Cn1ZixN12p",
+  "kind": "token",
+  "mint": "7y9UHqagHxmtBjqHrnp7dNapR5M6HMk728Cn1ZixN12p",
+  "meta": {
+    "address": "7y9UHqagHxmtBjqHrnp7dNapR5M6HMk728Cn1ZixN12p",
+    "name": "GTASTR",
+    "symbol": "GTA Strategy",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "GYrHdFHA71v7vWpDKSgod6kzc92mk5YyQcmWLP6iyDeU",
+      "dex": "meteora-damm-v2",
+      "name": "GTA Strategy / SOL",
+      "reserveUsd": 2.7745,
+      "baseTokenAddress": "7y9UHqagHxmtBjqHrnp7dNapR5M6HMk728Cn1ZixN12p",
+      "createdAt": "2026-11-19T03:10:57Z"
+    },
+    {
+      "address": "3zATvSExcmMdexxKz9gv1BofjAGHnjKMBLhUiJ1JGiBc",
+      "dex": "meteora-dbc",
+      "name": "GTA Strategy / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7y9UHqagHxmtBjqHrnp7dNapR5M6HMk728Cn1ZixN12p",
+      "createdAt": "2026-11-19T03:05:26Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

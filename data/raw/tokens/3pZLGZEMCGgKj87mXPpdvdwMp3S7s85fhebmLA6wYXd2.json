@@ -1,0 +1,30 @@
+{
+  "address": "3pZLGZEMCGgKj87mXPpdvdwMp3S7s85fhebmLA6wYXd2",
+  "kind": "token",
+  "mint": "3pZLGZEMCGgKj87mXPpdvdwMp3S7s85fhebmLA6wYXd2",
+  "meta": {
+    "address": "3pZLGZEMCGgKj87mXPpdvdwMp3S7s85fhebmLA6wYXd2",
+    "name": "Cyber-Inception",
+    "symbol": "CI",
+    "imageUrl": "https://assets.geckoterminal.com/ktw15f0p21ekleimd5laikxvv2x4"
+  },
+  "pools": [
+    {
+      "address": "BcE4VyuUjUqd4VuZJMAYox8NtDKttrzSy6hN3gdD8ZAV",
+      "dex": "meteora-damm-v2",
+      "name": "CI / SOL",
+      "reserveUsd": 2.16552815417602e-7,
+      "baseTokenAddress": "3pZLGZEMCGgKj87mXPpdvdwMp3S7s85fhebmLA6wYXd2",
+      "createdAt": "2026-11-17T08:24:57Z"
+    },
+    {
+      "address": "3736ugCuijghR9SctR33cWMLw9YYvEDtnQBWTfTyF5Ya",
+      "dex": "pump-fun",
+      "name": "CI / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3pZLGZEMCGgKj87mXPpdvdwMp3S7s85fhebmLA6wYXd2",
+      "createdAt": "2026-11-17T08:01:22Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

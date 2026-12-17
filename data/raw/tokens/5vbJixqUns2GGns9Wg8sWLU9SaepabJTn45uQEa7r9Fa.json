@@ -1,0 +1,30 @@
+{
+  "address": "5vbJixqUns2GGns9Wg8sWLU9SaepabJTn45uQEa7r9Fa",
+  "kind": "token",
+  "mint": "5vbJixqUns2GGns9Wg8sWLU9SaepabJTn45uQEa7r9Fa",
+  "meta": {
+    "address": "5vbJixqUns2GGns9Wg8sWLU9SaepabJTn45uQEa7r9Fa",
+    "name": "PalisecAgents",
+    "symbol": "PALISEC",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "HbirEdG6sT11vpQmq2fayLsB9fjebxrHFNZhx43nWha",
+      "dex": "meteora-damm-v2",
+      "name": "PALISEC / SOL",
+      "reserveUsd": 2.4273,
+      "baseTokenAddress": "5vbJixqUns2GGns9Wg8sWLU9SaepabJTn45uQEa7r9Fa",
+      "createdAt": "2026-11-18T17:07:40Z"
+    },
+    {
+      "address": "DWvjcpwU1Uz8m3suTsTYhnuwiLXsJqyTR2vq2vtb7e3N",
+      "dex": "meteora-dbc",
+      "name": "PALISEC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5vbJixqUns2GGns9Wg8sWLU9SaepabJTn45uQEa7r9Fa",
+      "createdAt": "2026-11-18T17:00:11Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

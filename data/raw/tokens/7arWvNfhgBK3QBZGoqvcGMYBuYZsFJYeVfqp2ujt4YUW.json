@@ -1,0 +1,30 @@
+{
+  "address": "7arWvNfhgBK3QBZGoqvcGMYBuYZsFJYeVfqp2ujt4YUW",
+  "kind": "token",
+  "mint": "7arWvNfhgBK3QBZGoqvcGMYBuYZsFJYeVfqp2ujt4YUW",
+  "meta": {
+    "address": "7arWvNfhgBK3QBZGoqvcGMYBuYZsFJYeVfqp2ujt4YUW",
+    "name": "Gamer",
+    "symbol": "Gamer",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "8rRgL7waGFeg5pvvcuxMnf5ZEdnFkqZW7UFs8QyVRURd",
+      "dex": "meteora-dbc",
+      "name": "Gamer / SOL",
+      "reserveUsd": 96132.703,
+      "baseTokenAddress": "7arWvNfhgBK3QBZGoqvcGMYBuYZsFJYeVfqp2ujt4YUW",
+      "createdAt": "2026-11-18T07:17:40Z"
+    },
+    {
+      "address": "6qoKW9YBLcauL4NVzBVqu88MsYymp1bL4KC1rQL97GbM",
+      "dex": "meteora-damm-v2",
+      "name": "Gamer / SOL",
+      "reserveUsd": 5.8248,
+      "baseTokenAddress": "7arWvNfhgBK3QBZGoqvcGMYBuYZsFJYeVfqp2ujt4YUW",
+      "createdAt": "2026-11-18T07:28:34Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

@@ -1,0 +1,54 @@
+{
+  "address": "J4MWnwGM4dZJsVrdygJL4q6TPVvARwS4ffnCPCm9pump",
+  "kind": "token",
+  "mint": "J4MWnwGM4dZJsVrdygJL4q6TPVvARwS4ffnCPCm9pump",
+  "meta": {
+    "address": "J4MWnwGM4dZJsVrdygJL4q6TPVvARwS4ffnCPCm9pump",
+    "name": "Cogecoin",
+    "symbol": "Coge",
+    "imageUrl": "https://assets.geckoterminal.com/x6p3baixk5lv72fwhribm8lizeja"
+  },
+  "pools": [
+    {
+      "address": "7JVrD4fNU1ZqHHdWAq4hU7F3kDfeU4SzvjwMxa1qrmp1",
+      "dex": "pump-fun",
+      "name": "Coge / TSLAx",
+      "reserveUsd": 9056.42958794458,
+      "baseTokenAddress": "J4MWnwGM4dZJsVrdygJL4q6TPVvARwS4ffnCPCm9pump",
+      "createdAt": "2026-11-20T03:16:35Z"
+    },
+    {
+      "address": "HQfoUBjuySGX2NobxEMuMerpPWnpJPDkE6C78WRsiM9c",
+      "dex": "pumpswap",
+      "name": "Coge / TSLAx",
+      "reserveUsd": 2396.195,
+      "baseTokenAddress": "J4MWnwGM4dZJsVrdygJL4q6TPVvARwS4ffnCPCm9pump",
+      "createdAt": "2026-11-20T03:28:51Z"
+    },
+    {
+      "address": "91v5D5wXpu61q8i2uTktbYtuTfq14bk4ZbZZtmwtEMwh",
+      "dex": "pump-fun",
+      "name": "MISU / Coge",
+      "reserveUsd": 164.1637,
+      "baseTokenAddress": "4RM8i42gu3Si12NSjYSGMKNaMmCMyQ5xTLpbzCtepump",
+      "createdAt": "2026-11-20T03:32:10Z"
+    },
+    {
+      "address": "jtsnCg5vrihxcr2kEVaCmh6rp576mThyAvMhYfFewKc",
+      "dex": "pump-fun",
+      "name": "Cogemas / Coge",
+      "reserveUsd": 163.2428,
+      "baseTokenAddress": "fAaLCxeinUZy6qLbTybfSjwaXjHRShvjb47VexJpump",
+      "createdAt": "2026-11-20T03:33:02Z"
+    },
+    {
+      "address": "CxmZEDDurqMbEHjmnMPEDkhxAYiRd1BC9qdcK4sgX124",
+      "dex": "pump-fun",
+      "name": "CB / Coge",
+      "reserveUsd": 79.1552,
+      "baseTokenAddress": "G4LvPUunXgcim7hsjHCF699CT6KqWNvrE97Gmqbdpump",
+      "createdAt": "2026-11-21T19:25:10Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

@@ -1,0 +1,30 @@
+{
+  "address": "F27uurbtQJ1uxZ75X98pxasjWPvK26dV4y2wRxjrim8v",
+  "kind": "token",
+  "mint": "F27uurbtQJ1uxZ75X98pxasjWPvK26dV4y2wRxjrim8v",
+  "meta": {
+    "address": "F27uurbtQJ1uxZ75X98pxasjWPvK26dV4y2wRxjrim8v",
+    "name": "APEC Secretariat",
+    "symbol": "APEC",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "45t2nV8WvSdKthgJp42xqNeTUACUC6HbpjfJiDGKg64Q",
+      "dex": "meteora-damm-v2",
+      "name": "APEC / SOL",
+      "reserveUsd": 2.8099,
+      "baseTokenAddress": "F27uurbtQJ1uxZ75X98pxasjWPvK26dV4y2wRxjrim8v",
+      "createdAt": "2026-11-18T14:32:35Z"
+    },
+    {
+      "address": "EW5MAws45ZbA8mraf6qbp9PaJMBBkRnzCx4VVGNz1c7B",
+      "dex": "meteora-dbc",
+      "name": "APEC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F27uurbtQJ1uxZ75X98pxasjWPvK26dV4y2wRxjrim8v",
+      "createdAt": "2026-11-18T14:25:03Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

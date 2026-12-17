@@ -1,0 +1,30 @@
+{
+  "address": "8c1eF6YHvkEUoAmL5wJTohHMsh6juG7dv7tETnJ9Sh3n",
+  "kind": "token",
+  "mint": "8c1eF6YHvkEUoAmL5wJTohHMsh6juG7dv7tETnJ9Sh3n",
+  "meta": {
+    "address": "8c1eF6YHvkEUoAmL5wJTohHMsh6juG7dv7tETnJ9Sh3n",
+    "name": "NotInEmploymentEducationTraining",
+    "symbol": "neet",
+    "imageUrl": "https://assets.geckoterminal.com/xm5lbs2xqdqwz8hzg9bg8fnujyka"
+  },
+  "pools": [
+    {
+      "address": "M2yFC7zwRskbMUaaiGY6FJhQnEyDEcUFdCV7n72tVHY",
+      "dex": "meteora-damm-v2",
+      "name": "neet / SOL",
+      "reserveUsd": 2.9629,
+      "baseTokenAddress": "8c1eF6YHvkEUoAmL5wJTohHMsh6juG7dv7tETnJ9Sh3n",
+      "createdAt": "2026-11-19T04:22:49Z"
+    },
+    {
+      "address": "H5m8TumURBio2BfhVkS5mRAYdYTSH2Btpqeb1XEKEeDL",
+      "dex": "meteora-dbc",
+      "name": "neet / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8c1eF6YHvkEUoAmL5wJTohHMsh6juG7dv7tETnJ9Sh3n",
+      "createdAt": "2026-11-19T04:12:34Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

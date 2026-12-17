@@ -1,0 +1,30 @@
+{
+  "address": "E3tEHXLFWvmHNL1Shj3RBQc1wXwwCcWC8G6w6SnVpump",
+  "kind": "token",
+  "mint": "E3tEHXLFWvmHNL1Shj3RBQc1wXwwCcWC8G6w6SnVpump",
+  "meta": {
+    "address": "E3tEHXLFWvmHNL1Shj3RBQc1wXwwCcWC8G6w6SnVpump",
+    "name": "Name",
+    "symbol": "Ticker",
+    "imageUrl": "https://assets.geckoterminal.com/z9vzpte2a5bi6iguxv4mdfr2d6d4"
+  },
+  "pools": [
+    {
+      "address": "6hmUGFJUdSTHBG43fEgNc3jghGT8yZzHpCa6VJFAvGgK",
+      "dex": "pumpswap",
+      "name": "Ticker / SOL",
+      "reserveUsd": 1449.5143,
+      "baseTokenAddress": "E3tEHXLFWvmHNL1Shj3RBQc1wXwwCcWC8G6w6SnVpump",
+      "createdAt": "2026-11-17T17:24:33Z"
+    },
+    {
+      "address": "14XMouxwaAT4CnhNMVK69WnGgRJ4MuNhaTnuE3tLtKF4",
+      "dex": "pump-fun",
+      "name": "Ticker / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E3tEHXLFWvmHNL1Shj3RBQc1wXwwCcWC8G6w6SnVpump",
+      "createdAt": "2026-11-17T17:22:26Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

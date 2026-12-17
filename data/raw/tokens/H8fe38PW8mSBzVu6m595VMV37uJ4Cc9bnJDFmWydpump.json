@@ -1,0 +1,30 @@
+{
+  "address": "H8fe38PW8mSBzVu6m595VMV37uJ4Cc9bnJDFmWydpump",
+  "kind": "token",
+  "mint": "H8fe38PW8mSBzVu6m595VMV37uJ4Cc9bnJDFmWydpump",
+  "meta": {
+    "address": "H8fe38PW8mSBzVu6m595VMV37uJ4Cc9bnJDFmWydpump",
+    "name": "Kekius Invictus",
+    "symbol": "Kekius",
+    "imageUrl": "https://assets.geckoterminal.com/3w3h0qxfyvcspby9xzdx8lw9pse1"
+  },
+  "pools": [
+    {
+      "address": "5kEuZfNfoJqAkpDiGRGiQYCyUCceGCSaQdoje5rx3wDQ",
+      "dex": "meteora-damm-v2",
+      "name": "Kekius / SOL",
+      "reserveUsd": 7.99339428280533e-7,
+      "baseTokenAddress": "H8fe38PW8mSBzVu6m595VMV37uJ4Cc9bnJDFmWydpump",
+      "createdAt": "2026-11-18T05:10:39Z"
+    },
+    {
+      "address": "42PcL9rnNMNTSA29p2P5k5624JxFmsRwwrvjMNeSNfpn",
+      "dex": "pump-fun",
+      "name": "Kekius / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "H8fe38PW8mSBzVu6m595VMV37uJ4Cc9bnJDFmWydpump",
+      "createdAt": "2026-11-18T03:52:30Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

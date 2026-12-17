@@ -1,0 +1,38 @@
+{
+  "address": "FAa88Jzd69VcMV8uSYAnKrgafYEppTFSKGJ8SiEVpump",
+  "kind": "token",
+  "mint": "FAa88Jzd69VcMV8uSYAnKrgafYEppTFSKGJ8SiEVpump",
+  "meta": {
+    "address": "FAa88Jzd69VcMV8uSYAnKrgafYEppTFSKGJ8SiEVpump",
+    "name": "The Fiona Wif",
+    "symbol": "Fiona",
+    "imageUrl": "https://assets.geckoterminal.com/r04j8ekwjkuq4l1wnq4l1hptyqk7"
+  },
+  "pools": [
+    {
+      "address": "DuiVEq4nzZCh9kMhfRbsN7wLSwKatMTEZkqjvcDJxxVv",
+      "dex": "pumpswap",
+      "name": "Fiona / SOL",
+      "reserveUsd": 1440.0312,
+      "baseTokenAddress": "FAa88Jzd69VcMV8uSYAnKrgafYEppTFSKGJ8SiEVpump",
+      "createdAt": "2026-11-19T22:09:45Z"
+    },
+    {
+      "address": "765voj4JbgcVQu9jMZv12MNg6eL27Hdz4QLrbSqJnco7",
+      "dex": "meteora-damm-v2",
+      "name": "Fiona / SOL",
+      "reserveUsd": 8.77383335853695e-7,
+      "baseTokenAddress": "FAa88Jzd69VcMV8uSYAnKrgafYEppTFSKGJ8SiEVpump",
+      "createdAt": "2026-11-19T22:11:18Z"
+    },
+    {
+      "address": "BhAAiMV6eeyE29ZcX4JRKHquTmZE2htbdDukkTDA5fKb",
+      "dex": "pump-fun",
+      "name": "Fiona / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FAa88Jzd69VcMV8uSYAnKrgafYEppTFSKGJ8SiEVpump",
+      "createdAt": "2026-11-19T22:06:57Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

@@ -1,0 +1,38 @@
+{
+  "address": "2fyhBjsD2JyvDGWXGz79aT8a66Yaj6P55aojihkspump",
+  "kind": "token",
+  "mint": "2fyhBjsD2JyvDGWXGz79aT8a66Yaj6P55aojihkspump",
+  "meta": {
+    "address": "2fyhBjsD2JyvDGWXGz79aT8a66Yaj6P55aojihkspump",
+    "name": "Anime Inu",
+    "symbol": "AI",
+    "imageUrl": "https://assets.geckoterminal.com/rei8sygev197g3ynob6jb0smwwt4"
+  },
+  "pools": [
+    {
+      "address": "7NbRK32AYYyxKAy6yCmMcvD7DcM1fMBSfoop8ukuGNBg",
+      "dex": "meteora-dlmm-pro",
+      "name": "AI / SOL",
+      "reserveUsd": 460.5907,
+      "baseTokenAddress": "2fyhBjsD2JyvDGWXGz79aT8a66Yaj6P55aojihkspump",
+      "createdAt": "2026-12-17T14:53:49Z"
+    },
+    {
+      "address": "2cij5zdWEjw4KznUjuNTzeYGhgnYkh88C3YYgzEWNieM",
+      "dex": "meteora-damm-v2",
+      "name": "AI / SOL",
+      "reserveUsd": 5.1629,
+      "baseTokenAddress": "2fyhBjsD2JyvDGWXGz79aT8a66Yaj6P55aojihkspump",
+      "createdAt": "2026-12-17T09:49:53Z"
+    },
+    {
+      "address": "RESLEc111p5yTvBsWTmK67ryxyW4RHbe47sGBtXQWWt",
+      "dex": "pump-fun",
+      "name": "AI / HIGGSFIELD",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2fyhBjsD2JyvDGWXGz79aT8a66Yaj6P55aojihkspump",
+      "createdAt": "2026-12-17T07:46:42Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

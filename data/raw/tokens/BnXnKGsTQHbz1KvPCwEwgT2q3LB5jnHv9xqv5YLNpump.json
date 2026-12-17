@@ -1,0 +1,38 @@
+{
+  "address": "BnXnKGsTQHbz1KvPCwEwgT2q3LB5jnHv9xqv5YLNpump",
+  "kind": "token",
+  "mint": "BnXnKGsTQHbz1KvPCwEwgT2q3LB5jnHv9xqv5YLNpump",
+  "meta": {
+    "address": "BnXnKGsTQHbz1KvPCwEwgT2q3LB5jnHv9xqv5YLNpump",
+    "name": "Elon Coin",
+    "symbol": "ELON",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "B6VJjPT2HKRMHgLMdDtCDrzSALL4PfM5utLcLFmwq5VL",
+      "dex": "pumpswap",
+      "name": "ELON / SOL",
+      "reserveUsd": 1496.2679,
+      "baseTokenAddress": "BnXnKGsTQHbz1KvPCwEwgT2q3LB5jnHv9xqv5YLNpump",
+      "createdAt": "2026-11-17T21:27:11Z"
+    },
+    {
+      "address": "2A3ssGV2yp5ZCEU32ApxPaRCGWoXh7x3kDPvNNsVw6U5",
+      "dex": "pump-fun",
+      "name": "peny / ELON",
+      "reserveUsd": 356.4697,
+      "baseTokenAddress": "Hvq7gQnLZSgyispRrQfEpiZdoxro2QGWSrbMatp8pump",
+      "createdAt": "2026-11-17T21:38:53Z"
+    },
+    {
+      "address": "ENRr5JoZNo8sGgfa3Svq4d9NGgpRxfSu5u55PLsLDhAG",
+      "dex": "pump-fun",
+      "name": "ELON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BnXnKGsTQHbz1KvPCwEwgT2q3LB5jnHv9xqv5YLNpump",
+      "createdAt": "2026-11-17T21:25:30Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

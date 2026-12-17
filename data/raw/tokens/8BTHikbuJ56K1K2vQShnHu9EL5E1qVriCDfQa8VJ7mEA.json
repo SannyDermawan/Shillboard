@@ -1,0 +1,30 @@
+{
+  "address": "8BTHikbuJ56K1K2vQShnHu9EL5E1qVriCDfQa8VJ7mEA",
+  "kind": "token",
+  "mint": "8BTHikbuJ56K1K2vQShnHu9EL5E1qVriCDfQa8VJ7mEA",
+  "meta": {
+    "address": "8BTHikbuJ56K1K2vQShnHu9EL5E1qVriCDfQa8VJ7mEA",
+    "name": "Carded",
+    "symbol": "CARDED",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "4wqy2Pg4SHZBUarRM5bkPSbeX6qPKCWjtBsiuVGyBYRJ",
+      "dex": "meteora-damm-v2",
+      "name": "CARDED / SOL",
+      "reserveUsd": 4.8133,
+      "baseTokenAddress": "8BTHikbuJ56K1K2vQShnHu9EL5E1qVriCDfQa8VJ7mEA",
+      "createdAt": "2026-11-18T10:01:24Z"
+    },
+    {
+      "address": "2yAseoAn83QtgHswyHgCgSEfaCnFB5MAj9h4mPR7qJLC",
+      "dex": "meteora-dbc",
+      "name": "CARDED / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8BTHikbuJ56K1K2vQShnHu9EL5E1qVriCDfQa8VJ7mEA",
+      "createdAt": "2026-11-18T09:14:00Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

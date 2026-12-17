@@ -1,0 +1,30 @@
+{
+  "address": "HRujrDBMwe9NLrNTtQpPeQiyrfp3s9PttrP2NtWq8wTo",
+  "kind": "token",
+  "mint": "HRujrDBMwe9NLrNTtQpPeQiyrfp3s9PttrP2NtWq8wTo",
+  "meta": {
+    "address": "HRujrDBMwe9NLrNTtQpPeQiyrfp3s9PttrP2NtWq8wTo",
+    "name": "buckme",
+    "symbol": "b",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FWGwSCw4MAHoqiAx3TTPvGkq9AUSvpBG5pyiyMjSQLy1",
+      "dex": "meteora-damm-v2",
+      "name": "b / SOL",
+      "reserveUsd": 3.9142,
+      "baseTokenAddress": "HRujrDBMwe9NLrNTtQpPeQiyrfp3s9PttrP2NtWq8wTo",
+      "createdAt": "2026-11-18T22:49:49Z"
+    },
+    {
+      "address": "F8oscXHb24SmjMz6wegh3x7MSEinGtoymduT14SV72LX",
+      "dex": "meteora-dbc",
+      "name": "b / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HRujrDBMwe9NLrNTtQpPeQiyrfp3s9PttrP2NtWq8wTo",
+      "createdAt": "2026-11-18T22:47:29Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

@@ -1,0 +1,38 @@
+{
+  "address": "6kt2JRVBsTqh4iexuZQebHdedtTFdwnaErEFSWrma9Sr",
+  "kind": "token",
+  "mint": "6kt2JRVBsTqh4iexuZQebHdedtTFdwnaErEFSWrma9Sr",
+  "meta": {
+    "address": "6kt2JRVBsTqh4iexuZQebHdedtTFdwnaErEFSWrma9Sr",
+    "name": "宫百万",
+    "symbol": "宫百万",
+    "imageUrl": "https://assets.geckoterminal.com/8vof5ikvrd6zke1trp3x0r0ztqk4"
+  },
+  "pools": [
+    {
+      "address": "57EHMzZ68xPcuqyHyqce1nC8Taf9dRj1pT1bwdZWT688",
+      "dex": "meteora-damm-v2",
+      "name": "宫百万 / SOL",
+      "reserveUsd": 0.0058,
+      "baseTokenAddress": "6kt2JRVBsTqh4iexuZQebHdedtTFdwnaErEFSWrma9Sr",
+      "createdAt": "2026-12-17T08:54:42Z"
+    },
+    {
+      "address": "7psWpEEmVA5BziKNMAMcyxWWFyBZsqktYaN1NAYujBpo",
+      "dex": "pumpswap",
+      "name": "宫百万 / SOL",
+      "reserveUsd": 0.0002393982946,
+      "baseTokenAddress": "6kt2JRVBsTqh4iexuZQebHdedtTFdwnaErEFSWrma9Sr",
+      "createdAt": "2026-12-17T08:54:42Z"
+    },
+    {
+      "address": "H2XDzaSw8yhuDJWq9qikbQ2wnNQQLAhw3fqsX1GUBmks",
+      "dex": "meteora-dbc",
+      "name": "宫百万 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6kt2JRVBsTqh4iexuZQebHdedtTFdwnaErEFSWrma9Sr",
+      "createdAt": "2026-12-17T08:54:42Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

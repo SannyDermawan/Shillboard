@@ -1,0 +1,38 @@
+{
+  "address": "EWoeXbbFws2CGx3EYzbcbYjmmVGqqBTm98PEAQFApump",
+  "kind": "token",
+  "mint": "EWoeXbbFws2CGx3EYzbcbYjmmVGqqBTm98PEAQFApump",
+  "meta": {
+    "address": "EWoeXbbFws2CGx3EYzbcbYjmmVGqqBTm98PEAQFApump",
+    "name": "DJT Plushie",
+    "symbol": "DJT",
+    "imageUrl": "https://assets.geckoterminal.com/c09c6ioi2j9lg0tlm7xx404s0we9"
+  },
+  "pools": [
+    {
+      "address": "4auc6RcxwZGcGK5qSPwv6Dq5Rd3sGv1HumVZhhJZgWpK",
+      "dex": "pumpswap",
+      "name": "DJT / SOL",
+      "reserveUsd": 1249.4023,
+      "baseTokenAddress": "EWoeXbbFws2CGx3EYzbcbYjmmVGqqBTm98PEAQFApump",
+      "createdAt": "2026-11-19T20:21:19Z"
+    },
+    {
+      "address": "FRYc1NaDWPSCto4wbq8xfvgvcHjTonn3yxYVP6GXMzg9",
+      "dex": "meteora-damm-v2",
+      "name": "DJT / SOL",
+      "reserveUsd": 6.50233151095038e-7,
+      "baseTokenAddress": "EWoeXbbFws2CGx3EYzbcbYjmmVGqqBTm98PEAQFApump",
+      "createdAt": "2026-11-19T20:22:10Z"
+    },
+    {
+      "address": "89Z4dvK7RkfB5sKz9325dHC4Xqur6DBEyPwPGeRPVeNp",
+      "dex": "pump-fun",
+      "name": "DJT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EWoeXbbFws2CGx3EYzbcbYjmmVGqqBTm98PEAQFApump",
+      "createdAt": "2026-11-19T20:18:02Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

@@ -1,0 +1,30 @@
+{
+  "address": "7Gc3U7VJmUhPEceYiJ6u2gZDaWJzMmPE4wREKzmA47Q6",
+  "kind": "token",
+  "mint": "7Gc3U7VJmUhPEceYiJ6u2gZDaWJzMmPE4wREKzmA47Q6",
+  "meta": {
+    "address": "7Gc3U7VJmUhPEceYiJ6u2gZDaWJzMmPE4wREKzmA47Q6",
+    "name": "Grand Theft India 6",
+    "symbol": "GTI6",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "GkueyHpQ4pT7Q6LnGGMBtnSyrW1JYGKs2vNsuwNcYWzh",
+      "dex": "meteora-damm-v2",
+      "name": "GTI6 / SOL",
+      "reserveUsd": 2.4204,
+      "baseTokenAddress": "7Gc3U7VJmUhPEceYiJ6u2gZDaWJzMmPE4wREKzmA47Q6",
+      "createdAt": "2026-11-18T14:08:18Z"
+    },
+    {
+      "address": "HByEzc5a21dMyPZUSpd5uPzTobvi2cgemgcFmDcRvPjX",
+      "dex": "meteora-dbc",
+      "name": "GTI6 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7Gc3U7VJmUhPEceYiJ6u2gZDaWJzMmPE4wREKzmA47Q6",
+      "createdAt": "2026-11-18T13:57:46Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

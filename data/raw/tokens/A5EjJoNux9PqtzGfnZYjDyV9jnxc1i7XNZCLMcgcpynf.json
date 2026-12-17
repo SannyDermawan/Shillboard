@@ -1,0 +1,30 @@
+{
+  "address": "A5EjJoNux9PqtzGfnZYjDyV9jnxc1i7XNZCLMcgcpynf",
+  "kind": "token",
+  "mint": "A5EjJoNux9PqtzGfnZYjDyV9jnxc1i7XNZCLMcgcpynf",
+  "meta": {
+    "address": "A5EjJoNux9PqtzGfnZYjDyV9jnxc1i7XNZCLMcgcpynf",
+    "name": "TWINKLE TWINKLE",
+    "symbol": "星星人",
+    "imageUrl": "https://assets.geckoterminal.com/xql9pv9f5b2sjw0dtmqjhcspgfz0"
+  },
+  "pools": [
+    {
+      "address": "3msgNYUrjij9P2Hf2quAMBho6N7MSALh49qVcKt2iNaJ",
+      "dex": "pumpswap",
+      "name": "星星人 / SOL",
+      "reserveUsd": 0.128,
+      "baseTokenAddress": "A5EjJoNux9PqtzGfnZYjDyV9jnxc1i7XNZCLMcgcpynf",
+      "createdAt": "2026-12-17T11:14:11Z"
+    },
+    {
+      "address": "92vErX3DbNXNUmDtUx1qdrdfiAHRei59sd4KbuUqYCYU",
+      "dex": "meteora-damm-v2",
+      "name": "星星人 / SOL",
+      "reserveUsd": 0.0175,
+      "baseTokenAddress": "A5EjJoNux9PqtzGfnZYjDyV9jnxc1i7XNZCLMcgcpynf",
+      "createdAt": "2026-12-17T11:14:11Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

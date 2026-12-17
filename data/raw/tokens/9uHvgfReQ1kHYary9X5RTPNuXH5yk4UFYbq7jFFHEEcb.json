@@ -1,0 +1,38 @@
+{
+  "address": "9uHvgfReQ1kHYary9X5RTPNuXH5yk4UFYbq7jFFHEEcb",
+  "kind": "token",
+  "mint": "9uHvgfReQ1kHYary9X5RTPNuXH5yk4UFYbq7jFFHEEcb",
+  "meta": {
+    "address": "9uHvgfReQ1kHYary9X5RTPNuXH5yk4UFYbq7jFFHEEcb",
+    "name": "DEEP",
+    "symbol": "DEEP",
+    "imageUrl": "https://assets.geckoterminal.com/j8gkai43lau0x6rgdsdob5mv9ln5"
+  },
+  "pools": [
+    {
+      "address": "4hVgFF5vRkc1dLuXCpfJ4XX1eE5JNYeySPqXAetMssku",
+      "dex": "raydium",
+      "name": "DEEP / SOL",
+      "reserveUsd": 2104.9061,
+      "baseTokenAddress": "9uHvgfReQ1kHYary9X5RTPNuXH5yk4UFYbq7jFFHEEcb",
+      "createdAt": "2026-11-17T13:23:53Z"
+    },
+    {
+      "address": "6FDRT9cuNtQVDMnbzpNyPB5tcJKtAvBUaTh976dvroiD",
+      "dex": "raydium-launchlab",
+      "name": "DEEP / SOL",
+      "reserveUsd": 49.1057,
+      "baseTokenAddress": "9uHvgfReQ1kHYary9X5RTPNuXH5yk4UFYbq7jFFHEEcb",
+      "createdAt": "2026-11-17T13:19:15Z"
+    },
+    {
+      "address": "D7b5THsYXmtofy5jzPrJQh5LhHskgDwPSrx2X4G6QocR",
+      "dex": "meteora-damm-v2",
+      "name": "DEEP / SOL",
+      "reserveUsd": 2.21204449266307e-7,
+      "baseTokenAddress": "9uHvgfReQ1kHYary9X5RTPNuXH5yk4UFYbq7jFFHEEcb",
+      "createdAt": "2026-11-17T13:24:19Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

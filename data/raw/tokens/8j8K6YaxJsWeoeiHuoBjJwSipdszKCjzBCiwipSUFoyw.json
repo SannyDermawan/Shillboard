@@ -1,0 +1,30 @@
+{
+  "address": "8j8K6YaxJsWeoeiHuoBjJwSipdszKCjzBCiwipSUFoyw",
+  "kind": "token",
+  "mint": "8j8K6YaxJsWeoeiHuoBjJwSipdszKCjzBCiwipSUFoyw",
+  "meta": {
+    "address": "8j8K6YaxJsWeoeiHuoBjJwSipdszKCjzBCiwipSUFoyw",
+    "name": "On The Controller",
+    "symbol": "OTC",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "6hAPB8NmYq851NyraXcTBhFRSEfYh2DteqQ9uLX61r84",
+      "dex": "meteora-damm-v2",
+      "name": "OTC / SOL",
+      "reserveUsd": 3.8781,
+      "baseTokenAddress": "8j8K6YaxJsWeoeiHuoBjJwSipdszKCjzBCiwipSUFoyw",
+      "createdAt": "2026-11-18T07:47:46Z"
+    },
+    {
+      "address": "BaoGvPM1oLRPYLCS6Pjri68KNJkeJQA7wruHgRdwFaHf",
+      "dex": "meteora-dbc",
+      "name": "OTC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8j8K6YaxJsWeoeiHuoBjJwSipdszKCjzBCiwipSUFoyw",
+      "createdAt": "2026-11-18T07:29:50Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

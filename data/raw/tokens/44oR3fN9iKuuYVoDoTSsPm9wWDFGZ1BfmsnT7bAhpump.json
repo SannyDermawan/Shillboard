@@ -1,0 +1,30 @@
+{
+  "address": "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump",
+  "kind": "token",
+  "mint": "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump",
+  "meta": {
+    "address": "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump",
+    "name": "Bitcoin Cat",
+    "symbol": "BITCAT",
+    "imageUrl": "https://assets.geckoterminal.com/ywib96cpfgnfzcb26u335tkdb6gr"
+  },
+  "pools": [
+    {
+      "address": "BHdg5uGFq8TknjxffQ2DQG2ZZH1Gz68txb7brVyZSwGe",
+      "dex": "pumpswap",
+      "name": "BITCAT / SOL",
+      "reserveUsd": 23620.7919,
+      "baseTokenAddress": "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump",
+      "createdAt": "2026-12-17T17:27:31Z"
+    },
+    {
+      "address": "23SJVZD7DJTjjfQqZFXpoKFUAEx84yr5FYSVLP6rYj6U",
+      "dex": "pump-fun",
+      "name": "BITCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump",
+      "createdAt": "2026-12-17T17:26:36Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

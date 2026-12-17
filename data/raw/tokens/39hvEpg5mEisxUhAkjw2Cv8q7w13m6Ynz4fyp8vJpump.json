@@ -1,0 +1,30 @@
+{
+  "address": "39hvEpg5mEisxUhAkjw2Cv8q7w13m6Ynz4fyp8vJpump",
+  "kind": "token",
+  "mint": "39hvEpg5mEisxUhAkjw2Cv8q7w13m6Ynz4fyp8vJpump",
+  "meta": {
+    "address": "39hvEpg5mEisxUhAkjw2Cv8q7w13m6Ynz4fyp8vJpump",
+    "name": "Grokia",
+    "symbol": "Grokia",
+    "imageUrl": "https://assets.geckoterminal.com/a4jvb5131onyh39og2accth1j072"
+  },
+  "pools": [
+    {
+      "address": "9oHFpWwLVsfQwZhvQcwk2Vxyqx2fyaypxb6WxfgD2PKC",
+      "dex": "pumpswap",
+      "name": "Grokia / SOL",
+      "reserveUsd": 1079.5487,
+      "baseTokenAddress": "39hvEpg5mEisxUhAkjw2Cv8q7w13m6Ynz4fyp8vJpump",
+      "createdAt": "2026-11-17T12:43:05Z"
+    },
+    {
+      "address": "8ppGL1fxav6NCP4nxfAe2C5qUAza6FvF1SBpFqypXzj7",
+      "dex": "pump-fun",
+      "name": "Grokia / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "39hvEpg5mEisxUhAkjw2Cv8q7w13m6Ynz4fyp8vJpump",
+      "createdAt": "2026-11-17T12:40:25Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

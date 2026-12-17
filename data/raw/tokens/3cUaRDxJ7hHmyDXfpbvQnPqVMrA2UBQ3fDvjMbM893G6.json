@@ -1,0 +1,30 @@
+{
+  "address": "3cUaRDxJ7hHmyDXfpbvQnPqVMrA2UBQ3fDvjMbM893G6",
+  "kind": "token",
+  "mint": "3cUaRDxJ7hHmyDXfpbvQnPqVMrA2UBQ3fDvjMbM893G6",
+  "meta": {
+    "address": "3cUaRDxJ7hHmyDXfpbvQnPqVMrA2UBQ3fDvjMbM893G6",
+    "name": "The Great Whale",
+    "symbol": "jingyu",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "Hti8xrWzXYVWiWNJBuXDnbN7NBcc33PgFmFL5M7qy2ND",
+      "dex": "meteora-damm-v2",
+      "name": "jingyu / SOL",
+      "reserveUsd": 2.8845,
+      "baseTokenAddress": "3cUaRDxJ7hHmyDXfpbvQnPqVMrA2UBQ3fDvjMbM893G6",
+      "createdAt": "2026-11-19T09:10:07Z"
+    },
+    {
+      "address": "EforHSZyYL83YWYyUJxopsjam36rc9gpByq5wuP1kjkY",
+      "dex": "meteora-dbc",
+      "name": "jingyu / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3cUaRDxJ7hHmyDXfpbvQnPqVMrA2UBQ3fDvjMbM893G6",
+      "createdAt": "2026-11-19T09:09:31Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

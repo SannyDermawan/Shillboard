@@ -1,0 +1,38 @@
+{
+  "address": "3SCM3S82hEM3xdR3DuLVyBoHT4WCSX81BswXM14ou9on",
+  "kind": "token",
+  "mint": "3SCM3S82hEM3xdR3DuLVyBoHT4WCSX81BswXM14ou9on",
+  "meta": {
+    "address": "3SCM3S82hEM3xdR3DuLVyBoHT4WCSX81BswXM14ou9on",
+    "name": "Embedit",
+    "symbol": "EMBEDIT",
+    "imageUrl": "https://assets.geckoterminal.com/gmftyz6i63j50sq2lon7v2rnu8a6"
+  },
+  "pools": [
+    {
+      "address": "86n1dmLmsWC96SYU7zM3WWb3YsYJzMuDDHa3f5GrLYZX",
+      "dex": "meteora-damm-v2",
+      "name": "EMBEDIT / SOL",
+      "reserveUsd": 0.0524,
+      "baseTokenAddress": "3SCM3S82hEM3xdR3DuLVyBoHT4WCSX81BswXM14ou9on",
+      "createdAt": "2026-12-17T15:30:50Z"
+    },
+    {
+      "address": "HQAWJ43h7TqHmhdtG4d7TyVDuJwJ6Pm3VJAqNYDV8tcX",
+      "dex": "pumpswap",
+      "name": "EMBEDIT / SOL",
+      "reserveUsd": 0.000004209540978,
+      "baseTokenAddress": "3SCM3S82hEM3xdR3DuLVyBoHT4WCSX81BswXM14ou9on",
+      "createdAt": "2026-12-17T15:30:50Z"
+    },
+    {
+      "address": "5v6UT7H335nBnCz5kWp3Lzvt2F996AC45Htv1VYSJfTY",
+      "dex": "meteora-dbc",
+      "name": "EMBEDIT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3SCM3S82hEM3xdR3DuLVyBoHT4WCSX81BswXM14ou9on",
+      "createdAt": "2026-12-17T15:30:50Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

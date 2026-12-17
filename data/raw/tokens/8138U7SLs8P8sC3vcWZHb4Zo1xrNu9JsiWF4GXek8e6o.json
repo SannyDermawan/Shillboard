@@ -1,0 +1,30 @@
+{
+  "address": "8138U7SLs8P8sC3vcWZHb4Zo1xrNu9JsiWF4GXek8e6o",
+  "kind": "token",
+  "mint": "8138U7SLs8P8sC3vcWZHb4Zo1xrNu9JsiWF4GXek8e6o",
+  "meta": {
+    "address": "8138U7SLs8P8sC3vcWZHb4Zo1xrNu9JsiWF4GXek8e6o",
+    "name": "The Bagworker",
+    "symbol": "Elf",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "GuiWkT3gMDYDFvmiLySZyD1Npfjqwu3pqPVoveZxu5R7",
+      "dex": "meteora-damm-v2",
+      "name": "Elf / SOL",
+      "reserveUsd": 2.9833,
+      "baseTokenAddress": "8138U7SLs8P8sC3vcWZHb4Zo1xrNu9JsiWF4GXek8e6o",
+      "createdAt": "2026-11-17T06:28:49Z"
+    },
+    {
+      "address": "2amytzqed8byoGCh8zFaofBVu2r2SLM18cAALd1L46iw",
+      "dex": "meteora-dbc",
+      "name": "Elf / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8138U7SLs8P8sC3vcWZHb4Zo1xrNu9JsiWF4GXek8e6o",
+      "createdAt": "2026-11-17T06:14:47Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

@@ -1,0 +1,30 @@
+{
+  "address": "EnQ583mVgpUBiRa1XFMZrqF7xnDsRMDTqnAPbipkpump",
+  "kind": "token",
+  "mint": "EnQ583mVgpUBiRa1XFMZrqF7xnDsRMDTqnAPbipkpump",
+  "meta": {
+    "address": "EnQ583mVgpUBiRa1XFMZrqF7xnDsRMDTqnAPbipkpump",
+    "name": "Lab",
+    "symbol": "Lab",
+    "imageUrl": "https://assets.geckoterminal.com/lok9v5h1jfguucl1g5swtfupo6g5"
+  },
+  "pools": [
+    {
+      "address": "EoMb8ut394b3LzRXcsxK36Wwrm7PhuUgAp1WEMtRzC63",
+      "dex": "pumpswap",
+      "name": "Lab / SOL",
+      "reserveUsd": 1226.6674,
+      "baseTokenAddress": "EnQ583mVgpUBiRa1XFMZrqF7xnDsRMDTqnAPbipkpump",
+      "createdAt": "2026-12-17T13:59:18Z"
+    },
+    {
+      "address": "4H3EAxCEvyNo5jx37Q1fx9iYpfNEQGxsNbnCKHaoLsoD",
+      "dex": "pump-fun",
+      "name": "Lab / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EnQ583mVgpUBiRa1XFMZrqF7xnDsRMDTqnAPbipkpump",
+      "createdAt": "2026-12-17T13:58:32Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

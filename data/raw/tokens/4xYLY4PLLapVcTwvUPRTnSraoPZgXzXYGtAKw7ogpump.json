@@ -1,0 +1,46 @@
+{
+  "address": "4xYLY4PLLapVcTwvUPRTnSraoPZgXzXYGtAKw7ogpump",
+  "kind": "token",
+  "mint": "4xYLY4PLLapVcTwvUPRTnSraoPZgXzXYGtAKw7ogpump",
+  "meta": {
+    "address": "4xYLY4PLLapVcTwvUPRTnSraoPZgXzXYGtAKw7ogpump",
+    "name": "Tuff Cat",
+    "symbol": "Tuff",
+    "imageUrl": "https://assets.geckoterminal.com/z9fjph4yhe6ocjt7x4850nkhzqlt"
+  },
+  "pools": [
+    {
+      "address": "6wKKJeLKeo7KW9mWjWpwYGxwC5rPsvnR5KC8TPcLqZ8u",
+      "dex": "pump-fun",
+      "name": "Tuff / SOL",
+      "reserveUsd": 5254.1231,
+      "baseTokenAddress": "4xYLY4PLLapVcTwvUPRTnSraoPZgXzXYGtAKw7ogpump",
+      "createdAt": "2026-11-17T04:15:46Z"
+    },
+    {
+      "address": "Ex7iCg28w6D8rfqsTW4Tnod8VrxXQLt9T2iUVMTuAbv5",
+      "dex": "pumpswap",
+      "name": "Tuff / SOL",
+      "reserveUsd": 1271.186,
+      "baseTokenAddress": "4xYLY4PLLapVcTwvUPRTnSraoPZgXzXYGtAKw7ogpump",
+      "createdAt": "2026-11-17T04:25:18Z"
+    },
+    {
+      "address": "uxkpNF8UT1MM4YdztHc4WXe82efWgQbMZ9zQCfEjcYK",
+      "dex": "pump-fun",
+      "name": "Buff / Tuff",
+      "reserveUsd": 137.108,
+      "baseTokenAddress": "G6kf1YPNTsCBFfbLcEcGEiYAEmvwKLY6RvBpCu79pump",
+      "createdAt": "2026-11-17T04:36:30Z"
+    },
+    {
+      "address": "5cHPHYGGFtrAitLegGWWXV2ufWr5B4dW3ykcL4EgzvGP",
+      "dex": "pump-fun",
+      "name": "TUFFINU / Tuff",
+      "reserveUsd": 124.6171,
+      "baseTokenAddress": "4kFzd4CtkzuXeN7jRL5Pnf1f6dNtYrgaL7EWoJC6pump",
+      "createdAt": "2026-11-17T04:21:40Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

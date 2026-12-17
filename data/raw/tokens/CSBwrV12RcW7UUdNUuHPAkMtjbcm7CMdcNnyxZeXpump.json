@@ -1,0 +1,30 @@
+{
+  "address": "CSBwrV12RcW7UUdNUuHPAkMtjbcm7CMdcNnyxZeXpump",
+  "kind": "token",
+  "mint": "CSBwrV12RcW7UUdNUuHPAkMtjbcm7CMdcNnyxZeXpump",
+  "meta": {
+    "address": "CSBwrV12RcW7UUdNUuHPAkMtjbcm7CMdcNnyxZeXpump",
+    "name": "Pillworks",
+    "symbol": "Pillworks",
+    "imageUrl": "https://assets.geckoterminal.com/4y4az1ezyyt5wigsns551hcv5nhi"
+  },
+  "pools": [
+    {
+      "address": "EjBdrncvaBXDk5JKL3HqBJHA8TqihEF8Bf1SWoL9JQUP",
+      "dex": "pumpswap",
+      "name": "Pillworks / SOL",
+      "reserveUsd": 1184.0379,
+      "baseTokenAddress": "CSBwrV12RcW7UUdNUuHPAkMtjbcm7CMdcNnyxZeXpump",
+      "createdAt": "2026-12-17T13:09:56Z"
+    },
+    {
+      "address": "GG1QwVWzLoM8NZWnMpkci6q7po33LY9MKYSimJDPErQV",
+      "dex": "pump-fun",
+      "name": "Pillworks / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CSBwrV12RcW7UUdNUuHPAkMtjbcm7CMdcNnyxZeXpump",
+      "createdAt": "2026-12-17T13:08:23Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

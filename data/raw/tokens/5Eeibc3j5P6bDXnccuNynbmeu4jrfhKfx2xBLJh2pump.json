@@ -1,0 +1,30 @@
+{
+  "address": "5Eeibc3j5P6bDXnccuNynbmeu4jrfhKfx2xBLJh2pump",
+  "kind": "token",
+  "mint": "5Eeibc3j5P6bDXnccuNynbmeu4jrfhKfx2xBLJh2pump",
+  "meta": {
+    "address": "5Eeibc3j5P6bDXnccuNynbmeu4jrfhKfx2xBLJh2pump",
+    "name": "Christmas Pepe",
+    "symbol": "XMASPEPE",
+    "imageUrl": "https://assets.geckoterminal.com/m9ndl9wn6klncgkagddtpn2ytptq"
+  },
+  "pools": [
+    {
+      "address": "JCJLVrgAmZu4UBow19re3qYVyVjqP6fCaUkTGGk5RKor",
+      "dex": "pumpswap",
+      "name": "XMASPEPE / SOL",
+      "reserveUsd": 1511.4699,
+      "baseTokenAddress": "5Eeibc3j5P6bDXnccuNynbmeu4jrfhKfx2xBLJh2pump",
+      "createdAt": "2026-12-17T15:57:15Z"
+    },
+    {
+      "address": "FtYMSYEQ7ApCvcKrG2eBEya9GLZMvmybYmaxr5YEJHEP",
+      "dex": "pump-fun",
+      "name": "XMASPEPE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5Eeibc3j5P6bDXnccuNynbmeu4jrfhKfx2xBLJh2pump",
+      "createdAt": "2026-12-17T15:57:15Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

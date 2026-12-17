@@ -1,0 +1,38 @@
+{
+  "address": "cY4bFXhBPwp4EY2AKJn5kTMgRA1YEyEPyhmHRYSpump",
+  "kind": "token",
+  "mint": "cY4bFXhBPwp4EY2AKJn5kTMgRA1YEyEPyhmHRYSpump",
+  "meta": {
+    "address": "cY4bFXhBPwp4EY2AKJn5kTMgRA1YEyEPyhmHRYSpump",
+    "name": "Chuckee Cheese Token",
+    "symbol": "CC",
+    "imageUrl": "https://assets.geckoterminal.com/zphgqh503kuv6eees6c5y79ibwjw"
+  },
+  "pools": [
+    {
+      "address": "BRxTYqoSH7GLb7ZZnYcjFNLyn2XD53jd8ZkACosM9irv",
+      "dex": "pumpswap",
+      "name": "CC / SOL",
+      "reserveUsd": 1770.5708,
+      "baseTokenAddress": "cY4bFXhBPwp4EY2AKJn5kTMgRA1YEyEPyhmHRYSpump",
+      "createdAt": "2026-11-18T14:49:02Z"
+    },
+    {
+      "address": "DyRiaPE7KitV4hET6qw5aV5mMcY737eBcVhtY78qUHeN",
+      "dex": "meteora-damm-v2",
+      "name": "CC / SOL",
+      "reserveUsd": 0.00000181843588908915,
+      "baseTokenAddress": "cY4bFXhBPwp4EY2AKJn5kTMgRA1YEyEPyhmHRYSpump",
+      "createdAt": "2026-11-18T14:48:37Z"
+    },
+    {
+      "address": "5oYiEQ9nnQXbCcQ5wBRUpcePCZkXnxLZ3Adk8JFUu83R",
+      "dex": "pump-fun",
+      "name": "CC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "cY4bFXhBPwp4EY2AKJn5kTMgRA1YEyEPyhmHRYSpump",
+      "createdAt": "2026-11-18T14:47:35Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

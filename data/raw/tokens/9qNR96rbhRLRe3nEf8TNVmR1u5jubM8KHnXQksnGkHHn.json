@@ -1,0 +1,30 @@
+{
+  "address": "9qNR96rbhRLRe3nEf8TNVmR1u5jubM8KHnXQksnGkHHn",
+  "kind": "token",
+  "mint": "9qNR96rbhRLRe3nEf8TNVmR1u5jubM8KHnXQksnGkHHn",
+  "meta": {
+    "address": "9qNR96rbhRLRe3nEf8TNVmR1u5jubM8KHnXQksnGkHHn",
+    "name": "Rockstar Games",
+    "symbol": "Rockstar",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "98ZoVvNw33jgpLnBPXqLDV8XMnNX7o3cLCiP2bkzpwz3",
+      "dex": "meteora-damm-v2",
+      "name": "Rockstar / SOL",
+      "reserveUsd": 3.1535,
+      "baseTokenAddress": "9qNR96rbhRLRe3nEf8TNVmR1u5jubM8KHnXQksnGkHHn",
+      "createdAt": "2026-11-18T21:01:11Z"
+    },
+    {
+      "address": "Dp71ZFGgRXhxZC2bjKhPAbcCbpHb2hW6HdTxaRrM1sMs",
+      "dex": "meteora-dbc",
+      "name": "Rockstar / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9qNR96rbhRLRe3nEf8TNVmR1u5jubM8KHnXQksnGkHHn",
+      "createdAt": "2026-11-18T20:58:54Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

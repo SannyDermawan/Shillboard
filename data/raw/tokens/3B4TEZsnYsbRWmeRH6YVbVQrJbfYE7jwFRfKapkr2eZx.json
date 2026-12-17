@@ -1,0 +1,38 @@
+{
+  "address": "3B4TEZsnYsbRWmeRH6YVbVQrJbfYE7jwFRfKapkr2eZx",
+  "kind": "token",
+  "mint": "3B4TEZsnYsbRWmeRH6YVbVQrJbfYE7jwFRfKapkr2eZx",
+  "meta": {
+    "address": "3B4TEZsnYsbRWmeRH6YVbVQrJbfYE7jwFRfKapkr2eZx",
+    "name": "raul",
+    "symbol": "RAUL",
+    "imageUrl": "https://assets.geckoterminal.com/p3o94wmbkg5kifznd383apz6pelr"
+  },
+  "pools": [
+    {
+      "address": "GQHfx5k6tiux53NWNywtbr9xj9MAgPVig4uf1e9chEPz",
+      "dex": "meteora-damm-v2",
+      "name": "RAUL / SOL",
+      "reserveUsd": 45.3888,
+      "baseTokenAddress": "3B4TEZsnYsbRWmeRH6YVbVQrJbfYE7jwFRfKapkr2eZx",
+      "createdAt": "2026-12-17T15:11:25Z"
+    },
+    {
+      "address": "7ynVNTEh9W9NVwjU4ukm6aWQyUz3Zt1dgCSige7JQYuo",
+      "dex": "pumpswap",
+      "name": "RAUL / SOL",
+      "reserveUsd": 0.1281,
+      "baseTokenAddress": "3B4TEZsnYsbRWmeRH6YVbVQrJbfYE7jwFRfKapkr2eZx",
+      "createdAt": "2026-12-17T15:11:25Z"
+    },
+    {
+      "address": "FfuSf3KcqBm5jgymedyuN8ADJjruJanxNYRYxYzAZR5c",
+      "dex": "meteora-dbc",
+      "name": "RAUL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3B4TEZsnYsbRWmeRH6YVbVQrJbfYE7jwFRfKapkr2eZx",
+      "createdAt": "2026-12-17T15:11:25Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

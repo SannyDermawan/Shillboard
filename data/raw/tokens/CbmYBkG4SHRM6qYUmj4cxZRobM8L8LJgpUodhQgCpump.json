@@ -1,0 +1,38 @@
+{
+  "address": "CbmYBkG4SHRM6qYUmj4cxZRobM8L8LJgpUodhQgCpump",
+  "kind": "token",
+  "mint": "CbmYBkG4SHRM6qYUmj4cxZRobM8L8LJgpUodhQgCpump",
+  "meta": {
+    "address": "CbmYBkG4SHRM6qYUmj4cxZRobM8L8LJgpUodhQgCpump",
+    "name": "ape on controller",
+    "symbol": "Ape",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "HgLe24FKbXhC4VhhhHnHVqrHzSyT3FbY8rcxkWnp8kLA",
+      "dex": "pumpswap",
+      "name": "Ape / SOL",
+      "reserveUsd": 1444.1206,
+      "baseTokenAddress": "CbmYBkG4SHRM6qYUmj4cxZRobM8L8LJgpUodhQgCpump",
+      "createdAt": "2026-11-18T13:26:47Z"
+    },
+    {
+      "address": "GzWEocuHSJ5CXRuoQK5pWjw7kwrXNQ7j5aEe5fQQgwTH",
+      "dex": "pump-fun",
+      "name": "GTA6PS5 / Ape",
+      "reserveUsd": 37.1859,
+      "baseTokenAddress": "6aA9puYEQfS3wBcE3MP5XAKGZZ6TSMRGm31YXf1apump",
+      "createdAt": "2026-11-18T13:28:45Z"
+    },
+    {
+      "address": "Dr5m2gzsWdSRv5P6VUb4m3GPHR2SDTfYy4ZDzE2DNzWr",
+      "dex": "pump-fun",
+      "name": "Ape / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CbmYBkG4SHRM6qYUmj4cxZRobM8L8LJgpUodhQgCpump",
+      "createdAt": "2026-11-18T13:23:43Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

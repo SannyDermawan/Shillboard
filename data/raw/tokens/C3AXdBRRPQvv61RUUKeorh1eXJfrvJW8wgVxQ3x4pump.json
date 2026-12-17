@@ -1,0 +1,54 @@
+{
+  "address": "C3AXdBRRPQvv61RUUKeorh1eXJfrvJW8wgVxQ3x4pump",
+  "kind": "token",
+  "mint": "C3AXdBRRPQvv61RUUKeorh1eXJfrvJW8wgVxQ3x4pump",
+  "meta": {
+    "address": "C3AXdBRRPQvv61RUUKeorh1eXJfrvJW8wgVxQ3x4pump",
+    "name": "MILEFUND",
+    "symbol": "MILEFUND",
+    "imageUrl": "https://assets.geckoterminal.com/5ggtqe773afi973zeqsq3odpmelq"
+  },
+  "pools": [
+    {
+      "address": "2gE8Xeuk1sWmKqNaxhDTDycqqgRdADfYkqtqFA5DxgD6",
+      "dex": "pumpswap",
+      "name": "MILEFUND / SOL",
+      "reserveUsd": 1659.6007,
+      "baseTokenAddress": "C3AXdBRRPQvv61RUUKeorh1eXJfrvJW8wgVxQ3x4pump",
+      "createdAt": "2026-11-19T12:06:58Z"
+    },
+    {
+      "address": "7etXD7q2hckSYadNfwWXKi47RwmXdCxBJEPHU3fXGaqF",
+      "dex": "meteora-damm-v2",
+      "name": "MILEFUND / SOL",
+      "reserveUsd": 1.6224,
+      "baseTokenAddress": "C3AXdBRRPQvv61RUUKeorh1eXJfrvJW8wgVxQ3x4pump",
+      "createdAt": "2026-11-19T12:05:56Z"
+    },
+    {
+      "address": "FmAtThxq63KXh8G2E3NfJbSM7ydTiQv8v5hXsVkTcYaL",
+      "dex": "meteora-damm-v2",
+      "name": "MILEFUND / USDC",
+      "reserveUsd": 0.0000160107593656499,
+      "baseTokenAddress": "C3AXdBRRPQvv61RUUKeorh1eXJfrvJW8wgVxQ3x4pump",
+      "createdAt": "2026-11-19T12:09:13Z"
+    },
+    {
+      "address": "6hDCPFaGSjW8bzENBt3pKLVFsLkvUWACXuyN6pRWZUD6",
+      "dex": "meteora-damm-v2",
+      "name": "MILEFUND / USDT",
+      "reserveUsd": 0.0000129419245348371,
+      "baseTokenAddress": "C3AXdBRRPQvv61RUUKeorh1eXJfrvJW8wgVxQ3x4pump",
+      "createdAt": "2026-11-19T12:09:13Z"
+    },
+    {
+      "address": "5ZkGPn812EfQhrvQB2vJn41x7fKXU5odWc2wyqQ2Yxqz",
+      "dex": "pump-fun",
+      "name": "MILEFUND / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "C3AXdBRRPQvv61RUUKeorh1eXJfrvJW8wgVxQ3x4pump",
+      "createdAt": "2026-11-19T12:03:59Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

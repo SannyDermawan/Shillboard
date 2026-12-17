@@ -1,0 +1,30 @@
+{
+  "address": "21GCVWcTf3Fu67qC63J5P7MZ4h5qc8VEWZuy7U4QpyQc",
+  "kind": "token",
+  "mint": "21GCVWcTf3Fu67qC63J5P7MZ4h5qc8VEWZuy7U4QpyQc",
+  "meta": {
+    "address": "21GCVWcTf3Fu67qC63J5P7MZ4h5qc8VEWZuy7U4QpyQc",
+    "name": "Marvin The Martian",
+    "symbol": "Marvin",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "Eg5KgbGK36jRi66KryHRXidJPjxyRH5Eastv1H4n2SMq",
+      "dex": "meteora-damm-v2",
+      "name": "Marvin / SOL",
+      "reserveUsd": 2.6188,
+      "baseTokenAddress": "21GCVWcTf3Fu67qC63J5P7MZ4h5qc8VEWZuy7U4QpyQc",
+      "createdAt": "2026-11-18T05:57:13Z"
+    },
+    {
+      "address": "28VSTq1FREtjR1TYcCgdJDxFRUtyYb2mfxjji3M6r2d1",
+      "dex": "meteora-dbc",
+      "name": "Marvin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "21GCVWcTf3Fu67qC63J5P7MZ4h5qc8VEWZuy7U4QpyQc",
+      "createdAt": "2026-11-18T05:56:56Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

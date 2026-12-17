@@ -1,0 +1,38 @@
+{
+  "address": "DFZDLTK1JgWf3GjLv263ndoDtYCoAzVjaQ8mJ8dcSszT",
+  "kind": "token",
+  "mint": "DFZDLTK1JgWf3GjLv263ndoDtYCoAzVjaQ8mJ8dcSszT",
+  "meta": {
+    "address": "DFZDLTK1JgWf3GjLv263ndoDtYCoAzVjaQ8mJ8dcSszT",
+    "name": "Paul",
+    "symbol": "PAUL",
+    "imageUrl": "https://assets.geckoterminal.com/4z514hh2jhfmf2c4owyan8uq5e7u"
+  },
+  "pools": [
+    {
+      "address": "HXAsaX11xmZTMgjmvpPWrfikCP7PY393yL7nyQf6yeMc",
+      "dex": "meteora-damm-v2",
+      "name": "PAUL / SOL",
+      "reserveUsd": 0.0757,
+      "baseTokenAddress": "DFZDLTK1JgWf3GjLv263ndoDtYCoAzVjaQ8mJ8dcSszT",
+      "createdAt": "2026-12-17T14:16:37Z"
+    },
+    {
+      "address": "jF6Exr9ucy2jMcr19mfYbSsfQXt8yrn6ib9hVCwk7M1",
+      "dex": "pumpswap",
+      "name": "PAUL / SOL",
+      "reserveUsd": 0.0058,
+      "baseTokenAddress": "DFZDLTK1JgWf3GjLv263ndoDtYCoAzVjaQ8mJ8dcSszT",
+      "createdAt": "2026-12-17T14:16:37Z"
+    },
+    {
+      "address": "AoByoCVAV6xMnPHUTKqeKPP6b2Yjsf6KsQ7UkMEAFjRN",
+      "dex": "meteora-dbc",
+      "name": "PAUL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DFZDLTK1JgWf3GjLv263ndoDtYCoAzVjaQ8mJ8dcSszT",
+      "createdAt": "2026-12-17T14:16:37Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

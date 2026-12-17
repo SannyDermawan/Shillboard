@@ -1,0 +1,30 @@
+{
+  "address": "ACQ1sKvv8xuBh8TZLC9ot5HWjdXQaWe8umiWM7zDM3ud",
+  "kind": "token",
+  "mint": "ACQ1sKvv8xuBh8TZLC9ot5HWjdXQaWe8umiWM7zDM3ud",
+  "meta": {
+    "address": "ACQ1sKvv8xuBh8TZLC9ot5HWjdXQaWe8umiWM7zDM3ud",
+    "name": "Final Inu",
+    "symbol": "FI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "EpeeD3G91y7z1rDgqJ25ay1DYUba99kH3W9gm1nyprNw",
+      "dex": "meteora-damm-v2",
+      "name": "FI / SOL",
+      "reserveUsd": 2.633,
+      "baseTokenAddress": "ACQ1sKvv8xuBh8TZLC9ot5HWjdXQaWe8umiWM7zDM3ud",
+      "createdAt": "2026-11-18T06:20:14Z"
+    },
+    {
+      "address": "EJseu3WkMNk3vCzBpPpwD7QVTS45Fp2TjTT3t6M3xaog",
+      "dex": "meteora-dbc",
+      "name": "FI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ACQ1sKvv8xuBh8TZLC9ot5HWjdXQaWe8umiWM7zDM3ud",
+      "createdAt": "2026-11-18T06:14:58Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

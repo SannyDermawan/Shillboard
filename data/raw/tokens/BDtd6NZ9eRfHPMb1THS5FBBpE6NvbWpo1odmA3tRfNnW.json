@@ -1,0 +1,30 @@
+{
+  "address": "BDtd6NZ9eRfHPMb1THS5FBBpE6NvbWpo1odmA3tRfNnW",
+  "kind": "token",
+  "mint": "BDtd6NZ9eRfHPMb1THS5FBBpE6NvbWpo1odmA3tRfNnW",
+  "meta": {
+    "address": "BDtd6NZ9eRfHPMb1THS5FBBpE6NvbWpo1odmA3tRfNnW",
+    "name": "eepydog",
+    "symbol": "eepy",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "8HjPAHAhVW4PnpvpSKADyKGivMJi1t1LiQqUfKSn3qMS",
+      "dex": "meteora-damm-v2",
+      "name": "eepy / SOL",
+      "reserveUsd": 2.3657,
+      "baseTokenAddress": "BDtd6NZ9eRfHPMb1THS5FBBpE6NvbWpo1odmA3tRfNnW",
+      "createdAt": "2026-11-18T08:14:52Z"
+    },
+    {
+      "address": "GtGCWM9WNaDZqs9m57jVgq1SzJk38nsNhrpnowyK8v98",
+      "dex": "meteora-dbc",
+      "name": "eepy / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BDtd6NZ9eRfHPMb1THS5FBBpE6NvbWpo1odmA3tRfNnW",
+      "createdAt": "2026-11-18T08:01:29Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

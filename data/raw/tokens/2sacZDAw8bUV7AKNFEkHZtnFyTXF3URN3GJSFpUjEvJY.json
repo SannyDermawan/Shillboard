@@ -1,0 +1,30 @@
+{
+  "address": "2sacZDAw8bUV7AKNFEkHZtnFyTXF3URN3GJSFpUjEvJY",
+  "kind": "token",
+  "mint": "2sacZDAw8bUV7AKNFEkHZtnFyTXF3URN3GJSFpUjEvJY",
+  "meta": {
+    "address": "2sacZDAw8bUV7AKNFEkHZtnFyTXF3URN3GJSFpUjEvJY",
+    "name": "Wealth Coin",
+    "symbol": "WEALTH",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "BRDKLBf5EPB28KVQ8uye7wCkzuxDKYc1Xr6JEuZPW5vF",
+      "dex": "meteora-damm-v2",
+      "name": "WEALTH / SOL",
+      "reserveUsd": 3.8924,
+      "baseTokenAddress": "2sacZDAw8bUV7AKNFEkHZtnFyTXF3URN3GJSFpUjEvJY",
+      "createdAt": "2026-11-18T15:40:08Z"
+    },
+    {
+      "address": "58iEV5ro83qwNien3Y5tktMB56vFYqTgovbBPiV8RVX6",
+      "dex": "meteora-dbc",
+      "name": "WEALTH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2sacZDAw8bUV7AKNFEkHZtnFyTXF3URN3GJSFpUjEvJY",
+      "createdAt": "2026-11-18T15:37:15Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

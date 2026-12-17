@@ -1,0 +1,30 @@
+{
+  "address": "HtQi8mJHJrMVo7tGenkDf9Hu9DbxmqCWP2h7FT2fpump",
+  "kind": "token",
+  "mint": "HtQi8mJHJrMVo7tGenkDf9Hu9DbxmqCWP2h7FT2fpump",
+  "meta": {
+    "address": "HtQi8mJHJrMVo7tGenkDf9Hu9DbxmqCWP2h7FT2fpump",
+    "name": "XMAS",
+    "symbol": "XMAS",
+    "imageUrl": "https://assets.geckoterminal.com/62rks9pxpmtz4tmrbf09xq5b69yv"
+  },
+  "pools": [
+    {
+      "address": "BnB33fQoZND2p9StmRuqH217HwGaM4Zhm9rGYDoUjTNK",
+      "dex": "pumpswap",
+      "name": "XMAS / SOL",
+      "reserveUsd": 20029.9776,
+      "baseTokenAddress": "HtQi8mJHJrMVo7tGenkDf9Hu9DbxmqCWP2h7FT2fpump",
+      "createdAt": "2026-12-17T18:06:13Z"
+    },
+    {
+      "address": "HewMx5BAMhE7SkQh4RWxDwpxWFcmiUA1C1ssBnMM9eJg",
+      "dex": "pump-fun",
+      "name": "XMAS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HtQi8mJHJrMVo7tGenkDf9Hu9DbxmqCWP2h7FT2fpump",
+      "createdAt": "2026-12-17T18:06:13Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

@@ -1,0 +1,38 @@
+{
+  "address": "FYRPp6EoNScDq2wFHwFkd8BzuvujZTX7Fg7UXESZpump",
+  "kind": "token",
+  "mint": "FYRPp6EoNScDq2wFHwFkd8BzuvujZTX7Fg7UXESZpump",
+  "meta": {
+    "address": "FYRPp6EoNScDq2wFHwFkd8BzuvujZTX7Fg7UXESZpump",
+    "name": "DctyCoin",
+    "symbol": "dcty",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "4KYFSsCJLYLeQBRzBHh77hr3RWUiStY9YKhBmkmoa7Ny",
+      "dex": "pumpswap",
+      "name": "dcty / SOL",
+      "reserveUsd": 1519.0619,
+      "baseTokenAddress": "FYRPp6EoNScDq2wFHwFkd8BzuvujZTX7Fg7UXESZpump",
+      "createdAt": "2026-11-18T20:15:41Z"
+    },
+    {
+      "address": "G338LPNti9a3QrqLn15tH67akruaZJj7YTqMhQnWaJK5",
+      "dex": "meteora-damm-v2",
+      "name": "dcty / SOL",
+      "reserveUsd": 0.00000138975883858499,
+      "baseTokenAddress": "FYRPp6EoNScDq2wFHwFkd8BzuvujZTX7Fg7UXESZpump",
+      "createdAt": "2026-11-18T20:17:22Z"
+    },
+    {
+      "address": "AJgBwgzR7qenw4t3VAzQsZxJ3BC3NnmUGZLezdXGvaXh",
+      "dex": "pump-fun",
+      "name": "dcty / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FYRPp6EoNScDq2wFHwFkd8BzuvujZTX7Fg7UXESZpump",
+      "createdAt": "2026-11-18T20:12:59Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

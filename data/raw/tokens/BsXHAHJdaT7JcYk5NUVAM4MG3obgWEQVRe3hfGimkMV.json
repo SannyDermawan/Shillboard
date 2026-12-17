@@ -1,0 +1,30 @@
+{
+  "address": "BsXHAHJdaT7JcYk5NUVAM4MG3obgWEQVRe3hfGimkMV",
+  "kind": "token",
+  "mint": "BsXHAHJdaT7JcYk5NUVAM4MG3obgWEQVRe3hfGimkMV",
+  "meta": {
+    "address": "BsXHAHJdaT7JcYk5NUVAM4MG3obgWEQVRe3hfGimkMV",
+    "name": "Pangea",
+    "symbol": "PANGEA",
+    "imageUrl": "https://assets.geckoterminal.com/b4a1h6rdl5gzeggfa97wkwvfiiig"
+  },
+  "pools": [
+    {
+      "address": "7AtYtos35USt81RsZDKyNJWEPMGXfSwoeAiimD1CMcH9",
+      "dex": "meteora-damm-v2",
+      "name": "PANGEA / SOL",
+      "reserveUsd": 1.136,
+      "baseTokenAddress": "BsXHAHJdaT7JcYk5NUVAM4MG3obgWEQVRe3hfGimkMV",
+      "createdAt": "2026-11-19T09:03:55Z"
+    },
+    {
+      "address": "GJAmHuewSB6XxKLLU68WGobpbhHV88TmnBrXPD5CaicA",
+      "dex": "meteora-dbc",
+      "name": "PANGEA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BsXHAHJdaT7JcYk5NUVAM4MG3obgWEQVRe3hfGimkMV",
+      "createdAt": "2026-11-19T08:52:29Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

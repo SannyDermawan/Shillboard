@@ -1,0 +1,70 @@
+{
+  "address": "Bf8jtQqWvNHkxVPfXcasxKkFkbrvuMNVbaq6EDxnpump",
+  "kind": "token",
+  "mint": "Bf8jtQqWvNHkxVPfXcasxKkFkbrvuMNVbaq6EDxnpump",
+  "meta": {
+    "address": "Bf8jtQqWvNHkxVPfXcasxKkFkbrvuMNVbaq6EDxnpump",
+    "name": "The Creator",
+    "symbol": "tetsuo",
+    "imageUrl": "https://assets.geckoterminal.com/f2goswzyeg3dts4zx0ev48418n74"
+  },
+  "pools": [
+    {
+      "address": "GhhmJD2Dmd7wCBYG3TDGXycYE5FCE9ABwN9rzVvFacWi",
+      "dex": "pumpswap",
+      "name": "tetsuo / SI-01",
+      "reserveUsd": 13935.1374,
+      "baseTokenAddress": "Bf8jtQqWvNHkxVPfXcasxKkFkbrvuMNVbaq6EDxnpump",
+      "createdAt": "2026-12-15T03:02:33Z"
+    },
+    {
+      "address": "Bu46UCpDMmhGt2ewvBZNoBXhFSBgxrT2jPovibmLcP7k",
+      "dex": "meteora",
+      "name": "tetsuo / SOL",
+      "reserveUsd": 518.0974,
+      "baseTokenAddress": "Bf8jtQqWvNHkxVPfXcasxKkFkbrvuMNVbaq6EDxnpump",
+      "createdAt": "2026-12-15T03:17:46Z"
+    },
+    {
+      "address": "HYQqEMmVvLYo6s5ykGVcHHoL26YdVZV93vcEk33Zfhbk",
+      "dex": "meteora-damm-v2",
+      "name": "tetsuo / SOL",
+      "reserveUsd": 31.9324,
+      "baseTokenAddress": "Bf8jtQqWvNHkxVPfXcasxKkFkbrvuMNVbaq6EDxnpump",
+      "createdAt": "2026-12-10T07:15:18Z"
+    },
+    {
+      "address": "GMsxsv7kP4pheKxjtBfYL1rMv9mjwaEcHdXrfmYnFsW8",
+      "dex": "meteora-damm-v2",
+      "name": "RNLD / tetsuo",
+      "reserveUsd": 0.762,
+      "baseTokenAddress": "6VoGmoGsCP7eraJoXiQ6n3fTeJW4g6tap7cNRBEsXbD1",
+      "createdAt": "2026-12-11T18:26:45Z"
+    },
+    {
+      "address": "3kP4n2rKmigz1Ez9WKh1Pfrq7ramLBdpiH2ErQ2v31bJ",
+      "dex": "pump-fun",
+      "name": "bro / tetsuo",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8BcP3Tyjdnxe3XT4gfStcdwYJoSYnrfmXn4BNrSZpump",
+      "createdAt": "2026-12-15T03:13:33Z"
+    },
+    {
+      "address": "29MQpW2DUJAXu8vuDy3QTDFXUTHZ6qb5i6bfsCAh7WZz",
+      "dex": "pump-fun",
+      "name": "CREATOR / tetsuo",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2mpPYLmUt7PcS9U5DyqdJnC35S28RUCfDrJonAkhpump",
+      "createdAt": "2026-12-15T07:33:13Z"
+    },
+    {
+      "address": "DeLnjcpDmvTERe71AReo5pkf5NvbfQ5TwdyYTFt9xFbM",
+      "dex": "pump-fun",
+      "name": "SI-02 / tetsuo",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6K2rY7KcU3q4SqkDNWy13gL62LDT8tWpYa6rTZjmpump",
+      "createdAt": "2026-12-15T03:33:28Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

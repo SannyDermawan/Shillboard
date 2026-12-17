@@ -1,0 +1,30 @@
+{
+  "address": "E2zZYtvdqJ9FDDu2JNp7daHVPJrZHHmYR4hAB2K5rC4T",
+  "kind": "token",
+  "mint": "E2zZYtvdqJ9FDDu2JNp7daHVPJrZHHmYR4hAB2K5rC4T",
+  "meta": {
+    "address": "E2zZYtvdqJ9FDDu2JNp7daHVPJrZHHmYR4hAB2K5rC4T",
+    "name": "Archivum",
+    "symbol": "ARCH",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "21jcbUNx5QSsYGgE2hzfDEegKHyGzmLhWCt2xgJuARsD",
+      "dex": "meteora-damm-v2",
+      "name": "ARCH / SOL",
+      "reserveUsd": 2.3794,
+      "baseTokenAddress": "E2zZYtvdqJ9FDDu2JNp7daHVPJrZHHmYR4hAB2K5rC4T",
+      "createdAt": "2026-11-18T14:43:05Z"
+    },
+    {
+      "address": "29u5q3oaAeYuaHLsdZKKJaD8Q347BbvmAFD9qiUYDBu7",
+      "dex": "meteora-dbc",
+      "name": "ARCH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E2zZYtvdqJ9FDDu2JNp7daHVPJrZHHmYR4hAB2K5rC4T",
+      "createdAt": "2026-11-18T14:38:29Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

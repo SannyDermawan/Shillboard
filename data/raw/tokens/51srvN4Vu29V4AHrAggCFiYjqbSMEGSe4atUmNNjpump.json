@@ -1,0 +1,38 @@
+{
+  "address": "51srvN4Vu29V4AHrAggCFiYjqbSMEGSe4atUmNNjpump",
+  "kind": "token",
+  "mint": "51srvN4Vu29V4AHrAggCFiYjqbSMEGSe4atUmNNjpump",
+  "meta": {
+    "address": "51srvN4Vu29V4AHrAggCFiYjqbSMEGSe4atUmNNjpump",
+    "name": "Dacity Coin",
+    "symbol": "DACT",
+    "imageUrl": "https://assets.geckoterminal.com/s5axu9cof636naiwercae8ixcie3"
+  },
+  "pools": [
+    {
+      "address": "9iQ6rm5BSagGnfgVTWvTkm1F2hKNkNFKiy9qHUSA36eJ",
+      "dex": "meteora-damm-v2",
+      "name": "DACT / SOL",
+      "reserveUsd": 0.00000135182409149887,
+      "baseTokenAddress": "51srvN4Vu29V4AHrAggCFiYjqbSMEGSe4atUmNNjpump",
+      "createdAt": "2026-11-18T11:08:14Z"
+    },
+    {
+      "address": "5jGexhVjC9ueHbU6hPnweYF9QxvhfLG5r3jvuo6gwjXX",
+      "dex": "meteora-damm-v2",
+      "name": "DACT / SOL",
+      "reserveUsd": 2.98441898591644e-7,
+      "baseTokenAddress": "51srvN4Vu29V4AHrAggCFiYjqbSMEGSe4atUmNNjpump",
+      "createdAt": "2026-11-18T11:45:52Z"
+    },
+    {
+      "address": "45DQy5hdYAWo5ntctdMiPtgia7EsQSd1k6qTXoLoDqXq",
+      "dex": "pump-fun",
+      "name": "DACT / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "51srvN4Vu29V4AHrAggCFiYjqbSMEGSe4atUmNNjpump",
+      "createdAt": "2026-10-23T18:30:54Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

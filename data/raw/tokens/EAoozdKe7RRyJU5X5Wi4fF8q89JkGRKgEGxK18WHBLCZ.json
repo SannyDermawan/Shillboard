@@ -1,0 +1,38 @@
+{
+  "address": "EAoozdKe7RRyJU5X5Wi4fF8q89JkGRKgEGxK18WHBLCZ",
+  "kind": "token",
+  "mint": "EAoozdKe7RRyJU5X5Wi4fF8q89JkGRKgEGxK18WHBLCZ",
+  "meta": {
+    "address": "EAoozdKe7RRyJU5X5Wi4fF8q89JkGRKgEGxK18WHBLCZ",
+    "name": "Paul",
+    "symbol": "Paul",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "32RqYAErYh9cSHAtcc43mcG5S6uZXUy14y2erJi4e5ru",
+      "dex": "meteora-damm-v2",
+      "name": "Paul / SOL",
+      "reserveUsd": 354.4403,
+      "baseTokenAddress": "EAoozdKe7RRyJU5X5Wi4fF8q89JkGRKgEGxK18WHBLCZ",
+      "createdAt": "2026-12-17T14:30:34Z"
+    },
+    {
+      "address": "8Wvbto9u9hJhmzCZBPCDquNJPpQ6HKgYzt4z5s8YfqTM",
+      "dex": "pumpswap",
+      "name": "Paul / SOL",
+      "reserveUsd": 0.0815,
+      "baseTokenAddress": "EAoozdKe7RRyJU5X5Wi4fF8q89JkGRKgEGxK18WHBLCZ",
+      "createdAt": "2026-12-17T14:30:46Z"
+    },
+    {
+      "address": "3ruBkbLUVhrqgEnZL1wew8Kv8Mpu44P1YX5r5UxqmzjL",
+      "dex": "meteora-dbc",
+      "name": "Paul / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EAoozdKe7RRyJU5X5Wi4fF8q89JkGRKgEGxK18WHBLCZ",
+      "createdAt": "2026-12-17T14:30:34Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

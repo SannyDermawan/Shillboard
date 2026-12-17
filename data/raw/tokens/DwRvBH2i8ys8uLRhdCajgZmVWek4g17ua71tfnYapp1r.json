@@ -1,0 +1,30 @@
+{
+  "address": "DwRvBH2i8ys8uLRhdCajgZmVWek4g17ua71tfnYapp1r",
+  "kind": "token",
+  "mint": "DwRvBH2i8ys8uLRhdCajgZmVWek4g17ua71tfnYapp1r",
+  "meta": {
+    "address": "DwRvBH2i8ys8uLRhdCajgZmVWek4g17ua71tfnYapp1r",
+    "name": "Cooldog",
+    "symbol": "Cooldog",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "BtoZ523V2TY3qNhvdqmk2MCqGicedbqtE4UFCZ1r4FyL",
+      "dex": "meteora-damm-v2",
+      "name": "Cooldog / SOL",
+      "reserveUsd": 4.448,
+      "baseTokenAddress": "DwRvBH2i8ys8uLRhdCajgZmVWek4g17ua71tfnYapp1r",
+      "createdAt": "2026-11-19T03:39:34Z"
+    },
+    {
+      "address": "DwdHjveWFVji2SRrsAR3GCcu2BRUmXQWRJGYi3zLWYWy",
+      "dex": "meteora-dbc",
+      "name": "Cooldog / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DwRvBH2i8ys8uLRhdCajgZmVWek4g17ua71tfnYapp1r",
+      "createdAt": "2026-11-19T03:01:10Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

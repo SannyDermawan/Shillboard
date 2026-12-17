@@ -1,0 +1,30 @@
+{
+  "address": "9Wgac1b9JmXqa7aHj9512JUstU4Nd3g38bwoXL5KieFc",
+  "kind": "token",
+  "mint": "9Wgac1b9JmXqa7aHj9512JUstU4Nd3g38bwoXL5KieFc",
+  "meta": {
+    "address": "9Wgac1b9JmXqa7aHj9512JUstU4Nd3g38bwoXL5KieFc",
+    "name": "AudaBros",
+    "symbol": "AudaBros",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "BYiWyhGNbJeKzjfuPAzkvCcT3mkKfzboeZWouzy3k5hP",
+      "dex": "meteora-damm-v2",
+      "name": "AudaBros / SOL",
+      "reserveUsd": 2.8853,
+      "baseTokenAddress": "9Wgac1b9JmXqa7aHj9512JUstU4Nd3g38bwoXL5KieFc",
+      "createdAt": "2026-11-18T20:40:52Z"
+    },
+    {
+      "address": "7RF6yeLw3uuxHbYvdBPK7eUwZmtgbgpdP8hTwfbUfN9q",
+      "dex": "meteora-dbc",
+      "name": "AudaBros / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9Wgac1b9JmXqa7aHj9512JUstU4Nd3g38bwoXL5KieFc",
+      "createdAt": "2026-11-18T20:25:35Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

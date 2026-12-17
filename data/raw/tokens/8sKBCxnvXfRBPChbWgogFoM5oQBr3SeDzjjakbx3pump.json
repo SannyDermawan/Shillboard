@@ -1,0 +1,62 @@
+{
+  "address": "8sKBCxnvXfRBPChbWgogFoM5oQBr3SeDzjjakbx3pump",
+  "kind": "token",
+  "mint": "8sKBCxnvXfRBPChbWgogFoM5oQBr3SeDzjjakbx3pump",
+  "meta": {
+    "address": "8sKBCxnvXfRBPChbWgogFoM5oQBr3SeDzjjakbx3pump",
+    "name": "Nintendo Co Ltd",
+    "symbol": "NTDOY",
+    "imageUrl": "https://assets.geckoterminal.com/9ztgonj7yuipqnbp7eeo6ty65bq7"
+  },
+  "pools": [
+    {
+      "address": "9g5ZXpSVLQsFNZFDiski9LfeGjBqED26N8sCwX2Pxhvf",
+      "dex": "pumpswap",
+      "name": "NTDOY / SOL",
+      "reserveUsd": 2051.3801,
+      "baseTokenAddress": "8sKBCxnvXfRBPChbWgogFoM5oQBr3SeDzjjakbx3pump",
+      "createdAt": "2026-11-19T16:46:58Z"
+    },
+    {
+      "address": "7qJmKQs1SciPzua1pQM3bk7dEk6KRm8THm5mE2ZNDXay",
+      "dex": "pump-fun",
+      "name": "SMB / NTDOY",
+      "reserveUsd": 1032.8405,
+      "baseTokenAddress": "4gE3XsDzrnrh1KEX8414Fnf4Qp7rmqdKnPuq6QYGpump",
+      "createdAt": "2026-11-19T17:00:12Z"
+    },
+    {
+      "address": "4QDHV6ngFY19YWbgqS4j3NnXzTZf8oW7NyJ1vnTaJSLv",
+      "dex": "pump-fun",
+      "name": "ni n / NTDOY",
+      "reserveUsd": 801.1121,
+      "baseTokenAddress": "5G4EkcwnQcxe1E3YWr3RfKxjGu3iwuBjy7xN9Q76pump",
+      "createdAt": "2026-11-19T16:52:10Z"
+    },
+    {
+      "address": "3EA5qHuoeRoddAeGNy1VDjTBX71MnJHbvcFRfYwBnFCB",
+      "dex": "pump-fun",
+      "name": "CATMARIO / NTDOY",
+      "reserveUsd": 574.8773,
+      "baseTokenAddress": "GW3mdDZkF6zVnGYrJSL3AVJCXzLWLc9bJxNEUUmQpump",
+      "createdAt": "2026-11-19T16:55:42Z"
+    },
+    {
+      "address": "21squqkRP7GjJgUknuh4nYBBJ8JJSiFS15TJMZJZ3cGG",
+      "dex": "meteora-damm-v2",
+      "name": "NTDOY / SOL",
+      "reserveUsd": 6.63416266634751e-7,
+      "baseTokenAddress": "8sKBCxnvXfRBPChbWgogFoM5oQBr3SeDzjjakbx3pump",
+      "createdAt": "2026-11-19T16:59:14Z"
+    },
+    {
+      "address": "8G8XKe1NPjYfPohZqP7z5CWxSRsd9Mz7gPrrRMyfX8DT",
+      "dex": "pump-fun",
+      "name": "NTDOY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8sKBCxnvXfRBPChbWgogFoM5oQBr3SeDzjjakbx3pump",
+      "createdAt": "2026-11-19T16:43:10Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

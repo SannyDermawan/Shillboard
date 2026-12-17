@@ -1,0 +1,30 @@
+{
+  "address": "EzbB2PnhTC7mbKxieXQUCPjexicpxX33snN8FNCZT9xq",
+  "kind": "token",
+  "mint": "EzbB2PnhTC7mbKxieXQUCPjexicpxX33snN8FNCZT9xq",
+  "meta": {
+    "address": "EzbB2PnhTC7mbKxieXQUCPjexicpxX33snN8FNCZT9xq",
+    "name": "duskbot",
+    "symbol": "DUSKBOT",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "HeVvyMCpKFFvXEiiERiRVgFsSjybQ3KCXRVnak88rfS2",
+      "dex": "meteora-damm-v2",
+      "name": "DUSKBOT / SOL",
+      "reserveUsd": 3.9073,
+      "baseTokenAddress": "EzbB2PnhTC7mbKxieXQUCPjexicpxX33snN8FNCZT9xq",
+      "createdAt": "2026-11-18T08:44:23Z"
+    },
+    {
+      "address": "3nDiSJAfGi8L38VL4dWgN46FKLWCUdmapUgpN8DCeSUT",
+      "dex": "meteora-dbc",
+      "name": "DUSKBOT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EzbB2PnhTC7mbKxieXQUCPjexicpxX33snN8FNCZT9xq",
+      "createdAt": "2026-11-18T08:10:04Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

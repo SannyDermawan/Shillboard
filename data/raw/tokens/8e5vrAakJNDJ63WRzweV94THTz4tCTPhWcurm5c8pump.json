@@ -1,0 +1,38 @@
+{
+  "address": "8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump",
+  "kind": "token",
+  "mint": "8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump",
+  "meta": {
+    "address": "8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump",
+    "name": "Designated Market Maker",
+    "symbol": "DMM",
+    "imageUrl": "https://assets.geckoterminal.com/k1yqos2ars5ozdlvtsb1bmql9het"
+  },
+  "pools": [
+    {
+      "address": "BsdvWZT5qzrH7NGyCxKBjknP6hNtJZWbn1BSphVmWCea",
+      "dex": "pumpswap",
+      "name": "DMM / SOL",
+      "reserveUsd": 15108.6848,
+      "baseTokenAddress": "8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump",
+      "createdAt": "2026-12-17T18:22:26Z"
+    },
+    {
+      "address": "GEEK9sTsyZqcuMMtcbrDstg9cid3SNGavhByLqokLV8K",
+      "dex": "pump-fun",
+      "name": "DMT / DMM",
+      "reserveUsd": 805.184,
+      "baseTokenAddress": "5kCQoGtqh6jyeEAfbifG3r98cZCmFoXtbnwEfC1apump",
+      "createdAt": "2026-12-17T18:33:15Z"
+    },
+    {
+      "address": "CRZk16okmgazZzhA1sRjTuStB96SqVhjPHDHAoy3inqH",
+      "dex": "pump-fun",
+      "name": "DMM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump",
+      "createdAt": "2026-12-17T17:38:05Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

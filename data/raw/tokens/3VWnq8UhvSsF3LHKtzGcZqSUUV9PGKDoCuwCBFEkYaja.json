@@ -13,7 +13,7 @@
       "address": "277bGDSdVuGzgyKF34qHHGdskQLHv2vE2Gy5UjAzP1hd",
       "dex": "raydium",
       "name": "Moneycoin / USDC",
-      "reserveUsd": 4912.2045,
+      "reserveUsd": 8567.5301,
       "baseTokenAddress": "3VWnq8UhvSsF3LHKtzGcZqSUUV9PGKDoCuwCBFEkYaja",
       "createdAt": "2026-12-16T19:20:11Z"
     },
@@ -21,17 +21,9 @@
       "address": "6WhFBAqq557LeK99wnYV17DGMq3NdBpZUizskCfd1EqC",
       "dex": "meteora",
       "name": "Moneycoin / SOL",
-      "reserveUsd": 2.2143,
+      "reserveUsd": 2.3779,
       "baseTokenAddress": "3VWnq8UhvSsF3LHKtzGcZqSUUV9PGKDoCuwCBFEkYaja",
       "createdAt": "2026-12-16T19:33:02Z"
-    },
-    {
-      "address": "BWAt5ySoETAw8rgyKAvne3YzDLBm776z8jZstev3fqef",
-      "dex": "meteora-damm-v2",
-      "name": "Moneycoin / SOL",
-      "reserveUsd": 0.5576,
-      "baseTokenAddress": "3VWnq8UhvSsF3LHKtzGcZqSUUV9PGKDoCuwCBFEkYaja",
-      "createdAt": "2026-12-16T19:20:21Z"
     },
     {
       "address": "61Rx9apRgHVe9DmiCZneUKLYjUAQTWrEMjHTW2nnXKRe",
@@ -42,6 +34,14 @@
       "createdAt": "2026-12-16T19:19:23Z"
     },
     {
+      "address": "BWAt5ySoETAw8rgyKAvne3YzDLBm776z8jZstev3fqef",
+      "dex": "meteora-damm-v2",
+      "name": "Moneycoin / SOL",
+      "reserveUsd": 0.00000187843474127291,
+      "baseTokenAddress": "3VWnq8UhvSsF3LHKtzGcZqSUUV9PGKDoCuwCBFEkYaja",
+      "createdAt": "2026-12-16T19:20:21Z"
+    },
+    {
       "address": "9wDZf3R9m44sCAvhhFTAogxpTghaxfDuVs1xtbD4pne1",
       "dex": "stonkfun",
       "name": "Moneycoin / USDC",
@@ -50,5 +50,5 @@
       "createdAt": "2026-12-16T19:18:13Z"
     }
   ],
-  "checkedAt": 1797457776
+  "checkedAt": 1797532218
 }

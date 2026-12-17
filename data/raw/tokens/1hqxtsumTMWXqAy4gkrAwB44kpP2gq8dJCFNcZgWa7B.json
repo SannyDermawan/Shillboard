@@ -1,0 +1,38 @@
+{
+  "address": "1hqxtsumTMWXqAy4gkrAwB44kpP2gq8dJCFNcZgWa7B",
+  "kind": "token",
+  "mint": "1hqxtsumTMWXqAy4gkrAwB44kpP2gq8dJCFNcZgWa7B",
+  "meta": {
+    "address": "1hqxtsumTMWXqAy4gkrAwB44kpP2gq8dJCFNcZgWa7B",
+    "name": "Binu",
+    "symbol": "BINU",
+    "imageUrl": "https://assets.geckoterminal.com/nzxpxj7hjv5o47srmhvm0hc6n4jr"
+  },
+  "pools": [
+    {
+      "address": "GqBjcBTXXhAQPek4GYwfgku7WB4XA2YYbYCt3ph6Tk4v",
+      "dex": "meteora-damm-v2",
+      "name": "BINU / SOL",
+      "reserveUsd": 0.0756,
+      "baseTokenAddress": "1hqxtsumTMWXqAy4gkrAwB44kpP2gq8dJCFNcZgWa7B",
+      "createdAt": "2026-12-17T13:17:06Z"
+    },
+    {
+      "address": "6Z2dRFoLv2X83KZYEBaF6CJyN3fTNcoQmS7R97r8Fyvo",
+      "dex": "pumpswap",
+      "name": "BINU / SOL",
+      "reserveUsd": 0.0058,
+      "baseTokenAddress": "1hqxtsumTMWXqAy4gkrAwB44kpP2gq8dJCFNcZgWa7B",
+      "createdAt": "2026-12-17T13:17:06Z"
+    },
+    {
+      "address": "7tymBKWhJHjSKhTqPUR8oLRUmdrc3iZsPJmTVxMweRJX",
+      "dex": "meteora-dbc",
+      "name": "BINU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "1hqxtsumTMWXqAy4gkrAwB44kpP2gq8dJCFNcZgWa7B",
+      "createdAt": "2026-12-17T13:17:06Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

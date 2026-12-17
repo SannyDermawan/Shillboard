@@ -1,0 +1,38 @@
+{
+  "address": "G4iBuQi8cz1zTVVfKcffDQtxfhKsdWsx7EDXqc1FwQLk",
+  "kind": "token",
+  "mint": "G4iBuQi8cz1zTVVfKcffDQtxfhKsdWsx7EDXqc1FwQLk",
+  "meta": {
+    "address": "G4iBuQi8cz1zTVVfKcffDQtxfhKsdWsx7EDXqc1FwQLk",
+    "name": "Lab",
+    "symbol": "Lab",
+    "imageUrl": "https://assets.geckoterminal.com/eavkz7d4lqfgf8ka28jzu2cb815s"
+  },
+  "pools": [
+    {
+      "address": "HaU7aMvXPKxSrxnthaFS7RYiw5nV6kfEbLq3DuxBou5b",
+      "dex": "meteora-damm-v2",
+      "name": "Lab / SOL",
+      "reserveUsd": 0.0058,
+      "baseTokenAddress": "G4iBuQi8cz1zTVVfKcffDQtxfhKsdWsx7EDXqc1FwQLk",
+      "createdAt": "2026-12-17T13:39:41Z"
+    },
+    {
+      "address": "A3cRX8iJp8afVS9eBQsJy7b4sADXAuiS74oMBVAWg8G9",
+      "dex": "pumpswap",
+      "name": "Lab / SOL",
+      "reserveUsd": 0.0003543050151,
+      "baseTokenAddress": "G4iBuQi8cz1zTVVfKcffDQtxfhKsdWsx7EDXqc1FwQLk",
+      "createdAt": "2026-12-17T13:39:41Z"
+    },
+    {
+      "address": "B6ZNANc5y2JuTxRy6bNVNEBCz8AEAohzFXknUNtSJzK7",
+      "dex": "meteora-dbc",
+      "name": "Lab / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G4iBuQi8cz1zTVVfKcffDQtxfhKsdWsx7EDXqc1FwQLk",
+      "createdAt": "2026-12-17T13:39:41Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

@@ -1,0 +1,38 @@
+{
+  "address": "9A9RSEzSsJJJNqWMpDH5xxEzigsMEd7zGfCWX936pump",
+  "kind": "token",
+  "mint": "9A9RSEzSsJJJNqWMpDH5xxEzigsMEd7zGfCWX936pump",
+  "meta": {
+    "address": "9A9RSEzSsJJJNqWMpDH5xxEzigsMEd7zGfCWX936pump",
+    "name": "JACK",
+    "symbol": "JACK",
+    "imageUrl": "https://assets.geckoterminal.com/kxwbv81yhhoflc9srn3l6ukbucfk"
+  },
+  "pools": [
+    {
+      "address": "6DYYSjXqLqaz9v68buJVhhsbTk2eFdNd3cfadt54KnKL",
+      "dex": "pumpswap",
+      "name": "JACK / SOL",
+      "reserveUsd": 1442.6516,
+      "baseTokenAddress": "9A9RSEzSsJJJNqWMpDH5xxEzigsMEd7zGfCWX936pump",
+      "createdAt": "2026-11-19T19:32:28Z"
+    },
+    {
+      "address": "3WREDYkF7Dn7qJ2So9hxEHm5xPX2UNWTKR5rHVxd3ySQ",
+      "dex": "meteora-damm-v2",
+      "name": "JACK / SOL",
+      "reserveUsd": 0.00000102249654095704,
+      "baseTokenAddress": "9A9RSEzSsJJJNqWMpDH5xxEzigsMEd7zGfCWX936pump",
+      "createdAt": "2026-11-19T19:32:57Z"
+    },
+    {
+      "address": "FK1vwRuWvq4amVYEiVhtcgVK5GTXynu7VpNF1fG5YVgg",
+      "dex": "pump-fun",
+      "name": "JACK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9A9RSEzSsJJJNqWMpDH5xxEzigsMEd7zGfCWX936pump",
+      "createdAt": "2026-11-19T19:30:45Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

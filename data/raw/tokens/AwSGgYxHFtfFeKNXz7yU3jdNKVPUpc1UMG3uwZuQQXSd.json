@@ -1,0 +1,30 @@
+{
+  "address": "AwSGgYxHFtfFeKNXz7yU3jdNKVPUpc1UMG3uwZuQQXSd",
+  "kind": "token",
+  "mint": "AwSGgYxHFtfFeKNXz7yU3jdNKVPUpc1UMG3uwZuQQXSd",
+  "meta": {
+    "address": "AwSGgYxHFtfFeKNXz7yU3jdNKVPUpc1UMG3uwZuQQXSd",
+    "name": "DacityCoin",
+    "symbol": "DCI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FpL3jYW7rDPkFLL3NL1iNyXntRHDMFMWLTbpfgJ867b1",
+      "dex": "meteora-damm-v2",
+      "name": "DCI / SOL",
+      "reserveUsd": 2.9179,
+      "baseTokenAddress": "AwSGgYxHFtfFeKNXz7yU3jdNKVPUpc1UMG3uwZuQQXSd",
+      "createdAt": "2026-11-18T03:07:46Z"
+    },
+    {
+      "address": "FvSYeHD3a4UxEVLfh6VfzBiDsgFg8dx4YT5MFr2xnFvq",
+      "dex": "meteora-dbc",
+      "name": "DCI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AwSGgYxHFtfFeKNXz7yU3jdNKVPUpc1UMG3uwZuQQXSd",
+      "createdAt": "2026-11-18T03:03:05Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

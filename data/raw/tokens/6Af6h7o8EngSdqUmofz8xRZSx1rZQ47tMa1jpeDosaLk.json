@@ -1,0 +1,30 @@
+{
+  "address": "6Af6h7o8EngSdqUmofz8xRZSx1rZQ47tMa1jpeDosaLk",
+  "kind": "token",
+  "mint": "6Af6h7o8EngSdqUmofz8xRZSx1rZQ47tMa1jpeDosaLk",
+  "meta": {
+    "address": "6Af6h7o8EngSdqUmofz8xRZSx1rZQ47tMa1jpeDosaLk",
+    "name": "Pump Vibe City",
+    "symbol": "VIBE",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "7R8m8FgFKqWtXEXXhEfMM8peBCqKVT6yEaeTRP25UVop",
+      "dex": "meteora-damm-v2",
+      "name": "VIBE / SOL",
+      "reserveUsd": 3.9223,
+      "baseTokenAddress": "6Af6h7o8EngSdqUmofz8xRZSx1rZQ47tMa1jpeDosaLk",
+      "createdAt": "2026-11-17T10:41:17Z"
+    },
+    {
+      "address": "XJsFZg1DCo9Ro5i6TKZMhjYZbxJwaPtqrkDA7VoTmUA",
+      "dex": "meteora-dbc",
+      "name": "VIBE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6Af6h7o8EngSdqUmofz8xRZSx1rZQ47tMa1jpeDosaLk",
+      "createdAt": "2026-11-17T10:18:15Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

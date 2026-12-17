@@ -1,0 +1,30 @@
+{
+  "address": "AMySgegex3gXqsPJFxtNDdSBVCuD92ZwhwHAbWAupump",
+  "kind": "token",
+  "mint": "AMySgegex3gXqsPJFxtNDdSBVCuD92ZwhwHAbWAupump",
+  "meta": {
+    "address": "AMySgegex3gXqsPJFxtNDdSBVCuD92ZwhwHAbWAupump",
+    "name": "Monitoring the situation",
+    "symbol": "KIM",
+    "imageUrl": "https://assets.geckoterminal.com/k6mobtovlo8fq422nb14hlhyr78z"
+  },
+  "pools": [
+    {
+      "address": "6ipWVcFKuAGm4tcn3VDgBBtfhq2ghTws8Vy2pZjkpV4B",
+      "dex": "pumpswap",
+      "name": "KIM / SOL",
+      "reserveUsd": 1510.8465,
+      "baseTokenAddress": "AMySgegex3gXqsPJFxtNDdSBVCuD92ZwhwHAbWAupump",
+      "createdAt": "2026-11-17T14:48:56Z"
+    },
+    {
+      "address": "86JFzJ3KDNJ8epr1ZErA4JKng9wZpqQfK5x33VUDSqBw",
+      "dex": "pump-fun",
+      "name": "KIM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AMySgegex3gXqsPJFxtNDdSBVCuD92ZwhwHAbWAupump",
+      "createdAt": "2026-11-17T14:45:40Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

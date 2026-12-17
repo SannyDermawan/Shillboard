@@ -1,0 +1,38 @@
+{
+  "address": "4L8uefPDvj8SjAMKScdT8h1MPSGhBRt9KDzsnHUFXKMQ",
+  "kind": "token",
+  "mint": "4L8uefPDvj8SjAMKScdT8h1MPSGhBRt9KDzsnHUFXKMQ",
+  "meta": {
+    "address": "4L8uefPDvj8SjAMKScdT8h1MPSGhBRt9KDzsnHUFXKMQ",
+    "name": "トク",
+    "symbol": "Toku",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FpYJo4zMpFawWYXJsDKZwH1fK5REaabiD4V5RveTnQ7B",
+      "dex": "meteora-damm-v2",
+      "name": "Toku / SOL",
+      "reserveUsd": 4.1221,
+      "baseTokenAddress": "4L8uefPDvj8SjAMKScdT8h1MPSGhBRt9KDzsnHUFXKMQ",
+      "createdAt": "2026-11-19T08:46:17Z"
+    },
+    {
+      "address": "ByHADf6Qth4DygEgtN48mRH2NmFzLbnezALBzG4Uksu5",
+      "dex": "pumpswap",
+      "name": "Toku / SOL",
+      "reserveUsd": 0.000105804143822893,
+      "baseTokenAddress": "4L8uefPDvj8SjAMKScdT8h1MPSGhBRt9KDzsnHUFXKMQ",
+      "createdAt": "2026-11-19T09:34:14Z"
+    },
+    {
+      "address": "Hi6VqF5P4xjpQoW1ijdeawuG2vEc37ZLDYNiWwWGGXn2",
+      "dex": "meteora-dbc",
+      "name": "Toku / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4L8uefPDvj8SjAMKScdT8h1MPSGhBRt9KDzsnHUFXKMQ",
+      "createdAt": "2026-11-19T08:31:06Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

@@ -1,0 +1,38 @@
+{
+  "address": "4uv5N24qcombrhTQNhUuwMYxdv4D36EAmDqJ1ZQBpump",
+  "kind": "token",
+  "mint": "4uv5N24qcombrhTQNhUuwMYxdv4D36EAmDqJ1ZQBpump",
+  "meta": {
+    "address": "4uv5N24qcombrhTQNhUuwMYxdv4D36EAmDqJ1ZQBpump",
+    "name": "Dragon",
+    "symbol": "Dragon",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "E5nYj3pL4Tvrdx8LzEwTrLJH8gUaqoxeJSvi3xpr163t",
+      "dex": "pumpswap",
+      "name": "Dragon / SOL",
+      "reserveUsd": 1323.7623,
+      "baseTokenAddress": "4uv5N24qcombrhTQNhUuwMYxdv4D36EAmDqJ1ZQBpump",
+      "createdAt": "2026-11-17T20:33:02Z"
+    },
+    {
+      "address": "9PACLtLYJSy651e5TvH9Svuj7ZDTEPAVVTkxyBwu4qc7",
+      "dex": "meteora-damm-v2",
+      "name": "Dragon / SOL",
+      "reserveUsd": 3.68704947867391e-7,
+      "baseTokenAddress": "4uv5N24qcombrhTQNhUuwMYxdv4D36EAmDqJ1ZQBpump",
+      "createdAt": "2026-11-17T20:33:01Z"
+    },
+    {
+      "address": "FK5QjGbKfjnUZMNUoEZdig8BQgY6L6pgtVAHN4tiD9pW",
+      "dex": "pump-fun",
+      "name": "Dragon / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4uv5N24qcombrhTQNhUuwMYxdv4D36EAmDqJ1ZQBpump",
+      "createdAt": "2026-11-17T20:30:03Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

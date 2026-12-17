@@ -1,0 +1,30 @@
+{
+  "address": "9MJpJwQAtNTU8BcudLsysMBohcokr6PvBCbW1H9npump",
+  "kind": "token",
+  "mint": "9MJpJwQAtNTU8BcudLsysMBohcokr6PvBCbW1H9npump",
+  "meta": {
+    "address": "9MJpJwQAtNTU8BcudLsysMBohcokr6PvBCbW1H9npump",
+    "name": "Cult of Nvidia",
+    "symbol": "Nvidians",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "5JUoFpgufVpDNAL8CrqBKVRVJbEAKRZEMHwXbWf5JLya",
+      "dex": "pumpswap",
+      "name": "Nvidians / SOL",
+      "reserveUsd": 1481.3135,
+      "baseTokenAddress": "9MJpJwQAtNTU8BcudLsysMBohcokr6PvBCbW1H9npump",
+      "createdAt": "2026-11-17T22:11:06Z"
+    },
+    {
+      "address": "Fp7xqewFEYWtyFnmES2E2SQFVoGqTDFej8MtEUXxBbDM",
+      "dex": "pump-fun",
+      "name": "Nvidians / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9MJpJwQAtNTU8BcudLsysMBohcokr6PvBCbW1H9npump",
+      "createdAt": "2026-11-17T22:08:22Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

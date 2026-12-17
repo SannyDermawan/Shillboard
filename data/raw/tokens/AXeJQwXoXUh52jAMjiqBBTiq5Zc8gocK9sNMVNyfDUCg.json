@@ -1,0 +1,38 @@
+{
+  "address": "AXeJQwXoXUh52jAMjiqBBTiq5Zc8gocK9sNMVNyfDUCg",
+  "kind": "token",
+  "mint": "AXeJQwXoXUh52jAMjiqBBTiq5Zc8gocK9sNMVNyfDUCg",
+  "meta": {
+    "address": "AXeJQwXoXUh52jAMjiqBBTiq5Zc8gocK9sNMVNyfDUCg",
+    "name": "ZERODAY",
+    "symbol": "ZERODAY",
+    "imageUrl": "https://assets.geckoterminal.com/c6gc66tqi8g75gmk04tlskf6uuwm"
+  },
+  "pools": [
+    {
+      "address": "7SHoB8y9VKX8vTnkRr8TRHSexgVBCZ1QfoWHEWocYS2K",
+      "dex": "meteora-damm-v2",
+      "name": "ZERODAY / SOL",
+      "reserveUsd": 5.4511,
+      "baseTokenAddress": "AXeJQwXoXUh52jAMjiqBBTiq5Zc8gocK9sNMVNyfDUCg",
+      "createdAt": "2026-12-17T09:19:39Z"
+    },
+    {
+      "address": "6s6zvMQBVHVnymeDQHWRzQnrfBvsaVoFmFKiyYCA2BDC",
+      "dex": "pumpswap",
+      "name": "ZERODAY / SOL",
+      "reserveUsd": 0.0116,
+      "baseTokenAddress": "AXeJQwXoXUh52jAMjiqBBTiq5Zc8gocK9sNMVNyfDUCg",
+      "createdAt": "2026-12-17T09:19:49Z"
+    },
+    {
+      "address": "7UUfSZc7JHZzf1uXcGizHQuq8aeLVVeznkVjVYigeStV",
+      "dex": "meteora-dbc",
+      "name": "ZERODAY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AXeJQwXoXUh52jAMjiqBBTiq5Zc8gocK9sNMVNyfDUCg",
+      "createdAt": "2026-12-17T09:19:39Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

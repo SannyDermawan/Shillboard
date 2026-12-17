@@ -1,0 +1,30 @@
+{
+  "address": "CFwQhiAWokqiUpnw4UpvpBt2phjAJ7FVRwZtHqkiWQnC",
+  "kind": "token",
+  "mint": "CFwQhiAWokqiUpnw4UpvpBt2phjAJ7FVRwZtHqkiWQnC",
+  "meta": {
+    "address": "CFwQhiAWokqiUpnw4UpvpBt2phjAJ7FVRwZtHqkiWQnC",
+    "name": "Buncoin",
+    "symbol": "BUNC",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "3WnVnaki3tALAEQqz6RVeFRr3FnuDL4uHYYQeLPXt9z1",
+      "dex": "meteora-damm-v2",
+      "name": "BUNC / SOL",
+      "reserveUsd": 2.7089,
+      "baseTokenAddress": "CFwQhiAWokqiUpnw4UpvpBt2phjAJ7FVRwZtHqkiWQnC",
+      "createdAt": "2026-11-19T03:46:08Z"
+    },
+    {
+      "address": "BD6dYyTwforEdeCzWddASe8zth99Znt9m2QyZXz4Pc5H",
+      "dex": "meteora-dbc",
+      "name": "BUNC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CFwQhiAWokqiUpnw4UpvpBt2phjAJ7FVRwZtHqkiWQnC",
+      "createdAt": "2026-11-19T03:44:25Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

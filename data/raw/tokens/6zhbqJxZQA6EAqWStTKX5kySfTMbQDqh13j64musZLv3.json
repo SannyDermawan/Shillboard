@@ -1,0 +1,30 @@
+{
+  "address": "6zhbqJxZQA6EAqWStTKX5kySfTMbQDqh13j64musZLv3",
+  "kind": "token",
+  "mint": "6zhbqJxZQA6EAqWStTKX5kySfTMbQDqh13j64musZLv3",
+  "meta": {
+    "address": "6zhbqJxZQA6EAqWStTKX5kySfTMbQDqh13j64musZLv3",
+    "name": "DacityCoin",
+    "symbol": "DCTY",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "HshyyH11LYZnqDFGsgE3wK6xPgJGM9u47fiCPK1KmWDt",
+      "dex": "meteora-damm-v2",
+      "name": "DCTY / SOL",
+      "reserveUsd": 3.928,
+      "baseTokenAddress": "6zhbqJxZQA6EAqWStTKX5kySfTMbQDqh13j64musZLv3",
+      "createdAt": "2026-11-18T20:05:02Z"
+    },
+    {
+      "address": "28fi7YXF26kHL1EBpJATq1H9w5ZrcJPxtokh4rVZTNFM",
+      "dex": "meteora-dbc",
+      "name": "DCTY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6zhbqJxZQA6EAqWStTKX5kySfTMbQDqh13j64musZLv3",
+      "createdAt": "2026-11-18T19:53:59Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

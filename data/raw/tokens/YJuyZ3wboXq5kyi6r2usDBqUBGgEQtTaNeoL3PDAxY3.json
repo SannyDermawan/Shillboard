@@ -1,0 +1,38 @@
+{
+  "address": "YJuyZ3wboXq5kyi6r2usDBqUBGgEQtTaNeoL3PDAxY3",
+  "kind": "token",
+  "mint": "YJuyZ3wboXq5kyi6r2usDBqUBGgEQtTaNeoL3PDAxY3",
+  "meta": {
+    "address": "YJuyZ3wboXq5kyi6r2usDBqUBGgEQtTaNeoL3PDAxY3",
+    "name": "We The People",
+    "symbol": "WEE",
+    "imageUrl": "https://assets.geckoterminal.com/xsy0bwzkejjj29ventpzrl27ipy4"
+  },
+  "pools": [
+    {
+      "address": "BP4bdvHHt63pkDK72R7sRkboCm7cjML4NroFExzuCDys",
+      "dex": "pumpswap",
+      "name": "WEE / SOL",
+      "reserveUsd": 1268.5288,
+      "baseTokenAddress": "YJuyZ3wboXq5kyi6r2usDBqUBGgEQtTaNeoL3PDAxY3",
+      "createdAt": "2026-12-17T08:00:24Z"
+    },
+    {
+      "address": "HW1MQa6DhEo8tyetVDJ7zxpxmPUBJRD9DbcjvQ8P9eAQ",
+      "dex": "meteora-dlmm-pro",
+      "name": "WEE / SOL",
+      "reserveUsd": 0.8731,
+      "baseTokenAddress": "YJuyZ3wboXq5kyi6r2usDBqUBGgEQtTaNeoL3PDAxY3",
+      "createdAt": "2026-12-17T08:00:55Z"
+    },
+    {
+      "address": "NV7aMebFH9h7yutt5KTq6xP4YWrEEuwfe8S4dYVgegH",
+      "dex": "pump-fun",
+      "name": "WEE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "YJuyZ3wboXq5kyi6r2usDBqUBGgEQtTaNeoL3PDAxY3",
+      "createdAt": "2026-12-17T07:48:19Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

@@ -1,0 +1,38 @@
+{
+  "address": "AxhHRGD5kEKXHa2vRoKbMkLKteZs7Tqo2NsW8oX4pump",
+  "kind": "token",
+  "mint": "AxhHRGD5kEKXHa2vRoKbMkLKteZs7Tqo2NsW8oX4pump",
+  "meta": {
+    "address": "AxhHRGD5kEKXHa2vRoKbMkLKteZs7Tqo2NsW8oX4pump",
+    "name": "The Jetski Dog",
+    "symbol": "Loosy",
+    "imageUrl": "https://assets.geckoterminal.com/si3n0m9jz3qqkqk3wwxh0cmt4ya5"
+  },
+  "pools": [
+    {
+      "address": "6KKrrzhZY6snxWn42rXL1yi4MwXiP8Cd5Nf79tX6NCCR",
+      "dex": "meteora",
+      "name": "Loosy / SOL",
+      "reserveUsd": 0.0007336205451,
+      "baseTokenAddress": "AxhHRGD5kEKXHa2vRoKbMkLKteZs7Tqo2NsW8oX4pump",
+      "createdAt": "2026-11-19T20:01:18Z"
+    },
+    {
+      "address": "2qWSHrDGKtfnQxztpHCeh15c79Xrk723NkqxwpwWbSVZ",
+      "dex": "meteora-damm-v2",
+      "name": "Loosy / SOL",
+      "reserveUsd": 0.0000010163932318736,
+      "baseTokenAddress": "AxhHRGD5kEKXHa2vRoKbMkLKteZs7Tqo2NsW8oX4pump",
+      "createdAt": "2026-11-19T20:01:00Z"
+    },
+    {
+      "address": "CBMiBtrKsBJg3zFrbhG71m2zHaiXNhC43GpRbPvCMULP",
+      "dex": "pump-fun",
+      "name": "Loosy / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AxhHRGD5kEKXHa2vRoKbMkLKteZs7Tqo2NsW8oX4pump",
+      "createdAt": "2026-11-19T14:42:35Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

@@ -1,0 +1,38 @@
+{
+  "address": "AJwSWe66Y38LPtengNJqVZo7K7Bt6UyWoFPUh64upump",
+  "kind": "token",
+  "mint": "AJwSWe66Y38LPtengNJqVZo7K7Bt6UyWoFPUh64upump",
+  "meta": {
+    "address": "AJwSWe66Y38LPtengNJqVZo7K7Bt6UyWoFPUh64upump",
+    "name": "No Sell Agreement",
+    "symbol": "NSA",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "6pHunLT1VHqAJqJtARScL2jYpp23Aj2sdzsQZUwNaVYF",
+      "dex": "pumpswap",
+      "name": "NSA / SOL",
+      "reserveUsd": 1309.1744,
+      "baseTokenAddress": "AJwSWe66Y38LPtengNJqVZo7K7Bt6UyWoFPUh64upump",
+      "createdAt": "2026-11-17T15:41:38Z"
+    },
+    {
+      "address": "EGXmfFw87XL4m2y2SpgxqETHPF4HtrRet4UcewjtTTxP",
+      "dex": "pump-fun",
+      "name": "NSAINU / NSA",
+      "reserveUsd": 22.1046,
+      "baseTokenAddress": "8tU4pi2RPSJr82oiCiMZMmD6CUxTLotqwHGCEpd5pump",
+      "createdAt": "2026-11-17T15:48:23Z"
+    },
+    {
+      "address": "GBaNo9iuavCvz7uzfKALw4UcbeMZ1nfwswQnwppNWi3j",
+      "dex": "pump-fun",
+      "name": "NSA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AJwSWe66Y38LPtengNJqVZo7K7Bt6UyWoFPUh64upump",
+      "createdAt": "2026-11-17T15:36:30Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

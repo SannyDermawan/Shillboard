@@ -1,0 +1,30 @@
+{
+  "address": "UZckfiUcey6YzHDKJ4J9XGDXkPF8i9WuxNZADaWpump",
+  "kind": "token",
+  "mint": "UZckfiUcey6YzHDKJ4J9XGDXkPF8i9WuxNZADaWpump",
+  "meta": {
+    "address": "UZckfiUcey6YzHDKJ4J9XGDXkPF8i9WuxNZADaWpump",
+    "name": "GIFTY",
+    "symbol": "GIFTY",
+    "imageUrl": "https://assets.geckoterminal.com/1nburx83e0m1gmmgd9gjhny7dh21"
+  },
+  "pools": [
+    {
+      "address": "9aVvcdHTw73aNAz2KSQTMi1H6eezQaj1vp5bQFu1yA28",
+      "dex": "pumpswap",
+      "name": "GIFTY / SOL",
+      "reserveUsd": 22745.9571,
+      "baseTokenAddress": "UZckfiUcey6YzHDKJ4J9XGDXkPF8i9WuxNZADaWpump",
+      "createdAt": "2026-12-17T15:56:32Z"
+    },
+    {
+      "address": "43kZekq3gAManGX27VyEJnM2KydVCxgqbMTjuYjj44FN",
+      "dex": "pump-fun",
+      "name": "GIFTY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "UZckfiUcey6YzHDKJ4J9XGDXkPF8i9WuxNZADaWpump",
+      "createdAt": "2026-12-17T15:54:42Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

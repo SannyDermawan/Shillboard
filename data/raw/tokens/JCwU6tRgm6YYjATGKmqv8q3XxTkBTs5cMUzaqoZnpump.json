@@ -1,0 +1,46 @@
+{
+  "address": "JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump",
+  "kind": "token",
+  "mint": "JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump",
+  "meta": {
+    "address": "JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump",
+    "name": "Anthropic Inu",
+    "symbol": "AI",
+    "imageUrl": "https://assets.geckoterminal.com/425227aqdqom1z2dnsnd0fcka5kj"
+  },
+  "pools": [
+    {
+      "address": "9WiH6q9f4MozRMWQybHDqFe8C9pQrasiXTooBev5YB4m",
+      "dex": "pump-fun",
+      "name": "BAINU / AI",
+      "reserveUsd": 1796.6616,
+      "baseTokenAddress": "Gfc1yem2uVV9Hzkbt5CngpZG6ywk4RB3Vyhw4GTTpump",
+      "createdAt": "2026-12-17T09:01:30Z"
+    },
+    {
+      "address": "A9P2PKMEhmBsZksjZRVwffXTWtukjMxsVtoWZzXMdpoH",
+      "dex": "pumpswap",
+      "name": "AI / SOL",
+      "reserveUsd": 1696.5313,
+      "baseTokenAddress": "JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump",
+      "createdAt": "2026-12-17T08:42:06Z"
+    },
+    {
+      "address": "CQPsxpz5q2xaToBxZBJoi6FuQ5zHKzX6QWPL7NGd4omG",
+      "dex": "meteora",
+      "name": "AI / SOL",
+      "reserveUsd": 197.3819,
+      "baseTokenAddress": "JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump",
+      "createdAt": "2026-12-17T10:55:10Z"
+    },
+    {
+      "address": "Vkicwpu3ctt8drmKQBXqeQCcCfX49KSzByE91Zmaiiw",
+      "dex": "pump-fun",
+      "name": "AI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump",
+      "createdAt": "2026-12-17T08:41:37Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

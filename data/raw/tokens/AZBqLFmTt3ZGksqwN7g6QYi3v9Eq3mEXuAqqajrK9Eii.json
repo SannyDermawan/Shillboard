@@ -1,0 +1,30 @@
+{
+  "address": "AZBqLFmTt3ZGksqwN7g6QYi3v9Eq3mEXuAqqajrK9Eii",
+  "kind": "token",
+  "mint": "AZBqLFmTt3ZGksqwN7g6QYi3v9Eq3mEXuAqqajrK9Eii",
+  "meta": {
+    "address": "AZBqLFmTt3ZGksqwN7g6QYi3v9Eq3mEXuAqqajrK9Eii",
+    "name": "67coin",
+    "symbol": "67coin",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "QVU4r5mqhW95B57wuoFJo1zF5sX4gTWP5a3qPZriFqV",
+      "dex": "meteora-damm-v2",
+      "name": "67coin / SOL",
+      "reserveUsd": 2.5763,
+      "baseTokenAddress": "AZBqLFmTt3ZGksqwN7g6QYi3v9Eq3mEXuAqqajrK9Eii",
+      "createdAt": "2026-11-18T04:15:17Z"
+    },
+    {
+      "address": "FaH9AZTxueeCZEJvokKGkAhortuPPjkUez8tcLsVEbTc",
+      "dex": "meteora-dbc",
+      "name": "67coin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AZBqLFmTt3ZGksqwN7g6QYi3v9Eq3mEXuAqqajrK9Eii",
+      "createdAt": "2026-11-18T04:09:44Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

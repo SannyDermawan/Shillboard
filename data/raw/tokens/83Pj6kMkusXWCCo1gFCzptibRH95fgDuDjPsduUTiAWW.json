@@ -1,0 +1,30 @@
+{
+  "address": "83Pj6kMkusXWCCo1gFCzptibRH95fgDuDjPsduUTiAWW",
+  "kind": "token",
+  "mint": "83Pj6kMkusXWCCo1gFCzptibRH95fgDuDjPsduUTiAWW",
+  "meta": {
+    "address": "83Pj6kMkusXWCCo1gFCzptibRH95fgDuDjPsduUTiAWW",
+    "name": ":3",
+    "symbol": ":3",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "H6zRLowYBHsbvUVVtnbvVod5nso8VouBhzekaPNmrGTB",
+      "dex": "meteora-dbc",
+      "name": ":3 / SOL",
+      "reserveUsd": 99048.6502,
+      "baseTokenAddress": "83Pj6kMkusXWCCo1gFCzptibRH95fgDuDjPsduUTiAWW",
+      "createdAt": "2026-11-18T23:52:14Z"
+    },
+    {
+      "address": "A8B1R2kSbuKDMvGv9H1MpBdshE7nHrFJWTgrcDHteydU",
+      "dex": "meteora-damm-v2",
+      "name": ":3 / SOL",
+      "reserveUsd": 3.7755,
+      "baseTokenAddress": "83Pj6kMkusXWCCo1gFCzptibRH95fgDuDjPsduUTiAWW",
+      "createdAt": "2026-11-18T23:55:17Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

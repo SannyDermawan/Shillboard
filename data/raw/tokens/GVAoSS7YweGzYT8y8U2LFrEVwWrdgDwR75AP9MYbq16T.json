@@ -1,0 +1,30 @@
+{
+  "address": "GVAoSS7YweGzYT8y8U2LFrEVwWrdgDwR75AP9MYbq16T",
+  "kind": "token",
+  "mint": "GVAoSS7YweGzYT8y8U2LFrEVwWrdgDwR75AP9MYbq16T",
+  "meta": {
+    "address": "GVAoSS7YweGzYT8y8U2LFrEVwWrdgDwR75AP9MYbq16T",
+    "name": "Pino",
+    "symbol": "PINO",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "8Re2z49P6tFjHGDKk3xH9uJwNV2ALMESaJMnXwaQ3Ykf",
+      "dex": "meteora-damm-v2",
+      "name": "PINO / SOL",
+      "reserveUsd": 3.9199,
+      "baseTokenAddress": "GVAoSS7YweGzYT8y8U2LFrEVwWrdgDwR75AP9MYbq16T",
+      "createdAt": "2026-11-18T21:02:39Z"
+    },
+    {
+      "address": "55JmAtp8ySin2FQqBzTzAMaoCyVd9VHqskurkZyYhmPj",
+      "dex": "meteora-dbc",
+      "name": "PINO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GVAoSS7YweGzYT8y8U2LFrEVwWrdgDwR75AP9MYbq16T",
+      "createdAt": "2026-11-18T20:56:13Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

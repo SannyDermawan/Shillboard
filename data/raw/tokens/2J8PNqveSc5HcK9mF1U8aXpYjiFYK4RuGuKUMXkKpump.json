@@ -1,0 +1,30 @@
+{
+  "address": "2J8PNqveSc5HcK9mF1U8aXpYjiFYK4RuGuKUMXkKpump",
+  "kind": "token",
+  "mint": "2J8PNqveSc5HcK9mF1U8aXpYjiFYK4RuGuKUMXkKpump",
+  "meta": {
+    "address": "2J8PNqveSc5HcK9mF1U8aXpYjiFYK4RuGuKUMXkKpump",
+    "name": "dogwifbandana",
+    "symbol": "bandana",
+    "imageUrl": "https://assets.geckoterminal.com/x3p6u1rm37w0x8lkalpqw8unmn12"
+  },
+  "pools": [
+    {
+      "address": "Rmx1NWeS4avZzjDCCxsAgpa6tStDxPWyi8mRNeQmDrp",
+      "dex": "meteora-damm-v2",
+      "name": "bandana / SOL",
+      "reserveUsd": 2.16520148405675e-7,
+      "baseTokenAddress": "2J8PNqveSc5HcK9mF1U8aXpYjiFYK4RuGuKUMXkKpump",
+      "createdAt": "2026-11-17T14:45:46Z"
+    },
+    {
+      "address": "CfqtGrdhxVMS2i2wbS53RFVqhGWoUjRGqC4TamRDo7hS",
+      "dex": "pump-fun",
+      "name": "bandana / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2J8PNqveSc5HcK9mF1U8aXpYjiFYK4RuGuKUMXkKpump",
+      "createdAt": "2026-11-16T18:52:05Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

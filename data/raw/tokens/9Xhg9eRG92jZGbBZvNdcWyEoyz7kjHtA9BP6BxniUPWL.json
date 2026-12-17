@@ -1,0 +1,30 @@
+{
+  "address": "9Xhg9eRG92jZGbBZvNdcWyEoyz7kjHtA9BP6BxniUPWL",
+  "kind": "token",
+  "mint": "9Xhg9eRG92jZGbBZvNdcWyEoyz7kjHtA9BP6BxniUPWL",
+  "meta": {
+    "address": "9Xhg9eRG92jZGbBZvNdcWyEoyz7kjHtA9BP6BxniUPWL",
+    "name": "Doubloon",
+    "symbol": "Doubloon",
+    "imageUrl": "https://assets.geckoterminal.com/slg1k2x6nw99tdzl8fdnjv0q4xyr"
+  },
+  "pools": [
+    {
+      "address": "HWWQU5rCKTWMVJKZMht1PkaxGpmX4kzXpiECQHpcoh88",
+      "dex": "meteora-damm-v2",
+      "name": "Doubloon / SOL",
+      "reserveUsd": 3.8178,
+      "baseTokenAddress": "9Xhg9eRG92jZGbBZvNdcWyEoyz7kjHtA9BP6BxniUPWL",
+      "createdAt": "2026-11-18T13:56:14Z"
+    },
+    {
+      "address": "AhjDWxdxdws61aLBKG6AkkfjnYMCNvdCey5k6PDR3P4k",
+      "dex": "pump-fun",
+      "name": "Doubloon / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9Xhg9eRG92jZGbBZvNdcWyEoyz7kjHtA9BP6BxniUPWL",
+      "createdAt": "2026-11-18T13:00:34Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

@@ -1,0 +1,38 @@
+{
+  "address": "33fBYettXQYZtf4gKRjb29SarVw3PXttJ4PtiyFVpump",
+  "kind": "token",
+  "mint": "33fBYettXQYZtf4gKRjb29SarVw3PXttJ4PtiyFVpump",
+  "meta": {
+    "address": "33fBYettXQYZtf4gKRjb29SarVw3PXttJ4PtiyFVpump",
+    "name": "Eat Your Neighbors",
+    "symbol": "Neighbors",
+    "imageUrl": "https://assets.geckoterminal.com/pc3i51e1xjkrdrggt6hgv85axcke"
+  },
+  "pools": [
+    {
+      "address": "8JF3Xw2NEzQULPN92e4muQUKmsAwxWRdEY15v8TxC9Fp",
+      "dex": "pumpswap",
+      "name": "Neighbors / SOL",
+      "reserveUsd": 2435.3664,
+      "baseTokenAddress": "33fBYettXQYZtf4gKRjb29SarVw3PXttJ4PtiyFVpump",
+      "createdAt": "2026-11-17T22:13:00Z"
+    },
+    {
+      "address": "AwiFoEjE7cfMWdJwBUJNLzvUHprTZJt1awGEzAhszc8m",
+      "dex": "pump-fun",
+      "name": "NI / Neighbors",
+      "reserveUsd": 345.6453,
+      "baseTokenAddress": "6mBdb3YfzRwVdGJf42c1eA8WFgQEwReEWak2x1LRpump",
+      "createdAt": "2026-11-18T00:38:01Z"
+    },
+    {
+      "address": "Cky136u7rdbksJyR7iP6TMRtqy2rQYogbHGo2RKhk6zr",
+      "dex": "pump-fun",
+      "name": "Neighbors / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "33fBYettXQYZtf4gKRjb29SarVw3PXttJ4PtiyFVpump",
+      "createdAt": "2026-11-17T21:19:33Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

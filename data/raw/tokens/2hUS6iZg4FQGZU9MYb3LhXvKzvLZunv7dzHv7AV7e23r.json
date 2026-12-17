@@ -1,0 +1,30 @@
+{
+  "address": "2hUS6iZg4FQGZU9MYb3LhXvKzvLZunv7dzHv7AV7e23r",
+  "kind": "token",
+  "mint": "2hUS6iZg4FQGZU9MYb3LhXvKzvLZunv7dzHv7AV7e23r",
+  "meta": {
+    "address": "2hUS6iZg4FQGZU9MYb3LhXvKzvLZunv7dzHv7AV7e23r",
+    "name": "Nigga Its Over",
+    "symbol": "NIO",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "EL9hsqZwnYjDPnencnixsrLG2k3hDfPZNm4J9tq7JoUk",
+      "dex": "meteora-damm-v2",
+      "name": "NIO / SOL",
+      "reserveUsd": 1.1549,
+      "baseTokenAddress": "2hUS6iZg4FQGZU9MYb3LhXvKzvLZunv7dzHv7AV7e23r",
+      "createdAt": "2026-11-18T05:12:25Z"
+    },
+    {
+      "address": "Fdv5xdCsdGLSe6SxTmQotS3LERPgJP56PscbdxX9EobJ",
+      "dex": "meteora-dbc",
+      "name": "NIO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2hUS6iZg4FQGZU9MYb3LhXvKzvLZunv7dzHv7AV7e23r",
+      "createdAt": "2026-11-18T04:40:53Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

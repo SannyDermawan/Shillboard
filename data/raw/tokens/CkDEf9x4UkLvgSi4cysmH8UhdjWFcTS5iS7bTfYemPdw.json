@@ -1,0 +1,30 @@
+{
+  "address": "CkDEf9x4UkLvgSi4cysmH8UhdjWFcTS5iS7bTfYemPdw",
+  "kind": "token",
+  "mint": "CkDEf9x4UkLvgSi4cysmH8UhdjWFcTS5iS7bTfYemPdw",
+  "meta": {
+    "address": "CkDEf9x4UkLvgSi4cysmH8UhdjWFcTS5iS7bTfYemPdw",
+    "name": "Dacity Coin",
+    "symbol": "ADCY",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "BBukUPg1KtyFWz3i6ZEki9eHHtLgDkEXKWLkGF5YUayy",
+      "dex": "meteora-damm-v2",
+      "name": "ADCY / SOL",
+      "reserveUsd": 3.1528,
+      "baseTokenAddress": "CkDEf9x4UkLvgSi4cysmH8UhdjWFcTS5iS7bTfYemPdw",
+      "createdAt": "2026-11-18T07:57:04Z"
+    },
+    {
+      "address": "68w5XQLAWVjWYJ37oHMuZNTiQnBjq3owQx3FNTaSsj4M",
+      "dex": "meteora-dbc",
+      "name": "ADCY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CkDEf9x4UkLvgSi4cysmH8UhdjWFcTS5iS7bTfYemPdw",
+      "createdAt": "2026-11-18T07:51:59Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

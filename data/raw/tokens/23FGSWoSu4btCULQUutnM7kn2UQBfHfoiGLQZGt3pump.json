@@ -1,0 +1,30 @@
+{
+  "address": "23FGSWoSu4btCULQUutnM7kn2UQBfHfoiGLQZGt3pump",
+  "kind": "token",
+  "mint": "23FGSWoSu4btCULQUutnM7kn2UQBfHfoiGLQZGt3pump",
+  "meta": {
+    "address": "23FGSWoSu4btCULQUutnM7kn2UQBfHfoiGLQZGt3pump",
+    "name": "PNUT",
+    "symbol": "PNUT",
+    "imageUrl": "https://assets.geckoterminal.com/2ugmvhkh3tgopqz5qfy4v36ry0sn"
+  },
+  "pools": [
+    {
+      "address": "FGTH4SmkXc7RxurNfCQRZ7tQcghocN41y7vEbXD6j4Ho",
+      "dex": "pumpswap",
+      "name": "PNUT / SOL",
+      "reserveUsd": 1319.2855,
+      "baseTokenAddress": "23FGSWoSu4btCULQUutnM7kn2UQBfHfoiGLQZGt3pump",
+      "createdAt": "2026-12-17T10:23:02Z"
+    },
+    {
+      "address": "65f28sfKuhb8oP4Ck9AT9hajTwMtb9q5mBks8SQsDHAT",
+      "dex": "pump-fun",
+      "name": "PNUT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "23FGSWoSu4btCULQUutnM7kn2UQBfHfoiGLQZGt3pump",
+      "createdAt": "2026-12-16T15:39:59Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

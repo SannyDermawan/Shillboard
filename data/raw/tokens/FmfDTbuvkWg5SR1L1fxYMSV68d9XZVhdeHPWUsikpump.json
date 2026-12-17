@@ -1,0 +1,30 @@
+{
+  "address": "FmfDTbuvkWg5SR1L1fxYMSV68d9XZVhdeHPWUsikpump",
+  "kind": "token",
+  "mint": "FmfDTbuvkWg5SR1L1fxYMSV68d9XZVhdeHPWUsikpump",
+  "meta": {
+    "address": "FmfDTbuvkWg5SR1L1fxYMSV68d9XZVhdeHPWUsikpump",
+    "name": "Booty Bang",
+    "symbol": "BOOTYBANG",
+    "imageUrl": "https://assets.geckoterminal.com/wvjzf45li6xg35f4r1kw0okcqlir"
+  },
+  "pools": [
+    {
+      "address": "5jwhYUmKKHbyY1VJJ9T4Mjb5JMBhA4uW4grRQm6b3Nrs",
+      "dex": "meteora-damm-v2",
+      "name": "BOOTYBANG / SOL",
+      "reserveUsd": 2.74618517223957e-7,
+      "baseTokenAddress": "FmfDTbuvkWg5SR1L1fxYMSV68d9XZVhdeHPWUsikpump",
+      "createdAt": "2026-11-18T17:19:55Z"
+    },
+    {
+      "address": "C3g5GRb9o8FAn8fy6ak9Q4NXJKzvc1Xyc73k5sMoCLiK",
+      "dex": "pump-fun",
+      "name": "BOOTYBANG / TTWO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FmfDTbuvkWg5SR1L1fxYMSV68d9XZVhdeHPWUsikpump",
+      "createdAt": "2026-11-18T17:08:22Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

@@ -1,0 +1,30 @@
+{
+  "address": "314DpuQLDn9z7BDmneumi5TCWt4NvBSQBwgcRF7LL9su",
+  "kind": "token",
+  "mint": "314DpuQLDn9z7BDmneumi5TCWt4NvBSQBwgcRF7LL9su",
+  "meta": {
+    "address": "314DpuQLDn9z7BDmneumi5TCWt4NvBSQBwgcRF7LL9su",
+    "name": "bonder",
+    "symbol": "bonder",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "Fcsqs5mmZBG5jkqoidbXxZ4KdeiQgUy7pNSFHyN5xVkB",
+      "dex": "meteora-damm-v2",
+      "name": "bonder / SOL",
+      "reserveUsd": 2.3928,
+      "baseTokenAddress": "314DpuQLDn9z7BDmneumi5TCWt4NvBSQBwgcRF7LL9su",
+      "createdAt": "2026-11-18T11:02:24Z"
+    },
+    {
+      "address": "3ZgobWFx4b5yJyRZVBRQRndryK8Vot8EuZUKcJ9dhLAP",
+      "dex": "meteora-dbc",
+      "name": "bonder / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "314DpuQLDn9z7BDmneumi5TCWt4NvBSQBwgcRF7LL9su",
+      "createdAt": "2026-11-18T10:55:28Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

@@ -1,0 +1,30 @@
+{
+  "address": "5PSqAQH9WCS7LQqE6JHwNGwdLM9vdyuK5GrdpUYtgNJ5",
+  "kind": "token",
+  "mint": "5PSqAQH9WCS7LQqE6JHwNGwdLM9vdyuK5GrdpUYtgNJ5",
+  "meta": {
+    "address": "5PSqAQH9WCS7LQqE6JHwNGwdLM9vdyuK5GrdpUYtgNJ5",
+    "name": "Harry Sherrick Coin",
+    "symbol": "Sherrick",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "H3kug6rQPxqr72ThY3xn7ATZDuE4y5xb6rq3oeGHgjn5",
+      "dex": "meteora-damm-v2",
+      "name": "Sherrick / SOL",
+      "reserveUsd": 2.7933,
+      "baseTokenAddress": "5PSqAQH9WCS7LQqE6JHwNGwdLM9vdyuK5GrdpUYtgNJ5",
+      "createdAt": "2026-11-18T22:18:39Z"
+    },
+    {
+      "address": "8nuURKyiKukKYghyDJXj2S8uniPAoD1fxXjFDcfkwgHX",
+      "dex": "meteora-dbc",
+      "name": "Sherrick / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5PSqAQH9WCS7LQqE6JHwNGwdLM9vdyuK5GrdpUYtgNJ5",
+      "createdAt": "2026-11-18T22:08:23Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

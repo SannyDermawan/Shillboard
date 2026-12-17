@@ -1,0 +1,38 @@
+{
+  "address": "BFnWuBGtpY6UQ6qKHJJcor2fFpdig4khK2zr6YecGJSB",
+  "kind": "token",
+  "mint": "BFnWuBGtpY6UQ6qKHJJcor2fFpdig4khK2zr6YecGJSB",
+  "meta": {
+    "address": "BFnWuBGtpY6UQ6qKHJJcor2fFpdig4khK2zr6YecGJSB",
+    "name": "George The Hare",
+    "symbol": "GEORGE",
+    "imageUrl": "https://assets.geckoterminal.com/p1v75upfcrn41gfq8ym2xnnazeka"
+  },
+  "pools": [
+    {
+      "address": "CdGkHKSXHuSTqv1VeZxdqjpNbwjpGcZi3CugbCSWvCsa",
+      "dex": "meteora-damm-v2",
+      "name": "GEORGE / SOL",
+      "reserveUsd": 0.064,
+      "baseTokenAddress": "BFnWuBGtpY6UQ6qKHJJcor2fFpdig4khK2zr6YecGJSB",
+      "createdAt": "2026-12-17T15:50:07Z"
+    },
+    {
+      "address": "EikMkZWZKiK5rApVUJLjCETR8HzfmKtgKwCn9x2d7Uuw",
+      "dex": "pumpswap",
+      "name": "GEORGE / SOL",
+      "reserveUsd": 0.0009243066411,
+      "baseTokenAddress": "BFnWuBGtpY6UQ6qKHJJcor2fFpdig4khK2zr6YecGJSB",
+      "createdAt": "2026-12-17T15:50:07Z"
+    },
+    {
+      "address": "9qmYLtaKizeNXrkdUt3sLXAksT6btXBYxeZpvbgHb8Fz",
+      "dex": "meteora-dbc",
+      "name": "GEORGE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BFnWuBGtpY6UQ6qKHJJcor2fFpdig4khK2zr6YecGJSB",
+      "createdAt": "2026-12-17T15:50:07Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

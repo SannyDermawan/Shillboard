@@ -1,0 +1,30 @@
+{
+  "address": "BioTzh8LuHrcp56Jwq8GS2CekhTzfvvPaoP1iZkj4Jfr",
+  "kind": "token",
+  "mint": "BioTzh8LuHrcp56Jwq8GS2CekhTzfvvPaoP1iZkj4Jfr",
+  "meta": {
+    "address": "BioTzh8LuHrcp56Jwq8GS2CekhTzfvvPaoP1iZkj4Jfr",
+    "name": "FLOAT",
+    "symbol": "FLOAT",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "GTahtfirhVekCjYTzSe6uqkhoeYkrbNP18EWvHufYgUv",
+      "dex": "meteora-damm-v2",
+      "name": "FLOAT / SOL",
+      "reserveUsd": 6.1548,
+      "baseTokenAddress": "BioTzh8LuHrcp56Jwq8GS2CekhTzfvvPaoP1iZkj4Jfr",
+      "createdAt": "2026-11-19T01:12:34Z"
+    },
+    {
+      "address": "DeMAkcSnBchzjP2q5429v2yYj71LYz9oYtnv9o782mQj",
+      "dex": "meteora-dbc",
+      "name": "FLOAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BioTzh8LuHrcp56Jwq8GS2CekhTzfvvPaoP1iZkj4Jfr",
+      "createdAt": "2026-11-19T01:00:45Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

@@ -1,0 +1,30 @@
+{
+  "address": "FgLYLxT3QUxJEG4kR4XMRkTsKA4rN32dpgu5Z5ACh3GG",
+  "kind": "token",
+  "mint": "FgLYLxT3QUxJEG4kR4XMRkTsKA4rN32dpgu5Z5ACh3GG",
+  "meta": {
+    "address": "FgLYLxT3QUxJEG4kR4XMRkTsKA4rN32dpgu5Z5ACh3GG",
+    "name": "Kirkmas",
+    "symbol": "KIRKMAS",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "3kJhrkhdFKhf48z6vGKoEnrViEDVyUDtYb3J7bRUtKpe",
+      "dex": "meteora-damm-v2",
+      "name": "KIRKMAS / SOL",
+      "reserveUsd": 3.9223,
+      "baseTokenAddress": "FgLYLxT3QUxJEG4kR4XMRkTsKA4rN32dpgu5Z5ACh3GG",
+      "createdAt": "2026-11-17T03:41:30Z"
+    },
+    {
+      "address": "C31yciCrA9FvZdFKZoLF8e8tgRgD4HydnnC1kUUBSuDj",
+      "dex": "meteora-dbc",
+      "name": "KIRKMAS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FgLYLxT3QUxJEG4kR4XMRkTsKA4rN32dpgu5Z5ACh3GG",
+      "createdAt": "2026-11-17T03:22:53Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

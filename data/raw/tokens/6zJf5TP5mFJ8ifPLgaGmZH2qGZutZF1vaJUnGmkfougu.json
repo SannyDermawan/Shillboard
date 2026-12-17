@@ -1,0 +1,38 @@
+{
+  "address": "6zJf5TP5mFJ8ifPLgaGmZH2qGZutZF1vaJUnGmkfougu",
+  "kind": "token",
+  "mint": "6zJf5TP5mFJ8ifPLgaGmZH2qGZutZF1vaJUnGmkfougu",
+  "meta": {
+    "address": "6zJf5TP5mFJ8ifPLgaGmZH2qGZutZF1vaJUnGmkfougu",
+    "name": "Designated Market Maker",
+    "symbol": "DMM",
+    "imageUrl": "https://assets.geckoterminal.com/qdm06euahk3dbm4i8nq7g5axdtw4"
+  },
+  "pools": [
+    {
+      "address": "AbghwwMD2eU6bzPB663TnDZ9WBaDUapC4XibekChGbzZ",
+      "dex": "pumpswap",
+      "name": "DMM / SOL",
+      "reserveUsd": 19500.0158,
+      "baseTokenAddress": "6zJf5TP5mFJ8ifPLgaGmZH2qGZutZF1vaJUnGmkfougu",
+      "createdAt": "2026-12-17T18:24:39Z"
+    },
+    {
+      "address": "AYXUHCG1bEi5MCARkZqfZcH23d1rjdDTtpcoonz2PoUr",
+      "dex": "meteora-damm-v2",
+      "name": "DMM / SOL",
+      "reserveUsd": 0.2908,
+      "baseTokenAddress": "6zJf5TP5mFJ8ifPLgaGmZH2qGZutZF1vaJUnGmkfougu",
+      "createdAt": "2026-12-17T18:24:39Z"
+    },
+    {
+      "address": "8LAKdWAhrLv7yTsweP8auZYoJzucnNE9EYkeVD3GgcX3",
+      "dex": "meteora-dbc",
+      "name": "DMM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6zJf5TP5mFJ8ifPLgaGmZH2qGZutZF1vaJUnGmkfougu",
+      "createdAt": "2026-12-17T18:24:39Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

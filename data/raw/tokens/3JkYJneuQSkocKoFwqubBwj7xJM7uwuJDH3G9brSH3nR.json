@@ -1,0 +1,38 @@
+{
+  "address": "3JkYJneuQSkocKoFwqubBwj7xJM7uwuJDH3G9brSH3nR",
+  "kind": "token",
+  "mint": "3JkYJneuQSkocKoFwqubBwj7xJM7uwuJDH3G9brSH3nR",
+  "meta": {
+    "address": "3JkYJneuQSkocKoFwqubBwj7xJM7uwuJDH3G9brSH3nR",
+    "name": "Justice For Scooby",
+    "symbol": "Scooby",
+    "imageUrl": "https://assets.geckoterminal.com/7363fn0mtepsjznchh1uhap6oqn4"
+  },
+  "pools": [
+    {
+      "address": "35L2jGEMUv41zzHVjcXMi15F7UzVoLeurgCCU3B8ddP1",
+      "dex": "meteora-damm-v2",
+      "name": "Scooby / SOL",
+      "reserveUsd": 0.0233,
+      "baseTokenAddress": "3JkYJneuQSkocKoFwqubBwj7xJM7uwuJDH3G9brSH3nR",
+      "createdAt": "2026-12-17T13:23:19Z"
+    },
+    {
+      "address": "4yLkg2tR6f4gkiCiuW21wxR3E9MhiwdfbxGDCVpgtYbW",
+      "dex": "pumpswap",
+      "name": "Scooby / SOL",
+      "reserveUsd": 0.0009926765103,
+      "baseTokenAddress": "3JkYJneuQSkocKoFwqubBwj7xJM7uwuJDH3G9brSH3nR",
+      "createdAt": "2026-12-17T13:23:28Z"
+    },
+    {
+      "address": "9zQtFpwDyPZrMB8SdjyQRGzJaBju9cHp9mETvDtByFCh",
+      "dex": "meteora-dbc",
+      "name": "Scooby / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3JkYJneuQSkocKoFwqubBwj7xJM7uwuJDH3G9brSH3nR",
+      "createdAt": "2026-12-17T13:23:19Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

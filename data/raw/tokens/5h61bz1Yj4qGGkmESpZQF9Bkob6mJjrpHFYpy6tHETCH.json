@@ -1,0 +1,38 @@
+{
+  "address": "5h61bz1Yj4qGGkmESpZQF9Bkob6mJjrpHFYpy6tHETCH",
+  "kind": "token",
+  "mint": "5h61bz1Yj4qGGkmESpZQF9Bkob6mJjrpHFYpy6tHETCH",
+  "meta": {
+    "address": "5h61bz1Yj4qGGkmESpZQF9Bkob6mJjrpHFYpy6tHETCH",
+    "name": "Satoshi Nakamoto",
+    "symbol": "SATOSHI",
+    "imageUrl": "https://assets.geckoterminal.com/ogde0671ereufsm3h6rlga98uglj"
+  },
+  "pools": [
+    {
+      "address": "EomhS62ZfAbuKQuziB4TU8b6GG95Bw64Xr5GHn2MHz3D",
+      "dex": "pumpswap",
+      "name": "SATOSHI / WBTC",
+      "reserveUsd": 11613.6055,
+      "baseTokenAddress": "5h61bz1Yj4qGGkmESpZQF9Bkob6mJjrpHFYpy6tHETCH",
+      "createdAt": "2026-12-17T17:12:06Z"
+    },
+    {
+      "address": "AsGeaiPh7youHPZhFDSRNY6bZTd285nsFXJPzYfYtCgx",
+      "dex": "meteora-damm-v2",
+      "name": "SATOSHI / SOL",
+      "reserveUsd": 2.4841,
+      "baseTokenAddress": "5h61bz1Yj4qGGkmESpZQF9Bkob6mJjrpHFYpy6tHETCH",
+      "createdAt": "2026-12-17T17:12:06Z"
+    },
+    {
+      "address": "DegdHCpLkoKi1hXhqsVLn5fUFdpaXR76Ad2nENw69TW2",
+      "dex": "pump-fun",
+      "name": "SATOSHI / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5h61bz1Yj4qGGkmESpZQF9Bkob6mJjrpHFYpy6tHETCH",
+      "createdAt": "2026-12-17T14:37:49Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}

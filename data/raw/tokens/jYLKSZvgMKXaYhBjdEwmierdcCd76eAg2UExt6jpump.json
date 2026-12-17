@@ -1,0 +1,38 @@
+{
+  "address": "jYLKSZvgMKXaYhBjdEwmierdcCd76eAg2UExt6jpump",
+  "kind": "token",
+  "mint": "jYLKSZvgMKXaYhBjdEwmierdcCd76eAg2UExt6jpump",
+  "meta": {
+    "address": "jYLKSZvgMKXaYhBjdEwmierdcCd76eAg2UExt6jpump",
+    "name": "Etch A Model",
+    "symbol": "ETCH",
+    "imageUrl": "https://assets.geckoterminal.com/69iwmuc8x33pp6hh8s9ep19zb8ix"
+  },
+  "pools": [
+    {
+      "address": "343k4zbMj8UYwpPM8HTopBq3geDno98NTiATQtwyT7ck",
+      "dex": "meteora-damm-v2",
+      "name": "ETCH / SOL",
+      "reserveUsd": 62.3151,
+      "baseTokenAddress": "jYLKSZvgMKXaYhBjdEwmierdcCd76eAg2UExt6jpump",
+      "createdAt": "2026-12-17T17:22:04Z"
+    },
+    {
+      "address": "7XpZVFiCsDg9ruRHdiZ4rQzzxoCmvZJS2jAU5x3cBjDN",
+      "dex": "meteora-damm-v2",
+      "name": "ETCH / SOL",
+      "reserveUsd": 1.6125,
+      "baseTokenAddress": "jYLKSZvgMKXaYhBjdEwmierdcCd76eAg2UExt6jpump",
+      "createdAt": "2026-12-17T17:30:13Z"
+    },
+    {
+      "address": "d1nztkPzKGEYBzTJJTT5Hi4TVv66GhQCpJaoMGrgg6v",
+      "dex": "pump-fun",
+      "name": "ETCH / PINO",
+      "reserveUsd": 0,
+      "baseTokenAddress": "jYLKSZvgMKXaYhBjdEwmierdcCd76eAg2UExt6jpump",
+      "createdAt": "2026-12-17T16:55:26Z"
+    }
+  ],
+  "checkedAt": 1797532218
+}
