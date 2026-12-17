@@ -1,0 +1,30 @@
+{
+  "address": "EbY1d8nCcccbeKmwmjDGka9U34iFz9cM1NvhLeNnpump",
+  "kind": "token",
+  "mint": "EbY1d8nCcccbeKmwmjDGka9U34iFz9cM1NvhLeNnpump",
+  "meta": {
+    "address": "EbY1d8nCcccbeKmwmjDGka9U34iFz9cM1NvhLeNnpump",
+    "name": "Return To Memes",
+    "symbol": "MEMES",
+    "imageUrl": "https://assets.geckoterminal.com/38xr7opl8pk1vso30avytngde3ua"
+  },
+  "pools": [
+    {
+      "address": "992f36ha5tuJun78DN3jv6KpckWBpF8YmHZ5RMrji7wZ",
+      "dex": "pumpswap",
+      "name": "MEMES / SOL",
+      "reserveUsd": 1232.0399,
+      "baseTokenAddress": "EbY1d8nCcccbeKmwmjDGka9U34iFz9cM1NvhLeNnpump",
+      "createdAt": "2026-12-17T00:12:01Z"
+    },
+    {
+      "address": "FJ1r1g7cEKCBjQUMKPm41EjCvwEKFxr2NBCBvs5SXHnM",
+      "dex": "pump-fun",
+      "name": "MEMES / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EbY1d8nCcccbeKmwmjDGka9U34iFz9cM1NvhLeNnpump",
+      "createdAt": "2026-12-17T00:11:17Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

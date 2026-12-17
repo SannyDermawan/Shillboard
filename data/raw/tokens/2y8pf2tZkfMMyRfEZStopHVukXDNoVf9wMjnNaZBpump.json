@@ -1,0 +1,38 @@
+{
+  "address": "2y8pf2tZkfMMyRfEZStopHVukXDNoVf9wMjnNaZBpump",
+  "kind": "token",
+  "mint": "2y8pf2tZkfMMyRfEZStopHVukXDNoVf9wMjnNaZBpump",
+  "meta": {
+    "address": "2y8pf2tZkfMMyRfEZStopHVukXDNoVf9wMjnNaZBpump",
+    "name": "The Last Otter",
+    "symbol": "Mei-chan",
+    "imageUrl": "https://assets.geckoterminal.com/y3r9smfjldpqy92vzr4s81u1t92a"
+  },
+  "pools": [
+    {
+      "address": "Gk1uftjg9y1RQUX8td3Ha6BKKqh9kUV4wyFReYmGF4eB",
+      "dex": "pump-fun",
+      "name": "Mei-chan / SOL",
+      "reserveUsd": 5940.83140293633,
+      "baseTokenAddress": "2y8pf2tZkfMMyRfEZStopHVukXDNoVf9wMjnNaZBpump",
+      "createdAt": "2026-11-21T15:44:55Z"
+    },
+    {
+      "address": "GQDbfXHud4jgyxcPjC2zMNb8Fu8c9XQiZLeMswq7xaPc",
+      "dex": "pumpswap",
+      "name": "Mei-chan / SOL",
+      "reserveUsd": 1664.8895,
+      "baseTokenAddress": "2y8pf2tZkfMMyRfEZStopHVukXDNoVf9wMjnNaZBpump",
+      "createdAt": "2026-11-21T15:55:46Z"
+    },
+    {
+      "address": "ERYyq7AmmfU9mzUmgSPi63qjeAqqdTr2z8YTi6Jq4A2R",
+      "dex": "meteora-damm-v2",
+      "name": "Mei-chan / SOL",
+      "reserveUsd": 2.82361918523316e-7,
+      "baseTokenAddress": "2y8pf2tZkfMMyRfEZStopHVukXDNoVf9wMjnNaZBpump",
+      "createdAt": "2026-11-21T15:55:46Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

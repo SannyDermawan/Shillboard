@@ -1,0 +1,30 @@
+{
+  "address": "88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC",
+  "kind": "token",
+  "mint": "88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC",
+  "meta": {
+    "address": "88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC",
+    "name": "catgospinn",
+    "symbol": "spinn",
+    "imageUrl": "https://assets.geckoterminal.com/l6f54gwt6vkuxzh73pjg6tvmeaja"
+  },
+  "pools": [
+    {
+      "address": "4t88XKxaqCTAtBtJcJSC8vvM9SaR8HhC6nHKRZnjF2az",
+      "dex": "pumpswap",
+      "name": "spinn / SOL",
+      "reserveUsd": 9345.281,
+      "baseTokenAddress": "88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC",
+      "createdAt": "2026-12-17T04:27:41Z"
+    },
+    {
+      "address": "2MkkNMca5Sz5Zc3V8Gf3vJukMgUpswBGGXqng2wa3YQd",
+      "dex": "pump-fun",
+      "name": "spinn / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC",
+      "createdAt": "2026-12-17T04:09:05Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

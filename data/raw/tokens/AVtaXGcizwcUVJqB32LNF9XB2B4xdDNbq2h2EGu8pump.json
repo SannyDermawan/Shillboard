@@ -1,0 +1,30 @@
+{
+  "address": "AVtaXGcizwcUVJqB32LNF9XB2B4xdDNbq2h2EGu8pump",
+  "kind": "token",
+  "mint": "AVtaXGcizwcUVJqB32LNF9XB2B4xdDNbq2h2EGu8pump",
+  "meta": {
+    "address": "AVtaXGcizwcUVJqB32LNF9XB2B4xdDNbq2h2EGu8pump",
+    "name": "300 trilly",
+    "symbol": "300trilly",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "9AizmjKD8ykYpzgd7CbPCrB6qoKLpAxTu9bGoPiqryXt",
+      "dex": "pumpswap",
+      "name": "300trilly / SOL",
+      "reserveUsd": 1159.3014,
+      "baseTokenAddress": "AVtaXGcizwcUVJqB32LNF9XB2B4xdDNbq2h2EGu8pump",
+      "createdAt": "2026-11-24T23:06:13Z"
+    },
+    {
+      "address": "GGCkgSqBBnH7PntGE64HUrpmjJz7Nwsgm9QWCpPC1fxh",
+      "dex": "pump-fun",
+      "name": "300trilly / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AVtaXGcizwcUVJqB32LNF9XB2B4xdDNbq2h2EGu8pump",
+      "createdAt": "2026-11-24T23:05:11Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

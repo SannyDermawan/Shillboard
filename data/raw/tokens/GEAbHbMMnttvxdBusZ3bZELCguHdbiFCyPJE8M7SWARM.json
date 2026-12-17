@@ -1,0 +1,30 @@
+{
+  "address": "GEAbHbMMnttvxdBusZ3bZELCguHdbiFCyPJE8M7SWARM",
+  "kind": "token",
+  "mint": "GEAbHbMMnttvxdBusZ3bZELCguHdbiFCyPJE8M7SWARM",
+  "meta": {
+    "address": "GEAbHbMMnttvxdBusZ3bZELCguHdbiFCyPJE8M7SWARM",
+    "name": "swarmed mm",
+    "symbol": "swarmed",
+    "imageUrl": "https://assets.geckoterminal.com/nsl49itqvmmuvu4idu6zunlt83tn"
+  },
+  "pools": [
+    {
+      "address": "CxFm366dKMVAFZuLPd6RL8Kf4fB2tQPkQJyYK95819ZU",
+      "dex": "pumpswap",
+      "name": "swarmed / SOL",
+      "reserveUsd": 7416.0383,
+      "baseTokenAddress": "GEAbHbMMnttvxdBusZ3bZELCguHdbiFCyPJE8M7SWARM",
+      "createdAt": "2026-12-17T07:14:29Z"
+    },
+    {
+      "address": "3q86BzwDbSEEG7hiSV6ErrS6YUwnvV3D1kEjV7Fo8pSv",
+      "dex": "pump-fun",
+      "name": "swarmed / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GEAbHbMMnttvxdBusZ3bZELCguHdbiFCyPJE8M7SWARM",
+      "createdAt": "2026-12-17T06:53:13Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

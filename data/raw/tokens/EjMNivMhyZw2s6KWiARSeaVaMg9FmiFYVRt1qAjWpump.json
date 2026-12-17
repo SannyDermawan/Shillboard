@@ -1,0 +1,30 @@
+{
+  "address": "EjMNivMhyZw2s6KWiARSeaVaMg9FmiFYVRt1qAjWpump",
+  "kind": "token",
+  "mint": "EjMNivMhyZw2s6KWiARSeaVaMg9FmiFYVRt1qAjWpump",
+  "meta": {
+    "address": "EjMNivMhyZw2s6KWiARSeaVaMg9FmiFYVRt1qAjWpump",
+    "name": "whalecoin",
+    "symbol": "whale",
+    "imageUrl": "https://assets.geckoterminal.com/jmavd18wz16pucf126b9i17euy03"
+  },
+  "pools": [
+    {
+      "address": "8HVXa1PrGb8NHkQcXXYKYEMieR1U4Gt64u1rmDyzog7t",
+      "dex": "pumpswap",
+      "name": "whale / SOL",
+      "reserveUsd": 1336.4132,
+      "baseTokenAddress": "EjMNivMhyZw2s6KWiARSeaVaMg9FmiFYVRt1qAjWpump",
+      "createdAt": "2026-12-16T22:36:39Z"
+    },
+    {
+      "address": "8rQCi5p62R1XybnLnJCJHXFdVtMQgvDyjgZNQdAtFuT9",
+      "dex": "pump-fun",
+      "name": "whale / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EjMNivMhyZw2s6KWiARSeaVaMg9FmiFYVRt1qAjWpump",
+      "createdAt": "2026-12-16T22:35:04Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

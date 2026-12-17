@@ -10,13 +10,21 @@
   },
   "pools": [
     {
+      "address": "3kTs79DngM9sy6ZSwCr6sJCd4uLY1pNnymFRePzJQDuy",
+      "dex": "pumpswap",
+      "name": "Satoshi / WBTC",
+      "reserveUsd": 10644.0742,
+      "baseTokenAddress": "GwfN3UKvxGE6iBYrqaZP3JtyyjzSFMWMenzSPsgzpump",
+      "createdAt": "2026-12-16T22:12:22Z"
+    },
+    {
       "address": "4rRbxRYx6e8y35DLxTfszghDGY2D1tt2H2rGRrmiFa3u",
       "dex": "pump-fun",
       "name": "Satoshi / WBTC",
-      "reserveUsd": 7339.3981,
+      "reserveUsd": 0,
       "baseTokenAddress": "GwfN3UKvxGE6iBYrqaZP3JtyyjzSFMWMenzSPsgzpump",
       "createdAt": "2026-12-10T07:52:37Z"
     }
   ],
-  "checkedAt": 1797424269
+  "checkedAt": 1797492195
 }

@@ -1,0 +1,38 @@
+{
+  "address": "65ksadfsLqqGt42imSTVSrmV578aksSFzgpGge3dpump",
+  "kind": "token",
+  "mint": "65ksadfsLqqGt42imSTVSrmV578aksSFzgpGge3dpump",
+  "meta": {
+    "address": "65ksadfsLqqGt42imSTVSrmV578aksSFzgpGge3dpump",
+    "name": "Root Amber",
+    "symbol": "AMBER",
+    "imageUrl": "https://assets.geckoterminal.com/rbb9w3n6lzfyxol91golfnaloxy3"
+  },
+  "pools": [
+    {
+      "address": "voAwvsoRJ4aCZtzAF7EjNGFBbZ5BUDvJnLGLtnR3MCh",
+      "dex": "pump-fun",
+      "name": "AMBER / SOL",
+      "reserveUsd": 5653.68689304018,
+      "baseTokenAddress": "65ksadfsLqqGt42imSTVSrmV578aksSFzgpGge3dpump",
+      "createdAt": "2026-11-23T23:00:08Z"
+    },
+    {
+      "address": "3PZ25CX177v4pb4VZGWnTACooi2rHBnYdsLVUK5JDFB5",
+      "dex": "pumpswap",
+      "name": "AMBER / SOL",
+      "reserveUsd": 1204.9143,
+      "baseTokenAddress": "65ksadfsLqqGt42imSTVSrmV578aksSFzgpGge3dpump",
+      "createdAt": "2026-11-24T03:25:04Z"
+    },
+    {
+      "address": "C3Rn1MMF57nbpFZq3s8kMq3Av7GpcY3SZ6X8qH8NrtWE",
+      "dex": "pump-fun",
+      "name": "DIAMOND / AMBER",
+      "reserveUsd": 100.6824,
+      "baseTokenAddress": "8qf47Lswx6G147Qq5z9CELrqDJgeCqtyytSFZAQGpump",
+      "createdAt": "2026-11-23T23:06:52Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

@@ -10,14 +10,6 @@
   },
   "pools": [
     {
-      "address": "BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ",
-      "dex": "pumpswap",
-      "name": "LDR / SOL",
-      "reserveUsd": 23563.9464,
-      "baseTokenAddress": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
-      "createdAt": "2026-12-09T05:45:26Z"
-    },
-    {
       "address": "A8ZmrFkcKAW7ncxNNuvjjZj6nEkP2S3WYD5YoJp7jgxc",
       "dex": "pump-fun",
       "name": "Leaner / LDR",
@@ -26,12 +18,12 @@
       "createdAt": "2026-12-09T05:19:55Z"
     },
     {
-      "address": "C9HVctNcuypfDrG7D9oMczfnKzrvihUctzFW6UM7eJW1",
-      "dex": "meteora",
+      "address": "BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ",
+      "dex": "pumpswap",
       "name": "LDR / SOL",
-      "reserveUsd": 2676.8374,
+      "reserveUsd": 15428.3056,
       "baseTokenAddress": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
-      "createdAt": "2026-12-09T08:54:29Z"
+      "createdAt": "2026-12-09T05:45:26Z"
     },
     {
       "address": "En5RS9TakxgrxCcwsMDTALtnstcQNjqbYodz9bH5xYb5",
@@ -53,9 +45,17 @@
       "address": "7q2J3vjKPfb1QTtvqr6qmzQ6vd1gjwVLuPv4CMtbDPad",
       "dex": "raydium",
       "name": "LDR / Fapcoin",
-      "reserveUsd": 720.4501,
+      "reserveUsd": 960.4324,
       "baseTokenAddress": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
       "createdAt": "2026-12-13T23:53:19Z"
+    },
+    {
+      "address": "C9HVctNcuypfDrG7D9oMczfnKzrvihUctzFW6UM7eJW1",
+      "dex": "meteora",
+      "name": "LDR / SOL",
+      "reserveUsd": 602.155,
+      "baseTokenAddress": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
+      "createdAt": "2026-12-09T08:54:29Z"
     },
     {
       "address": "61ZL8PpJatcFvj1cLw3MNRW8Qrpw4NS4PdsvTTFLbHe8",
@@ -85,7 +85,7 @@
       "address": "AEwTtoNPnpagRr2MxMjz8BPQeiAMs2dv66dyf2dk8Win",
       "dex": "meteora-damm-v2",
       "name": "PEPE / LDR",
-      "reserveUsd": 1.2433,
+      "reserveUsd": 0.8142,
       "baseTokenAddress": "21Dt6Ne2tQ8wQ5j6G2zahtF1tskJqRmtSaaSwXjyBJVz",
       "createdAt": "2026-12-10T04:51:00Z"
     },
@@ -114,5 +114,5 @@
       "createdAt": "2026-12-12T11:24:44Z"
     }
   ],
-  "checkedAt": 1797424269
+  "checkedAt": 1797492195
 }

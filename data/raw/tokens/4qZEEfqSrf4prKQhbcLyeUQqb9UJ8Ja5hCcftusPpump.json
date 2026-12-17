@@ -1,0 +1,30 @@
+{
+  "address": "4qZEEfqSrf4prKQhbcLyeUQqb9UJ8Ja5hCcftusPpump",
+  "kind": "token",
+  "mint": "4qZEEfqSrf4prKQhbcLyeUQqb9UJ8Ja5hCcftusPpump",
+  "meta": {
+    "address": "4qZEEfqSrf4prKQhbcLyeUQqb9UJ8Ja5hCcftusPpump",
+    "name": "The Five Directors",
+    "symbol": "5",
+    "imageUrl": "https://assets.geckoterminal.com/5z08093cvawkpazbwjmmhtgja85m"
+  },
+  "pools": [
+    {
+      "address": "HoNZETNJZSmnbgDtoB9QNaFgTAPNu3jzkFrRwJ6XijMu",
+      "dex": "pump-fun",
+      "name": "5 / SOL",
+      "reserveUsd": 5901.21722319926,
+      "baseTokenAddress": "4qZEEfqSrf4prKQhbcLyeUQqb9UJ8Ja5hCcftusPpump",
+      "createdAt": "2026-11-24T15:00:16Z"
+    },
+    {
+      "address": "5NzEhCTEiWbSbRRGrvTSwgymRYLA1u7YDACokcs9LP9N",
+      "dex": "pumpswap",
+      "name": "5 / SOL",
+      "reserveUsd": 1480.2959,
+      "baseTokenAddress": "4qZEEfqSrf4prKQhbcLyeUQqb9UJ8Ja5hCcftusPpump",
+      "createdAt": "2026-11-24T15:01:46Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

@@ -1,0 +1,30 @@
+{
+  "address": "A89XDfz6AwPx26WJgS8wX9V96i7Trttcbn2oe1kwpump",
+  "kind": "token",
+  "mint": "A89XDfz6AwPx26WJgS8wX9V96i7Trttcbn2oe1kwpump",
+  "meta": {
+    "address": "A89XDfz6AwPx26WJgS8wX9V96i7Trttcbn2oe1kwpump",
+    "name": "Red Inu",
+    "symbol": "RI",
+    "imageUrl": "https://assets.geckoterminal.com/18aern6v6owdpplvtvw1kuccv6dw"
+  },
+  "pools": [
+    {
+      "address": "9fLjihG9ExeB1PkgE3vgh15g16FnrMciQZ1oZcT7Fd5h",
+      "dex": "pumpswap",
+      "name": "RI / SOL",
+      "reserveUsd": 1368.1254,
+      "baseTokenAddress": "A89XDfz6AwPx26WJgS8wX9V96i7Trttcbn2oe1kwpump",
+      "createdAt": "2026-11-24T20:22:20Z"
+    },
+    {
+      "address": "FUwEUGKecuHhogaGtRtQgv9ivEEHGBETaFHReR9W2XZi",
+      "dex": "pump-fun",
+      "name": "RI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "A89XDfz6AwPx26WJgS8wX9V96i7Trttcbn2oe1kwpump",
+      "createdAt": "2026-11-24T19:52:31Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

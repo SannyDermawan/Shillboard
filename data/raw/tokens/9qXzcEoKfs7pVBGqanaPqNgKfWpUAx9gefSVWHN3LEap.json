@@ -1,0 +1,54 @@
+{
+  "address": "9qXzcEoKfs7pVBGqanaPqNgKfWpUAx9gefSVWHN3LEap",
+  "kind": "token",
+  "mint": "9qXzcEoKfs7pVBGqanaPqNgKfWpUAx9gefSVWHN3LEap",
+  "meta": {
+    "address": "9qXzcEoKfs7pVBGqanaPqNgKfWpUAx9gefSVWHN3LEap",
+    "name": "Leap",
+    "symbol": "Leap",
+    "imageUrl": "https://assets.geckoterminal.com/73l4tbejjofncylx9sqxq42w7ctx"
+  },
+  "pools": [
+    {
+      "address": "ATSPUv9i4vh2uvhwpAfuqazVyYc9zuFRUmo5aHYYearc",
+      "dex": "pump-fun",
+      "name": "Leap / SOL",
+      "reserveUsd": 5971.44349578558,
+      "baseTokenAddress": "9qXzcEoKfs7pVBGqanaPqNgKfWpUAx9gefSVWHN3LEap",
+      "createdAt": "2026-11-22T17:52:44Z"
+    },
+    {
+      "address": "8xipj7V6HFb1TYXrJvkKaehJTbAWTWjGzTZTRyZTbLBu",
+      "dex": "pumpswap",
+      "name": "Leap / SOL",
+      "reserveUsd": 1280.943,
+      "baseTokenAddress": "9qXzcEoKfs7pVBGqanaPqNgKfWpUAx9gefSVWHN3LEap",
+      "createdAt": "2026-11-22T18:37:23Z"
+    },
+    {
+      "address": "Fvdo1yyR173Xe6kMU7Dr1bcoerHpxLi55f9etrdXter3",
+      "dex": "pump-fun",
+      "name": "LPCT / Leap",
+      "reserveUsd": 272.9124,
+      "baseTokenAddress": "8VZXhMFezjKB8NiJd9LtaPiVRgumoaKp6vUWJdVypump",
+      "createdAt": "2026-11-22T18:47:44Z"
+    },
+    {
+      "address": "DAHe14EkXEpfecYHGcPx4Pjbx6Y8NTBhKXcDGLmxVPSp",
+      "dex": "pump-fun",
+      "name": "Trustme / Leap",
+      "reserveUsd": 260.8623,
+      "baseTokenAddress": "3Q3KxsJLUWT4mwFFeojwkywiQzFgXeeZYP7y6c7tpump",
+      "createdAt": "2026-11-22T18:30:42Z"
+    },
+    {
+      "address": "4aXhdgAt2wg8nDLDzpqy7q9JtqKujtUudZQmtuiTCn75",
+      "dex": "meteora-damm-v2",
+      "name": "Leap / SOL",
+      "reserveUsd": 1.34688668523651,
+      "baseTokenAddress": "9qXzcEoKfs7pVBGqanaPqNgKfWpUAx9gefSVWHN3LEap",
+      "createdAt": "2026-11-22T18:23:17Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

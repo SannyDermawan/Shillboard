@@ -10,13 +10,21 @@
   },
   "pools": [
     {
+      "address": "EjvVdwyBfAMsMeFPH29BhTwY8urvY3w9VcwwQS3DAUgu",
+      "dex": "pumpswap",
+      "name": "ALPEN / SOL",
+      "reserveUsd": 4570.5131,
+      "baseTokenAddress": "7XKuSdjeSxjihcuxU22qVjbw1fzLJAHwa2jpJDQspump",
+      "createdAt": "2026-12-16T20:36:39Z"
+    },
+    {
       "address": "AFgi5KMxrow1AXJ1eHkSKLkXneSFKj2fNF5PbWPobd3A",
       "dex": "pump-fun",
       "name": "ALPEN / SOL",
-      "reserveUsd": 3369.043,
+      "reserveUsd": 0,
       "baseTokenAddress": "7XKuSdjeSxjihcuxU22qVjbw1fzLJAHwa2jpJDQspump",
       "createdAt": "2026-11-05T20:59:43Z"
     }
   ],
-  "checkedAt": 1797424269
+  "checkedAt": 1797492195
 }

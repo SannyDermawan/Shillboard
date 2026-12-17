@@ -1,0 +1,46 @@
+{
+  "address": "6AStjgsngCFg6n7ghvVPzSxtDsA9tSKws3Q5Yuvjpump",
+  "kind": "token",
+  "mint": "6AStjgsngCFg6n7ghvVPzSxtDsA9tSKws3Q5Yuvjpump",
+  "meta": {
+    "address": "6AStjgsngCFg6n7ghvVPzSxtDsA9tSKws3Q5Yuvjpump",
+    "name": "Exponential Curve",
+    "symbol": "eˣ",
+    "imageUrl": "https://assets.geckoterminal.com/f0wk2irp6wstzjytbfz7kvsv0ego"
+  },
+  "pools": [
+    {
+      "address": "BVaoHaiNXYxoBoAojMYcmhFyT9b2DHxUSAtyNQD9hsP",
+      "dex": "pumpswap",
+      "name": "eˣ / SOL",
+      "reserveUsd": 1561.3179,
+      "baseTokenAddress": "6AStjgsngCFg6n7ghvVPzSxtDsA9tSKws3Q5Yuvjpump",
+      "createdAt": "2026-12-17T00:10:10Z"
+    },
+    {
+      "address": "GLjWswTBjCjezxaGHuLox4Trvv6ZqC4PR7NgSvvEv6aE",
+      "dex": "pump-fun",
+      "name": "EXMOTION / eˣ",
+      "reserveUsd": 39.128,
+      "baseTokenAddress": "6Fw3PrA4Pjw9oSZAHJ2JrZuYXiC2Z6aYbgUeavzDpump",
+      "createdAt": "2026-12-17T00:21:32Z"
+    },
+    {
+      "address": "D2cUGoKgCwJAF4TFBJdrKvTQZrbunE5BpJLzMkFtG8Xv",
+      "dex": "pump-fun",
+      "name": "LN / eˣ",
+      "reserveUsd": 28.5721,
+      "baseTokenAddress": "CRyiDbcrEsLx7toNzih7PfZbEAqwB62ffNX5GNvQpump",
+      "createdAt": "2026-12-17T00:22:17Z"
+    },
+    {
+      "address": "2x6ZcJyJERSe27cXShFP5KY2kFPwrEoSuWTFPbCyUJrW",
+      "dex": "pump-fun",
+      "name": "eˣ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6AStjgsngCFg6n7ghvVPzSxtDsA9tSKws3Q5Yuvjpump",
+      "createdAt": "2026-12-17T00:02:43Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

@@ -1,0 +1,30 @@
+{
+  "address": "HCBAoMXXaeNEo96nuXiCYJ6BKf84NpW3s51USGw1pump",
+  "kind": "token",
+  "mint": "HCBAoMXXaeNEo96nuXiCYJ6BKf84NpW3s51USGw1pump",
+  "meta": {
+    "address": "HCBAoMXXaeNEo96nuXiCYJ6BKf84NpW3s51USGw1pump",
+    "name": "Bitbux Pushed History",
+    "symbol": "BITBUX",
+    "imageUrl": "https://assets.geckoterminal.com/c8nwhynwkuvd3zezu95ds365jqs7"
+  },
+  "pools": [
+    {
+      "address": "2jXvjAmr7cHZTCRf3j6xCAxU8bKS2d8YTguaM86DE6y6",
+      "dex": "pumpswap",
+      "name": "BITBUX / SOL",
+      "reserveUsd": 1188.0408,
+      "baseTokenAddress": "HCBAoMXXaeNEo96nuXiCYJ6BKf84NpW3s51USGw1pump",
+      "createdAt": "2026-12-16T23:10:37Z"
+    },
+    {
+      "address": "AVPjDNNSqXnQLJN9CLCfDynTZkxLDvVFUQ5GYQZ6A7bN",
+      "dex": "pump-fun",
+      "name": "BITBUX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HCBAoMXXaeNEo96nuXiCYJ6BKf84NpW3s51USGw1pump",
+      "createdAt": "2026-12-16T22:59:33Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

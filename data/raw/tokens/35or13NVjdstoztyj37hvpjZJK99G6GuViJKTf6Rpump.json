@@ -1,0 +1,30 @@
+{
+  "address": "35or13NVjdstoztyj37hvpjZJK99G6GuViJKTf6Rpump",
+  "kind": "token",
+  "mint": "35or13NVjdstoztyj37hvpjZJK99G6GuViJKTf6Rpump",
+  "meta": {
+    "address": "35or13NVjdstoztyj37hvpjZJK99G6GuViJKTf6Rpump",
+    "name": "Zack D Coin",
+    "symbol": "ZackD",
+    "imageUrl": "https://assets.geckoterminal.com/70rpmiba5geokm8p6n55an41mkog"
+  },
+  "pools": [
+    {
+      "address": "E1qPbB5cqmFGSvLbzW9Ff7Wj64uAmFWLoEzfJxHUFe5m",
+      "dex": "pumpswap",
+      "name": "ZackD / SOL",
+      "reserveUsd": 1197.015,
+      "baseTokenAddress": "35or13NVjdstoztyj37hvpjZJK99G6GuViJKTf6Rpump",
+      "createdAt": "2026-12-16T22:02:09Z"
+    },
+    {
+      "address": "9EvBEQDDM2StWpWxVbcGwMQVWCA662VK2KJTxYMRvnCv",
+      "dex": "pump-fun",
+      "name": "ZackD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "35or13NVjdstoztyj37hvpjZJK99G6GuViJKTf6Rpump",
+      "createdAt": "2026-12-16T21:57:07Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

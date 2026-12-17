@@ -1,0 +1,46 @@
+{
+  "address": "GxzDNph4tKUQQVqz6GnsRR58ZKCd6wGB4gcCYVCcUTcf",
+  "kind": "token",
+  "mint": "GxzDNph4tKUQQVqz6GnsRR58ZKCd6wGB4gcCYVCcUTcf",
+  "meta": {
+    "address": "GxzDNph4tKUQQVqz6GnsRR58ZKCd6wGB4gcCYVCcUTcf",
+    "name": "One Ring",
+    "symbol": "ONE",
+    "imageUrl": "https://assets.geckoterminal.com/5aluvd8nds4txluun6de74lf8kxg"
+  },
+  "pools": [
+    {
+      "address": "3kZb4wnLDRFuv8nGxHvpv8s9jEbNEiDGtMKrwP6p4bM9",
+      "dex": "raydium",
+      "name": "hSOL / ONE",
+      "reserveUsd": 2224.7875,
+      "baseTokenAddress": "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+      "createdAt": "2026-11-21T01:12:23Z"
+    },
+    {
+      "address": "4FcEEoLByft9RFsHhrnxPvwuwEPMyhxW8dLM3Jhy8Rxk",
+      "dex": "raydium-launchlab",
+      "name": "ONE / hSOL",
+      "reserveUsd": 115.406816572866,
+      "baseTokenAddress": "GxzDNph4tKUQQVqz6GnsRR58ZKCd6wGB4gcCYVCcUTcf",
+      "createdAt": "2026-11-21T01:03:10Z"
+    },
+    {
+      "address": "6AbRwsJaf48fPofQBsh5hQyyyjqf6pmpEC4rcsazHBVs",
+      "dex": "meteora",
+      "name": "ONE / SOL",
+      "reserveUsd": 49.6591,
+      "baseTokenAddress": "GxzDNph4tKUQQVqz6GnsRR58ZKCd6wGB4gcCYVCcUTcf",
+      "createdAt": "2026-11-21T01:23:57Z"
+    },
+    {
+      "address": "4qeeKvaPYKJfFLdvGFLkYw7EUYL1Cr2Jnhnaa6m9SVGU",
+      "dex": "meteora-damm-v2",
+      "name": "ONE / SOL",
+      "reserveUsd": 6.89207582346326e-8,
+      "baseTokenAddress": "GxzDNph4tKUQQVqz6GnsRR58ZKCd6wGB4gcCYVCcUTcf",
+      "createdAt": "2026-11-21T01:12:23Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

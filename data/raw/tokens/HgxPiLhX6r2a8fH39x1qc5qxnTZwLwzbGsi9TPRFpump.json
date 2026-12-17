@@ -1,0 +1,30 @@
+{
+  "address": "HgxPiLhX6r2a8fH39x1qc5qxnTZwLwzbGsi9TPRFpump",
+  "kind": "token",
+  "mint": "HgxPiLhX6r2a8fH39x1qc5qxnTZwLwzbGsi9TPRFpump",
+  "meta": {
+    "address": "HgxPiLhX6r2a8fH39x1qc5qxnTZwLwzbGsi9TPRFpump",
+    "name": "Ransem",
+    "symbol": "RANSEM",
+    "imageUrl": "https://assets.geckoterminal.com/3oa7zu9bf2lnr779bp9p4x214jlq"
+  },
+  "pools": [
+    {
+      "address": "B42XfXB7Aw7nuLFjk3TUPm1qBJur2VD2J2ua3TF3oMUY",
+      "dex": "pump-fun",
+      "name": "RANSEM / SOL",
+      "reserveUsd": 5860.56008347589,
+      "baseTokenAddress": "HgxPiLhX6r2a8fH39x1qc5qxnTZwLwzbGsi9TPRFpump",
+      "createdAt": "2026-11-24T09:32:51Z"
+    },
+    {
+      "address": "ExSAcFLV9v6RXAVJo2cori84ieTDfjPEYYpk4pnQsbfz",
+      "dex": "pumpswap",
+      "name": "RANSEM / SOL",
+      "reserveUsd": 1868.071,
+      "baseTokenAddress": "HgxPiLhX6r2a8fH39x1qc5qxnTZwLwzbGsi9TPRFpump",
+      "createdAt": "2026-11-24T10:58:41Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

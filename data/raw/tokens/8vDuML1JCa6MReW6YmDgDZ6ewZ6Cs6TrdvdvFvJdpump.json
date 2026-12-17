@@ -1,0 +1,30 @@
+{
+  "address": "8vDuML1JCa6MReW6YmDgDZ6ewZ6Cs6TrdvdvFvJdpump",
+  "kind": "token",
+  "mint": "8vDuML1JCa6MReW6YmDgDZ6ewZ6Cs6TrdvdvFvJdpump",
+  "meta": {
+    "address": "8vDuML1JCa6MReW6YmDgDZ6ewZ6Cs6TrdvdvFvJdpump",
+    "name": "PAPU",
+    "symbol": "PAPU",
+    "imageUrl": "https://assets.geckoterminal.com/hj1iev3vthew9ao9evj4kae8uonr"
+  },
+  "pools": [
+    {
+      "address": "3k57KHKvRA8ndfdS4w9s5s2sLjvZkgvJbCGc2c7ETVEH",
+      "dex": "pumpswap",
+      "name": "PAPU / SOL",
+      "reserveUsd": 1180.6497,
+      "baseTokenAddress": "8vDuML1JCa6MReW6YmDgDZ6ewZ6Cs6TrdvdvFvJdpump",
+      "createdAt": "2026-11-24T21:19:22Z"
+    },
+    {
+      "address": "5taoaTj79TWLcEtsTN3nLNMUZdL8DAse6Nzc9VZXg75K",
+      "dex": "pump-fun",
+      "name": "PAPU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8vDuML1JCa6MReW6YmDgDZ6ewZ6Cs6TrdvdvFvJdpump",
+      "createdAt": "2026-11-24T21:17:34Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

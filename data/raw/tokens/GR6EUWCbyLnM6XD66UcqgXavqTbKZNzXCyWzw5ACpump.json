@@ -1,0 +1,30 @@
+{
+  "address": "GR6EUWCbyLnM6XD66UcqgXavqTbKZNzXCyWzw5ACpump",
+  "kind": "token",
+  "mint": "GR6EUWCbyLnM6XD66UcqgXavqTbKZNzXCyWzw5ACpump",
+  "meta": {
+    "address": "GR6EUWCbyLnM6XD66UcqgXavqTbKZNzXCyWzw5ACpump",
+    "name": "Gincoin",
+    "symbol": "GIN",
+    "imageUrl": "https://assets.geckoterminal.com/dqw2ac5jeg54nfeywy9dgbwk2mau"
+  },
+  "pools": [
+    {
+      "address": "3VwGb1WxkDASY4hVMLaSX1VjxwkeuPg4BScwsgQF2jhn",
+      "dex": "pumpswap",
+      "name": "GIN / SOL",
+      "reserveUsd": 1595.4277,
+      "baseTokenAddress": "GR6EUWCbyLnM6XD66UcqgXavqTbKZNzXCyWzw5ACpump",
+      "createdAt": "2026-12-17T00:17:56Z"
+    },
+    {
+      "address": "6moFx26fSNUDGVdQeA8Hdyi5kzS8mkFS4vbxFVD55EnV",
+      "dex": "pump-fun",
+      "name": "GIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GR6EUWCbyLnM6XD66UcqgXavqTbKZNzXCyWzw5ACpump",
+      "createdAt": "2026-12-17T00:13:28Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

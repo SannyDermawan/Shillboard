@@ -1,0 +1,30 @@
+{
+  "address": "5BX4LiBheGbrPd7rCxdpbdE14hEgm542Wdpt1zs65fAo",
+  "kind": "token",
+  "mint": "5BX4LiBheGbrPd7rCxdpbdE14hEgm542Wdpt1zs65fAo",
+  "meta": {
+    "address": "5BX4LiBheGbrPd7rCxdpbdE14hEgm542Wdpt1zs65fAo",
+    "name": "にゃみっと",
+    "symbol": "Nyamitto",
+    "imageUrl": "https://assets.geckoterminal.com/uktmy6s52omuusysun32suailnia"
+  },
+  "pools": [
+    {
+      "address": "DeY5TWAnkJhyG9QnKgjuiTtw4XFWh2hQygJ4R1Lc824N",
+      "dex": "pumpswap",
+      "name": "Nyamitto / SOL",
+      "reserveUsd": 1552.8894,
+      "baseTokenAddress": "5BX4LiBheGbrPd7rCxdpbdE14hEgm542Wdpt1zs65fAo",
+      "createdAt": "2026-11-25T10:10:26Z"
+    },
+    {
+      "address": "97vjpSMNRJCEBUCjsYo629YLwHBKyQWeAgAUNkdznC6v",
+      "dex": "pump-fun",
+      "name": "Nyamitto / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5BX4LiBheGbrPd7rCxdpbdE14hEgm542Wdpt1zs65fAo",
+      "createdAt": "2026-11-25T09:30:12Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

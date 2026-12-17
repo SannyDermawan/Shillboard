@@ -1,0 +1,30 @@
+{
+  "address": "H74Gp4nHmSzKKjRurXCzKgfq7SN7o3zgmPMK2g6Hpump",
+  "kind": "token",
+  "mint": "H74Gp4nHmSzKKjRurXCzKgfq7SN7o3zgmPMK2g6Hpump",
+  "meta": {
+    "address": "H74Gp4nHmSzKKjRurXCzKgfq7SN7o3zgmPMK2g6Hpump",
+    "name": "Turkeycoin",
+    "symbol": "TURKEY",
+    "imageUrl": "https://assets.geckoterminal.com/ahszkj0t33yonikav682fg1b2xkt"
+  },
+  "pools": [
+    {
+      "address": "6T6cJSxb4VkTBRFhReVaNoEGuBRZXUqsCEiNaddVnSLS",
+      "dex": "pump-fun",
+      "name": "TURKEY / SOL",
+      "reserveUsd": 4714.72866842705,
+      "baseTokenAddress": "H74Gp4nHmSzKKjRurXCzKgfq7SN7o3zgmPMK2g6Hpump",
+      "createdAt": "2026-11-24T18:08:17Z"
+    },
+    {
+      "address": "8DojuvXLb8oQeDRUsqNVTrT3DD6hmdCJpcjumWUgjwDf",
+      "dex": "pumpswap",
+      "name": "TURKEY / SOL",
+      "reserveUsd": 1358.8613,
+      "baseTokenAddress": "H74Gp4nHmSzKKjRurXCzKgfq7SN7o3zgmPMK2g6Hpump",
+      "createdAt": "2026-11-24T18:13:45Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

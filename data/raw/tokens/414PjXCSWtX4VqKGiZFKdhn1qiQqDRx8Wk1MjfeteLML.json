@@ -1,0 +1,30 @@
+{
+  "address": "414PjXCSWtX4VqKGiZFKdhn1qiQqDRx8Wk1MjfeteLML",
+  "kind": "token",
+  "mint": "414PjXCSWtX4VqKGiZFKdhn1qiQqDRx8Wk1MjfeteLML",
+  "meta": {
+    "address": "414PjXCSWtX4VqKGiZFKdhn1qiQqDRx8Wk1MjfeteLML",
+    "name": "Spaceshib",
+    "symbol": "SPACESHIB",
+    "imageUrl": "https://assets.geckoterminal.com/o1bopdo51a6hxjz5i3qr6dqczlr1"
+  },
+  "pools": [
+    {
+      "address": "2kyJchseXDHJUuZkSzWyYvTY88tRzdTwZccvnq6jxxQG",
+      "dex": "pump-fun",
+      "name": "SPACESHIB / SPCX",
+      "reserveUsd": 2424.8241,
+      "baseTokenAddress": "414PjXCSWtX4VqKGiZFKdhn1qiQqDRx8Wk1MjfeteLML",
+      "createdAt": "2026-11-24T15:39:18Z"
+    },
+    {
+      "address": "FyM9LQL1DthT5ZgNG1MGPNchJdurg7wKHpeNrsFcx8G2",
+      "dex": "meteora-damm-v2",
+      "name": "SPACESHIB / SOL",
+      "reserveUsd": 2.03277910697012e-7,
+      "baseTokenAddress": "414PjXCSWtX4VqKGiZFKdhn1qiQqDRx8Wk1MjfeteLML",
+      "createdAt": "2026-11-24T15:41:52Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

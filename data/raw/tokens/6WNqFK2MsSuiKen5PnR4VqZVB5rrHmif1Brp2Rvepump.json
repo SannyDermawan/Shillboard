@@ -1,0 +1,30 @@
+{
+  "address": "6WNqFK2MsSuiKen5PnR4VqZVB5rrHmif1Brp2Rvepump",
+  "kind": "token",
+  "mint": "6WNqFK2MsSuiKen5PnR4VqZVB5rrHmif1Brp2Rvepump",
+  "meta": {
+    "address": "6WNqFK2MsSuiKen5PnR4VqZVB5rrHmif1Brp2Rvepump",
+    "name": "Tech Bros",
+    "symbol": "TECHBROS",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "5ASddnq7MtvCpRqyZqNEwZbqdSCt5GsaKcSaHpZEg3Px",
+      "dex": "pumpswap",
+      "name": "TECHBROS / SOL",
+      "reserveUsd": 1147.0309,
+      "baseTokenAddress": "6WNqFK2MsSuiKen5PnR4VqZVB5rrHmif1Brp2Rvepump",
+      "createdAt": "2026-11-25T01:01:54Z"
+    },
+    {
+      "address": "4CWSvvNAJZ4ATxSNi5dMWebKR6fnSNYtgzaGcioEDMDt",
+      "dex": "pump-fun",
+      "name": "TECHBROS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6WNqFK2MsSuiKen5PnR4VqZVB5rrHmif1Brp2Rvepump",
+      "createdAt": "2026-11-25T00:58:47Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

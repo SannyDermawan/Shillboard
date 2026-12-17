@@ -1,0 +1,30 @@
+{
+  "address": "94Q2tbgVcbiP1WkPuzWUjtdsDgd5VDwon6ncnfbmpump",
+  "kind": "token",
+  "mint": "94Q2tbgVcbiP1WkPuzWUjtdsDgd5VDwon6ncnfbmpump",
+  "meta": {
+    "address": "94Q2tbgVcbiP1WkPuzWUjtdsDgd5VDwon6ncnfbmpump",
+    "name": "Solana Gold",
+    "symbol": "GOLDSOL",
+    "imageUrl": "https://assets.geckoterminal.com/7habbrivuxizamxivzqh9iyuw524"
+  },
+  "pools": [
+    {
+      "address": "2CKyTvug9THzDmM8vwrtHVvCDLgK4MXTdZQn8EggZzFS",
+      "dex": "pump-fun",
+      "name": "GOLDSOL / SOL",
+      "reserveUsd": 6079.97622373217,
+      "baseTokenAddress": "94Q2tbgVcbiP1WkPuzWUjtdsDgd5VDwon6ncnfbmpump",
+      "createdAt": "2026-11-24T00:30:15Z"
+    },
+    {
+      "address": "5qNJ8n8Qt3VzLUR46GHNzeQzeM1UiBom53CXpeCWo3jL",
+      "dex": "pumpswap",
+      "name": "GOLDSOL / SOL",
+      "reserveUsd": 1241.878,
+      "baseTokenAddress": "94Q2tbgVcbiP1WkPuzWUjtdsDgd5VDwon6ncnfbmpump",
+      "createdAt": "2026-11-24T00:31:48Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

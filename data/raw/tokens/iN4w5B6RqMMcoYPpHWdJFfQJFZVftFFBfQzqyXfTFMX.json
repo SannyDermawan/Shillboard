@@ -1,0 +1,30 @@
+{
+  "address": "iN4w5B6RqMMcoYPpHWdJFfQJFZVftFFBfQzqyXfTFMX",
+  "kind": "token",
+  "mint": "iN4w5B6RqMMcoYPpHWdJFfQJFZVftFFBfQzqyXfTFMX",
+  "meta": {
+    "address": "iN4w5B6RqMMcoYPpHWdJFfQJFZVftFFBfQzqyXfTFMX",
+    "name": "Gouplomar",
+    "symbol": "Gouplomar",
+    "imageUrl": "https://assets.geckoterminal.com/6lk0m8zop9s72nzo6z9sp0r1xlgi"
+  },
+  "pools": [
+    {
+      "address": "4oNnXRbFyx52R6geALWwn4Htv7rxbHi7dSY2E3miBXvV",
+      "dex": "pump-fun",
+      "name": "Gouplomar / FRONTIER",
+      "reserveUsd": 2781.0029,
+      "baseTokenAddress": "iN4w5B6RqMMcoYPpHWdJFfQJFZVftFFBfQzqyXfTFMX",
+      "createdAt": "2026-11-24T16:56:59Z"
+    },
+    {
+      "address": "12SCzj128FpfiDDTf1WEuGxGSm1wDczKci2KHp2jRfm2",
+      "dex": "meteora-damm-v2",
+      "name": "Gouplomar / SOL",
+      "reserveUsd": 7.17643131054011,
+      "baseTokenAddress": "iN4w5B6RqMMcoYPpHWdJFfQJFZVftFFBfQzqyXfTFMX",
+      "createdAt": "2026-11-24T17:02:18Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

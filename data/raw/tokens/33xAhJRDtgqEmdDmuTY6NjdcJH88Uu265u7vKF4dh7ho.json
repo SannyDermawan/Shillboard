@@ -1,0 +1,30 @@
+{
+  "address": "33xAhJRDtgqEmdDmuTY6NjdcJH88Uu265u7vKF4dh7ho",
+  "kind": "token",
+  "mint": "33xAhJRDtgqEmdDmuTY6NjdcJH88Uu265u7vKF4dh7ho",
+  "meta": {
+    "address": "33xAhJRDtgqEmdDmuTY6NjdcJH88Uu265u7vKF4dh7ho",
+    "name": "Make.fun",
+    "symbol": "MAKE",
+    "imageUrl": "https://assets.geckoterminal.com/51vvhwocnh3rc4gzs3dlh8riheec"
+  },
+  "pools": [
+    {
+      "address": "3hpaPb9EdNWt2T1k6wXQUk9hkXhRohL6YFMK6S7TUAsD",
+      "dex": "pump-fun",
+      "name": "MAKE / SOL",
+      "reserveUsd": 6205.60303683766,
+      "baseTokenAddress": "33xAhJRDtgqEmdDmuTY6NjdcJH88Uu265u7vKF4dh7ho",
+      "createdAt": "2026-11-23T18:09:18Z"
+    },
+    {
+      "address": "GxDwXdAdQmTWm3m7iYYi5kHXWJvpcwbNzpc81EHo68jQ",
+      "dex": "pumpswap",
+      "name": "MAKE / SOL",
+      "reserveUsd": 1416.95,
+      "baseTokenAddress": "33xAhJRDtgqEmdDmuTY6NjdcJH88Uu265u7vKF4dh7ho",
+      "createdAt": "2026-11-23T18:14:20Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

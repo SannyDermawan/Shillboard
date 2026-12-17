@@ -1,0 +1,46 @@
+{
+  "address": "38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH",
+  "kind": "token",
+  "mint": "38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH",
+  "meta": {
+    "address": "38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH",
+    "name": "ORDOK",
+    "symbol": "ORDOK",
+    "imageUrl": "https://assets.geckoterminal.com/82389whwvny92mh37lht871vyo2u"
+  },
+  "pools": [
+    {
+      "address": "38KuReiR4ui8NnXpsh87BczKwQ9NZDbR7gCqKtaTPxvU",
+      "dex": "pumpswap",
+      "name": "ORDOK / WBTC",
+      "reserveUsd": 9920.1785,
+      "baseTokenAddress": "38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH",
+      "createdAt": "2026-12-17T04:40:22Z"
+    },
+    {
+      "address": "6S3edkn3ZejCFeD3169fo9jjEUFHfJXg2vG2aPy17HFK",
+      "dex": "meteora-damm-v2",
+      "name": "ORDOK / SOL",
+      "reserveUsd": 2.78117629017471e-7,
+      "baseTokenAddress": "38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH",
+      "createdAt": "2026-12-17T04:47:47Z"
+    },
+    {
+      "address": "4B8Go51QoC39EUPPUkfE73KAqZSQRmD9egRuRKYpixAn",
+      "dex": "meteora-damm-v2",
+      "name": "ORDOK / SOL",
+      "reserveUsd": 1.67276589893669e-7,
+      "baseTokenAddress": "38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH",
+      "createdAt": "2026-12-17T04:41:23Z"
+    },
+    {
+      "address": "8o9TXZHyQ8pYe4NDzHFvyWS23528TCnhAnC8DqdGw6q1",
+      "dex": "pump-fun",
+      "name": "ORDOK / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH",
+      "createdAt": "2026-12-17T04:14:47Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

@@ -1,0 +1,38 @@
+{
+  "address": "95uMEgodsi2NYgxHfhmHCKeRyDbxUAhWg8HfF4Kpump",
+  "kind": "token",
+  "mint": "95uMEgodsi2NYgxHfhmHCKeRyDbxUAhWg8HfF4Kpump",
+  "meta": {
+    "address": "95uMEgodsi2NYgxHfhmHCKeRyDbxUAhWg8HfF4Kpump",
+    "name": "子犬",
+    "symbol": "Koinu",
+    "imageUrl": "https://assets.geckoterminal.com/73d4wvz9exjbfrx7qvobo93abaeq"
+  },
+  "pools": [
+    {
+      "address": "ARgizssXuBb3iSrNFef8vYmQ4fEDYQasmR2u3k2VinKz",
+      "dex": "pump-fun",
+      "name": "VKOINU / Koinu",
+      "reserveUsd": 1931.5787,
+      "baseTokenAddress": "ECfphbvCLnGM5nVsk9gv1pae7ztJMbyRCbTkCJrCvamp",
+      "createdAt": "2026-11-25T09:13:46Z"
+    },
+    {
+      "address": "BLWY2GAJpD9Nb4KJq6D8zrxMKuYyYZuLju1iDFRjKJXR",
+      "dex": "pumpswap",
+      "name": "Koinu / SOL",
+      "reserveUsd": 1330.3244,
+      "baseTokenAddress": "95uMEgodsi2NYgxHfhmHCKeRyDbxUAhWg8HfF4Kpump",
+      "createdAt": "2026-11-25T09:18:44Z"
+    },
+    {
+      "address": "DbCd2GAe8H3HoiFfa4JWyUqyoFGFZxj4pzxpooXV1dan",
+      "dex": "pump-fun",
+      "name": "Koinu / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "95uMEgodsi2NYgxHfhmHCKeRyDbxUAhWg8HfF4Kpump",
+      "createdAt": "2026-11-25T09:12:38Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

@@ -1,0 +1,30 @@
+{
+  "address": "3V5gXZtsDb45VDMFCLzWj2BkHfLvnmcy1HkND2XQpump",
+  "kind": "token",
+  "mint": "3V5gXZtsDb45VDMFCLzWj2BkHfLvnmcy1HkND2XQpump",
+  "meta": {
+    "address": "3V5gXZtsDb45VDMFCLzWj2BkHfLvnmcy1HkND2XQpump",
+    "name": "Long Super Inu",
+    "symbol": "LSI",
+    "imageUrl": "https://assets.geckoterminal.com/cdf4myvzviggu2tutb5fggz2n30n"
+  },
+  "pools": [
+    {
+      "address": "XMnRdpgSs3d5VkSdoUg5RefqMGmTuhimWRt6uMw84Ze",
+      "dex": "pump-fun",
+      "name": "LSI / SOL",
+      "reserveUsd": 5934.5215,
+      "baseTokenAddress": "3V5gXZtsDb45VDMFCLzWj2BkHfLvnmcy1HkND2XQpump",
+      "createdAt": "2026-11-21T23:04:27Z"
+    },
+    {
+      "address": "27iJDuyzDjH9W7u5vhw5vn4iFHVAt5ZajLeSxP4ijrg6",
+      "dex": "pumpswap",
+      "name": "LSI / SOL",
+      "reserveUsd": 1461.082,
+      "baseTokenAddress": "3V5gXZtsDb45VDMFCLzWj2BkHfLvnmcy1HkND2XQpump",
+      "createdAt": "2026-11-21T23:06:14Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

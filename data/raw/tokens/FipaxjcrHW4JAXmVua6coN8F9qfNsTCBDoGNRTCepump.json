@@ -1,0 +1,30 @@
+{
+  "address": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
+  "kind": "token",
+  "mint": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
+  "meta": {
+    "address": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
+    "name": "Brok on Bitcoin",
+    "symbol": "BROKBTC",
+    "imageUrl": "https://assets.geckoterminal.com/mcwsfk8ld9ydthau52wiuvpmvc2i"
+  },
+  "pools": [
+    {
+      "address": "85eEPG4CQ2oCpYZo1YkwgxFUYPnyADMvrwgEQmzbi5NC",
+      "dex": "pumpswap",
+      "name": "BROKBTC / SOL",
+      "reserveUsd": 1367.3136,
+      "baseTokenAddress": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
+      "createdAt": "2026-12-16T21:44:08Z"
+    },
+    {
+      "address": "AnTXuUra4DMNefoVcCXJpJgEKaynJNK5XvgZV8doKJMp",
+      "dex": "pump-fun",
+      "name": "BROKBTC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
+      "createdAt": "2026-12-16T21:44:08Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

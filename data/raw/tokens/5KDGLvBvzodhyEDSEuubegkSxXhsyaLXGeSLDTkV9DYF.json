@@ -1,0 +1,30 @@
+{
+  "address": "5KDGLvBvzodhyEDSEuubegkSxXhsyaLXGeSLDTkV9DYF",
+  "kind": "token",
+  "mint": "5KDGLvBvzodhyEDSEuubegkSxXhsyaLXGeSLDTkV9DYF",
+  "meta": {
+    "address": "5KDGLvBvzodhyEDSEuubegkSxXhsyaLXGeSLDTkV9DYF",
+    "name": "MANEKI",
+    "symbol": "MANEKI",
+    "imageUrl": "https://assets.geckoterminal.com/c6abidwwj88v8vf4r7cqnoy0jydk"
+  },
+  "pools": [
+    {
+      "address": "89ZxCmqytV7cnWhMzuq3UUy2ndRWF7N2ktc1yfvB49tG",
+      "dex": "pump-fun",
+      "name": "MANEKI / SOL",
+      "reserveUsd": 5429.10444204488,
+      "baseTokenAddress": "5KDGLvBvzodhyEDSEuubegkSxXhsyaLXGeSLDTkV9DYF",
+      "createdAt": "2026-11-21T23:09:08Z"
+    },
+    {
+      "address": "Gt1WwtifPHXqr9nv3CE67sYtyvS3unHvwU7VfJCBNrjW",
+      "dex": "pumpswap",
+      "name": "MANEKI / SOL",
+      "reserveUsd": 1323.6858,
+      "baseTokenAddress": "5KDGLvBvzodhyEDSEuubegkSxXhsyaLXGeSLDTkV9DYF",
+      "createdAt": "2026-11-21T23:09:52Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

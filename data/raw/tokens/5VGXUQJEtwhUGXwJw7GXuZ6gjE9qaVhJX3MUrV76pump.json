@@ -1,0 +1,38 @@
+{
+  "address": "5VGXUQJEtwhUGXwJw7GXuZ6gjE9qaVhJX3MUrV76pump",
+  "kind": "token",
+  "mint": "5VGXUQJEtwhUGXwJw7GXuZ6gjE9qaVhJX3MUrV76pump",
+  "meta": {
+    "address": "5VGXUQJEtwhUGXwJw7GXuZ6gjE9qaVhJX3MUrV76pump",
+    "name": "dogwifhat",
+    "symbol": "wif",
+    "imageUrl": "https://assets.geckoterminal.com/8g8busw8br2d1efr1m5paoi2ynrl"
+  },
+  "pools": [
+    {
+      "address": "7f2kb1THa87cu3YrPU9dQTWcv26C6K4PBK1714LYeBzW",
+      "dex": "pump-fun",
+      "name": "wif / SOL",
+      "reserveUsd": 5589.08541252915,
+      "baseTokenAddress": "5VGXUQJEtwhUGXwJw7GXuZ6gjE9qaVhJX3MUrV76pump",
+      "createdAt": "2026-11-24T15:49:34Z"
+    },
+    {
+      "address": "5mKY4Zf4k51VCNLRnsB1qNJjsu9QWdtYfJ8Kyh6wuwqe",
+      "dex": "pumpswap",
+      "name": "wif / SOL",
+      "reserveUsd": 1430.0346,
+      "baseTokenAddress": "5VGXUQJEtwhUGXwJw7GXuZ6gjE9qaVhJX3MUrV76pump",
+      "createdAt": "2026-11-24T15:52:10Z"
+    },
+    {
+      "address": "AbqtkEqU4qwoeyaiNNhwzDsRhc35okgF3xD4uNyrFihz",
+      "dex": "pump-fun",
+      "name": "wifwif / wif",
+      "reserveUsd": 12.231,
+      "baseTokenAddress": "GckMJVeb1Cy5EzZ2sY8muVjjZrBfDmHuiMyNdacrpump",
+      "createdAt": "2026-11-24T16:06:22Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

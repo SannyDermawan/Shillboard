@@ -1,0 +1,30 @@
+{
+  "address": "B47hvGKJHuLM9wy8QoMArV2Nt4V1Fxufn7iKXvrBpump",
+  "kind": "token",
+  "mint": "B47hvGKJHuLM9wy8QoMArV2Nt4V1Fxufn7iKXvrBpump",
+  "meta": {
+    "address": "B47hvGKJHuLM9wy8QoMArV2Nt4V1Fxufn7iKXvrBpump",
+    "name": "ElonCoin",
+    "symbol": "ElonCoin",
+    "imageUrl": "https://assets.geckoterminal.com/6hgo3zgfzt8fnpq24kh51gh260tp"
+  },
+  "pools": [
+    {
+      "address": "9bjKArdd1Tn5un2PdvQ27mxBJUx6QZJF6V232s6E32dK",
+      "dex": "pumpswap",
+      "name": "ElonCoin / SOL",
+      "reserveUsd": 1084.5005,
+      "baseTokenAddress": "B47hvGKJHuLM9wy8QoMArV2Nt4V1Fxufn7iKXvrBpump",
+      "createdAt": "2026-12-17T00:51:00Z"
+    },
+    {
+      "address": "FtSGTX8PnwEbehJtPCcXebgwZ4g1eRv2xPacHShXobRA",
+      "dex": "pump-fun",
+      "name": "ElonCoin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B47hvGKJHuLM9wy8QoMArV2Nt4V1Fxufn7iKXvrBpump",
+      "createdAt": "2026-12-17T00:49:45Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

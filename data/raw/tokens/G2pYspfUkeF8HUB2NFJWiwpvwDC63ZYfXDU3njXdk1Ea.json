@@ -1,0 +1,38 @@
+{
+  "address": "G2pYspfUkeF8HUB2NFJWiwpvwDC63ZYfXDU3njXdk1Ea",
+  "kind": "token",
+  "mint": "G2pYspfUkeF8HUB2NFJWiwpvwDC63ZYfXDU3njXdk1Ea",
+  "meta": {
+    "address": "G2pYspfUkeF8HUB2NFJWiwpvwDC63ZYfXDU3njXdk1Ea",
+    "name": "whalecoin",
+    "symbol": "WHALE",
+    "imageUrl": "https://assets.geckoterminal.com/00sf8jcubirljbo6qxsf3b1z2mcb"
+  },
+  "pools": [
+    {
+      "address": "GB8P8g2DPghnB8LbR5Dz3N1qmwiePRV7EPqLSjAuhMkz",
+      "dex": "meteora-damm-v2",
+      "name": "WHALE / SOL",
+      "reserveUsd": 0.0506,
+      "baseTokenAddress": "G2pYspfUkeF8HUB2NFJWiwpvwDC63ZYfXDU3njXdk1Ea",
+      "createdAt": "2026-12-16T22:35:05Z"
+    },
+    {
+      "address": "87rVCewKFK8wayfkrGCA1cqjqWPJZd7aGT9t695mhJuZ",
+      "dex": "pumpswap",
+      "name": "WHALE / SOL",
+      "reserveUsd": 0.001910720411,
+      "baseTokenAddress": "G2pYspfUkeF8HUB2NFJWiwpvwDC63ZYfXDU3njXdk1Ea",
+      "createdAt": "2026-12-16T22:35:05Z"
+    },
+    {
+      "address": "A35tiD64ku5dANb2Ghsz6CJxuAXewgqoQtwgJiwRWN4w",
+      "dex": "meteora-dbc",
+      "name": "WHALE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G2pYspfUkeF8HUB2NFJWiwpvwDC63ZYfXDU3njXdk1Ea",
+      "createdAt": "2026-12-16T22:35:05Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

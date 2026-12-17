@@ -1,0 +1,30 @@
+{
+  "address": "EWd3qbxBLSNMzFtkj26NE7rmoeWjnXSWMkAvgDQ9pump",
+  "kind": "token",
+  "mint": "EWd3qbxBLSNMzFtkj26NE7rmoeWjnXSWMkAvgDQ9pump",
+  "meta": {
+    "address": "EWd3qbxBLSNMzFtkj26NE7rmoeWjnXSWMkAvgDQ9pump",
+    "name": "POWER INU",
+    "symbol": "PI",
+    "imageUrl": "https://assets.geckoterminal.com/jkl696lrnstvyqxccci5nlxt76wp"
+  },
+  "pools": [
+    {
+      "address": "2nAvxJQSEpLkq3ktw6XJyouU7B8BcPRpazFozkFUSyii",
+      "dex": "pumpswap",
+      "name": "PI / SOL",
+      "reserveUsd": 1376.1673,
+      "baseTokenAddress": "EWd3qbxBLSNMzFtkj26NE7rmoeWjnXSWMkAvgDQ9pump",
+      "createdAt": "2026-11-24T18:16:02Z"
+    },
+    {
+      "address": "H1TDKpfYJ2rHfTtGfZ7H6RcNkobkFktcKVn27gYEoTwv",
+      "dex": "pump-fun",
+      "name": "PI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EWd3qbxBLSNMzFtkj26NE7rmoeWjnXSWMkAvgDQ9pump",
+      "createdAt": "2026-11-24T18:14:15Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

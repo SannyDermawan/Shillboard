@@ -10,6 +10,14 @@
   },
   "pools": [
     {
+      "address": "FXsqnh3fTz22to6BphCq76UML25oPsjhBciWfRNVVTYF",
+      "dex": "pump-fun",
+      "name": "Stallions / SOL",
+      "reserveUsd": 2822.4647959459,
+      "baseTokenAddress": "2P515RKG8FDMN1fmWzgZ3PujcCp751MR9zvmu9Sppump",
+      "createdAt": "2026-09-15T07:47:47Z"
+    },
+    {
       "address": "DpBaKSB2nPSabutam7ALdHnhGoZxWc1vD3rmZJRJrFDQ",
       "dex": "pumpswap",
       "name": "Stallions / SOL",
@@ -56,15 +64,7 @@
       "reserveUsd": 7.08948501079433e-8,
       "baseTokenAddress": "2P515RKG8FDMN1fmWzgZ3PujcCp751MR9zvmu9Sppump",
       "createdAt": "2026-11-16T11:18:35Z"
-    },
-    {
-      "address": "FXsqnh3fTz22to6BphCq76UML25oPsjhBciWfRNVVTYF",
-      "dex": "pump-fun",
-      "name": "Stallions / SOL",
-      "reserveUsd": 0,
-      "baseTokenAddress": "2P515RKG8FDMN1fmWzgZ3PujcCp751MR9zvmu9Sppump",
-      "createdAt": "2026-09-15T07:47:47Z"
     }
   ],
-  "checkedAt": 1797424269
+  "checkedAt": 1797492195
 }

@@ -1,0 +1,30 @@
+{
+  "address": "2quw9e8VYEqvkybMsyMSWhtvWKZTkjxH8p5E8a6Fpump",
+  "kind": "token",
+  "mint": "2quw9e8VYEqvkybMsyMSWhtvWKZTkjxH8p5E8a6Fpump",
+  "meta": {
+    "address": "2quw9e8VYEqvkybMsyMSWhtvWKZTkjxH8p5E8a6Fpump",
+    "name": "Official Zelenskyy Coin",
+    "symbol": "ZELENSKYY",
+    "imageUrl": "https://assets.geckoterminal.com/luv8cvu2yslejf4lx5fy77cdexlq"
+  },
+  "pools": [
+    {
+      "address": "8ZGJRjvLVQVoGEuXExEyAwpFVfPqutprWtQ2o953C7Wg",
+      "dex": "pumpswap",
+      "name": "ZELENSKYY / SOL",
+      "reserveUsd": 1158.2284,
+      "baseTokenAddress": "2quw9e8VYEqvkybMsyMSWhtvWKZTkjxH8p5E8a6Fpump",
+      "createdAt": "2026-11-25T10:22:59Z"
+    },
+    {
+      "address": "CZ3u7Pe47QzFTDqahgxRQ4xvVwY8L2jLuH251VUpRt2q",
+      "dex": "pump-fun",
+      "name": "ZELENSKYY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2quw9e8VYEqvkybMsyMSWhtvWKZTkjxH8p5E8a6Fpump",
+      "createdAt": "2026-11-25T10:20:38Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

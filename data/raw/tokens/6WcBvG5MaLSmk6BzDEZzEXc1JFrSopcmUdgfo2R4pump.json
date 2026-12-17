@@ -1,0 +1,38 @@
+{
+  "address": "6WcBvG5MaLSmk6BzDEZzEXc1JFrSopcmUdgfo2R4pump",
+  "kind": "token",
+  "mint": "6WcBvG5MaLSmk6BzDEZzEXc1JFrSopcmUdgfo2R4pump",
+  "meta": {
+    "address": "6WcBvG5MaLSmk6BzDEZzEXc1JFrSopcmUdgfo2R4pump",
+    "name": "Farmcoin",
+    "symbol": "FARM",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "6rSi443Rp3zR7yqRapMvGZHnoJJxyse4EbtsKrAvnxey",
+      "dex": "pumpswap",
+      "name": "FARM / SOL",
+      "reserveUsd": 1161.6448,
+      "baseTokenAddress": "6WcBvG5MaLSmk6BzDEZzEXc1JFrSopcmUdgfo2R4pump",
+      "createdAt": "2026-11-20T23:02:45Z"
+    },
+    {
+      "address": "AukoTJsrEXRocUxckenFGjBB9NUDspToofyW7L3uqPKw",
+      "dex": "meteora-damm-v2",
+      "name": "FARM / SOL",
+      "reserveUsd": 2.30108117792611,
+      "baseTokenAddress": "6WcBvG5MaLSmk6BzDEZzEXc1JFrSopcmUdgfo2R4pump",
+      "createdAt": "2026-11-20T23:01:14Z"
+    },
+    {
+      "address": "6cm4YGYivNfZdZ8x9hjwzzHNjBRf5Saz9civPxHi45XL",
+      "dex": "pump-fun",
+      "name": "FARM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6WcBvG5MaLSmk6BzDEZzEXc1JFrSopcmUdgfo2R4pump",
+      "createdAt": "2026-11-20T22:57:39Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

@@ -10,20 +10,20 @@
   },
   "pools": [
     {
-      "address": "EK89nUN8MzFySJEjuDXjmuvwgup8uNo2a9UPS8qh4Kpx",
-      "dex": "pumpswap",
-      "name": "PETER / SOL",
-      "reserveUsd": 1699.2852,
-      "baseTokenAddress": "DbbGZgzBEHrNEJUFDgPF8sxcxPw6m6zEGc3Gi5kXpaid",
-      "createdAt": "2026-10-26T21:34:32Z"
-    },
-    {
       "address": "2GUffKkLdS6JJTwmqbzEd2g5v2vAqEsjQaeAQpWSdUCH",
       "dex": "pump-fun",
       "name": "FirstTime / PETER",
       "reserveUsd": 1372.4554,
       "baseTokenAddress": "3vzRaT6Dqqe3yMzY3cv5aHZgEsX1vFEsmDDRmgYmpump",
       "createdAt": "2026-10-26T21:40:12Z"
+    },
+    {
+      "address": "EK89nUN8MzFySJEjuDXjmuvwgup8uNo2a9UPS8qh4Kpx",
+      "dex": "pumpswap",
+      "name": "PETER / SOL",
+      "reserveUsd": 1327.406,
+      "baseTokenAddress": "DbbGZgzBEHrNEJUFDgPF8sxcxPw6m6zEGc3Gi5kXpaid",
+      "createdAt": "2026-10-26T21:34:32Z"
     },
     {
       "address": "9nadZMu79RVd6HgxeBRjihPtz2Kc3gAbJCA2rsuAs49f",
@@ -66,5 +66,5 @@
       "createdAt": "2026-10-26T20:50:17Z"
     }
   ],
-  "checkedAt": 1797424269
+  "checkedAt": 1797492195
 }

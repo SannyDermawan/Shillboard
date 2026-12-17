@@ -1,0 +1,30 @@
+{
+  "address": "297LNXcTevvioJky2akmyy6DDcaGTt8ELVWw9zbFpump",
+  "kind": "token",
+  "mint": "297LNXcTevvioJky2akmyy6DDcaGTt8ELVWw9zbFpump",
+  "meta": {
+    "address": "297LNXcTevvioJky2akmyy6DDcaGTt8ELVWw9zbFpump",
+    "name": "Pablito",
+    "symbol": "Pablito",
+    "imageUrl": "https://assets.geckoterminal.com/4y9okkn08mhv5p7ouy8a8afbhwsg"
+  },
+  "pools": [
+    {
+      "address": "7EE7zwGUAwJ77fymyPQry43Rft9jp5bzEhfMfooF2Sw7",
+      "dex": "pumpswap",
+      "name": "Pablito / SOL",
+      "reserveUsd": 1222.3218,
+      "baseTokenAddress": "297LNXcTevvioJky2akmyy6DDcaGTt8ELVWw9zbFpump",
+      "createdAt": "2026-12-17T01:53:01Z"
+    },
+    {
+      "address": "BDV2Pn2TuYWdXKP63LDmYBCNqWM97fPTENRxo1fh7dNL",
+      "dex": "pump-fun",
+      "name": "Pablito / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "297LNXcTevvioJky2akmyy6DDcaGTt8ELVWw9zbFpump",
+      "createdAt": "2026-12-17T01:51:31Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

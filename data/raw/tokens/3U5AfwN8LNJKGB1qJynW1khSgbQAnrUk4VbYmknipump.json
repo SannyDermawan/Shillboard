@@ -1,0 +1,30 @@
+{
+  "address": "3U5AfwN8LNJKGB1qJynW1khSgbQAnrUk4VbYmknipump",
+  "kind": "token",
+  "mint": "3U5AfwN8LNJKGB1qJynW1khSgbQAnrUk4VbYmknipump",
+  "meta": {
+    "address": "3U5AfwN8LNJKGB1qJynW1khSgbQAnrUk4VbYmknipump",
+    "name": "Minelius",
+    "symbol": "Minelius",
+    "imageUrl": "https://assets.geckoterminal.com/kn3salr3ocizfdi9i4new9eyq2i1"
+  },
+  "pools": [
+    {
+      "address": "4RaRtHxow5G5ngE7dyv61Er3EKjV7yGdF3NS2yiE8qPg",
+      "dex": "pump-fun",
+      "name": "Minelius / hSOL",
+      "reserveUsd": 8777.07364776,
+      "baseTokenAddress": "3U5AfwN8LNJKGB1qJynW1khSgbQAnrUk4VbYmknipump",
+      "createdAt": "2026-11-21T22:41:34Z"
+    },
+    {
+      "address": "EGTKvDaWdc8eej9mGsTs1k31wE3WoypFZuN3LvAF2d1J",
+      "dex": "meteora-damm-v2",
+      "name": "Minelius / SOL",
+      "reserveUsd": 7.97558372820215,
+      "baseTokenAddress": "3U5AfwN8LNJKGB1qJynW1khSgbQAnrUk4VbYmknipump",
+      "createdAt": "2026-11-21T23:16:04Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

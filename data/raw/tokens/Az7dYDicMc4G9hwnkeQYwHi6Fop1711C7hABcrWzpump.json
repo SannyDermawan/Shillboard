@@ -1,0 +1,38 @@
+{
+  "address": "Az7dYDicMc4G9hwnkeQYwHi6Fop1711C7hABcrWzpump",
+  "kind": "token",
+  "mint": "Az7dYDicMc4G9hwnkeQYwHi6Fop1711C7hABcrWzpump",
+  "meta": {
+    "address": "Az7dYDicMc4G9hwnkeQYwHi6Fop1711C7hABcrWzpump",
+    "name": "Smoking Chicken Fish",
+    "symbol": "SCF",
+    "imageUrl": "https://assets.geckoterminal.com/laytsrcbfw0n848iviqvn5dmbqaf"
+  },
+  "pools": [
+    {
+      "address": "9fVihZYDzvHUCLQJbShNYkr7xaGScxME8pTWGBxcgLWz",
+      "dex": "pumpswap",
+      "name": "SCF / SOL",
+      "reserveUsd": 1323.1615,
+      "baseTokenAddress": "Az7dYDicMc4G9hwnkeQYwHi6Fop1711C7hABcrWzpump",
+      "createdAt": "2026-11-24T18:14:22Z"
+    },
+    {
+      "address": "5zJQxcdYMCxeAeqfMoGbChfHCi1ur3SS1PQKoLaXnz2N",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / SCF",
+      "reserveUsd": 4.99343977705873e-11,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-11-24T18:28:39Z"
+    },
+    {
+      "address": "Ab9Lkfn8n1gMePfTJqY1yYEHpswbB7LztDTjxBssLVfM",
+      "dex": "pump-fun",
+      "name": "SCF / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Az7dYDicMc4G9hwnkeQYwHi6Fop1711C7hABcrWzpump",
+      "createdAt": "2026-11-24T18:04:27Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

@@ -1,0 +1,30 @@
+{
+  "address": "FzK8adEXDUWswobBmF46aXHLuDhpji958bUyoh4fpump",
+  "kind": "token",
+  "mint": "FzK8adEXDUWswobBmF46aXHLuDhpji958bUyoh4fpump",
+  "meta": {
+    "address": "FzK8adEXDUWswobBmF46aXHLuDhpji958bUyoh4fpump",
+    "name": "cashcow",
+    "symbol": "CASHCOW",
+    "imageUrl": "https://assets.geckoterminal.com/buo16v7lt4sn73iuobxnku72fsf1"
+  },
+  "pools": [
+    {
+      "address": "DMFZKikjSTHTBUnETTYsFmEnpjQ2bxz3akHmNP7HUVzX",
+      "dex": "pump-fun",
+      "name": "CASHCOW / SOL",
+      "reserveUsd": 5668.97329951315,
+      "baseTokenAddress": "FzK8adEXDUWswobBmF46aXHLuDhpji958bUyoh4fpump",
+      "createdAt": "2026-11-24T17:10:57Z"
+    },
+    {
+      "address": "J53Tqgq5YapV3qzWoWKmEhqWaYRTGy4PsXVoPBJkwtJo",
+      "dex": "pumpswap",
+      "name": "CASHCOW / SOL",
+      "reserveUsd": 1410.5788,
+      "baseTokenAddress": "FzK8adEXDUWswobBmF46aXHLuDhpji958bUyoh4fpump",
+      "createdAt": "2026-11-24T17:12:19Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

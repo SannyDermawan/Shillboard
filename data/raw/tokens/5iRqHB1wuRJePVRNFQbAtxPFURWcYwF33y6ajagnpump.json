@@ -1,0 +1,30 @@
+{
+  "address": "5iRqHB1wuRJePVRNFQbAtxPFURWcYwF33y6ajagnpump",
+  "kind": "token",
+  "mint": "5iRqHB1wuRJePVRNFQbAtxPFURWcYwF33y6ajagnpump",
+  "meta": {
+    "address": "5iRqHB1wuRJePVRNFQbAtxPFURWcYwF33y6ajagnpump",
+    "name": "マメシバ",
+    "symbol": "mameshiba",
+    "imageUrl": "https://assets.geckoterminal.com/l8azbn61ve9c6qkauj3kat7vk0tu"
+  },
+  "pools": [
+    {
+      "address": "Fhpe8vvaAnLakqSGjMWkz79dRKLmbWtB6MGgu37e2qRJ",
+      "dex": "pumpswap",
+      "name": "mameshiba / SOL",
+      "reserveUsd": 1169.256,
+      "baseTokenAddress": "5iRqHB1wuRJePVRNFQbAtxPFURWcYwF33y6ajagnpump",
+      "createdAt": "2026-11-25T01:18:30Z"
+    },
+    {
+      "address": "89RmtAMbduUrEwvzYV1Xjwy5LpixcdndkB3amSxi3LAo",
+      "dex": "pump-fun",
+      "name": "mameshiba / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5iRqHB1wuRJePVRNFQbAtxPFURWcYwF33y6ajagnpump",
+      "createdAt": "2026-11-25T00:24:48Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

@@ -1,0 +1,30 @@
+{
+  "address": "8FEFZXS8dYVcnBJxRmTb7PjS6uNHaV8vXokZDis7pump",
+  "kind": "token",
+  "mint": "8FEFZXS8dYVcnBJxRmTb7PjS6uNHaV8vXokZDis7pump",
+  "meta": {
+    "address": "8FEFZXS8dYVcnBJxRmTb7PjS6uNHaV8vXokZDis7pump",
+    "name": "Nothingburger",
+    "symbol": "NOTHINGBURGER",
+    "imageUrl": "https://assets.geckoterminal.com/ftbahtwkz2kexorad1xpoj41onyz"
+  },
+  "pools": [
+    {
+      "address": "FJtzPiJZcgC8ELPLtBCLrxswHgvPyUrYP2BFujP4nBgH",
+      "dex": "pumpswap",
+      "name": "NOTHINGBURGER / SOL",
+      "reserveUsd": 1216.7068,
+      "baseTokenAddress": "8FEFZXS8dYVcnBJxRmTb7PjS6uNHaV8vXokZDis7pump",
+      "createdAt": "2026-12-16T23:59:27Z"
+    },
+    {
+      "address": "E8wKmvUQatM3yXakExUJB15zfDPLm9NVejqmqMHSLdgX",
+      "dex": "pump-fun",
+      "name": "NOTHINGBURGER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8FEFZXS8dYVcnBJxRmTb7PjS6uNHaV8vXokZDis7pump",
+      "createdAt": "2026-12-16T23:58:15Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

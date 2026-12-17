@@ -1,0 +1,38 @@
+{
+  "address": "GCDuZcGyF3h9PCDy7RRoVYoK7h11NdvwNm1Feyrxpump",
+  "kind": "token",
+  "mint": "GCDuZcGyF3h9PCDy7RRoVYoK7h11NdvwNm1Feyrxpump",
+  "meta": {
+    "address": "GCDuZcGyF3h9PCDy7RRoVYoK7h11NdvwNm1Feyrxpump",
+    "name": "Our Coin",
+    "symbol": "OUR",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FKKZ2CQ1GMmDSaUQh6bx24Mc64cPBPbqNEiG9cotdGEf",
+      "dex": "pump-fun",
+      "name": "OUR / SOL",
+      "reserveUsd": 5690.76134764728,
+      "baseTokenAddress": "GCDuZcGyF3h9PCDy7RRoVYoK7h11NdvwNm1Feyrxpump",
+      "createdAt": "2026-11-21T21:21:44Z"
+    },
+    {
+      "address": "73x2iLYxv1xmMVBVDEkDhcwzW4My4fHZVfp4BQMjnjAe",
+      "dex": "pumpswap",
+      "name": "OUR / SOL",
+      "reserveUsd": 1213.0279,
+      "baseTokenAddress": "GCDuZcGyF3h9PCDy7RRoVYoK7h11NdvwNm1Feyrxpump",
+      "createdAt": "2026-11-21T21:24:00Z"
+    },
+    {
+      "address": "ANBxu5mo8nFee4X9VDCS2GpnmDWPsdqZrJiuYth9hioz",
+      "dex": "meteora-damm-v2",
+      "name": "OUR / SOL",
+      "reserveUsd": 2.41601694028196,
+      "baseTokenAddress": "GCDuZcGyF3h9PCDy7RRoVYoK7h11NdvwNm1Feyrxpump",
+      "createdAt": "2026-11-21T21:25:28Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

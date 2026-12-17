@@ -13,7 +13,7 @@
       "address": "DA4pM4xSDY4M9V4CgAKKBVH1pw1yscTQQa5nEkGHuKpt",
       "dex": "pumpswap",
       "name": "OTC / SOL",
-      "reserveUsd": 119544.9499,
+      "reserveUsd": 141768.3781,
       "baseTokenAddress": "MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump",
       "createdAt": "2026-08-28T13:33:11Z"
     },
@@ -74,44 +74,20 @@
       "createdAt": "2026-09-07T19:02:06Z"
     },
     {
-      "address": "GEsvsrSwfb1XQNJ3yA5SCTcgYxfdu8rB1wJNjAWfA7oB",
-      "dex": "stonkfun",
-      "name": "OTC / OTC",
-      "reserveUsd": 4621.4249,
-      "baseTokenAddress": "4zsdZAvxSy8o6Yz9SsZtubFyyJ7Q5X82dz1b7G9hqbRS",
-      "createdAt": "2026-09-17T19:57:51Z"
-    },
-    {
-      "address": "9eTFrFCnuRW8JZq7FKaRW33MsyqJMheH7rf8AmE1qM43",
-      "dex": "pump-fun",
-      "name": "Rain / OTC",
-      "reserveUsd": 4123.0193,
-      "baseTokenAddress": "FZzSS3kPc5ibPX5SA2nwXmtqiEdto6U41TiRqgmXpump",
-      "createdAt": "2026-10-11T21:13:51Z"
-    },
-    {
-      "address": "CM49vM1VRS3PkjGvGkN5h7hfY2AZDuTXniUu3dpF1DXa",
-      "dex": "pump-fun",
-      "name": "LEND / OTC",
-      "reserveUsd": 3292.0614,
-      "baseTokenAddress": "FfgJLKHaE7Mxwp9Ap5pPLcbPU8La5WxshyeeJ4Dspump",
-      "createdAt": "2026-11-15T15:27:28Z"
-    },
-    {
-      "address": "8r1wDr6fBSQZL7YW2XwJXeKoNTCJLiHqxUsvxYS1uJ89",
-      "dex": "pump-fun",
-      "name": "BEGINS / OTC",
-      "reserveUsd": 2472.5778,
-      "baseTokenAddress": "3bvsqEUZGbtxtWzqaTkWDgKrDkvFHSP9mf987C29pump",
-      "createdAt": "2026-12-15T23:07:16Z"
-    },
-    {
       "address": "Ekm4LYkihEdQgZx2UReDMJ3eCDDjExPQLG94WfWmfyWr",
       "dex": "meteora",
       "name": "OTC / SOL",
-      "reserveUsd": 1789.5545,
+      "reserveUsd": 2048.8052,
       "baseTokenAddress": "MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump",
       "createdAt": "2026-08-28T17:44:39Z"
+    },
+    {
+      "address": "8LZK8W9Pp6GrMKCoTALS3AZ6eAX62uKv8bHPY57iXZkL",
+      "dex": "meteora",
+      "name": "OTC / SOL",
+      "reserveUsd": 1264.1885,
+      "baseTokenAddress": "MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump",
+      "createdAt": "2026-08-28T17:10:45Z"
     },
     {
       "address": "3GXVRhzcNqTj7iBJUJ7JsCVsfhm1Y3F2q8DqzKqNdkD9",
@@ -122,34 +98,58 @@
       "createdAt": "2026-09-19T20:16:36Z"
     },
     {
-      "address": "8LZK8W9Pp6GrMKCoTALS3AZ6eAX62uKv8bHPY57iXZkL",
-      "dex": "meteora",
-      "name": "OTC / SOL",
-      "reserveUsd": 1055.6839,
-      "baseTokenAddress": "MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump",
-      "createdAt": "2026-08-28T17:10:45Z"
+      "address": "BTB8xSj615SSDdxSb3KMAACSDL5soeHMURzW8VcfvJuh",
+      "dex": "meteora-dbc",
+      "name": "SENDO / OTC",
+      "reserveUsd": 1050.3873,
+      "baseTokenAddress": "BNwGgcEni9TV9aZw6yFTe8R1sBLo6rgAfqwpred7V39v",
+      "createdAt": "2026-09-29T22:15:12Z"
     },
     {
       "address": "CMetNThKGP3VJ9gmRinPV1uzJKuLXmjSmMT1pu8dCskZ",
       "dex": "meteora-damm-v2",
       "name": "OTC / VCF",
-      "reserveUsd": 309.1882,
+      "reserveUsd": 391.0312,
       "baseTokenAddress": "MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump",
       "createdAt": "2026-08-28T20:40:11Z"
+    },
+    {
+      "address": "9abbXL7rTz1GHitpJz7qdbcYNe8ATeXUW1po5RfMvT2t",
+      "dex": "meteora",
+      "name": "OTC / USDC",
+      "reserveUsd": 311.5142,
+      "baseTokenAddress": "MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump",
+      "createdAt": "2026-09-06T03:03:11Z"
+    },
+    {
+      "address": "qhCc2Me2xhbk5HxYeqSMSgHnrmwSmZNSvvHd9KDkEK1",
+      "dex": "raydium",
+      "name": "Kairos / OTC",
+      "reserveUsd": 110.2303,
+      "baseTokenAddress": "5PrjPMfUifQMwGne7CB2sF9w52btGkqBGwCVnpRMRich",
+      "createdAt": "2026-09-11T16:39:49Z"
     },
     {
       "address": "F6DV5evzbqtiUgz6EnmimXTGQWnN7JVsaLSodoCD6zeR",
       "dex": "raydium",
       "name": "OTC / HUB",
-      "reserveUsd": 93.1285,
+      "reserveUsd": 109.063,
       "baseTokenAddress": "MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump",
       "createdAt": "2026-09-13T21:12:30Z"
+    },
+    {
+      "address": "GNYBAQqnGvAiLChkwAYZwVPmcoazSwST6eYAyKyX3dU8",
+      "dex": "meteora",
+      "name": "OTC / SOL",
+      "reserveUsd": 33.4069,
+      "baseTokenAddress": "MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump",
+      "createdAt": "2026-08-28T13:56:02Z"
     },
     {
       "address": "Cp9suKxSdtjvkcTMijU7fQPKc9cU4UsASksuRiz183sz",
       "dex": "raydium-clmm",
       "name": "OTC / DOPE",
-      "reserveUsd": 24.8979,
+      "reserveUsd": 32.9884,
       "baseTokenAddress": "MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump",
       "createdAt": "2026-12-02T00:00:01Z"
     },
@@ -157,7 +157,7 @@
       "address": "83SHmcVgV37h7Fpj8Nya3bhZXCPtW6XWVBheqLc7j2gg",
       "dex": "meteora-damm-v2",
       "name": "OTC / SOL",
-      "reserveUsd": 18.6341,
+      "reserveUsd": 21.756,
       "baseTokenAddress": "MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump",
       "createdAt": "2026-09-05T04:20:41Z"
     },
@@ -165,10 +165,10 @@
       "address": "EeeTPT6EmjwmYaw9E7BvHtgzN4qRxsusKBZVUbs8Lr3m",
       "dex": "meteora-damm-v2",
       "name": "OTC / FUSE3",
-      "reserveUsd": 15.0435,
+      "reserveUsd": 17.7626,
       "baseTokenAddress": "MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump",
       "createdAt": "2026-10-04T02:36:41Z"
     }
   ],
-  "checkedAt": 1797424269
+  "checkedAt": 1797492195
 }

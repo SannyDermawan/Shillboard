@@ -1,0 +1,30 @@
+{
+  "address": "292bsmq4iPjLWvAMnD3cRfBJAwj7jtZAzMKRPrsLpump",
+  "kind": "token",
+  "mint": "292bsmq4iPjLWvAMnD3cRfBJAwj7jtZAzMKRPrsLpump",
+  "meta": {
+    "address": "292bsmq4iPjLWvAMnD3cRfBJAwj7jtZAzMKRPrsLpump",
+    "name": "monke",
+    "symbol": "MONKE",
+    "imageUrl": "https://assets.geckoterminal.com/2wo0cxic3u3nqns9ndxgr4gyycnu"
+  },
+  "pools": [
+    {
+      "address": "5Kc3Yxo3DtmyeNW4PVUwA71vH27Azz3597DErEAzeAtP",
+      "dex": "meteora-damm-v2",
+      "name": "MONKE / SOL",
+      "reserveUsd": 3.43416868869489e-7,
+      "baseTokenAddress": "292bsmq4iPjLWvAMnD3cRfBJAwj7jtZAzMKRPrsLpump",
+      "createdAt": "2026-11-25T07:07:01Z"
+    },
+    {
+      "address": "HhwMcpce5qZoCQK1umfYo6686fULKckgWM8CKwCf3y35",
+      "dex": "pump-fun",
+      "name": "MONKE / OPENAI",
+      "reserveUsd": 0,
+      "baseTokenAddress": "292bsmq4iPjLWvAMnD3cRfBJAwj7jtZAzMKRPrsLpump",
+      "createdAt": "2026-11-25T06:51:48Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

@@ -1,0 +1,30 @@
+{
+  "address": "LUdqUhZuhFdpE5Emdt9wjaLSwT4bZ587L7BgGwZpump",
+  "kind": "token",
+  "mint": "LUdqUhZuhFdpE5Emdt9wjaLSwT4bZ587L7BgGwZpump",
+  "meta": {
+    "address": "LUdqUhZuhFdpE5Emdt9wjaLSwT4bZ587L7BgGwZpump",
+    "name": "Elon C",
+    "symbol": "ElonMusk",
+    "imageUrl": "https://assets.geckoterminal.com/ezkj9663dgosbk5tp6ush6u16boy"
+  },
+  "pools": [
+    {
+      "address": "BbfFjMzrwTDLMTjZJRjisgZ2DxkQ1SwCFFVaRVfy5ihi",
+      "dex": "pumpswap",
+      "name": "ElonMusk / SOL",
+      "reserveUsd": 1221.114,
+      "baseTokenAddress": "LUdqUhZuhFdpE5Emdt9wjaLSwT4bZ587L7BgGwZpump",
+      "createdAt": "2026-12-16T21:46:59Z"
+    },
+    {
+      "address": "6ZABwnVDdE41ttgNxCuxtytCfdV3DVdDC9HvfHhMjfAw",
+      "dex": "pump-fun",
+      "name": "ElonMusk / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "LUdqUhZuhFdpE5Emdt9wjaLSwT4bZ587L7BgGwZpump",
+      "createdAt": "2026-12-16T21:45:41Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

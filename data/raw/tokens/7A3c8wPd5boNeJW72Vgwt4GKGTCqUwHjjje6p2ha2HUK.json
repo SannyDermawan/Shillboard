@@ -1,0 +1,38 @@
+{
+  "address": "7A3c8wPd5boNeJW72Vgwt4GKGTCqUwHjjje6p2ha2HUK",
+  "kind": "token",
+  "mint": "7A3c8wPd5boNeJW72Vgwt4GKGTCqUwHjjje6p2ha2HUK",
+  "meta": {
+    "address": "7A3c8wPd5boNeJW72Vgwt4GKGTCqUwHjjje6p2ha2HUK",
+    "name": "Abeba The Dik Dik",
+    "symbol": "Abeba",
+    "imageUrl": "https://assets.geckoterminal.com/2iqd7scje2bnms6btwqt9euti8ig"
+  },
+  "pools": [
+    {
+      "address": "4m38sUDSS3aHwpzxSQMxnvKtXkw5936jApduhtg8gycT",
+      "dex": "pumpswap",
+      "name": "Abeba / SOL",
+      "reserveUsd": 0.0056,
+      "baseTokenAddress": "7A3c8wPd5boNeJW72Vgwt4GKGTCqUwHjjje6p2ha2HUK",
+      "createdAt": "2026-12-16T22:40:44Z"
+    },
+    {
+      "address": "9Tbue4j8MxmcEEUh27YWaxXMWztSFvFzb8gT6po5McBB",
+      "dex": "meteora-damm-v2",
+      "name": "Abeba / SOL",
+      "reserveUsd": 0.0056,
+      "baseTokenAddress": "7A3c8wPd5boNeJW72Vgwt4GKGTCqUwHjjje6p2ha2HUK",
+      "createdAt": "2026-12-16T22:40:45Z"
+    },
+    {
+      "address": "DeBeQ5FKmN6XKWrVXqdrRZdGo4ynkYL9Lck53nvGCmKf",
+      "dex": "meteora-dbc",
+      "name": "Abeba / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7A3c8wPd5boNeJW72Vgwt4GKGTCqUwHjjje6p2ha2HUK",
+      "createdAt": "2026-12-16T22:40:44Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

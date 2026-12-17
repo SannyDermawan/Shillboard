@@ -1,0 +1,30 @@
+{
+  "address": "9RVG9qHGjZ3rka1CMZ5CZdh3YjBts89D3HkQwVaKpump",
+  "kind": "token",
+  "mint": "9RVG9qHGjZ3rka1CMZ5CZdh3YjBts89D3HkQwVaKpump",
+  "meta": {
+    "address": "9RVG9qHGjZ3rka1CMZ5CZdh3YjBts89D3HkQwVaKpump",
+    "name": "shitcoin",
+    "symbol": "SHIT",
+    "imageUrl": "https://assets.geckoterminal.com/owht7dlihw745qfuvyakh9cmljh0"
+  },
+  "pools": [
+    {
+      "address": "Hx36uueq4og3c4ceWdVxsQQikxRdZKBuRGHRGkfwKvnk",
+      "dex": "pumpswap",
+      "name": "SHIT / SOL",
+      "reserveUsd": 1329.1403,
+      "baseTokenAddress": "9RVG9qHGjZ3rka1CMZ5CZdh3YjBts89D3HkQwVaKpump",
+      "createdAt": "2026-11-24T19:38:48Z"
+    },
+    {
+      "address": "DNKy1yYazsZsdsfQcRvPLnehn3RBNcKqdqdDThpGPQZF",
+      "dex": "pump-fun",
+      "name": "SHIT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9RVG9qHGjZ3rka1CMZ5CZdh3YjBts89D3HkQwVaKpump",
+      "createdAt": "2026-11-24T19:37:55Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

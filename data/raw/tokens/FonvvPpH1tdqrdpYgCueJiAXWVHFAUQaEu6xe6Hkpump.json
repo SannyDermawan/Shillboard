@@ -1,0 +1,30 @@
+{
+  "address": "FonvvPpH1tdqrdpYgCueJiAXWVHFAUQaEu6xe6Hkpump",
+  "kind": "token",
+  "mint": "FonvvPpH1tdqrdpYgCueJiAXWVHFAUQaEu6xe6Hkpump",
+  "meta": {
+    "address": "FonvvPpH1tdqrdpYgCueJiAXWVHFAUQaEu6xe6Hkpump",
+    "name": "Post-quantum Optimism",
+    "symbol": "PQO",
+    "imageUrl": "https://assets.geckoterminal.com/onfv2ih4jmgiqw9v7j6hhx5g1rbn"
+  },
+  "pools": [
+    {
+      "address": "8rSHG1NRAx3yhjPHGZonz6ESndnjSRo3FPdxCfNdfyPS",
+      "dex": "pumpswap",
+      "name": "PQO / SOL",
+      "reserveUsd": 1124.8475,
+      "baseTokenAddress": "FonvvPpH1tdqrdpYgCueJiAXWVHFAUQaEu6xe6Hkpump",
+      "createdAt": "2026-12-17T01:12:41Z"
+    },
+    {
+      "address": "9DDSkd7aDmmf2TwRYJYkxiounXn46G8zsNxXpm41er9e",
+      "dex": "pump-fun",
+      "name": "PQO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FonvvPpH1tdqrdpYgCueJiAXWVHFAUQaEu6xe6Hkpump",
+      "createdAt": "2026-12-17T01:09:47Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

@@ -1,0 +1,30 @@
+{
+  "address": "7Z6j8DebugeQXwov91SfUZTM7UCA5TCGygNQd3CXpump",
+  "kind": "token",
+  "mint": "7Z6j8DebugeQXwov91SfUZTM7UCA5TCGygNQd3CXpump",
+  "meta": {
+    "address": "7Z6j8DebugeQXwov91SfUZTM7UCA5TCGygNQd3CXpump",
+    "name": "Twitter Coin",
+    "symbol": "twtr",
+    "imageUrl": "https://assets.geckoterminal.com/vb9ktblbmpm1sbhue91kl0xcndqf"
+  },
+  "pools": [
+    {
+      "address": "Dw1AKiDNW9rjry1G2qWYzRJuUUVDw2Hh9NvwJ2pFutek",
+      "dex": "pumpswap",
+      "name": "twtr / SOL",
+      "reserveUsd": 1148.0477,
+      "baseTokenAddress": "7Z6j8DebugeQXwov91SfUZTM7UCA5TCGygNQd3CXpump",
+      "createdAt": "2026-12-16T23:26:56Z"
+    },
+    {
+      "address": "2Ac1zTwtzH4ry8syZZCf3kqqLzNEe2kvLEGYHjgr6nMU",
+      "dex": "pump-fun",
+      "name": "twtr / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7Z6j8DebugeQXwov91SfUZTM7UCA5TCGygNQd3CXpump",
+      "createdAt": "2026-12-16T23:25:37Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

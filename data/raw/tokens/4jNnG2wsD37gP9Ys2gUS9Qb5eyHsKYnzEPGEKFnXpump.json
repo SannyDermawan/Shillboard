@@ -1,0 +1,30 @@
+{
+  "address": "4jNnG2wsD37gP9Ys2gUS9Qb5eyHsKYnzEPGEKFnXpump",
+  "kind": "token",
+  "mint": "4jNnG2wsD37gP9Ys2gUS9Qb5eyHsKYnzEPGEKFnXpump",
+  "meta": {
+    "address": "4jNnG2wsD37gP9Ys2gUS9Qb5eyHsKYnzEPGEKFnXpump",
+    "name": "Cathie Wood",
+    "symbol": "Cathie",
+    "imageUrl": "https://assets.geckoterminal.com/rg7dzt8jkag01sfalri9uifuge2k"
+  },
+  "pools": [
+    {
+      "address": "C55HWJDUb8Qj3U1NHYHaaWaGbEnLRYMSRFUQjqQR1Mt4",
+      "dex": "pump-fun",
+      "name": "Cathie / SOL",
+      "reserveUsd": 6106.72909249048,
+      "baseTokenAddress": "4jNnG2wsD37gP9Ys2gUS9Qb5eyHsKYnzEPGEKFnXpump",
+      "createdAt": "2026-11-24T00:47:22Z"
+    },
+    {
+      "address": "AWWcYtvHkKtxBfr6n7nVEkpz4bCQPvaMx2uv7T4DVxBB",
+      "dex": "pumpswap",
+      "name": "Cathie / SOL",
+      "reserveUsd": 1184.2258,
+      "baseTokenAddress": "4jNnG2wsD37gP9Ys2gUS9Qb5eyHsKYnzEPGEKFnXpump",
+      "createdAt": "2026-11-24T00:49:25Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

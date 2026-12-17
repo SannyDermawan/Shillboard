@@ -1,0 +1,46 @@
+{
+  "address": "MS3hnFoLHtT7dBUWDDJjB8E7CrytszGUfcT1U8Gpump",
+  "kind": "token",
+  "mint": "MS3hnFoLHtT7dBUWDDJjB8E7CrytszGUfcT1U8Gpump",
+  "meta": {
+    "address": "MS3hnFoLHtT7dBUWDDJjB8E7CrytszGUfcT1U8Gpump",
+    "name": "SIDOOR",
+    "symbol": "SIDOOR",
+    "imageUrl": "https://assets.geckoterminal.com/8pn9cromjt8zm3vapzw2nu1hgpkp"
+  },
+  "pools": [
+    {
+      "address": "GVLmoKvzhYfiMiMagAGSiYBCGnow8HJzJz7riJzabmkW",
+      "dex": "pump-fun",
+      "name": "SIDOOR / SOL",
+      "reserveUsd": 3569.35399515391,
+      "baseTokenAddress": "MS3hnFoLHtT7dBUWDDJjB8E7CrytszGUfcT1U8Gpump",
+      "createdAt": "2026-11-23T13:50:52Z"
+    },
+    {
+      "address": "5mBPAtt6v2BrCowUgpipgC1YMCuuuKFmPQaim2Y4fd3n",
+      "dex": "pumpswap",
+      "name": "SIDOOR / SOL",
+      "reserveUsd": 1142.7057,
+      "baseTokenAddress": "MS3hnFoLHtT7dBUWDDJjB8E7CrytszGUfcT1U8Gpump",
+      "createdAt": "2026-11-23T13:53:42Z"
+    },
+    {
+      "address": "BjQkmK8kU48iqLuDPEdV7gtt6tP3YyGVRCSn4AuXbECi",
+      "dex": "pump-fun",
+      "name": "MCAT / SIDOOR",
+      "reserveUsd": 0,
+      "baseTokenAddress": "76qv8fh1LKyGYoQikjjzZBi6SMdynQycwzzUWJQspump",
+      "createdAt": "2026-11-23T13:55:09Z"
+    },
+    {
+      "address": "8pKJnmSMYVX5RTPMKfoXxRk4r77LBTdKTjXR4gJzm7Ut",
+      "dex": "pump-fun",
+      "name": "TREMP / SIDOOR",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EFgcRWTAZduuVqMyYrGGK2CnhaXxZntfVEAycpWypump",
+      "createdAt": "2026-11-23T13:55:52Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

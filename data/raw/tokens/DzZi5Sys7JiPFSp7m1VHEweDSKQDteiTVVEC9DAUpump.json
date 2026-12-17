@@ -1,0 +1,30 @@
+{
+  "address": "DzZi5Sys7JiPFSp7m1VHEweDSKQDteiTVVEC9DAUpump",
+  "kind": "token",
+  "mint": "DzZi5Sys7JiPFSp7m1VHEweDSKQDteiTVVEC9DAUpump",
+  "meta": {
+    "address": "DzZi5Sys7JiPFSp7m1VHEweDSKQDteiTVVEC9DAUpump",
+    "name": "FUMI",
+    "symbol": "FUMI",
+    "imageUrl": "https://assets.geckoterminal.com/zpkf009awp91fzl1hpsyron08vpe"
+  },
+  "pools": [
+    {
+      "address": "9yCR6uLj6wDgzi1YLjmQZddAPt1FCiwT9cNQ7R8Vxbhx",
+      "dex": "pumpswap",
+      "name": "FUMI / SOL",
+      "reserveUsd": 5654.5919,
+      "baseTokenAddress": "DzZi5Sys7JiPFSp7m1VHEweDSKQDteiTVVEC9DAUpump",
+      "createdAt": "2026-12-17T02:24:20Z"
+    },
+    {
+      "address": "DruvatMU3SYx3oAWfaSoQ1YKNdct8f7bUUYKF6895atm",
+      "dex": "pump-fun",
+      "name": "FUMI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DzZi5Sys7JiPFSp7m1VHEweDSKQDteiTVVEC9DAUpump",
+      "createdAt": "2026-10-14T14:40:00Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

@@ -1,0 +1,30 @@
+{
+  "address": "5nmAS9hpNjFzoUD5fTGfjvzc5fRaSFtNdNk9kHccpump",
+  "kind": "token",
+  "mint": "5nmAS9hpNjFzoUD5fTGfjvzc5fRaSFtNdNk9kHccpump",
+  "meta": {
+    "address": "5nmAS9hpNjFzoUD5fTGfjvzc5fRaSFtNdNk9kHccpump",
+    "name": "Angel Tree",
+    "symbol": "TREE",
+    "imageUrl": "https://assets.geckoterminal.com/vqu0zn8iyanu3tympeui60di2kiw"
+  },
+  "pools": [
+    {
+      "address": "531SZwAUQDgn8Ka6kT2SA9kKYG8SFZ6tPGxN8tnhvRcy",
+      "dex": "pumpswap",
+      "name": "TREE / SOL",
+      "reserveUsd": 1237.4109,
+      "baseTokenAddress": "5nmAS9hpNjFzoUD5fTGfjvzc5fRaSFtNdNk9kHccpump",
+      "createdAt": "2026-12-17T00:29:34Z"
+    },
+    {
+      "address": "HwNU9YQiSxGN7VvXjTH5uG1WC6ZC91btiuvcuUfybjc5",
+      "dex": "pump-fun",
+      "name": "TREE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5nmAS9hpNjFzoUD5fTGfjvzc5fRaSFtNdNk9kHccpump",
+      "createdAt": "2026-12-17T00:27:33Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

@@ -1,0 +1,38 @@
+{
+  "address": "29P6EsshgU6kpmuyPpNaRdFWfJhPWtGe9ncEecoGpump",
+  "kind": "token",
+  "mint": "29P6EsshgU6kpmuyPpNaRdFWfJhPWtGe9ncEecoGpump",
+  "meta": {
+    "address": "29P6EsshgU6kpmuyPpNaRdFWfJhPWtGe9ncEecoGpump",
+    "name": "GogeCoin",
+    "symbol": "GOGE",
+    "imageUrl": "https://assets.geckoterminal.com/1ws8s68a6bge9xmphgm3ujrlp3wq"
+  },
+  "pools": [
+    {
+      "address": "6Wrc6YJ2Cavb3tWxZoChtd8QAa5psPLTTEjMFm6VTjdy",
+      "dex": "pump-fun",
+      "name": "GOGE / SOL",
+      "reserveUsd": 5814.17547524768,
+      "baseTokenAddress": "29P6EsshgU6kpmuyPpNaRdFWfJhPWtGe9ncEecoGpump",
+      "createdAt": "2026-11-20T21:39:08Z"
+    },
+    {
+      "address": "FzEpv6xL9Tdt8qDpXDGTsuNN7GnKfFsaLCjoPPoyYs9p",
+      "dex": "pumpswap",
+      "name": "GOGE / SOL",
+      "reserveUsd": 1646.6578,
+      "baseTokenAddress": "29P6EsshgU6kpmuyPpNaRdFWfJhPWtGe9ncEecoGpump",
+      "createdAt": "2026-11-20T21:42:40Z"
+    },
+    {
+      "address": "BQvmpFu7VPMeRqXviZQPVgVED5GbHFPqMEqp2kSMqX5w",
+      "dex": "meteora-damm-v2",
+      "name": "GOGE / SOL",
+      "reserveUsd": 0.393110668130679,
+      "baseTokenAddress": "29P6EsshgU6kpmuyPpNaRdFWfJhPWtGe9ncEecoGpump",
+      "createdAt": "2026-11-20T21:42:21Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

@@ -1,0 +1,30 @@
+{
+  "address": "FggbkfxxsbWyuwsfkyZvxhrnyXHF58J8ixiYEtxhpump",
+  "kind": "token",
+  "mint": "FggbkfxxsbWyuwsfkyZvxhrnyXHF58J8ixiYEtxhpump",
+  "meta": {
+    "address": "FggbkfxxsbWyuwsfkyZvxhrnyXHF58J8ixiYEtxhpump",
+    "name": "The Faithful Penguin",
+    "symbol": "VASYA",
+    "imageUrl": "https://assets.geckoterminal.com/zp0awtdzs71ey73jrvpex2a8l0wu"
+  },
+  "pools": [
+    {
+      "address": "8Pw19m1yFdQzHm1Sw9MgZCNYSkYbxRjKsY5zvhabGBWm",
+      "dex": "pumpswap",
+      "name": "VASYA / SOL",
+      "reserveUsd": 1447.1562,
+      "baseTokenAddress": "FggbkfxxsbWyuwsfkyZvxhrnyXHF58J8ixiYEtxhpump",
+      "createdAt": "2026-12-16T23:32:35Z"
+    },
+    {
+      "address": "3ACkKjnGu8f9yZZH7iJUPsYJCQcyw3tKygxbDprPpGMD",
+      "dex": "pump-fun",
+      "name": "VASYA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FggbkfxxsbWyuwsfkyZvxhrnyXHF58J8ixiYEtxhpump",
+      "createdAt": "2026-12-16T23:30:52Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

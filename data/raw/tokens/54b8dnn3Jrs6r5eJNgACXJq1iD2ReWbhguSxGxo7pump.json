@@ -1,0 +1,30 @@
+{
+  "address": "54b8dnn3Jrs6r5eJNgACXJq1iD2ReWbhguSxGxo7pump",
+  "kind": "token",
+  "mint": "54b8dnn3Jrs6r5eJNgACXJq1iD2ReWbhguSxGxo7pump",
+  "meta": {
+    "address": "54b8dnn3Jrs6r5eJNgACXJq1iD2ReWbhguSxGxo7pump",
+    "name": "proteinu",
+    "symbol": "proteinu",
+    "imageUrl": "https://assets.geckoterminal.com/ahqtav9bj9v2hsltlsoygqflzbyl"
+  },
+  "pools": [
+    {
+      "address": "95t5tux3eguigb1okU2k2AoG6pthaoRMfcU1VzENg9dG",
+      "dex": "pumpswap",
+      "name": "proteinu / SOL",
+      "reserveUsd": 1445.7567,
+      "baseTokenAddress": "54b8dnn3Jrs6r5eJNgACXJq1iD2ReWbhguSxGxo7pump",
+      "createdAt": "2026-11-24T22:35:46Z"
+    },
+    {
+      "address": "HqEvRbG85fEimnirLHT8rE453j6LnEHBuNiW9xC8hqER",
+      "dex": "pump-fun",
+      "name": "proteinu / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "54b8dnn3Jrs6r5eJNgACXJq1iD2ReWbhguSxGxo7pump",
+      "createdAt": "2026-11-24T22:34:01Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

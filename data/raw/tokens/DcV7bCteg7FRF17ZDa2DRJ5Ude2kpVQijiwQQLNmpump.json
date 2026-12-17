@@ -1,0 +1,38 @@
+{
+  "address": "DcV7bCteg7FRF17ZDa2DRJ5Ude2kpVQijiwQQLNmpump",
+  "kind": "token",
+  "mint": "DcV7bCteg7FRF17ZDa2DRJ5Ude2kpVQijiwQQLNmpump",
+  "meta": {
+    "address": "DcV7bCteg7FRF17ZDa2DRJ5Ude2kpVQijiwQQLNmpump",
+    "name": "Smart Elon",
+    "symbol": "Smartlon",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "DZfM95m9T4MN58gqQvuCe6nTFsNqjSW1APi6UnQyyVNv",
+      "dex": "pump-fun",
+      "name": "Smartlon / SOL",
+      "reserveUsd": 5829.80138612818,
+      "baseTokenAddress": "DcV7bCteg7FRF17ZDa2DRJ5Ude2kpVQijiwQQLNmpump",
+      "createdAt": "2026-11-20T18:37:06Z"
+    },
+    {
+      "address": "867JsUcnqrkrKbo48Hp6MhnDL6U2is4imNVSCWN2dC7L",
+      "dex": "pumpswap",
+      "name": "Smartlon / SOL",
+      "reserveUsd": 1566.3854,
+      "baseTokenAddress": "DcV7bCteg7FRF17ZDa2DRJ5Ude2kpVQijiwQQLNmpump",
+      "createdAt": "2026-11-20T18:39:10Z"
+    },
+    {
+      "address": "BcequLzrdqCno62tQdVCaiCAuNEwHW4v5bxKpr6xCpAJ",
+      "dex": "meteora-damm-v2",
+      "name": "Smartlon / SOL",
+      "reserveUsd": 3.41586535380168,
+      "baseTokenAddress": "DcV7bCteg7FRF17ZDa2DRJ5Ude2kpVQijiwQQLNmpump",
+      "createdAt": "2026-11-20T18:39:09Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

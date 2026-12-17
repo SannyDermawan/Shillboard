@@ -1,0 +1,30 @@
+{
+  "address": "FGr2KH65MEamfmcFQJQX1Zaq5Vjzzutnzc9BEnrQpump",
+  "kind": "token",
+  "mint": "FGr2KH65MEamfmcFQJQX1Zaq5Vjzzutnzc9BEnrQpump",
+  "meta": {
+    "address": "FGr2KH65MEamfmcFQJQX1Zaq5Vjzzutnzc9BEnrQpump",
+    "name": "compression inu",
+    "symbol": "CI",
+    "imageUrl": "https://assets.geckoterminal.com/ksgefxgraf3sornzypxo49i0c7r1"
+  },
+  "pools": [
+    {
+      "address": "8v6yJrGzeoFLjaUiebyGMN4BuYzTMVgWnPohB9SJBsEy",
+      "dex": "pump-fun",
+      "name": "CI / SOL",
+      "reserveUsd": 5798.7138990555,
+      "baseTokenAddress": "FGr2KH65MEamfmcFQJQX1Zaq5Vjzzutnzc9BEnrQpump",
+      "createdAt": "2026-11-24T16:36:47Z"
+    },
+    {
+      "address": "EUvN7vj5iSE2a2Ajx1sQdVQCYK1tw1QC1UMVXRb8fMKw",
+      "dex": "pumpswap",
+      "name": "CI / SOL",
+      "reserveUsd": 1665.069,
+      "baseTokenAddress": "FGr2KH65MEamfmcFQJQX1Zaq5Vjzzutnzc9BEnrQpump",
+      "createdAt": "2026-11-24T16:38:05Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

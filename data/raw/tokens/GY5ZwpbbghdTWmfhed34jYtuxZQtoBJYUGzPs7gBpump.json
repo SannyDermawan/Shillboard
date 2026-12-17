@@ -1,0 +1,30 @@
+{
+  "address": "GY5ZwpbbghdTWmfhed34jYtuxZQtoBJYUGzPs7gBpump",
+  "kind": "token",
+  "mint": "GY5ZwpbbghdTWmfhed34jYtuxZQtoBJYUGzPs7gBpump",
+  "meta": {
+    "address": "GY5ZwpbbghdTWmfhed34jYtuxZQtoBJYUGzPs7gBpump",
+    "name": "Apple",
+    "symbol": "Apple",
+    "imageUrl": "https://assets.geckoterminal.com/2j86x8r5dt6n0ijcbpux9z516m6q"
+  },
+  "pools": [
+    {
+      "address": "C1vEkyNGeteJ59ARvHrNZLqZiNYaNV8G8os293QuiLf6",
+      "dex": "pumpswap",
+      "name": "Apple / SOL",
+      "reserveUsd": 1206.526,
+      "baseTokenAddress": "GY5ZwpbbghdTWmfhed34jYtuxZQtoBJYUGzPs7gBpump",
+      "createdAt": "2026-12-17T03:53:11Z"
+    },
+    {
+      "address": "EpBz6XMdjrTn31X9JQ5Wme9FWHpVWLFK7LKnqHtC3nZ9",
+      "dex": "pump-fun",
+      "name": "Apple / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GY5ZwpbbghdTWmfhed34jYtuxZQtoBJYUGzPs7gBpump",
+      "createdAt": "2026-12-17T03:52:02Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

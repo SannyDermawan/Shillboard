@@ -1,0 +1,30 @@
+{
+  "address": "LLqrp4k7oxfFAbDN34gJh7Ht6cz4EFpwg6VBchWpump",
+  "kind": "token",
+  "mint": "LLqrp4k7oxfFAbDN34gJh7Ht6cz4EFpwg6VBchWpump",
+  "meta": {
+    "address": "LLqrp4k7oxfFAbDN34gJh7Ht6cz4EFpwg6VBchWpump",
+    "name": "Solala",
+    "symbol": "Solala",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "E1AajkChUsh9mEcXdVP278eW93y45qrKcM6xDtnU14KP",
+      "dex": "pump-fun",
+      "name": "Solala / SOL",
+      "reserveUsd": 5539.94210473693,
+      "baseTokenAddress": "LLqrp4k7oxfFAbDN34gJh7Ht6cz4EFpwg6VBchWpump",
+      "createdAt": "2026-11-24T17:37:29Z"
+    },
+    {
+      "address": "k6jYKKFtDbBpMtU3z65nbm9mLG7M5pmuEnoeXHaXzYs",
+      "dex": "pumpswap",
+      "name": "Solala / SOL",
+      "reserveUsd": 1241.5896,
+      "baseTokenAddress": "LLqrp4k7oxfFAbDN34gJh7Ht6cz4EFpwg6VBchWpump",
+      "createdAt": "2026-11-24T17:39:12Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

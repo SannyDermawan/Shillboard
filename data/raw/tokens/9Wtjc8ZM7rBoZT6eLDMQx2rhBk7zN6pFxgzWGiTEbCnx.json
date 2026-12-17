@@ -1,0 +1,38 @@
+{
+  "address": "9Wtjc8ZM7rBoZT6eLDMQx2rhBk7zN6pFxgzWGiTEbCnx",
+  "kind": "token",
+  "mint": "9Wtjc8ZM7rBoZT6eLDMQx2rhBk7zN6pFxgzWGiTEbCnx",
+  "meta": {
+    "address": "9Wtjc8ZM7rBoZT6eLDMQx2rhBk7zN6pFxgzWGiTEbCnx",
+    "name": "Pablito",
+    "symbol": "Pablito",
+    "imageUrl": "https://assets.geckoterminal.com/lructiys1r7yc0loq6gtafaymvw6"
+  },
+  "pools": [
+    {
+      "address": "CdJLrwPf4ZAxXtcy2pdzwk3AXjEuQEWdRkM2oa6QVJVY",
+      "dex": "meteora-damm-v2",
+      "name": "Pablito / SOL",
+      "reserveUsd": 0.0168,
+      "baseTokenAddress": "9Wtjc8ZM7rBoZT6eLDMQx2rhBk7zN6pFxgzWGiTEbCnx",
+      "createdAt": "2026-12-17T02:15:11Z"
+    },
+    {
+      "address": "DVUFZTf3ixKV2Xo6oEnaMsdGvFKRCicHritDPTRZ5MoP",
+      "dex": "pumpswap",
+      "name": "Pablito / SOL",
+      "reserveUsd": 0.0056,
+      "baseTokenAddress": "9Wtjc8ZM7rBoZT6eLDMQx2rhBk7zN6pFxgzWGiTEbCnx",
+      "createdAt": "2026-12-17T02:15:11Z"
+    },
+    {
+      "address": "EorLRsxXcVrUG1BcZJejt1ZKyUBZAUnxj41PS3MHXdJM",
+      "dex": "meteora-dbc",
+      "name": "Pablito / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9Wtjc8ZM7rBoZT6eLDMQx2rhBk7zN6pFxgzWGiTEbCnx",
+      "createdAt": "2026-12-17T02:15:11Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

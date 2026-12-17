@@ -1,0 +1,30 @@
+{
+  "address": "3PLGxNUxh354v7pDy8obQVMMcLQBoY5qKDNqDVDdpump",
+  "kind": "token",
+  "mint": "3PLGxNUxh354v7pDy8obQVMMcLQBoY5qKDNqDVDdpump",
+  "meta": {
+    "address": "3PLGxNUxh354v7pDy8obQVMMcLQBoY5qKDNqDVDdpump",
+    "name": "N3on Coin",
+    "symbol": "N3ON",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FGWB63TYNVAMvc2UcZ52W2V1r574WmPMTpiMKPyo8t79",
+      "dex": "pumpswap",
+      "name": "N3ON / SOL",
+      "reserveUsd": 1260.5126,
+      "baseTokenAddress": "3PLGxNUxh354v7pDy8obQVMMcLQBoY5qKDNqDVDdpump",
+      "createdAt": "2026-11-24T22:20:28Z"
+    },
+    {
+      "address": "BTKHfByZ9txiaa538GFi3FsyKstJydBRUwFnJDPtHuyW",
+      "dex": "pump-fun",
+      "name": "N3ON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3PLGxNUxh354v7pDy8obQVMMcLQBoY5qKDNqDVDdpump",
+      "createdAt": "2026-11-24T22:16:17Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

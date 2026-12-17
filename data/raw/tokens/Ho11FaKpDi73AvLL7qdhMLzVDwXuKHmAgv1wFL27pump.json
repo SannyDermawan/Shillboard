@@ -1,0 +1,30 @@
+{
+  "address": "Ho11FaKpDi73AvLL7qdhMLzVDwXuKHmAgv1wFL27pump",
+  "kind": "token",
+  "mint": "Ho11FaKpDi73AvLL7qdhMLzVDwXuKHmAgv1wFL27pump",
+  "meta": {
+    "address": "Ho11FaKpDi73AvLL7qdhMLzVDwXuKHmAgv1wFL27pump",
+    "name": "Epochal",
+    "symbol": "Epochal",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FcDskHNJqPAxzkic4td7QJANimipAWUPGbFrtDUtje9R",
+      "dex": "pump-fun",
+      "name": "Epochal / SOL",
+      "reserveUsd": 5853.39938048363,
+      "baseTokenAddress": "Ho11FaKpDi73AvLL7qdhMLzVDwXuKHmAgv1wFL27pump",
+      "createdAt": "2026-11-24T18:36:29Z"
+    },
+    {
+      "address": "D6APfvJeJTWNkUfYHnMtorambZbutPQsKjppc2A2dpUQ",
+      "dex": "pumpswap",
+      "name": "Epochal / SOL",
+      "reserveUsd": 1398.9038,
+      "baseTokenAddress": "Ho11FaKpDi73AvLL7qdhMLzVDwXuKHmAgv1wFL27pump",
+      "createdAt": "2026-11-24T18:38:04Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

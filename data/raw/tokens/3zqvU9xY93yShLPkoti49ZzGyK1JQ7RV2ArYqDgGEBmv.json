@@ -1,0 +1,62 @@
+{
+  "address": "3zqvU9xY93yShLPkoti49ZzGyK1JQ7RV2ArYqDgGEBmv",
+  "kind": "token",
+  "mint": "3zqvU9xY93yShLPkoti49ZzGyK1JQ7RV2ArYqDgGEBmv",
+  "meta": {
+    "address": "3zqvU9xY93yShLPkoti49ZzGyK1JQ7RV2ArYqDgGEBmv",
+    "name": "Confidential Cat",
+    "symbol": "CCAT",
+    "imageUrl": "https://assets.geckoterminal.com/a8b95lhn68ar0riq406s6m4r7zhl"
+  },
+  "pools": [
+    {
+      "address": "4Xma6ktxTmJDtskRwSxEsEAK9uJKd1tFTvRY4hk4mJmx",
+      "dex": "raydium",
+      "name": "hSOL / CCAT",
+      "reserveUsd": 2453.7148,
+      "baseTokenAddress": "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+      "createdAt": "2026-11-22T23:11:25Z"
+    },
+    {
+      "address": "3hFifBGCdrWmJb3fbV3LfD1TUPUy6UeydnQkteuPUomZ",
+      "dex": "raydium-launchlab",
+      "name": "CCAT / hSOL",
+      "reserveUsd": 121.123069982637,
+      "baseTokenAddress": "3zqvU9xY93yShLPkoti49ZzGyK1JQ7RV2ArYqDgGEBmv",
+      "createdAt": "2026-11-22T22:59:33Z"
+    },
+    {
+      "address": "5tPgL5WVM5QizRVjSVdK2MNvwmU6QaRYtxyZxyq8BgGE",
+      "dex": "meteora",
+      "name": "CCAT / SOL",
+      "reserveUsd": 30.502,
+      "baseTokenAddress": "3zqvU9xY93yShLPkoti49ZzGyK1JQ7RV2ArYqDgGEBmv",
+      "createdAt": "2026-11-23T02:07:07Z"
+    },
+    {
+      "address": "G1YM5FMms4444zcRZWPQ8EkADpgBWPfRFSEVj5BMtPu5",
+      "dex": "meteora-damm-v2",
+      "name": "CCAT / SOL",
+      "reserveUsd": 5.763,
+      "baseTokenAddress": "3zqvU9xY93yShLPkoti49ZzGyK1JQ7RV2ArYqDgGEBmv",
+      "createdAt": "2026-11-22T23:06:13Z"
+    },
+    {
+      "address": "DfdokYbdMsk7ZfCLWwtGgUCCtynY2E78L5r7zEiccegH",
+      "dex": "meteora-damm-v2",
+      "name": "CCAT / USDC",
+      "reserveUsd": 1.03929815664739,
+      "baseTokenAddress": "3zqvU9xY93yShLPkoti49ZzGyK1JQ7RV2ArYqDgGEBmv",
+      "createdAt": "2026-11-22T23:09:14Z"
+    },
+    {
+      "address": "ZipQRoX5ykZBXG6pji4j6jSB8mCxx4uBBJeWgbgySzE",
+      "dex": "meteora-damm-v2",
+      "name": "CCAT / SOL",
+      "reserveUsd": 0.0000021901532521019,
+      "baseTokenAddress": "3zqvU9xY93yShLPkoti49ZzGyK1JQ7RV2ArYqDgGEBmv",
+      "createdAt": "2026-11-23T01:59:19Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

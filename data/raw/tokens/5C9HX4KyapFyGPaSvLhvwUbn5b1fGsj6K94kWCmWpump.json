@@ -1,0 +1,30 @@
+{
+  "address": "5C9HX4KyapFyGPaSvLhvwUbn5b1fGsj6K94kWCmWpump",
+  "kind": "token",
+  "mint": "5C9HX4KyapFyGPaSvLhvwUbn5b1fGsj6K94kWCmWpump",
+  "meta": {
+    "address": "5C9HX4KyapFyGPaSvLhvwUbn5b1fGsj6K94kWCmWpump",
+    "name": "Beginner Friendly Coin",
+    "symbol": "Beginner",
+    "imageUrl": "https://assets.geckoterminal.com/rhp1nsrpo7zykj1o9c3m77kndsgg"
+  },
+  "pools": [
+    {
+      "address": "EtS4rJJEKgkffbnjAaNyKwLz8qBxNutH3eDC4bnbUtPg",
+      "dex": "pump-fun",
+      "name": "Beginner / SOL",
+      "reserveUsd": 4775.4322,
+      "baseTokenAddress": "5C9HX4KyapFyGPaSvLhvwUbn5b1fGsj6K94kWCmWpump",
+      "createdAt": "2026-12-16T23:41:05Z"
+    },
+    {
+      "address": "DHE8ugABguoy3Jusyh77NWh4LuA3h6aDx7rJs9gu5avC",
+      "dex": "pumpswap",
+      "name": "Beginner / SOL",
+      "reserveUsd": 1152.7554,
+      "baseTokenAddress": "5C9HX4KyapFyGPaSvLhvwUbn5b1fGsj6K94kWCmWpump",
+      "createdAt": "2026-12-16T23:42:24Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

@@ -1,0 +1,30 @@
+{
+  "address": "8fokARvWdburBTtUjLXiMUGDBa6noLdVseqMi7iNpump",
+  "kind": "token",
+  "mint": "8fokARvWdburBTtUjLXiMUGDBa6noLdVseqMi7iNpump",
+  "meta": {
+    "address": "8fokARvWdburBTtUjLXiMUGDBa6noLdVseqMi7iNpump",
+    "name": "routr",
+    "symbol": "ROUTR",
+    "imageUrl": "https://assets.geckoterminal.com/1ok0go3v7w7r4ah8owxv1kh0q8kz"
+  },
+  "pools": [
+    {
+      "address": "GxsdkhxHUg8q4Yk5xXBTyWqZMf7EAFPaBAAtPUsQSyzn",
+      "dex": "pumpswap",
+      "name": "ROUTR / SOL",
+      "reserveUsd": 6069.7753,
+      "baseTokenAddress": "8fokARvWdburBTtUjLXiMUGDBa6noLdVseqMi7iNpump",
+      "createdAt": "2026-12-17T02:28:06Z"
+    },
+    {
+      "address": "ARtMwJFsXoK67e51TR2dLfyv5cYmEBc57WVmYX2Uojfv",
+      "dex": "pump-fun",
+      "name": "ROUTR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8fokARvWdburBTtUjLXiMUGDBa6noLdVseqMi7iNpump",
+      "createdAt": "2026-12-17T02:18:27Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

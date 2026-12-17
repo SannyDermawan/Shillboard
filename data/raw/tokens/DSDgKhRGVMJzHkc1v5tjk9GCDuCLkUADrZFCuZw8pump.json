@@ -1,0 +1,38 @@
+{
+  "address": "DSDgKhRGVMJzHkc1v5tjk9GCDuCLkUADrZFCuZw8pump",
+  "kind": "token",
+  "mint": "DSDgKhRGVMJzHkc1v5tjk9GCDuCLkUADrZFCuZw8pump",
+  "meta": {
+    "address": "DSDgKhRGVMJzHkc1v5tjk9GCDuCLkUADrZFCuZw8pump",
+    "name": "Absolute Solana",
+    "symbol": "Solana",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "sKYBpc9kDLuWNNcmAfC7wgUMme5TmdbQQfVMz54wAQC",
+      "dex": "pump-fun",
+      "name": "Solana / SOL",
+      "reserveUsd": 5865.232208195,
+      "baseTokenAddress": "DSDgKhRGVMJzHkc1v5tjk9GCDuCLkUADrZFCuZw8pump",
+      "createdAt": "2026-11-24T14:22:54Z"
+    },
+    {
+      "address": "5rvsfJVkQs8pcaiJxjYU8XBQP5XeuWvd9a1S1xT6MDhW",
+      "dex": "pumpswap",
+      "name": "Solana / SOL",
+      "reserveUsd": 1614.5759,
+      "baseTokenAddress": "DSDgKhRGVMJzHkc1v5tjk9GCDuCLkUADrZFCuZw8pump",
+      "createdAt": "2026-11-24T14:28:59Z"
+    },
+    {
+      "address": "2r3mx5SpG5YY8vfVhLavTyAuBzus1fy9TMbpLfkfCL9E",
+      "dex": "meteora-damm-v2",
+      "name": "Solana / SOL",
+      "reserveUsd": 2.78054062071795e-7,
+      "baseTokenAddress": "DSDgKhRGVMJzHkc1v5tjk9GCDuCLkUADrZFCuZw8pump",
+      "createdAt": "2026-11-24T14:32:05Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

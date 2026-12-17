@@ -1,0 +1,30 @@
+{
+  "address": "BganZwsMszyogAEDsncgHgjt12qXjKD1NV9iZzvVpump",
+  "kind": "token",
+  "mint": "BganZwsMszyogAEDsncgHgjt12qXjKD1NV9iZzvVpump",
+  "meta": {
+    "address": "BganZwsMszyogAEDsncgHgjt12qXjKD1NV9iZzvVpump",
+    "name": "CashGoat",
+    "symbol": "CashGoat",
+    "imageUrl": "https://assets.geckoterminal.com/kq7tt6ylmtl6ctkctgmo2g2kym4e"
+  },
+  "pools": [
+    {
+      "address": "FxzjrtDnvXzPTLCAUJCqbxC9gArQGpuxaYyz1eAcFNBM",
+      "dex": "pump-fun",
+      "name": "CashGoat / SOL",
+      "reserveUsd": 5738.17293922052,
+      "baseTokenAddress": "BganZwsMszyogAEDsncgHgjt12qXjKD1NV9iZzvVpump",
+      "createdAt": "2026-11-21T19:30:19Z"
+    },
+    {
+      "address": "4v8jaTfKA3dNyq1fzR2iEV536yQLuwT6ZqrFfJGcYWPn",
+      "dex": "pumpswap",
+      "name": "CashGoat / SOL",
+      "reserveUsd": 1440.0099,
+      "baseTokenAddress": "BganZwsMszyogAEDsncgHgjt12qXjKD1NV9iZzvVpump",
+      "createdAt": "2026-11-21T19:31:14Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

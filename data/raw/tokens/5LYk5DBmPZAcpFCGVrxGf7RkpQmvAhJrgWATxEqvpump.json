@@ -10,14 +10,6 @@
   },
   "pools": [
     {
-      "address": "42WhfGBwsREJhs2ZxF3cmF1JuKhJXu3TQcjg49kkX4vz",
-      "dex": "pumpswap",
-      "name": "Scamsum / SOL",
-      "reserveUsd": 1514.1731,
-      "baseTokenAddress": "5LYk5DBmPZAcpFCGVrxGf7RkpQmvAhJrgWATxEqvpump",
-      "createdAt": "2026-11-06T21:05:42Z"
-    },
-    {
       "address": "HPa1QQsTwocajHDFEYvLGZJGbux2ZQav6Rp1ftCsodiu",
       "dex": "pump-fun",
       "name": "Scammin / Scamsum",
@@ -32,6 +24,14 @@
       "reserveUsd": 1231.6217,
       "baseTokenAddress": "9ypHqaurVBHgBwZLbY4XxEejBZnsxE94qRXM1ARhpump",
       "createdAt": "2026-11-06T21:07:41Z"
+    },
+    {
+      "address": "42WhfGBwsREJhs2ZxF3cmF1JuKhJXu3TQcjg49kkX4vz",
+      "dex": "pumpswap",
+      "name": "Scamsum / SOL",
+      "reserveUsd": 1160.577,
+      "baseTokenAddress": "5LYk5DBmPZAcpFCGVrxGf7RkpQmvAhJrgWATxEqvpump",
+      "createdAt": "2026-11-06T21:05:42Z"
     },
     {
       "address": "EmQZ7fQMptGSQHFQm4ScFjdP5ot3YZzT9Uhna1vMnHKw",
@@ -74,5 +74,5 @@
       "createdAt": "2026-11-06T20:25:31Z"
     }
   ],
-  "checkedAt": 1797424269
+  "checkedAt": 1797492195
 }

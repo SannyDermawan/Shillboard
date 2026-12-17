@@ -1,0 +1,30 @@
+{
+  "address": "GWGFSXzFE94WubVVbeNvaGRY1zh2rTBH5DmaRFFpump",
+  "kind": "token",
+  "mint": "GWGFSXzFE94WubVVbeNvaGRY1zh2rTBH5DmaRFFpump",
+  "meta": {
+    "address": "GWGFSXzFE94WubVVbeNvaGRY1zh2rTBH5DmaRFFpump",
+    "name": "frank",
+    "symbol": "frank",
+    "imageUrl": "https://assets.geckoterminal.com/8edgv6kmz1a9wtrvp24xzrg8hit6"
+  },
+  "pools": [
+    {
+      "address": "7hVrqBGMivmBRLeYSmxFqw2UtUcKT8XBsoaTDwwLFKr3",
+      "dex": "pump-fun",
+      "name": "frank / SOL",
+      "reserveUsd": 5010.21291870457,
+      "baseTokenAddress": "GWGFSXzFE94WubVVbeNvaGRY1zh2rTBH5DmaRFFpump",
+      "createdAt": "2026-11-24T17:11:26Z"
+    },
+    {
+      "address": "8pcgBqfZ4g4daZRMvJrTQUEvbXa9YsdDeV5du4NddCiG",
+      "dex": "pumpswap",
+      "name": "frank / SOL",
+      "reserveUsd": 1480.2531,
+      "baseTokenAddress": "GWGFSXzFE94WubVVbeNvaGRY1zh2rTBH5DmaRFFpump",
+      "createdAt": "2026-11-24T17:38:06Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

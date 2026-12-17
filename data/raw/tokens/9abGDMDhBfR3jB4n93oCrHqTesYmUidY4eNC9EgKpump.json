@@ -1,0 +1,46 @@
+{
+  "address": "9abGDMDhBfR3jB4n93oCrHqTesYmUidY4eNC9EgKpump",
+  "kind": "token",
+  "mint": "9abGDMDhBfR3jB4n93oCrHqTesYmUidY4eNC9EgKpump",
+  "meta": {
+    "address": "9abGDMDhBfR3jB4n93oCrHqTesYmUidY4eNC9EgKpump",
+    "name": "Silk Road",
+    "symbol": "SILK",
+    "imageUrl": "https://assets.geckoterminal.com/uen3nlfber8t0ih9w1z9xn04b4fn"
+  },
+  "pools": [
+    {
+      "address": "BXne1FVXGg28LwXxHHezBKpGBAKzdcAV3HkEEJFcvzGU",
+      "dex": "pumpswap",
+      "name": "SILK / SOL",
+      "reserveUsd": 1310.4138,
+      "baseTokenAddress": "9abGDMDhBfR3jB4n93oCrHqTesYmUidY4eNC9EgKpump",
+      "createdAt": "2026-11-25T01:52:14Z"
+    },
+    {
+      "address": "BJ84sXNZacaqW6orfvPkgGBgZpy5MrGyBtMx4QAcbJDw",
+      "dex": "pump-fun",
+      "name": "LSD / SILK",
+      "reserveUsd": 306.6819,
+      "baseTokenAddress": "2FCJE8JEHHVQsdhDAVs9RgSY5aX7ibXef7eDkvqMpump",
+      "createdAt": "2026-11-25T02:06:58Z"
+    },
+    {
+      "address": "6y8FtJ5xd9TfNDALXuxhZnP37MHDZqdce4BQiz5Uvu4U",
+      "dex": "pump-fun",
+      "name": "shrooms / SILK",
+      "reserveUsd": 280.0682,
+      "baseTokenAddress": "CQZUupMKAXzUBJyH2R2AuCTQvBh4U3qqgYkecWFSpump",
+      "createdAt": "2026-11-25T02:10:49Z"
+    },
+    {
+      "address": "6t1rmPnwGDqL9kXCpDTJ2Y9RxEj2EudHmycBY3BNoVNL",
+      "dex": "pump-fun",
+      "name": "SILK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9abGDMDhBfR3jB4n93oCrHqTesYmUidY4eNC9EgKpump",
+      "createdAt": "2026-11-25T01:47:23Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

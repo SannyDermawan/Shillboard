@@ -1,0 +1,46 @@
+{
+  "address": "7VE7Kz8tc7cddxzsX3CmaHDELUwaSAgBJU1JoP8wpump",
+  "kind": "token",
+  "mint": "7VE7Kz8tc7cddxzsX3CmaHDELUwaSAgBJU1JoP8wpump",
+  "meta": {
+    "address": "7VE7Kz8tc7cddxzsX3CmaHDELUwaSAgBJU1JoP8wpump",
+    "name": "Bracoin",
+    "symbol": "Bra",
+    "imageUrl": "https://assets.geckoterminal.com/73la9nb1seufomljo7s04kfuybes"
+  },
+  "pools": [
+    {
+      "address": "Fmc6WpNXxvdLZ1sEz6rLQMseMtfsUSMvRUBDRVSrqsse",
+      "dex": "pump-fun",
+      "name": "Bra / NVDAx",
+      "reserveUsd": 5236.10836359884,
+      "baseTokenAddress": "7VE7Kz8tc7cddxzsX3CmaHDELUwaSAgBJU1JoP8wpump",
+      "createdAt": "2026-11-23T16:39:28Z"
+    },
+    {
+      "address": "BQVY47DaiSMVNeKMPPyxYvfQ2xwx3d9qisaALvSijaYM",
+      "dex": "pumpswap",
+      "name": "Bra / NVDAx",
+      "reserveUsd": 1834.1748,
+      "baseTokenAddress": "7VE7Kz8tc7cddxzsX3CmaHDELUwaSAgBJU1JoP8wpump",
+      "createdAt": "2026-11-23T16:43:23Z"
+    },
+    {
+      "address": "GiEmfhspAtFdavaFgT8eQ7QtWotMYr4hcF82ytyNh2hy",
+      "dex": "pump-fun",
+      "name": "SWIRL / Bra",
+      "reserveUsd": 1232.7974,
+      "baseTokenAddress": "9K8oVXEMsVfs311jT4j7bneek2iP5N3eavjWPCB4pump",
+      "createdAt": "2026-11-23T16:45:55Z"
+    },
+    {
+      "address": "FEkYgUUTAB4dEf2v6SjeJuLvAF5z1hbaP4rEMz41nP46",
+      "dex": "pump-fun",
+      "name": "Nipples / Bra",
+      "reserveUsd": 82.8268,
+      "baseTokenAddress": "A1qc3XapEyeZ767nZj7ijueEJvyhbGpfeY1iEasopump",
+      "createdAt": "2026-11-23T16:45:00Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

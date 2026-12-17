@@ -1,0 +1,30 @@
+{
+  "address": "Su9ZuEKNzBRP5dKKBRbYupXEZhc65VdcE6hSUbRpump",
+  "kind": "token",
+  "mint": "Su9ZuEKNzBRP5dKKBRbYupXEZhc65VdcE6hSUbRpump",
+  "meta": {
+    "address": "Su9ZuEKNzBRP5dKKBRbYupXEZhc65VdcE6hSUbRpump",
+    "name": "Dragon Boat Race",
+    "symbol": "MATCH",
+    "imageUrl": "https://assets.geckoterminal.com/5hpir6fk3rslz67sbkg9qxqwk8x6"
+  },
+  "pools": [
+    {
+      "address": "5dSes5RivCFcZt9EzfP3RESBM6Hs1izoRFLSYKVpKLuC",
+      "dex": "pumpswap",
+      "name": "MATCH / SOL",
+      "reserveUsd": 1466.1278,
+      "baseTokenAddress": "Su9ZuEKNzBRP5dKKBRbYupXEZhc65VdcE6hSUbRpump",
+      "createdAt": "2026-11-24T07:32:23Z"
+    },
+    {
+      "address": "5RdqrJinQMyKR9NnC9jMLs2AZ3MmqoFuVD2fUUGWYDD",
+      "dex": "pump-fun",
+      "name": "MATCH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Su9ZuEKNzBRP5dKKBRbYupXEZhc65VdcE6hSUbRpump",
+      "createdAt": "2026-11-24T07:29:28Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

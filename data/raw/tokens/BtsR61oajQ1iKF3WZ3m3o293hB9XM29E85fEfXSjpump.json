@@ -1,0 +1,30 @@
+{
+  "address": "BtsR61oajQ1iKF3WZ3m3o293hB9XM29E85fEfXSjpump",
+  "kind": "token",
+  "mint": "BtsR61oajQ1iKF3WZ3m3o293hB9XM29E85fEfXSjpump",
+  "meta": {
+    "address": "BtsR61oajQ1iKF3WZ3m3o293hB9XM29E85fEfXSjpump",
+    "name": "Taffy",
+    "symbol": "Taffy",
+    "imageUrl": "https://assets.geckoterminal.com/jgy0cnjctgso6yq6wyfeirwg7p26"
+  },
+  "pools": [
+    {
+      "address": "5mee2R3brc34mwW2aFTQkyfw2tC4hRvNDrafVHtfAk1G",
+      "dex": "pump-fun",
+      "name": "Taffy / SOL",
+      "reserveUsd": 5894.73757685672,
+      "baseTokenAddress": "BtsR61oajQ1iKF3WZ3m3o293hB9XM29E85fEfXSjpump",
+      "createdAt": "2026-11-24T14:37:15Z"
+    },
+    {
+      "address": "HAozJ8jPF1MmU1hdg6gzddX1Z2dTGbMvUMBMxYVbeQZC",
+      "dex": "pumpswap",
+      "name": "Taffy / SOL",
+      "reserveUsd": 1872.7191,
+      "baseTokenAddress": "BtsR61oajQ1iKF3WZ3m3o293hB9XM29E85fEfXSjpump",
+      "createdAt": "2026-11-24T14:40:51Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

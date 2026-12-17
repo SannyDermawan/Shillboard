@@ -1,0 +1,30 @@
+{
+  "address": "8knWcPZYvGZ44ctKxErU9XgFNJ5bNukEW9zkwCWnpump",
+  "kind": "token",
+  "mint": "8knWcPZYvGZ44ctKxErU9XgFNJ5bNukEW9zkwCWnpump",
+  "meta": {
+    "address": "8knWcPZYvGZ44ctKxErU9XgFNJ5bNukEW9zkwCWnpump",
+    "name": "Kris Frisk Chara",
+    "symbol": "KFC",
+    "imageUrl": "https://assets.geckoterminal.com/m3ukb1x99ly6e86evkmi783ufnca"
+  },
+  "pools": [
+    {
+      "address": "Aa8mPh3KAd2SLduzy2XhpkQyTzuaDmyJo33Mc9uDUHa4",
+      "dex": "pump-fun",
+      "name": "KFC / SOL",
+      "reserveUsd": 5739.1659868606,
+      "baseTokenAddress": "8knWcPZYvGZ44ctKxErU9XgFNJ5bNukEW9zkwCWnpump",
+      "createdAt": "2026-11-24T16:26:40Z"
+    },
+    {
+      "address": "DBiBxuA7hgqjavRyZHQThqnAXoS1J9kMpLrWk2rHzbnQ",
+      "dex": "pumpswap",
+      "name": "KFC / SOL",
+      "reserveUsd": 1415.7628,
+      "baseTokenAddress": "8knWcPZYvGZ44ctKxErU9XgFNJ5bNukEW9zkwCWnpump",
+      "createdAt": "2026-11-24T16:30:28Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

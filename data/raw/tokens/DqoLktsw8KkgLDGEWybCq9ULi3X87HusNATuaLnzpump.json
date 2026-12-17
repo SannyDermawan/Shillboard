@@ -1,0 +1,30 @@
+{
+  "address": "DqoLktsw8KkgLDGEWybCq9ULi3X87HusNATuaLnzpump",
+  "kind": "token",
+  "mint": "DqoLktsw8KkgLDGEWybCq9ULi3X87HusNATuaLnzpump",
+  "meta": {
+    "address": "DqoLktsw8KkgLDGEWybCq9ULi3X87HusNATuaLnzpump",
+    "name": "Fumo",
+    "symbol": "FUMO",
+    "imageUrl": "https://assets.geckoterminal.com/lwvzx2lp9wzwfw15byozj5kb3jsc"
+  },
+  "pools": [
+    {
+      "address": "7VjQW1kktQnv74cFAiPQ71tyNoPN9TvfSg5mEEG39SY1",
+      "dex": "pumpswap",
+      "name": "FUMO / SOL",
+      "reserveUsd": 1095.3567,
+      "baseTokenAddress": "DqoLktsw8KkgLDGEWybCq9ULi3X87HusNATuaLnzpump",
+      "createdAt": "2026-12-17T00:23:54Z"
+    },
+    {
+      "address": "5ETKvJ99VNQE8BGr9hqjq3cv16Mn594g2p4FsDHZ8Y22",
+      "dex": "pump-fun",
+      "name": "FUMO / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DqoLktsw8KkgLDGEWybCq9ULi3X87HusNATuaLnzpump",
+      "createdAt": "2026-12-17T00:19:56Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

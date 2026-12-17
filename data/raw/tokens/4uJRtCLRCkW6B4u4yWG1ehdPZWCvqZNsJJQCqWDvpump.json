@@ -1,0 +1,30 @@
+{
+  "address": "4uJRtCLRCkW6B4u4yWG1ehdPZWCvqZNsJJQCqWDvpump",
+  "kind": "token",
+  "mint": "4uJRtCLRCkW6B4u4yWG1ehdPZWCvqZNsJJQCqWDvpump",
+  "meta": {
+    "address": "4uJRtCLRCkW6B4u4yWG1ehdPZWCvqZNsJJQCqWDvpump",
+    "name": "The Final Coin",
+    "symbol": "Coin",
+    "imageUrl": "https://assets.geckoterminal.com/ao8kxobnosk96apigcq99d83j4oj"
+  },
+  "pools": [
+    {
+      "address": "D9k72sZuWR2antNXh5VrFGLHm2BZrVn4QZdSSBtR8yZu",
+      "dex": "pumpswap",
+      "name": "Coin / SOL",
+      "reserveUsd": 1313.5375,
+      "baseTokenAddress": "4uJRtCLRCkW6B4u4yWG1ehdPZWCvqZNsJJQCqWDvpump",
+      "createdAt": "2026-12-17T02:12:49Z"
+    },
+    {
+      "address": "BptSUfN8yQdrgx8YkDpU9Ch5foWEirvqLuj7K9qLkyLX",
+      "dex": "pump-fun",
+      "name": "Coin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4uJRtCLRCkW6B4u4yWG1ehdPZWCvqZNsJJQCqWDvpump",
+      "createdAt": "2026-12-17T02:11:09Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

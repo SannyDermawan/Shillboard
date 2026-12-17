@@ -1,0 +1,30 @@
+{
+  "address": "DywBpdhcTnrSf5WfzhxcFAkGTCN6LCDV1B61dZ3wpump",
+  "kind": "token",
+  "mint": "DywBpdhcTnrSf5WfzhxcFAkGTCN6LCDV1B61dZ3wpump",
+  "meta": {
+    "address": "DywBpdhcTnrSf5WfzhxcFAkGTCN6LCDV1B61dZ3wpump",
+    "name": "Cocoacoin",
+    "symbol": "Cocoa",
+    "imageUrl": "https://assets.geckoterminal.com/95in5e79d8l8ptpbyadrlek09htv"
+  },
+  "pools": [
+    {
+      "address": "vzYKFMKWYPgJRzCj9eCswidehBU4zFvrqmcWCVqmouY",
+      "dex": "pumpswap",
+      "name": "Cocoa / SOL",
+      "reserveUsd": 1244.6511,
+      "baseTokenAddress": "DywBpdhcTnrSf5WfzhxcFAkGTCN6LCDV1B61dZ3wpump",
+      "createdAt": "2026-11-21T17:39:50Z"
+    },
+    {
+      "address": "6d1CLcwwyFeeBa9TWU1fiiEiSjkE2HSfB4bapn8cWxMc",
+      "dex": "pump-fun",
+      "name": "Cocoa / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DywBpdhcTnrSf5WfzhxcFAkGTCN6LCDV1B61dZ3wpump",
+      "createdAt": "2026-11-21T17:36:19Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

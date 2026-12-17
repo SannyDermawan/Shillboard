@@ -1,0 +1,38 @@
+{
+  "address": "4ABYVsSbLq7gHLVo7xtDnqF9HG2bXFYPELytMCzbpump",
+  "kind": "token",
+  "mint": "4ABYVsSbLq7gHLVo7xtDnqF9HG2bXFYPELytMCzbpump",
+  "meta": {
+    "address": "4ABYVsSbLq7gHLVo7xtDnqF9HG2bXFYPELytMCzbpump",
+    "name": "Post Quantum",
+    "symbol": "PQC",
+    "imageUrl": "https://assets.geckoterminal.com/q80hwtlntvnv2ti3c8wmpmffl2a5"
+  },
+  "pools": [
+    {
+      "address": "J5PvBKYacM6ggtewJ84EMU3btsSQ2GzqLRBRaAyKW2Dr",
+      "dex": "pumpswap",
+      "name": "PQC / WBTC",
+      "reserveUsd": 19278.4056,
+      "baseTokenAddress": "4ABYVsSbLq7gHLVo7xtDnqF9HG2bXFYPELytMCzbpump",
+      "createdAt": "2026-12-17T01:10:02Z"
+    },
+    {
+      "address": "Esqyp1ZAZt1EGdtwXELCuSnCgRQnmEnNyY2r1vY3Q6eC",
+      "dex": "meteora-damm-v2",
+      "name": "PQC / SOL",
+      "reserveUsd": 12.6759,
+      "baseTokenAddress": "4ABYVsSbLq7gHLVo7xtDnqF9HG2bXFYPELytMCzbpump",
+      "createdAt": "2026-12-17T01:11:03Z"
+    },
+    {
+      "address": "8pZ2CgXMy1JQgNZ462ipQ9HuY8nE5pUzbvSAqpjBsVN8",
+      "dex": "pump-fun",
+      "name": "PQC / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4ABYVsSbLq7gHLVo7xtDnqF9HG2bXFYPELytMCzbpump",
+      "createdAt": "2026-12-17T00:45:36Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

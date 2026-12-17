@@ -1,0 +1,30 @@
+{
+  "address": "2kqWTa9GzfMUMsFMYNLJkbdYVLdKMWKa8cBYi6Lvpump",
+  "kind": "token",
+  "mint": "2kqWTa9GzfMUMsFMYNLJkbdYVLdKMWKa8cBYi6Lvpump",
+  "meta": {
+    "address": "2kqWTa9GzfMUMsFMYNLJkbdYVLdKMWKa8cBYi6Lvpump",
+    "name": "Annoying Orange",
+    "symbol": "Orange",
+    "imageUrl": "https://assets.geckoterminal.com/bfy9nt21x9168htrg9tdg15f3g9b"
+  },
+  "pools": [
+    {
+      "address": "HUs3FEEZXgg28HtWD4R3iQQhQmR2JwsE438VoqE2BmfZ",
+      "dex": "pumpswap",
+      "name": "Orange / SOL",
+      "reserveUsd": 1182.4527,
+      "baseTokenAddress": "2kqWTa9GzfMUMsFMYNLJkbdYVLdKMWKa8cBYi6Lvpump",
+      "createdAt": "2026-11-24T22:05:30Z"
+    },
+    {
+      "address": "KtTB3ouDSVPjd9KFy5ejWcKcs53e7SQp7gu3yu57WN7",
+      "dex": "pump-fun",
+      "name": "Orange / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2kqWTa9GzfMUMsFMYNLJkbdYVLdKMWKa8cBYi6Lvpump",
+      "createdAt": "2026-11-24T22:00:23Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

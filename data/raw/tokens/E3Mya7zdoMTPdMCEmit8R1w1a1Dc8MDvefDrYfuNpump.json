@@ -1,0 +1,30 @@
+{
+  "address": "E3Mya7zdoMTPdMCEmit8R1w1a1Dc8MDvefDrYfuNpump",
+  "kind": "token",
+  "mint": "E3Mya7zdoMTPdMCEmit8R1w1a1Dc8MDvefDrYfuNpump",
+  "meta": {
+    "address": "E3Mya7zdoMTPdMCEmit8R1w1a1Dc8MDvefDrYfuNpump",
+    "name": "Return of the King",
+    "symbol": "KING",
+    "imageUrl": "https://assets.geckoterminal.com/8c4zmnfcgo1k4lesdb2xu72dzw6r"
+  },
+  "pools": [
+    {
+      "address": "8Bk36xk1nnXGapC2wqpBNnUiUyWXXtqr5g2fzmngbyfm",
+      "dex": "pumpswap",
+      "name": "KING / SOL",
+      "reserveUsd": 1213.0375,
+      "baseTokenAddress": "E3Mya7zdoMTPdMCEmit8R1w1a1Dc8MDvefDrYfuNpump",
+      "createdAt": "2026-11-23T16:52:57Z"
+    },
+    {
+      "address": "EKUmsAM7UThFwwEagKDp4mRJH4SmNoXzHtpycGrnWJ1j",
+      "dex": "pump-fun",
+      "name": "KING / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E3Mya7zdoMTPdMCEmit8R1w1a1Dc8MDvefDrYfuNpump",
+      "createdAt": "2026-11-23T16:51:42Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

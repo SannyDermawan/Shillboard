@@ -1,0 +1,38 @@
+{
+  "address": "FvktmXnnZnoVuLYgdo1FSXeydthfhFC7P8orYCEmpump",
+  "kind": "token",
+  "mint": "FvktmXnnZnoVuLYgdo1FSXeydthfhFC7P8orYCEmpump",
+  "meta": {
+    "address": "FvktmXnnZnoVuLYgdo1FSXeydthfhFC7P8orYCEmpump",
+    "name": "3sat",
+    "symbol": "3sat",
+    "imageUrl": "https://assets.geckoterminal.com/o7uda27ih0yaviptmn3q983d47ka"
+  },
+  "pools": [
+    {
+      "address": "DaWmGbhuwefw5M3wdrAwaBpvnKzDokKcLmnsdN8L1HmL",
+      "dex": "pump-fun",
+      "name": "3sat / SOL",
+      "reserveUsd": 5433.38404186122,
+      "baseTokenAddress": "FvktmXnnZnoVuLYgdo1FSXeydthfhFC7P8orYCEmpump",
+      "createdAt": "2026-11-23T23:40:12Z"
+    },
+    {
+      "address": "oqFeYjsBoMHaUrC5E5gFc6uFaMbRHVgoPb9xwAwx8W3",
+      "dex": "pumpswap",
+      "name": "3sat / SOL",
+      "reserveUsd": 1687.0194,
+      "baseTokenAddress": "FvktmXnnZnoVuLYgdo1FSXeydthfhFC7P8orYCEmpump",
+      "createdAt": "2026-11-24T11:46:50Z"
+    },
+    {
+      "address": "3oSNCPgXDv6RPDvHypRqnsG4mybVJSAZs6o4vGhkBfa9",
+      "dex": "pump-fun",
+      "name": "3SAT Cat / 3sat",
+      "reserveUsd": 709.6472,
+      "baseTokenAddress": "CKWezmXpvd7MbTS7qNTuzYwfJdgjhfhUkDTXp6nZpump",
+      "createdAt": "2026-11-24T06:34:52Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

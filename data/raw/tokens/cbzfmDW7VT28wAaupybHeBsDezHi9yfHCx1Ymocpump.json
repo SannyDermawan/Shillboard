@@ -1,0 +1,30 @@
+{
+  "address": "cbzfmDW7VT28wAaupybHeBsDezHi9yfHCx1Ymocpump",
+  "kind": "token",
+  "mint": "cbzfmDW7VT28wAaupybHeBsDezHi9yfHCx1Ymocpump",
+  "meta": {
+    "address": "cbzfmDW7VT28wAaupybHeBsDezHi9yfHCx1Ymocpump",
+    "name": "Meow Taxi",
+    "symbol": "MEOWTAXI",
+    "imageUrl": "https://assets.geckoterminal.com/vfbu60eucb0yx3674d2cyungth9m"
+  },
+  "pools": [
+    {
+      "address": "9fsJf1pf8NxaANadx2tg2YJpmtp6KCe2sFbpJuVHVYFZ",
+      "dex": "pump-fun",
+      "name": "MEOWTAXI / SOL",
+      "reserveUsd": 5814.79332852256,
+      "baseTokenAddress": "cbzfmDW7VT28wAaupybHeBsDezHi9yfHCx1Ymocpump",
+      "createdAt": "2026-11-23T07:28:48Z"
+    },
+    {
+      "address": "DLHNdeAofidtNdzF2zZaN18XiNF7iVFSi6DQWvtC92MH",
+      "dex": "pumpswap",
+      "name": "MEOWTAXI / SOL",
+      "reserveUsd": 1551.764,
+      "baseTokenAddress": "cbzfmDW7VT28wAaupybHeBsDezHi9yfHCx1Ymocpump",
+      "createdAt": "2026-11-23T07:40:00Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

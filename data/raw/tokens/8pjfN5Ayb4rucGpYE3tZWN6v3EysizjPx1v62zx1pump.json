@@ -10,20 +10,20 @@
   },
   "pools": [
     {
+      "address": "AbeqLWaD4nQi37xvTZcPUo953cHcLqBUCUYC8MHDP4EQ",
+      "dex": "pumpswap",
+      "name": "KIM / SOL",
+      "reserveUsd": 4482.5588,
+      "baseTokenAddress": "8pjfN5Ayb4rucGpYE3tZWN6v3EysizjPx1v62zx1pump",
+      "createdAt": "2026-10-31T21:02:02Z"
+    },
+    {
       "address": "8oJc4vrGWBaAzH2fgm7eYdV1nbg8DNt8iccJHTc5NSvg",
       "dex": "pump-fun",
       "name": "Kimnuke / KIM",
       "reserveUsd": 4391.6824,
       "baseTokenAddress": "2TxhGMa3yfCqp2doccAjh8bKEaTW7wZYtfUYuLJDpump",
       "createdAt": "2026-10-31T21:05:01Z"
-    },
-    {
-      "address": "AbeqLWaD4nQi37xvTZcPUo953cHcLqBUCUYC8MHDP4EQ",
-      "dex": "pumpswap",
-      "name": "KIM / SOL",
-      "reserveUsd": 4344.1014,
-      "baseTokenAddress": "8pjfN5Ayb4rucGpYE3tZWN6v3EysizjPx1v62zx1pump",
-      "createdAt": "2026-10-31T21:02:02Z"
     },
     {
       "address": "DzNGgdVFGf7Ks7U8c9ucH3cShxNXv2tMbYtadpVve6Hp",
@@ -170,5 +170,5 @@
       "createdAt": "2026-10-31T22:07:23Z"
     }
   ],
-  "checkedAt": 1797424269
+  "checkedAt": 1797492195
 }

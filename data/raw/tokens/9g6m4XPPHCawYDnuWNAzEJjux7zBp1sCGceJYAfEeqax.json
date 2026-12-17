@@ -1,0 +1,46 @@
+{
+  "address": "9g6m4XPPHCawYDnuWNAzEJjux7zBp1sCGceJYAfEeqax",
+  "kind": "token",
+  "mint": "9g6m4XPPHCawYDnuWNAzEJjux7zBp1sCGceJYAfEeqax",
+  "meta": {
+    "address": "9g6m4XPPHCawYDnuWNAzEJjux7zBp1sCGceJYAfEeqax",
+    "name": "DogeFart",
+    "symbol": "DogeFart",
+    "imageUrl": "https://assets.geckoterminal.com/5t2h1p8dhxa7xo1l8jsj74np48uh"
+  },
+  "pools": [
+    {
+      "address": "6A9qciUr21MUEiQZnUrfrPYxvZQUZduykxNfHoSDj7fp",
+      "dex": "pump-fun",
+      "name": "DogeFart / SOL",
+      "reserveUsd": 4570.42774563388,
+      "baseTokenAddress": "9g6m4XPPHCawYDnuWNAzEJjux7zBp1sCGceJYAfEeqax",
+      "createdAt": "2026-11-24T08:44:48Z"
+    },
+    {
+      "address": "BepcdCN5w6cUzp4YuYuZ5g7kDeEb3rsT9SmVDwhWhJXv",
+      "dex": "pumpswap",
+      "name": "DogeFart / SOL",
+      "reserveUsd": 1550.408,
+      "baseTokenAddress": "9g6m4XPPHCawYDnuWNAzEJjux7zBp1sCGceJYAfEeqax",
+      "createdAt": "2026-11-24T08:50:54Z"
+    },
+    {
+      "address": "6Z6cWG6CEHWnnhGzeSzTC6n3L9CuTTmsygvxH3H5XSS5",
+      "dex": "pump-fun",
+      "name": "Fart Cat / DogeFart",
+      "reserveUsd": 76.9273,
+      "baseTokenAddress": "2sqxiFgfHVPFoxMw1o6JnhQxNSzLFvwtgf4EEDiSpump",
+      "createdAt": "2026-11-24T08:52:37Z"
+    },
+    {
+      "address": "BDbrTxwRopjv4vqwMYJd8DnbdxaxjRotE8hxakuwqCRU",
+      "dex": "pump-fun",
+      "name": "Fart / DogeFart",
+      "reserveUsd": 64.1438,
+      "baseTokenAddress": "GE9z29TbpUdbvW1fmW3RA2k8Yn5h4PWjhofpEM2mpump",
+      "createdAt": "2026-11-24T08:53:09Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

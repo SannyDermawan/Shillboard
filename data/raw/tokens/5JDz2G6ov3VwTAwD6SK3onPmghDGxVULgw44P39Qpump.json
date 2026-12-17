@@ -1,0 +1,38 @@
+{
+  "address": "5JDz2G6ov3VwTAwD6SK3onPmghDGxVULgw44P39Qpump",
+  "kind": "token",
+  "mint": "5JDz2G6ov3VwTAwD6SK3onPmghDGxVULgw44P39Qpump",
+  "meta": {
+    "address": "5JDz2G6ov3VwTAwD6SK3onPmghDGxVULgw44P39Qpump",
+    "name": "VP ≠ VNP",
+    "symbol": "VP≠VNP",
+    "imageUrl": "https://assets.geckoterminal.com/01ngspp11z1qqmd9labbx4ahaq8q"
+  },
+  "pools": [
+    {
+      "address": "9St51EcdK7WV8nhu7X4yiUBy5AEtxsqpYvzFVotQNpky",
+      "dex": "pump-fun",
+      "name": "VP≠VNP / ANT",
+      "reserveUsd": 7468.71910755573,
+      "baseTokenAddress": "5JDz2G6ov3VwTAwD6SK3onPmghDGxVULgw44P39Qpump",
+      "createdAt": "2026-11-23T22:49:06Z"
+    },
+    {
+      "address": "Fy4nrBfGMhY2V88amHp9RAKMqLruds49Z1FL4JPKv63j",
+      "dex": "pumpswap",
+      "name": "VP≠VNP / ANT",
+      "reserveUsd": 3931.7048,
+      "baseTokenAddress": "5JDz2G6ov3VwTAwD6SK3onPmghDGxVULgw44P39Qpump",
+      "createdAt": "2026-11-23T23:00:35Z"
+    },
+    {
+      "address": "Cfmje3Awv8bqVWmgQ5Y6vSN5pLcyapoAJjRuPenGsXDC",
+      "dex": "meteora-damm-v2",
+      "name": "VP≠VNP / SOL",
+      "reserveUsd": 2.83780160162318e-7,
+      "baseTokenAddress": "5JDz2G6ov3VwTAwD6SK3onPmghDGxVULgw44P39Qpump",
+      "createdAt": "2026-11-23T23:41:15Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

@@ -1,0 +1,38 @@
+{
+  "address": "GnEEMGSNRqjR6fKTxTTGodMJk1yBHbGDwWjeJm3rWJa7",
+  "kind": "token",
+  "mint": "GnEEMGSNRqjR6fKTxTTGodMJk1yBHbGDwWjeJm3rWJa7",
+  "meta": {
+    "address": "GnEEMGSNRqjR6fKTxTTGodMJk1yBHbGDwWjeJm3rWJa7",
+    "name": "Anti-AI Dog",
+    "symbol": "RALPH",
+    "imageUrl": "https://assets.geckoterminal.com/zyqchlm75u5zh08bl13u2sse4q4d"
+  },
+  "pools": [
+    {
+      "address": "9omRKwa3wAH1V5pVZvJFqukdzofPmor71SR8nHN3cka1",
+      "dex": "meteora-damm-v2",
+      "name": "RALPH / SOL",
+      "reserveUsd": 0.0225,
+      "baseTokenAddress": "GnEEMGSNRqjR6fKTxTTGodMJk1yBHbGDwWjeJm3rWJa7",
+      "createdAt": "2026-12-17T00:25:11Z"
+    },
+    {
+      "address": "6RcHgGpJNSsnpvnHR77BFuXvvt42jQ1i5G78egTj1vGo",
+      "dex": "pumpswap",
+      "name": "RALPH / SOL",
+      "reserveUsd": 0.000646310929434776,
+      "baseTokenAddress": "GnEEMGSNRqjR6fKTxTTGodMJk1yBHbGDwWjeJm3rWJa7",
+      "createdAt": "2026-12-17T00:25:11Z"
+    },
+    {
+      "address": "3HaizroX6W3FiQyUuH7RG68qwZrg9fipVMzUAjKVpu3m",
+      "dex": "meteora-dbc",
+      "name": "RALPH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GnEEMGSNRqjR6fKTxTTGodMJk1yBHbGDwWjeJm3rWJa7",
+      "createdAt": "2026-12-17T00:25:11Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

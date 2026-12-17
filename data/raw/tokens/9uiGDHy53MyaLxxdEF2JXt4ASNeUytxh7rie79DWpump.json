@@ -1,0 +1,30 @@
+{
+  "address": "9uiGDHy53MyaLxxdEF2JXt4ASNeUytxh7rie79DWpump",
+  "kind": "token",
+  "mint": "9uiGDHy53MyaLxxdEF2JXt4ASNeUytxh7rie79DWpump",
+  "meta": {
+    "address": "9uiGDHy53MyaLxxdEF2JXt4ASNeUytxh7rie79DWpump",
+    "name": "Nyamit &amp; Midosuke",
+    "symbol": "N&amp;M",
+    "imageUrl": "https://assets.geckoterminal.com/uvibmgqjl7ctzfxxt93xm3r61el8"
+  },
+  "pools": [
+    {
+      "address": "6WPRHHbNkc3rfV11AqdLwtoMr7DNT7C4dCmTNbzYrfXy",
+      "dex": "pumpswap",
+      "name": "N&amp;M / SOL",
+      "reserveUsd": 1459.2662,
+      "baseTokenAddress": "9uiGDHy53MyaLxxdEF2JXt4ASNeUytxh7rie79DWpump",
+      "createdAt": "2026-11-25T09:39:02Z"
+    },
+    {
+      "address": "F2XLrFxKrzahn3AYxuxdMLhFuhQorujEFFR8tdRADWPN",
+      "dex": "pump-fun",
+      "name": "N&amp;M / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9uiGDHy53MyaLxxdEF2JXt4ASNeUytxh7rie79DWpump",
+      "createdAt": "2026-11-25T09:34:54Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

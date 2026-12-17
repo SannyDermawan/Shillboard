@@ -1,0 +1,30 @@
+{
+  "address": "DCMXRBy8c97s1MSoNpDJDeKBehsD1JYGy7eDau2Xpump",
+  "kind": "token",
+  "mint": "DCMXRBy8c97s1MSoNpDJDeKBehsD1JYGy7eDau2Xpump",
+  "meta": {
+    "address": "DCMXRBy8c97s1MSoNpDJDeKBehsD1JYGy7eDau2Xpump",
+    "name": "cat in pants",
+    "symbol": "CIP",
+    "imageUrl": "https://assets.geckoterminal.com/wcvcgt6ys86rffilkmkz3mjpfd9t"
+  },
+  "pools": [
+    {
+      "address": "J1HuiS3DDWxTug81BAFJETmkPFFkXTqEvgsHcbDJxVTX",
+      "dex": "pumpswap",
+      "name": "CIP / SOL",
+      "reserveUsd": 1500.5985,
+      "baseTokenAddress": "DCMXRBy8c97s1MSoNpDJDeKBehsD1JYGy7eDau2Xpump",
+      "createdAt": "2026-11-24T18:43:13Z"
+    },
+    {
+      "address": "AfoAhf1x3hKAkk7hnNN8S7N2YXS4YTWyfpqqGSq76hop",
+      "dex": "pump-fun",
+      "name": "CIP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DCMXRBy8c97s1MSoNpDJDeKBehsD1JYGy7eDau2Xpump",
+      "createdAt": "2026-11-24T18:40:54Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

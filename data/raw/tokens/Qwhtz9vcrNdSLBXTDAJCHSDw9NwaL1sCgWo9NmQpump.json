@@ -1,0 +1,30 @@
+{
+  "address": "Qwhtz9vcrNdSLBXTDAJCHSDw9NwaL1sCgWo9NmQpump",
+  "kind": "token",
+  "mint": "Qwhtz9vcrNdSLBXTDAJCHSDw9NwaL1sCgWo9NmQpump",
+  "meta": {
+    "address": "Qwhtz9vcrNdSLBXTDAJCHSDw9NwaL1sCgWo9NmQpump",
+    "name": "Jensen Huang Coin",
+    "symbol": "JENSEN",
+    "imageUrl": "https://assets.geckoterminal.com/zb3ncsyjyq7fj7zkscg9c5vhbk59"
+  },
+  "pools": [
+    {
+      "address": "D5EgH8Kvp61xa5jns6BmUubx72NqqsFszzAHM1wC3q2B",
+      "dex": "pump-fun",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 5475.92935706775,
+      "baseTokenAddress": "Qwhtz9vcrNdSLBXTDAJCHSDw9NwaL1sCgWo9NmQpump",
+      "createdAt": "2026-11-23T17:18:35Z"
+    },
+    {
+      "address": "5U5nY3L5ge8hdaF87NJj8VG8MPYhepdcs3LhKUiMA473",
+      "dex": "pumpswap",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 1136.5039,
+      "baseTokenAddress": "Qwhtz9vcrNdSLBXTDAJCHSDw9NwaL1sCgWo9NmQpump",
+      "createdAt": "2026-11-23T17:20:40Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

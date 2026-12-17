@@ -1,0 +1,30 @@
+{
+  "address": "FMfdQbArpK9gqh4QMn4HNpj55FHBqK8To5xDccg1pump",
+  "kind": "token",
+  "mint": "FMfdQbArpK9gqh4QMn4HNpj55FHBqK8To5xDccg1pump",
+  "meta": {
+    "address": "FMfdQbArpK9gqh4QMn4HNpj55FHBqK8To5xDccg1pump",
+    "name": "Popsuzy",
+    "symbol": "POPSUZY",
+    "imageUrl": "https://assets.geckoterminal.com/jqgfef7ix90r2kxdv5pvhqs0b7dj"
+  },
+  "pools": [
+    {
+      "address": "mFpTFvxp86Y3GcDGmLjhzuLBFyqbefFAcS8RtUKvbxE",
+      "dex": "pumpswap",
+      "name": "POPSUZY / SOL",
+      "reserveUsd": 1321.2359,
+      "baseTokenAddress": "FMfdQbArpK9gqh4QMn4HNpj55FHBqK8To5xDccg1pump",
+      "createdAt": "2026-12-17T01:02:42Z"
+    },
+    {
+      "address": "7q2DYBHo5MbhfzsX2Ca5dpomRENE9xtKWcDVdFNn79Kr",
+      "dex": "pump-fun",
+      "name": "POPSUZY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FMfdQbArpK9gqh4QMn4HNpj55FHBqK8To5xDccg1pump",
+      "createdAt": "2026-12-17T01:01:24Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

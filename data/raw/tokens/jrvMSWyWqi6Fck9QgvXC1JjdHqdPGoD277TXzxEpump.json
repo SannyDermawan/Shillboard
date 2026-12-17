@@ -1,0 +1,30 @@
+{
+  "address": "jrvMSWyWqi6Fck9QgvXC1JjdHqdPGoD277TXzxEpump",
+  "kind": "token",
+  "mint": "jrvMSWyWqi6Fck9QgvXC1JjdHqdPGoD277TXzxEpump",
+  "meta": {
+    "address": "jrvMSWyWqi6Fck9QgvXC1JjdHqdPGoD277TXzxEpump",
+    "name": "BACK",
+    "symbol": "BACK",
+    "imageUrl": "https://assets.geckoterminal.com/vanimklvbmmi9smq9qzf9wlmlcae"
+  },
+  "pools": [
+    {
+      "address": "HhsZ868QCavzoiLBeEz6dCYHGFQNdWptxzZ7zUs7mr3p",
+      "dex": "pumpswap",
+      "name": "BACK / SOL",
+      "reserveUsd": 1355.8231,
+      "baseTokenAddress": "jrvMSWyWqi6Fck9QgvXC1JjdHqdPGoD277TXzxEpump",
+      "createdAt": "2026-11-23T14:21:47Z"
+    },
+    {
+      "address": "F1jNapkzMg2MVmuM26XpVjRQFXGkToqkovdUoD2h9QjN",
+      "dex": "pump-fun",
+      "name": "BACK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "jrvMSWyWqi6Fck9QgvXC1JjdHqdPGoD277TXzxEpump",
+      "createdAt": "2026-11-23T14:17:21Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

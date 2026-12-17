@@ -1,0 +1,38 @@
+{
+  "address": "5nmZzANRvvKSR49QsodoAtspjbGft7pfwmFBPxrKpump",
+  "kind": "token",
+  "mint": "5nmZzANRvvKSR49QsodoAtspjbGft7pfwmFBPxrKpump",
+  "meta": {
+    "address": "5nmZzANRvvKSR49QsodoAtspjbGft7pfwmFBPxrKpump",
+    "name": "Taffy The Golden Retriever",
+    "symbol": "Taffy",
+    "imageUrl": "https://assets.geckoterminal.com/axzjanl9p3gx7sirnvmqvldps9f2"
+  },
+  "pools": [
+    {
+      "address": "75pEStYbjXtTV5e53b7ocRKNZvk4vsdMVxj7XP5njqhx",
+      "dex": "pumpswap",
+      "name": "Taffy / SOL",
+      "reserveUsd": 2263.0736,
+      "baseTokenAddress": "5nmZzANRvvKSR49QsodoAtspjbGft7pfwmFBPxrKpump",
+      "createdAt": "2026-11-25T06:16:23Z"
+    },
+    {
+      "address": "HjLiomecupq9du82VediGy3ahSHsejPbVMVzNazFQGRQ",
+      "dex": "pump-fun",
+      "name": "CHART / Taffy",
+      "reserveUsd": 1167.6426,
+      "baseTokenAddress": "2q47LG4tsNG961x6QNJipwXHXXhbaN1eiqqj1J9spump",
+      "createdAt": "2026-11-25T05:56:55Z"
+    },
+    {
+      "address": "BC7o2FWjMn2amqMkSe3mM5upMF3czEcsETvJBSM9cZEi",
+      "dex": "pump-fun",
+      "name": "Taffy / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5nmZzANRvvKSR49QsodoAtspjbGft7pfwmFBPxrKpump",
+      "createdAt": "2026-11-25T05:45:49Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

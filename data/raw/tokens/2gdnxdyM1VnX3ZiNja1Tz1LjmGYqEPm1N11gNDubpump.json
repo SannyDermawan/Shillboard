@@ -1,0 +1,30 @@
+{
+  "address": "2gdnxdyM1VnX3ZiNja1Tz1LjmGYqEPm1N11gNDubpump",
+  "kind": "token",
+  "mint": "2gdnxdyM1VnX3ZiNja1Tz1LjmGYqEPm1N11gNDubpump",
+  "meta": {
+    "address": "2gdnxdyM1VnX3ZiNja1Tz1LjmGYqEPm1N11gNDubpump",
+    "name": "Retail",
+    "symbol": "Retail",
+    "imageUrl": "https://assets.geckoterminal.com/hdpyteupifrccqrlljb8kr3n6rbp"
+  },
+  "pools": [
+    {
+      "address": "HSJGFFG4BGx86W9fkkk5Mjuj36d9rHzKYXXtrF16BmRv",
+      "dex": "pumpswap",
+      "name": "Retail / SOL",
+      "reserveUsd": 1530.8768,
+      "baseTokenAddress": "2gdnxdyM1VnX3ZiNja1Tz1LjmGYqEPm1N11gNDubpump",
+      "createdAt": "2026-11-24T21:51:52Z"
+    },
+    {
+      "address": "HJBQztfHfPjzwSsGS9Khf28hwVBVrgpKNoqQ43KuBGvb",
+      "dex": "pump-fun",
+      "name": "Retail / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2gdnxdyM1VnX3ZiNja1Tz1LjmGYqEPm1N11gNDubpump",
+      "createdAt": "2026-11-24T21:50:19Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

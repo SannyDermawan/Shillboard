@@ -1,0 +1,30 @@
+{
+  "address": "wG5KTn4ZGfSXKM6xsFGanR9VqhWmCDirdNBq63Wpump",
+  "kind": "token",
+  "mint": "wG5KTn4ZGfSXKM6xsFGanR9VqhWmCDirdNBq63Wpump",
+  "meta": {
+    "address": "wG5KTn4ZGfSXKM6xsFGanR9VqhWmCDirdNBq63Wpump",
+    "name": "Satoshi Inu",
+    "symbol": "SI",
+    "imageUrl": "https://assets.geckoterminal.com/wjmudbd1xszr4vxn5z86p9m1hiq4"
+  },
+  "pools": [
+    {
+      "address": "J2Z8B5QqNFsZEtMPmPnnjFUsCep4DDdMu9rJdbdKuxUn",
+      "dex": "pumpswap",
+      "name": "SI / SOL",
+      "reserveUsd": 1276.501,
+      "baseTokenAddress": "wG5KTn4ZGfSXKM6xsFGanR9VqhWmCDirdNBq63Wpump",
+      "createdAt": "2026-11-24T07:46:27Z"
+    },
+    {
+      "address": "DfGbZGGFVZzhSeCWiE2MwWiDYWaK1NTrW3tgTkVAprti",
+      "dex": "pump-fun",
+      "name": "SI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "wG5KTn4ZGfSXKM6xsFGanR9VqhWmCDirdNBq63Wpump",
+      "createdAt": "2026-11-24T07:44:58Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

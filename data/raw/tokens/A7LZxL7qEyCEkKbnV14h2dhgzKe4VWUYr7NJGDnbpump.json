@@ -1,0 +1,38 @@
+{
+  "address": "A7LZxL7qEyCEkKbnV14h2dhgzKe4VWUYr7NJGDnbpump",
+  "kind": "token",
+  "mint": "A7LZxL7qEyCEkKbnV14h2dhgzKe4VWUYr7NJGDnbpump",
+  "meta": {
+    "address": "A7LZxL7qEyCEkKbnV14h2dhgzKe4VWUYr7NJGDnbpump",
+    "name": "cumback",
+    "symbol": "cumback",
+    "imageUrl": "https://assets.geckoterminal.com/d4epsxl1e74t57r5v5zsnk6168mk"
+  },
+  "pools": [
+    {
+      "address": "8srCDr56BkbdX7x2dSgrYX2VtZ8EEVZKBz1MDP3oegD",
+      "dex": "pump-fun",
+      "name": "cumback / NVDA",
+      "reserveUsd": 10983.3130591477,
+      "baseTokenAddress": "A7LZxL7qEyCEkKbnV14h2dhgzKe4VWUYr7NJGDnbpump",
+      "createdAt": "2026-11-23T14:07:48Z"
+    },
+    {
+      "address": "Cqt71RosyDweoXscj4BvN4rUDEKEeNPfD7VTdLroVCWo",
+      "dex": "meteora-damm-v2",
+      "name": "cumback / USDC",
+      "reserveUsd": 0.00000800650271594768,
+      "baseTokenAddress": "A7LZxL7qEyCEkKbnV14h2dhgzKe4VWUYr7NJGDnbpump",
+      "createdAt": "2026-11-23T14:17:11Z"
+    },
+    {
+      "address": "AQZh7YM9SFc63sxcNyga4D4DWh4ENTffsteskEi1ZLdS",
+      "dex": "meteora-damm-v2",
+      "name": "cumback / SOL",
+      "reserveUsd": 9.74352411541393e-7,
+      "baseTokenAddress": "A7LZxL7qEyCEkKbnV14h2dhgzKe4VWUYr7NJGDnbpump",
+      "createdAt": "2026-11-23T14:12:35Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

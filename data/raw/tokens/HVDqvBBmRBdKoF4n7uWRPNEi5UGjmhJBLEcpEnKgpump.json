@@ -1,0 +1,30 @@
+{
+  "address": "HVDqvBBmRBdKoF4n7uWRPNEi5UGjmhJBLEcpEnKgpump",
+  "kind": "token",
+  "mint": "HVDqvBBmRBdKoF4n7uWRPNEi5UGjmhJBLEcpEnKgpump",
+  "meta": {
+    "address": "HVDqvBBmRBdKoF4n7uWRPNEi5UGjmhJBLEcpEnKgpump",
+    "name": "Outbid",
+    "symbol": "OUTBID",
+    "imageUrl": "https://assets.geckoterminal.com/7y33eqp3r7oknv73yskk1vbcgzyr"
+  },
+  "pools": [
+    {
+      "address": "68LMActtATaQyuAhUA34Y7cBGYs6GQa3UrxucV1dbSQe",
+      "dex": "pumpswap",
+      "name": "OUTBID / SOL",
+      "reserveUsd": 1417.5985,
+      "baseTokenAddress": "HVDqvBBmRBdKoF4n7uWRPNEi5UGjmhJBLEcpEnKgpump",
+      "createdAt": "2026-12-17T00:18:17Z"
+    },
+    {
+      "address": "J9MK1aGB5g1HzaRkTLm7jdj9XqJuqvATQCcZv85EdoNr",
+      "dex": "pump-fun",
+      "name": "OUTBID / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HVDqvBBmRBdKoF4n7uWRPNEi5UGjmhJBLEcpEnKgpump",
+      "createdAt": "2026-12-17T00:10:54Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

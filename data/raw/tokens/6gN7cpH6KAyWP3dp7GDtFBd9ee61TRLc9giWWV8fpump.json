@@ -1,0 +1,38 @@
+{
+  "address": "6gN7cpH6KAyWP3dp7GDtFBd9ee61TRLc9giWWV8fpump",
+  "kind": "token",
+  "mint": "6gN7cpH6KAyWP3dp7GDtFBd9ee61TRLc9giWWV8fpump",
+  "meta": {
+    "address": "6gN7cpH6KAyWP3dp7GDtFBd9ee61TRLc9giWWV8fpump",
+    "name": "Green Anon",
+    "symbol": "Anon",
+    "imageUrl": "https://assets.geckoterminal.com/v3visthkxev3bc7b9xgia8wga7jq"
+  },
+  "pools": [
+    {
+      "address": "8TcxPTVpxFSgmmXqSpTkGR22gRbhJjQf2cdXHsQWC77L",
+      "dex": "pumpswap",
+      "name": "Anon / SOL",
+      "reserveUsd": 1141.7412,
+      "baseTokenAddress": "6gN7cpH6KAyWP3dp7GDtFBd9ee61TRLc9giWWV8fpump",
+      "createdAt": "2026-11-25T03:09:24Z"
+    },
+    {
+      "address": "A5djhxk75GEXPKJhPsxLyE1eC4TojhWFqc6YRhScTft9",
+      "dex": "pump-fun",
+      "name": "Source? / Anon",
+      "reserveUsd": 62.2245,
+      "baseTokenAddress": "2pjx6PWJ8qptFSZrv968VHWtkEEaemBLK2AQD5DXpump",
+      "createdAt": "2026-11-25T02:52:18Z"
+    },
+    {
+      "address": "9iFGtohSxPV5BTiAQAS14zvUj6E5bnB3ShEwQ9iKVTSJ",
+      "dex": "pump-fun",
+      "name": "Anon / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6gN7cpH6KAyWP3dp7GDtFBd9ee61TRLc9giWWV8fpump",
+      "createdAt": "2026-11-25T02:31:28Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

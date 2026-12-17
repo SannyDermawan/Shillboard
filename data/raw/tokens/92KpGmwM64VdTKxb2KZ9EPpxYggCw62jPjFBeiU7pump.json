@@ -1,0 +1,30 @@
+{
+  "address": "92KpGmwM64VdTKxb2KZ9EPpxYggCw62jPjFBeiU7pump",
+  "kind": "token",
+  "mint": "92KpGmwM64VdTKxb2KZ9EPpxYggCw62jPjFBeiU7pump",
+  "meta": {
+    "address": "92KpGmwM64VdTKxb2KZ9EPpxYggCw62jPjFBeiU7pump",
+    "name": "Hedge",
+    "symbol": "Hedge",
+    "imageUrl": "https://assets.geckoterminal.com/ozo68rgheh1z0w4wv1rlmyf3mt3c"
+  },
+  "pools": [
+    {
+      "address": "4eH64ALmFJyYnn2xbQ1VKqLe8dX2zRr2gMvcbMXFCXLW",
+      "dex": "pump-fun",
+      "name": "Hedge / USDC",
+      "reserveUsd": 3318.6756,
+      "baseTokenAddress": "92KpGmwM64VdTKxb2KZ9EPpxYggCw62jPjFBeiU7pump",
+      "createdAt": "2026-11-20T15:56:19Z"
+    },
+    {
+      "address": "9HmjhDH5HSD3ytwDUJzPW69zuN5EH4FB1QbKKYdPAV8f",
+      "dex": "meteora-damm-v2",
+      "name": "Hedge / SOL",
+      "reserveUsd": 0.992482559770889,
+      "baseTokenAddress": "92KpGmwM64VdTKxb2KZ9EPpxYggCw62jPjFBeiU7pump",
+      "createdAt": "2026-11-20T16:08:09Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

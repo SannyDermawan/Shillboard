@@ -1,0 +1,30 @@
+{
+  "address": "6i819kYsBtXwfNxjYcrQUJPkwAz4sybpG2GKLWWqpump",
+  "kind": "token",
+  "mint": "6i819kYsBtXwfNxjYcrQUJPkwAz4sybpG2GKLWWqpump",
+  "meta": {
+    "address": "6i819kYsBtXwfNxjYcrQUJPkwAz4sybpG2GKLWWqpump",
+    "name": "inuflation",
+    "symbol": "INUFLATION",
+    "imageUrl": "https://assets.geckoterminal.com/fusliwauf8oc2rldcpad77kd5bhl"
+  },
+  "pools": [
+    {
+      "address": "CnCwpaoQ63oPgEWjctbjBYWPit8EbYThXGSUz51rkdom",
+      "dex": "pumpswap",
+      "name": "INUFLATION / SOL",
+      "reserveUsd": 1190.0763,
+      "baseTokenAddress": "6i819kYsBtXwfNxjYcrQUJPkwAz4sybpG2GKLWWqpump",
+      "createdAt": "2026-12-17T01:14:47Z"
+    },
+    {
+      "address": "49HCKkQMhdCDgiADe4wckYPqJMQJcYAqMJe16a1RrL2t",
+      "dex": "pump-fun",
+      "name": "INUFLATION / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6i819kYsBtXwfNxjYcrQUJPkwAz4sybpG2GKLWWqpump",
+      "createdAt": "2026-12-17T01:13:41Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

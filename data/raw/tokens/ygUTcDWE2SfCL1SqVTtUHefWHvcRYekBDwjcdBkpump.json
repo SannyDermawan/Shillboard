@@ -1,0 +1,30 @@
+{
+  "address": "ygUTcDWE2SfCL1SqVTtUHefWHvcRYekBDwjcdBkpump",
+  "kind": "token",
+  "mint": "ygUTcDWE2SfCL1SqVTtUHefWHvcRYekBDwjcdBkpump",
+  "meta": {
+    "address": "ygUTcDWE2SfCL1SqVTtUHefWHvcRYekBDwjcdBkpump",
+    "name": "ON 1%",
+    "symbol": "ON1",
+    "imageUrl": "https://assets.geckoterminal.com/io33su8z0oqnmpbk8auah8zl7h9z"
+  },
+  "pools": [
+    {
+      "address": "KnvQagWbqJcLkfgif2GZeNX7B9mrhjUX5orXmzim68X",
+      "dex": "pumpswap",
+      "name": "ON1 / SOL",
+      "reserveUsd": 16055.5545,
+      "baseTokenAddress": "ygUTcDWE2SfCL1SqVTtUHefWHvcRYekBDwjcdBkpump",
+      "createdAt": "2026-12-17T06:57:42Z"
+    },
+    {
+      "address": "7tSa1N7Tf3MUdkPGvZUMhN5ptM7QVNu3oto3MNiMVv4o",
+      "dex": "pump-fun",
+      "name": "ON1 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ygUTcDWE2SfCL1SqVTtUHefWHvcRYekBDwjcdBkpump",
+      "createdAt": "2026-12-17T06:45:15Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

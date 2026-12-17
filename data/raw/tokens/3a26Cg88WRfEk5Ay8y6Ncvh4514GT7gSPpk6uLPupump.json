@@ -1,0 +1,30 @@
+{
+  "address": "3a26Cg88WRfEk5Ay8y6Ncvh4514GT7gSPpk6uLPupump",
+  "kind": "token",
+  "mint": "3a26Cg88WRfEk5Ay8y6Ncvh4514GT7gSPpk6uLPupump",
+  "meta": {
+    "address": "3a26Cg88WRfEk5Ay8y6Ncvh4514GT7gSPpk6uLPupump",
+    "name": "FOMO CAT",
+    "symbol": "招财猫",
+    "imageUrl": "https://assets.geckoterminal.com/xn7jgd4xa3hhupo6879aa5wxbp0l"
+  },
+  "pools": [
+    {
+      "address": "63M6TztBZqy3ccJFr9BcxrJwZmzCgAZfMgCexw6iuAWE",
+      "dex": "pumpswap",
+      "name": "招财猫 / SOL",
+      "reserveUsd": 1170.6811,
+      "baseTokenAddress": "3a26Cg88WRfEk5Ay8y6Ncvh4514GT7gSPpk6uLPupump",
+      "createdAt": "2026-12-17T01:40:49Z"
+    },
+    {
+      "address": "F48nGngg1cPNkkwKG2noHdCM71DdxiQkwNftqCpBuV5P",
+      "dex": "pump-fun",
+      "name": "招财猫 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3a26Cg88WRfEk5Ay8y6Ncvh4514GT7gSPpk6uLPupump",
+      "createdAt": "2026-12-17T01:39:33Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

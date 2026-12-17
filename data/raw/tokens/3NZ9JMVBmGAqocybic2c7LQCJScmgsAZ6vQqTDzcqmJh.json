@@ -13,7 +13,7 @@
       "address": "RLVtNC1zVQBBpuAJncSqnoi85DetWpGU6b6zwaT1etq",
       "dex": "orca",
       "name": "Crypto / WBTC",
-      "reserveUsd": 7267417044.8388,
+      "reserveUsd": 7487864866.9557,
       "baseTokenAddress": "9WU569aCZ6aVhfMGpU9WoKTtUCNquspqbd7EC19NH1ms",
       "createdAt": "2026-09-30T04:34:22Z"
     },
@@ -21,7 +21,7 @@
       "address": "B5EwJVDuAauzUEEdwvbuXzbFFgEYnUqqS37TUM1c4PQA",
       "dex": "orca",
       "name": "WBTC / SOL",
-      "reserveUsd": 1428218.9429,
+      "reserveUsd": 1531558.0926,
       "baseTokenAddress": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "createdAt": "2026-05-01T00:00:02Z"
     },
@@ -29,7 +29,7 @@
       "address": "4v8ufj8Hj7UvFgtofQJAtzUud5xomwZfEqfCTHZ4wM72",
       "dex": "orca",
       "name": "cbBTC / WBTC",
-      "reserveUsd": 1302095.2564,
+      "reserveUsd": 1357807.0952,
       "baseTokenAddress": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
       "createdAt": "2024-11-08T00:15:01Z"
     },
@@ -37,7 +37,7 @@
       "address": "53oyyjgybx6dH7i5aGeKfBUi3xPJQDeBkaENPri57x2H",
       "dex": "meteora",
       "name": "cbBTC / WBTC",
-      "reserveUsd": 371943.9514,
+      "reserveUsd": 384076.563,
       "baseTokenAddress": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
       "createdAt": "2024-11-07T14:30:01Z"
     },
@@ -45,7 +45,7 @@
       "address": "4kdxjt8pKEW4qV4ji4HANixwswDJw3Egn8L4x2BEWQqT",
       "dex": "meteora",
       "name": "WBTC / SOL",
-      "reserveUsd": 266544.2256,
+      "reserveUsd": 283480.9238,
       "baseTokenAddress": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "createdAt": "2026-05-01T00:02:37Z"
     },
@@ -53,15 +53,23 @@
       "address": "A17Ssu23iAdcwLx5YkZ7QxpgdLptpcsegfL9dBZJPhx2",
       "dex": "meteora-damm-v2",
       "name": "ETCHY / WBTC",
-      "reserveUsd": 185116.6039,
+      "reserveUsd": 172202.7862,
       "baseTokenAddress": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
       "createdAt": "2026-10-13T16:51:32Z"
+    },
+    {
+      "address": "3M9sVgL4u6ATKaiExf3XhQqNfMB6ijvzk3meMcQaen1w",
+      "dex": "pumpswap",
+      "name": "BTC / WBTC",
+      "reserveUsd": 137370.5971,
+      "baseTokenAddress": "C5xph2yL6gMdxmuLGxJBkGpmuDFfyi5fqkBNhvL6pump",
+      "createdAt": "2026-09-13T20:10:18Z"
     },
     {
       "address": "55BrDTCLWayM16GwrMEQU57o4PTm6ceF9wavSdNZcEiy",
       "dex": "orca",
       "name": "WBTC / USDC",
-      "reserveUsd": 152119.0583,
+      "reserveUsd": 136917.9505,
       "baseTokenAddress": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "createdAt": "2023-07-05T14:38:01Z"
     },
@@ -69,71 +77,71 @@
       "address": "8GuXrPq6deS1ZzNXYmBjVZ5P48cAmKGrhhpdAn2FURPC",
       "dex": "raydium-clmm",
       "name": "cbBTC / WBTC",
-      "reserveUsd": 129245.3155,
+      "reserveUsd": 133465.7832,
       "baseTokenAddress": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
       "createdAt": "2024-11-08T19:07:22Z"
-    },
-    {
-      "address": "3M9sVgL4u6ATKaiExf3XhQqNfMB6ijvzk3meMcQaen1w",
-      "dex": "pumpswap",
-      "name": "BTC / WBTC",
-      "reserveUsd": 124511.4565,
-      "baseTokenAddress": "C5xph2yL6gMdxmuLGxJBkGpmuDFfyi5fqkBNhvL6pump",
-      "createdAt": "2026-09-13T20:10:18Z"
-    },
-    {
-      "address": "2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4",
-      "dex": "pumpswap",
-      "name": "BROK / WBTC",
-      "reserveUsd": 114180.5727,
-      "baseTokenAddress": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
-      "createdAt": "2026-12-12T08:11:11Z"
     },
     {
       "address": "5NQTw1WqVEt6wP1LmohsrYDyJp2NDipdv6eULVNByXMb",
       "dex": "meteora",
       "name": "WBTC / USDC",
-      "reserveUsd": 78797.7499,
+      "reserveUsd": 79875.1634,
       "baseTokenAddress": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "createdAt": "2026-05-01T00:01:15Z"
-    },
-    {
-      "address": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
-      "dex": "pumpswap",
-      "name": "LAURA / WBTC",
-      "reserveUsd": 69657.1752,
-      "baseTokenAddress": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
-      "createdAt": "2026-12-05T18:30:36Z"
     },
     {
       "address": "GjTpwasQpHWQGCaCqG5V4WHfUWXxsWLD47giJ5qQVEHR",
       "dex": "pumpswap",
       "name": "OPCAT / WBTC",
-      "reserveUsd": 45255.8567,
+      "reserveUsd": 76670.2863,
       "baseTokenAddress": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
       "createdAt": "2026-12-03T21:46:48Z"
+    },
+    {
+      "address": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
+      "dex": "pumpswap",
+      "name": "LAURA / WBTC",
+      "reserveUsd": 75477.5541,
+      "baseTokenAddress": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
+      "createdAt": "2026-12-05T18:30:36Z"
     },
     {
       "address": "HCfytQ49w6Dn9UhHCqjNYTZYQ6z5SwqmsyYYqW4EKDdA",
       "dex": "raydium-clmm",
       "name": "WBTC / SOL 0.05%",
-      "reserveUsd": 44548.0393,
+      "reserveUsd": 45607.1982,
       "baseTokenAddress": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "createdAt": "2024-02-08T02:04:35Z"
+    },
+    {
+      "address": "2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4",
+      "dex": "pumpswap",
+      "name": "BROK / WBTC",
+      "reserveUsd": 38451.5271,
+      "baseTokenAddress": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+      "createdAt": "2026-12-12T08:11:11Z"
     },
     {
       "address": "3fUj4dDSwgpJuzriE32KsgmGGowKNZpnt7T9AD1noZrV",
       "dex": "meteora",
       "name": "WBTC / USDC",
-      "reserveUsd": 34361.0823,
+      "reserveUsd": 35008.2061,
       "baseTokenAddress": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "createdAt": "2026-05-01T00:00:02Z"
+    },
+    {
+      "address": "GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt",
+      "dex": "pumpswap",
+      "name": "TOYS / WBTC",
+      "reserveUsd": 34787.4178,
+      "baseTokenAddress": "Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M",
+      "createdAt": "2026-12-17T05:46:38Z"
     },
     {
       "address": "GLfJcQZgtLV2QyEBxmNNZ75uJFG1VRiLiki8PfcTZQjW",
       "dex": "pancakeswap-v3-solana",
       "name": "SOL / WBTC",
-      "reserveUsd": 33698.45,
+      "reserveUsd": 34545.5726,
       "baseTokenAddress": "So11111111111111111111111111111111111111112",
       "createdAt": "2026-05-01T00:00:04Z"
     },
@@ -141,34 +149,26 @@
       "address": "4PWbdEBEg6LVAGzqe2cR7TnNQVLZ7zmowUVe2GtHcZFw",
       "dex": "raydium-clmm",
       "name": "tBTC / WBTC",
-      "reserveUsd": 31062.6806,
+      "reserveUsd": 31911.8878,
       "baseTokenAddress": "6DNSN2BJsaPFdFFc1zP37kkeNe4Usc1Sqkzr9C9vPWcU",
       "createdAt": "2025-03-22T04:27:28Z"
     },
     {
-      "address": "6HBK5YMfFKVDSK2TYwUu2wXdKiZp5eHitpVbpT79t9gQ",
+      "address": "7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW",
       "dex": "pumpswap",
-      "name": "RUNE / WBTC",
-      "reserveUsd": 23284.7201,
-      "baseTokenAddress": "BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump",
-      "createdAt": "2026-12-14T06:55:26Z"
+      "name": "BEANIE / WBTC",
+      "reserveUsd": 29795.9041,
+      "baseTokenAddress": "jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump",
+      "createdAt": "2026-12-16T19:39:09Z"
     },
     {
-      "address": "73RprAQoNNjijUHswghSgVVv4GZZeVk7m7HQWpEdizqB",
+      "address": "91b1aAtR5vYuc1EDYcAWQg8gvFWbdLCKpLzKFZQp3nPE",
       "dex": "meteora-damm-v2",
-      "name": "PSTR / WBTC",
-      "reserveUsd": 22213.8289,
-      "baseTokenAddress": "HPtB7L65mfTwd4UQEKW3Fo5G1ASijF2iAXQEnDFnBTXh",
-      "createdAt": "2026-12-14T17:49:39Z"
-    },
-    {
-      "address": "sSi8HJkcX4oPSB2fkEUCZYG58QYcinEmp3BpbtrwDRQ",
-      "dex": "meteora-dlmm-pro",
-      "name": "WBTC / USDC",
-      "reserveUsd": 1737.2429,
-      "baseTokenAddress": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
-      "createdAt": "2026-12-06T04:08:48Z"
+      "name": "INSCRIBOOR / WBTC",
+      "reserveUsd": 27214.9936,
+      "baseTokenAddress": "3WYmcE3JC61otswaiD1nJw9zg8etxtrYWHRqsxm8ETCH",
+      "createdAt": "2026-11-19T22:04:30Z"
     }
   ],
-  "checkedAt": 1797424269
+  "checkedAt": 1797492195
 }

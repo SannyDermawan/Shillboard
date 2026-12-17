@@ -1,0 +1,30 @@
+{
+  "address": "By7jNdRmkK2hpWxWYCGRjT58tUt3dqyXjz9YCLTTpump",
+  "kind": "token",
+  "mint": "By7jNdRmkK2hpWxWYCGRjT58tUt3dqyXjz9YCLTTpump",
+  "meta": {
+    "address": "By7jNdRmkK2hpWxWYCGRjT58tUt3dqyXjz9YCLTTpump",
+    "name": "Persim Labs Human2Sim",
+    "symbol": "PERSIMLABS",
+    "imageUrl": "https://assets.geckoterminal.com/sw0qpjv1ttll121bbkni00vqvyv2"
+  },
+  "pools": [
+    {
+      "address": "ZvAdcBoQHy1xBNSf6sJYJVQbfAx9BTaRQkWbM1TJ1aJ",
+      "dex": "pumpswap",
+      "name": "PERSIMLABS / SOL",
+      "reserveUsd": 1133.2178,
+      "baseTokenAddress": "By7jNdRmkK2hpWxWYCGRjT58tUt3dqyXjz9YCLTTpump",
+      "createdAt": "2026-12-16T21:58:42Z"
+    },
+    {
+      "address": "ELNP74dDKPVafXPmJRVHDFWDsrAXxpFYVMgLRFKkozN9",
+      "dex": "pump-fun",
+      "name": "PERSIMLABS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "By7jNdRmkK2hpWxWYCGRjT58tUt3dqyXjz9YCLTTpump",
+      "createdAt": "2026-12-16T21:54:26Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

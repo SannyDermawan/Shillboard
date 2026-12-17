@@ -1,0 +1,38 @@
+{
+  "address": "DME1gBg3m3bhPJ9LSJk8WzuRiXDhqeUabBytmmZWpump",
+  "kind": "token",
+  "mint": "DME1gBg3m3bhPJ9LSJk8WzuRiXDhqeUabBytmmZWpump",
+  "meta": {
+    "address": "DME1gBg3m3bhPJ9LSJk8WzuRiXDhqeUabBytmmZWpump",
+    "name": "The Merge",
+    "symbol": "MERGE",
+    "imageUrl": "https://assets.geckoterminal.com/0kb2y842wbj8vh3u26nlxewqtxke"
+  },
+  "pools": [
+    {
+      "address": "CqsDevWb3wDXbUuu2eL3AqMctXY1rrQkPsHPfpE96sew",
+      "dex": "pump-fun",
+      "name": "MERGE / SOL",
+      "reserveUsd": 5653.60018826202,
+      "baseTokenAddress": "DME1gBg3m3bhPJ9LSJk8WzuRiXDhqeUabBytmmZWpump",
+      "createdAt": "2026-11-20T18:31:21Z"
+    },
+    {
+      "address": "9xXN3zrwzVnBH9NCWRkZLacmGXWiUqUuspCyCDKgoTyi",
+      "dex": "pumpswap",
+      "name": "MERGE / SOL",
+      "reserveUsd": 1335.9607,
+      "baseTokenAddress": "DME1gBg3m3bhPJ9LSJk8WzuRiXDhqeUabBytmmZWpump",
+      "createdAt": "2026-11-20T18:32:57Z"
+    },
+    {
+      "address": "BwUxuTk4hQUBedKq4RcJwrMDFxEbkc26aH36YxrTDhjp",
+      "dex": "meteora-damm-v2",
+      "name": "MERGE / SOL",
+      "reserveUsd": 0.349142708156586,
+      "baseTokenAddress": "DME1gBg3m3bhPJ9LSJk8WzuRiXDhqeUabBytmmZWpump",
+      "createdAt": "2026-11-20T18:33:40Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

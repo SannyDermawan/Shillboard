@@ -1,0 +1,30 @@
+{
+  "address": "Bn4jYwmMsryMAMW2ndMApwHBtSyk82CdcXb4Cy7apump",
+  "kind": "token",
+  "mint": "Bn4jYwmMsryMAMW2ndMApwHBtSyk82CdcXb4Cy7apump",
+  "meta": {
+    "address": "Bn4jYwmMsryMAMW2ndMApwHBtSyk82CdcXb4Cy7apump",
+    "name": "Eskimo Curlew",
+    "symbol": "CURLEW",
+    "imageUrl": "https://assets.geckoterminal.com/z5kkapktmkm54bu598v9qag18o8g"
+  },
+  "pools": [
+    {
+      "address": "ARSzvTAC5qgFGj6WJuf2K3dwR2m9pSLRAMFkT5LZ35JQ",
+      "dex": "pumpswap",
+      "name": "CURLEW / SOL",
+      "reserveUsd": 1184.2095,
+      "baseTokenAddress": "Bn4jYwmMsryMAMW2ndMApwHBtSyk82CdcXb4Cy7apump",
+      "createdAt": "2026-12-16T23:08:18Z"
+    },
+    {
+      "address": "5Xx2z4dM4vLhrFWuuB5aVMekPbkJxNgJWDNfbwBX9rin",
+      "dex": "pump-fun",
+      "name": "CURLEW / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Bn4jYwmMsryMAMW2ndMApwHBtSyk82CdcXb4Cy7apump",
+      "createdAt": "2026-12-16T23:07:11Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

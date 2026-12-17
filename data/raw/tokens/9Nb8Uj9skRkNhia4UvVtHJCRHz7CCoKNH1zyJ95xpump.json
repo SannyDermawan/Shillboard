@@ -1,0 +1,38 @@
+{
+  "address": "9Nb8Uj9skRkNhia4UvVtHJCRHz7CCoKNH1zyJ95xpump",
+  "kind": "token",
+  "mint": "9Nb8Uj9skRkNhia4UvVtHJCRHz7CCoKNH1zyJ95xpump",
+  "meta": {
+    "address": "9Nb8Uj9skRkNhia4UvVtHJCRHz7CCoKNH1zyJ95xpump",
+    "name": "Bruiser",
+    "symbol": "BRUISER",
+    "imageUrl": "https://assets.geckoterminal.com/zoc1unpqenotndi4vlz816apgray"
+  },
+  "pools": [
+    {
+      "address": "AnyQe5zySP3hLJBW4fAbXW2Zt4pqpAHs6wRqCyhaqcCd",
+      "dex": "pumpswap",
+      "name": "BRUISER / SOL",
+      "reserveUsd": 1552.4684,
+      "baseTokenAddress": "9Nb8Uj9skRkNhia4UvVtHJCRHz7CCoKNH1zyJ95xpump",
+      "createdAt": "2026-11-24T18:57:55Z"
+    },
+    {
+      "address": "Fbfc4w59PhGg6PBYj3GnK9GqoFC7k2WGeoQneT4uTrTY",
+      "dex": "meteora",
+      "name": "BRUISER / SOL",
+      "reserveUsd": 0.7861,
+      "baseTokenAddress": "9Nb8Uj9skRkNhia4UvVtHJCRHz7CCoKNH1zyJ95xpump",
+      "createdAt": "2026-11-24T19:04:21Z"
+    },
+    {
+      "address": "4eXrjzZtMJvCvfcviXiRP1cst2HPEfcN28tbxacUceQR",
+      "dex": "pump-fun",
+      "name": "BRUISER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9Nb8Uj9skRkNhia4UvVtHJCRHz7CCoKNH1zyJ95xpump",
+      "createdAt": "2026-11-24T18:56:33Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

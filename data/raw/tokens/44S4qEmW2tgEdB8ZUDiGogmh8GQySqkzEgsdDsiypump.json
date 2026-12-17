@@ -1,0 +1,38 @@
+{
+  "address": "44S4qEmW2tgEdB8ZUDiGogmh8GQySqkzEgsdDsiypump",
+  "kind": "token",
+  "mint": "44S4qEmW2tgEdB8ZUDiGogmh8GQySqkzEgsdDsiypump",
+  "meta": {
+    "address": "44S4qEmW2tgEdB8ZUDiGogmh8GQySqkzEgsdDsiypump",
+    "name": "CAPTCHA",
+    "symbol": "CAPTCHA",
+    "imageUrl": "https://assets.geckoterminal.com/wpf7wnr4wfopazrnkgdarjcmk2ew"
+  },
+  "pools": [
+    {
+      "address": "BWV8CHQ1cEtcqX61Ug68zYfMGHarfeYpSUXRyUsN5ti3",
+      "dex": "pumpswap",
+      "name": "CAPTCHA / SOL",
+      "reserveUsd": 1094.8237,
+      "baseTokenAddress": "44S4qEmW2tgEdB8ZUDiGogmh8GQySqkzEgsdDsiypump",
+      "createdAt": "2026-11-25T09:03:04Z"
+    },
+    {
+      "address": "3eSRqaxHfmaZqDevWXazRrSPg22xta2Vq6rEwxxvJdbg",
+      "dex": "pump-fun",
+      "name": "CHART / CAPTCHA",
+      "reserveUsd": 699.9762,
+      "baseTokenAddress": "CjHxogGJetjZfJqz3eMF7hEkD9VYSkdod5Ucbxt4pump",
+      "createdAt": "2026-11-25T09:07:58Z"
+    },
+    {
+      "address": "HR5d5Ad5aLs76M7EGccVpXSqhPXyQxK4NPz5g2QXuf2W",
+      "dex": "pump-fun",
+      "name": "CAPTCHA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "44S4qEmW2tgEdB8ZUDiGogmh8GQySqkzEgsdDsiypump",
+      "createdAt": "2026-11-25T08:50:32Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

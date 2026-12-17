@@ -1,0 +1,70 @@
+{
+  "address": "Dqotg1vothycy7Xa3Q2GEfFRzuzsp41jTw91dxjNwSEz",
+  "kind": "token",
+  "mint": "Dqotg1vothycy7Xa3Q2GEfFRzuzsp41jTw91dxjNwSEz",
+  "meta": {
+    "address": "Dqotg1vothycy7Xa3Q2GEfFRzuzsp41jTw91dxjNwSEz",
+    "name": "Bonercoin",
+    "symbol": "BONER",
+    "imageUrl": "https://assets.geckoterminal.com/1s30p19fmv6ssukne89aa8djx5bi"
+  },
+  "pools": [
+    {
+      "address": "DF6j8U3pvsYWEcTNJUvTZhX2ytTBJjNnKLtukRcx1XYU",
+      "dex": "pump-fun",
+      "name": "BONER / NVDAx",
+      "reserveUsd": 10799.0316959106,
+      "baseTokenAddress": "Dqotg1vothycy7Xa3Q2GEfFRzuzsp41jTw91dxjNwSEz",
+      "createdAt": "2026-11-23T14:18:27Z"
+    },
+    {
+      "address": "H83Lkz2guTjfviyRW8jgyWSQRHS6H4t9ZYieSxHBwBiH",
+      "dex": "pumpswap",
+      "name": "BONER / NVDAx",
+      "reserveUsd": 2586.4764,
+      "baseTokenAddress": "Dqotg1vothycy7Xa3Q2GEfFRzuzsp41jTw91dxjNwSEz",
+      "createdAt": "2026-11-23T14:25:03Z"
+    },
+    {
+      "address": "81z5VBbsbVaRemT4Bne6WC6Cjsj9S1rAhM5fRDtHspv5",
+      "dex": "pump-fun",
+      "name": "HOPE / BONER",
+      "reserveUsd": 1498.0115,
+      "baseTokenAddress": "HpaPqCH8uzVgcyJzauJnnbmiqSJui884VrzWGYhwpump",
+      "createdAt": "2026-11-23T14:29:18Z"
+    },
+    {
+      "address": "2Xh4VcxAEJdadUoc8FDVTDi2E813ib3RMq4pdBoDRn1B",
+      "dex": "pump-fun",
+      "name": "GM / BONER",
+      "reserveUsd": 1339.4429,
+      "baseTokenAddress": "uSViLEx9QdFdsBqjYacmXZTBQkLjet23AeG1Ce2pump",
+      "createdAt": "2026-11-23T14:31:55Z"
+    },
+    {
+      "address": "7DZxqwQQov53BiKTDGFnLTWA3cpVQ4jMAUvvDYvNEN97",
+      "dex": "pump-fun",
+      "name": "NUT / BONER",
+      "reserveUsd": 805.4364,
+      "baseTokenAddress": "DgEg8n3bDS5Zn5HYq48ozACiKLUqGhPnJHbLiHWHpump",
+      "createdAt": "2026-11-23T14:43:18Z"
+    },
+    {
+      "address": "9PRF6RU1qpgcKTkZVMh5A1PMn6ERKyBLpktBiFKfG3LD",
+      "dex": "meteora",
+      "name": "BONER / SOL",
+      "reserveUsd": 88.5932,
+      "baseTokenAddress": "Dqotg1vothycy7Xa3Q2GEfFRzuzsp41jTw91dxjNwSEz",
+      "createdAt": "2026-11-23T14:32:22Z"
+    },
+    {
+      "address": "8h7SkaFEqDbGmxbGHZhaaKcPsNedBQVbk1GRHLPdNkJv",
+      "dex": "meteora-damm-v2",
+      "name": "BONER / SOL",
+      "reserveUsd": 9.78306222499836e-7,
+      "baseTokenAddress": "Dqotg1vothycy7Xa3Q2GEfFRzuzsp41jTw91dxjNwSEz",
+      "createdAt": "2026-11-23T14:23:40Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

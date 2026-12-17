@@ -10,20 +10,20 @@
   },
   "pools": [
     {
+      "address": "CUq1i4szVHNzpKAQiBWBXm45ahauFGmvtDMwcZsziTPv",
+      "dex": "pumpswap",
+      "name": "Собака / SOL",
+      "reserveUsd": 1642.7872,
+      "baseTokenAddress": "CsUuToUBCnJcsvExCuu3ACMHr7JuMcujQiEwQqmvpump",
+      "createdAt": "2026-10-31T20:02:19Z"
+    },
+    {
       "address": "FT6e9BvePmoeqMxEmQZE2GSc2wEpZdexo6YCdPZZrWmU",
       "dex": "pump-fun",
       "name": "КОТ / Собака",
       "reserveUsd": 1629.0703,
       "baseTokenAddress": "HxMZaqMc21FLgEarVdVuqbjVvStjoxPapKNvCMHqpump",
       "createdAt": "2026-10-31T20:38:21Z"
-    },
-    {
-      "address": "CUq1i4szVHNzpKAQiBWBXm45ahauFGmvtDMwcZsziTPv",
-      "dex": "pumpswap",
-      "name": "Собака / SOL",
-      "reserveUsd": 1624.3026,
-      "baseTokenAddress": "CsUuToUBCnJcsvExCuu3ACMHr7JuMcujQiEwQqmvpump",
-      "createdAt": "2026-10-31T20:02:19Z"
     },
     {
       "address": "HrMedsiQ53GUzsR6anoDhGmnQ7mtb8mvxYk3by1m1DNt",
@@ -170,5 +170,5 @@
       "createdAt": "2026-10-31T19:58:37Z"
     }
   ],
-  "checkedAt": 1797424269
+  "checkedAt": 1797492195
 }

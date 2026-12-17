@@ -1,0 +1,30 @@
+{
+  "address": "7kctwFbSdLfpi6RuN9cjpVpYVHKPUr8PtG1meH35AEky",
+  "kind": "token",
+  "mint": "7kctwFbSdLfpi6RuN9cjpVpYVHKPUr8PtG1meH35AEky",
+  "meta": {
+    "address": "7kctwFbSdLfpi6RuN9cjpVpYVHKPUr8PtG1meH35AEky",
+    "name": "Artificial Gooning Intelligence",
+    "symbol": "AGI",
+    "imageUrl": "https://assets.geckoterminal.com/7p3bue393m8cwqlamn9mow9s5yxf"
+  },
+  "pools": [
+    {
+      "address": "9ScDyX3YdzKDqSvYo9S1z4Qfcf8K6mCiTn1Qe2C3Y6ho",
+      "dex": "pump-fun",
+      "name": "AGI / SPCX",
+      "reserveUsd": 9380.46795968534,
+      "baseTokenAddress": "7kctwFbSdLfpi6RuN9cjpVpYVHKPUr8PtG1meH35AEky",
+      "createdAt": "2026-11-23T12:46:46Z"
+    },
+    {
+      "address": "9ShRTcvTAimWxs1LtkFjEW6dMDsw7GrAjp5112eFhX2f",
+      "dex": "meteora-damm-v2",
+      "name": "AGI / SOL",
+      "reserveUsd": 5.14660450388044e-7,
+      "baseTokenAddress": "7kctwFbSdLfpi6RuN9cjpVpYVHKPUr8PtG1meH35AEky",
+      "createdAt": "2026-11-23T13:08:11Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

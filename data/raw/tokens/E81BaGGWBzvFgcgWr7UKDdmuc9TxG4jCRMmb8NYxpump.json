@@ -1,0 +1,38 @@
+{
+  "address": "E81BaGGWBzvFgcgWr7UKDdmuc9TxG4jCRMmb8NYxpump",
+  "kind": "token",
+  "mint": "E81BaGGWBzvFgcgWr7UKDdmuc9TxG4jCRMmb8NYxpump",
+  "meta": {
+    "address": "E81BaGGWBzvFgcgWr7UKDdmuc9TxG4jCRMmb8NYxpump",
+    "name": "embarrassment coin",
+    "symbol": "embarrassment",
+    "imageUrl": "https://assets.geckoterminal.com/b67zklt91xmkmkgu4jq5z550rjpa"
+  },
+  "pools": [
+    {
+      "address": "CWoWmWpA5JpBAj6DBMhysJHy6DRfnqEUrp1VdjdZCuz8",
+      "dex": "pumpswap",
+      "name": "embarrassment / SOL",
+      "reserveUsd": 1428.467,
+      "baseTokenAddress": "E81BaGGWBzvFgcgWr7UKDdmuc9TxG4jCRMmb8NYxpump",
+      "createdAt": "2026-11-24T20:50:47Z"
+    },
+    {
+      "address": "AbeQuC6bKSL3XfDa1XvHYzcJzjUrU1VjZuySdfTaVoCC",
+      "dex": "meteora-damm-v2",
+      "name": "CSR / embarrassment",
+      "reserveUsd": 1.7144,
+      "baseTokenAddress": "9xzmB67zWX8PJiGpQFbWuNBXTqyPpu2qV3mxQfhqUREV",
+      "createdAt": "2026-11-24T21:16:19Z"
+    },
+    {
+      "address": "HJKPLsv9eyYUZmp5TWeiWFturHYqDMctKf1scY162JZo",
+      "dex": "pump-fun",
+      "name": "embarrassment / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E81BaGGWBzvFgcgWr7UKDdmuc9TxG4jCRMmb8NYxpump",
+      "createdAt": "2026-11-24T20:47:55Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

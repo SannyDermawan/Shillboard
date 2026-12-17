@@ -1,0 +1,30 @@
+{
+  "address": "9edA8CpX7MjqPpgkRQsqDiupDNaZgeqTgbx5kAv6pump",
+  "kind": "token",
+  "mint": "9edA8CpX7MjqPpgkRQsqDiupDNaZgeqTgbx5kAv6pump",
+  "meta": {
+    "address": "9edA8CpX7MjqPpgkRQsqDiupDNaZgeqTgbx5kAv6pump",
+    "name": "Offbank",
+    "symbol": "OFFBANK",
+    "imageUrl": "https://assets.geckoterminal.com/o1jfxwxuux2njf001va82ykpdi4n"
+  },
+  "pools": [
+    {
+      "address": "Hcj119AjaaVQzeryvnmnxAYUm9pbVnZC9EGsuDMt1VAJ",
+      "dex": "pump-fun",
+      "name": "OFFBANK / SOL",
+      "reserveUsd": 5715.20254835298,
+      "baseTokenAddress": "9edA8CpX7MjqPpgkRQsqDiupDNaZgeqTgbx5kAv6pump",
+      "createdAt": "2026-11-24T17:25:24Z"
+    },
+    {
+      "address": "AGpqdYGRhTCX5TTgkri59Xbim3wZL1WBhWYt9Fixnitu",
+      "dex": "pumpswap",
+      "name": "OFFBANK / SOL",
+      "reserveUsd": 1248.7,
+      "baseTokenAddress": "9edA8CpX7MjqPpgkRQsqDiupDNaZgeqTgbx5kAv6pump",
+      "createdAt": "2026-11-24T17:26:52Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

@@ -1,0 +1,38 @@
+{
+  "address": "BFBcQgqXC4EBg7tFQWTcNqWoaPwTEk4P8mKHjLWSpump",
+  "kind": "token",
+  "mint": "BFBcQgqXC4EBg7tFQWTcNqWoaPwTEk4P8mKHjLWSpump",
+  "meta": {
+    "address": "BFBcQgqXC4EBg7tFQWTcNqWoaPwTEk4P8mKHjLWSpump",
+    "name": "Venice The Dino",
+    "symbol": "Venice",
+    "imageUrl": "https://assets.geckoterminal.com/flqw3gf6wfuq3kntboo2xa2micr4"
+  },
+  "pools": [
+    {
+      "address": "EWLh2eeNhDu73RaGvWxq5RnwPvNP3giaF3ZNGZgj4vwi",
+      "dex": "orca",
+      "name": "Venice / SOL",
+      "reserveUsd": 50.5385,
+      "baseTokenAddress": "BFBcQgqXC4EBg7tFQWTcNqWoaPwTEk4P8mKHjLWSpump",
+      "createdAt": "2026-11-22T19:36:47Z"
+    },
+    {
+      "address": "3xsqH3dgr737Tc51nKA7w57eU92k4LYcADXZ5fnxWuJR",
+      "dex": "meteora-damm-v2",
+      "name": "Venice / SOL",
+      "reserveUsd": 1.51670453108539,
+      "baseTokenAddress": "BFBcQgqXC4EBg7tFQWTcNqWoaPwTEk4P8mKHjLWSpump",
+      "createdAt": "2026-11-21T20:33:16Z"
+    },
+    {
+      "address": "DZdaZBAGGgUUUSVuxGtZZgndEez6AcdAWvsF74FtcdGW",
+      "dex": "pump-fun",
+      "name": "Venice / VVV",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BFBcQgqXC4EBg7tFQWTcNqWoaPwTEk4P8mKHjLWSpump",
+      "createdAt": "2026-11-21T20:21:21Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

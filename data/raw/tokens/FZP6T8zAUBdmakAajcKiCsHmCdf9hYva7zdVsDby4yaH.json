@@ -1,0 +1,38 @@
+{
+  "address": "FZP6T8zAUBdmakAajcKiCsHmCdf9hYva7zdVsDby4yaH",
+  "kind": "token",
+  "mint": "FZP6T8zAUBdmakAajcKiCsHmCdf9hYva7zdVsDby4yaH",
+  "meta": {
+    "address": "FZP6T8zAUBdmakAajcKiCsHmCdf9hYva7zdVsDby4yaH",
+    "name": "Claude Opus Krahe",
+    "symbol": "KRAHE",
+    "imageUrl": "https://assets.geckoterminal.com/yzq1omgqzbtxdeipl21sy1j2zd57"
+  },
+  "pools": [
+    {
+      "address": "DU81sX81dBRqn9TRJ4sGKNMjH2ydzLpFU9k9moLgZ22P",
+      "dex": "pumpswap",
+      "name": "KRAHE / SOL",
+      "reserveUsd": 1962.4942,
+      "baseTokenAddress": "FZP6T8zAUBdmakAajcKiCsHmCdf9hYva7zdVsDby4yaH",
+      "createdAt": "2026-11-25T06:16:06Z"
+    },
+    {
+      "address": "HxDTdMek3kpR8zc4mD2isn3GZsLhYtsVeqF8y76udT8",
+      "dex": "pump-fun",
+      "name": "BIRD / KRAHE",
+      "reserveUsd": 1361.5938,
+      "baseTokenAddress": "7T7VDLKF27cRpkptqoX3z7pboarQ1ivMAh6CkLd8pump",
+      "createdAt": "2026-11-25T05:54:56Z"
+    },
+    {
+      "address": "5DLCRAXDDhMuzcec1gTuP33bq1ivz9kvo8cfEXstQc8N",
+      "dex": "pump-fun",
+      "name": "KRAHE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FZP6T8zAUBdmakAajcKiCsHmCdf9hYva7zdVsDby4yaH",
+      "createdAt": "2026-11-25T05:38:34Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

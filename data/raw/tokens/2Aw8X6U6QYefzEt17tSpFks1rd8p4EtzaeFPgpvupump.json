@@ -1,0 +1,30 @@
+{
+  "address": "2Aw8X6U6QYefzEt17tSpFks1rd8p4EtzaeFPgpvupump",
+  "kind": "token",
+  "mint": "2Aw8X6U6QYefzEt17tSpFks1rd8p4EtzaeFPgpvupump",
+  "meta": {
+    "address": "2Aw8X6U6QYefzEt17tSpFks1rd8p4EtzaeFPgpvupump",
+    "name": "SpaceChip",
+    "symbol": "SpaceChip",
+    "imageUrl": "https://assets.geckoterminal.com/6jh8db1w0c4ud3n21va829s0jcrk"
+  },
+  "pools": [
+    {
+      "address": "ZNoR4oFYqv6zwCPuGXtHDz84aYau74ELSoDw2n6hgKR",
+      "dex": "pumpswap",
+      "name": "SpaceChip / SOL",
+      "reserveUsd": 1297.7802,
+      "baseTokenAddress": "2Aw8X6U6QYefzEt17tSpFks1rd8p4EtzaeFPgpvupump",
+      "createdAt": "2026-12-16T21:44:22Z"
+    },
+    {
+      "address": "8eSzzDWsSWJQi1qgKFk1SWTcq17UcJnBxpsyXBrA8VD",
+      "dex": "pump-fun",
+      "name": "SpaceChip / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2Aw8X6U6QYefzEt17tSpFks1rd8p4EtzaeFPgpvupump",
+      "createdAt": "2026-12-16T21:24:06Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

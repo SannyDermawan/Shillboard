@@ -1,0 +1,30 @@
+{
+  "address": "2NrqbapUXeMEkjkikziGnYmjw6dVX3bHJFiR1buTpump",
+  "kind": "token",
+  "mint": "2NrqbapUXeMEkjkikziGnYmjw6dVX3bHJFiR1buTpump",
+  "meta": {
+    "address": "2NrqbapUXeMEkjkikziGnYmjw6dVX3bHJFiR1buTpump",
+    "name": "co1n",
+    "symbol": "co1n",
+    "imageUrl": "https://assets.geckoterminal.com/tgupy6hzuxws8p814illtm4vycn6"
+  },
+  "pools": [
+    {
+      "address": "EVcsUDUhWzLBsNGpJX2wuC4rcZDmbrcyV9Kg4ke9MTM8",
+      "dex": "pumpswap",
+      "name": "co1n / SOL",
+      "reserveUsd": 1678.0645,
+      "baseTokenAddress": "2NrqbapUXeMEkjkikziGnYmjw6dVX3bHJFiR1buTpump",
+      "createdAt": "2026-12-16T22:48:29Z"
+    },
+    {
+      "address": "GQRzQ8aVS9Uqj8KwrSCE5ddpZW4KcAfDYMMrfTgqmRg7",
+      "dex": "pump-fun",
+      "name": "co1n / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2NrqbapUXeMEkjkikziGnYmjw6dVX3bHJFiR1buTpump",
+      "createdAt": "2026-12-16T22:47:30Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

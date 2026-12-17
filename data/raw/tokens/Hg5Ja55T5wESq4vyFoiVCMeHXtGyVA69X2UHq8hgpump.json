@@ -13,7 +13,7 @@
       "address": "Cb7ZRgPLhji3Th7htXyKEqbXvNjPpeTvckXuWakBUhXu",
       "dex": "pumpswap",
       "name": "baton / PUMP",
-      "reserveUsd": 253447.1581,
+      "reserveUsd": 252578.8793,
       "baseTokenAddress": "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump",
       "createdAt": "2026-09-09T20:32:15Z"
     },
@@ -21,7 +21,7 @@
       "address": "bFsVzSMig72r5fBBTzXRpkvpbntKnj9VMrtA7EVwJrU",
       "dex": "meteora",
       "name": "baton / SOL",
-      "reserveUsd": 97439.2311,
+      "reserveUsd": 113539.3373,
       "baseTokenAddress": "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump",
       "createdAt": "2026-09-14T17:53:32Z"
     },
@@ -32,6 +32,14 @@
       "reserveUsd": 24239.332,
       "baseTokenAddress": "DvdmEnztCmXwBnAbedD48XVGZJSxq31zNvnyftXdpump",
       "createdAt": "2026-10-06T08:16:28Z"
+    },
+    {
+      "address": "BN7CfsGm6Vq9w8NibLZXRGW2tp5y2axwXuLAs85NGakf",
+      "dex": "meteora",
+      "name": "baton / SOL",
+      "reserveUsd": 24140.5554,
+      "baseTokenAddress": "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump",
+      "createdAt": "2026-09-10T02:13:55Z"
     },
     {
       "address": "7qun7zaEr4VMRKJLANTyLAzNn7D69qarAHFZjXYVf8Di",
@@ -48,14 +56,6 @@
       "reserveUsd": 21734.7821,
       "baseTokenAddress": "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump",
       "createdAt": "2026-09-16T01:02:45Z"
-    },
-    {
-      "address": "BN7CfsGm6Vq9w8NibLZXRGW2tp5y2axwXuLAs85NGakf",
-      "dex": "meteora",
-      "name": "baton / SOL",
-      "reserveUsd": 18872.3634,
-      "baseTokenAddress": "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump",
-      "createdAt": "2026-09-10T02:13:55Z"
     },
     {
       "address": "6CjXJB1yHhvk1eA7QC7WJxbTZ9ysgvmU2q2NKmruKnCd",
@@ -93,7 +93,7 @@
       "address": "6m9xuF92rqh3i2sMMPuXZNwG4EDZPpawJF83VP5FCQgK",
       "dex": "pumpswap",
       "name": "bracat / baton",
-      "reserveUsd": 8341.039,
+      "reserveUsd": 8423.9039,
       "baseTokenAddress": "FZ9BqVmfANPMMD6DogBmkn9uXBPqivNhr1Gu1awGgprS",
       "createdAt": "2026-09-14T17:33:18Z"
     },
@@ -109,7 +109,7 @@
       "address": "AtJ8y3D83ctXETaWJb15GnckZFUE6fBCnJoNHJu1ZFxV",
       "dex": "orca",
       "name": "baton / USDC",
-      "reserveUsd": 4532.4781,
+      "reserveUsd": 4186.812,
       "baseTokenAddress": "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump",
       "createdAt": "2026-09-10T17:40:25Z"
     },
@@ -117,7 +117,7 @@
       "address": "4eDx4Gt3VKxE6SJw3AKmD91gswMxN6ZusALEegYBaxgD",
       "dex": "pump-fun",
       "name": "Cop / baton",
-      "reserveUsd": 3557.0807,
+      "reserveUsd": 2978.8684,
       "baseTokenAddress": "5edQzzRmyySNctAZe6f27v5iXmwd6UiXP9zCwXDcpump",
       "createdAt": "2026-11-18T09:33:40Z"
     },
@@ -125,39 +125,31 @@
       "address": "Gm8CBhkkPyquKDoiuVx4wrn7NAic5VfwAotRuPrRzGXa",
       "dex": "pumpswap",
       "name": "Onwards / baton",
-      "reserveUsd": 2697.6586,
+      "reserveUsd": 2511.7235,
       "baseTokenAddress": "EuHFvtK6Y1N1GyP7XNMJMsjuiS4SawDfaU9sKkUkHsXW",
       "createdAt": "2026-10-11T20:51:03Z"
-    },
-    {
-      "address": "233vxvWVPYw6PvSmbiWZ9oTdPjjGcrtmffsB758roap7",
-      "dex": "pump-fun",
-      "name": "ButtOn / baton",
-      "reserveUsd": 2327.7174,
-      "baseTokenAddress": "FPpFmAzL1YXm7tCSrTpAnLpNzecds2dLomrRSTFVpump",
-      "createdAt": "2026-11-04T16:26:04Z"
-    },
-    {
-      "address": "DZvPQEQMj4N8UYd5sNLLjr9tGAndju8ivkVp55ZTGUG8",
-      "dex": "pump-fun",
-      "name": "BWIF / baton",
-      "reserveUsd": 1509.4481,
-      "baseTokenAddress": "4uThzd5bNRNi3JbZ1Xi2zKkVsh2hWZz9ue7zapLQpump",
-      "createdAt": "2026-10-25T10:27:32Z"
     },
     {
       "address": "7ErU5q8ersbRQKxNeoSLy7g4GGnu2UjYmvwygkRouUdn",
       "dex": "meteora",
       "name": "baton / USDC",
-      "reserveUsd": 245.3799,
+      "reserveUsd": 238.1796,
       "baseTokenAddress": "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump",
       "createdAt": "2026-09-14T18:32:07Z"
+    },
+    {
+      "address": "Cv8BrzGw3D9z1M235UwVb1SvgBhHnB2xnoEXVB3znYGk",
+      "dex": "meteora-damm-v2",
+      "name": "Circuit / baton",
+      "reserveUsd": 114.7086,
+      "baseTokenAddress": "HygNWegGFjQqNMCsQmXbFgr3ViybkEN6fQtmvLXVXJmd",
+      "createdAt": "2026-10-06T04:55:26Z"
     },
     {
       "address": "5vSdWo6agWwjeZEeyJoXtpb5NCmkaXGhsUMahvKEBDVv",
       "dex": "meteora-damm-v2",
       "name": "BTC2 / baton",
-      "reserveUsd": 70.7971,
+      "reserveUsd": 67.3008,
       "baseTokenAddress": "G7M3qZQQzjESrLFkt4skjPqZHBY2x1GdZYHEiuxBDUSD",
       "createdAt": "2026-11-21T22:38:17Z"
     },
@@ -165,10 +157,18 @@
       "address": "4GJQp4Ve4hgBETgh2XztxezKD5xwN86zK6RkJr8Gbxfj",
       "dex": "meteora-damm-v2",
       "name": "baton / SOL",
-      "reserveUsd": 1.4628,
+      "reserveUsd": 1.4137,
       "baseTokenAddress": "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump",
       "createdAt": "2026-09-09T20:33:23Z"
+    },
+    {
+      "address": "EyfzkaNHpfLQftnwmGDDG4oBF4JvYKTc28gZZD5RwX5X",
+      "dex": "manifest",
+      "name": "baton / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump",
+      "createdAt": "2026-10-11T22:49:33Z"
     }
   ],
-  "checkedAt": 1797424269
+  "checkedAt": 1797492195
 }

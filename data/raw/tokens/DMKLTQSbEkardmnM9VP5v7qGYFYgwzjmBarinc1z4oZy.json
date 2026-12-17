@@ -10,10 +10,18 @@
   },
   "pools": [
     {
+      "address": "J3HqEPWedELGsqqYfg9DYfGEPPNTNgok5jgvkdZ2G9K7",
+      "dex": "pump-fun",
+      "name": "ZAZU / SOL",
+      "reserveUsd": 4130.75687723044,
+      "baseTokenAddress": "DMKLTQSbEkardmnM9VP5v7qGYFYgwzjmBarinc1z4oZy",
+      "createdAt": "2025-08-28T18:17:55Z"
+    },
+    {
       "address": "5fcW96s6Mne9jxd46oPinytRF9EqV9ZVucvHwWNVv7w3",
       "dex": "pumpswap",
       "name": "ZAZU / SOL",
-      "reserveUsd": 1815.5344,
+      "reserveUsd": 1784.8265,
       "baseTokenAddress": "DMKLTQSbEkardmnM9VP5v7qGYFYgwzjmBarinc1z4oZy",
       "createdAt": "2026-11-11T01:33:20Z"
     },
@@ -24,15 +32,7 @@
       "reserveUsd": 2.51649228023774e-7,
       "baseTokenAddress": "DMKLTQSbEkardmnM9VP5v7qGYFYgwzjmBarinc1z4oZy",
       "createdAt": "2026-11-11T01:34:54Z"
-    },
-    {
-      "address": "J3HqEPWedELGsqqYfg9DYfGEPPNTNgok5jgvkdZ2G9K7",
-      "dex": "pump-fun",
-      "name": "ZAZU / SOL",
-      "reserveUsd": 0,
-      "baseTokenAddress": "DMKLTQSbEkardmnM9VP5v7qGYFYgwzjmBarinc1z4oZy",
-      "createdAt": "2025-08-28T18:17:55Z"
     }
   ],
-  "checkedAt": 1797424269
+  "checkedAt": 1797492195
 }

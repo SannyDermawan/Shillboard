@@ -1,0 +1,30 @@
+{
+  "address": "DDw2YuAtnCyt3dRhbTNM2GU5P49BLscaZ5MyytHMpump",
+  "kind": "token",
+  "mint": "DDw2YuAtnCyt3dRhbTNM2GU5P49BLscaZ5MyytHMpump",
+  "meta": {
+    "address": "DDw2YuAtnCyt3dRhbTNM2GU5P49BLscaZ5MyytHMpump",
+    "name": "Jensen Language Model",
+    "symbol": "JLM",
+    "imageUrl": "https://assets.geckoterminal.com/jtg4itoyaktpknixlot6vzljeyvg"
+  },
+  "pools": [
+    {
+      "address": "H4SzBNyPq7d6fkZGRTSinWTZhNPRwXqjCZz7HS7BAc1A",
+      "dex": "pumpswap",
+      "name": "JLM / SOL",
+      "reserveUsd": 1226.5723,
+      "baseTokenAddress": "DDw2YuAtnCyt3dRhbTNM2GU5P49BLscaZ5MyytHMpump",
+      "createdAt": "2026-11-24T23:11:18Z"
+    },
+    {
+      "address": "BZMB8ji9dRkjhnTsX3HsaDVHXQoeSzH3tBvc7GQ12pqa",
+      "dex": "pump-fun",
+      "name": "JLM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DDw2YuAtnCyt3dRhbTNM2GU5P49BLscaZ5MyytHMpump",
+      "createdAt": "2026-11-24T23:09:44Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

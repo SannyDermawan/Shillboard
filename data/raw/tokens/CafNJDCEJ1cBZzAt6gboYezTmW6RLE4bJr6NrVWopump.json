@@ -1,0 +1,46 @@
+{
+  "address": "CafNJDCEJ1cBZzAt6gboYezTmW6RLE4bJr6NrVWopump",
+  "kind": "token",
+  "mint": "CafNJDCEJ1cBZzAt6gboYezTmW6RLE4bJr6NrVWopump",
+  "meta": {
+    "address": "CafNJDCEJ1cBZzAt6gboYezTmW6RLE4bJr6NrVWopump",
+    "name": "HoloWire",
+    "symbol": "WIRE",
+    "imageUrl": "https://assets.geckoterminal.com/op2jlos2b5sb021yr04u1f4r8th5"
+  },
+  "pools": [
+    {
+      "address": "B6Jajj4syqdCFUNLfWL5YGknzWxBn8AqA1wHRnwXHiz8",
+      "dex": "pumpswap",
+      "name": "WIRE / SOL",
+      "reserveUsd": 4343.3678,
+      "baseTokenAddress": "CafNJDCEJ1cBZzAt6gboYezTmW6RLE4bJr6NrVWopump",
+      "createdAt": "2026-12-17T04:47:42Z"
+    },
+    {
+      "address": "5wQm9w4fwZyb8oAa2ztubwGE8DkLB7jUsXkGGdvSrMaY",
+      "dex": "meteora",
+      "name": "WIRE / SOL",
+      "reserveUsd": 117.7593,
+      "baseTokenAddress": "CafNJDCEJ1cBZzAt6gboYezTmW6RLE4bJr6NrVWopump",
+      "createdAt": "2026-12-17T05:02:25Z"
+    },
+    {
+      "address": "sA2rL42mE3hvbEmfVcHiTBjJwQUwJBVm85TqT9dhxd1",
+      "dex": "meteora-dlmm-pro",
+      "name": "WIRE / SOL",
+      "reserveUsd": 2.6948,
+      "baseTokenAddress": "CafNJDCEJ1cBZzAt6gboYezTmW6RLE4bJr6NrVWopump",
+      "createdAt": "2026-12-17T04:57:10Z"
+    },
+    {
+      "address": "Da1XCffwXhsNi1unKspdS2Z1CuzivUdXkUyDk2Pk2sTC",
+      "dex": "pump-fun",
+      "name": "WIRE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CafNJDCEJ1cBZzAt6gboYezTmW6RLE4bJr6NrVWopump",
+      "createdAt": "2026-12-17T04:36:03Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

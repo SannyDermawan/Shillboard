@@ -1,0 +1,30 @@
+{
+  "address": "7EGNSc9ZtTGRZzSp2dQ7N2HkaPxqsUvsSWQ7SdMUpump",
+  "kind": "token",
+  "mint": "7EGNSc9ZtTGRZzSp2dQ7N2HkaPxqsUvsSWQ7SdMUpump",
+  "meta": {
+    "address": "7EGNSc9ZtTGRZzSp2dQ7N2HkaPxqsUvsSWQ7SdMUpump",
+    "name": "Google Crypto Chain",
+    "symbol": "GCUL",
+    "imageUrl": "https://assets.geckoterminal.com/u5jz2wxisdl8l19qhee1abnnrneu"
+  },
+  "pools": [
+    {
+      "address": "8niM7zcoxH7prRuqQ6KRFumbxaZxz9iER9YxP6sbM61Y",
+      "dex": "pump-fun",
+      "name": "GCUL / SOL",
+      "reserveUsd": 4917.94516674037,
+      "baseTokenAddress": "7EGNSc9ZtTGRZzSp2dQ7N2HkaPxqsUvsSWQ7SdMUpump",
+      "createdAt": "2026-11-24T16:33:58Z"
+    },
+    {
+      "address": "BdkABEY3g9c8LgHABmJjbFdP5omqMPKLaeHVmT4kCk2A",
+      "dex": "pumpswap",
+      "name": "GCUL / SOL",
+      "reserveUsd": 1448.0541,
+      "baseTokenAddress": "7EGNSc9ZtTGRZzSp2dQ7N2HkaPxqsUvsSWQ7SdMUpump",
+      "createdAt": "2026-11-24T16:35:47Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

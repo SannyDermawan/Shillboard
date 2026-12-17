@@ -1,0 +1,30 @@
+{
+  "address": "9wRhnwc9P6RxdZw8g47cx5oBenk1C3PHyrPtbSefpump",
+  "kind": "token",
+  "mint": "9wRhnwc9P6RxdZw8g47cx5oBenk1C3PHyrPtbSefpump",
+  "meta": {
+    "address": "9wRhnwc9P6RxdZw8g47cx5oBenk1C3PHyrPtbSefpump",
+    "name": "Pilly",
+    "symbol": "Pilly",
+    "imageUrl": "https://assets.geckoterminal.com/cfmi8cnqqybujexs68d40tsw6zwi"
+  },
+  "pools": [
+    {
+      "address": "6PCCaoiFSgnkefASJ57P1hodR7tQyUFDxykaUAHuVrr9",
+      "dex": "pumpswap",
+      "name": "Pilly / SOL",
+      "reserveUsd": 1535.434,
+      "baseTokenAddress": "9wRhnwc9P6RxdZw8g47cx5oBenk1C3PHyrPtbSefpump",
+      "createdAt": "2026-11-24T23:27:40Z"
+    },
+    {
+      "address": "C3dZeHWgvQtBcyW4XGJ78rwz4j93RE4VhYzk3N5okWc",
+      "dex": "pump-fun",
+      "name": "Pilly / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9wRhnwc9P6RxdZw8g47cx5oBenk1C3PHyrPtbSefpump",
+      "createdAt": "2026-11-24T23:23:38Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

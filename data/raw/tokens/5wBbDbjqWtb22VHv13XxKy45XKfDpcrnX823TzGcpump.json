@@ -1,0 +1,38 @@
+{
+  "address": "5wBbDbjqWtb22VHv13XxKy45XKfDpcrnX823TzGcpump",
+  "kind": "token",
+  "mint": "5wBbDbjqWtb22VHv13XxKy45XKfDpcrnX823TzGcpump",
+  "meta": {
+    "address": "5wBbDbjqWtb22VHv13XxKy45XKfDpcrnX823TzGcpump",
+    "name": "Pixel Rainbow",
+    "symbol": "Pixel",
+    "imageUrl": "https://assets.geckoterminal.com/jnj2f57eh7qhaxtjumcei12s0666"
+  },
+  "pools": [
+    {
+      "address": "5du48jwaJCM8BaExgJgZ4er5rXf2Xyi5YQWzdjjbicRf",
+      "dex": "pumpswap",
+      "name": "Pixel / SOL",
+      "reserveUsd": 1861.3097,
+      "baseTokenAddress": "5wBbDbjqWtb22VHv13XxKy45XKfDpcrnX823TzGcpump",
+      "createdAt": "2026-12-17T06:47:26Z"
+    },
+    {
+      "address": "7WvfsipizUHysABEoYhvTcbdTNBGF6YukPwtnUdAAr7N",
+      "dex": "meteora-dlmm-pro",
+      "name": "Pixel / SOL",
+      "reserveUsd": 4.0582,
+      "baseTokenAddress": "5wBbDbjqWtb22VHv13XxKy45XKfDpcrnX823TzGcpump",
+      "createdAt": "2026-12-17T06:48:23Z"
+    },
+    {
+      "address": "5rpdTuvTHDMNh6LhwqNJTedcHTXxhZmCQgWkBwaFQyu4",
+      "dex": "pump-fun",
+      "name": "Pixel / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5wBbDbjqWtb22VHv13XxKy45XKfDpcrnX823TzGcpump",
+      "createdAt": "2026-12-17T06:40:13Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}

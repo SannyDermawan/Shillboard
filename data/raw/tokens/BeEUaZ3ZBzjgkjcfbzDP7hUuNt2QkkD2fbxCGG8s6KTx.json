@@ -1,0 +1,38 @@
+{
+  "address": "BeEUaZ3ZBzjgkjcfbzDP7hUuNt2QkkD2fbxCGG8s6KTx",
+  "kind": "token",
+  "mint": "BeEUaZ3ZBzjgkjcfbzDP7hUuNt2QkkD2fbxCGG8s6KTx",
+  "meta": {
+    "address": "BeEUaZ3ZBzjgkjcfbzDP7hUuNt2QkkD2fbxCGG8s6KTx",
+    "name": "poichonk",
+    "symbol": "POICHONK",
+    "imageUrl": "https://assets.geckoterminal.com/9xz342kxq15w7sxbtyp0q4a5wj4a"
+  },
+  "pools": [
+    {
+      "address": "G6zsLQgT7M3xpxpg5GPzgyjLcDUQxQfzEbwYdta7kc91",
+      "dex": "pumpswap",
+      "name": "POICHONK / SOL",
+      "reserveUsd": 0.0337,
+      "baseTokenAddress": "BeEUaZ3ZBzjgkjcfbzDP7hUuNt2QkkD2fbxCGG8s6KTx",
+      "createdAt": "2026-12-17T03:09:44Z"
+    },
+    {
+      "address": "7t6h6CHqSKkc9X8kJFMokPfbLKxA4bPfHVcbYexLfhEd",
+      "dex": "meteora-damm-v2",
+      "name": "POICHONK / SOL",
+      "reserveUsd": 0.0168,
+      "baseTokenAddress": "BeEUaZ3ZBzjgkjcfbzDP7hUuNt2QkkD2fbxCGG8s6KTx",
+      "createdAt": "2026-12-17T03:09:44Z"
+    },
+    {
+      "address": "EC9SZmYG4u6jzwZ6st3mTP2NjwJwBaSvt5bqDY7Et8f3",
+      "dex": "meteora-dbc",
+      "name": "POICHONK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BeEUaZ3ZBzjgkjcfbzDP7hUuNt2QkkD2fbxCGG8s6KTx",
+      "createdAt": "2026-12-17T03:09:44Z"
+    }
+  ],
+  "checkedAt": 1797492195
+}
