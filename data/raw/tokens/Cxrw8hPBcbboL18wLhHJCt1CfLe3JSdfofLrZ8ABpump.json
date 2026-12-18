@@ -1,0 +1,38 @@
+{
+  "address": "Cxrw8hPBcbboL18wLhHJCt1CfLe3JSdfofLrZ8ABpump",
+  "kind": "token",
+  "mint": "Cxrw8hPBcbboL18wLhHJCt1CfLe3JSdfofLrZ8ABpump",
+  "meta": {
+    "address": "Cxrw8hPBcbboL18wLhHJCt1CfLe3JSdfofLrZ8ABpump",
+    "name": "NVIDIA Cat",
+    "symbol": "NCAT",
+    "imageUrl": "https://assets.geckoterminal.com/l28nl8dg7e9idv5x64thv4vhtfwd"
+  },
+  "pools": [
+    {
+      "address": "B5h5jqk28owRboHA2uGFeM3CKUh7iCaMNNeqjWs7x5Tz",
+      "dex": "pumpswap",
+      "name": "NCAT / NVDAx",
+      "reserveUsd": 2770.8792,
+      "baseTokenAddress": "Cxrw8hPBcbboL18wLhHJCt1CfLe3JSdfofLrZ8ABpump",
+      "createdAt": "2026-11-15T19:35:21Z"
+    },
+    {
+      "address": "4Hsd6MvkfRb4tDCjPs7XZjxN56VEXEJNchuTicua9Pic",
+      "dex": "meteora-damm-v2",
+      "name": "NCAT / SOL",
+      "reserveUsd": 0.000004929175057,
+      "baseTokenAddress": "Cxrw8hPBcbboL18wLhHJCt1CfLe3JSdfofLrZ8ABpump",
+      "createdAt": "2026-11-15T20:25:10Z"
+    },
+    {
+      "address": "HPfoKNewKveaq5VWZgdVEpPX8dVoLX7FhCTThHVP34s7",
+      "dex": "pump-fun",
+      "name": "NCAT / NVDAx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Cxrw8hPBcbboL18wLhHJCt1CfLe3JSdfofLrZ8ABpump",
+      "createdAt": "2026-11-15T19:31:36Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

@@ -10,20 +10,20 @@
   },
   "pools": [
     {
-      "address": "ESCdnqaEAyUsxUy5hAdqogQYykJiAFAYXgchuDhDgxAN",
-      "dex": "pumpswap",
-      "name": "Donkey / SOL",
-      "reserveUsd": 3140.315,
-      "baseTokenAddress": "G8Lf8uthQp5YHoswQZDRdeRxaWiUqnNFNoZ45y68pump",
-      "createdAt": "2026-11-04T14:43:43Z"
-    },
-    {
       "address": "C49vxhqRk5xfZhAYgNeMhR2wPFnJ2c43TB4jVuTh4QrC",
       "dex": "pump-fun",
       "name": "INU / Donkey",
       "reserveUsd": 2990.285,
       "baseTokenAddress": "G3Akeg1SJ6SzQ8Kv2jGNdsjn78hvEpcAzJueAnobpump",
       "createdAt": "2026-11-04T14:44:29Z"
+    },
+    {
+      "address": "ESCdnqaEAyUsxUy5hAdqogQYykJiAFAYXgchuDhDgxAN",
+      "dex": "pumpswap",
+      "name": "Donkey / SOL",
+      "reserveUsd": 2676.0621,
+      "baseTokenAddress": "G8Lf8uthQp5YHoswQZDRdeRxaWiUqnNFNoZ45y68pump",
+      "createdAt": "2026-11-04T14:43:43Z"
     },
     {
       "address": "2eS9susGjz935BMJiZmWY9uiWP1Luu8TJJa2NQf8Eu6A",
@@ -157,18 +157,18 @@
       "address": "DXt4n265KCxDA1b9s46vMt7Sz8buvii2VRHk8A31QnQV",
       "dex": "meteora-damm-v2",
       "name": "Donkey / SOL",
-      "reserveUsd": 0.0000123273969268918,
+      "reserveUsd": 0.00000794666305,
       "baseTokenAddress": "G8Lf8uthQp5YHoswQZDRdeRxaWiUqnNFNoZ45y68pump",
       "createdAt": "2026-11-04T15:03:01Z"
     },
     {
-      "address": "6qXMeKknyEY9voj5UU24tzzLMhrYVs8hDo7jrN5QEaDa",
+      "address": "6EWjW4yqdMLrG8aYysrjww9M97dABTjAefBfDR2Xh8Sd",
       "dex": "pump-fun",
-      "name": "Donkey / SOL",
-      "reserveUsd": 0,
-      "baseTokenAddress": "G8Lf8uthQp5YHoswQZDRdeRxaWiUqnNFNoZ45y68pump",
-      "createdAt": "2026-11-04T14:39:13Z"
+      "name": "WAVE / Donkey",
+      "reserveUsd": 2.801216524e-10,
+      "baseTokenAddress": "7jjNUTnzEdsR6gqek9HMSvJ8pDbtKr9a2HFZErvrpump",
+      "createdAt": "2026-11-04T15:10:51Z"
     }
   ],
-  "checkedAt": 1797492195
+  "checkedAt": 1797576207
 }

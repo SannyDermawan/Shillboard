@@ -50,20 +50,52 @@
       "createdAt": "2026-10-28T15:10:47Z"
     },
     {
+      "address": "Fqrg9HTaxsYjghLM7xw7NugiuijgzyjiLWsGD6Sg8M6X",
+      "dex": "meteora-damm-v2",
+      "name": "HYPERCAT / SOL",
+      "reserveUsd": 0.000005396092417,
+      "baseTokenAddress": "8sooQVq6sRjV1jHxdCk53VZ9fxna8WitKKzAFs1xX9wP",
+      "createdAt": "2026-10-28T15:06:02Z"
+    },
+    {
       "address": "HrNFAnJBwA5DkCnoPKLvqaJxU8Bu123odRkhB33BRKNm",
       "dex": "meteora-damm-v2",
       "name": "HYPERCAT / SOL",
-      "reserveUsd": 1.0313,
+      "reserveUsd": 6.383692894e-7,
       "baseTokenAddress": "8sooQVq6sRjV1jHxdCk53VZ9fxna8WitKKzAFs1xX9wP",
       "createdAt": "2026-10-29T11:17:47Z"
     },
     {
-      "address": "Fqrg9HTaxsYjghLM7xw7NugiuijgzyjiLWsGD6Sg8M6X",
-      "dex": "meteora-damm-v2",
-      "name": "HYPERCAT / SOL",
-      "reserveUsd": 0.00000889148148462558,
-      "baseTokenAddress": "8sooQVq6sRjV1jHxdCk53VZ9fxna8WitKKzAFs1xX9wP",
-      "createdAt": "2026-10-28T15:06:02Z"
+      "address": "Hd9Ba77SysZpuRjqWnTsq3wUefLvFdDWcmzf4CCZA9m5",
+      "dex": "pump-fun",
+      "name": "PURR / HYPERCAT",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7gS3oiBQb14Sr22vMoZC6mSz1Leho9X8hT8tz6qpump",
+      "createdAt": "2026-10-28T15:15:29Z"
+    },
+    {
+      "address": "6o95QWibkKNtBWTNHS6QH4D1zoGMEYNtB7Es97qvhzCF",
+      "dex": "pump-fun",
+      "name": "HYPERDOG / HYPERCAT",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HUQRsz34ACRCw7KWDK8ymCfohLJguj7YaovGKrRHpump",
+      "createdAt": "2026-10-28T15:11:09Z"
+    },
+    {
+      "address": "DqkCZpHmDn6az2GZsn4zYpFBgV98ZBE2rB7kDx6gmhMo",
+      "dex": "pump-fun",
+      "name": "HCAT / HYPERCAT",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AhUipwq6pcc7CqhkTiwZfyzxJySFYmp6HzxNB7Lypump",
+      "createdAt": "2026-10-29T12:24:15Z"
+    },
+    {
+      "address": "Cr4mDEe9bEpgtf9AX59w26RGRVtk2U5mRLY2V5NRh8J3",
+      "dex": "pump-fun",
+      "name": "Snowy / HYPERCAT",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4FXoLheMg5aJaYRNBH4Puj3usULFhmxAyiZZKg9rpump",
+      "createdAt": "2026-10-28T15:11:02Z"
     },
     {
       "address": "9MxBG6Y8fVNRXSiFynjyYBNuUvD8ViatVU4G88MVPwvZ",
@@ -90,45 +122,13 @@
       "createdAt": "2026-10-28T15:03:56Z"
     },
     {
-      "address": "DqkCZpHmDn6az2GZsn4zYpFBgV98ZBE2rB7kDx6gmhMo",
-      "dex": "pump-fun",
-      "name": "HCAT / HYPERCAT",
-      "reserveUsd": 0,
-      "baseTokenAddress": "AhUipwq6pcc7CqhkTiwZfyzxJySFYmp6HzxNB7Lypump",
-      "createdAt": "2026-10-29T12:24:15Z"
-    },
-    {
-      "address": "6o95QWibkKNtBWTNHS6QH4D1zoGMEYNtB7Es97qvhzCF",
-      "dex": "pump-fun",
-      "name": "HYPERDOG / HYPERCAT",
-      "reserveUsd": 0,
-      "baseTokenAddress": "HUQRsz34ACRCw7KWDK8ymCfohLJguj7YaovGKrRHpump",
-      "createdAt": "2026-10-28T15:11:09Z"
-    },
-    {
-      "address": "Hd9Ba77SysZpuRjqWnTsq3wUefLvFdDWcmzf4CCZA9m5",
-      "dex": "pump-fun",
-      "name": "PURR / HYPERCAT",
-      "reserveUsd": 0,
-      "baseTokenAddress": "7gS3oiBQb14Sr22vMoZC6mSz1Leho9X8hT8tz6qpump",
-      "createdAt": "2026-10-28T15:15:29Z"
-    },
-    {
       "address": "2TbzzAxuTSGNoR1kyciypTNZQCwagx3PSt5BavbsEcSc",
       "dex": "pump-fun",
       "name": "+++ / HYPERCAT",
       "reserveUsd": 0,
       "baseTokenAddress": "FKqRae8xha3321MzyLGLA4imTC3WvPDDXuMxfNtnpump",
       "createdAt": "2026-10-28T15:12:33Z"
-    },
-    {
-      "address": "Cr4mDEe9bEpgtf9AX59w26RGRVtk2U5mRLY2V5NRh8J3",
-      "dex": "pump-fun",
-      "name": "Snowy / HYPERCAT",
-      "reserveUsd": 0,
-      "baseTokenAddress": "4FXoLheMg5aJaYRNBH4Puj3usULFhmxAyiZZKg9rpump",
-      "createdAt": "2026-10-28T15:11:02Z"
     }
   ],
-  "checkedAt": 1797492195
+  "checkedAt": 1797576207
 }

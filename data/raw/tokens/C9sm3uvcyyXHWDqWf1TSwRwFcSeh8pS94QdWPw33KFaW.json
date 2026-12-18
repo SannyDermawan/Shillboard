@@ -1,0 +1,38 @@
+{
+  "address": "C9sm3uvcyyXHWDqWf1TSwRwFcSeh8pS94QdWPw33KFaW",
+  "kind": "token",
+  "mint": "C9sm3uvcyyXHWDqWf1TSwRwFcSeh8pS94QdWPw33KFaW",
+  "meta": {
+    "address": "C9sm3uvcyyXHWDqWf1TSwRwFcSeh8pS94QdWPw33KFaW",
+    "name": "AssCoin",
+    "symbol": "ASSCOIN",
+    "imageUrl": "https://assets.geckoterminal.com/c2gr8jjlv9sv09vr50ks7a4flvjw"
+  },
+  "pools": [
+    {
+      "address": "3KcfGiLNjNHi8WJNGfpQsQ1bTdjiumk5fjSSssFywFgj",
+      "dex": "meteora-damm-v2",
+      "name": "ASSCOIN / SOL",
+      "reserveUsd": 0.0279,
+      "baseTokenAddress": "C9sm3uvcyyXHWDqWf1TSwRwFcSeh8pS94QdWPw33KFaW",
+      "createdAt": "2026-12-17T19:29:28Z"
+    },
+    {
+      "address": "73USQoRZDzz2D18UL52iTFttK7X7VxuLtbfFnWpYLF4H",
+      "dex": "pumpswap",
+      "name": "ASSCOIN / SOL",
+      "reserveUsd": 0.00003748181483,
+      "baseTokenAddress": "C9sm3uvcyyXHWDqWf1TSwRwFcSeh8pS94QdWPw33KFaW",
+      "createdAt": "2026-12-17T19:29:28Z"
+    },
+    {
+      "address": "CArBNnKzUHwNmoRJC67kLE9euJLWezb3CbYxPv5CWc7d",
+      "dex": "meteora-dbc",
+      "name": "ASSCOIN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "C9sm3uvcyyXHWDqWf1TSwRwFcSeh8pS94QdWPw33KFaW",
+      "createdAt": "2026-12-17T19:29:28Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

@@ -1,0 +1,38 @@
+{
+  "address": "3xsYiw4unYVaeiGWxVpNUw15XAetLxD5uTLM8ryAeZF7",
+  "kind": "token",
+  "mint": "3xsYiw4unYVaeiGWxVpNUw15XAetLxD5uTLM8ryAeZF7",
+  "meta": {
+    "address": "3xsYiw4unYVaeiGWxVpNUw15XAetLxD5uTLM8ryAeZF7",
+    "name": "Bitty Pad",
+    "symbol": "BITTY",
+    "imageUrl": "https://assets.geckoterminal.com/bk4sjctg0sv5i925qy5gqn0bd6gl"
+  },
+  "pools": [
+    {
+      "address": "HP7yqLm8cJ23xHvCKTDhSxAB1NWX6vv9JHnogtMsvPQ1",
+      "dex": "meteora-damm-v2",
+      "name": "BITTY / SOL",
+      "reserveUsd": 0.0781,
+      "baseTokenAddress": "3xsYiw4unYVaeiGWxVpNUw15XAetLxD5uTLM8ryAeZF7",
+      "createdAt": "2026-12-18T05:38:27Z"
+    },
+    {
+      "address": "6umjbCLw7mHdH1WBXAokK2AKKdDWUj63mSJrudzKFean",
+      "dex": "pumpswap",
+      "name": "BITTY / SOL",
+      "reserveUsd": 0.001447453536,
+      "baseTokenAddress": "3xsYiw4unYVaeiGWxVpNUw15XAetLxD5uTLM8ryAeZF7",
+      "createdAt": "2026-12-18T05:38:27Z"
+    },
+    {
+      "address": "CW4oxrtmxiMgemdaPg7AuEUuPXRgiKesVrUVEtp3keAA",
+      "dex": "meteora-dbc",
+      "name": "BITTY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3xsYiw4unYVaeiGWxVpNUw15XAetLxD5uTLM8ryAeZF7",
+      "createdAt": "2026-12-18T05:38:27Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

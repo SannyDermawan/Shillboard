@@ -1,0 +1,30 @@
+{
+  "address": "BHGrTfZR5tyuVhxDcqrcCFvsVmwstW9BT5qchRYApump",
+  "kind": "token",
+  "mint": "BHGrTfZR5tyuVhxDcqrcCFvsVmwstW9BT5qchRYApump",
+  "meta": {
+    "address": "BHGrTfZR5tyuVhxDcqrcCFvsVmwstW9BT5qchRYApump",
+    "name": "Nemochonks",
+    "symbol": "NEMOCHONKS",
+    "imageUrl": "https://assets.geckoterminal.com/nmqh3mqjs3mz4dw0hw28ihm6qvi1"
+  },
+  "pools": [
+    {
+      "address": "9LyAzUocUcK54iPLc1P6GKhLX5A6S945cyi29xSRDjMM",
+      "dex": "pumpswap",
+      "name": "NEMOCHONKS / SOL",
+      "reserveUsd": 1207.4673,
+      "baseTokenAddress": "BHGrTfZR5tyuVhxDcqrcCFvsVmwstW9BT5qchRYApump",
+      "createdAt": "2026-12-17T19:30:32Z"
+    },
+    {
+      "address": "Cf4hZTzajedj99VPQWwx8EkxzgN3X1A298qZgpk5gPEs",
+      "dex": "pump-fun",
+      "name": "NEMOCHONKS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BHGrTfZR5tyuVhxDcqrcCFvsVmwstW9BT5qchRYApump",
+      "createdAt": "2026-12-17T19:28:41Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

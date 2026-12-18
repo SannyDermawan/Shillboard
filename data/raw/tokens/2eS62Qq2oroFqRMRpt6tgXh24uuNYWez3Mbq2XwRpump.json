@@ -1,0 +1,38 @@
+{
+  "address": "2eS62Qq2oroFqRMRpt6tgXh24uuNYWez3Mbq2XwRpump",
+  "kind": "token",
+  "mint": "2eS62Qq2oroFqRMRpt6tgXh24uuNYWez3Mbq2XwRpump",
+  "meta": {
+    "address": "2eS62Qq2oroFqRMRpt6tgXh24uuNYWez3Mbq2XwRpump",
+    "name": "FYAT",
+    "symbol": "FYAT",
+    "imageUrl": "https://assets.geckoterminal.com/r1mssoeo7a6t8mpldb32rr38mqvn"
+  },
+  "pools": [
+    {
+      "address": "GXNKBkWrqXBRVdTFmruC6ukPWyebXozVSW2rTT5pVhhJ",
+      "dex": "pumpswap",
+      "name": "FYAT / SOL",
+      "reserveUsd": 1449.2098,
+      "baseTokenAddress": "2eS62Qq2oroFqRMRpt6tgXh24uuNYWez3Mbq2XwRpump",
+      "createdAt": "2026-11-14T13:34:27Z"
+    },
+    {
+      "address": "J8bvJ5Beq6XfL7u5cRzHs8b9V5LTb868kHJgN1tTigwj",
+      "dex": "meteora-damm-v2",
+      "name": "FYAT / SOL",
+      "reserveUsd": 3.482874808e-7,
+      "baseTokenAddress": "2eS62Qq2oroFqRMRpt6tgXh24uuNYWez3Mbq2XwRpump",
+      "createdAt": "2026-11-14T13:37:54Z"
+    },
+    {
+      "address": "5UNSCAYyzMGyGz8YJDS1T5bh7KWHRU2gdh2jUexJy9D4",
+      "dex": "pump-fun",
+      "name": "FYAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2eS62Qq2oroFqRMRpt6tgXh24uuNYWez3Mbq2XwRpump",
+      "createdAt": "2026-11-14T13:32:01Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

@@ -1,0 +1,46 @@
+{
+  "address": "49pemrXqNejW2M26UvCHaCyidukMfWaen4M9WAaqpump",
+  "kind": "token",
+  "mint": "49pemrXqNejW2M26UvCHaCyidukMfWaen4M9WAaqpump",
+  "meta": {
+    "address": "49pemrXqNejW2M26UvCHaCyidukMfWaen4M9WAaqpump",
+    "name": "EdgePAD",
+    "symbol": "EDGE",
+    "imageUrl": "https://assets.geckoterminal.com/qe3br2eg3wl629u416gqefmhiw8j"
+  },
+  "pools": [
+    {
+      "address": "7YDz824X7bbSjkx6bc6CeLdpqTtK3ssiSnyyqtV4HxTp",
+      "dex": "pumpswap",
+      "name": "EDGE / SOL",
+      "reserveUsd": 5050.9426,
+      "baseTokenAddress": "49pemrXqNejW2M26UvCHaCyidukMfWaen4M9WAaqpump",
+      "createdAt": "2026-12-18T00:22:21Z"
+    },
+    {
+      "address": "DnranrkdLZoHe1rNVHxedsr1vEuENTgRDH4tF5J8j9Fu",
+      "dex": "pump-fun",
+      "name": "PQC / EDGE",
+      "reserveUsd": 987.2592,
+      "baseTokenAddress": "4YHrWML4qamuh5YJ2B1ars6NVm5qKeU1FngjUkRnQkpR",
+      "createdAt": "2026-12-18T01:40:22Z"
+    },
+    {
+      "address": "2KqLKGdUhpaRuonzbU2jFa2qb1LepSyv1EXh1qRc2G7y",
+      "dex": "pump-fun",
+      "name": "EDGING / EDGE",
+      "reserveUsd": 250.1918,
+      "baseTokenAddress": "77EXgo5naatsSMfB2vbHcfqVKbMPWELHuAv6E8QAgzd6",
+      "createdAt": "2026-12-18T01:02:34Z"
+    },
+    {
+      "address": "8nsgXdsZVHyKQj56H4Wbsf84Skx6Loozan86nKCTEvL4",
+      "dex": "pump-fun",
+      "name": "EDGE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "49pemrXqNejW2M26UvCHaCyidukMfWaen4M9WAaqpump",
+      "createdAt": "2026-12-18T00:20:13Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

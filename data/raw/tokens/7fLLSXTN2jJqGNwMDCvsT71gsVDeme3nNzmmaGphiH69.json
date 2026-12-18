@@ -1,0 +1,38 @@
+{
+  "address": "7fLLSXTN2jJqGNwMDCvsT71gsVDeme3nNzmmaGphiH69",
+  "kind": "token",
+  "mint": "7fLLSXTN2jJqGNwMDCvsT71gsVDeme3nNzmmaGphiH69",
+  "meta": {
+    "address": "7fLLSXTN2jJqGNwMDCvsT71gsVDeme3nNzmmaGphiH69",
+    "name": "LOVEBENCH",
+    "symbol": "LOVEBENCH",
+    "imageUrl": "https://assets.geckoterminal.com/2tm74k7p905h1o1mg4dsuse5xmh6"
+  },
+  "pools": [
+    {
+      "address": "GS9DWuNAKtZ6JdtQFd9orm8bpeYY8mjWs775XnNM2VFm",
+      "dex": "pumpswap",
+      "name": "LOVEBENCH / SOL",
+      "reserveUsd": 0.0056,
+      "baseTokenAddress": "7fLLSXTN2jJqGNwMDCvsT71gsVDeme3nNzmmaGphiH69",
+      "createdAt": "2026-12-18T05:56:12Z"
+    },
+    {
+      "address": "F9YmkLP4uP23KPJQzJ5S8GEmCG1nBFJFU39AQFgtidMQ",
+      "dex": "meteora-damm-v2",
+      "name": "LOVEBENCH / SOL",
+      "reserveUsd": 0.0056,
+      "baseTokenAddress": "7fLLSXTN2jJqGNwMDCvsT71gsVDeme3nNzmmaGphiH69",
+      "createdAt": "2026-12-18T05:56:12Z"
+    },
+    {
+      "address": "CExpZGpf5PeQosZ2ZiR9PAUvFbvg12o4UM9FkNfVr4bP",
+      "dex": "meteora-dbc",
+      "name": "LOVEBENCH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7fLLSXTN2jJqGNwMDCvsT71gsVDeme3nNzmmaGphiH69",
+      "createdAt": "2026-12-18T05:56:12Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

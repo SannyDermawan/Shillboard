@@ -1,0 +1,38 @@
+{
+  "address": "By3FL9F4eAVyUE3nLzVFc4fZSUZYQSYPtXQakHs9pump",
+  "kind": "token",
+  "mint": "By3FL9F4eAVyUE3nLzVFc4fZSUZYQSYPtXQakHs9pump",
+  "meta": {
+    "address": "By3FL9F4eAVyUE3nLzVFc4fZSUZYQSYPtXQakHs9pump",
+    "name": "Quantum Peepee",
+    "symbol": "QP",
+    "imageUrl": "https://assets.geckoterminal.com/psuviuwilc7l0w86npbpkfnikzwu"
+  },
+  "pools": [
+    {
+      "address": "BwpX9NTW48c7UpdmTa6hRGjkK3bjinUGbu9eQ1zoYJgG",
+      "dex": "pumpswap",
+      "name": "QP / SOL",
+      "reserveUsd": 1875.2209,
+      "baseTokenAddress": "By3FL9F4eAVyUE3nLzVFc4fZSUZYQSYPtXQakHs9pump",
+      "createdAt": "2026-12-18T00:35:32Z"
+    },
+    {
+      "address": "3YMSDWY4SFy336SuwXrx1eK2BaJHTgWPqyp2pi9Ti1oX",
+      "dex": "meteora-dlmm-pro",
+      "name": "QP / SOL",
+      "reserveUsd": 0.8882,
+      "baseTokenAddress": "By3FL9F4eAVyUE3nLzVFc4fZSUZYQSYPtXQakHs9pump",
+      "createdAt": "2026-12-18T00:37:50Z"
+    },
+    {
+      "address": "2isFDK5yf3577VgXeFFiqv2ftLpXfjq2V7PjY4NUTugD",
+      "dex": "pump-fun",
+      "name": "QP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "By3FL9F4eAVyUE3nLzVFc4fZSUZYQSYPtXQakHs9pump",
+      "createdAt": "2026-12-17T23:39:45Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

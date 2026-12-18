@@ -10,18 +10,18 @@
   },
   "pools": [
     {
-      "address": "kk4gHpvsmfPA9Vz5FZEqMHxrRzo1uNdwaGN72nNztCn",
-      "dex": "meteora-damm-v2",
-      "name": "EIDOS / SOL",
-      "reserveUsd": 0.0365,
-      "baseTokenAddress": "2Eh2p7PJh7KRfq8sTJhyB8WEh1rGtZZEdMUTmkJLv9jV",
-      "createdAt": "2026-11-29T05:28:12Z"
-    },
-    {
       "address": "9uS8S26rGEPbjCB3iZmmVyDhoM5MAoka7njsgBsVBubF",
       "dex": "meteora-dbc",
       "name": "EIDOS / SOL",
       "reserveUsd": 0.0294,
+      "baseTokenAddress": "2Eh2p7PJh7KRfq8sTJhyB8WEh1rGtZZEdMUTmkJLv9jV",
+      "createdAt": "2026-11-29T05:28:12Z"
+    },
+    {
+      "address": "kk4gHpvsmfPA9Vz5FZEqMHxrRzo1uNdwaGN72nNztCn",
+      "dex": "meteora-damm-v2",
+      "name": "EIDOS / SOL",
+      "reserveUsd": 0.01317601864,
       "baseTokenAddress": "2Eh2p7PJh7KRfq8sTJhyB8WEh1rGtZZEdMUTmkJLv9jV",
       "createdAt": "2026-11-29T05:28:12Z"
     },
@@ -34,5 +34,5 @@
       "createdAt": "2026-11-29T05:28:12Z"
     }
   ],
-  "checkedAt": 1797532218
+  "checkedAt": 1797576207
 }

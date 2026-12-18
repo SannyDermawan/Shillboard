@@ -1,0 +1,30 @@
+{
+  "address": "4JEX9Js1GAEc54wf2c8uV9fHAUVpUFxdFZY5VAscpump",
+  "kind": "token",
+  "mint": "4JEX9Js1GAEc54wf2c8uV9fHAUVpUFxdFZY5VAscpump",
+  "meta": {
+    "address": "4JEX9Js1GAEc54wf2c8uV9fHAUVpUFxdFZY5VAscpump",
+    "name": "Santa Claudia",
+    "symbol": "Santadia",
+    "imageUrl": "https://assets.geckoterminal.com/iqxi0w853xpbd1yuc8cqtdpvsfzh"
+  },
+  "pools": [
+    {
+      "address": "HgqMBng1AtHa89uCkpUFAe7Hv2ofgfXKDzTMJ1pfHBNp",
+      "dex": "pumpswap",
+      "name": "Santadia / SOL",
+      "reserveUsd": 1199.4178,
+      "baseTokenAddress": "4JEX9Js1GAEc54wf2c8uV9fHAUVpUFxdFZY5VAscpump",
+      "createdAt": "2026-12-18T02:28:06Z"
+    },
+    {
+      "address": "7UVdqTT7B8dTvibwKbYRbsSjFqwFDSwyEjf5jyRo4Jhu",
+      "dex": "pump-fun",
+      "name": "Santadia / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4JEX9Js1GAEc54wf2c8uV9fHAUVpUFxdFZY5VAscpump",
+      "createdAt": "2026-12-18T02:28:06Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

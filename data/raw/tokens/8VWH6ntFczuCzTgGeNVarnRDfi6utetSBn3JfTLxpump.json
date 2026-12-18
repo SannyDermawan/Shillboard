@@ -10,20 +10,20 @@
   },
   "pools": [
     {
+      "address": "GNgWvGTbpGkoLEjUhDi8BYZHjpu4xZsTkH7pXJdRheFa",
+      "dex": "pumpswap",
+      "name": "pode / PUMP",
+      "reserveUsd": 10249.4878,
+      "baseTokenAddress": "8VWH6ntFczuCzTgGeNVarnRDfi6utetSBn3JfTLxpump",
+      "createdAt": "2026-12-05T18:53:00Z"
+    },
+    {
       "address": "37bZh4iChPxLvCdgXk7XSrsxdVm7KaFid3QwUTLuBYrq",
       "dex": "pump-fun",
       "name": "Dipode / pode",
       "reserveUsd": 8337.0387,
       "baseTokenAddress": "5BSJREgdkxZhnauWdGTXm6NcgEyeusEn3o52HBsgpump",
       "createdAt": "2026-11-27T06:24:53Z"
-    },
-    {
-      "address": "GNgWvGTbpGkoLEjUhDi8BYZHjpu4xZsTkH7pXJdRheFa",
-      "dex": "pumpswap",
-      "name": "pode / PUMP",
-      "reserveUsd": 8007.2796,
-      "baseTokenAddress": "8VWH6ntFczuCzTgGeNVarnRDfi6utetSBn3JfTLxpump",
-      "createdAt": "2026-12-05T18:53:00Z"
     },
     {
       "address": "A6yUAZNC4uAaAWAYi8NJojDzzv5yeG1jdPEQmhDnnZwd",
@@ -98,5 +98,5 @@
       "createdAt": "2026-11-21T00:01:12Z"
     }
   ],
-  "checkedAt": 1797492195
+  "checkedAt": 1797576207
 }

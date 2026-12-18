@@ -1,0 +1,38 @@
+{
+  "address": "27hTtGywZZHbgENT2FJxMNP3pPxbWhYYGAJBNjShpump",
+  "kind": "token",
+  "mint": "27hTtGywZZHbgENT2FJxMNP3pPxbWhYYGAJBNjShpump",
+  "meta": {
+    "address": "27hTtGywZZHbgENT2FJxMNP3pPxbWhYYGAJBNjShpump",
+    "name": "The Jensen Menace",
+    "symbol": "JENSEN",
+    "imageUrl": "https://assets.geckoterminal.com/6wkvqrezqul78jivg090171d6pou"
+  },
+  "pools": [
+    {
+      "address": "5UG6uMKQknpePZX3gb8J7UjMEqRCfFZiktkZnDvK4xCN",
+      "dex": "pumpswap",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 1454.054,
+      "baseTokenAddress": "27hTtGywZZHbgENT2FJxMNP3pPxbWhYYGAJBNjShpump",
+      "createdAt": "2026-11-14T15:49:43Z"
+    },
+    {
+      "address": "HkcwQyRy2U7H53bdMe9V8sHARt6Kxy4vFAHc89wxeQer",
+      "dex": "meteora-damm-v2",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 2.322305208e-7,
+      "baseTokenAddress": "27hTtGywZZHbgENT2FJxMNP3pPxbWhYYGAJBNjShpump",
+      "createdAt": "2026-11-14T15:51:52Z"
+    },
+    {
+      "address": "2hhtiT7mRiKjwNjtRAKvvQ8jYVGZeyJRHxoZxX3PiweF",
+      "dex": "pump-fun",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "27hTtGywZZHbgENT2FJxMNP3pPxbWhYYGAJBNjShpump",
+      "createdAt": "2026-11-14T15:47:54Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

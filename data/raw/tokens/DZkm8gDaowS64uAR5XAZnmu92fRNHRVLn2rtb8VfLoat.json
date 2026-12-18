@@ -1,0 +1,46 @@
+{
+  "address": "DZkm8gDaowS64uAR5XAZnmu92fRNHRVLn2rtb8VfLoat",
+  "kind": "token",
+  "mint": "DZkm8gDaowS64uAR5XAZnmu92fRNHRVLn2rtb8VfLoat",
+  "meta": {
+    "address": "DZkm8gDaowS64uAR5XAZnmu92fRNHRVLn2rtb8VfLoat",
+    "name": "ZER0",
+    "symbol": "ZER0",
+    "imageUrl": "https://assets.geckoterminal.com/x3o04fwd8c1qh4lgt8yuhuhnvs95"
+  },
+  "pools": [
+    {
+      "address": "A2oADkYrnRqbVnogfi5yFi6mH5ycCDaxxwXC5jxFvf1V",
+      "dex": "raydium",
+      "name": "ZER0 / SPYx",
+      "reserveUsd": 19274.9214,
+      "baseTokenAddress": "DZkm8gDaowS64uAR5XAZnmu92fRNHRVLn2rtb8VfLoat",
+      "createdAt": "2026-11-12T16:52:03Z"
+    },
+    {
+      "address": "7gZoYXzQrxPRBw8L7CDH4WbE7XsKT7dgvE9JfY2kQBh2",
+      "dex": "meteora",
+      "name": "ZER0 / SOL",
+      "reserveUsd": 5.8543,
+      "baseTokenAddress": "DZkm8gDaowS64uAR5XAZnmu92fRNHRVLn2rtb8VfLoat",
+      "createdAt": "2026-11-12T16:51:56Z"
+    },
+    {
+      "address": "HUcJJwWr5mQKHakeU5BAwoajgE7LBp6jusDMerm37H3c",
+      "dex": "meteora-damm-v2",
+      "name": "ZER0 / SOL",
+      "reserveUsd": 0.000001629716181,
+      "baseTokenAddress": "DZkm8gDaowS64uAR5XAZnmu92fRNHRVLn2rtb8VfLoat",
+      "createdAt": "2026-11-12T16:49:02Z"
+    },
+    {
+      "address": "25fJa7Re7Rrs7xbywQdksCNc5rTfnFejK21J3fJnrzFL",
+      "dex": "raydium-launchlab",
+      "name": "ZER0 / SPYx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DZkm8gDaowS64uAR5XAZnmu92fRNHRVLn2rtb8VfLoat",
+      "createdAt": "2026-11-12T16:45:11Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

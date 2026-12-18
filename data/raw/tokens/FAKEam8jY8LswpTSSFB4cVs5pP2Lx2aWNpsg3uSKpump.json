@@ -1,0 +1,38 @@
+{
+  "address": "FAKEam8jY8LswpTSSFB4cVs5pP2Lx2aWNpsg3uSKpump",
+  "kind": "token",
+  "mint": "FAKEam8jY8LswpTSSFB4cVs5pP2Lx2aWNpsg3uSKpump",
+  "meta": {
+    "address": "FAKEam8jY8LswpTSSFB4cVs5pP2Lx2aWNpsg3uSKpump",
+    "name": "Gаruda Markets",
+    "symbol": "GАRUDA",
+    "imageUrl": "https://assets.geckoterminal.com/np6qm7vds4w60at2vzta8rlf0ts0"
+  },
+  "pools": [
+    {
+      "address": "4XUfPP6WA7VPQCkHHNtCe5M4Fi5ekGLZFaN1iEiCk4wg",
+      "dex": "pumpswap",
+      "name": "GАRUDA / SOL",
+      "reserveUsd": 1337.3253,
+      "baseTokenAddress": "FAKEam8jY8LswpTSSFB4cVs5pP2Lx2aWNpsg3uSKpump",
+      "createdAt": "2026-11-15T11:55:58Z"
+    },
+    {
+      "address": "7pbH2DSWuZSA4PZUHkfWjHVCxBiWm4QNZUcUvTBxKm3G",
+      "dex": "meteora-damm-v2",
+      "name": "GАRUDA / SOL",
+      "reserveUsd": 4.638216119e-7,
+      "baseTokenAddress": "FAKEam8jY8LswpTSSFB4cVs5pP2Lx2aWNpsg3uSKpump",
+      "createdAt": "2026-11-15T11:54:45Z"
+    },
+    {
+      "address": "HSwWvusuTUSiBC9GBVxzvGxidfawPyTwKKedxxDsQZ4u",
+      "dex": "pump-fun",
+      "name": "GАRUDA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FAKEam8jY8LswpTSSFB4cVs5pP2Lx2aWNpsg3uSKpump",
+      "createdAt": "2026-11-15T11:53:16Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

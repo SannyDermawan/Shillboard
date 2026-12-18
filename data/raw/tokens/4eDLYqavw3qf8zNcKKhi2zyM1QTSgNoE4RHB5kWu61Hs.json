@@ -1,0 +1,30 @@
+{
+  "address": "4eDLYqavw3qf8zNcKKhi2zyM1QTSgNoE4RHB5kWu61Hs",
+  "kind": "token",
+  "mint": "4eDLYqavw3qf8zNcKKhi2zyM1QTSgNoE4RHB5kWu61Hs",
+  "meta": {
+    "address": "4eDLYqavw3qf8zNcKKhi2zyM1QTSgNoE4RHB5kWu61Hs",
+    "name": "AudaCity",
+    "symbol": "DacityCoin",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "5Rbyz4nvYarWwbfsGwmfSrh3bdHTu2CbL7H3FmgJGZRw",
+      "dex": "meteora-damm-v2",
+      "name": "DacityCoin / SOL",
+      "reserveUsd": 2.2914380578,
+      "baseTokenAddress": "4eDLYqavw3qf8zNcKKhi2zyM1QTSgNoE4RHB5kWu61Hs",
+      "createdAt": "2026-11-16T09:50:43Z"
+    },
+    {
+      "address": "9kBVfHxkCQQbsiCfNQkpQwdVKxKASeUzx33ahefdoAva",
+      "dex": "meteora-dbc",
+      "name": "DacityCoin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4eDLYqavw3qf8zNcKKhi2zyM1QTSgNoE4RHB5kWu61Hs",
+      "createdAt": "2026-11-16T09:38:40Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

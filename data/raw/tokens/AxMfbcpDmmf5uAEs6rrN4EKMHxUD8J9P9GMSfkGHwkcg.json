@@ -1,0 +1,38 @@
+{
+  "address": "AxMfbcpDmmf5uAEs6rrN4EKMHxUD8J9P9GMSfkGHwkcg",
+  "kind": "token",
+  "mint": "AxMfbcpDmmf5uAEs6rrN4EKMHxUD8J9P9GMSfkGHwkcg",
+  "meta": {
+    "address": "AxMfbcpDmmf5uAEs6rrN4EKMHxUD8J9P9GMSfkGHwkcg",
+    "name": "Hive",
+    "symbol": "Hive",
+    "imageUrl": "https://assets.geckoterminal.com/nnzqs7pp2r1oj3psqxn19ldb7zzb"
+  },
+  "pools": [
+    {
+      "address": "95CNSWKR9Z3LkUaNPiiJEN4aswpxbYGj7yKfXaJ8NnpL",
+      "dex": "meteora-damm-v2",
+      "name": "Hive / SOL",
+      "reserveUsd": 0.0503,
+      "baseTokenAddress": "AxMfbcpDmmf5uAEs6rrN4EKMHxUD8J9P9GMSfkGHwkcg",
+      "createdAt": "2026-12-18T03:03:12Z"
+    },
+    {
+      "address": "3WwHSf63P464Uk3NsC29vFVaoa7gQ94CXVZfEC5ZaEa6",
+      "dex": "pumpswap",
+      "name": "Hive / SOL",
+      "reserveUsd": 0.000546837927967713,
+      "baseTokenAddress": "AxMfbcpDmmf5uAEs6rrN4EKMHxUD8J9P9GMSfkGHwkcg",
+      "createdAt": "2026-12-18T03:03:20Z"
+    },
+    {
+      "address": "CMBfVN7zGiQDqgAgmLNGnTCUbxKA2ksw9KmbQ5qXUWiN",
+      "dex": "meteora-dbc",
+      "name": "Hive / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AxMfbcpDmmf5uAEs6rrN4EKMHxUD8J9P9GMSfkGHwkcg",
+      "createdAt": "2026-12-18T03:03:12Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

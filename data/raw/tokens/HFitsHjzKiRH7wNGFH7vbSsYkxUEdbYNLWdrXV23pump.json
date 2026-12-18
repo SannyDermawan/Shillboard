@@ -1,0 +1,46 @@
+{
+  "address": "HFitsHjzKiRH7wNGFH7vbSsYkxUEdbYNLWdrXV23pump",
+  "kind": "token",
+  "mint": "HFitsHjzKiRH7wNGFH7vbSsYkxUEdbYNLWdrXV23pump",
+  "meta": {
+    "address": "HFitsHjzKiRH7wNGFH7vbSsYkxUEdbYNLWdrXV23pump",
+    "name": "Peanut The Squirrel",
+    "symbol": "PNUT",
+    "imageUrl": "https://assets.geckoterminal.com/qmclxzo1qubkejq42n656vd4p973"
+  },
+  "pools": [
+    {
+      "address": "D27s8b6P9erQGL7aSPZZNqSnXHJCZCpsy8fS5Qi18VFP",
+      "dex": "pumpswap",
+      "name": "PNUT / SOL",
+      "reserveUsd": 1510.5661,
+      "baseTokenAddress": "HFitsHjzKiRH7wNGFH7vbSsYkxUEdbYNLWdrXV23pump",
+      "createdAt": "2026-11-16T18:01:01Z"
+    },
+    {
+      "address": "EhmX7rGGMWoV24JsARybGDAu8kabgDDkBCg7HiTQo5mF",
+      "dex": "pump-fun",
+      "name": "peanut / PNUT",
+      "reserveUsd": 850.434,
+      "baseTokenAddress": "55XZC3V8HfeSsmXzafeD3YfcdcjVsjybKLSrYGsrpump",
+      "createdAt": "2026-11-16T18:05:24Z"
+    },
+    {
+      "address": "5TtzS22oDP54kUWdLbp3DkA4fTgqf3zQHTsPkseB4JHT",
+      "dex": "meteora-damm-v2",
+      "name": "PNUT / SOL",
+      "reserveUsd": 2.319832323e-7,
+      "baseTokenAddress": "HFitsHjzKiRH7wNGFH7vbSsYkxUEdbYNLWdrXV23pump",
+      "createdAt": "2026-11-16T18:10:00Z"
+    },
+    {
+      "address": "GzK6rJsCcN51oaV3qMz4nhX9GXZYQUrkp3evxK2fJ5sm",
+      "dex": "pump-fun",
+      "name": "PNUT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HFitsHjzKiRH7wNGFH7vbSsYkxUEdbYNLWdrXV23pump",
+      "createdAt": "2026-11-16T17:57:52Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

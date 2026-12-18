@@ -1,0 +1,38 @@
+{
+  "address": "7f12HytX17fyBAoaJMdtHWZatNDeaJuXZTxPncL8pump",
+  "kind": "token",
+  "mint": "7f12HytX17fyBAoaJMdtHWZatNDeaJuXZTxPncL8pump",
+  "meta": {
+    "address": "7f12HytX17fyBAoaJMdtHWZatNDeaJuXZTxPncL8pump",
+    "name": "Therapy Dog Teddy",
+    "symbol": "TEDDY",
+    "imageUrl": "https://assets.geckoterminal.com/d8ua6vltka51sue4pxfvvwlnpkn6"
+  },
+  "pools": [
+    {
+      "address": "Rd1duUNpuLgzQ623QufLVnZ5vcrXAydgWwBTbn1VoGm",
+      "dex": "pumpswap",
+      "name": "TEDDY / SOL",
+      "reserveUsd": 1140.1026,
+      "baseTokenAddress": "7f12HytX17fyBAoaJMdtHWZatNDeaJuXZTxPncL8pump",
+      "createdAt": "2026-11-13T22:04:59Z"
+    },
+    {
+      "address": "6rA5TdbCUudiq7ZandjTuH9pqzEa6Mbizseg6Y93Bi9s",
+      "dex": "meteora-damm-v2",
+      "name": "TEDDY / SOL",
+      "reserveUsd": 1.742780068e-7,
+      "baseTokenAddress": "7f12HytX17fyBAoaJMdtHWZatNDeaJuXZTxPncL8pump",
+      "createdAt": "2026-11-13T22:06:01Z"
+    },
+    {
+      "address": "4yffenpunnCDZSiXTD2ZArtrVGKkM9QUobHF6qnWQPC5",
+      "dex": "pump-fun",
+      "name": "TEDDY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7f12HytX17fyBAoaJMdtHWZatNDeaJuXZTxPncL8pump",
+      "createdAt": "2026-11-13T22:03:08Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

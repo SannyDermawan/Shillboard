@@ -10,20 +10,20 @@
   },
   "pools": [
     {
+      "address": "6h1VdBGVjnHNgJNUmC2y86ovTcLCYWpXDMuNCL6aEii3",
+      "dex": "pumpswap",
+      "name": "CSMA / SOL",
+      "reserveUsd": 2487.4113,
+      "baseTokenAddress": "5ZyZnFDerMbR9nUppZa1NktsRYEYh3Vi78RHAZiMpump",
+      "createdAt": "2026-11-29T00:20:14Z"
+    },
+    {
       "address": "HGeQNsoWdgBdPWQFGqXvGcd1qQK3uyQ9YHfX6UdQcMEV",
       "dex": "pump-fun",
       "name": "I Can't Wi / CSMA",
       "reserveUsd": 2318.6939,
       "baseTokenAddress": "34Ty3rVV3TokXzLwddSnHLhWHiD31qHwcmHJcDi6pump",
       "createdAt": "2026-11-29T04:38:36Z"
-    },
-    {
-      "address": "6h1VdBGVjnHNgJNUmC2y86ovTcLCYWpXDMuNCL6aEii3",
-      "dex": "pumpswap",
-      "name": "CSMA / SOL",
-      "reserveUsd": 2245.5499,
-      "baseTokenAddress": "5ZyZnFDerMbR9nUppZa1NktsRYEYh3Vi78RHAZiMpump",
-      "createdAt": "2026-11-29T00:20:14Z"
     },
     {
       "address": "A6XEj4rKxvsoq4k3eyxLaMuafG2VMR3f5jTKw5rCDdTJ",
@@ -74,5 +74,5 @@
       "createdAt": "2026-11-28T23:44:40Z"
     }
   ],
-  "checkedAt": 1797492195
+  "checkedAt": 1797576207
 }

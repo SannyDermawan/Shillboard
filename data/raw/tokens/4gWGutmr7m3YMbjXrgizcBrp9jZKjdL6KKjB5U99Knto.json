@@ -1,0 +1,30 @@
+{
+  "address": "4gWGutmr7m3YMbjXrgizcBrp9jZKjdL6KKjB5U99Knto",
+  "kind": "token",
+  "mint": "4gWGutmr7m3YMbjXrgizcBrp9jZKjdL6KKjB5U99Knto",
+  "meta": {
+    "address": "4gWGutmr7m3YMbjXrgizcBrp9jZKjdL6KKjB5U99Knto",
+    "name": "bop dog",
+    "symbol": "bopdog",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "G14jsW5V1vW59jB9NMfDBpgtPHJytLsB3ewPGhaYxTYV",
+      "dex": "meteora-damm-v2",
+      "name": "bopdog / SOL",
+      "reserveUsd": 6.1822120098,
+      "baseTokenAddress": "4gWGutmr7m3YMbjXrgizcBrp9jZKjdL6KKjB5U99Knto",
+      "createdAt": "2026-11-16T08:10:11Z"
+    },
+    {
+      "address": "paxGv52gfxVWjxekhB1P3oTgv7ATk4bLh8jNHoqCA9A",
+      "dex": "meteora-dbc",
+      "name": "bopdog / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4gWGutmr7m3YMbjXrgizcBrp9jZKjdL6KKjB5U99Knto",
+      "createdAt": "2026-11-16T08:09:10Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

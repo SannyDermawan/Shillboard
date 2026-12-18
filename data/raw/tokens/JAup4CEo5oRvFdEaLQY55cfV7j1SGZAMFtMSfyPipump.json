@@ -1,0 +1,38 @@
+{
+  "address": "JAup4CEo5oRvFdEaLQY55cfV7j1SGZAMFtMSfyPipump",
+  "kind": "token",
+  "mint": "JAup4CEo5oRvFdEaLQY55cfV7j1SGZAMFtMSfyPipump",
+  "meta": {
+    "address": "JAup4CEo5oRvFdEaLQY55cfV7j1SGZAMFtMSfyPipump",
+    "name": "Toycoin",
+    "symbol": "TOYS",
+    "imageUrl": "https://assets.geckoterminal.com/6p31jwox8i3xxvelsnh230sbva4z"
+  },
+  "pools": [
+    {
+      "address": "cNPeUgas2wn9S4UvspJeoQu6iXWACqqEoZXV6KHDdR2",
+      "dex": "pumpswap",
+      "name": "TOYS / SOL",
+      "reserveUsd": 10461.0087,
+      "baseTokenAddress": "JAup4CEo5oRvFdEaLQY55cfV7j1SGZAMFtMSfyPipump",
+      "createdAt": "2026-12-17T20:11:06Z"
+    },
+    {
+      "address": "9iMwet5dt6rrG6XNfDW2fPyp9Y7JbJpdCTvDVPopEk8F",
+      "dex": "pump-fun",
+      "name": "GIFTS / TOYS",
+      "reserveUsd": 883.8331,
+      "baseTokenAddress": "4p1JPQNupV22QkieecP4Pg9KKqxoFoEwbsB7ttBapump",
+      "createdAt": "2026-12-17T20:47:20Z"
+    },
+    {
+      "address": "8tpWSHCvdLzUHKciKKhqJSBXyBVhuiZyKaF7ds1sF1nw",
+      "dex": "pump-fun",
+      "name": "TOYS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "JAup4CEo5oRvFdEaLQY55cfV7j1SGZAMFtMSfyPipump",
+      "createdAt": "2026-12-17T14:44:40Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

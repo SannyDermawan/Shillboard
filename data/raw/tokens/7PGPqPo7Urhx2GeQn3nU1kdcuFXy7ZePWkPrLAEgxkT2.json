@@ -10,18 +10,18 @@
   },
   "pools": [
     {
-      "address": "DcvU8Dk4UH4TMuQHoPPQhuLodewctYMia7ucZxFmNsF9",
-      "dex": "meteora-damm-v2",
-      "name": "KINDELIA / SOL",
-      "reserveUsd": 0.068,
-      "baseTokenAddress": "7PGPqPo7Urhx2GeQn3nU1kdcuFXy7ZePWkPrLAEgxkT2",
-      "createdAt": "2026-12-05T06:01:23Z"
-    },
-    {
       "address": "HXAfAdtnHeYD9KMScwCnpR3jMfyQQPGvrBeEqRVLQ5Z1",
       "dex": "pumpswap",
       "name": "KINDELIA / SOL",
       "reserveUsd": 0.0185,
+      "baseTokenAddress": "7PGPqPo7Urhx2GeQn3nU1kdcuFXy7ZePWkPrLAEgxkT2",
+      "createdAt": "2026-12-05T06:01:23Z"
+    },
+    {
+      "address": "DcvU8Dk4UH4TMuQHoPPQhuLodewctYMia7ucZxFmNsF9",
+      "dex": "meteora-damm-v2",
+      "name": "KINDELIA / SOL",
+      "reserveUsd": 0.01158811838,
       "baseTokenAddress": "7PGPqPo7Urhx2GeQn3nU1kdcuFXy7ZePWkPrLAEgxkT2",
       "createdAt": "2026-12-05T06:01:23Z"
     },
@@ -34,5 +34,5 @@
       "createdAt": "2026-12-05T06:01:23Z"
     }
   ],
-  "checkedAt": 1797492195
+  "checkedAt": 1797576207
 }

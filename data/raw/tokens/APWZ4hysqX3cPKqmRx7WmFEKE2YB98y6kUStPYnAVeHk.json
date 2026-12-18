@@ -10,18 +10,18 @@
   },
   "pools": [
     {
-      "address": "8YT5cx6yxAkY8hRSDNYWyPzknSqaUPvj22vZJkzeM7z6",
-      "dex": "meteora-damm-v2",
-      "name": "TIKTOK / SOL",
-      "reserveUsd": 0.0579,
-      "baseTokenAddress": "APWZ4hysqX3cPKqmRx7WmFEKE2YB98y6kUStPYnAVeHk",
-      "createdAt": "2026-11-30T02:09:59Z"
-    },
-    {
       "address": "6mT1rbpA95iDsNNKqTkCq6dMLQ58ZHJeRfjRAnzJZe6J",
       "dex": "pumpswap",
       "name": "TIKTOK / SOL",
       "reserveUsd": 0.0460532719226009,
+      "baseTokenAddress": "APWZ4hysqX3cPKqmRx7WmFEKE2YB98y6kUStPYnAVeHk",
+      "createdAt": "2026-11-30T02:09:59Z"
+    },
+    {
+      "address": "8YT5cx6yxAkY8hRSDNYWyPzknSqaUPvj22vZJkzeM7z6",
+      "dex": "meteora-damm-v2",
+      "name": "TIKTOK / SOL",
+      "reserveUsd": 0.04480900191,
       "baseTokenAddress": "APWZ4hysqX3cPKqmRx7WmFEKE2YB98y6kUStPYnAVeHk",
       "createdAt": "2026-11-30T02:09:59Z"
     },
@@ -34,5 +34,5 @@
       "createdAt": "2026-11-30T02:09:59Z"
     }
   ],
-  "checkedAt": 1797492195
+  "checkedAt": 1797576207
 }

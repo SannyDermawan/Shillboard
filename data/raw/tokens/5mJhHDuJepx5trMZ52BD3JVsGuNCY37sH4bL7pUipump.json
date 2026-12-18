@@ -1,0 +1,38 @@
+{
+  "address": "5mJhHDuJepx5trMZ52BD3JVsGuNCY37sH4bL7pUipump",
+  "kind": "token",
+  "mint": "5mJhHDuJepx5trMZ52BD3JVsGuNCY37sH4bL7pUipump",
+  "meta": {
+    "address": "5mJhHDuJepx5trMZ52BD3JVsGuNCY37sH4bL7pUipump",
+    "name": "AgenC Xmas",
+    "symbol": "AgenX",
+    "imageUrl": "https://assets.geckoterminal.com/hy6c4gai2qpz5agupmbcw164nt5g"
+  },
+  "pools": [
+    {
+      "address": "tkABysxpa5SdQNDsHnEqPg8cH944L2Lh6Jzun4WJU1Y",
+      "dex": "pumpswap",
+      "name": "AgenX / SOL",
+      "reserveUsd": 1228.596,
+      "baseTokenAddress": "5mJhHDuJepx5trMZ52BD3JVsGuNCY37sH4bL7pUipump",
+      "createdAt": "2026-12-17T20:29:27Z"
+    },
+    {
+      "address": "FGSHdMbQRQ1uzPGCqwQJffyhKSHATeozrwAbuJ4uysAa",
+      "dex": "meteora",
+      "name": "AgenX / SOL",
+      "reserveUsd": 31.5473,
+      "baseTokenAddress": "5mJhHDuJepx5trMZ52BD3JVsGuNCY37sH4bL7pUipump",
+      "createdAt": "2026-12-18T01:34:57Z"
+    },
+    {
+      "address": "2i6SDQ3BN5UmHUcL31dWmV86MjDMEaJkuG6DFEGHFpim",
+      "dex": "pump-fun",
+      "name": "AgenX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5mJhHDuJepx5trMZ52BD3JVsGuNCY37sH4bL7pUipump",
+      "createdAt": "2026-12-17T20:29:27Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

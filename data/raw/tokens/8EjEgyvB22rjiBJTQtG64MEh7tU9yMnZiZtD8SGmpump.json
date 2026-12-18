@@ -1,0 +1,38 @@
+{
+  "address": "8EjEgyvB22rjiBJTQtG64MEh7tU9yMnZiZtD8SGmpump",
+  "kind": "token",
+  "mint": "8EjEgyvB22rjiBJTQtG64MEh7tU9yMnZiZtD8SGmpump",
+  "meta": {
+    "address": "8EjEgyvB22rjiBJTQtG64MEh7tU9yMnZiZtD8SGmpump",
+    "name": "Swamis",
+    "symbol": "SWAMIS",
+    "imageUrl": "https://assets.geckoterminal.com/ierospqn521y4impap22ie29l7fl"
+  },
+  "pools": [
+    {
+      "address": "FWNTKy6DcW9LsAF5UYeQbHpMGZfXsqTUkYBs3L7jGQnZ",
+      "dex": "pumpswap",
+      "name": "SWAMIS / SOL",
+      "reserveUsd": 1549.6025,
+      "baseTokenAddress": "8EjEgyvB22rjiBJTQtG64MEh7tU9yMnZiZtD8SGmpump",
+      "createdAt": "2026-11-14T11:40:32Z"
+    },
+    {
+      "address": "2vqyW7DesmBFfwbK2WMhFfNjbaXdy2JtVPJPfPBhkoBB",
+      "dex": "meteora-damm-v2",
+      "name": "SWAMIS / SOL",
+      "reserveUsd": 1.161068777e-7,
+      "baseTokenAddress": "8EjEgyvB22rjiBJTQtG64MEh7tU9yMnZiZtD8SGmpump",
+      "createdAt": "2026-11-14T11:42:01Z"
+    },
+    {
+      "address": "CtepsYmWkUCzZZPXfANdtn7xTjUmS81YCJxynVPQ5oEJ",
+      "dex": "pump-fun",
+      "name": "SWAMIS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8EjEgyvB22rjiBJTQtG64MEh7tU9yMnZiZtD8SGmpump",
+      "createdAt": "2026-11-14T11:39:00Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

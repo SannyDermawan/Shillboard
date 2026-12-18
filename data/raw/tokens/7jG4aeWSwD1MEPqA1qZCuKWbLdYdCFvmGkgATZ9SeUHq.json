@@ -1,0 +1,38 @@
+{
+  "address": "7jG4aeWSwD1MEPqA1qZCuKWbLdYdCFvmGkgATZ9SeUHq",
+  "kind": "token",
+  "mint": "7jG4aeWSwD1MEPqA1qZCuKWbLdYdCFvmGkgATZ9SeUHq",
+  "meta": {
+    "address": "7jG4aeWSwD1MEPqA1qZCuKWbLdYdCFvmGkgATZ9SeUHq",
+    "name": "Ollie",
+    "symbol": "OLLIE",
+    "imageUrl": "https://assets.geckoterminal.com/nxplg5geyoi4mibvjav180gkrlac"
+  },
+  "pools": [
+    {
+      "address": "4ut3BeyLSBtvEDLasjeFmkXuzURRSxJWcMLzYYhnJ8pW",
+      "dex": "meteora-damm-v2",
+      "name": "OLLIE / SOL",
+      "reserveUsd": 0.0056,
+      "baseTokenAddress": "7jG4aeWSwD1MEPqA1qZCuKWbLdYdCFvmGkgATZ9SeUHq",
+      "createdAt": "2026-12-18T01:13:07Z"
+    },
+    {
+      "address": "A9u1n4ikv5haMTmg1ioqTXAEnC1xhoPHLFNuRmrANv85",
+      "dex": "pumpswap",
+      "name": "OLLIE / SOL",
+      "reserveUsd": 0.001171955493,
+      "baseTokenAddress": "7jG4aeWSwD1MEPqA1qZCuKWbLdYdCFvmGkgATZ9SeUHq",
+      "createdAt": "2026-12-18T01:13:07Z"
+    },
+    {
+      "address": "FosYb7MwP3gxvHeVysvDZPAkYuG6mRGcn6xjnftcd9on",
+      "dex": "meteora-dbc",
+      "name": "OLLIE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7jG4aeWSwD1MEPqA1qZCuKWbLdYdCFvmGkgATZ9SeUHq",
+      "createdAt": "2026-12-18T01:13:07Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

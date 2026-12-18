@@ -1,0 +1,38 @@
+{
+  "address": "8eEx4NJTw6CjBJp77iHwPa4tx7ex69Yynt5fFA3Bpump",
+  "kind": "token",
+  "mint": "8eEx4NJTw6CjBJp77iHwPa4tx7ex69Yynt5fFA3Bpump",
+  "meta": {
+    "address": "8eEx4NJTw6CjBJp77iHwPa4tx7ex69Yynt5fFA3Bpump",
+    "name": "nofomo",
+    "symbol": "nofomo",
+    "imageUrl": "https://assets.geckoterminal.com/88x3o8vmm3u08wzruzp5tgb41pcs"
+  },
+  "pools": [
+    {
+      "address": "DmA4RDUAw4RZ9nk6bsiwmqqefmkhRuuduGhgAuoEuwE8",
+      "dex": "pumpswap",
+      "name": "nofomo / SOL",
+      "reserveUsd": 1475.2338,
+      "baseTokenAddress": "8eEx4NJTw6CjBJp77iHwPa4tx7ex69Yynt5fFA3Bpump",
+      "createdAt": "2026-11-14T15:54:59Z"
+    },
+    {
+      "address": "Fi9kiBkha5nugUjzteZSe79g9AYm2NqDhPBkD6ghGEoF",
+      "dex": "meteora-damm-v2",
+      "name": "nofomo / SOL",
+      "reserveUsd": 1.741656539e-7,
+      "baseTokenAddress": "8eEx4NJTw6CjBJp77iHwPa4tx7ex69Yynt5fFA3Bpump",
+      "createdAt": "2026-11-14T15:58:14Z"
+    },
+    {
+      "address": "GCDoyQCtDu4EGPiRU8epK5U5Cxde1xwbaeHidHZde3yb",
+      "dex": "pump-fun",
+      "name": "nofomo / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8eEx4NJTw6CjBJp77iHwPa4tx7ex69Yynt5fFA3Bpump",
+      "createdAt": "2026-11-14T15:52:33Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

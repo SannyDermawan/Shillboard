@@ -10,18 +10,18 @@
   },
   "pools": [
     {
-      "address": "CjaJBNStbjr1u3DmjcJSg5yayz1TscFH5QLFsaTHqiRP",
-      "dex": "meteora-damm-v2",
-      "name": "NALA / SOL",
-      "reserveUsd": 0.2145,
-      "baseTokenAddress": "8ijAbQzp8dJYwDAFWaLuKHip9DpcUgNGmPWtrkrBDckH",
-      "createdAt": "2026-11-28T12:10:40Z"
-    },
-    {
       "address": "3xjcB5Uj1eja2z4kXjLyA7EvCXifnR8eRsbj3J5q1JeA",
       "dex": "pumpswap",
       "name": "NALA / SOL",
       "reserveUsd": 0.0461421630230221,
+      "baseTokenAddress": "8ijAbQzp8dJYwDAFWaLuKHip9DpcUgNGmPWtrkrBDckH",
+      "createdAt": "2026-11-28T12:10:40Z"
+    },
+    {
+      "address": "CjaJBNStbjr1u3DmjcJSg5yayz1TscFH5QLFsaTHqiRP",
+      "dex": "meteora-damm-v2",
+      "name": "NALA / SOL",
+      "reserveUsd": 0.004783639187,
       "baseTokenAddress": "8ijAbQzp8dJYwDAFWaLuKHip9DpcUgNGmPWtrkrBDckH",
       "createdAt": "2026-11-28T12:10:40Z"
     },
@@ -34,5 +34,5 @@
       "createdAt": "2026-11-28T12:10:40Z"
     }
   ],
-  "checkedAt": 1797532218
+  "checkedAt": 1797576207
 }

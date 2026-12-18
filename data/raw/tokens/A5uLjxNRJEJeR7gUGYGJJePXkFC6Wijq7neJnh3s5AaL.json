@@ -10,20 +10,20 @@
   },
   "pools": [
     {
-      "address": "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
-      "dex": "pumpswap",
-      "name": "QEPE / WBTC",
-      "reserveUsd": 18019.5919,
-      "baseTokenAddress": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
-      "createdAt": "2026-12-09T23:20:45Z"
-    },
-    {
       "address": "Dc5nyJUT8hZ9c7W97fmaQD3hoKzaNFyrTkX4i1fDnPuE",
       "dex": "pump-fun",
       "name": "tony90chud / QEPE",
       "reserveUsd": 17445.3783,
       "baseTokenAddress": "HxCUE936QfeZMNy6FXcTvrZtkLtwzaUBqjaTmpahJkJD",
       "createdAt": "2026-12-09T23:51:47Z"
+    },
+    {
+      "address": "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
+      "dex": "pumpswap",
+      "name": "QEPE / WBTC",
+      "reserveUsd": 16128.3131,
+      "baseTokenAddress": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+      "createdAt": "2026-12-09T23:20:45Z"
     },
     {
       "address": "Ek4buhEXrxqu3ajeBQgtLS2SH9HQ3MDszaeypDxkDp1S",
@@ -90,14 +90,6 @@
       "createdAt": "2026-12-10T02:21:31Z"
     },
     {
-      "address": "GgybGHwwXYzPcpoCKQMHQ7w2hQaWvVVTvj5LYWB69gra",
-      "dex": "pump-fun",
-      "name": "qpepe / QEPE",
-      "reserveUsd": 5752.0514,
-      "baseTokenAddress": "GNn2ndPjUT9WCGqMvT6P8T6FYuRV5HrCkogwzyyQpump",
-      "createdAt": "2026-12-09T23:27:28Z"
-    },
-    {
       "address": "GYADrENM616KKDuv5mTUDzfGLR6YQ4Q98LNyh8zb9AWf",
       "dex": "pump-fun",
       "name": "qINU / QEPE",
@@ -146,10 +138,18 @@
       "createdAt": "2026-12-09T23:47:15Z"
     },
     {
+      "address": "GgybGHwwXYzPcpoCKQMHQ7w2hQaWvVVTvj5LYWB69gra",
+      "dex": "pump-fun",
+      "name": "qpepe / QEPE",
+      "reserveUsd": 599.8155,
+      "baseTokenAddress": "GNn2ndPjUT9WCGqMvT6P8T6FYuRV5HrCkogwzyyQpump",
+      "createdAt": "2026-12-09T23:27:28Z"
+    },
+    {
       "address": "5VwtPKDteHUsxxMo51Jv7gKY62LkR5ufKjUEvhNoM4Wk",
       "dex": "meteora",
       "name": "QEPE / SOL",
-      "reserveUsd": 250.7763,
+      "reserveUsd": 249.548,
       "baseTokenAddress": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
       "createdAt": "2026-12-10T00:50:42Z"
     },
@@ -157,7 +157,7 @@
       "address": "434JAD8MzYbsMjtBXjJjLiPGRRd24jHx9QiJqJJA5sik",
       "dex": "meteora-damm-v2",
       "name": "Circuit / QEPE",
-      "reserveUsd": 23.0833,
+      "reserveUsd": 20.735,
       "baseTokenAddress": "HygNWegGFjQqNMCsQmXbFgr3ViybkEN6fQtmvLXVXJmd",
       "createdAt": "2026-12-12T19:42:56Z"
     },
@@ -165,10 +165,10 @@
       "address": "E4MswFPbJLrPyhsHiPteA7ZCtB2N3qKQVJht8v7cqRtv",
       "dex": "meteora-damm-v2",
       "name": "PEPE / QEPE",
-      "reserveUsd": 0.4159,
+      "reserveUsd": 0.3691,
       "baseTokenAddress": "21Dt6Ne2tQ8wQ5j6G2zahtF1tskJqRmtSaaSwXjyBJVz",
       "createdAt": "2026-12-10T03:13:49Z"
     }
   ],
-  "checkedAt": 1797492195
+  "checkedAt": 1797576207
 }

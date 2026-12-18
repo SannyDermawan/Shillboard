@@ -10,20 +10,20 @@
   },
   "pools": [
     {
-      "address": "8WdeyyiqcrAgEwTXFUsUasV1tuTsHx9hcPqwSMy678NM",
-      "dex": "meteora-damm-v2",
-      "name": "SOLBRO / SOL",
-      "reserveUsd": 0.0513,
-      "baseTokenAddress": "6gVckzCi6Yjcwv76DyGUjrs8VMhdpKigBHStX62ZiBEH",
-      "createdAt": "2026-11-29T21:06:34Z"
-    },
-    {
       "address": "3vXggNyRAhpbKWHQ67jiwdCVMQDZjpQiB3cfbiR4LhrZ",
       "dex": "pumpswap",
       "name": "SOLBRO / SOL",
       "reserveUsd": 0.0461950835886785,
       "baseTokenAddress": "6gVckzCi6Yjcwv76DyGUjrs8VMhdpKigBHStX62ZiBEH",
       "createdAt": "2026-11-29T21:06:53Z"
+    },
+    {
+      "address": "8WdeyyiqcrAgEwTXFUsUasV1tuTsHx9hcPqwSMy678NM",
+      "dex": "meteora-damm-v2",
+      "name": "SOLBRO / SOL",
+      "reserveUsd": 0.03851652731,
+      "baseTokenAddress": "6gVckzCi6Yjcwv76DyGUjrs8VMhdpKigBHStX62ZiBEH",
+      "createdAt": "2026-11-29T21:06:34Z"
     },
     {
       "address": "2wTwGvxBWmNmLFkMXJxQjSAXi9fSAZbuMg5fX36tsGvv",
@@ -34,5 +34,5 @@
       "createdAt": "2026-11-29T21:06:34Z"
     }
   ],
-  "checkedAt": 1797492195
+  "checkedAt": 1797576207
 }

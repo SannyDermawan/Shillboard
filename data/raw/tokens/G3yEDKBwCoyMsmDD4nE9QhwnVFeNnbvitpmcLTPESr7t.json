@@ -1,0 +1,38 @@
+{
+  "address": "G3yEDKBwCoyMsmDD4nE9QhwnVFeNnbvitpmcLTPESr7t",
+  "kind": "token",
+  "mint": "G3yEDKBwCoyMsmDD4nE9QhwnVFeNnbvitpmcLTPESr7t",
+  "meta": {
+    "address": "G3yEDKBwCoyMsmDD4nE9QhwnVFeNnbvitpmcLTPESr7t",
+    "name": "Millionaire Gong",
+    "symbol": "宮百萬",
+    "imageUrl": "https://assets.geckoterminal.com/z1phhpn03e0thsv62bxfjrhqtvc6"
+  },
+  "pools": [
+    {
+      "address": "8oimMeDEtJmaSDTYKT6RAPJmFtazzQWCpEfRqgtG42uv",
+      "dex": "meteora-damm-v2",
+      "name": "宮百萬 / SOL",
+      "reserveUsd": 0.039,
+      "baseTokenAddress": "G3yEDKBwCoyMsmDD4nE9QhwnVFeNnbvitpmcLTPESr7t",
+      "createdAt": "2026-12-18T04:39:52Z"
+    },
+    {
+      "address": "Cy8Ejv1oMAqeer5CuM5XfReFmhZyXpH2MqyQSaZHZGgB",
+      "dex": "pumpswap",
+      "name": "宮百萬 / SOL",
+      "reserveUsd": 6.19240757497183e-7,
+      "baseTokenAddress": "G3yEDKBwCoyMsmDD4nE9QhwnVFeNnbvitpmcLTPESr7t",
+      "createdAt": "2026-12-18T04:39:52Z"
+    },
+    {
+      "address": "4v7Hyy8YjDmGD9ZjVmhASxtzWiMzi7VaQZW8V3jKXYTq",
+      "dex": "meteora-dbc",
+      "name": "宮百萬 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G3yEDKBwCoyMsmDD4nE9QhwnVFeNnbvitpmcLTPESr7t",
+      "createdAt": "2026-12-18T04:39:52Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

@@ -1,0 +1,38 @@
+{
+  "address": "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump",
+  "kind": "token",
+  "mint": "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump",
+  "meta": {
+    "address": "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump",
+    "name": "ARUNIKA",
+    "symbol": "ARUNIKA",
+    "imageUrl": "https://assets.geckoterminal.com/t3p8dsrvdd500xs9yyt9qn7hia49"
+  },
+  "pools": [
+    {
+      "address": "As6mJH7jT89ysLYbbSrqYRj4yb9Lmbv58JYKmqnn68kc",
+      "dex": "pumpswap",
+      "name": "ARUNIKA / SOL",
+      "reserveUsd": 34032.3329,
+      "baseTokenAddress": "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump",
+      "createdAt": "2026-12-18T03:16:01Z"
+    },
+    {
+      "address": "HupLidpfr7u6YCJZrGcUYTCkUkMkS5FN8qnk35GahsbC",
+      "dex": "pump-fun",
+      "name": "ARUNIKA / ARUNIKA",
+      "reserveUsd": 957.2295,
+      "baseTokenAddress": "GsBYanqJSc22KEUVEVxuQRywUZiYdwhBVDgyXhrL17XJ",
+      "createdAt": "2026-12-18T06:55:46Z"
+    },
+    {
+      "address": "Gmhb2GQtRXHRGyh2BenLuJA46xaCJzDqQBshN3SGExKw",
+      "dex": "pump-fun",
+      "name": "ARUNIKA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump",
+      "createdAt": "2026-12-18T03:08:21Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

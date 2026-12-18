@@ -1,0 +1,38 @@
+{
+  "address": "BDnSLT8brPcFxVHBNGSYBCNhqUHQari37uWE2tspump",
+  "kind": "token",
+  "mint": "BDnSLT8brPcFxVHBNGSYBCNhqUHQari37uWE2tspump",
+  "meta": {
+    "address": "BDnSLT8brPcFxVHBNGSYBCNhqUHQari37uWE2tspump",
+    "name": "crime is legal",
+    "symbol": "crime",
+    "imageUrl": "https://assets.geckoterminal.com/7rct71g94kxg97mdi1so3s6b58i2"
+  },
+  "pools": [
+    {
+      "address": "3t2GqmB6HR8ucdcKduxJfWyFGPauZ8QvwEAguRjXg57q",
+      "dex": "pump-fun",
+      "name": "crime / SOL",
+      "reserveUsd": 6201.6176,
+      "baseTokenAddress": "BDnSLT8brPcFxVHBNGSYBCNhqUHQari37uWE2tspump",
+      "createdAt": "2026-11-16T22:16:43Z"
+    },
+    {
+      "address": "GTsZqb4dDub8vkUJosU3dkrcrmviZQ84hHoTJowviYCT",
+      "dex": "pumpswap",
+      "name": "crime / SOL",
+      "reserveUsd": 1158.6816,
+      "baseTokenAddress": "BDnSLT8brPcFxVHBNGSYBCNhqUHQari37uWE2tspump",
+      "createdAt": "2026-11-16T22:20:14Z"
+    },
+    {
+      "address": "Bwxg7WoXhD9p38gfmt2wpaS4UPFB48pyT2XiMGGfkfv4",
+      "dex": "meteora-damm-v2",
+      "name": "crime / SOL",
+      "reserveUsd": 2.321257407e-7,
+      "baseTokenAddress": "BDnSLT8brPcFxVHBNGSYBCNhqUHQari37uWE2tspump",
+      "createdAt": "2026-11-16T22:20:14Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

@@ -1,0 +1,30 @@
+{
+  "address": "6QqBQebUsqon1yBLXD3o8DUY18oduPFLsvdUdx4mpump",
+  "kind": "token",
+  "mint": "6QqBQebUsqon1yBLXD3o8DUY18oduPFLsvdUdx4mpump",
+  "meta": {
+    "address": "6QqBQebUsqon1yBLXD3o8DUY18oduPFLsvdUdx4mpump",
+    "name": "Air Katakana",
+    "symbol": "katakana",
+    "imageUrl": "https://assets.geckoterminal.com/pphplwrktelgrea59es0heuvhq61"
+  },
+  "pools": [
+    {
+      "address": "7BMuMgrrApFEr1xZshkMv7SJyUdSBPooc6Q7K3CjK99z",
+      "dex": "pumpswap",
+      "name": "katakana / SOL",
+      "reserveUsd": 1353.4879,
+      "baseTokenAddress": "6QqBQebUsqon1yBLXD3o8DUY18oduPFLsvdUdx4mpump",
+      "createdAt": "2026-12-17T22:26:29Z"
+    },
+    {
+      "address": "FeyYtD64J7zbjrsyZoqMqMDrSJnh4ov3q652PEavyfWQ",
+      "dex": "pump-fun",
+      "name": "katakana / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6QqBQebUsqon1yBLXD3o8DUY18oduPFLsvdUdx4mpump",
+      "createdAt": "2026-12-17T22:26:15Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

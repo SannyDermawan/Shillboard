@@ -10,20 +10,20 @@
   },
   "pools": [
     {
-      "address": "4u2jPa3qn2qM1sErYW2vsbYMdr955P4PgwwKxN8NUBM3",
-      "dex": "meteora-damm-v2",
-      "name": "Kuro / SOL",
-      "reserveUsd": 1.4163,
-      "baseTokenAddress": "2AgL8YK4TGTUcAxpAZdAxJPZbrJFmQ9dE4r4axTXy8ni",
-      "createdAt": "2026-11-26T17:01:12Z"
-    },
-    {
       "address": "C2GkF7zhCEmLCzu19vgmgvXEdxR4K3UrCasT1gqwwRwm",
       "dex": "pumpswap",
       "name": "Kuro / SOL",
       "reserveUsd": 0.0459395698014313,
       "baseTokenAddress": "2AgL8YK4TGTUcAxpAZdAxJPZbrJFmQ9dE4r4axTXy8ni",
       "createdAt": "2026-11-26T17:01:25Z"
+    },
+    {
+      "address": "4u2jPa3qn2qM1sErYW2vsbYMdr955P4PgwwKxN8NUBM3",
+      "dex": "meteora-damm-v2",
+      "name": "Kuro / SOL",
+      "reserveUsd": 0.03785045742,
+      "baseTokenAddress": "2AgL8YK4TGTUcAxpAZdAxJPZbrJFmQ9dE4r4axTXy8ni",
+      "createdAt": "2026-11-26T17:01:12Z"
     },
     {
       "address": "52gBCfLk611cY5b1tDsDtuh8Sw8BgNX3ybDtscQGcv3d",
@@ -34,5 +34,5 @@
       "createdAt": "2026-11-26T17:01:12Z"
     }
   ],
-  "checkedAt": 1797492195
+  "checkedAt": 1797576207
 }

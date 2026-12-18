@@ -26,18 +26,10 @@
       "createdAt": "2026-11-13T14:07:02Z"
     },
     {
-      "address": "FJY1FV2XhUkVZNeX1V2yk7AbZUDZ7uAdTGLFE2J3ri5m",
-      "dex": "meteora-damm-v2",
-      "name": "Speed / SOL",
-      "reserveUsd": 1.0772,
-      "baseTokenAddress": "2dkjqFNNTJHc67F3u9ZLKieg3qGmQK3Z6RTeg3cPhHDW",
-      "createdAt": "2026-11-13T14:03:42Z"
-    },
-    {
       "address": "GbKk1UtXZAdZoJVjsA922K49zohGcU6QFXFQ4GG1moiq",
       "dex": "meteora-damm-v2",
       "name": "Speed / USDC",
-      "reserveUsd": 0.00000500479196326518,
+      "reserveUsd": 0.000005009278216,
       "baseTokenAddress": "2dkjqFNNTJHc67F3u9ZLKieg3qGmQK3Z6RTeg3cPhHDW",
       "createdAt": "2026-11-13T14:07:19Z"
     },
@@ -45,9 +37,17 @@
       "address": "5ncup6jiYvmF2JDbaEh5VxUNndUqscpWjv9LzL5pBgGu",
       "dex": "meteora-damm-v2",
       "name": "Speed / USDT",
-      "reserveUsd": 0.00000498279146512047,
+      "reserveUsd": 0.000004995632476,
       "baseTokenAddress": "2dkjqFNNTJHc67F3u9ZLKieg3qGmQK3Z6RTeg3cPhHDW",
       "createdAt": "2026-11-13T14:07:21Z"
+    },
+    {
+      "address": "FJY1FV2XhUkVZNeX1V2yk7AbZUDZ7uAdTGLFE2J3ri5m",
+      "dex": "meteora-damm-v2",
+      "name": "Speed / SOL",
+      "reserveUsd": 3.487292764e-7,
+      "baseTokenAddress": "2dkjqFNNTJHc67F3u9ZLKieg3qGmQK3Z6RTeg3cPhHDW",
+      "createdAt": "2026-11-13T14:03:42Z"
     },
     {
       "address": "8UW6J2iDk8Bpw6kYWRQaw8K1sdoMsmCa1ynV5ozvJmD4",
@@ -58,5 +58,5 @@
       "createdAt": "2026-11-13T14:02:44Z"
     }
   ],
-  "checkedAt": 1797492195
+  "checkedAt": 1797576207
 }

@@ -1,0 +1,38 @@
+{
+  "address": "HkdDNY8JqmjPBof94EBsJJij8YW7LDMZMjDpd7oJVGrA",
+  "kind": "token",
+  "mint": "HkdDNY8JqmjPBof94EBsJJij8YW7LDMZMjDpd7oJVGrA",
+  "meta": {
+    "address": "HkdDNY8JqmjPBof94EBsJJij8YW7LDMZMjDpd7oJVGrA",
+    "name": "Parwick",
+    "symbol": "PARW",
+    "imageUrl": "https://assets.geckoterminal.com/efg5ue6fa2cnwn1h1a11o2txduzn"
+  },
+  "pools": [
+    {
+      "address": "8TFyzcjX1dpJCGc92v4aQyeqiL4fteQkC9WGWdvJgS8D",
+      "dex": "meteora-damm-v2",
+      "name": "PARW / SOL",
+      "reserveUsd": 0.0168,
+      "baseTokenAddress": "HkdDNY8JqmjPBof94EBsJJij8YW7LDMZMjDpd7oJVGrA",
+      "createdAt": "2026-12-18T03:35:43Z"
+    },
+    {
+      "address": "9N4jSMNzq6GcH1LRh7XKpxW86HhFRbPUqm8fwbw77Cpm",
+      "dex": "pumpswap",
+      "name": "PARW / SOL",
+      "reserveUsd": 8.702033895e-7,
+      "baseTokenAddress": "HkdDNY8JqmjPBof94EBsJJij8YW7LDMZMjDpd7oJVGrA",
+      "createdAt": "2026-12-18T03:35:43Z"
+    },
+    {
+      "address": "3KMwpZ4mV77v81w8V2K8Qd2XXLXPmdP99AgdGeCu3DQt",
+      "dex": "meteora-dbc",
+      "name": "PARW / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HkdDNY8JqmjPBof94EBsJJij8YW7LDMZMjDpd7oJVGrA",
+      "createdAt": "2026-12-18T03:35:43Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

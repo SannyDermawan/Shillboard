@@ -1,0 +1,30 @@
+{
+  "address": "9riBHTrhMKiotUym4ofnULnggUyBYEG4T3BDdrLZiBEt",
+  "kind": "token",
+  "mint": "9riBHTrhMKiotUym4ofnULnggUyBYEG4T3BDdrLZiBEt",
+  "meta": {
+    "address": "9riBHTrhMKiotUym4ofnULnggUyBYEG4T3BDdrLZiBEt",
+    "name": "KLING",
+    "symbol": "KLING",
+    "imageUrl": "https://assets.geckoterminal.com/k2q3cjcbdb9c5e452ml98vwfd2a2"
+  },
+  "pools": [
+    {
+      "address": "7pMZquVfe6WJKj9bGtB6Ay2NAQ4SXRyfSMnFVDqUugSu",
+      "dex": "pumpswap",
+      "name": "KLING / SOL",
+      "reserveUsd": 7152.8822,
+      "baseTokenAddress": "9riBHTrhMKiotUym4ofnULnggUyBYEG4T3BDdrLZiBEt",
+      "createdAt": "2026-12-16T12:56:06Z"
+    },
+    {
+      "address": "6yRBZQ3qmQLYhwmkyeGa2YgjNqQywuRHNzbr2pBFZ6kp",
+      "dex": "pump-fun",
+      "name": "KLING / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9riBHTrhMKiotUym4ofnULnggUyBYEG4T3BDdrLZiBEt",
+      "createdAt": "2026-12-15T12:42:55Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

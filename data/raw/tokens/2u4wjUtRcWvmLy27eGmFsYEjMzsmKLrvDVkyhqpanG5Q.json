@@ -1,0 +1,38 @@
+{
+  "address": "2u4wjUtRcWvmLy27eGmFsYEjMzsmKLrvDVkyhqpanG5Q",
+  "kind": "token",
+  "mint": "2u4wjUtRcWvmLy27eGmFsYEjMzsmKLrvDVkyhqpanG5Q",
+  "meta": {
+    "address": "2u4wjUtRcWvmLy27eGmFsYEjMzsmKLrvDVkyhqpanG5Q",
+    "name": "Air Katakana",
+    "symbol": "KATAKANA",
+    "imageUrl": "https://assets.geckoterminal.com/6h7u4ug7d06bkdxmzrv2nte4qugg"
+  },
+  "pools": [
+    {
+      "address": "6zFkvCf4D2JjBSRtuGKfS7c2Ns2ySd8QRsJ7RRNytHDb",
+      "dex": "pumpswap",
+      "name": "KATAKANA / SOL",
+      "reserveUsd": 12658.2611,
+      "baseTokenAddress": "2u4wjUtRcWvmLy27eGmFsYEjMzsmKLrvDVkyhqpanG5Q",
+      "createdAt": "2026-12-17T21:50:11Z"
+    },
+    {
+      "address": "Ci764A1iVnFrPb1XNRfTmhq1bTm3PPGGh5Vq92j9pkiD",
+      "dex": "meteora-damm-v2",
+      "name": "KATAKANA / SOL",
+      "reserveUsd": 0.0279,
+      "baseTokenAddress": "2u4wjUtRcWvmLy27eGmFsYEjMzsmKLrvDVkyhqpanG5Q",
+      "createdAt": "2026-12-17T21:50:11Z"
+    },
+    {
+      "address": "81kDVTPCcG5mwJ8ocU1dcCu7NBLYs7kKdpx6B5qzM3zA",
+      "dex": "meteora-dbc",
+      "name": "KATAKANA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2u4wjUtRcWvmLy27eGmFsYEjMzsmKLrvDVkyhqpanG5Q",
+      "createdAt": "2026-12-17T21:50:11Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

@@ -1,0 +1,30 @@
+{
+  "address": "HUC74YoZ2987CDDPScyn9k1KsrfBXCFgYEWGQxaepump",
+  "kind": "token",
+  "mint": "HUC74YoZ2987CDDPScyn9k1KsrfBXCFgYEWGQxaepump",
+  "meta": {
+    "address": "HUC74YoZ2987CDDPScyn9k1KsrfBXCFgYEWGQxaepump",
+    "name": "Tai The Okapi",
+    "symbol": "Tai",
+    "imageUrl": "https://assets.geckoterminal.com/1q88e5tron0dqyvgyasudgvm04m9"
+  },
+  "pools": [
+    {
+      "address": "86KUtX1yvRHFPpGdZJ6CSUneumTmFobEGXQXiZCW5duJ",
+      "dex": "pumpswap",
+      "name": "Tai / SOL",
+      "reserveUsd": 1194.7847,
+      "baseTokenAddress": "HUC74YoZ2987CDDPScyn9k1KsrfBXCFgYEWGQxaepump",
+      "createdAt": "2026-12-17T23:33:45Z"
+    },
+    {
+      "address": "CfvJmE2EREp2xKTTVr3XaZ9heVXjwENW6noVstfqNA4U",
+      "dex": "pump-fun",
+      "name": "Tai / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HUC74YoZ2987CDDPScyn9k1KsrfBXCFgYEWGQxaepump",
+      "createdAt": "2026-12-17T23:32:20Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

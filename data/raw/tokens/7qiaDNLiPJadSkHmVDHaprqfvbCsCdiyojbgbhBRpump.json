@@ -10,20 +10,20 @@
   },
   "pools": [
     {
-      "address": "GfYxEJT44SmVCjws2e2N7pQ6XuBWUC37HE46RoBnKefq",
-      "dex": "pumpswap",
-      "name": "Thingy-Bob / SOL",
-      "reserveUsd": 6753.9086,
-      "baseTokenAddress": "7qiaDNLiPJadSkHmVDHaprqfvbCsCdiyojbgbhBRpump",
-      "createdAt": "2026-12-14T04:07:05Z"
-    },
-    {
       "address": "3k7xVo8XdagXtxNyMNHjG66L766bmQcXczCoAmY9Gw9o",
       "dex": "pump-fun",
       "name": "Thingy-Bob / SOL",
       "reserveUsd": 4764.9017,
       "baseTokenAddress": "7qiaDNLiPJadSkHmVDHaprqfvbCsCdiyojbgbhBRpump",
       "createdAt": "2026-12-14T03:25:06Z"
+    },
+    {
+      "address": "GfYxEJT44SmVCjws2e2N7pQ6XuBWUC37HE46RoBnKefq",
+      "dex": "pumpswap",
+      "name": "Thingy-Bob / SOL",
+      "reserveUsd": 3383.0502,
+      "baseTokenAddress": "7qiaDNLiPJadSkHmVDHaprqfvbCsCdiyojbgbhBRpump",
+      "createdAt": "2026-12-14T04:07:05Z"
     },
     {
       "address": "6mFwx2nwvrvdgsbYZ2MTnwhyK8HUTkY6ApzHLRbrN5fB",
@@ -69,7 +69,7 @@
       "address": "yHPAbsgivepHzBBizL7LXHjaGfDXeKrUizD9MgUhtjL",
       "dex": "pump-fun",
       "name": "JBB / Thingy-Bob",
-      "reserveUsd": 575.2071,
+      "reserveUsd": 587.9929,
       "baseTokenAddress": "A7G1bpJum5xgEgbAr1WCh3Utp1wgrzeKK1VYJArmpump",
       "createdAt": "2026-12-14T04:06:39Z"
     },
@@ -90,5 +90,5 @@
       "createdAt": "2026-12-14T04:38:09Z"
     }
   ],
-  "checkedAt": 1797492195
+  "checkedAt": 1797576207
 }

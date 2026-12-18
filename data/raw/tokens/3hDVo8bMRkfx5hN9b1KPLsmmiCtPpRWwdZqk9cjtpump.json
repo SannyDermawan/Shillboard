@@ -1,0 +1,38 @@
+{
+  "address": "3hDVo8bMRkfx5hN9b1KPLsmmiCtPpRWwdZqk9cjtpump",
+  "kind": "token",
+  "mint": "3hDVo8bMRkfx5hN9b1KPLsmmiCtPpRWwdZqk9cjtpump",
+  "meta": {
+    "address": "3hDVo8bMRkfx5hN9b1KPLsmmiCtPpRWwdZqk9cjtpump",
+    "name": "Mask Cult",
+    "symbol": "Mask",
+    "imageUrl": "https://assets.geckoterminal.com/m9ucdn2q0hmlww9rp957203b9mwl"
+  },
+  "pools": [
+    {
+      "address": "GUG9w3Ws6KwwLaYeqFw1ThNovDKGqnEfTKNrPuykHYJM",
+      "dex": "pumpswap",
+      "name": "Mask / SOL",
+      "reserveUsd": 1454.7056,
+      "baseTokenAddress": "3hDVo8bMRkfx5hN9b1KPLsmmiCtPpRWwdZqk9cjtpump",
+      "createdAt": "2026-11-16T17:14:58Z"
+    },
+    {
+      "address": "A9hstA5byH2pgVWwjZaJyQR3hE4HEb4xDSNKoMBpfqKP",
+      "dex": "meteora-damm-v2",
+      "name": "Mask / SOL",
+      "reserveUsd": 1.739762427e-7,
+      "baseTokenAddress": "3hDVo8bMRkfx5hN9b1KPLsmmiCtPpRWwdZqk9cjtpump",
+      "createdAt": "2026-11-16T17:18:59Z"
+    },
+    {
+      "address": "BdVTvhdh2rPW8V2gTgQwNNy1eN8rWTaCh192TJJoG1wE",
+      "dex": "pump-fun",
+      "name": "Mask / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3hDVo8bMRkfx5hN9b1KPLsmmiCtPpRWwdZqk9cjtpump",
+      "createdAt": "2026-11-16T17:11:39Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

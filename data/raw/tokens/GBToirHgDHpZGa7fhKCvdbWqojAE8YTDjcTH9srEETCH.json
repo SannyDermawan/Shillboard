@@ -10,20 +10,20 @@
   },
   "pools": [
     {
-      "address": "F14753vEpp13HCLKq7Jp1rHhMKDnvkJ7sBpT33CdXPKh",
-      "dex": "pumpswap",
-      "name": "BITBUX / WBTC",
-      "reserveUsd": 3494.0877,
-      "baseTokenAddress": "GBToirHgDHpZGa7fhKCvdbWqojAE8YTDjcTH9srEETCH",
-      "createdAt": "2026-12-10T22:18:27Z"
-    },
-    {
       "address": "EvscwhaycYSsKXTUiutFFEPdEGHf5ovkfQXXmtFx8jQp",
       "dex": "pump-fun",
       "name": "BCC / BITBUX",
       "reserveUsd": 3218.423,
       "baseTokenAddress": "5mTCRtxp94Q4A8t15FgtDW3Nu8QxiDPim3N6KRJzpump",
       "createdAt": "2026-12-10T22:41:58Z"
+    },
+    {
+      "address": "F14753vEpp13HCLKq7Jp1rHhMKDnvkJ7sBpT33CdXPKh",
+      "dex": "pumpswap",
+      "name": "BITBUX / WBTC",
+      "reserveUsd": 2915.9786,
+      "baseTokenAddress": "GBToirHgDHpZGa7fhKCvdbWqojAE8YTDjcTH9srEETCH",
+      "createdAt": "2026-12-10T22:18:27Z"
     },
     {
       "address": "MNzpkvpRqYR7z6Pj86QH95TiN87iF4bZpzMNndxMSWx",
@@ -170,5 +170,5 @@
       "createdAt": "2026-12-10T22:51:52Z"
     }
   ],
-  "checkedAt": 1797492195
+  "checkedAt": 1797576207
 }

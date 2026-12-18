@@ -1,0 +1,38 @@
+{
+  "address": "9y6FgwuQDzUW8XzhF3W26kyCeFF2wWQXU3BRDkZTpump",
+  "kind": "token",
+  "mint": "9y6FgwuQDzUW8XzhF3W26kyCeFF2wWQXU3BRDkZTpump",
+  "meta": {
+    "address": "9y6FgwuQDzUW8XzhF3W26kyCeFF2wWQXU3BRDkZTpump",
+    "name": "SpaceCat",
+    "symbol": "SIRIUS",
+    "imageUrl": "https://assets.geckoterminal.com/10mr9w6f357q01g1mwxiwux2xl8t"
+  },
+  "pools": [
+    {
+      "address": "FoL1b9CgREkG6quz1XkQ8wj8XJGNyaEUFn4iiG4bK8RJ",
+      "dex": "pumpswap",
+      "name": "SIRIUS / SOL",
+      "reserveUsd": 1263.9301,
+      "baseTokenAddress": "9y6FgwuQDzUW8XzhF3W26kyCeFF2wWQXU3BRDkZTpump",
+      "createdAt": "2026-11-13T21:22:05Z"
+    },
+    {
+      "address": "B5ttjwgs6AV9a32EK2Z9XxAWcG4xfELahuv94JPLuu9U",
+      "dex": "meteora-damm-v2",
+      "name": "SIRIUS / SOL",
+      "reserveUsd": 2.904428608e-7,
+      "baseTokenAddress": "9y6FgwuQDzUW8XzhF3W26kyCeFF2wWQXU3BRDkZTpump",
+      "createdAt": "2026-11-13T21:27:50Z"
+    },
+    {
+      "address": "7sj3jNfbVwWF6SyLytg9yzhDyZWTZYhBMuTFT6btwLEg",
+      "dex": "pump-fun",
+      "name": "SIRIUS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9y6FgwuQDzUW8XzhF3W26kyCeFF2wWQXU3BRDkZTpump",
+      "createdAt": "2026-11-13T21:20:38Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

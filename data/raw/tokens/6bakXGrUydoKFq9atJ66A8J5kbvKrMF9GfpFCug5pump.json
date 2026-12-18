@@ -1,0 +1,54 @@
+{
+  "address": "6bakXGrUydoKFq9atJ66A8J5kbvKrMF9GfpFCug5pump",
+  "kind": "token",
+  "mint": "6bakXGrUydoKFq9atJ66A8J5kbvKrMF9GfpFCug5pump",
+  "meta": {
+    "address": "6bakXGrUydoKFq9atJ66A8J5kbvKrMF9GfpFCug5pump",
+    "name": "Garuda Markets",
+    "symbol": "GARUDA",
+    "imageUrl": "https://assets.geckoterminal.com/pe85tl0ld061gg3tdnel83oyq1uw"
+  },
+  "pools": [
+    {
+      "address": "AKyMkYh4qjwMry1V5g1zYL1Z5JeJigYnyxPZoKjDEshD",
+      "dex": "pumpswap",
+      "name": "GARUDA / SOL",
+      "reserveUsd": 1323.2634,
+      "baseTokenAddress": "6bakXGrUydoKFq9atJ66A8J5kbvKrMF9GfpFCug5pump",
+      "createdAt": "2026-11-13T20:33:28Z"
+    },
+    {
+      "address": "8PoagtyTvsb2xynrD8S3xvGugYvMq5kubQA181HFWmDM",
+      "dex": "pump-fun",
+      "name": "CNC / GARUDA",
+      "reserveUsd": 28.5713,
+      "baseTokenAddress": "55pc6BGBhcuZBB3LfaH7ZtGn5yFp8SL1XT6tSmPApump",
+      "createdAt": "2026-11-13T20:39:53Z"
+    },
+    {
+      "address": "FadqSegA1gm9gx6u62zNenVMpuVKfHVx3hCfFsyDczvp",
+      "dex": "meteora-damm-v2",
+      "name": "GARUDA / SOL",
+      "reserveUsd": 5.812705646e-8,
+      "baseTokenAddress": "6bakXGrUydoKFq9atJ66A8J5kbvKrMF9GfpFCug5pump",
+      "createdAt": "2026-11-13T20:40:48Z"
+    },
+    {
+      "address": "GcKDT6ZsYJn3RbSBuw45L11CqhjqBVUZnmDGyPVywxg2",
+      "dex": "pump-fun",
+      "name": "Gcat / GARUDA",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9ZDpxxnKeFuWrdLm2GQdWafcHpFWZkHVSnjYziDypump",
+      "createdAt": "2026-11-13T20:50:58Z"
+    },
+    {
+      "address": "ApCeQAwvFm9qAij1ZG11QpbF6mar7fCxGcK48kE7iKU7",
+      "dex": "pump-fun",
+      "name": "GARUDA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6bakXGrUydoKFq9atJ66A8J5kbvKrMF9GfpFCug5pump",
+      "createdAt": "2026-11-13T20:31:20Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

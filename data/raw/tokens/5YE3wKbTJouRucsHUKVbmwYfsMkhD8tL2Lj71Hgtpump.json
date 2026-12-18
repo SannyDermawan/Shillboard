@@ -1,0 +1,30 @@
+{
+  "address": "5YE3wKbTJouRucsHUKVbmwYfsMkhD8tL2Lj71Hgtpump",
+  "kind": "token",
+  "mint": "5YE3wKbTJouRucsHUKVbmwYfsMkhD8tL2Lj71Hgtpump",
+  "meta": {
+    "address": "5YE3wKbTJouRucsHUKVbmwYfsMkhD8tL2Lj71Hgtpump",
+    "name": "PROJECT 2027",
+    "symbol": "P27",
+    "imageUrl": "https://assets.geckoterminal.com/ga418kreqw04dhwv40fzykvf63l3"
+  },
+  "pools": [
+    {
+      "address": "6mcEfyXo1FoE2858ggKHkfmfFsfgj5S3uZfjxAQe93Go",
+      "dex": "pumpswap",
+      "name": "P27 / USDC",
+      "reserveUsd": 65539.2046,
+      "baseTokenAddress": "5YE3wKbTJouRucsHUKVbmwYfsMkhD8tL2Lj71Hgtpump",
+      "createdAt": "2026-12-17T21:05:19Z"
+    },
+    {
+      "address": "32p4oYj3r898ViLupMo5rMRmhQv5UgdCeEtdovyW6Mkb",
+      "dex": "pump-fun",
+      "name": "P27 / USDC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5YE3wKbTJouRucsHUKVbmwYfsMkhD8tL2Lj71Hgtpump",
+      "createdAt": "2026-12-17T21:05:14Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

@@ -10,20 +10,20 @@
   },
   "pools": [
     {
-      "address": "5g4VqvwQkthhaqKLZeL7JzUkvxSKRXoVncozyB1c9797",
-      "dex": "pumpswap",
-      "name": "SNOWFALL / SOL",
-      "reserveUsd": 2297.9342,
-      "baseTokenAddress": "22QLkaa8ojmW2gq681VTAAeVKPMHwk4w56CVzXCNpump",
-      "createdAt": "2026-12-02T20:35:50Z"
-    },
-    {
       "address": "5U62PhyJGmra3Awhoyq4WBt6J5FGLrofHwKQcyCMTGHL",
       "dex": "pump-fun",
       "name": "SNOWBALL / SNOWFALL",
       "reserveUsd": 2124.6859,
       "baseTokenAddress": "2YwsnqcgvTb3ET1EeLSW4UMoHNndF6sWVNmsnURWUGFa",
       "createdAt": "2026-12-03T02:58:15Z"
+    },
+    {
+      "address": "5g4VqvwQkthhaqKLZeL7JzUkvxSKRXoVncozyB1c9797",
+      "dex": "pumpswap",
+      "name": "SNOWFALL / SOL",
+      "reserveUsd": 2104.004,
+      "baseTokenAddress": "22QLkaa8ojmW2gq681VTAAeVKPMHwk4w56CVzXCNpump",
+      "createdAt": "2026-12-02T20:35:50Z"
     },
     {
       "address": "tmjuKEKFsXDDbbd3yVE2awjYyqM6vDxNtyi7uk5KheN",
@@ -42,5 +42,5 @@
       "createdAt": "2026-12-02T20:35:31Z"
     }
   ],
-  "checkedAt": 1797492195
+  "checkedAt": 1797576207
 }

@@ -1,0 +1,30 @@
+{
+  "address": "3nMK8PZbH25nTHeYNzzysimQuFDcaivd4ZiW4vcKpump",
+  "kind": "token",
+  "mint": "3nMK8PZbH25nTHeYNzzysimQuFDcaivd4ZiW4vcKpump",
+  "meta": {
+    "address": "3nMK8PZbH25nTHeYNzzysimQuFDcaivd4ZiW4vcKpump",
+    "name": "imperooterxbt",
+    "symbol": "Scooter",
+    "imageUrl": "https://assets.geckoterminal.com/7lepv36kgma7nasltsmegz2m6jnw"
+  },
+  "pools": [
+    {
+      "address": "GCa7K7c4VTx5uiZjMdhZgd9JbiRdgMgh124hNugGWy41",
+      "dex": "pumpswap",
+      "name": "Scooter / SOL",
+      "reserveUsd": 5356.9886,
+      "baseTokenAddress": "3nMK8PZbH25nTHeYNzzysimQuFDcaivd4ZiW4vcKpump",
+      "createdAt": "2026-12-18T01:56:26Z"
+    },
+    {
+      "address": "HTkY6cGDqRMWoWjjLUyjDNS74DNW3sgcLJQv5qsG4J7B",
+      "dex": "pump-fun",
+      "name": "Scooter / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3nMK8PZbH25nTHeYNzzysimQuFDcaivd4ZiW4vcKpump",
+      "createdAt": "2026-12-18T01:54:30Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

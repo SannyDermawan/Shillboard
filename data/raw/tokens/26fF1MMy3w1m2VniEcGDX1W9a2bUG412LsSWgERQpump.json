@@ -10,6 +10,14 @@
   },
   "pools": [
     {
+      "address": "BYEdLiTXmcwe5CpGjbak2HrAGh8UchyGy3S4ifzahbPk",
+      "dex": "pumpswap",
+      "name": "Shitcoin / SOL",
+      "reserveUsd": 3313.9716,
+      "baseTokenAddress": "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump",
+      "createdAt": "2026-12-08T14:03:55Z"
+    },
+    {
       "address": "3jDQDkJaPHnmwHKn3zmt4DxGgEiSm7m7DG3crHhQySyX",
       "dex": "pump-fun",
       "name": "h1t / Shitcoin",
@@ -40,14 +48,6 @@
       "reserveUsd": 2552.1931,
       "baseTokenAddress": "DR1ztBo3wLz7LpSsYHU13BLs3XahYmJkeUN8JJ4fUXER",
       "createdAt": "2026-12-08T14:37:15Z"
-    },
-    {
-      "address": "BYEdLiTXmcwe5CpGjbak2HrAGh8UchyGy3S4ifzahbPk",
-      "dex": "pumpswap",
-      "name": "Shitcoin / SOL",
-      "reserveUsd": 2539.0411,
-      "baseTokenAddress": "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump",
-      "createdAt": "2026-12-08T14:03:55Z"
     },
     {
       "address": "JCZrEGzTRWX8STZMzP1WVhPTfKT9RBAQAtNkAGRDnwV3",
@@ -106,6 +106,14 @@
       "createdAt": "2026-12-08T14:44:55Z"
     },
     {
+      "address": "EWgJ1whGs2LLPCjYg7worWDpBvaazu22JLkppZ423g78",
+      "dex": "pump-fun",
+      "name": "SHARTCOIN / Shitcoin",
+      "reserveUsd": 1565.3847,
+      "baseTokenAddress": "8Tic6zUhu5kM4RQt1PCSQCbLesVHeN53s4qRCs1Xpump",
+      "createdAt": "2026-12-08T16:26:41Z"
+    },
+    {
       "address": "D6mrS9hfcxcWrn3TCBxbKshEKSS5VC9e9RZSdpVmqwSc",
       "dex": "meteora-dbc",
       "name": "FART / Shitcoin",
@@ -160,15 +168,7 @@
       "reserveUsd": 64.8944,
       "baseTokenAddress": "vaEcboZ8DaoDEHz6648HN6xLkVbgDN7ciTjY1bUpiss",
       "createdAt": "2026-12-08T16:43:38Z"
-    },
-    {
-      "address": "EkcTvzmv4AguAzXWaeaUzbUyBKa7FsFtYhnhBTjYvvme",
-      "dex": "pump-fun",
-      "name": "[invalid] / Shitcoin",
-      "reserveUsd": 20.9246,
-      "baseTokenAddress": "3Je6rNjY9raSWLAkD7vt4V3V69P3juNgVG13gfeepump",
-      "createdAt": "2026-12-08T16:25:45Z"
     }
   ],
-  "checkedAt": 1797492195
+  "checkedAt": 1797576207
 }

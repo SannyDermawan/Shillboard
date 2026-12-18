@@ -1,0 +1,38 @@
+{
+  "address": "6FSeHaz5gnna5xZEXyqRayZwMGBvTSWSuFuhcdxDpump",
+  "kind": "token",
+  "mint": "6FSeHaz5gnna5xZEXyqRayZwMGBvTSWSuFuhcdxDpump",
+  "meta": {
+    "address": "6FSeHaz5gnna5xZEXyqRayZwMGBvTSWSuFuhcdxDpump",
+    "name": "ICEINU",
+    "symbol": "ICEINU",
+    "imageUrl": "https://assets.geckoterminal.com/254nmfthvuhbzjd951i8xpqxnx5r"
+  },
+  "pools": [
+    {
+      "address": "8qiGiB58ySHm2r1MVZuuYLw5cdXfGG2Ux2SqiA2rcz8s",
+      "dex": "pumpswap",
+      "name": "ICEINU / SOL",
+      "reserveUsd": 1615.332,
+      "baseTokenAddress": "6FSeHaz5gnna5xZEXyqRayZwMGBvTSWSuFuhcdxDpump",
+      "createdAt": "2026-11-16T14:05:01Z"
+    },
+    {
+      "address": "DP4zCHvWzjYbHnCHoQRGgPLAiq4FdKgpJFrKA6H725Vn",
+      "dex": "meteora-damm-v2",
+      "name": "ICEINU / SOL",
+      "reserveUsd": 3.479538599e-7,
+      "baseTokenAddress": "6FSeHaz5gnna5xZEXyqRayZwMGBvTSWSuFuhcdxDpump",
+      "createdAt": "2026-11-16T14:07:32Z"
+    },
+    {
+      "address": "AkHr8DLzBLQRdeAYVAcxEiQp9DTpahY2T4f49b7Tazv",
+      "dex": "pump-fun",
+      "name": "ICEINU / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6FSeHaz5gnna5xZEXyqRayZwMGBvTSWSuFuhcdxDpump",
+      "createdAt": "2026-11-16T14:04:04Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

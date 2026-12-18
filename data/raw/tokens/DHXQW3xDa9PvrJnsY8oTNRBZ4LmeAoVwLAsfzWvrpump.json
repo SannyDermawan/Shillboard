@@ -1,0 +1,38 @@
+{
+  "address": "DHXQW3xDa9PvrJnsY8oTNRBZ4LmeAoVwLAsfzWvrpump",
+  "kind": "token",
+  "mint": "DHXQW3xDa9PvrJnsY8oTNRBZ4LmeAoVwLAsfzWvrpump",
+  "meta": {
+    "address": "DHXQW3xDa9PvrJnsY8oTNRBZ4LmeAoVwLAsfzWvrpump",
+    "name": "Belief",
+    "symbol": "BELIEF",
+    "imageUrl": "https://assets.geckoterminal.com/w16ajg2xar7ey766t6gp2d29dbds"
+  },
+  "pools": [
+    {
+      "address": "9vjZ51hgfYn3nqMZLEKHqi4scjLBYkWUvGHB6iWHicYi",
+      "dex": "pumpswap",
+      "name": "BELIEF / SOL",
+      "reserveUsd": 1595.1071,
+      "baseTokenAddress": "DHXQW3xDa9PvrJnsY8oTNRBZ4LmeAoVwLAsfzWvrpump",
+      "createdAt": "2026-12-17T22:34:43Z"
+    },
+    {
+      "address": "3t7iXvJLeheYVTnYfcRTuYPJE68kQgJfgdnfyKiW6Fbp",
+      "dex": "pump-fun",
+      "name": "BELIEF / BELIEF",
+      "reserveUsd": 384.3074,
+      "baseTokenAddress": "7mjbnVZq5mKStcxpy3wYYCWqhTRUhsVTDvDijzZNpump",
+      "createdAt": "2026-12-17T22:37:03Z"
+    },
+    {
+      "address": "GBvGtQ7QFBLHLt3QLwpvukHxia5iPVAfD3SdiVm4nseX",
+      "dex": "pump-fun",
+      "name": "BELIEF / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DHXQW3xDa9PvrJnsY8oTNRBZ4LmeAoVwLAsfzWvrpump",
+      "createdAt": "2026-12-17T22:14:04Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

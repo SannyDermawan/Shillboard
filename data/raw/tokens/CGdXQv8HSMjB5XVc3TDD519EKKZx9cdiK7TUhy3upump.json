@@ -1,0 +1,70 @@
+{
+  "address": "CGdXQv8HSMjB5XVc3TDD519EKKZx9cdiK7TUhy3upump",
+  "kind": "token",
+  "mint": "CGdXQv8HSMjB5XVc3TDD519EKKZx9cdiK7TUhy3upump",
+  "meta": {
+    "address": "CGdXQv8HSMjB5XVc3TDD519EKKZx9cdiK7TUhy3upump",
+    "name": "POLSIA",
+    "symbol": "POLSIA",
+    "imageUrl": "https://assets.geckoterminal.com/0rlmusabveaz4hlsugp6uykl6l4p"
+  },
+  "pools": [
+    {
+      "address": "9zTgxX2GnkQkmfKv8EyG49dFhpeHUudWnDYVG2Jcbh9j",
+      "dex": "pumpswap",
+      "name": "POLSIA / SOL",
+      "reserveUsd": 8068.4209,
+      "baseTokenAddress": "CGdXQv8HSMjB5XVc3TDD519EKKZx9cdiK7TUhy3upump",
+      "createdAt": "2026-03-25T08:20:15Z"
+    },
+    {
+      "address": "Br33k6JXdykJEajPKMbeqXgaja5CLYBWuyg3c4p37PEY",
+      "dex": "meteora-dlmm-pro",
+      "name": "POLSIA / SOL",
+      "reserveUsd": 0.9104,
+      "baseTokenAddress": "CGdXQv8HSMjB5XVc3TDD519EKKZx9cdiK7TUhy3upump",
+      "createdAt": "2026-12-18T01:49:27Z"
+    },
+    {
+      "address": "EB16wEnvtPaTqRi64p4og9dwFWNFwFceABrAM3F6EPtw",
+      "dex": "meteora-damm-v2",
+      "name": "POLSIA / HTP",
+      "reserveUsd": 1.607578024e-9,
+      "baseTokenAddress": "CGdXQv8HSMjB5XVc3TDD519EKKZx9cdiK7TUhy3upump",
+      "createdAt": "2026-05-22T20:59:13Z"
+    },
+    {
+      "address": "Bgk6iLih1mig53qQVZ7VZtpFG4jqQMszgSHuydeouphC",
+      "dex": "meteora-damm-v2",
+      "name": "POLSIA / LPPP",
+      "reserveUsd": 6.530152885e-10,
+      "baseTokenAddress": "CGdXQv8HSMjB5XVc3TDD519EKKZx9cdiK7TUhy3upump",
+      "createdAt": "2026-05-22T22:17:50Z"
+    },
+    {
+      "address": "D81pUuNE8dTvDEBfa1P1ib3Tps7g7krzsmym669M57Fo",
+      "dex": "meteora-damm-v2",
+      "name": "HTP / POLSIA",
+      "reserveUsd": 2.462615741e-11,
+      "baseTokenAddress": "2JnYVAeY4gYjRSmGRPQi9EudJm88AT6LgVKeKvxeb9Qp",
+      "createdAt": "2026-05-22T20:39:27Z"
+    },
+    {
+      "address": "6PjhbA4htRirw8AnvXbA44cREF6C9t6aZENKJtD98XYr",
+      "dex": "meteora-damm-v2",
+      "name": "LPPP / POLSIA",
+      "reserveUsd": 1.790205757e-11,
+      "baseTokenAddress": "44sHXMkPeciUpqhecfCysVs7RcaxeM24VPMauQouBREV",
+      "createdAt": "2026-05-22T20:39:31Z"
+    },
+    {
+      "address": "2DPhzwwbiZQwsnTRgLQco2p36FeD8xYBfz9nn9TzVXK2",
+      "dex": "pump-fun",
+      "name": "POLSIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CGdXQv8HSMjB5XVc3TDD519EKKZx9cdiK7TUhy3upump",
+      "createdAt": "2026-03-25T08:03:48Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

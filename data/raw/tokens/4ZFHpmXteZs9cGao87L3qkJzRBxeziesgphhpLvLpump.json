@@ -18,14 +18,6 @@
       "createdAt": "2025-09-05T21:07:18Z"
     },
     {
-      "address": "CvQ5ghETwdqcuxpx9xryU517qXrKVFKm8KqWkaNK7opg",
-      "dex": "pumpswap",
-      "name": "CREATOR / SOL",
-      "reserveUsd": 4220.0947,
-      "baseTokenAddress": "4ZFHpmXteZs9cGao87L3qkJzRBxeziesgphhpLvLpump",
-      "createdAt": "2025-09-05T17:08:35Z"
-    },
-    {
       "address": "2fpm6sMdrQ81ujkFmzX8LP89GFo5sgTD4FkmwtZe5GUe",
       "dex": "raydium-clmm",
       "name": "CREATOR / SOL",
@@ -34,28 +26,20 @@
       "createdAt": "2025-10-10T21:20:13Z"
     },
     {
+      "address": "CvQ5ghETwdqcuxpx9xryU517qXrKVFKm8KqWkaNK7opg",
+      "dex": "pumpswap",
+      "name": "CREATOR / SOL",
+      "reserveUsd": 4005.478,
+      "baseTokenAddress": "4ZFHpmXteZs9cGao87L3qkJzRBxeziesgphhpLvLpump",
+      "createdAt": "2025-09-05T17:08:35Z"
+    },
+    {
       "address": "FoF3a8zdLt44Nb8m77ozb61ZwcQREdTnKPe7EaAQ3U9P",
       "dex": "meteora",
       "name": "CREATOR / SOL",
       "reserveUsd": 2491.0309,
       "baseTokenAddress": "4ZFHpmXteZs9cGao87L3qkJzRBxeziesgphhpLvLpump",
       "createdAt": "2025-09-14T16:28:50Z"
-    },
-    {
-      "address": "Gd4RPkmwGDbnbx2ZtJue7omjuJijWRVuH1uM79vQmCkG",
-      "dex": "meteora-damm-v2",
-      "name": "CREATOR / SOL",
-      "reserveUsd": 527.8262,
-      "baseTokenAddress": "4ZFHpmXteZs9cGao87L3qkJzRBxeziesgphhpLvLpump",
-      "createdAt": "2025-09-05T17:15:27Z"
-    },
-    {
-      "address": "N3NFLrzSbRCoVdmsyggzP69cmsbN5HyQfTLTgC8yQzK",
-      "dex": "meteora-damm-v2",
-      "name": "CREATOR / SOL",
-      "reserveUsd": 459.7748,
-      "baseTokenAddress": "4ZFHpmXteZs9cGao87L3qkJzRBxeziesgphhpLvLpump",
-      "createdAt": "2025-09-09T20:23:17Z"
     },
     {
       "address": "83Q2LZcGVceTkVP9JBRc5oUd3bz7C1sdQ5Hs41Wk818o",
@@ -90,20 +74,36 @@
       "createdAt": "2026-01-16T20:47:29Z"
     },
     {
-      "address": "6Ckb1cBKoPeCg3Kuex6ikuwGMUEJwo4G6vfrGuy2MuZR",
-      "dex": "meteora-damm-v2",
-      "name": "CREATOR / SOL",
-      "reserveUsd": 17.0803,
-      "baseTokenAddress": "4ZFHpmXteZs9cGao87L3qkJzRBxeziesgphhpLvLpump",
-      "createdAt": "2025-09-06T18:13:54Z"
-    },
-    {
       "address": "AZjxNAW964VvXW61xDrmV5EWWykmEN3E6ZCDM6YBeFZR",
       "dex": "meteora",
       "name": "CREATOR / USDC",
       "reserveUsd": 1.4942,
       "baseTokenAddress": "4ZFHpmXteZs9cGao87L3qkJzRBxeziesgphhpLvLpump",
       "createdAt": "2025-10-23T02:58:39Z"
+    },
+    {
+      "address": "N3NFLrzSbRCoVdmsyggzP69cmsbN5HyQfTLTgC8yQzK",
+      "dex": "meteora-damm-v2",
+      "name": "CREATOR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4ZFHpmXteZs9cGao87L3qkJzRBxeziesgphhpLvLpump",
+      "createdAt": "2025-09-09T20:23:17Z"
+    },
+    {
+      "address": "6Ckb1cBKoPeCg3Kuex6ikuwGMUEJwo4G6vfrGuy2MuZR",
+      "dex": "meteora-damm-v2",
+      "name": "CREATOR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4ZFHpmXteZs9cGao87L3qkJzRBxeziesgphhpLvLpump",
+      "createdAt": "2025-09-06T18:13:54Z"
+    },
+    {
+      "address": "Gd4RPkmwGDbnbx2ZtJue7omjuJijWRVuH1uM79vQmCkG",
+      "dex": "meteora-damm-v2",
+      "name": "CREATOR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4ZFHpmXteZs9cGao87L3qkJzRBxeziesgphhpLvLpump",
+      "createdAt": "2025-09-05T17:15:27Z"
     },
     {
       "address": "FFicgb1vXGuUcPpCjjoxUZeVbnaS7Xaohgupa6xWJdga",
@@ -114,5 +114,5 @@
       "createdAt": "2025-09-05T17:02:22Z"
     }
   ],
-  "checkedAt": 1797492195
+  "checkedAt": 1797576207
 }

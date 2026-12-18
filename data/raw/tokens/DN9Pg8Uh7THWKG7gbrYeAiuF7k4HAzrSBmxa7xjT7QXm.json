@@ -1,0 +1,38 @@
+{
+  "address": "DN9Pg8Uh7THWKG7gbrYeAiuF7k4HAzrSBmxa7xjT7QXm",
+  "kind": "token",
+  "mint": "DN9Pg8Uh7THWKG7gbrYeAiuF7k4HAzrSBmxa7xjT7QXm",
+  "meta": {
+    "address": "DN9Pg8Uh7THWKG7gbrYeAiuF7k4HAzrSBmxa7xjT7QXm",
+    "name": "旺柴本柴",
+    "symbol": "旺柴",
+    "imageUrl": "https://assets.geckoterminal.com/7hmrmty1h5dxb5i3njduxakzc1ub"
+  },
+  "pools": [
+    {
+      "address": "DAkpEVqPP3aeVyQdwpsBM6bYTxVNRjRVoCmT8HhSVJ5i",
+      "dex": "meteora-damm-v2",
+      "name": "旺柴 / SOL",
+      "reserveUsd": 0.0056,
+      "baseTokenAddress": "DN9Pg8Uh7THWKG7gbrYeAiuF7k4HAzrSBmxa7xjT7QXm",
+      "createdAt": "2026-12-18T06:14:39Z"
+    },
+    {
+      "address": "xZPCwYVMaV9rR2sbGP8HzTjUP5s9NEP5h95wS5J6R9m",
+      "dex": "pumpswap",
+      "name": "旺柴 / SOL",
+      "reserveUsd": 0.0002261291475,
+      "baseTokenAddress": "DN9Pg8Uh7THWKG7gbrYeAiuF7k4HAzrSBmxa7xjT7QXm",
+      "createdAt": "2026-12-18T06:14:39Z"
+    },
+    {
+      "address": "3Ao7MZvuBETFhZsy4nh9YumGbeo6VNgBV9cUGDk9GxzL",
+      "dex": "meteora-dbc",
+      "name": "旺柴 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DN9Pg8Uh7THWKG7gbrYeAiuF7k4HAzrSBmxa7xjT7QXm",
+      "createdAt": "2026-12-18T06:14:39Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

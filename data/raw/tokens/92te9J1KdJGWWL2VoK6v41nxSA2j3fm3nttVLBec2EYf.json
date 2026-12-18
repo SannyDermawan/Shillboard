@@ -1,0 +1,30 @@
+{
+  "address": "92te9J1KdJGWWL2VoK6v41nxSA2j3fm3nttVLBec2EYf",
+  "kind": "token",
+  "mint": "92te9J1KdJGWWL2VoK6v41nxSA2j3fm3nttVLBec2EYf",
+  "meta": {
+    "address": "92te9J1KdJGWWL2VoK6v41nxSA2j3fm3nttVLBec2EYf",
+    "name": "Upcat",
+    "symbol": "Miko",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "4H2MytFhxnTSCoo3cUopnBpf2d1vhnfNM1LzSTeBsfCA",
+      "dex": "meteora-damm-v2",
+      "name": "Miko / SOL",
+      "reserveUsd": 3.4112955509,
+      "baseTokenAddress": "92te9J1KdJGWWL2VoK6v41nxSA2j3fm3nttVLBec2EYf",
+      "createdAt": "2026-11-14T06:06:16Z"
+    },
+    {
+      "address": "ENQepL4TsdBdUYdj9GdsSknG2QjB8nyAFnTMVUpSUg82",
+      "dex": "meteora-dbc",
+      "name": "Miko / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "92te9J1KdJGWWL2VoK6v41nxSA2j3fm3nttVLBec2EYf",
+      "createdAt": "2026-11-14T06:05:50Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

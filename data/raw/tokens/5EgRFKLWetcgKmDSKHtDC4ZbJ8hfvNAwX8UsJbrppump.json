@@ -1,0 +1,38 @@
+{
+  "address": "5EgRFKLWetcgKmDSKHtDC4ZbJ8hfvNAwX8UsJbrppump",
+  "kind": "token",
+  "mint": "5EgRFKLWetcgKmDSKHtDC4ZbJ8hfvNAwX8UsJbrppump",
+  "meta": {
+    "address": "5EgRFKLWetcgKmDSKHtDC4ZbJ8hfvNAwX8UsJbrppump",
+    "name": "Ponzicoin",
+    "symbol": "PZC",
+    "imageUrl": "https://assets.geckoterminal.com/0jhe1v3zn54g0oqiqtm1gcpxqdxa"
+  },
+  "pools": [
+    {
+      "address": "8Uq1iEpoNk62p59phkkJuM9RRyjRKox7QBKRVPU3u88q",
+      "dex": "pumpswap",
+      "name": "PZC / SOL",
+      "reserveUsd": 1516.2699,
+      "baseTokenAddress": "5EgRFKLWetcgKmDSKHtDC4ZbJ8hfvNAwX8UsJbrppump",
+      "createdAt": "2026-11-16T15:32:41Z"
+    },
+    {
+      "address": "BvjRCVAwy7rUeeVvu8GvnMg72ft2SWeEpYUkG1daCuVn",
+      "dex": "meteora-damm-v2",
+      "name": "PZC / SOL",
+      "reserveUsd": 2.32042699e-7,
+      "baseTokenAddress": "5EgRFKLWetcgKmDSKHtDC4ZbJ8hfvNAwX8UsJbrppump",
+      "createdAt": "2026-11-16T15:33:18Z"
+    },
+    {
+      "address": "8Gf3skmuk6V5ww8i9fwRGhBASC1GpJWk42pwXrHyFHP3",
+      "dex": "pump-fun",
+      "name": "PZC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5EgRFKLWetcgKmDSKHtDC4ZbJ8hfvNAwX8UsJbrppump",
+      "createdAt": "2026-11-16T15:27:21Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

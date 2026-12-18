@@ -1,0 +1,30 @@
+{
+  "address": "TcNKeSNSt1iJuKTeL2EBsKSotFCeLS7Vr3jKpo3pump",
+  "kind": "token",
+  "mint": "TcNKeSNSt1iJuKTeL2EBsKSotFCeLS7Vr3jKpo3pump",
+  "meta": {
+    "address": "TcNKeSNSt1iJuKTeL2EBsKSotFCeLS7Vr3jKpo3pump",
+    "name": "Ollie",
+    "symbol": "Ollie",
+    "imageUrl": "https://assets.geckoterminal.com/dauxcgrry0tnm3lw7oxy3uoqb5ux"
+  },
+  "pools": [
+    {
+      "address": "AW5BG8KTwjyMZjpmER1V8iUsa22wST8eiETstX61TTvE",
+      "dex": "pumpswap",
+      "name": "Ollie / SOL",
+      "reserveUsd": 1257.3961,
+      "baseTokenAddress": "TcNKeSNSt1iJuKTeL2EBsKSotFCeLS7Vr3jKpo3pump",
+      "createdAt": "2026-12-18T01:17:13Z"
+    },
+    {
+      "address": "Cqn7mPiTYUvLyDeW2Ph8rNPsE9nFPZVfJpJYECeQq3Xg",
+      "dex": "pump-fun",
+      "name": "Ollie / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "TcNKeSNSt1iJuKTeL2EBsKSotFCeLS7Vr3jKpo3pump",
+      "createdAt": "2026-12-18T01:15:55Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

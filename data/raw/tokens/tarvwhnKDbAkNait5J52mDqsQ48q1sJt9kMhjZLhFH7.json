@@ -10,6 +10,14 @@
   },
   "pools": [
     {
+      "address": "HEEFxHVV8QWre7fB7tEiTxwhspsVQHwfPcr6RsqddjvU",
+      "dex": "raydium",
+      "name": "PEAQ / ROBOTO",
+      "reserveUsd": 5.5477,
+      "baseTokenAddress": "PEAQjk7SRS6rXHVFFmpRr7zrC4g5ZuEebpwTxvaLr3b",
+      "createdAt": "2026-12-17T15:00:16Z"
+    },
+    {
       "address": "HxYNxY534PU2AAKXNJXwjqHSVPDAsZKDkpz9w3jvKXta",
       "dex": "meteora",
       "name": "ROBOTO / SOL",
@@ -21,7 +29,7 @@
       "address": "C2UtXm2vYufF1YVg1YHZCH6i76zidvaZpHHTADZVXpzw",
       "dex": "meteora-damm-v2",
       "name": "ROBOTO / SOL",
-      "reserveUsd": 0.00000625695215162599,
+      "reserveUsd": 0.000004867303783,
       "baseTokenAddress": "tarvwhnKDbAkNait5J52mDqsQ48q1sJt9kMhjZLhFH7",
       "createdAt": "2026-11-16T16:57:52Z"
     },
@@ -29,10 +37,10 @@
       "address": "AnEQR7cBGRfeF1sCTKPgdDLHhtZqpKuhPaqu2dgFSXZo",
       "dex": "meteora-damm-v2",
       "name": "ROBOTO / SOL",
-      "reserveUsd": 8.66475015521433e-7,
+      "reserveUsd": 6.920303784e-7,
       "baseTokenAddress": "tarvwhnKDbAkNait5J52mDqsQ48q1sJt9kMhjZLhFH7",
       "createdAt": "2026-11-16T15:42:03Z"
     }
   ],
-  "checkedAt": 1797492195
+  "checkedAt": 1797576207
 }

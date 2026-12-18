@@ -1,0 +1,38 @@
+{
+  "address": "EKNnT76jBhZsgWSq7wjyKggQXdUCbJuNUvpdwfZspump",
+  "kind": "token",
+  "mint": "EKNnT76jBhZsgWSq7wjyKggQXdUCbJuNUvpdwfZspump",
+  "meta": {
+    "address": "EKNnT76jBhZsgWSq7wjyKggQXdUCbJuNUvpdwfZspump",
+    "name": "McDonald's DOG",
+    "symbol": "MCDOG",
+    "imageUrl": "https://assets.geckoterminal.com/e703ddksm8c07ribm6jh9g9tkh2i"
+  },
+  "pools": [
+    {
+      "address": "9fjVKPs5dhPECR3x33C1tmGfzpnetVdjsBZdRWs5gyo",
+      "dex": "pumpswap",
+      "name": "MCDOG / SOL",
+      "reserveUsd": 1140.6982,
+      "baseTokenAddress": "EKNnT76jBhZsgWSq7wjyKggQXdUCbJuNUvpdwfZspump",
+      "createdAt": "2026-12-18T00:03:28Z"
+    },
+    {
+      "address": "F6WaJX5xb9PCZD9Xp8svDYjf97LyMYVe5SLbXmz9vL1H",
+      "dex": "pump-fun",
+      "name": "KFCDOG / MCDOG",
+      "reserveUsd": 25.6441,
+      "baseTokenAddress": "4Cq9CCuxRhxiNi3L95gQs6twAxLGVBNT4TEKsH9dpump",
+      "createdAt": "2026-12-18T00:11:19Z"
+    },
+    {
+      "address": "BNCf17h1v7GtCP2zQgvwL5uGRcjEzpFhV57QKyd2nhiU",
+      "dex": "pump-fun",
+      "name": "MCDOG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EKNnT76jBhZsgWSq7wjyKggQXdUCbJuNUvpdwfZspump",
+      "createdAt": "2026-12-18T00:01:55Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

@@ -1,0 +1,30 @@
+{
+  "address": "2GxDpGEoFJN98Va3mS5PHQbNGRDZk3RY9UCk4knTXE3u",
+  "kind": "token",
+  "mint": "2GxDpGEoFJN98Va3mS5PHQbNGRDZk3RY9UCk4knTXE3u",
+  "meta": {
+    "address": "2GxDpGEoFJN98Va3mS5PHQbNGRDZk3RY9UCk4knTXE3u",
+    "name": "Max coin",
+    "symbol": "Max",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "HCxMuk6YZ4oNkZhYnsz9YK2c9PkGmKZ6VQ8qNEbGiGyS",
+      "dex": "meteora-damm-v2",
+      "name": "Max / SOL",
+      "reserveUsd": 4.0643,
+      "baseTokenAddress": "2GxDpGEoFJN98Va3mS5PHQbNGRDZk3RY9UCk4knTXE3u",
+      "createdAt": "2026-11-14T08:41:48Z"
+    },
+    {
+      "address": "BEANur15trwXYFxy1QirDZF3P1ha9ZBGwwK6httaN5tP",
+      "dex": "meteora-dbc",
+      "name": "Max / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2GxDpGEoFJN98Va3mS5PHQbNGRDZk3RY9UCk4knTXE3u",
+      "createdAt": "2026-11-14T08:33:33Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

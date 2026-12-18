@@ -10,20 +10,20 @@
   },
   "pools": [
     {
-      "address": "Jgsmctd7UoqXnTJ2A1ueXMvq1DRCdQ5bVhTRXVBoXuN",
-      "dex": "meteora-damm-v2",
-      "name": "全金融 / SOL",
-      "reserveUsd": 1.7259,
-      "baseTokenAddress": "DGC4Dkk8DK8KhMwqMkWrKRU7aU2VkefeDfpX9DeFgm2R",
-      "createdAt": "2026-11-29T06:40:09Z"
-    },
-    {
       "address": "9F7xscFZcX1UkdpKk5TwXByhdE4e9ftnMezoQW5jQRaA",
       "dex": "pumpswap",
       "name": "全金融 / SOL",
       "reserveUsd": 0.0585,
       "baseTokenAddress": "DGC4Dkk8DK8KhMwqMkWrKRU7aU2VkefeDfpX9DeFgm2R",
       "createdAt": "2026-11-29T06:40:15Z"
+    },
+    {
+      "address": "Jgsmctd7UoqXnTJ2A1ueXMvq1DRCdQ5bVhTRXVBoXuN",
+      "dex": "meteora-damm-v2",
+      "name": "全金融 / SOL",
+      "reserveUsd": 0.01636990453,
+      "baseTokenAddress": "DGC4Dkk8DK8KhMwqMkWrKRU7aU2VkefeDfpX9DeFgm2R",
+      "createdAt": "2026-11-29T06:40:09Z"
     },
     {
       "address": "5CcQZZs1ej2XiHudLcwzdJFmGPrzqi39NYs2hVzsEosm",
@@ -34,5 +34,5 @@
       "createdAt": "2026-11-29T06:40:09Z"
     }
   ],
-  "checkedAt": 1797532218
+  "checkedAt": 1797576207
 }

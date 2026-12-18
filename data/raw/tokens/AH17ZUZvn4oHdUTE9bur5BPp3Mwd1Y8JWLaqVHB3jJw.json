@@ -10,20 +10,20 @@
   },
   "pools": [
     {
-      "address": "5Tq7E8sapMhqhjRbNFp974pFxXBrf4EWwK9FcgRekRbm",
-      "dex": "meteora-damm-v2",
-      "name": "Peepleware / SOL",
-      "reserveUsd": 0.7273,
-      "baseTokenAddress": "AH17ZUZvn4oHdUTE9bur5BPp3Mwd1Y8JWLaqVHB3jJw",
-      "createdAt": "2026-11-30T02:55:33Z"
-    },
-    {
       "address": "92joGRazRptb2hPJpY8tvBbZcK8sPEB4fig4NTDxR8tS",
       "dex": "pumpswap",
       "name": "Peepleware / SOL",
       "reserveUsd": 0.0463193148112343,
       "baseTokenAddress": "AH17ZUZvn4oHdUTE9bur5BPp3Mwd1Y8JWLaqVHB3jJw",
       "createdAt": "2026-11-30T02:55:42Z"
+    },
+    {
+      "address": "5Tq7E8sapMhqhjRbNFp974pFxXBrf4EWwK9FcgRekRbm",
+      "dex": "meteora-damm-v2",
+      "name": "Peepleware / SOL",
+      "reserveUsd": 0.03871145035,
+      "baseTokenAddress": "AH17ZUZvn4oHdUTE9bur5BPp3Mwd1Y8JWLaqVHB3jJw",
+      "createdAt": "2026-11-30T02:55:33Z"
     },
     {
       "address": "8HL9VUVtJFDHtgVJ9NUvc7Kpdy7tVSagcgFtkAmchC9b",
@@ -34,5 +34,5 @@
       "createdAt": "2026-11-30T02:55:33Z"
     }
   ],
-  "checkedAt": 1797492195
+  "checkedAt": 1797576207
 }

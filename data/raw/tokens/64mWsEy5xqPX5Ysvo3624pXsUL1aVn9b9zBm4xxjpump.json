@@ -1,0 +1,46 @@
+{
+  "address": "64mWsEy5xqPX5Ysvo3624pXsUL1aVn9b9zBm4xxjpump",
+  "kind": "token",
+  "mint": "64mWsEy5xqPX5Ysvo3624pXsUL1aVn9b9zBm4xxjpump",
+  "meta": {
+    "address": "64mWsEy5xqPX5Ysvo3624pXsUL1aVn9b9zBm4xxjpump",
+    "name": "Gemification",
+    "symbol": "Gem",
+    "imageUrl": "https://assets.geckoterminal.com/c9uu5wy0j90vg7dk0mr37ol4xv11"
+  },
+  "pools": [
+    {
+      "address": "8QKrvxp4t9auW3gH6jJBcsajCSsvgcNgeaVNAtEJu3bi",
+      "dex": "pumpswap",
+      "name": "Gem / SOL",
+      "reserveUsd": 1441.8289,
+      "baseTokenAddress": "64mWsEy5xqPX5Ysvo3624pXsUL1aVn9b9zBm4xxjpump",
+      "createdAt": "2026-12-17T22:59:46Z"
+    },
+    {
+      "address": "Ltd5jZzjL5k7zSsUNa22D1pGGKRVUtDuYNFuC68cfMp",
+      "dex": "pump-fun",
+      "name": "gem cat / Gem",
+      "reserveUsd": 315.3402,
+      "baseTokenAddress": "9hvFoUMqqseGemDz37GCYwBazpH8vVkqLNGj2yJapump",
+      "createdAt": "2026-12-18T00:54:29Z"
+    },
+    {
+      "address": "5R9ovgwhadxTNo7tN69BA1fXDUUthiuzbTUYeD2QJwaH",
+      "dex": "meteora-damm-v2",
+      "name": "PEPE / Gem",
+      "reserveUsd": 0.0391,
+      "baseTokenAddress": "21Dt6Ne2tQ8wQ5j6G2zahtF1tskJqRmtSaaSwXjyBJVz",
+      "createdAt": "2026-12-18T01:03:08Z"
+    },
+    {
+      "address": "3AqCBvbGKpuStyzRhUYAKX8wGGGkWtU588WrJtHbiVnH",
+      "dex": "pump-fun",
+      "name": "Gem / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "64mWsEy5xqPX5Ysvo3624pXsUL1aVn9b9zBm4xxjpump",
+      "createdAt": "2026-12-17T22:55:56Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

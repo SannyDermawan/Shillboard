@@ -1,0 +1,30 @@
+{
+  "address": "64MPh1JSEMHRPBz6USfU4yPrZpcTiRbwcGAyDgdhpump",
+  "kind": "token",
+  "mint": "64MPh1JSEMHRPBz6USfU4yPrZpcTiRbwcGAyDgdhpump",
+  "meta": {
+    "address": "64MPh1JSEMHRPBz6USfU4yPrZpcTiRbwcGAyDgdhpump",
+    "name": "Institutions",
+    "symbol": "INSTIT",
+    "imageUrl": "https://assets.geckoterminal.com/qdaup3pm8y5erq4xgfi2f2irw812"
+  },
+  "pools": [
+    {
+      "address": "BaPJw48bN2ZMBnNmq4uy1nLgcKWEmhkwXHmUSVYinNKC",
+      "dex": "pumpswap",
+      "name": "INSTIT / SOL",
+      "reserveUsd": 1176.2045,
+      "baseTokenAddress": "64MPh1JSEMHRPBz6USfU4yPrZpcTiRbwcGAyDgdhpump",
+      "createdAt": "2026-12-17T21:11:46Z"
+    },
+    {
+      "address": "5bVxS3bQugEyjU42tB9vydCBsVcdrvSukief6RWJjyj1",
+      "dex": "pump-fun",
+      "name": "INSTIT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "64MPh1JSEMHRPBz6USfU4yPrZpcTiRbwcGAyDgdhpump",
+      "createdAt": "2026-12-17T21:10:22Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

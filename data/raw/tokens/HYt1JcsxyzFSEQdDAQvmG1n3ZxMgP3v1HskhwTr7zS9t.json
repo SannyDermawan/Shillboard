@@ -1,0 +1,30 @@
+{
+  "address": "HYt1JcsxyzFSEQdDAQvmG1n3ZxMgP3v1HskhwTr7zS9t",
+  "kind": "token",
+  "mint": "HYt1JcsxyzFSEQdDAQvmG1n3ZxMgP3v1HskhwTr7zS9t",
+  "meta": {
+    "address": "HYt1JcsxyzFSEQdDAQvmG1n3ZxMgP3v1HskhwTr7zS9t",
+    "name": "Zerocoin",
+    "symbol": "ZEROCOIN",
+    "imageUrl": "https://assets.geckoterminal.com/vtait69riaaxq2hm2nwim8lma374"
+  },
+  "pools": [
+    {
+      "address": "2HrmqJijo8LgvQLbbHqi5eR6k6ybvSNoUaaT8CEBLMWu",
+      "dex": "meteora-damm-v2",
+      "name": "ZEROCOIN / SOL",
+      "reserveUsd": 0.0725,
+      "baseTokenAddress": "HYt1JcsxyzFSEQdDAQvmG1n3ZxMgP3v1HskhwTr7zS9t",
+      "createdAt": "2026-12-18T05:04:27Z"
+    },
+    {
+      "address": "Vk8uDfgd1Ya513obEXdSP2jTWkB56f1GFYDmRUcywBP",
+      "dex": "pumpswap",
+      "name": "ZEROCOIN / SOL",
+      "reserveUsd": 0.00149986953183155,
+      "baseTokenAddress": "HYt1JcsxyzFSEQdDAQvmG1n3ZxMgP3v1HskhwTr7zS9t",
+      "createdAt": "2026-12-18T05:04:27Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

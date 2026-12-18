@@ -1,0 +1,30 @@
+{
+  "address": "EmgoJecEJppdF9o3zMtGBj6njUbLcsT5VeoRn22Mpump",
+  "kind": "token",
+  "mint": "EmgoJecEJppdF9o3zMtGBj6njUbLcsT5VeoRn22Mpump",
+  "meta": {
+    "address": "EmgoJecEJppdF9o3zMtGBj6njUbLcsT5VeoRn22Mpump",
+    "name": "super solana speed",
+    "symbol": "SSP",
+    "imageUrl": "https://assets.geckoterminal.com/aaffw4y4n8r3ly9ouo9bw1dohsei"
+  },
+  "pools": [
+    {
+      "address": "FavBsbkBKbBT4Mbx74hVk2gz7ucvEKgXxANcyEr5e9rA",
+      "dex": "pumpswap",
+      "name": "SSP / SOL",
+      "reserveUsd": 1119.3268,
+      "baseTokenAddress": "EmgoJecEJppdF9o3zMtGBj6njUbLcsT5VeoRn22Mpump",
+      "createdAt": "2026-12-17T19:29:48Z"
+    },
+    {
+      "address": "A6wcAG65gSTxeS5VTkHuZgbLZmnCkqDpPhfu5uRuZGBX",
+      "dex": "pump-fun",
+      "name": "SSP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EmgoJecEJppdF9o3zMtGBj6njUbLcsT5VeoRn22Mpump",
+      "createdAt": "2026-12-17T19:28:42Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

@@ -1,0 +1,38 @@
+{
+  "address": "6FZQwN6jyLFshueKN9EEvjbeeXExKQfrTFihrmgHzQpU",
+  "kind": "token",
+  "mint": "6FZQwN6jyLFshueKN9EEvjbeeXExKQfrTFihrmgHzQpU",
+  "meta": {
+    "address": "6FZQwN6jyLFshueKN9EEvjbeeXExKQfrTFihrmgHzQpU",
+    "name": "Effective Optimism",
+    "symbol": "E/OP",
+    "imageUrl": "https://assets.geckoterminal.com/gfedqfn9nbx2tfbg7zldllfi2pvp"
+  },
+  "pools": [
+    {
+      "address": "2KLHpmc97BNsZXH6Nob1mjAL8znVSUwUYQkL7JHWCmQ3",
+      "dex": "meteora-damm-v2",
+      "name": "E/OP / SOL",
+      "reserveUsd": 0.0168,
+      "baseTokenAddress": "6FZQwN6jyLFshueKN9EEvjbeeXExKQfrTFihrmgHzQpU",
+      "createdAt": "2026-12-17T23:18:34Z"
+    },
+    {
+      "address": "76WzuRBDZkPFFV6vDwuKnZeZ2sr2BQtQVxrS3TeAqJJx",
+      "dex": "pumpswap",
+      "name": "E/OP / SOL",
+      "reserveUsd": 0.00214274773657937,
+      "baseTokenAddress": "6FZQwN6jyLFshueKN9EEvjbeeXExKQfrTFihrmgHzQpU",
+      "createdAt": "2026-12-17T23:18:34Z"
+    },
+    {
+      "address": "5DqGSqMwu3D4JtaMPzAcwH3Eonx7N1wgKwLvwVN1Hah1",
+      "dex": "meteora-dbc",
+      "name": "E/OP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6FZQwN6jyLFshueKN9EEvjbeeXExKQfrTFihrmgHzQpU",
+      "createdAt": "2026-12-17T23:18:34Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

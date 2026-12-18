@@ -1,0 +1,30 @@
+{
+  "address": "GbS7XqzuTk92E7kTVaoJ9isEuh7N31a2AiSN4sUFpump",
+  "kind": "token",
+  "mint": "GbS7XqzuTk92E7kTVaoJ9isEuh7N31a2AiSN4sUFpump",
+  "meta": {
+    "address": "GbS7XqzuTk92E7kTVaoJ9isEuh7N31a2AiSN4sUFpump",
+    "name": "SANTANA",
+    "symbol": "SANTANA",
+    "imageUrl": "https://assets.geckoterminal.com/u8yffwxdu4yy1nyelmcebeimdd13"
+  },
+  "pools": [
+    {
+      "address": "6j1EzspKfdDRCb7W9hpFUun68Ei6jLfC6mZXL3VE4voh",
+      "dex": "pumpswap",
+      "name": "SANTANA / SOL",
+      "reserveUsd": 1129.0271,
+      "baseTokenAddress": "GbS7XqzuTk92E7kTVaoJ9isEuh7N31a2AiSN4sUFpump",
+      "createdAt": "2026-12-18T00:55:52Z"
+    },
+    {
+      "address": "7UpJVK7NbN5tMx5ntRUNLkafy7afr2D2V1eyfpF8vsb",
+      "dex": "pump-fun",
+      "name": "SANTANA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GbS7XqzuTk92E7kTVaoJ9isEuh7N31a2AiSN4sUFpump",
+      "createdAt": "2026-12-18T00:55:52Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

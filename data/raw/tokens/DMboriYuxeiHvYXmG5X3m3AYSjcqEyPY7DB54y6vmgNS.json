@@ -1,0 +1,30 @@
+{
+  "address": "DMboriYuxeiHvYXmG5X3m3AYSjcqEyPY7DB54y6vmgNS",
+  "kind": "token",
+  "mint": "DMboriYuxeiHvYXmG5X3m3AYSjcqEyPY7DB54y6vmgNS",
+  "meta": {
+    "address": "DMboriYuxeiHvYXmG5X3m3AYSjcqEyPY7DB54y6vmgNS",
+    "name": "buttcoin",
+    "symbol": "butt",
+    "imageUrl": "https://assets.geckoterminal.com/64rbohbe3qh0phf3h2gwfyawy2s7"
+  },
+  "pools": [
+    {
+      "address": "5Zg4PnmaDSj5LMeuBn4FP5v6raUPfhwPWgJBXruiHxmK",
+      "dex": "meteora-damm-v2",
+      "name": "butt / SOL",
+      "reserveUsd": 0.000001623534536,
+      "baseTokenAddress": "DMboriYuxeiHvYXmG5X3m3AYSjcqEyPY7DB54y6vmgNS",
+      "createdAt": "2026-11-16T09:06:39Z"
+    },
+    {
+      "address": "5S3dSfb3FjrzupxypKXcLf4otBGbL5dLmTsTHMqLqvXm",
+      "dex": "pump-fun",
+      "name": "butt / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DMboriYuxeiHvYXmG5X3m3AYSjcqEyPY7DB54y6vmgNS",
+      "createdAt": "2026-11-16T08:51:50Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

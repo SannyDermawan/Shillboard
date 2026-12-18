@@ -1,0 +1,38 @@
+{
+  "address": "AUfKbxEbRjZgzZEpZzfwD5MggW7HwXJd3t486JnRpump",
+  "kind": "token",
+  "mint": "AUfKbxEbRjZgzZEpZzfwD5MggW7HwXJd3t486JnRpump",
+  "meta": {
+    "address": "AUfKbxEbRjZgzZEpZzfwD5MggW7HwXJd3t486JnRpump",
+    "name": "Horse Inu",
+    "symbol": "HI",
+    "imageUrl": "https://assets.geckoterminal.com/70cx7641w4h6h01d18g12lktdsn4"
+  },
+  "pools": [
+    {
+      "address": "Nr77qwtrLG5u2AfNMPUKrfB8jzASD2pneJtwY7DAAHX",
+      "dex": "pumpswap",
+      "name": "HI / SOL",
+      "reserveUsd": 1216.369,
+      "baseTokenAddress": "AUfKbxEbRjZgzZEpZzfwD5MggW7HwXJd3t486JnRpump",
+      "createdAt": "2026-11-14T15:04:08Z"
+    },
+    {
+      "address": "6v6vpe1E15EVEoXSYQk3vyA4XLZr8hpvDPD61PJPsY1o",
+      "dex": "meteora-damm-v2",
+      "name": "HI / SOL",
+      "reserveUsd": 2.32236418e-7,
+      "baseTokenAddress": "AUfKbxEbRjZgzZEpZzfwD5MggW7HwXJd3t486JnRpump",
+      "createdAt": "2026-11-14T15:08:01Z"
+    },
+    {
+      "address": "H7ZqmTtiuSSgt4F7dHTbupP1kJhcusBpntGuUVF8Z3oz",
+      "dex": "pump-fun",
+      "name": "HI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AUfKbxEbRjZgzZEpZzfwD5MggW7HwXJd3t486JnRpump",
+      "createdAt": "2026-11-14T15:02:34Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

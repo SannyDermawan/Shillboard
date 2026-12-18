@@ -1,0 +1,38 @@
+{
+  "address": "G2x3bUbQmTbupCGnnTgE1uNAq9AEZ9WXDGt4fV5CaUNM",
+  "kind": "token",
+  "mint": "G2x3bUbQmTbupCGnnTgE1uNAq9AEZ9WXDGt4fV5CaUNM",
+  "meta": {
+    "address": "G2x3bUbQmTbupCGnnTgE1uNAq9AEZ9WXDGt4fV5CaUNM",
+    "name": "The Golden Eagle",
+    "symbol": "EAGLE",
+    "imageUrl": "https://assets.geckoterminal.com/lpt4w0idzvip76i94pxoi4xa5ye9"
+  },
+  "pools": [
+    {
+      "address": "8frAbRoJoErxhyUugQw941JJaX7in6a3fLTSBWc43yTx",
+      "dex": "meteora-damm-v2",
+      "name": "EAGLE / SOL",
+      "reserveUsd": 0.3518,
+      "baseTokenAddress": "G2x3bUbQmTbupCGnnTgE1uNAq9AEZ9WXDGt4fV5CaUNM",
+      "createdAt": "2026-12-18T03:25:47Z"
+    },
+    {
+      "address": "Fg6peWci9ViEdGYwjNuaeYArEC3hsmVR3RRGPRBvdE5K",
+      "dex": "pumpswap",
+      "name": "EAGLE / SOL",
+      "reserveUsd": 0.0000204826445220476,
+      "baseTokenAddress": "G2x3bUbQmTbupCGnnTgE1uNAq9AEZ9WXDGt4fV5CaUNM",
+      "createdAt": "2026-12-18T03:25:47Z"
+    },
+    {
+      "address": "9VyzkaaJjwsp4pm19Pt4jYFjoMxDZzzLM4tdEG9fYx65",
+      "dex": "meteora-dbc",
+      "name": "EAGLE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G2x3bUbQmTbupCGnnTgE1uNAq9AEZ9WXDGt4fV5CaUNM",
+      "createdAt": "2026-12-18T03:25:47Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

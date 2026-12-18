@@ -1,0 +1,38 @@
+{
+  "address": "9REzybS1eP3p26RMFoKBjvNUaTDZB9ErVA254HWSpump",
+  "kind": "token",
+  "mint": "9REzybS1eP3p26RMFoKBjvNUaTDZB9ErVA254HWSpump",
+  "meta": {
+    "address": "9REzybS1eP3p26RMFoKBjvNUaTDZB9ErVA254HWSpump",
+    "name": "Ableism Inu",
+    "symbol": "AI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "ESFZd3cUPA3GXknwqGRq5J39uuVW23Z5ztRkjvjsZUgB",
+      "dex": "pumpswap",
+      "name": "AI / SOL",
+      "reserveUsd": 1467.489,
+      "baseTokenAddress": "9REzybS1eP3p26RMFoKBjvNUaTDZB9ErVA254HWSpump",
+      "createdAt": "2026-11-16T21:14:13Z"
+    },
+    {
+      "address": "B7kVTbUxfdaNhgwT7f2tzr3r5okFnFbX2KRkr6nefco9",
+      "dex": "meteora-damm-v2",
+      "name": "AI / SOL",
+      "reserveUsd": 1.740978053e-7,
+      "baseTokenAddress": "9REzybS1eP3p26RMFoKBjvNUaTDZB9ErVA254HWSpump",
+      "createdAt": "2026-11-16T21:16:31Z"
+    },
+    {
+      "address": "42A2M7XRm4iekSzHCLtJa2koY95RdthwkMUNu1Zx1Gje",
+      "dex": "pump-fun",
+      "name": "AI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9REzybS1eP3p26RMFoKBjvNUaTDZB9ErVA254HWSpump",
+      "createdAt": "2026-11-16T21:11:50Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

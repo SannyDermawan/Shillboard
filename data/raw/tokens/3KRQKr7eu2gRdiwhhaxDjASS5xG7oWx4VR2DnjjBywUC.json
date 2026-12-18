@@ -1,0 +1,38 @@
+{
+  "address": "3KRQKr7eu2gRdiwhhaxDjASS5xG7oWx4VR2DnjjBywUC",
+  "kind": "token",
+  "mint": "3KRQKr7eu2gRdiwhhaxDjASS5xG7oWx4VR2DnjjBywUC",
+  "meta": {
+    "address": "3KRQKr7eu2gRdiwhhaxDjASS5xG7oWx4VR2DnjjBywUC",
+    "name": "The Decider",
+    "symbol": "DECIDER",
+    "imageUrl": "https://assets.geckoterminal.com/zcyqdiq8wpiz0fhhalsltmpcy60e"
+  },
+  "pools": [
+    {
+      "address": "3QS8oBzgEtGCiHRG1asPNNpv14ayQS9KSoEWAb4WDBfy",
+      "dex": "pumpswap",
+      "name": "DECIDER / SOL",
+      "reserveUsd": 15230.1811,
+      "baseTokenAddress": "3KRQKr7eu2gRdiwhhaxDjASS5xG7oWx4VR2DnjjBywUC",
+      "createdAt": "2026-12-18T06:19:37Z"
+    },
+    {
+      "address": "tJT2xmBivGE7kzCy5p9Rkx3FeBsx9sncyVhVzHEAwLr",
+      "dex": "meteora-damm-v2",
+      "name": "DECIDER / SOL",
+      "reserveUsd": 0.212,
+      "baseTokenAddress": "3KRQKr7eu2gRdiwhhaxDjASS5xG7oWx4VR2DnjjBywUC",
+      "createdAt": "2026-12-18T06:19:37Z"
+    },
+    {
+      "address": "fTk7je9qrTpsaPuPp66ZrRMrfmG54Y3qiTudCVMQ6rB",
+      "dex": "meteora-dbc",
+      "name": "DECIDER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3KRQKr7eu2gRdiwhhaxDjASS5xG7oWx4VR2DnjjBywUC",
+      "createdAt": "2026-12-18T06:19:37Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

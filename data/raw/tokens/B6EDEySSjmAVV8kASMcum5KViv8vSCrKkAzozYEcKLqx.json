@@ -1,0 +1,30 @@
+{
+  "address": "B6EDEySSjmAVV8kASMcum5KViv8vSCrKkAzozYEcKLqx",
+  "kind": "token",
+  "mint": "B6EDEySSjmAVV8kASMcum5KViv8vSCrKkAzozYEcKLqx",
+  "meta": {
+    "address": "B6EDEySSjmAVV8kASMcum5KViv8vSCrKkAzozYEcKLqx",
+    "name": "Doomscrolling Monkey",
+    "symbol": "Doomscroll",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "BxAqtWKi4ZEyPXdEYaZxkpNLmJHZ5BbD42B3v5x6qbDL",
+      "dex": "meteora-damm-v2",
+      "name": "Doomscroll / SOL",
+      "reserveUsd": 7.5413703617,
+      "baseTokenAddress": "B6EDEySSjmAVV8kASMcum5KViv8vSCrKkAzozYEcKLqx",
+      "createdAt": "2026-11-14T15:43:58Z"
+    },
+    {
+      "address": "4FgraTGWFnd5jZqYj17tExYDPk3z4aeSzfTHrXxpE8um",
+      "dex": "meteora-dbc",
+      "name": "Doomscroll / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B6EDEySSjmAVV8kASMcum5KViv8vSCrKkAzozYEcKLqx",
+      "createdAt": "2026-11-14T15:37:33Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

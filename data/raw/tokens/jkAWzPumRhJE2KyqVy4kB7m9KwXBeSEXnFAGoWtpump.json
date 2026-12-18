@@ -10,18 +10,10 @@
   },
   "pools": [
     {
-      "address": "DPRMGN35ib4sqdmWM813RKh9R7wYpRmhPSpjSDLjsZnS",
-      "dex": "meteora-damm-v2",
-      "name": "CLAUDE / USDC",
-      "reserveUsd": 29130.2064,
-      "baseTokenAddress": "jkAWzPumRhJE2KyqVy4kB7m9KwXBeSEXnFAGoWtpump",
-      "createdAt": "2026-01-08T13:01:14Z"
-    },
-    {
       "address": "4N65QRbhXMZiZYodCkj2BztPmou417nTuJCSJHT4uRMZ",
       "dex": "pumpswap",
       "name": "CLAUDE / SOL",
-      "reserveUsd": 6569.7129,
+      "reserveUsd": 6498.8011,
       "baseTokenAddress": "jkAWzPumRhJE2KyqVy4kB7m9KwXBeSEXnFAGoWtpump",
       "createdAt": "2026-01-05T22:11:56Z"
     },
@@ -66,22 +58,6 @@
       "createdAt": "2026-01-15T19:47:16Z"
     },
     {
-      "address": "C194V4ErVvM9RV9644x8XybYnzno9n72qgf1Uiz8yojq",
-      "dex": "meteora-damm-v2",
-      "name": "GSD / CLAUDE",
-      "reserveUsd": 83.3032,
-      "baseTokenAddress": "8116V1BW9zaXUM6pVhWVaAduKrLcEBi3RGXedKTrBAGS",
-      "createdAt": "2026-02-12T14:39:36Z"
-    },
-    {
-      "address": "MCzb6tXB3rxmnAteJb3WebYY4wLwEjbZgUHJ8amo5V2",
-      "dex": "meteora-damm-v2",
-      "name": "CLAUDE / SOL",
-      "reserveUsd": 35.8314,
-      "baseTokenAddress": "jkAWzPumRhJE2KyqVy4kB7m9KwXBeSEXnFAGoWtpump",
-      "createdAt": "2026-01-05T22:15:37Z"
-    },
-    {
       "address": "CMbyNpQTG8EuFZHH4MEfBUibGNpj2NGgVLEvG3DRLobB",
       "dex": "raydium-clmm",
       "name": "CLAUDE / USDT",
@@ -90,13 +66,37 @@
       "createdAt": "2026-02-20T06:17:48Z"
     },
     {
+      "address": "DPRMGN35ib4sqdmWM813RKh9R7wYpRmhPSpjSDLjsZnS",
+      "dex": "meteora-damm-v2",
+      "name": "CLAUDE / USDC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "jkAWzPumRhJE2KyqVy4kB7m9KwXBeSEXnFAGoWtpump",
+      "createdAt": "2026-01-08T13:01:14Z"
+    },
+    {
+      "address": "MCzb6tXB3rxmnAteJb3WebYY4wLwEjbZgUHJ8amo5V2",
+      "dex": "meteora-damm-v2",
+      "name": "CLAUDE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "jkAWzPumRhJE2KyqVy4kB7m9KwXBeSEXnFAGoWtpump",
+      "createdAt": "2026-01-05T22:15:37Z"
+    },
+    {
       "address": "F7wsGh9Eb8jbMKC2oN2fedHDG54rRxvf1ntaAoTBVxY4",
       "dex": "pump-fun",
       "name": "CLAUDE / SOL",
       "reserveUsd": 0,
       "baseTokenAddress": "jkAWzPumRhJE2KyqVy4kB7m9KwXBeSEXnFAGoWtpump",
       "createdAt": "2026-01-05T22:05:46Z"
+    },
+    {
+      "address": "C194V4ErVvM9RV9644x8XybYnzno9n72qgf1Uiz8yojq",
+      "dex": "meteora-damm-v2",
+      "name": "GSD / CLAUDE",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8116V1BW9zaXUM6pVhWVaAduKrLcEBi3RGXedKTrBAGS",
+      "createdAt": "2026-02-12T14:39:36Z"
     }
   ],
-  "checkedAt": 1797492195
+  "checkedAt": 1797576207
 }

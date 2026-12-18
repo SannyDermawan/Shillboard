@@ -1,0 +1,38 @@
+{
+  "address": "Ac3TV6pUmnpArtEauZbsAKHgjL2kucNXqpVDeNygpump",
+  "kind": "token",
+  "mint": "Ac3TV6pUmnpArtEauZbsAKHgjL2kucNXqpVDeNygpump",
+  "meta": {
+    "address": "Ac3TV6pUmnpArtEauZbsAKHgjL2kucNXqpVDeNygpump",
+    "name": "Never Goon",
+    "symbol": "NEVERGOON",
+    "imageUrl": "https://assets.geckoterminal.com/ec1crf12v5b1evr6gcrze11rrftd"
+  },
+  "pools": [
+    {
+      "address": "BGtm2BFo6f4ihZF5GHCdSCuGsiTgHUhc9ZzmAKHPfvBL",
+      "dex": "pumpswap",
+      "name": "NEVERGOON / SOL",
+      "reserveUsd": 1475.6149,
+      "baseTokenAddress": "Ac3TV6pUmnpArtEauZbsAKHgjL2kucNXqpVDeNygpump",
+      "createdAt": "2026-11-13T23:00:33Z"
+    },
+    {
+      "address": "Hpj5S1h53YYTPfYsd7bJ6GckRdwnxevzkoms3FjgwC9k",
+      "dex": "meteora-damm-v2",
+      "name": "NEVERGOON / SOL",
+      "reserveUsd": 1.161619321e-7,
+      "baseTokenAddress": "Ac3TV6pUmnpArtEauZbsAKHgjL2kucNXqpVDeNygpump",
+      "createdAt": "2026-11-13T23:01:59Z"
+    },
+    {
+      "address": "BxnsEhGe4utVCioqjDLyN3byTi4qLjsEb6CiZGqqxUEg",
+      "dex": "pump-fun",
+      "name": "NEVERGOON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Ac3TV6pUmnpArtEauZbsAKHgjL2kucNXqpVDeNygpump",
+      "createdAt": "2026-11-13T22:58:10Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

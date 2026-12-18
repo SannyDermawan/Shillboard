@@ -1,0 +1,38 @@
+{
+  "address": "BEJWz9HuLeAVsAhJ9QwiHcHpTrwoUyv3RoKot1Rnpump",
+  "kind": "token",
+  "mint": "BEJWz9HuLeAVsAhJ9QwiHcHpTrwoUyv3RoKot1Rnpump",
+  "meta": {
+    "address": "BEJWz9HuLeAVsAhJ9QwiHcHpTrwoUyv3RoKot1Rnpump",
+    "name": "cashduck",
+    "symbol": "cashduck",
+    "imageUrl": "https://assets.geckoterminal.com/1dunbfwvc2e5eut1f5osg5ziarz5"
+  },
+  "pools": [
+    {
+      "address": "BCNSJGSQ4hGjXSgBnVUDjoFmWSu91CR4c1feBsBf5f8a",
+      "dex": "pumpswap",
+      "name": "cashduck / SOL",
+      "reserveUsd": 1480.8856,
+      "baseTokenAddress": "BEJWz9HuLeAVsAhJ9QwiHcHpTrwoUyv3RoKot1Rnpump",
+      "createdAt": "2026-11-13T17:33:11Z"
+    },
+    {
+      "address": "EkpjvsfRcc1oBsLAFxxWruULYf7ndG4FLTzhrfNHC1o9",
+      "dex": "meteora-damm-v2",
+      "name": "cashduck / SOL",
+      "reserveUsd": 5.811320874e-8,
+      "baseTokenAddress": "BEJWz9HuLeAVsAhJ9QwiHcHpTrwoUyv3RoKot1Rnpump",
+      "createdAt": "2026-11-13T17:33:40Z"
+    },
+    {
+      "address": "7k5yRACa7intWhANr9nPqDVve5gRpntdzUxYf7ZGhbje",
+      "dex": "pump-fun",
+      "name": "cashduck / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BEJWz9HuLeAVsAhJ9QwiHcHpTrwoUyv3RoKot1Rnpump",
+      "createdAt": "2026-11-13T17:32:16Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

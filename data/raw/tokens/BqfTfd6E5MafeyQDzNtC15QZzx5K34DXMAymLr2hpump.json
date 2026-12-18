@@ -1,0 +1,30 @@
+{
+  "address": "BqfTfd6E5MafeyQDzNtC15QZzx5K34DXMAymLr2hpump",
+  "kind": "token",
+  "mint": "BqfTfd6E5MafeyQDzNtC15QZzx5K34DXMAymLr2hpump",
+  "meta": {
+    "address": "BqfTfd6E5MafeyQDzNtC15QZzx5K34DXMAymLr2hpump",
+    "name": "Permanent",
+    "symbol": "Permanent",
+    "imageUrl": "https://assets.geckoterminal.com/nnn15bnceuz48w9c2dvfdps99ae9"
+  },
+  "pools": [
+    {
+      "address": "2cmupU2mi4DazwvDNn116BAoJ23DBsLm8EGiZHnoD5tn",
+      "dex": "pumpswap",
+      "name": "Permanent / SOL",
+      "reserveUsd": 3261.0542,
+      "baseTokenAddress": "BqfTfd6E5MafeyQDzNtC15QZzx5K34DXMAymLr2hpump",
+      "createdAt": "2026-12-18T02:03:11Z"
+    },
+    {
+      "address": "3vHdvtj1GGiAmPcQtqXHoXRPqT72q7KZzf4Cn5kq8qgv",
+      "dex": "pump-fun",
+      "name": "Permanent / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BqfTfd6E5MafeyQDzNtC15QZzx5K34DXMAymLr2hpump",
+      "createdAt": "2026-12-18T01:55:46Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

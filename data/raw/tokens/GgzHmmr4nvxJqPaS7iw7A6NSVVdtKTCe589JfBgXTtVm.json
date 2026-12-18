@@ -1,0 +1,30 @@
+{
+  "address": "GgzHmmr4nvxJqPaS7iw7A6NSVVdtKTCe589JfBgXTtVm",
+  "kind": "token",
+  "mint": "GgzHmmr4nvxJqPaS7iw7A6NSVVdtKTCe589JfBgXTtVm",
+  "meta": {
+    "address": "GgzHmmr4nvxJqPaS7iw7A6NSVVdtKTCe589JfBgXTtVm",
+    "name": "ForkPad",
+    "symbol": "FORK",
+    "imageUrl": "https://assets.geckoterminal.com/yevwo5aluu2eq0c578c4nvkky5h0"
+  },
+  "pools": [
+    {
+      "address": "4LF7S5bNHxKiAiPzy457U3YkT2okgwAo22FvmiGxwdxv",
+      "dex": "meteora-damm-v2",
+      "name": "FORK / SOL",
+      "reserveUsd": 0.00004041829206,
+      "baseTokenAddress": "GgzHmmr4nvxJqPaS7iw7A6NSVVdtKTCe589JfBgXTtVm",
+      "createdAt": "2026-11-16T17:17:35Z"
+    },
+    {
+      "address": "BRdRv3dQHxoCnTWexNt5BdsH3UfsU1Meoj1LrZrx22cQ",
+      "dex": "meteora-dbc",
+      "name": "FORK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GgzHmmr4nvxJqPaS7iw7A6NSVVdtKTCe589JfBgXTtVm",
+      "createdAt": "2026-11-16T17:14:24Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

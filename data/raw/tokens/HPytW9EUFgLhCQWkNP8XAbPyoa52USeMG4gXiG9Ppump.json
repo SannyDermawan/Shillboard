@@ -1,0 +1,46 @@
+{
+  "address": "HPytW9EUFgLhCQWkNP8XAbPyoa52USeMG4gXiG9Ppump",
+  "kind": "token",
+  "mint": "HPytW9EUFgLhCQWkNP8XAbPyoa52USeMG4gXiG9Ppump",
+  "meta": {
+    "address": "HPytW9EUFgLhCQWkNP8XAbPyoa52USeMG4gXiG9Ppump",
+    "name": "狮来",
+    "symbol": "狮来",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "DZJqwJ4LrbDK4NCVKNxhgfEY9kKcMeodQ9gQ9tvyRHzm",
+      "dex": "pumpswap",
+      "name": "狮来 / SOL",
+      "reserveUsd": 1476.8745,
+      "baseTokenAddress": "HPytW9EUFgLhCQWkNP8XAbPyoa52USeMG4gXiG9Ppump",
+      "createdAt": "2026-11-16T15:12:52Z"
+    },
+    {
+      "address": "Fg9J1fmLK25SxVMR6rG3BDYXGEV5MDaunob4WPpKCwqR",
+      "dex": "meteora",
+      "name": "狮来 / SOL",
+      "reserveUsd": 81.5386,
+      "baseTokenAddress": "HPytW9EUFgLhCQWkNP8XAbPyoa52USeMG4gXiG9Ppump",
+      "createdAt": "2026-11-16T15:20:14Z"
+    },
+    {
+      "address": "FtpYHHpCkAnFLkoQMbhTkEQ4h552WXSeLYs6dHCrNuyF",
+      "dex": "meteora-damm-v2",
+      "name": "狮来 / SOL",
+      "reserveUsd": 1.739742131e-7,
+      "baseTokenAddress": "HPytW9EUFgLhCQWkNP8XAbPyoa52USeMG4gXiG9Ppump",
+      "createdAt": "2026-11-16T15:13:55Z"
+    },
+    {
+      "address": "Ef4ePCVFZH2Ebju57tiL4ZdiKsRjF71XuS2tz528TeAR",
+      "dex": "pump-fun",
+      "name": "狮来 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HPytW9EUFgLhCQWkNP8XAbPyoa52USeMG4gXiG9Ppump",
+      "createdAt": "2026-11-16T15:09:47Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

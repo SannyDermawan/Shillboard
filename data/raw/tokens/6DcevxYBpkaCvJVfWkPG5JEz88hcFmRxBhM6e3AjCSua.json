@@ -1,0 +1,38 @@
+{
+  "address": "6DcevxYBpkaCvJVfWkPG5JEz88hcFmRxBhM6e3AjCSua",
+  "kind": "token",
+  "mint": "6DcevxYBpkaCvJVfWkPG5JEz88hcFmRxBhM6e3AjCSua",
+  "meta": {
+    "address": "6DcevxYBpkaCvJVfWkPG5JEz88hcFmRxBhM6e3AjCSua",
+    "name": "Reflex",
+    "symbol": "REFLEX",
+    "imageUrl": "https://assets.geckoterminal.com/iln108j65ewgkf7nhcuw6182olv5"
+  },
+  "pools": [
+    {
+      "address": "FshY2GFuApTtDFoH9J8aV8p8AtEXPN59SbWoDVJpRdDa",
+      "dex": "meteora-damm-v2",
+      "name": "REFLEX / SOL",
+      "reserveUsd": 0.0168,
+      "baseTokenAddress": "6DcevxYBpkaCvJVfWkPG5JEz88hcFmRxBhM6e3AjCSua",
+      "createdAt": "2026-12-17T21:30:52Z"
+    },
+    {
+      "address": "Crut7CeACjZCSbjxaz2hxYxEJxL3m9CLFiDvY1yxgEGy",
+      "dex": "pumpswap",
+      "name": "REFLEX / SOL",
+      "reserveUsd": 0.0056,
+      "baseTokenAddress": "6DcevxYBpkaCvJVfWkPG5JEz88hcFmRxBhM6e3AjCSua",
+      "createdAt": "2026-12-17T21:30:52Z"
+    },
+    {
+      "address": "4c7kpw4e24PqDN7XxvcNmbJ5BFNJGTucnMwT1DDk8kfd",
+      "dex": "meteora-dbc",
+      "name": "REFLEX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6DcevxYBpkaCvJVfWkPG5JEz88hcFmRxBhM6e3AjCSua",
+      "createdAt": "2026-12-17T21:30:52Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

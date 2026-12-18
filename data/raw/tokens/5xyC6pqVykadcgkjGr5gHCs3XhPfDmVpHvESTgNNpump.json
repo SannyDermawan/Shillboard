@@ -1,0 +1,30 @@
+{
+  "address": "5xyC6pqVykadcgkjGr5gHCs3XhPfDmVpHvESTgNNpump",
+  "kind": "token",
+  "mint": "5xyC6pqVykadcgkjGr5gHCs3XhPfDmVpHvESTgNNpump",
+  "meta": {
+    "address": "5xyC6pqVykadcgkjGr5gHCs3XhPfDmVpHvESTgNNpump",
+    "name": "Cat Sidekick⁠",
+    "symbol": "Sidekick⁠",
+    "imageUrl": "https://assets.geckoterminal.com/nk0uxvzirqim64w2woo3cbwtlqab"
+  },
+  "pools": [
+    {
+      "address": "pMA3xBMQYRT9N1mK1ES7qtRdP2pPxq6dzYkWR55paDR",
+      "dex": "pumpswap",
+      "name": "Sidekick⁠ / SOL",
+      "reserveUsd": 1110.1576,
+      "baseTokenAddress": "5xyC6pqVykadcgkjGr5gHCs3XhPfDmVpHvESTgNNpump",
+      "createdAt": "2026-12-18T00:21:47Z"
+    },
+    {
+      "address": "9HaRDeZro7TzMbkLxNPVgHijax1J7EEjL4PVnwqPw5WQ",
+      "dex": "pump-fun",
+      "name": "Sidekick⁠ / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5xyC6pqVykadcgkjGr5gHCs3XhPfDmVpHvESTgNNpump",
+      "createdAt": "2026-12-18T00:20:32Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

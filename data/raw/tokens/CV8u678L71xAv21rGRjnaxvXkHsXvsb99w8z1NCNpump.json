@@ -10,20 +10,20 @@
   },
   "pools": [
     {
-      "address": "FktzPPXejbQLNhbBQdqJyJbhmwMmcykzzMuLBpk5X7Gb",
-      "dex": "pumpswap",
-      "name": "RUMORS / SOL",
-      "reserveUsd": 5437.8091,
-      "baseTokenAddress": "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump",
-      "createdAt": "2026-12-08T21:46:55Z"
-    },
-    {
       "address": "6qcgj6D4JCBwhYB4RLKHwqQFjYWbgs7eAhD5couSVtCk",
       "dex": "pump-fun",
       "name": "RUMORS / SOL",
       "reserveUsd": 5268.633,
       "baseTokenAddress": "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump",
       "createdAt": "2026-12-08T21:44:12Z"
+    },
+    {
+      "address": "FktzPPXejbQLNhbBQdqJyJbhmwMmcykzzMuLBpk5X7Gb",
+      "dex": "pumpswap",
+      "name": "RUMORS / SOL",
+      "reserveUsd": 4731.3966,
+      "baseTokenAddress": "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump",
+      "createdAt": "2026-12-08T21:46:55Z"
     },
     {
       "address": "BoboQhJAqnHDTunQHM5WhgFYMHR4M6tiNdcBxH8d4NZE",
@@ -170,5 +170,5 @@
       "createdAt": "2026-12-08T22:20:48Z"
     }
   ],
-  "checkedAt": 1797492195
+  "checkedAt": 1797576207
 }

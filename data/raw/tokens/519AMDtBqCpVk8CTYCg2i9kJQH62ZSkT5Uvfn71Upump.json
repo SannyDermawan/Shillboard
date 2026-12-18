@@ -10,20 +10,20 @@
   },
   "pools": [
     {
-      "address": "9xgF5yvxsjxtpHC11K8tG1b5iu7MXB7DbW9E6qKBrbzM",
-      "dex": "pumpswap",
-      "name": "RETIRE / SOL",
-      "reserveUsd": 1719.9776,
-      "baseTokenAddress": "519AMDtBqCpVk8CTYCg2i9kJQH62ZSkT5Uvfn71Upump",
-      "createdAt": "2026-11-06T02:29:03Z"
-    },
-    {
       "address": "G1TQHjMu8W39Ar2KSzuLf4LDd2bkKgFNeFh8yZ9pp1td",
       "dex": "pump-fun",
       "name": "+ respect / RETIRE",
       "reserveUsd": 1702.9592,
       "baseTokenAddress": "DJc6i3xHt7rLNkmkB9y27uHMzrbQGB7droyzQuCfpump",
       "createdAt": "2026-11-06T04:45:08Z"
+    },
+    {
+      "address": "9xgF5yvxsjxtpHC11K8tG1b5iu7MXB7DbW9E6qKBrbzM",
+      "dex": "pumpswap",
+      "name": "RETIRE / SOL",
+      "reserveUsd": 1685.8416,
+      "baseTokenAddress": "519AMDtBqCpVk8CTYCg2i9kJQH62ZSkT5Uvfn71Upump",
+      "createdAt": "2026-11-06T02:29:03Z"
     },
     {
       "address": "HXPjXMeKa9BWUE1gNgxJrz3BZKiuSDruchmzZ7hJMiJU",
@@ -58,5 +58,5 @@
       "createdAt": "2026-11-05T14:29:40Z"
     }
   ],
-  "checkedAt": 1797492195
+  "checkedAt": 1797576207
 }

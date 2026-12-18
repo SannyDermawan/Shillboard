@@ -1,0 +1,38 @@
+{
+  "address": "GQg9n1JCVzxDkHPw2ma6xo8Q9dCTqKdC8NqkqERUpump",
+  "kind": "token",
+  "mint": "GQg9n1JCVzxDkHPw2ma6xo8Q9dCTqKdC8NqkqERUpump",
+  "meta": {
+    "address": "GQg9n1JCVzxDkHPw2ma6xo8Q9dCTqKdC8NqkqERUpump",
+    "name": "MAG7",
+    "symbol": "MAG7",
+    "imageUrl": "https://assets.geckoterminal.com/4nse5nsfuhj5o8ysdx4z830ar3vh"
+  },
+  "pools": [
+    {
+      "address": "G9b2cj9EXTmMdu9ybCMFkpNahyQMhGyA9YNwkGokZVv",
+      "dex": "meteora",
+      "name": "MAG7 / SOL",
+      "reserveUsd": 19.6843,
+      "baseTokenAddress": "GQg9n1JCVzxDkHPw2ma6xo8Q9dCTqKdC8NqkqERUpump",
+      "createdAt": "2026-11-13T19:15:33Z"
+    },
+    {
+      "address": "7Xb5qJkb26UciicsbivSM2ZzpmA5JGhusMGv2ygdJrG3",
+      "dex": "meteora-damm-v2",
+      "name": "MAG7 / SOL",
+      "reserveUsd": 9.875880922e-7,
+      "baseTokenAddress": "GQg9n1JCVzxDkHPw2ma6xo8Q9dCTqKdC8NqkqERUpump",
+      "createdAt": "2026-11-13T19:07:46Z"
+    },
+    {
+      "address": "HMb2MUX1PuHAcf5EkeNvFxAVdeYaTJhkajczphJBvjM3",
+      "dex": "pump-fun",
+      "name": "MAG7 / MAG7",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GQg9n1JCVzxDkHPw2ma6xo8Q9dCTqKdC8NqkqERUpump",
+      "createdAt": "2026-11-13T19:06:55Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

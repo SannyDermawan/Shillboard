@@ -1,0 +1,54 @@
+{
+  "address": "2psDYmwJbD5QVMoJY7Uh3dJdgeGyKHrymAVUbm9Ppump",
+  "kind": "token",
+  "mint": "2psDYmwJbD5QVMoJY7Uh3dJdgeGyKHrymAVUbm9Ppump",
+  "meta": {
+    "address": "2psDYmwJbD5QVMoJY7Uh3dJdgeGyKHrymAVUbm9Ppump",
+    "name": "Save Lily",
+    "symbol": "LILY",
+    "imageUrl": "https://assets.geckoterminal.com/vdntjium2ms5p9vly3fwyobj241r"
+  },
+  "pools": [
+    {
+      "address": "9orSYW8MBz6NDB4RmczrPD3fhwupZZwGxoGoGB1ocB5Z",
+      "dex": "pump-fun",
+      "name": "L / LILY",
+      "reserveUsd": 1559.2356,
+      "baseTokenAddress": "H77tQR8rydsMiJtmMtrj4sF6N2t56hdWep8tpbmVpump",
+      "createdAt": "2026-11-16T01:37:52Z"
+    },
+    {
+      "address": "HZ26n5YaRutxbcFFV61SpapjSdxPQj4CVyXdjHkerV2H",
+      "dex": "pumpswap",
+      "name": "LILY / SOL",
+      "reserveUsd": 1340.3864,
+      "baseTokenAddress": "2psDYmwJbD5QVMoJY7Uh3dJdgeGyKHrymAVUbm9Ppump",
+      "createdAt": "2026-11-16T01:37:26Z"
+    },
+    {
+      "address": "Bw4MRgxQy5694wDoKzyNvww8BeWaVa96jm3vMZTHzRy",
+      "dex": "pump-fun",
+      "name": "nio / LILY",
+      "reserveUsd": 20.6266,
+      "baseTokenAddress": "KdUqkuy5VRjamqS86pgDzaH5e61uwuAxxPbZ9Nspump",
+      "createdAt": "2026-11-16T01:41:10Z"
+    },
+    {
+      "address": "FopKr2WqMuTn1kyqvqjzj7nA2tfNYZnY5nSbtcA8CrF9",
+      "dex": "meteora-damm-v2",
+      "name": "LILY / SOL",
+      "reserveUsd": 5.795162448e-7,
+      "baseTokenAddress": "2psDYmwJbD5QVMoJY7Uh3dJdgeGyKHrymAVUbm9Ppump",
+      "createdAt": "2026-11-16T01:38:32Z"
+    },
+    {
+      "address": "4dWTpSq9qoVbqckAW9TNfZcdeS5hGcEwmwhQpWSvwd5w",
+      "dex": "pump-fun",
+      "name": "LILY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2psDYmwJbD5QVMoJY7Uh3dJdgeGyKHrymAVUbm9Ppump",
+      "createdAt": "2026-11-16T01:37:08Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

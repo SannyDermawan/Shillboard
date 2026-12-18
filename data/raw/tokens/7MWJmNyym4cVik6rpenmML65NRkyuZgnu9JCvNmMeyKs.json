@@ -1,0 +1,38 @@
+{
+  "address": "7MWJmNyym4cVik6rpenmML65NRkyuZgnu9JCvNmMeyKs",
+  "kind": "token",
+  "mint": "7MWJmNyym4cVik6rpenmML65NRkyuZgnu9JCvNmMeyKs",
+  "meta": {
+    "address": "7MWJmNyym4cVik6rpenmML65NRkyuZgnu9JCvNmMeyKs",
+    "name": "Naus",
+    "symbol": "Naus",
+    "imageUrl": "https://assets.geckoterminal.com/vw5tdiz8ljs5dtg6xwi7jzjnlsc4"
+  },
+  "pools": [
+    {
+      "address": "Fk4J3JT51fD9fnbMpAz1vu62pdYZWriLiYneKgLyKSeX",
+      "dex": "meteora-damm-v2",
+      "name": "Naus / SOL",
+      "reserveUsd": 1.3852,
+      "baseTokenAddress": "7MWJmNyym4cVik6rpenmML65NRkyuZgnu9JCvNmMeyKs",
+      "createdAt": "2026-12-18T01:55:49Z"
+    },
+    {
+      "address": "5QyBdDk9yx4HHNAfQz7EM8mVomxe6Fk1cXuhb4DSJJt3",
+      "dex": "pumpswap",
+      "name": "Naus / SOL",
+      "reserveUsd": 0.0056,
+      "baseTokenAddress": "7MWJmNyym4cVik6rpenmML65NRkyuZgnu9JCvNmMeyKs",
+      "createdAt": "2026-12-18T01:55:56Z"
+    },
+    {
+      "address": "HgnuHpGc3RSavYnZbNRDr913BmovNuh7fZUZiiNW86km",
+      "dex": "meteora-dbc",
+      "name": "Naus / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7MWJmNyym4cVik6rpenmML65NRkyuZgnu9JCvNmMeyKs",
+      "createdAt": "2026-12-18T01:55:49Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

@@ -1,0 +1,38 @@
+{
+  "address": "BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump",
+  "kind": "token",
+  "mint": "BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump",
+  "meta": {
+    "address": "BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump",
+    "name": "Chaddy Christmas",
+    "symbol": "CHADMAS",
+    "imageUrl": "https://assets.geckoterminal.com/1wx9ajus9kvd4i9vykhur0re4ty4"
+  },
+  "pools": [
+    {
+      "address": "4MuMsXshDf9ZEqcQNDMfjPrhwHMLzWwvTSr7F9wkiNBU",
+      "dex": "pumpswap",
+      "name": "CHADMAS / SOL",
+      "reserveUsd": 1164.8264,
+      "baseTokenAddress": "BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump",
+      "createdAt": "2026-12-18T01:10:08Z"
+    },
+    {
+      "address": "Y1BdDktAf92LN9fvBpZe4AdZ2xfoYPpD82ob5b9CMf7",
+      "dex": "pump-fun",
+      "name": "CHADMAS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump",
+      "createdAt": "2026-12-18T01:10:08Z"
+    },
+    {
+      "address": "3yy7cSQusaeuwHCB1yAW6U47WkVtc2x1Zb3qNnpMQMqB",
+      "dex": "pump-fun",
+      "name": "nigga / CHADMAS",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4TjCjSgnpTxkxuHCMiQ4cGnfdsZSJxVxn11m5xVopump",
+      "createdAt": "2026-12-18T01:11:26Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

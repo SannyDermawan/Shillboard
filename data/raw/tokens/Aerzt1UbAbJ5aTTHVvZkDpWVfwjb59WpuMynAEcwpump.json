@@ -1,0 +1,30 @@
+{
+  "address": "Aerzt1UbAbJ5aTTHVvZkDpWVfwjb59WpuMynAEcwpump",
+  "kind": "token",
+  "mint": "Aerzt1UbAbJ5aTTHVvZkDpWVfwjb59WpuMynAEcwpump",
+  "meta": {
+    "address": "Aerzt1UbAbJ5aTTHVvZkDpWVfwjb59WpuMynAEcwpump",
+    "name": "Don't Panic",
+    "symbol": "S42",
+    "imageUrl": "https://assets.geckoterminal.com/wdc67oux3ixgw41f1dog48ns6o5r"
+  },
+  "pools": [
+    {
+      "address": "GUYc5KNjo1P4pCjrspLGFFYrMVgBuLbX1tkqGza1q642",
+      "dex": "meteora-damm-v2",
+      "name": "S42 / SOL",
+      "reserveUsd": 1.745022484e-7,
+      "baseTokenAddress": "Aerzt1UbAbJ5aTTHVvZkDpWVfwjb59WpuMynAEcwpump",
+      "createdAt": "2026-11-13T05:58:42Z"
+    },
+    {
+      "address": "4yLpqsrjYBXJvuysG9jW45JY5TeDXMXd8WtQep2McQ1N",
+      "dex": "pump-fun",
+      "name": "S42 / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Aerzt1UbAbJ5aTTHVvZkDpWVfwjb59WpuMynAEcwpump",
+      "createdAt": "2026-11-12T23:47:02Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

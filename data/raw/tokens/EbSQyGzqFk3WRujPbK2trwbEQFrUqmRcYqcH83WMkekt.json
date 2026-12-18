@@ -1,0 +1,38 @@
+{
+  "address": "EbSQyGzqFk3WRujPbK2trwbEQFrUqmRcYqcH83WMkekt",
+  "kind": "token",
+  "mint": "EbSQyGzqFk3WRujPbK2trwbEQFrUqmRcYqcH83WMkekt",
+  "meta": {
+    "address": "EbSQyGzqFk3WRujPbK2trwbEQFrUqmRcYqcH83WMkekt",
+    "name": "Colosse",
+    "symbol": "COLOSSE",
+    "imageUrl": "https://assets.geckoterminal.com/zyf7hce1uvhgwcwxkhxe3p5j09x3"
+  },
+  "pools": [
+    {
+      "address": "FwBA4EmmHFs45UVF7EnvvDhQaFni5gK6CHd4iWSKJrL9",
+      "dex": "meteora-damm-v2",
+      "name": "COLOSSE / SOL",
+      "reserveUsd": 0.0335,
+      "baseTokenAddress": "EbSQyGzqFk3WRujPbK2trwbEQFrUqmRcYqcH83WMkekt",
+      "createdAt": "2026-12-18T02:50:21Z"
+    },
+    {
+      "address": "6YSCK9e3nvFqAmoqnu1cogmkZJS5kFjNB9zvHNBJ4q2u",
+      "dex": "pumpswap",
+      "name": "COLOSSE / SOL",
+      "reserveUsd": 0.0000251666565089768,
+      "baseTokenAddress": "EbSQyGzqFk3WRujPbK2trwbEQFrUqmRcYqcH83WMkekt",
+      "createdAt": "2026-12-18T02:50:21Z"
+    },
+    {
+      "address": "77FyLGCpAJxwVNAtRVmdzo12Q5FmF1cvvhRoSrHcNXtX",
+      "dex": "meteora-dbc",
+      "name": "COLOSSE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EbSQyGzqFk3WRujPbK2trwbEQFrUqmRcYqcH83WMkekt",
+      "createdAt": "2026-12-18T02:50:21Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

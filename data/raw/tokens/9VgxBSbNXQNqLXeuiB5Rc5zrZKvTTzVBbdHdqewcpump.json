@@ -1,0 +1,30 @@
+{
+  "address": "9VgxBSbNXQNqLXeuiB5Rc5zrZKvTTzVBbdHdqewcpump",
+  "kind": "token",
+  "mint": "9VgxBSbNXQNqLXeuiB5Rc5zrZKvTTzVBbdHdqewcpump",
+  "meta": {
+    "address": "9VgxBSbNXQNqLXeuiB5Rc5zrZKvTTzVBbdHdqewcpump",
+    "name": "Anime Bitcoin",
+    "symbol": "ABTC",
+    "imageUrl": "https://assets.geckoterminal.com/qx9kyo6ukxn9y9ee96sbr029q9yc"
+  },
+  "pools": [
+    {
+      "address": "EMjbuimTa6MWjnHdWULT7UXh63NMnjHZX5MjUshzYZTm",
+      "dex": "pumpswap",
+      "name": "ABTC / SOL",
+      "reserveUsd": 1129.2732,
+      "baseTokenAddress": "9VgxBSbNXQNqLXeuiB5Rc5zrZKvTTzVBbdHdqewcpump",
+      "createdAt": "2026-12-18T02:23:23Z"
+    },
+    {
+      "address": "F9dBRY7YV4XovQN4PcLNCeiuCEGb8QRt8aFno7yVBexx",
+      "dex": "pump-fun",
+      "name": "ABTC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9VgxBSbNXQNqLXeuiB5Rc5zrZKvTTzVBbdHdqewcpump",
+      "createdAt": "2026-12-18T02:23:23Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

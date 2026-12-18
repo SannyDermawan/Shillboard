@@ -10,20 +10,20 @@
   },
   "pools": [
     {
-      "address": "hGE1tMC84avducEFSwovCRYbYHpAYedrskSPcqgzAdH",
-      "dex": "pumpswap",
-      "name": "goldcoin / GLDx",
-      "reserveUsd": 3188.1707,
-      "baseTokenAddress": "Cp6i5Ka8Gwzzn537KoqLyjQCFX6QBfoAC9WuxEbQpump",
-      "createdAt": "2026-11-24T21:43:04Z"
-    },
-    {
       "address": "EygX1UJL2db5psQTgDTNvyd77mLJtkyW36EVaDHWVHZw",
       "dex": "pump-fun",
       "name": "GOLD INU / goldcoin",
       "reserveUsd": 3167.2691,
       "baseTokenAddress": "2XxqrwGfoXdLBRwkp4orAgJFMCqnhHUJujN8JusPpump",
       "createdAt": "2026-11-24T21:43:02Z"
+    },
+    {
+      "address": "hGE1tMC84avducEFSwovCRYbYHpAYedrskSPcqgzAdH",
+      "dex": "pumpswap",
+      "name": "goldcoin / GLDx",
+      "reserveUsd": 3003.4873,
+      "baseTokenAddress": "Cp6i5Ka8Gwzzn537KoqLyjQCFX6QBfoAC9WuxEbQpump",
+      "createdAt": "2026-11-24T21:43:04Z"
     },
     {
       "address": "FG9noEcmuhBtwpgyBYLhmNY7FeBtdH31GrDsPHxECgLb",
@@ -146,14 +146,6 @@
       "createdAt": "2026-11-24T21:43:52Z"
     },
     {
-      "address": "FGbs7QhwES2p2i3LhmMuuYhebSxkiXHJaqyN6kfi6XoA",
-      "dex": "pump-fun",
-      "name": "GOLD INU / goldcoin",
-      "reserveUsd": 816.1216,
-      "baseTokenAddress": "8sY9YbHEogZffwrVje4P7L2dznqgEGGriE7LaTtcpump",
-      "createdAt": "2026-11-24T21:39:41Z"
-    },
-    {
       "address": "EtGFF4huUQek2F1e2BcfvYAJwrGppHuJfYYyv9gUGjtu",
       "dex": "pump-fun",
       "name": "XAUUSD / goldcoin",
@@ -162,13 +154,21 @@
       "createdAt": "2026-11-24T22:56:12Z"
     },
     {
+      "address": "999qFAegDQAT3GGkHzTu8KW1wUfHM7RmqWKFMqfrD3xX",
+      "dex": "pump-fun",
+      "name": "HOLD / goldcoin",
+      "reserveUsd": 119.2969,
+      "baseTokenAddress": "9kgS8dY86kd13JsvqwPDDJfjj6wKxUua6LMiAzuupump",
+      "createdAt": "2026-11-24T21:41:07Z"
+    },
+    {
       "address": "Buy1DR1vndLULW6MqiCQQnVYDdgDQV6MnQkhNc5WCitw",
       "dex": "meteora-damm-v2",
       "name": "goldcoin / BASKET",
-      "reserveUsd": 34.6644,
+      "reserveUsd": 4.748849311e-10,
       "baseTokenAddress": "Cp6i5Ka8Gwzzn537KoqLyjQCFX6QBfoAC9WuxEbQpump",
       "createdAt": "2026-11-25T17:07:58Z"
     }
   ],
-  "checkedAt": 1797492195
+  "checkedAt": 1797576207
 }

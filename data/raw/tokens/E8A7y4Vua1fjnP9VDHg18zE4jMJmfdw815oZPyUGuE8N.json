@@ -1,0 +1,30 @@
+{
+  "address": "E8A7y4Vua1fjnP9VDHg18zE4jMJmfdw815oZPyUGuE8N",
+  "kind": "token",
+  "mint": "E8A7y4Vua1fjnP9VDHg18zE4jMJmfdw815oZPyUGuE8N",
+  "meta": {
+    "address": "E8A7y4Vua1fjnP9VDHg18zE4jMJmfdw815oZPyUGuE8N",
+    "name": "Steve Coin",
+    "symbol": "STEVE",
+    "imageUrl": "https://assets.geckoterminal.com/ydrofru7p3eocnl7qbql2o9f2h3x"
+  },
+  "pools": [
+    {
+      "address": "J89PKqLPnDKY5KV4B8TBGka33bPym3GbhgbKEzZgKkB8",
+      "dex": "pumpswap",
+      "name": "STEVE / SOL",
+      "reserveUsd": 2940.4966,
+      "baseTokenAddress": "E8A7y4Vua1fjnP9VDHg18zE4jMJmfdw815oZPyUGuE8N",
+      "createdAt": "2026-12-17T22:07:19Z"
+    },
+    {
+      "address": "7LwncX7UGRupAyaEdXa8PNA47UHWrKJ6ezwtiUDxZX1i",
+      "dex": "pump-fun",
+      "name": "STEVE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E8A7y4Vua1fjnP9VDHg18zE4jMJmfdw815oZPyUGuE8N",
+      "createdAt": "2026-12-17T22:06:40Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

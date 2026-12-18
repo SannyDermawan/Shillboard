@@ -1,0 +1,38 @@
+{
+  "address": "7pXgFr8GGVm3J4U1n6BSCmM4Wbi9V7Aekw4RQ6oDpump",
+  "kind": "token",
+  "mint": "7pXgFr8GGVm3J4U1n6BSCmM4Wbi9V7Aekw4RQ6oDpump",
+  "meta": {
+    "address": "7pXgFr8GGVm3J4U1n6BSCmM4Wbi9V7Aekw4RQ6oDpump",
+    "name": "Jensen Huang Affair",
+    "symbol": "Jensen",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "AGTfvb7vPoyPN5sxFXfdacVZLdWiTwU9yEwErsxkRPQZ",
+      "dex": "pumpswap",
+      "name": "Jensen / SOL",
+      "reserveUsd": 1440.1351,
+      "baseTokenAddress": "7pXgFr8GGVm3J4U1n6BSCmM4Wbi9V7Aekw4RQ6oDpump",
+      "createdAt": "2026-11-12T19:25:46Z"
+    },
+    {
+      "address": "gsmLLhSRTS5r7yzHRmHw46n1NG6sGan2TWp7yR28kmQ",
+      "dex": "meteora-damm-v2",
+      "name": "Jensen / SOL",
+      "reserveUsd": 1.745798129e-7,
+      "baseTokenAddress": "7pXgFr8GGVm3J4U1n6BSCmM4Wbi9V7Aekw4RQ6oDpump",
+      "createdAt": "2026-11-12T19:41:37Z"
+    },
+    {
+      "address": "Axs45knDsQmtdFQRVrq1pB7t2oHkdQSynZAQtWB7GVPQ",
+      "dex": "pump-fun",
+      "name": "Jensen / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7pXgFr8GGVm3J4U1n6BSCmM4Wbi9V7Aekw4RQ6oDpump",
+      "createdAt": "2026-11-12T19:22:52Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

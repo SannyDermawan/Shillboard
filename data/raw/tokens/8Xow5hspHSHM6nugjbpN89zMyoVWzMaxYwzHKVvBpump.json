@@ -10,13 +10,21 @@
   },
   "pools": [
     {
+      "address": "FvrrrCwtgZQViBPXZW4HPZaUac5rHVKGc26CBey7Fyp1",
+      "dex": "pumpswap",
+      "name": "PQC / SOL",
+      "reserveUsd": 2132.0831,
+      "baseTokenAddress": "8Xow5hspHSHM6nugjbpN89zMyoVWzMaxYwzHKVvBpump",
+      "createdAt": "2026-12-18T00:38:20Z"
+    },
+    {
       "address": "XaxM6PRCeEvqn7tx1LcDce5PgvxWvtncpt9ueLbVssz",
       "dex": "pump-fun",
       "name": "PQC / SOL",
-      "reserveUsd": 1451.7483,
+      "reserveUsd": 0,
       "baseTokenAddress": "8Xow5hspHSHM6nugjbpN89zMyoVWzMaxYwzHKVvBpump",
       "createdAt": "2026-12-10T02:34:07Z"
     }
   ],
-  "checkedAt": 1797492195
+  "checkedAt": 1797576207
 }

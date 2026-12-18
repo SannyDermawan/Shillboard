@@ -10,20 +10,20 @@
   },
   "pools": [
     {
+      "address": "6mwM4JfD9AKCCTmYnQE3Qi5HF27SJDT2sQsfBjGyjGcr",
+      "dex": "pumpswap",
+      "name": "HIPPO / SOL",
+      "reserveUsd": 2096.478,
+      "baseTokenAddress": "95NAbTyZopHGJK9TuisJZUHKAZSqRoSB3JPfqAqHpump",
+      "createdAt": "2026-11-22T09:57:09Z"
+    },
+    {
       "address": "CqwECLh1dJTRFCguP79QBmqp6vmxmTDE99mnxczg5DNb",
       "dex": "pump-fun",
       "name": "BABYHIPPO / HIPPO",
       "reserveUsd": 2043.3477,
       "baseTokenAddress": "HyaBsYqka9W1hcvqC3XxAPQjBkVqy9vHoTwQXKdSpump",
       "createdAt": "2026-11-22T10:00:34Z"
-    },
-    {
-      "address": "6mwM4JfD9AKCCTmYnQE3Qi5HF27SJDT2sQsfBjGyjGcr",
-      "dex": "pumpswap",
-      "name": "HIPPO / SOL",
-      "reserveUsd": 1793.8119,
-      "baseTokenAddress": "95NAbTyZopHGJK9TuisJZUHKAZSqRoSB3JPfqAqHpump",
-      "createdAt": "2026-11-22T09:57:09Z"
     },
     {
       "address": "BP7baqt6Z1EpiSw7446szbpFSA3yLaYF9oa2iMJB94ix",
@@ -170,5 +170,5 @@
       "createdAt": "2026-11-22T11:05:34Z"
     }
   ],
-  "checkedAt": 1797492195
+  "checkedAt": 1797576207
 }

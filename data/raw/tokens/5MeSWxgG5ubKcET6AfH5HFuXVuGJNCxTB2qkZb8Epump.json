@@ -1,0 +1,30 @@
+{
+  "address": "5MeSWxgG5ubKcET6AfH5HFuXVuGJNCxTB2qkZb8Epump",
+  "kind": "token",
+  "mint": "5MeSWxgG5ubKcET6AfH5HFuXVuGJNCxTB2qkZb8Epump",
+  "meta": {
+    "address": "5MeSWxgG5ubKcET6AfH5HFuXVuGJNCxTB2qkZb8Epump",
+    "name": "Justice for Arianna",
+    "symbol": "ARIANNA",
+    "imageUrl": "https://assets.geckoterminal.com/p3dh3zvu6fxi0u3b7716lxfs1yzt"
+  },
+  "pools": [
+    {
+      "address": "DdPs8XJzNTrTtLMDS6qpeicUvZQyw4Erz3CUmDoE813",
+      "dex": "pumpswap",
+      "name": "ARIANNA / SOL",
+      "reserveUsd": 1219.1783,
+      "baseTokenAddress": "5MeSWxgG5ubKcET6AfH5HFuXVuGJNCxTB2qkZb8Epump",
+      "createdAt": "2026-12-17T21:45:42Z"
+    },
+    {
+      "address": "94wKNcc3SzZHkc6ZT8PHesjgji8emPZKH8MnNWK15oW8",
+      "dex": "pump-fun",
+      "name": "ARIANNA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5MeSWxgG5ubKcET6AfH5HFuXVuGJNCxTB2qkZb8Epump",
+      "createdAt": "2026-12-17T21:44:20Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

@@ -1,0 +1,38 @@
+{
+  "address": "9jbz87yNFp2DvMY6kkRyALDtcVjA46RnfiLk3XKbpump",
+  "kind": "token",
+  "mint": "9jbz87yNFp2DvMY6kkRyALDtcVjA46RnfiLk3XKbpump",
+  "meta": {
+    "address": "9jbz87yNFp2DvMY6kkRyALDtcVjA46RnfiLk3XKbpump",
+    "name": "Earth (modded)",
+    "symbol": "EARTH",
+    "imageUrl": "https://assets.geckoterminal.com/08r4eitsduz14xysbucv1i33ipoy"
+  },
+  "pools": [
+    {
+      "address": "EVg6ZzxJBqeqByRaHH2SB8it5dtMgqY9CYzwUwJZCDc8",
+      "dex": "pumpswap",
+      "name": "EARTH / SOL",
+      "reserveUsd": 4902.7783,
+      "baseTokenAddress": "9jbz87yNFp2DvMY6kkRyALDtcVjA46RnfiLk3XKbpump",
+      "createdAt": "2026-12-17T21:52:32Z"
+    },
+    {
+      "address": "DsiiuUQyB2ioEkKuWaXxFB84Zx9s9FGrKt3yshJx8Mp3",
+      "dex": "pump-fun",
+      "name": "MilkWay / EARTH",
+      "reserveUsd": 81.4463,
+      "baseTokenAddress": "H1gczCXDmC4qX79iezxuwf6e9shrqGKFL7uEMAxcpump",
+      "createdAt": "2026-12-17T22:48:08Z"
+    },
+    {
+      "address": "EFiwGuy1V3f8Cf1YbB1fMrv22GF5Ao418jxUYj2SdMF3",
+      "dex": "pump-fun",
+      "name": "EARTH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9jbz87yNFp2DvMY6kkRyALDtcVjA46RnfiLk3XKbpump",
+      "createdAt": "2026-12-17T21:50:28Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

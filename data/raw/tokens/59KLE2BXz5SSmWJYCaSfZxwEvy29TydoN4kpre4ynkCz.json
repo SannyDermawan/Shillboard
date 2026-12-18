@@ -1,0 +1,30 @@
+{
+  "address": "59KLE2BXz5SSmWJYCaSfZxwEvy29TydoN4kpre4ynkCz",
+  "kind": "token",
+  "mint": "59KLE2BXz5SSmWJYCaSfZxwEvy29TydoN4kpre4ynkCz",
+  "meta": {
+    "address": "59KLE2BXz5SSmWJYCaSfZxwEvy29TydoN4kpre4ynkCz",
+    "name": "In Lisa We Trust",
+    "symbol": "LISA",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "DJNThMobzp7wytcFYfFp26oJvQp9PvAeHqWgvkJJpo8V",
+      "dex": "meteora-damm-v2",
+      "name": "LISA / SOL",
+      "reserveUsd": 4.9286613908,
+      "baseTokenAddress": "59KLE2BXz5SSmWJYCaSfZxwEvy29TydoN4kpre4ynkCz",
+      "createdAt": "2026-11-15T06:52:45Z"
+    },
+    {
+      "address": "2oEU4DZXXedoBakcKQHAAwSt3FmZJbVW71cKUudrFQor",
+      "dex": "meteora-dbc",
+      "name": "LISA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "59KLE2BXz5SSmWJYCaSfZxwEvy29TydoN4kpre4ynkCz",
+      "createdAt": "2026-11-15T06:36:12Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

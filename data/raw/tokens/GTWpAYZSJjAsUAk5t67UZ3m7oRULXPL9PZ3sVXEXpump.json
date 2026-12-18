@@ -1,0 +1,30 @@
+{
+  "address": "GTWpAYZSJjAsUAk5t67UZ3m7oRULXPL9PZ3sVXEXpump",
+  "kind": "token",
+  "mint": "GTWpAYZSJjAsUAk5t67UZ3m7oRULXPL9PZ3sVXEXpump",
+  "meta": {
+    "address": "GTWpAYZSJjAsUAk5t67UZ3m7oRULXPL9PZ3sVXEXpump",
+    "name": "Bitcoin Catboy",
+    "symbol": "BTCAT",
+    "imageUrl": "https://assets.geckoterminal.com/r8t9wldsclxd13hfkm3wwis6fhmg"
+  },
+  "pools": [
+    {
+      "address": "BvRPDAYvDXSCvqioPEmofx8g9WRppsLk2kR4PjytCNvg",
+      "dex": "pumpswap",
+      "name": "BTCAT / SOL",
+      "reserveUsd": 1129.7765,
+      "baseTokenAddress": "GTWpAYZSJjAsUAk5t67UZ3m7oRULXPL9PZ3sVXEXpump",
+      "createdAt": "2026-12-18T01:32:10Z"
+    },
+    {
+      "address": "EqbQcLJwLGSnQcJf9TWX8rxmQCkTYnSvedEJmQixySYq",
+      "dex": "pump-fun",
+      "name": "BTCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GTWpAYZSJjAsUAk5t67UZ3m7oRULXPL9PZ3sVXEXpump",
+      "createdAt": "2026-12-18T01:32:10Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

@@ -1,0 +1,46 @@
+{
+  "address": "5tfzX8sjwQPW7beebUGWtsQk5pF3MuA4rvpbmpELpump",
+  "kind": "token",
+  "mint": "5tfzX8sjwQPW7beebUGWtsQk5pF3MuA4rvpbmpELpump",
+  "meta": {
+    "address": "5tfzX8sjwQPW7beebUGWtsQk5pF3MuA4rvpbmpELpump",
+    "name": "NemoChonk",
+    "symbol": "NEMOCHONK",
+    "imageUrl": "https://assets.geckoterminal.com/s85sa7fokdt9mykauosomt23k1hh"
+  },
+  "pools": [
+    {
+      "address": "5beGxjxmjQ2KmC58EHHBfDhvjJrNKX1Q1TFhNthWMSSW",
+      "dex": "pumpswap",
+      "name": "NEMOCHONK / NVDAx",
+      "reserveUsd": 11385.3785,
+      "baseTokenAddress": "5tfzX8sjwQPW7beebUGWtsQk5pF3MuA4rvpbmpELpump",
+      "createdAt": "2026-12-17T19:29:52Z"
+    },
+    {
+      "address": "2fKEZq3eQCtaWmU3P3hVakuYhP9RVHFRKZ6g6pajxkZc",
+      "dex": "pump-fun",
+      "name": "CHONK / NEMOCHONK",
+      "reserveUsd": 806.0491,
+      "baseTokenAddress": "CydJPXff67547cqwfkxzVTBRKmJrD3FSMsSnw4k1pump",
+      "createdAt": "2026-12-17T19:34:16Z"
+    },
+    {
+      "address": "2QXxcSsBDwtHF3xAFVLdh1FzgND7hALumSQrGKtLGJCB",
+      "dex": "meteora",
+      "name": "NEMOCHONK / SOL",
+      "reserveUsd": 111.6298,
+      "baseTokenAddress": "5tfzX8sjwQPW7beebUGWtsQk5pF3MuA4rvpbmpELpump",
+      "createdAt": "2026-12-17T19:34:33Z"
+    },
+    {
+      "address": "J8vcocNseBvaa7WNG1PzwRfyr1BdnSx14aanAE9BHKy3",
+      "dex": "pump-fun",
+      "name": "NEMOCHONK / NVDAx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5tfzX8sjwQPW7beebUGWtsQk5pF3MuA4rvpbmpELpump",
+      "createdAt": "2026-12-17T04:15:04Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

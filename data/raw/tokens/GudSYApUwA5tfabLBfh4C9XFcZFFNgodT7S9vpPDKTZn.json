@@ -1,0 +1,30 @@
+{
+  "address": "GudSYApUwA5tfabLBfh4C9XFcZFFNgodT7S9vpPDKTZn",
+  "kind": "token",
+  "mint": "GudSYApUwA5tfabLBfh4C9XFcZFFNgodT7S9vpPDKTZn",
+  "meta": {
+    "address": "GudSYApUwA5tfabLBfh4C9XFcZFFNgodT7S9vpPDKTZn",
+    "name": "Snoopy",
+    "symbol": "Snoopy",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "LpauXFuimY2ngkeo8VwX1cpxNcshSLZcdnUrh7DKDQo",
+      "dex": "meteora-damm-v2",
+      "name": "Snoopy / SOL",
+      "reserveUsd": 3.7952,
+      "baseTokenAddress": "GudSYApUwA5tfabLBfh4C9XFcZFFNgodT7S9vpPDKTZn",
+      "createdAt": "2026-11-14T19:54:27Z"
+    },
+    {
+      "address": "G327S4B5XVMNckoMtKooFpkPtYZrkoqdmNvpCW8gqi3m",
+      "dex": "meteora-dbc",
+      "name": "Snoopy / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GudSYApUwA5tfabLBfh4C9XFcZFFNgodT7S9vpPDKTZn",
+      "createdAt": "2026-11-14T19:41:01Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

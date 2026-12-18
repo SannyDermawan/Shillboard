@@ -1,0 +1,30 @@
+{
+  "address": "D62HdJgjzDqMZbuBj5bY4xbgk3Y6FKZrcJph4QYhpump",
+  "kind": "token",
+  "mint": "D62HdJgjzDqMZbuBj5bY4xbgk3Y6FKZrcJph4QYhpump",
+  "meta": {
+    "address": "D62HdJgjzDqMZbuBj5bY4xbgk3Y6FKZrcJph4QYhpump",
+    "name": "Crimeless Coin",
+    "symbol": "CRIMELESS",
+    "imageUrl": "https://assets.geckoterminal.com/sbjgp298gdjx3xpfpsdsfekrrjxu"
+  },
+  "pools": [
+    {
+      "address": "BFhGf7GV3AdrT3b3GdvpSHUpGV8eENugy8XHGsEWEkQP",
+      "dex": "pumpswap",
+      "name": "CRIMELESS / SOL",
+      "reserveUsd": 1145.7771,
+      "baseTokenAddress": "D62HdJgjzDqMZbuBj5bY4xbgk3Y6FKZrcJph4QYhpump",
+      "createdAt": "2026-12-17T21:01:01Z"
+    },
+    {
+      "address": "D5VzTFiZcfzmQ2Lh3yAXP3QhyVMEp8X6E4wCfzjys33g",
+      "dex": "pump-fun",
+      "name": "CRIMELESS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "D62HdJgjzDqMZbuBj5bY4xbgk3Y6FKZrcJph4QYhpump",
+      "createdAt": "2026-12-17T20:58:59Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

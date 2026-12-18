@@ -1,0 +1,38 @@
+{
+  "address": "2iUyq1ZtyHoBwdJrwB5v4KEdcYp8ePdwaTvW11f7PQ3e",
+  "kind": "token",
+  "mint": "2iUyq1ZtyHoBwdJrwB5v4KEdcYp8ePdwaTvW11f7PQ3e",
+  "meta": {
+    "address": "2iUyq1ZtyHoBwdJrwB5v4KEdcYp8ePdwaTvW11f7PQ3e",
+    "name": "Reindeercoin",
+    "symbol": "REINDEER",
+    "imageUrl": "https://assets.geckoterminal.com/e07zbpx0e3t9itksd4uryh7efhw1"
+  },
+  "pools": [
+    {
+      "address": "29KcUUznJNfjWei8RVPuuCG9p3UgYeQGSh1rKhM1ubeB",
+      "dex": "meteora-damm-v2",
+      "name": "REINDEER / SOL",
+      "reserveUsd": 3.2872,
+      "baseTokenAddress": "2iUyq1ZtyHoBwdJrwB5v4KEdcYp8ePdwaTvW11f7PQ3e",
+      "createdAt": "2026-12-17T20:07:22Z"
+    },
+    {
+      "address": "G5cPfaMbBErtWAxnXgkHrjLmCzcpnjKcJ3Mi4uG6YTfL",
+      "dex": "pumpswap",
+      "name": "REINDEER / SOL",
+      "reserveUsd": 0.0002718594405,
+      "baseTokenAddress": "2iUyq1ZtyHoBwdJrwB5v4KEdcYp8ePdwaTvW11f7PQ3e",
+      "createdAt": "2026-12-17T20:07:28Z"
+    },
+    {
+      "address": "GJffrnSMdZK1jNNPhudYfywWPPMSH36etjxYquudoNCp",
+      "dex": "meteora-dbc",
+      "name": "REINDEER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2iUyq1ZtyHoBwdJrwB5v4KEdcYp8ePdwaTvW11f7PQ3e",
+      "createdAt": "2026-12-17T20:07:22Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

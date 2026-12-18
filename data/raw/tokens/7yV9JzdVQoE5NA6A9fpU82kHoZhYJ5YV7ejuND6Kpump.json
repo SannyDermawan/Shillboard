@@ -1,0 +1,54 @@
+{
+  "address": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
+  "kind": "token",
+  "mint": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
+  "meta": {
+    "address": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
+    "name": "像素谷",
+    "symbol": "pixel",
+    "imageUrl": "https://assets.geckoterminal.com/3y0ox1pm632hisfzqi08qu41spou"
+  },
+  "pools": [
+    {
+      "address": "HEfCgvrxoHKZziu2kZL98oqQudbNBkFSHsUMyWMEW1xT",
+      "dex": "pumpswap",
+      "name": "pixel / SOL",
+      "reserveUsd": 24825.4972,
+      "baseTokenAddress": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
+      "createdAt": "2026-12-17T18:42:30Z"
+    },
+    {
+      "address": "CUac4XJMSuMgDP6LMpD4KK8rBHwHgxFWWE5ir7trmQcr",
+      "dex": "pump-fun",
+      "name": "banana / pixel",
+      "reserveUsd": 874.6856,
+      "baseTokenAddress": "Dzdd7UsZtCJmYsSd5vMaccLJLjbtLU45USwXDYURpump",
+      "createdAt": "2026-12-18T06:10:07Z"
+    },
+    {
+      "address": "8b7QjMkRNH2WwFf8tvJuWB5mJEKwRbc7hrGK8uqEyi8S",
+      "dex": "pump-fun",
+      "name": "Cayden / pixel",
+      "reserveUsd": 867.7854,
+      "baseTokenAddress": "FtPzqD6ngefwadQj5wSj6VaUoa8ue3q32GpKACXipump",
+      "createdAt": "2026-12-18T06:13:58Z"
+    },
+    {
+      "address": "HD1i3yTP1ZZdzyrCd5McQ7LbqiEoqiGG8U7WgCXgsARq",
+      "dex": "meteora-dlmm-pro",
+      "name": "pixel / SOL",
+      "reserveUsd": 316.0182,
+      "baseTokenAddress": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
+      "createdAt": "2026-12-18T05:45:05Z"
+    },
+    {
+      "address": "7GUSboyzPiJvxAm1Go1J5wrsU3hENKo5cCWEQKDQZYgc",
+      "dex": "pump-fun",
+      "name": "pixel / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
+      "createdAt": "2026-12-16T16:05:14Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

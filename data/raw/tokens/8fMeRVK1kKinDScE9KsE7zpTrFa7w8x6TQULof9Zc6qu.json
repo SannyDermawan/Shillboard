@@ -1,0 +1,38 @@
+{
+  "address": "8fMeRVK1kKinDScE9KsE7zpTrFa7w8x6TQULof9Zc6qu",
+  "kind": "token",
+  "mint": "8fMeRVK1kKinDScE9KsE7zpTrFa7w8x6TQULof9Zc6qu",
+  "meta": {
+    "address": "8fMeRVK1kKinDScE9KsE7zpTrFa7w8x6TQULof9Zc6qu",
+    "name": "Kindness",
+    "symbol": "KINDNESS",
+    "imageUrl": "https://assets.geckoterminal.com/zt1brneo6puord2bvr4kwmtzzwl3"
+  },
+  "pools": [
+    {
+      "address": "G3gDLN88dHz2qdfDzLhgMmALyimX5JFqGQAXSNKhQFTn",
+      "dex": "meteora-damm-v2",
+      "name": "KINDNESS / SOL",
+      "reserveUsd": 0.0782,
+      "baseTokenAddress": "8fMeRVK1kKinDScE9KsE7zpTrFa7w8x6TQULof9Zc6qu",
+      "createdAt": "2026-12-17T23:27:45Z"
+    },
+    {
+      "address": "HKTNDGWz7uvjpuLmRrDiEiQbwubWMwsuMEFAQiG6mntn",
+      "dex": "pumpswap",
+      "name": "KINDNESS / SOL",
+      "reserveUsd": 0.0056,
+      "baseTokenAddress": "8fMeRVK1kKinDScE9KsE7zpTrFa7w8x6TQULof9Zc6qu",
+      "createdAt": "2026-12-17T23:27:45Z"
+    },
+    {
+      "address": "HMXhvMjXJLTQVLiGKwAWFpxCN8qyhTS9JL23k31q4hKm",
+      "dex": "meteora-dbc",
+      "name": "KINDNESS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8fMeRVK1kKinDScE9KsE7zpTrFa7w8x6TQULof9Zc6qu",
+      "createdAt": "2026-12-17T23:27:45Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

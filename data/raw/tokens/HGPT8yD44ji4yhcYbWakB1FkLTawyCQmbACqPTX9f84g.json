@@ -1,0 +1,38 @@
+{
+  "address": "HGPT8yD44ji4yhcYbWakB1FkLTawyCQmbACqPTX9f84g",
+  "kind": "token",
+  "mint": "HGPT8yD44ji4yhcYbWakB1FkLTawyCQmbACqPTX9f84g",
+  "meta": {
+    "address": "HGPT8yD44ji4yhcYbWakB1FkLTawyCQmbACqPTX9f84g",
+    "name": "Effective Optimism",
+    "symbol": "E/OPT",
+    "imageUrl": "https://assets.geckoterminal.com/vt4ca7ya04rm2rr98scmbsg4q3va"
+  },
+  "pools": [
+    {
+      "address": "HbMDVdudG4GJ62DtQV71bJPYQt4rzUYa9N8F3jAPh7WC",
+      "dex": "meteora-damm-v2",
+      "name": "E/OPT / SOL",
+      "reserveUsd": 0.1062,
+      "baseTokenAddress": "HGPT8yD44ji4yhcYbWakB1FkLTawyCQmbACqPTX9f84g",
+      "createdAt": "2026-12-17T23:17:27Z"
+    },
+    {
+      "address": "8TgsE2pPxGfrbKGJqxM5JB7vTQ8L6mA596aWxXawt89j",
+      "dex": "pumpswap",
+      "name": "E/OPT / SOL",
+      "reserveUsd": 0.0001316956144,
+      "baseTokenAddress": "HGPT8yD44ji4yhcYbWakB1FkLTawyCQmbACqPTX9f84g",
+      "createdAt": "2026-12-17T23:17:27Z"
+    },
+    {
+      "address": "8qdfgFkeBNoEgrEZrxbZKu6uMpv6nuC5n7h9P7UDcJRe",
+      "dex": "meteora-dbc",
+      "name": "E/OPT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HGPT8yD44ji4yhcYbWakB1FkLTawyCQmbACqPTX9f84g",
+      "createdAt": "2026-12-17T23:17:27Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

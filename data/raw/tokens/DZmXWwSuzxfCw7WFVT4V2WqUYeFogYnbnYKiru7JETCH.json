@@ -10,20 +10,20 @@
   },
   "pools": [
     {
+      "address": "2tUdX36xs36grMVtJFS7m9KwmK3SDpqfZaPTDmbnwg4Q",
+      "dex": "pumpswap",
+      "name": "SATS / WBTC",
+      "reserveUsd": 10936.3116,
+      "baseTokenAddress": "DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH",
+      "createdAt": "2026-12-07T21:14:04Z"
+    },
+    {
       "address": "FjgAvbgzyAijDQzbuN2DSSJnHEqep8UPV2Nhmk7MiJ3W",
       "dex": "pump-fun",
       "name": "LAMPORT / SATS",
       "reserveUsd": 9226.2722,
       "baseTokenAddress": "5nkZMFivYYPb4PwEBP7dzukVSvoQwpVQL64eKgXrpump",
       "createdAt": "2026-12-07T18:44:33Z"
-    },
-    {
-      "address": "2tUdX36xs36grMVtJFS7m9KwmK3SDpqfZaPTDmbnwg4Q",
-      "dex": "pumpswap",
-      "name": "SATS / WBTC",
-      "reserveUsd": 6934.4236,
-      "baseTokenAddress": "DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH",
-      "createdAt": "2026-12-07T21:14:04Z"
     },
     {
       "address": "GxaTvwKfjDU8wNKyPta6Hb4uZWVtLFWXTsF4BYWXwW9W",
@@ -61,7 +61,7 @@
       "address": "69UCcEUWEi7Jo3vEJkqsQAVzWz5TsjxMFWmjWNKho2dP",
       "dex": "meteora",
       "name": "SATS / SOL",
-      "reserveUsd": 41.9277,
+      "reserveUsd": 41.8066,
       "baseTokenAddress": "DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH",
       "createdAt": "2026-12-09T10:59:12Z"
     },
@@ -77,7 +77,7 @@
       "address": "8woi2jxeN53cZrmYWZMGZQhcfVNoHV1Yw45Y4FVSz2F9",
       "dex": "meteora-damm-v2",
       "name": "PEPE / SATS",
-      "reserveUsd": 1.671,
+      "reserveUsd": 2.4519,
       "baseTokenAddress": "21Dt6Ne2tQ8wQ5j6G2zahtF1tskJqRmtSaaSwXjyBJVz",
       "createdAt": "2026-12-09T12:16:49Z"
     },
@@ -98,5 +98,5 @@
       "createdAt": "2026-12-06T23:04:57Z"
     }
   ],
-  "checkedAt": 1797492195
+  "checkedAt": 1797576207
 }

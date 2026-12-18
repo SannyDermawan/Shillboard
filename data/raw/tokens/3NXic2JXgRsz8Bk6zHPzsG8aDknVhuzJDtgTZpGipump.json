@@ -1,0 +1,30 @@
+{
+  "address": "3NXic2JXgRsz8Bk6zHPzsG8aDknVhuzJDtgTZpGipump",
+  "kind": "token",
+  "mint": "3NXic2JXgRsz8Bk6zHPzsG8aDknVhuzJDtgTZpGipump",
+  "meta": {
+    "address": "3NXic2JXgRsz8Bk6zHPzsG8aDknVhuzJDtgTZpGipump",
+    "name": "Groksia",
+    "symbol": "Groksia",
+    "imageUrl": "https://assets.geckoterminal.com/dia8e0ya6xoz09fltge8nlwiqj4g"
+  },
+  "pools": [
+    {
+      "address": "4BGHMywe3bhrn3xtfS32BqbzrFJjLdRUqNuU3AG5Ugvs",
+      "dex": "pumpswap",
+      "name": "Groksia / SOL",
+      "reserveUsd": 1155.8755,
+      "baseTokenAddress": "3NXic2JXgRsz8Bk6zHPzsG8aDknVhuzJDtgTZpGipump",
+      "createdAt": "2026-12-17T23:26:59Z"
+    },
+    {
+      "address": "13gktbqDuUqufX8r39TbSbdNGcrQB5K6GQWny1H3Rwz1",
+      "dex": "pump-fun",
+      "name": "Groksia / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3NXic2JXgRsz8Bk6zHPzsG8aDknVhuzJDtgTZpGipump",
+      "createdAt": "2026-12-17T23:26:59Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

@@ -1,0 +1,38 @@
+{
+  "address": "AfBoqdfR2Fop1ktGjXrv91Yr8v5dGx26y9uuRz8Ypump",
+  "kind": "token",
+  "mint": "AfBoqdfR2Fop1ktGjXrv91Yr8v5dGx26y9uuRz8Ypump",
+  "meta": {
+    "address": "AfBoqdfR2Fop1ktGjXrv91Yr8v5dGx26y9uuRz8Ypump",
+    "name": "Doctor Doom",
+    "symbol": "DOOM",
+    "imageUrl": "https://assets.geckoterminal.com/p9d9vdce6plljtfg02dvxfhje27b"
+  },
+  "pools": [
+    {
+      "address": "Gi33yfRdCQZGCttomteVMWyynpDEd5KoMX5fEjad4bwD",
+      "dex": "pumpswap",
+      "name": "DOOM / SOL",
+      "reserveUsd": 1162.8421,
+      "baseTokenAddress": "AfBoqdfR2Fop1ktGjXrv91Yr8v5dGx26y9uuRz8Ypump",
+      "createdAt": "2026-12-17T19:21:07Z"
+    },
+    {
+      "address": "DRuno52Ybg48zKydBVrNNV7gBPqV3vU2WTE5iJV9j7KZ",
+      "dex": "manifest",
+      "name": "DOOM / USDC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AfBoqdfR2Fop1ktGjXrv91Yr8v5dGx26y9uuRz8Ypump",
+      "createdAt": "2026-12-18T00:07:27Z"
+    },
+    {
+      "address": "HJva89kWpkSNNtBAZXkfj1q2PoDo25hXFxrLGRqSGVsu",
+      "dex": "pump-fun",
+      "name": "DOOM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AfBoqdfR2Fop1ktGjXrv91Yr8v5dGx26y9uuRz8Ypump",
+      "createdAt": "2026-12-17T19:21:07Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

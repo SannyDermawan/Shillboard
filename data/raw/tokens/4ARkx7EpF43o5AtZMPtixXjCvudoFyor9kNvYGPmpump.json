@@ -1,0 +1,30 @@
+{
+  "address": "4ARkx7EpF43o5AtZMPtixXjCvudoFyor9kNvYGPmpump",
+  "kind": "token",
+  "mint": "4ARkx7EpF43o5AtZMPtixXjCvudoFyor9kNvYGPmpump",
+  "meta": {
+    "address": "4ARkx7EpF43o5AtZMPtixXjCvudoFyor9kNvYGPmpump",
+    "name": "RAYDEON",
+    "symbol": "RAYDEON",
+    "imageUrl": "https://assets.geckoterminal.com/eq8awygsmizki7wr9qs311ejfpoi"
+  },
+  "pools": [
+    {
+      "address": "DVrADqL71GxdfwJLEM1Qb8grrpK4FKfjUwWLQaHfzinu",
+      "dex": "pumpswap",
+      "name": "RAYDEON / SOL",
+      "reserveUsd": 1255.9213,
+      "baseTokenAddress": "4ARkx7EpF43o5AtZMPtixXjCvudoFyor9kNvYGPmpump",
+      "createdAt": "2026-12-18T03:19:39Z"
+    },
+    {
+      "address": "3dMxYfyb47pezXorRD8Da346xXWgi2RNQhMbwET8gVbo",
+      "dex": "pump-fun",
+      "name": "RAYDEON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4ARkx7EpF43o5AtZMPtixXjCvudoFyor9kNvYGPmpump",
+      "createdAt": "2026-12-18T03:15:27Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

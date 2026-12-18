@@ -10,18 +10,18 @@
   },
   "pools": [
     {
-      "address": "BjAiwCaEdqFXqDRHySqziwyMDQBa1wGnm25nLwbik9FQ",
-      "dex": "meteora-damm-v2",
-      "name": "HEPE / SOL",
-      "reserveUsd": 0.2971,
-      "baseTokenAddress": "HBNiujNJcMNtLF9n7HiL6guo2LbmbeQ8jcAoQiCKCcK3",
-      "createdAt": "2026-11-30T02:21:05Z"
-    },
-    {
       "address": "7aXhxP69umdNwsgyPKpCLF8ynZa4frm1d7hyeRrnzjT5",
       "dex": "pumpswap",
       "name": "HEPE / SOL",
       "reserveUsd": 0.0461332667705049,
+      "baseTokenAddress": "HBNiujNJcMNtLF9n7HiL6guo2LbmbeQ8jcAoQiCKCcK3",
+      "createdAt": "2026-11-30T02:21:05Z"
+    },
+    {
+      "address": "BjAiwCaEdqFXqDRHySqziwyMDQBa1wGnm25nLwbik9FQ",
+      "dex": "meteora-damm-v2",
+      "name": "HEPE / SOL",
+      "reserveUsd": 0.004856060816,
       "baseTokenAddress": "HBNiujNJcMNtLF9n7HiL6guo2LbmbeQ8jcAoQiCKCcK3",
       "createdAt": "2026-11-30T02:21:05Z"
     },
@@ -34,5 +34,5 @@
       "createdAt": "2026-11-30T02:21:05Z"
     }
   ],
-  "checkedAt": 1797492195
+  "checkedAt": 1797576207
 }

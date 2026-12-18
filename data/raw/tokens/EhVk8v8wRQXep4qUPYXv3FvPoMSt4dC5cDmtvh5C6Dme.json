@@ -1,0 +1,30 @@
+{
+  "address": "EhVk8v8wRQXep4qUPYXv3FvPoMSt4dC5cDmtvh5C6Dme",
+  "kind": "token",
+  "mint": "EhVk8v8wRQXep4qUPYXv3FvPoMSt4dC5cDmtvh5C6Dme",
+  "meta": {
+    "address": "EhVk8v8wRQXep4qUPYXv3FvPoMSt4dC5cDmtvh5C6Dme",
+    "name": "Tim Cook",
+    "symbol": "COOK",
+    "imageUrl": "https://assets.geckoterminal.com/1x1d5vsssnzj4uvu70zmcjihlhvn"
+  },
+  "pools": [
+    {
+      "address": "2UJaxRNckB697QUmEVDzqX6ZtT3KdBQHjiz9FSSR8sSY",
+      "dex": "meteora-damm-v2",
+      "name": "COOK / SOL",
+      "reserveUsd": 0.000002909183506,
+      "baseTokenAddress": "EhVk8v8wRQXep4qUPYXv3FvPoMSt4dC5cDmtvh5C6Dme",
+      "createdAt": "2026-11-11T23:50:48Z"
+    },
+    {
+      "address": "ChuCqEUZytVpghDEyGfQxcthzCW9ALQskccPAsNcHVr1",
+      "dex": "pump-fun",
+      "name": "COOK / NVDA",
+      "reserveUsd": 0,
+      "baseTokenAddress": "EhVk8v8wRQXep4qUPYXv3FvPoMSt4dC5cDmtvh5C6Dme",
+      "createdAt": "2026-11-11T23:41:47Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

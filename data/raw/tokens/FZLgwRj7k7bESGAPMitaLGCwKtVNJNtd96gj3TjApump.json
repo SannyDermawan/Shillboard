@@ -1,0 +1,30 @@
+{
+  "address": "FZLgwRj7k7bESGAPMitaLGCwKtVNJNtd96gj3TjApump",
+  "kind": "token",
+  "mint": "FZLgwRj7k7bESGAPMitaLGCwKtVNJNtd96gj3TjApump",
+  "meta": {
+    "address": "FZLgwRj7k7bESGAPMitaLGCwKtVNJNtd96gj3TjApump",
+    "name": "Star Inu",
+    "symbol": "SI",
+    "imageUrl": "https://assets.geckoterminal.com/4t67xqxog1b2at5jtnbj8poqbtnj"
+  },
+  "pools": [
+    {
+      "address": "5Ge8mWqsjGiBmBQNTUGLKQEaiLLvFada7No7Bw5deQv6",
+      "dex": "meteora-damm-v2",
+      "name": "SI / SOL",
+      "reserveUsd": 5.5416579987,
+      "baseTokenAddress": "FZLgwRj7k7bESGAPMitaLGCwKtVNJNtd96gj3TjApump",
+      "createdAt": "2026-11-15T08:18:31Z"
+    },
+    {
+      "address": "DXtccbAqH2e6ByHoXpqLsPmJHXozpQhLZ2rXi5bj2Kea",
+      "dex": "pump-fun",
+      "name": "SI / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FZLgwRj7k7bESGAPMitaLGCwKtVNJNtd96gj3TjApump",
+      "createdAt": "2026-11-15T08:00:23Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

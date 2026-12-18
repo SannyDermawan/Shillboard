@@ -1,0 +1,30 @@
+{
+  "address": "4YTg8VYYSA2SyTG9FRXqaNQzWxY43tkctcDcSLhmpump",
+  "kind": "token",
+  "mint": "4YTg8VYYSA2SyTG9FRXqaNQzWxY43tkctcDcSLhmpump",
+  "meta": {
+    "address": "4YTg8VYYSA2SyTG9FRXqaNQzWxY43tkctcDcSLhmpump",
+    "name": "Social Inu",
+    "symbol": "SI",
+    "imageUrl": "https://assets.geckoterminal.com/3mo00tskwv71ppo02hf3imrquiyf"
+  },
+  "pools": [
+    {
+      "address": "2EkqArwhEU6DW6T5f3BRvzhoCYySbJQEaWf2591v9Hhj",
+      "dex": "pumpswap",
+      "name": "SI / SOL",
+      "reserveUsd": 1150.4402,
+      "baseTokenAddress": "4YTg8VYYSA2SyTG9FRXqaNQzWxY43tkctcDcSLhmpump",
+      "createdAt": "2026-12-17T20:46:24Z"
+    },
+    {
+      "address": "ewTwwCjKiXfuh5zYygWYkjxhB34qgZzuEmXMNGeoAnP",
+      "dex": "pump-fun",
+      "name": "SI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4YTg8VYYSA2SyTG9FRXqaNQzWxY43tkctcDcSLhmpump",
+      "createdAt": "2026-12-17T20:45:21Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

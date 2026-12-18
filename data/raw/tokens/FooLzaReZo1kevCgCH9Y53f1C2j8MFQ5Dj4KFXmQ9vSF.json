@@ -1,0 +1,30 @@
+{
+  "address": "FooLzaReZo1kevCgCH9Y53f1C2j8MFQ5Dj4KFXmQ9vSF",
+  "kind": "token",
+  "mint": "FooLzaReZo1kevCgCH9Y53f1C2j8MFQ5Dj4KFXmQ9vSF",
+  "meta": {
+    "address": "FooLzaReZo1kevCgCH9Y53f1C2j8MFQ5Dj4KFXmQ9vSF",
+    "name": "FOOLPROOF",
+    "symbol": "FOOLPROOF",
+    "imageUrl": "https://assets.geckoterminal.com/beka3qgm6l99r1c4s6o59yxjlxfh"
+  },
+  "pools": [
+    {
+      "address": "D4qtGXqNewpJtNgP8Y5EDHV3eEBj44btUwiogtWjYn7b",
+      "dex": "raydium",
+      "name": "FOOLPROOF / SOL",
+      "reserveUsd": 4747.5241,
+      "baseTokenAddress": "FooLzaReZo1kevCgCH9Y53f1C2j8MFQ5Dj4KFXmQ9vSF",
+      "createdAt": "2026-12-17T18:50:27Z"
+    },
+    {
+      "address": "Gp2N6gwhc32gtPXCDakgbF4GyeSFeeqRP1hYv8okjo4n",
+      "dex": "raydium-launchlab",
+      "name": "FOOLPROOF / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FooLzaReZo1kevCgCH9Y53f1C2j8MFQ5Dj4KFXmQ9vSF",
+      "createdAt": "2026-12-17T16:23:44Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

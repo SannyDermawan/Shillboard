@@ -1,0 +1,38 @@
+{
+  "address": "FsubToc5eNRkq6NSgoJA1avjx8bkqtjwVYoy16zSReFR",
+  "kind": "token",
+  "mint": "FsubToc5eNRkq6NSgoJA1avjx8bkqtjwVYoy16zSReFR",
+  "meta": {
+    "address": "FsubToc5eNRkq6NSgoJA1avjx8bkqtjwVYoy16zSReFR",
+    "name": "像素谷",
+    "symbol": "PIXEL",
+    "imageUrl": "https://assets.geckoterminal.com/330wfxdykbavp3177wjqn2gxta3a"
+  },
+  "pools": [
+    {
+      "address": "3W8NGorUsFPdDZPoRWAWi9i3N2EeKDvGyiSG4aT64Hus",
+      "dex": "meteora-damm-v2",
+      "name": "PIXEL / SOL",
+      "reserveUsd": 0.0391,
+      "baseTokenAddress": "FsubToc5eNRkq6NSgoJA1avjx8bkqtjwVYoy16zSReFR",
+      "createdAt": "2026-12-17T18:42:50Z"
+    },
+    {
+      "address": "DLmXvGZxwjLUo4au5jgcSy1pWUabAd93JPyDdqUBjB3U",
+      "dex": "pumpswap",
+      "name": "PIXEL / SOL",
+      "reserveUsd": 0.00014980835292765,
+      "baseTokenAddress": "FsubToc5eNRkq6NSgoJA1avjx8bkqtjwVYoy16zSReFR",
+      "createdAt": "2026-12-17T18:42:50Z"
+    },
+    {
+      "address": "HNAHqW1ZBqNjrEgqpvGXA7JGaiqGYP824XQ94gxJSCnJ",
+      "dex": "meteora-dbc",
+      "name": "PIXEL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FsubToc5eNRkq6NSgoJA1avjx8bkqtjwVYoy16zSReFR",
+      "createdAt": "2026-12-17T18:42:50Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

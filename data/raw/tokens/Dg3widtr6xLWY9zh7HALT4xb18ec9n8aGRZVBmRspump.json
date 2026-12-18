@@ -1,0 +1,30 @@
+{
+  "address": "Dg3widtr6xLWY9zh7HALT4xb18ec9n8aGRZVBmRspump",
+  "kind": "token",
+  "mint": "Dg3widtr6xLWY9zh7HALT4xb18ec9n8aGRZVBmRspump",
+  "meta": {
+    "address": "Dg3widtr6xLWY9zh7HALT4xb18ec9n8aGRZVBmRspump",
+    "name": "Make a Star",
+    "symbol": "STAR",
+    "imageUrl": "https://assets.geckoterminal.com/sx8thi10sssl7k40exgizgaklno7"
+  },
+  "pools": [
+    {
+      "address": "3A9gLnmh56tgDpTQmvgzY8BjhacHUMxWmqQVgG44GtAZ",
+      "dex": "pumpswap",
+      "name": "STAR / SOL",
+      "reserveUsd": 1207.9822,
+      "baseTokenAddress": "Dg3widtr6xLWY9zh7HALT4xb18ec9n8aGRZVBmRspump",
+      "createdAt": "2026-12-17T23:17:01Z"
+    },
+    {
+      "address": "9FFMVv9stj1tippK2fQeuZZqk1P3uLnxVz179VUXJbg3",
+      "dex": "pump-fun",
+      "name": "STAR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Dg3widtr6xLWY9zh7HALT4xb18ec9n8aGRZVBmRspump",
+      "createdAt": "2026-12-17T22:21:55Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

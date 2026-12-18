@@ -1,0 +1,38 @@
+{
+  "address": "7kVchHohZbMyinjyYtXLdfbTeLbNe4b8awCkfLzMLBdV",
+  "kind": "token",
+  "mint": "7kVchHohZbMyinjyYtXLdfbTeLbNe4b8awCkfLzMLBdV",
+  "meta": {
+    "address": "7kVchHohZbMyinjyYtXLdfbTeLbNe4b8awCkfLzMLBdV",
+    "name": "Foodcoin",
+    "symbol": "FOOD",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "3oBwYmzNGckpLYJYSaadMjdjiqka1gpcX8ca9k7C1yFc",
+      "dex": "pumpswap",
+      "name": "FOOD / SOL",
+      "reserveUsd": 0.0461438541610092,
+      "baseTokenAddress": "7kVchHohZbMyinjyYtXLdfbTeLbNe4b8awCkfLzMLBdV",
+      "createdAt": "2026-11-13T04:35:09Z"
+    },
+    {
+      "address": "CBveY89Nxqz6HnKr1wSswWdqbVqScC51pYstkA2soEG8",
+      "dex": "meteora-dbc",
+      "name": "FOOD / SOL",
+      "reserveUsd": 0.0284,
+      "baseTokenAddress": "7kVchHohZbMyinjyYtXLdfbTeLbNe4b8awCkfLzMLBdV",
+      "createdAt": "2026-11-13T04:34:20Z"
+    },
+    {
+      "address": "CeYh9jXSAdSH8Ks9zRXwSmAScjXLYkCPUsyKiuXCCd2E",
+      "dex": "meteora-damm-v2",
+      "name": "FOOD / SOL",
+      "reserveUsd": 0.005715876152,
+      "baseTokenAddress": "7kVchHohZbMyinjyYtXLdfbTeLbNe4b8awCkfLzMLBdV",
+      "createdAt": "2026-11-13T04:34:20Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

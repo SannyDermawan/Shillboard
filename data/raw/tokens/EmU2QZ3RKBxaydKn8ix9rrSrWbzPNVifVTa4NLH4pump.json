@@ -18,18 +18,10 @@
       "createdAt": "2026-11-25T21:04:05Z"
     },
     {
-      "address": "AqXee5SPLx1g4pEmo1QKmeWzjNNcnAc2bM88fnthYQuv",
-      "dex": "meteora-damm-v2",
-      "name": "Squirrel / SOL",
-      "reserveUsd": 0.2619,
-      "baseTokenAddress": "EmU2QZ3RKBxaydKn8ix9rrSrWbzPNVifVTa4NLH4pump",
-      "createdAt": "2026-11-25T21:11:01Z"
-    },
-    {
       "address": "J8NE6NMG8AjPmWDAiuZ7tE2hr5rTnEKmjBcquP4cmtCf",
       "dex": "meteora-damm-v2",
       "name": "Squirrel / USDC",
-      "reserveUsd": 0.00000700598434735711,
+      "reserveUsd": 0.000007013132561,
       "baseTokenAddress": "EmU2QZ3RKBxaydKn8ix9rrSrWbzPNVifVTa4NLH4pump",
       "createdAt": "2026-11-25T22:52:52Z"
     },
@@ -37,9 +29,17 @@
       "address": "6A4FaB3GUBoovF4Ur6QbXxwyccitUzNEpPaBDJdSY7j1",
       "dex": "meteora-damm-v2",
       "name": "Squirrel / USDT",
-      "reserveUsd": 0.00000500124188834313,
+      "reserveUsd": 0.000004991642095,
       "baseTokenAddress": "EmU2QZ3RKBxaydKn8ix9rrSrWbzPNVifVTa4NLH4pump",
       "createdAt": "2026-11-25T22:52:52Z"
+    },
+    {
+      "address": "AqXee5SPLx1g4pEmo1QKmeWzjNNcnAc2bM88fnthYQuv",
+      "dex": "meteora-damm-v2",
+      "name": "Squirrel / SOL",
+      "reserveUsd": 5.223632401e-7,
+      "baseTokenAddress": "EmU2QZ3RKBxaydKn8ix9rrSrWbzPNVifVTa4NLH4pump",
+      "createdAt": "2026-11-25T21:11:01Z"
     },
     {
       "address": "AnxMCaCdstdQmfvZFvfPfx5e8AgVvUemJEPMAQwdjdBA",
@@ -50,5 +50,5 @@
       "createdAt": "2026-11-25T21:04:05Z"
     }
   ],
-  "checkedAt": 1797492195
+  "checkedAt": 1797576207
 }

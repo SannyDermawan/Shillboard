@@ -1,0 +1,30 @@
+{
+  "address": "6DHFFGa2RnsUFQAGfbc6Wv1woNsnUrydzXihJqxbpump",
+  "kind": "token",
+  "mint": "6DHFFGa2RnsUFQAGfbc6Wv1woNsnUrydzXihJqxbpump",
+  "meta": {
+    "address": "6DHFFGa2RnsUFQAGfbc6Wv1woNsnUrydzXihJqxbpump",
+    "name": "effective optimism",
+    "symbol": "e/opt",
+    "imageUrl": "https://assets.geckoterminal.com/gcobfbsj9z6jzuiq72mispn0wq6y"
+  },
+  "pools": [
+    {
+      "address": "BozpCYVTTmyPMhRmXocB85AEVMrNDL7o3VG9yyUCbfGL",
+      "dex": "pumpswap",
+      "name": "e/opt / SOL",
+      "reserveUsd": 1334.9294,
+      "baseTokenAddress": "6DHFFGa2RnsUFQAGfbc6Wv1woNsnUrydzXihJqxbpump",
+      "createdAt": "2026-12-18T01:08:04Z"
+    },
+    {
+      "address": "73Pwa4a3upzmmbdDDj6YwNpJfux8YYzEnqfxyetnvG7r",
+      "dex": "pump-fun",
+      "name": "e/opt / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6DHFFGa2RnsUFQAGfbc6Wv1woNsnUrydzXihJqxbpump",
+      "createdAt": "2026-12-18T01:07:56Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

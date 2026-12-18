@@ -10,18 +10,18 @@
   },
   "pools": [
     {
-      "address": "GAD51AFWdTvSkhgNACjV7hwjWcsvdxrDrpmggfryeQCT",
-      "dex": "meteora-damm-v2",
-      "name": "芯片币 / SOL",
-      "reserveUsd": 0.0811,
-      "baseTokenAddress": "BcVbtWhXgR23VY9zgwgRYWmZTBcS9UVJa3yKAx9t7777",
-      "createdAt": "2026-11-29T11:43:23Z"
-    },
-    {
       "address": "8464bZaX6bPBhpAh7DiHBMizSn5mH76e2ZD3oDskRb2M",
       "dex": "pumpswap",
       "name": "芯片币 / SOL",
       "reserveUsd": 0.0460201204029507,
+      "baseTokenAddress": "BcVbtWhXgR23VY9zgwgRYWmZTBcS9UVJa3yKAx9t7777",
+      "createdAt": "2026-11-29T11:43:23Z"
+    },
+    {
+      "address": "GAD51AFWdTvSkhgNACjV7hwjWcsvdxrDrpmggfryeQCT",
+      "dex": "meteora-damm-v2",
+      "name": "芯片币 / SOL",
+      "reserveUsd": 0.006873968321,
       "baseTokenAddress": "BcVbtWhXgR23VY9zgwgRYWmZTBcS9UVJa3yKAx9t7777",
       "createdAt": "2026-11-29T11:43:23Z"
     },
@@ -34,5 +34,5 @@
       "createdAt": "2026-11-29T11:43:23Z"
     }
   ],
-  "checkedAt": 1797532218
+  "checkedAt": 1797576207
 }

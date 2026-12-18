@@ -1,0 +1,30 @@
+{
+  "address": "7E5vQ6Dz1Mm1LnGwhyUPd7TYbpfGJgBxAYdjcVM8pump",
+  "kind": "token",
+  "mint": "7E5vQ6Dz1Mm1LnGwhyUPd7TYbpfGJgBxAYdjcVM8pump",
+  "meta": {
+    "address": "7E5vQ6Dz1Mm1LnGwhyUPd7TYbpfGJgBxAYdjcVM8pump",
+    "name": "Wisp",
+    "symbol": "WISP",
+    "imageUrl": "https://assets.geckoterminal.com/ee24x5b7entabmnwtk0fzs838sll"
+  },
+  "pools": [
+    {
+      "address": "EpFGV8zGYbASSwiwBzeSdeTAjThncez1Yd35Dom6KUKf",
+      "dex": "pumpswap",
+      "name": "WISP / SOL",
+      "reserveUsd": 1475.9586,
+      "baseTokenAddress": "7E5vQ6Dz1Mm1LnGwhyUPd7TYbpfGJgBxAYdjcVM8pump",
+      "createdAt": "2026-12-17T20:34:40Z"
+    },
+    {
+      "address": "DB7h9bZddGxvZMA9oYgYTgy6dX9MqSb59mbyvxQU6jby",
+      "dex": "pump-fun",
+      "name": "WISP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7E5vQ6Dz1Mm1LnGwhyUPd7TYbpfGJgBxAYdjcVM8pump",
+      "createdAt": "2026-12-17T20:30:30Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

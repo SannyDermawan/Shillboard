@@ -1,0 +1,38 @@
+{
+  "address": "AR29dTAsP9pFuB9ZSa4PpQgkc6nGK9ryRfDdzxhApump",
+  "kind": "token",
+  "mint": "AR29dTAsP9pFuB9ZSa4PpQgkc6nGK9ryRfDdzxhApump",
+  "meta": {
+    "address": "AR29dTAsP9pFuB9ZSa4PpQgkc6nGK9ryRfDdzxhApump",
+    "name": "The Solana Bull",
+    "symbol": "SOLBULL",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "BJ5pUJxksCb8bAM3NPiTfRWMVhPURsxdoGAjiUrMpvEL",
+      "dex": "pumpswap",
+      "name": "SOLBULL / SOL",
+      "reserveUsd": 1541.5918,
+      "baseTokenAddress": "AR29dTAsP9pFuB9ZSa4PpQgkc6nGK9ryRfDdzxhApump",
+      "createdAt": "2026-11-16T18:11:53Z"
+    },
+    {
+      "address": "FYk4Ty4Y7V1mCW7tUxEDjga69EwQuaZPdSaanLkpJoNX",
+      "dex": "meteora-damm-v2",
+      "name": "SOLBULL / SOL",
+      "reserveUsd": 1.739989641e-7,
+      "baseTokenAddress": "AR29dTAsP9pFuB9ZSa4PpQgkc6nGK9ryRfDdzxhApump",
+      "createdAt": "2026-11-16T18:18:40Z"
+    },
+    {
+      "address": "3eQ2HizuggVqeGH3T1QP3NbQEy95pUt9jbZ6czTSgR4y",
+      "dex": "pump-fun",
+      "name": "SOLBULL / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AR29dTAsP9pFuB9ZSa4PpQgkc6nGK9ryRfDdzxhApump",
+      "createdAt": "2026-11-16T18:07:53Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

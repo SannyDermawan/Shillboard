@@ -1,0 +1,38 @@
+{
+  "address": "3NicSvAgvNFTBqLXvTLANrjtewrqNuKUobDGAwSZpump",
+  "kind": "token",
+  "mint": "3NicSvAgvNFTBqLXvTLANrjtewrqNuKUobDGAwSZpump",
+  "meta": {
+    "address": "3NicSvAgvNFTBqLXvTLANrjtewrqNuKUobDGAwSZpump",
+    "name": "Tim Chip",
+    "symbol": "CHIP",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "FVVFW9DS8QXErBnX8HyDu4zzRwaXwCw296s4pEAJcDzf",
+      "dex": "pumpswap",
+      "name": "CHIP / SOL",
+      "reserveUsd": 1706.9111,
+      "baseTokenAddress": "3NicSvAgvNFTBqLXvTLANrjtewrqNuKUobDGAwSZpump",
+      "createdAt": "2026-11-12T15:35:19Z"
+    },
+    {
+      "address": "5sEzHJcrm4vALnubeZqvpbCh8dSiZeyKMKgHpYHUD2ZL",
+      "dex": "meteora-damm-v2",
+      "name": "CHIP / SOL",
+      "reserveUsd": 1.164088187e-7,
+      "baseTokenAddress": "3NicSvAgvNFTBqLXvTLANrjtewrqNuKUobDGAwSZpump",
+      "createdAt": "2026-11-12T15:36:36Z"
+    },
+    {
+      "address": "BqVEjEhr2ERn4vqbnQzhJAYnZuwaGJZpv3fxqRJmQfy8",
+      "dex": "pump-fun",
+      "name": "CHIP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3NicSvAgvNFTBqLXvTLANrjtewrqNuKUobDGAwSZpump",
+      "createdAt": "2026-11-12T15:33:07Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

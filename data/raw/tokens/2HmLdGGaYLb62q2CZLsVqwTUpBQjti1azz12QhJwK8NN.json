@@ -1,0 +1,38 @@
+{
+  "address": "2HmLdGGaYLb62q2CZLsVqwTUpBQjti1azz12QhJwK8NN",
+  "kind": "token",
+  "mint": "2HmLdGGaYLb62q2CZLsVqwTUpBQjti1azz12QhJwK8NN",
+  "meta": {
+    "address": "2HmLdGGaYLb62q2CZLsVqwTUpBQjti1azz12QhJwK8NN",
+    "name": "Coughing Cat",
+    "symbol": "COFF",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "8TmNrE357sw8TbePLXbkSeBBknBzTLLu5fUoQcVVD8w6",
+      "dex": "pumpswap",
+      "name": "COFF / SOL",
+      "reserveUsd": 1527.4959,
+      "baseTokenAddress": "2HmLdGGaYLb62q2CZLsVqwTUpBQjti1azz12QhJwK8NN",
+      "createdAt": "2026-12-17T19:17:18Z"
+    },
+    {
+      "address": "47gK5uzFEPpAM97oeK8iLTq3fCK7KNfUjstxLEEzXZUZ",
+      "dex": "pump-fun",
+      "name": "COFF / COFF",
+      "reserveUsd": 121.7709,
+      "baseTokenAddress": "37pLpQQcGyWBbsUesppiXFCS5TvrHBhg6TM4NDLupump",
+      "createdAt": "2026-12-17T19:22:26Z"
+    },
+    {
+      "address": "5B3LUrbXu6SRyevSp4vRVVuBMFxGAYHpbrQHqQKmyzGS",
+      "dex": "pump-fun",
+      "name": "COFF / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2HmLdGGaYLb62q2CZLsVqwTUpBQjti1azz12QhJwK8NN",
+      "createdAt": "2026-06-04T15:33:31Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}

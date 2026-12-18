@@ -21,7 +21,7 @@
       "address": "FKHm6ViPBJRF5NXPmiustAgNTgivYX3wE3cAScqJan7y",
       "dex": "pumpswap",
       "name": "ZBRA / ZEC",
-      "reserveUsd": 2423.6833,
+      "reserveUsd": 2134.1036,
       "baseTokenAddress": "DrBCGJscM3ziBRd2CDt5dV9W1rCVAimVZ78BxrN8pump",
       "createdAt": "2026-11-26T19:08:54Z"
     },
@@ -61,7 +61,7 @@
       "address": "H3EEja5rnbfHYTDrfyUQvVTGhZHejpwezTDt7WJ2JD4k",
       "dex": "meteora-damm-v2",
       "name": "ZBRA / SOL",
-      "reserveUsd": 13.4434,
+      "reserveUsd": 5.1374626916,
       "baseTokenAddress": "DrBCGJscM3ziBRd2CDt5dV9W1rCVAimVZ78BxrN8pump",
       "createdAt": "2026-11-26T19:03:44Z"
     },
@@ -69,9 +69,17 @@
       "address": "8ZTLKStZjaDkkP7mNWoHKWuy5mA7F84Nj81uYTBgXrWB",
       "dex": "meteora-damm-v2",
       "name": "ZBRA / SOL",
-      "reserveUsd": 0.00000143051591319652,
+      "reserveUsd": 0.000001160923481,
       "baseTokenAddress": "DrBCGJscM3ziBRd2CDt5dV9W1rCVAimVZ78BxrN8pump",
       "createdAt": "2026-11-26T19:22:33Z"
+    },
+    {
+      "address": "AoYyrhZwaHZ15ebmpcz12y6rBQBGrvaVAheLLHfSrFe1",
+      "dex": "pump-fun",
+      "name": "ZBRA / ZEC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DrBCGJscM3ziBRd2CDt5dV9W1rCVAimVZ78BxrN8pump",
+      "createdAt": "2026-11-26T18:56:03Z"
     },
     {
       "address": "AVxg2QEn9XPUtoFS2bgfbcez15XNXzkPo5wYWrXnAXj5",
@@ -90,14 +98,6 @@
       "createdAt": "2026-11-26T19:21:28Z"
     },
     {
-      "address": "AoYyrhZwaHZ15ebmpcz12y6rBQBGrvaVAheLLHfSrFe1",
-      "dex": "pump-fun",
-      "name": "ZBRA / ZEC",
-      "reserveUsd": 0,
-      "baseTokenAddress": "DrBCGJscM3ziBRd2CDt5dV9W1rCVAimVZ78BxrN8pump",
-      "createdAt": "2026-11-26T18:56:03Z"
-    },
-    {
       "address": "3cngrFuUjiwJSgMgsCC1nLyBu7AFuv3bu5z4UCef8rgf",
       "dex": "pump-fun",
       "name": "ZEAL / ZBRA",
@@ -106,5 +106,5 @@
       "createdAt": "2026-11-26T19:06:36Z"
     }
   ],
-  "checkedAt": 1797492195
+  "checkedAt": 1797576207
 }

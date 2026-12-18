@@ -1,0 +1,38 @@
+{
+  "address": "CbtV3nXwEM9vhuh3qCJoMxLAGNkBGzytMMuzf38Hpump",
+  "kind": "token",
+  "mint": "CbtV3nXwEM9vhuh3qCJoMxLAGNkBGzytMMuzf38Hpump",
+  "meta": {
+    "address": "CbtV3nXwEM9vhuh3qCJoMxLAGNkBGzytMMuzf38Hpump",
+    "name": "The Onboarder",
+    "symbol": "Onboarder",
+    "imageUrl": "https://assets.geckoterminal.com/p9dj7esu6dr4obqk1hvptin1ecbf"
+  },
+  "pools": [
+    {
+      "address": "9VdpUrf6v7eJtA3W6C6vcGgfjQu4aJ61juqP5nRew4gC",
+      "dex": "pumpswap",
+      "name": "Onboarder / SOL",
+      "reserveUsd": 1438.6644,
+      "baseTokenAddress": "CbtV3nXwEM9vhuh3qCJoMxLAGNkBGzytMMuzf38Hpump",
+      "createdAt": "2026-11-13T17:34:43Z"
+    },
+    {
+      "address": "6SDZJ7zhAchEFDc9frgZfkjSdcEgRm3xAbdaJc4tUabE",
+      "dex": "meteora-damm-v2",
+      "name": "Onboarder / SOL",
+      "reserveUsd": 3.486044109e-7,
+      "baseTokenAddress": "CbtV3nXwEM9vhuh3qCJoMxLAGNkBGzytMMuzf38Hpump",
+      "createdAt": "2026-11-13T17:38:00Z"
+    },
+    {
+      "address": "2pAV8HpHh4HgsmGKhAdtGEz1M9cAo6eqdCBZnwDdrLUS",
+      "dex": "pump-fun",
+      "name": "Onboarder / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CbtV3nXwEM9vhuh3qCJoMxLAGNkBGzytMMuzf38Hpump",
+      "createdAt": "2026-11-13T17:33:20Z"
+    }
+  ],
+  "checkedAt": 1797576207
+}
