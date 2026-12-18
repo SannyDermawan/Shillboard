@@ -1,0 +1,38 @@
+{
+  "address": "Un4fmsmSK1p6tWTY3Gu3zzbmySTcnQ13HMk6TGjpump",
+  "kind": "token",
+  "mint": "Un4fmsmSK1p6tWTY3Gu3zzbmySTcnQ13HMk6TGjpump",
+  "meta": {
+    "address": "Un4fmsmSK1p6tWTY3Gu3zzbmySTcnQ13HMk6TGjpump",
+    "name": "Me vs Life",
+    "symbol": "MEVS",
+    "imageUrl": "https://assets.geckoterminal.com/uuzmp4a180ult3s18uhl952hmmho"
+  },
+  "pools": [
+    {
+      "address": "8p9dRBuuSWuNdBHvGuKEKNmEKCW8piANzWyUxfoFTK3g",
+      "dex": "pumpswap",
+      "name": "MEVS / SOL",
+      "reserveUsd": 1090.7961,
+      "baseTokenAddress": "Un4fmsmSK1p6tWTY3Gu3zzbmySTcnQ13HMk6TGjpump",
+      "createdAt": "2026-11-11T17:23:15Z"
+    },
+    {
+      "address": "2KbBqRi5Wgotpcu6K1cT1gS4WhGg8yi4vgLFT9ixBAsS",
+      "dex": "meteora-damm-v2",
+      "name": "MEVS / SOL",
+      "reserveUsd": 1.163509278e-7,
+      "baseTokenAddress": "Un4fmsmSK1p6tWTY3Gu3zzbmySTcnQ13HMk6TGjpump",
+      "createdAt": "2026-11-11T17:27:53Z"
+    },
+    {
+      "address": "GDk4XzEX39gmfjJ2NcBxFr9PrNtquw6QefyLtnTmbwt9",
+      "dex": "pump-fun",
+      "name": "MEVS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Un4fmsmSK1p6tWTY3Gu3zzbmySTcnQ13HMk6TGjpump",
+      "createdAt": "2026-11-11T17:00:23Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

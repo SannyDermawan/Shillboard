@@ -1,0 +1,38 @@
+{
+  "address": "2iWEAgSNhNwMiXkwGzjY2dEztYvuirTbGAFTiWEbpump",
+  "kind": "token",
+  "mint": "2iWEAgSNhNwMiXkwGzjY2dEztYvuirTbGAFTiWEbpump",
+  "meta": {
+    "address": "2iWEAgSNhNwMiXkwGzjY2dEztYvuirTbGAFTiWEbpump",
+    "name": "ClipCat",
+    "symbol": "ClipCat",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "BhHFxt6gWNDfDhBxYz4jsAawSeJ6GUuCPJyNTNrAHr8Q",
+      "dex": "pumpswap",
+      "name": "ClipCat / SOL",
+      "reserveUsd": 1523.9548,
+      "baseTokenAddress": "2iWEAgSNhNwMiXkwGzjY2dEztYvuirTbGAFTiWEbpump",
+      "createdAt": "2026-11-09T20:50:00Z"
+    },
+    {
+      "address": "DdWeBtzL49j6ULBqeawd9h14zXgPAGtNUZQMd5YkZUci",
+      "dex": "meteora-damm-v2",
+      "name": "ClipCat / SOL",
+      "reserveUsd": 1.161242451e-7,
+      "baseTokenAddress": "2iWEAgSNhNwMiXkwGzjY2dEztYvuirTbGAFTiWEbpump",
+      "createdAt": "2026-11-09T20:50:00Z"
+    },
+    {
+      "address": "DXaKhaHXrdDE3L1pgXA8ywmxXDcNr1nML91jaQxCaL6L",
+      "dex": "pump-fun",
+      "name": "ClipCat / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2iWEAgSNhNwMiXkwGzjY2dEztYvuirTbGAFTiWEbpump",
+      "createdAt": "2026-11-09T20:46:01Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

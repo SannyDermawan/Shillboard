@@ -1,0 +1,38 @@
+{
+  "address": "Ff3aSqHEiQkr9eYw5yXWn2CkDBQ8DiemUK2WHHwNFLKV",
+  "kind": "token",
+  "mint": "Ff3aSqHEiQkr9eYw5yXWn2CkDBQ8DiemUK2WHHwNFLKV",
+  "meta": {
+    "address": "Ff3aSqHEiQkr9eYw5yXWn2CkDBQ8DiemUK2WHHwNFLKV",
+    "name": "Le Crapaud",
+    "symbol": "Crapaud",
+    "imageUrl": "https://assets.geckoterminal.com/b1zbxw23zaid33r0gmy9qo5t98od"
+  },
+  "pools": [
+    {
+      "address": "HiAv2P1U1emCLjawQHAW9J8FoLgCCkxrUS92seVu6EqH",
+      "dex": "pumpswap",
+      "name": "Crapaud / SOL",
+      "reserveUsd": 1657.8033,
+      "baseTokenAddress": "Ff3aSqHEiQkr9eYw5yXWn2CkDBQ8DiemUK2WHHwNFLKV",
+      "createdAt": "2026-11-09T21:15:51Z"
+    },
+    {
+      "address": "2wVzDny8WSarEE1xpBS13P1jC13vTgnux1K3Qx8UerRQ",
+      "dex": "meteora-damm-v2",
+      "name": "Crapaud / SOL",
+      "reserveUsd": 5.809097773e-8,
+      "baseTokenAddress": "Ff3aSqHEiQkr9eYw5yXWn2CkDBQ8DiemUK2WHHwNFLKV",
+      "createdAt": "2026-11-09T21:19:21Z"
+    },
+    {
+      "address": "FbxincVn8WesDPqxzoNj6MB1oJZXtZM91Lo5iTm7Qfm",
+      "dex": "pump-fun",
+      "name": "Crapaud / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Ff3aSqHEiQkr9eYw5yXWn2CkDBQ8DiemUK2WHHwNFLKV",
+      "createdAt": "2026-11-09T21:12:25Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

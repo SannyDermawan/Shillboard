@@ -1,0 +1,30 @@
+{
+  "address": "58BCMY6n3y6mKriSF6Va4ESAxTGnvAfhxwQrnErWpump",
+  "kind": "token",
+  "mint": "58BCMY6n3y6mKriSF6Va4ESAxTGnvAfhxwQrnErWpump",
+  "meta": {
+    "address": "58BCMY6n3y6mKriSF6Va4ESAxTGnvAfhxwQrnErWpump",
+    "name": "Variational",
+    "symbol": "VAR",
+    "imageUrl": "https://assets.geckoterminal.com/iquwp0h2g9hefe3nc6bf5ly9ptqo"
+  },
+  "pools": [
+    {
+      "address": "77LK65tbgWV7FEbt68ZuQRtJMf1mmq1w3zHCPUdN62Qi",
+      "dex": "pumpswap",
+      "name": "VAR / SOL",
+      "reserveUsd": 1206.4475,
+      "baseTokenAddress": "58BCMY6n3y6mKriSF6Va4ESAxTGnvAfhxwQrnErWpump",
+      "createdAt": "2026-12-18T03:12:14Z"
+    },
+    {
+      "address": "6Pqg6b1BkrzqCc3AT6RqrxzzrNoB6axWSVjNppSJPPrc",
+      "dex": "pumpswap",
+      "name": "VAR / SOL",
+      "reserveUsd": 0.001677938543,
+      "baseTokenAddress": "58BCMY6n3y6mKriSF6Va4ESAxTGnvAfhxwQrnErWpump",
+      "createdAt": "2026-12-18T03:12:15Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

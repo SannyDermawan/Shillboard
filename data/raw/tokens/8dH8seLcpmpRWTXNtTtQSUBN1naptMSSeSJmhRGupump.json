@@ -1,0 +1,38 @@
+{
+  "address": "8dH8seLcpmpRWTXNtTtQSUBN1naptMSSeSJmhRGupump",
+  "kind": "token",
+  "mint": "8dH8seLcpmpRWTXNtTtQSUBN1naptMSSeSJmhRGupump",
+  "meta": {
+    "address": "8dH8seLcpmpRWTXNtTtQSUBN1naptMSSeSJmhRGupump",
+    "name": "CatFi",
+    "symbol": "CatFi",
+    "imageUrl": "https://assets.geckoterminal.com/ncz4r1xqqj68fub2u4s448fkf9ur"
+  },
+  "pools": [
+    {
+      "address": "ELo4CmPxjLwVz6QxqZSmB7PLMwLgZDdp1xW8jPMzPYLv",
+      "dex": "pumpswap",
+      "name": "CatFi / SOL",
+      "reserveUsd": 4086.7902,
+      "baseTokenAddress": "8dH8seLcpmpRWTXNtTtQSUBN1naptMSSeSJmhRGupump",
+      "createdAt": "2026-12-18T11:07:08Z"
+    },
+    {
+      "address": "ADwinp5W2rL6sGY9TCrsrrVAzLWj9AqNp3qpLcAbwvcu",
+      "dex": "pump-fun",
+      "name": "ETFT / CatFi",
+      "reserveUsd": 425.1317,
+      "baseTokenAddress": "3mwzSc5TGQR3C6tFecHE8T1Na2TcRQezPXfcYaNRpump",
+      "createdAt": "2026-12-18T11:07:47Z"
+    },
+    {
+      "address": "GU6X8mXyLKMpEvnXmth2BxZ7FkMHdZmdEWmb2yFqYrbj",
+      "dex": "pump-fun",
+      "name": "CatFi / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8dH8seLcpmpRWTXNtTtQSUBN1naptMSSeSJmhRGupump",
+      "createdAt": "2026-12-18T10:50:25Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

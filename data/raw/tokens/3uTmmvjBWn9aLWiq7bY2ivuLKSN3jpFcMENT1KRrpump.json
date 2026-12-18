@@ -1,0 +1,30 @@
+{
+  "address": "3uTmmvjBWn9aLWiq7bY2ivuLKSN3jpFcMENT1KRrpump",
+  "kind": "token",
+  "mint": "3uTmmvjBWn9aLWiq7bY2ivuLKSN3jpFcMENT1KRrpump",
+  "meta": {
+    "address": "3uTmmvjBWn9aLWiq7bY2ivuLKSN3jpFcMENT1KRrpump",
+    "name": "zencat",
+    "symbol": "ZENCAT",
+    "imageUrl": "https://assets.geckoterminal.com/33trgb20sji4dy5j36ur5rnx0kce"
+  },
+  "pools": [
+    {
+      "address": "6urzCXUiT9KbRCWe87KfMXQL8B3cj6bNgmg3A7GQNxbH",
+      "dex": "pump-fun",
+      "name": "ZENCAT / SOL",
+      "reserveUsd": 1393.453,
+      "baseTokenAddress": "3uTmmvjBWn9aLWiq7bY2ivuLKSN3jpFcMENT1KRrpump",
+      "createdAt": "2026-11-11T03:31:47Z"
+    },
+    {
+      "address": "6MkGhKiYd8Vk2ZXpYWPRomNcmf6TVkCnYMsiKaA1fEN2",
+      "dex": "meteora-damm-v2",
+      "name": "ZENCAT / SOL",
+      "reserveUsd": 5.814533913e-8,
+      "baseTokenAddress": "3uTmmvjBWn9aLWiq7bY2ivuLKSN3jpFcMENT1KRrpump",
+      "createdAt": "2026-11-11T03:36:00Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

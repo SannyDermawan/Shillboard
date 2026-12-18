@@ -1,0 +1,30 @@
+{
+  "address": "DUgcixLPUA8Fgk4TAVeJaapPy9hxKDX6MgAmtQSWpump",
+  "kind": "token",
+  "mint": "DUgcixLPUA8Fgk4TAVeJaapPy9hxKDX6MgAmtQSWpump",
+  "meta": {
+    "address": "DUgcixLPUA8Fgk4TAVeJaapPy9hxKDX6MgAmtQSWpump",
+    "name": "Helium Inu",
+    "symbol": "HI",
+    "imageUrl": "https://assets.geckoterminal.com/dzious0z9nvlrj4x4z9xehi5s9za"
+  },
+  "pools": [
+    {
+      "address": "7Gj6GNWyYQrwPEf3PZkQTKxj8z9dCCrU9Mo62VqvhswP",
+      "dex": "pumpswap",
+      "name": "HI / SOL",
+      "reserveUsd": 1472.5225,
+      "baseTokenAddress": "DUgcixLPUA8Fgk4TAVeJaapPy9hxKDX6MgAmtQSWpump",
+      "createdAt": "2026-12-18T16:39:30Z"
+    },
+    {
+      "address": "7DEKWhxedaPuE8iFUkrKRxFVHWoC9fpj6hdRhrSd9CC6",
+      "dex": "pump-fun",
+      "name": "HI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DUgcixLPUA8Fgk4TAVeJaapPy9hxKDX6MgAmtQSWpump",
+      "createdAt": "2026-12-18T16:37:55Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

@@ -1,0 +1,30 @@
+{
+  "address": "J7GaFabEEZ5y6Dn4V629fvrnzcMuAdqCsHnb8XuCpump",
+  "kind": "token",
+  "mint": "J7GaFabEEZ5y6Dn4V629fvrnzcMuAdqCsHnb8XuCpump",
+  "meta": {
+    "address": "J7GaFabEEZ5y6Dn4V629fvrnzcMuAdqCsHnb8XuCpump",
+    "name": "kiti",
+    "symbol": "kiti",
+    "imageUrl": "https://assets.geckoterminal.com/63mwn3f9w1arrxdcotwmsv8zqe6p"
+  },
+  "pools": [
+    {
+      "address": "7VmQRNDACj9G7YRM74dMVWzXCXif1ZDymXUeDPRV8egF",
+      "dex": "pumpswap",
+      "name": "kiti / SOL",
+      "reserveUsd": 6649.4757,
+      "baseTokenAddress": "J7GaFabEEZ5y6Dn4V629fvrnzcMuAdqCsHnb8XuCpump",
+      "createdAt": "2026-12-18T15:36:09Z"
+    },
+    {
+      "address": "BF4Ppe5xifXJYMnmqW8BcH1tonvWpo7zxqHyV6tvAsyF",
+      "dex": "pump-fun",
+      "name": "kiti / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J7GaFabEEZ5y6Dn4V629fvrnzcMuAdqCsHnb8XuCpump",
+      "createdAt": "2026-12-18T15:00:18Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

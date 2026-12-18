@@ -1,0 +1,70 @@
+{
+  "address": "2uT9quGzyrPqyFrBBiYty5rvA8aHQSFaWuow6s5Ppump",
+  "kind": "token",
+  "mint": "2uT9quGzyrPqyFrBBiYty5rvA8aHQSFaWuow6s5Ppump",
+  "meta": {
+    "address": "2uT9quGzyrPqyFrBBiYty5rvA8aHQSFaWuow6s5Ppump",
+    "name": "RoboClaw",
+    "symbol": "RoboClaw",
+    "imageUrl": "https://assets.geckoterminal.com/a1lvuwgz4s0hdqstensaqjywoxin"
+  },
+  "pools": [
+    {
+      "address": "F1pGgF2ro2QSYdAmGX21vs2af9KQtcNr5reyVjqjyJWP",
+      "dex": "pumpswap",
+      "name": "RoboClaw / SOL",
+      "reserveUsd": 3432.8951,
+      "baseTokenAddress": "2uT9quGzyrPqyFrBBiYty5rvA8aHQSFaWuow6s5Ppump",
+      "createdAt": "2026-12-18T11:26:31Z"
+    },
+    {
+      "address": "98vcahHNuLeXsJtuJXAGdFpFXdFzJdeVHVnCPXL6HTq2",
+      "dex": "pump-fun",
+      "name": "ROBOCAT / RoboClaw",
+      "reserveUsd": 740.2073,
+      "baseTokenAddress": "F1J9zYN1rD5ReUbDBTz3rQMa1zZAuyfZdbxYPKQypump",
+      "createdAt": "2026-12-18T11:25:13Z"
+    },
+    {
+      "address": "EvXNwLXomM19kyoTV4rRGAxSc4x3UY6q5Vmek7PTcids",
+      "dex": "pump-fun",
+      "name": "ClawCat / RoboClaw",
+      "reserveUsd": 355.2151,
+      "baseTokenAddress": "8gw2k5yixdvzhNfXxSiRiwP9QUsxttf7azYoaDVdpump",
+      "createdAt": "2026-12-18T11:40:29Z"
+    },
+    {
+      "address": "8TMfU12zgNWzPLQeynt59VyADf67vqf6vwSZgNXTZy91",
+      "dex": "pump-fun",
+      "name": "RI / RoboClaw",
+      "reserveUsd": 147.2069,
+      "baseTokenAddress": "Cd6J2oq24c8u3yGPh4Hxc4EjrjpX8mHFnLWCrDMbpump",
+      "createdAt": "2026-12-18T11:36:46Z"
+    },
+    {
+      "address": "EAPhhhTffkhQn2s96xDyZTjhQiDgzdHiMQHCL4gKX5pU",
+      "dex": "meteora-dlmm-pro",
+      "name": "RoboClaw / SOL",
+      "reserveUsd": 7.1653,
+      "baseTokenAddress": "2uT9quGzyrPqyFrBBiYty5rvA8aHQSFaWuow6s5Ppump",
+      "createdAt": "2026-12-18T11:38:11Z"
+    },
+    {
+      "address": "FpWyZanySKkDtCVXgG8V6w188gmn7TeT1BjjLDg83xyS",
+      "dex": "meteora-damm-v2",
+      "name": "RoboClaw / SOL",
+      "reserveUsd": 1.69143342674599e-7,
+      "baseTokenAddress": "2uT9quGzyrPqyFrBBiYty5rvA8aHQSFaWuow6s5Ppump",
+      "createdAt": "2026-12-18T12:35:50Z"
+    },
+    {
+      "address": "sNXbRbemaETBpXn5S54yMFr7y51MtP8tX3Ji9K9GWFo",
+      "dex": "pump-fun",
+      "name": "RoboClaw / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2uT9quGzyrPqyFrBBiYty5rvA8aHQSFaWuow6s5Ppump",
+      "createdAt": "2026-12-18T11:18:32Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

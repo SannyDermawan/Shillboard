@@ -1,0 +1,54 @@
+{
+  "address": "FCxfRfQp83WoKteA5CMss1D7pqjLDHKe5fSqNGnLpump",
+  "kind": "token",
+  "mint": "FCxfRfQp83WoKteA5CMss1D7pqjLDHKe5fSqNGnLpump",
+  "meta": {
+    "address": "FCxfRfQp83WoKteA5CMss1D7pqjLDHKe5fSqNGnLpump",
+    "name": "Huskycoin",
+    "symbol": "HUSKY",
+    "imageUrl": "https://assets.geckoterminal.com/j5vh69f9cy20bu21d8cn195p01xp"
+  },
+  "pools": [
+    {
+      "address": "DdweCb3gQHRnS5ygo8pLLEPGeAnvMw3yWHaeUT4eeLF2",
+      "dex": "pumpswap",
+      "name": "HUSKY / SOL",
+      "reserveUsd": 1531.3645,
+      "baseTokenAddress": "FCxfRfQp83WoKteA5CMss1D7pqjLDHKe5fSqNGnLpump",
+      "createdAt": "2026-11-09T13:18:58Z"
+    },
+    {
+      "address": "7FnenfS9dqoRRAEh4DDDNiZ2vciLjxSQBB7dqaeZfqgX",
+      "dex": "pump-fun",
+      "name": "BABYHUSKY / HUSKY",
+      "reserveUsd": 159.6336,
+      "baseTokenAddress": "H1N5aKUXscC9HBNKB9DQm69PK3webvhA7aJnEDW6pump",
+      "createdAt": "2026-11-09T13:21:22Z"
+    },
+    {
+      "address": "E6aDTUAyZBAvGUFMhJ5YA8cQbgZEewSVehuhwaU4Qv9E",
+      "dex": "meteora",
+      "name": "HUSKY / SOL",
+      "reserveUsd": 75.5812,
+      "baseTokenAddress": "FCxfRfQp83WoKteA5CMss1D7pqjLDHKe5fSqNGnLpump",
+      "createdAt": "2026-11-09T13:19:50Z"
+    },
+    {
+      "address": "gunUxEqMQUuNw4qGRJ2u1mu9XHAC5kPwbxMXosc1aTN",
+      "dex": "meteora-damm-v2",
+      "name": "HUSKY / SOL",
+      "reserveUsd": 2.322892142e-7,
+      "baseTokenAddress": "FCxfRfQp83WoKteA5CMss1D7pqjLDHKe5fSqNGnLpump",
+      "createdAt": "2026-11-09T13:18:58Z"
+    },
+    {
+      "address": "6dg1Ej7gu11kr2Eq61s1xNVFDptQdQRuKpBHZ7prV26K",
+      "dex": "pump-fun",
+      "name": "HUSKY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FCxfRfQp83WoKteA5CMss1D7pqjLDHKe5fSqNGnLpump",
+      "createdAt": "2026-11-09T13:16:39Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

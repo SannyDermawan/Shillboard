@@ -1,0 +1,46 @@
+{
+  "address": "2s9yiLmLfobgBWzkGZ9RosP9LTNH66xx4rDH3CAPpump",
+  "kind": "token",
+  "mint": "2s9yiLmLfobgBWzkGZ9RosP9LTNH66xx4rDH3CAPpump",
+  "meta": {
+    "address": "2s9yiLmLfobgBWzkGZ9RosP9LTNH66xx4rDH3CAPpump",
+    "name": "Coinbase National Trust Company",
+    "symbol": "CNTC",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "8X16DELVbD5g4X2x4bokq8MGZgRmsNHmDikaZjzsxJpD",
+      "dex": "pumpswap",
+      "name": "CNTC / SOL",
+      "reserveUsd": 1472.2747,
+      "baseTokenAddress": "2s9yiLmLfobgBWzkGZ9RosP9LTNH66xx4rDH3CAPpump",
+      "createdAt": "2026-11-09T22:38:17Z"
+    },
+    {
+      "address": "Fsd4UEVzDHZtWMvPSTEDradoR4scAKnhMoYh3pWsN3vL",
+      "dex": "meteora-damm-v2",
+      "name": "CNTC / SOL",
+      "reserveUsd": 1.741527721e-7,
+      "baseTokenAddress": "2s9yiLmLfobgBWzkGZ9RosP9LTNH66xx4rDH3CAPpump",
+      "createdAt": "2026-11-09T22:42:01Z"
+    },
+    {
+      "address": "9ezqWZg6M4Kja4KtWGKjTFZ9imAJinqDve92KsN1V2m9",
+      "dex": "meteora-damm-v2",
+      "name": "CNTC / LPPP",
+      "reserveUsd": 7.638131679e-12,
+      "baseTokenAddress": "2s9yiLmLfobgBWzkGZ9RosP9LTNH66xx4rDH3CAPpump",
+      "createdAt": "2026-11-09T22:59:40Z"
+    },
+    {
+      "address": "9s9T1gJXJb7fLtqsWY6ycuzP26n72b9Ce288rezs3t68",
+      "dex": "pump-fun",
+      "name": "CNTC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2s9yiLmLfobgBWzkGZ9RosP9LTNH66xx4rDH3CAPpump",
+      "createdAt": "2026-11-09T22:31:58Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

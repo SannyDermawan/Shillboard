@@ -1,0 +1,38 @@
+{
+  "address": "DPBfR8HmyQMXUZ59Gq9zo9Tvdb4DtAqjzHB6srvJpump",
+  "kind": "token",
+  "mint": "DPBfR8HmyQMXUZ59Gq9zo9Tvdb4DtAqjzHB6srvJpump",
+  "meta": {
+    "address": "DPBfR8HmyQMXUZ59Gq9zo9Tvdb4DtAqjzHB6srvJpump",
+    "name": "thomas massie",
+    "symbol": "MASSIE",
+    "imageUrl": "https://assets.geckoterminal.com/s0kwkb8q9fv9vui95ysb31ecuvzb"
+  },
+  "pools": [
+    {
+      "address": "gkMSArq521Hxd76XFzxx43GYa7BwHaDWQZsE5u6dUYp",
+      "dex": "pumpswap",
+      "name": "MASSIE / SOL",
+      "reserveUsd": 1428.5771,
+      "baseTokenAddress": "DPBfR8HmyQMXUZ59Gq9zo9Tvdb4DtAqjzHB6srvJpump",
+      "createdAt": "2026-11-09T22:17:59Z"
+    },
+    {
+      "address": "Am53caWM5vUzgjarLEM63NRzucMRjbVHHHNjaQdm8iPi",
+      "dex": "meteora-damm-v2",
+      "name": "MASSIE / SOL",
+      "reserveUsd": 5.806255645e-8,
+      "baseTokenAddress": "DPBfR8HmyQMXUZ59Gq9zo9Tvdb4DtAqjzHB6srvJpump",
+      "createdAt": "2026-11-09T22:17:59Z"
+    },
+    {
+      "address": "HWZNSCphHLtdJhH2FcQD9wsnHdreSB7ds7iuFmzid1Q3",
+      "dex": "pump-fun",
+      "name": "MASSIE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DPBfR8HmyQMXUZ59Gq9zo9Tvdb4DtAqjzHB6srvJpump",
+      "createdAt": "2026-11-09T22:11:10Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

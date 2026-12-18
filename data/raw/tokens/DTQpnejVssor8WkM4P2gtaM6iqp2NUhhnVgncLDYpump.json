@@ -1,0 +1,30 @@
+{
+  "address": "DTQpnejVssor8WkM4P2gtaM6iqp2NUhhnVgncLDYpump",
+  "kind": "token",
+  "mint": "DTQpnejVssor8WkM4P2gtaM6iqp2NUhhnVgncLDYpump",
+  "meta": {
+    "address": "DTQpnejVssor8WkM4P2gtaM6iqp2NUhhnVgncLDYpump",
+    "name": "take ur own life with a sword",
+    "symbol": "SEPPUKU",
+    "imageUrl": "https://assets.geckoterminal.com/2w5cw9nyx6113c8xgdjp6gal9scf"
+  },
+  "pools": [
+    {
+      "address": "E6vdZ282S9uoZ821seaK1wPphZesGSzk6puSU7Ko7Sqv",
+      "dex": "meteora-damm-v2",
+      "name": "SEPPUKU / SOL",
+      "reserveUsd": 7.553623515e-7,
+      "baseTokenAddress": "DTQpnejVssor8WkM4P2gtaM6iqp2NUhhnVgncLDYpump",
+      "createdAt": "2026-11-09T16:32:47Z"
+    },
+    {
+      "address": "GjkB9gG1kAwhsHFXVLSFRsKHSMk96v9r8fH6Z3jm5nQr",
+      "dex": "pump-fun",
+      "name": "SEPPUKU / WETH",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DTQpnejVssor8WkM4P2gtaM6iqp2NUhhnVgncLDYpump",
+      "createdAt": "2026-11-09T16:30:34Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

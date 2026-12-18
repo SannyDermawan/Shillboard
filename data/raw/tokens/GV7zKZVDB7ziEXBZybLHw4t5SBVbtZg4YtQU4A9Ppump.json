@@ -1,0 +1,38 @@
+{
+  "address": "GV7zKZVDB7ziEXBZybLHw4t5SBVbtZg4YtQU4A9Ppump",
+  "kind": "token",
+  "mint": "GV7zKZVDB7ziEXBZybLHw4t5SBVbtZg4YtQU4A9Ppump",
+  "meta": {
+    "address": "GV7zKZVDB7ziEXBZybLHw4t5SBVbtZg4YtQU4A9Ppump",
+    "name": "GTA6",
+    "symbol": "GTA 6 Coin",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "As9sSitwtKyRYtq4JSbZwUBkSXHfcfbDqx468pqYVb75",
+      "dex": "pumpswap",
+      "name": "GTA 6 Coin / SOL",
+      "reserveUsd": 1307.4682,
+      "baseTokenAddress": "GV7zKZVDB7ziEXBZybLHw4t5SBVbtZg4YtQU4A9Ppump",
+      "createdAt": "2026-11-10T01:34:35Z"
+    },
+    {
+      "address": "CvqvKpWPavGcarBr7ddxPjQicqr4VrULXcbddRDUGax9",
+      "dex": "meteora-damm-v2",
+      "name": "GTA 6 Coin / SOL",
+      "reserveUsd": 1.742577677e-7,
+      "baseTokenAddress": "GV7zKZVDB7ziEXBZybLHw4t5SBVbtZg4YtQU4A9Ppump",
+      "createdAt": "2026-11-10T02:01:24Z"
+    },
+    {
+      "address": "EJN187anMw9T7VjazDC4CcN2pq4929hm4auod3DpByDU",
+      "dex": "pump-fun",
+      "name": "GTA 6 Coin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GV7zKZVDB7ziEXBZybLHw4t5SBVbtZg4YtQU4A9Ppump",
+      "createdAt": "2026-11-10T01:34:35Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

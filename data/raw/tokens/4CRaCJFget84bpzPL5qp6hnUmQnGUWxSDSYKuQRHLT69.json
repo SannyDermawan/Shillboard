@@ -1,0 +1,38 @@
+{
+  "address": "4CRaCJFget84bpzPL5qp6hnUmQnGUWxSDSYKuQRHLT69",
+  "kind": "token",
+  "mint": "4CRaCJFget84bpzPL5qp6hnUmQnGUWxSDSYKuQRHLT69",
+  "meta": {
+    "address": "4CRaCJFget84bpzPL5qp6hnUmQnGUWxSDSYKuQRHLT69",
+    "name": "boxing cat",
+    "symbol": "BOXCAT",
+    "imageUrl": "https://assets.geckoterminal.com/a8mm5kaygoniniunekq8itvsbfl2"
+  },
+  "pools": [
+    {
+      "address": "CG8adKSgEuQZ28jLND8J9r8BXCxHEZfo8RQfAVBGsHTs",
+      "dex": "meteora-dbc",
+      "name": "BOXCAT / SOL",
+      "reserveUsd": 0.0326,
+      "baseTokenAddress": "4CRaCJFget84bpzPL5qp6hnUmQnGUWxSDSYKuQRHLT69",
+      "createdAt": "2026-11-10T20:18:57Z"
+    },
+    {
+      "address": "71t4EBBLQJk5zv5aApYYiSAye9RUSUzTsHb3HnkdVMV2",
+      "dex": "meteora-damm-v2",
+      "name": "BOXCAT / SOL",
+      "reserveUsd": 0.006268460627,
+      "baseTokenAddress": "4CRaCJFget84bpzPL5qp6hnUmQnGUWxSDSYKuQRHLT69",
+      "createdAt": "2026-11-10T20:18:57Z"
+    },
+    {
+      "address": "9EnLzZTNnM82LavU5CZELPFp1NLQgVoNwz4xH19ZTobr",
+      "dex": "pumpswap",
+      "name": "BOXCAT / SOL",
+      "reserveUsd": 1.17678848436609e-7,
+      "baseTokenAddress": "4CRaCJFget84bpzPL5qp6hnUmQnGUWxSDSYKuQRHLT69",
+      "createdAt": "2026-11-10T20:19:29Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

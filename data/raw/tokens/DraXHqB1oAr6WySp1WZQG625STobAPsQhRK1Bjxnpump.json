@@ -1,0 +1,62 @@
+{
+  "address": "DraXHqB1oAr6WySp1WZQG625STobAPsQhRK1Bjxnpump",
+  "kind": "token",
+  "mint": "DraXHqB1oAr6WySp1WZQG625STobAPsQhRK1Bjxnpump",
+  "meta": {
+    "address": "DraXHqB1oAr6WySp1WZQG625STobAPsQhRK1Bjxnpump",
+    "name": "ECOIN",
+    "symbol": "E",
+    "imageUrl": "https://assets.geckoterminal.com/nkzzow9046o1r7bxszaqulyb5njk"
+  },
+  "pools": [
+    {
+      "address": "GvfjUKHetuxaEhvPfEMYwzFSc8mUZ7Ki3aHmvcyEapBT",
+      "dex": "pumpswap",
+      "name": "E / SOL",
+      "reserveUsd": 3757.9412,
+      "baseTokenAddress": "DraXHqB1oAr6WySp1WZQG625STobAPsQhRK1Bjxnpump",
+      "createdAt": "2026-12-18T08:04:46Z"
+    },
+    {
+      "address": "BHcSG4xg8JtvjS8FmPG1qAkn1S8DcSsK5hckjVmEKo9G",
+      "dex": "pump-fun",
+      "name": "EINU / E",
+      "reserveUsd": 769.2797,
+      "baseTokenAddress": "9ipgR8ABuBWyqYLFXMFfxg2tiUkCGxMyMH3wMs88pump",
+      "createdAt": "2026-12-18T08:17:27Z"
+    },
+    {
+      "address": "FZD69Mn342pjL5NAv9Ppp5HpWc7XVfJ5YB7GVzySiaKz",
+      "dex": "pump-fun",
+      "name": "Justice / E",
+      "reserveUsd": 762.6696,
+      "baseTokenAddress": "FvVPJsQpeLwL9WrBZ2BeVKUNwZkCsAGZsngxZg4Qpump",
+      "createdAt": "2026-12-18T08:27:19Z"
+    },
+    {
+      "address": "41iLoWXM1csg8mzfTF42XTsCNo5BrL8sPwnh6xCah59k",
+      "dex": "pump-fun",
+      "name": "BCOIN / E",
+      "reserveUsd": 722.6769,
+      "baseTokenAddress": "3ykZHHucvCe9fMNWn1XxP37K41Ka9Mct665cYVCGpump",
+      "createdAt": "2026-12-18T08:25:26Z"
+    },
+    {
+      "address": "BCkEa8rSCT7nzUHdw4XG7v4SweYorwGXsX9geGs1kUPk",
+      "dex": "pump-fun",
+      "name": "E / E",
+      "reserveUsd": 105.1783,
+      "baseTokenAddress": "CQbu8QqTKVUSR6QYCtwvN6yx3AMQBhM5hPRNwVjWDeeP",
+      "createdAt": "2026-12-18T08:07:32Z"
+    },
+    {
+      "address": "52yZPNCennm9eoxe6Pmpor4aXkNkw9MCh92cV4xJpAKg",
+      "dex": "pump-fun",
+      "name": "E / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DraXHqB1oAr6WySp1WZQG625STobAPsQhRK1Bjxnpump",
+      "createdAt": "2026-12-18T08:01:03Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

@@ -1,0 +1,30 @@
+{
+  "address": "FSCCECcTVteMvziTkdHxxoATfcXQmdnqpq4ZXx68pump",
+  "kind": "token",
+  "mint": "FSCCECcTVteMvziTkdHxxoATfcXQmdnqpq4ZXx68pump",
+  "meta": {
+    "address": "FSCCECcTVteMvziTkdHxxoATfcXQmdnqpq4ZXx68pump",
+    "name": "Sandhill The Seal",
+    "symbol": "Sandhill",
+    "imageUrl": "https://assets.geckoterminal.com/7axnjy00b7vzya9z86yf652nhgmq"
+  },
+  "pools": [
+    {
+      "address": "C1dLzv49gGwDh6Hm8fURLxSBao3Lkg3uy1pdXTy4yfNe",
+      "dex": "pumpswap",
+      "name": "Sandhill / SOL",
+      "reserveUsd": 13197.1986,
+      "baseTokenAddress": "FSCCECcTVteMvziTkdHxxoATfcXQmdnqpq4ZXx68pump",
+      "createdAt": "2026-12-18T18:03:30Z"
+    },
+    {
+      "address": "7K8hSie4NqVAbdNJgusjavFGQ3nuTDNe7f6g89crig33",
+      "dex": "pump-fun",
+      "name": "Sandhill / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FSCCECcTVteMvziTkdHxxoATfcXQmdnqpq4ZXx68pump",
+      "createdAt": "2026-12-18T18:00:50Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

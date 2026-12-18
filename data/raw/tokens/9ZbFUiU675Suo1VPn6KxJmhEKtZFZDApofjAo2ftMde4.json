@@ -1,0 +1,38 @@
+{
+  "address": "9ZbFUiU675Suo1VPn6KxJmhEKtZFZDApofjAo2ftMde4",
+  "kind": "token",
+  "mint": "9ZbFUiU675Suo1VPn6KxJmhEKtZFZDApofjAo2ftMde4",
+  "meta": {
+    "address": "9ZbFUiU675Suo1VPn6KxJmhEKtZFZDApofjAo2ftMde4",
+    "name": "Elon Musk",
+    "symbol": "머스크",
+    "imageUrl": "https://assets.geckoterminal.com/xoecumsxn2jjoejhzww2r10bbsoi"
+  },
+  "pools": [
+    {
+      "address": "9PhqCf23SaaHnJs2G27EsjkviHEKMFLrQFDYkGbh2Kgr",
+      "dex": "pumpswap",
+      "name": "머스크 / SOL",
+      "reserveUsd": 0.122979223951312,
+      "baseTokenAddress": "9ZbFUiU675Suo1VPn6KxJmhEKtZFZDApofjAo2ftMde4",
+      "createdAt": "2026-11-10T12:12:52Z"
+    },
+    {
+      "address": "6pPJdayaM3zcGxLvkYBmZChkgejjJjzn86PWtHg55bpe",
+      "dex": "meteora-damm-v2",
+      "name": "머스크 / SOL",
+      "reserveUsd": 0.05325184149,
+      "baseTokenAddress": "9ZbFUiU675Suo1VPn6KxJmhEKtZFZDApofjAo2ftMde4",
+      "createdAt": "2026-11-10T12:12:38Z"
+    },
+    {
+      "address": "DuCfpVA9cEJPZvwHCfnZdfJjkrvkTbJFE43AZMGAoEoY",
+      "dex": "meteora-dbc",
+      "name": "머스크 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9ZbFUiU675Suo1VPn6KxJmhEKtZFZDApofjAo2ftMde4",
+      "createdAt": "2026-11-10T12:12:38Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

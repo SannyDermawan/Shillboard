@@ -1,0 +1,38 @@
+{
+  "address": "B4HQq8sjtGUyekyYtfmuvcbMo9VAXnQQ41j2S2Hkpump",
+  "kind": "token",
+  "mint": "B4HQq8sjtGUyekyYtfmuvcbMo9VAXnQQ41j2S2Hkpump",
+  "meta": {
+    "address": "B4HQq8sjtGUyekyYtfmuvcbMo9VAXnQQ41j2S2Hkpump",
+    "name": "PVE Coin",
+    "symbol": "PVE",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "HDQFDJFc6NLT88KPgzxaVLDWXcjVLf2BAjVSYJDysCUS",
+      "dex": "pump-fun",
+      "name": "PVE / SOL",
+      "reserveUsd": 6919.8582,
+      "baseTokenAddress": "B4HQq8sjtGUyekyYtfmuvcbMo9VAXnQQ41j2S2Hkpump",
+      "createdAt": "2026-11-10T20:56:55Z"
+    },
+    {
+      "address": "2GDHzwCB3cUmfrkie5M9ufHSc17VFKxhni1cPvT3KBv9",
+      "dex": "pumpswap",
+      "name": "PVE / SOL",
+      "reserveUsd": 1426.6019,
+      "baseTokenAddress": "B4HQq8sjtGUyekyYtfmuvcbMo9VAXnQQ41j2S2Hkpump",
+      "createdAt": "2026-11-10T20:59:53Z"
+    },
+    {
+      "address": "8yxBbHoifnXf3sEgHK1iMohaTcCe3f75arUtnKf6dXqK",
+      "dex": "meteora-damm-v2",
+      "name": "PVE / SOL",
+      "reserveUsd": 4.069126944e-7,
+      "baseTokenAddress": "B4HQq8sjtGUyekyYtfmuvcbMo9VAXnQQ41j2S2Hkpump",
+      "createdAt": "2026-11-10T21:01:51Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

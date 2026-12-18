@@ -1,0 +1,38 @@
+{
+  "address": "AhMWqC77W2YUx6rPXtoju3N3L1pA89p5JvZxYWN3dHUf",
+  "kind": "token",
+  "mint": "AhMWqC77W2YUx6rPXtoju3N3L1pA89p5JvZxYWN3dHUf",
+  "meta": {
+    "address": "AhMWqC77W2YUx6rPXtoju3N3L1pA89p5JvZxYWN3dHUf",
+    "name": "Curvd",
+    "symbol": "CURVD",
+    "imageUrl": "https://assets.geckoterminal.com/arnuei7ayghf3bhasxctxwsanqxs"
+  },
+  "pools": [
+    {
+      "address": "5SS4TwF7Y3hkgDs3FyVYkPPDFZ3njPJ1FzncStTgfoXA",
+      "dex": "raydium",
+      "name": "CURVD / SOL",
+      "reserveUsd": 2271.5034,
+      "baseTokenAddress": "AhMWqC77W2YUx6rPXtoju3N3L1pA89p5JvZxYWN3dHUf",
+      "createdAt": "2026-11-09T10:43:40Z"
+    },
+    {
+      "address": "EHAybTJG5oArTR9MhPMMFJ4srSKBTP279Js7QD6K6QRr",
+      "dex": "raydium-launchlab",
+      "name": "CURVD / SOL",
+      "reserveUsd": 190.8906,
+      "baseTokenAddress": "AhMWqC77W2YUx6rPXtoju3N3L1pA89p5JvZxYWN3dHUf",
+      "createdAt": "2026-11-09T09:53:48Z"
+    },
+    {
+      "address": "TwKfGjFbPm5oAPjEBsSL2WjxbzoaS2DjHGEcZdoQcnU",
+      "dex": "meteora",
+      "name": "CURVD / SOL",
+      "reserveUsd": 43.7843,
+      "baseTokenAddress": "AhMWqC77W2YUx6rPXtoju3N3L1pA89p5JvZxYWN3dHUf",
+      "createdAt": "2026-11-09T10:46:42Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

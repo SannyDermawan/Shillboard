@@ -1,0 +1,30 @@
+{
+  "address": "GjuxzmmTHupciQXbxLmia8yo6Kc5ArVCHupD4znUHDUs",
+  "kind": "token",
+  "mint": "GjuxzmmTHupciQXbxLmia8yo6Kc5ArVCHupD4znUHDUs",
+  "meta": {
+    "address": "GjuxzmmTHupciQXbxLmia8yo6Kc5ArVCHupD4znUHDUs",
+    "name": "BANKCOIN",
+    "symbol": "BANK",
+    "imageUrl": "https://assets.geckoterminal.com/5xskhqx4uklckjt21v1lj93mlwt9"
+  },
+  "pools": [
+    {
+      "address": "9Zjqfks2tsrPnx5gpj5gF1D8C2PL3uVxJp9esuE1Ldd3",
+      "dex": "pump-fun",
+      "name": "BANK / COINx",
+      "reserveUsd": 1938.0316,
+      "baseTokenAddress": "GjuxzmmTHupciQXbxLmia8yo6Kc5ArVCHupD4znUHDUs",
+      "createdAt": "2026-11-09T22:27:46Z"
+    },
+    {
+      "address": "GK1QbEvqyhcF6LiKoaZPLLJs2PHrxtsk9jjNsAZmpuSs",
+      "dex": "meteora-damm-v2",
+      "name": "BANK / SOL",
+      "reserveUsd": 4.643964877e-7,
+      "baseTokenAddress": "GjuxzmmTHupciQXbxLmia8yo6Kc5ArVCHupD4znUHDUs",
+      "createdAt": "2026-11-09T22:34:35Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

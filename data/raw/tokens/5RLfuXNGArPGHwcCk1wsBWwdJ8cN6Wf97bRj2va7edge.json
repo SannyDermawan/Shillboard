@@ -1,0 +1,30 @@
+{
+  "address": "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge",
+  "kind": "token",
+  "mint": "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge",
+  "meta": {
+    "address": "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge",
+    "name": "Edgenet",
+    "symbol": "EDGE",
+    "imageUrl": "https://assets.geckoterminal.com/901hv7giaytzm6vxcxvewa0lkzoe"
+  },
+  "pools": [
+    {
+      "address": "BeJ47WfcVAmvpepzqeixwoQXNGBTsCMWJF17YJWbdaKB",
+      "dex": "pumpswap",
+      "name": "EDGE / SOL",
+      "reserveUsd": 4414.2452,
+      "baseTokenAddress": "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge",
+      "createdAt": "2026-12-18T14:44:00Z"
+    },
+    {
+      "address": "7V3yFwsJpE2uWf2W96Tp7DWTSeX7SYAPi5bxbwCga6Ma",
+      "dex": "pump-fun",
+      "name": "EDGE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge",
+      "createdAt": "2026-12-18T06:21:17Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

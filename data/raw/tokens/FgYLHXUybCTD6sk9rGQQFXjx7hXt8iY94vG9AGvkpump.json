@@ -1,0 +1,30 @@
+{
+  "address": "FgYLHXUybCTD6sk9rGQQFXjx7hXt8iY94vG9AGvkpump",
+  "kind": "token",
+  "mint": "FgYLHXUybCTD6sk9rGQQFXjx7hXt8iY94vG9AGvkpump",
+  "meta": {
+    "address": "FgYLHXUybCTD6sk9rGQQFXjx7hXt8iY94vG9AGvkpump",
+    "name": "Pumpquake",
+    "symbol": "QUAKE",
+    "imageUrl": "https://assets.geckoterminal.com/pb4ttx6ea9baxxrmomd79r5rxkem"
+  },
+  "pools": [
+    {
+      "address": "ABbM3MQNKCP2ge4HNXQ9aWqFkEDLwqyTVjsmj2Y3DRQ4",
+      "dex": "pumpswap",
+      "name": "QUAKE / SOL",
+      "reserveUsd": 1386.6102,
+      "baseTokenAddress": "FgYLHXUybCTD6sk9rGQQFXjx7hXt8iY94vG9AGvkpump",
+      "createdAt": "2026-11-09T16:36:31Z"
+    },
+    {
+      "address": "AoMm7bUmLMMWrf1MYPrpLWK1gCrd7SwK93sCwhijVj6q",
+      "dex": "pump-fun",
+      "name": "QUAKE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FgYLHXUybCTD6sk9rGQQFXjx7hXt8iY94vG9AGvkpump",
+      "createdAt": "2026-11-09T16:31:56Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

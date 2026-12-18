@@ -1,0 +1,38 @@
+{
+  "address": "3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump",
+  "kind": "token",
+  "mint": "3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump",
+  "meta": {
+    "address": "3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump",
+    "name": "Luigi Mangione",
+    "symbol": "LUIGI",
+    "imageUrl": "https://assets.geckoterminal.com/e1hmzw3ipbw3hqc2dzcutd0remmw"
+  },
+  "pools": [
+    {
+      "address": "FBo9Ci5sXTsSb6aeKRrjz7NW2LzW3pvFtNNoHi6JAUhf",
+      "dex": "pumpswap",
+      "name": "LUIGI / SOL",
+      "reserveUsd": 11378.0698,
+      "baseTokenAddress": "3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump",
+      "createdAt": "2026-12-18T16:46:58Z"
+    },
+    {
+      "address": "EWxY6Y7stXm1pYSrKecBkzck5tWfnCTuv6jA9SruyohR",
+      "dex": "pump-fun",
+      "name": "MARIO / LUIGI",
+      "reserveUsd": 858.9546,
+      "baseTokenAddress": "EzVCHFv7mRCXWWzADJwrhYHa5dD1kpVCC8ZkPp1Dpump",
+      "createdAt": "2026-12-18T18:01:41Z"
+    },
+    {
+      "address": "393G53jfS5P4SHrSThngfJ12b5hycjG9wfmeG8U52nJ9",
+      "dex": "pump-fun",
+      "name": "LUIGI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump",
+      "createdAt": "2026-12-18T15:50:39Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

@@ -1,0 +1,54 @@
+{
+  "address": "3Mqu7Dkxcw8ThVKwkPXER4JP9B291ct71FRicCvjpump",
+  "kind": "token",
+  "mint": "3Mqu7Dkxcw8ThVKwkPXER4JP9B291ct71FRicCvjpump",
+  "meta": {
+    "address": "3Mqu7Dkxcw8ThVKwkPXER4JP9B291ct71FRicCvjpump",
+    "name": "bob",
+    "symbol": "bob",
+    "imageUrl": "https://assets.geckoterminal.com/rza9m4xkmzxe8d1899asr65b9l41"
+  },
+  "pools": [
+    {
+      "address": "5X4N47dERRBohGavRpgWnq1yjvS3Agxv9DkSRoPYsp6B",
+      "dex": "pumpswap",
+      "name": "bob / SOL",
+      "reserveUsd": 1208.5536,
+      "baseTokenAddress": "3Mqu7Dkxcw8ThVKwkPXER4JP9B291ct71FRicCvjpump",
+      "createdAt": "2026-12-18T16:24:04Z"
+    },
+    {
+      "address": "HmTz1a1cSi5Gkstvv3wWjyCZwkWdG8396Amv27bZ9cNX",
+      "dex": "pump-fun",
+      "name": "chat / bob",
+      "reserveUsd": 106.5488,
+      "baseTokenAddress": "4JR9iWjmJzK8NrgUxLpTSGmgBcfpQ6wk3EG2ee3Lpump",
+      "createdAt": "2026-12-18T16:24:30Z"
+    },
+    {
+      "address": "Hiz5kYbWFdYvFsCVbwMFUEZPCDtPmTuLuQHZF1e5wStM",
+      "dex": "pump-fun",
+      "name": "BABYBOB / bob",
+      "reserveUsd": 91.2281,
+      "baseTokenAddress": "69JMNR3z5Az2tH4jkuqtPjijHDvMznvv878tWrHRpump",
+      "createdAt": "2026-12-18T16:29:40Z"
+    },
+    {
+      "address": "BUH131SL2kAtcWSAnHhUQo5wKRJ73Ev8eek9WGZ54J5Q",
+      "dex": "meteora-damm-v2",
+      "name": "bob / SOL",
+      "reserveUsd": 2.3615,
+      "baseTokenAddress": "3Mqu7Dkxcw8ThVKwkPXER4JP9B291ct71FRicCvjpump",
+      "createdAt": "2026-12-18T16:20:40Z"
+    },
+    {
+      "address": "5p4YoMctS7CSFJbaprhm7h5u7KSiqCtZc3NJYyLVWN4T",
+      "dex": "pump-fun",
+      "name": "bob / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3Mqu7Dkxcw8ThVKwkPXER4JP9B291ct71FRicCvjpump",
+      "createdAt": "2026-12-18T16:19:16Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

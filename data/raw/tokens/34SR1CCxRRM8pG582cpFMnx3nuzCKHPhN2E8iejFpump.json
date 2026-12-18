@@ -1,0 +1,30 @@
+{
+  "address": "34SR1CCxRRM8pG582cpFMnx3nuzCKHPhN2E8iejFpump",
+  "kind": "token",
+  "mint": "34SR1CCxRRM8pG582cpFMnx3nuzCKHPhN2E8iejFpump",
+  "meta": {
+    "address": "34SR1CCxRRM8pG582cpFMnx3nuzCKHPhN2E8iejFpump",
+    "name": "Money Laundering Coin",
+    "symbol": "MLC",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "92X7khc9tUroXzyBTCU31rPq3aQxY4Z1R25Pd76ZGvDU",
+      "dex": "pumpswap",
+      "name": "MLC / SOL",
+      "reserveUsd": 1287.4284,
+      "baseTokenAddress": "34SR1CCxRRM8pG582cpFMnx3nuzCKHPhN2E8iejFpump",
+      "createdAt": "2026-11-09T17:18:34Z"
+    },
+    {
+      "address": "6DA2Vso2RQe9Yq6AvkQHCxiFTcKsqqrg2zgc6L5uVYzs",
+      "dex": "pump-fun",
+      "name": "MLC / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "34SR1CCxRRM8pG582cpFMnx3nuzCKHPhN2E8iejFpump",
+      "createdAt": "2026-11-09T17:10:15Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

@@ -1,0 +1,46 @@
+{
+  "address": "B1wk5PYYUAAA7YasYW3WhrTprKH1fmMHto9H567epump",
+  "kind": "token",
+  "mint": "B1wk5PYYUAAA7YasYW3WhrTprKH1fmMHto9H567epump",
+  "meta": {
+    "address": "B1wk5PYYUAAA7YasYW3WhrTprKH1fmMHto9H567epump",
+    "name": "Super Inu",
+    "symbol": "SI",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "92QTvXjSYC93LksbiGy1zbpBoEiq8cNFm5m9cvA6jNt4",
+      "dex": "pumpswap",
+      "name": "SI / SOL",
+      "reserveUsd": 1699.6109,
+      "baseTokenAddress": "B1wk5PYYUAAA7YasYW3WhrTprKH1fmMHto9H567epump",
+      "createdAt": "2026-11-09T17:33:15Z"
+    },
+    {
+      "address": "9FMRHbz7mGjzbjJ1sYzNJt8jxbpnCNHH8T1hAxmkTDNV",
+      "dex": "pump-fun",
+      "name": "SP / SI",
+      "reserveUsd": 34.8887,
+      "baseTokenAddress": "4NkrAkSFf5yBznCxMetRF83esgS8G9SDTtDvPtX6pump",
+      "createdAt": "2026-11-09T17:43:22Z"
+    },
+    {
+      "address": "4SawfXC9ys4TmUvHyd2DpoYNb85897kmAWu2PPp5wbvP",
+      "dex": "meteora-damm-v2",
+      "name": "SI / SOL",
+      "reserveUsd": 3.491846676e-7,
+      "baseTokenAddress": "B1wk5PYYUAAA7YasYW3WhrTprKH1fmMHto9H567epump",
+      "createdAt": "2026-11-09T17:20:36Z"
+    },
+    {
+      "address": "9o9gJhfVziv3smAF13BTQGrQoVCEwF3qEYnLZV7Dbtcy",
+      "dex": "pump-fun",
+      "name": "SI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "B1wk5PYYUAAA7YasYW3WhrTprKH1fmMHto9H567epump",
+      "createdAt": "2026-11-09T17:20:00Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

@@ -1,0 +1,38 @@
+{
+  "address": "77Tw6iXGaVLx1tQ9N79hEzZ2keDHU51ATBcwTBhYARFc",
+  "kind": "token",
+  "mint": "77Tw6iXGaVLx1tQ9N79hEzZ2keDHU51ATBcwTBhYARFc",
+  "meta": {
+    "address": "77Tw6iXGaVLx1tQ9N79hEzZ2keDHU51ATBcwTBhYARFc",
+    "name": "豆豆",
+    "symbol": "豆豆",
+    "imageUrl": "https://assets.geckoterminal.com/atx3lnzwc4fio0c1n9o58vdbie8q"
+  },
+  "pools": [
+    {
+      "address": "ANwvHwDA4RNvjpGnAvwb9Qn4pS69kmNKzLDcQaVHJrBg",
+      "dex": "pumpswap",
+      "name": "豆豆 / SOL",
+      "reserveUsd": 28295.6472,
+      "baseTokenAddress": "77Tw6iXGaVLx1tQ9N79hEzZ2keDHU51ATBcwTBhYARFc",
+      "createdAt": "2026-12-18T07:15:02Z"
+    },
+    {
+      "address": "Fu1t7GjxA4QBa6g6rhij14jgH3kiVK8tNjbD2E8wpdfT",
+      "dex": "meteora-damm-v2",
+      "name": "豆豆 / SOL",
+      "reserveUsd": 1.2249,
+      "baseTokenAddress": "77Tw6iXGaVLx1tQ9N79hEzZ2keDHU51ATBcwTBhYARFc",
+      "createdAt": "2026-12-18T07:14:45Z"
+    },
+    {
+      "address": "9hDvvnrVazvMTmVhkkpPhPUTEbZQZi9ihEazwJMkTxxz",
+      "dex": "meteora-dbc",
+      "name": "豆豆 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "77Tw6iXGaVLx1tQ9N79hEzZ2keDHU51ATBcwTBhYARFc",
+      "createdAt": "2026-12-18T07:14:45Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

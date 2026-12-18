@@ -1,0 +1,30 @@
+{
+  "address": "9eEKr4wrdGt1HoewRiPRSUCuYAXp1Xpi2RDy7q1Mpump",
+  "kind": "token",
+  "mint": "9eEKr4wrdGt1HoewRiPRSUCuYAXp1Xpi2RDy7q1Mpump",
+  "meta": {
+    "address": "9eEKr4wrdGt1HoewRiPRSUCuYAXp1Xpi2RDy7q1Mpump",
+    "name": "Claude Mythos",
+    "symbol": "MYTHOS",
+    "imageUrl": "https://assets.geckoterminal.com/zv8j08u3rghxf6y9n8wdijwpqexh"
+  },
+  "pools": [
+    {
+      "address": "6wh74eGeo6q1VSWe5e4789SsyddNJVCjAaFTCU2KpLEY",
+      "dex": "pumpswap",
+      "name": "MYTHOS / SOL",
+      "reserveUsd": 1564.8871,
+      "baseTokenAddress": "9eEKr4wrdGt1HoewRiPRSUCuYAXp1Xpi2RDy7q1Mpump",
+      "createdAt": "2026-12-18T15:46:08Z"
+    },
+    {
+      "address": "GnjgiC9SBgj4ijc3Q2yHuUEjZ7AaYx3AxQZcv9op3HYL",
+      "dex": "pump-fun",
+      "name": "MYTHOS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9eEKr4wrdGt1HoewRiPRSUCuYAXp1Xpi2RDy7q1Mpump",
+      "createdAt": "2026-12-18T15:44:18Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

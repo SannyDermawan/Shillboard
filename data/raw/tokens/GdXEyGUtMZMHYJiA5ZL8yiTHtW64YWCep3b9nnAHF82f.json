@@ -1,0 +1,46 @@
+{
+  "address": "GdXEyGUtMZMHYJiA5ZL8yiTHtW64YWCep3b9nnAHF82f",
+  "kind": "token",
+  "mint": "GdXEyGUtMZMHYJiA5ZL8yiTHtW64YWCep3b9nnAHF82f",
+  "meta": {
+    "address": "GdXEyGUtMZMHYJiA5ZL8yiTHtW64YWCep3b9nnAHF82f",
+    "name": "MarinCoin",
+    "symbol": "Marin",
+    "imageUrl": "https://assets.geckoterminal.com/8she6ppjzgh8w9u0g4h6kzp4ss84"
+  },
+  "pools": [
+    {
+      "address": "9ZUH9KeB4jh1MEFg65Jtwy7RtG2f26gGGj6ScdfGw6Ra",
+      "dex": "pumpswap",
+      "name": "Marin / SOL",
+      "reserveUsd": 2437.3942,
+      "baseTokenAddress": "GdXEyGUtMZMHYJiA5ZL8yiTHtW64YWCep3b9nnAHF82f",
+      "createdAt": "2026-12-18T15:26:23Z"
+    },
+    {
+      "address": "BkcPqcmRk3uSuJKmZdLpirsG3v4hYTZoFqyQsMkcFygd",
+      "dex": "meteora-dlmm-pro",
+      "name": "Marin / SOL",
+      "reserveUsd": 9.6272,
+      "baseTokenAddress": "GdXEyGUtMZMHYJiA5ZL8yiTHtW64YWCep3b9nnAHF82f",
+      "createdAt": "2026-12-18T15:27:56Z"
+    },
+    {
+      "address": "7NyrXJoHAo7ckzZSn96oYbhx7uYgwD5WX9B9TTG4qfKN",
+      "dex": "meteora-damm-v2",
+      "name": "Marin / SOL",
+      "reserveUsd": 1.4895,
+      "baseTokenAddress": "GdXEyGUtMZMHYJiA5ZL8yiTHtW64YWCep3b9nnAHF82f",
+      "createdAt": "2026-12-18T15:33:10Z"
+    },
+    {
+      "address": "CbYAek29pS1f7WbPCjXBS2Zav4vdUAFeK2xwyZP5f4Go",
+      "dex": "pump-fun",
+      "name": "Marin / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GdXEyGUtMZMHYJiA5ZL8yiTHtW64YWCep3b9nnAHF82f",
+      "createdAt": "2026-12-18T03:57:03Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

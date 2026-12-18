@@ -1,0 +1,38 @@
+{
+  "address": "2oCoQPziQKkJ42ivPc8gJBSBzJm9XokeUpLKxXiNpump",
+  "kind": "token",
+  "mint": "2oCoQPziQKkJ42ivPc8gJBSBzJm9XokeUpLKxXiNpump",
+  "meta": {
+    "address": "2oCoQPziQKkJ42ivPc8gJBSBzJm9XokeUpLKxXiNpump",
+    "name": "Dou Dou",
+    "symbol": "豆豆",
+    "imageUrl": "https://assets.geckoterminal.com/v48lyw08wgsimequh0wg4fkcb6vz"
+  },
+  "pools": [
+    {
+      "address": "HKh8nP2sKst9d2qPNMf6AiTtP3ruSkuHDTY5uqeavJfn",
+      "dex": "pumpswap",
+      "name": "豆豆 / SOL",
+      "reserveUsd": 11280.2292,
+      "baseTokenAddress": "2oCoQPziQKkJ42ivPc8gJBSBzJm9XokeUpLKxXiNpump",
+      "createdAt": "2026-12-18T07:56:38Z"
+    },
+    {
+      "address": "HDmvbuVA8aE1hnjnKHAjXP2m5o6GFqASyML2Zam9yHhc",
+      "dex": "pump-fun",
+      "name": "豆豆 / 豆豆",
+      "reserveUsd": 184.18,
+      "baseTokenAddress": "3vPZoQRkZ4ea5P98ZVNhvipxKFsdLjP99YLKYhXLd1Yt",
+      "createdAt": "2026-12-18T07:38:17Z"
+    },
+    {
+      "address": "FUm5n8vyNVCYGoRvLZLs9Uj9t35xtTp2y8QtiJBNfyhN",
+      "dex": "pump-fun",
+      "name": "豆豆 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2oCoQPziQKkJ42ivPc8gJBSBzJm9XokeUpLKxXiNpump",
+      "createdAt": "2026-12-18T07:15:42Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

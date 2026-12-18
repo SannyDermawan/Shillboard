@@ -1,0 +1,30 @@
+{
+  "address": "86HY1q4wjhmuk2X7v2tsUTtBNr91utC7BoTvbUKGATAp",
+  "kind": "token",
+  "mint": "86HY1q4wjhmuk2X7v2tsUTtBNr91utC7BoTvbUKGATAp",
+  "meta": {
+    "address": "86HY1q4wjhmuk2X7v2tsUTtBNr91utC7BoTvbUKGATAp",
+    "name": "Stolen Inu",
+    "symbol": "SlNU",
+    "imageUrl": "https://assets.geckoterminal.com/8pargra9fnv4e2obfwt2634qgf6w"
+  },
+  "pools": [
+    {
+      "address": "GXyHnrchZMf4aEckzwsY3GPKoNTN4BbZHK6w1itaydNp",
+      "dex": "raydium-launchlab",
+      "name": "SlNU / wNEAR",
+      "reserveUsd": 15950.3432,
+      "baseTokenAddress": "86HY1q4wjhmuk2X7v2tsUTtBNr91utC7BoTvbUKGATAp",
+      "createdAt": "2026-11-09T18:27:11Z"
+    },
+    {
+      "address": "CXGYkiMbEaTmrYoZQkPwPuzmoXsLNKdTnk9ue9juJ8ZA",
+      "dex": "meteora",
+      "name": "SlNU / SOL",
+      "reserveUsd": 21.2488,
+      "baseTokenAddress": "86HY1q4wjhmuk2X7v2tsUTtBNr91utC7BoTvbUKGATAp",
+      "createdAt": "2026-11-09T18:35:22Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

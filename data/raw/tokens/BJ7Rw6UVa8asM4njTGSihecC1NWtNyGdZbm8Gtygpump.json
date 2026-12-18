@@ -1,0 +1,38 @@
+{
+  "address": "BJ7Rw6UVa8asM4njTGSihecC1NWtNyGdZbm8Gtygpump",
+  "kind": "token",
+  "mint": "BJ7Rw6UVa8asM4njTGSihecC1NWtNyGdZbm8Gtygpump",
+  "meta": {
+    "address": "BJ7Rw6UVa8asM4njTGSihecC1NWtNyGdZbm8Gtygpump",
+    "name": "Greed Takes All\r\nGreed Takes All",
+    "symbol": "GTA",
+    "imageUrl": "https://assets.geckoterminal.com/0hnfl0jisje4mb9w34j2rimd2mcv"
+  },
+  "pools": [
+    {
+      "address": "3HcbgZToGRQhXnacWo6ZcB4VEyXfvpiu2X1wKLzESFXF",
+      "dex": "pumpswap",
+      "name": "GTA / SOL",
+      "reserveUsd": 1562.3267,
+      "baseTokenAddress": "BJ7Rw6UVa8asM4njTGSihecC1NWtNyGdZbm8Gtygpump",
+      "createdAt": "2026-11-11T16:07:10Z"
+    },
+    {
+      "address": "5cUZuakz3ZabzKzXVqPXqq16z4TndDMJwGVJgK2tycgj",
+      "dex": "meteora-damm-v2",
+      "name": "GTA / SOL",
+      "reserveUsd": 1.745910533e-7,
+      "baseTokenAddress": "BJ7Rw6UVa8asM4njTGSihecC1NWtNyGdZbm8Gtygpump",
+      "createdAt": "2026-11-11T16:10:48Z"
+    },
+    {
+      "address": "6jkTeXx1uz3ox1XD6kUsaQkPXrA2pLQqKdV6aMbMbdh2",
+      "dex": "pump-fun",
+      "name": "GTA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BJ7Rw6UVa8asM4njTGSihecC1NWtNyGdZbm8Gtygpump",
+      "createdAt": "2026-11-11T16:07:10Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

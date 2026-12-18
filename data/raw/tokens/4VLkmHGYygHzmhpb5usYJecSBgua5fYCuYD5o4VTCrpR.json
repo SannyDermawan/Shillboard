@@ -1,0 +1,38 @@
+{
+  "address": "4VLkmHGYygHzmhpb5usYJecSBgua5fYCuYD5o4VTCrpR",
+  "kind": "token",
+  "mint": "4VLkmHGYygHzmhpb5usYJecSBgua5fYCuYD5o4VTCrpR",
+  "meta": {
+    "address": "4VLkmHGYygHzmhpb5usYJecSBgua5fYCuYD5o4VTCrpR",
+    "name": "God Candle",
+    "symbol": "Candle",
+    "imageUrl": "https://assets.geckoterminal.com/da3sogeuo6l8qm7wkcc0xtowpb6t"
+  },
+  "pools": [
+    {
+      "address": "9YdxXGRU9zHoQAWhL3KDgHXMGHXMFB7NEbdzWhdHze77",
+      "dex": "meteora-damm-v2",
+      "name": "Candle / SOL",
+      "reserveUsd": 1.3802,
+      "baseTokenAddress": "4VLkmHGYygHzmhpb5usYJecSBgua5fYCuYD5o4VTCrpR",
+      "createdAt": "2026-12-18T12:01:48Z"
+    },
+    {
+      "address": "H8RpkZENMYwnFM4SSxAKgRatD5hkmUR3AiebpC47sZ78",
+      "dex": "pumpswap",
+      "name": "Candle / SOL",
+      "reserveUsd": 0.0057,
+      "baseTokenAddress": "4VLkmHGYygHzmhpb5usYJecSBgua5fYCuYD5o4VTCrpR",
+      "createdAt": "2026-12-18T12:01:55Z"
+    },
+    {
+      "address": "HYHdrfYMXQJEdEU9FyaGEe6Y4MERppsUpMt29fvQZEvc",
+      "dex": "meteora-dbc",
+      "name": "Candle / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4VLkmHGYygHzmhpb5usYJecSBgua5fYCuYD5o4VTCrpR",
+      "createdAt": "2026-12-18T12:01:48Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

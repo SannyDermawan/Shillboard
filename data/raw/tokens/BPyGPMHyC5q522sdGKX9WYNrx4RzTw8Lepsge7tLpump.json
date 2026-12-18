@@ -1,0 +1,30 @@
+{
+  "address": "BPyGPMHyC5q522sdGKX9WYNrx4RzTw8Lepsge7tLpump",
+  "kind": "token",
+  "mint": "BPyGPMHyC5q522sdGKX9WYNrx4RzTw8Lepsge7tLpump",
+  "meta": {
+    "address": "BPyGPMHyC5q522sdGKX9WYNrx4RzTw8Lepsge7tLpump",
+    "name": "Fart Together",
+    "symbol": "FART",
+    "imageUrl": "https://assets.geckoterminal.com/4f4niotqmqe9xny6atji5gxbgpc1"
+  },
+  "pools": [
+    {
+      "address": "55vzCb5eNpSi4VTSpG5UcbZBzcVzWGEPACx1aYwqmTs1",
+      "dex": "meteora-damm-v2",
+      "name": "FART / SOL",
+      "reserveUsd": 0.000001044881103,
+      "baseTokenAddress": "BPyGPMHyC5q522sdGKX9WYNrx4RzTw8Lepsge7tLpump",
+      "createdAt": "2026-11-09T22:53:38Z"
+    },
+    {
+      "address": "A1dCmww5qZxRdY9QiMxxP9SVRwrxn9SSn5zMHUofA5Ud",
+      "dex": "pump-fun",
+      "name": "FART / RBLX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BPyGPMHyC5q522sdGKX9WYNrx4RzTw8Lepsge7tLpump",
+      "createdAt": "2026-11-09T22:47:54Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

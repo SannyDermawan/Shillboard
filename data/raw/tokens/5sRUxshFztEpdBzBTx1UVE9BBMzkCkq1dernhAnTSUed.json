@@ -1,0 +1,38 @@
+{
+  "address": "5sRUxshFztEpdBzBTx1UVE9BBMzkCkq1dernhAnTSUed",
+  "kind": "token",
+  "mint": "5sRUxshFztEpdBzBTx1UVE9BBMzkCkq1dernhAnTSUed",
+  "meta": {
+    "address": "5sRUxshFztEpdBzBTx1UVE9BBMzkCkq1dernhAnTSUed",
+    "name": "JUICE BNB",
+    "symbol": "JUICE",
+    "imageUrl": "https://assets.geckoterminal.com/e1ri9ldwcqwzf1t81jsa9f2qjxbz"
+  },
+  "pools": [
+    {
+      "address": "BEi61WvF9E2UdHeqCcuvxugHnxSgGAVPQC5VmjmaKxGd",
+      "dex": "meteora-damm-v2",
+      "name": "JUICE / SOL",
+      "reserveUsd": 0.0058,
+      "baseTokenAddress": "5sRUxshFztEpdBzBTx1UVE9BBMzkCkq1dernhAnTSUed",
+      "createdAt": "2026-12-18T07:25:27Z"
+    },
+    {
+      "address": "rhroAp3i5CtKFmttnXoZu5MYFza5iMiWMJAZsffdwbd",
+      "dex": "pumpswap",
+      "name": "JUICE / SOL",
+      "reserveUsd": 0.001145277306,
+      "baseTokenAddress": "5sRUxshFztEpdBzBTx1UVE9BBMzkCkq1dernhAnTSUed",
+      "createdAt": "2026-12-18T07:25:27Z"
+    },
+    {
+      "address": "DEGkB9TyUzKfvivjY2qBbdfswRxvHSKxEqGVZbHpaMhj",
+      "dex": "meteora-dbc",
+      "name": "JUICE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5sRUxshFztEpdBzBTx1UVE9BBMzkCkq1dernhAnTSUed",
+      "createdAt": "2026-12-18T07:25:27Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

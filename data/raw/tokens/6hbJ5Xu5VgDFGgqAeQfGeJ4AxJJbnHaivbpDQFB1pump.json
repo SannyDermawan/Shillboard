@@ -1,0 +1,38 @@
+{
+  "address": "6hbJ5Xu5VgDFGgqAeQfGeJ4AxJJbnHaivbpDQFB1pump",
+  "kind": "token",
+  "mint": "6hbJ5Xu5VgDFGgqAeQfGeJ4AxJJbnHaivbpDQFB1pump",
+  "meta": {
+    "address": "6hbJ5Xu5VgDFGgqAeQfGeJ4AxJJbnHaivbpDQFB1pump",
+    "name": "The Larpoor",
+    "symbol": "LARPOOR",
+    "imageUrl": "https://assets.geckoterminal.com/2p4ljoel20glcw59mep7mvj6k919"
+  },
+  "pools": [
+    {
+      "address": "95qUwT3Lyv14Afr6jFp9h1mGcDdNW1bZE3GSKZjkSXhR",
+      "dex": "pumpswap",
+      "name": "LARPOOR / SOL",
+      "reserveUsd": 1758.2776,
+      "baseTokenAddress": "6hbJ5Xu5VgDFGgqAeQfGeJ4AxJJbnHaivbpDQFB1pump",
+      "createdAt": "2026-11-09T22:30:29Z"
+    },
+    {
+      "address": "CHouFocm2yYa9MNcBKU77a64KAHjVckA5hhWYuMuHDcK",
+      "dex": "meteora-damm-v2",
+      "name": "LARPOOR / SOL",
+      "reserveUsd": 1.74162655e-7,
+      "baseTokenAddress": "6hbJ5Xu5VgDFGgqAeQfGeJ4AxJJbnHaivbpDQFB1pump",
+      "createdAt": "2026-11-09T22:34:35Z"
+    },
+    {
+      "address": "6a4VCrVNqXoQBpyKsdJQJHrSXWGPQ93YzfTz5X9pP8fz",
+      "dex": "pump-fun",
+      "name": "LARPOOR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6hbJ5Xu5VgDFGgqAeQfGeJ4AxJJbnHaivbpDQFB1pump",
+      "createdAt": "2026-11-09T22:27:21Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

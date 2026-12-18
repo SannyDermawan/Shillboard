@@ -1,0 +1,62 @@
+{
+  "address": "9ccqj9qwjB99xLnov3fHRJzsctn36WkLYs2MJ5HTpump",
+  "kind": "token",
+  "mint": "9ccqj9qwjB99xLnov3fHRJzsctn36WkLYs2MJ5HTpump",
+  "meta": {
+    "address": "9ccqj9qwjB99xLnov3fHRJzsctn36WkLYs2MJ5HTpump",
+    "name": "GRANDMA",
+    "symbol": "GRANDMA",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "6FUeYW8rbkN3uc5k4MP1nmNJTdRYAGEopy8rzbFyMQWa",
+      "dex": "pumpswap",
+      "name": "GRANDMA / SOL",
+      "reserveUsd": 1562.2895,
+      "baseTokenAddress": "9ccqj9qwjB99xLnov3fHRJzsctn36WkLYs2MJ5HTpump",
+      "createdAt": "2026-11-11T17:28:37Z"
+    },
+    {
+      "address": "GZXtWuhyBKj5kt2T3wi8obv5D69FtmuWC2azkXgXhaZL",
+      "dex": "pump-fun",
+      "name": "PARENTS / GRANDMA",
+      "reserveUsd": 1150.1341,
+      "baseTokenAddress": "GvntkFY6GZ5qdG5DkBwvNeygNj2bhzfyNUzPdkDcpump",
+      "createdAt": "2026-11-11T17:48:54Z"
+    },
+    {
+      "address": "8REi4DEc9RsbH4FnXYj8BXJhFPPXAKQa53Q6x1yNz8mB",
+      "dex": "pump-fun",
+      "name": "PAA / GRANDMA",
+      "reserveUsd": 1023.3585,
+      "baseTokenAddress": "e4WhnVSFn18iEYbPqSUmK6uP8fsMnSo1LBXLDSzpump",
+      "createdAt": "2026-11-11T17:48:32Z"
+    },
+    {
+      "address": "CeME6yTijWwjd3qRbxcAxX8dZucugHEwfvDSrEq5CNb4",
+      "dex": "pump-fun",
+      "name": "GRANDPA / GRANDMA",
+      "reserveUsd": 52.1838,
+      "baseTokenAddress": "46k5Bn911NeDhVjEDBTF29teoNN9cmj6dEAY8iAspump",
+      "createdAt": "2026-11-11T17:28:09Z"
+    },
+    {
+      "address": "FvFcvc3MaxJFcX2Nc3DfwvhCjny259hd8vDqfWqGbTvt",
+      "dex": "meteora-damm-v2",
+      "name": "GRANDMA / SOL",
+      "reserveUsd": 1.163617148e-7,
+      "baseTokenAddress": "9ccqj9qwjB99xLnov3fHRJzsctn36WkLYs2MJ5HTpump",
+      "createdAt": "2026-11-11T17:32:26Z"
+    },
+    {
+      "address": "CMua2aRr5nmXWHjS3DQGpH6BCvcD4ReJcXjYdMCU44Y",
+      "dex": "pump-fun",
+      "name": "GRANDMA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9ccqj9qwjB99xLnov3fHRJzsctn36WkLYs2MJ5HTpump",
+      "createdAt": "2026-11-11T17:26:10Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

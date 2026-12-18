@@ -1,0 +1,38 @@
+{
+  "address": "5JZCjeSSXPzibDJUcoAFnsvGyM4mqtS1CHb8VTJopump",
+  "kind": "token",
+  "mint": "5JZCjeSSXPzibDJUcoAFnsvGyM4mqtS1CHb8VTJopump",
+  "meta": {
+    "address": "5JZCjeSSXPzibDJUcoAFnsvGyM4mqtS1CHb8VTJopump",
+    "name": "Microsoft",
+    "symbol": "Microsoft",
+    "imageUrl": "https://assets.geckoterminal.com/db27j1omkejpwkhipe049n9jji85"
+  },
+  "pools": [
+    {
+      "address": "527Xjv8gNDStMSug8HqiEnkxonNqQP3jYom5kFUGno2a",
+      "dex": "pumpswap",
+      "name": "Microsoft / SOL",
+      "reserveUsd": 1371.5858,
+      "baseTokenAddress": "5JZCjeSSXPzibDJUcoAFnsvGyM4mqtS1CHb8VTJopump",
+      "createdAt": "2026-11-09T23:27:06Z"
+    },
+    {
+      "address": "HbmE2jpfa4uC7CcKTkKKjUJ557QQHW2VkmjPG3UCJhn3",
+      "dex": "meteora-damm-v2",
+      "name": "Microsoft / SOL",
+      "reserveUsd": 5.805395396e-7,
+      "baseTokenAddress": "5JZCjeSSXPzibDJUcoAFnsvGyM4mqtS1CHb8VTJopump",
+      "createdAt": "2026-11-09T23:34:38Z"
+    },
+    {
+      "address": "3Wi1s1rDYimGps1zm8Xb5aFgUGXnVFmzeDKZvD8sCbd7",
+      "dex": "pump-fun",
+      "name": "Microsoft / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "5JZCjeSSXPzibDJUcoAFnsvGyM4mqtS1CHb8VTJopump",
+      "createdAt": "2026-11-09T23:27:06Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

@@ -1,0 +1,38 @@
+{
+  "address": "8xcAhQmSXLs3LsLmMWTUhZZw7rvfYWK4FLLQGGS8pump",
+  "kind": "token",
+  "mint": "8xcAhQmSXLs3LsLmMWTUhZZw7rvfYWK4FLLQGGS8pump",
+  "meta": {
+    "address": "8xcAhQmSXLs3LsLmMWTUhZZw7rvfYWK4FLLQGGS8pump",
+    "name": "Skipper",
+    "symbol": "Skipper",
+    "imageUrl": "https://assets.geckoterminal.com/g8i0ycpb9xpgo86vpuqit55t3khp"
+  },
+  "pools": [
+    {
+      "address": "5AkJ675Yq3FyJDmFWb4PmY6gy1kzYRUAEE1jBRx1iQ8i",
+      "dex": "pumpswap",
+      "name": "Skipper / SOL",
+      "reserveUsd": 1318.0471,
+      "baseTokenAddress": "8xcAhQmSXLs3LsLmMWTUhZZw7rvfYWK4FLLQGGS8pump",
+      "createdAt": "2026-11-09T22:13:53Z"
+    },
+    {
+      "address": "2rTaqNAPSM6fhJPtyf1DyrXTUrAd61efjve3VJf7Nwrh",
+      "dex": "meteora-damm-v2",
+      "name": "Skipper / SOL",
+      "reserveUsd": 3.483164012e-7,
+      "baseTokenAddress": "8xcAhQmSXLs3LsLmMWTUhZZw7rvfYWK4FLLQGGS8pump",
+      "createdAt": "2026-11-09T22:19:25Z"
+    },
+    {
+      "address": "6GGrjvoivsZi4kNDkJRsuzbnN7mD3YwgzRcTJXvcTtBg",
+      "dex": "pump-fun",
+      "name": "Skipper / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8xcAhQmSXLs3LsLmMWTUhZZw7rvfYWK4FLLQGGS8pump",
+      "createdAt": "2026-11-09T22:11:00Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

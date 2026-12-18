@@ -1,0 +1,38 @@
+{
+  "address": "9FQwYGav4QQYsx6KZqW4qhr8rGpY7iArmDT7C2xKpump",
+  "kind": "token",
+  "mint": "9FQwYGav4QQYsx6KZqW4qhr8rGpY7iArmDT7C2xKpump",
+  "meta": {
+    "address": "9FQwYGav4QQYsx6KZqW4qhr8rGpY7iArmDT7C2xKpump",
+    "name": "Nihao cat set",
+    "symbol": "NIHAOSET",
+    "imageUrl": "https://assets.geckoterminal.com/pv6q8jnufi3uhb2m038aqwe4sksv"
+  },
+  "pools": [
+    {
+      "address": "6ub86tQLqdFG6KVVvAA89REKTdSLb5RUmGM6R9aYCCjA",
+      "dex": "pumpswap",
+      "name": "NIHAOSET / SOL",
+      "reserveUsd": 1128.8236,
+      "baseTokenAddress": "9FQwYGav4QQYsx6KZqW4qhr8rGpY7iArmDT7C2xKpump",
+      "createdAt": "2026-11-11T16:20:09Z"
+    },
+    {
+      "address": "2w2TWj1g62bUa5UvrsoPhfvDiZJ6zsxkTf5bF6zVPuak",
+      "dex": "meteora-damm-v2",
+      "name": "NIHAOSET / SOL",
+      "reserveUsd": 2.327477739e-7,
+      "baseTokenAddress": "9FQwYGav4QQYsx6KZqW4qhr8rGpY7iArmDT7C2xKpump",
+      "createdAt": "2026-11-11T16:18:52Z"
+    },
+    {
+      "address": "GZQJP7NBq5NraSrJab4Kr3VcDo7a7iRcjridLUag97c4",
+      "dex": "pump-fun",
+      "name": "NIHAOSET / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9FQwYGav4QQYsx6KZqW4qhr8rGpY7iArmDT7C2xKpump",
+      "createdAt": "2026-11-11T16:06:21Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

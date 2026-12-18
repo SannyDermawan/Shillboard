@@ -1,0 +1,38 @@
+{
+  "address": "J7Zw7Bqx97wKtxqx9Npy7K4rmn72WNgeT4HkruHf5yqs",
+  "kind": "token",
+  "mint": "J7Zw7Bqx97wKtxqx9Npy7K4rmn72WNgeT4HkruHf5yqs",
+  "meta": {
+    "address": "J7Zw7Bqx97wKtxqx9Npy7K4rmn72WNgeT4HkruHf5yqs",
+    "name": "Tinfoil Cat",
+    "symbol": "TINFOIL",
+    "imageUrl": "https://assets.geckoterminal.com/0royq2kc0x3hpm2h7qnfs4s5jea9"
+  },
+  "pools": [
+    {
+      "address": "4GVHSD4mT92qZCEe1YaJNYQBmRn65Mzyu6zGBDCyckNP",
+      "dex": "meteora-damm-v2",
+      "name": "TINFOIL / NVDAx",
+      "reserveUsd": 40993.8096,
+      "baseTokenAddress": "J7Zw7Bqx97wKtxqx9Npy7K4rmn72WNgeT4HkruHf5yqs",
+      "createdAt": "2026-12-17T20:50:49Z"
+    },
+    {
+      "address": "BgfhLxEq7bnDWkR2mNrSdCUv6y1CPvMok2vjcwJqAgyZ",
+      "dex": "meteora-damm-v2",
+      "name": "TINFOIL / SOL",
+      "reserveUsd": 6.06926589011662e-8,
+      "baseTokenAddress": "J7Zw7Bqx97wKtxqx9Npy7K4rmn72WNgeT4HkruHf5yqs",
+      "createdAt": "2026-12-17T20:52:03Z"
+    },
+    {
+      "address": "8pEjoXuLfjh1b7SkfzJqfo6hQ9YHfoUQwidsBYMcchp4",
+      "dex": "meteora-dbc",
+      "name": "TINFOIL / NVDAx",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J7Zw7Bqx97wKtxqx9Npy7K4rmn72WNgeT4HkruHf5yqs",
+      "createdAt": "2026-12-17T15:28:52Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

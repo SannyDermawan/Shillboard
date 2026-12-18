@@ -1,0 +1,46 @@
+{
+  "address": "52N8mH4XGpnsQJbpexD3oxw1G2zZn7m2jX6VSpkd6btd",
+  "kind": "token",
+  "mint": "52N8mH4XGpnsQJbpexD3oxw1G2zZn7m2jX6VSpkd6btd",
+  "meta": {
+    "address": "52N8mH4XGpnsQJbpexD3oxw1G2zZn7m2jX6VSpkd6btd",
+    "name": "Brew",
+    "symbol": "BREW",
+    "imageUrl": "https://assets.geckoterminal.com/r2cu2f6ymueri1b394gk2jke5bva"
+  },
+  "pools": [
+    {
+      "address": "YJnkgJnV7s5tJiU2zSPgGYxf69igeQQ4yB6nMky5fPE",
+      "dex": "raydium",
+      "name": "BREW / SOL",
+      "reserveUsd": 1919.1173,
+      "baseTokenAddress": "52N8mH4XGpnsQJbpexD3oxw1G2zZn7m2jX6VSpkd6btd",
+      "createdAt": "2026-11-10T04:11:40Z"
+    },
+    {
+      "address": "7vmtvrC2zpkUxJd29BuhWzmCyWkPeipD4T34zSVpp1rL",
+      "dex": "meteora",
+      "name": "BREW / SOL",
+      "reserveUsd": 58.8639,
+      "baseTokenAddress": "52N8mH4XGpnsQJbpexD3oxw1G2zZn7m2jX6VSpkd6btd",
+      "createdAt": "2026-11-10T05:17:03Z"
+    },
+    {
+      "address": "3mKeBm7FEWT5E4kyGvga3hDgyqoAsiTuMypAJksEiVck",
+      "dex": "meteora-damm-v2",
+      "name": "BREW / SOL",
+      "reserveUsd": 3.486561677e-7,
+      "baseTokenAddress": "52N8mH4XGpnsQJbpexD3oxw1G2zZn7m2jX6VSpkd6btd",
+      "createdAt": "2026-11-10T04:10:44Z"
+    },
+    {
+      "address": "DJYjqHL21THAH1V9sF5xLst5i9evEhLGM94YHxPrybf1",
+      "dex": "raydium-launchlab",
+      "name": "BREW / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "52N8mH4XGpnsQJbpexD3oxw1G2zZn7m2jX6VSpkd6btd",
+      "createdAt": "2026-11-10T04:09:31Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

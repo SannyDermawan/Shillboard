@@ -1,0 +1,30 @@
+{
+  "address": "D2eEGW1BfnFm1uZSYUQfjwwi9U9X7eqh5QvQ6bczpump",
+  "kind": "token",
+  "mint": "D2eEGW1BfnFm1uZSYUQfjwwi9U9X7eqh5QvQ6bczpump",
+  "meta": {
+    "address": "D2eEGW1BfnFm1uZSYUQfjwwi9U9X7eqh5QvQ6bczpump",
+    "name": "AgenC Desktop",
+    "symbol": "AGDT",
+    "imageUrl": "https://assets.geckoterminal.com/eyk0evthqwd9ei6zr4ul3ey93hio"
+  },
+  "pools": [
+    {
+      "address": "7Hp1mtzB1ZryeoqA3WPFUQH1UYakjKSevzbj2PedHqf9",
+      "dex": "pumpswap",
+      "name": "AGDT / SOL",
+      "reserveUsd": 1365.988,
+      "baseTokenAddress": "D2eEGW1BfnFm1uZSYUQfjwwi9U9X7eqh5QvQ6bczpump",
+      "createdAt": "2026-12-18T15:51:06Z"
+    },
+    {
+      "address": "AS89aikQiG3KAcxb9WQnSY7J2cgBuQqrNJEs1YZvnyS8",
+      "dex": "pump-fun",
+      "name": "AGDT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "D2eEGW1BfnFm1uZSYUQfjwwi9U9X7eqh5QvQ6bczpump",
+      "createdAt": "2026-12-18T15:31:33Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

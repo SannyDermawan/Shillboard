@@ -1,0 +1,38 @@
+{
+  "address": "DBKfSZoGMLupGLXX63XJ8gD2kwoTJSvVJ9eVG2S8pump",
+  "kind": "token",
+  "mint": "DBKfSZoGMLupGLXX63XJ8gD2kwoTJSvVJ9eVG2S8pump",
+  "meta": {
+    "address": "DBKfSZoGMLupGLXX63XJ8gD2kwoTJSvVJ9eVG2S8pump",
+    "name": "Diamond Michi",
+    "symbol": "MICHLER",
+    "imageUrl": "https://assets.geckoterminal.com/hpvzfyaxhx5dvitf5xvn160871x6"
+  },
+  "pools": [
+    {
+      "address": "2WUXe4vGakLbnZZQjeaJaeQCAoCvTCZhWRM3EAjQhB9L",
+      "dex": "pumpswap",
+      "name": "MICHLER / SOL",
+      "reserveUsd": 1501.2885,
+      "baseTokenAddress": "DBKfSZoGMLupGLXX63XJ8gD2kwoTJSvVJ9eVG2S8pump",
+      "createdAt": "2026-11-09T20:40:23Z"
+    },
+    {
+      "address": "EN8zE2k3aGLeasT3vadetZSXM8b4cqW8p1Ao5PYScytu",
+      "dex": "meteora-damm-v2",
+      "name": "MICHLER / SOL",
+      "reserveUsd": 1.741812395e-7,
+      "baseTokenAddress": "DBKfSZoGMLupGLXX63XJ8gD2kwoTJSvVJ9eVG2S8pump",
+      "createdAt": "2026-11-09T20:29:44Z"
+    },
+    {
+      "address": "9iRtLrn2ePwWGRn1M1CT3CWjKqzSfsb6ERanqAc2VTsV",
+      "dex": "pump-fun",
+      "name": "MICHLER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DBKfSZoGMLupGLXX63XJ8gD2kwoTJSvVJ9eVG2S8pump",
+      "createdAt": "2026-11-09T20:24:36Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

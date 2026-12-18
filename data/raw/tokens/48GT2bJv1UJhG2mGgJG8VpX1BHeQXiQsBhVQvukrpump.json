@@ -1,0 +1,38 @@
+{
+  "address": "48GT2bJv1UJhG2mGgJG8VpX1BHeQXiQsBhVQvukrpump",
+  "kind": "token",
+  "mint": "48GT2bJv1UJhG2mGgJG8VpX1BHeQXiQsBhVQvukrpump",
+  "meta": {
+    "address": "48GT2bJv1UJhG2mGgJG8VpX1BHeQXiQsBhVQvukrpump",
+    "name": "Polaris",
+    "symbol": "POLARIS",
+    "imageUrl": "https://assets.geckoterminal.com/j6n8ud1c3az15tqv2v0dg97shobc"
+  },
+  "pools": [
+    {
+      "address": "6t5oeaKVAKCYBbr5wP7RW29cfTvFwKCfbCm1uuD8YHg4",
+      "dex": "meteora-damm-v2",
+      "name": "POLARIS / SOL",
+      "reserveUsd": 0.000001277576748,
+      "baseTokenAddress": "48GT2bJv1UJhG2mGgJG8VpX1BHeQXiQsBhVQvukrpump",
+      "createdAt": "2026-11-09T13:16:30Z"
+    },
+    {
+      "address": "2JtQ9krJVR1Esb3eRk7PGB82pa1TiWvtf6LgYLsBxdcV",
+      "dex": "meteora-damm-v2",
+      "name": "POLARIS / SOL",
+      "reserveUsd": 5.807124415e-7,
+      "baseTokenAddress": "48GT2bJv1UJhG2mGgJG8VpX1BHeQXiQsBhVQvukrpump",
+      "createdAt": "2026-11-09T13:19:59Z"
+    },
+    {
+      "address": "GTB6YpaZCN3tSkZgYcVpKfB8HCtZb3r7GggobYaLp4ZF",
+      "dex": "pump-fun",
+      "name": "POLARIS / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "48GT2bJv1UJhG2mGgJG8VpX1BHeQXiQsBhVQvukrpump",
+      "createdAt": "2026-11-09T13:04:27Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

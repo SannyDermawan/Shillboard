@@ -1,0 +1,38 @@
+{
+  "address": "4yxrjPyGVsAYSMwxPPKirxJPegDjGKiTCPxWwkoFpump",
+  "kind": "token",
+  "mint": "4yxrjPyGVsAYSMwxPPKirxJPegDjGKiTCPxWwkoFpump",
+  "meta": {
+    "address": "4yxrjPyGVsAYSMwxPPKirxJPegDjGKiTCPxWwkoFpump",
+    "name": "Baby Punch",
+    "symbol": "BABYPUNCH",
+    "imageUrl": "https://assets.geckoterminal.com/83g7obi43rm9i618g50j902uh07o"
+  },
+  "pools": [
+    {
+      "address": "hdqBKCzR2hiusW9rm5q2f6z3yDWovQTfBsSzDCwFYBi",
+      "dex": "pumpswap",
+      "name": "BABYPUNCH / SOL",
+      "reserveUsd": 1559.7684,
+      "baseTokenAddress": "4yxrjPyGVsAYSMwxPPKirxJPegDjGKiTCPxWwkoFpump",
+      "createdAt": "2026-11-09T17:30:56Z"
+    },
+    {
+      "address": "D7GwwmqsgW4gim7yrvPyyc7nPXUmBsp8c7kFKmWCj3RJ",
+      "dex": "meteora-damm-v2",
+      "name": "BABYPUNCH / SOL",
+      "reserveUsd": 5.812236077e-8,
+      "baseTokenAddress": "4yxrjPyGVsAYSMwxPPKirxJPegDjGKiTCPxWwkoFpump",
+      "createdAt": "2026-11-09T17:35:14Z"
+    },
+    {
+      "address": "A2Hi5uTxw5zsAAGE6tLv2uRVUEBYK9KnaG33JhtJsD5q",
+      "dex": "pump-fun",
+      "name": "BABYPUNCH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4yxrjPyGVsAYSMwxPPKirxJPegDjGKiTCPxWwkoFpump",
+      "createdAt": "2026-11-09T17:30:01Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

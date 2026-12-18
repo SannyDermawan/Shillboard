@@ -1,0 +1,30 @@
+{
+  "address": "G3Zya822cBKp5YofAm9v3RQbnC355mkfDpnzdpVNpump",
+  "kind": "token",
+  "mint": "G3Zya822cBKp5YofAm9v3RQbnC355mkfDpnzdpVNpump",
+  "meta": {
+    "address": "G3Zya822cBKp5YofAm9v3RQbnC355mkfDpnzdpVNpump",
+    "name": "WALTER",
+    "symbol": "WALTER",
+    "imageUrl": "https://assets.geckoterminal.com/s6skq1a8dwipdkvpoqv5fafuj6z4"
+  },
+  "pools": [
+    {
+      "address": "DMJKeTFPrtwLMy1uyQNmhV8jSRTg8HcoTQfnkNFTuf7k",
+      "dex": "pumpswap",
+      "name": "WALTER / SOL",
+      "reserveUsd": 21300.7599,
+      "baseTokenAddress": "G3Zya822cBKp5YofAm9v3RQbnC355mkfDpnzdpVNpump",
+      "createdAt": "2026-12-18T17:37:16Z"
+    },
+    {
+      "address": "Gt5GrbA743H5bYzcm1Tn6WE5Pfw5FTud4K6tB5bbP7br",
+      "dex": "pump-fun",
+      "name": "WALTER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G3Zya822cBKp5YofAm9v3RQbnC355mkfDpnzdpVNpump",
+      "createdAt": "2026-12-18T17:36:05Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

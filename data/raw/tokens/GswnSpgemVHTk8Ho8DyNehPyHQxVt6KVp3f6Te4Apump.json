@@ -1,0 +1,38 @@
+{
+  "address": "GswnSpgemVHTk8Ho8DyNehPyHQxVt6KVp3f6Te4Apump",
+  "kind": "token",
+  "mint": "GswnSpgemVHTk8Ho8DyNehPyHQxVt6KVp3f6Te4Apump",
+  "meta": {
+    "address": "GswnSpgemVHTk8Ho8DyNehPyHQxVt6KVp3f6Te4Apump",
+    "name": "clippy",
+    "symbol": "CLIPPY",
+    "imageUrl": "https://assets.geckoterminal.com/6abgg6zmxups3cn9l03swdqcbjww"
+  },
+  "pools": [
+    {
+      "address": "EQuxJysyiMW1WNZvwHW3zWsiDuuBJKkzAcnK6DW3zRKb",
+      "dex": "pumpswap",
+      "name": "CLIPPY / SOL",
+      "reserveUsd": 1541.603,
+      "baseTokenAddress": "GswnSpgemVHTk8Ho8DyNehPyHQxVt6KVp3f6Te4Apump",
+      "createdAt": "2026-11-10T22:32:39Z"
+    },
+    {
+      "address": "E76A6j1qd7enFjabwR9RHnNjP7UYUxViibgPFpm8n65k",
+      "dex": "meteora-damm-v2",
+      "name": "CLIPPY / SOL",
+      "reserveUsd": 2.323732281e-7,
+      "baseTokenAddress": "GswnSpgemVHTk8Ho8DyNehPyHQxVt6KVp3f6Te4Apump",
+      "createdAt": "2026-11-10T22:32:39Z"
+    },
+    {
+      "address": "DWSuPkXXUkBQxWqFGrAqfvdUCGEdJPM8fqYcgG5xRE59",
+      "dex": "pump-fun",
+      "name": "CLIPPY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GswnSpgemVHTk8Ho8DyNehPyHQxVt6KVp3f6Te4Apump",
+      "createdAt": "2026-11-10T22:29:14Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

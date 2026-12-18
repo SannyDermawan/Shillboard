@@ -1,0 +1,30 @@
+{
+  "address": "3DugN3fVVdahBwZEvrHLDw12iXQTinyhdn7tfjDMpump",
+  "kind": "token",
+  "mint": "3DugN3fVVdahBwZEvrHLDw12iXQTinyhdn7tfjDMpump",
+  "meta": {
+    "address": "3DugN3fVVdahBwZEvrHLDw12iXQTinyhdn7tfjDMpump",
+    "name": "TikTok Billion Fine",
+    "symbol": "TikTok Fined",
+    "imageUrl": "https://assets.geckoterminal.com/fw0svf67yen1ida42584gpi9spd8"
+  },
+  "pools": [
+    {
+      "address": "ExNSSCu1Wgfaqs4nnAUAnBRHUUtGFUij8w54HFvaDhWS",
+      "dex": "pumpswap",
+      "name": "TikTok Fined / SOL",
+      "reserveUsd": 14963.3886,
+      "baseTokenAddress": "3DugN3fVVdahBwZEvrHLDw12iXQTinyhdn7tfjDMpump",
+      "createdAt": "2026-12-18T17:55:57Z"
+    },
+    {
+      "address": "75jwxFpr6FyiopknkCSRa2pEohaQ49A5Zfm1ZXHHoVyB",
+      "dex": "pump-fun",
+      "name": "TikTok Fined / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3DugN3fVVdahBwZEvrHLDw12iXQTinyhdn7tfjDMpump",
+      "createdAt": "2026-12-18T07:30:20Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

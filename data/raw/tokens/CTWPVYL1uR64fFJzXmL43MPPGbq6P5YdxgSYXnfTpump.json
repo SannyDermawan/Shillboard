@@ -1,0 +1,30 @@
+{
+  "address": "CTWPVYL1uR64fFJzXmL43MPPGbq6P5YdxgSYXnfTpump",
+  "kind": "token",
+  "mint": "CTWPVYL1uR64fFJzXmL43MPPGbq6P5YdxgSYXnfTpump",
+  "meta": {
+    "address": "CTWPVYL1uR64fFJzXmL43MPPGbq6P5YdxgSYXnfTpump",
+    "name": "Dark Horse",
+    "symbol": "DARKHORSE",
+    "imageUrl": "https://assets.geckoterminal.com/0q7xibv22evsfoxf9ki38lc7e5ag"
+  },
+  "pools": [
+    {
+      "address": "D9x1AnPBWnngrM5Uw57avEL1yRRhWyjB6K9aMUsoSiYp",
+      "dex": "pumpswap",
+      "name": "DARKHORSE / SOL",
+      "reserveUsd": 1155.9008,
+      "baseTokenAddress": "CTWPVYL1uR64fFJzXmL43MPPGbq6P5YdxgSYXnfTpump",
+      "createdAt": "2026-12-18T17:08:37Z"
+    },
+    {
+      "address": "F3tWSe7LNnpvYt2Z3Z63ZZmuCJJC8gCHPU5gcgFwJYjQ",
+      "dex": "pump-fun",
+      "name": "DARKHORSE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CTWPVYL1uR64fFJzXmL43MPPGbq6P5YdxgSYXnfTpump",
+      "createdAt": "2026-12-18T17:07:22Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

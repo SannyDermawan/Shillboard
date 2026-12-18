@@ -1,0 +1,38 @@
+{
+  "address": "CPSMKZhPhLL59wUHc1o5vPtXf76ztc8WbRvHYrVtpump",
+  "kind": "token",
+  "mint": "CPSMKZhPhLL59wUHc1o5vPtXf76ztc8WbRvHYrVtpump",
+  "meta": {
+    "address": "CPSMKZhPhLL59wUHc1o5vPtXf76ztc8WbRvHYrVtpump",
+    "name": "MОD",
+    "symbol": "MОD",
+    "imageUrl": "https://assets.geckoterminal.com/i11g3b6l5tjtr4vnkz664t78zb2o"
+  },
+  "pools": [
+    {
+      "address": "86SS89QKExbYtx514QdJhWfAs1e3CmP5pST7ZfmnQ8ob",
+      "dex": "pumpswap",
+      "name": "MОD / SOL",
+      "reserveUsd": 1496.5283,
+      "baseTokenAddress": "CPSMKZhPhLL59wUHc1o5vPtXf76ztc8WbRvHYrVtpump",
+      "createdAt": "2026-11-10T20:45:49Z"
+    },
+    {
+      "address": "4AbKuptx5pUt5RToXRU7HDbPNhszfopoRRKB5wGc8VZV",
+      "dex": "meteora-damm-v2",
+      "name": "MОD / SOL",
+      "reserveUsd": 1.162373151e-7,
+      "baseTokenAddress": "CPSMKZhPhLL59wUHc1o5vPtXf76ztc8WbRvHYrVtpump",
+      "createdAt": "2026-11-10T20:52:34Z"
+    },
+    {
+      "address": "9tTjeGsxLJmzW88ZEfjhRoJwgL9jAXkWojpqCW5cwYTH",
+      "dex": "pump-fun",
+      "name": "MОD / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CPSMKZhPhLL59wUHc1o5vPtXf76ztc8WbRvHYrVtpump",
+      "createdAt": "2026-11-10T20:39:09Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

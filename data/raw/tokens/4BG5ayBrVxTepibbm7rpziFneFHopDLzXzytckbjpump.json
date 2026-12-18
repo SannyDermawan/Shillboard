@@ -1,0 +1,30 @@
+{
+  "address": "4BG5ayBrVxTepibbm7rpziFneFHopDLzXzytckbjpump",
+  "kind": "token",
+  "mint": "4BG5ayBrVxTepibbm7rpziFneFHopDLzXzytckbjpump",
+  "meta": {
+    "address": "4BG5ayBrVxTepibbm7rpziFneFHopDLzXzytckbjpump",
+    "name": "santamis",
+    "symbol": "SANTAMIS",
+    "imageUrl": "https://assets.geckoterminal.com/4g8f3myp59llocghtjira301wrdd"
+  },
+  "pools": [
+    {
+      "address": "HqjY2Mo5Bp5kpYDhsQiVVc2vG4oN5QGFVrPMni5z2Hug",
+      "dex": "pumpswap",
+      "name": "SANTAMIS / SOL",
+      "reserveUsd": 1281.7268,
+      "baseTokenAddress": "4BG5ayBrVxTepibbm7rpziFneFHopDLzXzytckbjpump",
+      "createdAt": "2026-12-18T16:33:26Z"
+    },
+    {
+      "address": "rpVAsfAySAY4gSTHbF7CRJLtyxfw3eTJFdD4hutVHQR",
+      "dex": "pump-fun",
+      "name": "SANTAMIS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4BG5ayBrVxTepibbm7rpziFneFHopDLzXzytckbjpump",
+      "createdAt": "2026-12-18T16:30:57Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

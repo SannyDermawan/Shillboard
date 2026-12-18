@@ -1,0 +1,30 @@
+{
+  "address": "CPDSosiow8g8WDneQbEsp6zdsQWrM2uhLomBDi3Fpump",
+  "kind": "token",
+  "mint": "CPDSosiow8g8WDneQbEsp6zdsQWrM2uhLomBDi3Fpump",
+  "meta": {
+    "address": "CPDSosiow8g8WDneQbEsp6zdsQWrM2uhLomBDi3Fpump",
+    "name": "Two Sakuras",
+    "symbol": "2SAKURAS",
+    "imageUrl": "https://assets.geckoterminal.com/bvfnewnm93z8ws7lwxwa3zauaazh"
+  },
+  "pools": [
+    {
+      "address": "EMYMYk7uaBFgX8avyj6AWk5o5MKv5s7MRKTxH7rV8J3o",
+      "dex": "pumpswap",
+      "name": "2SAKURAS / SOL",
+      "reserveUsd": 26844.3928,
+      "baseTokenAddress": "CPDSosiow8g8WDneQbEsp6zdsQWrM2uhLomBDi3Fpump",
+      "createdAt": "2026-12-18T17:39:25Z"
+    },
+    {
+      "address": "FrHgymPFFctRyjKPxCHwk114aej1dNmDohfAwdDHjC1i",
+      "dex": "pump-fun",
+      "name": "2SAKURAS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CPDSosiow8g8WDneQbEsp6zdsQWrM2uhLomBDi3Fpump",
+      "createdAt": "2026-12-18T17:39:25Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

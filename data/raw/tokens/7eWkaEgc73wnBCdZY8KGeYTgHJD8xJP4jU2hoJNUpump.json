@@ -1,0 +1,30 @@
+{
+  "address": "7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump",
+  "kind": "token",
+  "mint": "7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump",
+  "meta": {
+    "address": "7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump",
+    "name": "God Candle",
+    "symbol": "Candle",
+    "imageUrl": "https://assets.geckoterminal.com/5gmip2f2ppoz8a8y6vx8bbc7lgym"
+  },
+  "pools": [
+    {
+      "address": "CZqZEEKaUTESfEReHGhCik2dNQpySjMSbdgv7KMmHVM7",
+      "dex": "pumpswap",
+      "name": "Candle / SOL",
+      "reserveUsd": 3127.72,
+      "baseTokenAddress": "7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump",
+      "createdAt": "2026-12-18T11:55:29Z"
+    },
+    {
+      "address": "8qG9jZDkWxMHhBd5DXK354YRuH3ZUNXGiXoh1nX1Q6X3",
+      "dex": "pump-fun",
+      "name": "Candle / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump",
+      "createdAt": "2026-12-18T11:51:32Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

@@ -1,0 +1,30 @@
+{
+  "address": "2CHXByWDhVQvYVvwAhvce6RedatHEaxoJLNi9TJdpump",
+  "kind": "token",
+  "mint": "2CHXByWDhVQvYVvwAhvce6RedatHEaxoJLNi9TJdpump",
+  "meta": {
+    "address": "2CHXByWDhVQvYVvwAhvce6RedatHEaxoJLNi9TJdpump",
+    "name": "The SpaceX Bear",
+    "symbol": "GiGi",
+    "imageUrl": "https://assets.geckoterminal.com/usuy34pu55w3smkyrka0fzxns5jm"
+  },
+  "pools": [
+    {
+      "address": "Ajy57Am45fPicaiKJDXn12UZCs7uF9EXCeZbUnQvBahx",
+      "dex": "meteora-dlmm-pro",
+      "name": "GiGi / SOL",
+      "reserveUsd": 0.4371,
+      "baseTokenAddress": "2CHXByWDhVQvYVvwAhvce6RedatHEaxoJLNi9TJdpump",
+      "createdAt": "2026-12-18T08:53:59Z"
+    },
+    {
+      "address": "CtbqdgZFh6DNu6m5w3JA1Z8K8n4WbE7B65WCB92nT5Ef",
+      "dex": "pump-fun",
+      "name": "GiGi / SPCX",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2CHXByWDhVQvYVvwAhvce6RedatHEaxoJLNi9TJdpump",
+      "createdAt": "2026-10-16T14:14:58Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

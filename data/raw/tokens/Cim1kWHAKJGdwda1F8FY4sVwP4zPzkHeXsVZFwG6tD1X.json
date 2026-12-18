@@ -1,0 +1,30 @@
+{
+  "address": "Cim1kWHAKJGdwda1F8FY4sVwP4zPzkHeXsVZFwG6tD1X",
+  "kind": "token",
+  "mint": "Cim1kWHAKJGdwda1F8FY4sVwP4zPzkHeXsVZFwG6tD1X",
+  "meta": {
+    "address": "Cim1kWHAKJGdwda1F8FY4sVwP4zPzkHeXsVZFwG6tD1X",
+    "name": "vibeshift",
+    "symbol": "vibeshift",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "4viErC5WKFd1EMAqEB3Q9Ze6YfBMhfbCr677ToKwpYjW",
+      "dex": "meteora-damm-v2",
+      "name": "vibeshift / SOL",
+      "reserveUsd": 2.6258808759,
+      "baseTokenAddress": "Cim1kWHAKJGdwda1F8FY4sVwP4zPzkHeXsVZFwG6tD1X",
+      "createdAt": "2026-11-10T23:47:03Z"
+    },
+    {
+      "address": "GkRLSkoUMHgQvAU7J8uSiGMY4zYG6vRRyQzhsErYeiz1",
+      "dex": "meteora-dbc",
+      "name": "vibeshift / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Cim1kWHAKJGdwda1F8FY4sVwP4zPzkHeXsVZFwG6tD1X",
+      "createdAt": "2026-11-10T23:45:06Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

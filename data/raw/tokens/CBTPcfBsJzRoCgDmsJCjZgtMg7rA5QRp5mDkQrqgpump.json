@@ -1,0 +1,30 @@
+{
+  "address": "CBTPcfBsJzRoCgDmsJCjZgtMg7rA5QRp5mDkQrqgpump",
+  "kind": "token",
+  "mint": "CBTPcfBsJzRoCgDmsJCjZgtMg7rA5QRp5mDkQrqgpump",
+  "meta": {
+    "address": "CBTPcfBsJzRoCgDmsJCjZgtMg7rA5QRp5mDkQrqgpump",
+    "name": "Fear Of McDonald's Outfit",
+    "symbol": "FOMO",
+    "imageUrl": "https://assets.geckoterminal.com/h3v67b9g2g09wrgrci6no0bna821"
+  },
+  "pools": [
+    {
+      "address": "HDE1pyb79sH5TCftTgnpvi44k6GccKY3iLLY47yLmJmk",
+      "dex": "pump-fun",
+      "name": "FOMO / SOL",
+      "reserveUsd": 1635.1168,
+      "baseTokenAddress": "CBTPcfBsJzRoCgDmsJCjZgtMg7rA5QRp5mDkQrqgpump",
+      "createdAt": "2026-11-11T05:19:05Z"
+    },
+    {
+      "address": "Fs8VEkDvCCuaaByQsw4Dg9Wi6mjpbnV4Fg6byBsf9DYq",
+      "dex": "meteora-damm-v2",
+      "name": "FOMO / SOL",
+      "reserveUsd": 1.162933736e-7,
+      "baseTokenAddress": "CBTPcfBsJzRoCgDmsJCjZgtMg7rA5QRp5mDkQrqgpump",
+      "createdAt": "2026-11-11T05:28:00Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

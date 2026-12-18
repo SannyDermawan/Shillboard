@@ -1,0 +1,38 @@
+{
+  "address": "FrktQXD6dnegrYScNna2GfP1x7uX63NCsJSrbmrEpump",
+  "kind": "token",
+  "mint": "FrktQXD6dnegrYScNna2GfP1x7uX63NCsJSrbmrEpump",
+  "meta": {
+    "address": "FrktQXD6dnegrYScNna2GfP1x7uX63NCsJSrbmrEpump",
+    "name": "Waxie",
+    "symbol": "WAXIE",
+    "imageUrl": "https://assets.geckoterminal.com/xlrajjfoptsuzrx2egoleqzsaz34"
+  },
+  "pools": [
+    {
+      "address": "7jCQzVYzpCx76DdHBTLUsBpFongCC2tpCCaJSEdtU6HK",
+      "dex": "pumpswap",
+      "name": "WAXIE / SOL",
+      "reserveUsd": 1323.4981,
+      "baseTokenAddress": "FrktQXD6dnegrYScNna2GfP1x7uX63NCsJSrbmrEpump",
+      "createdAt": "2026-11-10T08:41:14Z"
+    },
+    {
+      "address": "FXxBr8xkGxrhVFUfgfrLCcWjmskXd8ebbtX9ZmwaZm9g",
+      "dex": "pump-fun",
+      "name": "WAXIECAT / WAXIE",
+      "reserveUsd": 24.5133,
+      "baseTokenAddress": "4cTbQKs3Fo2Yt3WmxTNWfk7LWqgAhQzw7K97akAppump",
+      "createdAt": "2026-11-10T08:48:22Z"
+    },
+    {
+      "address": "5jm6vdqkdFDk539dfG7SK6QWGJtcjV8bYeKDUHyMXKK3",
+      "dex": "pump-fun",
+      "name": "WAXIE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FrktQXD6dnegrYScNna2GfP1x7uX63NCsJSrbmrEpump",
+      "createdAt": "2026-11-10T08:31:35Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

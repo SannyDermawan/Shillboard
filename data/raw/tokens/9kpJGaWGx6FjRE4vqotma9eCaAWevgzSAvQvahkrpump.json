@@ -1,0 +1,38 @@
+{
+  "address": "9kpJGaWGx6FjRE4vqotma9eCaAWevgzSAvQvahkrpump",
+  "kind": "token",
+  "mint": "9kpJGaWGx6FjRE4vqotma9eCaAWevgzSAvQvahkrpump",
+  "meta": {
+    "address": "9kpJGaWGx6FjRE4vqotma9eCaAWevgzSAvQvahkrpump",
+    "name": "dog in pain",
+    "symbol": "DIP",
+    "imageUrl": "https://assets.geckoterminal.com/3mv9hta5m80wwzm5j800znt9lsrg"
+  },
+  "pools": [
+    {
+      "address": "9WBiMPrhceyZhmZzxiBEvVyTaRDp5fdnnS9NaqPaLSZc",
+      "dex": "pumpswap",
+      "name": "DIP / SOL",
+      "reserveUsd": 1589.825,
+      "baseTokenAddress": "9kpJGaWGx6FjRE4vqotma9eCaAWevgzSAvQvahkrpump",
+      "createdAt": "2026-11-09T22:00:53Z"
+    },
+    {
+      "address": "G1F7jwKZeu7ZYyQ5HXkGjFNcKRxSRhtavwg1nxiLwDuS",
+      "dex": "meteora-damm-v2",
+      "name": "DIP / SOL",
+      "reserveUsd": 5.807778491e-8,
+      "baseTokenAddress": "9kpJGaWGx6FjRE4vqotma9eCaAWevgzSAvQvahkrpump",
+      "createdAt": "2026-11-09T20:16:11Z"
+    },
+    {
+      "address": "7My4AfzW4gS7bdq4AapBsL6Mzkt2AdQPUp8JewAa4Qru",
+      "dex": "pump-fun",
+      "name": "DIP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9kpJGaWGx6FjRE4vqotma9eCaAWevgzSAvQvahkrpump",
+      "createdAt": "2026-11-09T20:12:19Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

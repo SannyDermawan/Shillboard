@@ -1,0 +1,38 @@
+{
+  "address": "6sirHsdauaHt2Gfa3aFRcKTnTBPWReqKua5Exe9Rpump",
+  "kind": "token",
+  "mint": "6sirHsdauaHt2Gfa3aFRcKTnTBPWReqKua5Exe9Rpump",
+  "meta": {
+    "address": "6sirHsdauaHt2Gfa3aFRcKTnTBPWReqKua5Exe9Rpump",
+    "name": "Rollup",
+    "symbol": "ROLLUP",
+    "imageUrl": "https://assets.geckoterminal.com/7ydc8sjusv7s5ff6d8nd4j10i8c7"
+  },
+  "pools": [
+    {
+      "address": "3vBPrQQDcCvtWxswsFnR4CqEVmyCLZuo4o5k41tCPZxp",
+      "dex": "pumpswap",
+      "name": "ROLLUP / SOL",
+      "reserveUsd": 4708.9015,
+      "baseTokenAddress": "6sirHsdauaHt2Gfa3aFRcKTnTBPWReqKua5Exe9Rpump",
+      "createdAt": "2026-12-18T13:58:46Z"
+    },
+    {
+      "address": "EqT62J5GcdT4PVieQgPDwiZ1jYkQLFVb6Stq3w6W9Epw",
+      "dex": "pump-fun",
+      "name": "ROLLDOWN / ROLLUP",
+      "reserveUsd": 654.688,
+      "baseTokenAddress": "DdLDrdMbPS8bubnwUKURg3Vr6ZeWz23ty31aMTqQpump",
+      "createdAt": "2026-12-18T15:59:42Z"
+    },
+    {
+      "address": "97uriuRTV5XtH2C3yREawP2VMj8FnXsh7Eb3TfM1KPbF",
+      "dex": "pump-fun",
+      "name": "ROLLUP / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6sirHsdauaHt2Gfa3aFRcKTnTBPWReqKua5Exe9Rpump",
+      "createdAt": "2026-12-17T17:27:39Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

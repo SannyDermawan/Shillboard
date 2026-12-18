@@ -1,0 +1,30 @@
+{
+  "address": "7AqAobuU9wxVH57n6Ke4HpqeDfxP7WQzUrqTjXm4pDmx",
+  "kind": "token",
+  "mint": "7AqAobuU9wxVH57n6Ke4HpqeDfxP7WQzUrqTjXm4pDmx",
+  "meta": {
+    "address": "7AqAobuU9wxVH57n6Ke4HpqeDfxP7WQzUrqTjXm4pDmx",
+    "name": "Real World Asses",
+    "symbol": "RWA",
+    "imageUrl": "https://assets.geckoterminal.com/5qtwdx8cop15pca5cw05cu6gt4lb"
+  },
+  "pools": [
+    {
+      "address": "7dq7DX6V9mdhq5CuGV6GQQbEyKxnpHooBAV8CA1fJ4ty",
+      "dex": "raydium-launchlab",
+      "name": "RWA / OPNW",
+      "reserveUsd": 15524.0542,
+      "baseTokenAddress": "7AqAobuU9wxVH57n6Ke4HpqeDfxP7WQzUrqTjXm4pDmx",
+      "createdAt": "2026-11-10T20:20:31Z"
+    },
+    {
+      "address": "CdwKnk643LvVEisLFxVtQjT1NQPG9MdNqxgj3XWToTCb",
+      "dex": "meteora-damm-v2",
+      "name": "RWA / SOL",
+      "reserveUsd": 9.300981551e-7,
+      "baseTokenAddress": "7AqAobuU9wxVH57n6Ke4HpqeDfxP7WQzUrqTjXm4pDmx",
+      "createdAt": "2026-11-10T20:31:16Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

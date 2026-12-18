@@ -1,0 +1,30 @@
+{
+  "address": "7ytTTttP1iuLeyvTdvrGdg4f8JiQWyFVUMZyufz2pump",
+  "kind": "token",
+  "mint": "7ytTTttP1iuLeyvTdvrGdg4f8JiQWyFVUMZyufz2pump",
+  "meta": {
+    "address": "7ytTTttP1iuLeyvTdvrGdg4f8JiQWyFVUMZyufz2pump",
+    "name": "ANOMALY01",
+    "symbol": "ANOMALY01",
+    "imageUrl": "https://assets.geckoterminal.com/y10jlqwmjp8vyxavg4810854hrep"
+  },
+  "pools": [
+    {
+      "address": "2jYaU269zgYvXS9ReBYriGwMGDFWPgwQeX6vhKLNHGKd",
+      "dex": "pumpswap",
+      "name": "ANOMALY01 / SOL",
+      "reserveUsd": 1178.0811,
+      "baseTokenAddress": "7ytTTttP1iuLeyvTdvrGdg4f8JiQWyFVUMZyufz2pump",
+      "createdAt": "2026-12-18T06:53:33Z"
+    },
+    {
+      "address": "2xSMDqzBxBLe9UJRraUYQVQW7TDvaKCifBGHJYvqystj",
+      "dex": "pump-fun",
+      "name": "ANOMALY01 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7ytTTttP1iuLeyvTdvrGdg4f8JiQWyFVUMZyufz2pump",
+      "createdAt": "2026-12-18T06:53:14Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}

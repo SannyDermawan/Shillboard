@@ -1,0 +1,38 @@
+{
+  "address": "4CzUwfsDAntn1JmptFJKP68MQdGr2gV1EvU92JFTpump",
+  "kind": "token",
+  "mint": "4CzUwfsDAntn1JmptFJKP68MQdGr2gV1EvU92JFTpump",
+  "meta": {
+    "address": "4CzUwfsDAntn1JmptFJKP68MQdGr2gV1EvU92JFTpump",
+    "name": "Chinse Inu",
+    "symbol": "CI",
+    "imageUrl": "https://assets.geckoterminal.com/v5fra9wzr21by3osm2zvwwnsu5pa"
+  },
+  "pools": [
+    {
+      "address": "5w1hSzponTeVYYJnTXRxvB1J3BVdXdnA9YLVrLuDch8",
+      "dex": "pumpswap",
+      "name": "CI / SOL",
+      "reserveUsd": 1392.1424,
+      "baseTokenAddress": "4CzUwfsDAntn1JmptFJKP68MQdGr2gV1EvU92JFTpump",
+      "createdAt": "2026-11-09T15:44:49Z"
+    },
+    {
+      "address": "Cd8MxorsKr7TBFL8sMB7GHHH87G3eN8nLY37Rh2YLME6",
+      "dex": "meteora-damm-v2",
+      "name": "CI / SOL",
+      "reserveUsd": 6.972481684e-7,
+      "baseTokenAddress": "4CzUwfsDAntn1JmptFJKP68MQdGr2gV1EvU92JFTpump",
+      "createdAt": "2026-11-09T15:37:28Z"
+    },
+    {
+      "address": "H2q1iDAQjxxX2tZak7CUydQUfgFGTAccnJr4vchVj5do",
+      "dex": "pump-fun",
+      "name": "CI / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4CzUwfsDAntn1JmptFJKP68MQdGr2gV1EvU92JFTpump",
+      "createdAt": "2026-11-09T15:35:36Z"
+    }
+  ],
+  "checkedAt": 1797617505
+}
