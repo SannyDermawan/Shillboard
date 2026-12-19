@@ -1,0 +1,62 @@
+{
+  "address": "HLaSzRgp4mkZeDrAEKTJvr2UhSokYPxRS7auuYmg3xDX",
+  "kind": "token",
+  "mint": "HLaSzRgp4mkZeDrAEKTJvr2UhSokYPxRS7auuYmg3xDX",
+  "meta": {
+    "address": "HLaSzRgp4mkZeDrAEKTJvr2UhSokYPxRS7auuYmg3xDX",
+    "name": "Debtcoin",
+    "symbol": "Debtcoin",
+    "imageUrl": "https://assets.geckoterminal.com/rp3gp39bl57wk39qyh3j6h86eha0"
+  },
+  "pools": [
+    {
+      "address": "4M1PTFupnfA5vz1SmLp51ScD2Mmsh7M3pTzXriKDKCNY",
+      "dex": "raydium",
+      "name": "Debtcoin / WBTC",
+      "reserveUsd": 13340.2893,
+      "baseTokenAddress": "HLaSzRgp4mkZeDrAEKTJvr2UhSokYPxRS7auuYmg3xDX",
+      "createdAt": "2026-11-08T22:07:16Z"
+    },
+    {
+      "address": "ADraik15JGVhCg2mRJWF3zYqXTscAtEJfCpXXDHZs6J8",
+      "dex": "meteora",
+      "name": "Debtcoin / SOL",
+      "reserveUsd": 655.6953,
+      "baseTokenAddress": "HLaSzRgp4mkZeDrAEKTJvr2UhSokYPxRS7auuYmg3xDX",
+      "createdAt": "2026-11-08T22:08:27Z"
+    },
+    {
+      "address": "EjDojyDAmf1Jnw2sfUecYnqqvznjpHYrhpPgGnzkJESA",
+      "dex": "meteora-damm-v2",
+      "name": "Debtcoin / SOL",
+      "reserveUsd": 0.00001103772855,
+      "baseTokenAddress": "HLaSzRgp4mkZeDrAEKTJvr2UhSokYPxRS7auuYmg3xDX",
+      "createdAt": "2026-11-08T22:09:33Z"
+    },
+    {
+      "address": "APvQDebiwxFruvjUYYS53bUHy1Wq6yNv8XitQpfzUYmJ",
+      "dex": "meteora-damm-v2",
+      "name": "Debtcoin / SOL",
+      "reserveUsd": 0.00000377573082,
+      "baseTokenAddress": "HLaSzRgp4mkZeDrAEKTJvr2UhSokYPxRS7auuYmg3xDX",
+      "createdAt": "2026-11-08T22:08:15Z"
+    },
+    {
+      "address": "8J4xwhCFS9z2gD4gqkxpzhn2o8H7TdLRnhCN5cFdVXQ5",
+      "dex": "meteora-damm-v2",
+      "name": "Debtcoin / SOL",
+      "reserveUsd": 4.066715444e-7,
+      "baseTokenAddress": "HLaSzRgp4mkZeDrAEKTJvr2UhSokYPxRS7auuYmg3xDX",
+      "createdAt": "2026-11-08T22:08:15Z"
+    },
+    {
+      "address": "C2WMVDEAzLsGfkME1FLpyEuh3UMer4B84mKotcf7qj9w",
+      "dex": "raydium-launchlab",
+      "name": "Debtcoin / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HLaSzRgp4mkZeDrAEKTJvr2UhSokYPxRS7auuYmg3xDX",
+      "createdAt": "2026-11-08T22:06:56Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

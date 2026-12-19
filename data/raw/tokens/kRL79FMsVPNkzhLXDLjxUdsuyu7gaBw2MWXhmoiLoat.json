@@ -1,0 +1,30 @@
+{
+  "address": "kRL79FMsVPNkzhLXDLjxUdsuyu7gaBw2MWXhmoiLoat",
+  "kind": "token",
+  "mint": "kRL79FMsVPNkzhLXDLjxUdsuyu7gaBw2MWXhmoiLoat",
+  "meta": {
+    "address": "kRL79FMsVPNkzhLXDLjxUdsuyu7gaBw2MWXhmoiLoat",
+    "name": "Artificial Inu",
+    "symbol": "AI",
+    "imageUrl": "https://assets.geckoterminal.com/bo9k5xqirc3anobgs4oosndi75ix"
+  },
+  "pools": [
+    {
+      "address": "Fx4EyGA1VUXbMwwHy6wwXxmEtYASgipqkinvxV87KrYE",
+      "dex": "raydium-launchlab",
+      "name": "AI / FRONTIER",
+      "reserveUsd": 18025.8135,
+      "baseTokenAddress": "kRL79FMsVPNkzhLXDLjxUdsuyu7gaBw2MWXhmoiLoat",
+      "createdAt": "2026-11-09T00:22:01Z"
+    },
+    {
+      "address": "BVtgmGji9Z83MFm3mWrfHmfvzHssqxHffJSEfaWtQhbX",
+      "dex": "meteora-damm-v2",
+      "name": "AI / SOL",
+      "reserveUsd": 5.811680768e-8,
+      "baseTokenAddress": "kRL79FMsVPNkzhLXDLjxUdsuyu7gaBw2MWXhmoiLoat",
+      "createdAt": "2026-11-09T00:31:55Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

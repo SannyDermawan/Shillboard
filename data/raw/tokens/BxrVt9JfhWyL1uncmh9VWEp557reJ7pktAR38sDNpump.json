@@ -1,0 +1,38 @@
+{
+  "address": "BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump",
+  "kind": "token",
+  "mint": "BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump",
+  "meta": {
+    "address": "BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump",
+    "name": "Rattlesnake",
+    "symbol": "RATTLESNAKE",
+    "imageUrl": "https://assets.geckoterminal.com/vbbxee9ag1y28xzb2er0vuqpyev6"
+  },
+  "pools": [
+    {
+      "address": "G9NXN1nAA21pZDS8cY3yjs4yAePTzh32axJ8rdHUXw4G",
+      "dex": "pumpswap",
+      "name": "RATTLESNAKE / SOL",
+      "reserveUsd": 10777.8773,
+      "baseTokenAddress": "BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump",
+      "createdAt": "2026-12-19T01:34:24Z"
+    },
+    {
+      "address": "FpUsdoyJX7VgTyX1gd6t2PR3ZvJm2Sh5DThgkg4uU68",
+      "dex": "pump-fun",
+      "name": "SSSSS / RATTLESNAKE",
+      "reserveUsd": 799.9435,
+      "baseTokenAddress": "9yzET8kYNxUcdhcTP9ixpzSqfrTXb296rKCFeCYpump",
+      "createdAt": "2026-12-19T01:37:53Z"
+    },
+    {
+      "address": "B9i5zrRBTMTTDeTFiTqxJJEbpapTBSiZxrWHhTsnNVHV",
+      "dex": "pump-fun",
+      "name": "RATTLESNAKE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump",
+      "createdAt": "2026-12-19T01:32:03Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

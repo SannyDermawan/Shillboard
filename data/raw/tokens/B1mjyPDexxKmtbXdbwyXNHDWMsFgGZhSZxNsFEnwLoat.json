@@ -1,0 +1,30 @@
+{
+  "address": "B1mjyPDexxKmtbXdbwyXNHDWMsFgGZhSZxNsFEnwLoat",
+  "kind": "token",
+  "mint": "B1mjyPDexxKmtbXdbwyXNHDWMsFgGZhSZxNsFEnwLoat",
+  "meta": {
+    "address": "B1mjyPDexxKmtbXdbwyXNHDWMsFgGZhSZxNsFEnwLoat",
+    "name": "Quinn the Corgi",
+    "symbol": "QUINN",
+    "imageUrl": "https://assets.geckoterminal.com/h8p21blwixi8gadg8ketcjrsrqag"
+  },
+  "pools": [
+    {
+      "address": "6xQeUEYwqE1YgtKZTSjaczLYB6C9eQ6RDBnFCy4Ag1oy",
+      "dex": "raydium-launchlab",
+      "name": "QUINN / SOL",
+      "reserveUsd": 11978.4468,
+      "baseTokenAddress": "B1mjyPDexxKmtbXdbwyXNHDWMsFgGZhSZxNsFEnwLoat",
+      "createdAt": "2026-11-09T01:00:48Z"
+    },
+    {
+      "address": "8qfLmUdbFjgyP1AzH8V4wL9G5RUdCB3NCVbwc9mWvu2K",
+      "dex": "meteora-damm-v2",
+      "name": "QUINN / SOL",
+      "reserveUsd": 7.549266106e-7,
+      "baseTokenAddress": "B1mjyPDexxKmtbXdbwyXNHDWMsFgGZhSZxNsFEnwLoat",
+      "createdAt": "2026-11-09T01:07:30Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

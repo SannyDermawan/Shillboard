@@ -1,0 +1,38 @@
+{
+  "address": "HS8yeyDrF95LdXhBnN4dqdvnutD6LhWAkDfZM7Sqpump",
+  "kind": "token",
+  "mint": "HS8yeyDrF95LdXhBnN4dqdvnutD6LhWAkDfZM7Sqpump",
+  "meta": {
+    "address": "HS8yeyDrF95LdXhBnN4dqdvnutD6LhWAkDfZM7Sqpump",
+    "name": "Magic Quantum Machine",
+    "symbol": "MQM",
+    "imageUrl": "https://assets.geckoterminal.com/w4t8ofck7ut10ygxpfcqaa8ozkdt"
+  },
+  "pools": [
+    {
+      "address": "F884zMLdPLajMHinR3Kvu6MgjX8XGg7xu1vYS3tMWK2b",
+      "dex": "pumpswap",
+      "name": "MQM / SOL",
+      "reserveUsd": 1215.9295,
+      "baseTokenAddress": "HS8yeyDrF95LdXhBnN4dqdvnutD6LhWAkDfZM7Sqpump",
+      "createdAt": "2026-12-18T18:45:43Z"
+    },
+    {
+      "address": "FHEHDyCnUfVkbqsrXfxma3wXPciCYktnjHL54zKc3LqR",
+      "dex": "pump-fun",
+      "name": "MQM / MQM",
+      "reserveUsd": 237.3995,
+      "baseTokenAddress": "FsLXZT9f6QhkWwweQZEaz2wXNqTtz1ScDL6tKDsypump",
+      "createdAt": "2026-12-18T19:16:51Z"
+    },
+    {
+      "address": "BX8rAd5we3hzLc6JWeSenWdsFA7aii9hvdAxaBAvuQzU",
+      "dex": "pump-fun",
+      "name": "MQM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HS8yeyDrF95LdXhBnN4dqdvnutD6LhWAkDfZM7Sqpump",
+      "createdAt": "2026-12-18T18:44:14Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

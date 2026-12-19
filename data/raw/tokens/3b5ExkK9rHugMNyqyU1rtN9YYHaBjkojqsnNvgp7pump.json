@@ -1,0 +1,30 @@
+{
+  "address": "3b5ExkK9rHugMNyqyU1rtN9YYHaBjkojqsnNvgp7pump",
+  "kind": "token",
+  "mint": "3b5ExkK9rHugMNyqyU1rtN9YYHaBjkojqsnNvgp7pump",
+  "meta": {
+    "address": "3b5ExkK9rHugMNyqyU1rtN9YYHaBjkojqsnNvgp7pump",
+    "name": "Rattle",
+    "symbol": "Rattle",
+    "imageUrl": "https://assets.geckoterminal.com/z0sx817pzodzdb0jprc1qt3ztgk5"
+  },
+  "pools": [
+    {
+      "address": "H3cbM7j3qgk4SC2zqKSUkrPf3qcuSp1SMVa1SqiXBurn",
+      "dex": "pumpswap",
+      "name": "Rattle / SOL",
+      "reserveUsd": 1189.704,
+      "baseTokenAddress": "3b5ExkK9rHugMNyqyU1rtN9YYHaBjkojqsnNvgp7pump",
+      "createdAt": "2026-12-18T18:15:15Z"
+    },
+    {
+      "address": "5fTqK7ByaWutH6V8pZNupZFtBumTYrkvsP6WxZZY6jbN",
+      "dex": "pump-fun",
+      "name": "Rattle / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3b5ExkK9rHugMNyqyU1rtN9YYHaBjkojqsnNvgp7pump",
+      "createdAt": "2026-12-18T18:13:59Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

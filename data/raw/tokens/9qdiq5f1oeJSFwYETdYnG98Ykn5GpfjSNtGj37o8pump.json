@@ -1,0 +1,46 @@
+{
+  "address": "9qdiq5f1oeJSFwYETdYnG98Ykn5GpfjSNtGj37o8pump",
+  "kind": "token",
+  "mint": "9qdiq5f1oeJSFwYETdYnG98Ykn5GpfjSNtGj37o8pump",
+  "meta": {
+    "address": "9qdiq5f1oeJSFwYETdYnG98Ykn5GpfjSNtGj37o8pump",
+    "name": "America First",
+    "symbol": "AF",
+    "imageUrl": "https://assets.geckoterminal.com/3bfmxx2gd9qs03w3gl9hv0gqvy17"
+  },
+  "pools": [
+    {
+      "address": "BRXSSKN9vaPcegQBFYg566uJzfUTWvXq3J4WMm9iRqMK",
+      "dex": "pumpswap",
+      "name": "AF / SOL",
+      "reserveUsd": 1826.7071,
+      "baseTokenAddress": "9qdiq5f1oeJSFwYETdYnG98Ykn5GpfjSNtGj37o8pump",
+      "createdAt": "2026-11-08T22:47:57Z"
+    },
+    {
+      "address": "4UxEEdPAs2PY6bqzWeSGSayYNeZMC3wSWJ5TKhuo6Kgt",
+      "dex": "pump-fun",
+      "name": "TWB / AF",
+      "reserveUsd": 315.6769,
+      "baseTokenAddress": "2wqsEud1JfV7irKQV9TmAPdfCKA6xTwruEUdPnoDpump",
+      "createdAt": "2026-11-08T22:52:39Z"
+    },
+    {
+      "address": "H3eofroYZe6J3jrTWnkEbNEPMfTfx9kfyLD9vrVv2ZwZ",
+      "dex": "meteora-damm-v2",
+      "name": "AF / SOL",
+      "reserveUsd": 5.810485042e-8,
+      "baseTokenAddress": "9qdiq5f1oeJSFwYETdYnG98Ykn5GpfjSNtGj37o8pump",
+      "createdAt": "2026-11-08T22:51:20Z"
+    },
+    {
+      "address": "BMfZ23mFHPTDWiSQ8fHvtriJUS14i1Hne5PwHFfuAaVa",
+      "dex": "pump-fun",
+      "name": "AF / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9qdiq5f1oeJSFwYETdYnG98Ykn5GpfjSNtGj37o8pump",
+      "createdAt": "2026-11-08T22:33:33Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

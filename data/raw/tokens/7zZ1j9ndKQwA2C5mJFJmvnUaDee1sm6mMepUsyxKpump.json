@@ -1,0 +1,30 @@
+{
+  "address": "7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump",
+  "kind": "token",
+  "mint": "7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump",
+  "meta": {
+    "address": "7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump",
+    "name": "Orica",
+    "symbol": "ORICA",
+    "imageUrl": "https://assets.geckoterminal.com/lc9ndi0cuptol675packvm3dni41"
+  },
+  "pools": [
+    {
+      "address": "FpEmfEf5k5dAeoxL4xwgBo4KEsLvNsGbXtL9MehnV6cB",
+      "dex": "pumpswap",
+      "name": "ORICA / SOL",
+      "reserveUsd": 4077.9613,
+      "baseTokenAddress": "7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump",
+      "createdAt": "2026-12-19T00:47:50Z"
+    },
+    {
+      "address": "8E8KYZ92SSFjvu1P1tend6jDiizoCj6dAvroDPWHJ9uj",
+      "dex": "pump-fun",
+      "name": "ORICA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump",
+      "createdAt": "2026-12-18T23:02:38Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

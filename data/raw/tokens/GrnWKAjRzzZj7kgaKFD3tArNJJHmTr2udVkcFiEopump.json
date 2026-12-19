@@ -1,0 +1,62 @@
+{
+  "address": "GrnWKAjRzzZj7kgaKFD3tArNJJHmTr2udVkcFiEopump",
+  "kind": "token",
+  "mint": "GrnWKAjRzzZj7kgaKFD3tArNJJHmTr2udVkcFiEopump",
+  "meta": {
+    "address": "GrnWKAjRzzZj7kgaKFD3tArNJJHmTr2udVkcFiEopump",
+    "name": "Lend",
+    "symbol": "Lend",
+    "imageUrl": "https://assets.geckoterminal.com/24umhoqusah739mtcb10uwzhhns4"
+  },
+  "pools": [
+    {
+      "address": "6Vq8L1KSUXGPEVQPhQh6G8nVBH73QXSAhW8zoM7YZmLc",
+      "dex": "pumpswap",
+      "name": "Lend / SOL",
+      "reserveUsd": 1191.3441,
+      "baseTokenAddress": "GrnWKAjRzzZj7kgaKFD3tArNJJHmTr2udVkcFiEopump",
+      "createdAt": "2026-11-09T08:41:32Z"
+    },
+    {
+      "address": "Bo12EDXapPAYMX9iA2UoGaSKJvYeneeNLdmqtkyzMVpq",
+      "dex": "pump-fun",
+      "name": "LENDCAT / Lend",
+      "reserveUsd": 165.7879,
+      "baseTokenAddress": "5Nt7yHSprzqrEdMN9yj7owCpFjvMyrnxrFqoSz1bpump",
+      "createdAt": "2026-11-08T19:44:21Z"
+    },
+    {
+      "address": "5yQquzPUZhMcuAQ9faoEFVfK63WX4CyD6eD8XA2joBEZ",
+      "dex": "pump-fun",
+      "name": "LENDOG / Lend",
+      "reserveUsd": 106.1463,
+      "baseTokenAddress": "FHiGq12W1xoqwp4TDB8WWV5Eg8BEqCKiHHYpGoQCpump",
+      "createdAt": "2026-11-09T09:24:08Z"
+    },
+    {
+      "address": "5XeVA7tGBeP5MxPyi51K2VRc4mxMnQnHvYrjGtPh7hzj",
+      "dex": "pump-fun",
+      "name": "LENDCAT / Lend",
+      "reserveUsd": 75.3854,
+      "baseTokenAddress": "AWLZ7YBhf8tpbC2duf4t6E5gXEyFDbBFJQdSKZGpump",
+      "createdAt": "2026-11-09T08:35:27Z"
+    },
+    {
+      "address": "DLZZ5a7VFwVRuYEb76ZbD4pzeCFnbM5pBhFWYxeSrggB",
+      "dex": "meteora-damm-v2",
+      "name": "Lend / SOL",
+      "reserveUsd": 5.811182147e-8,
+      "baseTokenAddress": "GrnWKAjRzzZj7kgaKFD3tArNJJHmTr2udVkcFiEopump",
+      "createdAt": "2026-11-08T19:47:09Z"
+    },
+    {
+      "address": "7odeWXyFSb7gCiWpP4EXGkxrmkbSZMFeypm1j6sWvzkj",
+      "dex": "pump-fun",
+      "name": "Lend / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GrnWKAjRzzZj7kgaKFD3tArNJJHmTr2udVkcFiEopump",
+      "createdAt": "2026-11-08T19:41:41Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

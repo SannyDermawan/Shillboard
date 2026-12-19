@@ -1,0 +1,30 @@
+{
+  "address": "8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump",
+  "kind": "token",
+  "mint": "8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump",
+  "meta": {
+    "address": "8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump",
+    "name": "Hope For Silas",
+    "symbol": "SILAS",
+    "imageUrl": "https://assets.geckoterminal.com/1uok791x1eul07nmzg6os1jeutid"
+  },
+  "pools": [
+    {
+      "address": "FNrJ4KGNjWYDSW5y1yKkgT3XpW7m3jJdZYdsn8XzpZ21",
+      "dex": "pumpswap",
+      "name": "SILAS / SOL",
+      "reserveUsd": 1505.8481,
+      "baseTokenAddress": "8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump",
+      "createdAt": "2026-12-18T20:53:59Z"
+    },
+    {
+      "address": "BS7XF3g7TerhUpBWvPvmaRWo2d82LrDAgKjrvFUBiNXT",
+      "dex": "pump-fun",
+      "name": "SILAS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump",
+      "createdAt": "2026-12-18T20:44:07Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

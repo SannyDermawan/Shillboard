@@ -1,0 +1,30 @@
+{
+  "address": "PnjzkEnj44dzZwU32RevY9as8iSiid5HeGx6azHpump",
+  "kind": "token",
+  "mint": "PnjzkEnj44dzZwU32RevY9as8iSiid5HeGx6azHpump",
+  "meta": {
+    "address": "PnjzkEnj44dzZwU32RevY9as8iSiid5HeGx6azHpump",
+    "name": "CHICKPOT",
+    "symbol": "CHICKPOT",
+    "imageUrl": "https://assets.geckoterminal.com/m1qm0q6m7vj7jxe96xd9328sjjka"
+  },
+  "pools": [
+    {
+      "address": "F6Z7h9rptaKQLxhqB4zx7kBcR1kYXoTFS2VjwRnBRaVt",
+      "dex": "pump-fun",
+      "name": "CHICKPOT / SOL",
+      "reserveUsd": 1788.677,
+      "baseTokenAddress": "PnjzkEnj44dzZwU32RevY9as8iSiid5HeGx6azHpump",
+      "createdAt": "2026-11-08T23:39:08Z"
+    },
+    {
+      "address": "F3S4e7CmYdi8PCd2UfMpSYUmJ5XQTrNmbJswYSKUZ5xZ",
+      "dex": "meteora-damm-v2",
+      "name": "CHICKPOT / SOL",
+      "reserveUsd": 5.809570648e-8,
+      "baseTokenAddress": "PnjzkEnj44dzZwU32RevY9as8iSiid5HeGx6azHpump",
+      "createdAt": "2026-11-08T23:43:50Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

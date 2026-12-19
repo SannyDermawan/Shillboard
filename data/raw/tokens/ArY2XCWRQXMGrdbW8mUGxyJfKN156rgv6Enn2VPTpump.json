@@ -1,0 +1,46 @@
+{
+  "address": "ArY2XCWRQXMGrdbW8mUGxyJfKN156rgv6Enn2VPTpump",
+  "kind": "token",
+  "mint": "ArY2XCWRQXMGrdbW8mUGxyJfKN156rgv6Enn2VPTpump",
+  "meta": {
+    "address": "ArY2XCWRQXMGrdbW8mUGxyJfKN156rgv6Enn2VPTpump",
+    "name": "The Cage Is All i Know",
+    "symbol": "Polly",
+    "imageUrl": "https://assets.geckoterminal.com/b0twak5x9lk02wi5xfby3gogit1j"
+  },
+  "pools": [
+    {
+      "address": "GCV8RL7MHnZAYzuhrHuYSCsGT3knugqh65wPYagJ2hcE",
+      "dex": "pumpswap",
+      "name": "Polly / SOL",
+      "reserveUsd": 1649.0263,
+      "baseTokenAddress": "ArY2XCWRQXMGrdbW8mUGxyJfKN156rgv6Enn2VPTpump",
+      "createdAt": "2026-12-18T23:30:17Z"
+    },
+    {
+      "address": "UN6WUKf3ft73jqAgfoWQjR67JFFpWr7FPckNMvPJgcZ",
+      "dex": "meteora-damm-v2",
+      "name": "Polly / SOL",
+      "reserveUsd": 0.8181,
+      "baseTokenAddress": "ArY2XCWRQXMGrdbW8mUGxyJfKN156rgv6Enn2VPTpump",
+      "createdAt": "2026-12-18T23:51:07Z"
+    },
+    {
+      "address": "62CyrEfN4iwpACy375V5aVjL6VJseUjCiFpzSPpn8hHp",
+      "dex": "meteora-dlmm-pro",
+      "name": "Polly / SOL",
+      "reserveUsd": 0.2827,
+      "baseTokenAddress": "ArY2XCWRQXMGrdbW8mUGxyJfKN156rgv6Enn2VPTpump",
+      "createdAt": "2026-12-18T23:51:28Z"
+    },
+    {
+      "address": "6nPbjYV9hh89mHMZ6SaB5Em41D6CcnQTDteVpWAtfneU",
+      "dex": "pump-fun",
+      "name": "Polly / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ArY2XCWRQXMGrdbW8mUGxyJfKN156rgv6Enn2VPTpump",
+      "createdAt": "2026-12-18T23:29:18Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

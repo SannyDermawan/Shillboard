@@ -10,20 +10,20 @@
   },
   "pools": [
     {
+      "address": "27EbYFg5FzFnN8e1NrNh9Zcmpgq1hcVNskmGXkAt3FGg",
+      "dex": "pumpswap",
+      "name": "Greg / ANT",
+      "reserveUsd": 5658.2569,
+      "baseTokenAddress": "DscMd4jdHrLbpgkVm4GoTF6hzoF6ENmFoeMZ6NkNWG9d",
+      "createdAt": "2026-11-29T15:49:13Z"
+    },
+    {
       "address": "ACDM8JSD7jkZTEwDWSMnqnxXEEyy8PoqCCHLHRjQ97Mc",
       "dex": "pump-fun",
       "name": "Greginu / Greg",
       "reserveUsd": 4669.4968,
       "baseTokenAddress": "vtmQerpTsFd1QYvc3pNqX12vucqkgHHk76LYGvhpump",
       "createdAt": "2026-11-29T16:10:33Z"
-    },
-    {
-      "address": "27EbYFg5FzFnN8e1NrNh9Zcmpgq1hcVNskmGXkAt3FGg",
-      "dex": "pumpswap",
-      "name": "Greg / ANT",
-      "reserveUsd": 4497.4424,
-      "baseTokenAddress": "DscMd4jdHrLbpgkVm4GoTF6hzoF6ENmFoeMZ6NkNWG9d",
-      "createdAt": "2026-11-29T15:49:13Z"
     },
     {
       "address": "EpyYSZVRm4n87Mw4Tjbu9q8hwuQNq6r4j1fSf1qziGqK",
@@ -170,5 +170,5 @@
       "createdAt": "2026-11-29T17:15:08Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

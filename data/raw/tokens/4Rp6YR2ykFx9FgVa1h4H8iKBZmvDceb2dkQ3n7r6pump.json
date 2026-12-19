@@ -1,0 +1,30 @@
+{
+  "address": "4Rp6YR2ykFx9FgVa1h4H8iKBZmvDceb2dkQ3n7r6pump",
+  "kind": "token",
+  "mint": "4Rp6YR2ykFx9FgVa1h4H8iKBZmvDceb2dkQ3n7r6pump",
+  "meta": {
+    "address": "4Rp6YR2ykFx9FgVa1h4H8iKBZmvDceb2dkQ3n7r6pump",
+    "name": "offline",
+    "symbol": "offline",
+    "imageUrl": "https://assets.geckoterminal.com/c7fxfjyhjs6jbx695vjhu94zs3x2"
+  },
+  "pools": [
+    {
+      "address": "4TWjgy2bCknamonhuyQVpcdiTvKyxWVtK7XCmYzyof9h",
+      "dex": "pumpswap",
+      "name": "offline / SOL",
+      "reserveUsd": 1226.6379,
+      "baseTokenAddress": "4Rp6YR2ykFx9FgVa1h4H8iKBZmvDceb2dkQ3n7r6pump",
+      "createdAt": "2026-12-18T22:31:14Z"
+    },
+    {
+      "address": "CrcxcYLigW2pQ7LUX6cD7sioLnc4bFYWTqaVPMWETJmj",
+      "dex": "pump-fun",
+      "name": "offline / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4Rp6YR2ykFx9FgVa1h4H8iKBZmvDceb2dkQ3n7r6pump",
+      "createdAt": "2026-12-18T22:30:02Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

@@ -10,20 +10,20 @@
   },
   "pools": [
     {
+      "address": "Bsvc6Nu5XGn2bFCmMmaD5DutPCP3mxCTpBzyrKZhr53A",
+      "dex": "pumpswap",
+      "name": "攀豹豹 / SOL",
+      "reserveUsd": 7644.0691,
+      "baseTokenAddress": "6ZbWPYxFf8XyQ6dncrPAef1yz4W9nRF6rX3CYuE7pump",
+      "createdAt": "2026-11-17T15:40:47Z"
+    },
+    {
       "address": "HQprwVK446uxK8MRJCTL8iosKSCNnNoqaPy32ffTTFcw",
       "dex": "pump-fun",
       "name": "LEOCOIN / 攀豹豹",
       "reserveUsd": 7619.1293,
       "baseTokenAddress": "CchE15dsE4LBvdTxkkEmSc4SM1yPJFBeTBnoN2MEpump",
       "createdAt": "2026-11-17T12:38:19Z"
-    },
-    {
-      "address": "Bsvc6Nu5XGn2bFCmMmaD5DutPCP3mxCTpBzyrKZhr53A",
-      "dex": "pumpswap",
-      "name": "攀豹豹 / SOL",
-      "reserveUsd": 6566.4446,
-      "baseTokenAddress": "6ZbWPYxFf8XyQ6dncrPAef1yz4W9nRF6rX3CYuE7pump",
-      "createdAt": "2026-11-17T15:40:47Z"
     },
     {
       "address": "718wp1iJNd2QPgRE1TY5gMqn2FJFmKTQUptZqkhEw4wc",
@@ -154,21 +154,21 @@
       "createdAt": "2026-11-22T17:29:00Z"
     },
     {
-      "address": "9NxQwrd8RBABm2tNmZkNumT5Grbf2YMJ1gKG5khYC7yk",
-      "dex": "pump-fun",
-      "name": "Zoobao / 攀豹豹",
-      "reserveUsd": 428.7221,
-      "baseTokenAddress": "DWaQQvDGthHj17dugTMrpoKWsNr3rbTehyboDJvgpump",
-      "createdAt": "2026-11-17T16:19:56Z"
-    },
-    {
       "address": "DuAaACp8fkJvCHjxPgcECq1LAbMpfExHiUuMZTD2qVDK",
       "dex": "meteora",
       "name": "攀豹豹 / SOL",
       "reserveUsd": 9.1927,
       "baseTokenAddress": "6ZbWPYxFf8XyQ6dncrPAef1yz4W9nRF6rX3CYuE7pump",
       "createdAt": "2026-11-22T17:18:45Z"
+    },
+    {
+      "address": "ABAvBwzePUpG1DbuyrYKgvcbJ68cr8ncPjnm697bC1gv",
+      "dex": "meteora-damm-v2",
+      "name": "攀豹豹 / ESR",
+      "reserveUsd": 2.5694,
+      "baseTokenAddress": "6ZbWPYxFf8XyQ6dncrPAef1yz4W9nRF6rX3CYuE7pump",
+      "createdAt": "2026-11-27T01:58:13Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

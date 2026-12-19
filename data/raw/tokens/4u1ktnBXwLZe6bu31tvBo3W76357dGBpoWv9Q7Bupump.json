@@ -1,0 +1,30 @@
+{
+  "address": "4u1ktnBXwLZe6bu31tvBo3W76357dGBpoWv9Q7Bupump",
+  "kind": "token",
+  "mint": "4u1ktnBXwLZe6bu31tvBo3W76357dGBpoWv9Q7Bupump",
+  "meta": {
+    "address": "4u1ktnBXwLZe6bu31tvBo3W76357dGBpoWv9Q7Bupump",
+    "name": "Claudius",
+    "symbol": "Claudius",
+    "imageUrl": "https://assets.geckoterminal.com/67bcleru429u8zr78f9a78i3mclo"
+  },
+  "pools": [
+    {
+      "address": "AQLzoDy9uAkqgdL2ehAPfm3RzfxQkxwpgzN5Ut18Xpuk",
+      "dex": "pumpswap",
+      "name": "Claudius / SOL",
+      "reserveUsd": 1153.0797,
+      "baseTokenAddress": "4u1ktnBXwLZe6bu31tvBo3W76357dGBpoWv9Q7Bupump",
+      "createdAt": "2026-12-18T21:24:46Z"
+    },
+    {
+      "address": "2CCaJBYcHyjA3bTADbdzmQsEYr6M8Cwt7RY8kyTirmxF",
+      "dex": "pump-fun",
+      "name": "Claudius / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4u1ktnBXwLZe6bu31tvBo3W76357dGBpoWv9Q7Bupump",
+      "createdAt": "2026-12-18T21:21:49Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

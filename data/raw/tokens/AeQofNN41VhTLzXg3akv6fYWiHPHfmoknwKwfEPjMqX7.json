@@ -10,20 +10,20 @@
   },
   "pools": [
     {
-      "address": "AwWtBxtzEpzps6GPE7aGHRBuULwhdZnUXSh6saWCMNUM",
-      "dex": "pumpswap",
-      "name": "ELON / SOL",
-      "reserveUsd": 2626.7051,
-      "baseTokenAddress": "AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7",
-      "createdAt": "2026-12-14T04:47:04Z"
-    },
-    {
       "address": "45Fmjg2Y7AoVP9hDafjmqpJyNjiAP1bdKcmBSQVzrLyB",
       "dex": "pump-fun",
       "name": "Marvin / ELON",
       "reserveUsd": 2269.2694,
       "baseTokenAddress": "HH1nYsxH7t6r5WDKEDeE5yBKEtkzJn6c9ZHeeyAdpump",
       "createdAt": "2026-12-14T04:47:34Z"
+    },
+    {
+      "address": "AwWtBxtzEpzps6GPE7aGHRBuULwhdZnUXSh6saWCMNUM",
+      "dex": "pumpswap",
+      "name": "ELON / SOL",
+      "reserveUsd": 2051.8232,
+      "baseTokenAddress": "AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7",
+      "createdAt": "2026-12-14T04:47:04Z"
     },
     {
       "address": "2BxnNt4LuMa3Zib6nghU6hhRXqhzej4dA5Au4tQgLsT7",
@@ -170,5 +170,5 @@
       "createdAt": "2026-12-14T05:21:20Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

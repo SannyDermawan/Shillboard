@@ -10,20 +10,20 @@
   },
   "pools": [
     {
+      "address": "CVeAg2262o6bgGNWaZmJE1va53BUizsCbXRbwLQFG7Wd",
+      "dex": "pumpswap",
+      "name": "TYRION / SOL",
+      "reserveUsd": 1533.6747,
+      "baseTokenAddress": "7Yhdv1qDDbS7q6p6MVLsTzohugnAAGnKU4LXugHApump",
+      "createdAt": "2026-12-09T17:38:41Z"
+    },
+    {
       "address": "C2T6jd8jy2gr5FJcqDzn7FYytssvCgDHpkktkkFLW198",
       "dex": "pump-fun",
       "name": "CSI / TYRION",
       "reserveUsd": 1473.1503,
       "baseTokenAddress": "EGzhTTjcQGZGXu2WmjtbmyUprQw8BvsRuGBZZy3fCMk8",
       "createdAt": "2026-12-09T17:40:59Z"
-    },
-    {
-      "address": "CVeAg2262o6bgGNWaZmJE1va53BUizsCbXRbwLQFG7Wd",
-      "dex": "pumpswap",
-      "name": "TYRION / SOL",
-      "reserveUsd": 1427.7388,
-      "baseTokenAddress": "7Yhdv1qDDbS7q6p6MVLsTzohugnAAGnKU4LXugHApump",
-      "createdAt": "2026-12-09T17:38:41Z"
     },
     {
       "address": "5pcMcTyZf7jD2MviVUEH6x4x3x5NpE8qwXBpi84nMxTR",
@@ -162,5 +162,5 @@
       "createdAt": "2026-12-09T17:38:12Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

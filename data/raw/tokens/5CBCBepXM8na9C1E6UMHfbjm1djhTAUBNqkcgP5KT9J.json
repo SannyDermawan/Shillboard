@@ -10,13 +10,21 @@
   },
   "pools": [
     {
+      "address": "5VTBLuCUoVUpQ1YQJsbwRBR9cTUtU8oA6VsHqfyipgbk",
+      "dex": "meteora-damm-v2",
+      "name": "Bob / SOL",
+      "reserveUsd": 4.1857,
+      "baseTokenAddress": "5CBCBepXM8na9C1E6UMHfbjm1djhTAUBNqkcgP5KT9J",
+      "createdAt": "2026-12-18T10:30:21Z"
+    },
+    {
       "address": "4Rt87pAU4LmH1zYzJvPkR88VpjGXY4N2SA1SrK2ZMjp3",
       "dex": "pump-fun",
       "name": "Bob / IBM",
-      "reserveUsd": 9232.3197,
+      "reserveUsd": 0,
       "baseTokenAddress": "5CBCBepXM8na9C1E6UMHfbjm1djhTAUBNqkcgP5KT9J",
       "createdAt": "2026-09-21T19:28:52Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

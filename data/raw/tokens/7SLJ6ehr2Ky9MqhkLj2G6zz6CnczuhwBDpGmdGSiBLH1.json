@@ -1,0 +1,38 @@
+{
+  "address": "7SLJ6ehr2Ky9MqhkLj2G6zz6CnczuhwBDpGmdGSiBLH1",
+  "kind": "token",
+  "mint": "7SLJ6ehr2Ky9MqhkLj2G6zz6CnczuhwBDpGmdGSiBLH1",
+  "meta": {
+    "address": "7SLJ6ehr2Ky9MqhkLj2G6zz6CnczuhwBDpGmdGSiBLH1",
+    "name": "WALTER",
+    "symbol": "WALTER",
+    "imageUrl": "https://assets.geckoterminal.com/npx85k4gekshdi4dpnbsc1er1k0g"
+  },
+  "pools": [
+    {
+      "address": "9TjrqduJTpcSri2jRBwyd5XRG4spL1bLUTvefgydaejN",
+      "dex": "meteora-damm-v2",
+      "name": "WALTER / SOL",
+      "reserveUsd": 9.08,
+      "baseTokenAddress": "7SLJ6ehr2Ky9MqhkLj2G6zz6CnczuhwBDpGmdGSiBLH1",
+      "createdAt": "2026-12-18T17:56:35Z"
+    },
+    {
+      "address": "FRZU1hQBTFjVLLmRihVgXFdW5B7adVkfVwpg1qjt2gea",
+      "dex": "pumpswap",
+      "name": "WALTER / SOL",
+      "reserveUsd": 0.001735533261,
+      "baseTokenAddress": "7SLJ6ehr2Ky9MqhkLj2G6zz6CnczuhwBDpGmdGSiBLH1",
+      "createdAt": "2026-12-18T17:56:35Z"
+    },
+    {
+      "address": "DKj51k1Nqo2Kj9UkpwiwxpvXy2nF19fo45piNyhikVbP",
+      "dex": "meteora-dbc",
+      "name": "WALTER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "7SLJ6ehr2Ky9MqhkLj2G6zz6CnczuhwBDpGmdGSiBLH1",
+      "createdAt": "2026-12-18T17:56:35Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

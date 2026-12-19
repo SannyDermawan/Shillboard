@@ -10,20 +10,20 @@
   },
   "pools": [
     {
+      "address": "9DZawbWrDrYrNRgp3J4wSp3tZ5ihzqQsw5qJQMJxJFqf",
+      "dex": "pumpswap",
+      "name": "ballhog / SOL",
+      "reserveUsd": 3841.4759,
+      "baseTokenAddress": "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump",
+      "createdAt": "2026-12-08T01:38:38Z"
+    },
+    {
       "address": "EhsizQhuoPr5AwARAJHz2Ty5WBWyGQD7uDUg16dw8DKV",
       "dex": "pump-fun",
       "name": "ballhog / ballhog",
       "reserveUsd": 3706.961,
       "baseTokenAddress": "9X5wTnYgvcU5A7Mg2tegUc7DqXf5VaVuGj381hRrGo1L",
       "createdAt": "2026-12-08T01:38:16Z"
-    },
-    {
-      "address": "9DZawbWrDrYrNRgp3J4wSp3tZ5ihzqQsw5qJQMJxJFqf",
-      "dex": "pumpswap",
-      "name": "ballhog / SOL",
-      "reserveUsd": 3570.3116,
-      "baseTokenAddress": "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump",
-      "createdAt": "2026-12-08T01:38:38Z"
     },
     {
       "address": "3Fd3PnMufu5TteCZKCnfuJWYEzy3YYTKeMco81HYXwmN",
@@ -162,5 +162,5 @@
       "createdAt": "2026-12-08T01:38:16Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

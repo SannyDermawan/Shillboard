@@ -1,0 +1,30 @@
+{
+  "address": "5LGo6o4h9swSuRYutnHApP38sDstHRfKhtWfM8ubn34P",
+  "kind": "token",
+  "mint": "5LGo6o4h9swSuRYutnHApP38sDstHRfKhtWfM8ubn34P",
+  "meta": {
+    "address": "5LGo6o4h9swSuRYutnHApP38sDstHRfKhtWfM8ubn34P",
+    "name": "Bobina",
+    "symbol": "Bobina",
+    "imageUrl": "https://assets.geckoterminal.com/7vjn234gfvczwg3dvxp0x3vhfgrh"
+  },
+  "pools": [
+    {
+      "address": "A3bnnbHcfzGMLk5bopdofpJWwNp6EQSZkmLKfM6tqy9X",
+      "dex": "raydium-launchlab",
+      "name": "Bobina / SQQQ",
+      "reserveUsd": 30595.6553,
+      "baseTokenAddress": "5LGo6o4h9swSuRYutnHApP38sDstHRfKhtWfM8ubn34P",
+      "createdAt": "2026-11-08T22:41:47Z"
+    },
+    {
+      "address": "HustYw5v4T81wXSdjzzzThcJiRLLgenMLxSsAhw2PR5p",
+      "dex": "meteora",
+      "name": "Bobina / SOL",
+      "reserveUsd": 97.7833,
+      "baseTokenAddress": "5LGo6o4h9swSuRYutnHApP38sDstHRfKhtWfM8ubn34P",
+      "createdAt": "2026-11-08T22:45:36Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

@@ -1,0 +1,30 @@
+{
+  "address": "3VCjiaifvNA3r3SWqkWHggp6TjSxUDecqYSDaKQEpump",
+  "kind": "token",
+  "mint": "3VCjiaifvNA3r3SWqkWHggp6TjSxUDecqYSDaKQEpump",
+  "meta": {
+    "address": "3VCjiaifvNA3r3SWqkWHggp6TjSxUDecqYSDaKQEpump",
+    "name": "Oatemeal The Popcat",
+    "symbol": "POPCAT",
+    "imageUrl": "https://assets.geckoterminal.com/cqh92yqolasuzlfer43rnw2lnvgz"
+  },
+  "pools": [
+    {
+      "address": "DGq2MNZXR86JxqhbrzfC8XHaWB6PmNnJXRdmArQhi73i",
+      "dex": "pumpswap",
+      "name": "POPCAT / SOL",
+      "reserveUsd": 1609.6706,
+      "baseTokenAddress": "3VCjiaifvNA3r3SWqkWHggp6TjSxUDecqYSDaKQEpump",
+      "createdAt": "2026-12-19T02:29:48Z"
+    },
+    {
+      "address": "56MxEuPa6WoRecKgChkwcSiF6w5PB59ut9pQYuNiSW1",
+      "dex": "pump-fun",
+      "name": "POPCAT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3VCjiaifvNA3r3SWqkWHggp6TjSxUDecqYSDaKQEpump",
+      "createdAt": "2026-12-19T02:28:47Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

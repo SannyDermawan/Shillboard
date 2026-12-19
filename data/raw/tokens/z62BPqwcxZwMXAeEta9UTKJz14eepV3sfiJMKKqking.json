@@ -1,0 +1,38 @@
+{
+  "address": "z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking",
+  "kind": "token",
+  "mint": "z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking",
+  "meta": {
+    "address": "z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking",
+    "name": "KING",
+    "symbol": "KING",
+    "imageUrl": "https://assets.geckoterminal.com/osl409v8l9zx8qmvdi9mpci9aqmn"
+  },
+  "pools": [
+    {
+      "address": "DL7JtYRq8jmP3iqis8XWQ1R1ZoS97mtJucoLuqZDypEh",
+      "dex": "pumpswap",
+      "name": "KING / SOL",
+      "reserveUsd": 12490.3226,
+      "baseTokenAddress": "z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking",
+      "createdAt": "2026-12-18T23:11:28Z"
+    },
+    {
+      "address": "BvveJDRhEBg17HTsaTwjBXSkn1A2CtYRbqDkwGbYykZG",
+      "dex": "pump-fun",
+      "name": "Ding / KING",
+      "reserveUsd": 794.8427,
+      "baseTokenAddress": "A6grormCtH8quMRTUgF27CzmoMZv9RRSd89ZmX66pump",
+      "createdAt": "2026-12-18T23:16:13Z"
+    },
+    {
+      "address": "bUfvG9pz1JQShjkDTCzFV6sjQHVZxBwizc89tPPWTfZ",
+      "dex": "pump-fun",
+      "name": "KING / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking",
+      "createdAt": "2026-12-18T23:10:11Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

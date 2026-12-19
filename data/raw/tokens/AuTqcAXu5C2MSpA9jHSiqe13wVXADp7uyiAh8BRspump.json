@@ -1,0 +1,46 @@
+{
+  "address": "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump",
+  "kind": "token",
+  "mint": "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump",
+  "meta": {
+    "address": "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump",
+    "name": "Attention Market",
+    "symbol": "ATTENTION",
+    "imageUrl": "https://assets.geckoterminal.com/z45ncg9xpfnq50wcmvk6pjoqnfzd"
+  },
+  "pools": [
+    {
+      "address": "75X1CQaGSuL7kgHmhnQANCCbq7ip7bR7Acg34DJrpocA",
+      "dex": "pumpswap",
+      "name": "ATTENTION / SOL",
+      "reserveUsd": 13211.2411,
+      "baseTokenAddress": "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump",
+      "createdAt": "2026-12-18T22:04:52Z"
+    },
+    {
+      "address": "8MKW7zkWpLK6GNeqetKkv43JUzAdVWxD16iwgbhnUWwQ",
+      "dex": "pump-fun",
+      "name": "ACAT / ATTENTION",
+      "reserveUsd": 823.2289,
+      "baseTokenAddress": "8MimbgCiB31x1X16UriigtbXZdyMQusJKUmpmLSLpump",
+      "createdAt": "2026-12-18T22:37:37Z"
+    },
+    {
+      "address": "Bex5GZJmnymnkdxnBgWnKWs9q5idQTvjCUKDUZnKWE6s",
+      "dex": "meteora",
+      "name": "ATTENTION / USDC",
+      "reserveUsd": 650.4757,
+      "baseTokenAddress": "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump",
+      "createdAt": "2026-12-18T22:14:31Z"
+    },
+    {
+      "address": "EZeV32roZYfu7jLqDWu3Z5ESHZgfcivtkbW5EMrwuTgQ",
+      "dex": "pump-fun",
+      "name": "ATTENTION / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump",
+      "createdAt": "2026-12-18T22:04:38Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

@@ -1,0 +1,30 @@
+{
+  "address": "iUE4MwU8Me42rvFSP755EM7XsJ1iUyadx8usRrNpump",
+  "kind": "token",
+  "mint": "iUE4MwU8Me42rvFSP755EM7XsJ1iUyadx8usRrNpump",
+  "meta": {
+    "address": "iUE4MwU8Me42rvFSP755EM7XsJ1iUyadx8usRrNpump",
+    "name": "The Worm Rider",
+    "symbol": "RIDER",
+    "imageUrl": "https://assets.geckoterminal.com/mzczhfhuhaq0xhyeposzclqm4b4c"
+  },
+  "pools": [
+    {
+      "address": "A6VNau3ymoEBGVMvD3vstzatxM7Px9CCjCx9Bj2MrBsK",
+      "dex": "pumpswap",
+      "name": "RIDER / SOL",
+      "reserveUsd": 1168.5033,
+      "baseTokenAddress": "iUE4MwU8Me42rvFSP755EM7XsJ1iUyadx8usRrNpump",
+      "createdAt": "2026-12-18T20:10:01Z"
+    },
+    {
+      "address": "J5FL4pTusPdYN84KyoL7eXcT7KnjDuFRZfXEayCss4y2",
+      "dex": "pump-fun",
+      "name": "RIDER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "iUE4MwU8Me42rvFSP755EM7XsJ1iUyadx8usRrNpump",
+      "createdAt": "2026-12-18T20:08:11Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

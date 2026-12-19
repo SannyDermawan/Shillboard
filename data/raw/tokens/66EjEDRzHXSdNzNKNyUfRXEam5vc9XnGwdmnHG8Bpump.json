@@ -1,0 +1,30 @@
+{
+  "address": "66EjEDRzHXSdNzNKNyUfRXEam5vc9XnGwdmnHG8Bpump",
+  "kind": "token",
+  "mint": "66EjEDRzHXSdNzNKNyUfRXEam5vc9XnGwdmnHG8Bpump",
+  "meta": {
+    "address": "66EjEDRzHXSdNzNKNyUfRXEam5vc9XnGwdmnHG8Bpump",
+    "name": "Timecoin",
+    "symbol": "TIME",
+    "imageUrl": "https://assets.geckoterminal.com/977v4z47j4vr1qd8myczl7cus90y"
+  },
+  "pools": [
+    {
+      "address": "DQezJC9usMLFW4AntXZKiR2fNqooxsavdGGhKAbGkEy8",
+      "dex": "pumpswap",
+      "name": "TIME / SOL",
+      "reserveUsd": 1330.809,
+      "baseTokenAddress": "66EjEDRzHXSdNzNKNyUfRXEam5vc9XnGwdmnHG8Bpump",
+      "createdAt": "2026-12-18T20:25:29Z"
+    },
+    {
+      "address": "DVEM28vzBVogxFU7wk7HEJxS68v34GqKGFEZuPrUbrCq",
+      "dex": "pump-fun",
+      "name": "TIME / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "66EjEDRzHXSdNzNKNyUfRXEam5vc9XnGwdmnHG8Bpump",
+      "createdAt": "2026-12-18T19:57:28Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

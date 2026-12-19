@@ -1,0 +1,30 @@
+{
+  "address": "AxQwkJjtJdzt7VDCQQztYvCTpo5zWgjaPGoCgx8hpump",
+  "kind": "token",
+  "mint": "AxQwkJjtJdzt7VDCQQztYvCTpo5zWgjaPGoCgx8hpump",
+  "meta": {
+    "address": "AxQwkJjtJdzt7VDCQQztYvCTpo5zWgjaPGoCgx8hpump",
+    "name": "Starbucks Corporation",
+    "symbol": "STARBUCKS",
+    "imageUrl": "https://assets.geckoterminal.com/x37b43wimrj6n9mijy55t485qcqb"
+  },
+  "pools": [
+    {
+      "address": "7u6nuXp4FGvfJGrJhfYpgNZX9tFoyDeAaogfbAj2gyai",
+      "dex": "pumpswap",
+      "name": "STARBUCKS / SOL",
+      "reserveUsd": 1302.7737,
+      "baseTokenAddress": "AxQwkJjtJdzt7VDCQQztYvCTpo5zWgjaPGoCgx8hpump",
+      "createdAt": "2026-11-09T00:47:16Z"
+    },
+    {
+      "address": "G5YuxhSrLUvkFXYHvzkWC2Xk9rcGdhhneKqoZpaFCLXK",
+      "dex": "pump-fun",
+      "name": "STARBUCKS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AxQwkJjtJdzt7VDCQQztYvCTpo5zWgjaPGoCgx8hpump",
+      "createdAt": "2026-11-09T00:47:16Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

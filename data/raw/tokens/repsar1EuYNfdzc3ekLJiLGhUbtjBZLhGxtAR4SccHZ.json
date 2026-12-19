@@ -1,0 +1,30 @@
+{
+  "address": "repsar1EuYNfdzc3ekLJiLGhUbtjBZLhGxtAR4SccHZ",
+  "kind": "token",
+  "mint": "repsar1EuYNfdzc3ekLJiLGhUbtjBZLhGxtAR4SccHZ",
+  "meta": {
+    "address": "repsar1EuYNfdzc3ekLJiLGhUbtjBZLhGxtAR4SccHZ",
+    "name": "reps",
+    "symbol": "reps",
+    "imageUrl": "https://assets.geckoterminal.com/tiex9uwta4mc3eh18f7wrzh9m2fv"
+  },
+  "pools": [
+    {
+      "address": "A2v8EviRbaiRCiqGRGTBy87Z4FCXvyoNadmTt98rpn44",
+      "dex": "pump-fun",
+      "name": "reps / SOL",
+      "reserveUsd": 1246.3958,
+      "baseTokenAddress": "repsar1EuYNfdzc3ekLJiLGhUbtjBZLhGxtAR4SccHZ",
+      "createdAt": "2026-11-09T02:32:50Z"
+    },
+    {
+      "address": "Gmrsmg345eN8cFFXBMb28QhZ46f5sq62pp4WiWCxP82S",
+      "dex": "meteora-damm-v2",
+      "name": "reps / SOL",
+      "reserveUsd": 1.16256549e-7,
+      "baseTokenAddress": "repsar1EuYNfdzc3ekLJiLGhUbtjBZLhGxtAR4SccHZ",
+      "createdAt": "2026-11-09T02:53:21Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

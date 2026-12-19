@@ -1,0 +1,30 @@
+{
+  "address": "9honpvxB9T5RAMBXNfiwShHuNYzmptXj1PhVk8B9pump",
+  "kind": "token",
+  "mint": "9honpvxB9T5RAMBXNfiwShHuNYzmptXj1PhVk8B9pump",
+  "meta": {
+    "address": "9honpvxB9T5RAMBXNfiwShHuNYzmptXj1PhVk8B9pump",
+    "name": "The Black Calf",
+    "symbol": "BABYANSEM",
+    "imageUrl": "https://assets.geckoterminal.com/als8ai7xjugqntj2x4aqzidbg12c"
+  },
+  "pools": [
+    {
+      "address": "3PAeqyhCHTnECuWLCy748CopuMMkPqTaSuviYHq8hT4f",
+      "dex": "meteora-damm-v2",
+      "name": "BABYANSEM / SOL",
+      "reserveUsd": 5.813139584e-7,
+      "baseTokenAddress": "9honpvxB9T5RAMBXNfiwShHuNYzmptXj1PhVk8B9pump",
+      "createdAt": "2026-11-08T21:26:13Z"
+    },
+    {
+      "address": "EGUCHrjGXaZkfvazxG5kj5Enu96ue2nEYw8AwQ9XTejr",
+      "dex": "pump-fun",
+      "name": "BABYANSEM / ANSEM",
+      "reserveUsd": 0,
+      "baseTokenAddress": "9honpvxB9T5RAMBXNfiwShHuNYzmptXj1PhVk8B9pump",
+      "createdAt": "2026-11-08T21:22:48Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

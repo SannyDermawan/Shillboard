@@ -1,0 +1,30 @@
+{
+  "address": "2kt3KXz3LBf7sh4hcDmDUgN3mDck8jGg8t46gjmXpump",
+  "kind": "token",
+  "mint": "2kt3KXz3LBf7sh4hcDmDUgN3mDck8jGg8t46gjmXpump",
+  "meta": {
+    "address": "2kt3KXz3LBf7sh4hcDmDUgN3mDck8jGg8t46gjmXpump",
+    "name": "Post-Quantum Cat Alliance",
+    "symbol": "PQCA",
+    "imageUrl": "https://assets.geckoterminal.com/kzgoatemt02plqui4dngh5g4tg9u"
+  },
+  "pools": [
+    {
+      "address": "BkNV5dQtqoXHiZrCzYiKYBPwY21juzw2JeTRLQ6WfPdb",
+      "dex": "pumpswap",
+      "name": "PQCA / SOL",
+      "reserveUsd": 1238.4466,
+      "baseTokenAddress": "2kt3KXz3LBf7sh4hcDmDUgN3mDck8jGg8t46gjmXpump",
+      "createdAt": "2026-12-18T19:49:08Z"
+    },
+    {
+      "address": "4s9nKf1d2x5Z5A1bLGTxbvVk2tUbJYGxLxYrR8K1J64H",
+      "dex": "pump-fun",
+      "name": "PQCA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2kt3KXz3LBf7sh4hcDmDUgN3mDck8jGg8t46gjmXpump",
+      "createdAt": "2026-12-18T19:49:08Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

@@ -1,0 +1,30 @@
+{
+  "address": "HQSk1do3vEKiAniTxnyfWHcsNA3FyQoZK9awZw3Cpump",
+  "kind": "token",
+  "mint": "HQSk1do3vEKiAniTxnyfWHcsNA3FyQoZK9awZw3Cpump",
+  "meta": {
+    "address": "HQSk1do3vEKiAniTxnyfWHcsNA3FyQoZK9awZw3Cpump",
+    "name": "just a chill frog",
+    "symbol": "FROG",
+    "imageUrl": "https://assets.geckoterminal.com/2c5081edtyot0ltx396qn20owv6a"
+  },
+  "pools": [
+    {
+      "address": "AyFr4HpcVJy7V7zQY7XESbUf1HpYfiJbsgMFJTFrpGtQ",
+      "dex": "pumpswap",
+      "name": "FROG / SOL",
+      "reserveUsd": 1372.0233,
+      "baseTokenAddress": "HQSk1do3vEKiAniTxnyfWHcsNA3FyQoZK9awZw3Cpump",
+      "createdAt": "2026-12-18T22:58:24Z"
+    },
+    {
+      "address": "EHBKySBG4fPtZoZUjPV56wwUHpxCNN5aWor1CpJBbZsW",
+      "dex": "pump-fun",
+      "name": "FROG / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HQSk1do3vEKiAniTxnyfWHcsNA3FyQoZK9awZw3Cpump",
+      "createdAt": "2026-12-18T22:57:17Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

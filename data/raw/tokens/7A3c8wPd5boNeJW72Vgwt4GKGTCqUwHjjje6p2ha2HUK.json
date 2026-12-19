@@ -10,20 +10,20 @@
   },
   "pools": [
     {
-      "address": "9Tbue4j8MxmcEEUh27YWaxXMWztSFvFzb8gT6po5McBB",
-      "dex": "meteora-damm-v2",
-      "name": "Abeba / SOL",
-      "reserveUsd": 0.0056,
-      "baseTokenAddress": "7A3c8wPd5boNeJW72Vgwt4GKGTCqUwHjjje6p2ha2HUK",
-      "createdAt": "2026-12-16T22:40:45Z"
-    },
-    {
       "address": "4m38sUDSS3aHwpzxSQMxnvKtXkw5936jApduhtg8gycT",
       "dex": "pumpswap",
       "name": "Abeba / SOL",
-      "reserveUsd": 0.0056,
+      "reserveUsd": 0.0058,
       "baseTokenAddress": "7A3c8wPd5boNeJW72Vgwt4GKGTCqUwHjjje6p2ha2HUK",
       "createdAt": "2026-12-16T22:40:44Z"
+    },
+    {
+      "address": "9Tbue4j8MxmcEEUh27YWaxXMWztSFvFzb8gT6po5McBB",
+      "dex": "meteora-damm-v2",
+      "name": "Abeba / SOL",
+      "reserveUsd": 1.65182082194135e-7,
+      "baseTokenAddress": "7A3c8wPd5boNeJW72Vgwt4GKGTCqUwHjjje6p2ha2HUK",
+      "createdAt": "2026-12-16T22:40:45Z"
     },
     {
       "address": "DeBeQ5FKmN6XKWrVXqdrRZdGo4ynkYL9Lck53nvGCmKf",
@@ -34,5 +34,5 @@
       "createdAt": "2026-12-16T22:40:44Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

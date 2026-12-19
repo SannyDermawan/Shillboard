@@ -1,0 +1,30 @@
+{
+  "address": "Gt9B5n92efmvgqUF5zsnQStedgh67kirFffdgvxbpump",
+  "kind": "token",
+  "mint": "Gt9B5n92efmvgqUF5zsnQStedgh67kirFffdgvxbpump",
+  "meta": {
+    "address": "Gt9B5n92efmvgqUF5zsnQStedgh67kirFffdgvxbpump",
+    "name": "Dunesday Showdown",
+    "symbol": "DUNESDAY",
+    "imageUrl": "https://assets.geckoterminal.com/q1i39704vvnzutvtj4o4ynghopnv"
+  },
+  "pools": [
+    {
+      "address": "9bEW6pw2pAJvUWWgJ59MWNyTUCvP3gDGC5Dfonp7psQv",
+      "dex": "pumpswap",
+      "name": "DUNESDAY / SOL",
+      "reserveUsd": 1258.7726,
+      "baseTokenAddress": "Gt9B5n92efmvgqUF5zsnQStedgh67kirFffdgvxbpump",
+      "createdAt": "2026-12-19T01:22:34Z"
+    },
+    {
+      "address": "8xAfrLaApHv3TadQiKiZNFJMnTgyXkDMGSkSrw7thxKi",
+      "dex": "pump-fun",
+      "name": "DUNESDAY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "Gt9B5n92efmvgqUF5zsnQStedgh67kirFffdgvxbpump",
+      "createdAt": "2026-12-18T22:21:22Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

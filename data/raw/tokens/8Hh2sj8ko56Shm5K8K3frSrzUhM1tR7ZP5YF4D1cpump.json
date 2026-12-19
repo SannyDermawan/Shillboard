@@ -1,0 +1,38 @@
+{
+  "address": "8Hh2sj8ko56Shm5K8K3frSrzUhM1tR7ZP5YF4D1cpump",
+  "kind": "token",
+  "mint": "8Hh2sj8ko56Shm5K8K3frSrzUhM1tR7ZP5YF4D1cpump",
+  "meta": {
+    "address": "8Hh2sj8ko56Shm5K8K3frSrzUhM1tR7ZP5YF4D1cpump",
+    "name": "Aura",
+    "symbol": "AURA",
+    "imageUrl": "https://assets.geckoterminal.com/jwvkfs5eax408iczsxn91d8zjuc0"
+  },
+  "pools": [
+    {
+      "address": "J5QxJwjPPkS4LgmCiUBNqVLeFxjafkV66Qk5MduaTxSg",
+      "dex": "pumpswap",
+      "name": "AURA / SOL",
+      "reserveUsd": 1590.3235,
+      "baseTokenAddress": "8Hh2sj8ko56Shm5K8K3frSrzUhM1tR7ZP5YF4D1cpump",
+      "createdAt": "2026-12-18T21:47:17Z"
+    },
+    {
+      "address": "2KoPRHVUq5Cx6JF1kJYLiTcm17icD3q3MfFycWD118ML",
+      "dex": "pump-fun",
+      "name": "MINI AURA / AURA",
+      "reserveUsd": 40.8915,
+      "baseTokenAddress": "DMfmdi76bBWEbSwN2hP4ipEHeZ1vkU7Die57WZxbpump",
+      "createdAt": "2026-12-18T21:50:31Z"
+    },
+    {
+      "address": "DJFJWeQ2QUtQoYxHGxxoM73EhGJNdLuhxa5Lu9eX1kiv",
+      "dex": "pump-fun",
+      "name": "AURA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8Hh2sj8ko56Shm5K8K3frSrzUhM1tR7ZP5YF4D1cpump",
+      "createdAt": "2026-12-18T21:34:30Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

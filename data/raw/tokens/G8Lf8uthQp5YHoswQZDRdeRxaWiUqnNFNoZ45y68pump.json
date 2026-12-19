@@ -10,20 +10,20 @@
   },
   "pools": [
     {
+      "address": "ESCdnqaEAyUsxUy5hAdqogQYykJiAFAYXgchuDhDgxAN",
+      "dex": "pumpswap",
+      "name": "Donkey / SOL",
+      "reserveUsd": 3040.6208,
+      "baseTokenAddress": "G8Lf8uthQp5YHoswQZDRdeRxaWiUqnNFNoZ45y68pump",
+      "createdAt": "2026-11-04T14:43:43Z"
+    },
+    {
       "address": "C49vxhqRk5xfZhAYgNeMhR2wPFnJ2c43TB4jVuTh4QrC",
       "dex": "pump-fun",
       "name": "INU / Donkey",
       "reserveUsd": 2990.285,
       "baseTokenAddress": "G3Akeg1SJ6SzQ8Kv2jGNdsjn78hvEpcAzJueAnobpump",
       "createdAt": "2026-11-04T14:44:29Z"
-    },
-    {
-      "address": "ESCdnqaEAyUsxUy5hAdqogQYykJiAFAYXgchuDhDgxAN",
-      "dex": "pumpswap",
-      "name": "Donkey / SOL",
-      "reserveUsd": 2676.0621,
-      "baseTokenAddress": "G8Lf8uthQp5YHoswQZDRdeRxaWiUqnNFNoZ45y68pump",
-      "createdAt": "2026-11-04T14:43:43Z"
     },
     {
       "address": "2eS9susGjz935BMJiZmWY9uiWP1Luu8TJJa2NQf8Eu6A",
@@ -170,5 +170,5 @@
       "createdAt": "2026-11-04T15:10:51Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

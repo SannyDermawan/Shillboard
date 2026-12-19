@@ -1,0 +1,30 @@
+{
+  "address": "CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump",
+  "kind": "token",
+  "mint": "CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump",
+  "meta": {
+    "address": "CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump",
+    "name": "The Savior of Crypto",
+    "symbol": "CLAVICULAR",
+    "imageUrl": "https://assets.geckoterminal.com/vcitv2i2z3f5bhjjlw6ost17gyvv"
+  },
+  "pools": [
+    {
+      "address": "FbmS8rDYymZJrKEB43D6D7bzpfnKKFZ5qpvgxHLK4g7T",
+      "dex": "pumpswap",
+      "name": "CLAVICULAR / SOL",
+      "reserveUsd": 1303.5684,
+      "baseTokenAddress": "CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump",
+      "createdAt": "2026-12-19T02:41:24Z"
+    },
+    {
+      "address": "E8ku6nmGGpUHz8QuMCtHFV25tu7dByt5vEptPJhkGupU",
+      "dex": "pump-fun",
+      "name": "CLAVICULAR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump",
+      "createdAt": "2026-12-19T02:41:24Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

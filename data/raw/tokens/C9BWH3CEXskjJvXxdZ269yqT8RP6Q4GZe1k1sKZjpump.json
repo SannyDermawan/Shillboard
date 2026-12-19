@@ -10,14 +10,6 @@
   },
   "pools": [
     {
-      "address": "Aq2omPFdAPTWgmSvPTRp35VLS7TpDEpdcbgsVebJvbeS",
-      "dex": "pumpswap",
-      "name": "CLAUDIA / SOL",
-      "reserveUsd": 6987.6344,
-      "baseTokenAddress": "C9BWH3CEXskjJvXxdZ269yqT8RP6Q4GZe1k1sKZjpump",
-      "createdAt": "2026-11-20T17:57:56Z"
-    },
-    {
       "address": "F2pksskkQdUhsPi1s4cwjuXVk5HES3Cw6vJMccJucydA",
       "dex": "pump-fun",
       "name": "CLAUDIA / SOL",
@@ -26,20 +18,28 @@
       "createdAt": "2026-10-14T09:02:16Z"
     },
     {
+      "address": "Aq2omPFdAPTWgmSvPTRp35VLS7TpDEpdcbgsVebJvbeS",
+      "dex": "pumpswap",
+      "name": "CLAUDIA / SOL",
+      "reserveUsd": 4097.938,
+      "baseTokenAddress": "C9BWH3CEXskjJvXxdZ269yqT8RP6Q4GZe1k1sKZjpump",
+      "createdAt": "2026-11-20T17:57:56Z"
+    },
+    {
+      "address": "9Fxokhs4g6iH1BjiunF9NkikbMamAoWuvDJzM3gLg1ia",
+      "dex": "pump-fun",
+      "name": "CLAUDE / CLAUDIA",
+      "reserveUsd": 485.4643,
+      "baseTokenAddress": "FY4R7jyvh7kx6Qmht1zvdBiTnpW4WPUe4ySg8Ycdpump",
+      "createdAt": "2026-11-20T18:01:42Z"
+    },
+    {
       "address": "9VwK2n68TZFcLtZNmxBNUMinyyRyQ8nc9eBgmg6XyJBQ",
       "dex": "pump-fun",
       "name": "CLAUDIA / CLAUDIA",
       "reserveUsd": 427.25,
       "baseTokenAddress": "DmMoc7NKgGnJUZmRThNokaRTXU1i8eat71SuHvmbpump",
       "createdAt": "2026-11-20T18:03:13Z"
-    },
-    {
-      "address": "9Fxokhs4g6iH1BjiunF9NkikbMamAoWuvDJzM3gLg1ia",
-      "dex": "pump-fun",
-      "name": "CLAUDE / CLAUDIA",
-      "reserveUsd": 386.2417,
-      "baseTokenAddress": "FY4R7jyvh7kx6Qmht1zvdBiTnpW4WPUe4ySg8Ycdpump",
-      "createdAt": "2026-11-20T18:01:42Z"
     },
     {
       "address": "ET1nPAmXTLMPYUPfYawW3zWs1sadfkLXCSn5qMXbwNA1",
@@ -66,5 +66,5 @@
       "createdAt": "2026-11-20T17:58:23Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

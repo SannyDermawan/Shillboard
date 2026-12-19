@@ -13,7 +13,7 @@
       "address": "AYvh3uiCUGTsrhgzBL6gqCRhbmLCpSqsztyc2qo8Xrhk",
       "dex": "pumpswap",
       "name": "ADAM / WBTC",
-      "reserveUsd": 21127.9483,
+      "reserveUsd": 41313.6433,
       "baseTokenAddress": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH",
       "createdAt": "2026-12-12T05:56:05Z"
     },
@@ -32,6 +32,14 @@
       "reserveUsd": 2159.9715,
       "baseTokenAddress": "4XpRVWkk7hH8UiBDSU1LimnNAoQsU5hMUR2QB9Xapump",
       "createdAt": "2026-12-12T06:09:29Z"
+    },
+    {
+      "address": "6y5AmfyxuLRn4fRL2iJjxsxfBKDUfiiLRfQdxTinkqwX",
+      "dex": "pump-fun",
+      "name": "SLINGOOR / ADAM",
+      "reserveUsd": 1956.9836,
+      "baseTokenAddress": "7JTNMQ12J7gMbKmuSwsePSQB3Ka1LNzsSDQLMNvgpump",
+      "createdAt": "2026-12-18T16:36:05Z"
     },
     {
       "address": "E42EDdWc1Amkp3HVeEyPoGQa4x81ZeFSQg46yQpkiGe3",
@@ -58,20 +66,20 @@
       "createdAt": "2026-12-12T06:03:58Z"
     },
     {
+      "address": "HAgrybEHSrc9oZYjAfHvNaQvXky6NgMKhCzZRMKJ3LSq",
+      "dex": "meteora",
+      "name": "ADAM / SOL",
+      "reserveUsd": 349.9977,
+      "baseTokenAddress": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH",
+      "createdAt": "2026-12-12T06:03:06Z"
+    },
+    {
       "address": "7WnyxnpkAQTkTexq88Pborgmu1h6U3rx5qQZMZzkLs9y",
       "dex": "orca",
       "name": "ADAM / SOL",
       "reserveUsd": 143.4602,
       "baseTokenAddress": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH",
       "createdAt": "2026-12-13T02:51:42Z"
-    },
-    {
-      "address": "HAgrybEHSrc9oZYjAfHvNaQvXky6NgMKhCzZRMKJ3LSq",
-      "dex": "meteora",
-      "name": "ADAM / SOL",
-      "reserveUsd": 96.2218,
-      "baseTokenAddress": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH",
-      "createdAt": "2026-12-12T06:03:06Z"
     },
     {
       "address": "Bf8oEaw62CjYwt5sbBhHHQUBhfeioMnAVyB2gGQBzXsD",
@@ -85,15 +93,23 @@
       "address": "ExNXzHjVwAUGH6TBEN7Lypz2YpZLy62qP41xxX5CiRnV",
       "dex": "meteora-dlmm-pro",
       "name": "ADAM / SOL",
-      "reserveUsd": 20.4387,
+      "reserveUsd": 48.4177,
       "baseTokenAddress": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH",
       "createdAt": "2026-12-12T06:00:29Z"
+    },
+    {
+      "address": "GdoRvghSBem5JtXiyAyJcMBrqkRfb6PxHYi6qYrcQNmz",
+      "dex": "meteora-damm-v2",
+      "name": "ADAM / ESR",
+      "reserveUsd": 9.5518,
+      "baseTokenAddress": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH",
+      "createdAt": "2026-12-18T18:03:23Z"
     },
     {
       "address": "MaTuxMiqmZ985rwQ8GvR4AkBd3PJdb59EGL4cXcAgXG",
       "dex": "meteora-damm-v2",
       "name": "PEPE / ADAM",
-      "reserveUsd": 1.8409,
+      "reserveUsd": 3.3096,
       "baseTokenAddress": "21Dt6Ne2tQ8wQ5j6G2zahtF1tskJqRmtSaaSwXjyBJVz",
       "createdAt": "2026-12-12T14:12:42Z"
     },
@@ -122,5 +138,5 @@
       "createdAt": "2026-12-12T04:52:17Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

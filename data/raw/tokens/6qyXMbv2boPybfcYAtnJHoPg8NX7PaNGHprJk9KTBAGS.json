@@ -1,0 +1,38 @@
+{
+  "address": "6qyXMbv2boPybfcYAtnJHoPg8NX7PaNGHprJk9KTBAGS",
+  "kind": "token",
+  "mint": "6qyXMbv2boPybfcYAtnJHoPg8NX7PaNGHprJk9KTBAGS",
+  "meta": {
+    "address": "6qyXMbv2boPybfcYAtnJHoPg8NX7PaNGHprJk9KTBAGS",
+    "name": "Take The Risk",
+    "symbol": "RISK",
+    "imageUrl": "https://assets.geckoterminal.com/ir2p1uqczxc8jnbtgov6v2yesj5f"
+  },
+  "pools": [
+    {
+      "address": "25P5VU7sqGEFTWmg26vVsUAEjQPEGV7s7TMZvr6jZRdf",
+      "dex": "meteora-damm-v2",
+      "name": "RISK / SOL",
+      "reserveUsd": 1802.187275351,
+      "baseTokenAddress": "6qyXMbv2boPybfcYAtnJHoPg8NX7PaNGHprJk9KTBAGS",
+      "createdAt": "2026-11-08T21:25:09Z"
+    },
+    {
+      "address": "6H5zbzgeBMGLdPK651F3KpvJpHBsnH6YRrb9RS96z8wM",
+      "dex": "meteora-damm-v2",
+      "name": "RISK / SOL",
+      "reserveUsd": 8.137821272e-7,
+      "baseTokenAddress": "6qyXMbv2boPybfcYAtnJHoPg8NX7PaNGHprJk9KTBAGS",
+      "createdAt": "2026-11-08T21:26:18Z"
+    },
+    {
+      "address": "6YXP9iBM3n3q88GZurYoF1o98cfjSA7LfpvUxi2W4mHb",
+      "dex": "bags-fm",
+      "name": "RISK / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6qyXMbv2boPybfcYAtnJHoPg8NX7PaNGHprJk9KTBAGS",
+      "createdAt": "2026-11-08T21:18:22Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

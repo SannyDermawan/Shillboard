@@ -1,0 +1,38 @@
+{
+  "address": "91h18MtAMZqkRA2ZRNdDzspEDsDUAaMKvVrskjxYpump",
+  "kind": "token",
+  "mint": "91h18MtAMZqkRA2ZRNdDzspEDsDUAaMKvVrskjxYpump",
+  "meta": {
+    "address": "91h18MtAMZqkRA2ZRNdDzspEDsDUAaMKvVrskjxYpump",
+    "name": "Pumpatars",
+    "symbol": "Pumpatars",
+    "imageUrl": "https://assets.geckoterminal.com/xus4b9c1v8dtptvkcm6c79kp8b0c"
+  },
+  "pools": [
+    {
+      "address": "3AxNrkc6MjWx2NT13M4m51BqoZabC7SDyqiTmJLfGbyC",
+      "dex": "pumpswap",
+      "name": "Pumpatars / PUMP",
+      "reserveUsd": 8265.5429,
+      "baseTokenAddress": "91h18MtAMZqkRA2ZRNdDzspEDsDUAaMKvVrskjxYpump",
+      "createdAt": "2026-11-09T00:54:20Z"
+    },
+    {
+      "address": "96QWkPAZLLbJgXjXZK1LFJsNwRK8CQJLDwh1n2aeQVpq",
+      "dex": "pump-fun",
+      "name": "nigpill / Pumpatars",
+      "reserveUsd": 1694.6711,
+      "baseTokenAddress": "HBB93i3VWhTKtcq6JSePsWcTpZghfUXJtWsDBW4kpump",
+      "createdAt": "2026-11-09T02:12:53Z"
+    },
+    {
+      "address": "HruvJR2tSirYwwR7GyUzdavuNP25ANg6VWWtELwmSwL4",
+      "dex": "pump-fun",
+      "name": "Pumpatars / PUMP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "91h18MtAMZqkRA2ZRNdDzspEDsDUAaMKvVrskjxYpump",
+      "createdAt": "2026-11-09T00:45:46Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

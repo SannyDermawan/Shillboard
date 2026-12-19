@@ -1,0 +1,38 @@
+{
+  "address": "J8nTzT2si82ke7jwyHBsf7HLQKbGU2hovzHWzdUTpump",
+  "kind": "token",
+  "mint": "J8nTzT2si82ke7jwyHBsf7HLQKbGU2hovzHWzdUTpump",
+  "meta": {
+    "address": "J8nTzT2si82ke7jwyHBsf7HLQKbGU2hovzHWzdUTpump",
+    "name": "dot worth millions",
+    "symbol": "dot",
+    "imageUrl": "https://assets.geckoterminal.com/94w9p0yi2kpyykzwnhcabv1cdu3y"
+  },
+  "pools": [
+    {
+      "address": "65pjfRXA2cCf5BhPM3BFrzSjRiSzpqL7RGdXm3Jnssi6",
+      "dex": "pump-fun",
+      "name": "dot / SOL",
+      "reserveUsd": 1557.9328,
+      "baseTokenAddress": "J8nTzT2si82ke7jwyHBsf7HLQKbGU2hovzHWzdUTpump",
+      "createdAt": "2026-11-09T06:27:39Z"
+    },
+    {
+      "address": "CxDWNc2Mvyg9b7KjbhbstvRfrczAH6vuSizbSN2pGsQb",
+      "dex": "meteora",
+      "name": "dot / SOL",
+      "reserveUsd": 87.3776,
+      "baseTokenAddress": "J8nTzT2si82ke7jwyHBsf7HLQKbGU2hovzHWzdUTpump",
+      "createdAt": "2026-11-09T06:33:47Z"
+    },
+    {
+      "address": "5ri3RoAypqaF5wdLY3nfd9bSc7vLmEBttHRMDGBy11oG",
+      "dex": "meteora-damm-v2",
+      "name": "dot / SOL",
+      "reserveUsd": 5.816620146e-8,
+      "baseTokenAddress": "J8nTzT2si82ke7jwyHBsf7HLQKbGU2hovzHWzdUTpump",
+      "createdAt": "2026-11-09T06:33:47Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

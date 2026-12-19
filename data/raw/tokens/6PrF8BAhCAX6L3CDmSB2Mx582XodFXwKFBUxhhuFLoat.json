@@ -1,0 +1,46 @@
+{
+  "address": "6PrF8BAhCAX6L3CDmSB2Mx582XodFXwKFBUxhhuFLoat",
+  "kind": "token",
+  "mint": "6PrF8BAhCAX6L3CDmSB2Mx582XodFXwKFBUxhhuFLoat",
+  "meta": {
+    "address": "6PrF8BAhCAX6L3CDmSB2Mx582XodFXwKFBUxhhuFLoat",
+    "name": "Super Perky Yams",
+    "symbol": "SPY",
+    "imageUrl": "https://assets.geckoterminal.com/wij1oxwu5yy9b2jwdn3k3hs3ycl4"
+  },
+  "pools": [
+    {
+      "address": "ADqFfcGvYkdbAoUPPqjtwzu8376yDC9vpRt1RbS754b3",
+      "dex": "raydium-launchlab",
+      "name": "SPY / SPY",
+      "reserveUsd": 18385.9591,
+      "baseTokenAddress": "6PrF8BAhCAX6L3CDmSB2Mx582XodFXwKFBUxhhuFLoat",
+      "createdAt": "2026-11-08T22:58:40Z"
+    },
+    {
+      "address": "3qewWjZThvRN92NgcqMckbQkf4mvQ7w3pne6xzKg4Hpm",
+      "dex": "meteora",
+      "name": "SPY / SOL",
+      "reserveUsd": 1.1665,
+      "baseTokenAddress": "6PrF8BAhCAX6L3CDmSB2Mx582XodFXwKFBUxhhuFLoat",
+      "createdAt": "2026-11-08T23:06:37Z"
+    },
+    {
+      "address": "9k6YpG49FB9L1bFGEjCMfLzhtzzytYxmvWBBBRL3Ycvw",
+      "dex": "meteora-damm-v2",
+      "name": "SPY / SOL",
+      "reserveUsd": 3.488763859e-7,
+      "baseTokenAddress": "6PrF8BAhCAX6L3CDmSB2Mx582XodFXwKFBUxhhuFLoat",
+      "createdAt": "2026-11-08T23:29:26Z"
+    },
+    {
+      "address": "GE9hutWDtGrjJ4KPAxArEQch8cf35F98t3BGg8hAxJhN",
+      "dex": "meteora-damm-v2",
+      "name": "SPY / SOL",
+      "reserveUsd": 5.810819249e-8,
+      "baseTokenAddress": "6PrF8BAhCAX6L3CDmSB2Mx582XodFXwKFBUxhhuFLoat",
+      "createdAt": "2026-11-08T23:33:43Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

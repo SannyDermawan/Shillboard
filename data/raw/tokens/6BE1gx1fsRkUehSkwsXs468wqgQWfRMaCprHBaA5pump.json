@@ -1,0 +1,30 @@
+{
+  "address": "6BE1gx1fsRkUehSkwsXs468wqgQWfRMaCprHBaA5pump",
+  "kind": "token",
+  "mint": "6BE1gx1fsRkUehSkwsXs468wqgQWfRMaCprHBaA5pump",
+  "meta": {
+    "address": "6BE1gx1fsRkUehSkwsXs468wqgQWfRMaCprHBaA5pump",
+    "name": "Anime Jesus",
+    "symbol": "Jesus",
+    "imageUrl": "https://assets.geckoterminal.com/rctby52zwjob8qx1a5zhalq7ntl3"
+  },
+  "pools": [
+    {
+      "address": "9xasQbpkscVUgvdfYyVUMK68ZH4mpDFbEYbZyoSJXsdf",
+      "dex": "pumpswap",
+      "name": "Jesus / SOL",
+      "reserveUsd": 1473.394,
+      "baseTokenAddress": "6BE1gx1fsRkUehSkwsXs468wqgQWfRMaCprHBaA5pump",
+      "createdAt": "2026-12-19T00:07:39Z"
+    },
+    {
+      "address": "6ouXsAhyXvWmjJ36V8hGQqNbuEnKxnhQvYxxuLZywc7w",
+      "dex": "pump-fun",
+      "name": "Jesus / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6BE1gx1fsRkUehSkwsXs468wqgQWfRMaCprHBaA5pump",
+      "createdAt": "2026-12-19T00:07:39Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

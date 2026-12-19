@@ -1,0 +1,30 @@
+{
+  "address": "4WRS2YgxK8sj7SCyFRgRR82HgT9F85XioHWUWSdPpump",
+  "kind": "token",
+  "mint": "4WRS2YgxK8sj7SCyFRgRR82HgT9F85XioHWUWSdPpump",
+  "meta": {
+    "address": "4WRS2YgxK8sj7SCyFRgRR82HgT9F85XioHWUWSdPpump",
+    "name": "Sumida Penguin Renai Hakusho",
+    "symbol": "Sumida",
+    "imageUrl": "https://assets.geckoterminal.com/8n08o6qoc8xfo37cw5yl4sae0l6r"
+  },
+  "pools": [
+    {
+      "address": "F71JqFDwvxAVYNhJGgh1ZiXSG7eGKK4rfwUN6bJHjXcq",
+      "dex": "pumpswap",
+      "name": "Sumida / SOL",
+      "reserveUsd": 1390.7326,
+      "baseTokenAddress": "4WRS2YgxK8sj7SCyFRgRR82HgT9F85XioHWUWSdPpump",
+      "createdAt": "2026-12-19T01:10:43Z"
+    },
+    {
+      "address": "4Mjr1KG97fMCko4BEYDnARb19yMRc5o5dxfCjwNh5GJ2",
+      "dex": "pump-fun",
+      "name": "Sumida / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4WRS2YgxK8sj7SCyFRgRR82HgT9F85XioHWUWSdPpump",
+      "createdAt": "2026-12-19T01:08:47Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

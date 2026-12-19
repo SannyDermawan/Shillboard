@@ -1,0 +1,30 @@
+{
+  "address": "D8VczwViMUbFwVeHGZKJjR3LsWuXLuzmfdfZ2PkCpump",
+  "kind": "token",
+  "mint": "D8VczwViMUbFwVeHGZKJjR3LsWuXLuzmfdfZ2PkCpump",
+  "meta": {
+    "address": "D8VczwViMUbFwVeHGZKJjR3LsWuXLuzmfdfZ2PkCpump",
+    "name": "The Trench 100",
+    "symbol": "T100",
+    "imageUrl": "https://assets.geckoterminal.com/e4luwd9ntiesz1b2xt7neohk29pu"
+  },
+  "pools": [
+    {
+      "address": "8fZiaQNcDZC3ydK9FZzMHEU1zBNfgcvq5TvDuy2m8Zzj",
+      "dex": "pumpswap",
+      "name": "T100 / SOL",
+      "reserveUsd": 1270.7531,
+      "baseTokenAddress": "D8VczwViMUbFwVeHGZKJjR3LsWuXLuzmfdfZ2PkCpump",
+      "createdAt": "2026-12-19T00:11:16Z"
+    },
+    {
+      "address": "5r7DgBSd5kT2fgnxKTovsRGrX3Vty1GtPyTWtK2A7RxC",
+      "dex": "pump-fun",
+      "name": "T100 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "D8VczwViMUbFwVeHGZKJjR3LsWuXLuzmfdfZ2PkCpump",
+      "createdAt": "2026-12-19T00:08:40Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

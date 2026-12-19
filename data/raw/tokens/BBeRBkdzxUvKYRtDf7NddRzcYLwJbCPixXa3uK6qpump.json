@@ -1,0 +1,30 @@
+{
+  "address": "BBeRBkdzxUvKYRtDf7NddRzcYLwJbCPixXa3uK6qpump",
+  "kind": "token",
+  "mint": "BBeRBkdzxUvKYRtDf7NddRzcYLwJbCPixXa3uK6qpump",
+  "meta": {
+    "address": "BBeRBkdzxUvKYRtDf7NddRzcYLwJbCPixXa3uK6qpump",
+    "name": "Rocket Coin",
+    "symbol": "ROCKET",
+    "imageUrl": "https://assets.geckoterminal.com/h0cyi2gvpkmcivj7tabxqmqs25mm"
+  },
+  "pools": [
+    {
+      "address": "U1GqFxQ1jqq54MrWhrsaDeLrp5H1B5jt23Wd7iwMKRD",
+      "dex": "pump-fun",
+      "name": "ROCKET / SPCX",
+      "reserveUsd": 2480.6186,
+      "baseTokenAddress": "BBeRBkdzxUvKYRtDf7NddRzcYLwJbCPixXa3uK6qpump",
+      "createdAt": "2026-11-09T10:12:12Z"
+    },
+    {
+      "address": "Hcj6jQGEYroTuTQruqdM6Lq3uvWdt6QUYjmfXLHyquYJ",
+      "dex": "meteora-damm-v2",
+      "name": "ROCKET / SOL",
+      "reserveUsd": 4.06795352e-7,
+      "baseTokenAddress": "BBeRBkdzxUvKYRtDf7NddRzcYLwJbCPixXa3uK6qpump",
+      "createdAt": "2026-11-09T10:23:50Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

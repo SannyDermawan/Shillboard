@@ -10,6 +10,14 @@
   },
   "pools": [
     {
+      "address": "FxgB3zDKyGYPJhEXN1aGewcZ6TfkHpstsXiPdiUbuKF3",
+      "dex": "pumpswap",
+      "name": "ZELDA / SOL",
+      "reserveUsd": 3361.3174,
+      "baseTokenAddress": "E1PpVMPtWPhPUKL7DbF6f2eAmuwo3CHBkKusKk54pump",
+      "createdAt": "2026-11-05T06:08:21Z"
+    },
+    {
       "address": "3VH29MjZGdSgQoJspRtza2M7Zt2xQFZLadHfaWYMdeTz",
       "dex": "pump-fun",
       "name": "Richard / ZELDA",
@@ -24,14 +32,6 @@
       "reserveUsd": 3153.954,
       "baseTokenAddress": "5VSY8ADB42ZcKzNVQczgEN7uxZX7rQoGJju2JrRRpump",
       "createdAt": "2026-11-05T06:46:16Z"
-    },
-    {
-      "address": "FxgB3zDKyGYPJhEXN1aGewcZ6TfkHpstsXiPdiUbuKF3",
-      "dex": "pumpswap",
-      "name": "ZELDA / SOL",
-      "reserveUsd": 3122.8465,
-      "baseTokenAddress": "E1PpVMPtWPhPUKL7DbF6f2eAmuwo3CHBkKusKk54pump",
-      "createdAt": "2026-11-05T06:08:21Z"
     },
     {
       "address": "EYKkWFq4ZxdAKZqfFtSQdqnTKmvwixqK58YYYhdk6hFf",
@@ -170,5 +170,5 @@
       "createdAt": "2026-11-05T08:21:33Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

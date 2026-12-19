@@ -13,7 +13,7 @@
       "address": "2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4",
       "dex": "pumpswap",
       "name": "BROK / WBTC",
-      "reserveUsd": 37421.6888,
+      "reserveUsd": 36303.3324,
       "baseTokenAddress": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
       "createdAt": "2026-12-12T08:11:11Z"
     },
@@ -58,12 +58,12 @@
       "createdAt": "2026-12-14T01:33:16Z"
     },
     {
-      "address": "APARbQkbrwWGKiihLvJeepgWddVAe9ZFjCt1deXwpZsE",
+      "address": "FMcf2VMvZHEbnmkEhAMRSknBXKZdnaVPd4EYr7jKLBoE",
       "dex": "meteora",
-      "name": "BROK / SOL",
-      "reserveUsd": 2001.9023,
+      "name": "BROK / USDT",
+      "reserveUsd": 1941.1125,
       "baseTokenAddress": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
-      "createdAt": "2026-12-13T20:31:16Z"
+      "createdAt": "2026-12-17T01:36:11Z"
     },
     {
       "address": "G94bpQNhaVo9oBgkMwyg1e7DLV2RpDPizjzyEtM3mUoY",
@@ -98,6 +98,14 @@
       "createdAt": "2026-12-14T06:03:30Z"
     },
     {
+      "address": "B8NnHw2C4K4CvkZuwvRRBPMNXeL8H6Yri2usQEYPqJDs",
+      "dex": "pump-fun",
+      "name": "Brokv2 / BROK",
+      "reserveUsd": 1572.704,
+      "baseTokenAddress": "65VuUSkZcEwU8qYWpEvMkPVwnCiBTidmbgdiQmzvpump",
+      "createdAt": "2026-12-16T13:38:13Z"
+    },
+    {
       "address": "3vTzop6dULbHHdRAYpENpeMg26vKZYzwkxZu7gkAS1b4",
       "dex": "pump-fun",
       "name": "BROK / BROK",
@@ -106,26 +114,18 @@
       "createdAt": "2026-12-13T21:55:23Z"
     },
     {
-      "address": "B8NnHw2C4K4CvkZuwvRRBPMNXeL8H6Yri2usQEYPqJDs",
-      "dex": "pump-fun",
-      "name": "Brokv2 / BROK",
-      "reserveUsd": 1541.3015,
-      "baseTokenAddress": "65VuUSkZcEwU8qYWpEvMkPVwnCiBTidmbgdiQmzvpump",
-      "createdAt": "2026-12-16T13:38:13Z"
-    },
-    {
-      "address": "FMcf2VMvZHEbnmkEhAMRSknBXKZdnaVPd4EYr7jKLBoE",
+      "address": "APARbQkbrwWGKiihLvJeepgWddVAe9ZFjCt1deXwpZsE",
       "dex": "meteora",
-      "name": "BROK / USDT",
-      "reserveUsd": 1179.3764,
+      "name": "BROK / SOL",
+      "reserveUsd": 1251.8412,
       "baseTokenAddress": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
-      "createdAt": "2026-12-17T01:36:11Z"
+      "createdAt": "2026-12-13T20:31:16Z"
     },
     {
       "address": "6CMgTb9qV9JMEJMvAekvDipk2oNXc38R4Ky9BmwSQJ12",
       "dex": "pump-fun",
       "name": "QUEEFCOIN / BROK",
-      "reserveUsd": 1159.2473,
+      "reserveUsd": 1191.5714,
       "baseTokenAddress": "9eiYvC6jUDNBwjBDG7EeLPMvR2mSfTh87NPrBF12pump",
       "createdAt": "2026-12-13T20:44:42Z"
     },
@@ -141,9 +141,17 @@
       "address": "56eh973W4xPdm3Z6Ukbx8ZbAzqeqRxq982CVvaQyyTya",
       "dex": "pump-fun",
       "name": "BCAT / BROK",
-      "reserveUsd": 347.0438,
+      "reserveUsd": 370.1021,
       "baseTokenAddress": "2DTsHboDsBSuqSeQum6bhcrDUCaTU2KgjkVtkNxRpump",
       "createdAt": "2026-12-14T03:56:48Z"
+    },
+    {
+      "address": "J8GVMbNNnFjZDgQT2mLyNjRuqztDRbML5PJUsLHvvD4K",
+      "dex": "pump-fun",
+      "name": "WAVE / BROK",
+      "reserveUsd": 310.2358,
+      "baseTokenAddress": "4aonjaYGbT7fgpUUamWQMasAuLxzupvyCJPFMTfTpump",
+      "createdAt": "2026-12-14T06:01:36Z"
     },
     {
       "address": "4sPHVgvFZyXkSqzMgcWCs7aDBY8HxW89y4dgukGykqtg",
@@ -157,18 +165,10 @@
       "address": "CzVrDyYaPuJ9LF2TThRFsWsrsVmzuzaEDXG3PJrDyW7i",
       "dex": "meteora-dlmm-pro",
       "name": "BROK / SOL",
-      "reserveUsd": 13.2736,
+      "reserveUsd": 13.3312,
       "baseTokenAddress": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
       "createdAt": "2026-12-13T20:39:06Z"
-    },
-    {
-      "address": "2Ukusz2dcWDLzbn3m3pkDz1juksmgS65idMp4Eo5mWr4",
-      "dex": "orca",
-      "name": "BROK / USDC",
-      "reserveUsd": 10.3366,
-      "baseTokenAddress": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
-      "createdAt": "2026-12-16T18:22:00Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

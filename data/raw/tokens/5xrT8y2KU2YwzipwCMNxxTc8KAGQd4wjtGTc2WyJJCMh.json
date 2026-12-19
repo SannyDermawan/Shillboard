@@ -10,20 +10,20 @@
   },
   "pools": [
     {
+      "address": "9s1uPZZuzpPu1qNLPr7VDn8azXxxbXRAyEtanZv8PsAr",
+      "dex": "pumpswap",
+      "name": "DragonRiders / SPCX",
+      "reserveUsd": 4520.7085,
+      "baseTokenAddress": "5xrT8y2KU2YwzipwCMNxxTc8KAGQd4wjtGTc2WyJJCMh",
+      "createdAt": "2026-11-27T02:09:49Z"
+    },
+    {
       "address": "3zufZm2dMcFwtHcBdrTwnDfkioCHLPviJAL1f61tQPUR",
       "dex": "pump-fun",
       "name": "Dragon / DragonRiders",
       "reserveUsd": 4488.4232,
       "baseTokenAddress": "FRVXf4t7QnJsiYtiGpYVR1mc1ghhEtgS7zmFM432pump",
       "createdAt": "2026-11-27T02:16:21Z"
-    },
-    {
-      "address": "9s1uPZZuzpPu1qNLPr7VDn8azXxxbXRAyEtanZv8PsAr",
-      "dex": "pumpswap",
-      "name": "DragonRiders / SPCX",
-      "reserveUsd": 4180.6726,
-      "baseTokenAddress": "5xrT8y2KU2YwzipwCMNxxTc8KAGQd4wjtGTc2WyJJCMh",
-      "createdAt": "2026-11-27T02:09:49Z"
     },
     {
       "address": "Grr9Ys6cMEn25wffn8hAm31B6QxkSxQkMrp3DaP8uyd8",
@@ -170,5 +170,5 @@
       "createdAt": "2026-11-27T04:31:29Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

@@ -1,0 +1,38 @@
+{
+  "address": "3UqRebmvw79J35E4zJ13dbAyiAi8uhuNxUg3wNpaL5T8",
+  "kind": "token",
+  "mint": "3UqRebmvw79J35E4zJ13dbAyiAi8uhuNxUg3wNpaL5T8",
+  "meta": {
+    "address": "3UqRebmvw79J35E4zJ13dbAyiAi8uhuNxUg3wNpaL5T8",
+    "name": "STABLE",
+    "symbol": "STABLE",
+    "imageUrl": "https://assets.geckoterminal.com/ndioeqlhvlsnasxwry9t5xzlgedt"
+  },
+  "pools": [
+    {
+      "address": "5qUDpWuqGEQNBZUHvUkEaUTuomw7qWXwKzBoP2Cg85zg",
+      "dex": "raydium",
+      "name": "STABLE / USDC",
+      "reserveUsd": 22569.233,
+      "baseTokenAddress": "3UqRebmvw79J35E4zJ13dbAyiAi8uhuNxUg3wNpaL5T8",
+      "createdAt": "2026-11-08T21:57:07Z"
+    },
+    {
+      "address": "5CWPGvUU6MJaXfge3GaWok2SavEkYQa1WqCEYmZRW2n7",
+      "dex": "meteora-damm-v2",
+      "name": "STABLE / SOL",
+      "reserveUsd": 1.743340477e-7,
+      "baseTokenAddress": "3UqRebmvw79J35E4zJ13dbAyiAi8uhuNxUg3wNpaL5T8",
+      "createdAt": "2026-11-08T21:58:01Z"
+    },
+    {
+      "address": "97TLgnEpcCJYPam8vn52wRCqQbYDBdTZoQUEozijadVb",
+      "dex": "raydium-launchlab",
+      "name": "STABLE / USDC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3UqRebmvw79J35E4zJ13dbAyiAi8uhuNxUg3wNpaL5T8",
+      "createdAt": "2026-11-08T21:54:51Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

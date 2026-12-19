@@ -1,0 +1,30 @@
+{
+  "address": "DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump",
+  "kind": "token",
+  "mint": "DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump",
+  "meta": {
+    "address": "DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump",
+    "name": "Solana Angels",
+    "symbol": "ANGELS",
+    "imageUrl": "https://assets.geckoterminal.com/h9hw383i2po59ukctpc3gowbbu0y"
+  },
+  "pools": [
+    {
+      "address": "3UM9StjGQgHpQ9RmxMYtt2C4EdtHMSXnKPeD7YX6LcnJ",
+      "dex": "pumpswap",
+      "name": "ANGELS / SOL",
+      "reserveUsd": 1387.7353,
+      "baseTokenAddress": "DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump",
+      "createdAt": "2026-12-19T00:03:16Z"
+    },
+    {
+      "address": "GsLrryqFHKxFBPASgj3Z7pSbij8gguyjZG4H1z8dfZ1a",
+      "dex": "pump-fun",
+      "name": "ANGELS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump",
+      "createdAt": "2026-12-19T00:03:16Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

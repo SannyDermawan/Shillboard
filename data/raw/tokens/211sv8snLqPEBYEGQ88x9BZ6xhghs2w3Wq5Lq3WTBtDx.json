@@ -1,0 +1,38 @@
+{
+  "address": "211sv8snLqPEBYEGQ88x9BZ6xhghs2w3Wq5Lq3WTBtDx",
+  "kind": "token",
+  "mint": "211sv8snLqPEBYEGQ88x9BZ6xhghs2w3Wq5Lq3WTBtDx",
+  "meta": {
+    "address": "211sv8snLqPEBYEGQ88x9BZ6xhghs2w3Wq5Lq3WTBtDx",
+    "name": "kling 4.5",
+    "symbol": "KLING4.5",
+    "imageUrl": "https://assets.geckoterminal.com/kejl4c4lqmc7ldw30wah3aeuvkk0"
+  },
+  "pools": [
+    {
+      "address": "9NWH6PfYbCSg1NXdcT5Y8aaXxyDHaoHzG2gCuERsPem2",
+      "dex": "pumpswap",
+      "name": "KLING4.5 / SOL",
+      "reserveUsd": 0.006,
+      "baseTokenAddress": "211sv8snLqPEBYEGQ88x9BZ6xhghs2w3Wq5Lq3WTBtDx",
+      "createdAt": "2026-12-19T05:59:41Z"
+    },
+    {
+      "address": "Hyt89j6ad37iBYYb9htpRv37dkhWQkjBPc273b7YJ31H",
+      "dex": "meteora-damm-v2",
+      "name": "KLING4.5 / SOL",
+      "reserveUsd": 0.006,
+      "baseTokenAddress": "211sv8snLqPEBYEGQ88x9BZ6xhghs2w3Wq5Lq3WTBtDx",
+      "createdAt": "2026-12-19T05:59:41Z"
+    },
+    {
+      "address": "9RL6NPc98sNv4QNZfWUac7Q4tPxRDGwcwQmphJLo8qbB",
+      "dex": "meteora-dbc",
+      "name": "KLING4.5 / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "211sv8snLqPEBYEGQ88x9BZ6xhghs2w3Wq5Lq3WTBtDx",
+      "createdAt": "2026-12-19T05:59:41Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

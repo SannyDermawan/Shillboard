@@ -1,0 +1,30 @@
+{
+  "address": "G4EejAoQc79DnLuhNK36a3eBbgM1ugprqfPC42sxpump",
+  "kind": "token",
+  "mint": "G4EejAoQc79DnLuhNK36a3eBbgM1ugprqfPC42sxpump",
+  "meta": {
+    "address": "G4EejAoQc79DnLuhNK36a3eBbgM1ugprqfPC42sxpump",
+    "name": "Mers-CoV",
+    "symbol": "MERS",
+    "imageUrl": "https://assets.geckoterminal.com/071xohxgoy6wv433oid9zzq7w347"
+  },
+  "pools": [
+    {
+      "address": "AaceRChPHdGpcRCwKBzPDS6zFSQasrpq9D2LUqa9BCPY",
+      "dex": "pumpswap",
+      "name": "MERS / SOL",
+      "reserveUsd": 2990.2549,
+      "baseTokenAddress": "G4EejAoQc79DnLuhNK36a3eBbgM1ugprqfPC42sxpump",
+      "createdAt": "2026-12-18T18:33:40Z"
+    },
+    {
+      "address": "DAuUQb7qce7MRwRyzP2p5VsU7bFxjZehia2v87SZEKz6",
+      "dex": "pump-fun",
+      "name": "MERS / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G4EejAoQc79DnLuhNK36a3eBbgM1ugprqfPC42sxpump",
+      "createdAt": "2026-12-18T18:01:51Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

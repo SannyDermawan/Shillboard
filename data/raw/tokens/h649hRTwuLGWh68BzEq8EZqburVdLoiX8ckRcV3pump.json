@@ -13,17 +13,9 @@
       "address": "J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi",
       "dex": "pumpswap",
       "name": "LIANG / SOL",
-      "reserveUsd": 19240.2268,
+      "reserveUsd": 14639.1543,
       "baseTokenAddress": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
       "createdAt": "2026-12-03T01:07:50Z"
-    },
-    {
-      "address": "9Hjbk62nuxCyjtPUYRL3vCHTJXTUZo2prka8Gzqjkf4e",
-      "dex": "meteora",
-      "name": "LIANG / SOL",
-      "reserveUsd": 1164.5096,
-      "baseTokenAddress": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
-      "createdAt": "2026-12-07T18:33:11Z"
     },
     {
       "address": "AB6uKD6WmJphVTBoRWmKWPJvbSJyHhXzjN14zbprWQoE",
@@ -69,9 +61,17 @@
       "address": "Da3xyRVebJ1YjFrsoVsfMRZm4wyWC9TFqQNibJZjL6kL",
       "dex": "pump-fun",
       "name": "CLM / LIANG",
-      "reserveUsd": 756.7972,
+      "reserveUsd": 782.2458,
       "baseTokenAddress": "F6nFcPfRUv4hKwg8MvwNXxkcxXb5ynuQbrTJ1q6Wpump",
       "createdAt": "2026-12-05T04:28:47Z"
+    },
+    {
+      "address": "9Hjbk62nuxCyjtPUYRL3vCHTJXTUZo2prka8Gzqjkf4e",
+      "dex": "meteora",
+      "name": "LIANG / SOL",
+      "reserveUsd": 600.6177,
+      "baseTokenAddress": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
+      "createdAt": "2026-12-07T18:33:11Z"
     },
     {
       "address": "3V8g1PQmYPWvjwrdkwoKjweyVFKcEAPWx67EtRJUigAJ",
@@ -93,7 +93,7 @@
       "address": "CEXUfex2juStKZeVHb2hzkjc2w8UVyCJiHr9nHLVvPCA",
       "dex": "meteora",
       "name": "LIANG / SOL",
-      "reserveUsd": 72.9379,
+      "reserveUsd": 72.16,
       "baseTokenAddress": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
       "createdAt": "2026-12-08T08:34:49Z"
     },
@@ -104,6 +104,14 @@
       "reserveUsd": 60.1417,
       "baseTokenAddress": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
       "createdAt": "2026-12-08T05:25:00Z"
+    },
+    {
+      "address": "3AmzUn6ARty4jNQBtxi54dUhgmh4TsQSj2PWbmd2J7t8",
+      "dex": "meteora-damm-v2",
+      "name": "LIANG / LPPP",
+      "reserveUsd": 48.2143,
+      "baseTokenAddress": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
+      "createdAt": "2026-12-08T15:18:35Z"
     },
     {
       "address": "7dTFr5Sb9iEQTtDER4BocuktVGyfEcLHhAM7A1qNohQg",
@@ -120,14 +128,6 @@
       "reserveUsd": 12.7266,
       "baseTokenAddress": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
       "createdAt": "2026-12-08T06:13:19Z"
-    },
-    {
-      "address": "3AmzUn6ARty4jNQBtxi54dUhgmh4TsQSj2PWbmd2J7t8",
-      "dex": "meteora-damm-v2",
-      "name": "LIANG / LPPP",
-      "reserveUsd": 12.0063,
-      "baseTokenAddress": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
-      "createdAt": "2026-12-08T15:18:35Z"
     },
     {
       "address": "AgAFoUVvwBPQoUCqHH95jFxnFBrMonnMWVe55a8sAMKB",
@@ -170,5 +170,5 @@
       "createdAt": "2026-12-02T23:06:35Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

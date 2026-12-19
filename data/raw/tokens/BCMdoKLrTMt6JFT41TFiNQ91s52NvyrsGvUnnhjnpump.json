@@ -1,0 +1,54 @@
+{
+  "address": "BCMdoKLrTMt6JFT41TFiNQ91s52NvyrsGvUnnhjnpump",
+  "kind": "token",
+  "mint": "BCMdoKLrTMt6JFT41TFiNQ91s52NvyrsGvUnnhjnpump",
+  "meta": {
+    "address": "BCMdoKLrTMt6JFT41TFiNQ91s52NvyrsGvUnnhjnpump",
+    "name": "Anime Bitcoin",
+    "symbol": "ABTC",
+    "imageUrl": "https://assets.geckoterminal.com/x9r4ozh5lmuysws06352wtakd29b"
+  },
+  "pools": [
+    {
+      "address": "4GsM3ws27dTJKp7ijmkpXbydrAQAWjFXqiZwTcnhTRT7",
+      "dex": "pumpswap",
+      "name": "ABTC / WBTC",
+      "reserveUsd": 2494.8259,
+      "baseTokenAddress": "BCMdoKLrTMt6JFT41TFiNQ91s52NvyrsGvUnnhjnpump",
+      "createdAt": "2026-11-08T21:15:57Z"
+    },
+    {
+      "address": "EmjWRAWS8Xr6V7VEvVcpFLZ58E9vVTpHoeXqXrC5Rz9m",
+      "dex": "pump-fun",
+      "name": "ETH / ABTC",
+      "reserveUsd": 196.5783,
+      "baseTokenAddress": "HmVLfUn81huFf14JnhukbtMgza9VRpK8tpLq7rMnpump",
+      "createdAt": "2026-11-08T21:17:20Z"
+    },
+    {
+      "address": "JCUAuA7NKu1EeZPFdjsnJcPd1fcGEGtGU8VgckC4khaE",
+      "dex": "meteora-damm-v2",
+      "name": "ABTC / SOL",
+      "reserveUsd": 4.65020446e-7,
+      "baseTokenAddress": "BCMdoKLrTMt6JFT41TFiNQ91s52NvyrsGvUnnhjnpump",
+      "createdAt": "2026-11-08T21:15:37Z"
+    },
+    {
+      "address": "Cfigw9BfysHdgtXchjYwdT8v2QzrJrscgYkDQ9yozjtZ",
+      "dex": "meteora-damm-v2",
+      "name": "ABTC / SOL",
+      "reserveUsd": 2.32511637e-7,
+      "baseTokenAddress": "BCMdoKLrTMt6JFT41TFiNQ91s52NvyrsGvUnnhjnpump",
+      "createdAt": "2026-11-08T21:13:23Z"
+    },
+    {
+      "address": "psjLckkkBGe18G7m9FzthUTVLXekdBwYiuJ81VBeRYq",
+      "dex": "pump-fun",
+      "name": "ABTC / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BCMdoKLrTMt6JFT41TFiNQ91s52NvyrsGvUnnhjnpump",
+      "createdAt": "2026-11-08T21:11:10Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

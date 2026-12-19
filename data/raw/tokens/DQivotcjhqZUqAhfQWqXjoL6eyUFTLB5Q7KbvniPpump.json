@@ -1,0 +1,30 @@
+{
+  "address": "DQivotcjhqZUqAhfQWqXjoL6eyUFTLB5Q7KbvniPpump",
+  "kind": "token",
+  "mint": "DQivotcjhqZUqAhfQWqXjoL6eyUFTLB5Q7KbvniPpump",
+  "meta": {
+    "address": "DQivotcjhqZUqAhfQWqXjoL6eyUFTLB5Q7KbvniPpump",
+    "name": "ASTRABLOX",
+    "symbol": "ASTRABLOX",
+    "imageUrl": "https://assets.geckoterminal.com/o2qnb883z68z7dizh628perpovbd"
+  },
+  "pools": [
+    {
+      "address": "GsPxMwBEuJWcj1BSvzBQUQJgAAdMWHuRbs64ACRWHaER",
+      "dex": "pumpswap",
+      "name": "ASTRABLOX / SOL",
+      "reserveUsd": 6266.2303,
+      "baseTokenAddress": "DQivotcjhqZUqAhfQWqXjoL6eyUFTLB5Q7KbvniPpump",
+      "createdAt": "2026-12-19T01:41:38Z"
+    },
+    {
+      "address": "GH2aVM56zwgqa87dkZgQ8GCAXFMi14WSWurGB4SyMGHk",
+      "dex": "pump-fun",
+      "name": "ASTRABLOX / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "DQivotcjhqZUqAhfQWqXjoL6eyUFTLB5Q7KbvniPpump",
+      "createdAt": "2026-12-19T01:00:15Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

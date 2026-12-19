@@ -10,20 +10,20 @@
   },
   "pools": [
     {
+      "address": "HJfbZ9zATWUdTbV85UFukyajBXEBmmaziC19iNhvkmuu",
+      "dex": "pumpswap",
+      "name": "WAJ / SOL",
+      "reserveUsd": 2583.4787,
+      "baseTokenAddress": "3ZyS9E1g5hXHG6hEMV8v2gi6ScS4MW215u3w8NFnpump",
+      "createdAt": "2026-12-08T06:40:56Z"
+    },
+    {
       "address": "F9bU9VqixPcEmorwmZWSjeLpQKZEFYvuYNV7qRRBfWni",
       "dex": "pump-fun",
       "name": "LIANG / WAJ",
       "reserveUsd": 1890.7734,
       "baseTokenAddress": "AkrtSZgFB68WkRYpWh31T2qKf3jV2cwDMXxvTXDELEh4",
       "createdAt": "2026-12-08T06:39:45Z"
-    },
-    {
-      "address": "HJfbZ9zATWUdTbV85UFukyajBXEBmmaziC19iNhvkmuu",
-      "dex": "pumpswap",
-      "name": "WAJ / SOL",
-      "reserveUsd": 1578.4712,
-      "baseTokenAddress": "3ZyS9E1g5hXHG6hEMV8v2gi6ScS4MW215u3w8NFnpump",
-      "createdAt": "2026-12-08T06:40:56Z"
     },
     {
       "address": "EimX49KSHHtWiKgrMYayK557r6iCLLetssmvixkv351w",
@@ -69,7 +69,7 @@
       "address": "FV3ksuXfS2c8jCJLYVkWc859kKroVE1AhW89jcyJS599",
       "dex": "pump-fun",
       "name": "JI / WAJ",
-      "reserveUsd": 76.3491,
+      "reserveUsd": 76.1444,
       "baseTokenAddress": "6ZXJ8XZqDmTcAHsyckKYQJB9687ijoQFK8SXCgkYpump",
       "createdAt": "2026-12-08T06:37:05Z"
     },
@@ -98,5 +98,5 @@
       "createdAt": "2026-12-08T06:25:19Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

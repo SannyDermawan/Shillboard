@@ -1,0 +1,30 @@
+{
+  "address": "AMgfcokxCWqmqULgPASQSxPdM8goVfxrbtnBvjx5pump",
+  "kind": "token",
+  "mint": "AMgfcokxCWqmqULgPASQSxPdM8goVfxrbtnBvjx5pump",
+  "meta": {
+    "address": "AMgfcokxCWqmqULgPASQSxPdM8goVfxrbtnBvjx5pump",
+    "name": "Tesla Bullish",
+    "symbol": "Tesla",
+    "imageUrl": "https://assets.geckoterminal.com/746tbga77wys6s6e1ilyd2izyf98"
+  },
+  "pools": [
+    {
+      "address": "9AuaMTRCUZDYNHa2eEUUE2dXzbKZ7C4MWkKNSdKEHKwL",
+      "dex": "pumpswap",
+      "name": "Tesla / SOL",
+      "reserveUsd": 1279.3389,
+      "baseTokenAddress": "AMgfcokxCWqmqULgPASQSxPdM8goVfxrbtnBvjx5pump",
+      "createdAt": "2026-12-18T21:55:54Z"
+    },
+    {
+      "address": "4A6rQwaB8Z29LTcj8uC4CDuUHxWUL77x1fNJV9pw6Hta",
+      "dex": "pump-fun",
+      "name": "Tesla / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "AMgfcokxCWqmqULgPASQSxPdM8goVfxrbtnBvjx5pump",
+      "createdAt": "2026-12-18T21:53:18Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

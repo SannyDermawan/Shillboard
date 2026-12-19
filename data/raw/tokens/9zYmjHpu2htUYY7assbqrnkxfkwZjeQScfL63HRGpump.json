@@ -10,20 +10,20 @@
   },
   "pools": [
     {
+      "address": "Bun3MmrAJ2YteNy7zvTpKjSKJmgtLU2XUq6gsZiR4B4k",
+      "dex": "pumpswap",
+      "name": "Asset / SOL",
+      "reserveUsd": 1245.5322,
+      "baseTokenAddress": "9zYmjHpu2htUYY7assbqrnkxfkwZjeQScfL63HRGpump",
+      "createdAt": "2026-11-08T21:50:04Z"
+    },
+    {
       "address": "BUDeq4yKCemzpUcKd3HAUAMpCtD8oDZypaYFEesjwFd5",
       "dex": "pump-fun",
       "name": "ASS / Asset",
       "reserveUsd": 1197.2153,
       "baseTokenAddress": "2wnHAXLQpXDLryWJbc5q3EPzTNPoMRoHymCkkuGEpump",
       "createdAt": "2026-11-08T21:50:22Z"
-    },
-    {
-      "address": "Bun3MmrAJ2YteNy7zvTpKjSKJmgtLU2XUq6gsZiR4B4k",
-      "dex": "pumpswap",
-      "name": "Asset / SOL",
-      "reserveUsd": 1168.7208,
-      "baseTokenAddress": "9zYmjHpu2htUYY7assbqrnkxfkwZjeQScfL63HRGpump",
-      "createdAt": "2026-11-08T21:50:04Z"
     },
     {
       "address": "HsEe6qUveFicVftouoEgPvXTtq4g21udSQbQK7rXNRLE",
@@ -77,7 +77,7 @@
       "address": "67CPXvkDLCbjXQnFUSEHhYJhXWJ8uCyBNXRUYu4BjRYH",
       "dex": "pump-fun",
       "name": "RWA / Asset",
-      "reserveUsd": 57.7017,
+      "reserveUsd": 62.1873,
       "baseTokenAddress": "BweKDSGUuqv4yALQy37JMK4zZdvSZyvPZUtC5YsDpump",
       "createdAt": "2026-11-08T21:44:14Z"
     },
@@ -106,5 +106,5 @@
       "createdAt": "2026-11-08T21:35:43Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

@@ -1,0 +1,30 @@
+{
+  "address": "uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump",
+  "kind": "token",
+  "mint": "uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump",
+  "meta": {
+    "address": "uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump",
+    "name": "tipcoin",
+    "symbol": "tip",
+    "imageUrl": "https://assets.geckoterminal.com/itxxot9l7wiqzd8emnmck280ek71"
+  },
+  "pools": [
+    {
+      "address": "6QTyCcqGE2Gtdeg1H962W9JLTps7tunVchQx32YXKCZ",
+      "dex": "pumpswap",
+      "name": "tip / SOL",
+      "reserveUsd": 1337.1553,
+      "baseTokenAddress": "uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump",
+      "createdAt": "2026-12-19T01:49:52Z"
+    },
+    {
+      "address": "GehfupVodt2LxxmCCq2xzMFoxpCyLw4YmVoSKPT9RtGt",
+      "dex": "pump-fun",
+      "name": "tip / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump",
+      "createdAt": "2026-12-19T01:49:52Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

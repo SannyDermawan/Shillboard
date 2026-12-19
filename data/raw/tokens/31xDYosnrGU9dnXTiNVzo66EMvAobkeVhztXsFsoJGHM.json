@@ -1,0 +1,54 @@
+{
+  "address": "31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM",
+  "kind": "token",
+  "mint": "31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM",
+  "meta": {
+    "address": "31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM",
+    "name": "Stonkuals",
+    "symbol": "Stonkuals",
+    "imageUrl": null
+  },
+  "pools": [
+    {
+      "address": "9gCLsT43fYK8mTcjX4qYQL6VwjCYqJTrYgm8CMntCy5V",
+      "dex": "raydium",
+      "name": "Stonkuals / STONK",
+      "reserveUsd": 11278.3655,
+      "baseTokenAddress": "31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM",
+      "createdAt": "2026-12-19T02:30:31Z"
+    },
+    {
+      "address": "FjRgzBvptvcESNykNJf2woRq7PHwnDU72jSHRU2knLGf",
+      "dex": "meteora",
+      "name": "Stonkuals / SOL",
+      "reserveUsd": 132.2818,
+      "baseTokenAddress": "31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM",
+      "createdAt": "2026-12-19T01:43:20Z"
+    },
+    {
+      "address": "6wSWx2HRqzDju5CK3QDz2gpPQGQSm7994g2VjCQuCTHa",
+      "dex": "meteora-damm-v2",
+      "name": "Stonkuals / SOL",
+      "reserveUsd": 0.1805,
+      "baseTokenAddress": "31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM",
+      "createdAt": "2026-12-19T02:33:35Z"
+    },
+    {
+      "address": "Ns4ockmkXhYxjVT7ftWMm9EDr4LDnNPUAywcpTz8DTm",
+      "dex": "meteora-dlmm-pro",
+      "name": "Stonkuals / SOL",
+      "reserveUsd": 0.0181,
+      "baseTokenAddress": "31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM",
+      "createdAt": "2026-12-19T02:56:39Z"
+    },
+    {
+      "address": "A3npmUMyYcKchgAeBAn2TKRYdW5DrV77u3Kv6DAj5b96",
+      "dex": "stonkfun",
+      "name": "Stonkuals / STONK",
+      "reserveUsd": 0,
+      "baseTokenAddress": "31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM",
+      "createdAt": "2026-12-19T01:41:10Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

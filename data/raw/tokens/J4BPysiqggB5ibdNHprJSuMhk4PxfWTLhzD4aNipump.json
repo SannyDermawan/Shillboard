@@ -1,0 +1,30 @@
+{
+  "address": "J4BPysiqggB5ibdNHprJSuMhk4PxfWTLhzD4aNipump",
+  "kind": "token",
+  "mint": "J4BPysiqggB5ibdNHprJSuMhk4PxfWTLhzD4aNipump",
+  "meta": {
+    "address": "J4BPysiqggB5ibdNHprJSuMhk4PxfWTLhzD4aNipump",
+    "name": "ArchLiquid",
+    "symbol": "ARCH",
+    "imageUrl": "https://assets.geckoterminal.com/unnbcvs1q4ho7konrw6lxp57fhue"
+  },
+  "pools": [
+    {
+      "address": "5v96pYFnhqCped7Avo53ccDWxov2Mt2ZUxpx8LEaKzTx",
+      "dex": "pumpswap",
+      "name": "ARCH / SOL",
+      "reserveUsd": 9470.3947,
+      "baseTokenAddress": "J4BPysiqggB5ibdNHprJSuMhk4PxfWTLhzD4aNipump",
+      "createdAt": "2026-12-18T17:29:11Z"
+    },
+    {
+      "address": "EtDeou6rPuJvh5FSDJAKrR3mJkGP5amFVdTQT8rW32u7",
+      "dex": "pump-fun",
+      "name": "ARCH / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "J4BPysiqggB5ibdNHprJSuMhk4PxfWTLhzD4aNipump",
+      "createdAt": "2026-12-18T10:14:15Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

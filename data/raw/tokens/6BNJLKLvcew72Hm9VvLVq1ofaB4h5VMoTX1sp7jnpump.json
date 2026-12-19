@@ -1,0 +1,30 @@
+{
+  "address": "6BNJLKLvcew72Hm9VvLVq1ofaB4h5VMoTX1sp7jnpump",
+  "kind": "token",
+  "mint": "6BNJLKLvcew72Hm9VvLVq1ofaB4h5VMoTX1sp7jnpump",
+  "meta": {
+    "address": "6BNJLKLvcew72Hm9VvLVq1ofaB4h5VMoTX1sp7jnpump",
+    "name": "Monktopuna",
+    "symbol": "Monktopuna",
+    "imageUrl": "https://assets.geckoterminal.com/bbxmtaqbno4z9i5xc7o05so5vyg3"
+  },
+  "pools": [
+    {
+      "address": "9VEwLKnhTRyJhwiJMvHe98zR8VmjU7Des4DhTcoB7JKz",
+      "dex": "pumpswap",
+      "name": "Monktopuna / SOL",
+      "reserveUsd": 1624.4373,
+      "baseTokenAddress": "6BNJLKLvcew72Hm9VvLVq1ofaB4h5VMoTX1sp7jnpump",
+      "createdAt": "2026-12-19T02:03:30Z"
+    },
+    {
+      "address": "CE74vn4y8uy56JuYAUxBBBj3vW29WKZKBaf7sXi4oLka",
+      "dex": "pump-fun",
+      "name": "Monktopuna / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6BNJLKLvcew72Hm9VvLVq1ofaB4h5VMoTX1sp7jnpump",
+      "createdAt": "2026-12-19T02:01:21Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

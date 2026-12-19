@@ -10,12 +10,28 @@
   },
   "pools": [
     {
+      "address": "92RiUSQ9eC7sT2qhm1CfL4dRMY3qDo6HUDmYoSZKndy4",
+      "dex": "meteora",
+      "name": "NVDA / SOL",
+      "reserveUsd": 13925.6786,
+      "baseTokenAddress": "4WgxC56hGyNXLd14mCgxBuR2DUyDReF8koFDynhepump",
+      "createdAt": "2026-11-03T20:00:17Z"
+    },
+    {
       "address": "2aAfDdGbZ3uQnXwnXkwc94GdRiJzLeWkLnoC5XB1RKFp",
       "dex": "pumpswap",
       "name": "NVDA / BTC",
-      "reserveUsd": 9191.3674,
+      "reserveUsd": 11523.1334,
       "baseTokenAddress": "4WgxC56hGyNXLd14mCgxBuR2DUyDReF8koFDynhepump",
       "createdAt": "2026-10-25T21:22:15Z"
+    },
+    {
+      "address": "4P9CKnEjXYT38QcNytfAErFr9DF37RWqzd1ntSDJBdv8",
+      "dex": "pumpswap",
+      "name": "RAM / NVDA",
+      "reserveUsd": 2777.8623,
+      "baseTokenAddress": "7AsJe1hUxP8S9HLRoV3SZ4fNSP7DgabNN3pq7czCpump",
+      "createdAt": "2026-11-26T22:40:21Z"
     },
     {
       "address": "2pksQPUvzpavt9iGQZE6VETvdEAK1TDgHzbBn7T3UDto",
@@ -98,28 +114,20 @@
       "createdAt": "2026-10-28T21:24:24Z"
     },
     {
+      "address": "HBN93S74K2Bw46ef98C7s4xuawSuT96dpmfVVGogU7g8",
+      "dex": "pump-fun",
+      "name": "AI / NVDA",
+      "reserveUsd": 421.3308,
+      "baseTokenAddress": "D9ZpjUWkujJPVHB74bpAZ9eCGSEXULtNbFndgjtFpump",
+      "createdAt": "2026-11-05T10:34:13Z"
+    },
+    {
       "address": "4ok5NKiijKrky4nzbBpnQtUJr5ZUdE2CkezWWipUWsxp",
       "dex": "pump-fun",
       "name": "MSFT / NVDA",
       "reserveUsd": 380.9848,
       "baseTokenAddress": "A3XXkBadjq7xRb4A5pLNaVFLumekPMmU5BNpSyCVpump",
       "createdAt": "2026-10-29T10:15:31Z"
-    },
-    {
-      "address": "HBN93S74K2Bw46ef98C7s4xuawSuT96dpmfVVGogU7g8",
-      "dex": "pump-fun",
-      "name": "AI / NVDA",
-      "reserveUsd": 188.2061,
-      "baseTokenAddress": "D9ZpjUWkujJPVHB74bpAZ9eCGSEXULtNbFndgjtFpump",
-      "createdAt": "2026-11-05T10:34:13Z"
-    },
-    {
-      "address": "92RiUSQ9eC7sT2qhm1CfL4dRMY3qDo6HUDmYoSZKndy4",
-      "dex": "meteora",
-      "name": "NVDA / SOL",
-      "reserveUsd": 146.1127,
-      "baseTokenAddress": "4WgxC56hGyNXLd14mCgxBuR2DUyDReF8koFDynhepump",
-      "createdAt": "2026-11-03T20:00:17Z"
     },
     {
       "address": "5Ft1KxNc5psF3dmrn1t4658bVMPYK8u52nUDLWc2y8r1",
@@ -138,37 +146,29 @@
       "createdAt": "2026-11-03T20:28:42Z"
     },
     {
+      "address": "GxngixuGBmCoie3zDANjaSR1hSzDnADX5cgexqF2tJEk",
+      "dex": "meteora-damm-v2",
+      "name": "ESR / NVDA",
+      "reserveUsd": 60.5048,
+      "baseTokenAddress": "3v39wuiJ4kGzsmd1w4DCFDWfGC2ScaJ9mXfZJaXvoREV",
+      "createdAt": "2026-11-26T23:27:50Z"
+    },
+    {
       "address": "4ThR5CMbWDKj62mqCmzXW6vDLV3sGXZSKTmurDbrMPLJ",
       "dex": "meteora-damm-v2",
       "name": "CSR / NVDA",
-      "reserveUsd": 23.3311,
+      "reserveUsd": 27.0143,
       "baseTokenAddress": "9xzmB67zWX8PJiGpQFbWuNBXTqyPpu2qV3mxQfhqUREV",
       "createdAt": "2026-11-04T22:07:25Z"
     },
     {
-      "address": "FQRF3fzYYpHQSN1GShe47QPUNv8qXhb4wcQS6YA37Ehu",
-      "dex": "orca",
-      "name": "NVDA / USDC",
-      "reserveUsd": 16.8789,
-      "baseTokenAddress": "4WgxC56hGyNXLd14mCgxBuR2DUyDReF8koFDynhepump",
-      "createdAt": "2026-11-09T21:05:18Z"
-    },
-    {
-      "address": "CznMffK9P8SXK4B7M2MXcmiaAruNbzSujA9xqGKWrwQC",
+      "address": "J4AdGsot38kZJkQDH5iFxguYb5Pv36QDPyJh6BBi7QB7",
       "dex": "meteora-damm-v2",
-      "name": "NVDA / SOL",
-      "reserveUsd": 11.4209913451,
-      "baseTokenAddress": "4WgxC56hGyNXLd14mCgxBuR2DUyDReF8koFDynhepump",
-      "createdAt": "2026-10-25T21:24:36Z"
-    },
-    {
-      "address": "9VVBVq13TGXFwseCvZKfjS55pLW9jjVwnBNkvpJCE7xj",
-      "dex": "pump-fun",
-      "name": "GTA / NVDA",
-      "reserveUsd": 0,
-      "baseTokenAddress": "F8xPanJ9zvebXrQDVPQm4V1YGSyf78LGYqETCF3Mpump",
-      "createdAt": "2026-10-30T01:08:22Z"
+      "name": "ESR / NVDA",
+      "reserveUsd": 19.6229,
+      "baseTokenAddress": "3v39wuiJ4kGzsmd1w4DCFDWfGC2ScaJ9mXfZJaXvoREV",
+      "createdAt": "2026-11-11T02:45:36Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

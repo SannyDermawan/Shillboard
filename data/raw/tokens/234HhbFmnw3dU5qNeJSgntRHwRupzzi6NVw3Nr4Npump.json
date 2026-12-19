@@ -1,0 +1,30 @@
+{
+  "address": "234HhbFmnw3dU5qNeJSgntRHwRupzzi6NVw3Nr4Npump",
+  "kind": "token",
+  "mint": "234HhbFmnw3dU5qNeJSgntRHwRupzzi6NVw3Nr4Npump",
+  "meta": {
+    "address": "234HhbFmnw3dU5qNeJSgntRHwRupzzi6NVw3Nr4Npump",
+    "name": "Donut",
+    "symbol": "DONUT",
+    "imageUrl": "https://assets.geckoterminal.com/lulrgro2okvtd9vhlayraj4z2l6a"
+  },
+  "pools": [
+    {
+      "address": "5aKyjCVmtyTP1mT5BUwVJ4qhWTYfao6HHxoL2DJXk8LB",
+      "dex": "pumpswap",
+      "name": "DONUT / SOL",
+      "reserveUsd": 1285.0437,
+      "baseTokenAddress": "234HhbFmnw3dU5qNeJSgntRHwRupzzi6NVw3Nr4Npump",
+      "createdAt": "2026-12-18T19:07:32Z"
+    },
+    {
+      "address": "RQ2j1kss212RLdqgyxk6o3KPpvD51LKDVaL3xbRQMbg",
+      "dex": "pump-fun",
+      "name": "DONUT / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "234HhbFmnw3dU5qNeJSgntRHwRupzzi6NVw3Nr4Npump",
+      "createdAt": "2026-12-18T19:05:49Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

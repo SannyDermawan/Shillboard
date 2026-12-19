@@ -1,0 +1,30 @@
+{
+  "address": "GtpsCtemJkzMYm87phpQNPvJbf8XngHQfQ7z7uvipump",
+  "kind": "token",
+  "mint": "GtpsCtemJkzMYm87phpQNPvJbf8XngHQfQ7z7uvipump",
+  "meta": {
+    "address": "GtpsCtemJkzMYm87phpQNPvJbf8XngHQfQ7z7uvipump",
+    "name": "Dolly The Giraffe",
+    "symbol": "Dolly",
+    "imageUrl": "https://assets.geckoterminal.com/tfrhrs2qg0xpg7itzphel3q0d7zy"
+  },
+  "pools": [
+    {
+      "address": "Ztpm9sQnRRwbXnCWhSCGTSiMo39sD11aYqxYz7BrvoF",
+      "dex": "pump-fun",
+      "name": "Dolly / SOL",
+      "reserveUsd": 5097.3527,
+      "baseTokenAddress": "GtpsCtemJkzMYm87phpQNPvJbf8XngHQfQ7z7uvipump",
+      "createdAt": "2026-12-18T20:16:42Z"
+    },
+    {
+      "address": "8Uj7e6NBu8dU9bj7zB3oXrbDm6ShVHd7j8yk5Vyh5AEt",
+      "dex": "pumpswap",
+      "name": "Dolly / SOL",
+      "reserveUsd": 1242.3578,
+      "baseTokenAddress": "GtpsCtemJkzMYm87phpQNPvJbf8XngHQfQ7z7uvipump",
+      "createdAt": "2026-12-18T20:18:11Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

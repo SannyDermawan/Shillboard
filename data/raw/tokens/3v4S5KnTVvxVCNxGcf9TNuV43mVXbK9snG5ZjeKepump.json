@@ -1,0 +1,38 @@
+{
+  "address": "3v4S5KnTVvxVCNxGcf9TNuV43mVXbK9snG5ZjeKepump",
+  "kind": "token",
+  "mint": "3v4S5KnTVvxVCNxGcf9TNuV43mVXbK9snG5ZjeKepump",
+  "meta": {
+    "address": "3v4S5KnTVvxVCNxGcf9TNuV43mVXbK9snG5ZjeKepump",
+    "name": "BMW",
+    "symbol": "BMW",
+    "imageUrl": "https://assets.geckoterminal.com/nm3s0gz1e4aup74pfrioxqw2mrbd"
+  },
+  "pools": [
+    {
+      "address": "C9JbhbEwbpLNPKShrhfQ8Xy7nwCyaE7jd1CSzqjxqKv5",
+      "dex": "pumpswap",
+      "name": "BMW / SOL",
+      "reserveUsd": 1288.627,
+      "baseTokenAddress": "3v4S5KnTVvxVCNxGcf9TNuV43mVXbK9snG5ZjeKepump",
+      "createdAt": "2026-11-08T23:54:57Z"
+    },
+    {
+      "address": "AjEzfUCYBT2QkSGJt1a4CRMDf5s5pksQFeamkYotsUSM",
+      "dex": "meteora-damm-v2",
+      "name": "BMW / SOL",
+      "reserveUsd": 3.485123123e-7,
+      "baseTokenAddress": "3v4S5KnTVvxVCNxGcf9TNuV43mVXbK9snG5ZjeKepump",
+      "createdAt": "2026-11-09T00:08:23Z"
+    },
+    {
+      "address": "BxKau8anm7qycbgGz3FkzbreKbC8XtExJB8LuGGajSSx",
+      "dex": "pump-fun",
+      "name": "BMW / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "3v4S5KnTVvxVCNxGcf9TNuV43mVXbK9snG5ZjeKepump",
+      "createdAt": "2026-11-08T23:54:57Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

@@ -1,0 +1,30 @@
+{
+  "address": "FxZgGqzhbgpY7pHHUuM43TUCgXJQT2LZoU9D3UgZpump",
+  "kind": "token",
+  "mint": "FxZgGqzhbgpY7pHHUuM43TUCgXJQT2LZoU9D3UgZpump",
+  "meta": {
+    "address": "FxZgGqzhbgpY7pHHUuM43TUCgXJQT2LZoU9D3UgZpump",
+    "name": "Plebeian",
+    "symbol": "Pleb",
+    "imageUrl": "https://assets.geckoterminal.com/2ykbvhi8xkdyfizzooxgtjwt04nd"
+  },
+  "pools": [
+    {
+      "address": "BJce3K3FS4i7w7AavcSPeZvhbvNMgEenBtpwggbHhnNp",
+      "dex": "pump-fun",
+      "name": "Pleb / SOL",
+      "reserveUsd": 1562.1209,
+      "baseTokenAddress": "FxZgGqzhbgpY7pHHUuM43TUCgXJQT2LZoU9D3UgZpump",
+      "createdAt": "2026-11-09T01:19:26Z"
+    },
+    {
+      "address": "9zrBQS9vroxzydT8ezeDFCZGPjW4fd8SiMsv16zcptYz",
+      "dex": "meteora-damm-v2",
+      "name": "Pleb / SOL",
+      "reserveUsd": 5.807310727e-8,
+      "baseTokenAddress": "FxZgGqzhbgpY7pHHUuM43TUCgXJQT2LZoU9D3UgZpump",
+      "createdAt": "2026-11-09T01:26:58Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

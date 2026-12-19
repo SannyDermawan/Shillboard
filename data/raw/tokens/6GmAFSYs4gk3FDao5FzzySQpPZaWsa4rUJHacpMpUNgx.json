@@ -10,50 +10,50 @@
   },
   "pools": [
     {
-      "address": "7a8xxAJBELDo6P9dikSYctdw6ce8F4mWr3ahcAD8Ao49",
-      "dex": "raydium-clmm",
-      "name": "STONK / SPYx",
-      "reserveUsd": 949271.9181,
-      "baseTokenAddress": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-      "createdAt": "2026-07-23T19:07:17Z"
-    },
-    {
       "address": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
       "dex": "orca",
       "name": "STONK / SOL",
-      "reserveUsd": 918240.4823,
+      "reserveUsd": 1022588.0136,
       "baseTokenAddress": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
       "createdAt": "2026-08-05T03:58:13Z"
+    },
+    {
+      "address": "7a8xxAJBELDo6P9dikSYctdw6ce8F4mWr3ahcAD8Ao49",
+      "dex": "raydium-clmm",
+      "name": "STONK / SPYx",
+      "reserveUsd": 1016894.6014,
+      "baseTokenAddress": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "createdAt": "2026-07-23T19:07:17Z"
     },
     {
       "address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
       "dex": "meteora",
       "name": "STONK / SOL",
-      "reserveUsd": 412991.5786,
+      "reserveUsd": 484157.2735,
       "baseTokenAddress": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
       "createdAt": "2026-08-12T10:51:40Z"
-    },
-    {
-      "address": "G4G5SzkbLFMhoSgHiQNeyJFt75sSDsL1rD8LVyT5xZbU",
-      "dex": "raydium-clmm",
-      "name": "STONK / USDC",
-      "reserveUsd": 193058.5113,
-      "baseTokenAddress": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-      "createdAt": "2026-09-08T08:59:30Z"
     },
     {
       "address": "BUVzsLLLG7GWoyJVoU31pXiBveazA6GXTavZ9VD3CwS9",
       "dex": "raydium",
       "name": "STONK / KNOTS",
-      "reserveUsd": 189818.3455,
+      "reserveUsd": 216555.9652,
       "baseTokenAddress": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
       "createdAt": "2026-09-06T05:58:05Z"
+    },
+    {
+      "address": "G4G5SzkbLFMhoSgHiQNeyJFt75sSDsL1rD8LVyT5xZbU",
+      "dex": "raydium-clmm",
+      "name": "STONK / USDC",
+      "reserveUsd": 205425.2897,
+      "baseTokenAddress": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "createdAt": "2026-09-08T08:59:30Z"
     },
     {
       "address": "DGYagm67qBNGiU9EiXBXp8wkpFL6Q8A9oDfdG3ajQKqK",
       "dex": "orca",
       "name": "STONK / SPYx",
-      "reserveUsd": 88438.4107,
+      "reserveUsd": 98048.914,
       "baseTokenAddress": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
       "createdAt": "2026-12-02T03:46:18Z"
     },
@@ -61,7 +61,7 @@
       "address": "6ash7NazTfoeszf7UkKufy8JLTZyaJJtCdkWvsjwpb1d",
       "dex": "orca",
       "name": "STONK / SOL",
-      "reserveUsd": 85219.8353,
+      "reserveUsd": 94680.694,
       "baseTokenAddress": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
       "createdAt": "2026-09-09T08:31:12Z"
     },
@@ -69,7 +69,7 @@
       "address": "6hYFMyE2BYYScTErqUeCKhihQ5X9j2WD2z9waTdwy38N",
       "dex": "raydium",
       "name": "STANK / STONK",
-      "reserveUsd": 52174.3596,
+      "reserveUsd": 57939.694,
       "baseTokenAddress": "5wsjHxT5nW5jQuVupXUNnYszF3WoWCfGGk9LMcsCJzY8",
       "createdAt": "2026-10-29T13:56:49Z"
     },
@@ -77,31 +77,23 @@
       "address": "5XYnvLwVEa32t7CjfkKc7K2PUHPrmTHrSaV6pLpAD7eg",
       "dex": "raydium",
       "name": "STONK / MEMEMAN",
-      "reserveUsd": 47243.5282,
+      "reserveUsd": 56446.2509,
       "baseTokenAddress": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
       "createdAt": "2026-10-22T21:35:23Z"
     },
     {
-      "address": "7oq1CCVqs6eDdu9PqNhffk1dvpu3fuEtDmjiD4taG58f",
+      "address": "EDKkEn7sc7hKcCUiCYth6nS9KWr74aaY4iUBoK3fbC58",
       "dex": "raydium-clmm",
-      "name": "STONKDEX / STONK",
-      "reserveUsd": 46390.1426,
-      "baseTokenAddress": "FFT4bgyrvzyB5TKAziLkAzBj8mboduzJeDdZ27TU4FHm",
-      "createdAt": "2026-08-14T22:55:28Z"
-    },
-    {
-      "address": "GdmoTDXi4NgHQFUeR2v6BDuCKQQbtCWiVt6vTHzohq2W",
-      "dex": "raydium",
-      "name": "KNOWER / STONK",
-      "reserveUsd": 39226.9437,
-      "baseTokenAddress": "3bHzNdUb9Ko2EZyYvg2okPHQt1tJP8CFLZfkKrvBNtAc",
-      "createdAt": "2026-09-11T19:44:53Z"
+      "name": "STONK / USDC",
+      "reserveUsd": 47710.5007,
+      "baseTokenAddress": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "createdAt": "2026-09-26T11:13:16Z"
     },
     {
       "address": "4KHfHnqxV4BRGvwoRtuFj2P8P6JesY65sWecVpxfHdpn",
       "dex": "raydium",
       "name": "STONKS / STONK",
-      "reserveUsd": 37945.5181,
+      "reserveUsd": 44689.9259,
       "baseTokenAddress": "22r9JGoWRBYc4Z1pkSFw8p2tdjefS2ZZshw1vr8bBC2K",
       "createdAt": "2026-11-03T17:59:39Z"
     },
@@ -109,7 +101,7 @@
       "address": "7f6J8fGCUjBZGpj1T12hnPTWKf77JVkY3Ruq3KK6tV27",
       "dex": "meteora",
       "name": "KNOTS / STONK",
-      "reserveUsd": 32055.8129,
+      "reserveUsd": 36690.3239,
       "baseTokenAddress": "8RVBk8vxLiUHueLUW1f4izFVqN3nWippLhkohKg6EGkS",
       "createdAt": "2026-09-13T20:44:53Z"
     },
@@ -117,7 +109,7 @@
       "address": "98T82C2aQXYBG72NfpWbtssV21J1VvxTE2fM7ixyyNmf",
       "dex": "raydium",
       "name": "STONK / STONKINU",
-      "reserveUsd": 24246.6183,
+      "reserveUsd": 25698.1203,
       "baseTokenAddress": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
       "createdAt": "2026-09-24T07:46:28Z"
     },
@@ -125,15 +117,23 @@
       "address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
       "dex": "orca",
       "name": "STONK / USDC",
-      "reserveUsd": 17130.8435,
+      "reserveUsd": 21815.2428,
       "baseTokenAddress": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
       "createdAt": "2026-10-04T05:57:40Z"
+    },
+    {
+      "address": "JQ5WBE7qT5AYYCPn4gjtUjBdB8v9KXxQdJEXcSNf4mV",
+      "dex": "meteora",
+      "name": "STONK / USDC",
+      "reserveUsd": 21603.4165,
+      "baseTokenAddress": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "createdAt": "2026-09-06T10:03:07Z"
     },
     {
       "address": "48M3tRdbVYmEbf5rCTFVAgqCCaZdChVmeg3VPBrmgT8m",
       "dex": "meteora",
       "name": "STONK / SOL",
-      "reserveUsd": 17093.4055,
+      "reserveUsd": 18788.7621,
       "baseTokenAddress": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
       "createdAt": "2026-08-05T22:03:29Z"
     },
@@ -141,34 +141,34 @@
       "address": "HiiFA1UuzHoSDnRU2o3GeNr5YgHF2o3vH3pvVPe7pvo7",
       "dex": "meteora",
       "name": "KNOTS / STONK",
-      "reserveUsd": 15965.3681,
+      "reserveUsd": 18254.3769,
       "baseTokenAddress": "8RVBk8vxLiUHueLUW1f4izFVqN3nWippLhkohKg6EGkS",
       "createdAt": "2026-11-10T08:51:14Z"
     },
     {
-      "address": "FQmocwtMZRTapQenB5YgBWG84j38sSRS5hhyjyV6cqyF",
-      "dex": "raydium-clmm",
-      "name": "STONK / USDC",
-      "reserveUsd": 13717.3445,
-      "baseTokenAddress": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-      "createdAt": "2026-10-04T07:11:30Z"
+      "address": "9gCLsT43fYK8mTcjX4qYQL6VwjCYqJTrYgm8CMntCy5V",
+      "dex": "raydium",
+      "name": "Stonkuals / STONK",
+      "reserveUsd": 11257.2295,
+      "baseTokenAddress": "31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM",
+      "createdAt": "2026-12-19T02:30:31Z"
     },
     {
       "address": "DigUmC14GLt7egv9Tg37qrb4AggPoytumMQd1zNK3PEM",
       "dex": "raydium",
       "name": "PUNCH / STONK",
-      "reserveUsd": 9278.5301,
+      "reserveUsd": 10349.2591,
       "baseTokenAddress": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc",
       "createdAt": "2026-12-11T09:06:49Z"
     },
     {
-      "address": "ChYPVQ3rqLTT3YguEc2CT6HZafU47wRJQJFvUBKXtrqN",
-      "dex": "raydium-clmm",
-      "name": "STONK / CATE",
-      "reserveUsd": 8760.8579,
-      "baseTokenAddress": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-      "createdAt": "2026-11-14T00:11:24Z"
+      "address": "CFga61hMfpTH2cdhTep6f43kLqNanWdAjnmioBQ79Jnq",
+      "dex": "raydium",
+      "name": "ABCDEFGHIJKLMNOPQRSTUVWXYZ / STONK",
+      "reserveUsd": 6247.9221,
+      "baseTokenAddress": "24FusnRnwJdRyDTeH34LHQvjuUStiZFQbDfRtDHKTwEt",
+      "createdAt": "2026-12-19T05:34:48Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

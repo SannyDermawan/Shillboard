@@ -1,0 +1,30 @@
+{
+  "address": "8DVgeUZ8ErsaFhPZU9kaaXwVhuyDmn4qoRN3SV9a85Pf",
+  "kind": "token",
+  "mint": "8DVgeUZ8ErsaFhPZU9kaaXwVhuyDmn4qoRN3SV9a85Pf",
+  "meta": {
+    "address": "8DVgeUZ8ErsaFhPZU9kaaXwVhuyDmn4qoRN3SV9a85Pf",
+    "name": "Culper Research",
+    "symbol": "CULPER",
+    "imageUrl": "https://assets.geckoterminal.com/hprjsshjkqezzsgs70vy5pbgl101"
+  },
+  "pools": [
+    {
+      "address": "BttJgMNWZ1CxhxVGyo7AzF1ZoCnvbfbn4vdgTMjDujkq",
+      "dex": "raydium-launchlab",
+      "name": "CULPER / NVDAx",
+      "reserveUsd": 12158.3305,
+      "baseTokenAddress": "8DVgeUZ8ErsaFhPZU9kaaXwVhuyDmn4qoRN3SV9a85Pf",
+      "createdAt": "2026-11-09T00:36:30Z"
+    },
+    {
+      "address": "J44in7iUREukPSxK1hnzNymq36uWULckpV3zWNwE9TeL",
+      "dex": "meteora-damm-v2",
+      "name": "CULPER / SOL",
+      "reserveUsd": 5.84312721e-8,
+      "baseTokenAddress": "8DVgeUZ8ErsaFhPZU9kaaXwVhuyDmn4qoRN3SV9a85Pf",
+      "createdAt": "2026-11-09T00:57:40Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

@@ -10,10 +10,18 @@
   },
   "pools": [
     {
+      "address": "2tFYCTqYJ2pyrb7CeA824o2Ybq3jq7agvr3Qpv2uVDmL",
+      "dex": "meteora",
+      "name": "BTC / SOL",
+      "reserveUsd": 261379.9115,
+      "baseTokenAddress": "C5xph2yL6gMdxmuLGxJBkGpmuDFfyi5fqkBNhvL6pump",
+      "createdAt": "2026-09-13T20:25:09Z"
+    },
+    {
       "address": "3M9sVgL4u6ATKaiExf3XhQqNfMB6ijvzk3meMcQaen1w",
       "dex": "pumpswap",
       "name": "BTC / WBTC",
-      "reserveUsd": 142570.285,
+      "reserveUsd": 160386.014,
       "baseTokenAddress": "C5xph2yL6gMdxmuLGxJBkGpmuDFfyi5fqkBNhvL6pump",
       "createdAt": "2026-09-13T20:10:18Z"
     },
@@ -21,7 +29,7 @@
       "address": "CzY3kVvgKtpKQyRQsZnT56pKnzRWsrCjzKqRrYSPG2bS",
       "dex": "pumpswap",
       "name": "LTC / BTC",
-      "reserveUsd": 113570.8901,
+      "reserveUsd": 128662.0038,
       "baseTokenAddress": "DffdPtAKvnP91k9Ct6QvZ8TwVvWbJ6CxRtGNGNh9pump",
       "createdAt": "2026-10-20T03:15:13Z"
     },
@@ -29,7 +37,7 @@
       "address": "5xnNEo9rHcdS4MRBtXkqDfjqhnD7oeMhTgWA2Jx7zBJB",
       "dex": "pumpswap",
       "name": "AMD / BTC",
-      "reserveUsd": 96909.1375,
+      "reserveUsd": 116949.2362,
       "baseTokenAddress": "HjiBij1BcEwjcgPEb22K8y7imdgaf1kHGMHuEgcDpump",
       "createdAt": "2026-11-04T00:25:40Z"
     },
@@ -37,39 +45,31 @@
       "address": "HDGdEfBwu6zkyD522hjErbU4skv82fVVaZGfNhHhLLCV",
       "dex": "pumpswap",
       "name": "ETH / BTC",
-      "reserveUsd": 46354.1875,
+      "reserveUsd": 63842.7469,
       "baseTokenAddress": "CXWNzqBE98SSmkGgHogJZd9vjsLdgaMAFpVfV22ypump",
       "createdAt": "2026-10-20T18:46:07Z"
-    },
-    {
-      "address": "2tFYCTqYJ2pyrb7CeA824o2Ybq3jq7agvr3Qpv2uVDmL",
-      "dex": "meteora",
-      "name": "BTC / SOL",
-      "reserveUsd": 29796.1317,
-      "baseTokenAddress": "C5xph2yL6gMdxmuLGxJBkGpmuDFfyi5fqkBNhvL6pump",
-      "createdAt": "2026-09-13T20:25:09Z"
-    },
-    {
-      "address": "HDmssgnF4xd1mV6dfDe3NkgacZoD3tAfKEZ7FRh6tjdp",
-      "dex": "pumpswap",
-      "name": "BNB / BTC",
-      "reserveUsd": 26866.1017,
-      "baseTokenAddress": "7x4EfRQCFG1id7YZDNMbfcaZPMiaoNCZy6vTtXXmpump",
-      "createdAt": "2026-10-21T22:37:34Z"
     },
     {
       "address": "2ZMueWQzH7iM7pRmM8ivYMgyntfBxyAKd9CmJ9esbWGz",
       "dex": "pumpswap",
       "name": "BTC / BTC",
-      "reserveUsd": 24982.3843,
+      "reserveUsd": 34755.8602,
       "baseTokenAddress": "5RhTigT5wDBPj6XVMLHwQwB4HYm8DxuMbCmGcAiQpump",
       "createdAt": "2026-11-25T00:13:34Z"
+    },
+    {
+      "address": "HDmssgnF4xd1mV6dfDe3NkgacZoD3tAfKEZ7FRh6tjdp",
+      "dex": "pumpswap",
+      "name": "BNB / BTC",
+      "reserveUsd": 31559.8525,
+      "baseTokenAddress": "7x4EfRQCFG1id7YZDNMbfcaZPMiaoNCZy6vTtXXmpump",
+      "createdAt": "2026-10-21T22:37:34Z"
     },
     {
       "address": "A6NVngsLGMzxewmNACcBeQ8zt7gy5aeeRiJpbqoe5dLi",
       "dex": "pumpswap",
       "name": "XRP / BTC",
-      "reserveUsd": 19344.8032,
+      "reserveUsd": 21421.4493,
       "baseTokenAddress": "83WuTBUf1vMDShCZyMD2PrDbd5ZY9DZVQd6vpfy1pump",
       "createdAt": "2026-10-22T18:24:27Z"
     },
@@ -77,47 +77,79 @@
       "address": "Gj15MUQ9vHWWMpMPHDt4KXMDFWNzWXi9JSJn2u6p1go8",
       "dex": "pumpswap",
       "name": "CCC / BTC",
-      "reserveUsd": 14917.8088,
+      "reserveUsd": 17526.448,
       "baseTokenAddress": "GWKw27d8mYA2TnnrE5jDdksEVCmMsGnDsi6FzqWgVmHq",
       "createdAt": "2026-10-25T23:04:25Z"
+    },
+    {
+      "address": "BTenLKvBBJVUenhf2y4xRAh691eamZj9NLjJXN4Rm8Hi",
+      "dex": "pumpswap",
+      "name": "QCG / BTC",
+      "reserveUsd": 15906.5141,
+      "baseTokenAddress": "7WbTdX5VFjLTy1AynDoMPTryeTo94hovXxkBitghpump",
+      "createdAt": "2026-12-03T19:18:40Z"
     },
     {
       "address": "2aAfDdGbZ3uQnXwnXkwc94GdRiJzLeWkLnoC5XB1RKFp",
       "dex": "pumpswap",
       "name": "NVDA / BTC",
-      "reserveUsd": 9201.0625,
+      "reserveUsd": 11567.6017,
       "baseTokenAddress": "4WgxC56hGyNXLd14mCgxBuR2DUyDReF8koFDynhepump",
       "createdAt": "2026-10-25T21:22:15Z"
+    },
+    {
+      "address": "4pgQZotdxgzndscKREgJACGioGcBZa61te938AA8ycdR",
+      "dex": "pump-fun",
+      "name": "BTC / BTC",
+      "reserveUsd": 9930.9803,
+      "baseTokenAddress": "BomZjoKv3FR2FfXp7r8RpzJVq5k8KBfNZTDje6wXpump",
+      "createdAt": "2026-11-08T17:43:40Z"
     },
     {
       "address": "BSdU8pnRSjrFaM2RtHXEC7hFKqb9nY7hYFSn92g6N54k",
       "dex": "pumpswap",
       "name": "ETF / BTC",
-      "reserveUsd": 6252.0478,
+      "reserveUsd": 7033.4956,
       "baseTokenAddress": "2orqEGSdkm5BMmhdM8TpKCpACk32a3Zaj3Lef7ceqsc6",
       "createdAt": "2026-10-29T21:41:08Z"
+    },
+    {
+      "address": "EibUjxWYHtLTEirKzPrpqQiP2oxGwwhgUDjTiN5dmKnh",
+      "dex": "pumpswap",
+      "name": "TITTY / BTC",
+      "reserveUsd": 6484.6801,
+      "baseTokenAddress": "C7g4u9n9vx6RMteZ5HRNacKoC5eG3yo5gCaaW27epump",
+      "createdAt": "2026-12-17T19:39:43Z"
+    },
+    {
+      "address": "2i1dkP7s3u3YtLGeaxrkdzeZ4BKXde35LZr2SzmdmW9R",
+      "dex": "pumpswap",
+      "name": "Titcoin / BTC",
+      "reserveUsd": 6249.9095,
+      "baseTokenAddress": "9JhLJEQqrHsGgYHtjaaAQ1eNkp1c8p5cKwZMBc1Wpump",
+      "createdAt": "2026-11-16T17:56:14Z"
     },
     {
       "address": "8pGEZ9DvefXyZ2oGiSX588Y4KGxk7YufydGAN7wiwHAh",
       "dex": "pumpswap",
       "name": "SLINGTOSHI / BTC",
-      "reserveUsd": 4555.2577,
+      "reserveUsd": 5248.3798,
       "baseTokenAddress": "F1LQvm5biTdEXPrHokxhkR7sDwQcBnA8VTEmD5Gdpump",
       "createdAt": "2026-11-04T05:15:21Z"
     },
     {
-      "address": "57v3rg21Sqo8CRbj8J4pZMwJyrrcVSNwUpkYndUzdJd3",
+      "address": "9AUZocckd3g6Yxi9LmzQyW9zUK2VSaCDGUpJfcfbDdC8",
       "dex": "pump-fun",
-      "name": "CAVETITTY / BTC",
-      "reserveUsd": 3977.377,
-      "baseTokenAddress": "6uMeqSxEGD3ByyH15BdGkov3UPdxTu2WzgahYmtFpump",
-      "createdAt": "2026-11-11T23:41:30Z"
+      "name": "ZEC / BTC",
+      "reserveUsd": 4092.4864,
+      "baseTokenAddress": "BtW6eoQvcYf6jBNLPGR6QnXhwxyJMLxGhEjC9YxPhzec",
+      "createdAt": "2026-10-24T00:16:45Z"
     },
     {
       "address": "BkgWXmRGyiZKk5xYc2sKzrtK9MPRGAaVRjdARxF6jckH",
       "dex": "pump-fun",
       "name": "BTC / BTC",
-      "reserveUsd": 3229.2008,
+      "reserveUsd": 3195.9101,
       "baseTokenAddress": "FeWewyMdw1yCHsYLxkKztcnQTZPUNpbrpMEJCFhBpump",
       "createdAt": "2026-12-17T12:56:41Z"
     },
@@ -125,7 +157,7 @@
       "address": "4sFL1zNWA41bvyTDmAYUTsw141XErJYQNg46BCNGFfdv",
       "dex": "meteora",
       "name": "BTC / SOL",
-      "reserveUsd": 2939.6023,
+      "reserveUsd": 3178.704,
       "baseTokenAddress": "C5xph2yL6gMdxmuLGxJBkGpmuDFfyi5fqkBNhvL6pump",
       "createdAt": "2026-09-13T20:16:55Z"
     },
@@ -133,42 +165,10 @@
       "address": "Em4aMqib8H6dU5gdSPaXok974iF1PV8omzAqeC8u9VzW",
       "dex": "pumpswap",
       "name": "ABTC / BTC",
-      "reserveUsd": 2468.6208,
+      "reserveUsd": 2979.4632,
       "baseTokenAddress": "ERs7y4nMGLFVmHcXyDxiS7iDKpp4jWHz2VUuE2gxpump",
       "createdAt": "2026-11-04T20:27:32Z"
-    },
-    {
-      "address": "2FFwK5YesXmHzXnjBNTtpeCQaZTEMh8zXiEVYc8sqYU3",
-      "dex": "pump-fun",
-      "name": "RAM / BTC",
-      "reserveUsd": 2315.6972,
-      "baseTokenAddress": "EgTZ6Bo42BfsXUUsWLXP4rQgCwuZqJWeTXqAbY4Zpump",
-      "createdAt": "2026-12-17T15:58:22Z"
-    },
-    {
-      "address": "4VpmBLNQo215DALiZ4FL8xZQpGnqwc5oRFNQcL6WpBh6",
-      "dex": "pump-fun",
-      "name": "MET / BTC",
-      "reserveUsd": 2285.4227,
-      "baseTokenAddress": "27qZS5HTyDtpoSiU67VfKiuKNnNgKr8c4oE9Vun9pump",
-      "createdAt": "2026-12-17T15:37:50Z"
-    },
-    {
-      "address": "FedmmdjjuG2zG9ENa7HBbsyXiViuH5LM57opXAahrLEb",
-      "dex": "pump-fun",
-      "name": "BTC / BTC",
-      "reserveUsd": 2148.896,
-      "baseTokenAddress": "mYCd2wgj7rZEGhqKVfwRuAf3Cb9cpC8VPJqcYZKpump",
-      "createdAt": "2026-12-17T13:09:21Z"
-    },
-    {
-      "address": "33vu2u2iiuAkpxDZQXGhDpnCiMPC897odotgs5uuNS1c",
-      "dex": "orca",
-      "name": "BTC / SOL",
-      "reserveUsd": 119.4746,
-      "baseTokenAddress": "C5xph2yL6gMdxmuLGxJBkGpmuDFfyi5fqkBNhvL6pump",
-      "createdAt": "2026-10-29T03:27:09Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

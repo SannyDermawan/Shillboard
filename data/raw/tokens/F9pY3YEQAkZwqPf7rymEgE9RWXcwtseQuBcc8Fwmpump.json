@@ -1,0 +1,30 @@
+{
+  "address": "F9pY3YEQAkZwqPf7rymEgE9RWXcwtseQuBcc8Fwmpump",
+  "kind": "token",
+  "mint": "F9pY3YEQAkZwqPf7rymEgE9RWXcwtseQuBcc8Fwmpump",
+  "meta": {
+    "address": "F9pY3YEQAkZwqPf7rymEgE9RWXcwtseQuBcc8Fwmpump",
+    "name": "generational bottom",
+    "symbol": "bottom",
+    "imageUrl": "https://assets.geckoterminal.com/q47vl0srstuwt0w9ar3ubu9h4rrg"
+  },
+  "pools": [
+    {
+      "address": "9Gc6Dz6e6RZuheErc3CjW3gRbpUbyjZ5tfdaMrxgXzDG",
+      "dex": "pumpswap",
+      "name": "bottom / SOL",
+      "reserveUsd": 1288.336,
+      "baseTokenAddress": "F9pY3YEQAkZwqPf7rymEgE9RWXcwtseQuBcc8Fwmpump",
+      "createdAt": "2026-12-19T01:42:27Z"
+    },
+    {
+      "address": "ASEeGKeiP5ostwEGhAS4tHSJ7peF3tTTzeMf9upBidDv",
+      "dex": "pump-fun",
+      "name": "bottom / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "F9pY3YEQAkZwqPf7rymEgE9RWXcwtseQuBcc8Fwmpump",
+      "createdAt": "2026-12-19T01:40:31Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

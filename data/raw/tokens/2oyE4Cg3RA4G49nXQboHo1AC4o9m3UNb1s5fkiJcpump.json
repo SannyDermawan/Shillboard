@@ -1,0 +1,30 @@
+{
+  "address": "2oyE4Cg3RA4G49nXQboHo1AC4o9m3UNb1s5fkiJcpump",
+  "kind": "token",
+  "mint": "2oyE4Cg3RA4G49nXQboHo1AC4o9m3UNb1s5fkiJcpump",
+  "meta": {
+    "address": "2oyE4Cg3RA4G49nXQboHo1AC4o9m3UNb1s5fkiJcpump",
+    "name": "Titcoin",
+    "symbol": "Titcoin",
+    "imageUrl": "https://assets.geckoterminal.com/ubnbsp5x7fgykjn7ijj5vatkd1sy"
+  },
+  "pools": [
+    {
+      "address": "AT61M83PeykfbQxUiRkHitu2T4kC1w3HUwH4wYyZECJD",
+      "dex": "pump-fun",
+      "name": "Titcoin / SOL",
+      "reserveUsd": 1513.6989,
+      "baseTokenAddress": "2oyE4Cg3RA4G49nXQboHo1AC4o9m3UNb1s5fkiJcpump",
+      "createdAt": "2026-11-09T07:29:15Z"
+    },
+    {
+      "address": "21JLmCpS1SDBq9DMdqhjkqnr18uHDtNbgsghYFBV1DvV",
+      "dex": "meteora-damm-v2",
+      "name": "Titcoin / SOL",
+      "reserveUsd": 1.744767814e-7,
+      "baseTokenAddress": "2oyE4Cg3RA4G49nXQboHo1AC4o9m3UNb1s5fkiJcpump",
+      "createdAt": "2026-11-09T07:31:39Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

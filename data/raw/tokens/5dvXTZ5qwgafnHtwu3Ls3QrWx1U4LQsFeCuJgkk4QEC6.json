@@ -13,7 +13,7 @@
       "address": "2y6PCqa4fEp3jLiFdan9jVMw7LSK8F3gwsTfy8p7traE",
       "dex": "meteora-damm-v2",
       "name": "EMBER / MET",
-      "reserveUsd": 65396.8456,
+      "reserveUsd": 77949.785,
       "baseTokenAddress": "5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6",
       "createdAt": "2026-09-09T22:25:03Z"
     },
@@ -34,42 +34,34 @@
       "createdAt": "2026-09-11T15:50:50Z"
     },
     {
-      "address": "13s9eN3neN65v9ujqb6xrk3VFkbTXgX4LizDWQVxdqRc",
-      "dex": "meteora",
-      "name": "EMBER / USDC",
-      "reserveUsd": 25858.1817,
+      "address": "D3P1NfTww6ib5bW885XypnHTho1BmtyAq9saFgfzjbyw",
+      "dex": "orca",
+      "name": "EMBER / SOL",
+      "reserveUsd": 3830.0858,
       "baseTokenAddress": "5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6",
-      "createdAt": "2026-09-10T09:18:04Z"
-    },
-    {
-      "address": "23B6d3FvDu2eiZxyBLgWdm2W2vn1bdRwJTR6NCfQpxGE",
-      "dex": "meteora-damm-v2",
-      "name": "FLAME / EMBER",
-      "reserveUsd": 2752.0546,
-      "baseTokenAddress": "9oXA1VWKNiYDYa6VKHBFFBBvZdvuhw1b2eD5Aka7YrVt",
-      "createdAt": "2026-09-11T10:32:55Z"
+      "createdAt": "2026-09-09T23:24:24Z"
     },
     {
       "address": "5tb9fNLKr2wdJRSTNYRu39kGTjnYVseWo2bGyNgxnLHS",
       "dex": "meteora",
       "name": "EMBER / SOL",
-      "reserveUsd": 2635.8964,
+      "reserveUsd": 3303.9924,
       "baseTokenAddress": "5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6",
       "createdAt": "2026-09-12T00:56:35Z"
     },
     {
-      "address": "D3P1NfTww6ib5bW885XypnHTho1BmtyAq9saFgfzjbyw",
-      "dex": "orca",
-      "name": "EMBER / SOL",
-      "reserveUsd": 2383.1876,
-      "baseTokenAddress": "5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6",
-      "createdAt": "2026-09-09T23:24:24Z"
+      "address": "23B6d3FvDu2eiZxyBLgWdm2W2vn1bdRwJTR6NCfQpxGE",
+      "dex": "meteora-damm-v2",
+      "name": "FLAME / EMBER",
+      "reserveUsd": 3188.5511,
+      "baseTokenAddress": "9oXA1VWKNiYDYa6VKHBFFBBvZdvuhw1b2eD5Aka7YrVt",
+      "createdAt": "2026-09-11T10:32:55Z"
     },
     {
       "address": "GbrDAq3RjcVWeroLDUwmnuQ8N5xaaKj2Rk2dJDg64CLY",
       "dex": "meteora",
       "name": "EMBER / SOL",
-      "reserveUsd": 1581.4787,
+      "reserveUsd": 1903.6334,
       "baseTokenAddress": "5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6",
       "createdAt": "2026-09-09T23:09:57Z"
     },
@@ -77,9 +69,17 @@
       "address": "7XP9mvZbdPkg62EkUPLE3aEBrqCTMU6Ee1z3gEtkMDzp",
       "dex": "meteora-damm-v2",
       "name": "FINE / EMBER",
-      "reserveUsd": 714.6023,
+      "reserveUsd": 692.3263,
       "baseTokenAddress": "4MjrGwD4SpjVN6JPZJfmHCUmnJynoTz56tbzCX71SxE9",
       "createdAt": "2026-09-11T14:41:46Z"
+    },
+    {
+      "address": "G6migXbRRTvVhWLQC1KyqXDT2xjVkjcgcyDxSWt3URXG",
+      "dex": "meteora",
+      "name": "EMBER / SOL",
+      "reserveUsd": 580.8989,
+      "baseTokenAddress": "5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6",
+      "createdAt": "2026-09-11T11:15:19Z"
     },
     {
       "address": "D4WXdMxperGBik53V2MUjmAUzVFP3bXoML7T77bSXYtp",
@@ -90,36 +90,12 @@
       "createdAt": "2026-09-11T07:14:22Z"
     },
     {
-      "address": "G6migXbRRTvVhWLQC1KyqXDT2xjVkjcgcyDxSWt3URXG",
-      "dex": "meteora",
-      "name": "EMBER / SOL",
-      "reserveUsd": 485.4131,
-      "baseTokenAddress": "5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6",
-      "createdAt": "2026-09-11T11:15:19Z"
-    },
-    {
-      "address": "C9NdysPTZuVtqEAW3fe5Nc3fsAR7X4XT64wq23oQWkRV",
-      "dex": "meteora-dbc",
-      "name": "EDOG / EMBER",
-      "reserveUsd": 430.508,
-      "baseTokenAddress": "BQ8LPV5TFfTHMPRGH5sCgKcrJCFMHAXoQJE4Zih3wsDg",
-      "createdAt": "2026-09-11T08:07:34Z"
-    },
-    {
       "address": "Bq7tCUtoJdVprQgZeKuU66KaYoUaetu2SYeTcCTyCwh",
       "dex": "meteora-damm-v2",
       "name": "LIT / EMBER",
-      "reserveUsd": 321.0479,
+      "reserveUsd": 372.6279,
       "baseTokenAddress": "83LzJNgASvxLQaAyVg9YVGoAWKiHot7oj5UKjKtLFBZd",
       "createdAt": "2026-09-11T14:18:27Z"
-    },
-    {
-      "address": "HdyjL5pE2zJqCLXFPuBthft1mGnRAPER2AjzC8Tufgom",
-      "dex": "meteora",
-      "name": "EMBER / SOL",
-      "reserveUsd": 310.306,
-      "baseTokenAddress": "5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6",
-      "createdAt": "2026-09-09T22:36:35Z"
     },
     {
       "address": "D2X7CDV5gsYT8PptdTGZww5cV4BTDxwVBDEkVDcXqFEo",
@@ -133,7 +109,7 @@
       "address": "DKsrXpYQWKsjpL24SDJC8Yi7uAvUt872uA3kYzivRYtL",
       "dex": "meteora-damm-v2",
       "name": "EMBER / USDC",
-      "reserveUsd": 62.8815,
+      "reserveUsd": 73.6596,
       "baseTokenAddress": "5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6",
       "createdAt": "2026-11-10T04:26:50Z"
     },
@@ -141,7 +117,7 @@
       "address": "B4EtUVQyzEG7XywsbSAvoQNn8gnJUHd4rGZrsobub1sC",
       "dex": "meteora-damm-v2",
       "name": "EMBER / SOL",
-      "reserveUsd": 37.8298,
+      "reserveUsd": 47.0598,
       "baseTokenAddress": "5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6",
       "createdAt": "2026-09-13T19:15:10Z"
     },
@@ -149,26 +125,50 @@
       "address": "3s7GdiwkwxTKs7QEYmzddsAHFMpdYi7KBUDL6pJXEc5B",
       "dex": "meteora-damm-v2",
       "name": "CSR / EMBER",
-      "reserveUsd": 21.6021,
+      "reserveUsd": 26.5341,
       "baseTokenAddress": "9xzmB67zWX8PJiGpQFbWuNBXTqyPpu2qV3mxQfhqUREV",
       "createdAt": "2026-10-15T19:49:23Z"
+    },
+    {
+      "address": "GZfCW8xje11fBX5jFXufqJqkUmW9finfrWzJCbzTgNi2",
+      "dex": "orca",
+      "name": "EMBER / SJ",
+      "reserveUsd": 23.0646,
+      "baseTokenAddress": "5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6",
+      "createdAt": "2026-09-12T14:46:17Z"
+    },
+    {
+      "address": "EfzEpG8DJcYkHLk3aQsdrfo1ogidMX2edCPrsp6VdG8t",
+      "dex": "raydium-clmm",
+      "name": "VICI6 / EMBER",
+      "reserveUsd": 13.8472,
+      "baseTokenAddress": "5NJfQ6UQ1LJTxtKLrsZQcbiSUWequSD6aZLNJaN7Zviv",
+      "createdAt": "2026-12-18T22:10:15Z"
     },
     {
       "address": "E3DDz45xhuBh1pzh2GCpDXy1Ui7V5jztYPiw1xmkrees",
       "dex": "meteora-damm-v2",
       "name": "CSR / EMBER",
-      "reserveUsd": 11.3995,
+      "reserveUsd": 13.7919,
       "baseTokenAddress": "9xzmB67zWX8PJiGpQFbWuNBXTqyPpu2qV3mxQfhqUREV",
       "createdAt": "2026-11-23T19:24:27Z"
+    },
+    {
+      "address": "8BAH8QWRJ6qXc2fU8SK8xTvgtMm5GFcSpxywUHGCUMhV",
+      "dex": "meteora-damm-v2",
+      "name": "EMBER / ESR",
+      "reserveUsd": 11.1047,
+      "baseTokenAddress": "5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6",
+      "createdAt": "2026-12-07T01:37:49Z"
     },
     {
       "address": "B8mNTMR944Aa4cByqWWsbXPN8NDkqLHjpJ9rpk3utfUE",
       "dex": "meteora-damm-v2",
       "name": "EMBER / FLAME",
-      "reserveUsd": 2.6326,
+      "reserveUsd": 3.1873,
       "baseTokenAddress": "5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6",
       "createdAt": "2026-09-18T20:50:15Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

@@ -10,20 +10,20 @@
   },
   "pools": [
     {
+      "address": "2UkAzRu6rYDYvL23JhKZssS4Gsvkivczotzqq9kyUc3h",
+      "dex": "pumpswap",
+      "name": "PUTIN / SOL",
+      "reserveUsd": 1747.4586,
+      "baseTokenAddress": "9ivsveqwXzsCXYba3SDDzaocx27DbfYpLuZPb9Bdpump",
+      "createdAt": "2026-11-01T01:04:05Z"
+    },
+    {
       "address": "4gCnqzP3pivVDfbhBSBPZwxYuR1zsiVb8gyTxtQ1GqEN",
       "dex": "pump-fun",
       "name": "BABYPUTIN / PUTIN",
       "reserveUsd": 1619.3527,
       "baseTokenAddress": "9KVG7fBvaqguKjbjemXseNmGvvWnpCBGT4iBVGMKpump",
       "createdAt": "2026-11-01T01:39:29Z"
-    },
-    {
-      "address": "2UkAzRu6rYDYvL23JhKZssS4Gsvkivczotzqq9kyUc3h",
-      "dex": "pumpswap",
-      "name": "PUTIN / SOL",
-      "reserveUsd": 1543.9827,
-      "baseTokenAddress": "9ivsveqwXzsCXYba3SDDzaocx27DbfYpLuZPb9Bdpump",
-      "createdAt": "2026-11-01T01:04:05Z"
     },
     {
       "address": "E2YEsDASkEDbCCwwty36XUZ6Ri9FeqLr23tNbhaSkHKm",
@@ -170,5 +170,5 @@
       "createdAt": "2026-11-01T01:08:25Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

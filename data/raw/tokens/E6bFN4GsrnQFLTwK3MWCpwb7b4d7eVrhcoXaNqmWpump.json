@@ -1,0 +1,38 @@
+{
+  "address": "E6bFN4GsrnQFLTwK3MWCpwb7b4d7eVrhcoXaNqmWpump",
+  "kind": "token",
+  "mint": "E6bFN4GsrnQFLTwK3MWCpwb7b4d7eVrhcoXaNqmWpump",
+  "meta": {
+    "address": "E6bFN4GsrnQFLTwK3MWCpwb7b4d7eVrhcoXaNqmWpump",
+    "name": "Porsche",
+    "symbol": "Porsche",
+    "imageUrl": "https://assets.geckoterminal.com/pa6mc52z0srb12a2hzzeuiq604tr"
+  },
+  "pools": [
+    {
+      "address": "8HVFNL7StvBL6eGGJHmbh2XyfHSVmhY52B5vhy48coq7",
+      "dex": "pumpswap",
+      "name": "Porsche / SOL",
+      "reserveUsd": 1308.2306,
+      "baseTokenAddress": "E6bFN4GsrnQFLTwK3MWCpwb7b4d7eVrhcoXaNqmWpump",
+      "createdAt": "2026-11-08T21:02:24Z"
+    },
+    {
+      "address": "7iFXNb9QBUHpAossFGzFqPQEHG4Q6NfYRNHPx6MxXcRS",
+      "dex": "meteora-damm-v2",
+      "name": "Porsche / SOL",
+      "reserveUsd": 9.881637921e-7,
+      "baseTokenAddress": "E6bFN4GsrnQFLTwK3MWCpwb7b4d7eVrhcoXaNqmWpump",
+      "createdAt": "2026-11-08T21:10:15Z"
+    },
+    {
+      "address": "2daigBT1bPvqNr9Dn47u1Vx3i7E9Tfwn9UmR8k4m9Khy",
+      "dex": "pump-fun",
+      "name": "Porsche / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "E6bFN4GsrnQFLTwK3MWCpwb7b4d7eVrhcoXaNqmWpump",
+      "createdAt": "2026-11-08T21:02:24Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

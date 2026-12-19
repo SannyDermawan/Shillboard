@@ -1,0 +1,30 @@
+{
+  "address": "FxMEXBPE699uqrBu9sATvvJYZJ6Tch3i8GP7r5CNpump",
+  "kind": "token",
+  "mint": "FxMEXBPE699uqrBu9sATvvJYZJ6Tch3i8GP7r5CNpump",
+  "meta": {
+    "address": "FxMEXBPE699uqrBu9sATvvJYZJ6Tch3i8GP7r5CNpump",
+    "name": "DecemBEAR",
+    "symbol": "DecemBEAR",
+    "imageUrl": "https://assets.geckoterminal.com/7rd1j9lw5k9f18xxsxqcbtmfn6u1"
+  },
+  "pools": [
+    {
+      "address": "D4VesZTEXUPPyBqKSABXuGkEQkpgiS4BMhUwjzDfwk6C",
+      "dex": "pumpswap",
+      "name": "DecemBEAR / SOL",
+      "reserveUsd": 1545.6985,
+      "baseTokenAddress": "FxMEXBPE699uqrBu9sATvvJYZJ6Tch3i8GP7r5CNpump",
+      "createdAt": "2026-12-18T22:51:07Z"
+    },
+    {
+      "address": "5ULuVYg9aC4JNo4tbM2SXm62i2daiMg85y5Z36tHMjtL",
+      "dex": "pump-fun",
+      "name": "DecemBEAR / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "FxMEXBPE699uqrBu9sATvvJYZJ6Tch3i8GP7r5CNpump",
+      "createdAt": "2026-12-18T22:48:35Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

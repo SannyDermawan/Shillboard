@@ -1,0 +1,38 @@
+{
+  "address": "ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump",
+  "kind": "token",
+  "mint": "ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump",
+  "meta": {
+    "address": "ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump",
+    "name": "Claude the Golden Retriever",
+    "symbol": "Claude",
+    "imageUrl": "https://assets.geckoterminal.com/a8pejxq8fispc5b19329njye5yhu"
+  },
+  "pools": [
+    {
+      "address": "6SdBq9wSwdHFS6T5rVDwntZnzCbFNTAr4YnJREz8WVYN",
+      "dex": "pumpswap",
+      "name": "Claude / SOL",
+      "reserveUsd": 1255.0647,
+      "baseTokenAddress": "ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump",
+      "createdAt": "2026-12-19T00:00:11Z"
+    },
+    {
+      "address": "6MHsZpEWLKPwVAELtzaoTwGZkawsXKzpcMKmgmsGaP72",
+      "dex": "meteora",
+      "name": "Claude / SOL",
+      "reserveUsd": 61.0061,
+      "baseTokenAddress": "ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump",
+      "createdAt": "2026-12-19T01:12:12Z"
+    },
+    {
+      "address": "ryg4BKyFuczFvUtevPiMyW6hqZFX34rRBGbpjsuWeiQ",
+      "dex": "pump-fun",
+      "name": "Claude / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump",
+      "createdAt": "2026-12-19T00:00:11Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

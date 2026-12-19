@@ -1,0 +1,38 @@
+{
+  "address": "4cS5xHAcjgob32kdBgy9eHGGHGdnuDr9wvwEKpyzpump",
+  "kind": "token",
+  "mint": "4cS5xHAcjgob32kdBgy9eHGGHGdnuDr9wvwEKpyzpump",
+  "meta": {
+    "address": "4cS5xHAcjgob32kdBgy9eHGGHGdnuDr9wvwEKpyzpump",
+    "name": "Gargantuan Cat",
+    "symbol": "MAGGIE",
+    "imageUrl": "https://assets.geckoterminal.com/5yb3b5jgxfkonxs4bpczb8alwd4j"
+  },
+  "pools": [
+    {
+      "address": "AbdxDseh7mwEve6mj35PJCg2FrAYK92dLcUvdKtrd8zh",
+      "dex": "pumpswap",
+      "name": "MAGGIE / SOL",
+      "reserveUsd": 1298.4503,
+      "baseTokenAddress": "4cS5xHAcjgob32kdBgy9eHGGHGdnuDr9wvwEKpyzpump",
+      "createdAt": "2026-11-08T21:17:18Z"
+    },
+    {
+      "address": "9xhWP3GLqV7Vr22Vmb26ywoRASQNPCAyLsDosccenVPb",
+      "dex": "meteora-damm-v2",
+      "name": "MAGGIE / SOL",
+      "reserveUsd": 4.068938596e-7,
+      "baseTokenAddress": "4cS5xHAcjgob32kdBgy9eHGGHGdnuDr9wvwEKpyzpump",
+      "createdAt": "2026-11-08T21:28:43Z"
+    },
+    {
+      "address": "DBZZxJeT33uXfujvF113UVS8HKEqRAbmuFns5wBqCB6c",
+      "dex": "pump-fun",
+      "name": "MAGGIE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4cS5xHAcjgob32kdBgy9eHGGHGdnuDr9wvwEKpyzpump",
+      "createdAt": "2026-11-08T21:17:18Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

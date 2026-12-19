@@ -1,0 +1,30 @@
+{
+  "address": "A5hY8wbsc8RZiPu4m4prn5kv9nPZHvEsnFajiDo5pump",
+  "kind": "token",
+  "mint": "A5hY8wbsc8RZiPu4m4prn5kv9nPZHvEsnFajiDo5pump",
+  "meta": {
+    "address": "A5hY8wbsc8RZiPu4m4prn5kv9nPZHvEsnFajiDo5pump",
+    "name": "Spy",
+    "symbol": "Spy",
+    "imageUrl": "https://assets.geckoterminal.com/j2hv8eki8qlc5ylivimjypzobke3"
+  },
+  "pools": [
+    {
+      "address": "B2wnh9sTntU9aj6imYcg3DD1axRqBxC6wCrEkW3Y7FEJ",
+      "dex": "pump-fun",
+      "name": "Spy / SOL",
+      "reserveUsd": 1534.2698,
+      "baseTokenAddress": "A5hY8wbsc8RZiPu4m4prn5kv9nPZHvEsnFajiDo5pump",
+      "createdAt": "2026-11-09T00:32:35Z"
+    },
+    {
+      "address": "EMPvfGj9fkqMRrG4q4gDty3ZSeVbM6CwfyBrYeKMyENf",
+      "dex": "meteora-damm-v2",
+      "name": "Spy / SOL",
+      "reserveUsd": 5.807243243e-8,
+      "baseTokenAddress": "A5hY8wbsc8RZiPu4m4prn5kv9nPZHvEsnFajiDo5pump",
+      "createdAt": "2026-11-09T00:37:46Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

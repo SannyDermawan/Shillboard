@@ -1,0 +1,62 @@
+{
+  "address": "8cp6EY2bZck2JU5MrfVyQuRBzdaYtb9cBTfjPwn5krHX",
+  "kind": "token",
+  "mint": "8cp6EY2bZck2JU5MrfVyQuRBzdaYtb9cBTfjPwn5krHX",
+  "meta": {
+    "address": "8cp6EY2bZck2JU5MrfVyQuRBzdaYtb9cBTfjPwn5krHX",
+    "name": "clanker",
+    "symbol": "CLANKER",
+    "imageUrl": "https://assets.geckoterminal.com/76e3itwtwc4yoq1661u3cjl10jt2"
+  },
+  "pools": [
+    {
+      "address": "4wj5rrwtzZcnHbC4KVNPHVAZxKtmAPruByvjuPXv1ryB",
+      "dex": "raydium",
+      "name": "CLANKER / ANTHRP",
+      "reserveUsd": 22518.7621,
+      "baseTokenAddress": "8cp6EY2bZck2JU5MrfVyQuRBzdaYtb9cBTfjPwn5krHX",
+      "createdAt": "2026-11-08T23:52:06Z"
+    },
+    {
+      "address": "2ZsQo9j5tk9Dia1JhKmcXSorAvz73Q21FxjqhPRt3uSC",
+      "dex": "meteora",
+      "name": "CLANKER / SOL",
+      "reserveUsd": 356.0377,
+      "baseTokenAddress": "8cp6EY2bZck2JU5MrfVyQuRBzdaYtb9cBTfjPwn5krHX",
+      "createdAt": "2026-11-08T23:50:48Z"
+    },
+    {
+      "address": "BvNYdGbFqmcYQWLnVN3WgZF3YvwFPjjxmzB7CqV5r2wf",
+      "dex": "meteora-damm-v2",
+      "name": "CLANKER / SOL",
+      "reserveUsd": 1.4083519706,
+      "baseTokenAddress": "8cp6EY2bZck2JU5MrfVyQuRBzdaYtb9cBTfjPwn5krHX",
+      "createdAt": "2026-11-08T23:42:11Z"
+    },
+    {
+      "address": "7RzRgPh8DYFcNKBTdcBcG3yTxDSRJmhNmsmgF2B1D2jV",
+      "dex": "meteora-damm-v2",
+      "name": "CLANKER / USDC",
+      "reserveUsd": 0.000009016760591,
+      "baseTokenAddress": "8cp6EY2bZck2JU5MrfVyQuRBzdaYtb9cBTfjPwn5krHX",
+      "createdAt": "2026-11-08T23:52:58Z"
+    },
+    {
+      "address": "CrpuLZ6ZGoCbNjGmuVqZP2Js9bPHoxoXYZ9bVfPmFfiV",
+      "dex": "meteora-damm-v2",
+      "name": "CLANKER / SOL",
+      "reserveUsd": 8.13338929e-7,
+      "baseTokenAddress": "8cp6EY2bZck2JU5MrfVyQuRBzdaYtb9cBTfjPwn5krHX",
+      "createdAt": "2026-11-08T23:50:34Z"
+    },
+    {
+      "address": "5tAnk6eMyNTpCBfLLh96rKYU576MSj7qfapitgUXF9x8",
+      "dex": "raydium-launchlab",
+      "name": "CLANKER / ANTHRP",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8cp6EY2bZck2JU5MrfVyQuRBzdaYtb9cBTfjPwn5krHX",
+      "createdAt": "2026-11-08T23:36:54Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

@@ -1,0 +1,30 @@
+{
+  "address": "BDL9ju77UNp27vv3847DAD58RWoe7tkdvs1jCV3npump",
+  "kind": "token",
+  "mint": "BDL9ju77UNp27vv3847DAD58RWoe7tkdvs1jCV3npump",
+  "meta": {
+    "address": "BDL9ju77UNp27vv3847DAD58RWoe7tkdvs1jCV3npump",
+    "name": "Anguilla",
+    "symbol": ".ai",
+    "imageUrl": "https://assets.geckoterminal.com/b0ata7zmgnom45i08q242w1l18ns"
+  },
+  "pools": [
+    {
+      "address": "3REkjzX8uzN6dRbpkSzEAr6ZMqv8kQBCTBbr7QEqZxw7",
+      "dex": "pumpswap",
+      "name": ".ai / SOL",
+      "reserveUsd": 1212.9687,
+      "baseTokenAddress": "BDL9ju77UNp27vv3847DAD58RWoe7tkdvs1jCV3npump",
+      "createdAt": "2026-12-19T00:48:04Z"
+    },
+    {
+      "address": "2wQ4sfZFxJDQTKSS19C2ahNcRj7cp6ain7t9iLE4Spqe",
+      "dex": "pump-fun",
+      "name": ".ai / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "BDL9ju77UNp27vv3847DAD58RWoe7tkdvs1jCV3npump",
+      "createdAt": "2026-12-19T00:43:20Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

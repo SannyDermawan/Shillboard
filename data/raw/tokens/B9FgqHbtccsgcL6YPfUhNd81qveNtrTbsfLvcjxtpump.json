@@ -10,6 +10,14 @@
   },
   "pools": [
     {
+      "address": "CmKXFUCW8CSnmqTVHBrK3E6sZk4fLeeB24yia7GyXeWt",
+      "dex": "pumpswap",
+      "name": "AICoin / ANTHRP",
+      "reserveUsd": 4267.176,
+      "baseTokenAddress": "B9FgqHbtccsgcL6YPfUhNd81qveNtrTbsfLvcjxtpump",
+      "createdAt": "2026-11-10T02:26:08Z"
+    },
+    {
       "address": "2c6LhXtrTJ3jpcYidKJzRvpyqVouyp86EcDM3fRheFr9",
       "dex": "pump-fun",
       "name": "SICOIN / AICoin",
@@ -24,14 +32,6 @@
       "reserveUsd": 3774.3636,
       "baseTokenAddress": "EewFsUBMxgTL4hGdV7LiKHNJibMW3EdZosT4gxSRpump",
       "createdAt": "2026-11-10T03:28:48Z"
-    },
-    {
-      "address": "CmKXFUCW8CSnmqTVHBrK3E6sZk4fLeeB24yia7GyXeWt",
-      "dex": "pumpswap",
-      "name": "AICoin / ANTHRP",
-      "reserveUsd": 3685.4534,
-      "baseTokenAddress": "B9FgqHbtccsgcL6YPfUhNd81qveNtrTbsfLvcjxtpump",
-      "createdAt": "2026-11-10T02:26:08Z"
     },
     {
       "address": "C52hQ5hM5swPTZE9V6MHgQWwDPpF4SNLUS4Xjpr9o7DX",
@@ -170,5 +170,5 @@
       "createdAt": "2026-11-10T02:23:17Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

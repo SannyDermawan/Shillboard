@@ -1,0 +1,30 @@
+{
+  "address": "wNNVyEtWDJpS7rfGuG9fx8mT34Dy9oCQFjiKrnhpump",
+  "kind": "token",
+  "mint": "wNNVyEtWDJpS7rfGuG9fx8mT34Dy9oCQFjiKrnhpump",
+  "meta": {
+    "address": "wNNVyEtWDJpS7rfGuG9fx8mT34Dy9oCQFjiKrnhpump",
+    "name": "SONIA",
+    "symbol": "SONIA",
+    "imageUrl": "https://assets.geckoterminal.com/hdu7gk2n6z8ul1mpluk8vlzkmmhs"
+  },
+  "pools": [
+    {
+      "address": "4b1XAyBQ4sUK2Ty18BXkCJVrstJgc1shahGGTTodkzsP",
+      "dex": "pumpswap",
+      "name": "SONIA / SOL",
+      "reserveUsd": 1582.8538,
+      "baseTokenAddress": "wNNVyEtWDJpS7rfGuG9fx8mT34Dy9oCQFjiKrnhpump",
+      "createdAt": "2026-12-19T02:26:47Z"
+    },
+    {
+      "address": "6CGDbnz98ydrwNP5wuTHjYyLF6xPmYLdHCFEYYRhdXSf",
+      "dex": "pump-fun",
+      "name": "SONIA / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "wNNVyEtWDJpS7rfGuG9fx8mT34Dy9oCQFjiKrnhpump",
+      "createdAt": "2026-12-19T02:17:34Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

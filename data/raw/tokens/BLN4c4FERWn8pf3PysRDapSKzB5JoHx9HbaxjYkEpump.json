@@ -10,20 +10,20 @@
   },
   "pools": [
     {
+      "address": "8tCfyhnF3A4CZJkXhvK1oXWjXJyNhL7kMsaFGbdVGyzr",
+      "dex": "pumpswap",
+      "name": "SPACECAT / SOL",
+      "reserveUsd": 2149.7586,
+      "baseTokenAddress": "BLN4c4FERWn8pf3PysRDapSKzB5JoHx9HbaxjYkEpump",
+      "createdAt": "2026-10-30T15:23:49Z"
+    },
+    {
       "address": "CHFgAXHttnF1Y9YnSZCPHuEeSjbaMoSyhkqjnFQaREgU",
       "dex": "pump-fun",
       "name": "SPACEDOG / SPACECAT",
       "reserveUsd": 2148.5863,
       "baseTokenAddress": "nRvphSoNabRmxTjY6X2JDc1fk4NPByzse1KaDodpump",
       "createdAt": "2026-10-30T16:36:59Z"
-    },
-    {
-      "address": "8tCfyhnF3A4CZJkXhvK1oXWjXJyNhL7kMsaFGbdVGyzr",
-      "dex": "pumpswap",
-      "name": "SPACECAT / SOL",
-      "reserveUsd": 1990.6457,
-      "baseTokenAddress": "BLN4c4FERWn8pf3PysRDapSKzB5JoHx9HbaxjYkEpump",
-      "createdAt": "2026-10-30T15:23:49Z"
     },
     {
       "address": "Htpthc6UPcaf6HbVNubusE9VnsDe7MfisZ9Q1KX4Pp6g",
@@ -170,5 +170,5 @@
       "createdAt": "2026-10-30T15:40:24Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

@@ -1,0 +1,54 @@
+{
+  "address": "8itbFG8WBaKffiYZs9oLfVKLQK61PaPCNDSk1XyFwjUz",
+  "kind": "token",
+  "mint": "8itbFG8WBaKffiYZs9oLfVKLQK61PaPCNDSk1XyFwjUz",
+  "meta": {
+    "address": "8itbFG8WBaKffiYZs9oLfVKLQK61PaPCNDSk1XyFwjUz",
+    "name": "effective optimism",
+    "symbol": "e/opt",
+    "imageUrl": "https://assets.geckoterminal.com/x430bc5lr4vpyd9h4a4t54j0mfln"
+  },
+  "pools": [
+    {
+      "address": "BFiGZFEcrKfHwynEEkin8mvNvodKnya3YayHPzMs8GxJ",
+      "dex": "pumpswap",
+      "name": "e/opt / SOL",
+      "reserveUsd": 3322.658,
+      "baseTokenAddress": "8itbFG8WBaKffiYZs9oLfVKLQK61PaPCNDSk1XyFwjUz",
+      "createdAt": "2026-12-18T23:12:27Z"
+    },
+    {
+      "address": "Edo8qxWdtJNZ7b6E6Gzfz8dwT6ASkMGhMJbEEc5rhj3G",
+      "dex": "pump-fun",
+      "name": "e/reflex / e/opt",
+      "reserveUsd": 1855.4114,
+      "baseTokenAddress": "73DpzZnpZ1NM5HvXffPzd2HEZARTmtwAAi2qXDYafwMK",
+      "createdAt": "2026-12-18T02:08:30Z"
+    },
+    {
+      "address": "5w4Ax3TYVVHoH3VEHxswpVEiietWKvBTGZcoCrNPa9h1",
+      "dex": "pump-fun",
+      "name": "catshark / e/opt",
+      "reserveUsd": 915.1097,
+      "baseTokenAddress": "FWHWYyDb6DPrkj4BTRb1Au5sevDDseuaVbfZhmBMpqDM",
+      "createdAt": "2026-12-19T00:43:54Z"
+    },
+    {
+      "address": "3fJGM2eEkYy8K9MuzJRt5myuqMDkuNE7HkoJqDB3aVLn",
+      "dex": "pump-fun",
+      "name": "e/opt / e/opt",
+      "reserveUsd": 199.108,
+      "baseTokenAddress": "8juxXHNA81DkiyJAZfUPDW9uYYRP93SG32hXLQ81pump",
+      "createdAt": "2026-12-18T23:14:37Z"
+    },
+    {
+      "address": "4QZecGiMZeFjJfTpQVcCzop1PWy7pGwrE3dNRPoMxUgg",
+      "dex": "pump-fun",
+      "name": "e/opt / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8itbFG8WBaKffiYZs9oLfVKLQK61PaPCNDSk1XyFwjUz",
+      "createdAt": "2026-12-17T23:20:16Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

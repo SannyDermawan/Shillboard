@@ -1,0 +1,30 @@
+{
+  "address": "5kgU5at7VxT7DMDcw8f4QknocTPBdZ5eZ3RWJor8pump",
+  "kind": "token",
+  "mint": "5kgU5at7VxT7DMDcw8f4QknocTPBdZ5eZ3RWJor8pump",
+  "meta": {
+    "address": "5kgU5at7VxT7DMDcw8f4QknocTPBdZ5eZ3RWJor8pump",
+    "name": "The Horny Bull",
+    "symbol": "JENSEN",
+    "imageUrl": "https://assets.geckoterminal.com/feo6pz7wnzjqtqg8msntia3dg1qh"
+  },
+  "pools": [
+    {
+      "address": "AzwymuP33mEx6oCCiYKH43jZWP3KquhD6XKRePsZGAyA",
+      "dex": "pump-fun",
+      "name": "JENSEN / NVDAx",
+      "reserveUsd": 1712.0991,
+      "baseTokenAddress": "5kgU5at7VxT7DMDcw8f4QknocTPBdZ5eZ3RWJor8pump",
+      "createdAt": "2026-11-08T21:43:24Z"
+    },
+    {
+      "address": "FN8ALAGxDtpbb3nwit8vUKfKnhMGjFfnabJgPvssdn8M",
+      "dex": "meteora-damm-v2",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 5.228227427e-7,
+      "baseTokenAddress": "5kgU5at7VxT7DMDcw8f4QknocTPBdZ5eZ3RWJor8pump",
+      "createdAt": "2026-11-08T21:57:53Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

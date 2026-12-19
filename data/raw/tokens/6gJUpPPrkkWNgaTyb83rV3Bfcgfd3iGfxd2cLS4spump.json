@@ -1,0 +1,30 @@
+{
+  "address": "6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump",
+  "kind": "token",
+  "mint": "6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump",
+  "meta": {
+    "address": "6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump",
+    "name": "Santa Claude",
+    "symbol": "SCLAUDE",
+    "imageUrl": "https://assets.geckoterminal.com/9xmz4hrf4ot3yct8naz5m5jrbebb"
+  },
+  "pools": [
+    {
+      "address": "EW1Q8HCf9eu9UwjZzvdjSz4QjtgbmA1e8qM9H1bMji3a",
+      "dex": "pumpswap",
+      "name": "SCLAUDE / SOL",
+      "reserveUsd": 28380.8636,
+      "baseTokenAddress": "6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump",
+      "createdAt": "2026-12-19T06:05:12Z"
+    },
+    {
+      "address": "CLRxKJ8ufEbPddGCUAVEN1E3E3rKs9fF8gMcLQ3wR2qM",
+      "dex": "pump-fun",
+      "name": "SCLAUDE / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump",
+      "createdAt": "2026-12-19T06:03:26Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

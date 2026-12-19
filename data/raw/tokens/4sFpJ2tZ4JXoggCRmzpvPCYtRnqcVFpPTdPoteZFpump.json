@@ -1,0 +1,38 @@
+{
+  "address": "4sFpJ2tZ4JXoggCRmzpvPCYtRnqcVFpPTdPoteZFpump",
+  "kind": "token",
+  "mint": "4sFpJ2tZ4JXoggCRmzpvPCYtRnqcVFpPTdPoteZFpump",
+  "meta": {
+    "address": "4sFpJ2tZ4JXoggCRmzpvPCYtRnqcVFpPTdPoteZFpump",
+    "name": "Justice for Shao Ling Huang",
+    "symbol": "Shao",
+    "imageUrl": "https://assets.geckoterminal.com/tqjg7zgdf939b52vdru4iis4adjk"
+  },
+  "pools": [
+    {
+      "address": "3JDiyG6nhhLHjqzNuNPFunrNHLKdPCSynqi33yw8TvcQ",
+      "dex": "pumpswap",
+      "name": "Shao / SOL",
+      "reserveUsd": 2994.4108,
+      "baseTokenAddress": "4sFpJ2tZ4JXoggCRmzpvPCYtRnqcVFpPTdPoteZFpump",
+      "createdAt": "2026-12-18T23:59:17Z"
+    },
+    {
+      "address": "GQwX5iAGra9gREEKWJcF2m8NZsExenKSSRS6YtTE9Z2N",
+      "dex": "pump-fun",
+      "name": "chbnd / Shao",
+      "reserveUsd": 245.2254,
+      "baseTokenAddress": "AZhNx28MhA1BjXJjK2yMKqYuu2bG8YEzR4syjr3upump",
+      "createdAt": "2026-12-19T00:15:42Z"
+    },
+    {
+      "address": "6cLEx4gNmpEi93RZC4n9SRG5GbYQbiEeD6EmCcfsu3am",
+      "dex": "pump-fun",
+      "name": "Shao / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "4sFpJ2tZ4JXoggCRmzpvPCYtRnqcVFpPTdPoteZFpump",
+      "createdAt": "2026-12-18T23:54:13Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

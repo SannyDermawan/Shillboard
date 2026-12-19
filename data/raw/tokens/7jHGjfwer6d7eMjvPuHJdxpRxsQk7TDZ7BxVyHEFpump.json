@@ -10,26 +10,26 @@
   },
   "pools": [
     {
-      "address": "cC5kYKLWpD1nmCwvb8YGtZjqNuyAbe58b8HeuZiAuJV",
-      "dex": "meteora",
-      "name": "TWO / SOL",
-      "reserveUsd": 161286.9755,
-      "baseTokenAddress": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-      "createdAt": "2026-12-09T13:20:48Z"
-    },
-    {
       "address": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
       "dex": "pumpswap",
       "name": "TWO / SOL",
-      "reserveUsd": 134686.6687,
+      "reserveUsd": 149078.1942,
       "baseTokenAddress": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
       "createdAt": "2026-12-09T12:10:13Z"
+    },
+    {
+      "address": "cC5kYKLWpD1nmCwvb8YGtZjqNuyAbe58b8HeuZiAuJV",
+      "dex": "meteora",
+      "name": "TWO / SOL",
+      "reserveUsd": 126165.9808,
+      "baseTokenAddress": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+      "createdAt": "2026-12-09T13:20:48Z"
     },
     {
       "address": "7sq5ejLNeUB16YJrWc5eVjCjnnzbjUNkpy827AJL9BRs",
       "dex": "meteora",
       "name": "TWO / SOL",
-      "reserveUsd": 66911.8906,
+      "reserveUsd": 71573.1191,
       "baseTokenAddress": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
       "createdAt": "2026-12-11T12:31:45Z"
     },
@@ -45,7 +45,7 @@
       "address": "73TKvpw2JDANpuCdwMbwQACnvwsV4QzxVkMCqomnjRKm",
       "dex": "pump-fun",
       "name": "DUVALS / TWO",
-      "reserveUsd": 25739.3932,
+      "reserveUsd": 25670.3772,
       "baseTokenAddress": "HC6VisuXg36ZcApBnTFTANzNRnpW9XvA6o5nzRRBpump",
       "createdAt": "2026-12-09T13:17:28Z"
     },
@@ -69,7 +69,7 @@
       "address": "NmaMrCnSxU5ohtcq59KdFTWYqxg3D4xyQHu4isSYU2k",
       "dex": "meteora-dlmm-pro",
       "name": "TWO / USDC",
-      "reserveUsd": 7736.0015,
+      "reserveUsd": 7802.7364,
       "baseTokenAddress": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
       "createdAt": "2026-12-14T21:12:05Z"
     },
@@ -77,7 +77,7 @@
       "address": "AQbme1kMsdL4gz1YPD5kW9iMWVb1ixgVhtQKjFhiJ8d7",
       "dex": "pump-fun",
       "name": "FIVE / TWO",
-      "reserveUsd": 5210.8469,
+      "reserveUsd": 4161.7579,
       "baseTokenAddress": "GrfPmyYqAsq4MytRsqQZRU83yrEdmv31bXxKwuwfpump",
       "createdAt": "2026-12-10T01:33:50Z"
     },
@@ -85,15 +85,23 @@
       "address": "9aXfrmvaRADm4QKYQcmQBKxAXfnedPNKMxNvVTFe8Xnt",
       "dex": "meteora",
       "name": "TWO / USDC",
-      "reserveUsd": 3296.0255,
+      "reserveUsd": 3504.7547,
       "baseTokenAddress": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
       "createdAt": "2026-12-15T10:43:03Z"
+    },
+    {
+      "address": "GmTsd1xXh64hEatXggA5nPZUPEkXy8FAaYmCJUU6hZZw",
+      "dex": "meteora",
+      "name": "TWO / SOL",
+      "reserveUsd": 2061.0513,
+      "baseTokenAddress": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+      "createdAt": "2026-12-15T15:26:30Z"
     },
     {
       "address": "GnkMyAo4V9X6fFoeixXr1PLLqrYj4LxnntKSrHoogpz8",
       "dex": "meteora-dlmm-pro",
       "name": "TWO / SOL",
-      "reserveUsd": 1994.4784,
+      "reserveUsd": 1631.1788,
       "baseTokenAddress": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
       "createdAt": "2026-12-12T15:50:21Z"
     },
@@ -101,74 +109,66 @@
       "address": "HwbnkrjV8omVQrkRXMAKkMB68Grup4Ykt8dUcBqt36Ss",
       "dex": "meteora",
       "name": "TWO / MM",
-      "reserveUsd": 872.4474,
+      "reserveUsd": 905.753,
       "baseTokenAddress": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
       "createdAt": "2026-12-10T13:42:01Z"
-    },
-    {
-      "address": "EtMCtRekUtafWgnDu1uKUxYMJdDZyvvEyu4qqbefuUym",
-      "dex": "meteora-dlmm-pro",
-      "name": "TWO / SOL",
-      "reserveUsd": 350.9764,
-      "baseTokenAddress": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-      "createdAt": "2026-12-15T14:50:09Z"
-    },
-    {
-      "address": "3JcK7aSD4Bx23LQLcLWJcmNtSWsy6CVDsLdr6DUhqagD",
-      "dex": "meteora",
-      "name": "TWO / USDC",
-      "reserveUsd": 313.9572,
-      "baseTokenAddress": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-      "createdAt": "2026-12-09T18:12:18Z"
     },
     {
       "address": "DJPZmHMV14db8uHdyXmPhzFdgw4yDNNqqcNeQJxS593F",
       "dex": "orca",
       "name": "TWO / SOL",
-      "reserveUsd": 168.6288,
+      "reserveUsd": 157.3373,
       "baseTokenAddress": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
       "createdAt": "2026-12-09T18:38:29Z"
     },
     {
-      "address": "GmTsd1xXh64hEatXggA5nPZUPEkXy8FAaYmCJUU6hZZw",
-      "dex": "meteora",
+      "address": "EtMCtRekUtafWgnDu1uKUxYMJdDZyvvEyu4qqbefuUym",
+      "dex": "meteora-dlmm-pro",
       "name": "TWO / SOL",
-      "reserveUsd": 65.6966,
+      "reserveUsd": 102.9231,
       "baseTokenAddress": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-      "createdAt": "2026-12-15T15:26:30Z"
+      "createdAt": "2026-12-15T14:50:09Z"
+    },
+    {
+      "address": "5FAUxDcVXV4SNw5qYqWvjofNU4qtpDzrFfubRYqaxFGg",
+      "dex": "meteora-damm-v2",
+      "name": "TWO / ESR",
+      "reserveUsd": 10.4557,
+      "baseTokenAddress": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+      "createdAt": "2026-12-18T18:01:38Z"
     },
     {
       "address": "DZqzujphdLTUcWvuJ1MDAzRySTdV5iutKeFfctN9YJHF",
       "dex": "meteora-damm-v2",
       "name": "PEPE / TWO",
-      "reserveUsd": 5.1433,
+      "reserveUsd": 5.6582,
       "baseTokenAddress": "21Dt6Ne2tQ8wQ5j6G2zahtF1tskJqRmtSaaSwXjyBJVz",
       "createdAt": "2026-12-10T03:35:31Z"
-    },
-    {
-      "address": "BVRTP9m5MFaSHruP9iN8hbRPq1QncvoBKMYuo4AVWSss",
-      "dex": "raydium-clmm",
-      "name": "TWO / VENOM",
-      "reserveUsd": 1.0367,
-      "baseTokenAddress": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-      "createdAt": "2026-12-10T19:57:37Z"
     },
     {
       "address": "14fvyKujADGh7jvXQkjfRQpRWUL5MxLkpWwtPYLNexCJ",
       "dex": "meteora-dlmm-pro",
       "name": "TWO / USDC",
-      "reserveUsd": 0.6766,
+      "reserveUsd": 1.5283,
       "baseTokenAddress": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
       "createdAt": "2026-12-09T18:48:24Z"
+    },
+    {
+      "address": "BVRTP9m5MFaSHruP9iN8hbRPq1QncvoBKMYuo4AVWSss",
+      "dex": "raydium-clmm",
+      "name": "TWO / VENOM",
+      "reserveUsd": 1.1252,
+      "baseTokenAddress": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+      "createdAt": "2026-12-10T19:57:37Z"
     },
     {
       "address": "AjS4udLoQT6pytYBxnEswc3imXj7UcS7iszjvmCesMYS",
       "dex": "meteora-damm-v2",
       "name": "TWO / SOL",
-      "reserveUsd": 0.1839,
+      "reserveUsd": 0.1986,
       "baseTokenAddress": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
       "createdAt": "2026-12-10T22:32:11Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

@@ -1,0 +1,30 @@
+{
+  "address": "C6yiN51wVwdkmuiT6YoZoF1FXdBsxkuUNuXn2wdzpump",
+  "kind": "token",
+  "mint": "C6yiN51wVwdkmuiT6YoZoF1FXdBsxkuUNuXn2wdzpump",
+  "meta": {
+    "address": "C6yiN51wVwdkmuiT6YoZoF1FXdBsxkuUNuXn2wdzpump",
+    "name": "Clanker memes",
+    "symbol": "CLANKER",
+    "imageUrl": "https://assets.geckoterminal.com/bwhwjhso1l047gl7e49w3vetuskh"
+  },
+  "pools": [
+    {
+      "address": "ExKxZDyZ8T4wGgXRDiM3DkQKQECrL1pwUM9pEcmnouCt",
+      "dex": "pumpswap",
+      "name": "CLANKER / SOL",
+      "reserveUsd": 1187.0915,
+      "baseTokenAddress": "C6yiN51wVwdkmuiT6YoZoF1FXdBsxkuUNuXn2wdzpump",
+      "createdAt": "2026-12-18T18:28:52Z"
+    },
+    {
+      "address": "8bqx82DCBDQ9cNo57ruuf3M7ANDTAcQNraCHi4c11KpA",
+      "dex": "pump-fun",
+      "name": "CLANKER / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "C6yiN51wVwdkmuiT6YoZoF1FXdBsxkuUNuXn2wdzpump",
+      "createdAt": "2026-12-18T18:26:42Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

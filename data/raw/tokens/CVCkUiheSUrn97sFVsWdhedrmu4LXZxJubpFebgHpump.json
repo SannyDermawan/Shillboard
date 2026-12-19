@@ -10,20 +10,20 @@
   },
   "pools": [
     {
-      "address": "FJDXCe3ShDBSg9pxQ4uGjwbwdPeMnrFWYngfSCgZMtrc",
-      "dex": "pumpswap",
-      "name": "BARRON / SOL",
-      "reserveUsd": 1365.5569,
-      "baseTokenAddress": "CVCkUiheSUrn97sFVsWdhedrmu4LXZxJubpFebgHpump",
-      "createdAt": "2026-11-26T20:53:16Z"
-    },
-    {
       "address": "GtDCzT3wtPEL1nFSMfSseuVMUHiT9Bdq2f89Ax8vRuYN",
       "dex": "pump-fun",
       "name": "MELANIA / BARRON",
       "reserveUsd": 1357.2042,
       "baseTokenAddress": "yy8JRC3re19S8tVP6GAucafZpEE1aPry3p9h96apump",
       "createdAt": "2026-11-26T21:00:51Z"
+    },
+    {
+      "address": "FJDXCe3ShDBSg9pxQ4uGjwbwdPeMnrFWYngfSCgZMtrc",
+      "dex": "pumpswap",
+      "name": "BARRON / SOL",
+      "reserveUsd": 1323.8975,
+      "baseTokenAddress": "CVCkUiheSUrn97sFVsWdhedrmu4LXZxJubpFebgHpump",
+      "createdAt": "2026-11-26T20:53:16Z"
     },
     {
       "address": "BuCoqSzBUYQjqALKbyN6z2hGQwtmBnp1jX2VcbCdi8Bp",
@@ -138,5 +138,5 @@
       "createdAt": "2026-11-26T20:51:24Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

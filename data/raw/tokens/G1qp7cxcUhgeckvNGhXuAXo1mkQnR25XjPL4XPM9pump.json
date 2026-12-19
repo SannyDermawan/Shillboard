@@ -1,0 +1,30 @@
+{
+  "address": "G1qp7cxcUhgeckvNGhXuAXo1mkQnR25XjPL4XPM9pump",
+  "kind": "token",
+  "mint": "G1qp7cxcUhgeckvNGhXuAXo1mkQnR25XjPL4XPM9pump",
+  "meta": {
+    "address": "G1qp7cxcUhgeckvNGhXuAXo1mkQnR25XjPL4XPM9pump",
+    "name": "Quantum Proof Money⁠",
+    "symbol": "QPM",
+    "imageUrl": "https://assets.geckoterminal.com/ia328irs8506w2l48o01yahvhfeu"
+  },
+  "pools": [
+    {
+      "address": "HmzaUS4JWR5tqcsbwofhMGB9b6vA7aPxgW3KVkuosY6f",
+      "dex": "pumpswap",
+      "name": "QPM / SOL",
+      "reserveUsd": 1260.1993,
+      "baseTokenAddress": "G1qp7cxcUhgeckvNGhXuAXo1mkQnR25XjPL4XPM9pump",
+      "createdAt": "2026-12-18T18:58:30Z"
+    },
+    {
+      "address": "AUZ58xBoLgREZ1eHPCECLDKHHNHmNJAz7WeGqW2jMVtv",
+      "dex": "pump-fun",
+      "name": "QPM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "G1qp7cxcUhgeckvNGhXuAXo1mkQnR25XjPL4XPM9pump",
+      "createdAt": "2026-12-18T18:54:31Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

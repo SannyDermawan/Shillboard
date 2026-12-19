@@ -1,0 +1,46 @@
+{
+  "address": "HF2ggiVYxMYxS4gnGWgQGjPfnAFoPqcxTmEjx6RCSWRM",
+  "kind": "token",
+  "mint": "HF2ggiVYxMYxS4gnGWgQGjPfnAFoPqcxTmEjx6RCSWRM",
+  "meta": {
+    "address": "HF2ggiVYxMYxS4gnGWgQGjPfnAFoPqcxTmEjx6RCSWRM",
+    "name": "infinite swarm",
+    "symbol": "iSWARM",
+    "imageUrl": "https://assets.geckoterminal.com/6z6qhi24mtpu1otr9n3z7u1gx9rw"
+  },
+  "pools": [
+    {
+      "address": "Cxt2466YeeNYbxPpybjJqub3qDUGTjR2fsCBGbZ8r16x",
+      "dex": "pumpswap",
+      "name": "iSWARM / SOL",
+      "reserveUsd": 4554.5447,
+      "baseTokenAddress": "HF2ggiVYxMYxS4gnGWgQGjPfnAFoPqcxTmEjx6RCSWRM",
+      "createdAt": "2026-12-18T20:54:39Z"
+    },
+    {
+      "address": "8Migqh7GyLB1RjAhaucaHJa81nPRhSM8ytZJbXiL4PLx",
+      "dex": "pump-fun",
+      "name": "iSWARM / iSWARM",
+      "reserveUsd": 1230.1586,
+      "baseTokenAddress": "4PiFosenevoZH4VZHtUAHjRikePH8hFGHd5tJLygpump",
+      "createdAt": "2026-12-18T20:58:09Z"
+    },
+    {
+      "address": "7fpyU2qsHQdTDasrzkiXx4SKXH4Wa8Hna83SLn6whr8v",
+      "dex": "meteora-damm-v2",
+      "name": "iSWARM / SOL",
+      "reserveUsd": 1.1507,
+      "baseTokenAddress": "HF2ggiVYxMYxS4gnGWgQGjPfnAFoPqcxTmEjx6RCSWRM",
+      "createdAt": "2026-12-18T20:57:46Z"
+    },
+    {
+      "address": "9m5PRaAKfywp9hUSwupuWSNfEPEq4gyE3K2dVkuEmEPQ",
+      "dex": "pump-fun",
+      "name": "iSWARM / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "HF2ggiVYxMYxS4gnGWgQGjPfnAFoPqcxTmEjx6RCSWRM",
+      "createdAt": "2026-12-18T20:54:39Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

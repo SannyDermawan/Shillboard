@@ -1,0 +1,38 @@
+{
+  "address": "2nZPdA1iVfxNfTEo5eegVcab28Hgw9MRqixSozDzZ8zs",
+  "kind": "token",
+  "mint": "2nZPdA1iVfxNfTEo5eegVcab28Hgw9MRqixSozDzZ8zs",
+  "meta": {
+    "address": "2nZPdA1iVfxNfTEo5eegVcab28Hgw9MRqixSozDzZ8zs",
+    "name": "Neuron",
+    "symbol": "NEURON",
+    "imageUrl": "https://assets.geckoterminal.com/ylwn6ewhjh7g8qomh9f7bzyk9v1m"
+  },
+  "pools": [
+    {
+      "address": "RUX74E3TocozSMfQpzWq3vDWb86gb9KdqgsThkUwMZ1",
+      "dex": "meteora-damm-v2",
+      "name": "NEURON / SOL",
+      "reserveUsd": 0.0241,
+      "baseTokenAddress": "2nZPdA1iVfxNfTEo5eegVcab28Hgw9MRqixSozDzZ8zs",
+      "createdAt": "2026-12-19T01:00:42Z"
+    },
+    {
+      "address": "EmranXG8xCnSL4KdwZYoq8khKtL7ZZbUjRepmcGfNR1P",
+      "dex": "pumpswap",
+      "name": "NEURON / SOL",
+      "reserveUsd": 0.012,
+      "baseTokenAddress": "2nZPdA1iVfxNfTEo5eegVcab28Hgw9MRqixSozDzZ8zs",
+      "createdAt": "2026-12-19T01:00:42Z"
+    },
+    {
+      "address": "Hf8MnCCe46VJkmpdykPpPYaRXZAnZVQUXxkCPPHh1Beu",
+      "dex": "meteora-dbc",
+      "name": "NEURON / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2nZPdA1iVfxNfTEo5eegVcab28Hgw9MRqixSozDzZ8zs",
+      "createdAt": "2026-12-19T01:00:42Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

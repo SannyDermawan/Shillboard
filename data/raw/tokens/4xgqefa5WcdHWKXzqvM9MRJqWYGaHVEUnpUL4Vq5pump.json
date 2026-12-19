@@ -10,20 +10,20 @@
   },
   "pools": [
     {
+      "address": "2ULaeaUQWkid31cVKyFEujx9ReF7cdGepPxuoptz57m5",
+      "dex": "pumpswap",
+      "name": "HUNG / NVDAx",
+      "reserveUsd": 16865.2971,
+      "baseTokenAddress": "4xgqefa5WcdHWKXzqvM9MRJqWYGaHVEUnpUL4Vq5pump",
+      "createdAt": "2026-11-09T04:12:18Z"
+    },
+    {
       "address": "E81wREQhyq4KkDLaGLSg6cdAYxgr1gdmGW4eRw4uWkpj",
       "dex": "pump-fun",
       "name": "CHONGAS / HUNG",
       "reserveUsd": 16127.2882,
       "baseTokenAddress": "5DSL4ZbkyB8PNFYrbzK7d6MzF2UmXBk1MxDiUetmpump",
       "createdAt": "2026-11-09T04:17:57Z"
-    },
-    {
-      "address": "2ULaeaUQWkid31cVKyFEujx9ReF7cdGepPxuoptz57m5",
-      "dex": "pumpswap",
-      "name": "HUNG / NVDAx",
-      "reserveUsd": 15157.4017,
-      "baseTokenAddress": "4xgqefa5WcdHWKXzqvM9MRJqWYGaHVEUnpUL4Vq5pump",
-      "createdAt": "2026-11-09T04:12:18Z"
     },
     {
       "address": "EiAUAvVph2oEjcrNRx99mdWc1zt2TDgQBXX6aAkDqWRv",
@@ -170,5 +170,5 @@
       "createdAt": "2026-11-23T19:59:03Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

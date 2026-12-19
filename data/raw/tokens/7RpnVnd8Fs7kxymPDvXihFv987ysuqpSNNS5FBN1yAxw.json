@@ -1,0 +1,30 @@
+{
+  "address": "7RpnVnd8Fs7kxymPDvXihFv987ysuqpSNNS5FBN1yAxw",
+  "kind": "token",
+  "mint": "7RpnVnd8Fs7kxymPDvXihFv987ysuqpSNNS5FBN1yAxw",
+  "meta": {
+    "address": "7RpnVnd8Fs7kxymPDvXihFv987ysuqpSNNS5FBN1yAxw",
+    "name": "TAKE THE RISK",
+    "symbol": "RlSK",
+    "imageUrl": "https://assets.geckoterminal.com/61d084pzme5axcvbxnod30g3m7en"
+  },
+  "pools": [
+    {
+      "address": "AgrN8vGjRMkKUbgMhyLZbV8gi4CjwSRpmXU7fLMhqK4a",
+      "dex": "raydium-launchlab",
+      "name": "RlSK / MUSK4",
+      "reserveUsd": 16408.665,
+      "baseTokenAddress": "7RpnVnd8Fs7kxymPDvXihFv987ysuqpSNNS5FBN1yAxw",
+      "createdAt": "2026-11-08T21:16:21Z"
+    },
+    {
+      "address": "DwzA21ab4n3UKmg7Ebbw7hjzjLYN2n3JNz2ak5TvXtwR",
+      "dex": "meteora",
+      "name": "RlSK / SOL",
+      "reserveUsd": 124.4861,
+      "baseTokenAddress": "7RpnVnd8Fs7kxymPDvXihFv987ysuqpSNNS5FBN1yAxw",
+      "createdAt": "2026-11-08T21:18:23Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

@@ -1,0 +1,30 @@
+{
+  "address": "9FaRXU3DWbcGGpwcHzfAM6bJcfuL8QWpu46hmz88pump",
+  "kind": "token",
+  "mint": "9FaRXU3DWbcGGpwcHzfAM6bJcfuL8QWpu46hmz88pump",
+  "meta": {
+    "address": "9FaRXU3DWbcGGpwcHzfAM6bJcfuL8QWpu46hmz88pump",
+    "name": "Slingoor Titty Coin",
+    "symbol": "STC",
+    "imageUrl": "https://assets.geckoterminal.com/cnl9y1k906chlf3ehe5z3lwacja7"
+  },
+  "pools": [
+    {
+      "address": "79pUy1GGBwA48jhDMgMmKCYsjgrUaZatgARFKztFE7m3",
+      "dex": "pump-fun",
+      "name": "STC / WBTC",
+      "reserveUsd": 2064.1284,
+      "baseTokenAddress": "9FaRXU3DWbcGGpwcHzfAM6bJcfuL8QWpu46hmz88pump",
+      "createdAt": "2026-11-08T22:34:40Z"
+    },
+    {
+      "address": "Fr5xpPKfLCxui5Vm4miouvzWEbYtT6nyuad185d5xbgo",
+      "dex": "meteora-damm-v2",
+      "name": "STC / SOL",
+      "reserveUsd": 2.904716498e-7,
+      "baseTokenAddress": "9FaRXU3DWbcGGpwcHzfAM6bJcfuL8QWpu46hmz88pump",
+      "createdAt": "2026-11-08T22:45:12Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

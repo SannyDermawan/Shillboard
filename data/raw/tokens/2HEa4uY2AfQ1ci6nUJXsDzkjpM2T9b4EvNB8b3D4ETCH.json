@@ -1,0 +1,46 @@
+{
+  "address": "2HEa4uY2AfQ1ci6nUJXsDzkjpM2T9b4EvNB8b3D4ETCH",
+  "kind": "token",
+  "mint": "2HEa4uY2AfQ1ci6nUJXsDzkjpM2T9b4EvNB8b3D4ETCH",
+  "meta": {
+    "address": "2HEa4uY2AfQ1ci6nUJXsDzkjpM2T9b4EvNB8b3D4ETCH",
+    "name": "EccHi",
+    "symbol": "ECCHI",
+    "imageUrl": "https://assets.geckoterminal.com/qlgkkhuiwy83ci62b4wlflxt1x4s"
+  },
+  "pools": [
+    {
+      "address": "GRL5eZdDMZpHqmV8Z1wuN4qpBVNgybcWmURyBrMACUaK",
+      "dex": "meteora-damm-v2",
+      "name": "ECCHI / WBTC",
+      "reserveUsd": 9209.9328,
+      "baseTokenAddress": "2HEa4uY2AfQ1ci6nUJXsDzkjpM2T9b4EvNB8b3D4ETCH",
+      "createdAt": "2026-12-14T03:49:53Z"
+    },
+    {
+      "address": "FctYDrCWsUVdrk7EVCW6fmbuWp3uUqt8JggqiQ2CE4TQ",
+      "dex": "meteora-damm-v2",
+      "name": "ECCHI / SOL",
+      "reserveUsd": 2.328697183e-7,
+      "baseTokenAddress": "2HEa4uY2AfQ1ci6nUJXsDzkjpM2T9b4EvNB8b3D4ETCH",
+      "createdAt": "2026-12-14T03:50:50Z"
+    },
+    {
+      "address": "6M4TtbcyySNMAW9MLw8PbzKc6L6SYXUeCN5wCoAiwgAS",
+      "dex": "meteora-damm-v2",
+      "name": "ECCHI / SOL",
+      "reserveUsd": 1.165978982e-7,
+      "baseTokenAddress": "2HEa4uY2AfQ1ci6nUJXsDzkjpM2T9b4EvNB8b3D4ETCH",
+      "createdAt": "2026-12-13T14:19:57Z"
+    },
+    {
+      "address": "5DvbpcwfbqRHjSFYo68AoJpnXf8HByY11huRQkLSynsP",
+      "dex": "meteora-dbc",
+      "name": "ECCHI / WBTC",
+      "reserveUsd": 0,
+      "baseTokenAddress": "2HEa4uY2AfQ1ci6nUJXsDzkjpM2T9b4EvNB8b3D4ETCH",
+      "createdAt": "2026-12-13T03:14:02Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

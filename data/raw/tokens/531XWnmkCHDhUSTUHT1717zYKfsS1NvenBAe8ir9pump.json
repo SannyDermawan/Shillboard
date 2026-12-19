@@ -1,0 +1,30 @@
+{
+  "address": "531XWnmkCHDhUSTUHT1717zYKfsS1NvenBAe8ir9pump",
+  "kind": "token",
+  "mint": "531XWnmkCHDhUSTUHT1717zYKfsS1NvenBAe8ir9pump",
+  "meta": {
+    "address": "531XWnmkCHDhUSTUHT1717zYKfsS1NvenBAe8ir9pump",
+    "name": "ELON FREE MONEY",
+    "symbol": "ELONMONEY",
+    "imageUrl": "https://assets.geckoterminal.com/k7ypydzrdholkgas4eerqs7vo18g"
+  },
+  "pools": [
+    {
+      "address": "Cf4TCaoL4NeXkmuGoy4BrEeiScdpeNfTgy9XjyWfDLsv",
+      "dex": "pumpswap",
+      "name": "ELONMONEY / SOL",
+      "reserveUsd": 1165.8555,
+      "baseTokenAddress": "531XWnmkCHDhUSTUHT1717zYKfsS1NvenBAe8ir9pump",
+      "createdAt": "2026-12-18T20:39:42Z"
+    },
+    {
+      "address": "jwZbV4ig6bWxS1VfAyrskVoCWRoZZZRQWRGHsn1skkW",
+      "dex": "pump-fun",
+      "name": "ELONMONEY / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "531XWnmkCHDhUSTUHT1717zYKfsS1NvenBAe8ir9pump",
+      "createdAt": "2026-12-18T20:32:00Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

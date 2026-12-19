@@ -10,10 +10,18 @@
   },
   "pools": [
     {
+      "address": "FAyepvivziTNFTK7dyfuZLXds7Hz38Nh2x6VQa9UCGpW",
+      "dex": "orca",
+      "name": "Ansem / SOL",
+      "reserveUsd": 184.937,
+      "baseTokenAddress": "7mLBRfcHZDL4SozTZmRPnPwaer5aFq5phpvYCwFUpump",
+      "createdAt": "2026-12-18T19:55:39Z"
+    },
+    {
       "address": "Gq5VnjdUyExzawi7V3ViLsMGMir5ktr8R4rKCDoY6W5c",
       "dex": "meteora-damm-v2",
       "name": "Ansem / SOL",
-      "reserveUsd": 118.9163,
+      "reserveUsd": 127.9517,
       "baseTokenAddress": "7mLBRfcHZDL4SozTZmRPnPwaer5aFq5phpvYCwFUpump",
       "createdAt": "2026-12-05T17:50:55Z"
     },
@@ -50,5 +58,5 @@
       "createdAt": "2026-12-05T17:47:15Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

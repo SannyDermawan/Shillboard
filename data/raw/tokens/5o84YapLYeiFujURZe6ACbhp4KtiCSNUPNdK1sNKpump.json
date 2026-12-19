@@ -10,20 +10,28 @@
   },
   "pools": [
     {
-      "address": "4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV",
-      "dex": "pumpswap",
-      "name": "LAST / SOL",
-      "reserveUsd": 18233.314,
-      "baseTokenAddress": "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump",
-      "createdAt": "2026-12-14T20:00:01Z"
-    },
-    {
       "address": "2MwkyD9eHMWE6LZx3NHSjvdqxp58jsDFNXNZ8Jeiq42V",
       "dex": "pump-fun",
       "name": "LastCat / LAST",
       "reserveUsd": 17494.8761,
       "baseTokenAddress": "3vpj3XVh6cPrbYQr9fhdU6wTDiarnen7tzaTSycgpump",
       "createdAt": "2026-12-14T19:52:53Z"
+    },
+    {
+      "address": "4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV",
+      "dex": "pumpswap",
+      "name": "LAST / SOL",
+      "reserveUsd": 15688.2919,
+      "baseTokenAddress": "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump",
+      "createdAt": "2026-12-14T20:00:01Z"
+    },
+    {
+      "address": "AE6XMevLhUpAo17eTXR58WJFyMLDddtib2p6BMdNqyzH",
+      "dex": "meteora",
+      "name": "LAST / SOL",
+      "reserveUsd": 1676.4908,
+      "baseTokenAddress": "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump",
+      "createdAt": "2026-12-15T01:36:16Z"
     },
     {
       "address": "9jqvAHpEd3se218WeGg5R7Hkex691XZ1utcpHaBtFLny",
@@ -42,18 +50,10 @@
       "createdAt": "2026-12-15T18:09:43Z"
     },
     {
-      "address": "AE6XMevLhUpAo17eTXR58WJFyMLDddtib2p6BMdNqyzH",
-      "dex": "meteora",
-      "name": "LAST / SOL",
-      "reserveUsd": 162.8377,
-      "baseTokenAddress": "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump",
-      "createdAt": "2026-12-15T01:36:16Z"
-    },
-    {
       "address": "HxdY2ZVYaZYzVsZtGCHjUxJiFN7sAjjts1xg3CpARRu5",
       "dex": "meteora-dlmm-pro",
       "name": "LAST / SOL",
-      "reserveUsd": 18.3988,
+      "reserveUsd": 18.746,
       "baseTokenAddress": "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump",
       "createdAt": "2026-12-15T18:06:19Z"
     },
@@ -66,5 +66,5 @@
       "createdAt": "2026-12-14T19:41:33Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

@@ -1,0 +1,30 @@
+{
+  "address": "HJvDjEyaTtVGVQsWeycB5kSN6pHFvWTM9MDQiA5Apump",
+  "kind": "token",
+  "mint": "HJvDjEyaTtVGVQsWeycB5kSN6pHFvWTM9MDQiA5Apump",
+  "meta": {
+    "address": "HJvDjEyaTtVGVQsWeycB5kSN6pHFvWTM9MDQiA5Apump",
+    "name": "The Sheep",
+    "symbol": "Sheep",
+    "imageUrl": "https://assets.geckoterminal.com/s018ddwrfxzzce7vcycei2l8vb90"
+  },
+  "pools": [
+    {
+      "address": "Fz4aSV7caGtHDNn9oShVaAx6spWiggzf9b9t5bbFC2ud",
+      "dex": "pump-fun",
+      "name": "Sheep / SOL",
+      "reserveUsd": 1607.7112,
+      "baseTokenAddress": "HJvDjEyaTtVGVQsWeycB5kSN6pHFvWTM9MDQiA5Apump",
+      "createdAt": "2026-11-08T19:57:18Z"
+    },
+    {
+      "address": "7stNgGudHX9pZrbNSyg1ZajsngAYEksgCZv5KrM9A964",
+      "dex": "meteora-damm-v2",
+      "name": "Sheep / SOL",
+      "reserveUsd": 5.813584871e-8,
+      "baseTokenAddress": "HJvDjEyaTtVGVQsWeycB5kSN6pHFvWTM9MDQiA5Apump",
+      "createdAt": "2026-11-08T20:04:59Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

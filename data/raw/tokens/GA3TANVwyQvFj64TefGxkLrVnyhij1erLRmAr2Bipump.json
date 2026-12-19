@@ -1,0 +1,46 @@
+{
+  "address": "GA3TANVwyQvFj64TefGxkLrVnyhij1erLRmAr2Bipump",
+  "kind": "token",
+  "mint": "GA3TANVwyQvFj64TefGxkLrVnyhij1erLRmAr2Bipump",
+  "meta": {
+    "address": "GA3TANVwyQvFj64TefGxkLrVnyhij1erLRmAr2Bipump",
+    "name": "Blue Gigabart",
+    "symbol": "BGB",
+    "imageUrl": "https://assets.geckoterminal.com/s1gc1icbc01adwl450ggmatcm11u"
+  },
+  "pools": [
+    {
+      "address": "AF5KXAcnvP5SxNzhRAW1T59BNFHyF3CJwv3dLyiRZn3V",
+      "dex": "pumpswap",
+      "name": "BGB / SOL",
+      "reserveUsd": 11045.1273,
+      "baseTokenAddress": "GA3TANVwyQvFj64TefGxkLrVnyhij1erLRmAr2Bipump",
+      "createdAt": "2026-12-19T00:09:21Z"
+    },
+    {
+      "address": "3UdPYkPvMCKRygBrpoMAQr49XQwmdBvPiWmYsAPFVARy",
+      "dex": "pump-fun",
+      "name": "RGB / BGB",
+      "reserveUsd": 1056.2433,
+      "baseTokenAddress": "ChyW8Rs6LUQFQ33hcDsaexDkKatMhbGpY68qwmzWpump",
+      "createdAt": "2026-12-19T00:12:50Z"
+    },
+    {
+      "address": "8nQDCAezxnngXNLY7ZSo1vjmdJ4S5ViCK6bQWxLhdR4C",
+      "dex": "pump-fun",
+      "name": "BTB / BGB",
+      "reserveUsd": 790.1807,
+      "baseTokenAddress": "4oiXP6LnUX3mVNeZv8SUUPhUkHH5TGDqnZTyfZ4xpump",
+      "createdAt": "2026-12-19T00:39:37Z"
+    },
+    {
+      "address": "D1nDc4owRUofF2zGrgqPSqT8RC3LFQ7cCamZn6CCXKVj",
+      "dex": "pump-fun",
+      "name": "BGB / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "GA3TANVwyQvFj64TefGxkLrVnyhij1erLRmAr2Bipump",
+      "createdAt": "2026-12-18T23:49:45Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}

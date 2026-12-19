@@ -10,20 +10,20 @@
   },
   "pools": [
     {
+      "address": "9t43NZubCLRNURAQWRY9mnYqxGte9pA4bDq6B7ebeMAr",
+      "dex": "pumpswap",
+      "name": "DOGCOIN / SOL",
+      "reserveUsd": 2756.9643,
+      "baseTokenAddress": "46sup1Mc1AdQPpikrdNLUjmzSgZcEYdV3pk8XPPXpump",
+      "createdAt": "2026-11-14T19:12:55Z"
+    },
+    {
       "address": "BXknMhDjxo3rVDAyxPu58MF77viLYKFuR3Lkqg19KDVw",
       "dex": "pump-fun",
       "name": "CATCOIN / DOGCOIN",
       "reserveUsd": 2731.8273,
       "baseTokenAddress": "ESkApjCB1SV8Wr9eqQfgzrUNE7b57DqMdCn1UTbUpump",
       "createdAt": "2026-11-14T12:59:46Z"
-    },
-    {
-      "address": "9t43NZubCLRNURAQWRY9mnYqxGte9pA4bDq6B7ebeMAr",
-      "dex": "pumpswap",
-      "name": "DOGCOIN / SOL",
-      "reserveUsd": 2710.6385,
-      "baseTokenAddress": "46sup1Mc1AdQPpikrdNLUjmzSgZcEYdV3pk8XPPXpump",
-      "createdAt": "2026-11-14T19:12:55Z"
     },
     {
       "address": "7TvPBsgT24Nb9ov5HvS5A6P6DmD2peRU6cn9zfshNHT8",
@@ -106,5 +106,5 @@
       "createdAt": "2026-10-12T06:37:35Z"
     }
   ],
-  "checkedAt": 1797576207
+  "checkedAt": 1797661492
 }

@@ -1,0 +1,30 @@
+{
+  "address": "8d85TviUwpQUm4LNU61mqao5HxW8m2B9BVPADQNMpump",
+  "kind": "token",
+  "mint": "8d85TviUwpQUm4LNU61mqao5HxW8m2B9BVPADQNMpump",
+  "meta": {
+    "address": "8d85TviUwpQUm4LNU61mqao5HxW8m2B9BVPADQNMpump",
+    "name": "Jensen Huang Three Body Problem",
+    "symbol": "JENSEN",
+    "imageUrl": "https://assets.geckoterminal.com/515iwa1awrsyxj481vn0fnkgnqpc"
+  },
+  "pools": [
+    {
+      "address": "Dde74UsvrFbTKyqujaPKfyX5GeVf5T5WYBSEc81fgxsg",
+      "dex": "pumpswap",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 1168.4371,
+      "baseTokenAddress": "8d85TviUwpQUm4LNU61mqao5HxW8m2B9BVPADQNMpump",
+      "createdAt": "2026-12-18T21:14:27Z"
+    },
+    {
+      "address": "2sU2Uub8XuXqoMhsAJfohZpkidzkXf7GGQz55HscVpY6",
+      "dex": "pump-fun",
+      "name": "JENSEN / SOL",
+      "reserveUsd": 0,
+      "baseTokenAddress": "8d85TviUwpQUm4LNU61mqao5HxW8m2B9BVPADQNMpump",
+      "createdAt": "2026-12-18T21:09:26Z"
+    }
+  ],
+  "checkedAt": 1797661492
+}
